@@ -2155,6 +2155,36 @@
    "name": "Excava, the Risen Past",
    "pile": "C",
    "src": "added"
+  },
+  {
+   "name": "Midnight Reaper",
+   "pile": "C",
+   "src": "added"
+  },
+  {
+   "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+   "pile": "C",
+   "src": "added"
+  },
+  {
+   "name": "Liliana, Dreadhorde General",
+   "pile": "C",
+   "src": "added"
+  },
+  {
+   "name": "Carnage Interpreter",
+   "pile": "C",
+   "src": "added"
+  },
+  {
+   "name": "Vampiric Rites",
+   "pile": "C",
+   "src": "added"
+  },
+  {
+   "name": "Skullport Merchant",
+   "pile": "C",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -5540,6 +5570,54 @@
    "graded_at": {
     "108": "4440a41e030a",
     "109": "67b95321d319"
+   }
+  },
+  "Midnight Reaper": {
+   "group": "Card advantage",
+   "text": "Celes: draws whenever a nontoken creature you control dies, and the deck makes them die on purpose (Ayara, Desperate Plea, Eject the Warp Core's kicker, Technomancer, Scythe, Fiendish Panda) with fodder that returns by itself (Bloodghast, Bloodsoaked Champion, Haunt, the Phoenixes): a card on the way out, a Celes trigger on the way back. Best single replacement for Bonehoard. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "a39dfca3bb1f"
+   }
+  },
+  "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
+   "group": "Card advantage",
+   "text": "Celes: sacrifice a creature to draw whenever it enters or attacks; every other creature death drains 1 (lifegain for Valgavoth, Fiendish Panda and Rodolf); four deaths in a turn transform it into a flier with a permanent drain emblem. Legendary, so it fires Teshar. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "a39dfca3bb1f"
+   }
+  },
+  "Liliana, Dreadhorde General": {
+   "group": "Card advantage",
+   "text": "Celes: draws whenever any creature you control dies; +1 makes Zombies (sacrifice fodder); -4 makes each player sacrifice two creatures, which is interaction and hands Tergrid their nontoken creatures. Could take an interaction slot (e.g. Kardur's Vicious Return). 6 mana. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "a39dfca3bb1f"
+   }
+  },
+  "Carnage Interpreter": {
+   "group": "Card advantage",
+   "text": "Celes: on entering, discard your hand (fills the yard with targets for the discard-then-cheat line) and make four Clues (four cards later); a 5/5 menace while your hand is small. Unowned rare.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "a39dfca3bb1f"
+   }
+  },
+  "Vampiric Rites": {
+   "group": "Card advantage",
+   "text": "Celes: a 1-mana sacrifice outlet that gains 1 life and draws each time ({1}{B}); the lifegain turns on Valgavoth and grows Fiendish Panda. Helps the early turns. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "a39dfca3bb1f"
+   }
+  },
+  "Skullport Merchant": {
+   "group": "Card advantage",
+   "text": "Celes: sacrifice another creature or a Treasure to draw ({1}{B}); makes a Treasure on entering and cashes in Ruthless Technomancer's Treasures.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "a39dfca3bb1f"
    }
   }
  },
@@ -10851,6 +10929,66 @@
    },
    "C": {
     "m": "★★",
+    "graded_at": "a39dfca3bb1f"
+   }
+  },
+  "Midnight Reaper": {
+   "Z": {
+    "m": "◇",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★★",
+    "graded_at": "a39dfca3bb1f"
+   }
+  },
+  "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
+   "Z": {
+    "m": "◇",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★★",
+    "graded_at": "a39dfca3bb1f"
+   }
+  },
+  "Liliana, Dreadhorde General": {
+   "Z": {
+    "m": "◇",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★★",
+    "graded_at": "a39dfca3bb1f"
+   }
+  },
+  "Carnage Interpreter": {
+   "Z": {
+    "m": "◇",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "a39dfca3bb1f"
+   }
+  },
+  "Vampiric Rites": {
+   "Z": {
+    "m": "◇",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "a39dfca3bb1f"
+   }
+  },
+  "Skullport Merchant": {
+   "Z": {
+    "m": "◇",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
     "graded_at": "a39dfca3bb1f"
    }
   }

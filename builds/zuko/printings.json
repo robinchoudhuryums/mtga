@@ -282,6 +282,7 @@
  "Call a Surprise Witness": [],
  "Can't Stay Away": [],
  "Captain James T. Kirk": [],
+ "Carnage Interpreter": [],
  "Carnage, Crimson Chaos": [],
  "Carnival // Carnage": [],
  "Case of the Uneaten Feast": [],
@@ -1346,6 +1347,30 @@
  "Lightning Phoenix": [],
  "Liliana the Faultless": [],
  "Liliana, Death's Majesty": [],
+ "Liliana, Dreadhorde General": [
+  {
+   "a": "Chris Rallis",
+   "art": "https://cards.scryfall.io/art_crop/front/d/7/d75ebba8-34ca-47a0-bf13-8318ad73b343.jpg?1783933442",
+   "cn": "97",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/7/d75ebba8-34ca-47a0-bf13-8318ad73b343.jpg?1783933442",
+   "r": "M",
+   "set": "WAR",
+   "sn": "War of the Spark",
+   "y": "2019"
+  },
+  {
+   "a": "Yoshitaka Amano",
+   "art": "https://cards.scryfall.io/art_crop/front/1/9/199e3667-33be-415f-8f10-1c42a78d7637.jpg?1783933441",
+   "cn": "97★",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/9/199e3667-33be-415f-8f10-1c42a78d7637.jpg?1783933441",
+   "r": "M",
+   "set": "WAR",
+   "sn": "War of the Spark",
+   "y": "2019"
+  }
+ ],
  "Liliana, Heretical Healer // Liliana, Defiant Necromancer": [],
  "Liliana, the Necromancer": [],
  "Living End": [],
@@ -1389,6 +1414,7 @@
  "Marauding Mako": [],
  "Massacre Girl, Most Wanted": [],
  "Merciless Javelineer": [],
+ "Midnight Reaper": [],
  "Mila, Crafty Companion // Lukka, Wayward Bonder": [
   {
    "a": "Kieran Yanner",
@@ -1878,6 +1904,7 @@
  "Season of the Bold": [],
  "Season of the Burrow": [],
  "Sela, Tal Shiar Paradox": [],
+ "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": [],
  "Serra Paragon": [],
  "Sevinne's Reclamation": [],
  "Shadow of the Goblin": [],
@@ -1912,6 +1939,30 @@
   }
  ],
  "Sidisi, Regent of the Mire": [],
+ "Skullport Merchant": [
+  {
+   "a": "Aaron Miller",
+   "art": "https://cards.scryfall.io/art_crop/front/2/b/2bbb8865-dc37-4d56-9a2d-a92f7462c338.jpg?1783926487",
+   "cn": "120",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/b/2bbb8865-dc37-4d56-9a2d-a92f7462c338.jpg?1783926487",
+   "r": "U",
+   "set": "AFR",
+   "sn": "Adventures in the Forgotten Realms",
+   "y": "2021"
+  },
+  {
+   "a": "Tomek Larek",
+   "art": "https://cards.scryfall.io/art_crop/front/8/6/868030a6-60a8-424b-999b-ee6bd49b29e4.jpg?1783922039",
+   "cn": "169",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/6/868030a6-60a8-424b-999b-ee6bd49b29e4.jpg?1783922039",
+   "r": "U",
+   "set": "HBG",
+   "sn": "Alchemy Horizons: Baldur's Gate",
+   "y": "2022"
+  }
+ ],
  "Slickshot Show-Off": [],
  "Slumbering Walker": [],
  "Smaug, Wicked Worm": [],
@@ -2317,6 +2368,33 @@
  ],
  "Valgavoth's Faithful": [],
  "Valgavoth, the Lifeline": [],
+ "Vampiric Rites": [
+  {
+   "a": "Harry Conway",
+   "art": "https://cards.scryfall.io/art_crop/front/6/8/6854dc06-4845-4201-958b-2fdad3f7b64a.jpg?1783914923",
+   "cn": "37",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/8/6854dc06-4845-4201-958b-2fdad3f7b64a.jpg?1783914923",
+   "r": "U",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Anastasia Ovchinnikova",
+   "art": "https://cards.scryfall.io/art_crop/front/9/a/9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd.jpg?1783908926",
+   "cn": "615",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/a/9ae0b1e0-a481-4a98-b67b-0cf8bac53fdd.jpg?1783908926",
+   "r": "U",
+   "set": "FDN",
+   "sn": "Foundations",
+   "y": "2024"
+  }
+ ],
  "Vat of Rebirth": [],
  "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal": [],
  "Venerable Warsinger": [],
