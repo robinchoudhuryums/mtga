@@ -1,6 +1,6 @@
 # Celes pile — analysis (TEMPORARY working doc)
 
-**Full proposal 2026-11-28 (round 3, presented):** owner's 18 spells + Takenuma vs 21 cuts, plus Black Sun's Twilight, Eject the Warp Core, Liliana Dreadhorde General -> 100, floor A, interaction 13, card advantage 7, avg MV 3.69; then 3 Mountains -> Swamps (B pips 63, R 20). Alternatives: Kardur's Vicious Return for Liliana (int 13, CA 6); Midnight Reaper for Eject (int 12, CA 7).
+**APPLIED 2026-11-28 (round 3):** owner's 18 spells + Takenuma vs 21 cuts, plus Black Sun's Twilight, Eject the Warp Core, Liliana Dreadhorde General -> 100, floor A, interaction 13, card advantage 7, avg MV 3.69; then 3 Mountains -> Swamps (B pips 63, R 20). Alternatives: Kardur's Vicious Return for Liliana (int 13, CA 6); Midnight Reaper for Eject (int 12, CA 7).
 
 **Live proposal 2026-11-28 (round 2):** owner kept Fiendish Panda, Rodolf, Ruthless Technomancer, Isareth, Terror; benched Bishop, Blighted Nightmare, Excava, Feed the Bog, Liliana DM, Rekindling Phoenix; cut Bonehoard too; wants better interaction than Grasp/Brutality. Marks = 18 nonland adds + Takenuma vs 21 cuts (97); suggested Black Sun's Twilight, Eject the Warp Core, Kardur's Vicious Return (alt Elspeth Conquers Death) -> 100, floor A, interaction 13, card advantage 6 (thin).
 

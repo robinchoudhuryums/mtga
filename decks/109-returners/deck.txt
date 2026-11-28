@@ -3,20 +3,21 @@
 #: colors: RWB
 #: commander: Celes, Rune Knight
 #: plan: midrange
-#: archetype: 100-card Brawl, MARDU DISCARD-TO-GRAVEYARD around Celes, Rune Knight: "When Celes enters, discard any
-#: archetype: number of cards, then draw that many cards plus one. Whenever one or more other creatures you control enter,
-#: archetype: if one or more of them entered from a graveyard or was cast from a graveyard, put a +1/+1 counter on each
-#: archetype: creature you control." The sibling of deck 108 (Fire Lord Zuko), which casts from EXILE; this deck casts
-#: archetype: from the GRAVEYARD. Discard outlets (Crucias, M.O.D.O.K., Necrogoyf, Bone Miser) fill the
-#: archetype: yard, then mayhem (Scarlet Spider, Swarm, both Green Goblins, Carnage), escape (Phoenix of Ash, Woe Strider,
-#: archetype: Kroxa, Phlage), unearth (Highway Reaver grants it), Bloodghast, Squee and Tenacious
-#: archetype: Underdog come back, and the reanimators (Alesha, Terra, Kroxa and Kunoros, Olivia Crimson Bride, Chainer,
-#: archetype: Lurrus, Sorin, Liliana, The Soul Stone, The Eldest Reborn, Tergrid, Ral Zarek's −2, flipped Ayara
-#: archetype: every combat, Orcus all at once; Teshar on every historic cast, Forgefire Automaton every upkeep,
-#: archetype: Sidisi, Unforgiving One and Alesha Who Laughs at Fate each turn) return the rest. Solphim doubles the deck's noncombat damage. Each return is a
-#: archetype: team-wide counter. Graveyard casts count as casts "from anywhere other than your hand", so Nico pings and
-#: archetype: Spider-Verse copies them; Quintorius and Sela make tokens as cards leave the graveyard.
-#: protect: Chainer, Nightmare Adept; Lurrus of the Dream-Den; Alesha, Who Smiles at Death
+#: archetype: 100-card Brawl, MARDU REANIMATOR around Celes, Rune Knight: "When Celes enters, discard any number of
+#: archetype: cards, then draw that many cards plus one. Whenever one or more other creatures you control enter, if one
+#: archetype: or more of them entered from a graveyard or was cast from a graveyard, put a +1/+1 counter on each creature
+#: archetype: you control." The sibling of deck 108 (Fire Lord Zuko), which casts from EXILE; this deck works the
+#: archetype: GRAVEYARD. The core is repeatable returns, each a team-wide counter: every upkeep (Smile at Death,
+#: archetype: Forgefire Automaton, Sheoldred Whispering One), every attack or hit (Guardian Scalelord, Terror of Towashi,
+#: archetype: Unforgiving One, U.S.S. Reliant, Olivia Crimson Bride, Kroxa and Kunoros, Terra), every turn (Teshar on
+#: archetype: each historic cast, Serra Paragon, Osteomancer Adept, Valgavoth after lifegain, Chainer, flipped Ayara,
+#: archetype: Alesha Who Laughs at Fate, Rodolf Duskbringer at end step), plus Forum Necroscribe on every targeted spell.
+#: archetype: Twilight Diviner copies each return. Self-returning fodder (Bloodghast, Bloodsoaked Champion, Haunt of the
+#: archetype: Dead Marshes, Flamewake Phoenix, Kroxa) feeds the sacrifice outlets (Ayara, Desperate Plea, Eject the Warp
+#: archetype: Core, Ruthless Technomancer, Grim Reaper's Scythe, Fiendish Panda), and Liliana Dreadhorde General draws
+#: archetype: on every death. Celes, Crucias and Gravebreaker Lamia put big creatures in the yard for the uncapped
+#: archetype: returners to bring back without paying for them. Tergrid takes what opponents discard or sacrifice.
+#: protect: Chainer, Nightmare Adept; Tergrid, God of Fright // Tergrid's Lantern; Smile at Death
 #: notes: 2026-11-27 drafted as deck 108's graveyard twin, from the shared builds/zuko board. PROVISIONAL first
 #: notes: draft: the owner will divide the board's cards between 108 and 109.
 #: notes: 2026-11-27 board round 5: -Spider-Islanders +Nico, -Raging Goblinoids +Crucias, -Faithless Looting +M.O.D.O.K.,
@@ -33,44 +34,42 @@
 #: notes: -Sadistic Slash +Forgefire Automaton, -Lightning Axe +Bloodsoaked Champion, -Spider-Gwen +Sidisi, -Lorehold
 #: notes: +Teshar, -Bitter Triumph +Unforgiving One, -1 Swamp +Agadeem's Awakening, -Boros Charm +Alesha Who Laughs at Fate.
 #: notes: Grand Nagus Zek kept. Interaction 19 -> 15 by design (A floor 12).
+#: notes: 2026-11-28 Celes pile round 2 (owner's board marks, 22 swaps): out Alesha Who Smiles, Arcane Signet,
+#: notes: Bonehoard, Carnage, Collective Brutality, Dalkovan Outrider, Infernal Grasp, Joshua, Lurrus, M.O.D.O.K.,
+#: notes: Murderous Rider, Necrogoyf, Phlage, Phoenix of Ash, Quintorius, Scarlet Spider, Sidisi, Squee, Swarm,
+#: notes: Tenacious Underdog, Woe Strider, 1 Swamp; in the engines above plus Black Sun's Twilight, Eject the Warp Core,
+#: notes: Liliana Dreadhorde General, Takenuma. Then -3 Mountain +3 Swamp (black pips 63, red 20).
 
 # Commander (leads from the command zone; also one of the 100)
 1 Celes, Rune Knight (FIC) 1
 
 # Back from the graveyard — every one of these re-entering (or cast from the yard) is a Celes counter on the team
-1 Scarlet Spider, Kaine (SPM) 143
-1 Swarm, Being of Bees (MSC) 799
 1 Nico Minoru, Runaway (MSC) 700
 1 Crucias, Titan of the Waves (YBRO) 18
 1 Green Goblin, Back for More (MSC) 657
 1 Ultimate Green Goblin (SPM) 157
-1 Carnage, Crimson Chaos (SPM) 125
 1 Bloodghast (DFT) 77
 1 Bone Miser (SPG) 87
-1 Tenacious Underdog (SNC) 97
-1 Squee, Dubious Monarch (DMU) 146
-1 Phoenix of Ash (THB) 148
-1 Woe Strider (THB) 123
+1 Haunt of the Dead Marshes (HOC) 186
+1 Flamewake Phoenix (FDN) 198
 1 Kroxa, Titan of Death's Hunger (THB) 221
-1 Phlage, Titan of Fire's Fury (MH3) 197
 1 Alesha, Who Laughs at Fate (FDN) 115
 1 Highway Reaver (YDFT) 22
-1 Necrogoyf (J21) 363
 1 Bloodsoaked Champion (KTK) 66
 
 # Reanimation engines — return creatures from the graveyard
-1 Alesha, Who Smiles at Death (EA1) 8
+1 Rodolf Duskbringer (J25) 482
 1 Terra, Herald of Hope (FIC) 4
 1 Kroxa and Kunoros (MOM) 245
 1 Olivia, Crimson Bride (VOW) 245
 1 Chainer, Nightmare Adept (J21) 683
-1 Lurrus of the Dream-Den (IKO) 226
+1 Osteomancer Adept (BLB) 103
 1 The Eldest Reborn (DOM) 90
 1 Sorin, Vengeful Bloodlord (WAR) 217
 1 Liliana, Heretical Healer // Liliana, Defiant Necromancer (PIO) 96
 1 The Soul Stone (SPM) 66
 1 Sela, Tal Shiar Paradox (TRK) 128
-1 Joshua, Phoenix's Dominant (FIN) 229
+1 Serra Paragon (DMU) 32
 1 Spider-Verse (SPM) 93
 1 Tergrid, God of Fright // Tergrid's Lantern (KHM) 112
 1 Ral Zarek, Guest Lecturer (SOS) 97
@@ -78,19 +77,27 @@
 1 Orcus, Prince of Undeath (AFR) 229
 1 Forgefire Automaton (YBRO) 26
 1 Unforgiving One (NEO) 127
-1 Sidisi, Regent of the Mire (TDM) 92
+1 Twilight Diviner (ECL) 122
 1 Teshar, Ancestor's Apostle (DOM) 36
+1 Fiendish Panda (FDN) 120
+1 Isareth the Awakener (J25) 68
+1 Terror of Towashi (MOM) 331
+1 Valgavoth, the Lifeline (YFRA) 3
+1 Sheoldred, Whispering One (MUL) 16
+1 Gravebreaker Lamia (THB) 98
+1 Grim Reaper's Scythe (MSC) 658
+1 Guardian Scalelord (MOC) 16
+1 Ruthless Technomancer (J25) 484
+1 Forum Necroscribe (SOS) 84
+1 Smile at Death (TDM) 24
+1 U.S.S. Reliant, From Hell's Heart (TRK) 135
 
 # Discard outlets — fill the graveyard
-1 Quintorius, History Chaser (SOC) 7
 1 Grand Nagus Zek (TRK) 112
 1 Spider-Man, New Champion (MSC) 705
 1 Liliana the Faultless (FRA) 200
-1 Dalkovan Outrider (YTDM) 20
 1 Smellerbee, Rebel Fighter (TLE) 125
 1 Black Market Connections (HBG) 145
-1 M.O.D.O.K. (MSH) 106
-1 Bonehoard Dracosaur (LCI) 134
 1 Archfiend of Ifnir (AKR) 91
 1 Hostile Investigator (BIG) 10
 1 Solphim, Mayhem Dominus (ONE) 150
@@ -101,13 +108,10 @@
 1 Desperate Plea (TLE) 103
 1 Anguished Unmaking (OTP) 35
 1 Come Back Wrong (DSK) 86
-1 Infernal Grasp (MID) 107
-1 Collective Brutality (SIR) 103
-1 Murderous Rider // Swift End (ELD) 97
+1 Black Sun's Twilight (ONE) 84
+1 Eject the Warp Core (TRK) 105
+1 Liliana, Dreadhorde General (FDN) 176
 1 Kaya the Inexorable (KHM) 218
-
-# Mana rocks
-1 Arcane Signet (FRC) 20
 
 # Lands (37)
 1 Command Tower (FRC) 22
@@ -130,8 +134,9 @@
 1 Clifftop Retreat (DOM) 239
 1 Evolving Wilds (ECL) 264
 1 Plains (FRA) 281
-6 Mountain (FRA) 287
+3 Mountain (FRA) 287
 1 Dalkovan Encampment (TDM) 253
 1 Dragonskull Summit (XLN) 252
-8 Swamp (FRA) 285
+10 Swamp (FRA) 285
+1 Takenuma, Abandoned Mire (NEO) 278
 1 Agadeem's Awakening // Agadeem, the Undercrypt (ZNR) 90
