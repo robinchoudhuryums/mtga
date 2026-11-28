@@ -4680,10 +4680,10 @@
   },
   "Valgavoth, the Lifeline": {
    "group": "Graveyard engine",
-   "text": "Celes: on any turn you gained life, cast creature spells from the graveyard (each a Celes trigger; finality counter). 14 lifegain cards; Sorin gives the team lifelink on your turn, which turns it on every turn. Owned.",
+   "text": "Celes: on any turn you gained life, cast creature spells from the graveyard (each a Celes trigger; finality counter), and each lifegain grows the creature cards in hand and yard. 11 lifegain cards; Sorin gives the team lifelink on your turn. Owned. Re-graded up 2026-11-28 after the owner's note.",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "67b95321d319"
+    "109": "a39dfca3bb1f"
    }
   },
   "Leonardo, Sewer Samurai": {
@@ -4800,10 +4800,10 @@
   },
   "Forum Necroscribe": {
    "group": "Reanimation",
-   "text": "Celes: every instant or sorcery that targets a creature returns a creature from the yard; the deck runs about 12 targeted removal spells. 6 mana. Owned.",
+   "text": "Celes: every instant or sorcery that targets a creature also returns a creature from the graveyard, so each removal spell does double duty (6 such spells today). 6 mana. Owned. Re-graded up 2026-11-28 after the owner's note.",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "67b95321d319"
+    "109": "a39dfca3bb1f"
    }
   },
   "Bringer of the Last Gift": {
@@ -9780,7 +9780,7 @@
     "graded_at": "4440a41e030a"
    },
    "C": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "a39dfca3bb1f"
    }
   },
@@ -9930,7 +9930,7 @@
     "graded_at": "4440a41e030a"
    },
    "C": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "a39dfca3bb1f"
    }
   },
