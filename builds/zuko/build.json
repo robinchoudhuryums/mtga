@@ -1758,12 +1758,12 @@
   },
   {
    "name": "Scout for Survivors",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Archangel Elspeth",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1773,7 +1773,7 @@
   },
   {
    "name": "Leonardo's Technique",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1783,12 +1783,12 @@
   },
   {
    "name": "Bishop of Rebirth",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Guardian Scalelord",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1798,27 +1798,27 @@
   },
   {
    "name": "Season of the Burrow",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Slumbering Walker",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Smile at Death",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Starfall Invocation",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Tale of Tinúviel",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1833,37 +1833,37 @@
   },
   {
    "name": "Bloodsoaked Champion",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Haunt of the Dead Marshes",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Forsaken Miner",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Scavenger's Talent",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Purple Pentapus",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Valgavoth's Faithful",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Zuko's Conviction",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1873,27 +1873,27 @@
   },
   {
    "name": "Altar of Bhaal // Bone Offering",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Bonecaller Cleric",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Feed the Bog",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Nullpriest of Oblivion",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Persist",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -4889,6 +4889,246 @@
   "Mila, Crafty Companion // Lukka, Wayward Bonder": {
    "group": "Card advantage",
    "text": "Celes: cast Lukka (6 mana): +1 rummages and draws two when the discard is a creature (card advantage), −2 returns a creature with haste, exiled next upkeep (still a Celes trigger).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "One Last Job": {
+   "group": "Reanimation",
+   "text": "Celes: 5 mana to return one creature; Spree's other modes have no targets here.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Scout for Survivors": {
+   "group": "Reanimation",
+   "text": "Celes: up to three creatures totalling MV 3 or less, each with a counter (Bloodghast + Liliana the Faultless, or three cheap bodies); one Celes trigger. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Archangel Elspeth": {
+   "group": "Payoff",
+   "text": "Celes: lifelink Soldiers each turn (turns on Valgavoth), and the −6 returns every permanent with MV 3 or less from the graveyard. {W}{W}.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Doctor Jane Foster": {
+   "group": "Reanimation",
+   "text": "Celes: returns a MV 3 or less creature to the battlefield only if you gained life this turn, otherwise to hand.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Leonardo's Technique": {
+   "group": "Reanimation",
+   "text": "Celes: two creatures with MV 3 or less back at once; sneak {1}{W} makes it cheap after an unblocked attack.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Teyo, Aegis Adept": {
+   "group": "Off-plan",
+   "text": "Defender and white-creature emblem; nothing for this deck.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Bishop of Rebirth": {
+   "group": "Graveyard engine",
+   "text": "Celes: every attack returns a creature with MV 3 or less (23 targets), a Celes trigger each combat (rule 2). {3}{W}{W}, vigilance.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Guardian Scalelord": {
+   "group": "Graveyard engine",
+   "text": "Celes: a flier whose attack returns any nonland permanent with MV up to its power; Celes's counters grow that power each turn, so the targets get bigger.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Invoke Justice": {
+   "group": "Off-plan",
+   "text": "{1}{W}{W}{W}{W} on 17 white sources (rule 7).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Season of the Burrow": {
+   "group": "Reanimation",
+   "text": "Celes: flexible — exile a permanent and return a MV 3 or less permanent with an indestructible counter. 5 mana. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Slumbering Walker": {
+   "group": "Graveyard engine",
+   "text": "Celes: two end steps of returning a power 2 or less creature (12 qualify), then a 4/7.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Smile at Death": {
+   "group": "Graveyard engine",
+   "text": "Celes: EVERY upkeep returns up to two power 2 or less creatures with a counter each (12 qualify: Bloodghast, Squee, Phoenix, Scarlet Spider, Zek, Liliana…), a Celes trigger every turn and fodder for Ayara. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Starfall Invocation": {
+   "group": "Interaction",
+   "text": "Celes: a wrath that keeps your best creature (gift); the deck's recursive creatures come back anyway. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Tale of Tinúviel": {
+   "group": "Reanimation",
+   "text": "Celes: indestructible, then any creature back, then lifelink (Valgavoth).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Starfield of Nyx": {
+   "group": "Off-plan",
+   "text": "An enchantments deck card.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Ascend from Avernus": {
+   "group": "Reanimation",
+   "text": "Celes: mass return, but {X}{W}{W}{W} is hard on 17 white sources.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Bloodsoaked Champion": {
+   "group": "Recursive creature",
+   "text": "Celes: a 1-drop that returns itself for {1}{B} after you attack — sacrifice fodder and a Celes trigger every turn (rule 3).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Haunt of the Dead Marshes": {
+   "group": "Recursive creature",
+   "text": "Celes: a 1-drop scry that returns itself for {2}{B} while you control a legendary creature (Celes counts), every turn.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Forsaken Miner": {
+   "group": "Recursive creature",
+   "text": "Celes: returns for {B} whenever you commit a crime (targeting an opponent or their stuff — every removal spell).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Scavenger's Talent": {
+   "group": "Graveyard engine",
+   "text": "Celes: Food on deaths (fuels Osteomancer's forage), level 3 sacrifices three permanents to return a creature each end step. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Purple Pentapus": {
+   "group": "Recursive creature",
+   "text": "Celes: a 1-drop surveil that returns itself by tapping a creature.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Valgavoth's Faithful": {
+   "group": "Reanimation",
+   "text": "Celes: a 1-drop that sacrifices itself to return a creature (4 mana).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Zuko's Conviction": {
+   "group": "Reanimation",
+   "text": "Celes: {B} instant regrowth, or kicked to return a creature to the battlefield tapped. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Vat of Rebirth": {
+   "group": "Reanimation",
+   "text": "Celes: needs four deaths per reanimation.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Altar of Bhaal // Bone Offering": {
+   "group": "Reanimation",
+   "text": "Celes: the adventure makes a 4/1, then the Altar exiles a creature (that token) to return one, each turn.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Bonecaller Cleric": {
+   "group": "Reanimation",
+   "text": "Celes: a 2-drop that sacrifices itself to return a creature (5 mana). Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Feed the Bog": {
+   "group": "Reanimation",
+   "text": "Celes: replicate — each copy returns a MV 3 or less creature as a separate Celes trigger, and creature cards in the yard grow perpetually. 2 mana per copy.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Nullpriest of Oblivion": {
+   "group": "Reanimation",
+   "text": "Celes: a 2-drop lifelinker early, a 6-mana reanimator late.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Persist": {
+   "group": "Reanimation",
+   "text": "Celes: 2 mana for any nonlegendary creature (12 qualify — Archfiend, Bonehoard, Necrogoyf, Phoenix), with a −1/−1 counter Celes offsets.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Razorlash Transmogrant": {
+   "group": "Recursive creature",
+   "text": "Celes: self-return costs 6 mana unless an opponent has four nonbasic lands.",
    "graded_at": {
     "108": "4440a41e030a",
     "109": "67b95321d319"
@@ -9303,6 +9543,306 @@
    },
    "C": {
     "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "One Last Job": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Scout for Survivors": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Archangel Elspeth": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Doctor Jane Foster": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Leonardo's Technique": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Teyo, Aegis Adept": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "✗",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Bishop of Rebirth": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Guardian Scalelord": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Invoke Justice": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "✗",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Season of the Burrow": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Slumbering Walker": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Smile at Death": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Starfall Invocation": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Tale of Tinúviel": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Starfield of Nyx": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "✗",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Ascend from Avernus": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Bloodsoaked Champion": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Haunt of the Dead Marshes": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Forsaken Miner": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Scavenger's Talent": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Purple Pentapus": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Valgavoth's Faithful": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Zuko's Conviction": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Vat of Rebirth": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Altar of Bhaal // Bone Offering": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Bonecaller Cleric": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Feed the Bog": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Nullpriest of Oblivion": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Persist": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Razorlash Transmogrant": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
     "graded_at": "67b95321d319"
    }
   }

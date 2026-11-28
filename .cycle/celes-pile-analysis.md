@@ -49,6 +49,7 @@ thresholds A = interaction 12 / sum 19). Sources W 17 / B 23 / R 22; pips B 51, 
 ## 3. Cross-batch observations
 
 - **Repeatable graveyard-cast engines are plentiful** (Serra Paragon, Osteomancer, Teshar, Valgavoth, Ninja Teen, Mischievous Lookout): the pile's best cards are engines, not one-shot spells.
+- **White engines cost {W}{W}** (Serra Paragon, Bishop, Smile at Death, Archangel Elspeth): several together would push white past 17 sources (rule 7) — a manabase question at the end.
 - **Lifegain line:** Valgavoth and Breathless Knight turn the deck's 14 incidental lifegain cards into a payoff for the first time.
 
 ## 4. Running verdicts
@@ -67,6 +68,18 @@ thresholds A = interaction 12 / sum 19). Sources W 17 / B 23 / R 22; pips B 51, 
 | Case of the Uneaten Feast, Leonardo, Bruna, Tinybones Pickpocket, Bringer of the Last Gift, Cauldron of Eternity, Cleric Class | ◇ | Cauldron bottoms our dying creatures (rule 6) |
 | Norika, Lae'zel, Anti-Venom (WWWWW), Karlach, Archaeomancer's Spade | ✗ | |
 
+
+### Batch 2 (cards 31–60)
+
+| Card | Celes | Note |
+|---|---|---|
+| Smile at Death | ★★★ | every upkeep: two power ≤2 creatures back (12 qualify) |
+| Bishop of Rebirth, Guardian Scalelord | ★★ | attack-trigger returns every combat |
+| Bloodsoaked Champion, Haunt of the Dead Marshes | ★★ | 1-drop self-returning fodder |
+| Feed the Bog | ★★ | replicate = one Celes trigger per copy |
+| Scout for Survivors, Archangel Elspeth, Leonardo's Technique, Season of the Burrow, Slumbering Walker, Starfall Invocation, Tale of Tinúviel, Forsaken Miner, Scavenger's Talent, Purple Pentapus, Valgavoth's Faithful, Zuko's Conviction, Altar of Bhaal, Bonecaller Cleric, Nullpriest, Persist | ★ | |
+| One Last Job, Doctor Jane Foster, Ascend from Avernus (WWW), Vat of Rebirth, Razorlash | ◇ | |
+| Teyo, Invoke Justice (WWWW), Starfield of Nyx | ✗ | |
 
 ## 5. Consolidated plan (live)
 
