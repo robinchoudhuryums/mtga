@@ -1,5 +1,7 @@
 # Celes pile — analysis (TEMPORARY working doc)
 
+**Live proposal 2026-11-28:** owner's board package (25 adds / 20 cuts) trimmed to 100: drop Rodolf, Terror of Towashi, Ruthless Technomancer, Fiendish Panda, Blighted Nightmare, Isareth, Excava, Bishop of Rebirth; keep Infernal Grasp, Collective Brutality, Necrogoyf (marked as board suggestions). Lurrus cut confirmed (7 MV<=2 targets after).
+
 **Status: 9 swaps APPLIED 2026-11-28 (plan rows 1-4, 7-10, and Sidisi for Spider-Gwen); Zek, Dalkovan Outrider and Necrogoyf kept by the owner. Open: cuts for Twilight Diviner, Smile at Death, Guardian Scalelord, Serra Paragon, Bishop of Rebirth, Osteomancer Adept, Gravebreaker Lamia.** Delete once the swaps land and the findings are folded into deck
 109's `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
@@ -39,7 +41,8 @@ thresholds A = interaction 12 / sum 19). Sources W 17 / B 23 / R 22; pips B 51, 
    14 pips). A {W}{W} or {R}{R}{R} card is a real castability cost; read `consistency`.
 8. **Board breadth:** 43 creature copies already; a new creature should replace a creature
    unless it is an engine. The deck is WIDE, so team effects (Celes counters, anthems) scale.
-9. **Structurally invisible:** Celes's counters, "cast from graveyard" and mayhem are not
+9. **Discard-then-cheat lowers the EFFECTIVE cost of big creatures only** (2026-11-28, owner's point): Celes, Necrogoyf and the loots bin a 6-7 drop that an UNCAPPED returner brings back for free. Only ~9 returners are uncapped (Sheoldred WO, Forum Necroscribe, Liliana Death's Majesty, Kroxa and Kunoros, Olivia, Ayara flipped, Soul Stone, Eldest Reborn, Scythe); 14 are capped at MV 3 / power 2. Engines that are not creatures (Smile, Liliana, Serra) and turns 1-3 still pay printed cost, and graveyard CASTS (Chainer, Lurrus, Valgavoth, Osteomancer, mayhem, escape) still pay mana. So: count big creatures as half-cost targets, never the engines.
+10. **Structurally invisible:** Celes's counters, "cast from graveyard" and mayhem are not
    roles, so `cuts` under-reads recursive creatures. Grade those by hand.
 
 ## 2. Standing error list

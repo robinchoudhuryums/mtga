@@ -3928,10 +3928,10 @@
   },
   "Necrogoyf": {
    "group": "Discard outlet",
-   "text": "Now in Celes (added 2026-11-27). Zuko: fine. Celes: a discard every upkeep for everyone, and its power counts creature cards in all graveyards.",
+   "text": "Now in Celes (added 2026-11-27). Celes: every upkeep each player discards — your discards fill the yard with reanimation targets (the discard-then-cheat line), and theirs hand Tergrid their permanent cards. Its power counts creature cards in all graveyards. Keep with Tergrid.",
    "graded_at": {
-    "108": "4d3a00896885",
-    "109": "86fb9f4552e1"
+    "108": "4440a41e030a",
+    "109": "a39dfca3bb1f"
    }
   },
   "M.O.D.O.K.": {
@@ -4792,10 +4792,10 @@
   },
   "Gravebreaker Lamia": {
    "group": "Graveyard engine",
-   "text": "Celes: tutors any card into the graveyard (the best escape or reanimation target), and graveyard casts cost {1} less. Lifelink turns on Valgavoth.",
+   "text": "Celes: tutors any card into the graveyard — a 6-7 mana creature for Liliana, Forum Necroscribe or Sheoldred to return without paying for it — and graveyard casts (Chainer, Lurrus, Valgavoth, Osteomancer, mayhem, escape) cost {1} less. Lifelink turns on Valgavoth. Re-graded up 2026-11-28 (the discard-then-cheat line).",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "67b95321d319"
+    "109": "a39dfca3bb1f"
    }
   },
   "Forum Necroscribe": {
@@ -5240,10 +5240,10 @@
   },
   "Terror of Towashi": {
    "group": "Reanimation",
-   "text": "Celes: each attack, pay {3}{B} to return any creature. Mana-hungry.",
+   "text": "Celes: each attack, pay {3}{B} to return ANY creature — one of the few uncapped returners, so it pairs with discarded big creatures. Mana-hungry: {3}{B} per attack on top of a 4-mana body. Re-graded up 2026-11-28.",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "67b95321d319"
+    "109": "a39dfca3bb1f"
    }
   },
   "U.S.S. Reliant, From Hell's Heart": {
@@ -9920,7 +9920,7 @@
     "graded_at": "4440a41e030a"
    },
    "C": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "a39dfca3bb1f"
    }
   },
@@ -10480,7 +10480,7 @@
     "graded_at": "4440a41e030a"
    },
    "C": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "a39dfca3bb1f"
    }
   },
