@@ -48,9 +48,25 @@ thresholds A = interaction 12 / sum 19). Sources W 17 / B 23 / R 22; pips B 51, 
 
 ## 3. Cross-batch observations
 
-(none yet)
+- **Repeatable graveyard-cast engines are plentiful** (Serra Paragon, Osteomancer, Teshar, Valgavoth, Ninja Teen, Mischievous Lookout): the pile's best cards are engines, not one-shot spells.
+- **Lifegain line:** Valgavoth and Breathless Knight turn the deck's 14 incidental lifegain cards into a payoff for the first time.
 
 ## 4. Running verdicts
+
+### Batch 1 (cards 1–30)
+
+| Card | Celes | Note |
+|---|---|---|
+| Teshar, Ancestor's Apostle | ★★★ | 38 historic spells; returns MV ≤3 creature each |
+| Twilight Diviner | ★★★ | token copy of each graveyard entry, once a turn |
+| Serra Paragon | ★★ | a MV ≤3 permanent from the yard every turn; {W}{W} |
+| Desperate Plea | ★★ | sac a recursive body: reanimate + destroy |
+| Osteomancer Adept | ★★ | 2-drop, repeatable graveyard casts by foraging |
+| Gravebreaker Lamia | ★★ | tutor to yard, yard casts {1} cheaper |
+| Underworld Breach, Valgavoth, Elspeth Conquers Death, Ninja Teen, Scrounge for Eternity, Forum Necroscribe, Alex Wilder, Breathless Knight, Mischievous Lookout, Generous Revival, Call a Surprise Witness, Mila // Lukka | ★ | |
+| Case of the Uneaten Feast, Leonardo, Bruna, Tinybones Pickpocket, Bringer of the Last Gift, Cauldron of Eternity, Cleric Class | ◇ | Cauldron bottoms our dying creatures (rule 6) |
+| Norika, Lae'zel, Anti-Venom (WWWWW), Karlach, Archaeomancer's Spade | ✗ | |
+
 
 ## 5. Consolidated plan (live)
 

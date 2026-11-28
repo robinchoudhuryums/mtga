@@ -1603,7 +1603,7 @@
   },
   {
    "name": "Underworld Breach",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1618,7 +1618,7 @@
   },
   {
    "name": "Valgavoth, the Lifeline",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1633,12 +1633,12 @@
   },
   {
    "name": "Serra Paragon",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Teshar, Ancestor's Apostle",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1648,7 +1648,7 @@
   },
   {
    "name": "Elspeth Conquers Death",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1663,37 +1663,37 @@
   },
   {
    "name": "Desperate Plea",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Osteomancer Adept",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Ninja Teen",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Scrounge for Eternity",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Twilight Diviner",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Gravebreaker Lamia",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Forum Necroscribe",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1708,7 +1708,7 @@
   },
   {
    "name": "Alex Wilder, Runaway",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1718,12 +1718,12 @@
   },
   {
    "name": "Breathless Knight",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Mischievous Lookout",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1733,12 +1733,12 @@
   },
   {
    "name": "Generous Revival",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Call a Surprise Witness",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1748,7 +1748,7 @@
   },
   {
    "name": "Mila, Crafty Companion // Lukka, Wayward Bonder",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -4653,6 +4653,246 @@
     "108": "904344b90f45",
     "109": "543a55f115bb"
    }
+  },
+  "Underworld Breach": {
+   "group": "Graveyard engine",
+   "text": "Celes: for one turn every nonland card in the graveyard has escape — a turn of recasting creatures from the yard, each a Celes trigger. Needs mana and a stocked yard; one turn only (rule 2). Zuko: graveyard, not exile.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Case of the Uneaten Feast": {
+   "group": "Graveyard engine",
+   "text": "Celes: solving needs 5 life gained in one turn, hard without a lifelink board; the reward is one turn of casting creatures from the yard. Zuko: no.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Norika Yamazaki, the Poet": {
+   "group": "Off-plan",
+   "text": "Recasts ENCHANTMENTS when a Samurai or Warrior attacks alone; the deck has neither.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Valgavoth, the Lifeline": {
+   "group": "Graveyard engine",
+   "text": "Celes: on any turn you gained life, cast creature spells from the graveyard (each a Celes trigger; finality counter). 14 lifegain cards; Sorin gives the team lifelink on your turn, which turns it on every turn. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Leonardo, Sewer Samurai": {
+   "group": "Graveyard engine",
+   "text": "Celes: casts creatures with power or toughness 1 or less from the yard, but only 5 qualify (Scarlet Spider, Crucias, Bloodghast, Zek, Liliana the Faultless). Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Lae'zel, Githyanki Warrior": {
+   "group": "Off-plan",
+   "text": "A double-striking 4-drop with a self-blink; no graveyard role.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Serra Paragon": {
+   "group": "Graveyard engine",
+   "text": "Celes: once each turn cast a permanent with MV 3 or less from the graveyard (23 creatures qualify — a Celes trigger every turn) or replay a land. The {W}{W} is the cost (W 17 sources). Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Teshar, Ancestor's Apostle": {
+   "group": "Graveyard engine",
+   "text": "Celes: every historic spell returns a creature with MV 3 or less from the graveyard to the battlefield. 38 of the deck's nonland cards are historic (legends, artifacts, sagas), so it fires most turns, a Celes counter each time.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Anti-Venom, Horrifying Healer": {
+   "group": "Off-plan",
+   "text": "{W}{W}{W}{W}{W} on 17 white sources is uncastable here (rule 7). Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Elspeth Conquers Death": {
+   "group": "Reanimation",
+   "text": "Celes: exiles a 3+ permanent, taxes their spells, then returns a creature or planeswalker with a counter. Slow (5 mana, chapter III two turns later). Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Bruna, the Fading Light": {
+   "group": "Reanimation",
+   "text": "Celes: 7 mana and returns only an Angel or Human.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Tinybones, the Pickpocket": {
+   "group": "Hand attack",
+   "text": "Celes: casts from an OPPONENT's graveyard, which does count for Celes, but only after combat damage from a 1/1. Fits a hand-attack shell more. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Desperate Plea": {
+   "group": "Reanimation",
+   "text": "Celes: sacrifice a recursive creature (Bloodghast, Squee, Phoenix) to return a creature of equal or lower power AND destroy a creature — removal plus a Celes trigger for 2 mana.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Osteomancer Adept": {
+   "group": "Graveyard engine",
+   "text": "Celes: a 2-drop that lets you cast creatures from the graveyard each turn by foraging (exile three cards from the yard, or sacrifice a Food). A repeatable early engine (rule 2); finality counter on each.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Ninja Teen": {
+   "group": "Graveyard engine",
+   "text": "Celes: drains 1 whenever a creature leaves; at level 3 every creature card in the yard has sneak {3}{B} (cast from the graveyard by returning an unblocked attacker). Mana-hungry. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Scrounge for Eternity": {
+   "group": "Reanimation",
+   "text": "Celes: sacrifice a recursive creature to return one with MV 5 or less, plus a Lander. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Twilight Diviner": {
+   "group": "Graveyard engine",
+   "text": "Celes: whenever creatures enter or are cast from a graveyard, make a token copy of one (once a turn), so every Celes trigger also adds a body that the next counter grows. Surveil 2 fills the yard. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Gravebreaker Lamia": {
+   "group": "Graveyard engine",
+   "text": "Celes: tutors any card into the graveyard (the best escape or reanimation target), and graveyard casts cost {1} less. Lifelink turns on Valgavoth.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Forum Necroscribe": {
+   "group": "Reanimation",
+   "text": "Celes: every instant or sorcery that targets a creature returns a creature from the yard; the deck runs about 12 targeted removal spells. 6 mana. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Bringer of the Last Gift": {
+   "group": "Reanimation",
+   "text": "Celes: 8 mana; everyone sacrifices and returns their whole graveyard. Ours is bigger, but theirs comes back too. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "The Cauldron of Eternity": {
+   "group": "Reanimation",
+   "text": "Celes: cheap with a full yard and reanimates every turn, but 'whenever a creature you control dies, put it on the bottom of its owner's library' stops Bloodghast, Phoenix and Squee from coming back (rule 6).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Alex Wilder, Runaway": {
+   "group": "Graveyard engine",
+   "text": "Celes: creatures cast from anywhere but your hand get +2/+0 and haste, so graveyard casts swing at once; it escapes itself. Zuko: exile casts get the same bonus.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Karlach, Raging Tiefling": {
+   "group": "Off-plan",
+   "text": "A 2-mana first striker; specialize is a 6-mana upgrade with no graveyard engine.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Breathless Knight": {
+   "group": "Payoff",
+   "text": "Celes: a lifelinking flier that grows with every creature that enters or is cast from the graveyard; a second Celes and a lifegain source for Valgavoth.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Mischievous Lookout": {
+   "group": "Graveyard engine",
+   "text": "Celes: once a turn recast a noncreature permanent from the graveyard (planeswalkers, The Eldest Reborn, The Soul Stone) and it becomes a 2/1 Rat as well.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Archaeomancer's Spade": {
+   "group": "Off-plan",
+   "text": "Seeks flashback cards; the deck runs none.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Generous Revival": {
+   "group": "Reanimation",
+   "text": "Celes: returns a creature with MV 3 or less with a counter, twice (flashback). 23 targets.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Call a Surprise Witness": {
+   "group": "Reanimation",
+   "text": "Celes: a 2-mana return of a creature with MV 3 or less, which gains flying.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Cleric Class": {
+   "group": "Reanimation",
+   "text": "Celes: lifegain counters, and level 3 returns one creature. 9 mana in total for the reanimation.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Mila, Crafty Companion // Lukka, Wayward Bonder": {
+   "group": "Card advantage",
+   "text": "Celes: cast Lukka (6 mana): +1 rummages and draws two when the discard is a creature (card advantage), −2 returns a creature with haste, exiled next upkeep (still a Celes trigger).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
   }
  },
  "snapshots": {
@@ -5466,6 +5706,95 @@
     "Woe Strider"
    ],
    "f07f595953dc": [
+    "Alesha, Who Smiles at Death",
+    "Anguished Unmaking",
+    "Arcane Signet",
+    "Archfiend of Ifnir",
+    "Ayara, Widow of the Realm // Ayara, Furnace Queen",
+    "Bitter Triumph",
+    "Black Market Connections",
+    "Blazemire Verge",
+    "Bleachbone Verge",
+    "Blightstep Pathway // Searstep Pathway",
+    "Blood Crypt",
+    "Bloodghast",
+    "Bone Miser",
+    "Bonehoard Dracosaur",
+    "Boros Charm",
+    "Carnage, Crimson Chaos",
+    "Celes, Rune Knight",
+    "Chainer, Nightmare Adept",
+    "Clifftop Retreat",
+    "Collective Brutality",
+    "Command Tower",
+    "Crucias, Titan of the Waves",
+    "Dalkovan Encampment",
+    "Dalkovan Outrider",
+    "Dark Fortress",
+    "Dragonskull Summit",
+    "Electro's Bolt",
+    "Evolving Wilds",
+    "Godless Shrine",
+    "Grand Nagus Zek",
+    "Green Goblin, Back for More",
+    "Highway Reaver",
+    "Hostile Investigator",
+    "Infernal Grasp",
+    "Inspiring Vantage",
+    "Joshua, Phoenix's Dominant",
+    "Kaya the Inexorable",
+    "Kroxa and Kunoros",
+    "Kroxa, Titan of Death's Hunger",
+    "Lightning Axe",
+    "Lightning Helix",
+    "Liliana the Faultless",
+    "Liliana, Heretical Healer // Liliana, Defiant Necromancer",
+    "Lorehold, the Historian",
+    "Lurrus of the Dream-Den",
+    "M.O.D.O.K.",
+    "Mana Confluence",
+    "Mountain",
+    "Murderous Rider // Swift End",
+    "Necrogoyf",
+    "Nico Minoru, Runaway",
+    "Nomad Outpost",
+    "Olivia, Crimson Bride",
+    "Orcus, Prince of Undeath",
+    "Phlage, Titan of Fire's Fury",
+    "Phoenix of Ash",
+    "Plains",
+    "Prismatic Vista",
+    "Quintorius, History Chaser",
+    "Ral Zarek, Guest Lecturer",
+    "Raucous Carnival",
+    "Sacred Foundry",
+    "Sadistic Slash",
+    "Scarlet Spider, Kaine",
+    "Sela, Tal Shiar Paradox",
+    "Shattered Sanctum",
+    "Smellerbee, Rebel Fighter",
+    "Solphim, Mayhem Dominus",
+    "Sorin, Vengeful Bloodlord",
+    "Spider-Gwen, Free Spirit",
+    "Spider-Man, New Champion",
+    "Spider-Verse",
+    "Squee, Dubious Monarch",
+    "Starting Town",
+    "Sunbaked Canyon",
+    "Sunbillow Verge",
+    "Swamp",
+    "Swarm, Being of Bees",
+    "Tenacious Underdog",
+    "Tergrid, God of Fright // Tergrid's Lantern",
+    "Terminal Agony",
+    "Terra, Herald of Hope",
+    "The Eldest Reborn",
+    "The Soul Stone",
+    "Ultimate Green Goblin",
+    "Vindicate",
+    "Woe Strider"
+   ],
+   "67b95321d319": [
     "Alesha, Who Smiles at Death",
     "Anguished Unmaking",
     "Arcane Signet",
@@ -8675,6 +9004,306 @@
    "C": {
     "m": "◇",
     "graded_at": "f07f595953dc"
+   }
+  },
+  "Underworld Breach": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Case of the Uneaten Feast": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Norika Yamazaki, the Poet": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "✗",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Valgavoth, the Lifeline": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Leonardo, Sewer Samurai": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Lae'zel, Githyanki Warrior": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "✗",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Serra Paragon": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Teshar, Ancestor's Apostle": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Anti-Venom, Horrifying Healer": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "✗",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Elspeth Conquers Death": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Bruna, the Fading Light": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Tinybones, the Pickpocket": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Desperate Plea": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Osteomancer Adept": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Ninja Teen": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Scrounge for Eternity": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Twilight Diviner": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Gravebreaker Lamia": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Forum Necroscribe": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Bringer of the Last Gift": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "The Cauldron of Eternity": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Alex Wilder, Runaway": {
+   "Z": {
+    "m": "★",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Karlach, Raging Tiefling": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "✗",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Breathless Knight": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Mischievous Lookout": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Archaeomancer's Spade": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "✗",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Generous Revival": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Call a Surprise Witness": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Cleric Class": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Mila, Crafty Companion // Lukka, Wayward Bonder": {
+   "Z": {
+    "m": "◇",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
    }
   }
  }
