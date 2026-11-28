@@ -1,6 +1,6 @@
 # Celes pile — analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS.** Delete once the swaps land and the findings are folded into deck
+**Status: PLAN PRESENTED 2026-11-28, awaiting owner picks.** Delete once the swaps land and the findings are folded into deck
 109's `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
 **Source list:** the owner's 2026-11-28 paste appended to deck 109's list (114 cards);
@@ -94,6 +94,44 @@ thresholds A = interaction 12 / sum 19). Sources W 17 / B 23 / R 22; pips B 51, 
 | Blighted Nightmare, Too Evil to Stay Dead, Soulcoil Viper, Darklight Phoenix, Ruthless Technomancer, Terror of Towashi, Archpriest, Drana, Prison Break, Sheoldred (MOM), Rodolf | ★ | |
 | Rat King, Resistance Is Futile, Evil Reawakened, Liliana the Necromancer (to hand), Rescue from the Underworld, Haunting Voyage, Rise of Sozin | ◇ | |
 
+### Batch 4 (cards 91–111)
+
+| Card | Celes | Note |
+|---|---|---|
+| Agadeem's Awakening | ★★ | modal land: costs a Swamp, not a spell slot |
+| Flamewake Phoenix, Rekindling Phoenix | ★★ | return every turn (Celes counters meet ferocious) |
+| Alesha, Who Laughs at Fate, Excava | ★★ | attack/end-step returns; Alesha's cap grows with counters |
+| Black Sun's Twilight, Finale of Eternity, Phoenix Chick, Forgeborn, Lightning, Tomakul Phoenix, Necropanther, Fiendish Panda, Rite of the Moth, Grim Repriser, Venerable Warsinger | ★ | |
+| Bloodfeather, Managorger, Everquill, Retriever Phoenix, Ascent of the Worthy | ◇ | |
+
 ## 5. Consolidated plan (live)
 
-(after the last batch)
+**Proposed package (12 swaps), previewed as one change:** interaction 19 → 15 (A floor 12), card
+advantage 8, protection 4 → 3, board power 137 → 148, avg MV 3.43 → 3.44, legal.
+
+| # | Out | In | Why |
+|---|---|---|---|
+| 1 | Terminal Agony | Desperate Plea | removal for removal, plus a reanimation |
+| 2 | Electro's Bolt | Come Back Wrong | removal that steals = a Celes trigger + sac fodder |
+| 3 | Sadistic Slash | Forgefire Automaton | a power ≤2 return every upkeep for {2}{B} |
+| 4 | Lightning Axe | Bloodsoaked Champion | 1-drop for 1-drop; self-returning fodder |
+| 5 | Spider-Gwen | Xu-Ifit | rummage → reanimate any creature each turn |
+| 6 | Grand Nagus Zek | Sidisi, Regent of the Mire | Treasures thinned; Sidisi chains a return every turn |
+| 7 | Lorehold | Teshar | 38 historic spells each return a MV ≤3 creature |
+| 8 | Bitter Triumph | Unforgiving One | every attack returns MV ≤ modified creatures |
+| 9 | 1 Swamp | Agadeem's Awakening | land that is a late mass return |
+| 10 | Boros Charm | Alesha, Who Laughs at Fate | end-step return, cap grows with counters |
+| 11 | Dalkovan Outrider | Twilight Diviner | token copy of every graveyard entry |
+| 12 | Necrogoyf | Smile at Death | two power ≤2 returns every upkeep |
+
+**Tier 2 (bench / alternatives):** Serra Paragon, Bishop of Rebirth, Guardian Scalelord,
+Osteomancer Adept, Gravebreaker Lamia, Grim Reaper's Scythe, Rekindling Phoenix, Flamewake
+Phoenix, Excava, Feed the Bog, U.S.S. Reliant, Behold the Sinister Six!, Liliana Death's
+Majesty, Sheoldred Whispering One, Funeral Room, Isareth, Haunt of the Dead Marshes, Valgavoth.
+
+**Protect (the ranking cannot see their value):** Ayara, Ral Zarek, Solphim, Orcus (owner's
+round 6); Chainer, Lurrus, Alesha Who Smiles (header); Bloodghast, Squee, Phoenix of Ash, Woe
+Strider, Kroxa (recursive fodder, rule 3); Spider-Verse (copies graveyard casts); The Soul Stone.
+
+**Open:** card advantage stays 8 — the pile is engines, not draw. White adds (Teshar, Smile at
+Death) are offset by cutting Boros Charm and three red burn spells; re-run `consistency` after.

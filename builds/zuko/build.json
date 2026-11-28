@@ -2053,17 +2053,17 @@
   },
   {
    "name": "Black Sun's Twilight",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Finale of Eternity",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Agadeem's Awakening // Agadeem, the Undercrypt",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -2073,7 +2073,7 @@
   },
   {
    "name": "Phoenix Chick",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -2083,27 +2083,27 @@
   },
   {
    "name": "Flamewake Phoenix",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Forgeborn Phoenix",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Lightning Phoenix",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Tomakul Phoenix",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Rekindling Phoenix",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -2123,37 +2123,37 @@
   },
   {
    "name": "Necropanther",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Fiendish Panda",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Rite of the Moth",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Grim Repriser",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Alesha, Who Laughs at Fate",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Venerable Warsinger",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Excava, the Risen Past",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   }
  ],
@@ -5369,6 +5369,174 @@
   "Funeral Room // Awakening Hall": {
    "group": "Graveyard engine",
    "text": "Celes: Funeral Room drains on every death (lifegain for Valgavoth); unlocking Awakening Hall returns every creature card from your graveyard. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Black Sun's Twilight": {
+   "group": "Interaction",
+   "text": "Celes: instant −X/−X, and at X 5 or more it also returns a creature with MV up to X. Removal that becomes a Celes trigger late.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Finale of Eternity": {
+   "group": "Interaction",
+   "text": "Celes: kills up to three small creatures; at X 10 or more returns your whole graveyard.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Agadeem's Awakening // Agadeem, the Undercrypt": {
+   "group": "Reanimation",
+   "text": "Celes: a modal land — a Swamp early (untapped for 3 life), late a mass return of creatures with different MVs up to X. Costs a basic Swamp, not a spell slot. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Bloodfeather Phoenix": {
+   "group": "Recursive creature",
+   "text": "Celes: returns only when an instant or sorcery damages an opponent (Lightning Helix, Boros Charm); too few.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Phoenix Chick": {
+   "group": "Recursive creature",
+   "text": "Celes: a 1-drop flier that returns attacking whenever you attack with three or more (the deck is wide).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Managorger Phoenix": {
+   "group": "Recursive creature",
+   "text": "Celes: needs five {R} pips of spells cast while it sits in the yard.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Flamewake Phoenix": {
+   "group": "Recursive creature",
+   "text": "Celes: returns for {R} at every combat if you control a 4-power creature — Celes's counters make that easy — a Celes trigger each turn. Must attack.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Forgeborn Phoenix": {
+   "group": "Recursive creature",
+   "text": "Celes: grants flying as Equipment, returns after an equipped creature connects.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Lightning Phoenix": {
+   "group": "Recursive creature",
+   "text": "Celes: returns for {R} at end step if an opponent took 3 damage this turn.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Tomakul Phoenix": {
+   "group": "Recursive creature",
+   "text": "Celes: returns at combat for {X}{R} and grows +2/+2 each death.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Rekindling Phoenix": {
+   "group": "Recursive creature",
+   "text": "Celes: a 4/3 flier that leaves a token returning it from the graveyard every upkeep it dies — a Celes trigger each time and a sturdy sacrifice target. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Everquill Phoenix": {
+   "group": "Recursive creature",
+   "text": "Celes: only returns Phoenixes through mutate Feathers.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Retriever Phoenix": {
+   "group": "Recursive creature",
+   "text": "Celes: returns when you learn; the deck has one Lesson at most.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Ascent of the Worthy": {
+   "group": "Reanimation",
+   "text": "Celes: chapter III returns a creature two turns later.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Necropanther": {
+   "group": "Reanimation",
+   "text": "Celes: a 3/3 whose mutate returns a creature with MV 3 or less.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Fiendish Panda": {
+   "group": "Reanimation",
+   "text": "Celes: grows on lifegain; on death returns a creature with MV up to its power. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Rite of the Moth": {
+   "group": "Reanimation",
+   "text": "Celes: any creature back, twice with flashback ({W}{W} on the flashback).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Grim Repriser": {
+   "group": "Recursive creature",
+   "text": "Celes: returns for {B}{R} on any turn an opponent took noncombat damage (Spider-Man, Phlage, the burn). Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Alesha, Who Laughs at Fate": {
+   "group": "Graveyard engine",
+   "text": "Celes: grows each attack and, at end step after attacking, returns a creature with MV up to her power — Celes's counters raise that cap. A 3-drop repeatable reanimator. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Venerable Warsinger": {
+   "group": "Reanimation",
+   "text": "Celes: combat damage returns a creature with MV up to the damage dealt; trample.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Excava, the Risen Past": {
+   "group": "Graveyard engine",
+   "text": "Celes: a hasty flier whose every attack returns a MV 3 or less creature, artifact or enchantment as a 1/1 flier (finality counter).",
    "graded_at": {
     "108": "4440a41e030a",
     "109": "67b95321d319"
@@ -10377,6 +10545,216 @@
    }
   },
   "Funeral Room // Awakening Hall": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Black Sun's Twilight": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Finale of Eternity": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Agadeem's Awakening // Agadeem, the Undercrypt": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Bloodfeather Phoenix": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Phoenix Chick": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Managorger Phoenix": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Flamewake Phoenix": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Forgeborn Phoenix": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Lightning Phoenix": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Tomakul Phoenix": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Rekindling Phoenix": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Everquill Phoenix": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Retriever Phoenix": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Ascent of the Worthy": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Necropanther": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Fiendish Panda": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Rite of the Moth": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Grim Repriser": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Alesha, Who Laughs at Fate": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Venerable Warsinger": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Excava, the Risen Past": {
    "Z": {
     "m": "✗",
     "graded_at": "4440a41e030a"
