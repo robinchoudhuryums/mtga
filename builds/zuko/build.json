@@ -1600,6 +1600,561 @@
    "name": "Daredevil, Man Without Fear",
    "pile": "Z",
    "src": "owner-ask"
+  },
+  {
+   "name": "Underworld Breach",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Case of the Uneaten Feast",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Norika Yamazaki, the Poet",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Valgavoth, the Lifeline",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Leonardo, Sewer Samurai",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Lae'zel, Githyanki Warrior",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Serra Paragon",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Teshar, Ancestor's Apostle",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Anti-Venom, Horrifying Healer",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Elspeth Conquers Death",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Bruna, the Fading Light",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Tinybones, the Pickpocket",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Desperate Plea",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Osteomancer Adept",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ninja Teen",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Scrounge for Eternity",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Twilight Diviner",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Gravebreaker Lamia",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Forum Necroscribe",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Bringer of the Last Gift",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "The Cauldron of Eternity",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Alex Wilder, Runaway",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Karlach, Raging Tiefling",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Breathless Knight",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Mischievous Lookout",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Archaeomancer's Spade",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Generous Revival",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Call a Surprise Witness",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Cleric Class",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Mila, Crafty Companion // Lukka, Wayward Bonder",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "One Last Job",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Scout for Survivors",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Archangel Elspeth",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Doctor Jane Foster",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Leonardo's Technique",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Teyo, Aegis Adept",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Bishop of Rebirth",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Guardian Scalelord",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Invoke Justice",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Season of the Burrow",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Slumbering Walker",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Smile at Death",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Starfall Invocation",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Tale of Tinúviel",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Starfield of Nyx",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ascend from Avernus",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Bloodsoaked Champion",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Haunt of the Dead Marshes",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Forsaken Miner",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Scavenger's Talent",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Purple Pentapus",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Valgavoth's Faithful",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Zuko's Conviction",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Vat of Rebirth",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Altar of Bhaal // Bone Offering",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Bonecaller Cleric",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Feed the Bog",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Nullpriest of Oblivion",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Persist",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Razorlash Transmogrant",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Rat King, Verminister",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Resistance Is Futile",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Sidisi, Regent of the Mire",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Blighted Nightmare",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Come Back Wrong",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Grim Reaper's Scythe",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Isareth the Awakener",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Too Evil to Stay Dead",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Soulcoil Viper",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Unforgiving One",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Darklight Phoenix",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Xu-Ifit, Osteoharmonist",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ruthless Technomancer",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Terror of Towashi",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "U.S.S. Reliant, From Hell's Heart",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Archpriest of Shadows",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Evil Reawakened",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Drana, the Last Bloodchief",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Liliana, Death's Majesty",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Liliana, the Necromancer",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Prison Break",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Rescue from the Underworld",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Sheoldred // The True Scriptures",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Haunting Voyage",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Rodolf Duskbringer",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "The Rise of Sozin // Fire Lord Sozin",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Behold the Sinister Six!",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Forgefire Automaton",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Sheoldred, Whispering One",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Funeral Room // Awakening Hall",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Black Sun's Twilight",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Finale of Eternity",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Agadeem's Awakening // Agadeem, the Undercrypt",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Bloodfeather Phoenix",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Phoenix Chick",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Managorger Phoenix",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Flamewake Phoenix",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Forgeborn Phoenix",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Lightning Phoenix",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Tomakul Phoenix",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Rekindling Phoenix",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Everquill Phoenix",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Retriever Phoenix",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ascent of the Worthy",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Necropanther",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Fiendish Panda",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Rite of the Moth",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Grim Repriser",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Alesha, Who Laughs at Fate",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Venerable Warsinger",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Excava, the Risen Past",
+   "pile": "N",
+   "src": "added"
   }
  ],
  "reasons": {
