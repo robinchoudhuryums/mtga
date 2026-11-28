@@ -39,6 +39,8 @@
 #: notes: Murderous Rider, Necrogoyf, Phlage, Phoenix of Ash, Quintorius, Scarlet Spider, Sidisi, Squee, Swarm,
 #: notes: Tenacious Underdog, Woe Strider, 1 Swamp; in the engines above plus Black Sun's Twilight, Eject the Warp Core,
 #: notes: Liliana Dreadhorde General, Takenuma. Then -3 Mountain +3 Swamp (black pips 63, red 20).
+#: notes: 2026-11-28: -Lightning Helix +Kardur's Vicious Return (sacrifice for 3 damage, everyone discards for
+#: notes: Tergrid and the discard payoffs, then a hasty reanimation with a counter).
 
 # Commander (leads from the command zone; also one of the 100)
 1 Celes, Rune Knight (FIC) 1
@@ -103,7 +105,7 @@
 1 Solphim, Mayhem Dominus (ONE) 150
 
 # Interaction
-1 Lightning Helix (MKM) 218
+1 Kardur's Vicious Return (KHM) 217
 1 Vindicate (MH2) 294
 1 Desperate Plea (TLE) 103
 1 Anguished Unmaking (OTP) 35
