@@ -1,6 +1,8 @@
 # Celes pile — analysis (TEMPORARY working doc)
 
-**Live proposal 2026-11-28:** owner's board package (25 adds / 20 cuts) trimmed to 100: drop Rodolf, Terror of Towashi, Ruthless Technomancer, Fiendish Panda, Blighted Nightmare, Isareth, Excava, Bishop of Rebirth; keep Infernal Grasp, Collective Brutality, Necrogoyf (marked as board suggestions). Lurrus cut confirmed (7 MV<=2 targets after).
+**Live proposal 2026-11-28 (round 2):** owner kept Fiendish Panda, Rodolf, Ruthless Technomancer, Isareth, Terror; benched Bishop, Blighted Nightmare, Excava, Feed the Bog, Liliana DM, Rekindling Phoenix; cut Bonehoard too; wants better interaction than Grasp/Brutality. Marks = 18 nonland adds + Takenuma vs 21 cuts (97); suggested Black Sun's Twilight, Eject the Warp Core, Kardur's Vicious Return (alt Elspeth Conquers Death) -> 100, floor A, interaction 13, card advantage 6 (thin).
+
+**Earlier proposal 2026-11-28:** owner's board package (25 adds / 20 cuts) trimmed to 100: drop Rodolf, Terror of Towashi, Ruthless Technomancer, Fiendish Panda, Blighted Nightmare, Isareth, Excava, Bishop of Rebirth; keep Infernal Grasp, Collective Brutality, Necrogoyf (marked as board suggestions). Lurrus cut confirmed (7 MV<=2 targets after).
 
 **Status: 9 swaps APPLIED 2026-11-28 (plan rows 1-4, 7-10, and Sidisi for Spider-Gwen); Zek, Dalkovan Outrider and Necrogoyf kept by the owner. Open: cuts for Twilight Diviner, Smile at Death, Guardian Scalelord, Serra Paragon, Bishop of Rebirth, Osteomancer Adept, Gravebreaker Lamia.** Delete once the swaps land and the findings are folded into deck
 109's `#: notes:` block. A scratchpad, not a source of truth — decks/ are.

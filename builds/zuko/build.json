@@ -5232,10 +5232,10 @@
   },
   "Ruthless Technomancer": {
    "group": "Reanimation",
-   "text": "Celes: sacrifices a creature for Treasures (Grand Nagus Zek), then spends artifacts to return a creature.",
+   "text": "Celes: sacrifice a counter-pumped or recursive creature for a Treasure burst (ramp now the rocks are gone), then spend artifacts to return a creature by POWER, so a costly low-power creature comes back cheap. Re-graded up 2026-11-28 (owner's note).",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "67b95321d319"
+    "109": "a39dfca3bb1f"
    }
   },
   "Terror of Towashi": {
@@ -5328,10 +5328,10 @@
   },
   "Rodolf Duskbringer": {
    "group": "Reanimation",
-   "text": "Celes: lifelink 4 power means an end-step return of a MV 4 or less creature most turns; 6 mana.",
+   "text": "Celes: lifelink on a 4-power flier means an end-step return of MV 4+ most turns; Celes counters and Sorin's team lifelink push the cap higher. 6 mana plus {1}{W/B}. Re-graded up 2026-11-28 (owner's note).",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "67b95321d319"
+    "109": "a39dfca3bb1f"
    }
   },
   "The Rise of Sozin // Fire Lord Sozin": {
@@ -5496,10 +5496,10 @@
   },
   "Fiendish Panda": {
    "group": "Reanimation",
-   "text": "Celes: grows on lifegain; on death returns a creature with MV up to its power. Owned.",
+   "text": "Celes: dies to return a creature with MV up to its power, and its power keeps rising (Celes counters, a counter per lifegain); Ayara, Desperate Plea, Scythe and Technomancer cash it in when you choose. Re-graded up 2026-11-28 (owner's note).",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "67b95321d319"
+    "109": "a39dfca3bb1f"
    }
   },
   "Rite of the Moth": {
@@ -10470,7 +10470,7 @@
     "graded_at": "4440a41e030a"
    },
    "C": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "a39dfca3bb1f"
    }
   },
@@ -10590,7 +10590,7 @@
     "graded_at": "4440a41e030a"
    },
    "C": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "a39dfca3bb1f"
    }
   },
@@ -10800,7 +10800,7 @@
     "graded_at": "4440a41e030a"
    },
    "C": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "a39dfca3bb1f"
    }
   },
