@@ -44,7 +44,8 @@ thresholds A = interaction 12 / sum 19). Sources W 17 / B 23 / R 22; pips B 51, 
 
 ## 2. Standing error list
 
-(none yet)
+- **Return to HAND is not a Celes trigger** (Liliana the Necromancer's −1, Zuko's Conviction unkicked, Doctor Jane Foster without lifegain). Grade the battlefield mode only.
+- **'Exile it if it would leave' breaks the loop** (Isareth's corpse counter, finality counters): never point those at Bloodghast, Phoenix or Squee.
 
 ## 3. Cross-batch observations
 
@@ -80,6 +81,18 @@ thresholds A = interaction 12 / sum 19). Sources W 17 / B 23 / R 22; pips B 51, 
 | Scout for Survivors, Archangel Elspeth, Leonardo's Technique, Season of the Burrow, Slumbering Walker, Starfall Invocation, Tale of Tinúviel, Forsaken Miner, Scavenger's Talent, Purple Pentapus, Valgavoth's Faithful, Zuko's Conviction, Altar of Bhaal, Bonecaller Cleric, Nullpriest, Persist | ★ | |
 | One Last Job, Doctor Jane Foster, Ascend from Avernus (WWW), Vat of Rebirth, Razorlash | ◇ | |
 | Teyo, Invoke Justice (WWWW), Starfield of Nyx | ✗ | |
+
+### Batch 3 (cards 61–90)
+
+| Card | Celes | Note |
+|---|---|---|
+| Forgefire Automaton | ★★★ | {2}{B} prototype returns a power ≤2 creature every upkeep |
+| Sidisi Regent, Xu-Ifit, Unforgiving One, Isareth | ★★ | repeatable cheap reanimators (Isareth exiles on leave) |
+| Come Back Wrong | ★★ | removal + steal = Celes trigger + sac fodder |
+| Grim Reaper's Scythe | ★★ | Zombie per graveyard exit |
+| U.S.S. Reliant, Liliana Death's Majesty, Behold the Sinister Six!, Sheoldred Whispering One, Funeral Room // Awakening Hall | ★★ | |
+| Blighted Nightmare, Too Evil to Stay Dead, Soulcoil Viper, Darklight Phoenix, Ruthless Technomancer, Terror of Towashi, Archpriest, Drana, Prison Break, Sheoldred (MOM), Rodolf | ★ | |
+| Rat King, Resistance Is Futile, Evil Reawakened, Liliana the Necromancer (to hand), Rescue from the Underworld, Haunting Voyage, Rise of Sozin | ◇ | |
 
 ## 5. Consolidated plan (live)
 

@@ -1913,72 +1913,72 @@
   },
   {
    "name": "Sidisi, Regent of the Mire",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Blighted Nightmare",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Come Back Wrong",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Grim Reaper's Scythe",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Isareth the Awakener",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Too Evil to Stay Dead",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Soulcoil Viper",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Unforgiving One",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Darklight Phoenix",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Xu-Ifit, Osteoharmonist",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Ruthless Technomancer",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Terror of Towashi",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "U.S.S. Reliant, From Hell's Heart",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Archpriest of Shadows",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -1988,12 +1988,12 @@
   },
   {
    "name": "Drana, the Last Bloodchief",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Liliana, Death's Majesty",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -2003,7 +2003,7 @@
   },
   {
    "name": "Prison Break",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -2013,7 +2013,7 @@
   },
   {
    "name": "Sheoldred // The True Scriptures",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -2023,7 +2023,7 @@
   },
   {
    "name": "Rodolf Duskbringer",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -2033,22 +2033,22 @@
   },
   {
    "name": "Behold the Sinister Six!",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Forgefire Automaton",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Sheoldred, Whispering One",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
    "name": "Funeral Room // Awakening Hall",
-   "pile": "N",
+   "pile": "C",
    "src": "added"
   },
   {
@@ -5129,6 +5129,246 @@
   "Razorlash Transmogrant": {
    "group": "Recursive creature",
    "text": "Celes: self-return costs 6 mana unless an opponent has four nonbasic lands.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Rat King, Verminister": {
+   "group": "Graveyard engine",
+   "text": "Celes: needs three Rats to sacrifice; the deck makes Rats only through the King's own end-step trigger. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Resistance Is Futile": {
+   "group": "Interaction",
+   "text": "Celes: 2-mana removal; the reanimation mode needs an artifact creature (M.O.D.O.K. only). Interaction is not short (rule 5). Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Sidisi, Regent of the Mire": {
+   "group": "Graveyard engine",
+   "text": "Celes: a 2-drop that each turn sacrifices a creature with MV X to return one with MV X+1 — Bloodghast (2) into a 3-drop, a Celes trigger every turn, and the fodder comes back. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Blighted Nightmare": {
+   "group": "Reanimation",
+   "text": "Celes: grows creature cards in the yard, then bounces itself to return a creature up to your best toughness; recastable, so repeatable at 3 mana a loop.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Come Back Wrong": {
+   "group": "Interaction",
+   "text": "Celes: kills a creature and returns it from their graveyard under your control — a Celes trigger — then it is sacrificed at your end step, which feeds Ayara or Woe Strider for value first.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Grim Reaper's Scythe": {
+   "group": "Payoff",
+   "text": "Celes: a 2/2 Zombie whenever creature cards leave your graveyard (every escape, reanimation and Kroxa and Kunoros exile), plus a sorcery reanimation by sacrificing two (Zombies included).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Isareth the Awakener": {
+   "group": "Graveyard engine",
+   "text": "Celes: every attack, pay X to return a creature with MV X (a Celes trigger each combat); the returned one is exiled if it leaves, so do not use it on Bloodghast or Phoenix.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Too Evil to Stay Dead": {
+   "group": "Reanimation",
+   "text": "Celes: 3 mana for a MV 4 or less creature, any creature with teamwork. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Soulcoil Viper": {
+   "group": "Reanimation",
+   "text": "Celes: a 3-drop that sacrifices itself for {B} to return any creature (finality counter).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Unforgiving One": {
+   "group": "Graveyard engine",
+   "text": "Celes: every attack returns a creature with MV up to the number of MODIFIED creatures you control — Celes's counters modify the whole team, so X is usually your creature count. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Darklight Phoenix": {
+   "group": "Recursive creature",
+   "text": "Celes: a hasty flier that returns at combat if two creatures died this turn; Ayara and Woe Strider set that up.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Xu-Ifit, Osteoharmonist": {
+   "group": "Graveyard engine",
+   "text": "Celes: tap each turn to return ANY creature from the graveyard (it loses its abilities, but it is a body, a Celes trigger, and sacrifice fodder). A 3-drop repeatable reanimator (rule 2).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Ruthless Technomancer": {
+   "group": "Reanimation",
+   "text": "Celes: sacrifices a creature for Treasures (Grand Nagus Zek), then spends artifacts to return a creature.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Terror of Towashi": {
+   "group": "Reanimation",
+   "text": "Celes: each attack, pay {3}{B} to return any creature. Mana-hungry.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "U.S.S. Reliant, From Hell's Heart": {
+   "group": "Reanimation",
+   "text": "Celes: entering returns a creature with MV 4 or less (finality counter), and again on combat damage once stationed. A historic artifact for Teshar. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Archpriest of Shadows": {
+   "group": "Reanimation",
+   "text": "Celes: combat damage returns any creature; deathtouch 4/4.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Evil Reawakened": {
+   "group": "Reanimation",
+   "text": "Celes: 5 mana for one creature with two counters.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Drana, the Last Bloodchief": {
+   "group": "Reanimation",
+   "text": "Celes: every attack returns a nonlegendary creature, but the OPPONENT picks it (12 nonlegendary creatures; they will pick the weakest).",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Liliana, Death's Majesty": {
+   "group": "Reanimation",
+   "text": "Celes: +1 a Zombie and mill two (fills the yard), −3 returns any creature; repeatable.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Liliana, the Necromancer": {
+   "group": "Reanimation",
+   "text": "Celes: its −1 returns to HAND, which is not a Celes trigger.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Prison Break": {
+   "group": "Reanimation",
+   "text": "Celes: returns a creature with a counter, and mayhem {3}{B} recasts it after you discard it. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Rescue from the Underworld": {
+   "group": "Reanimation",
+   "text": "Celes: 5 mana, delayed to the next upkeep.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Sheoldred // The True Scriptures": {
+   "group": "Interaction",
+   "text": "Celes: an edict on entry; transformed, chapter III takes every creature from every graveyard. Slow. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Haunting Voyage": {
+   "group": "Reanimation",
+   "text": "Celes: returns creatures of ONE chosen type; the deck's types are scattered. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Rodolf Duskbringer": {
+   "group": "Reanimation",
+   "text": "Celes: lifelink 4 power means an end-step return of a MV 4 or less creature most turns; 6 mana.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "The Rise of Sozin // Fire Lord Sozin": {
+   "group": "Interaction",
+   "text": "Celes: a wrath; the back face steals from THEIR graveyard. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Behold the Sinister Six!": {
+   "group": "Reanimation",
+   "text": "Celes: 7 mana for up to SIX different creatures from the graveyard at once — one Celes trigger on a suddenly wide board. Owned.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Forgefire Automaton": {
+   "group": "Graveyard engine",
+   "text": "Celes: prototype for {2}{B} as a 3/2 that returns a power 2 or less creature EVERY upkeep (12 qualify); Celes's counters raise its power, so the cap rises too. Late, the 7-mana 8/5 returns almost anything.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Sheoldred, Whispering One": {
+   "group": "Graveyard engine",
+   "text": "Celes: every upkeep returns any creature, and every opponent's upkeep they sacrifice one. 7 mana.",
+   "graded_at": {
+    "108": "4440a41e030a",
+    "109": "67b95321d319"
+   }
+  },
+  "Funeral Room // Awakening Hall": {
+   "group": "Graveyard engine",
+   "text": "Celes: Funeral Room drains on every death (lifegain for Valgavoth); unlocking Awakening Hall returns every creature card from your graveyard. Owned.",
    "graded_at": {
     "108": "4440a41e030a",
     "109": "67b95321d319"
@@ -9843,6 +10083,306 @@
    },
    "C": {
     "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Rat King, Verminister": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Resistance Is Futile": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Sidisi, Regent of the Mire": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Blighted Nightmare": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Come Back Wrong": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Grim Reaper's Scythe": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Isareth the Awakener": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Too Evil to Stay Dead": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Soulcoil Viper": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Unforgiving One": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Darklight Phoenix": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Xu-Ifit, Osteoharmonist": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Ruthless Technomancer": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Terror of Towashi": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "U.S.S. Reliant, From Hell's Heart": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Archpriest of Shadows": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Evil Reawakened": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Drana, the Last Bloodchief": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Liliana, Death's Majesty": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Liliana, the Necromancer": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Prison Break": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Rescue from the Underworld": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Sheoldred // The True Scriptures": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Haunting Voyage": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Rodolf Duskbringer": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "The Rise of Sozin // Fire Lord Sozin": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "◇",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Behold the Sinister Six!": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Forgefire Automaton": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Sheoldred, Whispering One": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
+    "graded_at": "67b95321d319"
+   }
+  },
+  "Funeral Room // Awakening Hall": {
+   "Z": {
+    "m": "✗",
+    "graded_at": "4440a41e030a"
+   },
+   "C": {
+    "m": "★★",
     "graded_at": "67b95321d319"
    }
   }
