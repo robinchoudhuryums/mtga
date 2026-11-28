@@ -3032,10 +3032,10 @@
   },
   "Tergrid, God of Fright // Tergrid's Lantern": {
    "group": "Graveyard",
-   "text": "Now in Celes (added 2026-11-27). Zuko: needs hand attack. Celes: what they sacrifice or discard comes from their graveyard onto your battlefield, a Celes counter.",
+   "text": "Celes (in the deck): every permanent card an opponent discards or sacrifices comes onto the battlefield under your control, a Celes trigger for each creature. Partners: Sheoldred Whispering One, Necrogoyf, Green Goblin, The Eldest Reborn, Ral Zarek, Kroxa. Re-graded to take 2026-11-28 after the owner's note. Zuko: needs hand attack. Celes: what they sacrifice or discard comes from their graveyard onto your battlefield, a Celes counter.",
    "graded_at": {
-    "108": "4d3a00896885",
-    "109": "86fb9f4552e1"
+    "108": "4440a41e030a",
+    "109": "a39dfca3bb1f"
    }
   },
   "Witch-king of Angmar": {
@@ -7720,7 +7720,7 @@
     "graded_at": "4440a41e030a"
    },
    "C": {
-    "m": "★",
+    "m": "★★★",
     "graded_at": "a39dfca3bb1f"
    }
   },
