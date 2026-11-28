@@ -1,6 +1,6 @@
 # Celes pile — analysis (TEMPORARY working doc)
 
-**Status: PLAN PRESENTED 2026-11-28, awaiting owner picks.** Delete once the swaps land and the findings are folded into deck
+**Status: 9 swaps APPLIED 2026-11-28 (plan rows 1-4, 7-10, and Sidisi for Spider-Gwen); Zek, Dalkovan Outrider and Necrogoyf kept by the owner. Open: cuts for Twilight Diviner, Smile at Death, Guardian Scalelord, Serra Paragon, Bishop of Rebirth, Osteomancer Adept, Gravebreaker Lamia.** Delete once the swaps land and the findings are folded into deck
 109's `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
 **Source list:** the owner's 2026-11-28 paste appended to deck 109's list (114 cards);

@@ -7,12 +7,13 @@
 #: archetype: number of cards, then draw that many cards plus one. Whenever one or more other creatures you control enter,
 #: archetype: if one or more of them entered from a graveyard or was cast from a graveyard, put a +1/+1 counter on each
 #: archetype: creature you control." The sibling of deck 108 (Fire Lord Zuko), which casts from EXILE; this deck casts
-#: archetype: from the GRAVEYARD. Discard outlets (Crucias, M.O.D.O.K., Necrogoyf, Lorehold, Bone Miser) fill the
+#: archetype: from the GRAVEYARD. Discard outlets (Crucias, M.O.D.O.K., Necrogoyf, Bone Miser) fill the
 #: archetype: yard, then mayhem (Scarlet Spider, Swarm, both Green Goblins, Carnage), escape (Phoenix of Ash, Woe Strider,
 #: archetype: Kroxa, Phlage), unearth (Highway Reaver grants it), Bloodghast, Squee and Tenacious
 #: archetype: Underdog come back, and the reanimators (Alesha, Terra, Kroxa and Kunoros, Olivia Crimson Bride, Chainer,
 #: archetype: Lurrus, Sorin, Liliana, The Soul Stone, The Eldest Reborn, Tergrid, Ral Zarek's −2, flipped Ayara
-#: archetype: every combat, Orcus all at once) return the rest. Solphim doubles the deck's noncombat damage. Each return is a
+#: archetype: every combat, Orcus all at once; Teshar on every historic cast, Forgefire Automaton every upkeep,
+#: archetype: Sidisi, Unforgiving One and Alesha Who Laughs at Fate each turn) return the rest. Solphim doubles the deck's noncombat damage. Each return is a
 #: archetype: team-wide counter. Graveyard casts count as casts "from anywhere other than your hand", so Nico pings and
 #: archetype: Spider-Verse copies them; Quintorius and Sela make tokens as cards leave the graveyard.
 #: protect: Chainer, Nightmare Adept; Lurrus of the Dream-Den; Alesha, Who Smiles at Death
@@ -28,6 +29,10 @@
 #: notes: 2026-11-28 (owner's marks): -Talisman of Conviction +Ayara, -Talisman of Hierarchy +Ral Zarek, -Talisman of
 #: notes: Indulgence +Solphim, -Unexpected Windfall +Orcus. Arcane Signet kept as the one rock; Squall benched on the board.
 #: notes: 2026-11-28: -1 Plains +1 Swamp (black now 51 pips on 22 sources, white 14 on 18; the rebalance hint's pick).
+#: notes: 2026-11-28 Celes pile (owner's picks): -Terminal Agony +Desperate Plea, -Electro's Bolt +Come Back Wrong,
+#: notes: -Sadistic Slash +Forgefire Automaton, -Lightning Axe +Bloodsoaked Champion, -Spider-Gwen +Sidisi, -Lorehold
+#: notes: +Teshar, -Bitter Triumph +Unforgiving One, -1 Swamp +Agadeem's Awakening, -Boros Charm +Alesha Who Laughs at Fate.
+#: notes: Grand Nagus Zek kept. Interaction 19 -> 15 by design (A floor 12).
 
 # Commander (leads from the command zone; also one of the 100)
 1 Celes, Rune Knight (FIC) 1
@@ -48,9 +53,10 @@
 1 Woe Strider (THB) 123
 1 Kroxa, Titan of Death's Hunger (THB) 221
 1 Phlage, Titan of Fire's Fury (MH3) 197
-1 Boros Charm (FDN) 721
+1 Alesha, Who Laughs at Fate (FDN) 115
 1 Highway Reaver (YDFT) 22
 1 Necrogoyf (J21) 363
+1 Bloodsoaked Champion (KTK) 66
 
 # Reanimation engines — return creatures from the graveyard
 1 Alesha, Who Smiles at Death (EA1) 8
@@ -70,15 +76,17 @@
 1 Ral Zarek, Guest Lecturer (SOS) 97
 1 Ayara, Widow of the Realm // Ayara, Furnace Queen (MOM) 90
 1 Orcus, Prince of Undeath (AFR) 229
+1 Forgefire Automaton (YBRO) 26
+1 Unforgiving One (NEO) 127
+1 Sidisi, Regent of the Mire (TDM) 92
+1 Teshar, Ancestor's Apostle (DOM) 36
 
 # Discard outlets — fill the graveyard
-1 Spider-Gwen, Free Spirit (MSC) 874
 1 Quintorius, History Chaser (SOC) 7
 1 Grand Nagus Zek (TRK) 112
 1 Spider-Man, New Champion (MSC) 705
 1 Liliana the Faultless (FRA) 200
 1 Dalkovan Outrider (YTDM) 20
-1 Lorehold, the Historian (SOS) 201
 1 Smellerbee, Rebel Fighter (TLE) 125
 1 Black Market Connections (HBG) 145
 1 M.O.D.O.K. (MSH) 106
@@ -90,16 +98,13 @@
 # Interaction
 1 Lightning Helix (MKM) 218
 1 Vindicate (MH2) 294
-1 Terminal Agony (OTP) 55
-1 Bitter Triumph (SOA) 26
+1 Desperate Plea (TLE) 103
 1 Anguished Unmaking (OTP) 35
-1 Electro's Bolt (SPM) 77
-1 Sadistic Slash (MSC) 666
+1 Come Back Wrong (DSK) 86
 1 Infernal Grasp (MID) 107
 1 Collective Brutality (SIR) 103
 1 Murderous Rider // Swift End (ELD) 97
 1 Kaya the Inexorable (KHM) 218
-1 Lightning Axe (JMP) 341
 
 # Mana rocks
 1 Arcane Signet (FRC) 20
@@ -128,4 +133,5 @@
 6 Mountain (FRA) 287
 1 Dalkovan Encampment (TDM) 253
 1 Dragonskull Summit (XLN) 252
-9 Swamp (FRA) 285
+8 Swamp (FRA) 285
+1 Agadeem's Awakening // Agadeem, the Undercrypt (ZNR) 90
