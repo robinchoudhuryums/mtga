@@ -564,6 +564,68 @@ class TestAddDeck:
             B.add_deck(b, FIXTURE_DECK, key="N")
 
 
+
+class TestSeedDeck:
+    """F1 (2026-11-29, option 1): a pile-first board starts on a SEED deck under
+    builds/<slug>/, and `attach` swaps the real deck in under the same key."""
+
+    def _seed(self, **kw):
+        return B.new_build("s", [], title="Seed", seed={"format": "Historic Brawl",
+                           "colors": "WUB", "commander": "Locutus of Borg", **kw})
+
+    def test_new_seed_writes_a_placeholder_deck_with_a_resolved_commander(self, scratch):
+        b = self._seed()
+        (d,) = b["decks"]
+        assert d["key"] == "S" and d["seed"] and d["label"] == "Locutus"
+        text = open(os.path.join(B.REPO_ROOT, d["id"]), encoding="utf-8").read()
+        assert "#: status: placeholder" in text and "#: commander: Locutus of Borg" in text
+        assert re.search(r"^1 Locutus of Borg \([A-Z0-9]+\) \S+$", text, re.M)   # resolver line
+        assert B.seed_ids(b) == {d["id"]}
+        assert [p["key"] for p in b["piles"]] == ["S", "N"]
+
+    def test_a_build_with_no_deck_and_no_seed_is_refused(self, scratch):
+        with pytest.raises(B.BuildError, match="--seed"):
+            B.new_build("s", [])
+
+    def test_the_seed_derives_and_says_so(self, scratch):
+        b = self._seed()
+        B.add_cards(b, ["Counterspell"], pile="S")
+        blob = json.dumps(B.derive(b, tempo=False))
+        assert '"seed": true' in blob
+
+    def test_picks_report_skips_a_seed(self, scratch):
+        b = self._seed()
+        sid = b["decks"][0]["id"]
+        lines = B.picks_report(b, f"Locutus ({sid}):\n  adds with no cut chosen: Counterspell\n")
+        assert any("SEED deck" in ln for ln in lines)
+        assert not any(ln.startswith("python3 scripts/deck.py") for ln in lines)
+
+    def test_attach_keeps_the_key_and_removes_the_seed_file(self, scratch):
+        b = self._seed()
+        sid = b["decks"][0]["id"]
+        B.add_cards(b, ["Counterspell"], pile="S")
+        B.set_reason(b, "Counterspell", "draft pick")
+        old, new = B.attach_deck(b, "s", "S", "96")
+        assert (old, new) == (sid, "96")
+        assert b["decks"][0] == {"key": "S", "id": "96", "label": "Locutus"}
+        assert not os.path.exists(os.path.join(B.REPO_ROOT, sid))
+        assert set(b["reasons"]["Counterspell"]["graded_at"]) == {sid}   # graded on the seed
+        with pytest.raises(B.BuildError, match="not a seed deck"):
+            B.attach_deck(b, "s", "S", "95")
+
+    def test_attach_wants_a_roster_deck_and_a_seed_key(self, scratch):
+        deck_path, _ = scratch
+        b = self._seed()
+        with pytest.raises(B.BuildError, match="not a roster deck"):
+            B.attach_deck(b, "s", "S", deck_path)
+        with pytest.raises(B.BuildError, match="no deck key"):
+            B.attach_deck(b, "s", "Q", "96")
+
+    def test_seed_flags_need_seed_on_the_cli(self, scratch, capsys):
+        assert B.main(["new", "x", "--commander", "Locutus of Borg"]) != 0
+        assert "need --seed" in capsys.readouterr().err
+
+
 class TestPrintingArts:
     """View-only alternate Arena printings: one entry per ILLUSTRATION (Scryfall unique:art),
     cached per build; a card with one art is cached as [] and never returned."""

@@ -65,6 +65,20 @@ python3 scripts/builder.py new <slug> --decks <id> [<id> …] [--keys K …] --t
 python3 scripts/builder.py add <slug> --file <scratchpad>/pile-remaining.txt
 ```
 
+**A pile aimed at a deck that does not exist yet** (a new commander, a variant still to be
+drafted) boards on a SEED instead — a placeholder deck holding only the commander, kept at
+`builds/<slug>/seed.txt` and outside every roster view:
+
+```
+python3 scripts/builder.py new <slug> --seed --format "Historic Brawl" --colors WUB \
+    --commander "<commander>" --title "<pile name>"
+```
+
+The owner marks adds against the seed as the draft list; `apply` and `picks` do nothing to a
+seed. Once `/draft-deck` has written the deck, `python3 scripts/builder.py attach <slug> S <id>`
+swaps it in under the same key, so every mark and verdict carries over, and `check` then lists
+each reason as graded before the deck existed — re-read them against the real list.
+
 Commit both **before batch 1**. The commit is the point: a doc that only
 exists in chat does not survive compaction, and this process reliably outlives one
 context window.

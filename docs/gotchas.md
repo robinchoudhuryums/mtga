@@ -9408,3 +9408,22 @@ plan batches C and D).**
   decks holding an enabler and an MV 5+ creature, enablers run p25 1 / p50 1 / p75 3 / max 24
   and targets p25 4 / p50 6 / p75 9 / max 18. Floor = the enabler p75 (3, per 60); the note
   fires on 13 of 149 deck files, deck 109 (24 enablers, 13 targets) the worked case. Report-only.
+
+**Pile-first boards (2026-11-29, tooling plan F, option 1).** Deck 110 had to be drafted
+before the Vraska board could exist, so `new` needs no real deck any more. The audit found a
+true deckless board too large for a batch: every pick is keyed `add<KEY>` / `cut<KEY>` per
+deck, and the template assumes a deck in about 180 places (13 single-key uses, 41 one-deck
+branches, 54 `DECKS[...]` lookups, 41 `DK.` loops, 9 `CMP.deck`, 10 `LIVE[`). A SEED keeps
+all of that working: `new --seed` writes `builds/<slug>/seed.txt` — `#: status: placeholder`,
+the commander only, its line from `deck.py resolve` (G-65) — and the build treats it as an
+ordinary deck read by path, marked `seed: true`. The page shows "Seed deck", the picks and
+"N to add", and hides the floor, the tier gap and the Arena import, which mean nothing for a
+list that does not exist. `apply` and `picks` skip a seed (a writer never takes a path, G-56).
+`attach <slug> <key> <id>` replaces the seed with the drafted roster deck under the SAME key,
+so every `add<KEY>` mark and verdict reads against the real deck; reasons keep their
+`graded_at`, so `check` reports them as graded on the seed. The seed file is deleted (git keeps
+it). Two earlier G-89 facts moved here from the rule for the word cap: a staleness rule that
+flagged ANY deck change had marked all 426 Sultai reasons stale (2026-11-04), and republishing
+`index.html` without its changed images left new cards blank. Residual: a seed's interaction
+and card-advantage figures count only the commander plus the owner's adds — the draft's running
+total, not a grade.

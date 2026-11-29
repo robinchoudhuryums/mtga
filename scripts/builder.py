@@ -23,6 +23,11 @@ verdict here — it misreads graveyard polarity and interaction (G-42).
 
 Subcommands:
   new <slug> --decks ID [ID …] [--keys K …] [--title T]
+  new <slug> --seed [--format F] [--colors C] [--commander NAME] [--seed-key K] [--seed-label L]
+                                     a PILE-FIRST board: a placeholder deck (builds/<slug>/seed.txt,
+                                     the commander only) stands in until the deck is drafted
+  attach <slug> KEY ID               replace the seed deck under KEY with the real deck; every
+                                     pick and verdict on KEY carries over
   add <slug> NAME … [--file F] [--pile P] [--src S]
   add-deck <slug> ID [--key K] [--label L]   a deck joins an existing build, with its own pile
   place <slug> CARD PILE
@@ -76,6 +81,9 @@ def _deck():
 
 def deck_ref(ref):
     """The deck record for an id or a path (scratch decks in tests use paths)."""
+    if (isinstance(ref, str) and ref.endswith(".txt") and not os.path.isabs(ref)
+            and os.path.isfile(os.path.join(REPO_ROOT, ref))):
+        ref = os.path.join(REPO_ROOT, ref)       # a seed deck, stored repo-relative
     d = _deck().find_deck(ref, allow_path=True)
     if not d:
         raise BuildError(f"no deck {ref!r} (try: python3 scripts/deck.py list)")
@@ -178,11 +186,87 @@ def shared_pile_labels(n):
     return ("Either deck", "Fits neither") if n == 2 else ("More than one deck", "Fits none")
 
 
-def new_build(slug, deck_ids, keys=None, title=None):
+def seed_path(slug):
+    """The repo-relative path of a build's SEED deck (`builds/<slug>/seed.txt`)."""
+    return os.path.relpath(os.path.join(os.path.dirname(build_path(slug)), "seed.txt"), REPO_ROOT)
+
+
+def seed_ids(build):
+    """Ids of the build's seed decks — placeholders a pile is graded against before the real
+    deck exists. Nothing is ever applied to one (`apply`/`picks` skip it)."""
+    return {d["id"] for d in build.get("decks", []) if d.get("seed")}
+
+
+def write_seed(slug, fmt=None, colors=None, commander=None, title=None):
+    """Write `builds/<slug>/seed.txt`: a placeholder deck holding the commander (if any), so a
+    pile can be boarded before its deck is drafted (deck 110 had to exist before the Vraska
+    board could). `#: status: placeholder` keeps it out of every roster view (it is not under
+    decks/ anyway). The commander's line comes from the resolver, never typed (G-65)."""
+    D = _deck()
+    lines = [f"#: name: {title or slug} (seed)", "#: status: placeholder — a Builder seed deck; "
+             "`builder.py attach` replaces it with the real deck"]
+    if fmt:
+        lines.append(f"#: format: {fmt}")
+    if colors:
+        lines.append(f"#: colors: {colors}")
+    if commander:
+        name = resolve_name(commander)
+        lines.append(f"#: commander: {name}")
+        line = _resolved_line(name)
+        lines += ["", "# Commander", line]
+    path = os.path.join(REPO_ROOT, seed_path(slug))
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    text = "\n".join(lines) + "\n"
+    atomic_write(path, lambda fh: fh.write(text), backup=False)
+    return seed_path(slug)
+
+
+def _resolved_line(name):
+    """`1 <name> (SET) N` from `deck.py resolve`'s own code path."""
+    out = subprocess.run([sys.executable, os.path.join(REPO_ROOT, "scripts", "deck.py"),
+                          "resolve", name], capture_output=True, text=True, cwd=REPO_ROOT)
+    for ln in out.stdout.splitlines():
+        if re.match(r"^1 .+\([A-Z0-9]+\) \S+$", ln.strip()):
+            return ln.strip()
+    raise BuildError(f"could not resolve a printing for {name!r}: {out.stdout.strip() or out.stderr.strip()}")
+
+
+def attach_deck(build, slug, key, did, label=None):
+    """Replace the SEED deck under `key` with the real deck `did`. The key stays, so every
+    pick, verdict and pile the board holds for the seed now reads against the real deck;
+    reasons keep their `graded_at`, so `check` reports them as graded before the deck existed.
+    The seed file is removed (git keeps it)."""
+    d = next((x for x in build["decks"] if x["key"] == key), None)
+    if d is None:
+        raise BuildError(f"no deck key {key!r} (keys: {', '.join(_deck_keys(build))})")
+    if not d.get("seed"):
+        raise BuildError(f"deck {key!r} is not a seed deck ({d['id']}); use add-deck for another deck")
+    real = deck_ref(did)
+    if real.get("scratch"):
+        raise BuildError(f"{did!r} is not a roster deck — attach the drafted deck by its id")
+    if any(x["id"] == real["id"] for x in build["decks"]):
+        raise BuildError(f"deck {real['id']!r} is already in this build")
+    old = d["id"]
+    meta, _ = _deck().parse_deck_file(real["path"])
+    d["id"] = real["id"]
+    d.pop("seed", None)
+    if label:
+        d["label"] = label
+    seed_file = os.path.join(REPO_ROOT, old)
+    if os.path.isfile(seed_file) and os.path.dirname(os.path.abspath(seed_file)) == \
+            os.path.dirname(build_path(slug)):
+        os.remove(seed_file)
+    return old, real["id"]
+
+
+def new_build(slug, deck_ids, keys=None, title=None, seed=None):
+    """`seed` = {"format", "colors", "commander", "key", "label"} starts the build on a SEED
+    deck instead of (or as well as) real ones — a pile-first board (tooling plan F1)."""
     if os.path.exists(build_path(slug)):
         raise BuildError(f"build {slug!r} already exists")
-    if not deck_ids:
-        raise BuildError("a build needs at least one deck")
+    if not deck_ids and seed is None:
+        raise BuildError("a build needs at least one deck (or --seed)")
+    deck_ids = list(deck_ids or [])
     # A deck's key is also its pile's key, so it must not be one of the deck-less piles'
     # keys: a Bruvac or Nashi deck used to get "B" / "N" and share a key with the shared or
     # the no-fit pile. A derived key steps aside (B → B1); an explicit one is refused.
@@ -200,6 +284,15 @@ def new_build(slug, deck_ids, keys=None, title=None):
             k = k + str(i + 1)
         used.add(k)
         decks.append({"key": k, "id": did, "label": label})
+    if seed is not None:
+        k = seed.get("key") or "S"
+        if k in used:
+            raise BuildError(f"seed key {k!r} is already used — pass --seed-key")
+        label = seed.get("label") or ((seed.get("commander") or "").split(",")[0].split(" ")[0]
+                                      or "Seed")
+        sp = write_seed(slug, seed.get("format"), seed.get("colors"), seed.get("commander"),
+                        title=title)
+        decks.append({"key": k, "id": sp, "label": label, "seed": True})
     piles = [{"key": d["key"], "label": f"{d['label']}'s pile", "deck": d["key"], "intro": ""}
              for d in decks]
     shared, none = shared_pile_labels(len(decks))
@@ -713,6 +806,10 @@ def picks_report(build, text, slug=None):
     for did, p in parsed["decks"].items():
         if did not in ids:
             lines.append(f"# {did}: not a deck of this build — skipped")
+            continue
+        if ids[did].get("seed"):
+            lines.append(f"# {did}: a SEED deck — no commands until the real deck is attached "
+                         "(`builder.py attach`)")
             continue
         _m, cards = D.parse_deck_file(deck_ref(did)["path"])
         runs = {D._ms_key(n) for _q, n, _s, _c in cards}
@@ -1403,7 +1500,10 @@ def deck_live(did, tempo=True):
             "keys": sorted({D._ms_key(n) for _q, n, _s, _c in cards}),
             # the deck file's Arena import block, for the panel's copy button — the list as
             # it stands when the page was built, never the page's pending picks
-            "arena": D.arena_block(d["path"])}
+            "arena": D.arena_block(d["path"]),
+            # a SEED deck (`new --seed`): a placeholder until the deck is drafted, so the page
+            # shows no floor, tier gap or Arena import for it — only what the picks build
+            "seed": D.deck_status(meta) == "placeholder" and os.path.basename(d["path"]) == "seed.txt"}
 
 
 def _printings():
@@ -2298,9 +2398,18 @@ def main(argv=None):
     ap = argparse.ArgumentParser(prog="builder.py", description=__doc__.split("\n")[0])
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("new", help="start a build for one or more decks")
-    p.add_argument("slug"); p.add_argument("--decks", nargs="+", required=True)
+    p.add_argument("slug"); p.add_argument("--decks", nargs="+", default=[])
     p.add_argument("--keys", nargs="+", help="short key per deck (default: commander initial)")
     p.add_argument("--title")
+    p.add_argument("--seed", action="store_true",
+                   help="start on a placeholder deck (builds/<slug>/seed.txt) — a pile-first board")
+    p.add_argument("--format", help="with --seed: the seed deck's #: format:")
+    p.add_argument("--colors", help="with --seed: the seed deck's #: colors: (e.g. WUB)")
+    p.add_argument("--commander", help="with --seed: the commander, written as the seed's one card")
+    p.add_argument("--seed-key", default=None, help="with --seed: the seed deck's key (default S)")
+    p.add_argument("--seed-label", default=None, help="with --seed: its label (default: commander's first name)")
+    p = sub.add_parser("attach", help="replace a seed deck with the real (drafted) deck")
+    p.add_argument("slug"); p.add_argument("key"); p.add_argument("id"); p.add_argument("--label")
     p = sub.add_parser("add", help="add cards by name (refuses names not on Arena)")
     p.add_argument("slug"); p.add_argument("names", nargs="*")
     p.add_argument("--file", help="a file of names, one per line (Arena export lines work); - for stdin")
@@ -2423,7 +2532,12 @@ def main(argv=None):
         return 0
     try:
         if args.cmd == "new":
-            b = new_build(args.slug, args.decks, args.keys, args.title)
+            if not args.seed and any((args.format, args.colors, args.commander, args.seed_key,
+                                      args.seed_label)):
+                raise BuildError("--format/--colors/--commander/--seed-key/--seed-label need --seed")
+            seed = ({"format": args.format, "colors": args.colors, "commander": args.commander,
+                     "key": args.seed_key, "label": args.seed_label} if args.seed else None)
+            b = new_build(args.slug, args.decks, args.keys, args.title, seed=seed)
             print(f"Created {os.path.relpath(build_path(args.slug), REPO_ROOT)}: "
                   + ", ".join(f"{d['key']}={d['id']}" for d in b["decks"]))
             return 0
@@ -2439,6 +2553,11 @@ def main(argv=None):
             added, present = add_cards(b, _read_names(args), args.pile, args.src)
             save_build(args.slug, b)
             print(f"Added {len(added)} card(s)" + (f"; already present: {', '.join(present)}" if present else ""))
+        elif args.cmd == "attach":
+            old, new_id = attach_deck(b, args.slug, args.key, args.id, args.label)
+            save_build(args.slug, b)
+            print(f"Deck {args.key}: seed {old} → {new_id}. Picks and verdicts on {args.key} now "
+                  f"read against {new_id}; re-read each reason (`check` lists them) and re-render.")
         elif args.cmd == "add-deck":
             k = add_deck(b, args.id, args.key, args.label)
             save_build(args.slug, b)
@@ -2523,6 +2642,10 @@ def main(argv=None):
             for did in parsed["decks"]:
                 if did not in known:
                     print(f"# {did}: not a deck of this build — skipped")
+            for did in sorted(seed_ids(b) & set(parsed["decks"])):
+                print(f"# {did}: a SEED deck — nothing is applied to it; draft the deck, then "
+                      f"`builder.py attach {args.slug} <key> <id>` and apply again")
+                del parsed["decks"][did]
             plans = plan_apply(b, parsed, args.slug, retire_bench=args.retire_bench)
             for line in _plan_lines(plans, parsed, args.slug):
                 print(line)

@@ -1451,8 +1451,7 @@ is protecting.
   oracle text, owned counts, roles, each deck's floor / interaction / sources and `cuts` ranks
   are DERIVED at render. **A reason or VERDICT star is graded against a deck VERSION** (`graded_at`, a
   list hash); `builder.py check` and a soft `check_all` line call it stale only when a card
-  that entered or left the deck is its own card or is NAMED in its reason (2026-11-04: any
-  change had flagged all 426). Re-read it, never re-stamp. **The theme-fit grade is
+  that entered or left the deck is its own card or is NAMED in its reason. Re-read it, never re-stamp. **The theme-fit grade is
   NOT shown**: it misreads graveyard polarity (G-42). **The page edits nothing**: a pick is a
   request; `builder.py apply <slug> --db <dump>` turns the board's picks into a checked plan
   (dry run), writes it with `--apply` (swaps via `deck.py swap`; unpaired picks reach
@@ -1462,10 +1461,10 @@ is protecting.
   sends only what the owner changed, so neither erases the other. Suggested cuts are `sug`,
   never picks. Hidden roles sit beside the counted figures, never in the floor (G-25). Restyle
   the TEMPLATE; republish with `builder.py publish-plan <out>` (the
-  page AND its changed images, then `--mark`), since index.html alone left new cards blank. A
+  page AND its changed images, then `--mark`). A
   ONE-DECK build opens on Compare with verdict sections; Copy as text stays deck-named
   (`FULLLAB`). **Alternate printings are VIEW-ONLY**: a deck line keeps the pool's printing
-  (G-65). A board past the 511-file cap ships large images pile-first (`image_budget`); the rest show as text. `/pile-analysis` Stage 6 owns publishing and the request queue. [G-89]
+  (G-65). A board past the 511-file cap ships large images pile-first (`image_budget`); the rest show as text. A deckless pile boards on a SEED (`new --seed`, then `attach`). `/pile-analysis` Stage 6 owns publishing and the request queue. [G-89]
 
 ## Known Issues
 

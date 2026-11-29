@@ -24,10 +24,11 @@ The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran 
 stamps below it where they disagree.
 
 > **STATE STAMP, 2026-11-29 (NEWEST — supersedes the stamps below where they disagree).**
-> **A six-batch tooling plan is PROPOSED in `.cycle/tooling-plan-2026-11.md`** (Builder publishing
-> safety, board authoring incl. a "Tell Claude" button, spell-count state gates and a card-count
-> warning, a reanimation curve disclosure, two `suggest-homes` lanes, pile-first boards). Nothing
-> is built; three owner decisions are listed at its end. Decks 108 and 109 are settled; deck 110
+> **The six-batch tooling plan of 2026-11-29 is DONE** (blocks `11-tooling-plan-AB/CD/EF/F-*`; the
+> plan doc is deleted): Builder publishing safety, board authoring incl. a "Tell Claude" button,
+> spell-count state gates and a card-count warning, a reanimation curve disclosure, removal-upgrade
+> and blink lanes in `suggest-homes`, and pile-first boards (`builder.py new --seed`, then
+> `attach`). Decks 108 and 109 are settled; deck 110
 > (Stone Fleet, Vraska) awaits owner picks on its board (`builds/vraska`, working doc
 > `.cycle/vraska-pile-analysis.md`). New this session: a suggested swap's two halves settle
 > together on the board, and swap-package names open the card image.

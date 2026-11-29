@@ -1384,6 +1384,9 @@ when the page is built, so a page can never show stale deck figures.
 
 ```bash
 python3 scripts/builder.py new sultai --decks 75-historic-brawl 96 --keys T G
+python3 scripts/builder.py new borg --seed --format "Historic Brawl" --commander "Locutus of Borg"
+                                # a pile-first board: a seed deck until the real one is drafted
+python3 scripts/builder.py attach borg S 110    # …then swap the drafted deck in (marks carry over)
 python3 scripts/builder.py add sultai --file pile.txt --pile B     # Arena export lines work
 python3 scripts/builder.py reason sultai "Opt" --text "Scry, then draw" --group Draw
 python3 scripts/builder.py verdict sultai "Opt" G strong   # a per-deck star (★★★ ★★ ★ ◇ △ ✗); --file for many
