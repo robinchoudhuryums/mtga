@@ -30,6 +30,7 @@ Anticausal Vestige
 Antiquities on the Loose
 Anzrag, the Quake-Mole
 Appa, Loyal Sky Bison
+Arcbound Shikari
 Archangel of Tithes
 Archfiend of Ifnir
 Archon of the Wild Rose
@@ -163,7 +164,6 @@ Encroaching Mycosynth
 Encumbered Reejerey
 End of the Hunt
 Enigma Drake
-Enlightened Tutor
 Entropic Battlecruiser
 Entrust the Spark
 Ephemerate
@@ -176,7 +176,6 @@ Fated Firepower
 Fauna Shaman
 Fear of Isolation
 Fearsome Goblin Pair
-Federation Resupply
 Felonious Rage
 Felothar, Dawn of the Abzan
 Festerleech
@@ -196,7 +195,6 @@ Frantic Confrontation
 Frantic Strength
 Fraying Sanity
 Frodo, Determined Hero
-From Father to Son
 Frontier Seeker
 Fynn, the Fangbearer
 Galuf's Final Act

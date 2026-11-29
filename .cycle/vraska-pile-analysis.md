@@ -1,6 +1,6 @@
 # Vraska pile — analysis (TEMPORARY working doc)
 
-**Status: DRAFTED 2026-11-29 as deck 110 (Stone Fleet); board builds/vraska; awaiting owner picks.** New Historic Brawl deck (will be deck 110) around Vraska, Soul of Stone
+**Status: DRAFTED 2026-11-29 as deck 110 (Stone Fleet); board builds/vraska. Round 1 of the owner's picks applied 2026-11-29 (10 swaps); 4 swaps pending as board suggestions; the other ~59 add marks are still a shortlist.** New Historic Brawl deck (will be deck 110) around Vraska, Soul of Stone
 (URW). Delete once the deck is drafted and the findings are folded into its `#: notes:` block.
 
 **Source list:** `.cycle/vraska-pile.txt` (249 distinct cards, all resolved; the owner's
