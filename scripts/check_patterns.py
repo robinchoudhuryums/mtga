@@ -269,7 +269,8 @@ def _pattern_groups():
                  # Tooling plan D1 (2026-11-29): the reanimation disclosure's clause
                  # filters. Dead, they silently readmit self-recursion (Bloodghast) and
                  # land returns (Lumra) as enablers of OTHER creatures.
-                 "_SELF_RECUR_RE", "_LAND_ONLY_RE",
+                 "_SELF_RECUR_RE", "_LAND_ONLY_RE", "_INT_CONDITIONAL_RE",
+                 "_BLINK_OWN_ETB_RE", "_BLINK_OTHERS_RE", "_BLINK_SELF_COUNTERS_RE",
                  # Added by broad-scan F-04 — live, but previously uncovered.
                  # (`_REMINDER_RE` moved to the RAW group below at BS8-30: the norm
                  # corpus is now reminder-stripped, so it matches nothing there BY DESIGN.)

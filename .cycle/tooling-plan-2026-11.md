@@ -1,6 +1,6 @@
 # Tooling plan — Builder publishing, board authoring, deck checks, homes lanes (2026-11-29)
 
-**Status: PROPOSED, not started.** TEMPORARY working doc: each batch is one `/broad-implement`
+**Status: A–E DONE (2026-11-29); F STOPPED after its audit, awaiting the owner's choice of option** (see `.cycle/blocks/11-tooling-plan-EF-broad-implement.md`). TEMPORARY working doc: each batch is one `/broad-implement`
 run; delete this file once the last batch lands (its record is then `.cycle/blocks/`).
 
 Source: the owner's request after the deck 108–110 builds — items 1–8 of the "holes surfaced

@@ -672,9 +672,9 @@ is protecting.
   meets its MULTIPLIERS (plus-one replacements count); and the NEEDS lane ranks removal,
   ramp and fixing into the ≤5 decks wanting it most. On a 101-card test set KEY
   fell 218 → 158 and known homes rose 4 → 11 of 16. **RESIDUALS (gotchas section):** a
-  ZERO-ROW result is a THEME miss, not a colour-identity fact; a blink deck's value for an
-  enters-with feeder (Deanna Troi in 95) is invisible; the needs lane ranks by NEED, so
-  premium removal skips a deck already above its A line. [G-31]
+  ZERO-ROW result is a THEME miss, not a colour-identity fact. **CLOSED 2026-11-29:**
+  removal UPGRADES (≤2 rows: beats the weakest instant/sorcery on two of four axes) and a
+  BLINK lane (own-blink text, floor 6). [G-31]
 - **Castability reads the PRINTED COST (`suggest-homes`, the last identity-subset holdout,
   converted 2026-08-20 — G-58) and says nothing about PIPS.** A `{W}{W}{W}{W}{W}` was KEY for
   decks with 10–11 white sources, roughly a 1% chance on turn five. `pip_depth_warning`

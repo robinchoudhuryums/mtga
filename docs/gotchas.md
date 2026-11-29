@@ -2505,7 +2505,32 @@ after (`suggest-homes` per card, new-home rows only):
 lane working, and a premium answer that is an UPGRADE rather than a need is a power read
 this model does not make. Deanna Troi and Mikaeus miss deck 95, which has ZERO counter
 multipliers: the hand pick rested on BLINK (an enters-with counter re-applies on every
-flicker), an interaction no lane reads. **CLOSED 2026-11-20:** the rainbow-fixer overlay
+flicker), an interaction no lane reads.
+
+**BOTH CLOSED 2026-11-29 (tooling plan, batch E).** *The removal upgrade* (owner's bar: beat
+the deck's weakest answer on TWO of four axes — mana value lower, faster, wider scope,
+unconditional where the old one is conditional). `interaction_traits` reads speed and scope
+exactly as `interaction_profile` does, and conditions from `_INT_CONDITIONAL_RE` plus
+`_int_scaling`. Only an INSTANT or SORCERY is an answer to replace: measured on Sheoldred's
+Edict, the weakest "answer" first read Eradicator Valkyrie, then Sorin, Vengeful Bloodlord and
+Theater of Horrors — removal riding on a body or an engine, which an instant in its seat would
+lose. A sweeper is neither replaced nor a replacement. At most `_UPGRADE_MAX_ROWS` = 2 of the
+lane's 5 rows, taken from the END of the need ranking, ordered by axes won. The path found a
+SCOPE hole in the shared cue list: "exile target monocolored permanent" (Vanishing Verse) and
+an edict naming a planeswalker read creature-only; two cues added, 14 pool interaction cards
+newly wide, 4 roster decks' noncreature count rose, 0 profile flags changed, 0 floors (the
+profile is report-only). Result on the hand list: the Edict's two upgrade seats go to decks
+104 and 109 (three axes each over Karai's Technique and Come Back Wrong), not 98/87/92 — 87
+and 92 qualify on two axes and are outranked; 98's weakest is Ojutai's Command, which the
+Edict beats on MV alone. *The blink lane*: `own_blink_count` runs the tagger's `_blink` on
+each card's TEXT (K-04). Roster, 147 decks: 44 nonzero, p25 1 / p50 1 / p75 2 / p90 6 /
+max 11, so floor 6 (p90 — p75 is one incidental flicker) and key 9. Card side: an own ENTERS
+trigger on a creature, or a payoff for OTHER creatures entering; KEY only for the latter at
+the key, since most pool creatures carry some enters trigger. The G-42 inverse is printed, not
+scored: a card entering with counters ON ITSELF reads `[⚠ N blink effects reset its counters]`
+— Mikaeus enters with X, and a blinked Mikaeus has X = 0. Test set: KEY 168 → 170, role-player
+648 → 659, known homes 8 → 9 of 16 (Deanna Troi → 95 KEY; Mikaeus → 95 stays out, correctly).
+**CLOSED 2026-11-20:** the rainbow-fixer overlay
 promoted Gaseous Anomaly in 4- and 5-colour decks off its Planet token. `_fixer_rate` now
 prices the ACTIVATION COST on the line that delivers the any-colour mana
 (`_fixer_activation_mv`), so a land whose rainbow source sits behind "{5}{U}, {T},

@@ -5467,6 +5467,14 @@ _NONCREATURE_ANSWER_CUES = [re.compile(p) for p in [
     r"exile (?:up to \w+ )?target[^.]{0,40}?nonland permanent",
     r"destroy (?:up to \w+ )?target[^.]{0,40}?nonland permanent",
     r"(?:exile|destroy|return) up to \w+ target[^.]{0,40}?\b(artifact|enchantment|planeswalker|permanent)",
+    # A COLOUR-scoped permanent and an EDICT that names a noncreature type (2026-11-29, found
+    # by the removal-upgrade path, which reads scope from this list): Vanishing Verse
+    # ("exile target monocolored permanent") and Sheoldred's Edict's planeswalker mode read
+    # creature-only. 14 pool interaction cards newly wide, every one a real reach (an edict
+    # for "a permanent" is a weak one, but it is one).
+    r"(?:exile|destroy) target (?:mono|multi)colored permanent",
+    r"(?:each opponent|target (?:opponent|player)) sacrifices an? (?:\w+ )?"
+    r"(?:planeswalker|artifact|enchantment|nonland permanent|permanent)\b",
 ]]
 
 
@@ -5571,7 +5579,27 @@ _LANE_CALIB = {
     "artifact payoffs": (5, 10),
     "counters multipliers": (2, 3),
     "tokens multipliers": (2, 3),
+    "blink effects": (6, 9),
 }
+# THE BLINK LANE (2026-11-29). A blink deck re-uses ENTER value, and nothing here read what a
+# card is worth to one: Deanna Troi ("other creatures you control enter with an additional
+# +1/+1 counter") turns every flicker in deck 95 into a counter. The deck side counts own-blink
+# cards by the tagger's `_blink` predicate run on each card's TEXT (K-04: never the tag).
+# Measured 2026-11-29 over 147 roster decks: 44 nonzero, p25 1 / p50 1 / p75 2 / p90 6 /
+# max 11 — so the floor is p90 (6) and the key 9, since p75 (2) is one incidental flicker
+# and would admit nine decks that are not blink decks.
+# Card side: an own ENTERS trigger on a CREATURE (blinking it re-fires the trigger), or a
+# payoff for OTHER creatures entering (every blink fires it). An "enters with N counters" on
+# ITSELF is the G-42 inverse — blink returns it as a new object with none (Mikaeus enters
+# with X: blinked, X is 0) — and earns no lane on that clause.
+_BLINK_OWN_ETB_RE = re.compile(
+    r"^\s*when(?:ever)? (?:~|this (?:creature|permanent))(?: or [^,\n]{0,30})? enters\b",
+    re.I | re.M)
+_BLINK_OTHERS_RE = re.compile(
+    r"whenever (?:another|a|one or more)(?: other)? (?:nontoken )?creatures? "
+    r"(?:you control )?enters?\b|other creatures you control enter with", re.I)
+_BLINK_SELF_COUNTERS_RE = re.compile(
+    r"(?:~|this (?:creature|permanent)) enters with [^.]{0,30}?counters? on it", re.I)
 _LANE_PER_SOURCE = 1.0
 _LANE_CAP = 12.0
 
@@ -5607,6 +5635,30 @@ def artifact_payoff(text):
     return bool(_ARTIFACT_MATTERS_RE.search(_clean_text(t))) or cost_scale_resource(t) == "artifact"
 
 
+def blink_enter_value(name, text, card_type):
+    """'own' (a creature whose own enters trigger re-fires on a blink), 'others' (a payoff
+    for other creatures entering), or None. Reminder text stripped; self-references by name
+    read as `~` through `strip_own_name`, the one definition of a card's own name."""
+    t = strip_own_name(name or "", _REMINDER_RE.sub(" ", text or ""))
+    if _BLINK_OTHERS_RE.search(t):
+        return "others"
+    if "Creature" in (card_type or "").split("//")[0] and _BLINK_OWN_ETB_RE.search(t):
+        return "own"
+    return None
+
+
+def blink_resets_counters(name, text):
+    """True when the card enters with counters ON ITSELF — a blink returns it with none."""
+    t = strip_own_name(name or "", _REMINDER_RE.sub(" ", text or ""))
+    return bool(_BLINK_SELF_COUNTERS_RE.search(t))
+
+
+def own_blink_count(cards, carddata):
+    """Quantity-weighted count of the deck's own-blink cards, read from TEXT (K-04)."""
+    from tag_synergies import _blink
+    return _lane_count(cards, carddata, lambda cd: _blink((cd.get("text") or "").lower()))
+
+
 def _lane_count(cards, carddata, pred):
     n = 0
     for q, name, _s, _c in cards:
@@ -5619,12 +5671,15 @@ def _lane_count(cards, carddata, pred):
     return n
 
 
-def resource_lane_hits(card_text, card_type, cards, carddata):
+def resource_lane_hits(card_text, card_type, cards, carddata, card_name=None):
     """Every resource/multiplier lane this card clears in THIS deck, as
     [(label, support, floor, key)], each at or above its floor. Empty when none fire.
+    `card_name` enables the blink lane (an own enters trigger is read by name).
 
     The deck-side counts read TYPE LINES and card TEXT, never synergy tags (K-04)."""
     out = []
+    if card_name is not None and blink_enter_value(card_name, card_text, card_type):
+        out.append(("blink effects", own_blink_count(cards, carddata)))
     ctype = (card_type or "").split("//")[0]
     if artifact_payoff(card_text):
         n = cost_scale_support("artifact", cards, carddata)
@@ -5677,7 +5732,86 @@ def needs_axis(text, card_type, card_colors_=None):
     return None
 
 
-def _needs_lane_rows(axis, cands, carddata, card_cd):
+# THE REMOVAL UPGRADE (2026-11-29, owner's call). The interaction branch below ranks by NEED,
+# so a premium answer never reaches a deck already above its A line (Sheoldred's Edict →
+# decks 98 / 87 / 92). A second path admits such a deck when the card BEATS that deck's
+# weakest interaction card on at least TWO of four axes — mana value lower, faster (instant /
+# flash / counter over sorcery speed), wider (reaches a noncreature permanent where the old
+# one cannot) and unconditional where the old one is conditional. Two of four is the owner's
+# bar; the label names the axes won so a sidegrade (two up, two down) reads as one.
+# Conditional = bounded by a size, a state or the opponent's choice: damage and -N/-N (toughness),
+# an MV/power cap, attacking/blocking/tapped/flying targets, a colour restriction ("monocolored",
+# "nonblack"), an edict, a payable tax, an "if" clause — plus every `_int_scaling` axis.
+_INT_CONDITIONAL_RE = re.compile(
+    r"deals? \d+ damage to (?:target|any|each|up to)|gets? -\d+/-\d+|"
+    r"with (?:mana value|power|toughness) \d+ or (?:less|greater)|"
+    r"target (?:attacking|blocking|tapped)|attacking or blocking|"
+    r"creature (?:an opponent controls )?with (?:flying|power|toughness)|"
+    r"(?:each|target) (?:opponent|player) sacrifices|"
+    r"unless its controller pays|\bif you (?:control|have|cast|attacked)\b|"
+    r"target (?:mono|multi)colored|target non(?:white|blue|black|red|green|artifact|legendary)",
+    re.I)
+_UPGRADE_MIN_AXES = 2
+_UPGRADE_MAX_ROWS = 2      # of the lane's `_NEEDS_LANE_K`
+
+
+def interaction_traits(cd, mv):
+    """(mv, fast, wide, unconditional) for one interaction card, or None if it is not one.
+    Speed and scope read exactly as `interaction_profile` reads them (one definition).
+    Only an INSTANT or SORCERY is an answer to replace. Anything else carries its removal
+    as one clause of a bigger card — a body, a planeswalker, an engine — and an instant in its
+    seat loses the rest: measured on Sheoldred's Edict, the weakest "answer" read Eradicator
+    Valkyrie, then Sorin, Vengeful Bloodlord and Theater of Horrors once creatures were out.
+    The candidate itself is read the same way, so a removal creature offers no upgrade."""
+    front = (cd or {}).get("type", "").split("//")[0]
+    if not cd or not re.search(r"\b(?:Instant|Sorcery)\b", front):
+        return None
+    text = cd.get("text") or ""
+    roles = classify_roles(text)
+    if not (roles & {"Removal (spot)", "Counter"}):
+        return None     # a sweeper does a different job; it is neither replaced nor a replacement
+    tl, tx = (cd.get("type") or "").lower(), _REMINDER_RE.sub(" ", text).lower()
+    counter = "Counter" in roles
+    fast = int("instant" in tl or bool(re.search(r"\bflash\b", tx)) or counter)
+    wide = int(counter or any(p.search(tx) for p in _NONCREATURE_ANSWER_CUES))
+    uncond = int(not (_int_scaling(text) or _INT_CONDITIONAL_RE.search(tx)))
+    return (mv if mv is not None else 0, fast, wide, uncond)
+
+
+def weakest_interaction(cards, carddata, mana):
+    """(name, traits) of the deck's weakest interaction card — fewest of fast / wide /
+    unconditional, then the HIGHEST mana value, then the name (G-54) — or None."""
+    best = None
+    for _q, n, _s, _c in cards:
+        nl = n.lower()
+        if nl in BASICS:
+            continue
+        cd = carddata.get(nl) or carddata.get(nl.split(" // ")[0])
+        ent = mana.get(nl) or mana.get(nl.split(" // ")[0])
+        tr = interaction_traits(cd, ent[1] if ent else None)
+        if tr is None:
+            continue
+        key = (tr[1] + tr[2] + tr[3], -tr[0], n)
+        if best is None or key < best[0]:
+            best = (key, n, tr)
+    return (best[1], best[2]) if best else None
+
+
+def upgrade_axes(new, old):
+    """The axes on which traits `new` strictly beat `old`: 'MV', 'speed', 'scope', 'unconditional'."""
+    won = []
+    if new[0] < old[0]:
+        won.append("MV")
+    if new[1] > old[1]:
+        won.append("speed")
+    if new[2] > old[2]:
+        won.append("scope")
+    if new[3] > old[3]:
+        won.append("unconditional")
+    return won
+
+
+def _needs_lane_rows(axis, cands, carddata, card_cd, mana=None, card_mv=None):
     """[(fit, dd, dmeta, cards, pipwarn, label, strength)] for the `_NEEDS_LANE_K` decks that
     most want `axis` done, most-wanting first; ties break on the deck id (G-54).
 
@@ -5687,13 +5821,26 @@ def _needs_lane_rows(axis, cands, carddata, card_cd):
       ramp         decks whose curve wants acceleration (`_accel_want` ≥ 0.6), more colours
                    breaking ties toward a deck a mana rock also fixes; role-player.
       fixing       decks whose colours the land covers (two or more of them); role-player.
+
+    With `mana` given, an interaction card also reaches up to `_UPGRADE_MAX_ROWS` decks the
+    need ranking left out, where it beats the deck's weakest answer on `_UPGRADE_MIN_AXES`
+    of the four `upgrade_axes` — labelled `[upgrade: replaces X — MV, speed]`, role-player.
     """
     scored = []
+    upgrades = []
+    new_tr = (interaction_traits(card_cd, card_mv)
+              if axis == "interaction" and mana is not None else None)
     for dd, dmeta, cards, castable, d_mvs, pipwarn in cands:
         scale = deck_floor_scale(dmeta, cards)
         if axis == "interaction":
             d_int, _ca = deck_role_counts(cards, carddata)
             aline = floor_requirements({"floor_scale": scale}, "A")[0]
+            if new_tr is not None:
+                weak = weakest_interaction(cards, carddata, mana)
+                won = upgrade_axes(new_tr, weak[1]) if weak else []
+                if len(won) >= _UPGRADE_MIN_AXES:
+                    upgrades.append((len(won), dd["id"], dd, dmeta, cards, pipwarn,
+                                     f"[upgrade: replaces {weak[0]} — {', '.join(won)}]"))
             if d_int - aline > _NEEDS_INT_HEADROOM:
                 continue
             target = _scale_count(_NEEDS_INT_TARGET, scale)
@@ -5723,8 +5870,19 @@ def _needs_lane_rows(axis, cands, carddata, card_cd):
             label = f"[fixing: {covered} of {len(castable)} colours]"
         scored.append((want, dd["id"], dd, dmeta, cards, pipwarn, label, strength))
     scored.sort(key=lambda x: (-x[0], x[1]))
-    return [(round(max(1.0, w * 5 + 10), 1), dd, dmeta, cards, pw, label, st)
+    rows = [(round(max(1.0, w * 5 + 10), 1), dd, dmeta, cards, pw, label, st)
             for w, _id, dd, dmeta, cards, pw, label, st in scored[:_NEEDS_LANE_K]]
+    if upgrades:
+        taken = {r[1]["id"] for r in rows}
+        upgrades = sorted((u for u in upgrades if u[1] not in taken),
+                          key=lambda u: (-u[0], u[1]))[:_UPGRADE_MAX_ROWS]
+        if upgrades:
+            # The upgrade rows take their seats from the END of the need ranking, so the lane
+            # stays at `_NEEDS_LANE_K` rows in all.
+            rows = rows[:_NEEDS_LANE_K - len(upgrades)]
+            rows += [(round(10 + 5 * n, 1), dd, dmeta, cards, pw, label, "role-player")
+                     for n, _id, dd, dmeta, cards, pw, label in upgrades]
+    return rows
 
 
 def lane_boost(hit):
@@ -14434,6 +14592,8 @@ def cmd_suggest_homes(args):
     # no deck as more than "tangential". A card whose job is structural is ranked instead by
     # how much each castable, legal deck wants that job done (see `_needs_lane_rows`).
     _needs_axis = needs_axis(_ctext, cd.get("type") or "", ccols)
+    _blink_value = blink_enter_value(card, _ctext, cd.get("type") or "")
+    _blink_resets = blink_resets_counters(card, _ctext)
     _needs_cands = []
     results = []
     skipped_illegal = 0
@@ -14501,7 +14661,7 @@ def cmd_suggest_homes(args):
         # promote a deck that already shared a theme — a card with no shared theme reached
         # no deck however strong the structural fit (Seat of the Synod → deck 84's 29
         # artifacts and 10 artifact payoffs; it shares no theme with anything).
-        lanes = resource_lane_hits(_ctext, cd.get("type"), cards, carddata)
+        lanes = resource_lane_hits(_ctext, cd.get("type"), cards, carddata, card_name=card)
         if not shared:
             already0 = _ms_key(card) in {_ms_key(n) for _, n, _, _ in cards}
             if lanes:
@@ -14575,6 +14735,27 @@ def cmd_suggest_homes(args):
                 strength, key_via = "KEY", key_via or f"doubler ({_daxis})"
             elif _dboost and strength == "tangential":
                 strength = "role-player"
+        # The BLINK overlay (2026-11-29), same contract: a card whose enter value repeats on
+        # a flicker is worth the deck's own-blink count, which theme overlap cannot see.
+        # Promotes tangential one step; KEY only for a payoff on OTHER creatures entering
+        # (every blink fires it) at the lane's key — an own-ETB creature stays role-player,
+        # since most creatures in the pool carry some enters trigger.
+        if _blink_value and not already:
+            _bn = own_blink_count(cards, carddata)
+            _bf, _bk = _LANE_CALIB["blink effects"]
+            if _bn >= _bf:
+                fit += lane_boost(("blink effects", _bn, _bf, _bk))
+                shared = list(shared) + [f"[{_bn} blink effects]"]
+                if _blink_value == "others" and _bn >= _bk:
+                    strength, key_via = "KEY", key_via or "lane (blink effects)"
+                elif strength == "tangential":
+                    strength = "role-player"
+        elif _blink_resets and not already:
+            # The G-42 inverse, printed rather than scored: in a blink deck a card that
+            # enters with counters on itself comes back with none (deck 63's question).
+            _bn = own_blink_count(cards, carddata)
+            if _bn >= _LANE_CALIB["blink effects"][0]:
+                shared = list(shared) + [f"[⚠ {_bn} blink effects reset its counters]"]
         # The cost-scaling overlay, same contract: bounded, only ever promotes, never
         # demotes and never overrides a KEY already earned on theme.
         csupport = cost_scale_support(_cscale, cards, carddata) if _cscale else 0
@@ -14637,17 +14818,23 @@ def cmd_suggest_homes(args):
     if _needs_axis and _needs_cands:
         _by_id = {r[1]: i for i, r in enumerate(results)}
         for need, dd, dmeta, cards, pipwarn, label, nstrength in _needs_lane_rows(
-                _needs_axis, _needs_cands, carddata, cd):
+                _needs_axis, _needs_cands, carddata, cd, mana=mana,
+                card_mv=_ce[1] if _ce else None):
             if dd["id"] in _by_id:
                 i = _by_id[dd["id"]]
                 r = list(results[i])
                 r[0] = max(r[0], need)
                 r[3] = [label] + list(r[3])
                 r[5] = nstrength
+                _up = re.match(r"\[upgrade: replaces (.+?) — ", label)
+                if _up:
+                    r[4] = _up.group(1)
                 r[10] = r[10] or "needs"
                 results[i] = tuple(r)
             else:
-                ncut = _weakest_cut(dmeta, cards, cardmeta, carddata, add_is_fixer=is_fixer)
+                _up = re.match(r"\[upgrade: replaces (.+?) — ", label)
+                ncut = (_up.group(1) if _up else
+                        _weakest_cut(dmeta, cards, cardmeta, carddata, add_is_fixer=is_fixer))
                 ngate = unmet_gate(card, cards, carddata, mana)
                 results.append((need, dd["id"], False, [label], ncut, nstrength, False,
                                 pipwarn, None, ngate, "needs"))
