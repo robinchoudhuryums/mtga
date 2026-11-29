@@ -245,8 +245,9 @@ class TestPerDeckBenchAndKeepOut:
         fx = tmp_path / "in.json"
         fx.write_text(json.dumps({"cards": cards, "legacy": legacy}))
         js = tmp_path / "fns.js"
-        js.write_text(_extract_consts(["KINDS", "deckOfPick", "kindOf", "pileScope", "hasPick"]) + "\n"
-                      + _extract(["upgradeLegacy", "togglePick", "toggleScoped"])
+        js.write_text(_extract_consts(["slug", "KINDS", "deckOfPick", "kindOf", "pileScope", "hasPick", "sugOf"]) + "\n"
+                      + "let SETTLING=false;\n"
+                      + _extract(["upgradeLegacy", "sugPartnerName", "sugPartner", "settleSwap", "togglePick", "toggleScoped"])
                       + "\nglobalThis.pileScope = pileScope;")   # an eval'd const is not visible outside it
         h = tmp_path / "h.js"
         h.write_text(_HARNESS_BENCH)
@@ -388,10 +389,11 @@ class TestDecidedAndGestureUndo:
         fx = tmp_path / "in.json"
         fx.write_text(json.dumps({"cards": cards, "picks": picks}))
         js = tmp_path / "fns.js"
-        js.write_text(_extract_consts(["KINDS", "deckOfPick", "kindOf", "pileScope", "hasPick", "decided",
-                                       "decidedInPile", "pushUndo"]) + "\n"
-                      + "const UNDO=[]; let GESTURE=null;\n"
-                      + _extract(["snapshot", "gesture", "undo", "togglePick", "toggleScoped"])
+        js.write_text(_extract_consts(["slug", "KINDS", "deckOfPick", "kindOf", "pileScope", "hasPick", "decided",
+                                       "decidedInPile", "pushUndo", "sugOf"]) + "\n"
+                      + "const UNDO=[]; let GESTURE=null; let SETTLING=false;\n"
+                      + _extract(["snapshot", "gesture", "undo", "sugPartnerName", "sugPartner", "settleSwap",
+                                  "togglePick", "toggleScoped"])
                       + "\nObject.assign(globalThis, {decided, decidedInPile, UNDO});")
         h = tmp_path / "h.js"
         h.write_text(_HARNESS_DECIDE)
@@ -400,6 +402,76 @@ class TestDecidedAndGestureUndo:
         assert out["decided"] == [[True, False, True], [False, False, False], [True, True, True]]
         assert out["afterB"] == ["benchG", "benchT"] and out["undoDepth"] == 1
         assert out["afterU"] is None and out["toasts"][-1].startswith("Undid: Bench: B")   # it had no picks before
+
+
+_HARNESS_SWAP = """
+const fs = require('fs');
+const input = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
+const CARDS = input.cards, BYID = Object.fromEntries(CARDS.map(c => [c.id, c]));
+const DK = ["G"], DECKS = {G:{label:"Glarb"}}, ONE = true;
+const PICKLAB = {}; DK.forEach(k=>["add","cut","bench","out","prot","unprot"].forEach(x=>PICKLAB[x+k]=x+k));
+const nameOf = id => (BYID[id]&&BYID[id].n) || "";
+let picks, toasts = [], canWrite = true, refreshed = [];
+const persist = () => {}, banner = () => {}, toast = m => toasts.push(m), paintUndo = () => {},
+      render = () => {}, renderDecks = () => {}, rerenderAfterPick = () => {}, refreshView = id => refreshed.push(id),
+      holdScroll = (_, f) => f();
+eval(fs.readFileSync(process.argv[2], 'utf8'));
+const snap = () => JSON.parse(JSON.stringify(picks));
+const res = {};
+for (const [name, start, act] of input.cases) {
+  picks = JSON.parse(JSON.stringify(start)); UNDO.length = 0;
+  const [fn, id, v] = act; (fn === "mark" ? togglePick : dismissSug)(id, v);
+  const after = snap(), depth = UNDO.length, items = depth ? UNDO[depth-1].items.length : 0; undo();
+  res[name] = {after, depth, items, restored: JSON.stringify(picks) === JSON.stringify(start)};
+}
+console.log(JSON.stringify(res));
+"""
+
+
+@pytest.mark.skipif(not _NODE, reason="node not installed (CI sets PYTEST_NO_SKIPS, so CI cannot skip)")
+class TestSuggestedSwap:
+    def test_accept_or_dismiss_settles_both_halves_as_one_undo(self, tmp_path):
+        """A suggested swap is an add on one card and a cut on another. Marking either half
+        (or pressing Accept) marks both and pairs the add with its cut; Dismiss clears both;
+        one undo reverses the whole thing. The partner is read from an explicit `pair`, from
+        the older "(pair: X)" / "Proposed for X." text, or from the half that names this card."""
+        cards = [{"id": "tannuk", "n": "Tannuk"}, {"id": "unstable-amulet", "n": "Unstable Amulet", "iG": True},
+                 {"id": "lone-add", "n": "Lone Add"}, {"id": "other", "n": "Other"}]
+        text = {"tannuk": {"picks": [], "sug": [{"v": "addG", "why": "Proposed for Unstable Amulet."}]},
+                "unstable-amulet": {"picks": [], "sug": [{"v": "cutG", "why": "Weak payoff. (pair: Tannuk)"}]}}
+        explicit = {"tannuk": {"picks": [], "sug": [{"v": "addG", "why": "Better engine.", "pair": "Unstable Amulet"}]},
+                    "unstable-amulet": {"picks": [], "sug": [{"v": "cutG", "why": "Weakest payoff."}]}}
+        lone = {"lone-add": {"picks": [], "sug": [{"v": "addG", "why": "Good card."}]}}
+        cases = [["accept_from_add", text, ["mark", "tannuk", "addG"]],
+                 ["accept_from_cut", text, ["mark", "unstable-amulet", "cutG"]],
+                 ["accept_explicit_from_cut", explicit, ["mark", "unstable-amulet", "cutG"]],
+                 ["dismiss_from_cut", text, ["dismiss", "unstable-amulet", "cutG"]],
+                 ["lone_accept", lone, ["mark", "lone-add", "addG"]]]
+        fx = tmp_path / "in.json"
+        fx.write_text(json.dumps({"cards": cards, "cases": cases}))
+        js = tmp_path / "fns.js"
+        js.write_text(_extract_consts(["slug", "KINDS", "deckOfPick", "kindOf", "hasPick", "pushUndo", "sugOf"]) + "\n"
+                      + "const UNDO=[]; let GESTURE=null; let SETTLING=false;\n"
+                      + _extract(["snapshot", "gesture", "undo", "sugPartnerName", "sugPartner", "settleSwap",
+                                  "togglePick", "dismissSug"])
+                      + "\nObject.assign(globalThis, {UNDO});")
+        h = tmp_path / "h.js"
+        h.write_text(_HARNESS_SWAP)
+        out = json.loads(subprocess.run([_NODE, str(h), str(js), str(fx)], capture_output=True,
+                                        text=True, check=True).stdout)
+        for name in ("accept_from_add", "accept_from_cut", "accept_explicit_from_cut"):
+            a = out[name]["after"]
+            assert a["tannuk"]["picks"] == ["addG"] and a["unstable-amulet"]["picks"] == ["cutG"], name
+            assert a["tannuk"]["sug"] == [] and a["unstable-amulet"]["sug"] == [], name
+            assert a["tannuk"]["pair"] == {"G": "Unstable Amulet"}, name
+            assert out[name]["depth"] == 1 and out[name]["items"] == 2, name
+            assert out[name]["restored"], f"{name}: one undo did not restore both cards"
+        d = out["dismiss_from_cut"]["after"]
+        assert d["tannuk"]["sug"] == [] and d["unstable-amulet"]["sug"] == []
+        assert d["tannuk"]["picks"] == [] and d["unstable-amulet"]["picks"] == []
+        assert out["dismiss_from_cut"]["restored"]
+        assert out["lone_accept"]["after"]["lone-add"]["picks"] == ["addG"]
+        assert "pair" not in out["lone_accept"]["after"]["lone-add"]
 
 
 _HARNESS_QUICK = """

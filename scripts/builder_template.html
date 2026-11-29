@@ -998,7 +998,7 @@ function cmpLists(){ const k=CMP.deck, d=DECKS[k];
   COLIDS={L:L.map(c=>c.id),R:R.map(c=>c.id)}; return {L,R}; }
 function packageHTML(k){ const {paired,unpaired,cutsOnly}=packageOf(k), d=DECKS[k];
   if(!paired.length&&!unpaired.length&&!cutsOnly.length) return `<p class="status">No swaps for ${esc(d.label)} yet: mark adds in a pile, then choose each one's cut.</p>`;
-  const addB=id=>`<button type="button" class="linkish" data-pkgsel="${id}">${esc(nameOf(id))}</button>`, cutB=n=>{ const x=BYID[slug(n)]; return x?`<button type="button" class="linkish" data-pkginsp="${x.id}">${esc(n)}</button>`:esc(n); };
+  const addB=id=>`<button type="button" class="linkish" data-pkgsel="${id}" aria-haspopup="dialog" title="Show the card">${esc(nameOf(id))}</button>`, cutB=n=>{ const x=BYID[slug(n)]; return x?`<button type="button" class="linkish" data-pkginsp="${x.id}" aria-haspopup="dialog" title="Show the card">${esc(n)}</button>`:esc(n); };
   return `<details class="pkg" open><summary>Swap package · ${paired.length} paired${unpaired.length?` · <span class="need-t">${unpaired.length} need a cut</span>`:""}${cutsOnly.length?` · ${cutsOnly.length} cut with no add`:""}</summary><ul>
     ${paired.map(([id,cut])=>`<li>+ ${addB(id)} <span title="replaces">→</span> − ${cutB(cut)} <button type="button" class="mini" data-cmp="${id}" data-cut="${slug(cut)}">Compare</button></li>`).join("")}
     ${unpaired.map(id=>`<li>+ ${addB(id)} <span class="tag need">needs a cut</span></li>`).join("")}
@@ -1084,6 +1084,13 @@ function showZoom(){ const c=BYID[ZLIST[ZI]], im=document.getElementById("zoomim
   document.getElementById("zoomcap").textContent=c.n+(ZLIST.length>1?` · ${ZI+1} of ${ZLIST.length}`:"");
   document.getElementById("zoomprev").hidden=document.getElementById("zoomnext").hidden=ZLIST.length<2; document.getElementById("zoom").dataset.from=c.id; }
 function openZoom(id,list){ ZLIST=(list&&list.includes(id))?list.slice():[id]; ZI=ZLIST.indexOf(id); showZoom(); const d=document.getElementById("zoom"); if(!d.open&&d.showModal) d.showModal(); }
+/* The package's cards in reading order: each add then the cut it replaces, then the adds with no
+   cut, then the cuts with no add. Only cards on the board have an image to show. */
+function packageIds(k){ const {paired,unpaired,cutsOnly}=packageOf(k), out=[];
+  paired.forEach(([id,cut])=>{ out.push(id); const x=BYID[slug(cut)]; if(x) out.push(x.id); }); unpaired.forEach(id=>out.push(id)); cutsOnly.forEach(id=>out.push(id));
+  return [...new Set(out)]; }
+function pkgZoom(id,attr){ if(!BYID[id]) return; openZoom(id, packageIds(CMP.deck));
+  const d=document.getElementById("zoom"), from=document.querySelector(`.pkg [data-${attr}="${id}"]`)||mainEl(id,attr==="pkgsel"?"L":"R"); d._from=from; }
 function stepZoom(n){ if(ZLIST.length<2) return; ZI=(ZI+n+ZLIST.length)%ZLIST.length; showZoom(); }
 function openCompare(addId,cutId,from){ const side=(c,label)=>{ const r=reasonOf(c); return `<div class="cmpside"><p class="cmplab">${label}</p><img src="${esc(imgSrc(c,"l"))}" data-fb="${esc(fallbackOf(c))}" alt="${esc(c.n)}" loading="lazy">
   <h3 class="dname" style="font-size:1.1rem">${esc(c.n)} <span class="cost">${pips(c.c)}</span></h3><p class="dtype">${esc(c.t)}</p><div class="rules"><p>${sym(esc(c.x||""))}</p></div>${r?`<p class="reason" style="font-size:.9rem"><span class="seal">${esc(groupLabel(r.g))}</span>${fmt(r.w)}</p>`:""}</div>`; };
@@ -1136,7 +1143,31 @@ async function persist(id){ const p=picks[id]||{picks:[],note:""};
         SERVER[id]=Object.assign({},SERVER[id]||{},full); } }
   }catch(e){ if(e&&e.code==="invalid_argument"){ canWrite=false; banner("You can view this board but not save picks on it."); } else if(e&&e.code==="quota_exceeded") banner("The board's storage is full, so this pick was not saved."); else banner("A pick could not be saved just now. Try again."); }
   const again=writing[id].again; delete writing[id]; if(again) persist(id); else flashSaved(id); }
+/* A suggested SWAP is two suggestions, one on each card: an add on the incoming card and a cut on
+   the card it replaces. Claude writes the other card's name as `pair`; older suggestions carry it
+   only in their text ("Proposed for X." on the add, "(pair: Y)" on the cut), so both are read.
+   Accepting or dismissing either half settles both, as one undo step, and accepting also pairs
+   the add with its cut so the swap package shows it paired. */
+function sugPartnerName(g){ if(!g) return ""; if(g.pair) return String(g.pair);
+  const w=String(g.why||""); let m=w.match(/\(pair:\s*([^)]+)\)/i); if(m) return m[1].trim();
+  m=w.match(/^\s*Proposed for\s+(.+?)\.?\s*$/i); return m?m[1].trim():""; }
+function sugPartner(id,v){ const kd=kindOf(v), k=deckOfPick(v); if(!k||(kd!=="add"&&kd!=="cut")||!sugOf(id,v)) return null;
+  const pv=(kd==="add"?"cut":"add")+k; let pid=slug(sugPartnerName(sugOf(id,v)));
+  if(!sugPartnerName(sugOf(id,v))||!nameOf(pid)||pid===id)       // no name on this half: find the half that names this card
+    pid=Object.keys(picks).find(o=>o!==id&&sugOf(o,pv)&&slug(sugPartnerName(sugOf(o,pv)))===id)||"";
+  return pid&&nameOf(pid)?{id:pid,v:pv,k}:null; }
+let SETTLING=false;
+function settleSwap(id,v,pr,accept){ const addId=kindOf(v)==="add"?id:pr.id, cutId=addId===id?pr.id:id;
+  const label=`${accept?"accept":"dismiss"} swap: ${nameOf(addId)} for ${nameOf(cutId)}`;
+  const run=()=>{ if(accept){ togglePick(id,v); if(!hasPick(pr.id,pr.v)) togglePick(pr.id,pr.v);
+      else { snapshot(pr.id,""); const q=picks[pr.id]; q.sug=(q.sug||[]).filter(g=>g.v!==pr.v); persist(pr.id); }
+      snapshot(addId,""); const a=picks[addId]||(picks[addId]={picks:[],note:""}); a.pair=Object.assign({},a.pair||{},{[pr.k]:nameOf(cutId)}); persist(addId); }
+    else [[id,v],[pr.id,pr.v]].forEach(([x,xv])=>{ const q=picks[x]; if(!q||!sugOf(x,xv)) return; snapshot(x,""); q.sug=q.sug.filter(g=>g.v!==xv); persist(x); }); };
+  SETTLING=true; try{ GESTURE?run():gesture(label,run); } finally { SETTLING=false; }
+  refreshView(pr.id); refreshView(id);
+  toast(`${accept?"Accepted":"Dismissed"} the swap: ${nameOf(addId)} for ${nameOf(cutId)}${ONE?"":` in ${DECKS[pr.k].label}`}. Both cards ${accept?"are marked":"are cleared"}; press u to undo.`); }
 function togglePick(id,v){ if(!canWrite){ banner("You can view this board but not save picks on it."); return; }
+  if(!SETTLING&&!hasPick(id,v)){ const pr=sugPartner(id,v); if(pr){ settleSwap(id,v,pr,true); return; } }
   snapshot(id, `${hasPick(id,v)?"un-":""}${PICKLAB[v]||v}: ${nameOf(id)}`);
   const p=picks[id]||(picks[id]={picks:[],note:""}); const s=new Set(p.picks||[]);
   const k=deckOfPick(v), kd=kindOf(v), cleared=[];
@@ -1145,7 +1176,9 @@ function togglePick(id,v){ if(!canWrite){ banner("You can view this board but no
   p.picks=[...s]; persist(id);
   if(cleared.length&&!GESTURE) toast(`${PICKLAB[v]} — cleared ${cleared.join(" and ")} for ${nameOf(id)}.`); }
 function dismissSug(id,v){ if(!canWrite){ banner("You can view this board but not save picks on it."); return; }
-  const p=picks[id]; if(!p) return; snapshot(id,`dismiss suggestion: ${nameOf(id)}`);
+  const p=picks[id]; if(!p) return;
+  if(!SETTLING){ const pr=sugPartner(id,v); if(pr){ settleSwap(id,v,pr,false); return; } }
+  snapshot(id,`dismiss suggestion: ${nameOf(id)}`);
   p.sug=(p.sug||[]).filter(g=>g.v!==v); persist(id); refreshView(id); toast(`Dismissed: ${PICKLAB[v]||v} for ${nameOf(id)}.`); }
 /* b / o: Bench or Keep out for the pile's decks the card is not in. All on → all off. */
 function toggleScoped(id,kind){ const c=BYID[id]; if(!c) return; const ks=pileScope(c).filter(k=>!c["i"+k]);
@@ -1184,8 +1217,10 @@ document.addEventListener("click",e=>{
   if(e.target.closest("[data-inspclose]")){ INSPECT=null; if(ACTIVECOL==="R") ACTIVECOL="L"; paintCompareRows(); renderDetail(); const m=mainEl(SEL,"L"); if(m) m.focus(); return; }
   const vs=e.target.closest("[data-vsec]"); if(vs){ const m=vs.dataset.vsec; if(VCOLL.has(m)) VCOLL.delete(m); else VCOLL.add(m); savePrefs();
     paintCompareRows(); if(ACTIVECOL!=="R") VISIBLE=COLIDS.L; const again=document.querySelector(`[data-vsec="${CSS.escape(m)}"]`); if(again) again.focus({preventScroll:true}); return; }
-  const pk=e.target.closest("[data-pkgsel]"); if(pk){ const id=pk.dataset.pkgsel; if(ONE) revealCand(id); if(!COLIDS.L.includes(id)){ CMP.pile="all"; CMP.q=""; render(); } select(id,true,"L"); const m=mainEl(id,"L"); if(m) m.focus(); return; }
-  const pi=e.target.closest("[data-pkginsp]"); if(pi){ const id=pi.dataset.pkginsp; if(!COLIDS.R.includes(id)){ CMP.q=""; paintCompareRows(); } inspect(id,true); const m=mainEl(id,"R"); if(m) m.focus(); return; }
+  /* A name in the swap package selects that card in its column (behind) and opens its image in
+     the zoom, which steps through the whole package with ‹ ›; closing returns to the name. */
+  const pk=e.target.closest("[data-pkgsel]"); if(pk){ const id=pk.dataset.pkgsel; if(ONE) revealCand(id); if(!COLIDS.L.includes(id)){ CMP.pile="all"; CMP.q=""; render(); } select(id,true,"L"); pkgZoom(id,"pkgsel"); return; }
+  const pi=e.target.closest("[data-pkginsp]"); if(pi){ const id=pi.dataset.pkginsp; if(!COLIDS.R.includes(id)){ CMP.q=""; paintCompareRows(); } inspect(id,true); pkgZoom(id,"pkginsp"); return; }
   const ab=e.target.closest("[data-art]"); if(ab){ openArt(ab.dataset.art, +ab.dataset.ai, ab); return; }
   if(e.target.id==="artclose"||e.target.id==="artzoom"){ const d=document.getElementById("artzoom"); d.close(); if(d._from&&document.contains(d._from)) d._from.focus(); return; }
   const sg=e.target.closest(".seg [data-side]"); if(sg){ CMP.side=sg.dataset.side; const cc=document.getElementById("cmpcols"); if(cc) cc.dataset.side=CMP.side;

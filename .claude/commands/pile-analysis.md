@@ -286,7 +286,10 @@ the ranking cannot see it.
    answer each by updating that record's `reply` (the answer) and `replyTo` (the note text it
    answers). **Propose cuts as suggestions, not picks**: when the owner asks for cut candidates,
    write them to the card's record as `sug: [{v: "cut<KEY>", why: "<one line>"}]`; the page
-   draws them dashed and they count for nothing until the owner accepts one.
+   draws them dashed and they count for nothing until the owner accepts one. **A suggested
+   swap is two halves**, `{v: "add<KEY>", why, pair: "<the cut's name>"}` on the incoming card
+   and `{v: "cut<KEY>", why, pair: "<the add's name>"}` on the card it replaces: accepting or
+   dismissing either half settles both and pairs them, so always write `pair` on both halves.
    **Every write to a `picks` record is an ArtifactData `update` naming only the fields you
    own** (`reply` + `replyTo`; `sug`; the cleanup's `picks` + `pair` + `done`), never a `set`
    of the whole record: a `set` from a copy read minutes earlier erases a mark the owner made
