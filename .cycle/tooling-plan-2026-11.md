@@ -62,8 +62,8 @@ Output is a JSON file for one ArtifactData `batch` call; the tool writes nothing
 
 **B2. A "Tell Claude" button on the board.** The page declares the `comments` capability (full
 form) beside `db`/`user`. The button is enabled only while `canSendToClaude()` is available.
-It sends one comment summarising what changed since the last send: counts by deck and kind,
-plus new notes. The viewer is asked for consent once, the first time. Without the capability,
+It sends one comment summarising what changed since the last send, naming the cards involved
+(per deck and kind) plus new notes. The viewer is asked for consent once, the first time. Without the capability,
 or with `off`/`no_session`, the button stays hidden or disabled with its reason. The summary
 builder is a pure function, tested under Node. The send itself cannot be tested headless, so
 it joins regression scenario 25 as a person-at-a-browser step.
@@ -120,8 +120,8 @@ interaction, ranked by need, so a premium answer never reaches a deck already we
 when the card DOMINATES that deck's weakest interaction card. Dominates means mana value no
 higher, speed no slower, the same or wider scope (creature / noncreature), and unconditional
 where the old card is conditional. Label `[upgrade: replaces X]`, role-player, at most 2 of
-the lane's 5 rows. **Owner decision before building:** is that dominance test the right bar,
-or should a looser "better on two of the four" count too?
+the lane's 5 rows. **Owner decision (2026-11-29): two of the four axes is enough** — the card must beat the weakest
+answer on at least two of them.
 
 **E2. Blink ETB lane.** Nothing reads what a blink deck gains from a card with an
 enters-the-battlefield trigger (Deanna Troi, Mikaeus → deck 95). Lane: the deck's own-blink
@@ -145,9 +145,9 @@ building, per `/broad-implement`'s rule.
 
 ---
 
-## Owner decisions
+## Owner decisions (answered 2026-11-29)
 
-1. **E1:** the dominance bar for a removal upgrade (strict, or two of four).
-2. **B2:** is a one-time consent prompt on the board acceptable, and should the summary list
-   cards, or counts only?
-3. **C1:** families that measure as saturated are dropped, not tuned. Confirm that is fine.
+1. **E1:** beating the weakest answer on **two of the four** axes (mana value, speed, scope,
+   unconditional) is enough to be offered as an upgrade.
+2. **B2:** a one-time consent prompt is fine; the message **names the cards involved**.
+3. **C1:** families that measure as saturated are dropped, not tuned.
