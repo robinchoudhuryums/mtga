@@ -31,3 +31,35 @@ Squadron Carrier	★	Spacecraft	Exhaust makes Starfighter Pilots; at 10+ the who
 Network Marauder	★★	Artifacts	Every artifact MV 3+ entering perpetually grows all your artifact creature and Spacecraft cards (warp makes it cheap). Owned.
 Stoic Star-Captain	★★★	Crew	Every creature crews and stations as if power were 2 greater — Vraska's 1/1 tokens crew 3 each. Tutors Spacecraft (exhaust).
 Lumen-Class Frigate	★★★	Spacecraft	2-mana Spacecraft (a Vraska trigger): at station 2 (two tokens) all other creatures get +1/+1 — an anthem for the token army; 12+ flying lifelink 3/5.
+Candela, Aegis of Adagia	★	Spacecraft	1-mana flash Spacecraft (a Vraska trigger) that bounces and perpetually grows a creature; at 8+ hits cheat a cheap creature in.
+Hangarback Assembler	★★	Artifacts	2-mana artifact (trigger) that conjures a Hangarback Walker; at max speed every artifact creature and Vehicle gets a counter each end step (Vraska's tokens grow).
+Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship	★★	Vehicles	2 mana, a Thopter on entry; flipped, a crew-1 flier with power = artifacts you control (tokens count). Owned.
+Dragonfly Pilot	◇	Crew	1-drop crewing as power 3 plus a conjured Dragonfly Suit. Vraska's tokens already crew.
+Voyager Glidecar	★	Vehicles	1-mana Vehicle (trigger), crew 1; taps three tokens to fly and grow.
+From Father to Son	★★	Tutor	2-mana Vehicle tutor; flashback puts it onto the battlefield.
+Interface Ace	★	Crew	0/4 that crews with toughness 4 and untaps once a turn: crews two vehicles a turn.
+Sram, Senior Edificer	★★	Card advantage	Draw on every Equipment, Aura or Vehicle cast. A 2-drop engine.
+Born to Drive	★	Vehicles	Aura pump scaling with creatures and Vehicles, or channel for two Pilot crew tokens.
+Lita, Mechanical Engineer	★★	Artifacts	Untaps other artifact creatures each end step (Vraska's tokens and crewed Vehicles reset; tokens tapped to crew come back as blockers); makes a 5/5 flying Zeppelin. Owned.
+One Last Job	★	Recursion	Returns a Vehicle (or creature) from the graveyard.
+Peacewalker Colossus	★	Vehicles	3-mana 6/6 crew 4 that animates another Vehicle without crew for {1}{W}.
+Perilous Snare	★★	Interaction	3-mana artifact (trigger) that exiles any nonland permanent; at max speed grows a creature or Vehicle.
+Unidentified Hovership	★★	Interaction	3-mana flying Vehicle that exiles a creature with toughness 5 or less on entry; crew 1.
+Alacrian Armory	★★	Vehicles	Team +0/+1 and vigilance; each combat animates a Vehicle with no crew. Owned.
+Ao, the Dawn Sky	★	Value	Flying vigilance 5/4; on death puts permanents into play or two counters on every creature and Vehicle.
+Mysterious Limousine	★★	Interaction	Vehicle that exiles a creature on entry and every attack. Owned.
+Salvation Engine	★★	Vehicles	Other artifact creatures +2/+2 (Vraska's tokens become 3/3); attacks return an artifact from the yard. Crew 6 is easy with tokens. Owned.
+Turbocharged Escape	★★	Interaction	One-sided-ish wipe: kills all non-Vehicle creatures (yours too, tokens included) and makes a Vehicle permanently a creature.
+Experimental Pilot	△	Crew	1-drop crew-as-3 with a spellbook. Owned.
+Mindlink Mech	★	Vehicles	Crew 1 flier that copies the creature that crewed it.
+Mu Yanling, Wind Rider	★★	Vehicles	Makes a Vehicle; all Vehicles fly; flying combat damage draws. Owned.
+Tezzeret, Betrayer of Flesh	★★	Planeswalker	+1 draw two (discard an artifact to keep both); cheaper artifact abilities; -2 animates an artifact. A Vraska trigger.
+Road Rage	★★	Interaction	1-mana instant: 2 damage plus 1 per Vehicle. Owned.
+Chandra, Spark Hunter	★★	Planeswalker	Animates a Vehicle with haste each combat; 0 makes Vehicle tokens; +2 rummages. Owned.
+Reckless Velocitaur	△	Crew	Pumps the Vehicle it crews. Owned.
+Hoard Hauler	◇	Vehicles	Treasures from opponents' artifacts on hit.
+Sky Cycle	★	Interaction	Flying Vehicle that deals 2x Vehicles damage on entry.
+Spire Mechcycle	◇	Vehicles	Hasty Vehicle that grows by tapping another Vehicle.
+Push the Limit	◇	Recursion	7-mana mass Vehicle return for one turn. Owned.
+Rocky Roads	★	Land	Red land; untapped with a Vehicle out; sacrifices for a Pilot. Owned x2.
+Support Skyforge	★★	Vehicles	Four Servo artifact creatures on entry; flying vigilance; attacks draft cards. A Vraska trigger. Owned.
