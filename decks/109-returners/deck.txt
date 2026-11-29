@@ -41,6 +41,8 @@
 #: notes: Liliana Dreadhorde General, Takenuma. Then -3 Mountain +3 Swamp (black pips 63, red 20).
 #: notes: 2026-11-28: -Lightning Helix +Kardur's Vicious Return (sacrifice for 3 damage, everyone discards for
 #: notes: Tergrid and the discard payoffs, then a hasty reanimation with a counter).
+#: notes: 2026-11-29: -Smellerbee +Necrogoyf (everyone discards each upkeep: Tergrid takes their permanents;
+#: notes: Spider-Man, Archfiend, Hostile Investigator and Bone Miser fire every turn).
 
 # Commander (leads from the command zone; also one of the 100)
 1 Celes, Rune Knight (FIC) 1
@@ -98,7 +100,7 @@
 1 Grand Nagus Zek (TRK) 112
 1 Spider-Man, New Champion (MSC) 705
 1 Liliana the Faultless (FRA) 200
-1 Smellerbee, Rebel Fighter (TLE) 125
+1 Necrogoyf (J21) 363
 1 Black Market Connections (HBG) 145
 1 Archfiend of Ifnir (AKR) 91
 1 Hostile Investigator (BIG) 10

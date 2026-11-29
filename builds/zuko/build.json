@@ -2758,10 +2758,10 @@
   },
   "Quark, Humble Proprietor": {
    "group": "Treasure",
-   "text": "A Treasure in every upkeep, two per turn cycle, that you cannot sacrifice while Quark lives: a battery you cash in by sacrificing Quark. Zuko: Rakdos the Muscle and Hidetsugu are the outlets, but while it lives the Treasure spenders (Face-Breaker, Prosper, Heroes for Hire) are switched off. Celes: more outlets (Stormclaw, Woe Strider, Akul), and the sacrifice can be undone by her reanimators. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "A Treasure in every upkeep, two per turn cycle, that you cannot sacrifice while Quark lives: a battery you cash in by sacrificing Quark. Zuko: Rakdos the Muscle and Hidetsugu are the outlets, but while it lives the Treasure spenders (Face-Breaker, Prosper, Heroes for Hire) are switched off. Celes: more outlets (Stormclaw, Woe Strider, Akul), and the sacrifice can be undone by her reanimators. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Drill Bit": {
@@ -3062,10 +3062,10 @@
   },
   "Tergrid, God of Fright // Tergrid's Lantern": {
    "group": "Graveyard",
-   "text": "Celes (in the deck): every permanent card an opponent discards or sacrifices comes onto the battlefield under your control, a Celes trigger for each creature. Partners: Sheoldred Whispering One, Green Goblin, The Eldest Reborn, Ral Zarek, Kroxa. Re-graded to take 2026-11-28 after the owner's note. Zuko: needs hand attack. Celes: what they sacrifice or discard comes from their graveyard onto your battlefield, a Celes counter. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Celes (in the deck): every permanent card an opponent discards or sacrifices comes onto the battlefield under your control, a Celes trigger for each creature. Partners: Sheoldred Whispering One, Green Goblin, The Eldest Reborn, Ral Zarek, Kroxa. Re-graded to take 2026-11-28 after the owner's note. Zuko: needs hand attack. Celes: what they sacrifice or discard comes from their graveyard onto your battlefield, a Celes counter. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Witch-king of Angmar": {
@@ -3190,10 +3190,10 @@
   },
   "Smellerbee, Rebel Fighter": {
    "group": "In Celes",
-   "text": "Either: haste and an attack wheel.",
+   "text": "Cut from Celes 2026-11-29. Either: haste and an attack wheel.",
    "graded_at": {
-    "108": "4f0d619d9a1c",
-    "109": "bfcf1d218add"
+    "108": "4440a41e030a",
+    "109": "d185a0ec1ac4"
    }
   },
   "Solphim, Mayhem Dominus": {
@@ -3606,10 +3606,10 @@
   },
   "Akul the Unrepentant": {
    "group": "Sacrifice",
-   "text": "Zuko: few spare bodies to sacrifice. Celes: sacrifice three recursive creatures (Bloodghast, Tenacious Underdog and Dalkovan Outrider's tokens come back or recur) to put a creature into play; a 4-mana flier either way. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Zuko: few spare bodies to sacrifice. Celes: sacrifice three recursive creatures (Bloodghast, Tenacious Underdog and Dalkovan Outrider's tokens come back or recur) to put a creature into play; a 4-mana flier either way. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "The Grand Goatnapper": {
@@ -3958,10 +3958,10 @@
   },
   "Necrogoyf": {
    "group": "Discard outlet",
-   "text": "Cut from Celes 2026-11-28. Celes: every upkeep each player discards — your discards fill the yard with reanimation targets (the discard-then-cheat line), and theirs hand Tergrid their permanent cards. Its power counts creature cards in all graveyards. Keep with Tergrid.",
+   "text": "Now in Celes (re-added 2026-11-29). Celes: every upkeep each player discards — your discards fill the yard with reanimation targets (the discard-then-cheat line), and theirs hand Tergrid their permanent cards. Its power counts creature cards in all graveyards. Keep with Tergrid.",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "M.O.D.O.K.": {
@@ -4718,10 +4718,10 @@
   },
   "Leonardo, Sewer Samurai": {
    "group": "Graveyard engine",
-   "text": "Celes: casts creatures with power or toughness 1 or less from the yard, but only 5 qualify (Scarlet Spider, Crucias, Bloodghast, Zek, Liliana the Faultless). Owned. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Celes: casts creatures with power or toughness 1 or less from the yard, but only 5 qualify (Scarlet Spider, Crucias, Bloodghast, Zek, Liliana the Faultless). Owned. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Lae'zel, Githyanki Warrior": {
@@ -4782,10 +4782,10 @@
   },
   "Desperate Plea": {
    "group": "Reanimation",
-   "text": "Now in Celes (added 2026-11-28). Celes: sacrifice a recursive creature (Bloodghast, Squee, Phoenix) to return a creature of equal or lower power AND destroy a creature — removal plus a Celes trigger for 2 mana. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Now in Celes (added 2026-11-28). Celes: sacrifice a recursive creature (Bloodghast, Squee, Phoenix) to return a creature of equal or lower power AND destroy a creature — removal plus a Celes trigger for 2 mana. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Osteomancer Adept": {
@@ -4846,10 +4846,10 @@
   },
   "The Cauldron of Eternity": {
    "group": "Reanimation",
-   "text": "Celes: cheap with a full yard and reanimates every turn, but 'whenever a creature you control dies, put it on the bottom of its owner's library' stops Bloodghast, Phoenix and Squee from coming back (rule 6). (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Celes: cheap with a full yard and reanimates every turn, but 'whenever a creature you control dies, put it on the bottom of its owner's library' stops Bloodghast, Phoenix and Squee from coming back (rule 6). (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Alex Wilder, Runaway": {
@@ -4870,10 +4870,10 @@
   },
   "Breathless Knight": {
    "group": "Payoff",
-   "text": "Celes: a lifelinking flier that grows with every creature that enters or is cast from the graveyard; a second Celes and a lifegain source for Valgavoth. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Celes: a lifelinking flier that grows with every creature that enters or is cast from the graveyard; a second Celes and a lifegain source for Valgavoth. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Mischievous Lookout": {
@@ -4934,18 +4934,18 @@
   },
   "Scout for Survivors": {
    "group": "Reanimation",
-   "text": "Celes: up to three creatures totalling MV 3 or less, each with a counter (Bloodghast + Liliana the Faultless, or three cheap bodies); one Celes trigger. Owned. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Celes: up to three creatures totalling MV 3 or less, each with a counter (Bloodghast + Liliana the Faultless, or three cheap bodies); one Celes trigger. Owned. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Archangel Elspeth": {
    "group": "Payoff",
-   "text": "Celes: lifelink Soldiers each turn (turns on Valgavoth), and the −6 returns every permanent with MV 3 or less from the graveyard. {W}{W}. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Celes: lifelink Soldiers each turn (turns on Valgavoth), and the −6 returns every permanent with MV 3 or less from the graveyard. {W}{W}. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Doctor Jane Foster": {
@@ -5030,10 +5030,10 @@
   },
   "Tale of Tinúviel": {
    "group": "Reanimation",
-   "text": "Celes: indestructible, then any creature back, then lifelink (Valgavoth). (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Celes: indestructible, then any creature back, then lifelink (Valgavoth). (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Starfield of Nyx": {
@@ -5150,10 +5150,10 @@
   },
   "Persist": {
    "group": "Reanimation",
-   "text": "Celes: 2 mana for any nonlegendary creature (12 qualify — Archfiend, Bonehoard, Necrogoyf, Phoenix), with a −1/−1 counter Celes offsets. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Celes: 2 mana for any nonlegendary creature (12 qualify — Archfiend, Bonehoard, Necrogoyf, Phoenix), with a −1/−1 counter Celes offsets. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Razorlash Transmogrant": {
@@ -5174,10 +5174,10 @@
   },
   "Resistance Is Futile": {
    "group": "Interaction",
-   "text": "Celes: 2-mana removal; the reanimation mode needs an artifact creature (M.O.D.O.K. only). Interaction is not short (rule 5). Owned. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Celes: 2-mana removal; the reanimation mode needs an artifact creature (M.O.D.O.K. only). Interaction is not short (rule 5). Owned. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Sidisi, Regent of the Mire": {
@@ -5198,10 +5198,10 @@
   },
   "Come Back Wrong": {
    "group": "Interaction",
-   "text": "Now in Celes (added 2026-11-28). Celes: kills a creature and returns it from their graveyard under your control — a Celes trigger — then it is sacrificed at your end step, which feeds Ayara or Woe Strider for value first. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Now in Celes (added 2026-11-28). Celes: kills a creature and returns it from their graveyard under your control — a Celes trigger — then it is sacrificed at your end step, which feeds Ayara or Woe Strider for value first. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Grim Reaper's Scythe": {
@@ -5246,10 +5246,10 @@
   },
   "Darklight Phoenix": {
    "group": "Recursive creature",
-   "text": "Celes: a hasty flier that returns at combat if two creatures died this turn; Ayara and Woe Strider set that up. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Celes: a hasty flier that returns at combat if two creatures died this turn; Ayara and Woe Strider set that up. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Xu-Ifit, Osteoharmonist": {
@@ -5398,10 +5398,10 @@
   },
   "Funeral Room // Awakening Hall": {
    "group": "Graveyard engine",
-   "text": "Celes: Funeral Room drains on every death (lifegain for Valgavoth); unlocking Awakening Hall returns every creature card from your graveyard. Owned. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, Necrogoyf, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in.)",
+   "text": "Celes: Funeral Room drains on every death (lifegain for Valgavoth); unlocking Awakening Hall returns every creature card from your graveyard. Owned. (Re-read 2026-11-28 after the round-2 swaps: Woe Strider, Squee, Tenacious Underdog, Scarlet Spider, M.O.D.O.K. and Dalkovan Outrider are now cut; Valgavoth, Sheoldred Whispering One and Liliana Dreadhorde General are now in; Necrogoyf was re-added 2026-11-29.)",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "d185a0ec1ac4"
    }
   },
   "Black Sun's Twilight": {
@@ -6880,6 +6880,97 @@
     "Unforgiving One",
     "Valgavoth, the Lifeline",
     "Vindicate"
+   ],
+   "d185a0ec1ac4": [
+    "Agadeem's Awakening // Agadeem, the Undercrypt",
+    "Alesha, Who Laughs at Fate",
+    "Anguished Unmaking",
+    "Archfiend of Ifnir",
+    "Ayara, Widow of the Realm // Ayara, Furnace Queen",
+    "Black Market Connections",
+    "Black Sun's Twilight",
+    "Blazemire Verge",
+    "Bleachbone Verge",
+    "Blightstep Pathway // Searstep Pathway",
+    "Blood Crypt",
+    "Bloodghast",
+    "Bloodsoaked Champion",
+    "Bone Miser",
+    "Celes, Rune Knight",
+    "Chainer, Nightmare Adept",
+    "Clifftop Retreat",
+    "Come Back Wrong",
+    "Command Tower",
+    "Crucias, Titan of the Waves",
+    "Dalkovan Encampment",
+    "Dark Fortress",
+    "Desperate Plea",
+    "Dragonskull Summit",
+    "Eject the Warp Core",
+    "Evolving Wilds",
+    "Fiendish Panda",
+    "Flamewake Phoenix",
+    "Forgefire Automaton",
+    "Forum Necroscribe",
+    "Godless Shrine",
+    "Grand Nagus Zek",
+    "Gravebreaker Lamia",
+    "Green Goblin, Back for More",
+    "Grim Reaper's Scythe",
+    "Guardian Scalelord",
+    "Haunt of the Dead Marshes",
+    "Highway Reaver",
+    "Hostile Investigator",
+    "Inspiring Vantage",
+    "Isareth the Awakener",
+    "Kardur's Vicious Return",
+    "Kaya the Inexorable",
+    "Kroxa and Kunoros",
+    "Kroxa, Titan of Death's Hunger",
+    "Liliana the Faultless",
+    "Liliana, Dreadhorde General",
+    "Liliana, Heretical Healer // Liliana, Defiant Necromancer",
+    "Mana Confluence",
+    "Mountain",
+    "Necrogoyf",
+    "Nico Minoru, Runaway",
+    "Nomad Outpost",
+    "Olivia, Crimson Bride",
+    "Orcus, Prince of Undeath",
+    "Osteomancer Adept",
+    "Plains",
+    "Prismatic Vista",
+    "Ral Zarek, Guest Lecturer",
+    "Raucous Carnival",
+    "Rodolf Duskbringer",
+    "Ruthless Technomancer",
+    "Sacred Foundry",
+    "Sela, Tal Shiar Paradox",
+    "Serra Paragon",
+    "Shattered Sanctum",
+    "Sheoldred, Whispering One",
+    "Smile at Death",
+    "Solphim, Mayhem Dominus",
+    "Sorin, Vengeful Bloodlord",
+    "Spider-Man, New Champion",
+    "Spider-Verse",
+    "Starting Town",
+    "Sunbaked Canyon",
+    "Sunbillow Verge",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "Tergrid, God of Fright // Tergrid's Lantern",
+    "Terra, Herald of Hope",
+    "Terror of Towashi",
+    "Teshar, Ancestor's Apostle",
+    "The Eldest Reborn",
+    "The Soul Stone",
+    "Twilight Diviner",
+    "U.S.S. Reliant, From Hell's Heart",
+    "Ultimate Green Goblin",
+    "Unforgiving One",
+    "Valgavoth, the Lifeline",
+    "Vindicate"
    ]
   }
  },
@@ -6891,7 +6982,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Rakdos, the Muscle": {
@@ -6901,7 +6992,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Phyrexian Dragon Engine": {
@@ -6911,7 +7002,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Angrath, the Flame-Chained": {
@@ -6921,7 +7012,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Long Goodbye": {
@@ -6931,7 +7022,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Massacre Girl, Most Wanted": {
@@ -6941,7 +7032,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Zagras, Thief of Heartbeats": {
@@ -6951,7 +7042,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Boneyard Desecrator": {
@@ -6961,7 +7052,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Outlaws' Merriment": {
@@ -6971,7 +7062,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ertha Jo, Frontier Mentor": {
@@ -6981,7 +7072,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Alpharael, Stonechosen": {
@@ -6991,7 +7082,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Genji Glove": {
@@ -7001,7 +7092,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Vraan, Executioner Thane": {
@@ -7011,7 +7102,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Avacyn's Judgment": {
@@ -7021,7 +7112,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bloodhall Priest": {
@@ -7031,7 +7122,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Alchemist's Greeting": {
@@ -7041,7 +7132,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kitchen Imp": {
@@ -7051,7 +7142,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Gisa's Bidding": {
@@ -7061,7 +7152,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Cryptcaller Chariot": {
@@ -7071,7 +7162,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Green Goblin, Revenant": {
@@ -7081,7 +7172,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Hobgoblin, Mantled Marauder": {
@@ -7091,7 +7182,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ivora, Insatiable Heir": {
@@ -7101,7 +7192,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Marauding Mako": {
@@ -7111,7 +7202,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Necropotence": {
@@ -7121,7 +7212,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Currency Converter": {
@@ -7131,7 +7222,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kitesail Freebooter": {
@@ -7141,7 +7232,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Hellspur Posse Boss": {
@@ -7151,7 +7242,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Vial Smasher, Gleeful Grenadier": {
@@ -7161,7 +7252,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Foulmire Knight // Profane Insight": {
@@ -7171,7 +7262,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Order of Midnight // Alter Fate": {
@@ -7181,7 +7272,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Realm-Cloaked Giant // Cast Off": {
@@ -7191,7 +7282,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Reckless Impulse": {
@@ -7201,7 +7292,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Wrenn's Resolve": {
@@ -7211,7 +7302,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Valakut Exploration": {
@@ -7221,7 +7312,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Appa, Steadfast Guardian": {
@@ -7231,7 +7322,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Tannuk, Steadfast Second": {
@@ -7241,7 +7332,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Teleportation Circle": {
@@ -7251,7 +7342,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Dream Devourer": {
@@ -7261,7 +7352,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Chandra, Torch of Defiance": {
@@ -7271,7 +7362,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Axavar, Fate Thief": {
@@ -7281,7 +7372,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Trumpeting Carnosaur": {
@@ -7291,7 +7382,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Glorious Protector": {
@@ -7301,7 +7392,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sozin's Comet": {
@@ -7311,7 +7402,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Avatar's Wrath": {
@@ -7321,7 +7412,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Airbender's Reversal": {
@@ -7331,7 +7422,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bituminous Blast": {
@@ -7341,7 +7432,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Theater of Horrors": {
@@ -7351,7 +7442,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Tersa Lightshatter": {
@@ -7361,7 +7452,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Rev, Tithe Extractor": {
@@ -7371,7 +7462,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Restoration Angel": {
@@ -7381,7 +7472,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Quantum Entanglement": {
@@ -7391,7 +7482,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Slickshot Show-Off": {
@@ -7401,7 +7492,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Highway Robbery": {
@@ -7411,7 +7502,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Exalted Sunborn": {
@@ -7421,7 +7512,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Nova Hellkite": {
@@ -7431,7 +7522,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Chandra, Dressed to Kill": {
@@ -7441,7 +7532,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Geological Appraiser": {
@@ -7451,7 +7542,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Black Market Connections": {
@@ -7461,7 +7552,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Heroes for Hire": {
@@ -7471,7 +7562,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bonehoard Dracosaur": {
@@ -7481,7 +7572,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ultimate Green Goblin": {
@@ -7491,7 +7582,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Impetuous Lootmonger": {
@@ -7501,7 +7592,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Collector's Vault": {
@@ -7511,7 +7602,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Goldspan Dragon": {
@@ -7521,7 +7612,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Breeches, Eager Pillager": {
@@ -7531,7 +7622,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Grim Hireling": {
@@ -7541,7 +7632,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Decadent Dragon": {
@@ -7551,7 +7642,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Pirate's Pillage": {
@@ -7561,7 +7652,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Unexpected Windfall": {
@@ -7571,7 +7662,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Smaug, Wicked Worm": {
@@ -7581,7 +7672,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Season of the Bold": {
@@ -7591,7 +7682,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Quark, Humble Proprietor": {
@@ -7601,7 +7692,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Drill Bit": {
@@ -7611,7 +7702,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Reckoner Shakedown": {
@@ -7621,7 +7712,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Azula, Ruthless Firebender": {
@@ -7631,7 +7722,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Hostile Investigator": {
@@ -7641,7 +7732,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Waste Not": {
@@ -7651,7 +7742,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Tomb Robber": {
@@ -7661,7 +7752,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Dying to Serve": {
@@ -7671,7 +7762,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Death of Gwen Stacy": {
@@ -7681,7 +7772,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Heartless Pillage": {
@@ -7691,7 +7782,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ozai's Cruelty": {
@@ -7701,7 +7792,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ninja's Blades": {
@@ -7711,7 +7802,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ral Zarek, Guest Lecturer": {
@@ -7721,7 +7812,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kroxa and Kunoros": {
@@ -7731,7 +7822,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ruinous Ultimatum": {
@@ -7741,7 +7832,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Lorehold, the Historian": {
@@ -7751,7 +7842,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Killian, Spotlight Chaser": {
@@ -7761,7 +7852,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Chainer, Nightmare Adept": {
@@ -7771,7 +7862,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Inevitable Defeat": {
@@ -7781,7 +7872,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Thoughtseize": {
@@ -7791,7 +7882,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Carnival // Carnage": {
@@ -7801,7 +7892,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Merciless Javelineer": {
@@ -7811,7 +7902,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Quintorius, History Chaser": {
@@ -7821,7 +7912,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Neriv, Crackling Vanguard": {
@@ -7831,7 +7922,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kroxa, Titan of Death's Hunger": {
@@ -7841,7 +7932,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Intruder's Inquisition": {
@@ -7851,7 +7942,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Thorna and Twigtooth": {
@@ -7861,7 +7952,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Stinging Vitriol": {
@@ -7871,7 +7962,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bullseye, Death Dealer": {
@@ -7881,7 +7972,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Worf, Defiant Commander": {
@@ -7891,7 +7982,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Tinybones, Trinket Thief": {
@@ -7901,7 +7992,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Tourach, Dread Cantor": {
@@ -7911,7 +8002,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Neriv, Heart of the Storm": {
@@ -7921,7 +8012,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ob Nixilis, the Adversary": {
@@ -7931,7 +8022,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Tinybones, Bauble Burglar": {
@@ -7941,7 +8032,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Green Goblin, Back for More": {
@@ -7951,7 +8042,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Junji, the Midnight Sky": {
@@ -7961,7 +8052,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Maha, Its Feathers Night": {
@@ -7971,7 +8062,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Tergrid, God of Fright // Tergrid's Lantern": {
@@ -7981,7 +8072,7 @@
    },
    "C": {
     "m": "★★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Witch-king of Angmar": {
@@ -7991,7 +8082,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Eldest Reborn": {
@@ -8001,7 +8092,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Armus, Skin of Evil": {
@@ -8011,7 +8102,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Mind Twist": {
@@ -8021,7 +8112,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Gamble": {
@@ -8031,7 +8122,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Lightning Axe": {
@@ -8041,7 +8132,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Artist's Talent": {
@@ -8051,7 +8142,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Lady Spider, Maybelle Reilly": {
@@ -8061,7 +8152,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Misty Knight, Hero for Hire": {
@@ -8071,7 +8162,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ambergris, Citadel Agent": {
@@ -8081,7 +8172,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Captain James T. Kirk": {
@@ -8091,7 +8182,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Collective Defiance": {
@@ -8101,7 +8192,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kardum, Patron of Flames": {
@@ -8111,7 +8202,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Jaxis, the Troublemaker": {
@@ -8121,7 +8212,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Neheb, Dreadhorde Champion": {
@@ -8131,7 +8222,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Smellerbee, Rebel Fighter": {
@@ -8141,7 +8232,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Solphim, Mayhem Dominus": {
@@ -8151,7 +8242,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Jiang Yanggu, Alone": {
@@ -8161,7 +8252,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Mishra, Claimed by Gix": {
@@ -8171,7 +8262,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Joshua, Phoenix's Dominant // Phoenix, Warden of Fire": {
@@ -8181,7 +8272,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Cloudshift": {
@@ -8191,7 +8282,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Daydream": {
@@ -8201,7 +8292,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Airbender Ascension": {
@@ -8211,7 +8302,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Phelia, Exuberant Shepherd": {
@@ -8221,7 +8312,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Mind Stone": {
@@ -8231,7 +8322,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Photon, Lady of Light": {
@@ -8241,7 +8332,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Soul Stone": {
@@ -8251,7 +8342,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Neutrinos": {
@@ -8261,7 +8352,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sadistic Slash": {
@@ -8271,7 +8362,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal": {
@@ -8281,7 +8372,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ayara, Widow of the Realm // Ayara, Furnace Queen": {
@@ -8291,7 +8382,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Hidetsugu Consumes All // Vessel of the All-Consuming": {
@@ -8301,7 +8392,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Celestial Vault": {
@@ -8311,7 +8402,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Living End": {
@@ -8321,7 +8412,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kaya's Ghostform": {
@@ -8331,7 +8422,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Indomitable Creativity": {
@@ -8341,7 +8432,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Olivia, Crimson Bride": {
@@ -8351,7 +8442,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Dauthi Voidwalker": {
@@ -8361,7 +8452,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Black Widow, Super Spy": {
@@ -8371,7 +8462,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Hellspur Brute": {
@@ -8381,7 +8472,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Wild Pack Squad": {
@@ -8391,7 +8482,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Lassoed by the Law": {
@@ -8401,7 +8492,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "June, Bounty Hunter": {
@@ -8411,7 +8502,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Rakish Crew": {
@@ -8421,7 +8512,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Brimstone Roundup": {
@@ -8431,7 +8522,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Iron Fist, Hero for Hire": {
@@ -8441,7 +8532,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Squall, SeeD Mercenary": {
@@ -8451,7 +8542,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Form a Posse": {
@@ -8461,7 +8552,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Taii Wakeen, Perfect Shot": {
@@ -8471,7 +8562,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Luke Cage, Hero for Hire": {
@@ -8481,7 +8572,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Reno and Rude": {
@@ -8491,7 +8582,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Vincent Valentine // Galian Beast": {
@@ -8501,7 +8592,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Razorkin Needlehead": {
@@ -8511,7 +8602,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Astelli Reclaimer": {
@@ -8521,7 +8612,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Tragic Trajectory": {
@@ -8531,7 +8622,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Eject the Warp Core": {
@@ -8541,7 +8632,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Elegy Acolyte": {
@@ -8551,7 +8642,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Mishra, Tamer of Mak Fawa": {
@@ -8561,7 +8652,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Highway Reaver": {
@@ -8571,7 +8662,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Spider-Gwen, Free Spirit": {
@@ -8581,7 +8672,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Magda, the Hoardmaster": {
@@ -8591,7 +8682,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sela, Tal Shiar Paradox": {
@@ -8601,7 +8692,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kellan, Planar Trailblazer": {
@@ -8611,7 +8702,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Vaan, Street Thief": {
@@ -8621,7 +8712,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Superior Foes of Spider-Man": {
@@ -8631,7 +8722,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Baron Bertram Graywater": {
@@ -8641,7 +8732,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Locke, Treasure Hunter": {
@@ -8651,7 +8742,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Akul the Unrepentant": {
@@ -8661,7 +8752,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Grand Goatnapper": {
@@ -8671,7 +8762,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Grenzo, Crooked Jailer": {
@@ -8681,7 +8772,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sami, Wildcat Captain": {
@@ -8691,7 +8782,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Great Train Heist": {
@@ -8701,7 +8792,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Polterheist": {
@@ -8711,7 +8802,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Rakdos Joins Up": {
@@ -8721,7 +8812,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Rakdos, Patron of Chaos": {
@@ -8731,7 +8822,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Rakdos's Return": {
@@ -8741,7 +8832,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ozai, the Phoenix King": {
@@ -8751,7 +8842,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sun Warriors": {
@@ -8761,7 +8852,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Cruel Administrator": {
@@ -8771,7 +8862,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Zhao, Ruthless Admiral": {
@@ -8781,7 +8872,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Hidetsugu, Devouring Chaos": {
@@ -8791,7 +8882,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Fire Lord Ozai": {
@@ -8801,7 +8892,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Evereth, Viceroy of Plunder": {
@@ -8811,7 +8902,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kazarov, Sengir Pureblood": {
@@ -8821,7 +8912,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Body Dropper": {
@@ -8831,7 +8922,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Dreadhorde Butcher": {
@@ -8841,7 +8932,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Invasion of Azgol // Ashen Reaper": {
@@ -8851,7 +8942,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Juri, Master of the Revue": {
@@ -8861,7 +8952,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kalain, Reclusive Painter": {
@@ -8871,7 +8962,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Oni-Cult Anvil": {
@@ -8881,7 +8972,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Dalkovan Outrider": {
@@ -8891,7 +8982,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Florian, Voldaren Scion": {
@@ -8901,7 +8992,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Stormclaw Rager": {
@@ -8911,7 +9002,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Vial Smasher the Fierce": {
@@ -8921,7 +9012,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kardur's Vicious Return": {
@@ -8931,7 +9022,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kethek, Crucible Goliath": {
@@ -8941,7 +9032,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ob Nixilis, Captive Kingpin": {
@@ -8951,7 +9042,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Balrog, Durin's Bane": {
@@ -8961,7 +9052,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Orcus, Prince of Undeath": {
@@ -8971,7 +9062,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kaya the Inexorable": {
@@ -8981,7 +9072,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Djeru and Hazoret": {
@@ -8991,7 +9082,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Quintorius, Loremaster": {
@@ -9001,7 +9092,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Nita, Forum Conciliator": {
@@ -9011,7 +9102,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Archfiend of Ifnir": {
@@ -9021,7 +9112,7 @@
    },
    "C": {
     "m": "★★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Legend of Roku": {
@@ -9031,7 +9122,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sokenzan, Crucible of Defiance": {
@@ -9041,7 +9132,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Eiganjo, Seat of the Empire": {
@@ -9051,7 +9142,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Takenuma, Abandoned Mire": {
@@ -9061,7 +9152,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Clive's Hideaway": {
@@ -9071,7 +9162,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kumano Faces Kakkazan // Etching of Kumano": {
@@ -9081,7 +9172,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Volcanic Torrent": {
@@ -9091,7 +9182,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Necrogoyf": {
@@ -9101,7 +9192,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "M.O.D.O.K.": {
@@ -9111,7 +9202,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Electro's Bolt": {
@@ -9121,7 +9212,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Rix Maadi Reveler": {
@@ -9131,7 +9222,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Spring-Loaded Sawblades // Bladewheel Chariot": {
@@ -9141,7 +9232,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Twinshot Sniper": {
@@ -9151,7 +9242,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sandman's Quicksand": {
@@ -9161,7 +9252,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Rise of Sozin": {
@@ -9171,7 +9262,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Phlage, Titan of Fire's Fury": {
@@ -9181,7 +9272,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Scurrilous Sentry": {
@@ -9191,7 +9282,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Risk Factor": {
@@ -9201,7 +9292,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Fall of Lord Konda // Fragment of Konda": {
@@ -9211,7 +9302,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Grand Nagus Zek": {
@@ -9221,7 +9312,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bloodtithe Harvester": {
@@ -9231,7 +9322,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bonecrusher Giant // Stomp": {
@@ -9241,7 +9332,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
@@ -9251,7 +9342,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Steal the Show": {
@@ -9261,7 +9352,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Light Up the Stage": {
@@ -9271,7 +9362,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Shadow of the Goblin": {
@@ -9281,7 +9372,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Unstable Amulet": {
@@ -9291,7 +9382,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Inti, Seneschal of the Sun": {
@@ -9301,7 +9392,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Moonstone, Harsh Mistress": {
@@ -9311,7 +9402,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Containment Construct": {
@@ -9321,7 +9412,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Conspiracy Theorist": {
@@ -9331,7 +9422,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Party Thrasher": {
@@ -9341,7 +9432,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Infamous Cruelclaw": {
@@ -9351,7 +9442,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Nico Minoru, Runaway": {
@@ -9361,7 +9452,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Crucias, Titan of the Waves": {
@@ -9371,7 +9462,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Big Score": {
@@ -9381,7 +9472,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Liliana the Faultless": {
@@ -9391,7 +9482,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Prosper, Tome-Bound": {
@@ -9401,7 +9492,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Laelia, the Blade Reforged": {
@@ -9411,7 +9502,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Professional Face-Breaker": {
@@ -9421,7 +9512,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Laughing Jasper Flint": {
@@ -9431,7 +9522,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ragavan, Nimble Pilferer": {
@@ -9441,7 +9532,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Stromkirk Occultist": {
@@ -9451,7 +9542,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Outpost Siege": {
@@ -9461,7 +9552,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Charred Foyer": {
@@ -9471,7 +9562,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "All-Fates Stalker": {
@@ -9481,7 +9572,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Spider-Man, New Champion": {
@@ -9491,7 +9582,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Magmakin Artillerist": {
@@ -9501,7 +9592,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Glint-Horn Buccaneer": {
@@ -9511,7 +9602,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Living Laser": {
@@ -9521,7 +9612,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bone Miser": {
@@ -9531,7 +9622,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Cool but Rude": {
@@ -9541,7 +9632,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Monument to Endurance": {
@@ -9551,7 +9642,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Quintorius Kand": {
@@ -9561,7 +9652,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Nalfeshnee": {
@@ -9571,7 +9662,7 @@
    },
    "C": {
     "m": "△",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Spider-Verse": {
@@ -9581,7 +9672,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Olivia, Opulent Outlaw": {
@@ -9591,7 +9682,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "At Knifepoint": {
@@ -9601,7 +9692,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Fiery Temper": {
@@ -9611,7 +9702,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Giant Killer": {
@@ -9621,7 +9712,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Demon Bolt": {
@@ -9631,7 +9722,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Poison the Cup": {
@@ -9641,7 +9732,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Boros Charm": {
@@ -9651,7 +9742,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Scarlet Spider, Kaine": {
@@ -9661,7 +9752,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Swarm, Being of Bees": {
@@ -9671,7 +9762,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Spider-Islanders": {
@@ -9681,7 +9772,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Raging Goblinoids": {
@@ -9691,7 +9782,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Carnage, Crimson Chaos": {
@@ -9701,7 +9792,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bloodghast": {
@@ -9711,7 +9802,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Gixian Recycler": {
@@ -9721,7 +9812,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Tenacious Underdog": {
@@ -9731,7 +9822,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Squee, Dubious Monarch": {
@@ -9741,7 +9832,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Phoenix of Ash": {
@@ -9751,7 +9842,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Woe Strider": {
@@ -9761,7 +9852,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Nethergoyf": {
@@ -9771,7 +9862,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Alesha, Who Smiles at Death": {
@@ -9781,7 +9872,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Terra, Herald of Hope": {
@@ -9791,7 +9882,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Lurrus of the Dream-Den": {
@@ -9801,7 +9892,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Priest of Fell Rites": {
@@ -9811,7 +9902,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sorin, Vengeful Bloodlord": {
@@ -9821,7 +9912,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Liliana, Heretical Healer // Liliana, Defiant Necromancer": {
@@ -9831,7 +9922,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Can't Stay Away": {
@@ -9841,7 +9932,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sevinne's Reclamation": {
@@ -9851,7 +9942,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Faithless Looting": {
@@ -9861,7 +9952,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Cathartic Reunion": {
@@ -9871,7 +9962,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Lightning Helix": {
@@ -9881,7 +9972,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Vindicate": {
@@ -9891,7 +9982,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bitter Triumph": {
@@ -9901,7 +9992,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Anguished Unmaking": {
@@ -9911,7 +10002,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Infernal Grasp": {
@@ -9921,7 +10012,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Kolaghan's Command": {
@@ -9931,7 +10022,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Collective Brutality": {
@@ -9941,7 +10032,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Murderous Rider // Swift End": {
@@ -9951,7 +10042,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Arcane Signet": {
@@ -9961,7 +10052,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Talisman of Indulgence": {
@@ -9971,7 +10062,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Talisman of Hierarchy": {
@@ -9981,7 +10072,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Talisman of Conviction": {
@@ -9991,7 +10082,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Daredevil, Man Without Fear": {
@@ -10001,7 +10092,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Underworld Breach": {
@@ -10011,7 +10102,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Case of the Uneaten Feast": {
@@ -10021,7 +10112,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Norika Yamazaki, the Poet": {
@@ -10031,7 +10122,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Valgavoth, the Lifeline": {
@@ -10041,7 +10132,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Leonardo, Sewer Samurai": {
@@ -10051,7 +10142,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Lae'zel, Githyanki Warrior": {
@@ -10061,7 +10152,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Serra Paragon": {
@@ -10071,7 +10162,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Teshar, Ancestor's Apostle": {
@@ -10081,7 +10172,7 @@
    },
    "C": {
     "m": "★★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Anti-Venom, Horrifying Healer": {
@@ -10091,7 +10182,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Elspeth Conquers Death": {
@@ -10101,7 +10192,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bruna, the Fading Light": {
@@ -10111,7 +10202,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Tinybones, the Pickpocket": {
@@ -10121,7 +10212,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Desperate Plea": {
@@ -10131,7 +10222,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Osteomancer Adept": {
@@ -10141,7 +10232,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ninja Teen": {
@@ -10151,7 +10242,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Scrounge for Eternity": {
@@ -10161,7 +10252,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Twilight Diviner": {
@@ -10171,7 +10262,7 @@
    },
    "C": {
     "m": "★★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Gravebreaker Lamia": {
@@ -10181,7 +10272,7 @@
    },
    "C": {
     "m": "★★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Forum Necroscribe": {
@@ -10191,7 +10282,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bringer of the Last Gift": {
@@ -10201,7 +10292,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Cauldron of Eternity": {
@@ -10211,7 +10302,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Alex Wilder, Runaway": {
@@ -10221,7 +10312,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Karlach, Raging Tiefling": {
@@ -10231,7 +10322,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Breathless Knight": {
@@ -10241,7 +10332,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Mischievous Lookout": {
@@ -10251,7 +10342,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Archaeomancer's Spade": {
@@ -10261,7 +10352,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Generous Revival": {
@@ -10271,7 +10362,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Call a Surprise Witness": {
@@ -10281,7 +10372,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Cleric Class": {
@@ -10291,7 +10382,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Mila, Crafty Companion // Lukka, Wayward Bonder": {
@@ -10301,7 +10392,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "One Last Job": {
@@ -10311,7 +10402,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Scout for Survivors": {
@@ -10321,7 +10412,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Archangel Elspeth": {
@@ -10331,7 +10422,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Doctor Jane Foster": {
@@ -10341,7 +10432,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Leonardo's Technique": {
@@ -10351,7 +10442,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Teyo, Aegis Adept": {
@@ -10361,7 +10452,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bishop of Rebirth": {
@@ -10371,7 +10462,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Guardian Scalelord": {
@@ -10381,7 +10472,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Invoke Justice": {
@@ -10391,7 +10482,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Season of the Burrow": {
@@ -10401,7 +10492,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Slumbering Walker": {
@@ -10411,7 +10502,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Smile at Death": {
@@ -10421,7 +10512,7 @@
    },
    "C": {
     "m": "★★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Starfall Invocation": {
@@ -10431,7 +10522,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Tale of Tinúviel": {
@@ -10441,7 +10532,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Starfield of Nyx": {
@@ -10451,7 +10542,7 @@
    },
    "C": {
     "m": "✗",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ascend from Avernus": {
@@ -10461,7 +10552,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bloodsoaked Champion": {
@@ -10471,7 +10562,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Haunt of the Dead Marshes": {
@@ -10481,7 +10572,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Forsaken Miner": {
@@ -10491,7 +10582,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Scavenger's Talent": {
@@ -10501,7 +10592,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Purple Pentapus": {
@@ -10511,7 +10602,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Valgavoth's Faithful": {
@@ -10521,7 +10612,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Zuko's Conviction": {
@@ -10531,7 +10622,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Vat of Rebirth": {
@@ -10541,7 +10632,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Altar of Bhaal // Bone Offering": {
@@ -10551,7 +10642,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bonecaller Cleric": {
@@ -10561,7 +10652,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Feed the Bog": {
@@ -10571,7 +10662,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Nullpriest of Oblivion": {
@@ -10581,7 +10672,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Persist": {
@@ -10591,7 +10682,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Razorlash Transmogrant": {
@@ -10601,7 +10692,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Rat King, Verminister": {
@@ -10611,7 +10702,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Resistance Is Futile": {
@@ -10621,7 +10712,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sidisi, Regent of the Mire": {
@@ -10631,7 +10722,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Blighted Nightmare": {
@@ -10641,7 +10732,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Come Back Wrong": {
@@ -10651,7 +10742,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Grim Reaper's Scythe": {
@@ -10661,7 +10752,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Isareth the Awakener": {
@@ -10671,7 +10762,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Too Evil to Stay Dead": {
@@ -10681,7 +10772,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Soulcoil Viper": {
@@ -10691,7 +10782,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Unforgiving One": {
@@ -10701,7 +10792,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Darklight Phoenix": {
@@ -10711,7 +10802,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Xu-Ifit, Osteoharmonist": {
@@ -10721,7 +10812,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ruthless Technomancer": {
@@ -10731,7 +10822,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Terror of Towashi": {
@@ -10741,7 +10832,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "U.S.S. Reliant, From Hell's Heart": {
@@ -10751,7 +10842,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Archpriest of Shadows": {
@@ -10761,7 +10852,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Evil Reawakened": {
@@ -10771,7 +10862,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Drana, the Last Bloodchief": {
@@ -10781,7 +10872,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Liliana, Death's Majesty": {
@@ -10791,7 +10882,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Liliana, the Necromancer": {
@@ -10801,7 +10892,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Prison Break": {
@@ -10811,7 +10902,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Rescue from the Underworld": {
@@ -10821,7 +10912,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sheoldred // The True Scriptures": {
@@ -10831,7 +10922,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Haunting Voyage": {
@@ -10841,7 +10932,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Rodolf Duskbringer": {
@@ -10851,7 +10942,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "The Rise of Sozin // Fire Lord Sozin": {
@@ -10861,7 +10952,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Behold the Sinister Six!": {
@@ -10871,7 +10962,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Forgefire Automaton": {
@@ -10881,7 +10972,7 @@
    },
    "C": {
     "m": "★★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sheoldred, Whispering One": {
@@ -10891,7 +10982,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Funeral Room // Awakening Hall": {
@@ -10901,7 +10992,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Black Sun's Twilight": {
@@ -10911,7 +11002,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Finale of Eternity": {
@@ -10921,7 +11012,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Agadeem's Awakening // Agadeem, the Undercrypt": {
@@ -10931,7 +11022,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Bloodfeather Phoenix": {
@@ -10941,7 +11032,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Phoenix Chick": {
@@ -10951,7 +11042,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Managorger Phoenix": {
@@ -10961,7 +11052,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Flamewake Phoenix": {
@@ -10971,7 +11062,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Forgeborn Phoenix": {
@@ -10981,7 +11072,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Lightning Phoenix": {
@@ -10991,7 +11082,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Tomakul Phoenix": {
@@ -11001,7 +11092,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Rekindling Phoenix": {
@@ -11011,7 +11102,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Everquill Phoenix": {
@@ -11021,7 +11112,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Retriever Phoenix": {
@@ -11031,7 +11122,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Ascent of the Worthy": {
@@ -11041,7 +11132,7 @@
    },
    "C": {
     "m": "◇",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Necropanther": {
@@ -11051,7 +11142,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Fiendish Panda": {
@@ -11061,7 +11152,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Rite of the Moth": {
@@ -11071,7 +11162,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Grim Repriser": {
@@ -11081,7 +11172,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Alesha, Who Laughs at Fate": {
@@ -11091,7 +11182,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Venerable Warsinger": {
@@ -11101,7 +11192,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Excava, the Risen Past": {
@@ -11111,7 +11202,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Midnight Reaper": {
@@ -11121,7 +11212,7 @@
    },
    "C": {
     "m": "★★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
@@ -11131,7 +11222,7 @@
    },
    "C": {
     "m": "★★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Liliana, Dreadhorde General": {
@@ -11141,7 +11232,7 @@
    },
    "C": {
     "m": "★★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Carnage Interpreter": {
@@ -11151,7 +11242,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Vampiric Rites": {
@@ -11161,7 +11252,7 @@
    },
    "C": {
     "m": "★★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   },
   "Skullport Merchant": {
@@ -11171,7 +11262,7 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "bf5e73956541"
+    "graded_at": "d185a0ec1ac4"
    }
   }
  }
