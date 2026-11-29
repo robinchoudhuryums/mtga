@@ -63,3 +63,35 @@ Spire Mechcycle	◇	Vehicles	Hasty Vehicle that grows by tapping another Vehicle
 Push the Limit	◇	Recursion	7-mana mass Vehicle return for one turn. Owned.
 Rocky Roads	★	Land	Red land; untapped with a Vehicle out; sacrifices for a Pilot. Owned x2.
 Support Skyforge	★★	Vehicles	Four Servo artifact creatures on entry; flying vigilance; attacks draft cards. A Vraska trigger. Owned.
+Prodigy's Prototype	★★	Vehicles	3-mana Vehicle (trigger): each Vehicle attack makes a Pilot that crews as power 3. Self-sustaining crew.
+Richlau, Headmaster	◇	Recursion	End-step: a dead artifact goes back on top of your library cheaper and bigger. Slow.
+Guidelight Pathmaker	★	Vehicles	6-mana Vehicle that tutors an artifact (onto the battlefield if MV 2 or less, e.g. Lumen-Class Frigate). Owned.
+Kylox's Voltstrider	◇	Vehicles	Casts exiled instants or sorceries on attack; needs collect evidence.
+Kolodin, Triumph Caster	★★★	Vehicles	2-mana: every Vehicle has haste and becomes a creature the turn it enters (no crew that turn). Vehicles attack immediately.
+Protean War Engine	◇	Vehicles	Copies a drafted creature when crewed. Random.
+Depala, Pilot Exemplar	★	Vehicles	Crewed Vehicles +1/+1; taps to dig for Vehicles.
+Tiana, Angelic Mechanic	◇	Vehicles	Legendary crew perpetually grows the Vehicle. Tokens are not legendary.
+Uthros, Titanic Godcore	★★	Land	A blue land; stationed to 12 with tokens it taps for U per artifact — big mana with Vraska's tokens. Owned x2.
+Station Monitor	★	Tokens	2-drop: second spell each turn makes a flying Drone artifact creature.
+Lam, Storm Crane Elder	★★★	Monk	Every noncreature spell conjures a Monastery Mentor onto the battlefield — each Mentor then makes Monks on later spells. Snowballs with Vraska.
+Monastery Mentor	★★★	Monk	Every noncreature spell makes a prowess Monk — a second Vraska trigger on the same spells.
+Rasaad, Monk of Selûne	★	Interaction	3-mana Monk that exiles a creature while it lives.
+Sage of the Skies	◇	Monk	Copies itself on the second spell; flying lifelink 2/3. Owned.
+Air Nomad Student	△	Monk	Grows when not attacking.
+The Restoration of Eiganjo // Architect of Restoration	★	Value	Saga (trigger): Plains, recursion, then a token-making creature.
+Dueling Coach	◇	Counters	Counter spreader; slow.
+Monk Gyatso	◇	Monk	Airbends (blinks) targeted creatures; protection-ish.
+Grand Master of Flowers	◇	Planeswalker	Tutors a specific card; becomes a 7/7 at 7 loyalty. Slow.
+Rally the Monastery	★	Monk	Cheap after a first spell: two Monks, a pump or removal for a power 4+ creature. Owned x2.
+Ojutai Exemplars	★★	Monk	Every noncreature spell: tap a creature, gain first strike and lifelink, or blink. Pressure plus soft interaction.
+Rhox Faithmender	△	Lifegain	Doubles lifegain. Off-plan.
+Wingblade Disciple	★	Monk	Flier; second spell each turn makes a flying Bird. Owned.
+Cori-Steel Cutter	★★	Equipment	2-mana Equipment (trigger): second spell each turn makes a prowess Monk and re-equips it (+1/+1, trample, haste).
+Firebending Student	◇	Monk	Prowess 2-drop that firebends mana. Owned.
+Sunset Strikemaster	△	Monk	Mana dork that kills a flier. Owned.
+Kari Zev, Crew of Two	★	Value	Menace haste; attacks conjure an attacking Ragavan.
+Jaya, Fiery Negotiator	★★	Planeswalker	+1 a prowess Monk every turn; -1 impulse; a planeswalker cast is a Vraska trigger.
+Monk Class	★★	Spellslinger	Second spell each turn costs 1 less; level 2 bounces; level 3 casts from exile. Each level-up is not a spell, but the Class cast is.
+Ishai, Ojutai Dragonspeaker	△	Monk	Grows on opponents' spells. Off-plan.
+Taigam, Ojutai Master	◇	Spellslinger	Rebound for instants/sorceries after attacking. Few instants.
+Oji, the Exquisite Blade	★	Monk	Scry and life; second spell each turn blinks a creature. Owned.
