@@ -266,6 +266,10 @@ def _pattern_groups():
                  "_LEGEND_RULE_OFF_RE", "_LEGEND_RULE_ANY_OFF_RE", "_COPY_STRIPS_RE",
                  # Batch F (2026-11-02): the not-cast gate's enabler side.
                  "_UNCAST_RE",
+                 # Tooling plan D1 (2026-11-29): the reanimation disclosure's clause
+                 # filters. Dead, they silently readmit self-recursion (Bloodghast) and
+                 # land returns (Lumra) as enablers of OTHER creatures.
+                 "_SELF_RECUR_RE", "_LAND_ONLY_RE",
                  # Added by broad-scan F-04 — live, but previously uncovered.
                  # (`_REMINDER_RE` moved to the RAW group below at BS8-30: the norm
                  # corpus is now reminder-stripped, so it matches nothing there BY DESIGN.)

@@ -9352,3 +9352,34 @@ Two authoring gaps:
 
 `builder.py reason --add [--pile K]` adds a card the build does not hold before recording its
 reason, instead of failing (the Vraska build needed a separate `add` pass for 249 cards).
+
+**Spell-type state gates, the card-count line and the reanimation note (2026-11-29, tooling
+plan batches C and D).**
+- **[G-76] Two families joined `_STATE_GATES`.** A payoff for casting a spell TYPE is worth the
+  deck's count of that type, per 60 (`_STATE_SCALED`, the tier floor's scale), matched on
+  reminder-stripped text (`_STATE_STRIPPED`, so a storm or prowess reminder is not a payoff on a
+  card that only grants it). Measured across the roster before building, per the table's rule
+  that a family earns a row only if a real deck can fail it: instant/sorcery payoffs, 47 decks,
+  per 60 min 2.4 / p25 5 / p50 8 / p75 10 / max 15 (band thin ≤4, free ≥10); noncreature-spell
+  payoffs, 67 decks, min 5 / p25 13 / p50 15 / p75 18 / max 25 (thin ≤10, free ≥18). Thin sits
+  near p10 so the flag marks outliers rather than a quarter of the roster (G-07). Roster:
+  instant/sorcery thin on 9 deck files, noncreature thin on 9 — 37a (sixteen noncreature
+  payoffs, mostly Wizard tokens that ping on a noncreature spell, against 10 per 60) is the
+  largest. FLURRY was measured and dropped: 28 decks, the cheap-spell proxy min 5.4 per 60,
+  and casting two spells a turn depends on mana and hand, not the list. One measurement note:
+  a variant file shares its parent's folder, so a sweep that labels rows by folder name shows
+  35a's figures as "35-hack-n-slash" — label by file.
+- **[G-34] `deck_size_problem` is `legal`'s size rule, extracted** (minimum 60 / 100, EXACT in a
+  singleton format); `legality_report` and `deck_size_line` both call it. `quality` and `tier`
+  print `Cards: N`; `stats` and `consistency`, whose headers already carry the count, print
+  only the ⚠. Found on the deck 110 build, where a scratch copy read as 100 while holding 99.
+- **[G-60] `free_return_cards` / `free_return_note`.** Enablers are the `Reanimation` role's own
+  graveyard-clause patterns minus the self-recursion ones, read CLAUSE by clause: the broad
+  pattern also matches "return this card from your graveyard" and "return all land cards", so
+  each matched clause (with the dozen characters before it, since a match can start inside
+  "this card") is rejected when it is about the card itself or is land-only; `targets`' MV-cap
+  gate drops an enabler capped below `_TARGET_FAT_MV`. A first sweep that skipped the clause
+  read counted Bloodghast and Lumra and put the enabler p75 at 4; read correctly, across the 53
+  decks holding an enabler and an MV 5+ creature, enablers run p25 1 / p50 1 / p75 3 / max 24
+  and targets p25 4 / p50 6 / p75 9 / max 18. Floor = the enabler p75 (3, per 60); the note
+  fires on 13 of 149 deck files, deck 109 (24 enablers, 13 targets) the worked case. Report-only.

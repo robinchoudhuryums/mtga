@@ -7536,7 +7536,10 @@ class TestHasteAndAttackAloneGates:
                 "team": self.TEAM, "wide": self.WIDE}
 
     def _rows(self, cards):
-        return {r[0]: r for r in deck.state_gate_counts(cards, self._cd(), self.MANA)}
+        # Keyed by card, so keep only this class's families: Speed is ALSO a noncreature-
+        # spell payoff (the spell-type gates, 2026-11-29) and that row would overwrite this one.
+        return {r[0]: r for r in deck.state_gate_counts(cards, self._cd(), self.MANA)
+                if "casting payoff" not in r[1]}
 
     def test_speed_in_a_deck_with_haste_reads_free_and_without_reads_thin(self):
         free = self._rows([(1, "Speed", "", ""), (4, "Hasty", "", "")])["Speed"]
@@ -8713,3 +8716,109 @@ class TestXSpellIsNotAnEarlyDrop:
                      "1 Hell to Pay (DSK) 140\n1 Shock (FDN) 93\n", encoding="utf-8")
         vec = deck.deck_quality_vector(deck.find_deck(str(p), allow_path=True))
         assert vec["early_drops"] == 1
+
+
+class TestSpellTypeStateGates:
+    """Tooling plan C1 (2026-11-29): a payoff for casting a spell TYPE is graded against the
+    deck's count of that type, per 60. Found on deck 110, where eight instant/sorcery payoffs
+    were excluded by hand against six such spells; the flurry family was measured and dropped."""
+
+    PAYOFF = {"name": "Spellpayoff", "type": "Creature — Human Wizard",
+              "text": "Whenever you cast an instant or sorcery spell, draw a card.", "colors": "U"}
+    MONK = {"name": "Monk", "type": "Creature — Human Monk",
+            "text": "Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)",
+            "colors": "W"}
+    FLURRY = {"name": "Flurrier", "type": "Creature — Human Monk",
+              "text": "Flurry — Whenever you cast your second spell each turn, draw a card.", "colors": "U"}
+    BOLT = {"name": "Bolt", "type": "Instant", "text": "Bolt deals 3 damage to any target.", "colors": "R"}
+    ROCK = {"name": "Rock", "type": "Artifact", "text": "{T}: Add {C}.", "colors": ""}
+    STORMER = {"name": "Stormer", "type": "Creature — Elemental",
+               "text": "Flying (This creature can't be blocked except by creatures with flying or reach. "
+                       "Whenever you cast an instant or sorcery spell, nothing happens.)", "colors": "U"}
+
+    def _cd(self):
+        return {c["name"].lower(): c for c in (self.PAYOFF, self.MONK, self.FLURRY, self.BOLT,
+                                                self.ROCK, self.STORMER)}
+
+    def _row(self, cards, name, scale=1.0):
+        rows = deck.state_gate_counts(cards, self._cd(), {}, scale)
+        return [r for r in rows if r[0] == name]
+
+    def test_instant_sorcery_payoff_reads_thin_free_or_ok_from_the_count(self):
+        assert self._row([(1, "Spellpayoff", "", ""), (3, "Bolt", "", "")], "Spellpayoff")[0][4] == "thin"
+        assert self._row([(1, "Spellpayoff", "", ""), (7, "Bolt", "", "")], "Spellpayoff")[0][4] == "ok"
+        assert self._row([(1, "Spellpayoff", "", ""), (12, "Bolt", "", "")], "Spellpayoff")[0][4] == "free"
+        assert self._row([(1, "Spellpayoff", "", "")], "Spellpayoff")[0][4] == "dead"
+
+    def test_the_band_scales_per_60_for_a_100_card_deck(self):
+        cards = [(1, "Spellpayoff", "", ""), (6, "Bolt", "", "")]
+        assert self._row(cards, "Spellpayoff")[0][4] == "ok"
+        assert self._row(cards, "Spellpayoff", scale=100 / 60)[0][4] == "thin"     # 6 in 100 ≈ 3.6 per 60
+
+    def test_noncreature_payoff_counts_noncreature_spells_and_prowess_counts(self):
+        row = self._row([(1, "Monk", "", ""), (5, "Bolt", "", ""), (4, "Rock", "", "")], "Monk")[0]
+        assert row[2] == 9 and row[4] == "thin" and "noncreature" in row[1]
+
+    def test_reminder_text_is_not_a_payoff_and_flurry_stays_dropped(self):
+        rows = deck.state_gate_counts([(1, "Stormer", "", ""), (1, "Flurrier", "", ""), (9, "Bolt", "", "")],
+                                      self._cd(), {})
+        assert rows == [], rows
+
+
+class TestDeckSizeLine:
+    """Tooling plan C2 (2026-11-29): every graded read prints the count, through the size rule
+    `legal` enforces — one definition (G-70). A scratch 99-card Brawl copy was reported as 100."""
+
+    def test_size_problem_matches_the_legal_rule(self):
+        assert deck.deck_size_problem("Historic Brawl", 100) is None
+        assert "minimum is 100" in deck.deck_size_problem("Historic Brawl", 99)
+        assert "exactly 100" in deck.deck_size_problem("Historic Brawl", 101)
+        assert "exactly 60" in deck.deck_size_problem("Brawl", 61)
+        assert deck.deck_size_problem("Standard", 62) is None              # 60 is a minimum there
+        assert "minimum is 60" in deck.deck_size_problem("Standard", 59)
+        assert deck.deck_size_problem("", 12) is None                     # no format, no claim
+
+    def test_line_carries_the_count_and_the_warning(self):
+        cards = [(98, "Island", "", ""), (1, "Opt", "", "")]
+        assert deck.deck_size_line({"format": "Historic Brawl"}, cards).startswith("Cards: 99  ⚠ deck has 99")
+        assert deck.deck_size_line({"format": "Historic Brawl"}, cards + [(1, "Shock", "", "")]) == "Cards: 100"
+
+    def test_legal_reports_the_same_sentence(self):
+        rep = deck.legality_report({}, [(59, "Island", "", "")], "Standard", {})
+        assert deck.deck_size_problem("Standard", 59) in rep["problems"]
+
+
+class TestFreeReturnDisclosure:
+    """Tooling plan D1 (2026-11-29): a deck returning big creatures from its graveyard plays
+    below its printed curve; disclosed, never priced. Self-recursion and land returns are not
+    enablers, and an MV cap below 5 cannot return a big creature."""
+
+    CD = {
+        "reanimate": {"name": "Reanimate", "type": "Sorcery",
+                      "text": "Put target creature card from a graveyard onto the battlefield under your control.",
+                      "colors": "B"},
+        "small raise": {"name": "Small Raise", "type": "Sorcery",
+                        "text": "Return target creature card with mana value 3 or less from your graveyard to the battlefield.",
+                        "colors": "W"},
+        "bloodghast": {"name": "Bloodghast", "type": "Creature — Vampire Spirit",
+                       "text": "Landfall — Whenever a land you control enters, you may return this card from your graveyard to the battlefield.",
+                       "colors": "B"},
+        "regrowth land": {"name": "Regrowth Land", "type": "Creature — Elemental",
+                          "text": "When this creature enters, return all land cards from your graveyard to the battlefield.",
+                          "colors": "G"},
+        "big guy": {"name": "Big Guy", "type": "Creature — Demon", "text": "Flying", "colors": "B"},
+    }
+    MANA = {"reanimate": ("{B}", 1), "small raise": ("{W}", 1), "bloodghast": ("{1}{B}", 2),
+            "regrowth land": ("{3}{G}", 4), "big guy": ("{5}{B}{B}", 7)}
+
+    def test_enablers_exclude_self_recursion_land_returns_and_low_caps(self):
+        cards = [(1, n["name"], "", "") for n in self.CD.values()]
+        enablers, targets = deck.free_return_cards(cards, self.CD, self.MANA)
+        assert enablers == ["Reanimate"] and targets == ["Big Guy"]
+
+    def test_note_fires_only_at_the_floor_and_with_a_big_target(self):
+        base = [(1, "Big Guy", "", "")]
+        assert deck.free_return_note({}, base + [(2, "Reanimate", "", "")], self.CD, self.MANA) is None
+        note = deck.free_return_note({}, base + [(3, "Reanimate", "", "")], self.CD, self.MANA)
+        assert note and "1 creature(s) at MV 5+ (Big Guy)" in note and "3 card(s)" in note
+        assert deck.free_return_note({}, [(3, "Reanimate", "", "")], self.CD, self.MANA) is None

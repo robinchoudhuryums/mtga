@@ -721,7 +721,9 @@ is protecting.
   into one READY/BLOCKED verdict; the gate runs `--cached`, so after `make postedit` it
   replays that green run instead of paying ~40 s again (a failure is never cached). `quality --json` before, `--vs FILE` after, flags
   regressions so a swap that worsens the deck self-catches — a SOFT guard, since an
-  intentional trade is fine. [G-34]
+  intentional trade is fine. **`quality`, `tier`, `stats` and `consistency` print the card
+  count against `legal`'s own size rule** (`deck_size_problem`, 2026-11-29) — a 99-card
+  scratch copy was once reported as exactly 100. [G-34]
 - **`deck.py mana` also lints color SOURCES, not just pip demand** — `△ Pip-intensive` flags
   strict pips thin against the deck's sources. **Sources are read
   from the land's TEXT through `lib.land_production` (BS8-01) — ONE count,
@@ -1025,7 +1027,9 @@ is protecting.
   priced, SEVEN of the nine decks holding one printed no advisory AT ALL. Its cheap cast
   buys the permanent and its enters trigger but NOT a creature for N turns, which
   `impending_delay_note` DISCLOSES rather than gates; it was also the one member of that
-  pattern missing from `CHEAPER_KW`, so ◊ and ⌁ disagreed. 0 floors moved.** [G-60]
+  pattern missing from `CHEAPER_KW`, so ◊ and ⌁ disagreed. 0 floors moved.** **A
+  REANIMATOR plays below its curve too** (`free_return_note`, 2026-11-29): `stats`, `tier`
+  and `consistency` disclose the MV 5+ creatures it can return free, never priced. [G-60]
 - **"EFFECTIVE AVG MV" PRICES ONLY THE PRINTED ALT COSTS, and said so nowhere (2026-09-14).**
   `effective_avg_mv` substitutes what `_ALT_COST_RE` finds — the ten printed alternative
   costs, Warp / Plot / Foretell / Impending among them — while `classify_cost` flags a much
@@ -1187,7 +1191,10 @@ is protecting.
   2026-09-06**: HASTE-gated evasion (Speed; proxy = haste sources, 52 decks hold zero) and
   ATTACKS ALONE — the first INVERTED family: always reachable, so it fails by CONFLICT in a
   go-wide deck (`_STATE_INVERTED`, proxy = `_WIDE_CUES`; decks 3 and 55 on Team Avatar).
-  **Residual: the live families are n=4 / 1 / 1 / 13** — read a band as provisional. [G-76]
+  **Residual: the live families are n=4 / 1 / 1 / 13** — read a band as provisional.
+  **SPELL-TYPE payoffs joined 2026-11-29**: instant/sorcery and noncreature-spell payoffs,
+  graded against that count PER 60 (deck 110 excluded eight by hand); FLURRY was measured
+  and dropped, its proxy the wrong question, like delirium. [G-76]
 - **A PREVIEWED SET IS IN SCRYFALL MONTHS BEFORE YOU CAN PLAY IT, and the pool took its
   printings.** Scryfall indexes spoiled cards immediately and `unique=cards` returns the
   NEWEST printing, so a reprint in an unreleased set became the ONLY printing the pool

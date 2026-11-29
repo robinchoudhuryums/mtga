@@ -1789,6 +1789,84 @@ def unpriced_discount_cards(cards, carddata, mana):
             out.append((n, ", ".join(cheaper)))
     return out
 
+# REANIMATION CURVE DISCLOSURE (tooling plan D1, 2026-11-29). A deck that returns big
+# creatures from its graveyard for free plays below its printed curve: deck 109 (Celes)
+# discards its top end and brings it back, and every curve reading here books those cards at
+# their printed cost. Like G-85's unpriced discounts this is DISCLOSED, never priced into the
+# curve or `tier_band` (G-25 / G-60): what the deck pays depends on a graveyard the curve does
+# not have. Floor measured the same day across the 53 roster decks holding both an enabler
+# (as defined below — self-recursion and land-only returns excluded) and an MV 5+ creature:
+# enablers run p25 1 / p50 1 / p75 3 / max 24, big targets p25 4 / p50 6 / p75 9 / max 18.
+# The ENABLER count is the axis — one stray reanimator does not change how a deck plays — and
+# the floor is its p75, per 60 (scaled like the tier floor). It fires on 13 of 149 deck
+# files. A first measurement counted self-recursion (Bloodghast) and land returns (Lumra)
+# and read p75 4; reading the matched clause fixed both.
+_FREE_RETURN_FLOOR = 3
+_LAND_ONLY_RE = re.compile(r"\blands? cards?\b|\bland cards?\b")
+_SELF_RECUR_RE = re.compile(r"\bthis (?:card|creature)\b|\breturn (?:it|this)\b|\bthis card\b")
+
+
+def free_return_cards(cards, carddata, mana):
+    """(enablers, targets) for the reanimation disclosure, each a list of card names in deck
+    order. `enablers`: cards whose text puts a creature card from a graveyard onto the
+    battlefield — the `Reanimation` role's own patterns (the strict graveyard-clause set,
+    BS8-10), minus the self-recursion ones (persist, "return this from your graveyard"),
+    which bring back only themselves — and not capped below `_TARGET_FAT_MV` by `targets`'
+    MV-cap gate (G-66), so "return a creature card with mana value 3 or less" is not one.
+    `targets`: the deck's creature cards at mana value `_TARGET_FAT_MV`+ (front face)."""
+    pats = [p for p in _ROLE_PATTERNS["Reanimation"]
+            if "this|it|that card" not in p and "unearth" not in p]
+    cap = _TARGET_GATES[0][0]
+    enablers, targets, seen = [], [], set()
+    for _q, n, _s, _c in cards:
+        nl = n.lower()
+        if nl in BASICS or nl in seen:
+            continue
+        seen.add(nl)
+        cd = carddata.get(nl) or carddata.get(nl.split(" // ")[0]) or {}
+        text = _norm_role_text(cd.get("text") or "")
+        ftype = (cd.get("type") or "").split(" // ")[0]
+        e = mana.get(nl) or mana.get(nl.split(" // ")[0])
+        mv = e[1] if e else None
+        if "Creature" in ftype and mv is not None and mv >= _TARGET_FAT_MV:
+            targets.append(n)
+        # A clause about the card ITSELF ("return this card from your graveyard", or its own
+        # name) is self-recursion and returns nothing else; the broad graveyard pattern
+        # matches it too, so the matched clause is read, not just tested.
+        own = text.replace(_norm_role_text(cd.get("name") or n).split(" // ")[0], "this card")
+        # The match can START inside "this card" ("card from your graveyard to the
+        # battlefield"), so each clause carries the words just before it.
+        hits = [own[max(0, m.start() - 12):m.end()] for p in pats for m in re.finditer(p, own)]
+        # A land-only clause ("return all land cards from your graveyard") is land recursion,
+        # which the `Reanimation` role counts and this note must not (Lumra, Undergrowth Recon).
+        if any(not _SELF_RECUR_RE.search(h) and not (_LAND_ONLY_RE.search(h) and "creature" not in h)
+               for h in hits):
+            m = cap.search(text)
+            if m and int(m.group(1)) < _TARGET_FAT_MV:
+                continue
+            enablers.append(n)
+    return enablers, targets
+
+
+def free_return_note(meta, cards, carddata, mana):
+    """The one-line ⓘ disclosure, or None below the floor (`_FREE_RETURN_FLOOR` enablers per
+    60, and at least one big target). Shared by `stats`, `tier` and `consistency`, so the
+    three print the same sentence (G-40)."""
+    enablers, targets = free_return_cards(cards, carddata, mana)
+    q_by = {}
+    for q, n, _s, _c in cards:
+        q_by[n] = q_by.get(n, 0) + q
+    n_en = sum(q_by.get(n, 1) for n in enablers)
+    if not targets or n_en < _scale_count(_FREE_RETURN_FLOOR, deck_floor_scale(meta or {}, cards)):
+        return None
+    t = ", ".join(targets[:3]) + ("…" if len(targets) > 3 else "")
+    en = ", ".join(enablers[:3]) + ("…" if len(enablers) > 3 else "")
+    return (f"ⓘ {len(targets)} creature(s) at MV {_TARGET_FAT_MV}+ ({t}) can come back from the "
+            f"graveyard through {n_en} card(s) ({en}) — every curve figure books them at their "
+            "printed cost, so this deck plays below its curve. Not priced (it depends on the "
+            "graveyard).")
+
+
 def cheat_cost_cards(cards, carddata, mana):
     """Nonland cards carrying a printed alternative cost LOWER than their mana value ->
     [(name, printed_cost, keyword, alt_cost, alt_mv)], sorted, one entry per card.
@@ -4645,6 +4723,9 @@ def cmd_stats(args):
                     colors[ch] = colors.get(ch, 0) + q
 
     print(f"Deck {d['id']}: {d['name'] or d['path']}  ({total} cards)")
+    _sp = deck_size_problem(meta.get("format") or "", sum(q for q, _n, _s, _c in cards))
+    if _sp:
+        print(f"  ⚠ {_sp}")
     print("\nTypes:")
     for t, n in sorted(types.items(), key=lambda kv: -kv[1]):
         print(f"  {t:13} {n:3}  {'#' * n}")
@@ -4760,6 +4841,10 @@ def cmd_stats(args):
                   f"({', '.join(_unpriced[:3])}{'…' if len(_unpriced) > 3 else ''}). "
                   "Those shrink with the BOARD, which no curve reading can see — treat "
                   "the effective figure as an upper bound here.")
+
+    _fr = free_return_note(meta, cards, carddata, mana)
+    if _fr:
+        print("  " + _fr)
 
     # Functional roles: what jobs the nonland spells actually do. Heuristic from
     # oracle text (see classify_roles) so the tune-deck health scorecard can
@@ -8630,7 +8715,9 @@ def cmd_consistency(args):
     N = total
     coin = "on the play" if on_play else "on the draw"
 
-    print(f"Deck {d['id']}: {d['name'] or d['path']} — consistency ({N}-card deck, {coin})\n")
+    print(f"Deck {d['id']}: {d['name'] or d['path']} — consistency ({N}-card deck, {coin})")
+    _sp = deck_size_problem(meta.get("format") or "", sum(q for q, _n, _s, _c in cards))
+    print(f"  ⚠ {_sp}\n" if _sp else "")
 
     # #2 — opening hand + land drops.
     ls = opening_land_stats(N, nlands, on_play)
@@ -8763,6 +8850,9 @@ def cmd_consistency(args):
     _disc = dict(unpriced_discount_cards(cards, carddata, mana))
     rows.sort(key=lambda r: r[0])
     below = [r for r in rows if r[0] < target]
+    _fr_c = free_return_note(meta, cards, load_card_data(), mana)
+    if _fr_c:
+        print("\n" + _fr_c)
     print(f"\nCast-on-curve probability (turn = mana value, capped at {CAST_CAP}; "
           f"target {100*target:.0f}%):")
     if _x_rows:
@@ -11070,6 +11160,35 @@ def card_copy_limit(name, carddata, default):
     return default
 
 
+def deck_size_problem(fmt, total):
+    """The size rule `legal` enforces, as one sentence, or None when the size is fine: under
+    the format's minimum (100 for a big-deck format, else 60), or over it in a singleton
+    format, where the size is EXACT (BS11-02). ONE definition: `legality_report` and the
+    card-count line on every graded read (`deck_size_line`) both call it (G-70)."""
+    if not fmt:
+        return None
+    cfmt = normalize_format(fmt)
+    min_size = 100 if cfmt in BIG_DECK_FORMATS else 60
+    if total < min_size:
+        return f"deck has {total} cards — {fmt} minimum is {min_size}"
+    if cfmt in SINGLETON_FORMATS and total > min_size:
+        # Brawl and Commander decks are an EXACT size (60 / 100), not a minimum: a
+        # 107-card Historic Brawl list read "✓ No construction issues" (BS11-02).
+        return f"deck has {total} cards — {fmt} is exactly {min_size}"
+    return None
+
+
+def deck_size_line(meta, cards):
+    """The card count every graded read prints, with a ⚠ when `deck_size_problem` objects.
+    Found 2026-11-28: a scratch copy of a 100-card Brawl list was reported as "exactly 100"
+    while it held 99, because no graded read (`quality`, `consistency`, `tier`, `stats`)
+    printed the count; `legal` did, and was not run on the scratch path."""
+    total = sum(q for q, _n, _s, _c in cards)
+    fmt = (meta or {}).get("format") or ""
+    sp = deck_size_problem(fmt, total)
+    return f"Cards: {total}" + (f"  ⚠ {sp}" if sp else "")
+
+
 def legality_report(meta, cards, fmt, leg, carddata=None):
     """Pure legality computation shared by `legal` (verbose, one deck) and `audit`
     (one line per deck) so both apply IDENTICAL size/copy/format rules. Returns a
@@ -11118,12 +11237,9 @@ def legality_report(meta, cards, fmt, leg, carddata=None):
     min_size = 100 if cfmt in BIG_DECK_FORMATS else 60
 
     problems, unknown, notes = [], [], []
-    if fmt and total < min_size:
-        problems.append(f"deck has {total} cards — {fmt} minimum is {min_size}")
-    elif fmt and singleton and total > min_size:
-        # Brawl and Commander decks are an EXACT size (60 / 100), not a minimum: a
-        # 107-card Historic Brawl list read "✓ No construction issues" (BS11-02).
-        problems.append(f"deck has {total} cards — {fmt} is exactly {min_size}")
+    sp = deck_size_problem(fmt, total)
+    if sp:
+        problems.append(sp)
 
     for nl in order:
         limit = card_copy_limit(disp[nl], carddata, copy_limit)
@@ -14912,6 +15028,7 @@ def cmd_quality(args):
         print(json.dumps(vec))
         return 0
     print(f"Quality — deck {d['id']}: {d['name'] or d['path']}")
+    print("  " + deck_size_line(*parse_deck_file(d["path"])))
     for k in ("buildable", "uncastable", "interaction", "card_advantage",
               "avg_mv", "early_drops", "central_themes"):
         print(f"  {k:15}: {_early_drops_note(vec) if k == 'early_drops' else vec[k]}")
@@ -17265,6 +17382,7 @@ def cmd_tier(args):
               "letter turns into an indefensible one. Nothing was changed.")
         return 0
     print(f"Tier — deck {d['id']}: {d['name'] or d['path']}")
+    print("  " + deck_size_line(meta, _cards))
     print(f"  claimed tier  : {claimed or '(untiered)'}")
     print(f"  metrics floor : {implied}   (measurable-only — blind to bombs/meta, so it under-rates)")
     _k = vec.get("floor_scale") or 1.0
@@ -17325,6 +17443,9 @@ def cmd_tier(args):
             _line += (f"; {len(_unpriced_t)} ◊ card(s) whose affinity/improvise discount "
                       "is NOT priced in either")
         print(_line + " — ADVISORY: the floor above is graded on the printed curve.")
+    _fr_t = free_return_note(meta, _cards, load_card_data(), load_mana())
+    if _fr_t:
+        print("  " + _fr_t)
     # Protection is REPORTED, never fed into tier_band (the floor formula is anchored by
     # check_tier.py). A zero here is a judgment prompt, not a band change.
     if not vec.get("protection"):
@@ -18254,7 +18375,20 @@ _STATE_GATES = [
     # read as conflicts, decks 5 / 6 / 56 (1–2) as free. The G-42 shape, as a gate.
     (re.compile(r"attacks alone", re.I),
      "go-wide cards (a CONFLICT when many)", "alone"),
+    # SPELL-TYPE PAYOFFS (tooling plan C1, 2026-11-29): a card that pays off casting a spell
+    # TYPE is only as good as the deck's count of that type. Found on the deck 110 (Vraska)
+    # build, where eight instant/sorcery payoffs were graded and excluded by hand against six
+    # such spells in a 100-card list. Both match REMINDER-STRIPPED text (`_STATE_STRIPPED`),
+    # so a storm/rebound reminder is not a payoff, and both are counted PER 60 (`_STATE_SCALED`).
+    (re.compile(r"whenever you cast (?:or copy )?(?:an|your first|your second)? ?instant or sorcery"
+                r"|magecraft|instant and sorcery spells you cast|instant or sorcery spells? you cast", re.I),
+     "instants + sorceries (casting payoff)", "spells_is"),
+    (re.compile(r"whenever you cast a noncreature spell|\bprowess\b", re.I),
+     "noncreature spells (casting payoff)", "spells_nc"),
 ]
+# Matched on reminder-stripped text, and banded per 60 cards (scaled like the tier floor).
+_STATE_STRIPPED = {"spells_is", "spells_nc"}
+_STATE_SCALED = {"spells_is", "spells_nc"}
 # A gate whose failure is TOO MUCH of the proxy, not too little (see "alone" above).
 _STATE_INVERTED = {"alone"}
 
@@ -18278,6 +18412,17 @@ _STATE_INVERTED = {"alone"}
 #     (creature + instant + sorcery + land is already four). Fixing it means modelling
 #     yard-fill, which is a different piece of work.
 # `descended` was never written: 11 pool cards and a condition nearly every deck meets.
+#   • second spell each turn (flurry, "if you've cast another spell this turn") — measured
+#     2026-11-29 and DROPPED: 28 decks hold one, and the proxy (cheap spells, MV ≤ 2) runs
+#     min 5.4 / p25 9 / p50 11 / p75 13.75 per 60, never near empty — and, like delirium, it
+#     measures the wrong thing: casting two spells in a turn depends on mana and the hand,
+#     and a creature spell counts, so the list's composition barely decides it.
+#   The two SPELL-TYPE families that did earn rows, measured the same day (per 60, decks
+#   holding a payoff): instants + sorceries, 47 decks, min 2.4 / p25 5 / p50 8 / p75 10 /
+#   max 15; noncreature spells, 67 decks, min 5 / p25 13 / p50 15 / p75 18 / max 25. Both
+#   have real low outliers (deck 35's payoff against 3 instants/sorceries; deck 27's against
+#   5 noncreature spells), so both can be failed. Thin sits near p10, not p25, so the flag
+#   marks outliers rather than a quarter of the roster (G-07).
 
 # A gate with no stated number is graded against a band; one that states its own number
 # (exile) self-calibrates and needs none. Bands measured across the 116-deck roster.
@@ -18285,6 +18430,8 @@ _STATE_BANDS = {           # kind: (thin_at_or_below, free_at_or_above)
     "draw": (2, 8),
     "haste": (1, 5),       # roster p50 / p90 of haste sources (2026-09-06)
     "alone": (3, 9),       # INVERTED: free at/below p25, conflict at/above p75
+    "spells_is": (4, 10),  # per 60: thin near p10, free at p75 (2026-11-29)
+    "spells_nc": (10, 18), # per 60: thin near p10, free at p75 (2026-11-29)
 }
 
 
@@ -18293,11 +18440,18 @@ def _state_axis_counts(cards, carddata, mana):
     wherever a role already measures the axis, so a state gate and `stats` can never
     report different numbers for the same question."""
     tally = role_tally(cards, carddata)
-    exile = haste = wide = 0
+    exile = haste = wide = spells_is = spells_nc = 0
     for q, n, _s, _c in cards:
         if n.lower() in BASICS:
             continue
         cd = carddata.get(n.lower()) or carddata.get(n.lower().split(" // ")[0]) or {}
+        # Spell types from the FRONT face's type line (G-63): a modal land // spell is a land.
+        ftype = (cd.get("type") or "").split(" // ")[0]
+        if "Land" not in ftype or "Creature" in ftype:
+            if "Instant" in ftype or "Sorcery" in ftype:
+                spells_is += q
+            if "Creature" not in ftype and ftype:
+                spells_nc += q
         # An exile SOURCE here is anything that puts a card into the exile zone, because
         # the gate this feeds ("seven or more cards in exile") counts the ZONE and does
         # not care who filled it or from where. That is deliberately broader than
@@ -18313,10 +18467,10 @@ def _state_axis_counts(cards, carddata, mana):
         if any(p.search(stripped) for p in _WIDE_CUES):
             wide += q
     return {"draw": tally.get("Card advantage", 0), "exile": exile,
-            "haste": haste, "alone": wide}
+            "haste": haste, "alone": wide, "spells_is": spells_is, "spells_nc": spells_nc}
 
 
-def state_gate_counts(cards, carddata, mana):
+def state_gate_counts(cards, carddata, mana, scale=1.0):
     """[(card, label, count, need, verdict)] — for each card gated on a GAME STATE, the
     deck's count on the axis that produces it, and whether the gate is dead, thin or
     free.
@@ -18332,8 +18486,13 @@ def state_gate_counts(cards, carddata, mana):
         seen.add(n)
         cd = carddata.get(n.lower()) or carddata.get(n.lower().split(" // ")[0]) or {}
         text = cd.get("text") or ""
+        stripped = None
         for rx, label, kind in _STATE_GATES:
-            m = rx.search(text)
+            if kind in _STATE_STRIPPED:
+                stripped = _norm_role_text(text) if stripped is None else stripped
+                m = rx.search(stripped)
+            else:
+                m = rx.search(text)
             if not m:
                 continue
             groups = [g for g in (m.groups() or ()) if g is not None]
@@ -18349,6 +18508,8 @@ def state_gate_counts(cards, carddata, mana):
                 verdict = ("free" if count <= low else "conflict" if count >= high else "ok")
             else:
                 low, high = _STATE_BANDS[kind]
+                if kind in _STATE_SCALED:
+                    low, high = _scale_count(low, scale), _scale_count(high, scale)
                 verdict = ("dead" if count == 0 else "thin" if count <= low
                            else "free" if count >= high else "ok")
             disp = list(groups)
@@ -18508,13 +18669,13 @@ def cmd_targets(args):
     if not d:
         eprint(f"No deck with id {args.id!r}. Try: deck.py list")
         return 1
-    _meta, cards = parse_deck_file(d["path"])
+    meta, cards = parse_deck_file(d["path"])
     rows = target_counts(cards, load_card_data(), load_mana())
     print(f"Deck {d['id']}: {d['name'] or d['path']} — targets for its own effects")
     if not rows:
         print("  No gated effects detected (no MV cap, sacrifice cost or count threshold "
               "in this list's text).")
-        _print_state_gates(cards)
+        _print_state_gates(cards, meta)
         _print_legend_copies(cards)
         return 0
     print(f"  {'Card':32} {'What its text needs':42} {'in deck':>7}")
@@ -18535,7 +18696,7 @@ def cmd_targets(args):
     print(f"\n  {len(rows)} gated effect(s); {thin} thin or unmet. A gate with nothing "
           "behind it is a dead card, and a card graded in isolation cannot show you that "
           "(G-61). Counts exclude the card itself; read the list, not just the number.")
-    _print_state_gates(cards)
+    _print_state_gates(cards, meta)
     _print_legend_copies(cards)
     return 0
 
@@ -18588,12 +18749,13 @@ _STATE_FLAG = {"dead": "  ✗ CANNOT turn on", "thin": "  ⚠ thin",
                "free": "  ✓ free (deck always meets it)", "ok": ""}
 
 
-def _print_state_gates(cards):
+def _print_state_gates(cards, meta=None):
     """The second half of the targets report: gates on GAME STATE rather than on cards
     in the list. Prints both ends — a gate the deck cannot reach AND one it meets for
     free — because a free condition is not a condition, and reading one as a drawback is
     what nearly cut Lake-town Toymaker out of deck 43."""
-    rows = state_gate_counts(cards, load_card_data(), load_mana())
+    scale = deck_floor_scale(meta or {}, cards)
+    rows = state_gate_counts(cards, load_card_data(), load_mana(), scale)
     if not rows:
         return
     order = {"dead": 0, "thin": 1, "conflict": 1, "ok": 2, "free": 3}

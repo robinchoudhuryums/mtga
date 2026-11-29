@@ -448,6 +448,8 @@ Updated: 2026-11-20 (homes follow-ons batch — block 11-homes-followons-broad-i
 - The full history of what was decided against lives in `.cycle/HISTORY.md`.
 
 ## Where I left off
+**2026-11-29 (latest) — tooling plan batches C and D done** (block `11-tooling-plan-CD-broad-implement.md`). `targets` grades instant/sorcery and noncreature-spell payoffs against those counts per 60 (flurry measured and dropped); `quality`/`tier`/`stats`/`consistency` print the card count against `legal`'s size rule; a reanimation note (`free_return_note`) discloses MV 5+ creatures a deck returns free (13 of 149 files, deck 109 the worked case). **Next:** batches E (homes lanes: removal upgrade at two-of-four, blink ETB) and F (pile-first boards).
+
 **2026-11-29 (latest) — tooling plan batches A and B done** (block `11-tooling-plan-AB-broad-implement.md`; plan `.cycle/tooling-plan-2026-11.md`). Builder publishing: `publish-plan --mark <paths>`, the page/sheet tie guard, a sorted sprite, `--batches N`. Authoring: `builder.py suggest` (both swap halves with `pair`), the ✉ Tell Claude board button (comments capability, names the cards), `reason --add`. Vraska and Zuko boards republished with `{db, user, comments}`. **Next:** batches C–F (owner decisions recorded in the plan); the owner's Vraska board marks.
 
 **2026-11-20 (latest) — suggest-homes matching fixes done** (block `11-homes-matching-broad-implement.md`). Follow-ons: fixer overlay reads Gaseous Anomaly's token; Harmonic Prodigy's type-scoped doubling (G-33 gap); figure drift. **Next:** owner's calls on the scoped cuts (decks 84, 86, 95, 78-historic-brawl, 23), then /sync-docs for the drift.
