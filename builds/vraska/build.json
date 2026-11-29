@@ -1,0 +1,4612 @@
+{
+ "schema": 1,
+ "title": "Vraska, Soul of Stone",
+ "decks": [
+  {
+   "key": "V",
+   "id": "110",
+   "label": "Vraska"
+  }
+ ],
+ "piles": [
+  {
+   "key": "V",
+   "label": "Vraska's pile",
+   "deck": "V",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Inspirit, Flagship Vessel",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Flamehold Grappler",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Elsha, Threefold Master",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Jeskai Ascendancy",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Mantis Rider",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Kilo, Apogee Mind",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Vadrok, Apex of Thunder",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Xho Cai, Flickering Talon",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Cayth, Famed Mechanist",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Gandalf, Party Guest",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Jean-Luc Picard, Luminary",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Jeskai Brushmaster",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Hinata, Dawn-Crowned",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Kykar, Wind's Fury",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Narset of the Ancient Way",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Narset, Enlightened Exile",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Shiko and Narset, Unified",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Whirlwind of Thought",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Sokka, Tenacious Tactician",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Satya, Aetherflux Genius",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "New Way Forward",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Sage of the Inward Eye",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Shiko, Paragon of the Way",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Flying Crane Technique",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Narset, Enlightened Master",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Inspired Ultimatum",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Federation Resupply",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "The Seriema",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Squadron Carrier",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Network Marauder",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Stoic Star-Captain",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Lumen-Class Frigate",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Candela, Aegis of Adagia",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Hangarback Assembler",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Dragonfly Pilot",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Voyager Glidecar",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "From Father to Son",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Interface Ace",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Sram, Senior Edificer",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Born to Drive",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Lita, Mechanical Engineer",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "One Last Job",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Peacewalker Colossus",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Perilous Snare",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Unidentified Hovership",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Alacrian Armory",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Ao, the Dawn Sky",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Mysterious Limousine",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Salvation Engine",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Turbocharged Escape",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Experimental Pilot",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Mindlink Mech",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Mu Yanling, Wind Rider",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Tezzeret, Betrayer of Flesh",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Road Rage",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Chandra, Spark Hunter",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Reckless Velocitaur",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Hoard Hauler",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Sky Cycle",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Spire Mechcycle",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Push the Limit",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Rocky Roads",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Support Skyforge",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Prodigy's Prototype",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Richlau, Headmaster",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Guidelight Pathmaker",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Kylox's Voltstrider",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Kolodin, Triumph Caster",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Protean War Engine",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Depala, Pilot Exemplar",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Tiana, Angelic Mechanic",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Uthros, Titanic Godcore",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Station Monitor",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Lam, Storm Crane Elder",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Monastery Mentor",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Rasaad, Monk of Selûne",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Sage of the Skies",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Air Nomad Student",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "The Restoration of Eiganjo // Architect of Restoration",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Dueling Coach",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Monk Gyatso",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Grand Master of Flowers",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Rally the Monastery",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Ojutai Exemplars",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Rhox Faithmender",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Wingblade Disciple",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Cori-Steel Cutter",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Firebending Student",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Sunset Strikemaster",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Kari Zev, Crew of Two",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Jaya, Fiery Negotiator",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Monk Class",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Ishai, Ojutai Dragonspeaker",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Taigam, Ojutai Master",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Oji, the Exquisite Blade",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Baral and Kari Zev",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Cori Mountain Stalwart",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Gold-Forged Thopteryx",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Mendicant Core, Guidelight",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Abuelo, Ancestral Echo",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Malcator, Purity Overseer",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "The Mighty Thor, Jane Foster",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Tidus, Blitzball Star",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Cid, Timeless Artificer",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Cephalopod Sentry",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Urza, Prince of Kroog",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Don & Leo, Problem Solvers",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Worf, Honor-Bound Warrior",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Arcbound Shikari",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Anim Pakal, Thousandth Moon",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Excava, the Risen Past",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Alibou, Ancient Witness",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Sami, Wildcat Captain",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Tony Stark // The Invincible Iron Man",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Enthusiastic Mechanaut",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Saheeli, the Sun's Brilliance",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Sokka, Bold Boomeranger",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Don & Raph, Hard Science",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Breeches, the Blastmaker",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Iron Lad, Young Avenger",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Mm'menon, Uthros Exile",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Iron Man, Master of Machines",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Iron Man, Titan of Innovation",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Vision Quest",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Neera, Wild Mage",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Kylox, Visionary Inventor",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Bre of Clan Stoutarm",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Quintorius, Fate Splitter",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Live Long and Prosper",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Prismari, the Inspiration",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Mog, Moogle Warrior",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Windcrag Siege",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Aurelia, the Law Above",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Zidane, Tantalus Thief",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Firesong and Sunspeaker",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Sanar, Unfinished Genius // Wild Idea",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Bilbo, Retired Burglar",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Galazeth Prismari",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Ashling's Command",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "The Belligerent",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "There and Back Again",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Smothering Tithe",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Echocasting Symposium",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Magda, the Hoardmaster",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Magda, Brazen Outlaw",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Prompto Argentum",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Savvy Profiteer",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Quark, Humble Proprietor",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Professional Face-Breaker",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Ancient Copper Dragon",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Grilka, Widowed Warrior",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Hit the Mother Lode",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Orcrist, Goblin-cleaver",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Luxurious Locomotive",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Dragon-Cursed Halls",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Lion Sash",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Miles O'Brien, Transporter Ops",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Forensic Gadgeteer",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Heiko Yamazaki, the General",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Chronicle of Victory",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Restoration Seminar",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Enlightened Tutor",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Colossal Plow",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Dedicated Dollmaker",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Kami of Transmutation",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Gran-Gran",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Stone by Sunlight",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Ashe, Princess of Dalmasca",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "By Elspeth's Command",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Haliya, Guided by Light",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Godsend",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Halo Fountain",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Malfunctioning Holodeck",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Oltec Matterweaver",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Mondrak, Glory Dominus",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Primary Unimatrix Adjunct",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Teleportation Circle",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "The Wind Crystal",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Gandalf the White",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Machinist's Arsenal",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Platoon Dispenser",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "The Arkenstone // Seek the Heart",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Austere Command",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Farewell",
+   "pile": "N",
+   "src": "owner-pile"
+  },
+  {
+   "name": "The Eternal Wanderer",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Vault Guardsman",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Brilliant Restoration",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Dollmaker's Shop // Porcelain Gallery",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Parhelion II",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Lady Octopus, Inspired Inventor",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Improvisation Capstone",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Data, New Life",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Collector's Case",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Does Machines",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Glamdring, Foe-hammer // Gleam of Death",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Shuri, Wakandan Inventor",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "The Key to the Vault",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Wizard's Staff",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Chandra, Chill of Compliance",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Donatello, Way with Machines",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Donatello, Gadget Master",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Lieutenant Commander Data",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Moonlit Meditation",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Simulacrum Synthesizer",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "The Mechanist, Aerial Artisan",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Unctus, Grand Metatect",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Arcum Dagsson",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Donatello, Mutant Mechanic",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Encroaching Mycosynth",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Tekuthal, Inquiry Dominus",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Traxos, Academy Guardian",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Vesuvan Duplimancy",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Data, Exploring Humanity",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Dominion Saboteur",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Fateful Discovery",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Iron Man, Bleeding Edge",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Krang, the All-Powerful",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Mechan Assembler",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Ironheart, Clever Champion",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Machinist's Dismissal",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Mm'menon, the Right Hand",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Origin of Iron Man",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Thoughtcast",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Cyberdrive Awakener",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Kappa Cannoneer",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Vision, Spectral Synthezoid",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Krang, Master Mind",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Hulking Metamorph",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Hide on the Ceiling",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Otawara, Soaring City",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Improvised Arsenal",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Legion Extruder",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Slobad, Iron Goblin",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Tablet of Discovery",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Mjölnir, Hammer of Thor",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Storm-Kiln Artist",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "The Vision and Scarlet Witch",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Broadcast Takeover",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Draconic Visitor",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Hew the Entwood",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Goldspan Dragon",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Purphoros, Bronze-Blooded",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Ni'Var Science Academy",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Federation Outpost",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Captain America, Living Legend",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Teferi, Hero of Dominaria",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Gandalf the Grey",
+   "pile": "V",
+   "src": "owner-pile"
+  },
+  {
+   "name": "Kirol, Attentive First-Year",
+   "pile": "V",
+   "src": "owner-pile"
+  }
+ ],
+ "reasons": {
+  "Inspirit, Flagship Vessel": {
+   "group": "Spacecraft",
+   "text": "In the draft. A Vraska trigger to cast; tokens station it (1 charge each). At 1+ it grows an artifact every combat; at 8+ every other artifact you control is hexproof and indestructible, Vraska's tokens and vehicles included.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Flamehold Grappler": {
+   "group": "Monk",
+   "text": "3/3 first strike; copies your next spell this turn. Good with a noncreature spell (two Vraska tokens) but a one-shot.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Elsha, Threefold Master": {
+   "group": "Monk",
+   "text": "Prowess on every noncreature spell, then trample damage makes that many prowess Monks. A 1/1 body though; needs pump to matter.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Jeskai Ascendancy": {
+   "group": "Spellslinger engine",
+   "text": "In the draft. Every noncreature spell: team +1/+1 and UNTAP (Vraska tokens re-tap for mana; crewed vehicles untap), plus a loot. Turns the token army into a real attack.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Mantis Rider": {
+   "group": "Monk",
+   "text": "Efficient flying haste vigilance 3-drop; no synergy beyond Monk type.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Kilo, Apogee Mind": {
+   "group": "Artifacts",
+   "text": "In the draft. Artifact creature, haste; proliferate whenever it taps (attacking, crewing, stationing) — adds charge counters to Spacecraft and counters to Inspirit targets.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Vadrok, Apex of Thunder": {
+   "group": "Recursion",
+   "text": "Mutate recasts a cheap noncreature card from the yard for free (a Vraska trigger). Flier, first strike.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Xho Cai, Flickering Talon": {
+   "group": "Monk",
+   "text": "Flying haste vigilance; discounts the next noncreature spell; second spell each turn blinks a creature (re-ETB value, e.g. Seriema tutor).",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Cayth, Famed Mechanist": {
+   "group": "Artifacts",
+   "text": "Every nontoken creature fabricates 1 (Servo artifact creature or a counter); populate copies Vraska's Sculpture tokens; proliferate feeds station counters.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Gandalf, Party Guest": {
+   "group": "Spells",
+   "text": "Needs legendary Wizards (Vraska counts as one): casts a 2-MV instant or sorcery free each combat. Few cheap instants likely.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Jean-Luc Picard, Luminary": {
+   "group": "Card advantage",
+   "text": "In the draft. Draws when a historic permanent MV 3+ enters (legendary creatures, artifacts, vehicles, Spacecraft); second draw each turn adds a counter and two charge counters to a Spacecraft.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Jeskai Brushmaster": {
+   "group": "Monk",
+   "text": "Double strike + prowess body. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Hinata, Dawn-Crowned": {
+   "group": "Spells",
+   "text": "Targeted spells cheaper, theirs pricier. Few multi-target spells.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Kykar, Wind's Fury": {
+   "group": "Tokens",
+   "text": "In the draft. A second Vraska: every noncreature spell makes a 1/1 flier Spirit, sacrifice for {R}. Fliers crew and station too.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Narset of the Ancient Way": {
+   "group": "Planeswalker",
+   "text": "+1 ramps noncreature spells and gains life; -2 loots into removal; a planeswalker cast is itself a Vraska trigger. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Narset, Enlightened Exile": {
+   "group": "Monk",
+   "text": "In the draft. ALL your creatures have prowess — Vraska's tokens become 2/2s each noncreature spell; attacks recast a cheap noncreature card from a graveyard free (another trigger).",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Shiko and Narset, Unified": {
+   "group": "Card advantage",
+   "text": "Flying vigilance 4/4; second spell each turn copies a targeted spell or draws a card. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Whirlwind of Thought": {
+   "group": "Card advantage",
+   "text": "In the draft. Draw a card on EVERY noncreature spell — the card-advantage engine for this deck.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Sokka, Tenacious Tactician": {
+   "group": "Tokens",
+   "text": "In the draft. Another body per noncreature spell (Ally tokens with menace and prowess). Owned x2.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Satya, Aetherflux Genius": {
+   "group": "Tokens",
+   "text": "Attack-copies a creature (a vehicle once crewed, or Kilo). Energy-gated keep.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "New Way Forward": {
+   "group": "Interaction",
+   "text": "Situational damage prevention that draws. Narrow.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Sage of the Inward Eye": {
+   "group": "Spellslinger",
+   "text": "Team lifelink on each noncreature spell. Fine, not essential.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Shiko, Paragon of the Way": {
+   "group": "Recursion",
+   "text": "Flying vigilance 4/5 that recasts a MV 3 or less nonland card free on entry (a Vraska trigger if noncreature). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Flying Crane Technique": {
+   "group": "Finisher",
+   "text": "Untap team, flying and double strike — a wide-board finisher with the token army.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Narset, Enlightened Master": {
+   "group": "Card advantage",
+   "text": "In the draft. Hexproof attacker; each attack casts noncreature spells from the top four free — each a Vraska token. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Inspired Ultimatum": {
+   "group": "Card advantage",
+   "text": "7-mana UURRRWW: draw five, 5 damage, 5 life. Hard to cast on three colours.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Federation Resupply": {
+   "group": "Tutor",
+   "text": "In the draft. 2-mana tutor for an Equipment or Spacecraft (Inspirit, Seriema, Lumen-Class Frigate); recastable from the graveyard (beam me up).",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "The Seriema": {
+   "group": "Spacecraft",
+   "text": "In the draft. Tutors a legendary creature on entry; tapped legends are indestructible at 7+. A Vraska trigger. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Squadron Carrier": {
+   "group": "Spacecraft",
+   "text": "Exhaust makes Starfighter Pilots; at 10+ the whole team flies. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Network Marauder": {
+   "group": "Artifacts",
+   "text": "In the draft. Every artifact MV 3+ entering perpetually grows all your artifact creature and Spacecraft cards (warp makes it cheap). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Stoic Star-Captain": {
+   "group": "Crew",
+   "text": "In the draft. Every creature crews and stations as if power were 2 greater — Vraska's 1/1 tokens crew 3 each. Tutors Spacecraft (exhaust).",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Lumen-Class Frigate": {
+   "group": "Spacecraft",
+   "text": "In the draft. 2-mana Spacecraft (a Vraska trigger): at station 2 (two tokens) all other creatures get +1/+1 — an anthem for the token army; 12+ flying lifelink 3/5.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Candela, Aegis of Adagia": {
+   "group": "Spacecraft",
+   "text": "1-mana flash Spacecraft (a Vraska trigger) that bounces and perpetually grows a creature; at 8+ hits cheat a cheap creature in.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Hangarback Assembler": {
+   "group": "Artifacts",
+   "text": "In the draft. 2-mana artifact (trigger) that conjures a Hangarback Walker; at max speed every artifact creature and Vehicle gets a counter each end step (Vraska's tokens grow).",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship": {
+   "group": "Vehicles",
+   "text": "In the draft. 2 mana, a Thopter on entry; flipped, a crew-1 flier with power = artifacts you control (tokens count). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Dragonfly Pilot": {
+   "group": "Crew",
+   "text": "1-drop crewing as power 3 plus a conjured Dragonfly Suit. Vraska's tokens already crew.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Voyager Glidecar": {
+   "group": "Vehicles",
+   "text": "1-mana Vehicle (trigger), crew 1; taps three tokens to fly and grow.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "From Father to Son": {
+   "group": "Tutor",
+   "text": "In the draft. 2-mana Vehicle tutor; flashback puts it onto the battlefield.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Interface Ace": {
+   "group": "Crew",
+   "text": "0/4 that crews with toughness 4 and untaps once a turn: crews two vehicles a turn.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Sram, Senior Edificer": {
+   "group": "Card advantage",
+   "text": "In the draft. Draw on every Equipment, Aura or Vehicle cast. A 2-drop engine.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Born to Drive": {
+   "group": "Vehicles",
+   "text": "Aura pump scaling with creatures and Vehicles, or channel for two Pilot crew tokens.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Lita, Mechanical Engineer": {
+   "group": "Artifacts",
+   "text": "Untaps other artifact creatures each end step (Vraska's tokens and crewed Vehicles reset; tokens tapped to crew come back as blockers); makes a 5/5 flying Zeppelin. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "One Last Job": {
+   "group": "Recursion",
+   "text": "Returns a Vehicle (or creature) from the graveyard.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Peacewalker Colossus": {
+   "group": "Vehicles",
+   "text": "3-mana 6/6 crew 4 that animates another Vehicle without crew for {1}{W}.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Perilous Snare": {
+   "group": "Interaction",
+   "text": "In the draft. 3-mana artifact (trigger) that exiles any nonland permanent; at max speed grows a creature or Vehicle.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Unidentified Hovership": {
+   "group": "Interaction",
+   "text": "In the draft. 3-mana flying Vehicle that exiles a creature with toughness 5 or less on entry; crew 1.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Alacrian Armory": {
+   "group": "Vehicles",
+   "text": "Team +0/+1 and vigilance; each combat animates a Vehicle with no crew. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Ao, the Dawn Sky": {
+   "group": "Value",
+   "text": "Flying vigilance 5/4; on death puts permanents into play or two counters on every creature and Vehicle.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Mysterious Limousine": {
+   "group": "Interaction",
+   "text": "In the draft. Vehicle that exiles a creature on entry and every attack. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Salvation Engine": {
+   "group": "Vehicles",
+   "text": "In the draft. Other artifact creatures +2/+2 (Vraska's tokens become 3/3); attacks return an artifact from the yard. Crew 6 is easy with tokens. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Turbocharged Escape": {
+   "group": "Interaction",
+   "text": "In the draft. One-sided-ish wipe: kills all non-Vehicle creatures (yours too, tokens included) and makes a Vehicle permanently a creature.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Experimental Pilot": {
+   "group": "Crew",
+   "text": "1-drop crew-as-3 with a spellbook. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Mindlink Mech": {
+   "group": "Vehicles",
+   "text": "Crew 1 flier that copies the creature that crewed it.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Mu Yanling, Wind Rider": {
+   "group": "Vehicles",
+   "text": "In the draft. Makes a Vehicle; all Vehicles fly; flying combat damage draws. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Tezzeret, Betrayer of Flesh": {
+   "group": "Planeswalker",
+   "text": "In the draft. +1 draw two (discard an artifact to keep both); cheaper artifact abilities; -2 animates an artifact. A Vraska trigger.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Road Rage": {
+   "group": "Interaction",
+   "text": "In the draft. 1-mana instant: 2 damage plus 1 per Vehicle. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Chandra, Spark Hunter": {
+   "group": "Planeswalker",
+   "text": "In the draft. Animates a Vehicle with haste each combat; 0 makes Vehicle tokens; +2 rummages. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Reckless Velocitaur": {
+   "group": "Crew",
+   "text": "Pumps the Vehicle it crews. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Hoard Hauler": {
+   "group": "Vehicles",
+   "text": "Treasures from opponents' artifacts on hit.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Sky Cycle": {
+   "group": "Interaction",
+   "text": "Flying Vehicle that deals 2x Vehicles damage on entry.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Spire Mechcycle": {
+   "group": "Vehicles",
+   "text": "Hasty Vehicle that grows by tapping another Vehicle.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Push the Limit": {
+   "group": "Recursion",
+   "text": "7-mana mass Vehicle return for one turn. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Rocky Roads": {
+   "group": "Land",
+   "text": "In the draft. Red land; untapped with a Vehicle out; sacrifices for a Pilot. Owned x2.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Support Skyforge": {
+   "group": "Vehicles",
+   "text": "In the draft. Four Servo artifact creatures on entry; flying vigilance; attacks draft cards. A Vraska trigger. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Prodigy's Prototype": {
+   "group": "Vehicles",
+   "text": "In the draft. 3-mana Vehicle (trigger): each Vehicle attack makes a Pilot that crews as power 3. Self-sustaining crew.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Richlau, Headmaster": {
+   "group": "Recursion",
+   "text": "End-step: a dead artifact goes back on top of your library cheaper and bigger. Slow.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Guidelight Pathmaker": {
+   "group": "Vehicles",
+   "text": "6-mana Vehicle that tutors an artifact (onto the battlefield if MV 2 or less, e.g. Lumen-Class Frigate). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Kylox's Voltstrider": {
+   "group": "Vehicles",
+   "text": "Casts exiled instants or sorceries on attack; needs collect evidence.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Kolodin, Triumph Caster": {
+   "group": "Vehicles",
+   "text": "In the draft. 2-mana: every Vehicle has haste and becomes a creature the turn it enters (no crew that turn). Vehicles attack immediately.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Protean War Engine": {
+   "group": "Vehicles",
+   "text": "Copies a drafted creature when crewed. Random.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Depala, Pilot Exemplar": {
+   "group": "Vehicles",
+   "text": "Crewed Vehicles +1/+1; taps to dig for Vehicles.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Tiana, Angelic Mechanic": {
+   "group": "Vehicles",
+   "text": "Legendary crew perpetually grows the Vehicle. Tokens are not legendary.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Uthros, Titanic Godcore": {
+   "group": "Land",
+   "text": "In the draft. A blue land; stationed to 12 with tokens it taps for U per artifact — big mana with Vraska's tokens. Owned x2.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Station Monitor": {
+   "group": "Tokens",
+   "text": "2-drop: second spell each turn makes a flying Drone artifact creature.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Lam, Storm Crane Elder": {
+   "group": "Monk",
+   "text": "In the draft. Every noncreature spell conjures a Monastery Mentor onto the battlefield — each Mentor then makes Monks on later spells. Snowballs with Vraska.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Monastery Mentor": {
+   "group": "Monk",
+   "text": "In the draft. Every noncreature spell makes a prowess Monk — a second Vraska trigger on the same spells.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Rasaad, Monk of Selûne": {
+   "group": "Interaction",
+   "text": "3-mana Monk that exiles a creature while it lives.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Sage of the Skies": {
+   "group": "Monk",
+   "text": "Copies itself on the second spell; flying lifelink 2/3. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Air Nomad Student": {
+   "group": "Monk",
+   "text": "Grows when not attacking.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "The Restoration of Eiganjo // Architect of Restoration": {
+   "group": "Value",
+   "text": "Saga (trigger): Plains, recursion, then a token-making creature.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Dueling Coach": {
+   "group": "Counters",
+   "text": "Counter spreader; slow.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Monk Gyatso": {
+   "group": "Monk",
+   "text": "Airbends (blinks) targeted creatures; protection-ish.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Grand Master of Flowers": {
+   "group": "Planeswalker",
+   "text": "Tutors a specific card; becomes a 7/7 at 7 loyalty. Slow.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Rally the Monastery": {
+   "group": "Monk",
+   "text": "Cheap after a first spell: two Monks, a pump or removal for a power 4+ creature. Owned x2.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Ojutai Exemplars": {
+   "group": "Monk",
+   "text": "Every noncreature spell: tap a creature, gain first strike and lifelink, or blink. Pressure plus soft interaction.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Rhox Faithmender": {
+   "group": "Lifegain",
+   "text": "Doubles lifegain. Off-plan.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Wingblade Disciple": {
+   "group": "Monk",
+   "text": "Flier; second spell each turn makes a flying Bird. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Cori-Steel Cutter": {
+   "group": "Equipment",
+   "text": "In the draft. 2-mana Equipment (trigger): second spell each turn makes a prowess Monk and re-equips it (+1/+1, trample, haste).",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Firebending Student": {
+   "group": "Monk",
+   "text": "Prowess 2-drop that firebends mana. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Sunset Strikemaster": {
+   "group": "Monk",
+   "text": "Mana dork that kills a flier. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Kari Zev, Crew of Two": {
+   "group": "Value",
+   "text": "Menace haste; attacks conjure an attacking Ragavan.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Jaya, Fiery Negotiator": {
+   "group": "Planeswalker",
+   "text": "+1 a prowess Monk every turn; -1 impulse; a planeswalker cast is a Vraska trigger.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Monk Class": {
+   "group": "Spellslinger",
+   "text": "Second spell each turn costs 1 less; level 2 bounces; level 3 casts from exile. Each level-up is not a spell, but the Class cast is.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Ishai, Ojutai Dragonspeaker": {
+   "group": "Monk",
+   "text": "Grows on opponents' spells. Off-plan.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Taigam, Ojutai Master": {
+   "group": "Spellslinger",
+   "text": "Rebound for instants/sorceries after attacking. Few instants.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Oji, the Exquisite Blade": {
+   "group": "Monk",
+   "text": "Scry and life; second spell each turn blinks a creature. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Baral and Kari Zev": {
+   "group": "Spells",
+   "text": "Free cheaper instant/sorcery or a Monkey; instant-light deck. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Cori Mountain Stalwart": {
+   "group": "Monk",
+   "text": "Second spell each turn: drain 2. Owned x2.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Gold-Forged Thopteryx": {
+   "group": "Artifacts",
+   "text": "2-mana artifact flier; legends gain ward 2 (protects Vraska). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Mendicant Core, Guidelight": {
+   "group": "Artifacts",
+   "text": "Power = artifacts you control (tokens count); at max speed copies artifact spells for {1} (a second Vraska trigger? no — copies are not cast, but the artifact copy is real). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Abuelo, Ancestral Echo": {
+   "group": "Blink",
+   "text": "Blinks an artifact or creature at end of turn. Value with ETB Vehicles.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Malcator, Purity Overseer": {
+   "group": "Artifacts",
+   "text": "3/3 Golem on entry; end step makes another if three artifacts entered — two noncreature spells plus anything hits that. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "The Mighty Thor, Jane Foster": {
+   "group": "Equipment",
+   "text": "Flier; draws on Equipment entering; blinks on attack. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Tidus, Blitzball Star": {
+   "group": "Artifacts",
+   "text": "Grows on every artifact entering (each Vraska token); taps a blocker on attack. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Cid, Timeless Artificer": {
+   "group": "Artifacts",
+   "text": "Artifact creatures +1/+1 per Artificer (itself, Vraska is a Wizard though); Vraska tokens grow. Cycles. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Cephalopod Sentry": {
+   "group": "Artifacts",
+   "text": "Flying, power = artifacts you control. Big quickly with tokens.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Urza, Prince of Kroog": {
+   "group": "Artifacts",
+   "text": "In the draft. Artifact creatures +2/+2 — every Vraska token is a 3/3 and crewed Vehicles get bigger; {6}: copy an artifact.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Don & Leo, Problem Solvers": {
+   "group": "Blink",
+   "text": "End-step blink of an artifact and a creature. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Worf, Honor-Bound Warrior": {
+   "group": "Artifacts",
+   "text": "Taps two tokens to grow; doubles power with a big board. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Arcbound Shikari": {
+   "group": "Artifacts",
+   "text": "Counters on every other artifact creature on entry; modular.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Anim Pakal, Thousandth Moon": {
+   "group": "Tokens",
+   "text": "Every attack makes attacking Gnome artifact creatures (more artifacts, more crew).",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Excava, the Risen Past": {
+   "group": "Recursion",
+   "text": "Returns a cheap artifact on each attack as a 1/1 flier.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Alibou, Ancient Witness": {
+   "group": "Artifacts",
+   "text": "In the draft. Other artifact creatures have haste (Vraska tokens and crewed Vehicles); every artifact attack deals X damage and scries X, X = tapped artifacts (crew/vigilance math: tokens tapped to crew count). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Sami, Wildcat Captain": {
+   "group": "Artifacts",
+   "text": "Double strike vigilance; ALL your spells have affinity for artifacts — tokens make everything cheap. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Tony Stark // The Invincible Iron Man": {
+   "group": "Artifacts",
+   "text": "Digs for artifacts; flipped, drops an artifact each combat. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Enthusiastic Mechanaut": {
+   "group": "Artifacts",
+   "text": "Artifact spells cost 1 less; 2-mana flier.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Saheeli, the Sun's Brilliance": {
+   "group": "Artifacts",
+   "text": "Hasty copy of a creature or artifact each turn (a big Vehicle).",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Sokka, Bold Boomeranger": {
+   "group": "Artifacts",
+   "text": "Grows on artifact casts; loots on entry. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Don & Raph, Hard Science": {
+   "group": "Artifacts",
+   "text": "Attacks give the next noncreature spell affinity for artifacts. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Breeches, the Blastmaker": {
+   "group": "Spells",
+   "text": "Sacrifice an artifact to maybe copy the second spell. Coin flip.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Iron Lad, Young Avenger": {
+   "group": "Cost reduction",
+   "text": "In the draft. 3-mana artifact flier: noncreature spells cost 1 less — every Vraska trigger gets cheaper. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Mm'menon, Uthros Exile": {
+   "group": "Artifacts",
+   "text": "Counter on a creature each time an artifact enters (every Vraska token).",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Iron Man, Master of Machines": {
+   "group": "Artifacts",
+   "text": "Power grows with artifacts; attacks draw if an artifact entered (tokens). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Iron Man, Titan of Innovation": {
+   "group": "Artifacts",
+   "text": "Flying haste; every attack makes a Treasure and can upgrade a noncreature artifact via tutor. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Vision Quest": {
+   "group": "Tutor",
+   "text": "Tutors an artifact creature with counters. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Neera, Wild Mage": {
+   "group": "Value",
+   "text": "Cascade-like once a turn. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Kylox, Visionary Inventor": {
+   "group": "Value",
+   "text": "Sacrifices tokens to cast free instants/sorceries; instant-light deck.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Bre of Clan Stoutarm": {
+   "group": "Lifegain",
+   "text": "Lifegain-based free casts. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Quintorius, Fate Splitter": {
+   "group": "Planeswalker",
+   "text": "Proliferate (station counters), a team counter; a planeswalker cast is a trigger. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Live Long and Prosper": {
+   "group": "Card advantage",
+   "text": "7 mana: doubles life and hand. Heavy.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Prismari, the Inspiration": {
+   "group": "Spells",
+   "text": "Storm for instants/sorceries; instant-light deck. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Mog, Moogle Warrior": {
+   "group": "Value",
+   "text": "End-step rummage that makes Moogles. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Windcrag Siege": {
+   "group": "Tokens",
+   "text": "Jeskai mode: a hasty lifelink Goblin every upkeep (crew/station fodder); Mardu mode doubles attack triggers (Alibou, Prodigy's Prototype, vehicle attack triggers). A Vraska trigger. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Aurelia, the Law Above": {
+   "group": "Card advantage",
+   "text": "In the draft. Haste flier; draws whenever you attack with three or more (easy with tokens and Vehicles); five attackers drain 3.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Zidane, Tantalus Thief": {
+   "group": "Value",
+   "text": "Threaten effect. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Firesong and Sunspeaker": {
+   "group": "Spells",
+   "text": "Needs red and white instants/sorceries.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Sanar, Unfinished Genius // Wild Idea": {
+   "group": "Treasure",
+   "text": "Treasure when you cast an instant or sorcery; a tutor sorcery side.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Bilbo, Retired Burglar": {
+   "group": "Treasure",
+   "text": "Treasure on combat damage; Ring tempting.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Galazeth Prismari": {
+   "group": "Treasure",
+   "text": "Artifacts tap for instant/sorcery mana; Treasure on entry. Instant-light deck.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Ashling's Command": {
+   "group": "Card advantage",
+   "text": "Draw two plus two Treasures (or a one-sided sweep of small creatures). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "The Belligerent": {
+   "group": "Vehicles",
+   "text": "In the draft. Vehicle (trigger) that makes a Treasure and lets you play from the top of your library each attack. Crew 3 is three tokens.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "There and Back Again": {
+   "group": "Value",
+   "text": "Saga: a Mountain, then Smaug. Slow.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Smothering Tithe": {
+   "group": "Treasure",
+   "text": "Treasures off opponents' draws. A Vraska trigger.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Echocasting Symposium": {
+   "group": "Copy",
+   "text": "6 mana to copy a creature. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Magda, the Hoardmaster": {
+   "group": "Treasure",
+   "text": "Crime Treasures; sacrifice three for a 4/4 flier — Vraska's tokens are Treasures. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Magda, Brazen Outlaw": {
+   "group": "Treasure",
+   "text": "Dwarf Treasures; sacrifice five Treasures to cheat an artifact — Vraska's tokens are Treasures.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Prompto Argentum": {
+   "group": "Treasure",
+   "text": "Treasure on 4+ mana noncreature spells. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Savvy Profiteer": {
+   "group": "Treasure",
+   "text": "Mana dork.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Quark, Humble Proprietor": {
+   "group": "Treasure",
+   "text": "'You can't sacrifice Treasure tokens' stops Vraska's Sculpture tokens from making mana (rule 5 trap). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Professional Face-Breaker": {
+   "group": "Treasure",
+   "text": "Treasure on combat damage, and spends Treasures (Vraska's tokens) for impulse draw. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Ancient Copper Dragon": {
+   "group": "Treasure",
+   "text": "6-mana flier with a d20 Treasure roll.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Grilka, Widowed Warrior": {
+   "group": "Value",
+   "text": "Threaten plus Treasures.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Hit the Mother Lode": {
+   "group": "Value",
+   "text": "7 mana discover 10.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Orcrist, Goblin-cleaver": {
+   "group": "Equipment",
+   "text": "Equipment (trigger) making Treasures per creature type; Sculpture type for the tokens. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Luxurious Locomotive": {
+   "group": "Vehicles",
+   "text": "Crew 1 Vehicle; each crewing creature makes a Treasure on attack (tap several tokens). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Dragon-Cursed Halls": {
+   "group": "Land",
+   "text": "Colorless utility land.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Lion Sash": {
+   "group": "Artifacts",
+   "text": "2-mana artifact creature/Equipment; graveyard hate that grows.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Miles O'Brien, Transporter Ops": {
+   "group": "Value",
+   "text": "Bounce and draw. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Forensic Gadgeteer": {
+   "group": "Artifacts",
+   "text": "In the draft. Every artifact spell (Vehicles, Spacecraft, Equipment) makes a Clue; artifact abilities cost 1 less.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Heiko Yamazaki, the General": {
+   "group": "Recursion",
+   "text": "Recasts artifacts from the yard when a Warrior attacks alone.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Chronicle of Victory": {
+   "group": "Anthem",
+   "text": "6 mana: chosen type +2/+2 first strike trample and draws on casting that type. Sculpture (Vraska tokens) or Monk. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Restoration Seminar": {
+   "group": "Recursion",
+   "text": "7 mana return any nonland permanent. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Enlightened Tutor": {
+   "group": "Tutor",
+   "text": "In the draft. 1-mana instant (trigger) tutoring any artifact or enchantment to the top.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Colossal Plow": {
+   "group": "Vehicles",
+   "text": "2-mana Vehicle, crew 6, attacks for WWW mana.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Dedicated Dollmaker": {
+   "group": "Value",
+   "text": "Copy a permanent as an artifact token. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Kami of Transmutation": {
+   "group": "Artifacts",
+   "text": "Perpetually makes hand cards artifacts (more affinity/artifact counts). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Gran-Gran": {
+   "group": "Cost reduction",
+   "text": "Looter; discount needs Lessons. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Stone by Sunlight": {
+   "group": "Interaction",
+   "text": "In the draft. 2-mana instant: kill a power 4+ creature or protect one. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Ashe, Princess of Dalmasca": {
+   "group": "Card advantage",
+   "text": "Attacks dig five for an artifact.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "By Elspeth's Command": {
+   "group": "Tokens",
+   "text": "Alternating Soldier buffs or an artifact Soldier token.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Haliya, Guided by Light": {
+   "group": "Lifegain",
+   "text": "Gains on every creature or artifact entering (every token); draws at 3 life gained. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Godsend": {
+   "group": "Equipment",
+   "text": "+3/+3 and exile blockers. 3-equip.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Halo Fountain": {
+   "group": "Tokens",
+   "text": "Untap tapped creatures (tokens used to crew or station) for Citizens or cards; 15 untaps wins.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Malfunctioning Holodeck": {
+   "group": "Interaction",
+   "text": "In the draft. 3-mana artifact (trigger) exiling any nonland permanent, with ward 2. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Oltec Matterweaver": {
+   "group": "Tokens",
+   "text": "Creature spells make Gnomes or copy artifact tokens. Wrong trigger for Vraska (creature spells). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Mondrak, Glory Dominus": {
+   "group": "Tokens",
+   "text": "In the draft. Doubles every token: two Sculptures per noncreature spell, two Monks per Mentor trigger. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Primary Unimatrix Adjunct": {
+   "group": "Artifacts",
+   "text": "In the draft. Artifact creatures have double strike — tokens and crewed Vehicles hit twice. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Teleportation Circle": {
+   "group": "Blink",
+   "text": "End-step blink of an artifact or creature.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "The Wind Crystal": {
+   "group": "Lifegain",
+   "text": "White spells cheaper; lifegain doubling. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Gandalf the White": {
+   "group": "Artifacts",
+   "text": "In the draft. Artifacts and legends at flash speed; doubles triggers from artifacts entering (Network Marauder, Tidus, Iron Man, Mm'menon, Haliya). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Machinist's Arsenal": {
+   "group": "Equipment",
+   "text": "+2/+2 per artifact you control; job select makes a body. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Platoon Dispenser": {
+   "group": "Artifacts",
+   "text": "Draws each end step with two other creatures (tokens); makes Soldiers; unearth.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "The Arkenstone // Seek the Heart": {
+   "group": "Anthem",
+   "text": "In the draft. Team +1/+1 and a card every end step; adventure tutors a legend. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Austere Command": {
+   "group": "Interaction",
+   "text": "Flexible sweeper; kills your artifacts and tokens too unless modes are chosen carefully.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Farewell": {
+   "group": "Interaction",
+   "text": "Exiles your own artifacts and tokens with theirs.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "The Eternal Wanderer": {
+   "group": "Planeswalker",
+   "text": "Removal-ish +1, Samurai tokens, a one-creature-each wipe.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Vault Guardsman": {
+   "group": "Interaction",
+   "text": "In the draft. Convoke with tokens; exiles an artifact or creature on entry. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Brilliant Restoration": {
+   "group": "Recursion",
+   "text": "WWWW mass artifact return.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Dollmaker's Shop // Porcelain Gallery": {
+   "group": "Tokens",
+   "text": "Every attack makes a Toy artifact creature; Porcelain Gallery sets every creature's power to your creature count — the token army becomes huge. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Parhelion II": {
+   "group": "Vehicles",
+   "text": "8-mana Vehicle making two attacking 4/4 Angels each attack.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Lady Octopus, Inspired Inventor": {
+   "group": "Artifacts",
+   "text": "Cheats artifacts from hand as she charges. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Improvisation Capstone": {
+   "group": "Value",
+   "text": "7-mana free casts. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Data, New Life": {
+   "group": "Artifacts",
+   "text": "Grows per card drawn. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Collector's Case": {
+   "group": "Interaction",
+   "text": "2-mana artifact (trigger): stuns a creature two turns, later taps one.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Does Machines": {
+   "group": "Card advantage",
+   "text": "2-mana Class (trigger): draw two discard two; level 2 regrows two artifacts; level 3 animates and grows an artifact each combat.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "group": "Equipment",
+   "text": "Instant/sorcery discount; instant-light deck.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Shuri, Wakandan Inventor": {
+   "group": "Cost reduction",
+   "text": "Artifact spells cost 1 less. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "The Key to the Vault": {
+   "group": "Equipment",
+   "text": "Free cast on combat damage. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Wizard's Staff": {
+   "group": "Equipment",
+   "text": "Prowess and doubled triggers for one creature; equip {1} onto Vraska (a Wizard) doubles her token trigger! Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Chandra, Chill of Compliance": {
+   "group": "Planeswalker",
+   "text": "In the draft. +1 mana for noncreature spells or card selection, -X stun removal; a planeswalker cast is a trigger. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Donatello, Way with Machines": {
+   "group": "Artifacts",
+   "text": "Grows on artifacts entering. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Donatello, Gadget Master": {
+   "group": "Artifacts",
+   "text": "Copies an artifact on combat damage. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Lieutenant Commander Data": {
+   "group": "Artifacts",
+   "text": "Grows on noncreature spells; removes counters to draw.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Moonlit Meditation": {
+   "group": "Tokens",
+   "text": "Turns the first token batch each turn into copies of an enchanted artifact (a Vehicle copy per noncreature spell). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Simulacrum Synthesizer": {
+   "group": "Artifacts",
+   "text": "In the draft. Every artifact MV 3+ entering makes a Construct that grows with artifacts. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "The Mechanist, Aerial Artisan": {
+   "group": "Card advantage",
+   "text": "In the draft. Clue on every noncreature spell (more artifacts, cards later); turns an artifact token into a 3/1 flier. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Unctus, Grand Metatect": {
+   "group": "Artifacts",
+   "text": "Other artifact creatures +1/+1; blue creatures loot when tapped (crewing/attacking).",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Arcum Dagsson": {
+   "group": "Tutor",
+   "text": "In the draft. Tap: sacrifice a Vraska token to put any noncreature artifact (Vehicle, Spacecraft, anthem artifact) from library onto the battlefield — every turn.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Donatello, Mutant Mechanic": {
+   "group": "Artifacts",
+   "text": "Animates an artifact with three counters each turn. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Encroaching Mycosynth": {
+   "group": "Artifacts",
+   "text": "In the draft. Every nonland permanent and card is an artifact: creatures become artifact creatures (vigilance from Vraska, artifact anthems apply), every permanent spell is an artifact spell.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Tekuthal, Inquiry Dominus": {
+   "group": "Counters",
+   "text": "Doubles proliferate (station counters). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Traxos, Academy Guardian": {
+   "group": "Artifacts",
+   "text": "Cheap after a noncreature spell; flying vigilance prowess artifact.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Vesuvan Duplimancy": {
+   "group": "Copy",
+   "text": "Copies a targeted creature/artifact. Needs targeting spells.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Data, Exploring Humanity": {
+   "group": "Card advantage",
+   "text": "Discover 4 on second draw.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Dominion Saboteur": {
+   "group": "Copy",
+   "text": "Clone. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Fateful Discovery": {
+   "group": "Card advantage",
+   "text": "In the draft. Draw a card whenever an artifact enters — every Vraska token, Servo, Thopter and Vehicle. The best card-advantage engine in the pile. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Iron Man, Bleeding Edge": {
+   "group": "Artifacts",
+   "text": "Copies an artifact spell once a turn (a second Vehicle). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Krang, the All-Powerful": {
+   "group": "Card advantage",
+   "text": "Doubles draw triggers. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Mechan Assembler": {
+   "group": "Artifacts",
+   "text": "In the draft. Once a turn, another artifact entering makes a 2/2 Robot (every Vraska token triggers it). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Ironheart, Clever Champion": {
+   "group": "Cost reduction",
+   "text": "In the draft. All noncreature spells have improvise — tap tokens to pay. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Machinist's Dismissal": {
+   "group": "Interaction",
+   "text": "Counter a noncreature spell, cheap with artifacts. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Mm'menon, the Right Hand": {
+   "group": "Card advantage",
+   "text": "Cast artifacts from the top of the library; artifacts tap for blue to do it.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Origin of Iron Man": {
+   "group": "Value",
+   "text": "Saga (trigger): locks a creature, draws two, then cheats an artifact. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Thoughtcast": {
+   "group": "Card advantage",
+   "text": "Draw two, near free with artifact affinity (tokens).",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Cyberdrive Awakener": {
+   "group": "Artifacts",
+   "text": "In the draft. All other artifact creatures fly (Vraska's tokens and crewed Vehicles); on entry every noncreature artifact becomes a 4/4 — Vehicles attack uncrewed. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Kappa Cannoneer": {
+   "group": "Artifacts",
+   "text": "Improvise (tap tokens), ward 4; grows and is unblockable when artifacts enter. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Vision, Spectral Synthezoid": {
+   "group": "Value",
+   "text": "8 mana: a free noncreature spell each turn. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Krang, Master Mind": {
+   "group": "Card advantage",
+   "text": "Affinity refill; 8-mana printed. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Hulking Metamorph": {
+   "group": "Copy",
+   "text": "Prototype clone of an artifact or creature.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Hide on the Ceiling": {
+   "group": "Protection",
+   "text": "Blink to dodge removal.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Otawara, Soaring City": {
+   "group": "Land",
+   "text": "In the draft. Blue land that channels as bounce (cheaper with Vraska and other legends). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Improvised Arsenal": {
+   "group": "Equipment",
+   "text": "+1/+0 per artifact; cheap equip. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Legion Extruder": {
+   "group": "Artifacts",
+   "text": "2 damage on entry (trigger); sacrifices a token for a 3/3 Golem. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Slobad, Iron Goblin": {
+   "group": "Ramp",
+   "text": "Sacrifice artifacts for artifact-only mana.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Tablet of Discovery": {
+   "group": "Ramp",
+   "text": "Rock with impulse on entry. Owned x2.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Mjölnir, Hammer of Thor": {
+   "group": "Interaction",
+   "text": "In the draft. Equipment (trigger): 4 damage on entry, doubles the wielder's damage, or a 2-damage sweep from hand. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Storm-Kiln Artist": {
+   "group": "Treasure",
+   "text": "Power per artifact; magecraft needs instants/sorceries. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "The Vision and Scarlet Witch": {
+   "group": "Ramp",
+   "text": "Every spell adds {R} and grows it. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Broadcast Takeover": {
+   "group": "Finisher",
+   "text": "Steal all their artifacts for a turn. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Draconic Visitor": {
+   "group": "Tokens",
+   "text": "In the draft. Artifact tokens become 5/5 flying Dragons instead — every Vraska trigger makes a 5/5 flier (lose the Treasure mana while it lives). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Hew the Entwood": {
+   "group": "Value",
+   "text": "Land sacrifice for artifacts.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Goldspan Dragon": {
+   "group": "Treasure",
+   "text": "In the draft. Haste flier making Treasures; Vraska's Sculpture Treasures tap for TWO mana.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Purphoros, Bronze-Blooded": {
+   "group": "Haste",
+   "text": "Other creatures have haste (tokens attack the turn they arrive); cheats artifact creatures.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Ni'Var Science Academy": {
+   "group": "Land",
+   "text": "In the draft. Blue land, untapped from turn 3. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Federation Outpost": {
+   "group": "Land",
+   "text": "In the draft. White land, untapped from turn 3.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Captain America, Living Legend": {
+   "group": "Crew",
+   "text": "In the draft. Each creature untaps the first time it taps on your turn — tokens crew or station and still attack/block, or tap for mana twice? (Treasure sacrifice ends it). Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Teferi, Hero of Dominaria": {
+   "group": "Planeswalker",
+   "text": "In the draft. Draw and untap two lands each turn; tuck removal. A planeswalker cast is a trigger.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Gandalf the Grey": {
+   "group": "Spells",
+   "text": "Instant/sorcery triggers; instant-light deck. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  },
+  "Kirol, Attentive First-Year": {
+   "group": "Copy",
+   "text": "In the draft. Tap two creatures (Vraska tokens) to copy a triggered ability — copy Vraska's trigger, a Vehicle attack trigger, or Arcum. Owned.",
+   "graded_at": {
+    "110": "742fa1b5471a"
+   }
+  }
+ },
+ "snapshots": {
+  "110": {
+   "742fa1b5471a": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcum Dagsson",
+    "Aurelia, the Law Above",
+    "Captain America, Living Legend",
+    "Chandra, Chill of Compliance",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Cori-Steel Cutter",
+    "Cyberdrive Awakener",
+    "Deserted Beach",
+    "Draconic Visitor",
+    "Encroaching Mycosynth",
+    "Enlightened Tutor",
+    "Evolving Wilds",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Federation Resupply",
+    "Floodfarm Verge",
+    "Forensic Gadgeteer",
+    "From Father to Son",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Inspirit, Flagship Vessel",
+    "Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship",
+    "Iron Lad, Young Avenger",
+    "Ironheart, Clever Champion",
+    "Island",
+    "Jean-Luc Picard, Luminary",
+    "Jeskai Ascendancy",
+    "Kilo, Apogee Mind",
+    "Kirol, Attentive First-Year",
+    "Kolodin, Triumph Caster",
+    "Kykar, Wind's Fury",
+    "Lam, Storm Crane Elder",
+    "Lumen-Class Frigate",
+    "Malfunctioning Holodeck",
+    "Mechan Assembler",
+    "Mjölnir, Hammer of Thor",
+    "Monastery Mentor",
+    "Mondrak, Glory Dominus",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Mysterious Limousine",
+    "Narset, Enlightened Exile",
+    "Narset, Enlightened Master",
+    "Network Marauder",
+    "Ni'Var Science Academy",
+    "Otawara, Soaring City",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Prodigy's Prototype",
+    "Reflecting Pool",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Simulacrum Synthesizer",
+    "Sokka, Tenacious Tactician",
+    "Spirebluff Canal",
+    "Sram, Senior Edificer",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Stone by Sunlight",
+    "Sunbillow Verge",
+    "Support Skyforge",
+    "Teferi, Hero of Dominaria",
+    "Temple of Enlightenment",
+    "Temple of Epiphany",
+    "Temple of Triumph",
+    "Tezzeret, Betrayer of Flesh",
+    "The Arkenstone // Seek the Heart",
+    "The Belligerent",
+    "The Mechanist, Aerial Artisan",
+    "The Seriema",
+    "Turbocharged Escape",
+    "Unidentified Hovership",
+    "Urza, Prince of Kroog",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vraska, Soul of Stone",
+    "Whirlwind of Thought"
+   ]
+  }
+ },
+ "verdicts": {
+  "Inspirit, Flagship Vessel": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Flamehold Grappler": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Elsha, Threefold Master": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Jeskai Ascendancy": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Mantis Rider": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Kilo, Apogee Mind": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Vadrok, Apex of Thunder": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Xho Cai, Flickering Talon": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Cayth, Famed Mechanist": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Gandalf, Party Guest": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Jean-Luc Picard, Luminary": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Jeskai Brushmaster": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Hinata, Dawn-Crowned": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Kykar, Wind's Fury": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Narset of the Ancient Way": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Narset, Enlightened Exile": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Shiko and Narset, Unified": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Whirlwind of Thought": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Sokka, Tenacious Tactician": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Satya, Aetherflux Genius": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "New Way Forward": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Sage of the Inward Eye": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Shiko, Paragon of the Way": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Flying Crane Technique": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Narset, Enlightened Master": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Inspired Ultimatum": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Federation Resupply": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "The Seriema": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Squadron Carrier": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Network Marauder": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Stoic Star-Captain": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Lumen-Class Frigate": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Candela, Aegis of Adagia": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Hangarback Assembler": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Dragonfly Pilot": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Voyager Glidecar": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "From Father to Son": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Interface Ace": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Sram, Senior Edificer": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Born to Drive": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Lita, Mechanical Engineer": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "One Last Job": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Peacewalker Colossus": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Perilous Snare": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Unidentified Hovership": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Alacrian Armory": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Ao, the Dawn Sky": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Mysterious Limousine": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Salvation Engine": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Turbocharged Escape": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Experimental Pilot": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Mindlink Mech": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Mu Yanling, Wind Rider": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Tezzeret, Betrayer of Flesh": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Road Rage": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Chandra, Spark Hunter": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Reckless Velocitaur": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Hoard Hauler": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Sky Cycle": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Spire Mechcycle": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Push the Limit": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Rocky Roads": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Support Skyforge": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Prodigy's Prototype": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Richlau, Headmaster": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Guidelight Pathmaker": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Kylox's Voltstrider": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Kolodin, Triumph Caster": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Protean War Engine": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Depala, Pilot Exemplar": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Tiana, Angelic Mechanic": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Uthros, Titanic Godcore": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Station Monitor": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Lam, Storm Crane Elder": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Monastery Mentor": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Rasaad, Monk of Selûne": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Sage of the Skies": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Air Nomad Student": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "The Restoration of Eiganjo // Architect of Restoration": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Dueling Coach": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Monk Gyatso": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Grand Master of Flowers": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Rally the Monastery": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Ojutai Exemplars": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Rhox Faithmender": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Wingblade Disciple": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Cori-Steel Cutter": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Firebending Student": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Sunset Strikemaster": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Kari Zev, Crew of Two": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Jaya, Fiery Negotiator": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Monk Class": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Ishai, Ojutai Dragonspeaker": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Taigam, Ojutai Master": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Oji, the Exquisite Blade": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Baral and Kari Zev": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Cori Mountain Stalwart": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Gold-Forged Thopteryx": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Mendicant Core, Guidelight": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Abuelo, Ancestral Echo": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Malcator, Purity Overseer": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "The Mighty Thor, Jane Foster": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Tidus, Blitzball Star": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Cid, Timeless Artificer": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Cephalopod Sentry": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Urza, Prince of Kroog": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Don & Leo, Problem Solvers": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Worf, Honor-Bound Warrior": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Arcbound Shikari": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Anim Pakal, Thousandth Moon": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Excava, the Risen Past": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Alibou, Ancient Witness": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Sami, Wildcat Captain": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Tony Stark // The Invincible Iron Man": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Enthusiastic Mechanaut": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Saheeli, the Sun's Brilliance": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Sokka, Bold Boomeranger": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Don & Raph, Hard Science": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Breeches, the Blastmaker": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Iron Lad, Young Avenger": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Mm'menon, Uthros Exile": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Iron Man, Master of Machines": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Iron Man, Titan of Innovation": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Vision Quest": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Neera, Wild Mage": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Kylox, Visionary Inventor": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Bre of Clan Stoutarm": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Quintorius, Fate Splitter": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Live Long and Prosper": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Prismari, the Inspiration": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Mog, Moogle Warrior": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Windcrag Siege": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Aurelia, the Law Above": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Zidane, Tantalus Thief": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Firesong and Sunspeaker": {
+   "V": {
+    "m": "✗",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Sanar, Unfinished Genius // Wild Idea": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Bilbo, Retired Burglar": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Galazeth Prismari": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Ashling's Command": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "The Belligerent": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "There and Back Again": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Smothering Tithe": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Echocasting Symposium": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Magda, the Hoardmaster": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Magda, Brazen Outlaw": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Prompto Argentum": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Savvy Profiteer": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Quark, Humble Proprietor": {
+   "V": {
+    "m": "✗",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Professional Face-Breaker": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Ancient Copper Dragon": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Grilka, Widowed Warrior": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Hit the Mother Lode": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Orcrist, Goblin-cleaver": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Luxurious Locomotive": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Dragon-Cursed Halls": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Lion Sash": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Miles O'Brien, Transporter Ops": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Forensic Gadgeteer": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Heiko Yamazaki, the General": {
+   "V": {
+    "m": "△",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Chronicle of Victory": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Restoration Seminar": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Enlightened Tutor": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Colossal Plow": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Dedicated Dollmaker": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Kami of Transmutation": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Gran-Gran": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Stone by Sunlight": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Ashe, Princess of Dalmasca": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "By Elspeth's Command": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Haliya, Guided by Light": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Godsend": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Halo Fountain": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Malfunctioning Holodeck": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Oltec Matterweaver": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Mondrak, Glory Dominus": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Primary Unimatrix Adjunct": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Teleportation Circle": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "The Wind Crystal": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Gandalf the White": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Machinist's Arsenal": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Platoon Dispenser": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "The Arkenstone // Seek the Heart": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Austere Command": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Farewell": {
+   "V": {
+    "m": "✗",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "The Eternal Wanderer": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Vault Guardsman": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Brilliant Restoration": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Dollmaker's Shop // Porcelain Gallery": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Parhelion II": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Lady Octopus, Inspired Inventor": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Improvisation Capstone": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Data, New Life": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Collector's Case": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Does Machines": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Shuri, Wakandan Inventor": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "The Key to the Vault": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Wizard's Staff": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Chandra, Chill of Compliance": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Donatello, Way with Machines": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Donatello, Gadget Master": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Lieutenant Commander Data": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Moonlit Meditation": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Simulacrum Synthesizer": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "The Mechanist, Aerial Artisan": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Unctus, Grand Metatect": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Arcum Dagsson": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Donatello, Mutant Mechanic": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Encroaching Mycosynth": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Tekuthal, Inquiry Dominus": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Traxos, Academy Guardian": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Vesuvan Duplimancy": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Data, Exploring Humanity": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Dominion Saboteur": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Fateful Discovery": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Iron Man, Bleeding Edge": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Krang, the All-Powerful": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Mechan Assembler": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Ironheart, Clever Champion": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Machinist's Dismissal": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Mm'menon, the Right Hand": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Origin of Iron Man": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Thoughtcast": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Cyberdrive Awakener": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Kappa Cannoneer": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Vision, Spectral Synthezoid": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Krang, Master Mind": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Hulking Metamorph": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Hide on the Ceiling": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Otawara, Soaring City": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Improvised Arsenal": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Legion Extruder": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Slobad, Iron Goblin": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Tablet of Discovery": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Mjölnir, Hammer of Thor": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Storm-Kiln Artist": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "The Vision and Scarlet Witch": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Broadcast Takeover": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Draconic Visitor": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Hew the Entwood": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Goldspan Dragon": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Purphoros, Bronze-Blooded": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Ni'Var Science Academy": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Federation Outpost": {
+   "V": {
+    "m": "★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Captain America, Living Legend": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Teferi, Hero of Dominaria": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Gandalf the Grey": {
+   "V": {
+    "m": "◇",
+    "graded_at": "742fa1b5471a"
+   }
+  },
+  "Kirol, Attentive First-Year": {
+   "V": {
+    "m": "★★",
+    "graded_at": "742fa1b5471a"
+   }
+  }
+ }
+}

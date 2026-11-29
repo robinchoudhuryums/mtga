@@ -1,6 +1,6 @@
 # Vraska pile — analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS.** New Historic Brawl deck (will be deck 110) around Vraska, Soul of Stone
+**Status: DRAFTED 2026-11-29 as deck 110 (Stone Fleet); board builds/vraska; awaiting owner picks.** New Historic Brawl deck (will be deck 110) around Vraska, Soul of Stone
 (URW). Delete once the deck is drafted and the findings are folded into its `#: notes:` block.
 
 **Source list:** `.cycle/vraska-pile.txt` (249 distinct cards, all resolved; the owner's
@@ -35,12 +35,18 @@ creature token with '{T}, Sacrifice this token: Add one mana of any color.'"
 
 ## 2. Standing error list
 
-(none yet)
+- **Treasure-lock cards break Vraska**: Quark ('you can't sacrifice Treasure tokens') turns the Sculpture tokens into vanilla 1/1s. Graded out.
+- **Draconic Visitor trades the tokens' mana for 5/5 fliers** — a real choice, not a free upgrade.
 
 ## 3. Cross-batch observations
 
-(none yet)
+- **The pile is three engines on one trigger**: Vehicles/Spacecraft (cast = token, tokens crew/station), Monk spellslinger (Mentor, Lam, Narset, Ascendancy) and artifact-count payoffs (Urza, Alibou, Unimatrix Adjunct, Fateful Discovery). All three key off noncreature spells, so they combine rather than compete.
+- **Instant/sorcery payoffs are a poor fit** (Gandalf the Grey, Prismari, Storm-Kiln, Kylox, Galazeth): the deck's noncreature spells are mostly permanents.
+- **Interaction is thin in the pile**: about a dozen real answers (Hovership, Limousine, Holodeck, Snare, Vault Guardsman, Mjölnir, Road Rage, Stone by Sunlight, Chandra Chill, Teferi, Turbocharged Escape, Otawara); all are in the draft.
 
 ## 4. Running verdicts
 
 ## 5. Consolidated plan (live)
+
+Draft written as `decks/110-stone-fleet/deck.txt`: 62 spells + Vraska + 37 lands, floor A (interaction 12 +6 unclassified, card advantage 17), avg MV 3.62, sources W 20 / U 18 / R 16 after one Island -> Plains. 29 craft targets.
+Bench (★★ or better, not in the draft): Cayth, Xho Cai, Shiko and Narset, Narset of the Ancient Way, Elsha, Lita, Alacrian Armory, Jaya, Monk Class, Ojutai Exemplars, Mendicant Core, Malcator, Cid, Cephalopod Sentry, Anim Pakal, Sami, Iron Man Master of Machines, Iron Man Titan of Innovation, Windcrag Siege, Halo Fountain, Dollmaker's Shop, Unctus, Iron Man Bleeding Edge, Mm'menon the Right Hand.

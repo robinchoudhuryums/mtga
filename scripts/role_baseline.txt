@@ -33,6 +33,7 @@ Appa, Loyal Sky Bison
 Archangel of Tithes
 Archfiend of Ifnir
 Archon of the Wild Rose
+Arcum Dagsson
 Armament Dragon
 Army of the Damned
 Arnim Zola, Bio-Fanatic
@@ -158,9 +159,11 @@ Eerie Gravestone
 Effortless Master
 Emeritus of Woe
 Emil, Vastlands Roamer
+Encroaching Mycosynth
 Encumbered Reejerey
 End of the Hunt
 Enigma Drake
+Enlightened Tutor
 Entropic Battlecruiser
 Entrust the Spark
 Ephemerate
@@ -173,6 +176,7 @@ Fated Firepower
 Fauna Shaman
 Fear of Isolation
 Fearsome Goblin Pair
+Federation Resupply
 Felonious Rage
 Felothar, Dawn of the Abzan
 Festerleech
@@ -192,6 +196,7 @@ Frantic Confrontation
 Frantic Strength
 Fraying Sanity
 Frodo, Determined Hero
+From Father to Son
 Frontier Seeker
 Fynn, the Fangbearer
 Galuf's Final Act
@@ -260,6 +265,7 @@ Ingenious Leonin
 Insatiable Skittermaw
 Insurrection
 Interface Ace
+Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship
 Involuntary Employment
 Ioreth of the Healing House
 Iroh, Dragon of the West

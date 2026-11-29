@@ -1,0 +1,124 @@
+#: name: Stone Fleet
+#: format: Historic Brawl
+#: colors: WUR
+#: commander: Vraska, Soul of Stone
+#: plan: midrange
+#: archetype: 100-card Brawl around Vraska, Soul of Stone: "Artifact creatures you control have vigilance. Whenever
+#: archetype: you cast a noncreature spell, create a 1/1 colorless Sculpture Treasure artifact creature token." Every
+#: archetype: Vehicle, Spacecraft, artifact, Equipment, enchantment and planeswalker is a noncreature spell, so it also
+#: archetype: makes a body that crews Vehicles (Stoic Star-Captain makes each crew as 3), stations Spacecraft, counts
+#: archetype: for artifact payoffs and taps for any colour. Monk engines fire on the same spells (Monastery Mentor,
+#: archetype: Lam, Narset Enlightened Exile, Jeskai Ascendancy, Kykar); Mondrak doubles the tokens and Draconic Visitor
+#: archetype: turns them into 5/5 flying Dragons. Urza, Primary Unimatrix Adjunct, Cyberdrive Awakener and Salvation
+#: archetype: Engine make the artifact army lethal; Alibou gives it haste. Fateful Discovery and Whirlwind of Thought
+#: archetype: draw off the same triggers; Arcum Dagsson trades a token for any noncreature artifact each turn.
+#: protect: Fateful Discovery; Arcum Dagsson; Stoic Star-Captain
+#: notes: 2026-11-29 drafted from the owner's 249-card pile (.cycle/vraska-pile-analysis.md). PROVISIONAL first draft.
+
+# Commander
+1 Vraska, Soul of Stone (FRA) 277
+
+# Interaction
+1 Road Rage (DFT) 145
+1 Perilous Snare (DFT) 23
+1 Unidentified Hovership (DSK) 37
+1 Mysterious Limousine (SNC) 22
+1 Malfunctioning Holodeck (TRK) 22
+1 Vault Guardsman (MSC) 612
+1 Mjölnir, Hammer of Thor (MSH) 146
+1 Stone by Sunlight (HOB) 27
+1 Chandra, Chill of Compliance (FRA) 212
+1 Teferi, Hero of Dominaria (DOM) 207
+1 Turbocharged Escape (YDFT) 3
+
+# Card advantage
+1 Whirlwind of Thought (IKO) 215
+1 Fateful Discovery (HOB) 40
+1 Jean-Luc Picard, Luminary (TRC) 3
+1 Sram, Senior Edificer (FCA) 3
+1 The Mechanist, Aerial Artisan (TLA) 64
+1 Forensic Gadgeteer (MKM) 57
+1 The Arkenstone // Seek the Heart (HOB) 170
+1 Tezzeret, Betrayer of Flesh (NEO) 84
+1 Narset, Enlightened Master (KTK) 190
+1 Aurelia, the Law Above (MKM) 188
+
+# Noncreature-spell engines — each fires on the same spells as Vraska
+1 Monastery Mentor (MOM) 28
+1 Lam, Storm Crane Elder (YTDM) 1
+1 Kykar, Wind's Fury (M20) 212
+1 Narset, Enlightened Exile (MAT) 38
+1 Jeskai Ascendancy (KTK) 180
+1 Mondrak, Glory Dominus (ONE) 23
+1 Draconic Visitor (FRA) 80
+1 Kirol, Attentive First-Year (ECL) 231
+1 Sokka, Tenacious Tactician (TLA) 242
+1 Cori-Steel Cutter (TDM) 103
+
+# Artifact creature payoffs
+1 Urza, Prince of Kroog (BRO) 226
+1 Alibou, Ancient Witness (MAR) 39
+1 Primary Unimatrix Adjunct (TRK) 30
+1 Cyberdrive Awakener (MAR) 53
+1 Captain America, Living Legend (MSH) 210
+1 Gandalf the White (LTR) 19
+1 Mechan Assembler (EOE) 63
+1 Simulacrum Synthesizer (BIG) 6
+1 Network Marauder (YEOE) 8
+1 Kilo, Apogee Mind (EOC) 3
+1 Encroaching Mycosynth (ONE) 47
+
+# Vehicles and Spacecraft — noncreature spells Vraska's tokens crew and station
+1 Salvation Engine (DFT) 27
+1 Inspirit, Flagship Vessel (EOC) 2
+1 Lumen-Class Frigate (EOE) 25
+1 Stoic Star-Captain (YEOE) 3
+1 Kolodin, Triumph Caster (DFT) 210
+1 Support Skyforge (YDFT) 26
+1 Prodigy's Prototype (NEO) 231
+1 The Belligerent (LCI) 225
+1 Mu Yanling, Wind Rider (DFT) 52
+1 The Seriema (EOE) 35
+1 Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship (MOM) 234
+1 Hangarback Assembler (YDFT) 1
+1 Chandra, Spark Hunter (DFT) 116
+
+# Tutors and cost reduction
+1 Arcum Dagsson (SDS) 7
+1 Federation Resupply (TRK) 18
+1 From Father to Son (FIN) 20
+1 Enlightened Tutor (MIR) 14
+1 Iron Lad, Young Avenger (MSC) 569
+1 Ironheart, Clever Champion (MSH) 60
+1 Goldspan Dragon (KHM) 139
+
+# Lands (37)
+1 Command Tower (FRC) 22
+1 Hallowed Fountain (ECL) 265
+1 Steam Vents (ECL) 267
+1 Sacred Foundry (EOE) 256
+1 Riverpyre Verge (DFT) 260
+1 Sunbillow Verge (DFT) 264
+1 Floodfarm Verge (DSK) 259
+1 Spirebluff Canal (OTJ) 270
+1 Clifftop Retreat (DOM) 239
+1 Deserted Beach (FRA) 176
+1 Reflecting Pool (FRC) 23
+1 Starting Town (FIN) 289
+1 Evolving Wilds (ECL) 264
+1 Temple of Enlightenment (FDN) 698
+1 Temple of Epiphany (FDN) 699
+1 Temple of Triumph (FDN) 705
+1 Secluded Courtyard (FDN) 267
+1 Plaza of Heroes (DMU) 252
+1 Seat of the Synod (J25) 773
+1 Ancient Den (AA2) 23
+1 Uthros, Titanic Godcore (EOE) 260
+1 Otawara, Soaring City (NEO) 271
+1 Ni'Var Science Academy (TRK) 287
+1 Federation Outpost (TRK) 282
+1 Gleaming Bastion (MSH) 267
+1 Rocky Roads (DFT) 261
+5 Plains (TRK) 317
+3 Island (TRK) 319
+3 Mountain (TRK) 323
