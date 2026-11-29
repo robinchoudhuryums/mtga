@@ -23,7 +23,16 @@ The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran 
 2026-10-01 (BS11-65). The NEWEST stamp is always the first one; each supersedes the
 stamps below it where they disagree.
 
-> **STATE STAMP, 2026-11-02, late (NEWEST — supersedes the stamps below where they disagree).**
+> **STATE STAMP, 2026-11-29 (NEWEST — supersedes the stamps below where they disagree).**
+> **A six-batch tooling plan is PROPOSED in `.cycle/tooling-plan-2026-11.md`** (Builder publishing
+> safety, board authoring incl. a "Tell Claude" button, spell-count state gates and a card-count
+> warning, a reanimation curve disclosure, two `suggest-homes` lanes, pile-first boards). Nothing
+> is built; three owner decisions are listed at its end. Decks 108 and 109 are settled; deck 110
+> (Stone Fleet, Vraska) awaits owner picks on its board (`builds/vraska`, working doc
+> `.cycle/vraska-pile-analysis.md`). New this session: a suggested swap's two halves settle
+> together on the board, and swap-package names open the card image.
+
+> **STATE STAMP, 2026-11-02, late (formerly NEWEST — supersedes the stamps below where they disagree).**
 > **The Builder picks workflow is done** — blocks `builder-batch0-verdicts`, `-batchA-cuts`,
 > `-batchB`, `-batchC-broad-implement.md`; the plan doc is retired. New since the stamp below:
 > per-deck verdict stars (`builder.py verdict`), the cut list with previews, the Compare inspect
