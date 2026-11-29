@@ -49,6 +49,9 @@ button,select,input,textarea{font:inherit;color:inherit}
 .mast .homelink{margin-left:auto;color:var(--accent);font-size:.88rem;align-self:center}
 .mast .homelink:not([hidden]) ~ .undobtn{margin-left:0}
 .mast .undobtn{margin-left:auto}
+.mast .tellbtn:not([hidden]) ~ .undobtn{margin-left:0}
+.tellbtn{color:var(--accent);border-color:var(--accent)}
+.tellbtn:disabled{opacity:.55;cursor:not-allowed}
 .themebtn{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer;color:var(--muted);font-size:.84rem;white-space:nowrap}
 .themebtn:hover{color:var(--ink);border-color:var(--brass)}
 .pip{display:inline-grid;place-items:center;min-width:1.3em;height:1.3em;padding:0 .2em;border-radius:999px;font:700 .72rem/1 var(--ui);color:var(--pip-ink);background:var(--pC);border:1px solid rgba(0,0,0,.22)}
@@ -356,6 +359,7 @@ dialog#cmp::backdrop{background:rgba(0,0,0,.6)}
     <h1 id="title"></h1>
     <p id="subtitle"></p>
     <a class="homelink" id="homelink" hidden>← Dashboard</a>
+    <button type="button" class="undobtn tellbtn" id="tellbtn" hidden>✉ Tell Claude</button>
     <button type="button" class="undobtn" id="undobtn" disabled>↶ Undo</button>
     <button type="button" class="themebtn" id="themebtn"></button>
   </header>
@@ -1112,6 +1116,60 @@ function doBulk(){ if(!canWrite){ banner("You can view this board but not save p
   gesture(`${PICKLAB[v]}: ${ids.length} cards`, ()=>ids.forEach(id=>{ snapshot(id,""); const p=picks[id]||(picks[id]={picks:[],note:""}); p.picks=[...new Set([...(p.picks||[]),v])]; persist(id); }));
   render(); renderDecks(); toast(`${PICKLAB[v]}: ${ids.length} card(s). Press u to undo all of them.`); }
 
+/* ---------- Tell Claude ---------- */
+/* Marks on the board are database writes, and a database write does not wake Claude's session;
+   only a comment sent to Claude does. This button posts ONE comment summarising what changed
+   since the last send, naming the cards (owner's call, 2026-11-29), through the `comments`
+   capability's sendToClaude. Consent is asked once, at the first send. The baseline of the
+   last send is kept in this browser: it only decides what counts as "new", and a lost baseline
+   just lists every open mark. */
+const LST = `builder-${SLUG}-told`;
+const TELL_MAX = 3900;                               // under the 4 KiB comment limit, as UTF-8
+let comments=null, tellState="off";
+function tellSnapshot(ps){ const out={}; Object.keys(ps).forEach(id=>{ const p=ps[id]||{}, pk=(p.picks||[]).filter(v=>PICKLAB[v]);
+  if(pk.length||p.note) out[id]={picks:pk.slice().sort(),note:p.note||"",pair:Object.assign({},p.pair||{})}; }); return out; }
+function tellText(ps, base, title, since){
+  const now=tellSnapshot(ps), groups={}, back=[], notes=[], add=(lab,s)=>(groups[lab]=groups[lab]||[]).push(s);
+  Object.keys(now).sort((a,b)=>(nameOf(a)||a).localeCompare(nameOf(b)||b)).forEach(id=>{ const c=now[id], b=base[id]||{picks:[],note:""}, nm=nameOf(id)||id;
+    c.picks.filter(v=>!b.picks.includes(v)).forEach(v=>{ const k=deckOfPick(v), cut=kindOf(v)==="add"&&k?c.pair[k]:"";
+      add(FULLLAB[v]||v, cut?`${nm} (for ${cut})`:nm); });
+    if(c.note&&c.note!==b.note) notes.push(`${nm}: "${c.note.length>200?c.note.slice(0,199)+"…":c.note}"`); });
+  Object.keys(base).forEach(id=>{ const b=base[id], c=now[id]||{picks:[]}; b.picks.filter(v=>!c.picks.includes(v)).forEach(v=>back.push(`${FULLLAB[v]||v}: ${nameOf(id)||id}`)); });
+  const marks=Object.values(groups).reduce((a,x)=>a+x.length,0);
+  if(!marks&&!notes.length&&!back.length) return {text:"",n:0};
+  const lines=[`Board "${title}": ${marks} new mark(s), ${notes.length} note(s)${back.length?`, ${back.length} taken back`:""} since ${since||"the last read"}.`];
+  Object.keys(groups).sort().forEach(lab=>lines.push(`${lab}: ${groups[lab].join("; ")}`));
+  if(notes.length) lines.push("Notes — "+notes.join(" · "));
+  if(back.length) lines.push("Taken back — "+back.join("; "));
+  lines.push("Please read the board's picks and reply.");
+  const enc=new TextEncoder(); let text=lines.join("\n"), dropped=0;
+  while(enc.encode(text).length>TELL_MAX&&lines.length>2){ lines.splice(lines.length-2,1); dropped++; text=lines.concat(dropped?[`…and ${dropped} more line(s) — see the board.`]:[]).join("\n"); }
+  if(enc.encode(text).length>TELL_MAX) text=text.slice(0,TELL_MAX-20)+"… (see the board)";
+  return {text, n:marks+notes.length+back.length}; }
+const TELLWHY = {writers_only:"Only editors of this board can send to Claude.", no_session:"No Claude session can receive this right now.", off:"Sending to Claude is not offered here."};
+async function paintTell(){ const b=document.getElementById("tellbtn"); if(!comments){ b.hidden=true; return; }
+  try{ tellState=await comments.canSendToClaude(); }catch(e){ tellState="off"; }
+  if(tellState==="off"){ b.hidden=true; return; }
+  b.hidden=false; b.disabled=tellState!=="available";
+  b.title=tellState==="available"?"Send Claude a comment listing your new marks and notes":(TELLWHY[tellState]||TELLWHY.off); }
+async function tellClaude(){ const b=document.getElementById("tellbtn");
+  await paintTell(); if(!comments||tellState!=="available"){ toast(TELLWHY[tellState]||TELLWHY.off); return; }
+  const told=readJSON(LST), base=(told&&told.picks)||{}, since=told&&told.at?new Date(told.at).toLocaleString():"";
+  const {text,n}=tellText(picks, base, META.title||"Builder", since);
+  if(!n){ toast("Nothing new since your last send to Claude."); return; }
+  b.disabled=true;
+  try{ const anchor=await comments.anchorFor(document.getElementById("title"));
+    await comments.sendToClaude({anchor, text});
+    try{ localStorage.setItem(LST, JSON.stringify({at:new Date().toISOString(), picks:tellSnapshot(picks)})); }catch(e){}
+    toast(`Sent to Claude: ${n} change(s). The reply arrives in the comment thread.`); }
+  catch(e){ const c=e&&e.code;
+    if(c==="consent_required") toast("Not sent: allow this board to comment as you, then press Tell Claude again.");
+    else if(c==="claude_unavailable") toast("Not sent — Claude could not be reached, and nothing was posted. Try again later.");
+    else if(c==="rate_limited") toast("Not sent — too many sends just now. Wait a minute and try again.");
+    else if(c==="forbidden"||c==="not_granted"||c==="capability_disabled"||c==="capability_removed"){ comments=null; toast("Sending to Claude is not available on this board."); }
+    else toast("Not sent — something went wrong. Try again from the button."); }
+  finally{ paintTell(); } }
+
 /* ---------- persistence ---------- */
 function banner(msg){ const b=document.getElementById("banner"); if(msg){ b.textContent=msg; b.hidden=false; } else b.hidden=true; }
 const LS=`builder-${SLUG}-picks`;
@@ -1208,6 +1266,7 @@ document.addEventListener("click",e=>{
   if(e.target.closest("#themebtn")){ toggleTheme(); return; }
   if(e.target.closest("#panebtn")){ togglePane(); return; }
   if(e.target.closest("#undobtn")){ undo(); return; }
+  if(e.target.closest("#tellbtn")){ tellClaude(); return; }
   const t=e.target.closest(".tab"); if(t){ setView(t.dataset.k,true); return; }
   const pr=e.target.closest("[data-pair]"); if(pr){ pairWith(pr.dataset.pair); return; }
   const co=e.target.closest("[data-cutopen]"); if(co){ const key=co.dataset.cutopen, inSheet=!!co.closest("#sheet"); CUTOPEN=CUTOPEN===key?null:key; CUTQ=""; renderDetail();
@@ -1335,6 +1394,8 @@ paintThemeBtn(); paintUndo(); applyPane(); renderTabs(); picks=loadLocal(); requ
   try{ api=window.claude&&window.claude.use?await window.claude.use("db"):null; }catch(e){ api=null; }
   if(!api){ banner(META.target==="pages" ? "Picks are saved in this browser only, apart from the claude.ai board's. To send them to Claude, open Your picks and use Copy as text; after Claude applies them, press Clear applied marks." : "Picks are saved in this browser only, so Claude cannot read them here. Open the board on claude.ai to share them."); return; }
   db=api;
+  try{ comments=await window.claude.use("comments"); }catch(e){ comments=null; }
+  paintTell();
   try{ const u=await window.claude.use("user"); if(u&&u.can){ const w=await u.can("data.write"); if(w===false){ canWrite=false; banner("You can view this board but not save picks on it."); } } }catch(e){}
   const timer=setTimeout(()=>banner("Saved picks have not loaded yet. Marks you make now still save."),10000);
   db.collection("picks").onSnapshot(snap=>{ if(!snap.metadata.fromCache){ clearTimeout(timer); if(canWrite) banner(""); }

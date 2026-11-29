@@ -474,6 +474,61 @@ class TestSuggestedSwap:
         assert "pair" not in out["lone_accept"]["after"]["lone-add"]
 
 
+_HARNESS_TELL = """
+const fs = require('fs');
+const input = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
+const CARDS = input.cards, BYID = Object.fromEntries(CARDS.map(c => [c.id, c]));
+const DK = ["V"];
+const FULLLAB = {addV: "Add to Stone Fleet", cutV: "Cut from Stone Fleet", benchV: "Bench in Stone Fleet",
+                 outV: "Keep out of Stone Fleet", protV: "Protect in Stone Fleet", unprotV: "Unprotect in Stone Fleet"};
+const PICKLAB = FULLLAB;
+const nameOf = id => (BYID[id]&&BYID[id].n) || "";
+eval(fs.readFileSync(process.argv[2], 'utf8'));
+const first = tellText(input.picks, {}, "Vraska", "");
+const again = tellText(input.picks, tellSnapshot(input.picks), "Vraska", "then");
+const later = tellText(input.later, tellSnapshot(input.picks), "Vraska", "then");
+const big = {}; for (let i = 0; i < 400; i++) big["c" + i] = {picks: ["benchV"], note: "x".repeat(150)};
+const huge = tellText(big, {}, "Vraska", "");
+console.log(JSON.stringify({first, again, later, hugeBytes: new TextEncoder().encode(huge.text).length,
+                            hugeTail: huge.text.split("\\n").slice(-1)[0]}));
+"""
+
+
+@pytest.mark.skipif(not _NODE, reason="node not installed (CI sets PYTEST_NO_SKIPS, so CI cannot skip)")
+class TestTellClaude:
+    def test_summary_names_the_cards_and_only_what_is_new(self, tmp_path):
+        """B2 (2026-11-29): the Tell Claude comment names the cards involved, grouped by pick,
+        an add with its chosen cut, notes, and marks taken back; a second send with nothing
+        new is empty; and the text stays under the 4 KiB comment limit."""
+        cards = [{"id": "mentor", "n": "Monastery Mentor"}, {"id": "seer", "n": "Prophetic Seer"},
+                 {"id": "exemplars", "n": "Ojutai Exemplars"}]
+        picks = {"mentor": {"picks": ["addV"], "note": "", "pair": {"V": "Prophetic Seer"}},
+                 "seer": {"picks": ["cutV"], "note": "Too slow here."},
+                 "exemplars": {"picks": ["benchV"], "note": ""}}
+        later = {"mentor": {"picks": ["addV"], "note": "", "pair": {"V": "Prophetic Seer"}},
+                 "seer": {"picks": [], "note": "Too slow here."},
+                 "exemplars": {"picks": ["benchV", "protV"], "note": "keep"}}
+        fx = tmp_path / "in.json"
+        fx.write_text(json.dumps({"cards": cards, "picks": picks, "later": later}))
+        js = tmp_path / "fns.js"
+        js.write_text(_extract_consts(["KINDS", "deckOfPick", "kindOf", "TELL_MAX"]) + "\n"
+                      + _extract(["tellSnapshot", "tellText"]))
+        h = tmp_path / "h.js"
+        h.write_text(_HARNESS_TELL)
+        out = json.loads(subprocess.run([_NODE, str(h), str(js), str(fx)], capture_output=True,
+                                        text=True, check=True).stdout)
+        t = out["first"]["text"]
+        assert out["first"]["n"] == 4
+        assert "Add to Stone Fleet: Monastery Mentor (for Prophetic Seer)" in t
+        assert "Cut from Stone Fleet: Prophetic Seer" in t and "Bench in Stone Fleet: Ojutai Exemplars" in t
+        assert 'Prophetic Seer: "Too slow here."' in t
+        assert out["again"] == {"text": "", "n": 0}
+        lt = out["later"]["text"]
+        assert "Protect in Stone Fleet: Ojutai Exemplars" in lt and "Taken back — Cut from Stone Fleet: Prophetic Seer" in lt
+        assert "Monastery Mentor" not in lt                       # unchanged since the last send
+        assert out["hugeBytes"] <= 3900 and "more line(s)" in out["hugeTail"]
+
+
 _HARNESS_QUICK = """
 const fs = require('fs');
 const input = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));

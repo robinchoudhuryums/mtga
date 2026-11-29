@@ -9312,3 +9312,43 @@ each pair's cut side) has a toggle. A mark lives in the board's `owned` collecti
 card's image slug, `{own: 1|0, name}`), changes only what the PAGE counts as a craft, and leaves
 Copy picks as a `reconcile_crafts --set-exact` block (one copy, the printing from `_printings`).
 It never edits the library: run the block through /ingest, dry run first.
+
+**Publishing and authoring tools (2026-11-29, tooling plan batches A and B).** Four publish
+problems from the deck 108–110 boards, each closed in `builder.py`:
+- **A partial upload was recorded by hand.** `publish-plan --mark` recorded every file, so
+  sending four files to the Vraska board meant editing `.published.json` directly — once with
+  a sha256 where `_file_sig` writes sha1. `--mark <path> …` now records exactly the files sent
+  (a removed path records its removal); a path the render does not hold is refused and nothing
+  is written.
+- **The page and its sprite sheets went out of step.** The wrong thumbnails on the Zuko board
+  came from republishing `index.html` without the rebuilt `img/thumbs.jpg`: the page carries a
+  cell map for exactly the sheets it was rendered with. `tied_group` names the changed page and
+  sheets (`img/thumbs.jpg`, `img/arts-N.jpg`); `--mark` refuses to record one side without the
+  other, and the plan prints them as "send and mark together".
+- **The sprite re-laid itself.** `_sprite` placed cells in the order image URLs arrived, so a
+  re-render with the same cards produced different bytes (137 on the Vraska board) and forced a
+  re-upload. Cells are SORTED by slug now; the sheet changes only when the card set does.
+- **Large uploads were hand-batched.** `publish-plan --batches N` prints each publish as a JSON
+  array (at most N files, never above 255), the page and its sheets first and together.
+
+Two authoring gaps:
+- **`builder.py suggest`** writes a suggested swap as BOTH halves, each naming the other in
+  `pair`, as one ArtifactData batch: an `update` of `sug` alone (merged over the card's other
+  suggestions, with `if_version` from a wrapped dump record) where a record exists, a `set`
+  where none does. It refuses an add that is not on the build or already in the deck, and a cut
+  the deck does not run. The page's paired accept (accept or dismiss either half and both
+  settle) reads `pair` first and the older "Proposed for X." / "(pair: Y)" wording only as a
+  fallback, so this is what keeps it reliable.
+- **Board marks do not wake the session.** They are database writes; only a republish or a
+  comment sent to Claude does. The page's **✉ Tell Claude** button posts one comment through
+  the `comments` capability's `sendToClaude`, naming the cards: each new mark grouped by pick
+  (an add with its chosen cut), new notes, and marks taken back since the last send. The
+  baseline of the last send lives in the viewer's browser: it only decides what is "new", and
+  losing it just lists every open mark. Consent is asked once, at the first send; the button is
+  hidden unless `canSendToClaude()` is offered and disabled with the reason when it is not
+  `available`. The board must declare `comments: {}` beside `db` and `user`. The send itself
+  is untestable headless — `tellText` is pinned under Node, the button needs a person
+  (regression scenario 25).
+
+`builder.py reason --add [--pile K]` adds a card the build does not hold before recording its
+reason, instead of failing (the Vraska build needed a separate `add` pass for 249 cards).

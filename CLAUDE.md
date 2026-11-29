@@ -2025,7 +2025,8 @@ format.
     `reply`) and confirm it shows under the note, Accept one dashed suggestion and Dismiss
     another (a suggested SWAP must mark, or clear, both of its cards at once, and one `u` undo
     both), in Compare click a name in the swap package (its card image opens; ‹ › step through
-    the package), check the deck panel's "N / 100 · K cuts to go" line, and mark a card WHILE
+    the package), press ✉ Tell Claude once (one comment naming the new marks; a second press
+    with nothing new says so), check the deck panel's "N / 100 · K cuts to go" line, and mark a card WHILE
     Claude writes a reply to it (the reply must survive); on an added card open "Choose a cut", hover and arrow
     through it (the preview follows) and pick one; in Compare click a deck card (the pile
     card must stay selected); bulk-mark the shown cards, then press `u` once; queue a pile

@@ -828,6 +828,98 @@ def read_db_dump(path):
     return docs
 
 
+def db_versions(path):
+    """{doc id: version} for the wrapped records ({id, version, data}) in a database dump, so
+    a write can carry `if_version`. A bare record (no version) is simply absent."""
+    out = {}
+    folder = os.path.join(path, "picks") if os.path.isdir(os.path.join(path, "picks")) else path
+    if not os.path.isdir(folder):
+        return out
+    for fn in sorted(os.listdir(folder)):
+        if not fn.endswith(".json"):
+            continue
+        with open(os.path.join(folder, fn), encoding="utf-8") as fh:
+            doc = json.load(fh)
+        if isinstance(doc, dict) and "version" in doc and isinstance(doc.get("data"), dict):
+            did = doc.get("id") or image_slug(doc["data"].get("card") or fn[:-5])
+            out[did] = doc["version"]
+    return out
+
+
+# A suggestion is not a pick: the page draws it dashed and counts nothing until the owner
+# accepts it. A suggested SWAP is two halves — an add on the incoming card and a cut on the card
+# it replaces — and the page settles both when either is accepted or dismissed, finding the
+# partner from each half's `pair` (2026-11-29). Writing the halves by hand left `pair` to the
+# writer's memory; `suggest_ops` always writes it on both.
+def suggest_ops(build, docs, rows, key=None, versions=None):
+    """ArtifactData batch operations for `rows` = [(add, cut, why_add, why_cut)]; an empty `add`
+    or `cut` is a lone suggestion. A card with a board record gets an `update` of `sug` only
+    (merged over its other suggestions, with `if_version` when the dump carried one); a card
+    with none gets a `set` of a new record. Raises BuildError, writing nothing, when a name is
+    unknown, the add is not on the build or already in the deck, or the cut is not in it."""
+    D = _deck()
+    keys = [d["key"] for d in build["decks"]]
+    key = key or (keys[0] if len(keys) == 1 else None)
+    if key not in keys:
+        raise BuildError(f"name the deck with --key (keys: {', '.join(keys)})")
+    ref = next(d for d in build["decks"] if d["key"] == key)
+    _m, cards = D.parse_deck_file(deck_ref(ref["id"])["path"])
+    in_deck = {D._ms_key(n) for _q, n, _s, _c in cards}
+    idx = _name_index()
+    by_id = {image_slug(d["card"]): d for d in docs if (d.get("card") or "").strip()}
+    versions = versions or {}
+    sugs = {}            # doc id → (card, {v: entry})
+    for add, cut, why_add, why_cut in rows:
+        add = resolve_name(add, idx) if (add or "").strip() else ""
+        cut = resolve_name(cut, idx) if (cut or "").strip() else ""
+        if not add and not cut:
+            raise BuildError("a suggestion needs an add, a cut, or both")
+        if add:
+            if D._ms_key(add) in in_deck:
+                raise BuildError(f"{add!r} is already in deck {key}")
+            if not _card_entry(build, add):
+                raise BuildError(f"{add!r} is not on the build; add it first (builder.py add)")
+        if cut and D._ms_key(cut) not in in_deck:
+            raise BuildError(f"{cut!r} is not in deck {key}, so it cannot be cut")
+        for name, v, why, other in ((add, "add" + key, why_add, cut), (cut, "cut" + key, why_cut, add)):
+            if not name:
+                continue
+            e = {"v": v, "why": (why or "").strip()}
+            if other:
+                e["pair"] = other
+            sugs.setdefault(image_slug(name), (name, {}))[1][v] = e
+    ops = []
+    for did, (name, new) in sorted(sugs.items()):
+        doc = by_id.get(did)
+        if doc:
+            merged = [g for g in (doc.get("sug") or []) if g.get("v") not in new] + list(new.values())
+            op = {"op": "update", "collection": "picks", "doc_id": did, "data": {"sug": merged}}
+            if did in versions:
+                op["if_version"] = versions[did]
+        else:
+            op = {"op": "set", "collection": "picks", "doc_id": did,
+                  "data": {"card": name, "picks": [], "note": "", "sug": list(new.values())}}
+        ops.append(op)
+    return ops
+
+
+def _read_suggest_rows(path):
+    """Rows from a TSV file (or - for stdin): add<TAB>cut<TAB>why for the add<TAB>why for the
+    cut. Blank lines and # comments are skipped; a short row is padded with empty fields."""
+    fh = sys.stdin if path == "-" else open(path, encoding="utf-8")
+    try:
+        rows = []
+        for line in fh:
+            if not line.strip() or line.lstrip().startswith("#"):
+                continue
+            f = (line.rstrip("\n").split("\t") + ["", "", "", ""])[:4]
+            rows.append(tuple(x.strip() for x in f))
+        return rows
+    finally:
+        if fh is not sys.stdin:
+            fh.close()
+
+
 def picks_from_db(build, docs):
     """The database documents in `parse_picks`' shape, so `apply` and `picks` read one model
     whichever surface the owner marked on. A legacy deck-less `bench` / `out` (before
@@ -1617,7 +1709,9 @@ def _sprite(out_dir, slugs):
     plus one 672 px file per card fits ~500. Returns {"src", "cols", "rows", "w", "h", "i"}
     (`i`: slug → cell index) or None when no large image is on disk yet."""
     from PIL import Image
-    have = [s for s in dict.fromkeys(slugs) if os.path.exists(os.path.join(out_dir, "img", "lg", s + ".jpg"))]
+    # SORTED, so the sheet changes only when the card SET does: in arrival order a re-render
+    # with the same cards re-laid the sheet and forced a re-upload (2026-11-29, Vraska board).
+    have = sorted(s for s in set(slugs) if os.path.exists(os.path.join(out_dir, "img", "lg", s + ".jpg")))
     if not have:
         return None
     w, h = SPRITE_CELL
@@ -2025,9 +2119,28 @@ def board_capacity(out_dir):
     return len(site_files(out_dir)), ARTIFACT_FILE_CAP, list(man.get("prunable", []))
 
 
-def publish_plan(out_dir, mark=False):
+# The files the PAGE indexes by position: the thumbnail sprite and the art sheets. The page
+# carries a cell map for exactly the sheets it was rendered with, so recording either side as
+# published without the other leaves the board drawing one render's cells from another
+# render's sheet (2026-11, the Zuko board: wrong thumbnails after index.html went up alone).
+_PAGE_TIED = re.compile(r"^(index\.html|img/thumbs\.jpg|img/arts-\d+\.jpg)$")
+
+
+def tied_group(changed):
+    """The changed files that must be published (and marked) together: the page and the
+    sprite sheets it indexes. Empty when at most one of them changed."""
+    g = [p for p in changed if _PAGE_TIED.match(p)]
+    return g if len(g) > 1 else []
+
+
+def publish_plan(out_dir, mark=False, only=None):
     """(changed, removed): paths to send and paths to drop since the last recorded publish.
-    `mark` records the current files as published; run it after the publish succeeds."""
+
+    `mark` records files as published; run it after the publish succeeds. With `only` (a list
+    of published paths) it records just those — a partial upload, previously a hand edit of
+    .published.json (2026-11-28, done once with the wrong hash format). `only` is refused
+    when it names a path the render does not hold, or splits the page from a changed sprite
+    sheet (`tied_group`). A removed path in `only` records its removal."""
     now = site_files(out_dir)
     rec = os.path.join(out_dir, PUBLISHED)
     before = {}
@@ -2037,9 +2150,44 @@ def publish_plan(out_dir, mark=False):
     changed = sorted(p for p, s in now.items() if before.get(p) != s)
     removed = sorted(p for p in before if p not in now)
     if mark:
+        if only:
+            only = list(dict.fromkeys(only))
+            unknown = [p for p in only if p not in now and p not in removed]
+            if unknown:
+                raise ValueError("not a file of this render (or a recorded removal): " + "; ".join(unknown))
+            group = tied_group(changed)
+            if group and set(group) & set(only) and not set(group) <= set(only):
+                missing = [p for p in group if p not in only]
+                raise ValueError("the page and the sprite sheets it indexes go together — also mark: "
+                                 + "; ".join(missing))
+            rec_now = dict(before)
+            for p in only:
+                if p in now:
+                    rec_now[p] = now[p]
+                else:
+                    rec_now.pop(p, None)
+        else:
+            rec_now = now
         with open(rec, "w", encoding="utf-8") as fh:
-            json.dump(now, fh, indent=0, sort_keys=True)
+            json.dump(rec_now, fh, indent=0, sort_keys=True)
     return changed, removed
+
+
+def publish_batches(changed, size=25):
+    """The send list in publishes of at most `size` files (never above PUBLISH_BATCH), the
+    page and its tied sheets first and together, so batch 1 carries the new page."""
+    size = max(1, min(int(size), PUBLISH_BATCH))
+    group = tied_group(changed) or [p for p in changed if _PAGE_TIED.match(p)]
+    rest = [p for p in changed if p not in group]
+    out, first = [], list(group)
+    while rest and len(first) < size:
+        first.append(rest.pop(0))
+    if first:
+        out.append(first)
+    while rest:
+        out.append(rest[:size])
+        rest = rest[size:]
+    return out
 
 
 def _offline():
@@ -2164,6 +2312,9 @@ def main(argv=None):
     p = sub.add_parser("reason", help="record why a card is or is not in a deck")
     p.add_argument("slug"); p.add_argument("card"); p.add_argument("--text", required=True)
     p.add_argument("--group", default="")
+    p.add_argument("--add", action="store_true",
+                   help="add the card to the build first when it is not on it yet")
+    p.add_argument("--pile", default=None, help="with --add: the pile the new card goes on")
     p = sub.add_parser("hidden", help="record a role the card plays that the classifier does not count")
     p.add_argument("slug"); p.add_argument("card")
     p.add_argument("--role", required=True, choices=["interaction", "card-advantage"])
@@ -2187,6 +2338,18 @@ def main(argv=None):
     p.add_argument("--retire-bench", action="store_true",
                    help="also remove this build's #~ bench lines whose card is no longer benched on the board")
     p.add_argument("--cleanup", help="with --db: where to write the board cleanup file (default: <dump>/cleanup.json)")
+    p = sub.add_parser("suggest", help="write the board-database batch for suggested swaps / cuts "
+                                       "(both halves of a swap, each naming the other)")
+    p.add_argument("slug")
+    p.add_argument("--db", required=True, help="a dump of the board's database (to update existing records)")
+    p.add_argument("--key", default=None, help="the deck the suggestion is for (needed on a many-deck build)")
+    p.add_argument("--swap", default=None, metavar="ADD=CUT", help="one suggested swap")
+    p.add_argument("--cut", default=None, help="one lone cut suggestion")
+    p.add_argument("--add", dest="add_only", default=None, help="one lone add suggestion")
+    p.add_argument("--why-add", default="", help="the reason shown on the add half")
+    p.add_argument("--why-cut", default="", help="the reason shown on the cut half")
+    p.add_argument("--file", default=None, help="TSV rows: add, cut, why for the add, why for the cut (- for stdin)")
+    p.add_argument("--out", default=None, help="where to write the batch (default: <dump>/suggest.json)")
     p = sub.add_parser("derive", help="print the page data (cards + live deck stats) as JSON")
     p.add_argument("slug"); p.add_argument("--out")
     p.add_argument("--no-tempo", action="store_true", help="skip the tapped-land simulation (faster)")
@@ -2200,7 +2363,11 @@ def main(argv=None):
     p.add_argument("--no-images", action="store_true", help="do not download images")
     p = sub.add_parser("publish-plan", help="list a rendered board's files changed since its last publish")
     p.add_argument("out", help="the render's output directory (e.g. .cycle/board)")
-    p.add_argument("--mark", action="store_true", help="record the current files as published (after publishing)")
+    p.add_argument("--mark", nargs="*", metavar="PATH", default=None,
+                   help="record files as published (after publishing): alone, every file; with paths, "
+                        "only those (the page and its sprite sheets must be marked together)")
+    p.add_argument("--batches", type=int, metavar="N", default=None,
+                   help="print the send list as publishes of at most N files, each as a JSON array")
     p = sub.add_parser("site", help="render every build for GitHub Pages (offline): builder.html + builds/")
     p.add_argument("--out", required=True, help="the site directory (e.g. _site)")
     p.add_argument("--no-tempo", action="store_true", help="skip the tapped-land simulation (faster)")
@@ -2218,9 +2385,14 @@ def main(argv=None):
             print(f"WARN: builder project failed to render — {f}", file=sys.stderr)
         return 1 if failures else 0
     if args.cmd == "publish-plan":
-        changed, removed = publish_plan(args.out, mark=args.mark)
-        if args.mark:
-            print(f"Recorded {len(site_files(args.out))} file(s) as published.")
+        try:
+            changed, removed = publish_plan(args.out, mark=args.mark is not None, only=args.mark or None)
+        except ValueError as e:
+            print(f"✗ nothing recorded — {e}", file=sys.stderr)
+            return 2
+        if args.mark is not None:
+            n_rec = len(args.mark) if args.mark else len(site_files(args.out))
+            print(f"Recorded {n_rec} file(s) as published.")
             return 0
         n, cap, prunable = board_capacity(args.out)
         print(f"{len(changed)} file(s) to send" + (f", {len(removed)} to remove" if removed else "")
@@ -2229,6 +2401,13 @@ def main(argv=None):
             print(f"  {x}")
         for x in removed:
             print(f"  remove {x}")
+        group = tied_group(changed)
+        if group:
+            print("ⓘ send and mark together (the page indexes these sheets): " + "; ".join(group))
+        if args.batches and changed:
+            bs = publish_batches(changed, args.batches)
+            for i, b in enumerate(bs, 1):
+                print(f"batch {i}/{len(bs)} ({len(b)} file(s)): {json.dumps(b)}")
         if len(changed) > PUBLISH_BATCH:
             print(f"ⓘ more than {PUBLISH_BATCH} files: send them in several publishes to the same url.")
         if n > cap or n >= cap * CAP_WARN:
@@ -2269,9 +2448,37 @@ def main(argv=None):
             save_build(args.slug, b)
             print(f"{n} → {args.pile}")
         elif args.cmd == "reason":
+            if args.pile and not args.add:
+                raise BuildError("--pile goes with --add (to move a card already on the build, use place)")
+            added = add_cards(b, [args.card], args.pile)[0] if args.add else []
             n = set_reason(b, args.card, args.text, args.group)
             save_build(args.slug, b)
-            print(f"Reason recorded for {n}")
+            print(f"Reason recorded for {n}" + (f" (added{' to pile ' + args.pile if args.pile else ''})"
+                                                 if added else ""))
+        elif args.cmd == "suggest":
+            rows = list(_read_suggest_rows(args.file)) if args.file else []
+            if args.swap:
+                if "=" not in args.swap:
+                    raise BuildError("--swap takes ADD=CUT")
+                a, c = args.swap.split("=", 1)
+                rows.append((a, c, args.why_add, args.why_cut))
+            if args.cut:
+                rows.append(("", args.cut, "", args.why_cut))
+            if args.add_only:
+                rows.append((args.add_only, "", args.why_add, ""))
+            if not rows:
+                raise BuildError("nothing to suggest: give --swap, --cut, --add or --file")
+            ops = suggest_ops(b, read_db_dump(args.db), rows, args.key, db_versions(args.db))
+            dest = args.out or os.path.join(args.db if os.path.isdir(args.db) else os.path.dirname(args.db),
+                                            "suggest.json")
+            with open(dest, "w", encoding="utf-8") as fh:
+                json.dump(ops, fh, indent=1, ensure_ascii=False)
+            print(f"{len(ops)} board write(s) → {dest}. Send them as ONE ArtifactData `batch` on the "
+                  "board's url; an `update` touches only `sug`, so it never erases the owner's marks.")
+            for op in ops:
+                print(f"  {op['op']:6} {op['doc_id']}: "
+                      + "; ".join(f"{g['v']}" + (f" ⇄ {g['pair']}" if g.get("pair") else "")
+                                  for g in op["data"]["sug"]))
         elif args.cmd == "hidden":
             n = set_hidden(b, args.card, args.role, args.remove)
             save_build(args.slug, b)
