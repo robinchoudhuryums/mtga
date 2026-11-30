@@ -2078,10 +2078,10 @@
    }
   },
   "Worf, Honor-Bound Warrior": {
-   "group": "Artifacts",
-   "text": "Taps two tokens to grow; doubles power with a big board. Owned.",
+   "group": "Counters",
+   "text": "Better than first rated. 'Tap two untapped artifacts and/or creatures: +1/+1 counter' has no other cost and no once-a-turn limit, so every two Sculptures or Treasures is a counter (tapping a Treasure does not sacrifice it). Vraska gives artifact creatures vigilance, so the tokens can attack first and pay for Worf in the second main phase. Tapping Kilo for the cost proliferates Worf, Dawnsire and Enterprise. With 8+ power on board, Worf's power doubles when you attack. The cost: tokens tapped for Worf can't crew or station that turn.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "e54b03256066"
    }
   },
   "Arcbound Shikari": {
@@ -2744,9 +2744,9 @@
   },
   "Moonlit Meditation": {
    "group": "Tokens",
-   "text": "Turns the first token batch each turn into copies of an enchanted artifact (a Vehicle copy per noncreature spell). Owned.",
+   "text": "Better now. The first token batch each turn (usually a Vraska Sculpture) becomes copies of the enchanted artifact or creature instead. Best on a non-legendary card that enters with value: Reckoner Bankbuster (each copy arrives with three charge counters, so three more cards), Machinist's Arsenal (each copy's job select makes and equips a Hero), Peacewalker Colossus. Never enchant a legend (the legend rule kills the copy). Costs one Sculpture's mana a turn, and the Aura is a two-for-one risk.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "e54b03256066"
    }
   },
   "Simulacrum Synthesizer": {
@@ -2806,10 +2806,10 @@
    }
   },
   "Vesuvan Duplimancy": {
-   "group": "Copy",
-   "text": "Copies a targeted creature/artifact. Needs targeting spells.",
+   "group": "Tokens",
+   "text": "Not enough triggers: it needs a SPELL that targets one artifact or creature you control, and the deck has one, Rally the Monastery's pump mode on a single creature. Equip and station are abilities, not spells, so they don't count.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "e54b03256066"
    }
   },
   "Data, Exploring Humanity": {
@@ -4260,8 +4260,8 @@
   },
   "Worf, Honor-Bound Warrior": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "e54b03256066"
    }
   },
   "Arcbound Shikari": {
@@ -4830,8 +4830,8 @@
   },
   "Moonlit Meditation": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "e54b03256066"
    }
   },
   "Simulacrum Synthesizer": {
@@ -4884,8 +4884,8 @@
   },
   "Vesuvan Duplimancy": {
    "V": {
-    "m": "◇",
-    "graded_at": "742fa1b5471a"
+    "m": "△",
+    "graded_at": "e54b03256066"
    }
   },
   "Data, Exploring Humanity": {
