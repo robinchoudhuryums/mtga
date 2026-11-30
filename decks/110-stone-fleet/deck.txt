@@ -38,6 +38,9 @@
 #: notes: card advantage 17 -> 12, the owner's accepted trade.
 #: notes: 2026-11-30 round 5: −Iron Lad +Lady Octopus (with Encroaching Mycosynth she casts any permanent);
 #: notes: −Urza, Prince of Kroog +Starship Enterprise; −Monastery Mentor +Intangible Virtue.
+#: notes: 2026-11-30 round 6: −Mysterious Limousine +Dawnsire (repeatable removal for one-shot); −Ironheart +Mindlink
+#: notes: Mech (Hovership kept, as removal); −Narset, Enlightened Master +Deep Space 9; −The Seriema +Ultron; −Sami
+#: notes: +Network Marauder. Without Sami, Deep Space 9 is cast off Goldspan's Treasures and Urza's token mana.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -46,7 +49,7 @@
 1 Road Rage (DFT) 145
 1 Perilous Snare (DFT) 23
 1 Unidentified Hovership (DSK) 37
-1 Mysterious Limousine (SNC) 22
+1 Dawnsire, Sunstar Dreadnought (EOE) 238
 1 Malfunctioning Holodeck (TRK) 22
 1 Vault Guardsman (MSC) 612
 1 Mjölnir, Hammer of Thor (MSH) 146
@@ -58,7 +61,6 @@
 1 Fateful Discovery (HOB) 40
 1 Lieutenant Commander Data (TRK) 69
 1 Tezzeret, Betrayer of Flesh (NEO) 84
-1 Narset, Enlightened Master (KTK) 190
 1 Krang, Master Mind (TMT) 43
 1 Improvisation Capstone (SOS) 120
 
@@ -80,7 +82,7 @@
 1 Mendicant Core, Guidelight (DFT) 213
 1 Captain America, Living Legend (MSH) 210
 1 Gandalf the White (LTR) 19
-1 Sami, Wildcat Captain (EOE) 226
+1 Network Marauder (YEOE) 8
 1 Machinist's Arsenal (FIN) 23
 1 Arcbound Shikari (J21) 677
 1 Kilo, Apogee Mind (EOC) 3
@@ -88,6 +90,7 @@
 1 Iron Man, Bleeding Edge (MSC) 626
 1 Iron Man, Modern Marvel (MSC) 830
 1 Intangible Virtue (WOT) 6
+1 Ultron, Artificial Malevolence (MSH) 252
 
 # Vehicles and Spacecraft — noncreature spells Vraska's tokens crew and station
 1 Salvation Engine (DFT) 27
@@ -97,7 +100,6 @@
 1 Kolodin, Triumph Caster (DFT) 210
 1 Support Skyforge (YDFT) 26
 1 Mu Yanling, Wind Rider (DFT) 52
-1 The Seriema (EOE) 35
 1 Hangarback Assembler (YDFT) 1
 1 Chandra, Spark Hunter (DFT) 116
 1 Luxurious Locomotive (OTJ) 244
@@ -105,11 +107,12 @@
 1 Protean War Engine (YDMU) 25
 1 Experimental Pilot (YNEO) 6
 1 Starship Enterprise (TRC) 122
+1 Deep Space 9 (TRK) 263
+1 Mindlink Mech (NEO) 62
 
 # Tutors and cost reduction
 1 Arcum Dagsson (SDS) 7
 1 Lady Octopus, Inspired Inventor (SPM) 35
-1 Ironheart, Clever Champion (MSH) 60
 1 Goldspan Dragon (KHM) 139
 1 Tony Stark // The Invincible Iron Man (MSH) 80
 1 Urza, Lord High Artificer (MH1) 75
