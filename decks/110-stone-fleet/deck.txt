@@ -7,11 +7,11 @@
 #: archetype: you cast a noncreature spell, create a 1/1 colorless Sculpture Treasure artifact creature token." Every
 #: archetype: Vehicle, Spacecraft, artifact, Equipment, enchantment and planeswalker is a noncreature spell, so it also
 #: archetype: makes a body that crews Vehicles (Stoic Star-Captain makes each crew as 3), stations Spacecraft, counts
-#: archetype: for artifact payoffs and taps for any colour. Monk engines fire on the same spells (Monastery Mentor,
+#: archetype: for artifact payoffs and taps for any colour. Monk engines fire on the same spells (Elsha,
 #: archetype: Lam, Narset Enlightened Exile, Jeskai Ascendancy, Sokka, Shiko and Narset); Elspeth, Storm Slayer doubles the
 #: archetype: tokens, and Wizard's Staff on Vraska (a Wizard, equip {1}) makes her trigger twice. Urza, Lord High Artificer
 #: archetype: taps the tokens for mana without sacrificing them. Iron Man, Modern Marvel, Arcbound Shikari, Sami and
-#: archetype: Mendicant Core read the token count; Urza, Prince of Kroog, Iron Man, Primary Unimatrix Adjunct, Salvation
+#: archetype: Mendicant Core read the token count; Intangible Virtue, Iron Man, Primary Unimatrix Adjunct, Salvation
 #: archetype: Engine and Machinist's Arsenal make the artifact army lethal; Alibou gives it haste. Fateful Discovery and Whirlwind of Thought
 #: archetype: draw off the same triggers; Arcum Dagsson trades a token for any noncreature artifact each turn.
 #: protect: Fateful Discovery; Arcum Dagsson; Stoic Star-Captain
@@ -36,6 +36,8 @@
 #: notes: −Jean-Luc Picard +Sage of the Inward Eye; −Teferi +Improvisation Capstone; −The Arkenstone +There and Back
 #: notes: Again; −Aurelia +Experimental Pilot. Interaction 12 (exactly the A line, so no removal is a cut candidate);
 #: notes: card advantage 17 -> 12, the owner's accepted trade.
+#: notes: 2026-11-30 round 5: −Iron Lad +Lady Octopus (with Encroaching Mycosynth she casts any permanent);
+#: notes: −Urza, Prince of Kroog +Starship Enterprise; −Monastery Mentor +Intangible Virtue.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -61,7 +63,6 @@
 1 Improvisation Capstone (SOS) 120
 
 # Noncreature-spell engines — each fires on the same spells as Vraska
-1 Monastery Mentor (MOM) 28
 1 Lam, Storm Crane Elder (YTDM) 1
 1 Narset, Enlightened Exile (MAT) 38
 1 Jeskai Ascendancy (KTK) 180
@@ -74,7 +75,6 @@
 1 Sage of the Inward Eye (KTK) 195
 
 # Artifact creature payoffs
-1 Urza, Prince of Kroog (BRO) 226
 1 Alibou, Ancient Witness (MAR) 39
 1 Primary Unimatrix Adjunct (TRK) 30
 1 Mendicant Core, Guidelight (DFT) 213
@@ -87,6 +87,7 @@
 1 Encroaching Mycosynth (ONE) 47
 1 Iron Man, Bleeding Edge (MSC) 626
 1 Iron Man, Modern Marvel (MSC) 830
+1 Intangible Virtue (WOT) 6
 
 # Vehicles and Spacecraft — noncreature spells Vraska's tokens crew and station
 1 Salvation Engine (DFT) 27
@@ -103,10 +104,11 @@
 1 Reckoner Bankbuster (NEO) 255
 1 Protean War Engine (YDMU) 25
 1 Experimental Pilot (YNEO) 6
+1 Starship Enterprise (TRC) 122
 
 # Tutors and cost reduction
 1 Arcum Dagsson (SDS) 7
-1 Iron Lad, Young Avenger (MSC) 569
+1 Lady Octopus, Inspired Inventor (SPM) 35
 1 Ironheart, Clever Champion (MSH) 60
 1 Goldspan Dragon (KHM) 139
 1 Tony Stark // The Invincible Iron Man (MSH) 80
