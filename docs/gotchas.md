@@ -5901,6 +5901,30 @@ Roster diff on main (140 decks): **interaction 0, card advantage 2 (84 14 → 15
 0 tier floors moved**. On the deck-105 branch (142 decks) deck 105 also moved, 11 → 13. Deck 84's
 `#: tier:` quoted the old figure and was re-grounded; 89 and 105 quote none.
 
+**2026-11-30 — three card-advantage holes from deck 110 (Stone Fleet), all fixed.** Found reading
+every nonland card against its counted roles. Each is a CLAUSE (G-67), measured on the pool's
+unique texts first:
+- **A dig to hand reached by PAYING A COST** (Tony Stark's `{1}, {T}: Look at the top four … put it
+  into your hand`; Vivien Reid's +1; Narset, Parter of Veils' −2; Search for Azcanta's flipped
+  land). The 2026-11-23 dig pattern is WHENEVER-gated and K-14's activated draw reads only "draw a
+  card", so the cost-shaped dig fell between them. It takes K-14's shape whole: the line anchor
+  and the `discard` / `sacrifice this` / `exile this` cost exclusions. 18 texts, all repeatable.
+- **An impulse with the library left implied** (Urza, Lord High Artificer's `{5}: Shuffle your
+  library, then exile the top card. Until end of turn, you may play that card`). Both impulse
+  patterns want "the top card OF YOUR LIBRARY". 1 text.
+- **A fallback draw on a repeating trigger** (Shiko and Narset, Unified's flurry: "If you don't
+  copy a spell this way, draw a card"). Gated on WHENEVER and kept to one ability line: the same
+  if-not shape on a one-shot spell or a Saga chapter (Adventure Awaits, Inscribed Tablet, Origin
+  of the Avengers) is a cantrip and stays out. 1 text.
+
+Roster diff (147 decks): **interaction 0, card advantage up in 9 (26, 48, 50, 50a, 81, 84 +2, 85,
+90, 110 +3), 0 tier floors moved.** Six decks' `#: tier:` quoted the old figure and were
+re-grounded (26, 48, 50, 50a, 81, 84). A LAND gaining the role (Avengers Tower) moves no count:
+the tally reads nonland cards. NOT built, noted in the deck-110 read: Deep Space 9's upkeep "put
+all permanent cards exiled this way onto the battlefield", Narset, Enlightened Exile's free recast
+from a graveyard, Improvisation Capstone's paradigm, and Support Skyforge's attack-trigger draft —
+each a separate shape that wants its own measurement.
+
 ## [K-13] A literal type-name search cannot see the choose-a-type category — and the false negative reads as an answer
 
 **A literal type-name search cannot see the choose-a-creature-type category, and a false

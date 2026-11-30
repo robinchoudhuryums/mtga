@@ -5482,5 +5482,22 @@
     "graded_at": "8d8aaa257cbd"
    }
   }
+ },
+ "hidden": {
+  "Narset, Enlightened Exile": [
+   "card advantage"
+  ],
+  "Improvisation Capstone": [
+   "card advantage"
+  ],
+  "Deep Space 9": [
+   "card advantage"
+  ],
+  "Support Skyforge": [
+   "card advantage"
+  ],
+  "Arcum Dagsson": [
+   "interaction"
+  ]
  }
 }

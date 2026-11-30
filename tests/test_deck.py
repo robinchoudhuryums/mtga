@@ -691,6 +691,54 @@ class TestClassifyRoles:
             "You may reveal an artifact card from among them and put it into your hand. "
             "Put the rest on the bottom of your library in a random order.")
 
+    # ── Deck 110 role holes (2026-11-30). Real oracle text, one test per shape. ──
+    def test_activated_dig_to_hand_is_card_advantage(self):
+        # Tony Stark: the whenever-dig pattern needed a trigger and the activated draw
+        # pattern needed "draw a card", so a repeatable dig behind a cost scored nothing.
+        assert "Card advantage" in deck.classify_roles(
+            "{1}, {T}: Look at the top four cards of your library. You may reveal an "
+            "artifact card from among them and put it into your hand. Put the rest on "
+            "the bottom of your library in a random order.\n{4}{U}{R}: Transform Tony "
+            "Stark. Activate only as a sorcery.")
+        assert "Card advantage" in deck.classify_roles(               # Vivien Reid
+            "+1: Look at the top four cards of your library. You may reveal a creature "
+            "or land card from among them and put it into your hand. Put the rest on the "
+            "bottom of your library in a random order.\n−3: Destroy target artifact, "
+            "enchantment, or creature with flying.")
+
+    def test_activated_dig_keeps_the_one_shot_cost_exclusion(self):
+        # A source that sacrifices itself to dig is a one-shot, like the activated draw.
+        assert "Card advantage" not in deck.classify_roles(
+            "{2}, {T}, Sacrifice this artifact: Look at the top four cards of your "
+            "library. You may reveal an artifact card from among them and put it into "
+            "your hand. Put the rest on the bottom of your library in a random order.")
+
+    def test_impulse_with_the_library_left_implied_is_card_advantage(self):
+        # Urza, Lord High Artificer: "exile the top card." names no library, because the
+        # shuffle before it already did, so both impulse patterns missed it.
+        assert "Card advantage" in deck.classify_roles(
+            "When Urza enters, create a 0/0 colorless Construct artifact creature token "
+            'with "This token gets +1/+1 for each artifact you control."\nTap an untapped '
+            "artifact you control: Add {U}.\n{5}: Shuffle your library, then exile the "
+            "top card. Until end of turn, you may play that card without paying its mana "
+            "cost.")
+
+    def test_fallback_draw_on_a_whenever_trigger_is_card_advantage(self):
+        # Shiko and Narset, Unified: the draw is the flurry trigger's second sentence,
+        # behind "If you don't copy a spell this way".
+        assert "Card advantage" in deck.classify_roles(
+            "Flying, vigilance\nFlurry — Whenever you cast your second spell each "
+            "turn, copy that spell if it targets a permanent or player, and you may choose "
+            "new targets for the copy. If you don't copy a spell this way, draw a card.")
+
+    def test_fallback_draw_on_a_one_shot_is_not_card_advantage(self):
+        # The same if-not shape on a one-shot spell is a cantrip (Adventure Awaits).
+        assert "Card advantage" not in deck.classify_roles(
+            "Look at the top five cards of your library. You may reveal a creature card "
+            "from among them and put it into your hand. Put the rest on the bottom of your "
+            "library in a random order. If you didn't put a card into your hand this way, "
+            "draw a card.")
+
     def test_map_token_is_not_card_advantage(self):
         # DECLINED, measured (see the comment at the Clue pattern): a Map is an explore,
         # and explore is card advantage nowhere in this model. Tagging it is a taxonomy

@@ -2633,6 +2633,24 @@ _ROLE_PATTERNS = {
                        r"exile the top card of your library[^.]{0,40}\. (?:until (?:the )?end of (?:turn|your next turn), )?you may (?:play|cast) (?:it|that card)",
                        r"\bwhenever\b[^.]{0,80}?, you may (?!discard)[^.]{0,60}?\. if you do, [^.]{0,40}?draws? a card",
                        r"exile the top \w+ cards? of your library[^.]{0,60}\. (?:you may play|until )",
+                       # The impulse with the LIBRARY LEFT IMPLIED (2026-11-30): Urza, Lord
+                       # High Artificer's "{5}: Shuffle your library, then exile the top card.
+                       # Until end of turn, you may play that card without paying its mana
+                       # cost." The sentence names the library once, in the shuffle, so both
+                       # patterns above (which want "the top card OF YOUR LIBRARY") missed a
+                       # repeatable free card. Found reading deck 110. Measured: 1 pool card.
+                       r"exile the top card\. (?:until (?:the )?end of (?:turn|your next turn), )?"
+                       r"you may (?:play|cast) (?:it|that card)",
+                       # A FALLBACK DRAW ON A REPEATING TRIGGER (2026-11-30): Shiko and
+                       # Narset, Unified's flurry copies your second spell each turn "if it
+                       # targets a permanent or player … If you don't copy a spell this way,
+                       # draw a card." The draw is the trigger's second sentence, behind an
+                       # if-not, which no window above reaches. Fixed on the CLAUSE (G-67),
+                       # gated on WHENEVER and kept on one ability line: the same if-not
+                       # shape on a one-shot spell or a Saga chapter (Adventure Awaits,
+                       # Inscribed Tablet, Origin of the Avengers) is a cantrip and stays
+                       # out, by the rule the ETB draw follows. Measured: 1 pool card.
+                       r"\bwhenever\b[^\n]{0,200}?\. if you don't [^.\n]{0,80}, (?:you )?draws? a card",
                        # Impulse off EACH PLAYER'S library — Etali, Primal Storm exiles
                        # the top card of every library and lets you cast them. The two
                        # patterns above are scoped to "your library" and missed it.
@@ -2809,6 +2827,21 @@ _ROLE_PATTERNS = {
                        r"\bwhenever\b[^.]{0,100}?, (?:you may )?look at the top \w+ cards of"
                        r" your library\. you may reveal (?:an?|up to \w+) [^.]{0,60}?cards?"
                        r" from among them and put (?:it|them|that card|those cards) into your hand",
+                       # The same dig reached by PAYING A COST (2026-11-30): Tony Stark's
+                       # "{1}, {T}: Look at the top four cards of your library. You may reveal
+                       # an artifact card from among them and put it into your hand", Vivien
+                       # Reid's +1, Narset, Parter of Veils' −2, Search for Azcanta's flipped
+                       # land. The pattern above is WHENEVER-gated and K-14's activated draw
+                       # reads only "draw a card", so a repeatable dig behind a cost scored
+                       # nothing. It takes K-14's shape whole: the line anchor (a dig quoted
+                       # in reminder text stays out) and the cost-span exclusions (`discard`
+                       # is a rummage, `sacrifice this` / `exile this` a one-shot). Found
+                       # reading deck 110. Measured: 18 pool texts, all repeatable digs.
+                       r"(?m)^(?:[a-z][a-z']{2,14}(?: \d+)? [-—] )?"
+                       r"(?:[+-]?\d+|\{[^}]+\})(?:(?!discard|sacrifice this|exile this)[^.:\n])"
+                       r"{0,60}:[^.\n]{0,40}?look at the top \w+ cards of your library\. you may"
+                       r" reveal (?:an?|up to \w+) [^.]{0,60}?cards? from among them and put"
+                       r" (?:it|them|that card|those cards) into your hand",
                        # SEEK (Alchemy): "put one at random from your library into your
                        # hand" is a draw that also filters, and no pattern above read the
                        # keyword, so Quintorius's "−1: Seek a non-Quintorius planeswalker
