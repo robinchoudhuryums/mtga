@@ -56,6 +56,8 @@
 #: notes: 2026-11-30 round 12 (the owner's picks): −Rally the Monastery +Warmaker Gunship (damage equal to your
 #: notes: artifacts, every Sculpture counts); −Luxurious Locomotive +Magmatic Galleon (a flat 5, Vehicle for Vehicle).
 #: notes: Interaction 12 -> 13; Road Rage is now the one instant answer, plus Gandalf's flash for artifacts.
+#: notes: 2026-11-30 round 13 (lands): −Temple of Epiphany +Shivan Reef; −Temple of Triumph +Riverglide Pathway.
+#: notes: Untapped for tapped; tapped lands cost 2.9 -> 1.9 points of on-curve chance a card (consistency --tempo).
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -149,8 +151,8 @@
 1 Starting Town (FIN) 289
 1 Evolving Wilds (ECL) 264
 1 Temple of Enlightenment (FDN) 698
-1 Temple of Epiphany (FDN) 699
-1 Temple of Triumph (FDN) 705
+1 Shivan Reef (DMU) 255
+1 Riverglide Pathway // Lavaglide Pathway (ZNR) 264
 1 Secluded Courtyard (FDN) 267
 1 Plaza of Heroes (DMU) 252
 1 Seat of the Synod (J25) 773
