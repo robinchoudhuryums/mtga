@@ -1298,6 +1298,26 @@
    "name": "Ultron, Artificial Malevolence",
    "pile": "V",
    "src": "outside-pile"
+  },
+  {
+   "name": "Dawnsire, Sunstar Dreadnought",
+   "pile": "V",
+   "src": "outside-pile"
+  },
+  {
+   "name": "Intangible Virtue",
+   "pile": "V",
+   "src": "outside-pile"
+  },
+  {
+   "name": "Starship Enterprise",
+   "pile": "V",
+   "src": "outside-pile"
+  },
+  {
+   "name": "Deep Space 9",
+   "pile": "V",
+   "src": "outside-pile"
   }
  ],
  "reasons": {
@@ -1317,9 +1337,9 @@
   },
   "Elsha, Threefold Master": {
    "group": "Monk",
-   "text": "Prowess on every noncreature spell, then trample damage makes that many prowess Monks. A 1/1 body though; needs pump to matter.",
+   "text": "In the deck (round 4, for Cori-Steel Cutter). Prowess on every noncreature spell and trample; combat damage makes that many prowess Monks, which Intangible Virtue pumps.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Jeskai Ascendancy": {
@@ -1373,9 +1393,9 @@
   },
   "Jean-Luc Picard, Luminary": {
    "group": "Card advantage",
-   "text": "In the draft. Draws when a historic permanent MV 3+ enters (legendary creatures, artifacts, vehicles, Spacecraft); second draw each turn adds a counter and two charge counters to a Spacecraft.",
+   "text": "Cut in round 4 for Sage of the Inward Eye.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Jeskai Brushmaster": {
@@ -1450,9 +1470,9 @@
   },
   "Sage of the Inward Eye": {
    "group": "Spellslinger",
-   "text": "Team lifelink on each noncreature spell. Fine, not essential.",
+   "text": "In the deck (round 4, for Jean-Luc Picard). 3/4 flier; each noncreature spell gives the whole team lifelink, which turns a token swing into a life swing.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Shiko, Paragon of the Way": {
@@ -1520,9 +1540,9 @@
   },
   "Lumen-Class Frigate": {
    "group": "Spacecraft",
-   "text": "In the draft. 2-mana Spacecraft (a Vraska trigger): at station 2 (two tokens) all other creatures get +1/+1 — an anthem for the token army; 12+ flying lifelink 3/5.",
+   "text": "Cut in round 4 for Peacewalker Colossus. Its anthem needs stationing and overlaps Virtue and Modern Marvel.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Candela, Aegis of Adagia": {
@@ -1576,9 +1596,9 @@
   },
   "Sram, Senior Edificer": {
    "group": "Card advantage",
-   "text": "In the draft. Draw on every Equipment, Aura or Vehicle cast. A 2-drop engine.",
+   "text": "Cut in round 4 for Shuri.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Born to Drive": {
@@ -1604,9 +1624,9 @@
   },
   "Peacewalker Colossus": {
    "group": "Vehicles",
-   "text": "3-mana 6/6 crew 4 that animates another Vehicle without crew for {1}{W}.",
+   "text": "In the deck (round 4, for Lumen-Class Frigate). A 3-mana 6/6 Vehicle (crew 4, about three pumped tokens); {1}{W} animates another Vehicle with no crew.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Perilous Snare": {
@@ -1660,23 +1680,23 @@
   },
   "Experimental Pilot": {
    "group": "Crew",
-   "text": "1-drop crew-as-3 with a spellbook. Owned.",
+   "text": "In the deck (round 4, for Aurelia). A 1-drop with ward 2 that crews Vehicles as if its power were 3, so Peacewalker and Bankbuster crew off one card.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Mindlink Mech": {
    "group": "Vehicles",
-   "text": "Crew 1 flier that copies the creature that crewed it.",
+   "text": "Pending (for Ironheart). 3-mana crew-1 flier that becomes a copy of the creature that crewed it; crewed by a Sculpture it is a 4/3 flier, by Elsha or Shiko and Narset it copies their abilities.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Mu Yanling, Wind Rider": {
    "group": "Vehicles",
-   "text": "In the draft. Makes a Vehicle; all Vehicles fly; flying combat damage draws. Owned.",
+   "text": "Proposed cut for Ultron. A Vehicle token, flying for Vehicles and a card on flying combat damage; the deck already has fliers and Bankbuster's draws.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Tezzeret, Betrayer of Flesh": {
@@ -1765,9 +1785,9 @@
   },
   "Guidelight Pathmaker": {
    "group": "Vehicles",
-   "text": "6-mana Vehicle that tutors an artifact (onto the battlefield if MV 2 or less, e.g. Lumen-Class Frigate). Owned.",
+   "text": "6-mana Vehicle that tutors an artifact (onto the battlefield if MV 2 or less, e.g. Wizard's Staff or Reckoner Bankbuster). Not in the deck.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Kylox's Voltstrider": {
@@ -1821,16 +1841,16 @@
   },
   "Lam, Storm Crane Elder": {
    "group": "Monk",
-   "text": "In the draft. Every noncreature spell conjures a Monastery Mentor onto the battlefield — each Mentor then makes Monks on later spells. Snowballs with Vraska.",
+   "text": "In the deck. Every noncreature spell conjures a Monastery Mentor onto the battlefield, and each Mentor makes Monks on later spells. Snowballs with Vraska and Intangible Virtue.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Monastery Mentor": {
    "group": "Monk",
-   "text": "In the draft. Every noncreature spell makes a prowess Monk — a second Vraska trigger on the same spells.",
+   "text": "Cut in round 5 for Intangible Virtue. Its Monks are not artifacts, and Elsha, Lam, Sokka and Vraska already make a token per noncreature spell; Virtue makes all of them bigger.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Rasaad, Monk of Selûne": {
@@ -1912,9 +1932,9 @@
   },
   "Cori-Steel Cutter": {
    "group": "Equipment",
-   "text": "In the draft. 2-mana Equipment (trigger): second spell each turn makes a prowess Monk and re-equips it (+1/+1, trample, haste).",
+   "text": "Cut in round 4 for Elsha, who makes Monks off combat damage instead of second spells.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Firebending Student": {
@@ -2045,9 +2065,9 @@
   },
   "Urza, Prince of Kroog": {
    "group": "Artifacts",
-   "text": "In the draft. Artifact creatures +2/+2 — every Vraska token is a 3/3 and crewed Vehicles get bigger; {6}: copy an artifact.",
+   "text": "Cut in round 5 for Starship Enterprise. Intangible Virtue, Iron Man, Modern Marvel and the pending Chief cover the pump; Urza is a creature, so no Vraska trigger.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Don & Leo, Problem Solvers": {
@@ -2143,9 +2163,9 @@
   },
   "Iron Lad, Young Avenger": {
    "group": "Cost reduction",
-   "text": "In the draft. 3-mana artifact flier: noncreature spells cost 1 less — every Vraska trigger gets cheaper. Owned.",
+   "text": "Cut in round 5 for Lady Octopus: cost reduction for a card that casts things free.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Mm'menon, Uthros Exile": {
@@ -2234,9 +2254,9 @@
   },
   "Aurelia, the Law Above": {
    "group": "Card advantage",
-   "text": "In the draft. Haste flier; draws whenever you attack with three or more (easy with tokens and Vehicles); five attackers drain 3.",
+   "text": "Cut in round 4 for Experimental Pilot.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Zidane, Tantalus Thief": {
@@ -2285,14 +2305,14 @@
    "group": "Vehicles",
    "text": "Cut in round 3 for Urza, Lord High Artificer. Its Treasure and top-of-library play need crew 3 and an attack; Urza's mana arrives every turn from the tokens.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "8907fce79ff3"
    }
   },
   "There and Back Again": {
    "group": "Value",
-   "text": "Saga: a Mountain, then Smaug. Slow.",
+   "text": "In the deck (round 4, for The Arkenstone). A noncreature spell that stops a blocker, fetches a Mountain, then makes Smaug, a 6/6 flying haste Dragon that leaves fourteen Treasures when it dies.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Smothering Tithe": {
@@ -2576,10 +2596,10 @@
    }
   },
   "The Arkenstone // Seek the Heart": {
-   "group": "Anthem",
-   "text": "In the draft. Team +1/+1 and a card every end step; adventure tutors a legend. Owned.",
+   "group": "Card advantage",
+   "text": "Cut in round 4 for There and Back Again.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Austere Command": {
@@ -2605,9 +2625,9 @@
   },
   "Vault Guardsman": {
    "group": "Interaction",
-   "text": "In the draft. Convoke with tokens; exiles an artifact or creature on entry. Owned.",
+   "text": "Proposed cut for Dawnsire (your earlier mark). A 6-mana one-shot exile creature; Dawnsire removes something every attack.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Brilliant Restoration": {
@@ -2633,16 +2653,16 @@
   },
   "Lady Octopus, Inspired Inventor": {
    "group": "Artifacts",
-   "text": "Cheats artifacts from hand as she charges. Owned.",
+   "text": "In the deck (round 5, for Iron Lad). Gains a counter on your first and second draw each turn, then taps to cast an artifact from hand free up to that count. With Encroaching Mycosynth in play every permanent card in hand is an artifact, so she casts creatures and planeswalkers too.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Improvisation Capstone": {
    "group": "Value",
-   "text": "7-mana free casts. Owned.",
+   "text": "In the deck (round 4, for Teferi). Exiles until mana value 4+ and casts the lot free, then Paradigm recasts it every first main phase: each recast and each free spell is a noncreature cast for Vraska.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Data, New Life": {
@@ -2675,9 +2695,9 @@
   },
   "Shuri, Wakandan Inventor": {
    "group": "Cost reduction",
-   "text": "Artifact spells cost 1 less. Owned.",
+   "text": "In the deck (round 4, for Sram). Artifact spells cost {1} less, and as a sorcery she turns one artifact into a copy of another (a second Machinist's Arsenal or Wizard's Staff for a turn).",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "The Key to the Vault": {
@@ -2836,9 +2856,9 @@
   },
   "Ironheart, Clever Champion": {
    "group": "Cost reduction",
-   "text": "In the draft. All noncreature spells have improvise — tap tokens to pay. Owned.",
+   "text": "Proposed cut for Mindlink Mech. Improvise on noncreature spells overlaps Sami's affinity and Shuri's discount.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Machinist's Dismissal": {
@@ -2871,9 +2891,9 @@
   },
   "Cyberdrive Awakener": {
    "group": "Artifacts",
-   "text": "Cut in round 3 for Mendicant Core. A 6-drop finisher in a deck that now has Modern Marvel, Arsenal and Urza, Prince of Kroog to make the tokens lethal.",
+   "text": "Cut in round 3 for Mendicant Core. A 6-drop finisher in a deck with Modern Marvel, Intangible Virtue and Machinist's Arsenal to make the tokens lethal.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "8907fce79ff3"
    }
   },
   "Kappa Cannoneer": {
@@ -3025,9 +3045,9 @@
   },
   "Teferi, Hero of Dominaria": {
    "group": "Planeswalker",
-   "text": "In the draft. Draw and untap two lands each turn; tuck removal. A planeswalker cast is a trigger.",
+   "text": "Cut in round 4 for Improvisation Capstone (the owner's call; it cost one interaction and one card advantage).",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8907fce79ff3"
    }
   },
   "Gandalf the Grey": {
@@ -3074,16 +3094,44 @@
   },
   "Chief of the Foundry": {
    "group": "Artifacts",
-   "text": "Pending (for Narset, Enlightened Master). Colourless 3-mana lord: other artifact creatures +1/+1, stacking with Iron Man, Modern Marvel and Urza, Prince of Kroog on the Sculpture tokens.",
+   "text": "Pending (for Narset, Enlightened Master). Colourless 3-mana lord: other artifact creatures +1/+1, stacking with Intangible Virtue and Iron Man, Modern Marvel on the Sculptures.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "8907fce79ff3"
    }
   },
   "Ultron, Artificial Malevolence": {
    "group": "Artifacts",
-   "text": "Pay {2} to copy each nontoken artifact that enters. A copied Vehicle or Spacecraft becomes a 2/2 creature that never needs crewing or stationing; a copied Equipment or Wizard's Staff is a second one.",
+   "text": "Pending (for Mu Yanling). Pay {2} to copy each nontoken artifact that enters; a copied Vehicle or Spacecraft becomes a 2/2 creature that needs no crew or station.",
    "graded_at": {
-    "110": "9d364a39e3ed"
+    "110": "8907fce79ff3"
+   }
+  },
+  "Dawnsire, Sunstar Dreadnought": {
+   "group": "Interaction",
+   "text": "Pending (for Vault Guardsman, your earlier cut mark). At 10 charge counters, every attack deals 100 damage to a creature or planeswalker: repeatable removal, so interaction stays at the A line while a one-shot exile creature leaves. A 5-mana noncreature spell (a Vraska trigger); tokens station it, and at 20+ it is a flying 20/20.",
+   "graded_at": {
+    "110": "8907fce79ff3"
+   }
+  },
+  "Intangible Virtue": {
+   "group": "Tokens",
+   "text": "In the deck (round 5, for Monastery Mentor). Every creature token gets +1/+1: Sculptures, Elspeth's Soldiers, Elsha's and Lam's Monks, Sokka's Allies, Skyforge's Servos. A 2-mana noncreature spell, so it is also a Vraska trigger.",
+   "graded_at": {
+    "110": "8907fce79ff3"
+   }
+  },
+  "Starship Enterprise": {
+   "group": "Card advantage",
+   "text": "In the deck (round 5, for Urza, Prince of Kroog). Each land adds four charge counters, so it is a flying 4/6 within about four land drops (sooner with stationing); its combat damage draws that many cards. The tools do not count it as card advantage, so the real figure is higher than reported.",
+   "graded_at": {
+    "110": "8907fce79ff3"
+   }
+  },
+  "Deep Space 9": {
+   "group": "Value",
+   "text": "Scoping a cut. Every upkeep it puts the permanent cards from your top four onto the battlefield, and at 9+ charge counters your creatures get +3/+3. Printed 9: castable with Sami's affinity, Goldspan Dragon's two-mana Treasures or Urza's token mana, not on curve otherwise.",
+   "graded_at": {
+    "110": "8907fce79ff3"
    }
   }
  },
@@ -3183,100 +3231,6 @@
     "Vraska, Soul of Stone",
     "Whirlwind of Thought"
    ],
-   "9d364a39e3ed": [
-    "Alibou, Ancient Witness",
-    "Ancient Den",
-    "Arcbound Shikari",
-    "Arcum Dagsson",
-    "Aurelia, the Law Above",
-    "Captain America, Living Legend",
-    "Chandra, Spark Hunter",
-    "Clifftop Retreat",
-    "Command Tower",
-    "Cori-Steel Cutter",
-    "Cyberdrive Awakener",
-    "Deserted Beach",
-    "Encroaching Mycosynth",
-    "Evolving Wilds",
-    "Fateful Discovery",
-    "Federation Outpost",
-    "Floodfarm Verge",
-    "Forensic Gadgeteer",
-    "Gandalf the White",
-    "Gleaming Bastion",
-    "Goldspan Dragon",
-    "Hallowed Fountain",
-    "Hangarback Assembler",
-    "Inspirit, Flagship Vessel",
-    "Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship",
-    "Iron Lad, Young Avenger",
-    "Iron Man, Master of Machines",
-    "Ironheart, Clever Champion",
-    "Island",
-    "Jean-Luc Picard, Luminary",
-    "Jeskai Ascendancy",
-    "Kilo, Apogee Mind",
-    "Kolodin, Triumph Caster",
-    "Krang, Master Mind",
-    "Kykar, Wind's Fury",
-    "Lam, Storm Crane Elder",
-    "Lumen-Class Frigate",
-    "Luxurious Locomotive",
-    "Malfunctioning Holodeck",
-    "Mjölnir, Hammer of Thor",
-    "Monastery Mentor",
-    "Mondrak, Glory Dominus",
-    "Monk Class",
-    "Mountain",
-    "Mu Yanling, Wind Rider",
-    "Mysterious Limousine",
-    "Narset, Enlightened Exile",
-    "Narset, Enlightened Master",
-    "Ni'Var Science Academy",
-    "Otawara, Soaring City",
-    "Perilous Snare",
-    "Plains",
-    "Plaza of Heroes",
-    "Primary Unimatrix Adjunct",
-    "Reflecting Pool",
-    "Riverpyre Verge",
-    "Road Rage",
-    "Rocky Roads",
-    "Sacred Foundry",
-    "Salvation Engine",
-    "Sami, Wildcat Captain",
-    "Seat of the Synod",
-    "Secluded Courtyard",
-    "Shiko and Narset, Unified",
-    "Simulacrum Synthesizer",
-    "Sokka, Tenacious Tactician",
-    "Spirebluff Canal",
-    "Sram, Senior Edificer",
-    "Starting Town",
-    "Steam Vents",
-    "Stoic Star-Captain",
-    "Stone by Sunlight",
-    "Sunbillow Verge",
-    "Support Skyforge",
-    "Teferi, Hero of Dominaria",
-    "Temple of Enlightenment",
-    "Temple of Epiphany",
-    "Temple of Triumph",
-    "Tezzeret, Betrayer of Flesh",
-    "The Arkenstone // Seek the Heart",
-    "The Belligerent",
-    "The Eternal Wanderer",
-    "The Mechanist, Aerial Artisan",
-    "The Seriema",
-    "Unidentified Hovership",
-    "Urza, Prince of Kroog",
-    "Uthros, Titanic Godcore",
-    "Vault Guardsman",
-    "Vraska, Soul of Stone",
-    "Whirlwind of Thought",
-    "Wizard's Staff",
-    "Xho Cai, Flickering Talon"
-   ],
    "d9a3da460ef8": [
     "Alibou, Ancient Witness",
     "Ancient Den",
@@ -3370,6 +3324,100 @@
     "Whirlwind of Thought",
     "Wizard's Staff",
     "Xho Cai, Flickering Talon"
+   ],
+   "8907fce79ff3": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcbound Shikari",
+    "Arcum Dagsson",
+    "Captain America, Living Legend",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Deserted Beach",
+    "Elsha, Threefold Master",
+    "Elspeth, Storm Slayer",
+    "Encroaching Mycosynth",
+    "Evolving Wilds",
+    "Experimental Pilot",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Improvisation Capstone",
+    "Inspirit, Flagship Vessel",
+    "Intangible Virtue",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Ironheart, Clever Champion",
+    "Island",
+    "Jeskai Ascendancy",
+    "Kilo, Apogee Mind",
+    "Kolodin, Triumph Caster",
+    "Krang, Master Mind",
+    "Lady Octopus, Inspired Inventor",
+    "Lam, Storm Crane Elder",
+    "Lieutenant Commander Data",
+    "Luxurious Locomotive",
+    "Machinist's Arsenal",
+    "Malfunctioning Holodeck",
+    "Mendicant Core, Guidelight",
+    "Mjölnir, Hammer of Thor",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Mysterious Limousine",
+    "Narset, Enlightened Exile",
+    "Narset, Enlightened Master",
+    "Ni'Var Science Academy",
+    "Otawara, Soaring City",
+    "Peacewalker Colossus",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Protean War Engine",
+    "Rally the Monastery",
+    "Reckoner Bankbuster",
+    "Reflecting Pool",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Sage of the Inward Eye",
+    "Salvation Engine",
+    "Sami, Wildcat Captain",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Shuri, Wakandan Inventor",
+    "Sokka, Tenacious Tactician",
+    "Spirebluff Canal",
+    "Starship Enterprise",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Sunbillow Verge",
+    "Support Skyforge",
+    "Temple of Enlightenment",
+    "Temple of Epiphany",
+    "Temple of Triumph",
+    "Tezzeret, Betrayer of Flesh",
+    "The Eternal Wanderer",
+    "The Seriema",
+    "There and Back Again",
+    "Tony Stark // The Invincible Iron Man",
+    "Unidentified Hovership",
+    "Urza, Lord High Artificer",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vraska, Soul of Stone",
+    "Whirlwind of Thought",
+    "Wizard's Staff",
+    "Xho Cai, Flickering Talon"
    ]
   }
  },
@@ -3389,7 +3437,7 @@
   "Elsha, Threefold Master": {
    "V": {
     "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "graded_at": "8907fce79ff3"
    }
   },
   "Jeskai Ascendancy": {
@@ -3436,8 +3484,8 @@
   },
   "Jean-Luc Picard, Luminary": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Jeskai Brushmaster": {
@@ -3503,7 +3551,7 @@
   "Sage of the Inward Eye": {
    "V": {
     "m": "★",
-    "graded_at": "742fa1b5471a"
+    "graded_at": "8907fce79ff3"
    }
   },
   "Shiko, Paragon of the Way": {
@@ -3562,8 +3610,8 @@
   },
   "Lumen-Class Frigate": {
    "V": {
-    "m": "★★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Candela, Aegis of Adagia": {
@@ -3610,8 +3658,8 @@
   },
   "Sram, Senior Edificer": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Born to Drive": {
@@ -3635,7 +3683,7 @@
   "Peacewalker Colossus": {
    "V": {
     "m": "★",
-    "graded_at": "742fa1b5471a"
+    "graded_at": "8907fce79ff3"
    }
   },
   "Perilous Snare": {
@@ -3682,20 +3730,20 @@
   },
   "Experimental Pilot": {
    "V": {
-    "m": "△",
-    "graded_at": "742fa1b5471a"
+    "m": "★",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Mindlink Mech": {
    "V": {
     "m": "★",
-    "graded_at": "742fa1b5471a"
+    "graded_at": "8907fce79ff3"
    }
   },
   "Mu Yanling, Wind Rider": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "★",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Tezzeret, Betrayer of Flesh": {
@@ -3773,7 +3821,7 @@
   "Guidelight Pathmaker": {
    "V": {
     "m": "★",
-    "graded_at": "742fa1b5471a"
+    "graded_at": "8907fce79ff3"
    }
   },
   "Kylox's Voltstrider": {
@@ -3821,13 +3869,13 @@
   "Lam, Storm Crane Elder": {
    "V": {
     "m": "★★★",
-    "graded_at": "742fa1b5471a"
+    "graded_at": "8907fce79ff3"
    }
   },
   "Monastery Mentor": {
    "V": {
-    "m": "★★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Rasaad, Monk of Selûne": {
@@ -3898,8 +3946,8 @@
   },
   "Cori-Steel Cutter": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Firebending Student": {
@@ -4012,8 +4060,8 @@
   },
   "Urza, Prince of Kroog": {
    "V": {
-    "m": "★★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Don & Leo, Problem Solvers": {
@@ -4096,8 +4144,8 @@
   },
   "Iron Lad, Young Avenger": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Mm'menon, Uthros Exile": {
@@ -4174,8 +4222,8 @@
   },
   "Aurelia, the Law Above": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Zidane, Tantalus Thief": {
@@ -4217,13 +4265,13 @@
   "The Belligerent": {
    "V": {
     "m": "◇",
-    "graded_at": "d9a3da460ef8"
+    "graded_at": "8907fce79ff3"
    }
   },
   "There and Back Again": {
    "V": {
-    "m": "◇",
-    "graded_at": "742fa1b5471a"
+    "m": "★",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Smothering Tithe": {
@@ -4468,8 +4516,8 @@
   },
   "The Arkenstone // Seek the Heart": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Austere Command": {
@@ -4492,8 +4540,8 @@
   },
   "Vault Guardsman": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "★",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Brilliant Restoration": {
@@ -4516,14 +4564,14 @@
   },
   "Lady Octopus, Inspired Inventor": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Improvisation Capstone": {
    "V": {
-    "m": "◇",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Data, New Life": {
@@ -4552,8 +4600,8 @@
   },
   "Shuri, Wakandan Inventor": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "8907fce79ff3"
    }
   },
   "The Key to the Vault": {
@@ -4690,8 +4738,8 @@
   },
   "Ironheart, Clever Champion": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Machinist's Dismissal": {
@@ -4721,7 +4769,7 @@
   "Cyberdrive Awakener": {
    "V": {
     "m": "◇",
-    "graded_at": "d9a3da460ef8"
+    "graded_at": "8907fce79ff3"
    }
   },
   "Kappa Cannoneer": {
@@ -4852,8 +4900,8 @@
   },
   "Teferi, Hero of Dominaria": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "8907fce79ff3"
    }
   },
   "Gandalf the Grey": {
@@ -4895,13 +4943,37 @@
   "Chief of the Foundry": {
    "V": {
     "m": "★★",
-    "graded_at": "d9a3da460ef8"
+    "graded_at": "8907fce79ff3"
    }
   },
   "Ultron, Artificial Malevolence": {
    "V": {
     "m": "◇",
-    "graded_at": "9d364a39e3ed"
+    "graded_at": "8907fce79ff3"
+   }
+  },
+  "Dawnsire, Sunstar Dreadnought": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "8907fce79ff3"
+   }
+  },
+  "Intangible Virtue": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "8907fce79ff3"
+   }
+  },
+  "Starship Enterprise": {
+   "V": {
+    "m": "★★",
+    "graded_at": "8907fce79ff3"
+   }
+  },
+  "Deep Space 9": {
+   "V": {
+    "m": "★",
+    "graded_at": "8907fce79ff3"
    }
   }
  }
