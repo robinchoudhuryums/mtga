@@ -8,7 +8,7 @@
 #: archetype: Vehicle, Spacecraft, artifact, Equipment, enchantment and planeswalker is a noncreature spell, so it also
 #: archetype: makes a body that crews Vehicles (Stoic Star-Captain makes each crew as 3), stations Spacecraft, counts
 #: archetype: for artifact payoffs and taps for any colour. Monk engines fire on the same spells (Elsha,
-#: archetype: Lam, Narset Enlightened Exile, Jeskai Ascendancy, Sokka, Shiko and Narset); Elspeth, Storm Slayer doubles the
+#: archetype: Lam, Narset Enlightened Exile, Jeskai Ascendancy, Shiko and Narset); Elspeth, Storm Slayer doubles the
 #: archetype: tokens, and Wizard's Staff on Vraska (a Wizard, equip {1}) makes her trigger twice. Urza, Lord High Artificer
 #: archetype: taps the tokens for mana without sacrificing them. Iron Man, Modern Marvel, Arcbound Shikari, Network Marauder and
 #: archetype: Mendicant Core read the token count; Intangible Virtue, Iron Man, Primary Unimatrix Adjunct, Salvation
@@ -43,6 +43,8 @@
 #: notes: +Network Marauder. Without Sami, Deep Space 9 is cast off Goldspan's Treasures and Urza's token mana.
 #: notes: 2026-11-30 round 7: −Protean War Engine +Dominion Saboteur (a chosen copy for a random one; it copies a
 #: notes: stationed Dawnsire or Enterprise with its counters, non-legendary).
+#: notes: 2026-11-30 round 8: −Sokka +Worf, Honor-Bound Warrior (tap two vigilant Sculptures or Treasures per counter,
+#: notes: after combat; tapping Kilo for it proliferates).
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -72,7 +74,7 @@
 1 Jeskai Ascendancy (KTK) 180
 1 Elspeth, Storm Slayer (TDM) 11
 1 Shiko and Narset, Unified (TDC) 7
-1 Sokka, Tenacious Tactician (TLA) 242
+1 Worf, Honor-Bound Warrior (TRK) 256
 1 Elsha, Threefold Master (TDC) 2
 1 Xho Cai, Flickering Talon (YTDM) 28
 1 Wizard's Staff (HOB) 59

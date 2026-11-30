@@ -1318,6 +1318,11 @@
    "name": "Deep Space 9",
    "pile": "V",
    "src": "outside-pile"
+  },
+  {
+   "name": "Replicator",
+   "pile": "V",
+   "src": "outside-pile"
   }
  ],
  "reasons": {
@@ -1414,9 +1419,9 @@
   },
   "Kykar, Wind's Fury": {
    "group": "Tokens",
-   "text": "Cut in round 3 for Iron Man, Modern Marvel. Still a token per noncreature spell, but its Spirits are not artifacts, so none of the deck's artifact anthems reach them; Vraska, Mentor, Lam and Sokka cover the role.",
+   "text": "Cut in round 3 for Iron Man, Modern Marvel. Its Spirits are not artifacts, so the deck's artifact anthems never reach them; Vraska, Elsha, Lam and Shiko and Narset cover the token role.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "003af70d8c08"
    }
   },
   "Narset of the Ancient Way": {
@@ -1449,9 +1454,9 @@
   },
   "Sokka, Tenacious Tactician": {
    "group": "Tokens",
-   "text": "In the draft. Another body per noncreature spell (Ally tokens with menace and prowess). Owned x2.",
+   "text": "Cut in round 8 for Worf. One of several noncreature-token engines (Vraska, Elsha, Lam, Shiko and Narset).",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "003af70d8c08"
    }
   },
   "Satya, Aetherflux Genius": {
@@ -1848,9 +1853,9 @@
   },
   "Monastery Mentor": {
    "group": "Monk",
-   "text": "Cut in round 5 for Intangible Virtue. Its Monks are not artifacts, and Elsha, Lam, Sokka and Vraska already make a token per noncreature spell; Virtue makes all of them bigger.",
+   "text": "Cut in round 5 for Intangible Virtue. Its Monks are not artifacts, and Vraska, Elsha and Lam already make tokens off noncreature spells; Virtue makes all of them bigger.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "003af70d8c08"
    }
   },
   "Rasaad, Monk of Selûne": {
@@ -2079,9 +2084,9 @@
   },
   "Worf, Honor-Bound Warrior": {
    "group": "Counters",
-   "text": "Better than first rated. 'Tap two untapped artifacts and/or creatures: +1/+1 counter' has no other cost and no once-a-turn limit, so every two Sculptures or Treasures is a counter (tapping a Treasure does not sacrifice it). Vraska gives artifact creatures vigilance, so the tokens can attack first and pay for Worf in the second main phase. Tapping Kilo for the cost proliferates Worf, Dawnsire and Enterprise. With 8+ power on board, Worf's power doubles when you attack. The cost: tokens tapped for Worf can't crew or station that turn.",
+   "text": "In the deck (round 8, for Sokka). 'Tap two untapped artifacts and/or creatures: +1/+1 counter' has no other cost and no limit per turn, and tapping a Treasure does not sacrifice it. Vigilant Sculptures attack first, then pay for Worf in the second main phase; tapping Kilo for it proliferates Worf, Dawnsire and Enterprise. With 8+ power on board his power doubles when you attack.",
    "graded_at": {
-    "110": "e54b03256066"
+    "110": "003af70d8c08"
    }
   },
   "Arcbound Shikari": {
@@ -3115,9 +3120,9 @@
   },
   "Intangible Virtue": {
    "group": "Tokens",
-   "text": "In the deck (round 5, for Monastery Mentor). Every creature token gets +1/+1: Sculptures, Elspeth's Soldiers, Elsha's and Lam's Monks, Sokka's Allies, Skyforge's Servos. A 2-mana noncreature spell, so it is also a Vraska trigger.",
+   "text": "In the deck (round 5). Every creature token gets +1/+1: Sculptures, Elspeth's Soldiers, Elsha's and Lam's Monks, Skyforge's Servos, Bankbuster's Pilot. A 2-mana noncreature spell, so also a Vraska trigger.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "003af70d8c08"
    }
   },
   "Starship Enterprise": {
@@ -3132,6 +3137,13 @@
    "text": "In the deck (round 6, for Narset, Enlightened Master). Each upkeep puts the permanents from your top four onto the battlefield; at 9+ charge counters your creatures get +3/+3. With Sami gone it is cast off Goldspan's two-mana Treasures and Urza's token mana, or free from Vision if that joins.",
    "graded_at": {
     "110": "98e5ee7587be"
+   }
+  },
+  "Replicator": {
+   "group": "Tokens",
+   "text": "Proposed. A 2-mana noncreature artifact (a Vraska trigger) that leaves a Food; {2},{T} copies a token you control. Copy a Sculpture (it pays back a mana), Urza's Construct, Smaug, a Hero from Machinist's Arsenal or an Elspeth Soldier; Elspeth doubles each copy.",
+   "graded_at": {
+    "110": "003af70d8c08"
    }
   }
  },
@@ -3606,6 +3618,100 @@
     "Whirlwind of Thought",
     "Wizard's Staff",
     "Xho Cai, Flickering Talon"
+   ],
+   "003af70d8c08": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcbound Shikari",
+    "Arcum Dagsson",
+    "Captain America, Living Legend",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Dawnsire, Sunstar Dreadnought",
+    "Deep Space 9",
+    "Deserted Beach",
+    "Dominion Saboteur",
+    "Elsha, Threefold Master",
+    "Elspeth, Storm Slayer",
+    "Encroaching Mycosynth",
+    "Evolving Wilds",
+    "Experimental Pilot",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Improvisation Capstone",
+    "Inspirit, Flagship Vessel",
+    "Intangible Virtue",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Island",
+    "Jeskai Ascendancy",
+    "Kilo, Apogee Mind",
+    "Kolodin, Triumph Caster",
+    "Krang, Master Mind",
+    "Lady Octopus, Inspired Inventor",
+    "Lam, Storm Crane Elder",
+    "Lieutenant Commander Data",
+    "Luxurious Locomotive",
+    "Machinist's Arsenal",
+    "Malfunctioning Holodeck",
+    "Mendicant Core, Guidelight",
+    "Mindlink Mech",
+    "Mjölnir, Hammer of Thor",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Narset, Enlightened Exile",
+    "Network Marauder",
+    "Ni'Var Science Academy",
+    "Otawara, Soaring City",
+    "Peacewalker Colossus",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Rally the Monastery",
+    "Reckoner Bankbuster",
+    "Reflecting Pool",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Sage of the Inward Eye",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Shuri, Wakandan Inventor",
+    "Spirebluff Canal",
+    "Starship Enterprise",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Sunbillow Verge",
+    "Support Skyforge",
+    "Temple of Enlightenment",
+    "Temple of Epiphany",
+    "Temple of Triumph",
+    "Tezzeret, Betrayer of Flesh",
+    "The Eternal Wanderer",
+    "There and Back Again",
+    "Tony Stark // The Invincible Iron Man",
+    "Ultron, Artificial Malevolence",
+    "Unidentified Hovership",
+    "Urza, Lord High Artificer",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vraska, Soul of Stone",
+    "Whirlwind of Thought",
+    "Wizard's Staff",
+    "Worf, Honor-Bound Warrior",
+    "Xho Cai, Flickering Talon"
    ]
   }
  },
@@ -3691,7 +3797,7 @@
   "Kykar, Wind's Fury": {
    "V": {
     "m": "◇",
-    "graded_at": "d9a3da460ef8"
+    "graded_at": "003af70d8c08"
    }
   },
   "Narset of the Ancient Way": {
@@ -3720,8 +3826,8 @@
   },
   "Sokka, Tenacious Tactician": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "003af70d8c08"
    }
   },
   "Satya, Aetherflux Genius": {
@@ -4063,7 +4169,7 @@
   "Monastery Mentor": {
    "V": {
     "m": "◇",
-    "graded_at": "8907fce79ff3"
+    "graded_at": "003af70d8c08"
    }
   },
   "Rasaad, Monk of Selûne": {
@@ -4261,7 +4367,7 @@
   "Worf, Honor-Bound Warrior": {
    "V": {
     "m": "★★",
-    "graded_at": "e54b03256066"
+    "graded_at": "003af70d8c08"
    }
   },
   "Arcbound Shikari": {
@@ -5149,7 +5255,7 @@
   "Intangible Virtue": {
    "V": {
     "m": "★★★",
-    "graded_at": "8907fce79ff3"
+    "graded_at": "003af70d8c08"
    }
   },
   "Starship Enterprise": {
@@ -5162,6 +5268,12 @@
    "V": {
     "m": "★★",
     "graded_at": "98e5ee7587be"
+   }
+  },
+  "Replicator": {
+   "V": {
+    "m": "★★",
+    "graded_at": "003af70d8c08"
    }
   }
  }
