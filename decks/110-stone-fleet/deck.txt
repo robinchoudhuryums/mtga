@@ -93,6 +93,7 @@
 1 Iron Man, Modern Marvel (MSC) 830
 1 Intangible Virtue (WOT) 6
 1 Ultron, Artificial Malevolence (MSH) 252
+1 Dominion Saboteur (TRK) 54
 
 # Vehicles and Spacecraft — noncreature spells Vraska's tokens crew and station
 1 Salvation Engine (DFT) 27
@@ -106,7 +107,6 @@
 1 Chandra, Spark Hunter (DFT) 116
 1 Luxurious Locomotive (OTJ) 244
 1 Reckoner Bankbuster (NEO) 255
-1 Dominion Saboteur (TRK) 54
 1 Experimental Pilot (YNEO) 6
 1 Starship Enterprise (TRC) 122
 1 Deep Space 9 (TRK) 263

@@ -1806,9 +1806,9 @@
   },
   "Protean War Engine": {
    "group": "Vehicles",
-   "text": "In the deck (round 3, for Monk Class). A 2-mana Vehicle, so a Vraska trigger at the bottom of the curve; when crewed it copies a drafted card. The copy is random, so it is a cheap trigger first and a threat second.",
+   "text": "Cut in round 7 for Dominion Saboteur, which copies a permanent you choose rather than a random spellbook card.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "e54b03256066"
    }
   },
   "Depala, Pilot Exemplar": {
@@ -1967,9 +1967,9 @@
   },
   "Monk Class": {
    "group": "Monk",
-   "text": "Cut in round 3 for Protean War Engine. Its discount, bounce and exile-cast are good; the owner preferred a Vehicle in the slot.",
+   "text": "Cut in round 3 for Protean War Engine (itself cut in round 7 for Dominion Saboteur). Its discount, bounce and exile-cast are good; the slot went to Vehicles.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "e54b03256066"
    }
   },
   "Ishai, Ojutai Dragonspeaker": {
@@ -2820,10 +2820,10 @@
    }
   },
   "Dominion Saboteur": {
-   "group": "Copy",
-   "text": "Clone. Owned.",
+   "group": "Artifacts",
+   "text": "In the deck (round 7, for Protean War Engine). Enters as a non-legendary copy of any artifact or creature, with the copied permanent's counters: a second stationed Dawnsire or Starship Enterprise, a second Iron Man, Modern Marvel, or a copy of an opposing threat. Ultron's copies keep legendary; Saboteur's do not.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "e54b03256066"
    }
   },
   "Fateful Discovery": {
@@ -3512,6 +3512,100 @@
     "Whirlwind of Thought",
     "Wizard's Staff",
     "Xho Cai, Flickering Talon"
+   ],
+   "e54b03256066": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcbound Shikari",
+    "Arcum Dagsson",
+    "Captain America, Living Legend",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Dawnsire, Sunstar Dreadnought",
+    "Deep Space 9",
+    "Deserted Beach",
+    "Dominion Saboteur",
+    "Elsha, Threefold Master",
+    "Elspeth, Storm Slayer",
+    "Encroaching Mycosynth",
+    "Evolving Wilds",
+    "Experimental Pilot",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Improvisation Capstone",
+    "Inspirit, Flagship Vessel",
+    "Intangible Virtue",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Island",
+    "Jeskai Ascendancy",
+    "Kilo, Apogee Mind",
+    "Kolodin, Triumph Caster",
+    "Krang, Master Mind",
+    "Lady Octopus, Inspired Inventor",
+    "Lam, Storm Crane Elder",
+    "Lieutenant Commander Data",
+    "Luxurious Locomotive",
+    "Machinist's Arsenal",
+    "Malfunctioning Holodeck",
+    "Mendicant Core, Guidelight",
+    "Mindlink Mech",
+    "Mjölnir, Hammer of Thor",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Narset, Enlightened Exile",
+    "Network Marauder",
+    "Ni'Var Science Academy",
+    "Otawara, Soaring City",
+    "Peacewalker Colossus",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Rally the Monastery",
+    "Reckoner Bankbuster",
+    "Reflecting Pool",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Sage of the Inward Eye",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Shuri, Wakandan Inventor",
+    "Sokka, Tenacious Tactician",
+    "Spirebluff Canal",
+    "Starship Enterprise",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Sunbillow Verge",
+    "Support Skyforge",
+    "Temple of Enlightenment",
+    "Temple of Epiphany",
+    "Temple of Triumph",
+    "Tezzeret, Betrayer of Flesh",
+    "The Eternal Wanderer",
+    "There and Back Again",
+    "Tony Stark // The Invincible Iron Man",
+    "Ultron, Artificial Malevolence",
+    "Unidentified Hovership",
+    "Urza, Lord High Artificer",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vraska, Soul of Stone",
+    "Whirlwind of Thought",
+    "Wizard's Staff",
+    "Xho Cai, Flickering Talon"
    ]
   }
  },
@@ -3932,8 +4026,8 @@
   },
   "Protean War Engine": {
    "V": {
-    "m": "★",
-    "graded_at": "d9a3da460ef8"
+    "m": "◇",
+    "graded_at": "e54b03256066"
    }
   },
   "Depala, Pilot Exemplar": {
@@ -4071,7 +4165,7 @@
   "Monk Class": {
    "V": {
     "m": "◇",
-    "graded_at": "d9a3da460ef8"
+    "graded_at": "e54b03256066"
    }
   },
   "Ishai, Ojutai Dragonspeaker": {
@@ -4802,8 +4896,8 @@
   },
   "Dominion Saboteur": {
    "V": {
-    "m": "◇",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "e54b03256066"
    }
   },
   "Fateful Discovery": {
