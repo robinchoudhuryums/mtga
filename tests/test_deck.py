@@ -493,6 +493,25 @@ class TestClassifyRoles:
         for text in self.ONE_TURN_TEMPO:
             assert "Removal (spot)" not in deck.classify_roles(text), text
 
+    def test_one_turn_steal_and_cant_block_are_tempo(self):
+        # Deck 110 (2026-11-30): Grilka and There and Back Again's chapter I read tempo 0.
+        assert deck.tempo_effects(
+            "When Grilka enters, gain control of target creature an opponent controls until "
+            "end of turn. Untap it. Until end of turn, it gains trample, haste, and "
+            "\"Whenever this creature deals combat damage to a player, create that many "
+            "tapped Treasure tokens.\"") == "steal"
+        assert deck.tempo_effects(
+            "(As this Saga enters and after your draw step, add a lore counter. Sacrifice "
+            "after III.)\nI — Up to one target creature can't block for as long as you "
+            "control this Saga. The Ring tempts you.\nII — Search your library for a "
+            "Mountain card, put it onto the battlefield, then shuffle.") == "can't block"
+
+    def test_permanent_steal_and_evasion_are_not_tempo(self):
+        # A steal with no end-of-turn return is not a one-turn answer, and "can't BE
+        # blocked" is your own evasion.
+        assert deck.tempo_effects("Gain control of target creature.") != "steal"
+        assert deck.tempo_effects("Target creature you control can't be blocked this turn.") is None
+
     def test_self_referential_untap_drawback_is_not_removal(self):
         # Colossus of Sardia: the SAME clause as the tap-down pattern, but pointed at
         # your own card as a drawback. `its controller's` is what separates them, and 11

@@ -1472,6 +1472,16 @@ treats all removal alike, so `stats` breaks it down by SPEED (instant vs sorcery
 whether it can answer a NONCREATURE permanent (planeswalker / enchantment / artifact),
 flagging "all sorcery-speed" or "no noncreature answer" — measured, not eyeballed.
 
+**2026-11-30 — a FLASH GRANT is disclosed beside the instant count (deck 110).** Gandalf the
+White reads "you may cast legendary spells and artifact spells as though they had flash", so
+all twelve of deck 110's sorcery-speed answers (every one an artifact or a legend) can be cast
+on the opponent's turn once he is in play; the profile said "1 instant-speed" and nothing
+else. `_flash_grant_classes` reads the class list off a PERMANENT's text ("spells this turn"
+and "this spell" are one-shots and do not match), `_flash_class_covers` matches it against
+each sorcery-speed answer's front-face type line (`noncreature` and `historic` are handled;
+any other class word is a type or subtype), and the line prints `(+N with <card> in play)`.
+It is never added to the instant count, since the granter must be on the battlefield first,
+and the all-sorcery warning still fires, naming the granter. Roster: 10 decks show a grant.
 
 ## [G-25] `deck.py stats` / `tier` measure a PROTECTION axis
 
@@ -1521,6 +1531,13 @@ Counting a hand-attack card with no other interaction role AS interaction would 
 9 decks and move **0** tier floors. It stays report-only as the owner's call, not because the number
 forbids it.
 
+**2026-11-30 — two more TEMPO kinds: a one-turn steal and "can't block" (deck 110).** Grilka
+("gain control of target creature … until end of turn") and There and Back Again's chapter I
+("target creature can't block") read tempo 0. The steal pattern needs "until end of turn", so
+a permanent steal stays interaction; "can't block" does not match "can't BE blocked". Pool:
+44 steals, 48 can't-block cards that had no interaction or tempo role. Roster diff: 15 decks'
+tempo rose (11 can't-block, 2 steal, 2 both kinds), 0 interaction, card advantage or tier
+floors moved. Tempo counts only cards with no interaction role, as before.
 
 ## [G-26] `deck.py tier <id> --audit-rationale` catches a STALE tier argument
 
@@ -3535,6 +3552,29 @@ scry, nothing, a draw sink, a life point; and the owned-lands footnote landed 20
 **2026-10-25:** the G-35 narrowing reaches `suggest --lands` through `land_production`, so Aether
 Hub, Mirrodin's Core and Plaza of Harmony no longer price as free five-colour lands. They fell out
 of deck 90's top picks, and no other deck's #1 pick changed.
+
+Moved from CLAUDE.md for the word cap (2026-11-30): a TYPED fetch is priced only on the
+colours it reaches — three SNC hideouts read as BRG tri-lands in deck 89 until 2026-10-23.
+
+**2026-11-30 — a FETCH is scored by how its basic ARRIVES (deck 110, the owner's call).**
+`_land_value` withheld the untapped premium from every basic fetch, so Prismatic Vista (basic
+arrives untapped) tied Terramorphic Expanse (tapped) at 10.3, and Promising Vein (taps for
+{C}, pays {1} later for a TAPPED basic) outranked Fiery Islet. `lib.fetch_delivery` classifies
+the search: `untapped` (Vista) earns the full 1.5, `partial` (Fabled Passage, untapped once
+you control four lands) 0.75, `tapped` (Evolving Wilds; Elven Passage too, whose untap needs
+an Elf, a deck fact the helper cannot see) 0, `delayed` (a mana cost on the fetch) −0.5.
+Two synergy fixes ride with it. A fetch never says "Add", so in a deck whose central themes
+include `mana` every other land took the synergy nudge and every fetch none; a fetch now
+reads as producing mana. **Dropping `mana` from land synergy for EVERY land was measured and
+REJECTED**: it changed the #1 pick in 96 of 147 decks, letting incidental tags (`etb`) outrank
+fixing. And a fetch's own `sacrifice` / `ramp` / `pay life` tags no longer count, since that
+is how a fetch works: left in, Fabled Passage outranked Blood Crypt in a two-colour sacrifice
+deck on synergy alone. Last, an exact tie puts a turn-one-untapped land before a `partial`
+fetch; by name alone, "Fabled" beat "Hallowed Fountain" and lost to "Blood Crypt" (14 of the
+31 #1 changes before that rule). Final roster diff: #1 pick changed in **18 of 147** decks
+(10 Prismatic Vista, 7 Fabled Passage where its breadth scores strictly higher, 1 Blooming
+Marsh replacing the delayed Demolition Field); best OWNED pick changed in 32 (Promising Vein
+lost all 5 of its).
 
 ## [G-38] `deck.py suggest --ramp / --interaction / --needs` are the NEEDS model — the structural axes the
 
@@ -9451,3 +9491,11 @@ flagged ANY deck change had marked all 426 Sultai reasons stale (2026-11-04), an
 `index.html` without its changed images left new cards blank. Residual: a seed's interaction
 and card-advantage figures count only the commander plus the owner's adds — the draft's running
 total, not a grade.
+
+**2026-11-30 — a legend's SHORT name is a mention only when no other card shares it.** The
+stale check matched "Urza" (the head before the comma) as a mention of Urza, Lord Protector,
+so six reasons about Urza, Lord High Artificer went stale when Lord Protector entered deck
+110. `shared_heads` lists the heads two different cards in the build share (its cards plus its
+decks' lists), and `_name_forms` drops those, so such a card is matched by its full name only.
+Measured across every board: 618 stale reasons before and after (none of today's rested on a
+shared head), so it prevents the next false alarm rather than clearing any.

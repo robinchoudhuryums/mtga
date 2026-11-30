@@ -437,6 +437,9 @@ def _pattern_groups():
     # every-land-a-five-colour-source disclosure. Dead, either line silently reads 0 /
     # disappears, which looks exactly like a deck that has none.
     out.append(("deck._HAND_ATTACK_RE", deck._HAND_ATTACK_RE, "norm"))
+    # 2026-11-30: the granted-flash disclosure (G-24). Dead, it would silently stop
+    # reporting "+N with Gandalf the White in play".
+    out.append(("deck._FLASH_GRANT_RE", deck._FLASH_GRANT_RE, "norm"))
     out.append(("deck._LAND_RAINBOW_RE", deck._LAND_RAINBOW_RE, "norm"))
     # `deck.uncounted_mana_sources` (2026-10-06): the creature-GRANT disclosure and the
     # enters-trigger exclusion. Dead, Enduring Vitality vanishes from the disclosure again
@@ -505,7 +508,11 @@ def _pattern_groups():
     # untapped duals again; `_OWN_MANA_RE` keeps the Landscapes out of that bucket.
     for name in ("_TAPLAND_RE", "_TAPLAND_COND_RE", "_TAPLAND_SHOCK_RE",
                  "_TAPLAND_FAST_RE", "_TAPLAND_CHECK_RE",
-                 "_FETCH_TAPPED_RE", "_OWN_MANA_RE", "_FETCH_UNTAP_RE"):
+                 "_FETCH_TAPPED_RE", "_OWN_MANA_RE", "_FETCH_UNTAP_RE",
+                 # 2026-11-30: `fetch_delivery`. A dead ability or untap-at-four-lands
+                 # pattern would silently drop Prismatic Vista or Fabled Passage back to
+                 # the tapped score the deck-110 fix removed.
+                 "_FETCH_ABILITY_RE", "_FETCH_UNTAP_LANDS_RE", "_FETCH_MANA_COST_RE"):
         out.append((f"lib.{name}", getattr(lib, name), "norm"))
     # wishlist's oracle-text classifiers (BS-04): the flex-removal seed bonus and the
     # G-19 conditional-power (`pow~`) flag. If _FLEX_REMOVAL_RE goes dead, the seed

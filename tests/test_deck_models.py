@@ -263,6 +263,31 @@ class TestInteractionProfile:
     def test_an_empty_suite_is_not_an_error(self):
         assert deck.interaction_profile(self._cards("Bear"), UNIVERSE)["total"] == 0
 
+    def test_a_flash_grant_is_disclosed_not_counted(self):
+        # Deck 110 (2026-11-30): Gandalf the White lets every artifact answer be cast at
+        # instant speed, but only while he is in play, so the count stays put.
+        u = dict(UNIVERSE)
+        u["gandalf the white"] = {"name": "Gandalf the White",
+                                  "type": "Legendary Creature — Avatar Wizard",
+                                  "text": "Flash\nYou may cast legendary spells and artifact "
+                                          "spells as though they had flash."}
+        u["glass casket"] = {"name": "Glass Casket", "type": "Artifact",
+                             "text": "When this artifact enters, exile target creature an "
+                                     "opponent controls with mana value 3 or less until "
+                                     "this artifact leaves the battlefield."}
+        p = deck.interaction_profile(
+            [(3, "Glass Casket", None, None), (1, "Slow Zap", None, None),
+             (1, "Gandalf the White", None, None)], u)
+        assert p["instant"] == 0 and p["sorcery"] == 4
+        assert p["granted"] == {"Gandalf the White": 3}      # the sorcery is not an artifact
+        assert any("Gandalf the White in play" in f for f in p["flags"])
+
+    def test_a_one_turn_flash_spell_is_not_a_grant(self):
+        assert deck._flash_grant_classes(
+            "You may cast spells this turn as though they had flash. Draw a card.") is None
+        assert deck._flash_grant_classes(
+            "You may cast aura and equipment spells as though they had flash.") == ["aura", "equipment"]
+
 
 class TestDeckRoleCounts:
     def test_matches_role_tally(self):

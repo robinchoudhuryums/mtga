@@ -550,7 +550,9 @@ is protecting.
   both shapes are cues now (25 decks' payoff counts rose, 0 flags changed). [G-23]
 - **`deck.py stats` prints an INTERACTION PROFILE** — the raw count treats all removal
   alike, so it splits by SPEED and by whether anything answers a NONCREATURE permanent,
-  flagging "all sorcery-speed" or "no noncreature answer". [G-24]
+  flagging "all sorcery-speed" or "no noncreature answer". **A FLASH GRANT is disclosed,
+  never counted** (2026-11-30): "1 instant-speed (+12 with Gandalf the White in play)" —
+  the granter must be in play first. 10 decks show one. [G-24]
 - **`stats` / `tier` measure a PROTECTION axis** — "can this deck protect the permanent
   it wins with?" Narrower than the "Protection / trick" role on purpose (a combat pump is
   not an answer to removal), and `regenerate` is excluded because "can't be regenerated"
@@ -564,7 +566,9 @@ is protecting.
   ATTACK is the second sibling since 2026-10-25** (`hand_attack_effects` — an opponent
   discards or exiles from hand): printed in the same three views, never in `tier_band`.
   14 of 127 decks run any; counting it as interaction would raise 9 decks and move 0
-  floors, and whether it should count is the owner's call. [G-25]
+  floors, and whether it should count is the owner's call. **The tempo line also reads a
+  ONE-TURN STEAL and CAN'T BLOCK since 2026-11-30** (Grilka, There and Back Again): 15
+  decks' tempo rose, 0 interaction or floors moved. [G-25]
 - **`tier --audit-rationale`'s SUPPRESSION RULES are the delicate part** — a citation is
   often legitimately not a claim about the current list. Keep the cue lists NARROW and
   **let a roster-wide sweep be the check**: a false positive is noisy and gets noticed, a
@@ -777,18 +781,18 @@ is protecting.
   for SHOCKLANDS until 2026-09-04, and for FASTLANDS and met CHECKLANDS until 2026-09-20 — all three earn the premium
   and print `·shock` / `·fast` / `·check` (G-35, BS11-31). **The G-35 breadth credit re-ranks the #1 pick
   in 22 of 115 decks** — fetches beat untapped duals on FIXING; `_LAND_BREADTH_PER_COLOR`
-  is the dial; a TYPED fetch is priced only on the colours it reaches (three SNC hideouts
-  read as BRG tri-lands in deck 89 until 2026-10-23). **A LAND ALREADY IN THE DECK IS A PICK (2026-09-20)** — it had inherited
+  is the dial; a TYPED fetch is priced only on the colours it reaches. **A LAND ALREADY IN THE DECK IS A PICK (2026-09-20)** — it had inherited
   `suggest`'s skip-what-you-run filter (G-04's `+In` bug), so it could not propose a SECOND
   copy of an untapped dual you already run. Only the format copy limit and basics exclude now, and an `In` column labels
-  the duplicate. Roster: **58 of 112 decks' #1 pick is now another copy**, all singleton
-  untapped duals. **The RIDER breaks ties, and only ties (2026-09-06)**: `_land_utility` (creature /
+  the duplicate. **The RIDER breaks ties, and only ties (2026-09-06)**: `_land_utility` (creature /
   draw / scry / surveil / sink / ping / life; `sink~` = one creature type) is a SORT KEY
   after the score, never a score term — the smallest fixing step is 0.1, so any additive
   nudge would re-rank lands on something other than fixing. The default view footnotes
   the OWNED lands its window hid.
   **`/tune-deck` runs this EVERY run since 2026-09-23** — it was gated on a scorecard mana
-  deficit, which is the one deck this list has nothing to say to. [G-37]
+  deficit, which is the one deck this list has nothing to say to. **A FETCH is scored by how
+  its basic ARRIVES since 2026-11-30** (`lib.fetch_delivery`: untapped full premium, four-lands
+  half, tapped none, {1}-later −0.5). [G-37]
 - **`suggest --ramp / --interaction / --needs` are the NEEDS model** — the structural
   axes theme-`suggest` is blind to (fixing, acceleration, interaction). **If the scorecard
   says the deficit is interaction or mana, the fix comes from here, not from plain

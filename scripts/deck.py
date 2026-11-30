@@ -3414,6 +3414,18 @@ _TEMPO_PATTERNS = (
         r"\btap (?:up to \w+ )?(?:other )?target (?:[a-z-]+ ){0,2}?"
         r"(?:creature|permanent|artifact|nonland permanent)s?(?! you control)"
         r"|doesn't untap during its controller's next untap step", re.I)),
+    # A ONE-TURN STEAL (2026-11-30, deck 110's Grilka): "gain control of target creature …
+    # until end of turn" is the Act of Treason family, a threat that comes back at end of
+    # turn. A permanent steal has no "until end of turn" and stays out. 44 pool cards.
+    ("steal", re.compile(
+        r"gain control of (?:up to (?:one|two) )?(?:another )?target [^.]{0,60}?"
+        r"until end of turn", re.I)),
+    # CAN'T BLOCK (2026-11-30, deck 110's There and Back Again chapter I): removes a blocker
+    # for the turn, the same one-turn answer as a tap-down. "can't BE blocked" is evasion
+    # and does not match. 48 pool cards.
+    ("can't block", re.compile(
+        r"(?:up to (?:one|two|three) )?(?:other )?target (?:[a-z-]+ )?creatures?"
+        r"(?: an opponent controls| defending player controls)? can't block", re.I)),
 )
 
 
@@ -3428,7 +3440,8 @@ def _tempo_note(counts):
 
 
 def tempo_effects(text):
-    """The TEMPO kind a card's text carries ('bounce' / 'stun' / 'tap'), or None.
+    """The TEMPO kind a card's text carries ('bounce' / 'stun' / 'tap' / 'steal' /
+    "can't block"), or None.
 
     Reminder-stripped and lower-cased the way `classify_roles` reads a card. Callers
     count it only for a card with NO interaction role — tempo is the complement of the
@@ -4148,6 +4161,11 @@ def _cuts_multiplier_adj(support, axis=None):
 # (a land is chosen for its mana first) — guarded by check_suggest anchor 9.
 _LAND_SYN_CAP = 2.0
 _LAND_SHORT_CAP = 1.5
+
+
+# Tags a basic fetch carries for how it WORKS (it sacrifices itself, some pay life, all are
+# tagged ramp), dropped from its land-synergy score; see suggest_lands.
+_FETCH_SELF_TAGS = frozenset({"sacrifice", "ramp", "pay life"})
 
 
 def _land_synergy_bonus(land_tags, theme_w):
@@ -4910,7 +4928,7 @@ def cmd_stats(args):
     print(f"  {'protection':20} {prot:3}  (ward/hexproof/indestructible-class — real "
           "answers to removal, not combat pumps)")
     print(f"  {'tempo':20} {_tempo_note(role_counts):>3}  (one-turn answers — bounce, stun, "
-          "tap-down — on cards with no interaction role; report-only, never in the tier "
+          "tap-down, a one-turn steal, can't block — on cards with no interaction role; report-only, never in the tier "
           "floor)")
     print(f"  {'hand attack':20} {role_counts.get('hand_attack', 0):3}  (opponent discards or "
           "exiles from hand; report-only, never in the tier floor)")
@@ -4961,7 +4979,8 @@ def cmd_stats(args):
     # artifact), and flag the gaps — measured, not eyeballed.
     ip = interaction_profile(cards, carddata)
     if ip["total"]:
-        print(f"\n  Interaction profile: {ip['total']} piece(s) — {ip['instant']} instant-speed"
+        gr = "".join(f" (+{n} with {g} in play)" for g, n in (ip.get("granted") or {}).items())
+        print(f"\n  Interaction profile: {ip['total']} piece(s) — {ip['instant']} instant-speed{gr}"
               f" / {ip['sorcery']} sorcery-speed · {ip['noncreature']} can answer a noncreature "
               "permanent (pw/ench/artifact)")
         for f in ip["flags"]:
@@ -5511,6 +5530,42 @@ _NONCREATURE_ANSWER_CUES = [re.compile(p) for p in [
 ]]
 
 
+# GRANTED FLASH (2026-11-30, deck 110's Gandalf the White). A permanent that lets you "cast
+# <class> spells as though they had flash" turns that class's sorcery-speed answers into
+# instant-speed ones WHILE IT IS IN PLAY. `interaction_profile` discloses how many it reaches
+# and never folds them into the instant count, because the granter has to be on the
+# battlefield first. "spells THIS TURN" (Borne Upon a Wind) and "this spell" are one-shots
+# and do not match: the class must sit directly before "spells as though".
+_FLASH_GRANT_RE = re.compile(
+    r"you may cast ((?:[a-z]+ (?:spells )?(?:, and |, or |, |and |or ))*[a-z]+ )?spells as though they had flash")
+
+
+def _flash_grant_classes(text):
+    """The spell classes a card lets you cast at flash speed ([] for every spell), or None
+    when it grants none."""
+    m = _FLASH_GRANT_RE.search(_norm_role_text(text or ""))
+    if not m:
+        return None
+    words = re.sub(r"\bspells\b", " ", m.group(1) or "")
+    return [w for w in re.split(r"[ ,]+(?:and|or)?[ ,]*|\s+", words) if w and w not in ("and", "or")]
+
+
+def _flash_class_covers(classes, type_line):
+    """True if a card with this (front-face) type line is in one of `classes`."""
+    if classes == []:
+        return True
+    tl = type_line.lower()
+    words = set(re.findall(r"[a-z]+", tl))
+    for c in classes:
+        if c == "noncreature" and "creature" not in words:
+            return True
+        if c == "historic" and (words & {"artifact", "legendary", "saga"}):
+            return True
+        if c in words:
+            return True
+    return False
+
+
 def interaction_profile(cards, carddata):
     """Qualitative interaction breakdown (#5): beyond the raw count, how much of a deck's
     interaction is INSTANT-speed vs sorcery-speed, and how much can answer a NONCREATURE
@@ -5522,6 +5577,7 @@ def interaction_profile(cards, carddata):
     noncreature-answer = a Counter (answers any spell) or a removal cue that reaches past
     creatures."""
     total = instant = sorcery = noncreature = 0
+    slow_pieces = []
     # Quantity-weighted per card, summed ACROSS lines: a card split over two lines
     # (e.g. two printings) must count its full quantity, matching the canonical
     # role_tally — a `seen`-set + first-line q under-counted it (audit A11).
@@ -5557,16 +5613,34 @@ def interaction_profile(cards, carddata):
             instant += q
         else:
             sorcery += q
+            slow_pieces.append((nl, q))
         if is_counter or any(p.search(tx) for p in _NONCREATURE_ANSWER_CUES):
             noncreature += q
+    # Granted flash: which permanents in this deck reach which sorcery-speed answers.
+    granters = {}
+    for nl in qty_by_name:
+        cd = carddata.get(nl) or {}
+        tl0 = (cd.get("type") or "").split(" // ")[0]
+        if not tl0 or re.search(r"\b(?:Instant|Sorcery)\b", tl0):
+            continue
+        cls = _flash_grant_classes(cd.get("text") or "")
+        if cls is not None:
+            granters[cd.get("name") or nl] = (nl, cls)
+    granted = {}
+    for g, (gnl, cls) in sorted(granters.items()):
+        n = sum(q for nl, q in slow_pieces if nl != gnl
+                and _flash_class_covers(cls, ((carddata.get(nl) or {}).get("type") or "").split(" // ")[0]))
+        if n:
+            granted[g] = n
     flags = []
     if total >= 3 and instant == 0:
-        flags.append("all sorcery-speed — no instant-speed answers (you can't react)")
+        flags.append("all sorcery-speed — no instant-speed answers (you can't react)"
+                     + ("".join(f"; {n} with {g} in play" for g, n in granted.items())))
     if total >= 3 and noncreature == 0:
         flags.append("no answer to a noncreature permanent (planeswalkers / enchantments / "
                      "artifacts slip through)")
     return {"total": total, "instant": instant, "sorcery": sorcery,
-            "noncreature": noncreature, "flags": flags}
+            "noncreature": noncreature, "flags": flags, "granted": granted}
 
 
 def deck_role_counts(cards, carddata):
@@ -6977,6 +7051,17 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
                                    basic_types=deck_basic_types,
                                    gate_credit=_gate_credit(lp.get("gated")))
         tags = [t.strip() for t in (r.get("Synergies") or "").split(";") if t.strip()]
+        # A BASIC FETCH MAKES MANA THROUGH ITS BASIC (2026-11-30). Every land that taps for
+        # mana carries the `mana` tag and a fetch never says "Add", so in a deck whose central
+        # themes include `mana` every other land took the synergy nudge and every fetch took
+        # none: ~30 tapped duals outranked Prismatic Vista in deck 110. Dropping the tag from
+        # land synergy instead was measured and REJECTED: it changed the #1 pick in 96 of 147
+        # decks, letting incidental tags (`etb`) outrank fixing. This moves fetches only.
+        # Its OWN sacrifice (and the life Prismatic Vista pays, and the `ramp` every fetch
+        # carries) is how a fetch works, not a theme hit: left in, a fetch outranked an
+        # untapped shockland in two-colour sacrifice decks on synergy alone (deck 10).
+        if lib.fetch_delivery(txt):
+            tags = [t for t in tags if t not in _FETCH_SELF_TAGS] + ["mana"]
         syn = _land_synergy_bonus(tags, central_w)
         short = _land_shortfall_bonus(on_color, deficit)
         low = txt.lower()
@@ -7012,6 +7097,7 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
             "name": name, "rarity": (r.get("Rarity") or "").strip(), "owned": h,
             "in_deck": have_in_deck,
             "fix": fix, "syn": syn, "short": short, "score": round(fix + syn + short, 2),
+            "fetch": lib.fetch_delivery(txt),
             "util": util, "util_label": util_label,
             "produces": "".join(c for c in "WUBRG" if c in on_color),
             "tapped": tapped, "cond_tapped": cond_tapped, "cond_label": cond_label,
@@ -7033,7 +7119,11 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
     # siblings kept the old tiebreak, so at equal score the owned card always outranked a
     # possibly-better unowned one on exactly the wildcard-spend surfaces (BS4-36).
     # UTILITY breaks ties only — a rider never outranks fixing (see _LAND_UTILITY_CUES).
-    picks.sort(key=lambda p: (-p["score"], -p["util"], p["name"].lower()))
+    # On an exact tie, a land untapped from turn one comes before a fetch untapped only from
+    # turn four (Fabled Passage, half premium): left to the name, "Fabled" beat "Hallowed
+    # Fountain" and lost to "Blood Crypt" for no reason (14 of 31 #1 changes, 2026-11-30).
+    picks.sort(key=lambda p: (-p["score"], -p["util"], p.get("fetch") == "partial",
+                              p["name"].lower()))
     # Counted BEFORE the window cuts the list: the default view leads with craft targets,
     # so the owned options sat below it unseen (2026-10-20, deck 85 — the owned Boros duals
     # surfaced only once `--owned` was added by hand).

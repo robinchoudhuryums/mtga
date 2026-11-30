@@ -1024,6 +1024,20 @@ class TestStaleReasons:
         assert B.mentioned("an Optimal line", ["Opt"]) == []
         assert B.mentioned("unlike Ob it is cheap", ["Ob Nixilis Reignited"]) == []
 
+    def test_a_short_name_two_cards_share_is_not_a_mention_of_either(self):
+        # Deck 110, 2026-11-30: "Urza's mana arrives every turn" meant Urza, Lord High
+        # Artificer, and was flagged stale when Urza, Lord Protector entered.
+        urzas = ["Urza, Lord High Artificer", "Urza, Lord Protector", "Urza, Prince of Kroog"]
+        shared = B.shared_heads(urzas + ["Glarb, Calamity's Augur"])
+        assert shared == {"urza"}
+        text = "Urza's mana arrives every turn from the tokens."
+        assert B.mentioned(text, ["Urza, Lord Protector"], shared) == []
+        assert B.mentioned("Urza, Lord Protector discounts it", ["Urza, Lord Protector"], shared) == [
+            "Urza, Lord Protector"]
+        # An unshared short name still counts, and without `shared` the old behaviour holds.
+        assert B.mentioned("Glarb casts it", ["Glarb, Calamity's Augur"], shared) == ["Glarb, Calamity's Augur"]
+        assert B.mentioned(text, ["Urza, Lord Protector"]) == ["Urza, Lord Protector"]
+
 
 class TestDeckTarget:
     def test_live_figures_carry_the_format_size(self, scratch):

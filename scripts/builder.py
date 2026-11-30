@@ -515,7 +515,8 @@ def verdict_stale(build, name, did, graded, hashes, current):
         return True
     D = _deck()
     r = build["reasons"].get(name) or {}
-    return any(D._ms_key(n) == D._ms_key(name) for n in changed) or bool(mentioned(r.get("text", ""), changed))
+    return (any(D._ms_key(n) == D._ms_key(name) for n in changed)
+            or bool(mentioned(r.get("text", ""), changed, _build_shared_heads(build, current))))
 
 
 # ---------------------------------------------------------------- check
@@ -599,21 +600,51 @@ def _history_names(did, h, limit=400):
     return None
 
 
-def _name_forms(name):
+def _legend_head(name):
+    return name.split(" // ")[0].split(",")[0].strip()
+
+
+def _name_forms(name, shared=frozenset()):
     """The spellings a reason uses for a card: the full name, a split card's front, and a
-    legend's short name before the comma (four letters or more, so "Ob" is never a match)."""
+    legend's short name before the comma (four letters or more, so "Ob" is never a match).
+
+    The short name is dropped when it is in `shared`, the heads two different cards the build
+    knows have in common: "Urza" could be Urza, Lord High Artificer or Urza, Lord Protector,
+    so a reason about one was flagged stale when the other entered (6 false alarms in one
+    deck-110 round, 2026-11-30). Such a card is matched by its full name only."""
     forms = {name, name.split(" // ")[0]}
-    head = name.split(" // ")[0].split(",")[0].strip()
-    if len(head) >= 4:
+    head = _legend_head(name)
+    if len(head) >= 4 and head.lower() not in shared:
         forms.add(head)
     return forms
 
 
-def mentioned(text, names):
-    """The names in `names` that `text` mentions, by any of their forms, as whole words."""
+def shared_heads(names):
+    """Lower-cased legend short names that two or more DIFFERENT cards in `names` share."""
+    D = _deck()
+    by_head = {}
+    for n in names:
+        h = _legend_head(n)
+        if len(h) >= 4 and h != n.split(" // ")[0]:
+            by_head.setdefault(h.lower(), set()).add(D._ms_key(n))
+    return frozenset(h for h, ks in by_head.items() if len(ks) > 1)
+
+
+def _build_shared_heads(build, current):
+    """`shared_heads` over every name the build knows: its cards and its decks' lists."""
+    names = [c["name"] for c in build.get("cards", [])]
+    for lst in (current or {}).values():
+        names.extend(lst)
+    return shared_heads(names)
+
+
+def mentioned(text, names, shared=frozenset()):
+    """The names in `names` that `text` mentions, by any of their forms, as whole words.
+    `shared` is `shared_heads` of the names the caller knows, so an ambiguous short name
+    ("Urza") does not count as a mention of every card that carries it."""
     out = []
     for n in names:
-        for f in _name_forms(n):
+        for f in _name_forms(n, shared):
             if re.search(r"(?<![A-Za-z])" + re.escape(f) + r"(?![A-Za-z])", text or "", re.I):
                 out.append(n)
                 break
@@ -644,7 +675,8 @@ def reason_changes(build, name, reason, hashes, current):
         if changed is None:
             out.append((did, None))
             continue
-        hit = [n for n in changed if D._ms_key(n) == D._ms_key(name)] + mentioned(reason.get("text", ""), changed)
+        hit = ([n for n in changed if D._ms_key(n) == D._ms_key(name)]
+               + mentioned(reason.get("text", ""), changed, _build_shared_heads(build, current)))
         if hit:
             out.append((did, sorted(set(hit))))
     return out

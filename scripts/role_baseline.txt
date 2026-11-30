@@ -231,7 +231,6 @@ Guiding Hydra
 Hama, the Bloodbender
 Hammerhead, Maggia Boss
 Hauntwoods Shrieker
-Hawkeye, Master Marksman
 Hawkeye, Young Avenger
 Head of the Hunt
 Hecteyes
@@ -262,7 +261,6 @@ Ingenious Leonin
 Insatiable Skittermaw
 Insurrection
 Interface Ace
-Involuntary Employment
 Ioreth of the Healing House
 Iroh, Dragon of the West
 Iron Hills Stalwart
@@ -462,7 +460,6 @@ Sozin's Comet
 Spellchain Scatter
 Spider-Islanders
 Spider-Man, Web-Slinger
-Spider-Man, Web-Spinner
 Spider-Punk
 Splash Portal
 Stalwart Successor
@@ -511,7 +508,6 @@ The Misty Mountains Cold
 The Queen of Dale
 The Regalia
 The Thing
-There and Back Again
 Think Twice
 Thor Odinson
 Thor, Asgard's Avenger
@@ -536,7 +532,6 @@ Treeguard Duo
 Treetop Snarespinner
 Triceraton Commander
 Twilight Diviner
-Ty Lee, Artful Acrobat
 Tyvar the Bellicose
 U.S.S. Discovery, at Black Alert
 Ulder Ravengard, Marshal
@@ -562,7 +557,6 @@ Voyager Glidecar
 Vulture, Scheming Scavenger
 War Balloon
 War Machine, Legacy of Iron
-War Squeak
 Wargling
 Waterbender Ascension
 Way of the Pyromancer
@@ -582,5 +576,4 @@ Worf, Honor-Bound Warrior
 Wraith, Vicious Vigilante
 Xolatoyac, the Smiling Flood
 Y'shtola Rhul
-Zog, Triceraton Castaway
 Zurgo, Thunder's Decree
