@@ -48,6 +48,8 @@
 #: notes: 2026-11-30 round 9: −Arcbound Shikari +Iron Spider, Stark Upgrade (its counters every turn, Vehicles
 #: notes: included, for Shikari's once); −Krang, Master Mind +Vision, Spectral Synthezoid (a free noncreature spell,
 #: notes: so a free Vraska trigger, each turn; a real eight mana where Krang's affinity made it three or four).
+#: notes: 2026-11-30 round 10: −Unidentified Hovership +Grilka, Widowed Warrior (the owner's call). Interaction 12 -> 11,
+#: notes: so the metrics floor reads B; Grilka's steal is a one-turn answer the floor does not count.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -55,7 +57,7 @@
 # Interaction
 1 Road Rage (DFT) 145
 1 Perilous Snare (DFT) 23
-1 Unidentified Hovership (DSK) 37
+1 Grilka, Widowed Warrior (TRC) 70
 1 Dawnsire, Sunstar Dreadnought (EOE) 238
 1 Malfunctioning Holodeck (TRK) 22
 1 Vault Guardsman (MSC) 612
