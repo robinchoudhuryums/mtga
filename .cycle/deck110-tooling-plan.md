@@ -51,14 +51,24 @@ of a copy from a graveyard; Improvisation Capstone's Paradigm recast; Support Sk
 "draft a card" on attack (a spellbook card to hand; exclude a draft behind a discard
 cost, as Experimental Pilot's is). Expect floors to move only upward.
 
-### Batch 4 — over-counts (counts go DOWN; owner sign-off if any floor moves)
+### Batch 4 — over-counts, plus a removal-permanence split (owner sign-off if any floor moves)
 
-Jeskai Ascendancy's "you may draw a card. If you do, discard a card" counted as card
-advantage (a loot; check why `_LOOT_RE` misses the if-you-do form); removal reachable
-only through a planeswalker's ultimate emblem (Chandra, Spark Hunter's −7); and a
-temporary exile that returns at the next end step (The Eternal Wanderer's +1), which is
-tempo, not removal. Measure each; any tier floor moving DOWN goes to the owner before it
-lands, as the 2026-10-07 bounce move did (G-25).
+Over-counts (counts go DOWN): Jeskai Ascendancy's "you may draw a card. If you do,
+discard a card" counted as card advantage (a loot; check why `_LOOT_RE` misses the
+if-you-do form), and removal reachable only through a planeswalker's ultimate emblem
+(Chandra, Spark Hunter's −7). Measure each; any tier floor moving DOWN goes to the owner
+before it lands, as the 2026-10-07 bounce move did (G-25).
+
+**Temporary exile STAYS removal (owner's call, 2026-11-30).** The Eternal Wanderer's +1
+returns the card at the next end step, but whether any removal sticks depends on the
+opponent's answers: a destroyed creature can be reanimated, an exile-until-leaves comes
+back when its source is removed. So the nuance is reported, not re-graded: add a
+PERMANENCE split to `interaction_profile` (report-only, beside speed and noncreature
+answers): permanent exile · destroy/damage/sacrifice (to the graveyard, so recursion can
+undo it) · exile until a permanent leaves (undone by removing that permanent) · temporary
+(returns on a set turn). Deck 110 is the worked case: most of its removal is
+until-leaves, which is why Inspirit's hexproof and indestructible matter. Never a
+`tier_band` term. Measure the split's precision on the roster before landing.
 
 ### Batch 5 — removal-multiplier disclosure (report-only)
 
@@ -78,8 +88,9 @@ cast-trigger deck, artifact or Vehicle type, an enters trigger the deck can mult
 from batch 5's primitives). Column first; an opt-in sort only if the column proves useful.
 Not a score change in the default ranking.
 
-## Decisions to confirm with the owner
+## Decisions (owner, 2026-11-30)
 
-- Batch 2: the fetch premium size (full vs partial for Fabled Passage-style).
-- Batch 4: whether temporary exile moves from interaction to tempo (a taxonomy call,
-  like bounce in 2026-10).
+- Batch 2: the full untapped premium for a fetch whose basic arrives untapped
+  (Prismatic Vista), HALF for one untapped only with four or more lands (Fabled Passage),
+  none for one whose basic arrives tapped, and a small discount for a delayed fetch.
+- Batch 4: temporary exile stays removal; the permanence split reports the nuance.
