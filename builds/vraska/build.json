@@ -1268,6 +1268,36 @@
    "name": "Kirol, Attentive First-Year",
    "pile": "V",
    "src": "owner-pile"
+  },
+  {
+   "name": "Elspeth, Storm Slayer",
+   "pile": "V",
+   "src": "outside-pile"
+  },
+  {
+   "name": "Iron Man, Modern Marvel",
+   "pile": "V",
+   "src": "outside-pile"
+  },
+  {
+   "name": "Reckoner Bankbuster",
+   "pile": "V",
+   "src": "outside-pile"
+  },
+  {
+   "name": "Urza, Lord High Artificer",
+   "pile": "V",
+   "src": "outside-pile"
+  },
+  {
+   "name": "Chief of the Foundry",
+   "pile": "V",
+   "src": "outside-pile"
+  },
+  {
+   "name": "Ultron, Artificial Malevolence",
+   "pile": "V",
+   "src": "outside-pile"
   }
  ],
  "reasons": {
@@ -3013,6 +3043,48 @@
    "graded_at": {
     "110": "742fa1b5471a"
    }
+  },
+  "Elspeth, Storm Slayer": {
+   "group": "Tokens",
+   "text": "Doubles every token, Vraska's Sculptures included, and unlike Mondrak she is a noncreature spell (a Vraska trigger). −3 is removal; 0 gives the team a counter and flying. Replaces Mondrak, not beside it: two doublers is redundant.",
+   "graded_at": {
+    "110": "9d364a39e3ed"
+   }
+  },
+  "Iron Man, Modern Marvel": {
+   "group": "Artifacts",
+   "text": "Flier; other artifact creatures get +1/+1 (every Sculpture token) and he draws whenever he attacks beside another artifact creature. The token-reading Iron Man the deck lost with Master of Machines, a mana cheaper than Bleeding Edge.",
+   "graded_at": {
+    "110": "9d364a39e3ed"
+   }
+  },
+  "Reckoner Bankbuster": {
+   "group": "Vehicles",
+   "text": "2-mana Vehicle (a Vraska trigger) that draws three over time, then leaves a Treasure and a Pilot that crews as 3. Crew 3 is two Sculpture tokens and a 1-drop.",
+   "graded_at": {
+    "110": "9d364a39e3ed"
+   }
+  },
+  "Urza, Lord High Artificer": {
+   "group": "Artifacts",
+   "text": "Sculpture tokens tap for {U} without being sacrificed, so each token is mana every turn and still a body; his Construct grows with the artifact count. The {5} free-card ability is a mana sink for a board of tokens.",
+   "graded_at": {
+    "110": "9d364a39e3ed"
+   }
+  },
+  "Chief of the Foundry": {
+   "group": "Artifacts",
+   "text": "Colourless 3-mana lord: other artifact creatures +1/+1. Turns the Sculpture tokens into 2/2s and stacks with Urza, Prince of Kroog and Iron Man.",
+   "graded_at": {
+    "110": "9d364a39e3ed"
+   }
+  },
+  "Ultron, Artificial Malevolence": {
+   "group": "Artifacts",
+   "text": "Pay {2} to copy each nontoken artifact that enters. A copied Vehicle or Spacecraft becomes a 2/2 creature that never needs crewing or stationing; a copied Equipment or Wizard's Staff is a second one.",
+   "graded_at": {
+    "110": "9d364a39e3ed"
+   }
   }
  },
  "snapshots": {
@@ -3110,6 +3182,100 @@
     "Vault Guardsman",
     "Vraska, Soul of Stone",
     "Whirlwind of Thought"
+   ],
+   "9d364a39e3ed": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcbound Shikari",
+    "Arcum Dagsson",
+    "Aurelia, the Law Above",
+    "Captain America, Living Legend",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Cori-Steel Cutter",
+    "Cyberdrive Awakener",
+    "Deserted Beach",
+    "Encroaching Mycosynth",
+    "Evolving Wilds",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Forensic Gadgeteer",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Inspirit, Flagship Vessel",
+    "Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship",
+    "Iron Lad, Young Avenger",
+    "Iron Man, Master of Machines",
+    "Ironheart, Clever Champion",
+    "Island",
+    "Jean-Luc Picard, Luminary",
+    "Jeskai Ascendancy",
+    "Kilo, Apogee Mind",
+    "Kolodin, Triumph Caster",
+    "Krang, Master Mind",
+    "Kykar, Wind's Fury",
+    "Lam, Storm Crane Elder",
+    "Lumen-Class Frigate",
+    "Luxurious Locomotive",
+    "Malfunctioning Holodeck",
+    "Mjölnir, Hammer of Thor",
+    "Monastery Mentor",
+    "Mondrak, Glory Dominus",
+    "Monk Class",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Mysterious Limousine",
+    "Narset, Enlightened Exile",
+    "Narset, Enlightened Master",
+    "Ni'Var Science Academy",
+    "Otawara, Soaring City",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Reflecting Pool",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Salvation Engine",
+    "Sami, Wildcat Captain",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Simulacrum Synthesizer",
+    "Sokka, Tenacious Tactician",
+    "Spirebluff Canal",
+    "Sram, Senior Edificer",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Stone by Sunlight",
+    "Sunbillow Verge",
+    "Support Skyforge",
+    "Teferi, Hero of Dominaria",
+    "Temple of Enlightenment",
+    "Temple of Epiphany",
+    "Temple of Triumph",
+    "Tezzeret, Betrayer of Flesh",
+    "The Arkenstone // Seek the Heart",
+    "The Belligerent",
+    "The Eternal Wanderer",
+    "The Mechanist, Aerial Artisan",
+    "The Seriema",
+    "Unidentified Hovership",
+    "Urza, Prince of Kroog",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vraska, Soul of Stone",
+    "Whirlwind of Thought",
+    "Wizard's Staff",
+    "Xho Cai, Flickering Talon"
    ]
   }
  },
@@ -4606,6 +4772,42 @@
    "V": {
     "m": "★★",
     "graded_at": "742fa1b5471a"
+   }
+  },
+  "Elspeth, Storm Slayer": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "9d364a39e3ed"
+   }
+  },
+  "Iron Man, Modern Marvel": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "9d364a39e3ed"
+   }
+  },
+  "Reckoner Bankbuster": {
+   "V": {
+    "m": "★★",
+    "graded_at": "9d364a39e3ed"
+   }
+  },
+  "Urza, Lord High Artificer": {
+   "V": {
+    "m": "★★",
+    "graded_at": "9d364a39e3ed"
+   }
+  },
+  "Chief of the Foundry": {
+   "V": {
+    "m": "★★",
+    "graded_at": "9d364a39e3ed"
+   }
+  },
+  "Ultron, Artificial Malevolence": {
+   "V": {
+    "m": "◇",
+    "graded_at": "9d364a39e3ed"
    }
   }
  }
