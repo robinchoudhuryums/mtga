@@ -53,6 +53,9 @@
 #: notes: 2026-11-30 round 11: −Shuri +Urza, Lord Protector (the same {1} off artifacts, plus instants and sorceries);
 #: notes: −Intangible Virtue +The Mightstone and Weakstone (draw two or −5/−5, both with Gandalf). The two meld into
 #: notes: Urza, Planeswalker for {7}; a token copy of Mightstone cannot. Interaction 11 -> 12, back on the A floor.
+#: notes: 2026-11-30 round 12 (the owner's picks): −Rally the Monastery +Warmaker Gunship (damage equal to your
+#: notes: artifacts, every Sculpture counts); −Luxurious Locomotive +Magmatic Galleon (a flat 5, Vehicle for Vehicle).
+#: notes: Interaction 12 -> 13; Road Rage is now the one instant answer, plus Gandalf's flash for artifacts.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -66,7 +69,7 @@
 1 Vault Guardsman (MSC) 612
 1 Mjölnir, Hammer of Thor (MSH) 146
 1 The Eternal Wanderer (ONE) 11
-1 Rally the Monastery (TDM) 19
+1 Warmaker Gunship (EOE) 167
 1 The Mightstone and Weakstone (BRO) 238
 
 # Card advantage
@@ -114,7 +117,7 @@
 1 Mu Yanling, Wind Rider (DFT) 52
 1 Hangarback Assembler (YDFT) 1
 1 Chandra, Spark Hunter (DFT) 116
-1 Luxurious Locomotive (OTJ) 244
+1 Magmatic Galleon (LCI) 157
 1 Reckoner Bankbuster (NEO) 255
 1 Experimental Pilot (YNEO) 6
 1 Starship Enterprise (TRC) 122

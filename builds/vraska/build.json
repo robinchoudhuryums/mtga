@@ -1596,9 +1596,9 @@
   },
   "Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship": {
    "group": "Vehicles",
-   "text": "Cut in round 3 for Rally the Monastery. A 2-mana spell and a Thopter; the flip side is strong but rarely reached in one-on-one.",
+   "text": "Cut in round 3 for Rally the Monastery (which itself left in round 12). A 2-mana noncreature spell and a Thopter; the flip side is strong but rarely reached in one-on-one. With early drops down to 11, a cheap play worth a second look.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "e6d710300ba2"
    }
   },
   "Dragonfly Pilot": {
@@ -1617,9 +1617,9 @@
   },
   "From Father to Son": {
    "group": "Tutor",
-   "text": "Cut in round 1 for Luxurious Locomotive: a Vehicle tutor traded for a Vehicle.",
+   "text": "Cut in round 1 for Luxurious Locomotive (which itself left in round 12): a Vehicle tutor traded for a Vehicle.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "e6d710300ba2"
    }
   },
   "Interface Ace": {
@@ -1938,10 +1938,10 @@
    }
   },
   "Rally the Monastery": {
-   "group": "Interaction",
-   "text": "In the deck (round 3). Costs {2} after another spell: kill a power 4+ creature, make two prowess Monks, or pump two creatures. An instant, so it is interaction on the opponent's turn.",
+   "group": "Monk",
+   "text": "Cut in round 12 for Warmaker Gunship (the owner's pick). It was one of two instant answers (destroy a power 4+ creature) and a cheap second spell for flurry; Road Rage is now the one instant answer, plus Gandalf's flash for artifacts.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "e6d710300ba2"
    }
   },
   "Ojutai Exemplars": {
@@ -2282,9 +2282,9 @@
   },
   "Windcrag Siege": {
    "group": "Tokens",
-   "text": "Jeskai mode: a hasty lifelink Goblin every upkeep (crew and station fodder); Mardu mode doubles attack triggers (Luxurious Locomotive, Alibou). A Vraska trigger. Not in the deck; a bench option.",
+   "text": "Jeskai mode: a hasty lifelink Goblin every upkeep (crew and station fodder); Mardu mode doubles attack triggers (Alibou, Dawnsire, Salvation Engine). A Vraska trigger. Not in the deck; a bench option.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "e6d710300ba2"
    }
   },
   "Aurelia, the Law Above": {
@@ -2436,9 +2436,9 @@
   },
   "Luxurious Locomotive": {
    "group": "Vehicles",
-   "text": "In the deck. Crew 1, once a turn: tap several Sculptures to crew it and each one makes a Treasure when it attacks, so the tokens pay you back the mana they would have spent.",
+   "text": "Cut in round 12 for Magmatic Galleon, Vehicle for Vehicle. Its Treasures needed creatures to crew it and an attack.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "e6d710300ba2"
    }
   },
   "Dragon-Cursed Halls": {
@@ -2842,9 +2842,9 @@
   },
   "Vesuvan Duplimancy": {
    "group": "Tokens",
-   "text": "Not enough triggers: it needs a SPELL that targets one artifact or creature you control, and the deck has one, Rally the Monastery's pump mode on a single creature. Equip and station are abilities, not spells, so they don't count.",
+   "text": "Not enough triggers: it needs a SPELL that targets one artifact or creature you control, and since Rally the Monastery left (round 12) the deck has none. Equip and station are abilities, not spells, so they don't count.",
    "graded_at": {
-    "110": "e54b03256066"
+    "110": "e6d710300ba2"
    }
   },
   "Data, Exploring Humanity": {
@@ -3199,16 +3199,16 @@
   },
   "Warmaker Gunship": {
    "group": "Interaction",
-   "text": "Proposed (package 1). Three-mana Spacecraft (a Vraska trigger) whose enters trigger deals damage equal to the artifacts you control, every Sculpture included; Gandalf and the copy effects repeat it. Station 6 makes a flier. Helps the 13-card early game.",
+   "text": "In the deck (round 12, for Rally the Monastery). Three-mana Spacecraft (a Vraska trigger) whose enters trigger deals damage equal to the artifacts you control, every Sculpture included; Gandalf and the copy effects repeat it. Station 6 makes a flier. Sorcery speed unless Gandalf gives it flash.",
    "graded_at": {
-    "110": "fb731778bbe7"
+    "110": "e6d710300ba2"
    }
   },
   "Magmatic Galleon": {
    "group": "Interaction",
-   "text": "Proposed (package 1). Vehicle whose enters trigger deals a flat 5 to an opponent's creature; excess noncombat damage makes Treasures, which Dawnsire's 100 damage does every attack. {R}{R} on turn 5 is 56% from lands alone; Sculpture Treasures make any colour.",
+   "text": "In the deck (round 12, for Luxurious Locomotive). Vehicle whose enters trigger deals a flat 5 to an opponent's creature; excess noncombat damage makes Treasures, which Dawnsire's 100 damage does every attack. {R}{R} on turn 5 is 56% from lands alone; Sculpture Treasures make any colour.",
    "graded_at": {
-    "110": "fb731778bbe7"
+    "110": "e6d710300ba2"
    }
   },
   "Surgehacker Mech": {
@@ -4062,6 +4062,100 @@
     "Vault Guardsman",
     "Vision, Spectral Synthezoid",
     "Vraska, Soul of Stone",
+    "Whirlwind of Thought",
+    "Wizard's Staff",
+    "Worf, Honor-Bound Warrior",
+    "Xho Cai, Flickering Talon"
+   ],
+   "e6d710300ba2": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcum Dagsson",
+    "Captain America, Living Legend",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Dawnsire, Sunstar Dreadnought",
+    "Deep Space 9",
+    "Deserted Beach",
+    "Dominion Saboteur",
+    "Elsha, Threefold Master",
+    "Elspeth, Storm Slayer",
+    "Encroaching Mycosynth",
+    "Evolving Wilds",
+    "Experimental Pilot",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Grilka, Widowed Warrior",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Improvisation Capstone",
+    "Inspirit, Flagship Vessel",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Iron Spider, Stark Upgrade",
+    "Island",
+    "Jeskai Ascendancy",
+    "Kilo, Apogee Mind",
+    "Kolodin, Triumph Caster",
+    "Lady Octopus, Inspired Inventor",
+    "Lam, Storm Crane Elder",
+    "Lieutenant Commander Data",
+    "Machinist's Arsenal",
+    "Magmatic Galleon",
+    "Malfunctioning Holodeck",
+    "Mendicant Core, Guidelight",
+    "Mindlink Mech",
+    "Mjölnir, Hammer of Thor",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Narset, Enlightened Exile",
+    "Network Marauder",
+    "Ni'Var Science Academy",
+    "Otawara, Soaring City",
+    "Peacewalker Colossus",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Reckoner Bankbuster",
+    "Reflecting Pool",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Sage of the Inward Eye",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Spirebluff Canal",
+    "Starship Enterprise",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Sunbillow Verge",
+    "Support Skyforge",
+    "Temple of Enlightenment",
+    "Temple of Epiphany",
+    "Temple of Triumph",
+    "Tezzeret, Betrayer of Flesh",
+    "The Eternal Wanderer",
+    "The Mightstone and Weakstone",
+    "There and Back Again",
+    "Tony Stark // The Invincible Iron Man",
+    "Ultron, Artificial Malevolence",
+    "Urza, Lord High Artificer",
+    "Urza, Lord Protector",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vision, Spectral Synthezoid",
+    "Vraska, Soul of Stone",
+    "Warmaker Gunship",
     "Whirlwind of Thought",
     "Wizard's Staff",
     "Worf, Honor-Bound Warrior",
