@@ -1372,9 +1372,9 @@
   },
   "Xho Cai, Flickering Talon": {
    "group": "Monk",
-   "text": "In the deck. Flying, haste, vigilance; discounts the next noncreature spell. Flurry blinks a creature on your second spell each turn: Arcbound Shikari re-enters and counters every Sculpture again, and The Seriema re-tutors.",
+   "text": "In the deck. Flying, haste, vigilance; discounts the next noncreature spell. Flurry blinks a creature on your second spell each turn, re-firing Arcbound Shikari's counters on every Sculpture.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "98e5ee7587be"
    }
   },
   "Cayth, Famed Mechanist": {
@@ -1491,9 +1491,9 @@
   },
   "Narset, Enlightened Master": {
    "group": "Card advantage",
-   "text": "In the draft. Hexproof attacker; each attack casts noncreature spells from the top four free — each a Vraska token. Owned.",
+   "text": "Cut in round 6 for Deep Space 9 (top end for top end).",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "98e5ee7587be"
    }
   },
   "Inspired Ultimatum": {
@@ -1512,9 +1512,9 @@
   },
   "The Seriema": {
    "group": "Spacecraft",
-   "text": "In the draft. Tutors a legendary creature on entry; tapped legends are indestructible at 7+. A Vraska trigger. Owned.",
+   "text": "Cut in round 6 for Ultron.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "98e5ee7587be"
    }
   },
   "Squadron Carrier": {
@@ -1526,9 +1526,9 @@
   },
   "Network Marauder": {
    "group": "Artifacts",
-   "text": "Cut in round 1. Its perpetual +1/+1 goes to artifact creature CARDS, so the Sculpture tokens on the battlefield never benefit.",
+   "text": "In the deck (round 6, for Sami). Each artifact of mana value 3+ entering perpetually grows every artifact creature card you own; with Encroaching Mycosynth that is every creature card. Tokens are not cards, so the Sculptures do not grow.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "98e5ee7587be"
    }
   },
   "Stoic Star-Captain": {
@@ -1659,9 +1659,9 @@
   },
   "Mysterious Limousine": {
    "group": "Interaction",
-   "text": "In the draft. Vehicle that exiles a creature on entry and every attack. Owned.",
+   "text": "Cut in round 6 for Dawnsire, which removes something on every attack.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "98e5ee7587be"
    }
   },
   "Salvation Engine": {
@@ -1687,16 +1687,16 @@
   },
   "Mindlink Mech": {
    "group": "Vehicles",
-   "text": "Pending (for Ironheart). 3-mana crew-1 flier that becomes a copy of the creature that crewed it; crewed by a Sculpture it is a 4/3 flier, by Elsha or Shiko and Narset it copies their abilities.",
+   "text": "In the deck (round 6, for Ironheart). Crew-1 flier that becomes a copy of the creature that crewed it: a 4/3 flier off a Sculpture, or a copy of Elsha or Shiko and Narset.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "98e5ee7587be"
    }
   },
   "Mu Yanling, Wind Rider": {
    "group": "Vehicles",
-   "text": "Proposed cut for Ultron. A Vehicle token, flying for Vehicles and a card on flying combat damage; the deck already has fliers and Bankbuster's draws.",
+   "text": "In the deck. A Vehicle token, flying for Vehicles and a card on flying combat damage.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "98e5ee7587be"
    }
   },
   "Tezzeret, Betrayer of Flesh": {
@@ -2114,9 +2114,9 @@
   },
   "Sami, Wildcat Captain": {
    "group": "Artifacts",
-   "text": "In the deck. Double strike and vigilance; every spell you cast has affinity for artifacts, so the token board makes the whole hand cheap. Printed 6, usually 2-3 here.",
+   "text": "Cut in round 6 for Network Marauder (the owner's call). Its affinity was the cheapest way to cast Deep Space 9; Goldspan Dragon and Urza now carry that.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "98e5ee7587be"
    }
   },
   "Tony Stark // The Invincible Iron Man": {
@@ -2625,9 +2625,9 @@
   },
   "Vault Guardsman": {
    "group": "Interaction",
-   "text": "Proposed cut for Dawnsire (your earlier mark). A 6-mana one-shot exile creature; Dawnsire removes something every attack.",
+   "text": "In the deck (kept as removal). Convoke with tokens; exiles an opposing artifact or creature while it stays.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "98e5ee7587be"
    }
   },
   "Brilliant Restoration": {
@@ -2849,16 +2849,16 @@
   },
   "Mechan Assembler": {
    "group": "Artifacts",
-   "text": "Cut in round 1 for Sami, Wildcat Captain.",
+   "text": "Cut in round 1. Once a turn another artifact entering makes a 2/2 Robot.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "98e5ee7587be"
    }
   },
   "Ironheart, Clever Champion": {
    "group": "Cost reduction",
-   "text": "Proposed cut for Mindlink Mech. Improvise on noncreature spells overlaps Sami's affinity and Shuri's discount.",
+   "text": "Cut in round 6 for Mindlink Mech; its improvise overlapped Shuri and Urza's mana.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "98e5ee7587be"
    }
   },
   "Machinist's Dismissal": {
@@ -3094,23 +3094,23 @@
   },
   "Chief of the Foundry": {
    "group": "Artifacts",
-   "text": "Pending (for Narset, Enlightened Master). Colourless 3-mana lord: other artifact creatures +1/+1, stacking with Intangible Virtue and Iron Man, Modern Marvel on the Sculptures.",
+   "text": "Not in the deck; its proposed cut (Narset, Enlightened Master) has gone. Colourless 3-mana lord for artifact creatures if a slot opens.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "98e5ee7587be"
    }
   },
   "Ultron, Artificial Malevolence": {
    "group": "Artifacts",
-   "text": "Pending (for Mu Yanling). Pay {2} to copy each nontoken artifact that enters; a copied Vehicle or Spacecraft becomes a 2/2 creature that needs no crew or station.",
+   "text": "In the deck (round 6, for The Seriema). Pay {2} to copy each nontoken artifact that enters; a copied non-legendary Vehicle (Mindlink Mech, Peacewalker, Bankbuster, Locomotive) becomes a creature that needs no crew, and a copied Wizard's Staff or Machinist's Arsenal is a second one. The copy stays legendary, so skip the payment for Dawnsire, Deep Space 9, Enterprise and the other legends.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "98e5ee7587be"
    }
   },
   "Dawnsire, Sunstar Dreadnought": {
    "group": "Interaction",
-   "text": "Pending (for Vault Guardsman, your earlier cut mark). At 10 charge counters, every attack deals 100 damage to a creature or planeswalker: repeatable removal, so interaction stays at the A line while a one-shot exile creature leaves. A 5-mana noncreature spell (a Vraska trigger); tokens station it, and at 20+ it is a flying 20/20.",
+   "text": "In the deck (round 6, for Mysterious Limousine). At 10 charge counters every attack deals 100 damage to a creature or planeswalker: repeatable removal for a one-shot one. Tokens station it; at 20+ it is a flying 20/20.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "98e5ee7587be"
    }
   },
   "Intangible Virtue": {
@@ -3129,9 +3129,9 @@
   },
   "Deep Space 9": {
    "group": "Value",
-   "text": "Scoping a cut. Every upkeep it puts the permanent cards from your top four onto the battlefield, and at 9+ charge counters your creatures get +3/+3. Printed 9: castable with Sami's affinity, Goldspan Dragon's two-mana Treasures or Urza's token mana, not on curve otherwise.",
+   "text": "In the deck (round 6, for Narset, Enlightened Master). Each upkeep puts the permanents from your top four onto the battlefield; at 9+ charge counters your creatures get +3/+3. With Sami gone it is cast off Goldspan's two-mana Treasures and Urza's token mana, or free from Vision if that joins.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "98e5ee7587be"
    }
   }
  },
@@ -3418,6 +3418,100 @@
     "Whirlwind of Thought",
     "Wizard's Staff",
     "Xho Cai, Flickering Talon"
+   ],
+   "98e5ee7587be": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcbound Shikari",
+    "Arcum Dagsson",
+    "Captain America, Living Legend",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Dawnsire, Sunstar Dreadnought",
+    "Deep Space 9",
+    "Deserted Beach",
+    "Elsha, Threefold Master",
+    "Elspeth, Storm Slayer",
+    "Encroaching Mycosynth",
+    "Evolving Wilds",
+    "Experimental Pilot",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Improvisation Capstone",
+    "Inspirit, Flagship Vessel",
+    "Intangible Virtue",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Island",
+    "Jeskai Ascendancy",
+    "Kilo, Apogee Mind",
+    "Kolodin, Triumph Caster",
+    "Krang, Master Mind",
+    "Lady Octopus, Inspired Inventor",
+    "Lam, Storm Crane Elder",
+    "Lieutenant Commander Data",
+    "Luxurious Locomotive",
+    "Machinist's Arsenal",
+    "Malfunctioning Holodeck",
+    "Mendicant Core, Guidelight",
+    "Mindlink Mech",
+    "Mjölnir, Hammer of Thor",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Narset, Enlightened Exile",
+    "Network Marauder",
+    "Ni'Var Science Academy",
+    "Otawara, Soaring City",
+    "Peacewalker Colossus",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Protean War Engine",
+    "Rally the Monastery",
+    "Reckoner Bankbuster",
+    "Reflecting Pool",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Sage of the Inward Eye",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Shuri, Wakandan Inventor",
+    "Sokka, Tenacious Tactician",
+    "Spirebluff Canal",
+    "Starship Enterprise",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Sunbillow Verge",
+    "Support Skyforge",
+    "Temple of Enlightenment",
+    "Temple of Epiphany",
+    "Temple of Triumph",
+    "Tezzeret, Betrayer of Flesh",
+    "The Eternal Wanderer",
+    "There and Back Again",
+    "Tony Stark // The Invincible Iron Man",
+    "Ultron, Artificial Malevolence",
+    "Unidentified Hovership",
+    "Urza, Lord High Artificer",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vraska, Soul of Stone",
+    "Whirlwind of Thought",
+    "Wizard's Staff",
+    "Xho Cai, Flickering Talon"
    ]
   }
  },
@@ -3467,7 +3561,7 @@
   "Xho Cai, Flickering Talon": {
    "V": {
     "m": "★★",
-    "graded_at": "d9a3da460ef8"
+    "graded_at": "98e5ee7587be"
    }
   },
   "Cayth, Famed Mechanist": {
@@ -3568,8 +3662,8 @@
   },
   "Narset, Enlightened Master": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "98e5ee7587be"
    }
   },
   "Inspired Ultimatum": {
@@ -3586,8 +3680,8 @@
   },
   "The Seriema": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "98e5ee7587be"
    }
   },
   "Squadron Carrier": {
@@ -3598,8 +3692,8 @@
   },
   "Network Marauder": {
    "V": {
-    "m": "△",
-    "graded_at": "d9a3da460ef8"
+    "m": "★",
+    "graded_at": "98e5ee7587be"
    }
   },
   "Stoic Star-Captain": {
@@ -3712,8 +3806,8 @@
   },
   "Mysterious Limousine": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "98e5ee7587be"
    }
   },
   "Salvation Engine": {
@@ -3737,13 +3831,13 @@
   "Mindlink Mech": {
    "V": {
     "m": "★",
-    "graded_at": "8907fce79ff3"
+    "graded_at": "98e5ee7587be"
    }
   },
   "Mu Yanling, Wind Rider": {
    "V": {
     "m": "★",
-    "graded_at": "8907fce79ff3"
+    "graded_at": "98e5ee7587be"
    }
   },
   "Tezzeret, Betrayer of Flesh": {
@@ -4102,8 +4196,8 @@
   },
   "Sami, Wildcat Captain": {
    "V": {
-    "m": "★★",
-    "graded_at": "d9a3da460ef8"
+    "m": "◇",
+    "graded_at": "98e5ee7587be"
    }
   },
   "Tony Stark // The Invincible Iron Man": {
@@ -4540,8 +4634,8 @@
   },
   "Vault Guardsman": {
    "V": {
-    "m": "★",
-    "graded_at": "8907fce79ff3"
+    "m": "★★",
+    "graded_at": "98e5ee7587be"
    }
   },
   "Brilliant Restoration": {
@@ -4733,13 +4827,13 @@
   "Mechan Assembler": {
    "V": {
     "m": "◇",
-    "graded_at": "d9a3da460ef8"
+    "graded_at": "98e5ee7587be"
    }
   },
   "Ironheart, Clever Champion": {
    "V": {
     "m": "◇",
-    "graded_at": "8907fce79ff3"
+    "graded_at": "98e5ee7587be"
    }
   },
   "Machinist's Dismissal": {
@@ -4943,19 +5037,19 @@
   "Chief of the Foundry": {
    "V": {
     "m": "★★",
-    "graded_at": "8907fce79ff3"
+    "graded_at": "98e5ee7587be"
    }
   },
   "Ultron, Artificial Malevolence": {
    "V": {
-    "m": "◇",
-    "graded_at": "8907fce79ff3"
+    "m": "★★",
+    "graded_at": "98e5ee7587be"
    }
   },
   "Dawnsire, Sunstar Dreadnought": {
    "V": {
     "m": "★★★",
-    "graded_at": "8907fce79ff3"
+    "graded_at": "98e5ee7587be"
    }
   },
   "Intangible Virtue": {
@@ -4972,8 +5066,8 @@
   },
   "Deep Space 9": {
    "V": {
-    "m": "★",
-    "graded_at": "8907fce79ff3"
+    "m": "★★",
+    "graded_at": "98e5ee7587be"
    }
   }
  }
