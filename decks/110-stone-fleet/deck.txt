@@ -10,8 +10,8 @@
 #: archetype: for artifact payoffs and taps for any colour. Monk engines fire on the same spells (Elsha,
 #: archetype: Lam, Narset Enlightened Exile, Jeskai Ascendancy, Shiko and Narset); Elspeth, Storm Slayer doubles the
 #: archetype: tokens, and Wizard's Staff on Vraska (a Wizard, equip {1}) makes her trigger twice. Urza, Lord High Artificer
-#: archetype: taps the tokens for mana without sacrificing them. Iron Man, Modern Marvel, Arcbound Shikari, Network Marauder and
-#: archetype: Mendicant Core read the token count; Intangible Virtue, Iron Man, Primary Unimatrix Adjunct, Salvation
+#: archetype: taps the tokens for mana without sacrificing them. Iron Man, Modern Marvel, Network Marauder and Mendicant Core
+#: archetype: read the token count, and Iron Spider puts a counter on every artifact creature and Vehicle each turn; Intangible Virtue, Iron Man, Primary Unimatrix Adjunct, Salvation
 #: archetype: Engine and Machinist's Arsenal make the artifact army lethal; Alibou gives it haste. Fateful Discovery and Whirlwind of Thought
 #: archetype: draw off the same triggers; Arcum Dagsson trades a token for any noncreature artifact each turn.
 #: protect: Fateful Discovery; Arcum Dagsson; Stoic Star-Captain
@@ -45,6 +45,9 @@
 #: notes: stationed Dawnsire or Enterprise with its counters, non-legendary).
 #: notes: 2026-11-30 round 8: −Sokka +Worf, Honor-Bound Warrior (tap two vigilant Sculptures or Treasures per counter,
 #: notes: after combat; tapping Kilo for it proliferates).
+#: notes: 2026-11-30 round 9: −Arcbound Shikari +Iron Spider, Stark Upgrade (its counters every turn, Vehicles
+#: notes: included, for Shikari's once); −Krang, Master Mind +Vision, Spectral Synthezoid (a free noncreature spell,
+#: notes: so a free Vraska trigger, each turn; a real eight mana where Krang's affinity made it three or four).
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -65,7 +68,6 @@
 1 Fateful Discovery (HOB) 40
 1 Lieutenant Commander Data (TRK) 69
 1 Tezzeret, Betrayer of Flesh (NEO) 84
-1 Krang, Master Mind (TMT) 43
 1 Improvisation Capstone (SOS) 120
 
 # Noncreature-spell engines — each fires on the same spells as Vraska
@@ -88,7 +90,7 @@
 1 Gandalf the White (LTR) 19
 1 Network Marauder (YEOE) 8
 1 Machinist's Arsenal (FIN) 23
-1 Arcbound Shikari (J21) 677
+1 Iron Spider, Stark Upgrade (SPM) 166
 1 Kilo, Apogee Mind (EOC) 3
 1 Encroaching Mycosynth (ONE) 47
 1 Iron Man, Bleeding Edge (MSC) 626
@@ -122,6 +124,7 @@
 1 Urza, Lord High Artificer (MH1) 75
 1 Shuri, Wakandan Inventor (MSH) 75
 1 There and Back Again (LTR) 151
+1 Vision, Spectral Synthezoid (MSC) 644
 
 # Lands (37)
 1 Command Tower (FRC) 22

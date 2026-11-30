@@ -1323,6 +1323,11 @@
    "name": "Replicator",
    "pile": "V",
    "src": "outside-pile"
+  },
+  {
+   "name": "Iron Spider, Stark Upgrade",
+   "pile": "V",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1377,9 +1382,9 @@
   },
   "Xho Cai, Flickering Talon": {
    "group": "Monk",
-   "text": "In the deck. Flying, haste, vigilance; discounts the next noncreature spell. Flurry blinks a creature on your second spell each turn, re-firing Arcbound Shikari's counters on every Sculpture.",
+   "text": "In the deck. Flying, haste, vigilance; discounts the next noncreature spell. Flurry blinks a creature you control on your second spell each turn, re-firing its enters trigger.",
    "graded_at": {
-    "110": "98e5ee7587be"
+    "110": "8d8aaa257cbd"
    }
   },
   "Cayth, Famed Mechanist": {
@@ -2091,9 +2096,9 @@
   },
   "Arcbound Shikari": {
    "group": "Artifacts",
-   "text": "In the deck. Its enters trigger puts a counter on EACH other artifact creature, every Sculpture token included, and blink (Xho Cai, The Mighty Thor if added) re-fires it with no loss, since modular puts its own counters back.",
+   "text": "Cut in round 9 for Iron Spider, which puts the same counters on every artifact creature and Vehicle each turn instead of once. Blink (Xho Cai) re-fires Shikari's enters trigger, the one thing it still does better.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "8d8aaa257cbd"
    }
   },
   "Anim Pakal, Thousandth Moon": {
@@ -2581,9 +2586,9 @@
   },
   "Gandalf the White": {
    "group": "Artifacts",
-   "text": "In the deck (the owner keeps it). Artifacts and legends at flash speed, and triggers caused by an artifact entering trigger twice: Fateful Discovery draws two per Sculpture, Arcbound Shikari counters twice. A 5-drop whose value scales with the token count.",
+   "text": "In the deck (the owner keeps it). Artifacts and legends at flash speed, and triggers caused by an artifact entering trigger twice: Fateful Discovery draws two per Sculpture, Network Marauder grows the team twice. A 5-drop whose value scales with the token count.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "8d8aaa257cbd"
    }
   },
   "Machinist's Arsenal": {
@@ -2721,9 +2726,9 @@
   },
   "Chandra, Chill of Compliance": {
    "group": "Planeswalker",
-   "text": "Cut in round 1 for Krang, Master Mind.",
+   "text": "Cut in round 1 for Krang, Master Mind (which left in round 9 for Vision).",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "8d8aaa257cbd"
    }
   },
   "Donatello, Way with Machines": {
@@ -2742,9 +2747,9 @@
   },
   "Lieutenant Commander Data": {
    "group": "Card advantage",
-   "text": "In the deck (round 3, for Forensic Gadgeteer). Grows on every noncreature spell anyone casts, then turns three counters into a card for {1}. Arcbound Shikari's counters on the tokens can pay too.",
+   "text": "In the deck (round 3, for Forensic Gadgeteer). Grows on every noncreature spell anyone casts, then turns three counters into a card for {1}. Iron Spider's counters on the tokens can pay too.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "8d8aaa257cbd"
    }
   },
   "Moonlit Meditation": {
@@ -2910,16 +2915,16 @@
   },
   "Vision, Spectral Synthezoid": {
    "group": "Value",
-   "text": "8 mana: a free noncreature spell each turn. Owned.",
+   "text": "In the deck (round 9, for Krang). Once each turn it casts a noncreature or Robot spell from hand for free, so a free Vraska trigger every turn. A real {6}{U}{U}: only Shuri's {1} and Goldspan's doubled Treasures help, where Krang's affinity cost three or four.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "8d8aaa257cbd"
    }
   },
   "Krang, Master Mind": {
    "group": "Card advantage",
-   "text": "In the deck. Affinity for artifacts makes it cost 2-4 on a token board; it refills your hand to four and gets +1/+0 per other artifact.",
+   "text": "Cut in round 9 for Vision. Affinity for artifacts makes it cost 2-4 on a token board; it refills your hand to four and gets +1/+0 per other artifact. By the numbers the easier eight-drop to cast; back in if Vision proves too slow.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "8d8aaa257cbd"
    }
   },
   "Hulking Metamorph": {
@@ -3133,10 +3138,10 @@
    }
   },
   "Deep Space 9": {
-   "group": "Value",
-   "text": "In the deck (round 6, for Narset, Enlightened Master). Each upkeep puts the permanents from your top four onto the battlefield; at 9+ charge counters your creatures get +3/+3. With Sami gone it is cast off Goldspan's two-mana Treasures and Urza's token mana, or free from Vision if that joins.",
+   "group": "Vehicles",
+   "text": "In the deck (round 6, for Narset, Enlightened Master). Each upkeep puts the permanents from your top four onto the battlefield; at 9+ charge counters your creatures get +3/+3. With Sami gone it is cast off Goldspan's two-mana Treasures and Urza's token mana, or free from Vision, Spectral Synthezoid.",
    "graded_at": {
-    "110": "98e5ee7587be"
+    "110": "8d8aaa257cbd"
    }
   },
   "Replicator": {
@@ -3144,6 +3149,13 @@
    "text": "Proposed. A 2-mana noncreature artifact (a Vraska trigger) that leaves a Food; {2},{T} copies a token you control. Copy a Sculpture (it pays back a mana), Urza's Construct, Smaug, a Hero from Machinist's Arsenal or an Elspeth Soldier; Elspeth doubles each copy.",
    "graded_at": {
     "110": "003af70d8c08"
+   }
+  },
+  "Iron Spider, Stark Upgrade": {
+   "group": "Artifacts",
+   "text": "In the deck (round 9, for Arcbound Shikari). {T} puts a +1/+1 counter on every artifact creature and Vehicle each turn, where Shikari did it once on entry; vigilance lets it attack and still tap afterwards. {2} and two counters draw a card, and Kilo's proliferate refills them.",
+   "graded_at": {
+    "110": "8d8aaa257cbd"
    }
   }
  },
@@ -3707,6 +3719,100 @@
     "Urza, Lord High Artificer",
     "Uthros, Titanic Godcore",
     "Vault Guardsman",
+    "Vraska, Soul of Stone",
+    "Whirlwind of Thought",
+    "Wizard's Staff",
+    "Worf, Honor-Bound Warrior",
+    "Xho Cai, Flickering Talon"
+   ],
+   "8d8aaa257cbd": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcum Dagsson",
+    "Captain America, Living Legend",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Dawnsire, Sunstar Dreadnought",
+    "Deep Space 9",
+    "Deserted Beach",
+    "Dominion Saboteur",
+    "Elsha, Threefold Master",
+    "Elspeth, Storm Slayer",
+    "Encroaching Mycosynth",
+    "Evolving Wilds",
+    "Experimental Pilot",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Improvisation Capstone",
+    "Inspirit, Flagship Vessel",
+    "Intangible Virtue",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Iron Spider, Stark Upgrade",
+    "Island",
+    "Jeskai Ascendancy",
+    "Kilo, Apogee Mind",
+    "Kolodin, Triumph Caster",
+    "Lady Octopus, Inspired Inventor",
+    "Lam, Storm Crane Elder",
+    "Lieutenant Commander Data",
+    "Luxurious Locomotive",
+    "Machinist's Arsenal",
+    "Malfunctioning Holodeck",
+    "Mendicant Core, Guidelight",
+    "Mindlink Mech",
+    "Mjölnir, Hammer of Thor",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Narset, Enlightened Exile",
+    "Network Marauder",
+    "Ni'Var Science Academy",
+    "Otawara, Soaring City",
+    "Peacewalker Colossus",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Rally the Monastery",
+    "Reckoner Bankbuster",
+    "Reflecting Pool",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Sage of the Inward Eye",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Shuri, Wakandan Inventor",
+    "Spirebluff Canal",
+    "Starship Enterprise",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Sunbillow Verge",
+    "Support Skyforge",
+    "Temple of Enlightenment",
+    "Temple of Epiphany",
+    "Temple of Triumph",
+    "Tezzeret, Betrayer of Flesh",
+    "The Eternal Wanderer",
+    "There and Back Again",
+    "Tony Stark // The Invincible Iron Man",
+    "Ultron, Artificial Malevolence",
+    "Unidentified Hovership",
+    "Urza, Lord High Artificer",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vision, Spectral Synthezoid",
     "Vraska, Soul of Stone",
     "Whirlwind of Thought",
     "Wizard's Staff",
@@ -5074,8 +5180,8 @@
   },
   "Vision, Spectral Synthezoid": {
    "V": {
-    "m": "◇",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "8d8aaa257cbd"
    }
   },
   "Krang, Master Mind": {
@@ -5274,6 +5380,12 @@
    "V": {
     "m": "★★",
     "graded_at": "003af70d8c08"
+   }
+  },
+  "Iron Spider, Stark Upgrade": {
+   "V": {
+    "m": "★★",
+    "graded_at": "8d8aaa257cbd"
    }
   }
  }
