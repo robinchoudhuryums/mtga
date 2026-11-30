@@ -11,7 +11,7 @@
 #: archetype: Lam, Narset Enlightened Exile, Jeskai Ascendancy, Shiko and Narset); Elspeth, Storm Slayer doubles the
 #: archetype: tokens, and Wizard's Staff on Vraska (a Wizard, equip {1}) makes her trigger twice. Urza, Lord High Artificer
 #: archetype: taps the tokens for mana without sacrificing them. Iron Man, Modern Marvel, Network Marauder and Mendicant Core
-#: archetype: read the token count, and Iron Spider puts a counter on every artifact creature and Vehicle each turn; Intangible Virtue, Iron Man, Primary Unimatrix Adjunct, Salvation
+#: archetype: read the token count, and Iron Spider puts a counter on every artifact creature and Vehicle each turn; Iron Man, Primary Unimatrix Adjunct, Salvation
 #: archetype: Engine and Machinist's Arsenal make the artifact army lethal; Alibou gives it haste. Fateful Discovery and Whirlwind of Thought
 #: archetype: draw off the same triggers; Arcum Dagsson trades a token for any noncreature artifact each turn.
 #: protect: Fateful Discovery; Arcum Dagsson; Stoic Star-Captain
@@ -50,6 +50,9 @@
 #: notes: so a free Vraska trigger, each turn; a real eight mana where Krang's affinity made it three or four).
 #: notes: 2026-11-30 round 10: −Unidentified Hovership +Grilka, Widowed Warrior (the owner's call). Interaction 12 -> 11,
 #: notes: so the metrics floor reads B; Grilka's steal is a one-turn answer the floor does not count.
+#: notes: 2026-11-30 round 11: −Shuri +Urza, Lord Protector (the same {1} off artifacts, plus instants and sorceries);
+#: notes: −Intangible Virtue +The Mightstone and Weakstone (draw two or −5/−5, both with Gandalf). The two meld into
+#: notes: Urza, Planeswalker for {7}; a token copy of Mightstone cannot. Interaction 11 -> 12, back on the A floor.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -64,6 +67,7 @@
 1 Mjölnir, Hammer of Thor (MSH) 146
 1 The Eternal Wanderer (ONE) 11
 1 Rally the Monastery (TDM) 19
+1 The Mightstone and Weakstone (BRO) 238
 
 # Card advantage
 1 Whirlwind of Thought (IKO) 215
@@ -97,7 +101,6 @@
 1 Encroaching Mycosynth (ONE) 47
 1 Iron Man, Bleeding Edge (MSC) 626
 1 Iron Man, Modern Marvel (MSC) 830
-1 Intangible Virtue (WOT) 6
 1 Ultron, Artificial Malevolence (MSH) 252
 1 Dominion Saboteur (TRK) 54
 
@@ -124,7 +127,7 @@
 1 Goldspan Dragon (KHM) 139
 1 Tony Stark // The Invincible Iron Man (MSH) 80
 1 Urza, Lord High Artificer (MH1) 75
-1 Shuri, Wakandan Inventor (MSH) 75
+1 Urza, Lord Protector (BRO) 225
 1 There and Back Again (LTR) 151
 1 Vision, Spectral Synthezoid (MSC) 644
 

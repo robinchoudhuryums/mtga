@@ -1372,9 +1372,9 @@
   },
   "Elsha, Threefold Master": {
    "group": "Monk",
-   "text": "In the deck (round 4, for Cori-Steel Cutter). Prowess on every noncreature spell and trample; combat damage makes that many prowess Monks, which Intangible Virtue pumps.",
+   "text": "In the deck (round 4, for Cori-Steel Cutter). Prowess on every noncreature spell and trample; combat damage makes that many prowess Monks, which Jeskai Ascendancy pumps.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "5f6eb96a92e3"
    }
   },
   "Jeskai Ascendancy": {
@@ -1631,9 +1631,9 @@
   },
   "Sram, Senior Edificer": {
    "group": "Card advantage",
-   "text": "Cut in round 4 for Shuri.",
+   "text": "Cut in round 4 for Shuri, Wakandan Inventor (which itself left in round 11 for Urza, Lord Protector).",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "5f6eb96a92e3"
    }
   },
   "Born to Drive": {
@@ -1876,16 +1876,16 @@
   },
   "Lam, Storm Crane Elder": {
    "group": "Monk",
-   "text": "In the deck. Every noncreature spell conjures a Monastery Mentor onto the battlefield, and each Mentor makes Monks on later spells. Snowballs with Vraska and Intangible Virtue.",
+   "text": "In the deck. Every noncreature spell conjures a Monastery Mentor onto the battlefield, and each Mentor makes Monks on later spells. Snowballs with Vraska's token engine.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "5f6eb96a92e3"
    }
   },
   "Monastery Mentor": {
    "group": "Monk",
-   "text": "Cut in round 5 for Intangible Virtue. Its Monks are not artifacts, and Vraska, Elsha and Lam already make tokens off noncreature spells; Virtue makes all of them bigger.",
+   "text": "Cut in round 5 for Intangible Virtue (which itself left in round 11). Its Monks are not artifacts, and Vraska, Elsha and Lam already make tokens off noncreature spells.",
    "graded_at": {
-    "110": "003af70d8c08"
+    "110": "5f6eb96a92e3"
    }
   },
   "Rasaad, Monk of Selûne": {
@@ -2100,9 +2100,9 @@
   },
   "Urza, Prince of Kroog": {
    "group": "Artifacts",
-   "text": "Cut in round 5 for Starship Enterprise. Intangible Virtue, Iron Man, Modern Marvel and the pending Chief cover the pump; Urza is a creature, so no Vraska trigger.",
+   "text": "Cut in round 5 for Starship Enterprise. Iron Man, Modern Marvel, Primary Unimatrix Adjunct and Salvation Engine cover the pump; this Urza is a creature, so no Vraska trigger.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "5f6eb96a92e3"
    }
   },
   "Don & Leo, Problem Solvers": {
@@ -2149,9 +2149,9 @@
   },
   "Sami, Wildcat Captain": {
    "group": "Artifacts",
-   "text": "Cut in round 6 for Network Marauder (the owner's call). Its affinity was the cheapest way to cast Deep Space 9; Goldspan Dragon and Urza now carry that.",
+   "text": "Cut in round 6 for Network Marauder (the owner's call). Its affinity was the cheapest way to cast Deep Space 9; Goldspan Dragon and Urza, Lord High Artificer now carry that, with Urza, Lord Protector's {1} discount.",
    "graded_at": {
-    "110": "98e5ee7587be"
+    "110": "5f6eb96a92e3"
    }
   },
   "Tony Stark // The Invincible Iron Man": {
@@ -2338,9 +2338,9 @@
   },
   "The Belligerent": {
    "group": "Vehicles",
-   "text": "Cut in round 3 for Urza, Lord High Artificer. Its Treasure and top-of-library play need crew 3 and an attack; Urza's mana arrives every turn from the tokens.",
+   "text": "Cut in round 3 for Urza, Lord High Artificer. Its Treasure and top-of-library play need crew 3 and an attack; Urza, Lord High Artificer's mana arrives every turn from the tokens.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "5f6eb96a92e3"
    }
   },
   "There and Back Again": {
@@ -2729,10 +2729,10 @@
    }
   },
   "Shuri, Wakandan Inventor": {
-   "group": "Cost reduction",
-   "text": "In the deck (round 4, for Sram). Artifact spells cost {1} less, and as a sorcery she turns one artifact into a copy of another (a second Machinist's Arsenal or Wizard's Staff for a turn).",
+   "group": "Artifacts",
+   "text": "Cut in round 11 for Urza, Lord Protector, which gives the same {1} off artifact spells plus instants and sorceries, and melds.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "5f6eb96a92e3"
    }
   },
   "The Key to the Vault": {
@@ -2891,9 +2891,9 @@
   },
   "Ironheart, Clever Champion": {
    "group": "Cost reduction",
-   "text": "Cut in round 6 for Mindlink Mech; its improvise overlapped Shuri and Urza's mana.",
+   "text": "Cut in round 6 for Mindlink Mech; its improvise overlapped Shuri (since cut) and Urza, Lord High Artificer's token mana.",
    "graded_at": {
-    "110": "98e5ee7587be"
+    "110": "5f6eb96a92e3"
    }
   },
   "Machinist's Dismissal": {
@@ -2926,9 +2926,9 @@
   },
   "Cyberdrive Awakener": {
    "group": "Artifacts",
-   "text": "Cut in round 3 for Mendicant Core. A 6-drop finisher in a deck with Modern Marvel, Intangible Virtue and Machinist's Arsenal to make the tokens lethal.",
+   "text": "Cut in round 3 for Mendicant Core. A 6-drop finisher in a deck with Iron Man, Modern Marvel, Primary Unimatrix Adjunct and Machinist's Arsenal to make the tokens lethal.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "5f6eb96a92e3"
    }
   },
   "Kappa Cannoneer": {
@@ -2940,9 +2940,9 @@
   },
   "Vision, Spectral Synthezoid": {
    "group": "Value",
-   "text": "In the deck (round 9, for Krang). Once each turn it casts a noncreature or Robot spell from hand for free, so a free Vraska trigger every turn. A real {6}{U}{U}: only Shuri's {1} and Goldspan's doubled Treasures help, where Krang's affinity cost three or four.",
+   "text": "In the deck (round 9, for Krang). Once each turn it casts a noncreature or Robot spell from hand for free, so a free Vraska trigger every turn. A real {6}{U}{U}: only Urza, Lord Protector's {1} and Goldspan's doubled Treasures help, where Krang's affinity cost three or four.",
    "graded_at": {
-    "110": "8d8aaa257cbd"
+    "110": "5f6eb96a92e3"
    }
   },
   "Krang, Master Mind": {
@@ -3150,30 +3150,30 @@
   },
   "Intangible Virtue": {
    "group": "Tokens",
-   "text": "In the deck (round 5). Every creature token gets +1/+1: Sculptures, Elspeth's Soldiers, Elsha's and Lam's Monks, Skyforge's Servos, Bankbuster's Pilot. A 2-mana noncreature spell, so also a Vraska trigger.",
+   "text": "Cut in round 11 for The Mightstone and Weakstone. Vraska already gives the Sculptures vigilance, so only its +1/+1 to creature tokens was new.",
    "graded_at": {
-    "110": "003af70d8c08"
+    "110": "5f6eb96a92e3"
    }
   },
   "Starship Enterprise": {
    "group": "Card advantage",
-   "text": "In the deck (round 5, for Urza, Prince of Kroog). Each land adds four charge counters, so it is a flying 4/6 within about four land drops (sooner with stationing); its combat damage draws that many cards. The tools do not count it as card advantage, so the real figure is higher than reported.",
+   "text": "In the deck (round 5, for Urza, Prince of Kroog). Each land adds four charge counters, so it is a flying 4/6 within about four land drops (sooner with stationing); its combat damage draws that many cards.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "5f6eb96a92e3"
    }
   },
   "Deep Space 9": {
    "group": "Vehicles",
-   "text": "In the deck (round 6, for Narset, Enlightened Master). Each upkeep puts the permanents from your top four onto the battlefield; at 9+ charge counters your creatures get +3/+3. With Sami gone it is cast off Goldspan's two-mana Treasures and Urza's token mana, or free from Vision, Spectral Synthezoid.",
+   "text": "In the deck (round 6, for Narset, Enlightened Master). Each upkeep puts the permanents from your top four onto the battlefield; at 9+ charge counters your creatures get +3/+3. With Sami gone it is cast off Goldspan's two-mana Treasures and Urza, Lord High Artificer's token mana, or free from Vision, Spectral Synthezoid.",
    "graded_at": {
-    "110": "8d8aaa257cbd"
+    "110": "5f6eb96a92e3"
    }
   },
   "Replicator": {
    "group": "Tokens",
-   "text": "Proposed. A 2-mana noncreature artifact (a Vraska trigger) that leaves a Food; {2},{T} copies a token you control. Copy a Sculpture (it pays back a mana), Urza's Construct, Smaug, a Hero from Machinist's Arsenal or an Elspeth Soldier; Elspeth doubles each copy.",
+   "text": "Proposed. A 2-mana noncreature artifact (a Vraska trigger) that leaves a Food; {2},{T} copies a token you control. Copy a Sculpture (it pays back a mana), Urza, Lord High Artificer's Construct, Smaug, a Hero from Machinist's Arsenal or an Elspeth Soldier; Elspeth doubles each copy.",
    "graded_at": {
-    "110": "003af70d8c08"
+    "110": "5f6eb96a92e3"
    }
   },
   "Iron Spider, Stark Upgrade": {
@@ -3185,16 +3185,16 @@
   },
   "The Mightstone and Weakstone": {
    "group": "Interaction",
-   "text": "Proposed (package 1). A colourless artifact whose enters trigger is draw two OR −5/−5; with Gandalf it triggers twice, so both. Taps for {C}{C} toward artifacts, Arcum fetches it onto the battlefield (the trigger fires), Tony Stark can dig it, and it melds with Urza, Lord Protector.",
+   "text": "In the deck (round 11, for Intangible Virtue). Its enters trigger is draw two OR −5/−5; with Gandalf it triggers twice, so both. Taps for {C}{C} toward artifacts, Arcum fetches it onto the battlefield (the trigger fires), and it melds with Urza, Lord Protector.",
    "graded_at": {
-    "110": "fb731778bbe7"
+    "110": "5f6eb96a92e3"
    }
   },
   "Urza, Lord Protector": {
    "group": "Artifacts",
-   "text": "Proposed (package 1, optional). Artifact, instant and sorcery spells cost {1} less, nearly every spell here; stacks with Shuri to chain noncreature spells (more Vraska triggers, easier flurry). The meld into Urza, Planeswalker needs both on the battlefield plus {7}: a bonus, not the reason. Token copies of Mightstone cannot meld.",
+   "text": "In the deck (round 11, for Shuri). Artifact, instant and sorcery spells cost {1} less, nearly every spell here. Melds with The Mightstone and Weakstone into Urza, Planeswalker for {7}; Arcum and Tony Stark can find Mightstone, nothing finds Urza, and a token copy of Mightstone cannot meld.",
    "graded_at": {
-    "110": "fb731778bbe7"
+    "110": "5f6eb96a92e3"
    }
   },
   "Warmaker Gunship": {
@@ -3964,6 +3964,100 @@
     "Tony Stark // The Invincible Iron Man",
     "Ultron, Artificial Malevolence",
     "Urza, Lord High Artificer",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vision, Spectral Synthezoid",
+    "Vraska, Soul of Stone",
+    "Whirlwind of Thought",
+    "Wizard's Staff",
+    "Worf, Honor-Bound Warrior",
+    "Xho Cai, Flickering Talon"
+   ],
+   "5f6eb96a92e3": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcum Dagsson",
+    "Captain America, Living Legend",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Dawnsire, Sunstar Dreadnought",
+    "Deep Space 9",
+    "Deserted Beach",
+    "Dominion Saboteur",
+    "Elsha, Threefold Master",
+    "Elspeth, Storm Slayer",
+    "Encroaching Mycosynth",
+    "Evolving Wilds",
+    "Experimental Pilot",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Grilka, Widowed Warrior",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Improvisation Capstone",
+    "Inspirit, Flagship Vessel",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Iron Spider, Stark Upgrade",
+    "Island",
+    "Jeskai Ascendancy",
+    "Kilo, Apogee Mind",
+    "Kolodin, Triumph Caster",
+    "Lady Octopus, Inspired Inventor",
+    "Lam, Storm Crane Elder",
+    "Lieutenant Commander Data",
+    "Luxurious Locomotive",
+    "Machinist's Arsenal",
+    "Malfunctioning Holodeck",
+    "Mendicant Core, Guidelight",
+    "Mindlink Mech",
+    "Mjölnir, Hammer of Thor",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Narset, Enlightened Exile",
+    "Network Marauder",
+    "Ni'Var Science Academy",
+    "Otawara, Soaring City",
+    "Peacewalker Colossus",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Rally the Monastery",
+    "Reckoner Bankbuster",
+    "Reflecting Pool",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Sage of the Inward Eye",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Spirebluff Canal",
+    "Starship Enterprise",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Sunbillow Verge",
+    "Support Skyforge",
+    "Temple of Enlightenment",
+    "Temple of Epiphany",
+    "Temple of Triumph",
+    "Tezzeret, Betrayer of Flesh",
+    "The Eternal Wanderer",
+    "The Mightstone and Weakstone",
+    "There and Back Again",
+    "Tony Stark // The Invincible Iron Man",
+    "Ultron, Artificial Malevolence",
+    "Urza, Lord High Artificer",
+    "Urza, Lord Protector",
     "Uthros, Titanic Godcore",
     "Vault Guardsman",
     "Vision, Spectral Synthezoid",
