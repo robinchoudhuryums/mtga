@@ -1352,9 +1352,9 @@
   },
   "Xho Cai, Flickering Talon": {
    "group": "Monk",
-   "text": "Flying haste vigilance; discounts the next noncreature spell; second spell each turn blinks a creature (re-ETB value, e.g. Seriema tutor).",
+   "text": "In the deck. Flying, haste, vigilance; discounts the next noncreature spell. Flurry blinks a creature on your second spell each turn: Arcbound Shikari re-enters and counters every Sculpture again, and The Seriema re-tutors.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Cayth, Famed Mechanist": {
@@ -1394,9 +1394,9 @@
   },
   "Kykar, Wind's Fury": {
    "group": "Tokens",
-   "text": "In the draft. A second Vraska: every noncreature spell makes a 1/1 flier Spirit, sacrifice for {R}. Fliers crew and station too.",
+   "text": "Cut in round 3 for Iron Man, Modern Marvel. Still a token per noncreature spell, but its Spirits are not artifacts, so none of the deck's artifact anthems reach them; Vraska, Mentor, Lam and Sokka cover the role.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Narset of the Ancient Way": {
@@ -1415,9 +1415,9 @@
   },
   "Shiko and Narset, Unified": {
    "group": "Card advantage",
-   "text": "Flying vigilance 4/4; second spell each turn copies a targeted spell or draws a card. Owned.",
+   "text": "In the deck. 4/4 flying vigilance; your second spell each turn is copied if it targets, else draws a card. Pairs with Xho Cai's and Monk Class-style second-spell turns.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Whirlwind of Thought": {
@@ -1485,9 +1485,9 @@
   },
   "Federation Resupply": {
    "group": "Tutor",
-   "text": "In the draft. 2-mana tutor for an Equipment or Spacecraft (Inspirit, Seriema, Lumen-Class Frigate); recastable from the graveyard (beam me up).",
+   "text": "Cut in round 1 for Monk Class. A 2-mana tutor for Equipment or Spacecraft; a real card, but a tutor in a 100-card singleton deck is worth less than a card that does something.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "The Seriema": {
@@ -1506,9 +1506,9 @@
   },
   "Network Marauder": {
    "group": "Artifacts",
-   "text": "In the draft. Every artifact MV 3+ entering perpetually grows all your artifact creature and Spacecraft cards (warp makes it cheap). Owned.",
+   "text": "Cut in round 1. Its perpetual +1/+1 goes to artifact creature CARDS, so the Sculpture tokens on the battlefield never benefit.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Stoic Star-Captain": {
@@ -1541,9 +1541,9 @@
   },
   "Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship": {
    "group": "Vehicles",
-   "text": "In the draft. 2 mana, a Thopter on entry; flipped, a crew-1 flier with power = artifacts you control (tokens count). Owned.",
+   "text": "Cut in round 3 for Rally the Monastery. A 2-mana spell and a Thopter; the flip side is strong but rarely reached in one-on-one.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Dragonfly Pilot": {
@@ -1562,9 +1562,9 @@
   },
   "From Father to Son": {
    "group": "Tutor",
-   "text": "In the draft. 2-mana Vehicle tutor; flashback puts it onto the battlefield.",
+   "text": "Cut in round 1 for Luxurious Locomotive: a Vehicle tutor traded for a Vehicle.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Interface Ace": {
@@ -1653,9 +1653,9 @@
   },
   "Turbocharged Escape": {
    "group": "Interaction",
-   "text": "In the draft. One-sided-ish wipe: kills all non-Vehicle creatures (yours too, tokens included) and makes a Vehicle permanently a creature.",
+   "text": "Cut in round 1 for The Eternal Wanderer. It destroys every non-Vehicle creature, the Sculpture tokens included, which fights the commander.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Experimental Pilot": {
@@ -1751,9 +1751,9 @@
   },
   "Prodigy's Prototype": {
    "group": "Vehicles",
-   "text": "In the draft. 3-mana Vehicle (trigger): each Vehicle attack makes a Pilot that crews as power 3. Self-sustaining crew.",
+   "text": "Cut in round 1 for Xho Cai. Its Pilots are fine, but the deck already has crew in the Sculpture tokens and Stoic Star-Captain.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Richlau, Headmaster": {
@@ -1786,9 +1786,9 @@
   },
   "Protean War Engine": {
    "group": "Vehicles",
-   "text": "Copies a drafted creature when crewed. Random.",
+   "text": "In the deck (round 3, for Monk Class). A 2-mana Vehicle, so a Vraska trigger at the bottom of the curve; when crewed it copies a drafted card. The copy is random, so it is a cheap trigger first and a threat second.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Depala, Pilot Exemplar": {
@@ -1883,10 +1883,10 @@
    }
   },
   "Rally the Monastery": {
-   "group": "Monk",
-   "text": "Cheap after a first spell: two Monks, a pump or removal for a power 4+ creature. Owned x2.",
+   "group": "Interaction",
+   "text": "In the deck (round 3). Costs {2} after another spell: kill a power 4+ creature, make two prowess Monks, or pump two creatures. An instant, so it is interaction on the opponent's turn.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Ojutai Exemplars": {
@@ -1946,10 +1946,10 @@
    }
   },
   "Monk Class": {
-   "group": "Spellslinger",
-   "text": "Second spell each turn costs 1 less; level 2 bounces; level 3 casts from exile. Each level-up is not a spell, but the Class cast is.",
+   "group": "Monk",
+   "text": "Cut in round 3 for Protean War Engine. Its discount, bounce and exile-cast are good; the owner preferred a Vehicle in the slot.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Ishai, Ojutai Dragonspeaker": {
@@ -1996,9 +1996,9 @@
   },
   "Mendicant Core, Guidelight": {
    "group": "Artifacts",
-   "text": "Power = artifacts you control (tokens count); at max speed copies artifact spells for {1} (a second Vraska trigger? no — copies are not cast, but the artifact copy is real). Owned.",
+   "text": "In the deck (round 3, for Cyberdrive Awakener). A 2-drop artifact creature whose power is your artifact count, so it is a 4/3 within a turn or two of Sculptures. At max speed it copies artifact spells for {1} (copies are not cast, so no extra Vraska token).",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Abuelo, Ancestral Echo": {
@@ -2066,9 +2066,9 @@
   },
   "Arcbound Shikari": {
    "group": "Artifacts",
-   "text": "Counters on every other artifact creature on entry; modular.",
+   "text": "In the deck. Its enters trigger puts a counter on EACH other artifact creature, every Sculpture token included, and blink (Xho Cai, The Mighty Thor if added) re-fires it with no loss, since modular puts its own counters back.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Anim Pakal, Thousandth Moon": {
@@ -2094,16 +2094,16 @@
   },
   "Sami, Wildcat Captain": {
    "group": "Artifacts",
-   "text": "Double strike vigilance; ALL your spells have affinity for artifacts — tokens make everything cheap. Owned.",
+   "text": "In the deck. Double strike and vigilance; every spell you cast has affinity for artifacts, so the token board makes the whole hand cheap. Printed 6, usually 2-3 here.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Tony Stark // The Invincible Iron Man": {
    "group": "Artifacts",
-   "text": "Digs for artifacts; flipped, drops an artifact each combat. Owned.",
+   "text": "In the deck (round 3, for The Mechanist). A 2-drop that digs four deep for an artifact; transformed, it puts an artifact from hand into play each combat and wears any Equipment it drops (Wizard's Staff, Machinist's Arsenal, Mjölnir).",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Enthusiastic Mechanaut": {
@@ -2157,9 +2157,9 @@
   },
   "Iron Man, Master of Machines": {
    "group": "Artifacts",
-   "text": "Power grows with artifacts; attacks draw if an artifact entered (tokens). Owned.",
+   "text": "Cut in round 3 for Iron Man, Bleeding Edge, with Modern Marvel taking over as the Iron Man that reads the token count.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Iron Man, Titan of Innovation": {
@@ -2227,9 +2227,9 @@
   },
   "Windcrag Siege": {
    "group": "Tokens",
-   "text": "Jeskai mode: a hasty lifelink Goblin every upkeep (crew/station fodder); Mardu mode doubles attack triggers (Alibou, Prodigy's Prototype, vehicle attack triggers). A Vraska trigger. Owned.",
+   "text": "Jeskai mode: a hasty lifelink Goblin every upkeep (crew and station fodder); Mardu mode doubles attack triggers (Luxurious Locomotive, Alibou). A Vraska trigger. Not in the deck; a bench option.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Aurelia, the Law Above": {
@@ -2283,9 +2283,9 @@
   },
   "The Belligerent": {
    "group": "Vehicles",
-   "text": "In the draft. Vehicle (trigger) that makes a Treasure and lets you play from the top of your library each attack. Crew 3 is three tokens.",
+   "text": "Cut in round 3 for Urza, Lord High Artificer. Its Treasure and top-of-library play need crew 3 and an attack; Urza's mana arrives every turn from the tokens.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "There and Back Again": {
@@ -2381,9 +2381,9 @@
   },
   "Luxurious Locomotive": {
    "group": "Vehicles",
-   "text": "Crew 1 Vehicle; each crewing creature makes a Treasure on attack (tap several tokens). Owned.",
+   "text": "In the deck. Crew 1, once a turn: tap several Sculptures to crew it and each one makes a Treasure when it attacks, so the tokens pay you back the mana they would have spent.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Dragon-Cursed Halls": {
@@ -2409,9 +2409,9 @@
   },
   "Forensic Gadgeteer": {
    "group": "Artifacts",
-   "text": "In the draft. Every artifact spell (Vehicles, Spacecraft, Equipment) makes a Clue; artifact abilities cost 1 less.",
+   "text": "Cut in round 3 for Lieutenant Commander Data. Clues off artifact spells only; Data draws off every noncreature spell.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Heiko Yamazaki, the General": {
@@ -2437,9 +2437,9 @@
   },
   "Enlightened Tutor": {
    "group": "Tutor",
-   "text": "In the draft. 1-mana instant (trigger) tutoring any artifact or enchantment to the top.",
+   "text": "Cut in round 1 for Wizard's Staff: the card worth tutoring for, put in the deck directly.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Colossal Plow": {
@@ -2472,9 +2472,9 @@
   },
   "Stone by Sunlight": {
    "group": "Interaction",
-   "text": "In the draft. 2-mana instant: kill a power 4+ creature or protect one. Owned.",
+   "text": "Cut in round 2 for Reckoner Bankbuster. Removal only for power 4+ creatures; interaction stays above the A line without it.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Ashe, Princess of Dalmasca": {
@@ -2528,9 +2528,9 @@
   },
   "Mondrak, Glory Dominus": {
    "group": "Tokens",
-   "text": "In the draft. Doubles every token: two Sculptures per noncreature spell, two Monks per Mentor trigger. Owned.",
+   "text": "Cut in round 2 for Elspeth, Storm Slayer, which doubles tokens the same way and is a noncreature spell with removal. Two doublers is redundant.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Primary Unimatrix Adjunct": {
@@ -2556,16 +2556,16 @@
   },
   "Gandalf the White": {
    "group": "Artifacts",
-   "text": "In the draft. Artifacts and legends at flash speed; doubles triggers from artifacts entering (Network Marauder, Tidus, Iron Man, Mm'menon, Haliya). Owned.",
+   "text": "In the deck (the owner keeps it). Artifacts and legends at flash speed, and triggers caused by an artifact entering trigger twice: Fateful Discovery draws two per Sculpture, Arcbound Shikari counters twice. A 5-drop whose value scales with the token count.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Machinist's Arsenal": {
    "group": "Equipment",
-   "text": "+2/+2 per artifact you control; job select makes a body. Owned.",
+   "text": "In the deck (round 3, for Simulacrum Synthesizer). +2/+2 per artifact you control on a body it makes itself, so it is a 10/10+ the turn it lands on a token board. Tony Stark's back face can attach it for free.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Platoon Dispenser": {
@@ -2597,10 +2597,10 @@
    }
   },
   "The Eternal Wanderer": {
-   "group": "Planeswalker",
-   "text": "Removal-ish +1, Samurai tokens, a one-creature-each wipe.",
+   "group": "Interaction",
+   "text": "In the deck. +1 flickers an opposing artifact or creature (or saves one of yours), 0 makes a double-strike Samurai, −4 leaves each player one creature. Replaced Turbocharged Escape, which killed the Sculpture tokens.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Vault Guardsman": {
@@ -2689,16 +2689,16 @@
   },
   "Wizard's Staff": {
    "group": "Equipment",
-   "text": "Prowess and doubled triggers for one creature; equip {1} onto Vraska (a Wizard) doubles her token trigger! Owned.",
+   "text": "In the deck. Equip Wizard {1}: on Vraska (a Gorgon Wizard) it doubles her trigger, so every noncreature spell makes two Sculpture tokens, and she gains prowess.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Chandra, Chill of Compliance": {
    "group": "Planeswalker",
-   "text": "In the draft. +1 mana for noncreature spells or card selection, -X stun removal; a planeswalker cast is a trigger. Owned.",
+   "text": "Cut in round 1 for Krang, Master Mind.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Donatello, Way with Machines": {
@@ -2716,10 +2716,10 @@
    }
   },
   "Lieutenant Commander Data": {
-   "group": "Artifacts",
-   "text": "Grows on noncreature spells; removes counters to draw.",
+   "group": "Card advantage",
+   "text": "In the deck (round 3, for Forensic Gadgeteer). Grows on every noncreature spell anyone casts, then turns three counters into a card for {1}. Arcbound Shikari's counters on the tokens can pay too.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Moonlit Meditation": {
@@ -2731,16 +2731,16 @@
   },
   "Simulacrum Synthesizer": {
    "group": "Artifacts",
-   "text": "In the draft. Every artifact MV 3+ entering makes a Construct that grows with artifacts. Owned.",
+   "text": "Cut in round 3 for Machinist's Arsenal. Triggers only on artifacts of mana value 3+, and the Sculpture tokens are 0.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "The Mechanist, Aerial Artisan": {
    "group": "Card advantage",
-   "text": "In the draft. Clue on every noncreature spell (more artifacts, cards later); turns an artifact token into a 3/1 flier. Owned.",
+   "text": "Cut in round 3 for Tony Stark. Clue on every noncreature spell is good value; Tony digs for artifacts and later puts them into play.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Unctus, Grand Metatect": {
@@ -2815,9 +2815,9 @@
   },
   "Iron Man, Bleeding Edge": {
    "group": "Artifacts",
-   "text": "Copies an artifact spell once a turn (a second Vehicle). Owned.",
+   "text": "In the deck (round 3, for Master of Machines). Flier; copies your first artifact spell each turn, so a Vehicle, Equipment or Spacecraft lands twice. The copy is not cast, so it makes no extra Vraska token.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Krang, the All-Powerful": {
@@ -2829,9 +2829,9 @@
   },
   "Mechan Assembler": {
    "group": "Artifacts",
-   "text": "In the draft. Once a turn, another artifact entering makes a 2/2 Robot (every Vraska token triggers it). Owned.",
+   "text": "Cut in round 1 for Sami, Wildcat Captain.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Ironheart, Clever Champion": {
@@ -2871,9 +2871,9 @@
   },
   "Cyberdrive Awakener": {
    "group": "Artifacts",
-   "text": "In the draft. All other artifact creatures fly (Vraska's tokens and crewed Vehicles); on entry every noncreature artifact becomes a 4/4 — Vehicles attack uncrewed. Owned.",
+   "text": "Cut in round 3 for Mendicant Core. A 6-drop finisher in a deck that now has Modern Marvel, Arsenal and Urza, Prince of Kroog to make the tokens lethal.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Kappa Cannoneer": {
@@ -2892,9 +2892,9 @@
   },
   "Krang, Master Mind": {
    "group": "Card advantage",
-   "text": "Affinity refill; 8-mana printed. Owned.",
+   "text": "In the deck. Affinity for artifacts makes it cost 2-4 on a token board; it refills your hand to four and gets +1/+0 per other artifact.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Hulking Metamorph": {
@@ -2976,9 +2976,9 @@
   },
   "Draconic Visitor": {
    "group": "Tokens",
-   "text": "In the draft. Artifact tokens become 5/5 flying Dragons instead — every Vraska trigger makes a 5/5 flier (lose the Treasure mana while it lives). Owned.",
+   "text": "Cut in round 1. It turns the Sculpture tokens into 5/5 fliers but costs their Treasure mana, which the curve leans on.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Hew the Entwood": {
@@ -3039,44 +3039,44 @@
   },
   "Kirol, Attentive First-Year": {
    "group": "Copy",
-   "text": "In the draft. Tap two creatures (Vraska tokens) to copy a triggered ability — copy Vraska's trigger, a Vehicle attack trigger, or Arcum. Owned.",
+   "text": "Cut in round 1 for Iron Man, Master of Machines.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "d9a3da460ef8"
    }
   },
   "Elspeth, Storm Slayer": {
    "group": "Tokens",
-   "text": "Doubles every token, Vraska's Sculptures included, and unlike Mondrak she is a noncreature spell (a Vraska trigger). −3 is removal; 0 gives the team a counter and flying. Replaces Mondrak, not beside it: two doublers is redundant.",
+   "text": "In the deck (round 2, for Mondrak). Doubles every token, two Sculptures per noncreature spell, and is itself a noncreature spell. −3 is removal; 0 gives the team a counter and flying.",
    "graded_at": {
-    "110": "9d364a39e3ed"
+    "110": "d9a3da460ef8"
    }
   },
   "Iron Man, Modern Marvel": {
    "group": "Artifacts",
-   "text": "Flier; other artifact creatures get +1/+1 (every Sculpture token) and he draws whenever he attacks beside another artifact creature. The token-reading Iron Man the deck lost with Master of Machines, a mana cheaper than Bleeding Edge.",
+   "text": "In the deck (round 3, for Kykar). Flier; other artifact creatures +1/+1, every Sculpture token included, and he draws whenever he attacks beside another artifact creature.",
    "graded_at": {
-    "110": "9d364a39e3ed"
+    "110": "d9a3da460ef8"
    }
   },
   "Reckoner Bankbuster": {
    "group": "Vehicles",
-   "text": "2-mana Vehicle (a Vraska trigger) that draws three over time, then leaves a Treasure and a Pilot that crews as 3. Crew 3 is two Sculpture tokens and a 1-drop.",
+   "text": "In the deck (round 2, for Stone by Sunlight). 2-mana Vehicle that draws three over time, then leaves a Treasure and a Pilot that crews as 3. Crew 3 is three Sculptures.",
    "graded_at": {
-    "110": "9d364a39e3ed"
+    "110": "d9a3da460ef8"
    }
   },
   "Urza, Lord High Artificer": {
    "group": "Artifacts",
-   "text": "Sculpture tokens tap for {U} without being sacrificed, so each token is mana every turn and still a body; his Construct grows with the artifact count. The {5} free-card ability is a mana sink for a board of tokens.",
+   "text": "In the deck (round 3, for The Belligerent). Sculpture tokens tap for {U} without being sacrificed, so each is mana every turn and still a body; his Construct grows with the artifact count; {5} is a mana sink.",
    "graded_at": {
-    "110": "9d364a39e3ed"
+    "110": "d9a3da460ef8"
    }
   },
   "Chief of the Foundry": {
    "group": "Artifacts",
-   "text": "Colourless 3-mana lord: other artifact creatures +1/+1. Turns the Sculpture tokens into 2/2s and stacks with Urza, Prince of Kroog and Iron Man.",
+   "text": "Pending (for Narset, Enlightened Master). Colourless 3-mana lord: other artifact creatures +1/+1, stacking with Iron Man, Modern Marvel and Urza, Prince of Kroog on the Sculpture tokens.",
    "graded_at": {
-    "110": "9d364a39e3ed"
+    "110": "d9a3da460ef8"
    }
   },
   "Ultron, Artificial Malevolence": {
@@ -3276,6 +3276,100 @@
     "Whirlwind of Thought",
     "Wizard's Staff",
     "Xho Cai, Flickering Talon"
+   ],
+   "d9a3da460ef8": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcbound Shikari",
+    "Arcum Dagsson",
+    "Aurelia, the Law Above",
+    "Captain America, Living Legend",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Cori-Steel Cutter",
+    "Deserted Beach",
+    "Elspeth, Storm Slayer",
+    "Encroaching Mycosynth",
+    "Evolving Wilds",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Inspirit, Flagship Vessel",
+    "Iron Lad, Young Avenger",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Ironheart, Clever Champion",
+    "Island",
+    "Jean-Luc Picard, Luminary",
+    "Jeskai Ascendancy",
+    "Kilo, Apogee Mind",
+    "Kolodin, Triumph Caster",
+    "Krang, Master Mind",
+    "Lam, Storm Crane Elder",
+    "Lieutenant Commander Data",
+    "Lumen-Class Frigate",
+    "Luxurious Locomotive",
+    "Machinist's Arsenal",
+    "Malfunctioning Holodeck",
+    "Mendicant Core, Guidelight",
+    "Mjölnir, Hammer of Thor",
+    "Monastery Mentor",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Mysterious Limousine",
+    "Narset, Enlightened Exile",
+    "Narset, Enlightened Master",
+    "Ni'Var Science Academy",
+    "Otawara, Soaring City",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Protean War Engine",
+    "Rally the Monastery",
+    "Reckoner Bankbuster",
+    "Reflecting Pool",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Salvation Engine",
+    "Sami, Wildcat Captain",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Sokka, Tenacious Tactician",
+    "Spirebluff Canal",
+    "Sram, Senior Edificer",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Sunbillow Verge",
+    "Support Skyforge",
+    "Teferi, Hero of Dominaria",
+    "Temple of Enlightenment",
+    "Temple of Epiphany",
+    "Temple of Triumph",
+    "Tezzeret, Betrayer of Flesh",
+    "The Arkenstone // Seek the Heart",
+    "The Eternal Wanderer",
+    "The Seriema",
+    "Tony Stark // The Invincible Iron Man",
+    "Unidentified Hovership",
+    "Urza, Lord High Artificer",
+    "Urza, Prince of Kroog",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vraska, Soul of Stone",
+    "Whirlwind of Thought",
+    "Wizard's Staff",
+    "Xho Cai, Flickering Talon"
    ]
   }
  },
@@ -3325,7 +3419,7 @@
   "Xho Cai, Flickering Talon": {
    "V": {
     "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Cayth, Famed Mechanist": {
@@ -3360,8 +3454,8 @@
   },
   "Kykar, Wind's Fury": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Narset of the Ancient Way": {
@@ -3378,8 +3472,8 @@
   },
   "Shiko and Narset, Unified": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★★",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Whirlwind of Thought": {
@@ -3438,8 +3532,8 @@
   },
   "Federation Resupply": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "△",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "The Seriema": {
@@ -3456,8 +3550,8 @@
   },
   "Network Marauder": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "△",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Stoic Star-Captain": {
@@ -3486,8 +3580,8 @@
   },
   "Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Dragonfly Pilot": {
@@ -3504,8 +3598,8 @@
   },
   "From Father to Son": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "△",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Interface Ace": {
@@ -3582,8 +3676,8 @@
   },
   "Turbocharged Escape": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "✗",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Experimental Pilot": {
@@ -3666,8 +3760,8 @@
   },
   "Prodigy's Prototype": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Richlau, Headmaster": {
@@ -3696,8 +3790,8 @@
   },
   "Protean War Engine": {
    "V": {
-    "m": "◇",
-    "graded_at": "742fa1b5471a"
+    "m": "★",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Depala, Pilot Exemplar": {
@@ -3780,8 +3874,8 @@
   },
   "Rally the Monastery": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Ojutai Exemplars": {
@@ -3834,8 +3928,8 @@
   },
   "Monk Class": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Ishai, Ojutai Dragonspeaker": {
@@ -3877,7 +3971,7 @@
   "Mendicant Core, Guidelight": {
    "V": {
     "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Abuelo, Ancestral Echo": {
@@ -3936,8 +4030,8 @@
   },
   "Arcbound Shikari": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Anim Pakal, Thousandth Moon": {
@@ -3961,13 +4055,13 @@
   "Sami, Wildcat Captain": {
    "V": {
     "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Tony Stark // The Invincible Iron Man": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Enthusiastic Mechanaut": {
@@ -4014,8 +4108,8 @@
   },
   "Iron Man, Master of Machines": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Iron Man, Titan of Innovation": {
@@ -4074,8 +4168,8 @@
   },
   "Windcrag Siege": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "★",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Aurelia, the Law Above": {
@@ -4122,8 +4216,8 @@
   },
   "The Belligerent": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "There and Back Again": {
@@ -4206,8 +4300,8 @@
   },
   "Luxurious Locomotive": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Dragon-Cursed Halls": {
@@ -4230,8 +4324,8 @@
   },
   "Forensic Gadgeteer": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Heiko Yamazaki, the General": {
@@ -4254,8 +4348,8 @@
   },
   "Enlightened Tutor": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "△",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Colossal Plow": {
@@ -4284,8 +4378,8 @@
   },
   "Stone by Sunlight": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Ashe, Princess of Dalmasca": {
@@ -4332,8 +4426,8 @@
   },
   "Mondrak, Glory Dominus": {
    "V": {
-    "m": "★★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Primary Unimatrix Adjunct": {
@@ -4357,13 +4451,13 @@
   "Gandalf the White": {
    "V": {
     "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Machinist's Arsenal": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★★",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Platoon Dispenser": {
@@ -4392,8 +4486,8 @@
   },
   "The Eternal Wanderer": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Vault Guardsman": {
@@ -4470,14 +4564,14 @@
   },
   "Wizard's Staff": {
    "V": {
-    "m": "◇",
-    "graded_at": "742fa1b5471a"
+    "m": "★★★",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Chandra, Chill of Compliance": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "△",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Donatello, Way with Machines": {
@@ -4494,8 +4588,8 @@
   },
   "Lieutenant Commander Data": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Moonlit Meditation": {
@@ -4506,14 +4600,14 @@
   },
   "Simulacrum Synthesizer": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "△",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "The Mechanist, Aerial Artisan": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Unctus, Grand Metatect": {
@@ -4579,7 +4673,7 @@
   "Iron Man, Bleeding Edge": {
    "V": {
     "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Krang, the All-Powerful": {
@@ -4590,8 +4684,8 @@
   },
   "Mechan Assembler": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Ironheart, Clever Champion": {
@@ -4626,8 +4720,8 @@
   },
   "Cyberdrive Awakener": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Kappa Cannoneer": {
@@ -4644,8 +4738,8 @@
   },
   "Krang, Master Mind": {
    "V": {
-    "m": "◇",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Hulking Metamorph": {
@@ -4716,8 +4810,8 @@
   },
   "Draconic Visitor": {
    "V": {
-    "m": "★★★",
-    "graded_at": "742fa1b5471a"
+    "m": "◇",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Hew the Entwood": {
@@ -4770,38 +4864,38 @@
   },
   "Kirol, Attentive First-Year": {
    "V": {
-    "m": "★★",
-    "graded_at": "742fa1b5471a"
+    "m": "△",
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Elspeth, Storm Slayer": {
    "V": {
     "m": "★★★",
-    "graded_at": "9d364a39e3ed"
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Iron Man, Modern Marvel": {
    "V": {
     "m": "★★★",
-    "graded_at": "9d364a39e3ed"
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Reckoner Bankbuster": {
    "V": {
     "m": "★★",
-    "graded_at": "9d364a39e3ed"
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Urza, Lord High Artificer": {
    "V": {
     "m": "★★",
-    "graded_at": "9d364a39e3ed"
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Chief of the Foundry": {
    "V": {
     "m": "★★",
-    "graded_at": "9d364a39e3ed"
+    "graded_at": "d9a3da460ef8"
    }
   },
   "Ultron, Artificial Malevolence": {
