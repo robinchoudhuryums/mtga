@@ -58,6 +58,9 @@
 #: notes: Interaction 12 -> 13; Road Rage is now the one instant answer, plus Gandalf's flash for artifacts.
 #: notes: 2026-11-30 round 13 (lands): −Temple of Epiphany +Shivan Reef; −Temple of Triumph +Riverglide Pathway.
 #: notes: Untapped for tapped; tapped lands cost 2.9 -> 1.9 points of on-curve chance a card (consistency --tempo).
+#: notes: 2026-11-30 round 14 (lands): −Evolving Wilds +Prismatic Vista (the basic arrives untapped, still two
+#: notes: landfall triggers for Starship Enterprise); −Temple of Enlightenment +Inspiring Vantage. Held: Secluded Courtyard
+#: notes: -> Fiery Islet or Sulfur Falls (both owned; about +1.2 points of on-curve chance a card on a scratch copy).
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -149,8 +152,8 @@
 1 Deserted Beach (FRA) 176
 1 Reflecting Pool (FRC) 23
 1 Starting Town (FIN) 289
-1 Evolving Wilds (ECL) 264
-1 Temple of Enlightenment (FDN) 698
+1 Prismatic Vista (SPG) 38
+1 Inspiring Vantage (OTJ) 269
 1 Shivan Reef (DMU) 255
 1 Riverglide Pathway // Lavaglide Pathway (ZNR) 264
 1 Secluded Courtyard (FDN) 267
