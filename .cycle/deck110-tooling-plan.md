@@ -1,6 +1,6 @@
 # Deck 110 tooling plan (TEMPORARY working doc)
 
-**Status: batches 1 and 2 DONE (2026-11-30, block `deck110-batch12-broad-implement.md`); batch 3 next.** Delete this file once the last batch
+**Status: batches 1–3 DONE (2026-11-30, blocks `deck110-batch12-` and `deck110-batch3-broad-implement.md`); batch 4 next.** Delete this file once the last batch
 lands; the per-batch record goes to `.cycle/blocks/deck110-batch*.md`, as deck 89's did.
 
 Seven holes surfaced while tuning deck 110 (Stone Fleet, Vraska) on 2026-11-30. Three

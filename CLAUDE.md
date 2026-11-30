@@ -567,8 +567,8 @@ is protecting.
   discards or exiles from hand): printed in the same three views, never in `tier_band`.
   14 of 127 decks run any; counting it as interaction would raise 9 decks and move 0
   floors, and whether it should count is the owner's call. **The tempo line also reads a
-  ONE-TURN STEAL and CAN'T BLOCK since 2026-11-30** (Grilka, There and Back Again): 15
-  decks' tempo rose, 0 interaction or floors moved. [G-25]
+  ONE-TURN STEAL and CAN'T BLOCK since 2026-11-30** (Grilka, There and Back Again); **three or
+  more STUN counters left it for interaction** the same day (K-12). [G-25]
 - **`tier --audit-rationale`'s SUPPRESSION RULES are the delicate part** — a citation is
   often legitimately not a claim about the current list. Keep the cue lists NARROW and
   **let a roster-wide sweep be the check**: a false positive is noisy and gets noticed, a
@@ -1592,10 +1592,11 @@ Same convention as above — `[K-nn]` resolves in `docs/gotchas.md`.
   all. The castability lint reads the deck's `#: colors:` header, so a stale header
   manufactures phantom strays — a flag is a review signal, not a hard failure.
   **CONNIVE is an unread keyword here**, so a FLAT metric after a tune is not proof the
-  tune failed. **The dated widenings since 2026-10-07 are in the long form; the latest, 2026-11-30:** a
-  dig to hand behind a COST (Tony Stark, Vivien Reid's +1), an impulse with the library left
-  implied (Urza) and a fallback draw on a WHENEVER trigger (Shiko and Narset); a Map token as card
-  advantage stays DECLINED (2026-11-23). Card advantage up in 9 decks, 0 floors. [K-12]
+  tune failed. **The dated widenings since 2026-10-07 are in the long form; the latest, 2026-11-30
+  (two passes):** a dig behind a COST, Urza's impulse, a WHENEVER fallback draw, Deep Space 9's
+  upkeep cheat, a repeating graveyard recast, a DRAFT, library TUCK variants, and **3+ stun
+  counters as REMOVAL** (1–2 stay tempo, the owner's call). The Paradigm keyword alone was
+  measured and REJECTED. 0 floors moved in either pass. [K-12]
 - **A LITERAL TYPE-NAME SEARCH CANNOT SEE THE CHOOSE-A-TYPE CATEGORY, and a false negative
   there reads as a finished answer.** A sweep for "Robots you control get" / "for each
   Robot" returned zero and an archetype was declined in writing as "bodies without a

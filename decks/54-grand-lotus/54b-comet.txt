@@ -55,12 +55,12 @@
 #: archetype: aggro with no graveyard axis at all. Verify with `deck.py similar 54b`.
 #: tier: C — PROVISIONAL, GRADED 2026-08 on an UNBUILT, UNPLAYED, FIRST-DRAFT list.
 #: tier: Deliberately graded WELL BELOW the measurable floor, which reads A on interaction 7
-#: tier: plus card advantage 4 under the aggro plan (B if the plan were midrange; the 2026-08 plan pass traded three narrow removal
+#: tier: plus card advantage 5 under the aggro plan (B if the plan were midrange; the 2026-08 plan pass traded three narrow removal
 #: tier: spells for the mana-spent engine; Muse Seeker was then CUT for Savage
 #: tier: Ventmaw — six persistent mana per attack, the engine's biggest source —
 #: tier: giving back one draw slot for the deck's defining effect). The guard permits grading under the floor when the prose
 #: tier: argues for it; here is the argument, in measured terms:
-#: tier:   CARD ADVANTAGE 4 NOW, AND ITS FIRST READING ONLY EXISTED BECAUSE THE CLASSIFIER WAS FIXED.
+#: tier:   CARD ADVANTAGE 5 NOW (Improvisation Capstone counts since 2026-11-30), AND ITS FIRST READING ONLY EXISTED BECAUSE THE CLASSIFIER WAS FIXED.
 #: tier:     The first draft measured ZERO. Adding The Mechanist, Aerial Artisan (since cut, a Clue per
 #: tier:     noncreature spell) did not move the number at all, which exposed two gaps: a
 #: tier:     spelled-out CLUE TOKEN was not read as card advantage (only the `investigate`

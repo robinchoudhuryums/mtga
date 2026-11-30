@@ -1539,6 +1539,11 @@ a permanent steal stays interaction; "can't block" does not match "can't BE bloc
 tempo rose (11 can't-block, 2 steal, 2 both kinds), 0 interaction, card advantage or tier
 floors moved. Tempo counts only cards with no interaction role, as before.
 
+**2026-11-30 — three or more STUN counters moved from tempo to interaction (owner's call).** One
+stun counter is a turn of tempo; N counters keep a tapped creature down for N untap steps, so
+3+ (and X) now score `Removal (spot)` and leave this line, since tempo counts only cards with
+no interaction role. Measurement and scope in K-12's long form.
+
 ## [G-26] `deck.py tier <id> --audit-rationale` catches a STALE tier argument
 
 **`deck.py tier <id> --audit-rationale` catches a STALE tier argument** — and its
@@ -5964,6 +5969,33 @@ the tally reads nonland cards. NOT built, noted in the deck-110 read: Deep Space
 all permanent cards exiled this way onto the battlefield", Narset, Enlightened Exile's free recast
 from a graveyard, Improvisation Capstone's paradigm, and Support Skyforge's attack-trigger draft —
 each a separate shape that wants its own measurement.
+
+**2026-11-30 (second pass, deck-110 plan batch 3) — four card-advantage shapes, library tuck,
+and stun counters graded by count.** Each measured on the pool first:
+- **Card advantage:** Deep Space 9's "exile the top four … put all permanent cards exiled this
+  way onto the battlefield" (1 text); a REPEATING recast of a graveyard card ("whenever …
+  exile … from your graveyard … you may cast the copy": Narset, Enlightened Exile, Demilich,
+  Nashi, Kaervek — 4); Improvisation Capstone's "exile cards from the top of your library
+  until … you may cast any number of spells from among them" (1); and a DRAFT on a repeating
+  trigger or behind a non-discard cost (Support Skyforge, Celestial Vault, Garruk's −1 — 15;
+  Experimental Pilot's discard-two draft stays out, as a rummage does). **The Paradigm
+  KEYWORD was measured and REJECTED**: it also credited Germination Practicum (counters) and
+  Echocasting Symposium (a token copy), which put no card in hand.
+- **Library tuck is interaction (owner, 2026-11-30)**: the misses were a family disagreement —
+  "target ATTACKING OR BLOCKING creature on top" (Azorius Charm, Warrant // Warden), "target
+  ENCHANTMENT on the bottom" (Mystic Repeal), "target SPELL or nonland permanent into"
+  (Commit // Memory), "target nonland HISTORIC permanent" (Lost to Legend), and the tuck in the
+  sentence after the target (Unravel the Aether, Living Library). 7 cards.
+- **Three or more stun counters are REMOVAL (owner, 2026-11-30)**: N counters keep a tapped
+  creature down for N of its untap steps; 1–2 stay on the tempo line, X counts (it scales).
+  Scoped to a target, an enchanted creature or the opponents' creatures, so a card stunning
+  ITSELF (Ambling Stormshell, Sleep-Cursed Faerie) stays out. 8 cards (Freeze in Place, Stall
+  Out, Impede Momentum, Procrastinate, Riverwheel Sweep, Dreamdew Entrancer, Chandra, Chill of
+  Compliance's −X, Omega).
+
+Roster diff (147 decks): **16 decks changed, interaction up in 4 (68, 82, 98, 40-brawl), card
+advantage up in 12, 0 tier floors moved.** Nine decks' `#: tier:` quoted the old figure and were
+re-grounded (30, 54, 54b, 71, 82, 92, 94, 100, 102); deck 82 now sits one above its A line.
 
 ## [K-13] A literal type-name search cannot see the choose-a-type category — and the false negative reads as an answer
 

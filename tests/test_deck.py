@@ -758,6 +758,77 @@ class TestClassifyRoles:
             "library in a random order. If you didn't put a card into your hand this way, "
             "draw a card.")
 
+    # ── Deck 110 batch 3 (2026-11-30). Real oracle text. ──
+    def test_upkeep_cheat_recast_capstone_and_draft_are_card_advantage(self):
+        for text in [
+            # Deep Space 9
+            "When Deep Space 9 enters and at the beginning of your upkeep, exile the top "
+            "four cards of your library. Put all permanent cards exiled this way onto the "
+            "battlefield.\nStation (Tap another creature you control: Put charge counters "
+            "equal to its power on this Spacecraft. Station only as a sorcery.)\n9+ | "
+            "Creatures you control get +3/+3.",
+            # Narset, Enlightened Exile
+            "Creatures you control have prowess.\nWhenever Narset attacks, exile target "
+            "noncreature, nonland card with mana value less than Narset's power from a "
+            "graveyard and copy it. You may cast the copy without paying its mana cost.",
+            # Improvisation Capstone
+            "Exile cards from the top of your library until you exile cards with total mana "
+            "value 4 or greater. You may cast any number of spells from among them without "
+            "paying their mana costs.\nParadigm (Then exile this spell. After you first "
+            "resolve a spell with this name, you may cast a copy of it from exile without "
+            "paying its mana cost at the beginning of each of your first main phases.)",
+            # Support Skyforge
+            "Flying, Vigilance\nWhen this Vehicle enters, create four 1/1 colorless Servo "
+            "artifact creature tokens.\nWhenever this Vehicle attacks, draft a card from "
+            "Support Skyforge's spellbook. That card perpetually becomes an artifact "
+            "creature.\nCrew 4",
+        ]:
+            assert "Card advantage" in deck.classify_roles(text), text[:40]
+
+    def test_a_discard_draft_and_a_spellbook_name_are_not_card_advantage(self):
+        # Experimental Pilot drafts behind a discard of two (a rummage); Paradigm Shifter
+        # only names the "Paradigm Spellbook".
+        assert "Card advantage" not in deck.classify_roles(
+            "Ward {2}\n{U}, Discard two cards: Draft a card from Experimental Pilot's "
+            "spellbook.\nExperimental Pilot crews Vehicles as though its power were 2 greater.")
+        assert "Card advantage" not in deck.classify_roles(
+            "When this creature enters, conjure a card of your choice from the Paradigm "
+            "Spellbook into your hand.\n{T}: Add two mana in any combination of colors. "
+            "Spend this mana only to cast instant and sorcery spells.")
+        # Paradigm alone is NOT card advantage: Germination Practicum repeats counters.
+        assert "Card advantage" not in deck.classify_roles(
+            "Put two +1/+1 counters on each creature you control.\nParadigm (Then exile this "
+            "spell. After you first resolve a spell with this name, you may cast a copy of it "
+            "from exile without paying its mana cost at the beginning of each of your first "
+            "main phases.)")
+
+    def test_library_tuck_variants_are_removal(self):
+        for text in [
+            "Choose one —\n• Exile target nonland permanent you control.\n• Put "
+            "target attacking or blocking creature on top of its owner's library.",  # Azorius Charm-shape
+            "Put target enchantment on the bottom of its owner's library.",          # Mystic Repeal
+            "Put target spell or nonland permanent into its owner's library second from "
+            "the top.",                                                             # Commit
+            "Choose target artifact or enchantment. Its owner shuffles it into their "
+            "library.",                                                             # Unravel the Aether
+        ]:
+            assert "Removal (spot)" in deck.classify_roles(text), text[:40]
+
+    def test_three_or_more_stun_counters_are_removal_and_fewer_stay_tempo(self):
+        assert "Removal (spot)" in deck.classify_roles(
+            "Tap target creature an opponent controls and put three stun counters on it.")
+        assert "Removal (spot)" in deck.classify_roles(
+            "Tap target creature. Put twice X stun counters on it.")               # Procrastinate
+        one = "Tap target creature an opponent controls and put a stun counter on it."
+        assert "Removal (spot)" not in deck.classify_roles(one)
+        assert deck.tempo_effects(one) == "stun"
+        # A card stunning ITSELF is not interaction (Ambling Stormshell, Sleep-Cursed Faerie).
+        assert "Removal (spot)" not in deck.classify_roles(
+            "Ward {2}\nWhenever this creature attacks, put three stun counters on it and "
+            "draw three cards.")
+        assert "Removal (spot)" not in deck.classify_roles(
+            "Flying, ward {2}\nThis creature enters tapped with three stun counters on it.")
+
     def test_map_token_is_not_card_advantage(self):
         # DECLINED, measured (see the comment at the Clue pattern): a Map is an explore,
         # and explore is card advantage nowhere in this model. Tagging it is a taxonomy

@@ -256,7 +256,6 @@ Hymn of the Faller
 Hyperion, Supreme Hero
 I Am Iron Man
 Identity Echo
-Improvisation Capstone
 Ingenious Leonin
 Insatiable Skittermaw
 Insurrection
@@ -478,7 +477,6 @@ Sun Warriors
 Sun-Spider, Nimble Webber
 Sunpearl Kirin
 Super-Soldier Serum
-Support Skyforge
 Swarm Saboteur
 Sweettooth Witch
 Swiftblade Vindicator

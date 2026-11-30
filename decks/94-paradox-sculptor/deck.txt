@@ -4,7 +4,7 @@
 #: commander: Zimone, Paradox Sculptor
 #: plan: midrange
 #: tier: A — graded by the owner 2026-10-28. A-floor on the scaled Brawl table (interaction 12
-#: tier: against a needed 12, card advantage 12, a sum of 24 against 19), a coherent engine (Zimone
+#: tier: against a needed 12, card advantage 13, a sum of 25 against 19), a coherent engine (Zimone
 #: tier: doubles counters, the replacement doublers multiply every placement, proliferate grows the
 #: tier: planeswalkers) and protection 9. The one clear weakness is the manabase: no untapped rare
 #: tier: duals yet, so the {G}{G}{G} cards (Vivien, Silverback Elder) cast late.

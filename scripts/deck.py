@@ -1969,6 +1969,9 @@ ROLE_ORDER = ["Removal (spot)", "Sweeper", "Counter", "Card advantage",
 _PERM_TYPE = (r"(?:nonland permanent|artifact creature|artifact|enchantment|creature|"
               r"permanent|planeswalker|spacecraft|vehicle|land)")
 _PERM_TYPE_LIST = rf"{_PERM_TYPE}s?(?:,? (?:or |and )?{_PERM_TYPE}s?)*"
+# How many stun counters make a lockdown interaction rather than tempo (2026-11-30): three
+# or more, or a number that scales (X).
+_STUN_N = r"(?:three|four|five|six|seven|eight|nine|ten|x|twice x|that many|\d{2,}|[3-9])"
 
 # Shared tail for the targeted-removal patterns (BS8-27/28): not a permanent YOU
 # control/own (blink, self-sacrifice tricks) and not a CARD (graveyard hate).
@@ -2313,7 +2316,10 @@ _ROLE_PATTERNS = {
         # LIBRARY TUCK (BS8-28): "put target creature on top/bottom of its owner's
         # library" — the pattern below requires "into", so Condemn / Run Aground /
         # Anchor to the Aether (15 pool cards) scored nothing.
-        r"put (?:up to \w+ )?target (?:[a-z-]+ ){0,2}?(?:creature|permanent|nonland permanent)"
+        # Any permanent type and up to three qualifying words since 2026-11-30 (deck 110,
+        # the owner's call that tuck is interaction): "target ATTACKING OR BLOCKING creature"
+        # (Azorius Charm, Warrant // Warden) and "target ENCHANTMENT" (Mystic Repeal) missed.
+        rf"put (?:up to \w+ )?target (?:[a-z-]+ (?:or )?){{0,3}}?{_PERM_TYPE}"
         r"[^.]{0,40}?(?:on top|on the bottom|second from the top) of (?:its|their) owner'?s'? librar",
         # X-damage: the fixed patterns above require a DIGIT, so "deals X damage to target
         # creature" scored nothing (Hell to Pay).
@@ -2332,7 +2338,21 @@ _ROLE_PATTERNS = {
         # PUT-on-top/bottom pattern above already took any permanent — so Happy Hogan's
         # creature tuck scored and Wan Shi Tong's "target nonland permanent's owner puts it
         # into their library" did not (9 pool cards, Chaos Warp and Deem Inferior among them).
-        rf"target {_PERM_TYPE}[^.]{{0,80}}?into (?:their|its) (?:owner'?s? )?librar",
+        # 2026-11-30: a SPELL-or-permanent target (Commit // Memory) and a qualifier before
+        # the type ("target nonland HISTORIC permanent", Lost to Legend) both missed.
+        rf"target (?:spell or )?(?:[a-z-]+ ){{0,2}}?{_PERM_TYPE}[^.]{{0,80}}?into (?:their|its) (?:owner'?s? )?librar",
+        # The tuck in the sentence AFTER the target: "Choose target artifact or enchantment.
+        # Its owner shuffles it into their library." (Unravel the Aether, Living Library).
+        r"target [^.]{0,60}\. its owner shuffles it into (?:their|its owner's) library",
+        # THREE OR MORE STUN COUNTERS (2026-11-30, the owner's call): N counters keep a
+        # tapped creature down for N of its untap steps, and three turns is most of the
+        # midgame, close to the temporary exile that stays removal. 1-2 stay on the tempo
+        # line; X scales, so it counts. Scoped to a target, an enchanted creature or the
+        # opponents' creatures, so a card stunning ITSELF (Ambling Stormshell, Sleep-Cursed
+        # Faerie) stays out. 8 pool cards: Freeze in Place, Stall Out, Procrastinate.
+        rf"(?:target|enchanted|creatures? (?:your )?opponents? controls?|each creature (?:target player|an opponent) controls?)[^.]{{0,80}}?{_STUN_N} stun counters? on"
+        rf"|{_STUN_N} stun counters? on (?:target|enchanted|up to \w+ target|each creature (?:target player|an opponent|your opponents) controls?)"
+        rf"|target [^.\n]{{0,80}}\. put {_STUN_N} stun counters? on (?:it|them|each of those)",
     ],
     # SCOPED since BS8-11: "exile all" matched graveyards, hands, libraries and every
     # "End the turn" reminder (Rest in Peace, Hex Magic, Time Stop — 20 pool cards), and
@@ -2842,6 +2862,29 @@ _ROLE_PATTERNS = {
                        r"{0,60}:[^.\n]{0,40}?look at the top \w+ cards of your library\. you may"
                        r" reveal (?:an?|up to \w+) [^.]{0,60}?cards? from among them and put"
                        r" (?:it|them|that card|those cards) into your hand",
+                       # Four more shapes from deck 110 (2026-11-30), each measured on the pool:
+                       # Deep Space 9's upkeep "exile the top four … put all permanent cards
+                       # exiled this way onto the battlefield" (1 text); a REPEATING recast of a
+                       # graveyard card, "whenever … exile … from your graveyard … you may cast
+                       # the copy" (Narset, Enlightened Exile; Demilich, Nashi, Kaervek: 4);
+                       # Improvisation Capstone's "exile cards from the top of your library until
+                       # … you may cast any number of spells from among them" (1: the Paradigm
+                       # KEYWORD was measured and REJECTED, since it also credited Germination
+                       # Practicum's counters and Echocasting Symposium's token copy, which put
+                       # no card in hand); and a DRAFT (a spellbook card to
+                       # hand) on a repeating trigger or behind a cost that does not discard
+                       # (Support Skyforge, Celestial Vault: 15; Experimental Pilot's
+                       # discard-two draft stays out, as a rummage does).
+                       r"exile the top \w+ cards of your library\. put (?:all|each|any number of)"
+                       r" [^.]{0,40}?cards? exiled this way onto the battlefield",
+                       r"\bwhenever\b[^\n]{0,160}?from (?:a|your|an opponent's|target player's) graveyard"
+                       r"[^\n]{0,40}?\. you may cast (?:the copy|it|that card|the exiled card)",
+                       r"exile cards from the top of your library until [^.]{0,80}\. (?:you may cast|cast)"
+                       r" (?:any number of |up to \w+ )?(?:spells|nonland cards|cards|it|them|that card)"
+                       r"[^.]{0,40}?(?:from among them|exiled this way)",
+                       r"\bwhenever\b[^.\n]{0,100}?, draft a card",
+                       r"(?m)^(?:[+-]?\d+|\{[^}]+\})(?:(?!discard|sacrifice this|exile this)[^.:\n])"
+                       r"{0,60}:[^.\n]{0,20}?draft a card",
                        # SEEK (Alchemy): "put one at random from your library into your
                        # hand" is a draw that also filters, and no pattern above read the
                        # keyword, so Quintorius's "−1: Seek a non-Quintorius planeswalker
