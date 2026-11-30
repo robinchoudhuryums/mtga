@@ -51,6 +51,23 @@ of a copy from a graveyard; Improvisation Capstone's Paradigm recast; Support Sk
 "draft a card" on attack (a spellbook card to hand; exclude a draft behind a discard
 cost, as Experimental Pilot's is). Expect floors to move only upward.
 
+**Two interaction holes (owner, 2026-11-30), counts go UP, so they ride this batch:**
+- **Putting an opponent's permanent into their library is interaction.** Measured on the
+  pool: 21 of 31 opponent-targeted tuck texts already count; the misses are a family
+  disagreement (G-67), not a policy gap: "put target spell or nonland permanent INTO its
+  owner's library" (Commit // Memory, Lost to Legend), "its owner shuffles it into their
+  library" (Unravel the Aether), "put target attacking or blocking creature on top of its
+  owner's library" (Azorius Charm, Warrant // Warden), "on the bottom" for an enchantment
+  (Mystic Repeal). Exclude a graveyard CARD tucked (Keeper of the Cadence) and a card
+  tucking ITSELF (Living Library, Lembas, Inferno Hellion's self-shuffle).
+- **Stun counters graded by how many.** One stun counter stops one untap step, so N
+  counters keep a tapped creature down for N of its turns. Pool distribution: 1 counter
+  60 cards, 2 counters 8, 3 counters 6, X 3. Proposal: 3+ (and X, which scales) counts as
+  interaction; 1–2 stays tempo. A three-turn lockdown in a 25-life one-on-one game is
+  most of the midgame, close to a temporary exile, which stays removal. Measure the
+  roster move before landing; Freeze in Place, Stall Out, Impede Momentum and
+  Procrastinate are the expected movers.
+
 ### Batch 4 — over-counts, plus a removal-permanence split (owner sign-off if any floor moves)
 
 Over-counts (counts go DOWN): Jeskai Ascendancy's "you may draw a card. If you do,
@@ -64,7 +81,8 @@ returns the card at the next end step, but whether any removal sticks depends on
 opponent's answers: a destroyed creature can be reanimated, an exile-until-leaves comes
 back when its source is removed. So the nuance is reported, not re-graded: add a
 PERMANENCE split to `interaction_profile` (report-only, beside speed and noncreature
-answers): permanent exile · destroy/damage/sacrifice (to the graveyard, so recursion can
+answers): permanent exile · into the library (bottom or shuffled: as good as exile; on TOP: back on
+their next draw, the weakest) · destroy/damage/sacrifice (to the graveyard, so recursion can
 undo it) · exile until a permanent leaves (undone by removing that permanent) · temporary
 (returns on a set turn). Deck 110 is the worked case: most of its removal is
 until-leaves, which is why Inspirit's hexproof and indestructible matter. Never a
@@ -94,3 +112,5 @@ Not a score change in the default ranking.
   (Prismatic Vista), HALF for one untapped only with four or more lands (Fabled Passage),
   none for one whose basic arrives tapped, and a small discount for a delayed fetch.
 - Batch 4: temporary exile stays removal; the permanence split reports the nuance.
+- Batch 3: library tuck is interaction; 3+ stun counters (and X) are interaction, 1–2 stay
+  tempo; single-target bounce stays tempo.
