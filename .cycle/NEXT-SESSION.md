@@ -23,7 +23,13 @@ The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran 
 2026-10-01 (BS11-65). The NEWEST stamp is always the first one; each supersedes the
 stamps below it where they disagree.
 
-> **STATE STAMP, 2026-11-29 (NEWEST — supersedes the stamps below where they disagree).**
+> **STATE STAMP, 2026-11-30 (NEWEST — supersedes the stamps below where they disagree).**
+> **A six-batch tooling plan from the deck 110 tune is PLANNED, not started:** `.cycle/deck110-tooling-plan.md`
+> (Builder stale-check short names, tempo steal/can't-block, granted-flash disclosure; fetch delivery speed in
+> the land recommender; card-advantage under- and over-counts; a removal-multiplier line; an `Also` column in
+> `suggest --interaction`). Delete the doc when the last batch lands.
+>
+> **STATE STAMP, 2026-11-29.**
 > **The six-batch tooling plan of 2026-11-29 is DONE** (blocks `11-tooling-plan-AB/CD/EF/F-*`; the
 > plan doc is deleted): Builder publishing safety, board authoring incl. a "Tell Claude" button,
 > spell-count state gates and a card-count warning, a reanimation curve disclosure, removal-upgrade
