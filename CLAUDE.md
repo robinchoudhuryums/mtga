@@ -552,7 +552,10 @@ is protecting.
   alike, so it splits by SPEED and by whether anything answers a NONCREATURE permanent,
   flagging "all sorcery-speed" or "no noncreature answer". **A FLASH GRANT is disclosed,
   never counted** (2026-11-30): "1 instant-speed (+12 with Gandalf the White in play)" —
-  the granter must be in play first. 10 decks show one. [G-24]
+  the granter must be in play first. 10 decks show one. **A PERMANENCE split since
+  2026-11-30** (`removal_permanence`, report-only): graveyard · exile · library bottom/top ·
+  until-leaves · neutralized in play · temporary · counter, naming the undoable pieces. 5
+  misreads in 325 roster cards read, all multi-mode. Temporary exile stays removal (owner). [G-24]
 - **`stats` / `tier` measure a PROTECTION axis** — "can this deck protect the permanent
   it wins with?" Narrower than the "Protection / trick" role on purpose (a combat pump is
   not an answer to removal), and `regenerate` is excluded because "can't be regenerated"
@@ -1596,7 +1599,9 @@ Same convention as above — `[K-nn]` resolves in `docs/gotchas.md`.
   (two passes):** a dig behind a COST, Urza's impulse, a WHENEVER fallback draw, Deep Space 9's
   upkeep cheat, a repeating graveyard recast, a DRAFT, library TUCK variants, and **3+ stun
   counters as REMOVAL** (1–2 stay tempo, the owner's call). The Paradigm keyword alone was
-  measured and REJECTED. 0 floors moved in either pass. [K-12]
+  measured and REJECTED. 0 floors moved in either pass. **Over-counts, same day:** an
+  "if you do" LOOT is not card advantage, nor is a loyalty −6+ ULTIMATE's emblem a floor role;
+  deck 48's floor A→B (claimed B), with the owner. [K-12]
 - **A LITERAL TYPE-NAME SEARCH CANNOT SEE THE CHOOSE-A-TYPE CATEGORY, and a false negative
   there reads as a finished answer.** A sweep for "Robots you control get" / "for each
   Robot" returned zero and an archetype was declined in writing as "bodies without a

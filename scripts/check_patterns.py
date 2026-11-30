@@ -440,6 +440,11 @@ def _pattern_groups():
     # 2026-11-30: the granted-flash disclosure (G-24). Dead, it would silently stop
     # reporting "+N with Gandalf the White in play".
     out.append(("deck._FLASH_GRANT_RE", deck._FLASH_GRANT_RE, "norm"))
+    # Deck 110 batch 4: the ultimate-emblem exclusion and the removal-permanence split.
+    out.append(("deck._ULTIMATE_EMBLEM_RE", deck._ULTIMATE_EMBLEM_RE, "norm"))
+    out.append(("deck._PERMANENCE_SKIP_RE", deck._PERMANENCE_SKIP_RE, "norm"))
+    out += [(f"deck._PERMANENCE_PATTERNS:{k}", rx, "norm")
+            for k, rx in deck._PERMANENCE_PATTERNS.items()]
     out.append(("deck._LAND_RAINBOW_RE", deck._LAND_RAINBOW_RE, "norm"))
     # `deck.uncounted_mana_sources` (2026-10-06): the creature-GRANT disclosure and the
     # enters-trigger exclusion. Dead, Enduring Vitality vanishes from the disclosure again

@@ -3210,7 +3210,17 @@ _LOOT_RE = re.compile(
     r"|discards? (?:up to )?(?P<n>two|three|four|x|that many|any number of) cards,?"
     r" then draws? (?:(?P=n)|that many) cards(?! plus)"
     r"|discards? your hand,? then draws? that many cards(?! plus)"
-    r"|draws? (?P<m>two|three|four|x|that many) cards\.\s*(?:then )?discards? (?:(?P=m)|that many) cards")
+    r"|draws? (?P<m>two|three|four|x|that many) cards\.\s*(?:then )?discards? (?:(?P=m)|that many) cards"
+    # 2026-11-30 (deck 110 batch 4): the IF-YOU-DO form, equal counts only. "You may
+    # draw a card. If you do, discard a card" (Jeskai Ascendancy, Smuggler's Copter,
+    # 31 pool cards) and the rummage "you may discard a card. If you do, draw a card"
+    # (Sarkhan, Fireblood's +1) are the same card-neutral loot the comma form already
+    # filters; the "whenever … you may draw" trigger is what had been scoring them.
+    # `(?<!or )` keeps "sacrifice an artifact OR discard a card. If you do, draw a card"
+    # (Chandra, Spark Hunter's +2): sacrificing a token for a card is a real conversion,
+    # and "discard a card. If you do, draw TWO" stays advantage like the comma form.
+    r"|draws? a card\. if you do, discards? a card"
+    r"|(?<!or )discards? a card\. if you do, draws? a card(?! for each)")
 
 # Real PROTECTION for a permanent you control — deliberately NARROWER than the
 # "Protection / trick" role, which lumps a combat pump ("gets +2/+2 until end of turn")
@@ -3907,7 +3917,9 @@ def role_coverage_flags(cards, carddata):
         # expensive). Stripping reminders can't create a blind spot, because the net
         # includes the precise patterns and the flag only fires when NO role was tagged
         # — anything a role pattern sees in reminder text is already a tagged role.
-        t = _REMINDER_RE.sub(" ", _norm_role_text(text))
+        # An ultimate's emblem is excluded from the floor roles on purpose (batch 4), so
+        # it must not come back here as a "missed" role either — same reason as the loot.
+        t = _ULTIMATE_EMBLEM_RE.sub(" ", _REMINDER_RE.sub(" ", _norm_role_text(text)))
         missed = []
         if any(p.search(t) for p in _INT_CUE_PATS) and not (roles & _INTERACTION_ROLES):
             missed.append("interaction")
@@ -3953,7 +3965,7 @@ _ROLE_MEMO = {"tables": None, "hits": {}}
 def classify_roles(text):
     """Return the set of functional-role labels a card's oracle text matches.
     Memoized per text; each call returns a NEW set, so callers may mutate it."""
-    tables = (_ROLE_COMPILED, _ROLE_COMPILED_MAP, _LOOT_RE, _REMINDER_RE)
+    tables = (_ROLE_COMPILED, _ROLE_COMPILED_MAP, _LOOT_RE, _REMINDER_RE, _ULTIMATE_EMBLEM_RE)
     memo = _ROLE_MEMO
     if memo["tables"] is None or any(a is not b for a, b in zip(memo["tables"], tables)):
         memo["tables"], memo["hits"] = tables, {}
@@ -3964,9 +3976,28 @@ def classify_roles(text):
     return set(hit)
 
 
+# A planeswalker ULTIMATE's emblem (loyalty cost 6 or more, above every starting
+# loyalty in the pool's emblem-makers) is a clause the deck reaches only after several
+# turns of protecting the walker, so it must not count toward the two axes the tier
+# floor grades on. Chandra, Spark Hunter's −7 ("this emblem deals 3 damage to any
+# target") read as spot removal, Jace, Unraveler of Secrets' −8 as a counter, and seven
+# −6/−8 emblems as card advantage. A cheap emblem stays (Gideon, Ally of Zendikar's −4 is
+# castable on entry). Only the FLOOR roles are re-tested; a payoff or anthem emblem keeps
+# its label, since nothing grades on it.
+_ULTIMATE_EMBLEM_RE = re.compile(
+    r'(?m)^-(?:[6-9]|1\d):[^\n]*?you get an emblem with ["\u201c][^"\u201d\n]*["\u201d]')
+_EMBLEM_GATED_ROLES = _INTERACTION_ROLES | {"Card advantage"}
+
+
 def _classify_roles_uncached(text):
     t = _norm_role_text(text)
     roles = {label for label, pats in _ROLE_COMPILED if any(p.search(t) for p in pats)}
+    if roles & _EMBLEM_GATED_ROLES and _ULTIMATE_EMBLEM_RE.search(t):
+        bare = _ULTIMATE_EMBLEM_RE.sub(" ", t)
+        for label in roles & _EMBLEM_GATED_ROLES:
+            if not any(p.search(bare) for p in _ROLE_COMPILED_MAP[label]):
+                roles.discard(label)
+        t = bare
     if "Card advantage" in roles and _LOOT_RE.search(t):
         # Blank the loot clause(s) and re-test: only drop the role when nothing ELSE
         # in the text is a real net-positive draw (a card can loot AND draw).
@@ -5028,6 +5059,17 @@ def cmd_stats(args):
               "permanent (pw/ench/artifact)")
         for f in ip["flags"]:
             print(f"    ⚠ {f}")
+        # Permanence (report-only): how long each answer keeps its target gone.
+        perm = ip.get("permanence") or {}
+        if perm:
+            parts = [f"{perm[k]} {_PERMANENCE_LABELS[k]}" for k in _PERMANENCE_LABELS if perm.get(k)]
+            print(f"    Permanence: {' · '.join(parts)}")
+            for k in _PERMANENCE_UNDOABLE:
+                names = ip["permanence_cards"].get(k) or []
+                if names:
+                    more = f" +{len(names) - 6} more" if len(names) > 6 else ""
+                    print(f"      ↳ {_PERMANENCE_LABELS[k]}: {', '.join(names[:6])}{more}"
+                          f" — {_PERMANENCE_UNDO[k]}")
 
     # Coverage self-audit (F15): the classifier is precise but misses phrasings, so a
     # count can silently UNDER-read. Surface the cards whose text reads like a role it
@@ -5609,18 +5651,107 @@ def _flash_class_covers(classes, type_line):
     return False
 
 
+# REMOVAL PERMANENCE (deck 110 batch 4, 2026-11-30): HOW LONG an answer keeps its target
+# gone, beside the speed and noncreature-answer splits. REPORT-ONLY, never a `tier_band`
+# term: the owner's call is that temporary exile stays removal, because whether ANY
+# removal sticks depends on the opponent's answers (a destroyed creature can be
+# reanimated; an exile-until-leaves comes back when its source dies). So the nuance is
+# disclosed, not graded. One category per card, by the FIRST shape in `_PERMANENCE_ORDER`
+# that matches: the qualified shapes (returns on a set turn, until it leaves, into the
+# library) are tested before the plain exile they contain, and the graveyard shapes
+# (destroy, damage, sacrifice, -N/-N, fight) are the default.
+_PERMANENCE_TARGET = r"(?:up to (?:one|two|three|x) )?(?:another |other )?target"
+_PERMANENCE_PATTERNS = {
+    "temporary": re.compile(
+        r"exile " + _PERMANENCE_TARGET + r"[^.]{0,80}?(?:\.|,)[^.]{0,20}?(?:then )?return (?:it|that card|"
+        r"that creature|that permanent|the exiled card|those cards)"
+        r"|exile " + _PERMANENCE_TARGET + r"[^.]{0,80}? until (?:end of turn|your next turn)"),
+    "until-leaves": re.compile(
+        r"exile [^.]{0,120}?until [^.]{0,60}? leaves the battlefield"
+        r"|when [^.]{0,40}leaves the battlefield, return the exiled"),
+    "hand": re.compile(r"return (?:all|each) [^.]{0,50}?to (?:their|its) owners?(?:'s?)? hands?"),
+    "library-top": re.compile(
+        r"on top of (?:its owner's|their|its controller's) library|(?:second|third) from the top"),
+    "library-bottom": re.compile(
+        r"on the bottom of (?:its owner's|their|its controller's) library"
+        r"|shuffles? (?:it|them|that \w+|those \w+|\w+ and target [^.]{0,30}) into (?:its owner's|their|their owners') librar"
+        r"|into (?:its owner's|their) library"),
+    "neutralize": re.compile(
+        r"can't attack or block|can't attack, block|doesn't untap during its controller's"
+        r"|can't become untapped|loses all abilities(?! until end of turn)|stun counters?"
+        r"|gain control of|exchange control"
+        r"|you control enchanted|tap all nonland permanents"),
+    "exile": re.compile(
+        r"exile " + r"(?:up to (?:one|two|three|x) )?(?:another |other )?(?:target|each|all|those) "
+        r"(?:[a-z-]+,? (?:or |and/or )?){0,4}?"
+        r"(?:creatures?|permanents?|artifacts?|enchantments?|planeswalkers?|nonland|tokens?|spells?)"
+        r"|exile (?:it|that creature) instead"),
+    "graveyard": re.compile(
+        r"\bdestroy|\bdeals? (?:\d+|x|that much|damage)|damage equal to|sacrifices?"
+        r"|gets? -[\dx]+/-[\dx]+|\bfights?\b|-\d+/-\d+ counter|\bmills?\b"),
+}
+_PERMANENCE_ORDER = ("temporary", "until-leaves", "hand", "library-top", "library-bottom",
+                     "neutralize", "exile", "graveyard")
+_PERMANENCE_LABELS = {
+    "exile": "permanent exile",
+    "library-bottom": "to the library (bottom / shuffled)",
+    "graveyard": "to the graveyard (destroy / damage / sacrifice)",
+    "hand": "to hand (mass bounce)",
+    "until-leaves": "exiled until a permanent leaves",
+    "neutralize": "neutralized in play (aura / lock / steal)",
+    "library-top": "on top of the library",
+    "temporary": "temporary (returns on a set turn)",
+    "counter": "counter (on the stack)",
+    "unread": "unread",
+}
+# The categories an opponent undoes WITHOUT a graveyard answer, named per card in `stats`
+# with what undoes them, so a protection read (G-25) knows which permanents to defend.
+_PERMANENCE_UNDOABLE = ("until-leaves", "neutralize", "library-top", "temporary", "hand")
+_PERMANENCE_UNDO = {
+    "until-leaves": "back when that permanent leaves",
+    "neutralize": "undone by removing the aura / source",
+    "library-top": "back on their next draw",
+    "temporary": "back on a set turn",
+    "hand": "they recast it",
+}
+# A sentence about a CARD in a graveyard (Sundering Archaic's tuck, Thor's recast) and a
+# blink of your OWN creature (Go Ninja Go) say nothing about how the answer sticks.
+_PERMANENCE_SKIP_RE = re.compile(
+    r"[^.\n]*\btarget [a-z, -]{0,40}?cards? (?:from|in) (?:a|your|an opponent's|their|target player's)"
+    r" graveyards?[^.\n]*\."
+    r"|exile " + _PERMANENCE_TARGET + r" [^.]{0,40}?you control, then return[^.]*\.")
+
+
+def removal_permanence(text, roles=None):
+    """The permanence category of one interaction piece (keys of `_PERMANENCE_LABELS`),
+    or None when the card has no interaction role. Report-only; see the block above."""
+    roles = classify_roles(text) if roles is None else roles
+    if not (roles & _INTERACTION_ROLES):
+        return None
+    if not (roles & {"Removal (spot)", "Sweeper"}):
+        return "counter"
+    t = _PERMANENCE_SKIP_RE.sub(" ", _ULTIMATE_EMBLEM_RE.sub(" ", _norm_role_text(text)))
+    for kind in _PERMANENCE_ORDER:
+        if _PERMANENCE_PATTERNS[kind].search(t):
+            return kind
+    return "counter" if "Counter" in roles else "unread"
+
+
 def interaction_profile(cards, carddata):
     """Qualitative interaction breakdown (#5): beyond the raw count, how much of a deck's
     interaction is INSTANT-speed vs sorcery-speed, and how much can answer a NONCREATURE
     permanent (planeswalker / enchantment / artifact) — so 'thin against planeswalkers /
     all sorcery-speed' is measured, not eyeballed. Quantity-weighted, once per card.
 
-    Returns {total, instant, sorcery, noncreature, flags:[…]}. Heuristic: instant-speed =
+    Returns {total, instant, sorcery, noncreature, flags:[…], granted, permanence,
+    permanence_cards} — `permanence` is {category: qty} from `removal_permanence`
+    (report-only, never a tier term). Heuristic: instant-speed =
     an Instant, a card with Flash, or a Counter (counters resolve at instant speed);
     noncreature-answer = a Counter (answers any spell) or a removal cue that reaches past
     creatures."""
     total = instant = sorcery = noncreature = 0
     slow_pieces = []
+    permanence, permanence_cards = {}, {}
     # Quantity-weighted per card, summed ACROSS lines: a card split over two lines
     # (e.g. two printings) must count its full quantity, matching the canonical
     # role_tally — a `seen`-set + first-line q under-counted it (audit A11).
@@ -5647,6 +5778,9 @@ def interaction_profile(cards, carddata):
         if not (roles & _INTERACTION_ROLES):
             continue
         total += q
+        kind = removal_permanence(text, roles)
+        permanence[kind] = permanence.get(kind, 0) + q
+        permanence_cards.setdefault(kind, []).append(cd.get("name") or nl)
         tl = (cd.get("type") or "").lower()
         tx = text.lower()
         is_counter = "Counter" in roles
@@ -5683,7 +5817,9 @@ def interaction_profile(cards, carddata):
         flags.append("no answer to a noncreature permanent (planeswalkers / enchantments / "
                      "artifacts slip through)")
     return {"total": total, "instant": instant, "sorcery": sorcery,
-            "noncreature": noncreature, "flags": flags, "granted": granted}
+            "noncreature": noncreature, "flags": flags, "granted": granted,
+            "permanence": permanence,
+            "permanence_cards": {k: sorted(v) for k, v in permanence_cards.items()}}
 
 
 def deck_role_counts(cards, carddata):

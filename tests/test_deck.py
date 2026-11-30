@@ -829,6 +829,49 @@ class TestClassifyRoles:
         assert "Removal (spot)" not in deck.classify_roles(
             "Flying, ward {2}\nThis creature enters tapped with three stun counters on it.")
 
+    # ── Deck 110 batch 4 (2026-11-30): over-counts. Real oracle text. ──
+    CHANDRA_SPARK_HUNTER = (
+        "At the beginning of combat on your turn, choose up to one target Vehicle you control. "
+        "Until end of turn, it becomes an artifact creature and gains haste.\n+2: You may "
+        "sacrifice an artifact or discard a card. If you do, draw a card.\n0: Create a 3/2 "
+        "colorless Vehicle artifact token with crew 1.\n\u22127: You get an emblem with "
+        "\"Whenever an artifact you control enters, this emblem deals 3 damage to any target.\"")
+
+    def test_if_you_do_loot_and_rummage_are_not_card_advantage(self):
+        for text in [
+            # Jeskai Ascendancy
+            "Whenever you cast a noncreature spell, creatures you control get +1/+1 until end "
+            "of turn. Untap those creatures.\nWhenever you cast a noncreature spell, you may "
+            "draw a card. If you do, discard a card.",
+            # Sarkhan, Fireblood (the rummage, discard first)
+            "+1: You may discard a card. If you do, draw a card.\n+1: Add two mana in any "
+            "combination of colors. Spend this mana only to cast Dragon spells.\n\u22127: "
+            "Create five 5/5 red Dragon creature tokens with flying.",
+        ]:
+            assert "Card advantage" not in deck.classify_roles(text), text[:40]
+
+    def test_unequal_if_you_do_and_sacrifice_or_discard_stay_card_advantage(self):
+        # Bitter Reunion: discard one, draw TWO is +1, as the comma form already rules.
+        assert "Card advantage" in deck.classify_roles(
+            "When this enchantment enters, you may discard a card. If you do, draw two "
+            "cards.\n{1}, Sacrifice this enchantment: Creatures you control gain haste until "
+            "end of turn.")
+        # Chandra's +2: sacrificing a token for a card is a real conversion.
+        assert "Card advantage" in deck.classify_roles(self.CHANDRA_SPARK_HUNTER)
+
+    def test_an_ultimate_emblem_is_not_removal_but_a_cheap_one_is(self):
+        assert "Removal (spot)" not in deck.classify_roles(self.CHANDRA_SPARK_HUNTER)
+        # The same emblem behind a −3 (constructed from the real text) is reachable on entry.
+        cheap = self.CHANDRA_SPARK_HUNTER.replace("\u22127:", "\u22123:")
+        assert "Removal (spot)" in deck.classify_roles(cheap)
+
+    def test_coverage_audit_does_not_report_the_ultimate_emblem(self):
+        cd = {"chandra, spark hunter": {"name": "Chandra, Spark Hunter",
+                                        "type": "Legendary Planeswalker — Chandra",
+                                        "text": self.CHANDRA_SPARK_HUNTER}}
+        _unc, under, _nd = deck.role_coverage_flags([(1, "Chandra, Spark Hunter", "", "")], cd)
+        assert not under
+
     def test_map_token_is_not_card_advantage(self):
         # DECLINED, measured (see the comment at the Clue pattern): a Map is an explore,
         # and explore is card advantage nowhere in this model. Tagging it is a taxonomy
@@ -8960,3 +9003,69 @@ class TestFreeReturnDisclosure:
         note = deck.free_return_note({}, base + [(3, "Reanimate", "", "")], self.CD, self.MANA)
         assert note and "1 creature(s) at MV 5+ (Big Guy)" in note and "3 card(s)" in note
         assert deck.free_return_note({}, [(3, "Reanimate", "", "")], self.CD, self.MANA) is None
+
+
+class TestRemovalPermanence:
+    """Deck 110 batch 4 (2026-11-30): how long an answer keeps its target gone, reported
+    beside the speed split and never graded (temporary exile stays removal, owner's call).
+    Real oracle text."""
+
+    CASES = [
+        ("until-leaves", "When this enchantment enters, exile target nonland permanent an "
+                         "opponent controls until this enchantment leaves the battlefield."),
+        ("until-leaves", "When this enchantment enters, you may exile target nonland permanent "
+                         "not named Detention Sphere and all other permanents with the same name "
+                         "as that permanent.\nWhen this enchantment leaves the battlefield, return "
+                         "the exiled cards to the battlefield under their owner's control."),
+        ("temporary", "No more than one creature can attack The Eternal Wanderer each combat.\n"
+                      "+1: Exile up to one target artifact or creature. Return that card to the "
+                      "battlefield under its owner's control at the beginning of that player's "
+                      "next end step.\n0: Create a 2/2 white Samurai creature token with double "
+                      "strike.\n\u22124: For each player, choose a creature that player controls. "
+                      "Each player sacrifices all creatures they control not chosen this way."),
+        ("library-top", "Choose one \u2014\n\u2022 Creatures you control gain lifelink until end of "
+                        "turn.\n\u2022 Draw a card.\n\u2022 Put target attacking or blocking creature "
+                        "on top of its owner's library."),
+        ("library-bottom", "Put target creature on the bottom of its owner's library. You lose 2 "
+                           "life unless you control a Villain."),
+        ("neutralize", "Enchant creature\nEnchanted creature can't attack or block."),
+        ("hand", "Return all attacking creatures to their owner's hand."),
+        ("exile", "Exile target monocolored permanent."),
+        # Damage with a die-to-exile replacement exiles the creature (Bot Bashing Time).
+        ("exile", "Bot Bashing Time deals 6 damage to target creature. If that creature would "
+                  "die this turn, exile it instead."),
+        # Blinking YOUR creature is not the answer's permanence (Go Ninja Go).
+        ("graveyard", "Choose one or both \u2014\n\u2022 Exile target creature you control, then "
+                      "return it to the battlefield under its owner's control.\n\u2022 Go Ninja Go "
+                      "deals damage equal to the greatest power among creatures you control to "
+                      "target creature an opponent controls."),
+        # "Loses all abilities until end of turn. Destroy those creatures" (Day of Black Sun).
+        ("graveyard", "Each creature with mana value X or less loses all abilities until end of "
+                      "turn. Destroy those creatures."),
+        ("graveyard", "Destroy target creature. Surveil 1."),
+        ("counter", "Counter target spell."),
+    ]
+
+    def test_each_category_on_real_text(self):
+        for want, text in self.CASES:
+            assert deck.removal_permanence(text) == want, (want, text[:50])
+
+    def test_a_card_with_no_interaction_role_has_no_permanence(self):
+        assert deck.removal_permanence("Draw two cards.") is None
+
+    def test_profile_permanence_sums_to_the_total(self):
+        cd = {}
+        cards = []
+        for i, (_k, text) in enumerate(self.CASES):
+            n = f"card {i}"
+            cd[n] = {"name": n, "type": "Sorcery", "text": text}
+            cards.append((1, n, "", ""))
+        ip = deck.interaction_profile(cards, cd)
+        assert sum(ip["permanence"].values()) == ip["total"] == len(self.CASES)
+        assert ip["permanence"]["until-leaves"] == 2
+        assert sorted(ip["permanence_cards"]["until-leaves"]) == ["card 0", "card 1"]
+
+    def test_permanence_never_reaches_the_tier_floor(self):
+        import inspect
+        assert "permanence" not in inspect.getsource(deck.tier_band)
+        assert "permanence" not in inspect.getsource(deck.deck_quality_vector)

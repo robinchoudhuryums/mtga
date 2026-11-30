@@ -1,6 +1,6 @@
 # Deck 110 tooling plan (TEMPORARY working doc)
 
-**Status: batches 1–3 DONE (2026-11-30, blocks `deck110-batch12-` and `deck110-batch3-broad-implement.md`); batch 4 next.** Delete this file once the last batch
+**Status: batches 1–4 DONE (2026-11-30, blocks `deck110-batch12-`, `-batch3-` and `-batch4-broad-implement.md`); batch 5 next.** Delete this file once the last batch
 lands; the per-batch record goes to `.cycle/blocks/deck110-batch*.md`, as deck 89's did.
 
 Seven holes surfaced while tuning deck 110 (Stone Fleet, Vraska) on 2026-11-30. Three
@@ -111,6 +111,7 @@ Not a score change in the default ranking.
 - Batch 2: the full untapped premium for a fetch whose basic arrives untapped
   (Prismatic Vista), HALF for one untapped only with four or more lands (Fabled Passage),
   none for one whose basic arrives tapped, and a small discount for a delayed fetch.
-- Batch 4: temporary exile stays removal; the permanence split reports the nuance.
+- Batch 4: temporary exile stays removal; the permanence split reports the nuance. Deck 48's
+  floor moving A→B (Chandra, Spark Hunter's emblem) approved before it landed.
 - Batch 3: library tuck is interaction; 3+ stun counters (and X) are interaction, 1–2 stay
   tempo; single-target bounce stays tempo.

@@ -1483,6 +1483,32 @@ any other class word is a type or subtype), and the line prints `(+N with <card>
 It is never added to the instant count, since the granter must be on the battlefield first,
 and the all-sorcery warning still fires, naming the granter. Roster: 10 decks show a grant.
 
+**2026-11-30 — a removal PERMANENCE split (deck-110 plan batch 4, report-only).** The owner ruled
+that temporary exile stays removal: whether ANY answer sticks depends on the opponent's cards (a
+destroyed creature can be reanimated, an exile-until-leaves comes back when its source dies). So
+the nuance is disclosed, not graded. `removal_permanence` puts each interaction piece in one
+category by the FIRST shape in `_PERMANENCE_ORDER` that matches, the qualified shapes tested
+before the plain exile they contain: temporary (returns on a set turn) · until-leaves (including
+the old "when this leaves, return the exiled cards" wording) · to hand (mass bounce) · library
+top · library bottom/shuffled · neutralized in play (an aura lock, lost abilities, stun, a steal)
+· permanent exile (including "if it would die, exile it instead") · to the graveyard (the
+default: destroy, damage, sacrifice, -N/-N, fight) · counter. A sentence about a CARD in a
+graveyard (Sundering Archaic's tuck) and a blink of your own creature (Go Ninja Go) are skipped.
+`stats` prints the split and names the undoable pieces with what undoes them.
+**Measured on the roster (566 distinct interaction cards):** graveyard 419, exile 43, counter 38,
+until-leaves 27, neutralized 25, library top 4 / bottom 3, temporary 3, hand 3, unread 1. Every
+non-graveyard row (147), every graveyard row without a destroy/damage cue (133) and a random 45
+of the other 286 were read: **5 misreads**, all multi-mode cards whose first matching shape is
+not the main mode (Nicol Bolas, God-Pharaoh's −12 exile over his −4; Sorin of House Markov's
+−6 steal over his −1 damage; Abyssal Harvester exiling its OWN tokens; School Daze's "Fight
+Crime" mode NAME read as a fight; Ajani, Strength of the Pride unread). The first draft had 9
+more, fixed before landing: "loses all abilities until end of turn. Destroy those" (Day of Black
+Sun), a SELF-untap clause (Grimgrin), "their owner's hand", and a graveyard-COUNT sentence
+("cards in your graveyard") that the skip had removed whole (Quag Feast, Cloud of Darkness).
+**Deck 110 was the worked case and the plan's claim about it was WRONG**: the plan said most of
+its removal was until-leaves; the split reads 8 to the graveyard, 3 until-leaves, 1 temporary.
+Never a `tier_band` term (pinned).
+
 ## [G-25] `deck.py stats` / `tier` measure a PROTECTION axis
 
 **`deck.py stats` / `tier` measure a PROTECTION axis** — "can this deck protect the
@@ -5996,6 +6022,32 @@ and stun counters graded by count.** Each measured on the pool first:
 Roster diff (147 decks): **16 decks changed, interaction up in 4 (68, 82, 98, 40-brawl), card
 advantage up in 12, 0 tier floors moved.** Nine decks' `#: tier:` quoted the old figure and were
 re-grounded (30, 54, 54b, 71, 82, 92, 94, 100, 102); deck 82 now sits one above its A line.
+
+**2026-11-30 (third pass, deck-110 plan batch 4) — two OVER-counts, so counts go DOWN.**
+- **An "if you do" loot is not card advantage.** `_LOOT_RE` read the comma and period forms
+  only, so "Whenever you cast a noncreature spell, you may draw a card. If you do, discard a
+  card" (Jeskai Ascendancy, Smuggler's Copter, Rook Turret, 31 pool texts) scored as card
+  advantage through the `whenever … draw` trigger, and so did the rummage "you may discard a
+  card. If you do, draw a card" (Sarkhan, Fireblood's +1). Equal counts only, like the comma
+  form: "discard a card. If you do, draw TWO" (Bitter Reunion) stays advantage, and
+  `(?<!or )` keeps "sacrifice an artifact OR discard a card. If you do, draw a card"
+  (Chandra, Spark Hunter's +2), since sacrificing a token for a card is a real conversion.
+- **A planeswalker ULTIMATE's emblem is not a floor role.** `_ULTIMATE_EMBLEM_RE` matches a
+  `−6` or larger loyalty line granting an emblem; the floor roles (interaction and card
+  advantage) are re-tested without the quoted emblem text and dropped when nothing else
+  carries them. Chandra, Spark Hunter's −7 burn emblem and Karn, Living Legacy's −7 lost spot
+  removal; Jace, Unraveler of Secrets' −8 lost its counter; seven −6/−8 emblems lost card
+  advantage (Tezzeret, Betrayer of Flesh, Tyvar Kell, Huatli, Radiant Champion, Chandra, Chill
+  of Compliance among them). A cheap emblem stays (Gideon, Ally of Zendikar's −4 is reachable
+  on entry), and a payoff or anthem emblem keeps its non-floor label. `role_coverage_flags`
+  strips the same text, or the emblem would come straight back as a "possible under-count".
+
+Roster diff (147 decks): **16 decks changed — interaction down in 11 (Chandra, Spark Hunter in
+every one), card advantage down in 7 — and ONE tier floor moved: deck 48 (Doombots) A→B**, its
+interaction 7→6 against the A line of 7. Its claimed letter was already B (the prose argued for
+grading one band under the floor), so the floor now meets the letter; the owner was asked
+before it landed, as the 2026-10-07 bounce move was. Deck 110 reads interaction 12, card
+advantage 18, still A at 100 cards (needs 12 and a sum of 19).
 
 ## [K-13] A literal type-name search cannot see the choose-a-type category — and the false negative reads as an answer
 
