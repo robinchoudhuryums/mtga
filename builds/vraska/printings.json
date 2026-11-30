@@ -829,6 +829,7 @@
   }
  ],
  "Magda, the Hoardmaster": [],
+ "Magmatic Galleon": [],
  "Malcator, Purity Overseer": [],
  "Malfunctioning Holodeck": [],
  "Mantis Rider": [],
@@ -1166,6 +1167,32 @@
  "Storm-Kiln Artist": [],
  "Sunset Strikemaster": [],
  "Support Skyforge": [],
+ "Surgehacker Mech": [
+  {
+   "a": "Wisnu Tan",
+   "art": "https://cards.scryfall.io/art_crop/front/3/c/3c4bf679-01cc-4786-a3bd-89c8ae70fdfa.jpg?1783923820",
+   "cn": "260",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/c/3c4bf679-01cc-4786-a3bd-89c8ae70fdfa.jpg?1783923820",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Inuchiyo Meimaru",
+   "art": "https://cards.scryfall.io/art_crop/front/f/0/f0332502-bcba-42c0-9dfc-9ab873b1719a.jpg?1783923765",
+   "cn": "405",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/0/f0332502-bcba-42c0-9dfc-9ab873b1719a.jpg?1783923765",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  }
+ ],
  "Tablet of Discovery": [],
  "Taigam, Ojutai Master": [
   {
@@ -1314,6 +1341,7 @@
   }
  ],
  "The Mechanist, Aerial Artisan": [],
+ "The Mightstone and Weakstone": [],
  "The Mighty Thor, Jane Foster": [],
  "The Restoration of Eiganjo // Architect of Restoration": [
   {
@@ -1406,6 +1434,7 @@
    "y": "2025"
   }
  ],
+ "Urza, Lord Protector": [],
  "Urza, Prince of Kroog": [
   {
    "a": "Joshua Raphael",
@@ -1478,6 +1507,7 @@
  "Vision Quest": [],
  "Vision, Spectral Synthezoid": [],
  "Voyager Glidecar": [],
+ "Warmaker Gunship": [],
  "Whirlwind of Thought": [],
  "Windcrag Siege": [],
  "Wingblade Disciple": [],

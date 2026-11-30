@@ -1328,6 +1328,31 @@
    "name": "Iron Spider, Stark Upgrade",
    "pile": "V",
    "src": "added"
+  },
+  {
+   "name": "The Mightstone and Weakstone",
+   "pile": "V",
+   "src": "added"
+  },
+  {
+   "name": "Urza, Lord Protector",
+   "pile": "V",
+   "src": "added"
+  },
+  {
+   "name": "Warmaker Gunship",
+   "pile": "V",
+   "src": "added"
+  },
+  {
+   "name": "Magmatic Galleon",
+   "pile": "V",
+   "src": "added"
+  },
+  {
+   "name": "Surgehacker Mech",
+   "pile": "V",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -3156,6 +3181,41 @@
    "text": "In the deck (round 9, for Arcbound Shikari). {T} puts a +1/+1 counter on every artifact creature and Vehicle each turn, where Shikari did it once on entry; vigilance lets it attack and still tap afterwards. {2} and two counters draw a card, and Kilo's proliferate refills them.",
    "graded_at": {
     "110": "8d8aaa257cbd"
+   }
+  },
+  "The Mightstone and Weakstone": {
+   "group": "Interaction",
+   "text": "Proposed (package 1). A colourless artifact whose enters trigger is draw two OR −5/−5; with Gandalf it triggers twice, so both. Taps for {C}{C} toward artifacts, Arcum fetches it onto the battlefield (the trigger fires), Tony Stark can dig it, and it melds with Urza, Lord Protector.",
+   "graded_at": {
+    "110": "fb731778bbe7"
+   }
+  },
+  "Urza, Lord Protector": {
+   "group": "Artifacts",
+   "text": "Proposed (package 1, optional). Artifact, instant and sorcery spells cost {1} less, nearly every spell here; stacks with Shuri to chain noncreature spells (more Vraska triggers, easier flurry). The meld into Urza, Planeswalker needs both on the battlefield plus {7}: a bonus, not the reason. Token copies of Mightstone cannot meld.",
+   "graded_at": {
+    "110": "fb731778bbe7"
+   }
+  },
+  "Warmaker Gunship": {
+   "group": "Interaction",
+   "text": "Proposed (package 1). Three-mana Spacecraft (a Vraska trigger) whose enters trigger deals damage equal to the artifacts you control, every Sculpture included; Gandalf and the copy effects repeat it. Station 6 makes a flier. Helps the 13-card early game.",
+   "graded_at": {
+    "110": "fb731778bbe7"
+   }
+  },
+  "Magmatic Galleon": {
+   "group": "Interaction",
+   "text": "Proposed (package 1). Vehicle whose enters trigger deals a flat 5 to an opponent's creature; excess noncombat damage makes Treasures, which Dawnsire's 100 damage does every attack. {R}{R} on turn 5 is 56% from lands alone; Sculpture Treasures make any colour.",
+   "graded_at": {
+    "110": "fb731778bbe7"
+   }
+  },
+  "Surgehacker Mech": {
+   "group": "Interaction",
+   "text": "Proposed (optional fifth). Colourless {4} Vehicle: on entering, twice the Vehicles you control to a creature or planeswalker (counting itself, so 4 with one other out). Sky Cycle's effect a mana cheaper, menace instead of flying, crew 4.",
+   "graded_at": {
+    "110": "fb731778bbe7"
    }
   }
  },
@@ -5480,6 +5540,36 @@
    "V": {
     "m": "★★",
     "graded_at": "8d8aaa257cbd"
+   }
+  },
+  "The Mightstone and Weakstone": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "fb731778bbe7"
+   }
+  },
+  "Urza, Lord Protector": {
+   "V": {
+    "m": "★★",
+    "graded_at": "fb731778bbe7"
+   }
+  },
+  "Warmaker Gunship": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "fb731778bbe7"
+   }
+  },
+  "Magmatic Galleon": {
+   "V": {
+    "m": "★★",
+    "graded_at": "fb731778bbe7"
+   }
+  },
+  "Surgehacker Mech": {
+   "V": {
+    "m": "★★",
+    "graded_at": "fb731778bbe7"
    }
   }
  },
