@@ -41,6 +41,8 @@
 #: notes: 2026-11-30 round 6: −Mysterious Limousine +Dawnsire (repeatable removal for one-shot); −Ironheart +Mindlink
 #: notes: Mech (Hovership kept, as removal); −Narset, Enlightened Master +Deep Space 9; −The Seriema +Ultron; −Sami
 #: notes: +Network Marauder. Without Sami, Deep Space 9 is cast off Goldspan's Treasures and Urza's token mana.
+#: notes: 2026-11-30 round 7: −Protean War Engine +Dominion Saboteur (a chosen copy for a random one; it copies a
+#: notes: stationed Dawnsire or Enterprise with its counters, non-legendary).
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -104,7 +106,7 @@
 1 Chandra, Spark Hunter (DFT) 116
 1 Luxurious Locomotive (OTJ) 244
 1 Reckoner Bankbuster (NEO) 255
-1 Protean War Engine (YDMU) 25
+1 Dominion Saboteur (TRK) 54
 1 Experimental Pilot (YNEO) 6
 1 Starship Enterprise (TRC) 122
 1 Deep Space 9 (TRK) 263
