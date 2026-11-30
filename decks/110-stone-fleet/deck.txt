@@ -10,7 +10,7 @@
 #: archetype: for artifact payoffs and taps for any colour. Monk engines fire on the same spells (Elsha,
 #: archetype: Lam, Narset Enlightened Exile, Jeskai Ascendancy, Sokka, Shiko and Narset); Elspeth, Storm Slayer doubles the
 #: archetype: tokens, and Wizard's Staff on Vraska (a Wizard, equip {1}) makes her trigger twice. Urza, Lord High Artificer
-#: archetype: taps the tokens for mana without sacrificing them. Iron Man, Modern Marvel, Arcbound Shikari, Sami and
+#: archetype: taps the tokens for mana without sacrificing them. Iron Man, Modern Marvel, Arcbound Shikari, Network Marauder and
 #: archetype: Mendicant Core read the token count; Intangible Virtue, Iron Man, Primary Unimatrix Adjunct, Salvation
 #: archetype: Engine and Machinist's Arsenal make the artifact army lethal; Alibou gives it haste. Fateful Discovery and Whirlwind of Thought
 #: archetype: draw off the same triggers; Arcum Dagsson trades a token for any noncreature artifact each turn.
