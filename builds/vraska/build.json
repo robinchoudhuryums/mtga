@@ -1424,9 +1424,9 @@
   },
   "Cayth, Famed Mechanist": {
    "group": "Artifacts",
-   "text": "Every nontoken creature fabricates 1 (Servo artifact creature or a counter); populate copies Vraska's Sculpture tokens; proliferate feeds station counters.",
+   "text": "In the deck (round 16, for Mjölnir). Every other nontoken creature fabricates 1 (a Servo artifact creature, fuel for Mechtitan and crew, or a counter); {2},{T} populates (a token copy of an enters-removal piece fires again) or proliferates (Worf, station counters).",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "c9d509cb07df"
    }
   },
   "Gandalf, Party Guest": {
@@ -1487,9 +1487,9 @@
   },
   "Whirlwind of Thought": {
    "group": "Card advantage",
-   "text": "In the draft. Draw a card on EVERY noncreature spell — the card-advantage engine for this deck.",
+   "text": "Cut in round 16 for Moonlit Meditation. Draws on every noncreature spell; card advantage 17 -> 16 without it, still clear of the A line.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "c9d509cb07df"
    }
   },
   "Sokka, Tenacious Tactician": {
@@ -1585,9 +1585,9 @@
   },
   "Lumen-Class Frigate": {
    "group": "Spacecraft",
-   "text": "Cut in round 4 for Peacewalker Colossus. Its anthem needs stationing and overlaps Virtue and Modern Marvel.",
+   "text": "Cut in round 4 for Peacewalker Colossus (itself cut in round 16). Its anthem needs stationing and overlaps Modern Marvel.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "c9d509cb07df"
    }
   },
   "Candela, Aegis of Adagia": {
@@ -1669,9 +1669,9 @@
   },
   "Peacewalker Colossus": {
    "group": "Vehicles",
-   "text": "In the deck (round 4, for Lumen-Class Frigate). A 3-mana 6/6 Vehicle (crew 4, about three pumped tokens); {1}{W} animates another Vehicle with no crew.",
+   "text": "Cut in round 16 for Oltec Matterweaver. A 3-mana 6/6 Vehicle (crew 4); {1}{W} animates another Vehicle with no crew. Mechtitan Core now uses Vehicles as fuel without crewing them.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "c9d509cb07df"
    }
   },
   "Perilous Snare": {
@@ -2166,9 +2166,9 @@
   },
   "Tony Stark // The Invincible Iron Man": {
    "group": "Artifacts",
-   "text": "In the deck (round 3, for The Mechanist). A 2-drop that digs four deep for an artifact; transformed, it puts an artifact from hand into play each combat and wears any Equipment it drops (Wizard's Staff, Machinist's Arsenal, Mjölnir).",
+   "text": "In the deck (round 3, for The Mechanist). A 2-drop that digs four deep for an artifact; transformed, it puts an artifact from hand into play each combat and wears any Equipment it drops (Wizard's Staff, Machinist's Arsenal).",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "c9d509cb07df"
    }
   },
   "Enthusiastic Mechanaut": {
@@ -2586,9 +2586,9 @@
   },
   "Oltec Matterweaver": {
    "group": "Tokens",
-   "text": "Creature spells make Gnomes or copy artifact tokens. Wrong trigger for Vraska (creature spells). Owned.",
+   "text": "In the deck (round 16, for Peacewalker Colossus). Each creature spell (34 here) makes a Gnome artifact creature or copies an artifact token: copying a token copy of Holodeck, Galleon or Vault Guardsman re-fires its removal. Complements Vraska, which triggers on noncreature spells. Owned.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "c9d509cb07df"
    }
   },
   "Mondrak, Glory Dominus": {
@@ -2789,9 +2789,9 @@
   },
   "Moonlit Meditation": {
    "group": "Tokens",
-   "text": "The first token batch each turn (usually a Vraska Sculpture) becomes copies of the enchanted artifact or creature instead. Best on a non-legendary card that enters with value: Machinist's Arsenal (each copy's job select makes and equips a Hero), Vault Guardsman or Magmatic Galleon (each copy re-fires its enters removal). Never enchant a legend (the legend rule kills the copy). Costs one Sculpture's mana a turn, and the Aura is a two-for-one risk.",
+   "text": "In the deck (round 16, for Whirlwind of Thought). Vraska's first token each turn becomes a copy of the enchanted permanent: on Malfunctioning Holodeck (ward {2}, not a creature) every copy exiles a nonland permanent, doubled by Gandalf. Costs that turn's Sculpture; the Aura goes if its host does. Never enchant a legend.",
    "graded_at": {
-    "110": "102b22fb5673"
+    "110": "c9d509cb07df"
    }
   },
   "Simulacrum Synthesizer": {
@@ -3013,9 +3013,9 @@
   },
   "Mjölnir, Hammer of Thor": {
    "group": "Interaction",
-   "text": "In the draft. Equipment (trigger): 4 damage on entry, doubles the wielder's damage, or a 2-damage sweep from hand. Owned.",
+   "text": "Cut in round 16 for Cayth (the owner's pick). Equipment: 4 damage on entry (an enters-removal piece the copy effects repeat), doubles the wielder's damage, or a 2-damage sweep from hand. Interaction 13 -> 12 without it, exactly the 100-card A line.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "c9d509cb07df"
    }
   },
   "Storm-Kiln Artist": {
@@ -4369,6 +4369,100 @@
     "Vraska, Soul of Stone",
     "Warmaker Gunship",
     "Whirlwind of Thought",
+    "Wizard's Staff",
+    "Worf, Honor-Bound Warrior",
+    "Xho Cai, Flickering Talon"
+   ],
+   "c9d509cb07df": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcum Dagsson",
+    "Captain America, Living Legend",
+    "Cayth, Famed Mechanist",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Dawnsire, Sunstar Dreadnought",
+    "Deep Space 9",
+    "Deserted Beach",
+    "Dominion Saboteur",
+    "Elsha, Threefold Master",
+    "Elspeth, Storm Slayer",
+    "Encroaching Mycosynth",
+    "Experimental Pilot",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Grilka, Widowed Warrior",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Improvisation Capstone",
+    "Inspiring Vantage",
+    "Inspirit, Flagship Vessel",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Iron Spider, Stark Upgrade",
+    "Island",
+    "Jeskai Ascendancy",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kilo, Apogee Mind",
+    "Kolodin, Triumph Caster",
+    "Lady Octopus, Inspired Inventor",
+    "Lam, Storm Crane Elder",
+    "Lieutenant Commander Data",
+    "Machinist's Arsenal",
+    "Magmatic Galleon",
+    "Malfunctioning Holodeck",
+    "Mechtitan Core",
+    "Mendicant Core, Guidelight",
+    "Mindlink Mech",
+    "Moonlit Meditation",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Narset, Enlightened Exile",
+    "Network Marauder",
+    "Ni'Var Science Academy",
+    "Oltec Matterweaver",
+    "Otawara, Soaring City",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Prismatic Vista",
+    "Reflecting Pool",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Sage of the Inward Eye",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Shivan Reef",
+    "Spirebluff Canal",
+    "Starship Enterprise",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Sunbillow Verge",
+    "Support Skyforge",
+    "The Eternal Wanderer",
+    "The Mightstone and Weakstone",
+    "There and Back Again",
+    "Tony Stark // The Invincible Iron Man",
+    "Ultron, Artificial Malevolence",
+    "Urza, Lord High Artificer",
+    "Urza, Lord Protector",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vision, Spectral Synthezoid",
+    "Vraska, Soul of Stone",
+    "Warmaker Gunship",
     "Wizard's Staff",
     "Worf, Honor-Bound Warrior",
     "Xho Cai, Flickering Talon"
