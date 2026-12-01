@@ -1746,9 +1746,9 @@
   },
   "Tezzeret, Betrayer of Flesh": {
    "group": "Planeswalker",
-   "text": "In the draft. +1 draw two (discard an artifact to keep both); cheaper artifact abilities; -2 animates an artifact. A Vraska trigger.",
+   "text": "Cut in round 15 for Jin-Gitaxias (the owner's pick). +1 draws two and, under Encroaching Mycosynth, nearly any card in hand is an artifact to discard, so it nets a card the tools don't count. Its {2} discount on the first artifact ability each turn would make Mechtitan Core's activation {3}; the reason to bring it back.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "102b22fb5673"
    }
   },
   "Road Rage": {
@@ -1830,9 +1830,9 @@
   },
   "Guidelight Pathmaker": {
    "group": "Vehicles",
-   "text": "6-mana Vehicle that tutors an artifact (onto the battlefield if MV 2 or less, e.g. Wizard's Staff or Reckoner Bankbuster). Not in the deck.",
+   "text": "6-mana Vehicle that tutors an artifact (onto the battlefield if MV 2 or less, e.g. Wizard's Staff or Mechtitan Core). Not in the deck.",
    "graded_at": {
-    "110": "8907fce79ff3"
+    "110": "102b22fb5673"
    }
   },
   "Kylox's Voltstrider": {
@@ -2537,9 +2537,9 @@
   },
   "Stone by Sunlight": {
    "group": "Interaction",
-   "text": "Cut in round 2 for Reckoner Bankbuster. Removal only for power 4+ creatures; interaction stays above the A line without it.",
+   "text": "Cut in round 2 (for Reckoner Bankbuster, itself cut in round 15). Removal only for power 4+ creatures; interaction stays above the A line without it.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "102b22fb5673"
    }
   },
   "Ashe, Princess of Dalmasca": {
@@ -2789,9 +2789,9 @@
   },
   "Moonlit Meditation": {
    "group": "Tokens",
-   "text": "Better now. The first token batch each turn (usually a Vraska Sculpture) becomes copies of the enchanted artifact or creature instead. Best on a non-legendary card that enters with value: Reckoner Bankbuster (each copy arrives with three charge counters, so three more cards), Machinist's Arsenal (each copy's job select makes and equips a Hero), Peacewalker Colossus. Never enchant a legend (the legend rule kills the copy). Costs one Sculpture's mana a turn, and the Aura is a two-for-one risk.",
+   "text": "The first token batch each turn (usually a Vraska Sculpture) becomes copies of the enchanted artifact or creature instead. Best on a non-legendary card that enters with value: Machinist's Arsenal (each copy's job select makes and equips a Hero), Vault Guardsman or Magmatic Galleon (each copy re-fires its enters removal). Never enchant a legend (the legend rule kills the copy). Costs one Sculpture's mana a turn, and the Aura is a two-for-one risk.",
    "graded_at": {
-    "110": "e54b03256066"
+    "110": "102b22fb5673"
    }
   },
   "Simulacrum Synthesizer": {
@@ -3125,9 +3125,9 @@
   },
   "Reckoner Bankbuster": {
    "group": "Vehicles",
-   "text": "In the deck (round 2, for Stone by Sunlight). 2-mana Vehicle that draws three over time, then leaves a Treasure and a Pilot that crews as 3. Crew 3 is three Sculptures.",
+   "text": "Cut in round 15 for Mechtitan Core (Vehicle for Vehicle). Three slow draws at {2} and a tap each, then a Treasure and a Pilot; crew 3.",
    "graded_at": {
-    "110": "d9a3da460ef8"
+    "110": "102b22fb5673"
    }
   },
   "Urza, Lord High Artificer": {
@@ -3230,16 +3230,16 @@
   },
   "Jin-Gitaxias, Progress Tyrant": {
    "group": "Copy",
-   "text": "Copies your first artifact, instant or sorcery spell each turn; with Encroaching Mycosynth that is nearly every permanent spell, and a copied permanent enters again as a token, so Holodeck, Galleon, Gunship, Snare and Vault Guardsman fire twice. Stacks with Iron Man, Bleeding Edge and Mendicant Core (three copies of the first artifact). Also counters the opponent's first artifact, instant or sorcery each turn: interaction 12→13, at instant speed, the deck's gap. Legendary, so Gandalf flashes it. Cost: a seventh card at MV 6+ in a deck short on early drops; {U}{U} off 18 blue sources is fine by turn 7. Owned.",
+   "text": "In the deck (round 15, for Tezzeret). Copies your first artifact, instant or sorcery spell each turn; with Encroaching Mycosynth that is nearly every permanent spell, and a copied permanent enters again as a token, so the enters-trigger removal fires twice. Stacks with Iron Man, Bleeding Edge and Mendicant Core. Counters the opponent's first artifact, instant or sorcery each turn: interaction 12 -> 13, at instant speed. Gandalf flashes it.",
    "graded_at": {
-    "110": "0b26a564882d"
+    "110": "102b22fb5673"
    }
   },
   "Mechtitan Core": {
    "group": "Vehicles",
-   "text": "{2} Vehicle, Crew 2. For {5}, exile it and four other artifact creatures or Vehicles (12 artifact creatures, 6 Vehicles, Vraska's Treasure creature tokens; every creature under Encroaching Mycosynth) for a 10/10 flying, vigilance, trample, lifelink, haste finisher. When the token leaves, every exiled card returns tapped, so removal on it hands back the board and re-fires Galleon's 5 damage and Vault Guardsman's exile (Gandalf doubles both). Tokens spent this way do not return. Not seen by the tools' enters-repeater line (it reads graveyard returns only). Craft (rare).",
+   "text": "In the deck (round 15, for Reckoner Bankbuster). For {5}, exile it and four other artifact creatures or Vehicles for a 10/10 flying, vigilance, trample, lifelink, haste finisher; when the token leaves, every exiled card returns tapped and re-fires its enters trigger (Galleon, Vault Guardsman; Gandalf doubles them). Vraska's Treasure creature tokens are the cheap fuel. Craft (rare).",
    "graded_at": {
-    "110": "0b26a564882d"
+    "110": "102b22fb5673"
    }
   }
  },
@@ -4262,6 +4262,100 @@
     "Sunbillow Verge",
     "Support Skyforge",
     "Tezzeret, Betrayer of Flesh",
+    "The Eternal Wanderer",
+    "The Mightstone and Weakstone",
+    "There and Back Again",
+    "Tony Stark // The Invincible Iron Man",
+    "Ultron, Artificial Malevolence",
+    "Urza, Lord High Artificer",
+    "Urza, Lord Protector",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vision, Spectral Synthezoid",
+    "Vraska, Soul of Stone",
+    "Warmaker Gunship",
+    "Whirlwind of Thought",
+    "Wizard's Staff",
+    "Worf, Honor-Bound Warrior",
+    "Xho Cai, Flickering Talon"
+   ],
+   "102b22fb5673": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcum Dagsson",
+    "Captain America, Living Legend",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Dawnsire, Sunstar Dreadnought",
+    "Deep Space 9",
+    "Deserted Beach",
+    "Dominion Saboteur",
+    "Elsha, Threefold Master",
+    "Elspeth, Storm Slayer",
+    "Encroaching Mycosynth",
+    "Experimental Pilot",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Grilka, Widowed Warrior",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Improvisation Capstone",
+    "Inspiring Vantage",
+    "Inspirit, Flagship Vessel",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Iron Spider, Stark Upgrade",
+    "Island",
+    "Jeskai Ascendancy",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kilo, Apogee Mind",
+    "Kolodin, Triumph Caster",
+    "Lady Octopus, Inspired Inventor",
+    "Lam, Storm Crane Elder",
+    "Lieutenant Commander Data",
+    "Machinist's Arsenal",
+    "Magmatic Galleon",
+    "Malfunctioning Holodeck",
+    "Mechtitan Core",
+    "Mendicant Core, Guidelight",
+    "Mindlink Mech",
+    "Mjölnir, Hammer of Thor",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Narset, Enlightened Exile",
+    "Network Marauder",
+    "Ni'Var Science Academy",
+    "Otawara, Soaring City",
+    "Peacewalker Colossus",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Prismatic Vista",
+    "Reflecting Pool",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Sage of the Inward Eye",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Shivan Reef",
+    "Spirebluff Canal",
+    "Starship Enterprise",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Sunbillow Verge",
+    "Support Skyforge",
     "The Eternal Wanderer",
     "The Mightstone and Weakstone",
     "There and Back Again",
