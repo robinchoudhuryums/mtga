@@ -410,6 +410,9 @@ Psychic Frog,Creature — Frog,"Whenever this creature deals combat damage to a 
 Discard a card: Put a +1/+1 counter on this creature.
 Exile three cards from your graveyard: This creature gains flying until end of turn.",U/B,Frog; counters; graveyard; card draw; flying; evasion,MH3,199,Rare,91,,7.5,seed
 Priest of Titania,Creature — Elf Druid,{T}: Add {G} for each Elf on the battlefield.,G,Elf; Druid; mana,MH3,286,Uncommon,75-historic-brawl,,2.5,seed
+Proud Pack-Rhino,Creature — Rhino,"When this creature enters, choose one —
+• Put a shield counter on target permanent. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
+• Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",W,Rhino; counters; etb; proliferate,MH3,41,Uncommon,110,,4.0,seed
 Revitalizing Repast // Old-Growth Grove,Instant // Land,"Put a +1/+1 counter on target creature. It gains indestructible until end of turn. // This land enters tapped.
 {T}: Add {B} or {G}.",B/G,counters; mana; indestructible; resilience,MH3,256,Uncommon,105,,3.0,seed
 Sheltering Landscape,Land,"{T}: Add {C}.
