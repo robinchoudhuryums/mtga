@@ -54,9 +54,6 @@ If one or more tokens would be created under your control, those tokens plus tha
 {B}, Sacrifice X Squirrels: Target creature gets +X/-X until end of turn.",B/G,Squirrel; Warrior; sacrifice; tokens; pump; removal; landwalk,BLC,82,Mythic,75-historic-brawl,Thranduil package 2026-11-05,5.0,seed
 Birds of Paradise,Creature — Bird,"Flying
 {T}: Add one mana of any color.",G,Bird; mana; flying; evasion,BLC,81,Rare,96,,4.0,seed
-"Saheeli, Filigree Master",Legendary Planeswalker — Saheeli,"+1: Scry 1. You may tap an untapped artifact you control. If you do, draw a card.
-−2: Create two 1/1 colorless Thopter artifact creature tokens with flying. They gain haste until end of turn.
-−4: You get an emblem with ""Artifact creatures you control get +1/+1"" and ""Artifact spells you cast cost {1} less to cast.""",U/R,Saheeli; planeswalker; cost-reduction; card draw; tokens; scry; artifacts; pump; selection; haste; aggro,BRO,219,Mythic,110,,9.5,seed
 Battlefield Forge,Land,"{T}: Add {C}.
 {T}: Add {R} or {W}. This land deals 1 damage to you.",W/R,mana,BRO,257,Rare,85,,4.0,seed
 Brushland,Land,"{T}: Add {C}.
@@ -350,9 +347,6 @@ Whenever Drana deals combat damage to a player, put a +1/+1 counter on each atta
 Ghoulcaller Gisa,Legendary Creature — Human Wizard,"{B}, {T}, Sacrifice another creature: Create X 2/2 black Zombie creature tokens, where X is the sacrificed creature's power.",B,Human; Wizard; sacrifice; tokens,JMP,236,Mythic,91,,5.0,seed
 Miasmic Mummy,Creature — Zombie Jackal,"When this creature enters, each player discards a card.",B,Zombie; Jackal; etb; discard,JMP,256,Common,91,,1.0,seed
 Thought Collapse,Instant,Counter target spell. Its controller mills three cards.,U,counterspell; mill; graveyard,JMP,184,Common,96,,2.0,seed
-Goldspan Dragon,Creature — Dragon,"Flying, haste
-Whenever this creature attacks or becomes the target of a spell, create a Treasure token.
-Treasures you control have ""{T}, Sacrifice this artifact: Add two mana of any one color.""",R,Dragon; treasure; tokens; flying; evasion; haste; aggro,KHM,139,Mythic,92,,7.0,seed
 Barkchannel Pathway // Tidechannel Pathway,Land // Land,{T}: Add {G}. // {T}: Add {U}.,U/G,mana,KHM,251,Rare,95,,4.0,seed
 Harald Unites the Elves,Enchantment — Saga,"(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I — Mill three cards. You may put an Elf or Tyvar card from your graveyard onto the battlefield.
@@ -508,8 +502,6 @@ At the beginning of your upkeep, return target creature card from your graveyard
 At the beginning of each opponent's upkeep, that player sacrifices a creature of their choice.",B,Phyrexian; Praetor; reanimator; graveyard; sacrifice; landwalk,MUL,16,Mythic,75-historic-brawl,,7.5,seed
 Explosive Singularity,Sorcery,"As an additional cost to cast this spell, you may tap any number of untapped creatures you control. This spell costs {1} less to cast for each creature tapped this way.
 Explosive Singularity deals 10 damage to any target.",R,cost-reduction; burn,NEO,140,Mythic,92,,5.5,seed
-Mechtitan Core,Artifact — Vehicle,"{5}, Exile this Vehicle and four other artifact creatures and/or Vehicles you control: Create Mechtitan, a legendary 10/10 Construct artifact creature token with flying, vigilance, trample, lifelink, and haste that's all colors. When that token leaves the battlefield, return all cards exiled with this Vehicle except this card to the battlefield tapped under their owners' control.
-Crew 2",Colorless,vehicle; lifegain; tokens; blink; crew; vehicles,NEO,249,Rare,110,,3.5,seed
 "Jace, the Perfected Mind",Legendary Planeswalker — Jace,"Compleated ({U/P} can be paid with {U} or 2 life. If life was paid, this planeswalker enters with two fewer loyalty counters.)
 +1: Until your next turn, up to one target creature gets -3/-0.
 −2: Target player mills three cards. Then if a graveyard has twenty or more cards in it, you draw three cards. Otherwise, you draw a card.

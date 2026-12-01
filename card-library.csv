@@ -9306,3 +9306,76 @@ Lotus Field,Land,"Hexproof
 This land enters tapped.
 When this land enters, sacrifice two lands.
 {T}: Add three mana of any one color.",Colorless,sacrifice; mana; etb; hexproof; protection,M20,249,1
+Perilous Snare,Artifact,"Start your engines! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.)
+When this artifact enters, exile target nonland permanent an opponent controls until this artifact leaves the battlefield.
+Max speed — {T}: Put a +1/+1 counter on target creature or Vehicle you control. Activate only as a sorcery.",W,vehicle; counters; removal; etb; max speed; speed; aggro; start your engines!,DFT,23,1
+"Grilka, Widowed Warrior",Legendary Creature — Klingon Warrior,"When Grilka enters, gain control of target creature an opponent controls until end of turn. Untap it. Until end of turn, it gains trample, haste, and ""Whenever this creature deals combat damage to a player, create that many tapped Treasure tokens.""",R,Klingon; Warrior; tokens; etb; treasure; theft,TRC,70,1
+The Eternal Wanderer,Legendary Planeswalker,"No more than one creature can attack The Eternal Wanderer each combat.
++1: Exile up to one target artifact or creature. Return that card to the battlefield under its owner's control at the beginning of that player's next end step.
+0: Create a 2/2 white Samurai creature token with double strike.
+−4: For each player, choose a creature that player controls. Each player sacrifices all creatures they control not chosen this way.",W,planeswalker; sacrifice; tokens; blink,ONE,11,1
+Warmaker Gunship,Artifact — Spacecraft,"When this Spacecraft enters, it deals damage equal to the number of artifacts you control to target creature an opponent controls.
+Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 6+.)
+6+ | Flying",R,Spacecraft; etb; artifacts; station; counters,EOE,167,1
+The Mightstone and Weakstone,Legendary Artifact — Powerstone,"When The Mightstone and Weakstone enters, choose one —
+• Draw two cards.
+• Target creature gets -5/-5 until end of turn.
+{T}: Add {C}{C}. This mana can't be spent to cast nonartifact spells.
+(Melds with Urza, Lord Protector.)",Colorless,Powerstone; card draw; mana; etb; removal,BRO,238,1
+"Padeem, Consul of Innovation",Legendary Creature — Vedalken Artificer,"Artifacts you control have hexproof. (They can't be the targets of spells or abilities your opponents control.)
+At the beginning of your upkeep, if you control the artifact with the greatest mana value or tied for the greatest mana value, draw a card.",U,Vedalken; Artificer; card draw; artifacts; hexproof; protection,J25,62,1
+"Saheeli, Filigree Master",Legendary Planeswalker — Saheeli,"+1: Scry 1. You may tap an untapped artifact you control. If you do, draw a card.
+−2: Create two 1/1 colorless Thopter artifact creature tokens with flying. They gain haste until end of turn.
+−4: You get an emblem with ""Artifact creatures you control get +1/+1"" and ""Artifact spells you cast cost {1} less to cast.""",U/R,Saheeli; planeswalker; cost-reduction; card draw; tokens; scry; artifacts; pump; selection; haste; aggro,BRO,219,1
+"Lam, Storm Crane Elder",Legendary Creature — Human Monk,"Prowess
+Whenever you cast a noncreature spell, conjure a card named Monastery Mentor onto the battlefield.",W,Human; Monk; spellslinger; prowess; tempo; conjure,YTDM,1,1
+"Narset, Enlightened Exile",Legendary Creature — Human Monk,"Creatures you control have prowess.
+Whenever Narset attacks, exile target noncreature, nonland card with mana value less than Narset's power from a graveyard and copy it. You may cast the copy without paying its mana cost.",W/U/R,Human; Monk; graveyard; prowess; spellslinger; tempo,MAT,38,1
+Jeskai Ascendancy,Enchantment,"Whenever you cast a noncreature spell, creatures you control get +1/+1 until end of turn. Untap those creatures.
+Whenever you cast a noncreature spell, you may draw a card. If you do, discard a card.",W/U/R,card draw; pump; spellslinger,KTK,180,1
+"Elsha, Threefold Master",Legendary Creature — Djinn Monk,"Trample
+Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+Whenever Elsha deals combat damage to a player, create that many 1/1 white Monk creature tokens with prowess.",W/U/R,Djinn; Monk; tokens; pump; spellslinger; prowess; tempo; trample; evasion,TDC,2,1
+"Xho Cai, Flickering Talon",Legendary Creature — Bird Monk,"Flying, Vigilance, Haste
+When Xho Cai enters, the next noncreature spell you cast costs {1} less to cast.
+Flurry — Whenever you cast your second spell each turn, exile up to one target creature you control, then return it to the battlefield under its owner's control.",W/U/R,Bird; Monk; cost-reduction; etb; blink; flying; evasion; flurry; spellslinger; vigilance; combat; haste; aggro,YTDM,28,1
+Encroaching Mycosynth,Artifact,Nonland permanents you control are artifacts in addition to their other types. The same is true for permanent spells you control and nonland permanent cards you own that aren't on the battlefield.,U,,ONE,47,1
+"Inspirit, Flagship Vessel",Legendary Artifact — Spacecraft,"Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)
+1+ | At the beginning of combat on your turn, put your choice of a +1/+1 counter or two charge counters on up to one other target artifact.
+8+ | Flying
+Other artifacts you control have hexproof and indestructible.",W/U/R,Spacecraft; counters; artifacts; station; hexproof; protection; indestructible; resilience,EOC,2,1
+Stoic Star-Captain,Creature — Human Pilot,"Each creature you control crews Vehicles and stations permanents as though its power were 2 greater.
+Exhaust — {1}{W}: Seek a Spacecraft card.",W,Human; Pilot; seek; card draw; exhaust; payoff,YEOE,3,1
+Hangarback Assembler,Artifact,"Start your engines!
+When this artifact enters, conjure a card named Hangarback Walker onto the battlefield, then put a +1/+1 counter on it.
+Max speed — At the beginning of your end step, put a +1/+1 counter on each artifact creature and/or Vehicle you control.",W,vehicle; counters; etb; max speed; speed; aggro; conjure; start your engines!,YDFT,1,1
+Magmatic Galleon,Artifact — Vehicle,"When this Vehicle enters, it deals 5 damage to target creature an opponent controls.
+Whenever one or more creatures your opponents control are dealt excess noncombat damage, create a Treasure token.
+Crew 2",R,vehicle; tokens; burn; etb; treasure; noncombat damage; crew; vehicles,LCI,157,1
+Mechtitan Core,Artifact — Vehicle,"{5}, Exile this Vehicle and four other artifact creatures and/or Vehicles you control: Create Mechtitan, a legendary 10/10 Construct artifact creature token with flying, vigilance, trample, lifelink, and haste that's all colors. When that token leaves the battlefield, return all cards exiled with this Vehicle except this card to the battlefield tapped under their owners' control.
+Crew 2",Colorless,vehicle; lifegain; tokens; blink; crew; vehicles,NEO,249,1
+Starship Enterprise,Legendary Artifact — Spacecraft,"Landfall — Whenever a land you control enters, put four charge counters on Starship Enterprise.
+Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 16+.)
+16+ | Flying
+Whenever Starship Enterprise deals combat damage to a player, draw that many cards.",Colorless,Spacecraft; card draw; landfall; station; counters; artifacts; lands,TRC,122,1
+Deep Space 9,Legendary Artifact — Spacecraft,"When Deep Space 9 enters and at the beginning of your upkeep, exile the top four cards of your library. Put all permanent cards exiled this way onto the battlefield.
+Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery.)
+9+ | Creatures you control get +3/+3.",Colorless,Spacecraft; etb; pump; station; counters; artifacts,TRK,263,1
+Arcum Dagsson,Legendary Creature — Human Artificer,"{T}: Target artifact creature's controller sacrifices it. That player may search their library for a noncreature artifact card, put it onto the battlefield, then shuffle.",U,Human; Artificer; sacrifice,SDS,7,1
+Goldspan Dragon,Creature — Dragon,"Flying, haste
+Whenever this creature attacks or becomes the target of a spell, create a Treasure token.
+Treasures you control have ""{T}, Sacrifice this artifact: Add two mana of any one color.""",R,Dragon; treasure; tokens; flying; evasion; haste; aggro,KHM,139,1
+"Urza, Lord High Artificer",Legendary Creature — Human Artificer,"When Urza enters, create a 0/0 colorless Construct artifact creature token with ""This token gets +1/+1 for each artifact you control.""
+Tap an untapped artifact you control: Add {U}.
+{5}: Shuffle your library, then exile the top card. Until end of turn, you may play that card without paying its mana cost.",U,Human; Artificer; tokens; etb; artifacts; pump; impulse,MH1,75,1
+"Urza, Lord Protector",Legendary Creature — Human Artificer,"Artifact, instant, and sorcery spells you cast cost {1} less to cast.
+{7}: If you both own and control Urza, Lord Protector and an artifact named The Mightstone and Weakstone, exile them, then meld them into Urza, Planeswalker. Activate only as a sorcery.",W/U,Human; Artificer; cost-reduction; meld,BRO,225,1
+There and Back Again,Enchantment — Saga,"(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — Up to one target creature can't block for as long as you control this Saga. The Ring tempts you.
+II — Search your library for a Mountain card, put it onto the battlefield, then shuffle.
+III — Create Smaug, a legendary 6/6 red Dragon creature token with flying, haste, and ""When Smaug dies, create fourteen Treasure tokens.""",R,saga; tokens; treasure; haste; aggro,LTR,151,1
+Federation Outpost,Land,"This land enters tapped unless you control two or more other lands.
+When this land enters untapped, choose one —
+• You gain 2 life.
+• Surveil 1.
+{T}: Add {W}.",W,lifegain; mana; etb; surveil; graveyard,TRK,282,1

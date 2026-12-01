@@ -4279,6 +4279,32 @@ Promising Vein,,0,
 Spatial Anomaly,,0,
 Ifnir Deadlands,,0,
 Lotus Field,,0,Hexproof
+Perilous Snare,{2}{W},3,Max speed;Start your engines!
+"Grilka, Widowed Warrior",{5}{R},6,Treasure
+The Eternal Wanderer,{4}{W}{W},6,
+Warmaker Gunship,{2}{R},3,Station
+The Mightstone and Weakstone,{5},5,
+"Padeem, Consul of Innovation",{3}{U},4,
+"Saheeli, Filigree Master",{2}{U}{R},4,Scry
+"Lam, Storm Crane Elder",{2}{W}{W},4,Prowess;Conjure
+"Narset, Enlightened Exile",{1}{U}{R}{W},4,
+Jeskai Ascendancy,{U}{R}{W},3,
+"Elsha, Threefold Master",{U}{R}{W},3,Prowess;Trample
+"Xho Cai, Flickering Talon",{U}{R}{W},3,Flying;Flurry;Vigilance;Haste
+Encroaching Mycosynth,{3}{U},4,
+"Inspirit, Flagship Vessel",{U}{R}{W},3,Station
+Stoic Star-Captain,{1}{W},2,Seek;Exhaust
+Hangarback Assembler,{1}{W},2,Max speed;Conjure;Start your engines!
+Magmatic Galleon,{3}{R}{R},5,Treasure;Crew
+Mechtitan Core,{2},2,Crew
+Starship Enterprise,{5},5,Station;Landfall
+Deep Space 9,{9},9,Station
+Arcum Dagsson,{3}{U},4,
+Goldspan Dragon,{3}{R}{R},5,Flying;Treasure;Haste
+"Urza, Lord High Artificer",{2}{U}{U},4,
+"Urza, Lord Protector",{1}{W}{U},3,Meld
+There and Back Again,{3}{R}{R},5,Treasure;Haste
+Federation Outpost,,0,Surveil
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -5201,12 +5227,10 @@ Junkyard Genius,{1}{B}{R},3,
 Legions to Ashes,{1}{W}{B},3,
 "Mishra, Tamer of Mak Fawa",{3}{B}{R},5,
 Queen Kayla bin-Kroog,{1}{R}{W},3,
-"Saheeli, Filigree Master",{2}{U}{R},4,Scry
 Sarinth Greatwurm,{4}{R}{G},6,Trample
 "Tawnos, the Toymaker",{3}{G}{U},5,
 Third Path Iconoclast,{U}{R},2,
 "Tocasia, Dig Site Mentor",{1}{G}{W}{U},4,Surveil
-"Urza, Lord Protector",{1}{W}{U},3,Meld
 "Urza, Prince of Kroog",{2}{W}{U},4,
 Yotian Dissident,{G}{W},2,
 Yotian Tactician,{2}{W}{U},4,
@@ -5216,7 +5240,6 @@ Cityscape Leveler,{8},8,Unearth;Trample
 Energy Refractor,{2},2,
 Levitating Statue,{2},2,Flying
 "Liberator, Urza's Battlethopter",{3},3,Flying;Flash
-The Mightstone and Weakstone,{5},5,
 Mine Worker,{2},2,
 Power Plant Worker,{5},5,
 Reconstructed Thopter,{3},3,Flying;Unearth
@@ -5320,7 +5343,6 @@ Leonin Surveyor,{1}{W},2,Max speed;Start your engines!
 Lightshield Parry,{W},1,Cycling
 Lotusguard Disciple,{2}{W},3,Flying
 Nesting Bot,{W},1,Max speed;Start your engines!
-Perilous Snare,{2}{W},3,Max speed;Start your engines!
 Ride's End,{4}{W},5,
 Roadside Assistance,{2}{W},3,Enchant
 Skyseer's Chariot,{1}{W},2,Flying;Crew
@@ -6371,7 +6393,6 @@ Gluttonous Troll,{2}{B}{G},4,Food;Trample
 Knights' Charge,{1}{W}{B},3,
 "Syr Gwyn, Hero of Ashvale",{3}{R}{W}{B},6,Vigilance;Menace
 Tome of Legends,{2},2,
-"Inspirit, Flagship Vessel",{U}{R}{W},3,Station
 Astelli Reclaimer,{3}{W}{W},5,Flying;Warp
 Auxiliary Boosters,{4}{W},5,Equip
 Beyond the Quiet,{3}{W}{W},5,
@@ -6432,7 +6453,6 @@ Slagdrill Scrapper,{R},1,
 Systems Override,{2}{R},3,
 Terminal Velocity,{4}{R}{R},6,
 Vaultguard Trooper,{4}{R},5,
-Warmaker Gunship,{2}{R},3,Station
 Weapons Manufacturing,{1}{R},2,
 Zookeeper Mechan,{1}{R},2,
 Atmospheric Greenhouse,{4}{G},5,Station
@@ -8161,7 +8181,6 @@ Shroofus Sproutsire,{2}{G},3,Trample
 "Adeline, Resplendent Cathar",{1}{W}{W},3,Vigilance
 "Danitha Capashen, Paragon",{2}{W},3,Lifelink;Vigilance;First strike
 "Naban, Dean of Iteration",{1}{U},2,
-"Padeem, Consul of Innovation",{3}{U},4,
 "Sai, Master Thopterist",{2}{U},3,
 "Syr Elenora, the Discerning",{3}{U}{U},5,
 "Thryx, the Sudden Storm",{3}{U}{U},5,Flying;Flash
@@ -9166,7 +9185,6 @@ Fearless Liberator,{1}{R},2,Boast
 Fearless Pup,{R},1,First strike;Boast
 Frenzied Raider,{1}{R},2,
 Frost Bite,{R},1,
-Goldspan Dragon,{3}{R}{R},5,Flying;Treasure;Haste
 Hagi Mob,{4}{R},5,Boast
 Immersturm Raider,{1}{R},2,
 "Magda, Brazen Outlaw",{1}{R},2,Treasure
@@ -9679,7 +9697,6 @@ Flying Crane Technique,{3}{U}{R}{W},6,
 Highspire Mantis,{2}{R}{W},4,Flying;Trample
 Icefeather Aven,{G}{U},2,Flying;Morph
 Ivorytusk Fortress,{2}{W}{B}{G},5,
-Jeskai Ascendancy,{U}{R}{W},3,
 Jeskai Charm,{U}{R}{W},3,
 Kheru Lich Lord,{3}{B}{G}{U},6,
 Kin-Tree Invocation,{B}{G},2,
@@ -9846,7 +9863,6 @@ Geological Appraiser,{2}{R}{R},4,Discover
 Goblin Tomb Raider,{R},1,
 Hit the Mother Lode,{4}{R}{R}{R},7,Treasure;Discover
 Idol of the Deep King // Sovereign's Macuahuitl,{2}{R},3,Craft;Transform;Equip;Flash
-Magmatic Galleon,{3}{R}{R},5,Treasure;Crew
 "Ojer Axonil, Deepest Might // Temple of Power",{2}{R}{R},4,Transform;Trample
 Panicked Altisaur,{4}{R},5,Reach
 Plundering Pirate,{2}{R},3,Treasure
@@ -10077,7 +10093,6 @@ Rohirrim Lancer,{R},1,Menace
 Rush the Room,{R},1,
 Spiteful Banditry,{X}{R}{R},2,Treasure
 Swarming of Moria,{2}{R},3,Amass;Treasure
-There and Back Again,{3}{R}{R},5,Treasure;Haste
 Warbeast of Gorgoroth,{4}{R},5,Amass
 Bag End Porter,{3}{G},4,
 Bombadil's Song,{1}{G},2,
@@ -10855,7 +10870,6 @@ The Kenriths' Royal Funeral,{2}{W}{B},4,
 "Kiora, Sovereign of the Deep",{3}{G}{U},5,Vigilance;Ward
 "Nahiri, Forged in Fury",{4}{R}{W},6,Affinity
 Nahiri's Resolve,{3}{R}{W},5,
-"Narset, Enlightened Exile",{1}{U}{R}{W},4,
 "Nashi, Moon's Legacy",{B}{G}{U},3,Menace;Ward
 "Niv-Mizzet, Supreme",{W}{U}{B}{R}{G},5,Flying;Hexproof from;Hexproof
 "Ob Nixilis, Captive Kingpin",{2}{B}{R},4,Flying;Trample
@@ -10864,13 +10878,10 @@ Rebuild the City,{3}{B}{R}{G},6,
 "Sarkhan, Soul Aflame",{1}{U}{R},3,
 "Karn, Legacy Reforged",{5},5,
 Drannith Ruins,,0,
-Case of the Lost Witness,{1}{U},2,Solved;Conjure
-Perforator Crocodile,{3}{B}{B}{B},6,Cycling;Conjure
 Leonin Relic-Warder,{W}{W},2,
 Green Sun's Zenith,{X}{G},1,
 Ranger-Captain of Eos,{1}{W}{W},3,
 Force of Negation,{1}{U}{U},3,
-"Urza, Lord High Artificer",{2}{U}{U},4,
 Timeless Dragon,{3}{W}{W},5,Flying;Plainscycling;Landcycling;Typecycling;Cycling;Eternalize
 Dress Down,{1}{U},2,Flash
 Hard Evidence,{U},1,Investigate
@@ -12300,7 +12311,6 @@ Dramatist's Puppet,{4},4,
 Eater of Virtue,{1},1,Equip
 High-Speed Hoverbike,{2},2,Flying;Crew;Flash
 Iron Apprentice,{1},1,
-Mechtitan Core,{2},2,Crew
 Mirror Box,{3},3,
 Network Terminal,{3},3,
 Ninja's Kunai,{1},1,Equip
@@ -12345,7 +12355,6 @@ Charge of the Mites,{2}{W},3,
 Compleat Devotion,{1}{W},2,
 Crawling Chorus,{W},1,Toxic
 Duelist of Deep Faith,{1}{W},2,Toxic
-The Eternal Wanderer,{4}{W}{W},6,
 Flensing Raptor,{2}{W},3,Flying;Toxic
 Goldwarden's Helm,{2}{W},3,For Mirrodin!;Equip
 Incisor Glider,{1}{W},2,Flying;Corrupted
@@ -12373,7 +12382,6 @@ Aspirant's Ascent,{U},1,
 Blade of Shared Souls,{2}{U},3,For Mirrodin!;Equip
 Blue Sun's Twilight,{X}{U}{U},2,
 Bring the Ending,{1}{U},2,Corrupted
-Encroaching Mycosynth,{3}{U},4,
 Escaped Experiment,{1}{U},2,
 Experimental Augury,{1}{U},2,Proliferate
 Eye of Malcator,{2}{U},3,Scry
@@ -13328,7 +13336,6 @@ Brain Freeze,{1}{U},2,Storm;Mill
 "Sisay, Weatherlight Captain",{2}{W},3,
 "Thada Adel, Acquisitor",{1}{U}{U},3,Landwalk;Islandwalk
 Empress Galina,{3}{U}{U},5,
-Arcum Dagsson,{3}{U},4,
 Decree of Pain,{6}{B}{B},8,Cycling
 Sen Triplets,{2}{W}{U}{B},5,
 Hull Breach,{R}{G},2,
@@ -14304,7 +14311,6 @@ Silverquill Campus,,0,Scry
 Vineglimmer Snarl,,0,
 Witherbloom Campus,,0,Scry
 "Betor, Ancestor's Voice",{2}{W}{B}{G},5,Flying;Lifelink
-"Elsha, Threefold Master",{U}{R}{W},3,Prowess;Trample
 "Eshki, Temur's Roar",{G}{U}{R},3,
 Felothar the Steadfast,{1}{W}{B}{G},4,
 "Neriv, Crackling Vanguard",{2}{R}{W}{B},5,Deathtouch;Flying
@@ -14897,12 +14903,10 @@ Northampton Farm,,0,
 TCRI Building,,0,
 "Worf, Defiant Commander",{2}{R}{W}{B},5,Battlefront
 "Data, Exploring Humanity",{4}{U},5,Seek;Seek out;Discover
-"Grilka, Widowed Warrior",{5}{R},6,Treasure
 "Captain Kirk, Boldly Going",{1}{G}{W}{U},4,Vigilance
 Commander William Riker,{1}{R}{W},3,Vigilance;Haste
 "Kor, Cause of Vengeance",{1}{R}{W}{B},4,
 "McCoy, Not a Bricklayer",{3}{G}{W},5,
-Starship Enterprise,{5},5,Station;Landfall
 Evasive Maneuvers,{W},1,
 Head of Security,{1}{W},2,First strike
 Shuttle Crew,{2}{W},3,Flying
@@ -15050,7 +15054,6 @@ Live Long and Prosper,{5}{W}{U},7,Double
 The Traveler,{G}{U},2,Reach;Vigilance;Strange new worlds
 "Vash, Freelance Archaeologist",{1}{B}{G},3,Surveil
 "Zero, Incorporeal Sensate",{1}{W/B}{W/B},3,Lifelink
-Deep Space 9,{9},9,Station
 The Holodeck,{7},7,
 Isolinear Processor,{2},2,
 "Tea, Earl Grey, Hot",{2},2,
@@ -15059,7 +15062,6 @@ Tricorder,{1},1,Surveil;Equip
 Andoria,,0,
 Bajor,,0,
 Cardassia Prime,,0,
-Federation Outpost,,0,Surveil
 Ferenginar,,0,
 Orion,,0,
 Qo'noS,,0,
@@ -16008,7 +16010,6 @@ Gixian Recycler,{2},2,Unearth;Conjure
 Patchplate Resolute,{3},3,Unearth
 Urza's Construction Drone,{3},3,Seek;Conjure
 Warzone Duplicator,{6},6,Conjure;Prototype
-Hangarback Assembler,{1}{W},2,Max speed;Conjure;Start your engines!
 Naktamun Shines Again,{2}{W},3,Seek
 Turbocharged Escape,{3}{W}{W},5,
 Deviant Skytech,{2}{U},3,Max speed;Start your engines!
@@ -16102,7 +16103,6 @@ Thorna and Twigtooth,{1}{R}{W}{B},4,
 Volatile Rift,{R/G}{R/G},2,Vivid
 Adherent's Heirloom,{3},3,Seek
 "Candela, Aegis of Adagia",{W},1,Station;Flash
-Stoic Star-Captain,{1}{W},2,Seek;Exhaust
 Gravitic Herald,{3}{B},4,Lifelink;Seek
 Monoist Gravliner,{1}{B},2,Station
 Cosmic Sovereign,{3}{R}{R},5,Flying;Haste;Conjure
@@ -16224,11 +16224,13 @@ Ominous Traveler,{2},2,Draft from a spellbook
 Forsaken Crossroads,,0,Scry
 Scrutiny of the Guildpact,{1}{W},2,Incorporate
 Sleuth Instructor,{1}{W},2,Seek;Cloak;Disguise
+Case of the Lost Witness,{1}{U},2,Solved;Conjure
 Emporium Thopterist,{1}{U},2,Conjure
 Excogitator Sphinx,{2}{U}{U},4,Flying;Investigate;Seek
 Ominous Lockbox,{1}{U},2,
 Cackling Observer,{1}{B}{B},3,Flying;Seek
 Lurking Spinecrawler,{3}{B},4,Incorporate
+Perforator Crocodile,{3}{B}{B}{B},6,Cycling;Conjure
 Snarlfang Vermin,{B},1,Suspect
 Case of the Market Melee,{1}{R},2,Solved
 Construction Arsonist,{1}{R},2,Incorporate
@@ -16360,7 +16362,6 @@ Phoenix of Iteration,{U}{R},2,Flying;Opus
 Summitfest Closing Ceremony,{3}{U}{R},5,Covercast;Intensity
 Sundering Sentinel,{2}{R}{R}{W}{W},6,Intensity
 The Mystical Archive,,0,Draft from a spellbook
-"Lam, Storm Crane Elder",{2}{W}{W},4,Prowess;Conjure
 Cunning Azurescale // Divining Dive,{5}{U} // {1}{U},6,Flying;Seek;Flash
 Pearl Lake Warden // Nesting Instinct,{3}{U} // {2}{G},4,Flying;Seek
 Ureni's Counsel,{6}{U},7,Seek;Harmonize
@@ -16376,7 +16377,6 @@ Dalkovan Outrider,{1}{B}{R},3,Mobilize
 "Hamza, Might of the Yathan",{2}{W}{B}{G},5,Seek;Endure;Landfall
 Song of Seasons,{1}{R}{G},3,Seek
 Stonehide Ancient // Warning Tremor,{3}{G}{U}{R} // {2}{R},6,Flying;Vigilance
-"Xho Cai, Flickering Talon",{U}{R}{W},3,Flying;Flurry;Vigilance;Haste
 Dragonweave Tapestry,{4},4,Conjure
 "Cerise, Slayer of Fear",{3}{W}{W},5,Lifelink;Seek;First strike
 The Conundrum of Bowls,{2}{U}{U},4,Seek
