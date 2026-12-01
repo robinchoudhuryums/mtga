@@ -1383,6 +1383,16 @@
    "name": "Padeem, Consul of Innovation",
    "pile": "V",
    "src": "added"
+  },
+  {
+   "name": "Proud Pack-Rhino",
+   "pile": "V",
+   "src": "added"
+  },
+  {
+   "name": "Cloudsculpt Armorer",
+   "pile": "V",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -3286,6 +3296,20 @@
   "Padeem, Consul of Innovation": {
    "group": "Protection",
    "text": "In the deck (round 21, for Lieutenant Commander Data). Artifacts you control have hexproof, which under Encroaching Mycosynth is every nonland permanent; draws each upkeep while you control your highest-MV artifact.",
+   "graded_at": {
+    "110": "85df81967104"
+   }
+  },
+  "Proud Pack-Rhino": {
+   "group": "Protection",
+   "text": "Proposed. Enters with a choice: a shield counter on any permanent (Vraska, Saheeli, Mycosynth, a Spacecraft) or proliferate. With Mycosynth out it is an artifact, so Gandalf doubles the trigger and you take both. Covers the destroy-all wipes Padeem's hexproof does not. Uncommon craft.",
+   "graded_at": {
+    "110": "85df81967104"
+   }
+  },
+  "Cloudsculpt Armorer": {
+   "group": "Card advantage",
+   "text": "Proposed. A shield counter on an artifact or creature when it enters, then a seek whenever counters leave your permanents: Saheeli -2/-4, Elspeth -3, Wanderer -4, Chandra -7, Iron Spider's draw, and any shield counter that breaks. Owned.",
    "graded_at": {
     "110": "85df81967104"
    }
@@ -6524,6 +6548,18 @@
    "V": {
     "m": "★★",
     "graded_at": "7ba136dbcb82"
+   }
+  },
+  "Proud Pack-Rhino": {
+   "V": {
+    "m": "★★",
+    "graded_at": "85df81967104"
+   }
+  },
+  "Cloudsculpt Armorer": {
+   "V": {
+    "m": "★★",
+    "graded_at": "85df81967104"
    }
   }
  },
