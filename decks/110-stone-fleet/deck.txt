@@ -61,6 +61,11 @@
 #: notes: 2026-11-30 round 14 (lands): −Evolving Wilds +Prismatic Vista (the basic arrives untapped, still two
 #: notes: landfall triggers for Starship Enterprise); −Temple of Enlightenment +Inspiring Vantage. Held: Secluded Courtyard
 #: notes: -> Fiery Islet or Sulfur Falls (both owned; about +1.2 points of on-curve chance a card on a scratch copy).
+#: notes: 2026-12-01 round 15 (the owner's picks): −Reckoner Bankbuster +Mechtitan Core (Vehicle for Vehicle; exiles
+#: notes: four artifact creatures or Vehicles for a 10/10, and when it leaves they all return and re-fire their enters
+#: notes: triggers); −Tezzeret, Betrayer of Flesh +Jin-Gitaxias, Progress Tyrant (copies the first artifact, instant or
+#: notes: sorcery spell each turn and counters the opponent's first). Interaction 12 -> 13, card advantage 18 -> 17.
+#: notes: Tezzeret's {2} discount would have made Mechtitan's activation {3}; Capstone was the curve-neutral cut.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -76,12 +81,12 @@
 1 The Eternal Wanderer (ONE) 11
 1 Warmaker Gunship (EOE) 167
 1 The Mightstone and Weakstone (BRO) 238
+1 Jin-Gitaxias, Progress Tyrant (NEO) 59
 
 # Card advantage
 1 Whirlwind of Thought (IKO) 215
 1 Fateful Discovery (HOB) 40
 1 Lieutenant Commander Data (TRK) 69
-1 Tezzeret, Betrayer of Flesh (NEO) 84
 1 Improvisation Capstone (SOS) 120
 
 # Noncreature-spell engines — each fires on the same spells as Vraska
@@ -123,7 +128,7 @@
 1 Hangarback Assembler (YDFT) 1
 1 Chandra, Spark Hunter (DFT) 116
 1 Magmatic Galleon (LCI) 157
-1 Reckoner Bankbuster (NEO) 255
+1 Mechtitan Core (NEO) 249
 1 Experimental Pilot (YNEO) 6
 1 Starship Enterprise (TRC) 122
 1 Deep Space 9 (TRK) 263
