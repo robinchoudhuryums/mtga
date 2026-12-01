@@ -88,6 +88,9 @@
 #: notes: and on every noncreature spell, so tokens and Treasures pay for the spells that make more tokens; the tools
 #: notes: price her at the printed 5); −Kolodin +Haliya, Guided by Light (1 life per creature or artifact entering, 2 with
 #: notes: Gandalf; draws at end step after 3). Card advantage 16 -> 17. Lieutenant Commander Data was kept when offered.
+#: notes: 2026-12-01 round 21 (the owner's pick): −Lieutenant Commander Data (benched) +Padeem, Consul of Innovation.
+#: notes: Artifacts you control have hexproof, which under Encroaching Mycosynth is every nonland permanent, and it draws
+#: notes: each upkeep while you control your highest-MV artifact. Protection 3 -> 4; card advantage 17 unchanged.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -106,7 +109,7 @@
 
 # Card advantage
 1 Fateful Discovery (HOB) 40
-1 Lieutenant Commander Data (TRK) 69
+1 Padeem, Consul of Innovation (J25) 62
 1 Improvisation Capstone (SOS) 120
 1 Saheeli, Filigree Master (BRO) 219
 1 Haliya, Guided by Light (EOE) 19
@@ -196,3 +199,5 @@
 5 Plains (TRK) 317
 3 Island (TRK) 319
 3 Mountain (TRK) 323
+
+#~ +Lieutenant Commander Data | BENCH (builder vraska): cut for Padeem in round 21; a counter per noncreature spell, three counters for a card
