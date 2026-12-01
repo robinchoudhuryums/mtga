@@ -81,6 +81,9 @@
 #: notes: 2026-12-01 round 18 (the owner's pick): −Anim Pakal +Saheeli, Filigree Master. Saheeli is a noncreature
 #: notes: spell (a Vraska token), her +1 draws by tapping an artifact (the classifier misses this draw), and her -4
 #: notes: discounts every permanent spell once Mycosynth makes them artifacts. Avg MV 3.87 -> 3.89.
+#: notes: 2026-12-01 round 19 (the owner's pick): −Experimental Pilot +Super-Adaptoid. Adaptoid's power is the number
+#: notes: of legendary creatures you control (29 in the list) and it copies another creature's keywords as counters.
+#: notes: Protection stays 3. The owner kept There and Back Again and Vision when offered as cuts.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -132,6 +135,7 @@
 1 Dominion Saboteur (TRK) 54
 1 Cayth, Famed Mechanist (M3C) 6
 1 Oltec Matterweaver (BIG) 3
+1 Super-Adaptoid (MSH) 250
 
 # Vehicles and Spacecraft — noncreature spells Vraska's tokens crew and station
 1 Salvation Engine (DFT) 27
@@ -144,7 +148,6 @@
 1 Chandra, Spark Hunter (DFT) 116
 1 Magmatic Galleon (LCI) 157
 1 Mechtitan Core (NEO) 249
-1 Experimental Pilot (YNEO) 6
 1 Starship Enterprise (TRC) 122
 1 Deep Space 9 (TRK) 263
 1 Mindlink Mech (NEO) 62
