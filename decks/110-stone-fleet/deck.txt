@@ -78,6 +78,9 @@
 #: notes: tapped-and-attacking artifact Gnomes, which vigilant Sculptures can trigger without tapping. Its "non-Gnome"
 #: notes: clause means its own Gnomes never trigger it. Avg MV 3.90 -> 3.87; interaction and card advantage unchanged.
 #: notes: Protection measured the same day: 3 cards (1.8 per 60) against a roster median of 3.0 per 60.
+#: notes: 2026-12-01 round 18 (the owner's pick): −Anim Pakal +Saheeli, Filigree Master. Saheeli is a noncreature
+#: notes: spell (a Vraska token), her +1 draws by tapping an artifact (the classifier misses this draw), and her -4
+#: notes: discounts every permanent spell once Mycosynth makes them artifacts. Avg MV 3.87 -> 3.89.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -98,6 +101,7 @@
 1 Fateful Discovery (HOB) 40
 1 Lieutenant Commander Data (TRK) 69
 1 Improvisation Capstone (SOS) 120
+1 Saheeli, Filigree Master (BRO) 219
 
 # Noncreature-spell engines — each fires on the same spells as Vraska
 1 Lam, Storm Crane Elder (YTDM) 1
@@ -128,7 +132,6 @@
 1 Dominion Saboteur (TRK) 54
 1 Cayth, Famed Mechanist (M3C) 6
 1 Oltec Matterweaver (BIG) 3
-1 Anim Pakal, Thousandth Moon (LCI) 223
 
 # Vehicles and Spacecraft — noncreature spells Vraska's tokens crew and station
 1 Salvation Engine (DFT) 27

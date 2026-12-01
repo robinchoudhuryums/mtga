@@ -607,6 +607,7 @@
  ],
  "Hoard Hauler": [],
  "Hulking Metamorph": [],
+ "Ichormoon Gauntlet": [],
  "Improvisation Capstone": [],
  "Improvised Arsenal": [],
  "Inspired Ultimatum": [
@@ -1027,6 +1028,30 @@
    "y": "2022"
   }
  ],
+ "Padeem, Consul of Innovation": [
+  {
+   "a": "Matt Stewart",
+   "art": "https://cards.scryfall.io/art_crop/front/b/6/b69fae08-0d12-4652-9f06-fbda7a306f34.jpg?1783929037",
+   "cn": "60",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/6/b69fae08-0d12-4652-9f06-fbda7a306f34.jpg?1783929037",
+   "r": "R",
+   "set": "KLR",
+   "sn": "Kaladesh Remastered",
+   "y": "2020"
+  },
+  {
+   "a": "Moopic",
+   "art": "https://cards.scryfall.io/art_crop/front/3/a/3aae2ff2-5bd3-4f8f-9726-c81035c16137.jpg?1783908850",
+   "cn": "62",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/a/3aae2ff2-5bd3-4f8f-9726-c81035c16137.jpg?1783908850",
+   "r": "R",
+   "set": "J25",
+   "sn": "Foundations Jumpstart",
+   "y": "2024"
+  }
+ ],
  "Parhelion II": [],
  "Peacewalker Colossus": [],
  "Perilous Snare": [],
@@ -1103,6 +1128,32 @@
  "Rocky Roads": [],
  "Sage of the Inward Eye": [],
  "Sage of the Skies": [],
+ "Saheeli, Filigree Master": [
+  {
+   "a": "Aurore Folny",
+   "art": "https://cards.scryfall.io/art_crop/front/a/3/a3657562-323c-40d0-a261-d029ed549695.jpg?1783920027",
+   "cn": "219",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/3/a3657562-323c-40d0-a261-d029ed549695.jpg?1783920027",
+   "r": "M",
+   "set": "BRO",
+   "sn": "The Brothers' War",
+   "y": "2022"
+  },
+  {
+   "a": "Cosmin Podar",
+   "art": "https://cards.scryfall.io/art_crop/front/4/d/4d40063a-7397-49a5-80c6-6e4f245e1e2e.jpg?1783919993",
+   "cn": "294",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/4/d/4d40063a-7397-49a5-80c6-6e4f245e1e2e.jpg?1783919993",
+   "r": "M",
+   "set": "BRO",
+   "sn": "The Brothers' War",
+   "y": "2022"
+  }
+ ],
  "Saheeli, the Sun's Brilliance": [],
  "Salvation Engine": [],
  "Sami, Wildcat Captain": [],
@@ -1233,6 +1284,7 @@
  "Stone by Sunlight": [],
  "Storm-Kiln Artist": [],
  "Sunset Strikemaster": [],
+ "Super-Adaptoid": [],
  "Support Skyforge": [],
  "Surgehacker Mech": [
   {

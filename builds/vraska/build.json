@@ -1363,6 +1363,26 @@
    "name": "Mechtitan Core",
    "pile": "V",
    "src": "added"
+  },
+  {
+   "name": "Saheeli, Filigree Master",
+   "pile": "V",
+   "src": "added"
+  },
+  {
+   "name": "Super-Adaptoid",
+   "pile": "V",
+   "src": "added"
+  },
+  {
+   "name": "Ichormoon Gauntlet",
+   "pile": "V",
+   "src": "added"
+  },
+  {
+   "name": "Padeem, Consul of Innovation",
+   "pile": "V",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1438,9 +1458,9 @@
   },
   "Jean-Luc Picard, Luminary": {
    "group": "Card advantage",
-   "text": "Cut in round 4 for Sage of the Inward Eye; Sage left too in round 17, so this slot went to Anim Pakal.",
+   "text": "Cut in round 4 for Sage of the Inward Eye, which later left the deck too (round 17).",
    "graded_at": {
-    "110": "e1c8f8be5996"
+    "110": "7ba136dbcb82"
    }
   },
   "Jeskai Brushmaster": {
@@ -1515,9 +1535,9 @@
   },
   "Sage of the Inward Eye": {
    "group": "Spellslinger",
-   "text": "Cut in round 17 for Anim Pakal. Team lifelink on each noncreature spell was a 5-drop with no engine role; the slot went to a 3-drop that makes artifact creatures.",
+   "text": "Cut in round 17. Team lifelink on each noncreature spell was a 5-drop with no engine role.",
    "graded_at": {
-    "110": "e1c8f8be5996"
+    "110": "7ba136dbcb82"
    }
   },
   "Shiko, Paragon of the Way": {
@@ -2138,9 +2158,9 @@
   },
   "Anim Pakal, Thousandth Moon": {
    "group": "Tokens",
-   "text": "In the deck (round 17, for Sage). Each attack with a non-Gnome grows it and makes that many tapped-and-attacking Gnome artifact creatures. Vigilant Sculptures can attack and stay untapped. Its own Gnomes do not trigger it.",
+   "text": "Cut in round 18 for Saheeli. Each attack with a non-Gnome grew it and made that many tapped attacking Gnomes, but it was a creature (no Vraska token) and needed a safe attack every turn.",
    "graded_at": {
-    "110": "e1c8f8be5996"
+    "110": "7ba136dbcb82"
    }
   },
   "Excava, the Risen Past": {
@@ -2557,10 +2577,10 @@
    }
   },
   "Haliya, Guided by Light": {
-   "group": "Lifegain",
-   "text": "Gains on every creature or artifact entering (every token); draws at 3 life gained. Owned.",
+   "group": "Card advantage",
+   "text": "Proposed (round 19). Gains 1 life on every creature or artifact entering: each Vraska token, Thopter or Servo. Three entries in a turn, routine with Elspeth doubling tokens, draws a card at end step. Warp {W} triggers it early. Owned.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "7ba136dbcb82"
    }
   },
   "Godsend": {
@@ -3240,6 +3260,34 @@
    "text": "In the deck (round 15, for Reckoner Bankbuster). For {5}, exile it and four other artifact creatures or Vehicles for a 10/10 flying, vigilance, trample, lifelink, haste finisher; when the token leaves, every exiled card returns tapped and re-fires its enters trigger (Galleon, Vault Guardsman; Gandalf doubles them). Vraska's Treasure creature tokens are the cheap fuel. Craft (rare).",
    "graded_at": {
     "110": "102b22fb5673"
+   }
+  },
+  "Saheeli, Filigree Master": {
+   "group": "Card advantage",
+   "text": "In the deck (round 18, for Anim Pakal). A noncreature spell, so a Vraska token on cast. +1 draws by tapping an artifact (a Sculpture or a Treasure), -2 makes two flying Thopters, -4 discounts every permanent spell once Mycosynth makes them artifacts.",
+   "graded_at": {
+    "110": "7ba136dbcb82"
+   }
+  },
+  "Super-Adaptoid": {
+   "group": "Artifact creature payoffs",
+   "text": "Proposed (round 19). Power equals your legendary creatures, and the deck runs 29. A 2-mana artifact creature that takes another creature's keywords as permanent counters each time it enters or attacks. Owned.",
+   "graded_at": {
+    "110": "7ba136dbcb82"
+   }
+  },
+  "Ichormoon Gauntlet": {
+   "group": "Spellslinger",
+   "text": "Proposed (round 19). A noncreature spell (a Vraska token). Each later noncreature spell adds another of an existing counter: loyalty on Saheeli, Elspeth, Chandra or the Wanderer, or charge counters that finish stationing Dawnsire, Enterprise and Deep Space 9. Walkers also gain a [0]: proliferate. Owned.",
+   "graded_at": {
+    "110": "7ba136dbcb82"
+   }
+  },
+  "Padeem, Consul of Innovation": {
+   "group": "Protection",
+   "text": "Proposed (round 19). Artifacts you control have hexproof, which under Encroaching Mycosynth is every nonland permanent. Draws each upkeep if you control the highest-MV artifact. Rare craft.",
+   "graded_at": {
+    "110": "7ba136dbcb82"
    }
   }
  },
@@ -4467,10 +4515,9 @@
     "Worf, Honor-Bound Warrior",
     "Xho Cai, Flickering Talon"
    ],
-   "e1c8f8be5996": [
+   "7ba136dbcb82": [
     "Alibou, Ancient Witness",
     "Ancient Den",
-    "Anim Pakal, Thousandth Moon",
     "Arcum Dagsson",
     "Captain America, Living Legend",
     "Cayth, Famed Mechanist",
@@ -4533,6 +4580,7 @@
     "Road Rage",
     "Rocky Roads",
     "Sacred Foundry",
+    "Saheeli, Filigree Master",
     "Salvation Engine",
     "Seat of the Synod",
     "Secluded Courtyard",
@@ -5586,8 +5634,8 @@
   },
   "Haliya, Guided by Light": {
    "V": {
-    "m": "★",
-    "graded_at": "742fa1b5471a"
+    "m": "★★",
+    "graded_at": "7ba136dbcb82"
    }
   },
   "Godsend": {
@@ -6170,6 +6218,30 @@
    "V": {
     "m": "★★",
     "graded_at": "0b26a564882d"
+   }
+  },
+  "Saheeli, Filigree Master": {
+   "V": {
+    "m": "★★",
+    "graded_at": "7ba136dbcb82"
+   }
+  },
+  "Super-Adaptoid": {
+   "V": {
+    "m": "★★",
+    "graded_at": "7ba136dbcb82"
+   }
+  },
+  "Ichormoon Gauntlet": {
+   "V": {
+    "m": "★★",
+    "graded_at": "7ba136dbcb82"
+   }
+  },
+  "Padeem, Consul of Innovation": {
+   "V": {
+    "m": "★★",
+    "graded_at": "7ba136dbcb82"
    }
   }
  },
