@@ -24,10 +24,9 @@ The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran 
 stamps below it where they disagree.
 
 > **STATE STAMP, 2026-11-30 (NEWEST — supersedes the stamps below where they disagree).**
-> **A six-batch tooling plan from the deck 110 tune is PLANNED, not started:** `.cycle/deck110-tooling-plan.md`
-> (Builder stale-check short names, tempo steal/can't-block, granted-flash disclosure; fetch delivery speed in
-> the land recommender; card-advantage under- and over-counts; a removal-multiplier line; an `Also` column in
-> `suggest --interaction`). Delete the doc when the last batch lands.
+> **The six-batch deck-110 tooling plan is DONE (2026-12-01) and its doc deleted;** the record is
+> `.cycle/blocks/deck110-batch12-`, `-batch3-`, `-batch4-`, `-batch5-` and `-batch6-broad-implement.md`.
+> Open follow-on: `interaction_traits` still reads the old noncreature cue list (measure before moving it).
 >
 > **STATE STAMP, 2026-11-29.**
 > **The six-batch tooling plan of 2026-11-29 is DONE** (blocks `11-tooling-plan-AB/CD/EF/F-*`; the

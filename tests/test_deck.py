@@ -9147,6 +9147,10 @@ class TestRemovalMultipliers:
         assert got[("Gandalf the White", "doubler")] == ["Malfunctioning Holodeck", "Vault Guardsman"]
         assert got[("Ultron, Artificial Malevolence", "copy")] == ["Malfunctioning Holodeck",
                                                                     "Vault Guardsman"]
+        # Gandalf's event clause runs past 60 characters; it reaches artifacts and legends,
+        # never a plain creature (a fallback to "every permanent" read one, batch 6).
+        assert deck.removal_repeaters(self.CD["gandalf the white"]["text"], "Gandalf the White") \
+            == [("doubler", {"legendary", "artifact"}, None, None)]
         # Xho Cai blinks a CREATURE you control: the Holodeck is not one.
         assert got[("Xho Cai, Flickering Talon", "blink")] == ["Vault Guardsman"]
 
@@ -9167,3 +9171,84 @@ class TestRemovalMultipliers:
         assert deck.removal_multiplier_note(self._cards("malfunctioning holodeck"), self.CD,
                                             require_repeater=True) is None
         assert "removal_multiplier" not in inspect.getsource(deck.tier_band)
+
+
+class TestInteractionMix:
+    """Deck 110 batch 6 (2026-12-01): per-type answer reach, the mix flag and the removal
+    recommender's fills / also column. Report-only. Real oracle text."""
+
+    TEXTS = {
+        "Road Rage": ("Instant", "Road Rage deals X damage to target creature or planeswalker, "
+                      "where X is 2 plus the number of Mounts and Vehicles you control."),
+        "Ride's End": ("Instant", "This spell costs {3} less to cast if it targets a tapped "
+                       "permanent.\nExile target creature or Vehicle."),
+        "Anchovy & Banana Pizza": ("Artifact — Food", "When this artifact enters, destroy "
+                                   "target creature.\n{2}, {T}, Sacrifice this artifact: You gain 3 life."),
+        "Fatal Push": ("Instant", "Destroy target creature if it has mana value 2 or less.\nRevolt "
+                       "— Destroy that creature if it has mana value 4 or less instead if a "
+                       "permanent left the battlefield under your control this turn."),
+        "Procrastinate": ("Sorcery", "Tap target creature. Put twice X stun counters on it. (If a "
+                          "permanent with a stun counter would become untapped, remove one from it instead.)"),
+        "Liliana, Dreadhorde General": ("Legendary Planeswalker — Liliana",
+            "Whenever a creature you control dies, draw a card.\n+1: Create a 2/2 black Zombie "
+            "creature token.\n−4: Each player sacrifices two creatures of their choice.\n"
+            "−9: Each opponent chooses a permanent they control of each permanent type and "
+            "sacrifices the rest."),
+        "Disenchant": ("Instant", "Destroy target artifact or enchantment."),
+        "Murder": ("Instant", "Destroy target creature."),
+        "Swords to Plowshares": ("Instant", "Exile target creature. Its controller gains life equal "
+                                 "to its power."),
+    }
+
+    def _cd(self, *names):
+        return {n.lower(): {"name": n, "type": self.TEXTS[n][0], "text": self.TEXTS[n][1]}
+                for n in names}
+
+    def test_answer_types_read_each_sentence(self):
+        at = lambda n: sorted(deck.answer_types(self.TEXTS[n][1]))
+        assert at("Road Rage") == ["creature", "planeswalker"]
+        assert at("Ride's End") == ["artifact", "creature"]          # a Vehicle is an artifact
+        assert at("Anchovy & Banana Pizza") == ["creature"]         # "this artifact" is the card
+        assert at("Fatal Push") == ["creature"]                     # a permanent LEFT the battlefield
+        assert at("Procrastinate") == ["creature"]                  # "…stun counters on IT"
+        assert at("Liliana, Dreadhorde General") == ["creature"]    # the −9 is read last
+
+    def test_mix_flag_fires_on_a_creature_only_suite_with_one_noncreature_answer(self):
+        cd = self._cd("Murder", "Swords to Plowshares", "Road Rage", "Procrastinate",
+                      "Anchovy & Banana Pizza", "Fatal Push")
+        cards = [(1, v["name"], "", "") for v in cd.values()]
+        ip = deck.interaction_profile(cards, cd)
+        assert ip["noncreature"] == 1 and ip["types"]["planeswalker"] == 1
+        assert any(f.startswith("thin interaction MIX") for f in ip["flags"])
+        cd2 = self._cd("Murder", "Swords to Plowshares", "Road Rage", "Disenchant",
+                       "Anchovy & Banana Pizza", "Fatal Push")
+        ip2 = deck.interaction_profile([(1, v["name"], "", "") for v in cd2.values()], cd2)
+        assert ip2["noncreature"] == 2 and not any("MIX" in f for f in ip2["flags"])
+
+    def test_fit_names_the_gaps_a_pick_closes(self):
+        cd = self._cd("Murder", "Road Rage", "Anchovy & Banana Pizza")
+        ctx = deck.interaction_context([(1, v["name"], "", "") for v in cd.values()], cd)
+        assert {"artifact", "enchantment", "for good"} <= ctx["gaps"]
+        fills, _also = deck.interaction_fit("Disenchant", "Instant", self.TEXTS["Disenchant"][1],
+                                            deck.classify_roles(self.TEXTS["Disenchant"][1]), ctx)
+        assert "artifact" in fills and "enchantment" in fills
+        fills, _also = deck.interaction_fit("Swords to Plowshares", "Instant",
+                                            self.TEXTS["Swords to Plowshares"][1],
+                                            deck.classify_roles(self.TEXTS["Swords to Plowshares"][1]), ctx)
+        assert "for good" in fills
+
+    def test_fit_never_reaches_the_score_or_the_floor(self):
+        import inspect
+        src = inspect.getsource(deck.suggest_interaction)
+        assert "score = round(power + boost + flex, 2)" in src
+        assert "interaction_fit" not in inspect.getsource(deck.tier_band)
+
+    def test_wiring_harness_leaves_no_synthetic_memo(self):
+        # check_suggest swaps in a synthetic `load_card_data`; the cost-scale subtype memo
+        # it reaches through `suggest_interaction` must not outlive the swap.
+        import check_suggest
+        deck._cost_scale_subtypes.cache_clear()      # so the harness is the first builder
+        check_suggest._wiring_flags()
+        after = deck._cost_scale_subtypes()
+        deck._cost_scale_subtypes.cache_clear()
+        assert after == deck._cost_scale_subtypes()

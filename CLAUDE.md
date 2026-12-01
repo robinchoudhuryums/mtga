@@ -558,7 +558,9 @@ is protecting.
   misreads in 325 roster cards read, all multi-mode. Temporary exile stays removal (owner).
   **What REPEATS enters-trigger removal** (`removal_multipliers`, same day): entering-scoped
   trigger doublers, copies, spell copiers, enter-as-a-copy, recursion and own blink, each
-  reaching only the types it names; `stats` and `tier`, never the floor. [G-24]
+  reaching only the types it names; `stats` and `tier`, never the floor. **Reach by TYPE
+  since 2026-12-01** (`answer_types`, one parser for the noncreature figure too): a MIX flag
+  at 80%+ creature-only or ≤1 noncreature answer (7 of 139 decks). [G-24]
 - **`stats` / `tier` measure a PROTECTION axis** — "can this deck protect the permanent
   it wins with?" Narrower than the "Protection / trick" role on purpose (a combat pump is
   not an answer to removal), and `regenerate` is excluded because "can't be regenerated"
@@ -811,7 +813,9 @@ is protecting.
   **`--needs`' source count was the last G-35 holdout, CLOSED 2026-10-01**: `deck_needs`
   summed land colour IDENTITY (an any-colour land read zero, a gated Verge full) and now
   reads `deck_color_sources`. 53 of 114 decks' headers changed; 0 disagree with
-  `consistency`; `deficit`, which `--ramp` ranks on, follows it. [G-38]
+  `consistency`; `deficit`, which `--ramp` ranks on, follows it. **`--interaction` prints
+  `fills:` (this deck's gaps a pick closes) and `also:` (cast payoffs, resource lanes, enter
+  repeaters) since 2026-12-01; `--sort gap` is opt-in, the score unchanged.** [G-38]
 - **`cuts` folds a card-QUALITY (power) co-signal**, so an on-theme-but-weak card sorts
   UP the cut list and an on-theme bomb is protected. Bounded and neutral-centred, so it
   only breaks near-ties; a `Pw` column shows it. Still grade from the oracle text, not

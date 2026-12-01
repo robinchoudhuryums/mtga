@@ -451,6 +451,10 @@ def _pattern_groups():
             ("deck._DOUBLER_EVENT_RE", deck._DOUBLER_EVENT_RE, "norm"),
             ("deck._DOUBLER_OF_RE", deck._DOUBLER_OF_RE, "norm")]
     out += [(f"deck._MULT_PATTERNS:{k}", rx, "norm") for k, rx in deck._MULT_PATTERNS]
+    # Deck 110 batch 6: per-type answer reach.
+    out += [("deck._ANSWER_VERB_RE", deck._ANSWER_VERB_RE, "norm"),
+            ("deck._ANSWER_WORD_RE", deck._ANSWER_WORD_RE, "norm"),
+            ("deck._ULTIMATE_LINE_RE", deck._ULTIMATE_LINE_RE, "norm")]
     out.append(("deck._LAND_RAINBOW_RE", deck._LAND_RAINBOW_RE, "norm"))
     # `deck.uncounted_mana_sources` (2026-10-06): the creature-GRANT disclosure and the
     # enters-trigger exclusion. Dead, Enduring Vitality vanishes from the disclosure again

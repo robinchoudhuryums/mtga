@@ -6,7 +6,7 @@
 #: tier: B — matching the measurable floor, which reads B on interaction 6 since 2026-11-30
 #: tier: (7 until Chandra, Spark Hunter's −7 emblem stopped counting as removal; the floor read A
 #: tier: on 7 and this letter sat one band under it on purpose, for the three weaknesses below.
-#: tier: 2 instant-speed, 4 able to answer a noncreature permanent — Into the Flood Maw's bounce moved to the report-only tempo line 2026-10-07) plus card
+#: tier: 2 instant-speed, 3 able to answer a noncreature permanent — Into the Flood Maw's bounce moved to the report-only tempo line 2026-10-07) plus card
 #: tier: advantage 6 on a 3.28 curve (Abrade was CUT 2026-08-23 for Esoteric Duplicator,
 #: tier: taking interaction 9 -> 8; Viv Vision was CUT 2026-08-18 for Simulacrum
 #: tier: Synthesizer — her conditional attack-draw for a Construct engine off 14 MV-3+

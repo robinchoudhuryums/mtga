@@ -5059,6 +5059,11 @@ def cmd_stats(args):
               "permanent (pw/ench/artifact)")
         for f in ip["flags"]:
             print(f"    ⚠ {f}")
+        ty = ip.get("types") or {}
+        print(f"    Answers by type: creature {ty.get('creature', 0)} · artifact "
+              f"{ty.get('artifact', 0)} · enchantment {ty.get('enchantment', 0)} · planeswalker "
+              f"{ty.get('planeswalker', 0)} · counters {ip.get('counters', 0)} · sweepers "
+              f"{ip.get('sweepers', 0)} · removes for good {ip.get('for_good', 0)}")
         # Permanence (report-only): how long each answer keeps its target gone.
         perm = ip.get("permanence") or {}
         if perm:
@@ -5775,7 +5780,7 @@ _MULT_PATTERNS = (
 )
 # A doubler names the EVENT it doubles: "if a(n) X ENTERING causes …" is ours; dying,
 # attacking, drawing or gaining life is not; with no event, "a triggered ability of <X>".
-_DOUBLER_EVENT_RE = re.compile(r"if ([^.]{0,60}?) causes a triggered ability")
+_DOUBLER_EVENT_RE = re.compile(r"if ([^.]{0,100}?) causes a triggered ability")
 _DOUBLER_OF_RE = re.compile(r"triggered ability of ([^.]{0,50}?) (?:you control )?triggers")
 
 
@@ -5783,7 +5788,13 @@ def _mult_covers(clause):
     """The type words a repeater's clause names; a bare (or nonland) 'permanent' covers
     every permanent, while a qualified one ("legendary permanent") covers its qualifier."""
     c = re.sub(r"\b(legendary|artifact|creature|enchantment) permanents?\b", r"\1", clause or "")
-    found = {w for w in _MULT_TYPE_WORDS if re.search(rf"\b{w}s?\b", c)}
+    # "a LEGENDARY CREATURE" needs both words (Annie Joins Up), unlike "a legendary
+    # permanent OR an artifact" (Gandalf), which is either.
+    both = {f"legendary {m}" for m in re.findall(r"\blegendary (creature|artifact|enchantment)s?\b", c)}
+    c = re.sub(r"\blegendary (?:creature|artifact|enchantment)s?\b", " ", c)
+    found = {w for w in _MULT_TYPE_WORDS if re.search(rf"\b{w}s?\b", c)} | both
+    if both:
+        return found
     if found <= {"permanent"} and "noncreature" in c:     # Builder's Talent
         return {"artifact", "enchantment", "planeswalker", "!creature"}
     return found or {"permanent"}
@@ -5794,7 +5805,7 @@ def _mult_reaches(covers, cd, max_power=None, types=None):
     tl = (cd.get("type") or "").split(" // ")[0].lower()
     if "!creature" in covers and "creature" in tl:       # a NONcreature scope
         return False
-    if not ("permanent" in covers or any(w in tl for w in covers)):
+    if not ("permanent" in covers or any(all(x in tl for x in w.split()) for w in covers)):
         return False
     if types and not _has_any_subtype(cd, types):
         return False
@@ -5872,6 +5883,75 @@ def removal_multipliers(cards, carddata):
     return {"pieces": sorted(pieces), "repeaters": reps}
 
 
+# ANSWER TYPES (deck 110 batch 6, 2026-12-01): WHICH permanent types an interaction piece
+# can answer, so the profile can say "artifact 3 · enchantment 0 · planeswalker 4" instead of
+# one lumped noncreature count. Read per SENTENCE: a sentence carrying a removal verb (destroy,
+# exile, damage, an opponent's sacrifice, -N/-N, fight, a tuck, a bounce, a stun or a lock)
+# contributes the type words it names. A type word followed by "card" is a graveyard or hand
+# card, and one followed by "you control" is your own; neither is an answer. "Any target"
+# reaches creatures and planeswalkers; a bare or nonland "permanent" all four; a
+# "noncreature permanent" the three noncreature types; a Vehicle or Spacecraft is an artifact.
+# "THIS artifact" (the card itself; your own is caught by "you control"), "a permanent LEFT THE
+# BATTLEFIELD" (Fatal Push's revolt) and "each permanent DESTROYED THIS WAY" (a draw rider)
+# name no target, so they add nothing.
+_ANSWER_TYPES = ("creature", "artifact", "enchantment", "planeswalker")
+_ANSWER_VERB_RE = re.compile(
+    r"\bdestroy|\bexile|\bdeals? [^.]{0,40}?damage|\bsacrifices\b|gets? -[\dx]+/-[\dx]+"
+    r"|\bfights?\b|library|owner's hand|owners' hands|stun counter|can't attack|doesn't untap"
+    r"|loses all abilities|gain control|exchange control")
+_ANSWER_WORD_RE = re.compile(
+    r"(?<!this )"
+    r"\b(any target|targets(?= ?[.,])|noncreature,? (?:nonland )?permanents?|nonland permanents?|permanents?|"
+    r"creatures?|artifacts?|enchantments?|planeswalkers?|vehicles?|spacecraft)\b"
+    r"(?! cards?\b)(?![^.,]{0,20}\byou control)"
+    r"(?! (?:left the battlefield|destroyed this way|put into))")
+
+
+def answer_types(text, roles=None):
+    """Frozenset of `_ANSWER_TYPES` this piece can answer (empty for a counter-only card or a
+    card with no interaction role). Report-only; see the block above."""
+    roles = classify_roles(text) if roles is None else roles
+    if not (roles & {"Removal (spot)", "Sweeper"}):
+        return frozenset()
+    t = _PERMANENCE_SKIP_RE.sub(" ", _ULTIMATE_EMBLEM_RE.sub(" ", _norm_role_text(text)))
+    # A loyalty −6+ ULTIMATE line answers late if at all (Liliana, Dreadhorde General's −9
+    # read as the artifact and enchantment answer of six decks); read the walker's other
+    # lines first, and the ultimate only when nothing else answers anything.
+    bare = _ULTIMATE_LINE_RE.sub(" ", t)
+    if bare != t:
+        got = _answer_types_text(bare)
+        return got or _answer_types_text(t)
+    return _answer_types_text(t)
+
+
+_ULTIMATE_LINE_RE = re.compile(r"(?m)^-(?:[6-9]|1\d):[^\n]*")
+
+
+def _answer_types_text(t):
+    out = set()
+    prev = []
+    for sent in re.split(r"(?<=[.\n])", t):
+        words = [m.group(1) for m in _ANSWER_WORD_RE.finditer(sent)]
+        if not _ANSWER_VERB_RE.search(sent):
+            prev = words
+            continue
+        # "Tap target creature. Put three stun counters ON IT": the verb's object is the
+        # previous sentence's target.
+        for w in (words or (prev if re.search(r"\b(?:it|that \w+)\b", sent) else [])):
+            if w in ("any target", "targets"):
+                out |= {"creature", "planeswalker"}
+            elif w.startswith("noncreature"):
+                out |= {"artifact", "enchantment", "planeswalker"}
+            elif w.startswith(("nonland permanent", "permanent")):
+                out |= set(_ANSWER_TYPES)
+            elif w.startswith(("vehicle", "spacecraft")):
+                out.add("artifact")
+            else:
+                out.add(w.rstrip("s"))
+        prev = words or prev
+    return frozenset(out & set(_ANSWER_TYPES))
+
+
 def removal_multiplier_note(cards, carddata, require_repeater=False):
     """One report-only line naming the deck's enters-trigger removal and what repeats it, or
     None (no pieces; or, with `require_repeater`, nothing repeats them)."""
@@ -5893,15 +5973,19 @@ def interaction_profile(cards, carddata):
     permanent (planeswalker / enchantment / artifact) — so 'thin against planeswalkers /
     all sorcery-speed' is measured, not eyeballed. Quantity-weighted, once per card.
 
-    Returns {total, instant, sorcery, noncreature, flags:[…], granted, permanence,
-    permanence_cards} — `permanence` is {category: qty} from `removal_permanence`
-    (report-only, never a tier term). Heuristic: instant-speed =
+    Returns {total, instant, sorcery, noncreature, flags:[…], granted, types,
+    creature_only, sweepers, counters, for_good, permanence, permanence_cards} — `types` is
+    {creature/artifact/enchantment/planeswalker: qty} from `answer_types`, `permanence`
+    {category: qty} from `removal_permanence` (all report-only, never a tier term).
+    Heuristic: instant-speed =
     an Instant, a card with Flash, or a Counter (counters resolve at instant speed);
     noncreature-answer = a Counter (answers any spell) or a removal cue that reaches past
     creatures."""
     total = instant = sorcery = noncreature = 0
     slow_pieces = []
     permanence, permanence_cards = {}, {}
+    types = {k: 0 for k in _ANSWER_TYPES}
+    sweepers = counters = creature_only = 0
     # Quantity-weighted per card, summed ACROSS lines: a card split over two lines
     # (e.g. two printings) must count its full quantity, matching the canonical
     # role_tally — a `seen`-set + first-line q under-counted it (audit A11).
@@ -5941,8 +6025,20 @@ def interaction_profile(cards, carddata):
         else:
             sorcery += q
             slow_pieces.append((nl, q))
-        if is_counter or any(p.search(tx) for p in _NONCREATURE_ANSWER_CUES):
+        # Reach is read by `answer_types` since 2026-12-01 (batch 6): the cue list missed
+        # "damage to target creature OR PLANESWALKER" and Vehicle answers, so the profile's
+        # noncreature figure and the per-type split now share one parser (G-70).
+        kinds = answer_types(text, roles)
+        for k in kinds:
+            types[k] += q
+        if "Sweeper" in roles:
+            sweepers += q
+        if is_counter:
+            counters += q
+        if is_counter or kinds & {"artifact", "enchantment", "planeswalker"}:
             noncreature += q
+        elif kinds <= {"creature"}:
+            creature_only += q
     # Granted flash: which permanents in this deck reach which sorcery-speed answers.
     granters = {}
     for nl in qty_by_name:
@@ -5966,8 +6062,18 @@ def interaction_profile(cards, carddata):
     if total >= 3 and noncreature == 0:
         flags.append("no answer to a noncreature permanent (planeswalkers / enchantments / "
                      "artifacts slip through)")
+    # THE MIX FLAG (batch 6): a suite that is almost all creature removal is a gap even with
+    # one artifact answer in it. Measured 2026-12-01 over the 139 decks with 5+ pieces: 80%+
+    # creature-only or at most one noncreature answer fires on 7 beyond the zero case above.
+    elif total >= 5 and (creature_only / total >= 0.8 or noncreature <= 1):
+        flags.append(f"thin interaction MIX — {creature_only} of {total} answer only creatures; "
+                     f"artifact {types['artifact']} · enchantment {types['enchantment']} · "
+                     f"planeswalker {types['planeswalker']}")
     return {"total": total, "instant": instant, "sorcery": sorcery,
             "noncreature": noncreature, "flags": flags, "granted": granted,
+            "types": types, "creature_only": creature_only, "sweepers": sweepers,
+            "counters": counters,
+            "for_good": permanence.get("exile", 0) + permanence.get("library-bottom", 0),
             "permanence": permanence,
             "permanence_cards": {k: sorted(v) for k, v in permanence_cards.items()}}
 
@@ -7630,7 +7736,86 @@ def suggest_mana(d, needs, unowned=False, owned=False, limit=20, fmt=None):
     return picks[:limit] if limit and limit > 0 else picks
 
 
-def suggest_interaction(d, needs, unowned=False, owned=False, limit=20, fmt=None):
+def _spell_payoff_count(cards, carddata, kind):
+    """Quantity-weighted count of the deck's spell-type CAST payoffs (`_STATE_GATES` row
+    `kind`: 'spells_nc' / 'spells_is'), on reminder-stripped text like `targets` reads it."""
+    rx = next(r for r, _l, k in _STATE_GATES if k == kind)
+    return _lane_count(cards, carddata,
+                       lambda cd: bool(rx.search(_REMINDER_RE.sub(" ", cd.get("text") or ""))))
+
+
+def interaction_context(cards, carddata):
+    """The deck-side facts `interaction_fit` reads, computed once per deck: the profile, its
+    gaps (instant / per-type / noncreature / for good), the spell-type payoff counts and the
+    deck's enters-trigger repeaters. Report-only (deck 110 batch 6)."""
+    ip = interaction_profile(cards, carddata)
+    tot = ip["total"]
+    gaps = set()
+    if tot == 0 or ip["instant"] / tot < 0.25:
+        gaps.add("instant")
+    for k in ("artifact", "enchantment", "planeswalker"):
+        if ip["types"][k] == 0:
+            gaps.add(k)
+    if tot == 0 or ip["noncreature"] <= 1 or ip["creature_only"] / tot >= 0.8:
+        gaps.add("noncreature")
+    if ip["for_good"] == 0:
+        gaps.add("for good")
+    reps = []
+    seen = set()
+    for q, n, _s, _c in cards:
+        nl = n.lower()
+        cd = carddata.get(nl)
+        if nl in BASICS or not cd or nl in seen:
+            continue
+        seen.add(nl)
+        for rep in removal_repeaters(cd.get("text") or "", cd.get("name") or n):
+            reps.append((cd.get("name") or n,) + rep)
+    return {"profile": ip, "gaps": gaps, "reps": reps, "cards": cards, "carddata": carddata,
+            "spells_nc": _spell_payoff_count(cards, carddata, "spells_nc"),
+            "spells_is": _spell_payoff_count(cards, carddata, "spells_is")}
+
+
+_SPELL_PAYOFF_FLOOR = 3      # fewer cast payoffs than this and a spell type is incidental
+
+
+def interaction_fit(name, card_type, text, roles, ctx):
+    """(fills, also) for one removal candidate in THIS deck. `fills` names the deck's own
+    gaps the card closes; `also` what else it does here — a cast payoff it feeds, a resource
+    lane it clears (`resource_lane_hits`, the same lanes `suggest-homes` reads) and the
+    repeaters that would re-fire its enters trigger. Report-only, never a score term."""
+    gaps, fills, also = ctx["gaps"], [], []
+    front = (card_type or "").split(" // ")[0]
+    tl = front.lower()
+    tx = _REMINDER_RE.sub(" ", text or "").lower()
+    if "instant" in gaps and ("instant" in tl or re.search(r"\bflash\b", tx) or "Counter" in roles):
+        fills.append("instant")
+    kinds = answer_types(text, roles)
+    typed = [k for k in ("artifact", "enchantment", "planeswalker") if k in gaps and k in kinds]
+    fills += typed
+    if "noncreature" in gaps and not typed and (
+            "Counter" in roles or kinds & {"artifact", "enchantment", "planeswalker"}):
+        fills.append("noncreature")
+    if "for good" in gaps and removal_permanence(text, roles) in ("exile", "library-bottom"):
+        fills.append("for good")
+    if "creature" not in tl:
+        if ctx["spells_nc"] >= _SPELL_PAYOFF_FLOOR:
+            also.append(f"noncreature spell ({ctx['spells_nc']} payoffs)")
+        elif re.search(r"\b(?:instant|sorcery)\b", tl) and ctx["spells_is"] >= _SPELL_PAYOFF_FLOOR:
+            also.append(f"instant/sorcery ({ctx['spells_is']} payoffs)")
+    for label, n, _f, _k in resource_lane_hits(text, card_type, ctx["cards"], ctx["carddata"],
+                                               card_name=name):
+        also.append(f"{label} {n}")
+    cd = {"name": name, "type": card_type, "text": text, "power": None}
+    if enter_removal_pieces([(1, name, "", "")], {name.lower(): cd}):
+        hit = sorted({r[0] for r in ctx["reps"] if r[0] != name and _mult_reaches(r[2], cd, r[3], r[4])})
+        if hit:
+            also.append(f"enters again via {len(hit)} ({', '.join(hit[:3])}"
+                        f"{'…' if len(hit) > 3 else ''})")
+    return fills, also
+
+
+def suggest_interaction(d, needs, unowned=False, owned=False, limit=20, fmt=None,
+                        sort="score"):
     """Recommend INTERACTION (removal / sweeper / counter) — including OFF-THEME cards that
     theme-suggest filters out. Per-card rank = impact role credit + a bounded SCALING boost for
     a board-dependent removal spell the deck's board supports (fight in an equipment deck,
@@ -7647,6 +7832,8 @@ def suggest_interaction(d, needs, unowned=False, owned=False, limit=20, fmt=None
     _, _, by_name_qty = load_collection()
     owned_of = lambda nl: owned_qty(by_name_qty, nl)
     pool_rot, _has_released = _pool_rotation_index()      # G-30 craft flag (BS4-11)
+    _cards = parse_deck_file(d["path"])[1]
+    ctx = interaction_context(_cards, load_card_data())
     picks = []
     for r in pool:
         name = (r.get("Card Name") or "").strip()
@@ -7681,7 +7868,9 @@ def suggest_interaction(d, needs, unowned=False, owned=False, limit=20, fmt=None
         # for answering more than one thing (modal / covers a noncreature permanent).
         flex = 0.5 if len(roles & _INTERACTION_ROLES) > 1 else 0.0
         score = round(power + boost + flex, 2)
+        fills, also = interaction_fit(name, r.get("Type") or "", txt, roles, ctx)
         picks.append({"name": name, "rarity": (r.get("Rarity") or "").strip(), "owned": h,
+                      "fills": fills, "also": also,
                       "roles": sorted(roles & _INTERACTION_ROLES), "axis": axis, "boost": boost,
                       "power": round(power, 1), "score": score, "text": txt,
                       "rot": craft_rot_note(name, pool_rot,   # G-30 (BS4-11)
@@ -7693,7 +7882,10 @@ def suggest_interaction(d, needs, unowned=False, owned=False, limit=20, fmt=None
     # counts in one session). It stays SHOWN on every row as `×N` / `craft`. These three
     # siblings kept the old tiebreak, so at equal score the owned card always outranked a
     # possibly-better unowned one on exactly the wildcard-spend surfaces (BS4-36).
-    picks.sort(key=lambda p: (-p["score"], p["name"].lower()))
+    if sort == "gap":     # opt-in: the deck's own gaps first, then the default score
+        picks.sort(key=lambda p: (-len(p["fills"]), -p["score"], p["name"].lower()))
+    else:
+        picks.sort(key=lambda p: (-p["score"], p["name"].lower()))
     return picks[:limit] if limit and limit > 0 else picks
 
 
@@ -7771,7 +7963,8 @@ def cmd_suggest_interaction(args, d):
     needs = deck_needs(d)
     fmt = _needs_fmt(args, needs)
     picks = suggest_interaction(d, needs, unowned=args.unowned, owned=getattr(args, "owned", False),
-                                limit=args.limit, fmt=fmt)
+                                limit=args.limit, fmt=fmt, sort=getattr(args, "sort", "score"))
+    ctx = interaction_context(parse_deck_file(d["path"])[1], load_card_data())
     it, tgt = needs["interaction"], needs["int_target"]
     # The target is printed in BOTH states: it is a MINIMUM (5 per 60, scaled for a
     # 100-card deck), not the tier floor, so "adequate" and a `tier --to A` gap on the
@@ -7783,6 +7976,10 @@ def cmd_suggest_interaction(args, d):
     if not needs["int_short"]:
         print("  (meets the needs minimum — showing anyway; a board-scaling pick may still "
               f"upgrade, and `deck.py tier {d['id']} --to A` prices the tier gap on this axis.)")
+    gaps = ", ".join(g for g in ("instant", "noncreature", "artifact", "enchantment",
+                                 "planeswalker", "for good") if g in ctx["gaps"])
+    print(f"Gaps in this deck's interaction: {gaps or 'none'}  (a pick's `fills` names the ones "
+          "it closes; `also` what else it does here — report-only, not in the score)")
     if not picks:
         print("\nNo on-color interaction to suggest.")
         return 0
@@ -7800,6 +7997,11 @@ def cmd_suggest_interaction(args, d):
         rotting += 1 if rot else 0
         print(f"  {have:5} {p['name'][:28]:28} {(p['rarity'] or '?')[:8]:8} {role:16} "
               f"{p['power']:>3.0f} {p['score']:>5.1f}  {scale}{rot}")
+        extra = "; ".join(x for x in (
+            ("fills: " + " · ".join(p["fills"])) if p.get("fills") else "",
+            ("also: " + " · ".join(p["also"])) if p.get("also") else "") if x)
+        if extra:
+            print(f"        ↳ {extra}")
     if rotting:
         print(f"\n⚠ {rotting} craft pick(s) rotate out of Standard this year or next — "
               "see `deck.py rotation` before spending a wildcard.")
@@ -19682,6 +19884,9 @@ def main():
                         "board-scaling boost (fight/'damage = creatures you control'), flagged")
     p.add_argument("--needs", action="store_true",
                    help="unified STRUCTURAL-NEEDS view: fixing · acceleration · interaction")
+    p.add_argument("--sort", choices=("score", "gap"), default="score",
+                   help="with --interaction: 'gap' puts picks that close more of this deck's "
+                        "interaction gaps first (default: score)")
     g = p.add_mutually_exclusive_group()
     g.add_argument("--unowned", action="store_true", help="only craftable suggestions")
     g.add_argument("--owned", action="store_true",

@@ -448,6 +448,8 @@ Updated: 2026-11-20 (homes follow-ons batch — block 11-homes-followons-broad-i
 - The full history of what was decided against lives in `.cycle/HISTORY.md`.
 
 ## Where I left off
+**2026-12-01 (latest) — deck-110 tooling plan batch 6 done; the plan is COMPLETE and its doc deleted** (block `deck110-batch6-broad-implement.md`; earlier batches in `deck110-batch12-` / `-batch3-` / `-batch4-` / `-batch5-`). `stats` splits interaction reach by type and flags a thin mix (7 decks); `suggest --interaction` prints `fills:` / `also:` and takes `--sort gap`; the check_suggest harness no longer leaves a synthetic cost-scale memo behind. Suite and check_all green. **Next:** owner's call; open follow-on is moving `interaction_traits` onto `answer_types` (measure first).
+
 **2026-11-30 (latest) — deck-110 tooling plan batch 5 done** (block `deck110-batch5-broad-implement.md`). `stats` and `tier` now name a deck's enters-trigger removal and the cards that repeat it (entering-scoped doublers, copies, spell copiers, enter-as-a-copy, recursion, blink), each reaching only the types it names. 111 decks hold a piece, 53 a repeater. Report-only. Suite and check_all green. **Next:** batch 6 (the removal recommender's Also / fills-a-gap column and the interaction-mix flag).
 
 **2026-11-30 (latest) — deck-110 tooling plan batch 4 done** (block `deck110-batch4-broad-implement.md`). An "if you do" loot is not card advantage; a −6+ ultimate's emblem no longer counts toward interaction or card advantage; `stats` prints a report-only removal PERMANENCE split (5 misreads in 325 roster cards read). 16 decks changed; deck 48's floor A→B (claimed B, owner approved). Ten decks' prose re-grounded. Suite and check_all green. **Next:** batch 5 (removal-multiplier disclosure), then 6.

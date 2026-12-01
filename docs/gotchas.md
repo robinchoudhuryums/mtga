@@ -1538,6 +1538,25 @@ over-broad (its chosen type is unknowable, so it reaches every creature). Deck 1
 all reached by Gandalf, Ultron, both spell copiers, Dominion Saboteur and Salvation Engine, and
 Xho Cai's blink reaches the one creature (Vault Guardsman). Never a `tier_band` term (pinned).
 
+**2026-12-01 — reach by TYPE, and a MIX flag (deck-110 plan batch 6, report-only).** The profile
+counted one lumped "can answer a noncreature permanent" figure from `_NONCREATURE_ANSWER_CUES`,
+which missed "damage to target creature OR PLANESWALKER" (Road Rage, Bite Down, Wrath of the
+Bloodmane), Vehicle answers (Ride's End) and "up to one OTHER target nonland permanent", and
+credited a graveyard artifact card (Brilliance Unleashed) and a "destroy each other creature"
+sweeper. `answer_types` reads each sentence that carries a removal verb and collects the type
+words it names, skipping "this <type>" (the card itself), a type followed by "card" or "you
+control", and "a permanent left the battlefield" / "destroyed this way"; "it" after a tap carries
+the previous sentence's target; "any target" and a bare "targets" reach creatures and
+planeswalkers. The profile's noncreature figure now comes from the same parser, so the two
+cannot disagree: it changed in 78 of 149 decks (deck 110 5→7, deck 48 4→3, 48a 5→7, prose
+re-grounded). `stats` prints `Answers by type` with counters, sweepers and removes-for-good as
+COUNTS, and flags a thin MIX when a deck with 5+ pieces is 80%+ creature-only or holds at most one
+noncreature answer: 7 of the 139 such decks (06, 10, 14, 39, 56a, 62, 87), beside the 3 deck-20
+lists the zero rule already flags. Sweepers, counters and removes-for-good stay counts because as
+flags they fired on 70, 94 and 89 of 139 decks. **Residual:** `interaction_traits` (G-31's
+removal-upgrade lane) still reads the old cue list for its "wide" axis; a multi-mode walker's
+ultimate is read only when nothing else answers.
+
 ## [G-25] `deck.py stats` / `tier` measure a PROTECTION axis
 
 **`deck.py stats` / `tier` measure a PROTECTION axis** — "can this deck protect the
@@ -3704,6 +3723,32 @@ Measured over the 114-deck roster against the pre-fix snapshot:
 Pinned by `test_deck_models.TestDeckNeeds.test_sources_are_the_shared_manabase_count`,
 which uses an any-colour land the identity sum read as zero and fails on the old code.
 
+
+**2026-12-01 — the removal recommender says WHAT ELSE a pick does and WHICH GAP it closes
+(deck-110 plan batch 6, report-only).** `interaction_context` reads the deck once — its profile,
+its gaps (instant-speed under a quarter of the suite; a permanent type with zero answers; a thin
+noncreature mix; no answer that removes a target for good) and its enters-trigger repeaters —
+and `interaction_fit` prints two notes per pick: `fills:` names the gaps the card closes, and
+`also:` names a spell-type cast payoff it feeds (3+ in the deck, the `_STATE_GATES` patterns),
+every resource lane it clears (`resource_lane_hits`, the lanes `suggest-homes` reads, G-40) and
+the cards that would make its enters trigger fire again (batch 5's repeaters). The SCORE is
+unchanged and pinned; `--sort gap` is the opt-in order (most gaps closed, then score).
+**Measured at this caller** (every fifth deck, top 20 picks, 22 decks / 440 rows): 94 rows carry
+a `fills` (for good 57, artifact 37, enchantment 33, planeswalker 14, noncreature 9), and `also`
+reads noncreature-spell 60, enters-again 15, counters multipliers 10. "For good" is the commonest
+gap because 14 of the 22 decks hold no exile or bottom-of-library answer at all. Instant never
+appears in a default top 20 (the score ranks on card power, and the strongest picks are
+sorcery-speed walkers), which is what `--sort gap` is for. Two reads fixed while measuring: a
+walker's −6+ ultimate line is read only when nothing else answers anything (Liliana, Dreadhorde
+General's −9 filled "artifact" and "enchantment" in six decks), and batch 5's Gandalf scope fell
+back to "every permanent" because its event clause ran past a 60-character window.
+**A new caller re-prices a memo (G-71's shape, one layer over):** the `also:` lanes reach
+`cost_scale_resource`, whose `_cost_scale_subtypes` is an `lru_cache` built once from
+`load_card_data`. `check_suggest`'s wiring harness swaps in a synthetic loader and runs
+`suggest_interaction`, so the memo was built from the fixture and outlived the restore: the rest
+of `check_all` priced cost scaling on the fixture's subtypes, and `figure_drift` caught G-83's
+pool count reading 39 against a real 64. The harness now clears that memo on exit, pinned by a
+test that fails without it.
 
 ## [G-39] `deck.py cuts` folds a card-QUALITY (power) co-signal into the ranking (#3)
 

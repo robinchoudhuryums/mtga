@@ -742,6 +742,12 @@ def _wiring_flags():
     finally:
         for k, v in saved.items():
             setattr(deck, k, v)
+        # A memo derived from `load_card_data` keeps the SYNTHETIC world after the loaders
+        # are restored: `_cost_scale_subtypes` is built once from whatever the loader
+        # returned, so after `suggest_interaction` began reaching it (batch 6's `also:`
+        # column) the rest of `check_all` priced cost scaling on the fixture's subtypes
+        # (G-83's figure read 39 against a real 64).
+        deck._cost_scale_subtypes.cache_clear()
         shutil.rmtree(tmp, ignore_errors=True)
 
     # (15) `_weakest_cut` must not be chosen BLIND to the card being added. The hint
