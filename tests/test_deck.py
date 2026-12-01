@@ -556,14 +556,14 @@ class TestClassifyRoles:
             "Destroy target creature or enchantment an opponent controls. You lose life "
             "equal to that permanent's mana value.",
         ]:
-            assert any(p.search(text.lower()) for p in deck._NONCREATURE_ANSWER_CUES), text
+            assert "enchantment" in deck.answer_types(text), text
 
     def test_plain_creature_removal_is_not_a_noncreature_answer(self):
         # The guard on the fix above: sentence-bounded `[^.]*` must not reach a later
         # sentence that merely mentions an artifact.
         text = "destroy target creature. create a food token. (it's an artifact with \"{2}, " \
                "{t}, sacrifice this token: you gain 3 life.\")"
-        assert not any(p.search(text) for p in deck._NONCREATURE_ANSWER_CUES), text
+        assert deck.answer_types(text) == {"creature"}, text
 
     def test_any_colour_source_is_ramp_fixing(self):
         # The ramp pattern required a literal `{` right after "add", so it read

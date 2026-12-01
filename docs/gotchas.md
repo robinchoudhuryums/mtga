@@ -1553,9 +1553,22 @@ re-grounded). `stats` prints `Answers by type` with counters, sweepers and remov
 COUNTS, and flags a thin MIX when a deck with 5+ pieces is 80%+ creature-only or holds at most one
 noncreature answer: 7 of the 139 such decks (06, 10, 14, 39, 56a, 62, 87), beside the 3 deck-20
 lists the zero rule already flags. Sweepers, counters and removes-for-good stay counts because as
-flags they fired on 70, 94 and 89 of 139 decks. **Residual:** `interaction_traits` (G-31's
-removal-upgrade lane) still reads the old cue list for its "wide" axis; a multi-mode walker's
+flags they fired on 70, 94 and 89 of 139 decks. **Residual:** a multi-mode walker's
 ultimate is read only when nothing else answers.
+
+**2026-12-01 (follow-on) — the removal-upgrade lane reads the same parser, and the cue list is
+retired.** `interaction_traits`' scope axis (G-31's upgrade lane in `suggest-homes`) still read
+`_NONCREATURE_ANSWER_CUES`, so `stats` and the lane disagreed about which answers reach past
+creatures. It reads `answer_types` now and the cue list is deleted (its two pinning tests moved
+onto the parser). Measured over 1,379 pool instants and sorceries against 146 decks: 167
+candidates newly read as wide (a random 25 read, all real: "creature or planeswalker" damage,
+Vehicle removal, divided "targets", control steals) and 3 stopped (Gix's Command, Scrollshift,
+Brilliance Unleashed, none a noncreature answer); the weakest answer changed in 5 decks (55,
+56, 84 Boros Charm → Valorous Stance; 61 Ride's End → Run Over; 99 70,000 Light-Years →
+Spectacular Tactics), and the at-most-two upgrade rows `suggest-homes` shows changed for 74
+candidates (5%). Two parser reads were tightened on the way: "exiled" is not the verb `exile`
+(Housemeld read as an enchantment answer), and only a TAP carries its target into the next
+sentence, while a copy's object is what is copied, not answered (Mythos of Illuna).
 
 ## [G-25] `deck.py stats` / `tier` measure a PROTECTION axis
 

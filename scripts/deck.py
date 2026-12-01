@@ -1962,8 +1962,8 @@ ROLE_ORDER = ["Removal (spot)", "Sweeper", "Counter", "Card advantage",
 #   Origin of Metalbending / Seedship Impact — "Destroy target artifact or enchantment"
 #   Broken Wings                             — "Destroy target artifact, enchantment,
 #                                               or creature with flying"  → zero roles
-# Those three all count toward `_NONCREATURE_ANSWER_CUES` (the "can it answer a
-# planeswalker/enchantment/artifact" test) already, so the codebase treated them as
+# Those three all counted toward the noncreature-answer test (now `answer_types`, the
+# "can it answer a planeswalker/enchantment/artifact" read) already, so the codebase treated them as
 # answers everywhere EXCEPT the count the tier floor grades on. One list-aware pattern
 # replaces the hand-kept combinations, so a new templating can't slip through again.
 _PERM_TYPE = (r"(?:nonland permanent|artifact creature|artifact|enchantment|creature|"
@@ -5568,59 +5568,9 @@ def count_conf(tally, key):
     return out
 
 
-# Text cues that an interaction spell can hit a NONCREATURE permanent (planeswalker /
-# enchantment / artifact) or any target — the "reach past creatures" test for #5.
-_NONCREATURE_ANSWER_CUES = [re.compile(p) for p in [
-    r"destroy target permanent", r"exile target permanent", r"return target permanent",
-    r"destroy target (artifact|enchantment)", r"destroy target artifact or enchantment",
-    r"exile target (artifact|enchantment)", r"target permanent you don't control",
-    r"destroy target[^.]*planeswalker", r"destroy target[^.]*or planeswalker",
-    r"exile target[^.]*planeswalker", r"destroy all permanents", r"destroy each",
-    r"any target",  # burn to any target answers a planeswalker (and the opponent)
-    r"deals? \d+ damage to any target", r"destroy target nonland permanent",
-    # The planeswalker rows above allow ANY text between "target" and the type
-    # (`[^.]*`, sentence-bounded); the artifact/enchantment rows required the type to
-    # follow "target" IMMEDIATELY. So "destroy target creature or PLANESWALKER" counted
-    # and "destroy target creature or ENCHANTMENT" did not — the same list, templated
-    # the other way round. Measured misses when this was found: Withering Torment and
-    # Feed the Swarm, i.e. the only two enchantment answers on the whole roster.
-    r"destroy target[^.]*\b(artifact|enchantment)", r"exile target[^.]*\b(artifact|enchantment)",
-    # Split template — see the Removal (spot) note on Quag Feast. "Choose target
-    # creature, planeswalker, or Vehicle … destroy the chosen permanent" reaches past
-    # creatures, but names the types a sentence away from the verb.
-    r"choose target[^.]*\b(planeswalker|artifact|enchantment|vehicle|spacecraft|permanent)",
-    # THE EXILE TWIN WAS MISSING, and the family-disagreement rule (G-67) is exactly
-    # what would have caught it: `destroy target nonland permanent` is listed above and
-    # `exile target nonland permanent` — the commonest white O-Ring templating there is —
-    # was not. It matched only BY ACCIDENT, when the word "artifact"/"enchantment"
-    # happened to appear later in the same sentence, which is why Banishing Light
-    # ("…until this ENCHANTMENT leaves the battlefield") counted and Sheltered by Ghosts
-    # ("…until this AURA leaves the battlefield") did not, on identical effects.
-    #
-    # "UP TO ONE" is the second half: every `exile target` / `destroy target` cue above
-    # requires the word "target" to follow the verb immediately, so the optional-target
-    # templating ("exile UP TO ONE target nonland permanent" — Prayer of Binding,
-    # Celebrate the Mountain-king, Cityscape Leveler) defeated all of them.
-    #
-    # Measured 2026-09-12: 63 pool cards exile a nonland permanent and 42 were missed;
-    # across the whole cue list, 102 interaction cards newly read as a noncreature
-    # answer, with 0 false positives — no card whose target is scoped to a permanent YOU
-    # control or to your own graveyard is admitted (checked explicitly, since "return up
-    # to one target permanent card FROM YOUR GRAVEYARD" is recursion, not an answer).
-    # This list feeds `interaction_profile` only, which is REPORT-ONLY (G-24) — no tier
-    # floor moves on it, and the roster diff confirmed none did.
-    r"exile (?:up to \w+ )?target[^.]{0,40}?nonland permanent",
-    r"destroy (?:up to \w+ )?target[^.]{0,40}?nonland permanent",
-    r"(?:exile|destroy|return) up to \w+ target[^.]{0,40}?\b(artifact|enchantment|planeswalker|permanent)",
-    # A COLOUR-scoped permanent and an EDICT that names a noncreature type (2026-11-29, found
-    # by the removal-upgrade path, which reads scope from this list): Vanishing Verse
-    # ("exile target monocolored permanent") and Sheoldred's Edict's planeswalker mode read
-    # creature-only. 14 pool interaction cards newly wide, every one a real reach (an edict
-    # for "a permanent" is a weak one, but it is one).
-    r"(?:exile|destroy) target (?:mono|multi)colored permanent",
-    r"(?:each opponent|target (?:opponent|player)) sacrifices an? (?:\w+ )?"
-    r"(?:planeswalker|artifact|enchantment|nonland permanent|permanent)\b",
-]]
+# The "reach past creatures" test is `answer_types` since 2026-12-01: the cue list that
+# lived here (`_NONCREATURE_ANSWER_CUES`) was retired once its last caller moved onto
+# the parser; its history and measurements are in docs/gotchas.md under G-24.
 
 
 # GRANTED FLASH (2026-11-30, deck 110's Gandalf the White). A permanent that lets you "cast
@@ -5896,7 +5846,7 @@ def removal_multipliers(cards, carddata):
 # name no target, so they add nothing.
 _ANSWER_TYPES = ("creature", "artifact", "enchantment", "planeswalker")
 _ANSWER_VERB_RE = re.compile(
-    r"\bdestroy|\bexile|\bdeals? [^.]{0,40}?damage|\bsacrifices\b|gets? -[\dx]+/-[\dx]+"
+    r"\bdestroy\b|\bexiles?\b|\bdeals? [^.]{0,40}?damage|\bsacrifices\b|gets? -[\dx]+/-[\dx]+"
     r"|\bfights?\b|library|owner's hand|owners' hands|stun counter|can't attack|doesn't untap"
     r"|loses all abilities|gain control|exchange control")
 _ANSWER_WORD_RE = re.compile(
@@ -5925,15 +5875,22 @@ def answer_types(text, roles=None):
 
 
 _ULTIMATE_LINE_RE = re.compile(r"(?m)^-(?:[6-9]|1\d):[^\n]*")
+_ANSWER_COPY_RE = re.compile(r"\bcopy of (?:target |that |another |each )?[a-z ,]{0,30}?"
+                             r"(?:permanents?|creatures?|artifacts?|enchantments?)\b")
 
 
 def _answer_types_text(t):
+    # A COPY's object is what gets copied, not answered (Mythos of Illuna's "a copy of that
+    # permanent … fights up to one target creature" answers creatures alone).
+    t = _ANSWER_COPY_RE.sub(" ", t)
     out = set()
     prev = []
     for sent in re.split(r"(?<=[.\n])", t):
         words = [m.group(1) for m in _ANSWER_WORD_RE.finditer(sent)]
         if not _ANSWER_VERB_RE.search(sent):
-            prev = words
+            # Only a TAP carries its target into the next sentence; "create a token copy of
+            # target permanent. It fights …" (Mythos of Illuna) answers creatures alone.
+            prev = words if re.search(r"\btap\b", sent) else []
             continue
         # "Tap target creature. Put three stun counters ON IT": the verb's object is the
         # previous sentence's target.
@@ -6315,7 +6272,10 @@ def interaction_traits(cd, mv):
     tl, tx = (cd.get("type") or "").lower(), _REMINDER_RE.sub(" ", text).lower()
     counter = "Counter" in roles
     fast = int("instant" in tl or bool(re.search(r"\bflash\b", tx)) or counter)
-    wide = int(counter or any(p.search(tx) for p in _NONCREATURE_ANSWER_CUES))
+    # Scope reads `answer_types`, the profile's own parser, since 2026-12-01 (G-70): the
+    # cue list missed "damage to target creature or planeswalker" and Vehicle answers, so
+    # the upgrade lane and `stats` disagreed about which answers reach past creatures.
+    wide = int(counter or bool(answer_types(text, roles) & {"artifact", "enchantment", "planeswalker"}))
     uncond = int(not (_int_scaling(text) or _INT_CONDITIONAL_RE.search(tx)))
     return (mv if mv is not None else 0, fast, wide, uncond)
 

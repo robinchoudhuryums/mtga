@@ -295,7 +295,7 @@ def _pattern_groups():
                  # cut your best fixer. Nothing would error.
                  "_FIXER_BROAD_RE", "_FIXER_SINGLE_RE"):
         out.append((f"deck.{name}", getattr(deck, name), "norm"))
-    for name in ("_NONCREATURE_ANSWER_CUES", "_WIDE_CUES", "_TALL_CUES"):
+    for name in ("_WIDE_CUES", "_TALL_CUES"):
         out += [(f"deck.{name}", p, "norm") for p in getattr(deck, name)]
     # The report-only TEMPO line (2026-10-07): bounce / stun / one-turn tap. Dead, a
     # deck built on bounce would read as answering NOTHING again, the state bounce sat in
@@ -454,7 +454,8 @@ def _pattern_groups():
     # Deck 110 batch 6: per-type answer reach.
     out += [("deck._ANSWER_VERB_RE", deck._ANSWER_VERB_RE, "norm"),
             ("deck._ANSWER_WORD_RE", deck._ANSWER_WORD_RE, "norm"),
-            ("deck._ULTIMATE_LINE_RE", deck._ULTIMATE_LINE_RE, "norm")]
+            ("deck._ULTIMATE_LINE_RE", deck._ULTIMATE_LINE_RE, "norm"),
+            ("deck._ANSWER_COPY_RE", deck._ANSWER_COPY_RE, "norm")]
     out.append(("deck._LAND_RAINBOW_RE", deck._LAND_RAINBOW_RE, "norm"))
     # `deck.uncounted_mana_sources` (2026-10-06): the creature-GRANT disclosure and the
     # enters-trigger exclusion. Dead, Enduring Vitality vanishes from the disclosure again
