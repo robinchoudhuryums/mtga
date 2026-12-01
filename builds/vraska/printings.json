@@ -730,6 +730,47 @@
  "Jean-Luc Picard, Luminary": [],
  "Jeskai Ascendancy": [],
  "Jeskai Brushmaster": [],
+ "Jin-Gitaxias, Progress Tyrant": [
+  {
+   "a": "Chase Stone",
+   "art": "https://cards.scryfall.io/art_crop/front/8/8/8855ca31-842e-4962-a5f0-163a3f833784.jpg?1783923804",
+   "cn": "307",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/8/8855ca31-842e-4962-a5f0-163a3f833784.jpg?1783923804",
+   "r": "M",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Ai Nanahira",
+   "art": "https://cards.scryfall.io/art_crop/front/0/1/01985566-275b-4bf0-8667-c81eb95ad70c.jpg?1783923775",
+   "cn": "371",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/1/01985566-275b-4bf0-8667-c81eb95ad70c.jpg?1783923775",
+   "r": "M",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Richard Whitters",
+   "art": "https://cards.scryfall.io/art_crop/front/8/c/8c395a69-b60d-4510-b04b-86b59ed2b158.jpg?1783918180",
+   "cn": "513",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/c/8c395a69-b60d-4510-b04b-86b59ed2b158.jpg?1783918180",
+   "r": "M",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2023"
+  }
+ ],
  "Kami of Transmutation": [],
  "Kappa Cannoneer": [],
  "Kari Zev, Crew of Two": [],
@@ -834,6 +875,32 @@
  "Malfunctioning Holodeck": [],
  "Mantis Rider": [],
  "Mechan Assembler": [],
+ "Mechtitan Core": [
+  {
+   "a": "Victor Adame Minguez",
+   "art": "https://cards.scryfall.io/art_crop/front/c/a/ca286ba9-01a7-4dce-b388-177f5dcb95b1.jpg?1783923826",
+   "cn": "249",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/a/ca286ba9-01a7-4dce-b388-177f5dcb95b1.jpg?1783923826",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Naochika Morishita",
+   "art": "https://cards.scryfall.io/art_crop/front/5/0/508b7411-09e5-4990-88ca-649321dd62b5.jpg?1783923765",
+   "cn": "402",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/0/508b7411-09e5-4990-88ca-649321dd62b5.jpg?1783923765",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  }
+ ],
  "Mendicant Core, Guidelight": [],
  "Miles O'Brien, Transporter Ops": [],
  "Mindlink Mech": [

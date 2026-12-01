@@ -1353,6 +1353,16 @@
    "name": "Surgehacker Mech",
    "pile": "V",
    "src": "added"
+  },
+  {
+   "name": "Jin-Gitaxias, Progress Tyrant",
+   "pile": "V",
+   "src": "added"
+  },
+  {
+   "name": "Mechtitan Core",
+   "pile": "V",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -3217,6 +3227,20 @@
    "graded_at": {
     "110": "fb731778bbe7"
    }
+  },
+  "Jin-Gitaxias, Progress Tyrant": {
+   "group": "Copy",
+   "text": "Copies your first artifact, instant or sorcery spell each turn; with Encroaching Mycosynth that is nearly every permanent spell, and a copied permanent enters again as a token, so Holodeck, Galleon, Gunship, Snare and Vault Guardsman fire twice. Stacks with Iron Man, Bleeding Edge and Mendicant Core (three copies of the first artifact). Also counters the opponent's first artifact, instant or sorcery each turn: interaction 12→13, at instant speed, the deck's gap. Legendary, so Gandalf flashes it. Cost: a seventh card at MV 6+ in a deck short on early drops; {U}{U} off 18 blue sources is fine by turn 7. Owned.",
+   "graded_at": {
+    "110": "0b26a564882d"
+   }
+  },
+  "Mechtitan Core": {
+   "group": "Vehicles",
+   "text": "{2} Vehicle, Crew 2. For {5}, exile it and four other artifact creatures or Vehicles (12 artifact creatures, 6 Vehicles, Vraska's Treasure creature tokens; every creature under Encroaching Mycosynth) for a 10/10 flying, vigilance, trample, lifelink, haste finisher. When the token leaves, every exiled card returns tapped, so removal on it hands back the board and re-fires Galleon's 5 damage and Vault Guardsman's exile (Gandalf doubles both). Tokens spent this way do not return. Not seen by the tools' enters-repeater line (it reads graveyard returns only). Craft (rare).",
+   "graded_at": {
+    "110": "0b26a564882d"
+   }
   }
  },
  "snapshots": {
@@ -4143,6 +4167,100 @@
     "Temple of Enlightenment",
     "Temple of Epiphany",
     "Temple of Triumph",
+    "Tezzeret, Betrayer of Flesh",
+    "The Eternal Wanderer",
+    "The Mightstone and Weakstone",
+    "There and Back Again",
+    "Tony Stark // The Invincible Iron Man",
+    "Ultron, Artificial Malevolence",
+    "Urza, Lord High Artificer",
+    "Urza, Lord Protector",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vision, Spectral Synthezoid",
+    "Vraska, Soul of Stone",
+    "Warmaker Gunship",
+    "Whirlwind of Thought",
+    "Wizard's Staff",
+    "Worf, Honor-Bound Warrior",
+    "Xho Cai, Flickering Talon"
+   ],
+   "0b26a564882d": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcum Dagsson",
+    "Captain America, Living Legend",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Dawnsire, Sunstar Dreadnought",
+    "Deep Space 9",
+    "Deserted Beach",
+    "Dominion Saboteur",
+    "Elsha, Threefold Master",
+    "Elspeth, Storm Slayer",
+    "Encroaching Mycosynth",
+    "Experimental Pilot",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Grilka, Widowed Warrior",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Improvisation Capstone",
+    "Inspiring Vantage",
+    "Inspirit, Flagship Vessel",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Iron Spider, Stark Upgrade",
+    "Island",
+    "Jeskai Ascendancy",
+    "Kilo, Apogee Mind",
+    "Kolodin, Triumph Caster",
+    "Lady Octopus, Inspired Inventor",
+    "Lam, Storm Crane Elder",
+    "Lieutenant Commander Data",
+    "Machinist's Arsenal",
+    "Magmatic Galleon",
+    "Malfunctioning Holodeck",
+    "Mendicant Core, Guidelight",
+    "Mindlink Mech",
+    "Mjölnir, Hammer of Thor",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Narset, Enlightened Exile",
+    "Network Marauder",
+    "Ni'Var Science Academy",
+    "Otawara, Soaring City",
+    "Peacewalker Colossus",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Prismatic Vista",
+    "Reckoner Bankbuster",
+    "Reflecting Pool",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Sage of the Inward Eye",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Shivan Reef",
+    "Spirebluff Canal",
+    "Starship Enterprise",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Sunbillow Verge",
+    "Support Skyforge",
     "Tezzeret, Betrayer of Flesh",
     "The Eternal Wanderer",
     "The Mightstone and Weakstone",
@@ -5758,6 +5876,18 @@
    "V": {
     "m": "★★",
     "graded_at": "fb731778bbe7"
+   }
+  },
+  "Jin-Gitaxias, Progress Tyrant": {
+   "V": {
+    "m": "★★",
+    "graded_at": "0b26a564882d"
+   }
+  },
+  "Mechtitan Core": {
+   "V": {
+    "m": "★★",
+    "graded_at": "0b26a564882d"
    }
   }
  },
