@@ -73,6 +73,11 @@
 #: notes: turn becomes a copy of the enchanted permanent: best on Malfunctioning Holodeck, ward {2} and not a creature).
 #: notes: Interaction 13 -> 12 (on the 100-card A line), card advantage 17 -> 16; the repeats Moonlit, Oltec and Cayth add
 #: notes: are uncounted. Lands checked: tapped lands cost 1.3 points a card; best owned step Uthros -> Fiery Islet (+0.7).
+#: notes: 2026-12-01 round 17 (the owner's pick): −Sage of the Inward Eye +Anim Pakal, Thousandth Moon. Sage's team
+#: notes: lifelink on each noncreature spell was a 5-drop with no engine role; Anim (MV 3) grows on every attack and makes
+#: notes: tapped-and-attacking artifact Gnomes, which vigilant Sculptures can trigger without tapping. Its "non-Gnome"
+#: notes: clause means its own Gnomes never trigger it. Avg MV 3.90 -> 3.87; interaction and card advantage unchanged.
+#: notes: Protection measured the same day: 3 cards (1.8 per 60) against a roster median of 3.0 per 60.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -104,7 +109,6 @@
 1 Elsha, Threefold Master (TDC) 2
 1 Xho Cai, Flickering Talon (YTDM) 28
 1 Wizard's Staff (HOB) 59
-1 Sage of the Inward Eye (KTK) 195
 1 Moonlit Meditation (EOE) 69
 
 # Artifact creature payoffs
@@ -124,6 +128,7 @@
 1 Dominion Saboteur (TRK) 54
 1 Cayth, Famed Mechanist (M3C) 6
 1 Oltec Matterweaver (BIG) 3
+1 Anim Pakal, Thousandth Moon (LCI) 223
 
 # Vehicles and Spacecraft — noncreature spells Vraska's tokens crew and station
 1 Salvation Engine (DFT) 27
