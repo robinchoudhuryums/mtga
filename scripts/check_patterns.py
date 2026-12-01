@@ -445,6 +445,12 @@ def _pattern_groups():
     out.append(("deck._PERMANENCE_SKIP_RE", deck._PERMANENCE_SKIP_RE, "norm"))
     out += [(f"deck._PERMANENCE_PATTERNS:{k}", rx, "norm")
             for k, rx in deck._PERMANENCE_PATTERNS.items()]
+    # Deck 110 batch 5: enters-trigger removal and what repeats it.
+    out += [("deck._ENTER_TRIGGER_LINE_RE", deck._ENTER_TRIGGER_LINE_RE, "norm"),
+            ("deck._CAST_GATED_RE", deck._CAST_GATED_RE, "norm"),
+            ("deck._DOUBLER_EVENT_RE", deck._DOUBLER_EVENT_RE, "norm"),
+            ("deck._DOUBLER_OF_RE", deck._DOUBLER_OF_RE, "norm")]
+    out += [(f"deck._MULT_PATTERNS:{k}", rx, "norm") for k, rx in deck._MULT_PATTERNS]
     out.append(("deck._LAND_RAINBOW_RE", deck._LAND_RAINBOW_RE, "norm"))
     # `deck.uncounted_mana_sources` (2026-10-06): the creature-GRANT disclosure and the
     # enters-trigger exclusion. Dead, Enduring Vitality vanishes from the disclosure again

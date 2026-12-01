@@ -9069,3 +9069,101 @@ class TestRemovalPermanence:
         import inspect
         assert "permanence" not in inspect.getsource(deck.tier_band)
         assert "permanence" not in inspect.getsource(deck.deck_quality_vector)
+
+
+class TestRemovalMultipliers:
+    """Deck 110 batch 5 (2026-11-30): what repeats a deck's enters-trigger removal. Report-only.
+    Real oracle text."""
+
+    CD = {
+        "malfunctioning holodeck": {
+            "name": "Malfunctioning Holodeck", "type": "Artifact",
+            "text": "Ward {2}\nWhen this artifact enters, exile target nonland permanent an "
+                    "opponent controls until this artifact leaves the battlefield."},
+        "vault guardsman": {
+            "name": "Vault Guardsman", "type": "Artifact Creature — Human Advisor",
+            "text": "Convoke\nWhen this creature enters, exile target artifact or creature an "
+                    "opponent controls until this creature leaves the battlefield."},
+        "the mightstone and weakstone": {
+            "name": "The Mightstone and Weakstone", "type": "Legendary Artifact — Powerstone",
+            "text": "When The Mightstone and Weakstone enters, choose one —\n• Draw two "
+                    "cards.\n• Target creature gets -5/-5 until end of turn.\n{T}: Add {C}{C}."},
+        "crystalline entity": {
+            "name": "Crystalline Entity", "type": "Creature — Crystal",
+            "text": "Flying\nWhen this creature enters, if you cast it, destroy all nonartifact "
+                    "creatures."},
+        "gandalf the white": {
+            "name": "Gandalf the White", "type": "Legendary Creature — Avatar Wizard",
+            "text": "Flash\nYou may cast legendary spells and artifact spells as though they had "
+                    "flash.\nIf a legendary permanent or an artifact entering or leaving the "
+                    "battlefield causes a triggered ability of a permanent you control to trigger, "
+                    "that ability triggers an additional time."},
+        "ultron, artificial malevolence": {
+            "name": "Ultron, Artificial Malevolence", "type": "Legendary Artifact Creature — Robot Villain",
+            "text": "Whenever another nontoken artifact you control enters, you may pay {2}. If you "
+                    "do, create a token that's a copy of it. If the token isn't a creature, it "
+                    "becomes a 2/2 Robot Villain creature in addition to its other types."},
+        "xho cai, flickering talon": {
+            "name": "Xho Cai, Flickering Talon", "type": "Legendary Creature — Bird Monk",
+            "text": "Flying, Vigilance, Haste\nWhen Xho Cai enters, the next noncreature spell you "
+                    "cast costs {1} less to cast.\nFlurry — Whenever you cast your second spell "
+                    "each turn, exile up to one target creature you control, then return it to the "
+                    "battlefield under its owner's control."},
+        "teysa karlov": {
+            "name": "Teysa Karlov", "type": "Legendary Creature — Human Advisor",
+            "text": "If a creature dying causes a triggered ability of a permanent you control to "
+                    "trigger, that ability triggers an additional time.\nCreature tokens you "
+                    "control have vigilance and lifelink."},
+        "bloodghast": {
+            "name": "Bloodghast", "type": "Creature — Vampire Spirit",
+            "text": "This creature can't block.\nLandfall — Whenever a land you control enters, "
+                    "you may return this card from your graveyard to the battlefield."},
+        "wizard's staff": {
+            "name": "Wizard's Staff", "type": "Artifact — Equipment",
+            "text": "Equipped creature has prowess.\nIf a triggered ability of equipped creature "
+                    "triggers, that ability triggers an additional time.\nEquip Wizard {1}\nEquip {3}"},
+        "builder's talent": {
+            "name": "Builder's Talent", "type": "Enchantment — Class",
+            "text": "When this Class enters, create a 0/4 white Wall creature token with "
+                    "defender.\n{W}: Level 2\nLevel 3: return target noncreature, nonland "
+                    "permanent card from your graveyard to the battlefield."},
+    }
+
+    def _cards(self, *names):
+        return [(1, self.CD[n]["name"], "", "") for n in names]
+
+    def test_pieces_include_a_modal_trigger_and_skip_a_cast_gate(self):
+        pieces = deck.enter_removal_pieces(self._cards(
+            "malfunctioning holodeck", "vault guardsman", "the mightstone and weakstone",
+            "crystalline entity", "xho cai, flickering talon"), self.CD)
+        assert sorted(pieces) == ["Malfunctioning Holodeck", "The Mightstone and Weakstone",
+                                  "Vault Guardsman"]
+
+    def test_repeaters_reach_only_the_types_they_name(self):
+        r = deck.removal_multipliers(self._cards(
+            "malfunctioning holodeck", "vault guardsman", "gandalf the white",
+            "ultron, artificial malevolence", "xho cai, flickering talon"), self.CD)
+        got = {(n, k): h for n, k, h in r["repeaters"]}
+        assert got[("Gandalf the White", "doubler")] == ["Malfunctioning Holodeck", "Vault Guardsman"]
+        assert got[("Ultron, Artificial Malevolence", "copy")] == ["Malfunctioning Holodeck",
+                                                                    "Vault Guardsman"]
+        # Xho Cai blinks a CREATURE you control: the Holodeck is not one.
+        assert got[("Xho Cai, Flickering Talon", "blink")] == ["Vault Guardsman"]
+
+    def test_non_enter_doublers_self_recursion_and_attached_scope_are_not_repeaters(self):
+        for n in ("teysa karlov", "bloodghast", "wizard's staff"):
+            assert deck.removal_repeaters(self.CD[n]["text"], self.CD[n]["name"]) == [], n
+
+    def test_a_noncreature_permanent_return_does_not_reach_a_creature(self):
+        r = deck.removal_multipliers(self._cards("vault guardsman", "malfunctioning holodeck",
+                                                 "builder's talent"), self.CD)
+        assert r["repeaters"] == [("Builder's Talent", "recursion", ["Malfunctioning Holodeck"])]
+
+    def test_note_and_tier_floor(self):
+        import inspect
+        cards = self._cards("malfunctioning holodeck", "gandalf the white")
+        note = deck.removal_multiplier_note(cards, self.CD)
+        assert "1 piece(s)" in note and "Gandalf the White (doubler, 1 of 1)" in note
+        assert deck.removal_multiplier_note(self._cards("malfunctioning holodeck"), self.CD,
+                                            require_repeater=True) is None
+        assert "removal_multiplier" not in inspect.getsource(deck.tier_band)

@@ -5070,6 +5070,9 @@ def cmd_stats(args):
                     more = f" +{len(names) - 6} more" if len(names) > 6 else ""
                     print(f"      ↳ {_PERMANENCE_LABELS[k]}: {', '.join(names[:6])}{more}"
                           f" — {_PERMANENCE_UNDO[k]}")
+        rm = removal_multiplier_note(cards, carddata)
+        if rm:
+            print(f"    {rm[0].upper() + rm[1:]}")
 
     # Coverage self-audit (F15): the classifier is precise but misses phrasings, so a
     # count can silently UNDER-read. Surface the cards whose text reads like a role it
@@ -5735,6 +5738,153 @@ def removal_permanence(text, roles=None):
         if _PERMANENCE_PATTERNS[kind].search(t):
             return kind
     return "counter" if "Counter" in roles else "unread"
+
+
+# REMOVAL MULTIPLIERS (deck 110 batch 5, 2026-11-30): what REPEATS a deck's enters-trigger
+# removal. An interaction piece whose answer sits in its own enters trigger (Malfunctioning
+# Holodeck, Vault Guardsman) answers again every time it enters again, and five card shapes
+# make it do that: a trigger DOUBLER scoped to entering (Gandalf the White, Panharmonicon —
+# read through `doubler_axes`' own `triggers` pattern, with its power and type scope), a token
+# COPY when it enters (Ultron, Artificial Malevolence), a permanent-SPELL copier (Iron Man,
+# Bleeding Edge; Mendicant Core), an ENTER-AS-A-COPY creature (Dominion Saboteur) and
+# graveyard-to-battlefield RECURSION (Salvation Engine), plus an own BLINK. Each repeater
+# names the card types it reaches, and a piece counts as covered only when its front type
+# line carries one. REPORT-ONLY, like the profile it sits beside: never a `tier_band` term.
+_ENTER_TRIGGER_LINE_RE = re.compile(
+    r"^\s*when(?:ever)? (?:~|this [a-z]+)(?: or [^,\n]{0,40})? enters\b[^\n]*"
+    r"(?:\n\s*\u2022[^\n]*)*", re.M)     # a modal trigger's "• …" mode lines belong to it
+_CAST_GATED_RE = re.compile(r"\bif you cast it\b|was spent to cast it|if it was cast")
+_MULT_TYPE_WORDS = ("artifact", "creature", "enchantment", "planeswalker", "legendary",
+                    "permanent", "land")
+_MULT_PATTERNS = (
+    ("copy", re.compile(
+        r"whenever (?:another |a |an |one or more )?(?:nontoken )?([a-z ,]{0,40}?) "
+        r"(?:you control )?enters?\b[^\n]{0,80}?create a token that's a copy of (?:it|that)")),
+    ("spell copy", re.compile(
+        r"whenever you cast (?:an? |your first )?((?:[a-z]+ )?(?:artifact|creature|enchantment|"
+        r"planeswalker|permanent|legendary)[a-z ,]{0,20}?)spells?\b[^.]{0,80}?\.?"
+        r"[^.]{0,40}?\bcopy (?:it|that spell)\b(?! if it targets)")),
+    ("enter as copy", re.compile(r"enter as a copy of (?:any |target |an? )?([a-z ,]{0,40}?)"
+                                 r"(?: on the battlefield|,|\.)")),
+    ("recursion", re.compile(
+        r"return (?:up to (?:one|two|x) )?(?:target |an? |another )?(?!this )([a-z ,-]{0,40}?)"
+        r"cards? from your graveyard to the battlefield")),
+    ("blink", re.compile(
+        r"exile (?:up to (?:one|two) )?(?:another )?(?:target )?([a-z ,-]{0,40}?) "
+        r"(?:you control|you own)[^.]{0,30}?,? (?:then )?return")),
+)
+# A doubler names the EVENT it doubles: "if a(n) X ENTERING causes …" is ours; dying,
+# attacking, drawing or gaining life is not; with no event, "a triggered ability of <X>".
+_DOUBLER_EVENT_RE = re.compile(r"if ([^.]{0,60}?) causes a triggered ability")
+_DOUBLER_OF_RE = re.compile(r"triggered ability of ([^.]{0,50}?) (?:you control )?triggers")
+
+
+def _mult_covers(clause):
+    """The type words a repeater's clause names; a bare (or nonland) 'permanent' covers
+    every permanent, while a qualified one ("legendary permanent") covers its qualifier."""
+    c = re.sub(r"\b(legendary|artifact|creature|enchantment) permanents?\b", r"\1", clause or "")
+    found = {w for w in _MULT_TYPE_WORDS if re.search(rf"\b{w}s?\b", c)}
+    if found <= {"permanent"} and "noncreature" in c:     # Builder's Talent
+        return {"artifact", "enchantment", "planeswalker", "!creature"}
+    return found or {"permanent"}
+
+
+def _mult_reaches(covers, cd, max_power=None, types=None):
+    """True when a repeater with these covers reaches the piece `cd` (front face)."""
+    tl = (cd.get("type") or "").split(" // ")[0].lower()
+    if "!creature" in covers and "creature" in tl:       # a NONcreature scope
+        return False
+    if not ("permanent" in covers or any(w in tl for w in covers)):
+        return False
+    if types and not _has_any_subtype(cd, types):
+        return False
+    if max_power is not None:
+        p = card_power(cd.get("power"))
+        if "creature" not in tl or p is None or p > max_power:
+            return False
+    return True
+
+
+def removal_repeaters(text, name=""):
+    """[(kind, covers, max_power, types)] for each way this card repeats an enters trigger."""
+    t = strip_own_name(name, _REMINDER_RE.sub(" ", text or "")).lower()
+    out = []
+    # A doubler scoped to the EQUIPPED / ENCHANTED creature or what is ATTACHED to it
+    # (Wizard's Staff, Cloud) sees only that creature's triggers, and a piece's enters
+    # trigger fires before anything is attached.
+    if "triggers" in doubler_axes(text or "") and not re.search(
+            r"triggered ability of (?:equipped|enchanted) creature|attached to it triggers", t):
+        ev = _DOUBLER_EVENT_RE.search(t)
+        if ev:
+            covers = (_mult_covers(ev.group(1).split(" entering")[0])
+                      if " entering" in ev.group(1) else None)
+        else:
+            of = _DOUBLER_OF_RE.search(t)
+            covers = _mult_covers(of.group(1)) if of else {"permanent"}
+        if covers:
+            out.append(("doubler", covers, doubler_restriction(text), doubler_type_scope(text)))
+    for kind, rx in _MULT_PATTERNS:
+        m = rx.search(t)
+        if m:
+            out.append((kind, _mult_covers(m.group(1)), None, None))
+    return out
+
+
+def enter_removal_pieces(cards, carddata):
+    """{name: card} for the deck's interaction pieces whose answer sits in an own ENTERS
+    trigger — the trigger line alone carries an interaction role (`classify_roles`)."""
+    out = {}
+    for q, n, s, c in cards:
+        nl = n.lower()
+        cd = carddata.get(nl)
+        if nl in BASICS or not cd or "Land" in _primary_type(cd.get("type") or ""):
+            continue
+        t = strip_own_name(cd.get("name") or n, _REMINDER_RE.sub(" ", cd.get("text") or "")).lower()
+        # "if you cast it" / "if {R}{R} was spent to cast it" (Crystalline Entity, Vibrance)
+        # is met by a cast, never by a copy, a blink or a return, so it is not repeatable.
+        if any(classify_roles(m.group(0)) & _INTERACTION_ROLES
+               and not _CAST_GATED_RE.search(m.group(0))
+               for m in _ENTER_TRIGGER_LINE_RE.finditer(t)):
+            out[cd.get("name") or n] = cd
+    return out
+
+
+def removal_multipliers(cards, carddata):
+    """{'pieces': [names], 'repeaters': [(name, kind, [covered piece names])]} — what repeats
+    the deck's enters-trigger removal. Report-only (deck 110 batch 5)."""
+    pieces = enter_removal_pieces(cards, carddata)
+    reps = []
+    if pieces:
+        seen = set()
+        for q, n, s, c in cards:
+            nl = n.lower()
+            cd = carddata.get(nl)
+            if nl in BASICS or not cd or nl in seen:
+                continue
+            seen.add(nl)
+            nm = cd.get("name") or n
+            for kind, covers, mp, types in removal_repeaters(cd.get("text") or "", nm):
+                hit = sorted(p for p, pcd in pieces.items()
+                             if p != nm and _mult_reaches(covers, pcd, mp, types))
+                if hit:
+                    reps.append((nm, kind, hit))
+    reps.sort(key=lambda r: (-len(r[2]), r[0].lower(), r[1]))
+    return {"pieces": sorted(pieces), "repeaters": reps}
+
+
+def removal_multiplier_note(cards, carddata, require_repeater=False):
+    """One report-only line naming the deck's enters-trigger removal and what repeats it, or
+    None (no pieces; or, with `require_repeater`, nothing repeats them)."""
+    r = removal_multipliers(cards, carddata)
+    if not r["pieces"] or (require_repeater and not r["repeaters"]):
+        return None
+    n = len(r["pieces"])
+    head = f"enters-trigger removal: {n} piece(s) answer again when they re-enter"
+    if not r["repeaters"]:
+        return head + " — nothing in the deck repeats them"
+    reps = ", ".join(f"{nm} ({kind}, {len(hit)} of {n})" for nm, kind, hit in r["repeaters"][:6])
+    more = f" +{len(r['repeaters']) - 6} more" if len(r["repeaters"]) > 6 else ""
+    return f"{head} — repeated by {reps}{more} (report-only — not in the tier floor)"
 
 
 def interaction_profile(cards, carddata):
@@ -17935,6 +18085,9 @@ def cmd_tier(args):
     _fr_t = free_return_note(meta, _cards, load_card_data(), load_mana())
     if _fr_t:
         print("  " + _fr_t)
+    _rm_t = removal_multiplier_note(_cards, load_card_data(), require_repeater=True)
+    if _rm_t:
+        print("  ⓘ " + _rm_t)
     # Protection is REPORTED, never fed into tier_band (the floor formula is anchored by
     # check_tier.py). A zero here is a judgment prompt, not a band change.
     if not vec.get("protection"):

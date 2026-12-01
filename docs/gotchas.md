@@ -1509,6 +1509,35 @@ Sun), a SELF-untap clause (Grimgrin), "their owner's hand", and a graveyard-COUN
 its removal was until-leaves; the split reads 8 to the graveyard, 3 until-leaves, 1 temporary.
 Never a `tier_band` term (pinned).
 
+**2026-11-30 — what REPEATS enters-trigger removal (deck-110 plan batch 5, report-only).** An
+interaction piece whose answer sits in its own enters trigger answers again every time it enters
+again, and nothing said which cards make it do that. `enter_removal_pieces` takes each own
+`When(ever) this … enters` line (plus a modal trigger's `•` mode lines) and keeps the card when
+that line alone carries an interaction role through `classify_roles`; a trigger gated on being
+CAST ("if you cast it", "if {R}{R} was spent to cast it": Crystalline Entity, Vibrance) is left
+out, since a copy, a blink or a return never meets it. `removal_repeaters` reads six shapes:
+- a trigger **doubler** through `doubler_axes`' own `triggers` pattern, kept only when its event
+  is ENTERING ("if a legendary permanent or an artifact entering causes…": Gandalf the White,
+  Panharmonicon) or unscoped ("a triggered ability of a legendary creature you control"), with
+  its power (`doubler_restriction`) and type (`doubler_type_scope`) scope; a dying / attacking /
+  drawing / life-gain doubler (Teysa Karlov, Isshin, Krang, Dr. Beverly Crusher) and one scoped
+  to the EQUIPPED creature or what is attached to it (Wizard's Staff, Cloud) are not repeaters;
+- a token **copy** when an artifact or creature enters (Ultron, Artificial Malevolence);
+- a permanent-**spell copy** ("whenever you cast an artifact spell, … copy it": Iron Man,
+  Bleeding Edge, Mendicant Core); a copier that needs the spell to TARGET (Shiko and Narset) or
+  names no permanent type is not one;
+- **enter as a copy** (Dominion Saboteur); graveyard-to-battlefield **recursion** of another
+  card (Salvation Engine; a card returning ITSELF, Bloodghast, is not); an own **blink**.
+Each names the card types it reaches ("a noncreature, nonland permanent card" reaches no
+creature, Builder's Talent), and a piece counts only when its front type line carries one.
+`stats` prints the line whenever the deck has a piece, `tier` only when something repeats one.
+**Measured on the roster (149 decks):** 111 hold a piece (116 distinct cards), 53 hold a
+repeater (68 distinct). The first pass read 27 wrong repeaters (event-scoped doublers, land and
+self recursion, the Staff), all fixed before landing; of the 68 left, Roaming Throne is
+over-broad (its chosen type is unknowable, so it reaches every creature). Deck 110: 7 pieces,
+all reached by Gandalf, Ultron, both spell copiers, Dominion Saboteur and Salvation Engine, and
+Xho Cai's blink reaches the one creature (Vault Guardsman). Never a `tier_band` term (pinned).
+
 ## [G-25] `deck.py stats` / `tier` measure a PROTECTION axis
 
 **`deck.py stats` / `tier` measure a PROTECTION axis** — "can this deck protect the

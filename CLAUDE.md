@@ -555,7 +555,10 @@ is protecting.
   the granter must be in play first. 10 decks show one. **A PERMANENCE split since
   2026-11-30** (`removal_permanence`, report-only): graveyard · exile · library bottom/top ·
   until-leaves · neutralized in play · temporary · counter, naming the undoable pieces. 5
-  misreads in 325 roster cards read, all multi-mode. Temporary exile stays removal (owner). [G-24]
+  misreads in 325 roster cards read, all multi-mode. Temporary exile stays removal (owner).
+  **What REPEATS enters-trigger removal** (`removal_multipliers`, same day): entering-scoped
+  trigger doublers, copies, spell copiers, enter-as-a-copy, recursion and own blink, each
+  reaching only the types it names; `stats` and `tier`, never the floor. [G-24]
 - **`stats` / `tier` measure a PROTECTION axis** — "can this deck protect the permanent
   it wins with?" Narrower than the "Protection / trick" role on purpose (a combat pump is
   not an answer to removal), and `regenerate` is excluded because "can't be regenerated"
