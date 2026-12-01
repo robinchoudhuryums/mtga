@@ -91,6 +91,11 @@
 #: notes: 2026-12-01 round 21 (the owner's pick): −Lieutenant Commander Data (benched) +Padeem, Consul of Innovation.
 #: notes: Artifacts you control have hexproof, which under Encroaching Mycosynth is every nonland permanent, and it draws
 #: notes: each upkeep while you control your highest-MV artifact. Protection 3 -> 4; card advantage 17 unchanged.
+#: notes: 2026-12-01 round 22 (the owner's pick): −The Eternal Wanderer +Contagion Engine. Sweeper for sweeper at 6:
+#: notes: the Engine's -1/-1 counter on each creature one player controls (two with Gandalf, once Mycosynth makes it an
+#: notes: artifact) spares your own tokens, where Wanderer's -4 did not; {4},{T}: proliferate twice is the late sink.
+#: notes: The classifier does not read the Engine as removal, so interaction reads 12 -> 11 and the floor A -> B; in play
+#: notes: the deck traded one sweeper for another.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -102,7 +107,7 @@
 1 Dawnsire, Sunstar Dreadnought (EOE) 238
 1 Malfunctioning Holodeck (TRK) 22
 1 Vault Guardsman (MSC) 612
-1 The Eternal Wanderer (ONE) 11
+1 Contagion Engine (OTP) 61
 1 Warmaker Gunship (EOE) 167
 1 The Mightstone and Weakstone (BRO) 238
 1 Jin-Gitaxias, Progress Tyrant (NEO) 59
