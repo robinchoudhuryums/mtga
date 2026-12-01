@@ -1231,7 +1231,7 @@ is protecting.
   canonical `game:arena date<=now` URL served a pre-release copy and the refresh rebuilt
   the OLD pool silently (2026-10-02, Reality Fracture); an equivalent reordered `--query`
   is a different URL and fetched it. Unfixed in the tooling. A refetch can also MOVE an owned
-  card's printing (2026-12-01: MBC, INV-01b red); the pool stays on its last good build. [G-79]
+  card's printing (2026-12-01: MBC); `build_pool` names it and `enrich.py --repoint` re-keys it. [G-79]
 
 - **A CARD THAT GRANTS A KEYWORD IS A CARD ABOUT THAT KEYWORD, and the tagger only read
   what a card HAS.** Keyword tags came from Scryfall's `keywords` field, so a lord handing
@@ -1558,7 +1558,7 @@ Same convention as above — `[K-nn]` resolves in `docs/gotchas.md`.
   gallery (`load_pool_tags`) read pool-first now, and `load_card_meta`'s correction reaches a
   library row stored under a DFC FRONT name (10 cards, 8 decks had missed it);
   `check_agreement._agree_card_synergies` holds `card.py` to the model.
-  **Residual: 352 pool blanks — a new theme for four cards is not the fix.** [K-09]
+  **Residual: 353 pool blanks — a new theme for four cards is not the fix.** [K-09]
 - **THE TAGGER HAD NO `artifacts` RULE AT ALL, the largest single cause of the median-rank
   finding G-22 records (added 2026-09-14).** Every `artifacts` tag came from the KEYWORD map (affinity /
   improvise / modular / craft…), so a card whose whole text is "artifacts you control get
@@ -1566,7 +1566,7 @@ Same convention as above — `[K-nn]` resolves in `docs/gotchas.md`.
   all theme-fit driven. **NOT an `_TYPE_MATTERS` entry**: that table's first pattern is
   `(a|an|target|…) <TYPE>`, which for artifacts matches **427 pool cards** — every "destroy
   target artifact", i.e. artifact HATE tagged as synergy (the G-42 shape).
-  `_ARTIFACT_MATTERS_RE` matches **301 pool cards, 1.83%** — beside `exile cast` (1.79%) and
+  `_ARTIFACT_MATTERS_RE` matches **302 pool cards, 1.84%** — beside `exile cast` (1.79%) and
   `pay life` (2.2%), under the 3.86% `exile cast` was capped to avoid. **The `(?<!or )` /
   `(?! or creature)` guards and the `an|another|one or more` anchor are load-bearing**: without
   the anchor it matches "when THIS artifact enters" (every artifact with an ETB), and `artifact

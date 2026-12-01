@@ -8604,7 +8604,7 @@ Whenever you draw a card, Niv-Mizzet deals 1 damage to any target.
 Whenever a player casts an instant or sorcery spell, you draw a card.",U/R,Dragon; Wizard; card draw; burn; noncombat damage; flying; evasion,GRN,192,1
 Oracle of the Alpha,Creature — Bird Wizard,"Flying
 When Oracle of the Alpha enters the battlefield, conjure the Power Nine into your library, then shuffle.
-Whenever Oracle of the Alpha attacks, scry 1.",U,Bird; Wizard; etb; scry; selection; flying; evasion; conjure,MBC,64,1
+Whenever Oracle of the Alpha attacks, scry 1.",U,Bird; Wizard; etb; scry; selection; flying; evasion; conjure,YDMU,4,1
 Gandalf the Grey,Legendary Creature — Avatar Wizard,"Whenever you cast an instant or sorcery spell, choose one that hasn't been chosen —
 • You may tap or untap target permanent.
 • Gandalf deals 3 damage to each opponent.

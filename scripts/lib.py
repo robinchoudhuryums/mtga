@@ -323,6 +323,43 @@ def alias_front(index):
     return index
 
 
+def orphaned_printings(pool_rows, library_rows):
+    """Library rows whose Set Code NO pool printing carries, each paired with the pool's
+    printing of that card — the repair target for INV-01b.
+
+    The pool keys ONE printing per card (Scryfall `unique=cards`), and a refetch can MOVE
+    that printing: on 2026-12-01 Scryfall stopped listing three Mystery Booster Commander
+    (MBC) reprints as Arena cards, so Oracle of the Alpha's only Arena printing became
+    YDMU 4 while the library still owned it as `(MBC) 64` (G-79). Shared by `build_pool`
+    (warns before it writes), `enrich.py --repoint` (re-keys the rows) and `check_all`'s
+    INV-01b message, so the three cannot disagree about what is orphaned.
+
+    ``pool_rows`` / ``library_rows`` are iterables of CSV dicts (pool or Scryfall-mapped
+    rows need only `Card Name`, `Set Code`, `Collector #`). Returns a list of dicts with
+    `row` (the library dict itself), `name`, `set`, `cn`, `pool_set`, `pool_cn` — the
+    pool fields blank when the card is not in the pool at all."""
+    pool_sets, by_name = set(), {}
+    for r in pool_rows:
+        sc = (r.get("Set Code") or "").strip()
+        if not sc:
+            continue
+        pool_sets.add(sc.lower())
+        name = normalize_card_name(r.get("Card Name") or "")
+        by_name.setdefault(name, (sc.upper(), (r.get("Collector #") or "").strip()))
+    alias_front(by_name)
+    out = []
+    for r in library_rows:
+        sc = (r.get("Set Code") or "").strip()
+        if not sc or sc.lower() in pool_sets:
+            continue
+        name = normalize_card_name(r.get("Card Name") or "")
+        pset, pcn = by_name.get(name, by_name.get(name.split(" // ")[0].strip(), ("", "")))
+        out.append({"row": r, "name": name, "set": sc.upper(),
+                    "cn": (r.get("Collector #") or "").strip(),
+                    "pool_set": pset, "pool_cn": pcn})
+    return out
+
+
 def color_matches(cell, needle):
     """Does a ``Color(s)`` identity cell match a user's ``--color`` filter?
 

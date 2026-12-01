@@ -8556,8 +8556,15 @@ Oracle of the Alpha as `(MBC) 64`, so INV-01b (`check_library_printings`) went H
 row carried MBC any more. The same refetch brought ~300 genuine oracle-text updates and 7
 legality changes. Resolution that day: `card-pool.csv` and `card-pool.build` were restored to
 the committed 2026-11-20 build (check_all green), and a fix was filed as a separate task: keep a
-printing the library owns, or make INV-01b robust to the pool keying a different one. Until it
-lands, a `make refresh` that refetches will break INV-01b the same way.
+printing the library owns, or make INV-01b robust to the pool keying a different one. Root cause, found the same
+day: Scryfall had stopped listing MBC (Mystery Booster Commander Edition, a PAPER set) as an
+Arena printing, so the pool was RIGHT and the library row and deck 103's line carried a
+non-Arena printing that the earlier pool had handed them. Keeping the dropped printing would
+have been wrong. The fix: `lib.orphaned_printings` (one answer for three callers),
+`build_pool` printing a WARNING naming each library row and deck line the new pool no longer
+carries with the pool's printing, INV-01b's message naming that printing instead of calling
+it fabricated, and `enrich.py --repoint` (offline) moving the row onto the pool's printing
+with its count kept. Deck lines go through `deck.py resolve --fix <id> --apply` as before.
 
 ## [G-80] A card that grants a keyword is a card about that keyword
 

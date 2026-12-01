@@ -1018,3 +1018,36 @@ class TestFetchDelivery:
         two = {"W", "U"}
         v2, f2, w2 = (wishlist._land_value(row(t), two) for t in (self.VISTA, T.FABLED, T.EVOLVING))
         assert abs((v2 - w2) - 1.5) < 0.06 and abs((f2 - w2) - 0.75) < 0.06
+
+
+class TestOrphanedPrintings:
+    """`lib.orphaned_printings` is the one answer to "which owned printings left the pool"
+    for build_pool, enrich --repoint and INV-01b (G-79, 2026-12-01)."""
+
+    POOL = [{"Card Name": "Oracle of the Alpha", "Set Code": "YDMU", "Collector #": "4"},
+            {"Card Name": "Fire // Ice", "Set Code": "MH2", "Collector #": "290"},
+            {"Card Name": "Opt", "Set Code": "M21", "Collector #": "59"}]
+
+    def test_a_dropped_set_is_paired_with_the_pool_printing(self):
+        from lib import orphaned_printings
+        rows = [{"Card Name": "Oracle of the Alpha", "Set Code": "MBC", "Collector #": "64"},
+                {"Card Name": "Opt", "Set Code": "M21", "Collector #": "59"}]
+        out = orphaned_printings(self.POOL, rows)
+        assert [(o["name"], o["set"], o["cn"], o["pool_set"], o["pool_cn"]) for o in out] == [
+            ("Oracle of the Alpha", "MBC", "64", "YDMU", "4")]
+        assert out[0]["row"] is rows[0]
+
+    def test_a_front_name_row_finds_its_split_card(self):
+        from lib import orphaned_printings
+        out = orphaned_printings(self.POOL, [{"Card Name": "Fire", "Set Code": "ZZZ", "Collector #": "1"}])
+        assert (out[0]["pool_set"], out[0]["pool_cn"]) == ("MH2", "290")
+
+    def test_a_card_absent_from_the_pool_has_no_target(self):
+        from lib import orphaned_printings
+        out = orphaned_printings(self.POOL, [{"Card Name": "Zzyzx", "Set Code": "ZZZ", "Collector #": "9"}])
+        assert out[0]["pool_set"] == "" and out[0]["pool_cn"] == ""
+
+    def test_a_held_set_code_is_not_an_orphan_whatever_the_number(self):
+        from lib import orphaned_printings
+        assert orphaned_printings(self.POOL, [
+            {"Card Name": "Opt", "Set Code": "m21", "Collector #": "999"}]) == []

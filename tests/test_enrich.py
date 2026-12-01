@@ -115,3 +115,53 @@ class TestOutage:
         monkeypatch.setattr(en, "resolve_cards", lambda names: {"shock": _card("Shock")})
         en.enrich(p, dry_run=True)
         assert open(p, encoding="utf-8").read() == before
+
+
+class TestRepoint:
+    """`enrich.py --repoint`: re-key a library row whose printing left the pool onto the
+    pool's printing, offline (G-79, 2026-12-01: MBC stopped being an Arena printing)."""
+
+    def _pool(self, tmp_path, rows):
+        p = tmp_path / "pool.csv"
+        hdr = ["Card Name", "Type", "Card Text", "Color(s)", "Synergies", "Set Code",
+               "Collector #", "Rarity"]
+        with open(p, "w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, fieldnames=hdr)
+            w.writeheader()
+            for r in rows:
+                w.writerow({c: r.get(c, "") for c in hdr})
+        return str(p)
+
+    def test_moves_the_row_and_keeps_the_count(self, tmp_path):
+        lib = _write_lib(tmp_path, [{"Card Name": "Oracle of the Alpha", "Set Code": "MBC",
+                                     "Collector #": "64", "Quantity Owned": "2"}])
+        pool = self._pool(tmp_path, [{"Card Name": "Oracle of the Alpha", "Set Code": "YDMU",
+                                      "Collector #": "4"}])
+        assert en.repoint(lib, pool) == 0
+        (row,) = _read(lib)
+        assert (row["Set Code"], row["Collector #"], row["Quantity Owned"]) == ("YDMU", "4", "2")
+
+    def test_merges_into_an_existing_row_for_the_target_printing(self, tmp_path):
+        lib = _write_lib(tmp_path, [
+            {"Card Name": "Opt", "Set Code": "ZZZ", "Collector #": "1", "Quantity Owned": "1"},
+            {"Card Name": "Opt", "Set Code": "M21", "Collector #": "59", "Quantity Owned": "2"}])
+        pool = self._pool(tmp_path, [{"Card Name": "Opt", "Set Code": "M21", "Collector #": "59"}])
+        assert en.repoint(lib, pool) == 0
+        (row,) = _read(lib)
+        assert (row["Set Code"], row["Quantity Owned"]) == ("M21", "3")
+
+    def test_dry_run_writes_nothing(self, tmp_path):
+        lib = _write_lib(tmp_path, [{"Card Name": "Opt", "Set Code": "ZZZ", "Collector #": "1",
+                                     "Quantity Owned": "1"}])
+        pool = self._pool(tmp_path, [{"Card Name": "Opt", "Set Code": "M21", "Collector #": "59"}])
+        before = open(lib, encoding="utf-8").read()
+        assert en.repoint(lib, pool, dry_run=True) == 0
+        assert open(lib, encoding="utf-8").read() == before
+
+    def test_a_card_missing_from_the_pool_is_left_and_reported(self, tmp_path, capsys):
+        lib = _write_lib(tmp_path, [{"Card Name": "Zzyzx", "Set Code": "ZZZ", "Collector #": "9",
+                                     "Quantity Owned": "1"}])
+        pool = self._pool(tmp_path, [{"Card Name": "Opt", "Set Code": "M21", "Collector #": "59"}])
+        assert en.repoint(lib, pool) == 1
+        assert _read(lib)[0]["Set Code"] == "ZZZ"
+        assert "NOT in the pool" in capsys.readouterr().out

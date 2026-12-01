@@ -29,9 +29,9 @@ stamps below it where they disagree.
 > **Deck 110 (Stone Fleet):** owner rounds 15-21 applied (each in its `#: notes:`), and the deck was
 > ingested as fully crafted (`reconcile_crafts`, 26 cards; deck 102 became buildable too). Proud
 > Pack-Rhino (for Elsha) and Cloudsculpt Armorer (for Starship Enterprise) are board SUGGESTIONS only.
-> **Pool held at the 2026-11-20 build:** that day's refetch moved three Alchemy cards off MBC and broke
-> INV-01b (G-79 long form), so `card-pool.csv` was restored; a fix was filed as a separate task. A
-> `make refresh` that refetches will break it again until that fix lands.
+> **Pool refreshed 2026-12-01 after the MBC fix:** Scryfall stopped listing MBC as an Arena printing,
+> so Oracle of the Alpha was re-keyed to YDMU 4 (`enrich.py --repoint`) and deck 103's line fixed
+> (`resolve --fix`). `build_pool` now warns when a refetch drops a printing the repo holds (G-79).
 >
 > **STATE STAMP, 2026-11-30.**
 > **The six-batch deck-110 tooling plan is DONE (2026-12-01) and its doc deleted;** the record is
