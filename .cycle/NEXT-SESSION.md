@@ -23,7 +23,32 @@ The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran 
 2026-10-01 (BS11-65). The NEWEST stamp is always the first one; each supersedes the
 stamps below it where they disagree.
 
-> **STATE STAMP, 2026-11-02, late (NEWEST — supersedes the stamps below where they disagree).**
+> **STATE STAMP, 2026-12-01 (NEWEST — supersedes the stamps below where they disagree).**
+> **The `interaction_traits` follow-on is DONE** (it reads its scope from `answer_types`; the old
+> noncreature cue list is deleted; record `.cycle/blocks/deck110-followon-interaction-traits-broad-implement.md`).
+> **Deck 110 (Stone Fleet):** owner rounds 15-21 applied (each in its `#: notes:`), and the deck was
+> ingested as fully crafted (`reconcile_crafts`, 26 cards; deck 102 became buildable too). Proud
+> Pack-Rhino (for Elsha) and Cloudsculpt Armorer (for Starship Enterprise) are board SUGGESTIONS only.
+> **Pool held at the 2026-11-20 build:** that day's refetch moved three Alchemy cards off MBC and broke
+> INV-01b (G-79 long form), so `card-pool.csv` was restored; a fix was filed as a separate task. A
+> `make refresh` that refetches will break it again until that fix lands.
+>
+> **STATE STAMP, 2026-11-30.**
+> **The six-batch deck-110 tooling plan is DONE (2026-12-01) and its doc deleted;** the record is
+> `.cycle/blocks/deck110-batch12-`, `-batch3-`, `-batch4-`, `-batch5-` and `-batch6-broad-implement.md`.
+> (Its open follow-on, `interaction_traits`, closed 2026-12-01.)
+>
+> **STATE STAMP, 2026-11-29.**
+> **The six-batch tooling plan of 2026-11-29 is DONE** (blocks `11-tooling-plan-AB/CD/EF/F-*`; the
+> plan doc is deleted): Builder publishing safety, board authoring incl. a "Tell Claude" button,
+> spell-count state gates and a card-count warning, a reanimation curve disclosure, removal-upgrade
+> and blink lanes in `suggest-homes`, and pile-first boards (`builder.py new --seed`, then
+> `attach`). Decks 108 and 109 are settled; deck 110
+> (Stone Fleet, Vraska) awaits owner picks on its board (`builds/vraska`, working doc
+> `.cycle/vraska-pile-analysis.md`). New this session: a suggested swap's two halves settle
+> together on the board, and swap-package names open the card image.
+
+> **STATE STAMP, 2026-11-02, late (formerly NEWEST — supersedes the stamps below where they disagree).**
 > **The Builder picks workflow is done** — blocks `builder-batch0-verdicts`, `-batchA-cuts`,
 > `-batchB`, `-batchC-broad-implement.md`; the plan doc is retired. New since the stamp below:
 > per-deck verdict stars (`builder.py verdict`), the cut list with previews, the Compare inspect

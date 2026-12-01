@@ -493,6 +493,25 @@ class TestClassifyRoles:
         for text in self.ONE_TURN_TEMPO:
             assert "Removal (spot)" not in deck.classify_roles(text), text
 
+    def test_one_turn_steal_and_cant_block_are_tempo(self):
+        # Deck 110 (2026-11-30): Grilka and There and Back Again's chapter I read tempo 0.
+        assert deck.tempo_effects(
+            "When Grilka enters, gain control of target creature an opponent controls until "
+            "end of turn. Untap it. Until end of turn, it gains trample, haste, and "
+            "\"Whenever this creature deals combat damage to a player, create that many "
+            "tapped Treasure tokens.\"") == "steal"
+        assert deck.tempo_effects(
+            "(As this Saga enters and after your draw step, add a lore counter. Sacrifice "
+            "after III.)\nI — Up to one target creature can't block for as long as you "
+            "control this Saga. The Ring tempts you.\nII — Search your library for a "
+            "Mountain card, put it onto the battlefield, then shuffle.") == "can't block"
+
+    def test_permanent_steal_and_evasion_are_not_tempo(self):
+        # A steal with no end-of-turn return is not a one-turn answer, and "can't BE
+        # blocked" is your own evasion.
+        assert deck.tempo_effects("Gain control of target creature.") != "steal"
+        assert deck.tempo_effects("Target creature you control can't be blocked this turn.") is None
+
     def test_self_referential_untap_drawback_is_not_removal(self):
         # Colossus of Sardia: the SAME clause as the tap-down pattern, but pointed at
         # your own card as a drawback. `its controller's` is what separates them, and 11
@@ -537,14 +556,14 @@ class TestClassifyRoles:
             "Destroy target creature or enchantment an opponent controls. You lose life "
             "equal to that permanent's mana value.",
         ]:
-            assert any(p.search(text.lower()) for p in deck._NONCREATURE_ANSWER_CUES), text
+            assert "enchantment" in deck.answer_types(text), text
 
     def test_plain_creature_removal_is_not_a_noncreature_answer(self):
         # The guard on the fix above: sentence-bounded `[^.]*` must not reach a later
         # sentence that merely mentions an artifact.
         text = "destroy target creature. create a food token. (it's an artifact with \"{2}, " \
                "{t}, sacrifice this token: you gain 3 life.\")"
-        assert not any(p.search(text) for p in deck._NONCREATURE_ANSWER_CUES), text
+        assert deck.answer_types(text) == {"creature"}, text
 
     def test_any_colour_source_is_ramp_fixing(self):
         # The ramp pattern required a literal `{` right after "add", so it read
@@ -690,6 +709,168 @@ class TestClassifyRoles:
             "Haste\nWhen Casey Jones enters, look at the top four cards of your library. "
             "You may reveal an artifact card from among them and put it into your hand. "
             "Put the rest on the bottom of your library in a random order.")
+
+    # ── Deck 110 role holes (2026-11-30). Real oracle text, one test per shape. ──
+    def test_activated_dig_to_hand_is_card_advantage(self):
+        # Tony Stark: the whenever-dig pattern needed a trigger and the activated draw
+        # pattern needed "draw a card", so a repeatable dig behind a cost scored nothing.
+        assert "Card advantage" in deck.classify_roles(
+            "{1}, {T}: Look at the top four cards of your library. You may reveal an "
+            "artifact card from among them and put it into your hand. Put the rest on "
+            "the bottom of your library in a random order.\n{4}{U}{R}: Transform Tony "
+            "Stark. Activate only as a sorcery.")
+        assert "Card advantage" in deck.classify_roles(               # Vivien Reid
+            "+1: Look at the top four cards of your library. You may reveal a creature "
+            "or land card from among them and put it into your hand. Put the rest on the "
+            "bottom of your library in a random order.\n−3: Destroy target artifact, "
+            "enchantment, or creature with flying.")
+
+    def test_activated_dig_keeps_the_one_shot_cost_exclusion(self):
+        # A source that sacrifices itself to dig is a one-shot, like the activated draw.
+        assert "Card advantage" not in deck.classify_roles(
+            "{2}, {T}, Sacrifice this artifact: Look at the top four cards of your "
+            "library. You may reveal an artifact card from among them and put it into "
+            "your hand. Put the rest on the bottom of your library in a random order.")
+
+    def test_impulse_with_the_library_left_implied_is_card_advantage(self):
+        # Urza, Lord High Artificer: "exile the top card." names no library, because the
+        # shuffle before it already did, so both impulse patterns missed it.
+        assert "Card advantage" in deck.classify_roles(
+            "When Urza enters, create a 0/0 colorless Construct artifact creature token "
+            'with "This token gets +1/+1 for each artifact you control."\nTap an untapped '
+            "artifact you control: Add {U}.\n{5}: Shuffle your library, then exile the "
+            "top card. Until end of turn, you may play that card without paying its mana "
+            "cost.")
+
+    def test_fallback_draw_on_a_whenever_trigger_is_card_advantage(self):
+        # Shiko and Narset, Unified: the draw is the flurry trigger's second sentence,
+        # behind "If you don't copy a spell this way".
+        assert "Card advantage" in deck.classify_roles(
+            "Flying, vigilance\nFlurry — Whenever you cast your second spell each "
+            "turn, copy that spell if it targets a permanent or player, and you may choose "
+            "new targets for the copy. If you don't copy a spell this way, draw a card.")
+
+    def test_fallback_draw_on_a_one_shot_is_not_card_advantage(self):
+        # The same if-not shape on a one-shot spell is a cantrip (Adventure Awaits).
+        assert "Card advantage" not in deck.classify_roles(
+            "Look at the top five cards of your library. You may reveal a creature card "
+            "from among them and put it into your hand. Put the rest on the bottom of your "
+            "library in a random order. If you didn't put a card into your hand this way, "
+            "draw a card.")
+
+    # ── Deck 110 batch 3 (2026-11-30). Real oracle text. ──
+    def test_upkeep_cheat_recast_capstone_and_draft_are_card_advantage(self):
+        for text in [
+            # Deep Space 9
+            "When Deep Space 9 enters and at the beginning of your upkeep, exile the top "
+            "four cards of your library. Put all permanent cards exiled this way onto the "
+            "battlefield.\nStation (Tap another creature you control: Put charge counters "
+            "equal to its power on this Spacecraft. Station only as a sorcery.)\n9+ | "
+            "Creatures you control get +3/+3.",
+            # Narset, Enlightened Exile
+            "Creatures you control have prowess.\nWhenever Narset attacks, exile target "
+            "noncreature, nonland card with mana value less than Narset's power from a "
+            "graveyard and copy it. You may cast the copy without paying its mana cost.",
+            # Improvisation Capstone
+            "Exile cards from the top of your library until you exile cards with total mana "
+            "value 4 or greater. You may cast any number of spells from among them without "
+            "paying their mana costs.\nParadigm (Then exile this spell. After you first "
+            "resolve a spell with this name, you may cast a copy of it from exile without "
+            "paying its mana cost at the beginning of each of your first main phases.)",
+            # Support Skyforge
+            "Flying, Vigilance\nWhen this Vehicle enters, create four 1/1 colorless Servo "
+            "artifact creature tokens.\nWhenever this Vehicle attacks, draft a card from "
+            "Support Skyforge's spellbook. That card perpetually becomes an artifact "
+            "creature.\nCrew 4",
+        ]:
+            assert "Card advantage" in deck.classify_roles(text), text[:40]
+
+    def test_a_discard_draft_and_a_spellbook_name_are_not_card_advantage(self):
+        # Experimental Pilot drafts behind a discard of two (a rummage); Paradigm Shifter
+        # only names the "Paradigm Spellbook".
+        assert "Card advantage" not in deck.classify_roles(
+            "Ward {2}\n{U}, Discard two cards: Draft a card from Experimental Pilot's "
+            "spellbook.\nExperimental Pilot crews Vehicles as though its power were 2 greater.")
+        assert "Card advantage" not in deck.classify_roles(
+            "When this creature enters, conjure a card of your choice from the Paradigm "
+            "Spellbook into your hand.\n{T}: Add two mana in any combination of colors. "
+            "Spend this mana only to cast instant and sorcery spells.")
+        # Paradigm alone is NOT card advantage: Germination Practicum repeats counters.
+        assert "Card advantage" not in deck.classify_roles(
+            "Put two +1/+1 counters on each creature you control.\nParadigm (Then exile this "
+            "spell. After you first resolve a spell with this name, you may cast a copy of it "
+            "from exile without paying its mana cost at the beginning of each of your first "
+            "main phases.)")
+
+    def test_library_tuck_variants_are_removal(self):
+        for text in [
+            "Choose one —\n• Exile target nonland permanent you control.\n• Put "
+            "target attacking or blocking creature on top of its owner's library.",  # Azorius Charm-shape
+            "Put target enchantment on the bottom of its owner's library.",          # Mystic Repeal
+            "Put target spell or nonland permanent into its owner's library second from "
+            "the top.",                                                             # Commit
+            "Choose target artifact or enchantment. Its owner shuffles it into their "
+            "library.",                                                             # Unravel the Aether
+        ]:
+            assert "Removal (spot)" in deck.classify_roles(text), text[:40]
+
+    def test_three_or_more_stun_counters_are_removal_and_fewer_stay_tempo(self):
+        assert "Removal (spot)" in deck.classify_roles(
+            "Tap target creature an opponent controls and put three stun counters on it.")
+        assert "Removal (spot)" in deck.classify_roles(
+            "Tap target creature. Put twice X stun counters on it.")               # Procrastinate
+        one = "Tap target creature an opponent controls and put a stun counter on it."
+        assert "Removal (spot)" not in deck.classify_roles(one)
+        assert deck.tempo_effects(one) == "stun"
+        # A card stunning ITSELF is not interaction (Ambling Stormshell, Sleep-Cursed Faerie).
+        assert "Removal (spot)" not in deck.classify_roles(
+            "Ward {2}\nWhenever this creature attacks, put three stun counters on it and "
+            "draw three cards.")
+        assert "Removal (spot)" not in deck.classify_roles(
+            "Flying, ward {2}\nThis creature enters tapped with three stun counters on it.")
+
+    # ── Deck 110 batch 4 (2026-11-30): over-counts. Real oracle text. ──
+    CHANDRA_SPARK_HUNTER = (
+        "At the beginning of combat on your turn, choose up to one target Vehicle you control. "
+        "Until end of turn, it becomes an artifact creature and gains haste.\n+2: You may "
+        "sacrifice an artifact or discard a card. If you do, draw a card.\n0: Create a 3/2 "
+        "colorless Vehicle artifact token with crew 1.\n\u22127: You get an emblem with "
+        "\"Whenever an artifact you control enters, this emblem deals 3 damage to any target.\"")
+
+    def test_if_you_do_loot_and_rummage_are_not_card_advantage(self):
+        for text in [
+            # Jeskai Ascendancy
+            "Whenever you cast a noncreature spell, creatures you control get +1/+1 until end "
+            "of turn. Untap those creatures.\nWhenever you cast a noncreature spell, you may "
+            "draw a card. If you do, discard a card.",
+            # Sarkhan, Fireblood (the rummage, discard first)
+            "+1: You may discard a card. If you do, draw a card.\n+1: Add two mana in any "
+            "combination of colors. Spend this mana only to cast Dragon spells.\n\u22127: "
+            "Create five 5/5 red Dragon creature tokens with flying.",
+        ]:
+            assert "Card advantage" not in deck.classify_roles(text), text[:40]
+
+    def test_unequal_if_you_do_and_sacrifice_or_discard_stay_card_advantage(self):
+        # Bitter Reunion: discard one, draw TWO is +1, as the comma form already rules.
+        assert "Card advantage" in deck.classify_roles(
+            "When this enchantment enters, you may discard a card. If you do, draw two "
+            "cards.\n{1}, Sacrifice this enchantment: Creatures you control gain haste until "
+            "end of turn.")
+        # Chandra's +2: sacrificing a token for a card is a real conversion.
+        assert "Card advantage" in deck.classify_roles(self.CHANDRA_SPARK_HUNTER)
+
+    def test_an_ultimate_emblem_is_not_removal_but_a_cheap_one_is(self):
+        assert "Removal (spot)" not in deck.classify_roles(self.CHANDRA_SPARK_HUNTER)
+        # The same emblem behind a −3 (constructed from the real text) is reachable on entry.
+        cheap = self.CHANDRA_SPARK_HUNTER.replace("\u22127:", "\u22123:")
+        assert "Removal (spot)" in deck.classify_roles(cheap)
+
+    def test_coverage_audit_does_not_report_the_ultimate_emblem(self):
+        cd = {"chandra, spark hunter": {"name": "Chandra, Spark Hunter",
+                                        "type": "Legendary Planeswalker — Chandra",
+                                        "text": self.CHANDRA_SPARK_HUNTER}}
+        _unc, under, _nd = deck.role_coverage_flags([(1, "Chandra, Spark Hunter", "", "")], cd)
+        assert not under
 
     def test_map_token_is_not_card_advantage(self):
         # DECLINED, measured (see the comment at the Clue pattern): a Map is an explore,
@@ -7536,7 +7717,10 @@ class TestHasteAndAttackAloneGates:
                 "team": self.TEAM, "wide": self.WIDE}
 
     def _rows(self, cards):
-        return {r[0]: r for r in deck.state_gate_counts(cards, self._cd(), self.MANA)}
+        # Keyed by card, so keep only this class's families: Speed is ALSO a noncreature-
+        # spell payoff (the spell-type gates, 2026-11-29) and that row would overwrite this one.
+        return {r[0]: r for r in deck.state_gate_counts(cards, self._cd(), self.MANA)
+                if "casting payoff" not in r[1]}
 
     def test_speed_in_a_deck_with_haste_reads_free_and_without_reads_thin(self):
         free = self._rows([(1, "Speed", "", ""), (4, "Hasty", "", "")])["Speed"]
@@ -8713,3 +8897,358 @@ class TestXSpellIsNotAnEarlyDrop:
                      "1 Hell to Pay (DSK) 140\n1 Shock (FDN) 93\n", encoding="utf-8")
         vec = deck.deck_quality_vector(deck.find_deck(str(p), allow_path=True))
         assert vec["early_drops"] == 1
+
+
+class TestSpellTypeStateGates:
+    """Tooling plan C1 (2026-11-29): a payoff for casting a spell TYPE is graded against the
+    deck's count of that type, per 60. Found on deck 110, where eight instant/sorcery payoffs
+    were excluded by hand against six such spells; the flurry family was measured and dropped."""
+
+    PAYOFF = {"name": "Spellpayoff", "type": "Creature — Human Wizard",
+              "text": "Whenever you cast an instant or sorcery spell, draw a card.", "colors": "U"}
+    MONK = {"name": "Monk", "type": "Creature — Human Monk",
+            "text": "Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)",
+            "colors": "W"}
+    FLURRY = {"name": "Flurrier", "type": "Creature — Human Monk",
+              "text": "Flurry — Whenever you cast your second spell each turn, draw a card.", "colors": "U"}
+    BOLT = {"name": "Bolt", "type": "Instant", "text": "Bolt deals 3 damage to any target.", "colors": "R"}
+    ROCK = {"name": "Rock", "type": "Artifact", "text": "{T}: Add {C}.", "colors": ""}
+    STORMER = {"name": "Stormer", "type": "Creature — Elemental",
+               "text": "Flying (This creature can't be blocked except by creatures with flying or reach. "
+                       "Whenever you cast an instant or sorcery spell, nothing happens.)", "colors": "U"}
+
+    def _cd(self):
+        return {c["name"].lower(): c for c in (self.PAYOFF, self.MONK, self.FLURRY, self.BOLT,
+                                                self.ROCK, self.STORMER)}
+
+    def _row(self, cards, name, scale=1.0):
+        rows = deck.state_gate_counts(cards, self._cd(), {}, scale)
+        return [r for r in rows if r[0] == name]
+
+    def test_instant_sorcery_payoff_reads_thin_free_or_ok_from_the_count(self):
+        assert self._row([(1, "Spellpayoff", "", ""), (3, "Bolt", "", "")], "Spellpayoff")[0][4] == "thin"
+        assert self._row([(1, "Spellpayoff", "", ""), (7, "Bolt", "", "")], "Spellpayoff")[0][4] == "ok"
+        assert self._row([(1, "Spellpayoff", "", ""), (12, "Bolt", "", "")], "Spellpayoff")[0][4] == "free"
+        assert self._row([(1, "Spellpayoff", "", "")], "Spellpayoff")[0][4] == "dead"
+
+    def test_the_band_scales_per_60_for_a_100_card_deck(self):
+        cards = [(1, "Spellpayoff", "", ""), (6, "Bolt", "", "")]
+        assert self._row(cards, "Spellpayoff")[0][4] == "ok"
+        assert self._row(cards, "Spellpayoff", scale=100 / 60)[0][4] == "thin"     # 6 in 100 ≈ 3.6 per 60
+
+    def test_noncreature_payoff_counts_noncreature_spells_and_prowess_counts(self):
+        row = self._row([(1, "Monk", "", ""), (5, "Bolt", "", ""), (4, "Rock", "", "")], "Monk")[0]
+        assert row[2] == 9 and row[4] == "thin" and "noncreature" in row[1]
+
+    def test_reminder_text_is_not_a_payoff_and_flurry_stays_dropped(self):
+        rows = deck.state_gate_counts([(1, "Stormer", "", ""), (1, "Flurrier", "", ""), (9, "Bolt", "", "")],
+                                      self._cd(), {})
+        assert rows == [], rows
+
+
+class TestDeckSizeLine:
+    """Tooling plan C2 (2026-11-29): every graded read prints the count, through the size rule
+    `legal` enforces — one definition (G-70). A scratch 99-card Brawl copy was reported as 100."""
+
+    def test_size_problem_matches_the_legal_rule(self):
+        assert deck.deck_size_problem("Historic Brawl", 100) is None
+        assert "minimum is 100" in deck.deck_size_problem("Historic Brawl", 99)
+        assert "exactly 100" in deck.deck_size_problem("Historic Brawl", 101)
+        assert "exactly 60" in deck.deck_size_problem("Brawl", 61)
+        assert deck.deck_size_problem("Standard", 62) is None              # 60 is a minimum there
+        assert "minimum is 60" in deck.deck_size_problem("Standard", 59)
+        assert deck.deck_size_problem("", 12) is None                     # no format, no claim
+
+    def test_line_carries_the_count_and_the_warning(self):
+        cards = [(98, "Island", "", ""), (1, "Opt", "", "")]
+        assert deck.deck_size_line({"format": "Historic Brawl"}, cards).startswith("Cards: 99  ⚠ deck has 99")
+        assert deck.deck_size_line({"format": "Historic Brawl"}, cards + [(1, "Shock", "", "")]) == "Cards: 100"
+
+    def test_legal_reports_the_same_sentence(self):
+        rep = deck.legality_report({}, [(59, "Island", "", "")], "Standard", {})
+        assert deck.deck_size_problem("Standard", 59) in rep["problems"]
+
+
+class TestFreeReturnDisclosure:
+    """Tooling plan D1 (2026-11-29): a deck returning big creatures from its graveyard plays
+    below its printed curve; disclosed, never priced. Self-recursion and land returns are not
+    enablers, and an MV cap below 5 cannot return a big creature."""
+
+    CD = {
+        "reanimate": {"name": "Reanimate", "type": "Sorcery",
+                      "text": "Put target creature card from a graveyard onto the battlefield under your control.",
+                      "colors": "B"},
+        "small raise": {"name": "Small Raise", "type": "Sorcery",
+                        "text": "Return target creature card with mana value 3 or less from your graveyard to the battlefield.",
+                        "colors": "W"},
+        "bloodghast": {"name": "Bloodghast", "type": "Creature — Vampire Spirit",
+                       "text": "Landfall — Whenever a land you control enters, you may return this card from your graveyard to the battlefield.",
+                       "colors": "B"},
+        "regrowth land": {"name": "Regrowth Land", "type": "Creature — Elemental",
+                          "text": "When this creature enters, return all land cards from your graveyard to the battlefield.",
+                          "colors": "G"},
+        "big guy": {"name": "Big Guy", "type": "Creature — Demon", "text": "Flying", "colors": "B"},
+    }
+    MANA = {"reanimate": ("{B}", 1), "small raise": ("{W}", 1), "bloodghast": ("{1}{B}", 2),
+            "regrowth land": ("{3}{G}", 4), "big guy": ("{5}{B}{B}", 7)}
+
+    def test_enablers_exclude_self_recursion_land_returns_and_low_caps(self):
+        cards = [(1, n["name"], "", "") for n in self.CD.values()]
+        enablers, targets = deck.free_return_cards(cards, self.CD, self.MANA)
+        assert enablers == ["Reanimate"] and targets == ["Big Guy"]
+
+    def test_note_fires_only_at_the_floor_and_with_a_big_target(self):
+        base = [(1, "Big Guy", "", "")]
+        assert deck.free_return_note({}, base + [(2, "Reanimate", "", "")], self.CD, self.MANA) is None
+        note = deck.free_return_note({}, base + [(3, "Reanimate", "", "")], self.CD, self.MANA)
+        assert note and "1 creature(s) at MV 5+ (Big Guy)" in note and "3 card(s)" in note
+        assert deck.free_return_note({}, [(3, "Reanimate", "", "")], self.CD, self.MANA) is None
+
+
+class TestRemovalPermanence:
+    """Deck 110 batch 4 (2026-11-30): how long an answer keeps its target gone, reported
+    beside the speed split and never graded (temporary exile stays removal, owner's call).
+    Real oracle text."""
+
+    CASES = [
+        ("until-leaves", "When this enchantment enters, exile target nonland permanent an "
+                         "opponent controls until this enchantment leaves the battlefield."),
+        ("until-leaves", "When this enchantment enters, you may exile target nonland permanent "
+                         "not named Detention Sphere and all other permanents with the same name "
+                         "as that permanent.\nWhen this enchantment leaves the battlefield, return "
+                         "the exiled cards to the battlefield under their owner's control."),
+        ("temporary", "No more than one creature can attack The Eternal Wanderer each combat.\n"
+                      "+1: Exile up to one target artifact or creature. Return that card to the "
+                      "battlefield under its owner's control at the beginning of that player's "
+                      "next end step.\n0: Create a 2/2 white Samurai creature token with double "
+                      "strike.\n\u22124: For each player, choose a creature that player controls. "
+                      "Each player sacrifices all creatures they control not chosen this way."),
+        ("library-top", "Choose one \u2014\n\u2022 Creatures you control gain lifelink until end of "
+                        "turn.\n\u2022 Draw a card.\n\u2022 Put target attacking or blocking creature "
+                        "on top of its owner's library."),
+        ("library-bottom", "Put target creature on the bottom of its owner's library. You lose 2 "
+                           "life unless you control a Villain."),
+        ("neutralize", "Enchant creature\nEnchanted creature can't attack or block."),
+        ("hand", "Return all attacking creatures to their owner's hand."),
+        ("exile", "Exile target monocolored permanent."),
+        # Damage with a die-to-exile replacement exiles the creature (Bot Bashing Time).
+        ("exile", "Bot Bashing Time deals 6 damage to target creature. If that creature would "
+                  "die this turn, exile it instead."),
+        # Blinking YOUR creature is not the answer's permanence (Go Ninja Go).
+        ("graveyard", "Choose one or both \u2014\n\u2022 Exile target creature you control, then "
+                      "return it to the battlefield under its owner's control.\n\u2022 Go Ninja Go "
+                      "deals damage equal to the greatest power among creatures you control to "
+                      "target creature an opponent controls."),
+        # "Loses all abilities until end of turn. Destroy those creatures" (Day of Black Sun).
+        ("graveyard", "Each creature with mana value X or less loses all abilities until end of "
+                      "turn. Destroy those creatures."),
+        ("graveyard", "Destroy target creature. Surveil 1."),
+        ("counter", "Counter target spell."),
+    ]
+
+    def test_each_category_on_real_text(self):
+        for want, text in self.CASES:
+            assert deck.removal_permanence(text) == want, (want, text[:50])
+
+    def test_a_card_with_no_interaction_role_has_no_permanence(self):
+        assert deck.removal_permanence("Draw two cards.") is None
+
+    def test_profile_permanence_sums_to_the_total(self):
+        cd = {}
+        cards = []
+        for i, (_k, text) in enumerate(self.CASES):
+            n = f"card {i}"
+            cd[n] = {"name": n, "type": "Sorcery", "text": text}
+            cards.append((1, n, "", ""))
+        ip = deck.interaction_profile(cards, cd)
+        assert sum(ip["permanence"].values()) == ip["total"] == len(self.CASES)
+        assert ip["permanence"]["until-leaves"] == 2
+        assert sorted(ip["permanence_cards"]["until-leaves"]) == ["card 0", "card 1"]
+
+    def test_permanence_never_reaches_the_tier_floor(self):
+        import inspect
+        assert "permanence" not in inspect.getsource(deck.tier_band)
+        assert "permanence" not in inspect.getsource(deck.deck_quality_vector)
+
+
+class TestRemovalMultipliers:
+    """Deck 110 batch 5 (2026-11-30): what repeats a deck's enters-trigger removal. Report-only.
+    Real oracle text."""
+
+    CD = {
+        "malfunctioning holodeck": {
+            "name": "Malfunctioning Holodeck", "type": "Artifact",
+            "text": "Ward {2}\nWhen this artifact enters, exile target nonland permanent an "
+                    "opponent controls until this artifact leaves the battlefield."},
+        "vault guardsman": {
+            "name": "Vault Guardsman", "type": "Artifact Creature — Human Advisor",
+            "text": "Convoke\nWhen this creature enters, exile target artifact or creature an "
+                    "opponent controls until this creature leaves the battlefield."},
+        "the mightstone and weakstone": {
+            "name": "The Mightstone and Weakstone", "type": "Legendary Artifact — Powerstone",
+            "text": "When The Mightstone and Weakstone enters, choose one —\n• Draw two "
+                    "cards.\n• Target creature gets -5/-5 until end of turn.\n{T}: Add {C}{C}."},
+        "crystalline entity": {
+            "name": "Crystalline Entity", "type": "Creature — Crystal",
+            "text": "Flying\nWhen this creature enters, if you cast it, destroy all nonartifact "
+                    "creatures."},
+        "gandalf the white": {
+            "name": "Gandalf the White", "type": "Legendary Creature — Avatar Wizard",
+            "text": "Flash\nYou may cast legendary spells and artifact spells as though they had "
+                    "flash.\nIf a legendary permanent or an artifact entering or leaving the "
+                    "battlefield causes a triggered ability of a permanent you control to trigger, "
+                    "that ability triggers an additional time."},
+        "ultron, artificial malevolence": {
+            "name": "Ultron, Artificial Malevolence", "type": "Legendary Artifact Creature — Robot Villain",
+            "text": "Whenever another nontoken artifact you control enters, you may pay {2}. If you "
+                    "do, create a token that's a copy of it. If the token isn't a creature, it "
+                    "becomes a 2/2 Robot Villain creature in addition to its other types."},
+        "xho cai, flickering talon": {
+            "name": "Xho Cai, Flickering Talon", "type": "Legendary Creature — Bird Monk",
+            "text": "Flying, Vigilance, Haste\nWhen Xho Cai enters, the next noncreature spell you "
+                    "cast costs {1} less to cast.\nFlurry — Whenever you cast your second spell "
+                    "each turn, exile up to one target creature you control, then return it to the "
+                    "battlefield under its owner's control."},
+        "teysa karlov": {
+            "name": "Teysa Karlov", "type": "Legendary Creature — Human Advisor",
+            "text": "If a creature dying causes a triggered ability of a permanent you control to "
+                    "trigger, that ability triggers an additional time.\nCreature tokens you "
+                    "control have vigilance and lifelink."},
+        "bloodghast": {
+            "name": "Bloodghast", "type": "Creature — Vampire Spirit",
+            "text": "This creature can't block.\nLandfall — Whenever a land you control enters, "
+                    "you may return this card from your graveyard to the battlefield."},
+        "wizard's staff": {
+            "name": "Wizard's Staff", "type": "Artifact — Equipment",
+            "text": "Equipped creature has prowess.\nIf a triggered ability of equipped creature "
+                    "triggers, that ability triggers an additional time.\nEquip Wizard {1}\nEquip {3}"},
+        "builder's talent": {
+            "name": "Builder's Talent", "type": "Enchantment — Class",
+            "text": "When this Class enters, create a 0/4 white Wall creature token with "
+                    "defender.\n{W}: Level 2\nLevel 3: return target noncreature, nonland "
+                    "permanent card from your graveyard to the battlefield."},
+    }
+
+    def _cards(self, *names):
+        return [(1, self.CD[n]["name"], "", "") for n in names]
+
+    def test_pieces_include_a_modal_trigger_and_skip_a_cast_gate(self):
+        pieces = deck.enter_removal_pieces(self._cards(
+            "malfunctioning holodeck", "vault guardsman", "the mightstone and weakstone",
+            "crystalline entity", "xho cai, flickering talon"), self.CD)
+        assert sorted(pieces) == ["Malfunctioning Holodeck", "The Mightstone and Weakstone",
+                                  "Vault Guardsman"]
+
+    def test_repeaters_reach_only_the_types_they_name(self):
+        r = deck.removal_multipliers(self._cards(
+            "malfunctioning holodeck", "vault guardsman", "gandalf the white",
+            "ultron, artificial malevolence", "xho cai, flickering talon"), self.CD)
+        got = {(n, k): h for n, k, h in r["repeaters"]}
+        assert got[("Gandalf the White", "doubler")] == ["Malfunctioning Holodeck", "Vault Guardsman"]
+        assert got[("Ultron, Artificial Malevolence", "copy")] == ["Malfunctioning Holodeck",
+                                                                    "Vault Guardsman"]
+        # Gandalf's event clause runs past 60 characters; it reaches artifacts and legends,
+        # never a plain creature (a fallback to "every permanent" read one, batch 6).
+        assert deck.removal_repeaters(self.CD["gandalf the white"]["text"], "Gandalf the White") \
+            == [("doubler", {"legendary", "artifact"}, None, None)]
+        # Xho Cai blinks a CREATURE you control: the Holodeck is not one.
+        assert got[("Xho Cai, Flickering Talon", "blink")] == ["Vault Guardsman"]
+
+    def test_non_enter_doublers_self_recursion_and_attached_scope_are_not_repeaters(self):
+        for n in ("teysa karlov", "bloodghast", "wizard's staff"):
+            assert deck.removal_repeaters(self.CD[n]["text"], self.CD[n]["name"]) == [], n
+
+    def test_a_noncreature_permanent_return_does_not_reach_a_creature(self):
+        r = deck.removal_multipliers(self._cards("vault guardsman", "malfunctioning holodeck",
+                                                 "builder's talent"), self.CD)
+        assert r["repeaters"] == [("Builder's Talent", "recursion", ["Malfunctioning Holodeck"])]
+
+    def test_note_and_tier_floor(self):
+        import inspect
+        cards = self._cards("malfunctioning holodeck", "gandalf the white")
+        note = deck.removal_multiplier_note(cards, self.CD)
+        assert "1 piece(s)" in note and "Gandalf the White (doubler, 1 of 1)" in note
+        assert deck.removal_multiplier_note(self._cards("malfunctioning holodeck"), self.CD,
+                                            require_repeater=True) is None
+        assert "removal_multiplier" not in inspect.getsource(deck.tier_band)
+
+
+class TestInteractionMix:
+    """Deck 110 batch 6 (2026-12-01): per-type answer reach, the mix flag and the removal
+    recommender's fills / also column. Report-only. Real oracle text."""
+
+    TEXTS = {
+        "Road Rage": ("Instant", "Road Rage deals X damage to target creature or planeswalker, "
+                      "where X is 2 plus the number of Mounts and Vehicles you control."),
+        "Ride's End": ("Instant", "This spell costs {3} less to cast if it targets a tapped "
+                       "permanent.\nExile target creature or Vehicle."),
+        "Anchovy & Banana Pizza": ("Artifact — Food", "When this artifact enters, destroy "
+                                   "target creature.\n{2}, {T}, Sacrifice this artifact: You gain 3 life."),
+        "Fatal Push": ("Instant", "Destroy target creature if it has mana value 2 or less.\nRevolt "
+                       "— Destroy that creature if it has mana value 4 or less instead if a "
+                       "permanent left the battlefield under your control this turn."),
+        "Procrastinate": ("Sorcery", "Tap target creature. Put twice X stun counters on it. (If a "
+                          "permanent with a stun counter would become untapped, remove one from it instead.)"),
+        "Liliana, Dreadhorde General": ("Legendary Planeswalker — Liliana",
+            "Whenever a creature you control dies, draw a card.\n+1: Create a 2/2 black Zombie "
+            "creature token.\n−4: Each player sacrifices two creatures of their choice.\n"
+            "−9: Each opponent chooses a permanent they control of each permanent type and "
+            "sacrifices the rest."),
+        "Disenchant": ("Instant", "Destroy target artifact or enchantment."),
+        "Murder": ("Instant", "Destroy target creature."),
+        "Swords to Plowshares": ("Instant", "Exile target creature. Its controller gains life equal "
+                                 "to its power."),
+    }
+
+    def _cd(self, *names):
+        return {n.lower(): {"name": n, "type": self.TEXTS[n][0], "text": self.TEXTS[n][1]}
+                for n in names}
+
+    def test_answer_types_read_each_sentence(self):
+        at = lambda n: sorted(deck.answer_types(self.TEXTS[n][1]))
+        assert at("Road Rage") == ["creature", "planeswalker"]
+        assert at("Ride's End") == ["artifact", "creature"]          # a Vehicle is an artifact
+        assert at("Anchovy & Banana Pizza") == ["creature"]         # "this artifact" is the card
+        assert at("Fatal Push") == ["creature"]                     # a permanent LEFT the battlefield
+        assert at("Procrastinate") == ["creature"]                  # "…stun counters on IT"
+        assert at("Liliana, Dreadhorde General") == ["creature"]    # the −9 is read last
+
+    def test_mix_flag_fires_on_a_creature_only_suite_with_one_noncreature_answer(self):
+        cd = self._cd("Murder", "Swords to Plowshares", "Road Rage", "Procrastinate",
+                      "Anchovy & Banana Pizza", "Fatal Push")
+        cards = [(1, v["name"], "", "") for v in cd.values()]
+        ip = deck.interaction_profile(cards, cd)
+        assert ip["noncreature"] == 1 and ip["types"]["planeswalker"] == 1
+        assert any(f.startswith("thin interaction MIX") for f in ip["flags"])
+        cd2 = self._cd("Murder", "Swords to Plowshares", "Road Rage", "Disenchant",
+                       "Anchovy & Banana Pizza", "Fatal Push")
+        ip2 = deck.interaction_profile([(1, v["name"], "", "") for v in cd2.values()], cd2)
+        assert ip2["noncreature"] == 2 and not any("MIX" in f for f in ip2["flags"])
+
+    def test_fit_names_the_gaps_a_pick_closes(self):
+        cd = self._cd("Murder", "Road Rage", "Anchovy & Banana Pizza")
+        ctx = deck.interaction_context([(1, v["name"], "", "") for v in cd.values()], cd)
+        assert {"artifact", "enchantment", "for good"} <= ctx["gaps"]
+        fills, _also = deck.interaction_fit("Disenchant", "Instant", self.TEXTS["Disenchant"][1],
+                                            deck.classify_roles(self.TEXTS["Disenchant"][1]), ctx)
+        assert "artifact" in fills and "enchantment" in fills
+        fills, _also = deck.interaction_fit("Swords to Plowshares", "Instant",
+                                            self.TEXTS["Swords to Plowshares"][1],
+                                            deck.classify_roles(self.TEXTS["Swords to Plowshares"][1]), ctx)
+        assert "for good" in fills
+
+    def test_fit_never_reaches_the_score_or_the_floor(self):
+        import inspect
+        src = inspect.getsource(deck.suggest_interaction)
+        assert "score = round(power + boost + flex, 2)" in src
+        assert "interaction_fit" not in inspect.getsource(deck.tier_band)
+
+    def test_wiring_harness_leaves_no_synthetic_memo(self):
+        # check_suggest swaps in a synthetic `load_card_data`; the cost-scale subtype memo
+        # it reaches through `suggest_interaction` must not outlive the swap.
+        import check_suggest
+        deck._cost_scale_subtypes.cache_clear()      # so the harness is the first builder
+        check_suggest._wiring_flags()
+        after = deck._cost_scale_subtypes()
+        deck._cost_scale_subtypes.cache_clear()
+        assert after == deck._cost_scale_subtypes()

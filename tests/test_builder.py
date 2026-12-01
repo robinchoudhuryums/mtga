@@ -92,6 +92,80 @@ class TestBuildFile:
         assert r["group"] == "Draw" and set(r["graded_at"]) == {deck_path}
 
 
+class TestReasonAdd:
+    def test_reason_add_puts_the_card_on_the_build_first(self, scratch, capsys):
+        """B3 (2026-11-29): a reason for a card not on the build failed and needed a separate
+        `add` pass; --add (and --pile) does both in one write."""
+        deck_path, _ = scratch
+        _new(deck_path)
+        assert B.main(["reason", "t", "Counterspell", "--text", "x"]) != 0          # unchanged default
+        assert B.main(["reason", "t", "Counterspell", "--text", "x", "--pile", "G"]) != 0
+        assert "--pile goes with --add" in capsys.readouterr().err
+        assert B.main(["reason", "t", "counterspell", "--text", "Hard counter.", "--add", "--pile", "G"]) == 0
+        b = B.load_build("t")
+        assert B._card_entry(b, "Counterspell")["pile"] == "G"
+        assert b["reasons"]["Counterspell"]["text"] == "Hard counter."
+        assert B.main(["reason", "t", "Counterspell", "--text", "Again.", "--add"]) == 0   # already on: fine
+        assert B._card_entry(B.load_build("t"), "Counterspell")["pile"] == "G"
+
+
+class TestSuggest:
+    """B1 (2026-11-29): a suggested swap is written as BOTH halves, each naming the other in
+    `pair`, so the page's paired accept never depends on parsing the reason's wording."""
+
+    def _dump(self, tmp, docs):
+        d = tmp / "db" / "picks"
+        d.mkdir(parents=True)
+        for did, version, data in docs:
+            (d / f"{did}.json").write_text(json.dumps({"id": did, "version": version, "data": data}))
+        return str(tmp / "db")
+
+    def test_swap_writes_both_halves_with_pair(self, scratch):
+        deck_path, tmp = scratch
+        b = _new(deck_path)
+        B.add_cards(b, ["Negate"], pile="G")
+        db = self._dump(tmp, [("fraying-sanity", "v7", {"card": "Fraying Sanity", "picks": ["protG"],
+                                                        "sug": [{"v": "protG", "why": "keep"}]})])
+        ops = B.suggest_ops(b, B.read_db_dump(db), [("Negate", "Fraying Sanity", "Counter.", "Weakest mill.")],
+                            versions=B.db_versions(db))
+        by = {o["doc_id"]: o for o in ops}
+        add, cut = by["negate"], by["fraying-sanity"]
+        assert add["op"] == "set" and add["data"]["picks"] == [] and add["data"]["card"] == "Negate"
+        assert add["data"]["sug"] == [{"v": "addG", "why": "Counter.", "pair": "Fraying Sanity"}]
+        assert cut["op"] == "update" and cut["if_version"] == "v7" and set(cut["data"]) == {"sug"}
+        assert cut["data"]["sug"] == [{"v": "protG", "why": "keep"},
+                                      {"v": "cutG", "why": "Weakest mill.", "pair": "Negate"}]
+
+    def test_lone_cut_has_no_pair_and_bad_names_write_nothing(self, scratch):
+        deck_path, tmp = scratch
+        b = _new(deck_path)
+        db = self._dump(tmp, [])
+        ops = B.suggest_ops(b, [], [("", "Fraying Sanity", "", "Weak.")])
+        assert ops[0]["data"]["sug"] == [{"v": "cutG", "why": "Weak."}]
+        with pytest.raises(B.BuildError, match="not on the build"):
+            B.suggest_ops(b, [], [("Negate", "Fraying Sanity", "", "")])
+        B.add_cards(b, ["Negate"], pile="G")
+        with pytest.raises(B.BuildError, match="not in deck G"):
+            B.suggest_ops(b, [], [("Negate", "Opt", "", "")])
+        with pytest.raises(B.BuildError, match="already in deck G"):
+            B.suggest_ops(b, [], [("Fraying Sanity", "", "", "")])
+
+    def test_cli_writes_the_batch_file(self, scratch, capsys):
+        deck_path, tmp = scratch
+        b = _new(deck_path)
+        B.add_cards(b, ["Negate"], pile="G")
+        B.save_build("t", b)
+        db = self._dump(tmp, [])
+        assert B.main(["suggest", "t", "--db", db, "--swap", "Negate=Fraying Sanity",
+                       "--why-add", "a", "--why-cut", "c"]) == 0
+        ops = json.loads((tmp / "db" / "suggest.json").read_text())
+        assert sorted(o["doc_id"] for o in ops) == ["fraying-sanity", "negate"]
+        assert "cutG ⇄ Negate" in capsys.readouterr().out
+        rows = tmp / "rows.tsv"
+        rows.write_text("# add\tcut\nNegate\tFraying Sanity\tx\ty\n")
+        assert B._read_suggest_rows(str(rows)) == [("Negate", "Fraying Sanity", "x", "y")]
+
+
 class TestCheck:
     def test_clean_build_reports_only_work_in_progress(self, scratch):
         deck_path, _ = scratch
@@ -488,6 +562,68 @@ class TestAddDeck:
             B.add_deck(b, str(other))
         with pytest.raises(B.BuildError, match="already used"):
             B.add_deck(b, FIXTURE_DECK, key="N")
+
+
+
+class TestSeedDeck:
+    """F1 (2026-11-29, option 1): a pile-first board starts on a SEED deck under
+    builds/<slug>/, and `attach` swaps the real deck in under the same key."""
+
+    def _seed(self, **kw):
+        return B.new_build("s", [], title="Seed", seed={"format": "Historic Brawl",
+                           "colors": "WUB", "commander": "Locutus of Borg", **kw})
+
+    def test_new_seed_writes_a_placeholder_deck_with_a_resolved_commander(self, scratch):
+        b = self._seed()
+        (d,) = b["decks"]
+        assert d["key"] == "S" and d["seed"] and d["label"] == "Locutus"
+        text = open(os.path.join(B.REPO_ROOT, d["id"]), encoding="utf-8").read()
+        assert "#: status: placeholder" in text and "#: commander: Locutus of Borg" in text
+        assert re.search(r"^1 Locutus of Borg \([A-Z0-9]+\) \S+$", text, re.M)   # resolver line
+        assert B.seed_ids(b) == {d["id"]}
+        assert [p["key"] for p in b["piles"]] == ["S", "N"]
+
+    def test_a_build_with_no_deck_and_no_seed_is_refused(self, scratch):
+        with pytest.raises(B.BuildError, match="--seed"):
+            B.new_build("s", [])
+
+    def test_the_seed_derives_and_says_so(self, scratch):
+        b = self._seed()
+        B.add_cards(b, ["Counterspell"], pile="S")
+        blob = json.dumps(B.derive(b, tempo=False))
+        assert '"seed": true' in blob
+
+    def test_picks_report_skips_a_seed(self, scratch):
+        b = self._seed()
+        sid = b["decks"][0]["id"]
+        lines = B.picks_report(b, f"Locutus ({sid}):\n  adds with no cut chosen: Counterspell\n")
+        assert any("SEED deck" in ln for ln in lines)
+        assert not any(ln.startswith("python3 scripts/deck.py") for ln in lines)
+
+    def test_attach_keeps_the_key_and_removes_the_seed_file(self, scratch):
+        b = self._seed()
+        sid = b["decks"][0]["id"]
+        B.add_cards(b, ["Counterspell"], pile="S")
+        B.set_reason(b, "Counterspell", "draft pick")
+        old, new = B.attach_deck(b, "s", "S", "96")
+        assert (old, new) == (sid, "96")
+        assert b["decks"][0] == {"key": "S", "id": "96", "label": "Locutus"}
+        assert not os.path.exists(os.path.join(B.REPO_ROOT, sid))
+        assert set(b["reasons"]["Counterspell"]["graded_at"]) == {sid}   # graded on the seed
+        with pytest.raises(B.BuildError, match="not a seed deck"):
+            B.attach_deck(b, "s", "S", "95")
+
+    def test_attach_wants_a_roster_deck_and_a_seed_key(self, scratch):
+        deck_path, _ = scratch
+        b = self._seed()
+        with pytest.raises(B.BuildError, match="not a roster deck"):
+            B.attach_deck(b, "s", "S", deck_path)
+        with pytest.raises(B.BuildError, match="no deck key"):
+            B.attach_deck(b, "s", "Q", "96")
+
+    def test_seed_flags_need_seed_on_the_cli(self, scratch, capsys):
+        assert B.main(["new", "x", "--commander", "Locutus of Borg"]) != 0
+        assert "need --seed" in capsys.readouterr().err
 
 
 class TestPrintingArts:
@@ -888,6 +1024,20 @@ class TestStaleReasons:
         assert B.mentioned("an Optimal line", ["Opt"]) == []
         assert B.mentioned("unlike Ob it is cheap", ["Ob Nixilis Reignited"]) == []
 
+    def test_a_short_name_two_cards_share_is_not_a_mention_of_either(self):
+        # Deck 110, 2026-11-30: "Urza's mana arrives every turn" meant Urza, Lord High
+        # Artificer, and was flagged stale when Urza, Lord Protector entered.
+        urzas = ["Urza, Lord High Artificer", "Urza, Lord Protector", "Urza, Prince of Kroog"]
+        shared = B.shared_heads(urzas + ["Glarb, Calamity's Augur"])
+        assert shared == {"urza"}
+        text = "Urza's mana arrives every turn from the tokens."
+        assert B.mentioned(text, ["Urza, Lord Protector"], shared) == []
+        assert B.mentioned("Urza, Lord Protector discounts it", ["Urza, Lord Protector"], shared) == [
+            "Urza, Lord Protector"]
+        # An unshared short name still counts, and without `shared` the old behaviour holds.
+        assert B.mentioned("Glarb casts it", ["Glarb, Calamity's Augur"], shared) == ["Glarb, Calamity's Augur"]
+        assert B.mentioned(text, ["Urza, Lord Protector"]) == ["Urza, Lord Protector"]
+
 
 class TestDeckTarget:
     def test_live_figures_carry_the_format_size(self, scratch):
@@ -955,6 +1105,85 @@ class TestPublishPlan:
         monkeypatch.setattr(B, "ARTIFACT_FILE_CAP", 2)
         assert B.main(["publish-plan", str(tmp_path)]) == 0
         assert "within 0 file(s)" in capsys.readouterr().err
+
+
+class TestPartialPublish:
+    """A1/A2/A4 (2026-11-29): a partial upload is recorded by naming its files; the page and
+    the sprite sheets it indexes are marked together or not at all; batches put them first."""
+
+    def _board(self, tmp_path):
+        (tmp_path / "img" / "lg").mkdir(parents=True)
+        (tmp_path / "index.html").write_text("a")
+        (tmp_path / "img" / "thumbs.jpg").write_bytes(b"t")
+        for f in ("opt", "murder", "shock"):
+            (tmp_path / "img" / "lg" / f"{f}.jpg").write_bytes(f.encode())
+        B.publish_plan(str(tmp_path), mark=True)
+
+    def test_mark_only_the_files_sent(self, tmp_path):
+        self._board(tmp_path)
+        for f in ("opt", "murder"):
+            (tmp_path / "img" / "lg" / f"{f}.jpg").write_bytes(b"new " + f.encode())
+        B.publish_plan(str(tmp_path), mark=True, only=["img/lg/opt.jpg"])
+        assert B.publish_plan(str(tmp_path))[0] == ["img/lg/murder.jpg"]
+        rec = json.loads((tmp_path / B.PUBLISHED).read_text())
+        assert rec["img/lg/opt.jpg"] == B._file_sig(str(tmp_path / "img" / "lg" / "opt.jpg"))
+
+    def test_unknown_path_records_nothing(self, tmp_path):
+        self._board(tmp_path)
+        before = (tmp_path / B.PUBLISHED).read_text()
+        with pytest.raises(ValueError, match="not a file of this render"):
+            B.publish_plan(str(tmp_path), mark=True, only=["img/lg/ghost.jpg"])
+        assert (tmp_path / B.PUBLISHED).read_text() == before
+
+    def test_page_and_sheet_are_marked_together(self, tmp_path, capsys):
+        self._board(tmp_path)
+        (tmp_path / "index.html").write_text("b")
+        (tmp_path / "img" / "thumbs.jpg").write_bytes(b"t2")
+        assert B.tied_group(B.publish_plan(str(tmp_path))[0]) == ["img/thumbs.jpg", "index.html"]
+        with pytest.raises(ValueError, match="also mark: img/thumbs.jpg"):
+            B.publish_plan(str(tmp_path), mark=True, only=["index.html"])
+        assert B.main(["publish-plan", str(tmp_path), "--mark", "img/thumbs.jpg"]) == 2
+        assert "also mark: index.html" in capsys.readouterr().err
+        assert B.main(["publish-plan", str(tmp_path), "--mark", "index.html", "img/thumbs.jpg"]) == 0
+        assert B.publish_plan(str(tmp_path)) == ([], [])
+
+    def test_page_alone_is_fine_when_the_sheet_did_not_change(self, tmp_path):
+        self._board(tmp_path)
+        (tmp_path / "index.html").write_text("b")
+        B.publish_plan(str(tmp_path), mark=True, only=["index.html"])
+        assert B.publish_plan(str(tmp_path)) == ([], [])
+
+    def test_removed_path_can_be_marked(self, tmp_path):
+        self._board(tmp_path)
+        (tmp_path / "img" / "lg" / "shock.jpg").unlink()
+        assert B.publish_plan(str(tmp_path))[1] == ["img/lg/shock.jpg"]
+        B.publish_plan(str(tmp_path), mark=True, only=["img/lg/shock.jpg"])
+        assert B.publish_plan(str(tmp_path)) == ([], [])
+
+    def test_batches_put_the_page_and_sheet_first(self, tmp_path, capsys):
+        changed = sorted([f"img/lg/c{i:02d}.jpg" for i in range(7)] + ["index.html", "img/thumbs.jpg"])
+        bs = B.publish_batches(changed, 4)
+        assert bs[0][:2] == ["img/thumbs.jpg", "index.html"] and [len(b) for b in bs] == [4, 4, 1]
+        assert sorted(sum(bs, [])) == changed
+        assert all(len(b) <= B.PUBLISH_BATCH for b in B.publish_batches(changed * 40, 999))
+        self._board(tmp_path)
+        (tmp_path / "img" / "lg" / "opt.jpg").write_bytes(b"x")
+        B.main(["publish-plan", str(tmp_path), "--batches", "25"])
+        assert 'batch 1/1 (1 file(s)): ["img/lg/opt.jpg"]' in capsys.readouterr().out
+
+
+class TestSpriteOrder:
+    def test_sheet_bytes_do_not_depend_on_arrival_order(self, tmp_path):
+        pytest.importorskip("PIL")
+        from PIL import Image
+        (tmp_path / "img" / "lg").mkdir(parents=True)
+        for i, col in enumerate([(200, 0, 0), (0, 200, 0), (0, 0, 200)]):
+            Image.new("RGB", (60, 84), col).save(tmp_path / "img" / "lg" / f"c{i}.jpg")
+        a = B._sprite(str(tmp_path), ["c2", "c0", "c1"])
+        bytes_a = (tmp_path / "img" / "thumbs.jpg").read_bytes()
+        b = B._sprite(str(tmp_path), ["c1", "c2", "c0", "c1"])
+        assert (tmp_path / "img" / "thumbs.jpg").read_bytes() == bytes_a and a["i"] == b["i"]
+        assert a["i"] == {"c0": 0, "c1": 1, "c2": 2}
 
 
 class TestImageBudget:

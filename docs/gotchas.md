@@ -1472,6 +1472,103 @@ treats all removal alike, so `stats` breaks it down by SPEED (instant vs sorcery
 whether it can answer a NONCREATURE permanent (planeswalker / enchantment / artifact),
 flagging "all sorcery-speed" or "no noncreature answer" — measured, not eyeballed.
 
+**2026-11-30 — a FLASH GRANT is disclosed beside the instant count (deck 110).** Gandalf the
+White reads "you may cast legendary spells and artifact spells as though they had flash", so
+all twelve of deck 110's sorcery-speed answers (every one an artifact or a legend) can be cast
+on the opponent's turn once he is in play; the profile said "1 instant-speed" and nothing
+else. `_flash_grant_classes` reads the class list off a PERMANENT's text ("spells this turn"
+and "this spell" are one-shots and do not match), `_flash_class_covers` matches it against
+each sorcery-speed answer's front-face type line (`noncreature` and `historic` are handled;
+any other class word is a type or subtype), and the line prints `(+N with <card> in play)`.
+It is never added to the instant count, since the granter must be on the battlefield first,
+and the all-sorcery warning still fires, naming the granter. Roster: 10 decks show a grant.
+
+**2026-11-30 — a removal PERMANENCE split (deck-110 plan batch 4, report-only).** The owner ruled
+that temporary exile stays removal: whether ANY answer sticks depends on the opponent's cards (a
+destroyed creature can be reanimated, an exile-until-leaves comes back when its source dies). So
+the nuance is disclosed, not graded. `removal_permanence` puts each interaction piece in one
+category by the FIRST shape in `_PERMANENCE_ORDER` that matches, the qualified shapes tested
+before the plain exile they contain: temporary (returns on a set turn) · until-leaves (including
+the old "when this leaves, return the exiled cards" wording) · to hand (mass bounce) · library
+top · library bottom/shuffled · neutralized in play (an aura lock, lost abilities, stun, a steal)
+· permanent exile (including "if it would die, exile it instead") · to the graveyard (the
+default: destroy, damage, sacrifice, -N/-N, fight) · counter. A sentence about a CARD in a
+graveyard (Sundering Archaic's tuck) and a blink of your own creature (Go Ninja Go) are skipped.
+`stats` prints the split and names the undoable pieces with what undoes them.
+**Measured on the roster (566 distinct interaction cards):** graveyard 419, exile 43, counter 38,
+until-leaves 27, neutralized 25, library top 4 / bottom 3, temporary 3, hand 3, unread 1. Every
+non-graveyard row (147), every graveyard row without a destroy/damage cue (133) and a random 45
+of the other 286 were read: **5 misreads**, all multi-mode cards whose first matching shape is
+not the main mode (Nicol Bolas, God-Pharaoh's −12 exile over his −4; Sorin of House Markov's
+−6 steal over his −1 damage; Abyssal Harvester exiling its OWN tokens; School Daze's "Fight
+Crime" mode NAME read as a fight; Ajani, Strength of the Pride unread). The first draft had 9
+more, fixed before landing: "loses all abilities until end of turn. Destroy those" (Day of Black
+Sun), a SELF-untap clause (Grimgrin), "their owner's hand", and a graveyard-COUNT sentence
+("cards in your graveyard") that the skip had removed whole (Quag Feast, Cloud of Darkness).
+**Deck 110 was the worked case and the plan's claim about it was WRONG**: the plan said most of
+its removal was until-leaves; the split reads 8 to the graveyard, 3 until-leaves, 1 temporary.
+Never a `tier_band` term (pinned).
+
+**2026-11-30 — what REPEATS enters-trigger removal (deck-110 plan batch 5, report-only).** An
+interaction piece whose answer sits in its own enters trigger answers again every time it enters
+again, and nothing said which cards make it do that. `enter_removal_pieces` takes each own
+`When(ever) this … enters` line (plus a modal trigger's `•` mode lines) and keeps the card when
+that line alone carries an interaction role through `classify_roles`; a trigger gated on being
+CAST ("if you cast it", "if {R}{R} was spent to cast it": Crystalline Entity, Vibrance) is left
+out, since a copy, a blink or a return never meets it. `removal_repeaters` reads six shapes:
+- a trigger **doubler** through `doubler_axes`' own `triggers` pattern, kept only when its event
+  is ENTERING ("if a legendary permanent or an artifact entering causes…": Gandalf the White,
+  Panharmonicon) or unscoped ("a triggered ability of a legendary creature you control"), with
+  its power (`doubler_restriction`) and type (`doubler_type_scope`) scope; a dying / attacking /
+  drawing / life-gain doubler (Teysa Karlov, Isshin, Krang, Dr. Beverly Crusher) and one scoped
+  to the EQUIPPED creature or what is attached to it (Wizard's Staff, Cloud) are not repeaters;
+- a token **copy** when an artifact or creature enters (Ultron, Artificial Malevolence);
+- a permanent-**spell copy** ("whenever you cast an artifact spell, … copy it": Iron Man,
+  Bleeding Edge, Mendicant Core); a copier that needs the spell to TARGET (Shiko and Narset) or
+  names no permanent type is not one;
+- **enter as a copy** (Dominion Saboteur); graveyard-to-battlefield **recursion** of another
+  card (Salvation Engine; a card returning ITSELF, Bloodghast, is not); an own **blink**.
+Each names the card types it reaches ("a noncreature, nonland permanent card" reaches no
+creature, Builder's Talent), and a piece counts only when its front type line carries one.
+`stats` prints the line whenever the deck has a piece, `tier` only when something repeats one.
+**Measured on the roster (149 decks):** 111 hold a piece (116 distinct cards), 53 hold a
+repeater (68 distinct). The first pass read 27 wrong repeaters (event-scoped doublers, land and
+self recursion, the Staff), all fixed before landing; of the 68 left, Roaming Throne is
+over-broad (its chosen type is unknowable, so it reaches every creature). Deck 110: 7 pieces,
+all reached by Gandalf, Ultron, both spell copiers, Dominion Saboteur and Salvation Engine, and
+Xho Cai's blink reaches the one creature (Vault Guardsman). Never a `tier_band` term (pinned).
+
+**2026-12-01 — reach by TYPE, and a MIX flag (deck-110 plan batch 6, report-only).** The profile
+counted one lumped "can answer a noncreature permanent" figure from `_NONCREATURE_ANSWER_CUES`,
+which missed "damage to target creature OR PLANESWALKER" (Road Rage, Bite Down, Wrath of the
+Bloodmane), Vehicle answers (Ride's End) and "up to one OTHER target nonland permanent", and
+credited a graveyard artifact card (Brilliance Unleashed) and a "destroy each other creature"
+sweeper. `answer_types` reads each sentence that carries a removal verb and collects the type
+words it names, skipping "this <type>" (the card itself), a type followed by "card" or "you
+control", and "a permanent left the battlefield" / "destroyed this way"; "it" after a tap carries
+the previous sentence's target; "any target" and a bare "targets" reach creatures and
+planeswalkers. The profile's noncreature figure now comes from the same parser, so the two
+cannot disagree: it changed in 78 of 149 decks (deck 110 5→7, deck 48 4→3, 48a 5→7, prose
+re-grounded). `stats` prints `Answers by type` with counters, sweepers and removes-for-good as
+COUNTS, and flags a thin MIX when a deck with 5+ pieces is 80%+ creature-only or holds at most one
+noncreature answer: 7 of the 139 such decks (06, 10, 14, 39, 56a, 62, 87), beside the 3 deck-20
+lists the zero rule already flags. Sweepers, counters and removes-for-good stay counts because as
+flags they fired on 70, 94 and 89 of 139 decks. **Residual:** a multi-mode walker's
+ultimate is read only when nothing else answers.
+
+**2026-12-01 (follow-on) — the removal-upgrade lane reads the same parser, and the cue list is
+retired.** `interaction_traits`' scope axis (G-31's upgrade lane in `suggest-homes`) still read
+`_NONCREATURE_ANSWER_CUES`, so `stats` and the lane disagreed about which answers reach past
+creatures. It reads `answer_types` now and the cue list is deleted (its two pinning tests moved
+onto the parser). Measured over 1,379 pool instants and sorceries against 146 decks: 167
+candidates newly read as wide (a random 25 read, all real: "creature or planeswalker" damage,
+Vehicle removal, divided "targets", control steals) and 3 stopped (Gix's Command, Scrollshift,
+Brilliance Unleashed, none a noncreature answer); the weakest answer changed in 5 decks (55,
+56, 84 Boros Charm → Valorous Stance; 61 Ride's End → Run Over; 99 70,000 Light-Years →
+Spectacular Tactics), and the at-most-two upgrade rows `suggest-homes` shows changed for 74
+candidates (5%). Two parser reads were tightened on the way: "exiled" is not the verb `exile`
+(Housemeld read as an enchantment answer), and only a TAP carries its target into the next
+sentence, while a copy's object is what is copied, not answered (Mythos of Illuna).
 
 ## [G-25] `deck.py stats` / `tier` measure a PROTECTION axis
 
@@ -1521,6 +1618,27 @@ Counting a hand-attack card with no other interaction role AS interaction would 
 9 decks and move **0** tier floors. It stays report-only as the owner's call, not because the number
 forbids it.
 
+**2026-11-30 — two more TEMPO kinds: a one-turn steal and "can't block" (deck 110).** Grilka
+("gain control of target creature … until end of turn") and There and Back Again's chapter I
+("target creature can't block") read tempo 0. The steal pattern needs "until end of turn", so
+a permanent steal stays interaction; "can't block" does not match "can't BE blocked". Pool:
+44 steals, 48 can't-block cards that had no interaction or tempo role. Roster diff: 15 decks'
+tempo rose (11 can't-block, 2 steal, 2 both kinds), 0 interaction, card advantage or tier
+floors moved. Tempo counts only cards with no interaction role, as before.
+
+**2026-11-30 — three or more STUN counters moved from tempo to interaction (owner's call).** One
+stun counter is a turn of tempo; N counters keep a tapped creature down for N untap steps, so
+3+ (and X) now score `Removal (spot)` and leave this line, since tempo counts only cards with
+no interaction role. Measurement and scope in K-12's long form.
+
+**2026-12-01: shield counters are invisible to this axis.** Proud Pack-Rhino ("put a shield
+counter on target permanent") and Cloudsculpt Armorer ("put a shield counter on target artifact or
+creature") both left deck 110's protection at 4 in a swap preview, though a shield counter stops
+the next damage or destroy effect, which is exactly a wrath answer that Padeem's hexproof is not.
+`_PROTECTION_RE` names hexproof, indestructible, ward, protection from, can't-be-targeted,
+counter-a-spell-that-targets and phasing. Not widened: a shield counter is one-shot and lands on
+ONE permanent, so whether it belongs beside a team-wide hexproof grant is a scope question to
+measure (pool count, roster diff) before deciding.
 
 ## [G-26] `deck.py tier <id> --audit-rationale` catches a STALE tier argument
 
@@ -2505,7 +2623,32 @@ after (`suggest-homes` per card, new-home rows only):
 lane working, and a premium answer that is an UPGRADE rather than a need is a power read
 this model does not make. Deanna Troi and Mikaeus miss deck 95, which has ZERO counter
 multipliers: the hand pick rested on BLINK (an enters-with counter re-applies on every
-flicker), an interaction no lane reads. **CLOSED 2026-11-20:** the rainbow-fixer overlay
+flicker), an interaction no lane reads.
+
+**BOTH CLOSED 2026-11-29 (tooling plan, batch E).** *The removal upgrade* (owner's bar: beat
+the deck's weakest answer on TWO of four axes — mana value lower, faster, wider scope,
+unconditional where the old one is conditional). `interaction_traits` reads speed and scope
+exactly as `interaction_profile` does, and conditions from `_INT_CONDITIONAL_RE` plus
+`_int_scaling`. Only an INSTANT or SORCERY is an answer to replace: measured on Sheoldred's
+Edict, the weakest "answer" first read Eradicator Valkyrie, then Sorin, Vengeful Bloodlord and
+Theater of Horrors — removal riding on a body or an engine, which an instant in its seat would
+lose. A sweeper is neither replaced nor a replacement. At most `_UPGRADE_MAX_ROWS` = 2 of the
+lane's 5 rows, taken from the END of the need ranking, ordered by axes won. The path found a
+SCOPE hole in the shared cue list: "exile target monocolored permanent" (Vanishing Verse) and
+an edict naming a planeswalker read creature-only; two cues added, 14 pool interaction cards
+newly wide, 4 roster decks' noncreature count rose, 0 profile flags changed, 0 floors (the
+profile is report-only). Result on the hand list: the Edict's two upgrade seats go to decks
+104 and 109 (three axes each over Karai's Technique and Come Back Wrong), not 98/87/92 — 87
+and 92 qualify on two axes and are outranked; 98's weakest is Ojutai's Command, which the
+Edict beats on MV alone. *The blink lane*: `own_blink_count` runs the tagger's `_blink` on
+each card's TEXT (K-04). Roster, 147 decks: 44 nonzero, p25 1 / p50 1 / p75 2 / p90 6 /
+max 11, so floor 6 (p90 — p75 is one incidental flicker) and key 9. Card side: an own ENTERS
+trigger on a creature, or a payoff for OTHER creatures entering; KEY only for the latter at
+the key, since most pool creatures carry some enters trigger. The G-42 inverse is printed, not
+scored: a card entering with counters ON ITSELF reads `[⚠ N blink effects reset its counters]`
+— Mikaeus enters with X, and a blinked Mikaeus has X = 0. Test set: KEY 168 → 170, role-player
+648 → 659, known homes 8 → 9 of 16 (Deanna Troi → 95 KEY; Mikaeus → 95 stays out, correctly).
+**CLOSED 2026-11-20:** the rainbow-fixer overlay
 promoted Gaseous Anomaly in 4- and 5-colour decks off its Planet token. `_fixer_rate` now
 prices the ACTIVATION COST on the line that delivers the any-colour mana
 (`_fixer_activation_mv`), so a land whose rainbow source sits behind "{5}{U}, {T},
@@ -3511,6 +3654,29 @@ scry, nothing, a draw sink, a life point; and the owned-lands footnote landed 20
 Hub, Mirrodin's Core and Plaza of Harmony no longer price as free five-colour lands. They fell out
 of deck 90's top picks, and no other deck's #1 pick changed.
 
+Moved from CLAUDE.md for the word cap (2026-11-30): a TYPED fetch is priced only on the
+colours it reaches — three SNC hideouts read as BRG tri-lands in deck 89 until 2026-10-23.
+
+**2026-11-30 — a FETCH is scored by how its basic ARRIVES (deck 110, the owner's call).**
+`_land_value` withheld the untapped premium from every basic fetch, so Prismatic Vista (basic
+arrives untapped) tied Terramorphic Expanse (tapped) at 10.3, and Promising Vein (taps for
+{C}, pays {1} later for a TAPPED basic) outranked Fiery Islet. `lib.fetch_delivery` classifies
+the search: `untapped` (Vista) earns the full 1.5, `partial` (Fabled Passage, untapped once
+you control four lands) 0.75, `tapped` (Evolving Wilds; Elven Passage too, whose untap needs
+an Elf, a deck fact the helper cannot see) 0, `delayed` (a mana cost on the fetch) −0.5.
+Two synergy fixes ride with it. A fetch never says "Add", so in a deck whose central themes
+include `mana` every other land took the synergy nudge and every fetch none; a fetch now
+reads as producing mana. **Dropping `mana` from land synergy for EVERY land was measured and
+REJECTED**: it changed the #1 pick in 96 of 147 decks, letting incidental tags (`etb`) outrank
+fixing. And a fetch's own `sacrifice` / `ramp` / `pay life` tags no longer count, since that
+is how a fetch works: left in, Fabled Passage outranked Blood Crypt in a two-colour sacrifice
+deck on synergy alone. Last, an exact tie puts a turn-one-untapped land before a `partial`
+fetch; by name alone, "Fabled" beat "Hallowed Fountain" and lost to "Blood Crypt" (14 of the
+31 #1 changes before that rule). Final roster diff: #1 pick changed in **18 of 147** decks
+(10 Prismatic Vista, 7 Fabled Passage where its breadth scores strictly higher, 1 Blooming
+Marsh replacing the delayed Demolition Field); best OWNED pick changed in 32 (Promising Vein
+lost all 5 of its).
+
 ## [G-38] `deck.py suggest --ramp / --interaction / --needs` are the NEEDS model — the structural axes the
 
 **`deck.py suggest --ramp / --interaction / --needs` are the NEEDS model — the structural
@@ -3579,6 +3745,32 @@ Measured over the 114-deck roster against the pre-fix snapshot:
 Pinned by `test_deck_models.TestDeckNeeds.test_sources_are_the_shared_manabase_count`,
 which uses an any-colour land the identity sum read as zero and fails on the old code.
 
+
+**2026-12-01 — the removal recommender says WHAT ELSE a pick does and WHICH GAP it closes
+(deck-110 plan batch 6, report-only).** `interaction_context` reads the deck once — its profile,
+its gaps (instant-speed under a quarter of the suite; a permanent type with zero answers; a thin
+noncreature mix; no answer that removes a target for good) and its enters-trigger repeaters —
+and `interaction_fit` prints two notes per pick: `fills:` names the gaps the card closes, and
+`also:` names a spell-type cast payoff it feeds (3+ in the deck, the `_STATE_GATES` patterns),
+every resource lane it clears (`resource_lane_hits`, the lanes `suggest-homes` reads, G-40) and
+the cards that would make its enters trigger fire again (batch 5's repeaters). The SCORE is
+unchanged and pinned; `--sort gap` is the opt-in order (most gaps closed, then score).
+**Measured at this caller** (every fifth deck, top 20 picks, 22 decks / 440 rows): 94 rows carry
+a `fills` (for good 57, artifact 37, enchantment 33, planeswalker 14, noncreature 9), and `also`
+reads noncreature-spell 60, enters-again 15, counters multipliers 10. "For good" is the commonest
+gap because 14 of the 22 decks hold no exile or bottom-of-library answer at all. Instant never
+appears in a default top 20 (the score ranks on card power, and the strongest picks are
+sorcery-speed walkers), which is what `--sort gap` is for. Two reads fixed while measuring: a
+walker's −6+ ultimate line is read only when nothing else answers anything (Liliana, Dreadhorde
+General's −9 filled "artifact" and "enchantment" in six decks), and batch 5's Gandalf scope fell
+back to "every permanent" because its event clause ran past a 60-character window.
+**A new caller re-prices a memo (G-71's shape, one layer over):** the `also:` lanes reach
+`cost_scale_resource`, whose `_cost_scale_subtypes` is an `lru_cache` built once from
+`load_card_data`. `check_suggest`'s wiring harness swaps in a synthetic loader and runs
+`suggest_interaction`, so the memo was built from the fixture and outlived the restore: the rest
+of `check_all` priced cost scaling on the fixture's subtypes, and `figure_drift` caught G-83's
+pool count reading 39 against a real 64. The harness now clears that memo on exit, pinned by a
+test that fails without it.
 
 ## [G-39] `deck.py cuts` folds a card-QUALITY (power) co-signal into the ranking (#3)
 
@@ -5875,6 +6067,91 @@ Each fix is a CLAUSE, not a window (G-67), and each was measured on the pool's u
 Roster diff on main (140 decks): **interaction 0, card advantage 2 (84 14 → 15, 89 12 → 13),
 0 tier floors moved**. On the deck-105 branch (142 decks) deck 105 also moved, 11 → 13. Deck 84's
 `#: tier:` quoted the old figure and was re-grounded; 89 and 105 quote none.
+
+**2026-11-30 — three card-advantage holes from deck 110 (Stone Fleet), all fixed.** Found reading
+every nonland card against its counted roles. Each is a CLAUSE (G-67), measured on the pool's
+unique texts first:
+- **A dig to hand reached by PAYING A COST** (Tony Stark's `{1}, {T}: Look at the top four … put it
+  into your hand`; Vivien Reid's +1; Narset, Parter of Veils' −2; Search for Azcanta's flipped
+  land). The 2026-11-23 dig pattern is WHENEVER-gated and K-14's activated draw reads only "draw a
+  card", so the cost-shaped dig fell between them. It takes K-14's shape whole: the line anchor
+  and the `discard` / `sacrifice this` / `exile this` cost exclusions. 18 texts, all repeatable.
+- **An impulse with the library left implied** (Urza, Lord High Artificer's `{5}: Shuffle your
+  library, then exile the top card. Until end of turn, you may play that card`). Both impulse
+  patterns want "the top card OF YOUR LIBRARY". 1 text.
+- **A fallback draw on a repeating trigger** (Shiko and Narset, Unified's flurry: "If you don't
+  copy a spell this way, draw a card"). Gated on WHENEVER and kept to one ability line: the same
+  if-not shape on a one-shot spell or a Saga chapter (Adventure Awaits, Inscribed Tablet, Origin
+  of the Avengers) is a cantrip and stays out. 1 text.
+
+Roster diff (147 decks): **interaction 0, card advantage up in 9 (26, 48, 50, 50a, 81, 84 +2, 85,
+90, 110 +3), 0 tier floors moved.** Six decks' `#: tier:` quoted the old figure and were
+re-grounded (26, 48, 50, 50a, 81, 84). A LAND gaining the role (Avengers Tower) moves no count:
+the tally reads nonland cards. NOT built, noted in the deck-110 read: Deep Space 9's upkeep "put
+all permanent cards exiled this way onto the battlefield", Narset, Enlightened Exile's free recast
+from a graveyard, Improvisation Capstone's paradigm, and Support Skyforge's attack-trigger draft —
+each a separate shape that wants its own measurement.
+
+**2026-11-30 (second pass, deck-110 plan batch 3) — four card-advantage shapes, library tuck,
+and stun counters graded by count.** Each measured on the pool first:
+- **Card advantage:** Deep Space 9's "exile the top four … put all permanent cards exiled this
+  way onto the battlefield" (1 text); a REPEATING recast of a graveyard card ("whenever …
+  exile … from your graveyard … you may cast the copy": Narset, Enlightened Exile, Demilich,
+  Nashi, Kaervek — 4); Improvisation Capstone's "exile cards from the top of your library
+  until … you may cast any number of spells from among them" (1); and a DRAFT on a repeating
+  trigger or behind a non-discard cost (Support Skyforge, Celestial Vault, Garruk's −1 — 15;
+  Experimental Pilot's discard-two draft stays out, as a rummage does). **The Paradigm
+  KEYWORD was measured and REJECTED**: it also credited Germination Practicum (counters) and
+  Echocasting Symposium (a token copy), which put no card in hand.
+- **Library tuck is interaction (owner, 2026-11-30)**: the misses were a family disagreement —
+  "target ATTACKING OR BLOCKING creature on top" (Azorius Charm, Warrant // Warden), "target
+  ENCHANTMENT on the bottom" (Mystic Repeal), "target SPELL or nonland permanent into"
+  (Commit // Memory), "target nonland HISTORIC permanent" (Lost to Legend), and the tuck in the
+  sentence after the target (Unravel the Aether, Living Library). 7 cards.
+- **Three or more stun counters are REMOVAL (owner, 2026-11-30)**: N counters keep a tapped
+  creature down for N of its untap steps; 1–2 stay on the tempo line, X counts (it scales).
+  Scoped to a target, an enchanted creature or the opponents' creatures, so a card stunning
+  ITSELF (Ambling Stormshell, Sleep-Cursed Faerie) stays out. 8 cards (Freeze in Place, Stall
+  Out, Impede Momentum, Procrastinate, Riverwheel Sweep, Dreamdew Entrancer, Chandra, Chill of
+  Compliance's −X, Omega).
+
+Roster diff (147 decks): **16 decks changed, interaction up in 4 (68, 82, 98, 40-brawl), card
+advantage up in 12, 0 tier floors moved.** Nine decks' `#: tier:` quoted the old figure and were
+re-grounded (30, 54, 54b, 71, 82, 92, 94, 100, 102); deck 82 now sits one above its A line.
+
+**2026-11-30 (third pass, deck-110 plan batch 4) — two OVER-counts, so counts go DOWN.**
+- **An "if you do" loot is not card advantage.** `_LOOT_RE` read the comma and period forms
+  only, so "Whenever you cast a noncreature spell, you may draw a card. If you do, discard a
+  card" (Jeskai Ascendancy, Smuggler's Copter, Rook Turret, 31 pool texts) scored as card
+  advantage through the `whenever … draw` trigger, and so did the rummage "you may discard a
+  card. If you do, draw a card" (Sarkhan, Fireblood's +1). Equal counts only, like the comma
+  form: "discard a card. If you do, draw TWO" (Bitter Reunion) stays advantage, and
+  `(?<!or )` keeps "sacrifice an artifact OR discard a card. If you do, draw a card"
+  (Chandra, Spark Hunter's +2), since sacrificing a token for a card is a real conversion.
+- **A planeswalker ULTIMATE's emblem is not a floor role.** `_ULTIMATE_EMBLEM_RE` matches a
+  `−6` or larger loyalty line granting an emblem; the floor roles (interaction and card
+  advantage) are re-tested without the quoted emblem text and dropped when nothing else
+  carries them. Chandra, Spark Hunter's −7 burn emblem and Karn, Living Legacy's −7 lost spot
+  removal; Jace, Unraveler of Secrets' −8 lost its counter; seven −6/−8 emblems lost card
+  advantage (Tezzeret, Betrayer of Flesh, Tyvar Kell, Huatli, Radiant Champion, Chandra, Chill
+  of Compliance among them). A cheap emblem stays (Gideon, Ally of Zendikar's −4 is reachable
+  on entry), and a payoff or anthem emblem keeps its non-floor label. `role_coverage_flags`
+  strips the same text, or the emblem would come straight back as a "possible under-count".
+
+Roster diff (147 decks): **16 decks changed — interaction down in 11 (Chandra, Spark Hunter in
+every one), card advantage down in 7 — and ONE tier floor moved: deck 48 (Doombots) A→B**, its
+interaction 7→6 against the A line of 7. Its claimed letter was already B (the prose argued for
+grading one band under the floor), so the floor now meets the letter; the owner was asked
+before it landed, as the 2026-10-07 bounce move was. Deck 110 reads interaction 12, card
+advantage 18, still A at 100 cards (needs 12 and a sum of 19).
+
+**2026-12-01, unread draw behind a tap cost.** Saheeli, Filigree Master's "+1: Scry 1. You may
+tap an untapped artifact you control. If you do, draw a card." scores Team pump and Cost
+reduction but no card advantage, so deck 110 read card advantage 16 with it maindecked. The
+"if you do" loot exclusion is right for a discard; a TAP of an artifact costs no card, so this
+is a draw. Tezzeret's +1 under Encroaching Mycosynth was noted the same week and is the same
+family: the card the ability creates or taps is a cost the classifier cannot price. Measure the
+pool count before widening.
 
 ## [K-13] A literal type-name search cannot see the choose-a-type category — and the false negative reads as an answer
 
@@ -8271,6 +8548,17 @@ it, after the refresh — do not trust the step announcing itself** (K-10's less
 cause over). A tooling fix (a cache-busting parameter, or a post-fetch "newest Released
 vs today" check) is not built.
 
+**2026-12-01: a refetch can MOVE an owned printing, not just add an unreleased one.** `make
+refresh`'s weekly reuse had expired, so `build_pool.py --all` refetched, and three Alchemy cards
+came back on older printings: Oracle of the Alpha MBC 64 -> YDMU 4, Case of the Lost Witness
+MBC 62 -> YMKM 4 (and Uncommon -> Mythic), Perforator Crocodile MBC -> YMKM. The library owns
+Oracle of the Alpha as `(MBC) 64`, so INV-01b (`check_library_printings`) went HARD red: no pool
+row carried MBC any more. The same refetch brought ~300 genuine oracle-text updates and 7
+legality changes. Resolution that day: `card-pool.csv` and `card-pool.build` were restored to
+the committed 2026-11-20 build (check_all green), and a fix was filed as a separate task: keep a
+printing the library owns, or make INV-01b robust to the pool keying a different one. Until it
+lands, a `make refresh` that refetches will break INV-01b the same way.
+
 ## [G-80] A card that grants a keyword is a card about that keyword
 
 The tagger's keyword tags came from Scryfall's `keywords` field — what a card **has**.
@@ -9312,3 +9600,101 @@ each pair's cut side) has a toggle. A mark lives in the board's `owned` collecti
 card's image slug, `{own: 1|0, name}`), changes only what the PAGE counts as a craft, and leaves
 Copy picks as a `reconcile_crafts --set-exact` block (one copy, the printing from `_printings`).
 It never edits the library: run the block through /ingest, dry run first.
+
+**Publishing and authoring tools (2026-11-29, tooling plan batches A and B).** Four publish
+problems from the deck 108–110 boards, each closed in `builder.py`:
+- **A partial upload was recorded by hand.** `publish-plan --mark` recorded every file, so
+  sending four files to the Vraska board meant editing `.published.json` directly — once with
+  a sha256 where `_file_sig` writes sha1. `--mark <path> …` now records exactly the files sent
+  (a removed path records its removal); a path the render does not hold is refused and nothing
+  is written.
+- **The page and its sprite sheets went out of step.** The wrong thumbnails on the Zuko board
+  came from republishing `index.html` without the rebuilt `img/thumbs.jpg`: the page carries a
+  cell map for exactly the sheets it was rendered with. `tied_group` names the changed page and
+  sheets (`img/thumbs.jpg`, `img/arts-N.jpg`); `--mark` refuses to record one side without the
+  other, and the plan prints them as "send and mark together".
+- **The sprite re-laid itself.** `_sprite` placed cells in the order image URLs arrived, so a
+  re-render with the same cards produced different bytes (137 on the Vraska board) and forced a
+  re-upload. Cells are SORTED by slug now; the sheet changes only when the card set does.
+- **Large uploads were hand-batched.** `publish-plan --batches N` prints each publish as a JSON
+  array (at most N files, never above 255), the page and its sheets first and together.
+
+Two authoring gaps:
+- **`builder.py suggest`** writes a suggested swap as BOTH halves, each naming the other in
+  `pair`, as one ArtifactData batch: an `update` of `sug` alone (merged over the card's other
+  suggestions, with `if_version` from a wrapped dump record) where a record exists, a `set`
+  where none does. It refuses an add that is not on the build or already in the deck, and a cut
+  the deck does not run. The page's paired accept (accept or dismiss either half and both
+  settle) reads `pair` first and the older "Proposed for X." / "(pair: Y)" wording only as a
+  fallback, so this is what keeps it reliable.
+- **Board marks do not wake the session.** They are database writes; only a republish or a
+  comment sent to Claude does. The page's **✉ Tell Claude** button posts one comment through
+  the `comments` capability's `sendToClaude`, naming the cards: each new mark grouped by pick
+  (an add with its chosen cut), new notes, and marks taken back since the last send. The
+  baseline of the last send lives in the viewer's browser: it only decides what is "new", and
+  losing it just lists every open mark. Consent is asked once, at the first send; the button is
+  hidden unless `canSendToClaude()` is offered and disabled with the reason when it is not
+  `available`. The board must declare `comments: {}` beside `db` and `user`. The send itself
+  is untestable headless — `tellText` is pinned under Node, the button needs a person
+  (regression scenario 25).
+
+`builder.py reason --add [--pile K]` adds a card the build does not hold before recording its
+reason, instead of failing (the Vraska build needed a separate `add` pass for 249 cards).
+
+**Spell-type state gates, the card-count line and the reanimation note (2026-11-29, tooling
+plan batches C and D).**
+- **[G-76] Two families joined `_STATE_GATES`.** A payoff for casting a spell TYPE is worth the
+  deck's count of that type, per 60 (`_STATE_SCALED`, the tier floor's scale), matched on
+  reminder-stripped text (`_STATE_STRIPPED`, so a storm or prowess reminder is not a payoff on a
+  card that only grants it). Measured across the roster before building, per the table's rule
+  that a family earns a row only if a real deck can fail it: instant/sorcery payoffs, 47 decks,
+  per 60 min 2.4 / p25 5 / p50 8 / p75 10 / max 15 (band thin ≤4, free ≥10); noncreature-spell
+  payoffs, 67 decks, min 5 / p25 13 / p50 15 / p75 18 / max 25 (thin ≤10, free ≥18). Thin sits
+  near p10 so the flag marks outliers rather than a quarter of the roster (G-07). Roster:
+  instant/sorcery thin on 9 deck files, noncreature thin on 9 — 37a (sixteen noncreature
+  payoffs, mostly Wizard tokens that ping on a noncreature spell, against 10 per 60) is the
+  largest. FLURRY was measured and dropped: 28 decks, the cheap-spell proxy min 5.4 per 60,
+  and casting two spells a turn depends on mana and hand, not the list. One measurement note:
+  a variant file shares its parent's folder, so a sweep that labels rows by folder name shows
+  35a's figures as "35-hack-n-slash" — label by file.
+- **[G-34] `deck_size_problem` is `legal`'s size rule, extracted** (minimum 60 / 100, EXACT in a
+  singleton format); `legality_report` and `deck_size_line` both call it. `quality` and `tier`
+  print `Cards: N`; `stats` and `consistency`, whose headers already carry the count, print
+  only the ⚠. Found on the deck 110 build, where a scratch copy read as 100 while holding 99.
+- **[G-60] `free_return_cards` / `free_return_note`.** Enablers are the `Reanimation` role's own
+  graveyard-clause patterns minus the self-recursion ones, read CLAUSE by clause: the broad
+  pattern also matches "return this card from your graveyard" and "return all land cards", so
+  each matched clause (with the dozen characters before it, since a match can start inside
+  "this card") is rejected when it is about the card itself or is land-only; `targets`' MV-cap
+  gate drops an enabler capped below `_TARGET_FAT_MV`. A first sweep that skipped the clause
+  read counted Bloodghast and Lumra and put the enabler p75 at 4; read correctly, across the 53
+  decks holding an enabler and an MV 5+ creature, enablers run p25 1 / p50 1 / p75 3 / max 24
+  and targets p25 4 / p50 6 / p75 9 / max 18. Floor = the enabler p75 (3, per 60); the note
+  fires on 13 of 149 deck files, deck 109 (24 enablers, 13 targets) the worked case. Report-only.
+
+**Pile-first boards (2026-11-29, tooling plan F, option 1).** Deck 110 had to be drafted
+before the Vraska board could exist, so `new` needs no real deck any more. The audit found a
+true deckless board too large for a batch: every pick is keyed `add<KEY>` / `cut<KEY>` per
+deck, and the template assumes a deck in about 180 places (13 single-key uses, 41 one-deck
+branches, 54 `DECKS[...]` lookups, 41 `DK.` loops, 9 `CMP.deck`, 10 `LIVE[`). A SEED keeps
+all of that working: `new --seed` writes `builds/<slug>/seed.txt` — `#: status: placeholder`,
+the commander only, its line from `deck.py resolve` (G-65) — and the build treats it as an
+ordinary deck read by path, marked `seed: true`. The page shows "Seed deck", the picks and
+"N to add", and hides the floor, the tier gap and the Arena import, which mean nothing for a
+list that does not exist. `apply` and `picks` skip a seed (a writer never takes a path, G-56).
+`attach <slug> <key> <id>` replaces the seed with the drafted roster deck under the SAME key,
+so every `add<KEY>` mark and verdict reads against the real deck; reasons keep their
+`graded_at`, so `check` reports them as graded on the seed. The seed file is deleted (git keeps
+it). Two earlier G-89 facts moved here from the rule for the word cap: a staleness rule that
+flagged ANY deck change had marked all 426 Sultai reasons stale (2026-11-04), and republishing
+`index.html` without its changed images left new cards blank. Residual: a seed's interaction
+and card-advantage figures count only the commander plus the owner's adds — the draft's running
+total, not a grade.
+
+**2026-11-30 — a legend's SHORT name is a mention only when no other card shares it.** The
+stale check matched "Urza" (the head before the comma) as a mention of Urza, Lord Protector,
+so six reasons about Urza, Lord High Artificer went stale when Lord Protector entered deck
+110. `shared_heads` lists the heads two different cards in the build share (its cards plus its
+decks' lists), and `_name_forms` drops those, so such a card is matched by its full name only.
+Measured across every board: 618 stale reasons before and after (none of today's rested on a
+shared head), so it prevents the next false alarm rather than clearing any.

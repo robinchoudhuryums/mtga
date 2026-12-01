@@ -44,7 +44,7 @@ import sys
 
 from lib import (DEFAULT_CSV, REPO_ROOT, load_rows, eprint, atomic_write, owned_qty,
                  alias_front, card_colors, card_distinctiveness, color_matches,
-                 primary_type, land_production, tapland_kind, type_matches)
+                 primary_type, land_production, tapland_kind, fetch_delivery, type_matches)
 from scryfall import ScryfallUnavailable
 
 WISHLIST_CSV = os.path.join(REPO_ROOT, "card-wishlist.csv")
@@ -878,6 +878,11 @@ _LAND_BREADTH_CAP = 1.5
 _CHECKLAND_BASIC_FLOOR = 12
 
 
+# The fetch half of the untapped premium (see `_land_value`): what each `lib.fetch_delivery`
+# kind adds. "untapped" matches the 1.5 an untapped dual earns.
+_FETCH_DELIVERY_PREMIUM = {"untapped": 1.5, "partial": 0.75, "tapped": 0.0, "delayed": -0.5}
+
+
 def _land_value(row, deck_colors, basics=None, basic_types=None, gate_credit=None):
     """0–10 MANABASE value of a land for its target deck (F03) — the theme-fit axis
     is meaningless for lands (no synergy tags), so score fixing instead: reward
@@ -980,6 +985,14 @@ def _land_value(row, deck_colors, basics=None, basic_types=None, gate_credit=Non
         _kind == "check" and basics is not None and basics >= _CHECKLAND_BASIC_FLOOR)
     if not fetch and _untapped_early:
         base += 1.5
+    # A FETCH EARNS THE PREMIUM BY HOW ITS BASIC ARRIVES (2026-11-30, the owner's call). Every
+    # fetch used to be scored as tapped, so in deck 110 Prismatic Vista (untapped basic) tied
+    # Terramorphic Expanse (tapped) at 10.3, and a land that pays {1} later for a TAPPED basic
+    # (Promising Vein) outranked an untapped painland. Full premium when the basic arrives
+    # untapped, half for "untap it if you control four or more lands" (Fabled Passage, untapped
+    # from turn four), none when tapped, and a small discount when the fetch also costs mana.
+    if fetch:
+        base += _FETCH_DELIVERY_PREMIUM.get(fetch_delivery(txt), 0.0)
     # Halve the fixing PREMIUM (never the 3.5 neutral floor) when every color this deck
     # wants from the land is restricted. Bounded and one-directional: it can only lower a
     # land, never raise one, so it cannot invent a recommendation. Half rather than zero

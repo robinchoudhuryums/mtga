@@ -4,7 +4,7 @@
 #: colors: G
 #: plan: midrange
 #: tier: B — PROVISIONAL, AT the measurable floor, which reads B on interaction 5 plus card
-#: tier: advantage 4 at a 3.64 curve (Ghalta's printed {8}{G} inflates that; it costs X less). Two of the three weaknesses this deck was first
+#: tier: advantage 5 at a 3.64 curve (Ghalta's printed {8}{G} inflates that; it costs X less). Two of the three weaknesses this deck was first
 #: tier: graded on have since been ADDRESSED, and the letter is held pending play rather than on
 #: tier: the original argument. What remains:
 #: tier: 1. THE REMOVAL IS NEARLY ALL FIGHT EFFECTS, so the interaction and the board are mostly

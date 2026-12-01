@@ -266,6 +266,11 @@ def _pattern_groups():
                  "_LEGEND_RULE_OFF_RE", "_LEGEND_RULE_ANY_OFF_RE", "_COPY_STRIPS_RE",
                  # Batch F (2026-11-02): the not-cast gate's enabler side.
                  "_UNCAST_RE",
+                 # Tooling plan D1 (2026-11-29): the reanimation disclosure's clause
+                 # filters. Dead, they silently readmit self-recursion (Bloodghast) and
+                 # land returns (Lumra) as enablers of OTHER creatures.
+                 "_SELF_RECUR_RE", "_LAND_ONLY_RE", "_INT_CONDITIONAL_RE",
+                 "_BLINK_OWN_ETB_RE", "_BLINK_OTHERS_RE", "_BLINK_SELF_COUNTERS_RE",
                  # Added by broad-scan F-04 — live, but previously uncovered.
                  # (`_REMINDER_RE` moved to the RAW group below at BS8-30: the norm
                  # corpus is now reminder-stripped, so it matches nothing there BY DESIGN.)
@@ -290,7 +295,7 @@ def _pattern_groups():
                  # cut your best fixer. Nothing would error.
                  "_FIXER_BROAD_RE", "_FIXER_SINGLE_RE"):
         out.append((f"deck.{name}", getattr(deck, name), "norm"))
-    for name in ("_NONCREATURE_ANSWER_CUES", "_WIDE_CUES", "_TALL_CUES"):
+    for name in ("_WIDE_CUES", "_TALL_CUES"):
         out += [(f"deck.{name}", p, "norm") for p in getattr(deck, name)]
     # The report-only TEMPO line (2026-10-07): bounce / stun / one-turn tap. Dead, a
     # deck built on bounce would read as answering NOTHING again, the state bounce sat in
@@ -432,6 +437,25 @@ def _pattern_groups():
     # every-land-a-five-colour-source disclosure. Dead, either line silently reads 0 /
     # disappears, which looks exactly like a deck that has none.
     out.append(("deck._HAND_ATTACK_RE", deck._HAND_ATTACK_RE, "norm"))
+    # 2026-11-30: the granted-flash disclosure (G-24). Dead, it would silently stop
+    # reporting "+N with Gandalf the White in play".
+    out.append(("deck._FLASH_GRANT_RE", deck._FLASH_GRANT_RE, "norm"))
+    # Deck 110 batch 4: the ultimate-emblem exclusion and the removal-permanence split.
+    out.append(("deck._ULTIMATE_EMBLEM_RE", deck._ULTIMATE_EMBLEM_RE, "norm"))
+    out.append(("deck._PERMANENCE_SKIP_RE", deck._PERMANENCE_SKIP_RE, "norm"))
+    out += [(f"deck._PERMANENCE_PATTERNS:{k}", rx, "norm")
+            for k, rx in deck._PERMANENCE_PATTERNS.items()]
+    # Deck 110 batch 5: enters-trigger removal and what repeats it.
+    out += [("deck._ENTER_TRIGGER_LINE_RE", deck._ENTER_TRIGGER_LINE_RE, "norm"),
+            ("deck._CAST_GATED_RE", deck._CAST_GATED_RE, "norm"),
+            ("deck._DOUBLER_EVENT_RE", deck._DOUBLER_EVENT_RE, "norm"),
+            ("deck._DOUBLER_OF_RE", deck._DOUBLER_OF_RE, "norm")]
+    out += [(f"deck._MULT_PATTERNS:{k}", rx, "norm") for k, rx in deck._MULT_PATTERNS]
+    # Deck 110 batch 6: per-type answer reach.
+    out += [("deck._ANSWER_VERB_RE", deck._ANSWER_VERB_RE, "norm"),
+            ("deck._ANSWER_WORD_RE", deck._ANSWER_WORD_RE, "norm"),
+            ("deck._ULTIMATE_LINE_RE", deck._ULTIMATE_LINE_RE, "norm"),
+            ("deck._ANSWER_COPY_RE", deck._ANSWER_COPY_RE, "norm")]
     out.append(("deck._LAND_RAINBOW_RE", deck._LAND_RAINBOW_RE, "norm"))
     # `deck.uncounted_mana_sources` (2026-10-06): the creature-GRANT disclosure and the
     # enters-trigger exclusion. Dead, Enduring Vitality vanishes from the disclosure again
@@ -500,7 +524,11 @@ def _pattern_groups():
     # untapped duals again; `_OWN_MANA_RE` keeps the Landscapes out of that bucket.
     for name in ("_TAPLAND_RE", "_TAPLAND_COND_RE", "_TAPLAND_SHOCK_RE",
                  "_TAPLAND_FAST_RE", "_TAPLAND_CHECK_RE",
-                 "_FETCH_TAPPED_RE", "_OWN_MANA_RE", "_FETCH_UNTAP_RE"):
+                 "_FETCH_TAPPED_RE", "_OWN_MANA_RE", "_FETCH_UNTAP_RE",
+                 # 2026-11-30: `fetch_delivery`. A dead ability or untap-at-four-lands
+                 # pattern would silently drop Prismatic Vista or Fabled Passage back to
+                 # the tapped score the deck-110 fix removed.
+                 "_FETCH_ABILITY_RE", "_FETCH_UNTAP_LANDS_RE", "_FETCH_MANA_COST_RE"):
         out.append((f"lib.{name}", getattr(lib, name), "norm"))
     # wishlist's oracle-text classifiers (BS-04): the flex-removal seed bonus and the
     # G-19 conditional-power (`pow~`) flag. If _FLEX_REMOVAL_RE goes dead, the seed

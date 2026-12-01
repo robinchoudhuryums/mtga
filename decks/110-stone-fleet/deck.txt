@@ -1,0 +1,203 @@
+#: name: Stone Fleet
+#: format: Historic Brawl
+#: colors: WUR
+#: commander: Vraska, Soul of Stone
+#: plan: midrange
+#: archetype: 100-card Brawl around Vraska, Soul of Stone: "Artifact creatures you control have vigilance. Whenever
+#: archetype: you cast a noncreature spell, create a 1/1 colorless Sculpture Treasure artifact creature token." Every
+#: archetype: Vehicle, Spacecraft, artifact, Equipment, enchantment and planeswalker is a noncreature spell, so it also
+#: archetype: makes a body that crews Vehicles (Stoic Star-Captain makes each crew as 3), stations Spacecraft, counts
+#: archetype: for artifact payoffs and taps for any colour. Monk engines fire on the same spells (Elsha,
+#: archetype: Lam, Narset Enlightened Exile, Jeskai Ascendancy, Shiko and Narset); Elspeth, Storm Slayer doubles the
+#: archetype: tokens, and Wizard's Staff on Vraska (a Wizard, equip {1}) makes her trigger twice. Urza, Lord High Artificer
+#: archetype: taps the tokens for mana without sacrificing them. Iron Man, Modern Marvel, Network Marauder and Mendicant Core
+#: archetype: read the token count, and Iron Spider puts a counter on every artifact creature and Vehicle each turn; Iron Man, Primary Unimatrix Adjunct, Salvation
+#: archetype: Engine and Machinist's Arsenal make the artifact army lethal; Alibou gives it haste. Fateful Discovery draws off the
+#: archetype: same triggers, and Moonlit Meditation turns Vraska's first token each turn into a copy of an enters-removal
+#: archetype: artifact; Arcum Dagsson trades a token for any noncreature artifact each turn.
+#: protect: Fateful Discovery; Arcum Dagsson; Stoic Star-Captain
+#: notes: 2026-11-29 drafted from the owner's 249-card pile (.cycle/vraska-pile-analysis.md). PROVISIONAL first draft.
+#: notes: 2026-11-29 round 1 from the owner's board marks: 10 swaps (−Turbocharged Escape +The Eternal Wanderer, a
+#: notes: sweeper that no longer kills the Sculpture tokens; −Enlightened Tutor +Wizard's Staff; −Federation Resupply
+#: notes: +Monk Class; −From Father to Son +Luxurious Locomotive; −Kirol +Iron Man, Master of Machines; −Draconic
+#: notes: Visitor +Shiko and Narset; −Network Marauder +Arcbound Shikari; −Chandra, Chill of Compliance +Krang, Master
+#: notes: Mind; −Prodigy's Prototype +Xho Cai; −Mechan Assembler +Sami). Still pending on the board as suggestions:
+#: notes: −Simulacrum Synthesizer +Machinist's Arsenal, −Hangarback Assembler +Mendicant Core, −Invasion of Kaladesh
+#: notes: +Rally the Monastery, −Forensic Gadgeteer +Lieutenant Commander Data. The owner may keep Captain America,
+#: notes: Kilo and Gandalf the White, so none of them is a cut candidate.
+#: notes: 2026-11-30 round 2: −Mondrak +Elspeth, Storm Slayer (a doubler that is a noncreature spell, with removal);
+#: notes: −Stone by Sunlight +Reckoner Bankbuster.
+#: notes: 2026-11-30 round 3: −Forensic Gadgeteer +Lieutenant Commander Data; −Invasion of Kaladesh +Rally the
+#: notes: Monastery; −The Mechanist +Tony Stark; −Iron Man, Master of Machines +Iron Man, Bleeding Edge; −Monk Class
+#: notes: +Protean War Engine; −Simulacrum Synthesizer +Machinist's Arsenal; −Cyberdrive Awakener +Mendicant Core;
+#: notes: −Kykar, Wind's Fury +Iron Man, Modern Marvel; −The Belligerent +Urza, Lord High Artificer. Card advantage
+#: notes: 19 -> 17 is the accepted trade (four drawing cards out); interaction 12 -> 13. The owner keeps Hangarback
+#: notes: Assembler and Kolodin.
+#: notes: 2026-11-30 round 4: −Lumen-Class Frigate +Peacewalker Colossus; −Cori-Steel Cutter +Elsha; −Sram +Shuri;
+#: notes: −Jean-Luc Picard +Sage of the Inward Eye; −Teferi +Improvisation Capstone; −The Arkenstone +There and Back
+#: notes: Again; −Aurelia +Experimental Pilot. Interaction 12 (exactly the A line, so no removal is a cut candidate);
+#: notes: card advantage 17 -> 12, the owner's accepted trade.
+#: notes: 2026-11-30 round 5: −Iron Lad +Lady Octopus (with Encroaching Mycosynth she casts any permanent);
+#: notes: −Urza, Prince of Kroog +Starship Enterprise; −Monastery Mentor +Intangible Virtue.
+#: notes: 2026-11-30 round 6: −Mysterious Limousine +Dawnsire (repeatable removal for one-shot); −Ironheart +Mindlink
+#: notes: Mech (Hovership kept, as removal); −Narset, Enlightened Master +Deep Space 9; −The Seriema +Ultron; −Sami
+#: notes: +Network Marauder. Without Sami, Deep Space 9 is cast off Goldspan's Treasures and Urza's token mana.
+#: notes: 2026-11-30 round 7: −Protean War Engine +Dominion Saboteur (a chosen copy for a random one; it copies a
+#: notes: stationed Dawnsire or Enterprise with its counters, non-legendary).
+#: notes: 2026-11-30 round 8: −Sokka +Worf, Honor-Bound Warrior (tap two vigilant Sculptures or Treasures per counter,
+#: notes: after combat; tapping Kilo for it proliferates).
+#: notes: 2026-11-30 round 9: −Arcbound Shikari +Iron Spider, Stark Upgrade (its counters every turn, Vehicles
+#: notes: included, for Shikari's once); −Krang, Master Mind +Vision, Spectral Synthezoid (a free noncreature spell,
+#: notes: so a free Vraska trigger, each turn; a real eight mana where Krang's affinity made it three or four).
+#: notes: 2026-11-30 round 10: −Unidentified Hovership +Grilka, Widowed Warrior (the owner's call). Interaction 12 -> 11,
+#: notes: so the metrics floor reads B; Grilka's steal is a one-turn answer the floor does not count.
+#: notes: 2026-11-30 round 11: −Shuri +Urza, Lord Protector (the same {1} off artifacts, plus instants and sorceries);
+#: notes: −Intangible Virtue +The Mightstone and Weakstone (draw two or −5/−5, both with Gandalf). The two meld into
+#: notes: Urza, Planeswalker for {7}; a token copy of Mightstone cannot. Interaction 11 -> 12, back on the A floor.
+#: notes: 2026-11-30 round 12 (the owner's picks): −Rally the Monastery +Warmaker Gunship (damage equal to your
+#: notes: artifacts, every Sculpture counts); −Luxurious Locomotive +Magmatic Galleon (a flat 5, Vehicle for Vehicle).
+#: notes: Interaction 12 -> 13; Road Rage is now the one instant answer, plus Gandalf's flash for artifacts.
+#: notes: 2026-11-30 round 13 (lands): −Temple of Epiphany +Shivan Reef; −Temple of Triumph +Riverglide Pathway.
+#: notes: Untapped for tapped; tapped lands cost 2.9 -> 1.9 points of on-curve chance a card (consistency --tempo).
+#: notes: 2026-11-30 round 14 (lands): −Evolving Wilds +Prismatic Vista (the basic arrives untapped, still two
+#: notes: landfall triggers for Starship Enterprise); −Temple of Enlightenment +Inspiring Vantage. Held: Secluded Courtyard
+#: notes: -> Fiery Islet or Sulfur Falls (both owned; about +1.2 points of on-curve chance a card on a scratch copy).
+#: notes: 2026-12-01 round 15 (the owner's picks): −Reckoner Bankbuster +Mechtitan Core (Vehicle for Vehicle; exiles
+#: notes: four artifact creatures or Vehicles for a 10/10, and when it leaves they all return and re-fire their enters
+#: notes: triggers); −Tezzeret, Betrayer of Flesh +Jin-Gitaxias, Progress Tyrant (copies the first artifact, instant or
+#: notes: sorcery spell each turn and counters the opponent's first). Interaction 12 -> 13, card advantage 18 -> 17.
+#: notes: Tezzeret's {2} discount would have made Mechtitan's activation {3}; Capstone was the curve-neutral cut.
+#: notes: 2026-12-01 round 16 (the owner's picks): −Peacewalker Colossus +Oltec Matterweaver (a Gnome or a copy of an
+#: notes: artifact token per creature spell); −Mjölnir +Cayth, Famed Mechanist (fabricate on every other nontoken creature;
+#: notes: populate re-fires a copied removal piece); −Whirlwind of Thought +Moonlit Meditation (Vraska's first token each
+#: notes: turn becomes a copy of the enchanted permanent: best on Malfunctioning Holodeck, ward {2} and not a creature).
+#: notes: Interaction 13 -> 12 (on the 100-card A line), card advantage 17 -> 16; the repeats Moonlit, Oltec and Cayth add
+#: notes: are uncounted. Lands checked: tapped lands cost 1.3 points a card; best owned step Uthros -> Fiery Islet (+0.7).
+#: notes: 2026-12-01 round 17 (the owner's pick): −Sage of the Inward Eye +Anim Pakal, Thousandth Moon. Sage's team
+#: notes: lifelink on each noncreature spell was a 5-drop with no engine role; Anim (MV 3) grows on every attack and makes
+#: notes: tapped-and-attacking artifact Gnomes, which vigilant Sculptures can trigger without tapping. Its "non-Gnome"
+#: notes: clause means its own Gnomes never trigger it. Avg MV 3.90 -> 3.87; interaction and card advantage unchanged.
+#: notes: Protection measured the same day: 3 cards (1.8 per 60) against a roster median of 3.0 per 60.
+#: notes: 2026-12-01 round 18 (the owner's pick): −Anim Pakal +Saheeli, Filigree Master. Saheeli is a noncreature
+#: notes: spell (a Vraska token), her +1 draws by tapping an artifact (the classifier misses this draw), and her -4
+#: notes: discounts every permanent spell once Mycosynth makes them artifacts. Avg MV 3.87 -> 3.89.
+#: notes: 2026-12-01 round 19 (the owner's pick): −Experimental Pilot +Super-Adaptoid. Adaptoid's power is the number
+#: notes: of legendary creatures you control (29 in the list) and it copies another creature's keywords as counters.
+#: notes: Protection stays 3. The owner kept There and Back Again and Vision when offered as cuts.
+#: notes: 2026-12-01 round 20 (the owner's picks): −Mindlink Mech +Ironheart, Clever Champion (improvise on herself
+#: notes: and on every noncreature spell, so tokens and Treasures pay for the spells that make more tokens; the tools
+#: notes: price her at the printed 5); −Kolodin +Haliya, Guided by Light (1 life per creature or artifact entering, 2 with
+#: notes: Gandalf; draws at end step after 3). Card advantage 16 -> 17. Lieutenant Commander Data was kept when offered.
+#: notes: 2026-12-01 round 21 (the owner's pick): −Lieutenant Commander Data (benched) +Padeem, Consul of Innovation.
+#: notes: Artifacts you control have hexproof, which under Encroaching Mycosynth is every nonland permanent, and it draws
+#: notes: each upkeep while you control your highest-MV artifact. Protection 3 -> 4; card advantage 17 unchanged.
+
+# Commander
+1 Vraska, Soul of Stone (FRA) 277
+
+# Interaction
+1 Road Rage (DFT) 145
+1 Perilous Snare (DFT) 23
+1 Grilka, Widowed Warrior (TRC) 70
+1 Dawnsire, Sunstar Dreadnought (EOE) 238
+1 Malfunctioning Holodeck (TRK) 22
+1 Vault Guardsman (MSC) 612
+1 The Eternal Wanderer (ONE) 11
+1 Warmaker Gunship (EOE) 167
+1 The Mightstone and Weakstone (BRO) 238
+1 Jin-Gitaxias, Progress Tyrant (NEO) 59
+
+# Card advantage
+1 Fateful Discovery (HOB) 40
+1 Padeem, Consul of Innovation (J25) 62
+1 Improvisation Capstone (SOS) 120
+1 Saheeli, Filigree Master (BRO) 219
+1 Haliya, Guided by Light (EOE) 19
+
+# Noncreature-spell engines — each fires on the same spells as Vraska
+1 Lam, Storm Crane Elder (YTDM) 1
+1 Narset, Enlightened Exile (MAT) 38
+1 Jeskai Ascendancy (KTK) 180
+1 Elspeth, Storm Slayer (TDM) 11
+1 Shiko and Narset, Unified (TDC) 7
+1 Worf, Honor-Bound Warrior (TRK) 256
+1 Elsha, Threefold Master (TDC) 2
+1 Xho Cai, Flickering Talon (YTDM) 28
+1 Wizard's Staff (HOB) 59
+1 Moonlit Meditation (EOE) 69
+
+# Artifact creature payoffs
+1 Alibou, Ancient Witness (MAR) 39
+1 Primary Unimatrix Adjunct (TRK) 30
+1 Mendicant Core, Guidelight (DFT) 213
+1 Captain America, Living Legend (MSH) 210
+1 Gandalf the White (LTR) 19
+1 Network Marauder (YEOE) 8
+1 Machinist's Arsenal (FIN) 23
+1 Iron Spider, Stark Upgrade (SPM) 166
+1 Kilo, Apogee Mind (EOC) 3
+1 Encroaching Mycosynth (ONE) 47
+1 Iron Man, Bleeding Edge (MSC) 626
+1 Iron Man, Modern Marvel (MSC) 830
+1 Ultron, Artificial Malevolence (MSH) 252
+1 Dominion Saboteur (TRK) 54
+1 Cayth, Famed Mechanist (M3C) 6
+1 Oltec Matterweaver (BIG) 3
+1 Super-Adaptoid (MSH) 250
+
+# Vehicles and Spacecraft — noncreature spells Vraska's tokens crew and station
+1 Salvation Engine (DFT) 27
+1 Inspirit, Flagship Vessel (EOC) 2
+1 Stoic Star-Captain (YEOE) 3
+1 Support Skyforge (YDFT) 26
+1 Mu Yanling, Wind Rider (DFT) 52
+1 Hangarback Assembler (YDFT) 1
+1 Chandra, Spark Hunter (DFT) 116
+1 Magmatic Galleon (LCI) 157
+1 Mechtitan Core (NEO) 249
+1 Starship Enterprise (TRC) 122
+1 Deep Space 9 (TRK) 263
+
+# Tutors and cost reduction
+1 Arcum Dagsson (SDS) 7
+1 Lady Octopus, Inspired Inventor (SPM) 35
+1 Goldspan Dragon (KHM) 139
+1 Tony Stark // The Invincible Iron Man (MSH) 80
+1 Urza, Lord High Artificer (MH1) 75
+1 Urza, Lord Protector (BRO) 225
+1 There and Back Again (LTR) 151
+1 Vision, Spectral Synthezoid (MSC) 644
+1 Ironheart, Clever Champion (MSH) 60
+
+# Lands (37)
+1 Command Tower (FRC) 22
+1 Hallowed Fountain (ECL) 265
+1 Steam Vents (ECL) 267
+1 Sacred Foundry (EOE) 256
+1 Riverpyre Verge (DFT) 260
+1 Sunbillow Verge (DFT) 264
+1 Floodfarm Verge (DSK) 259
+1 Spirebluff Canal (OTJ) 270
+1 Clifftop Retreat (DOM) 239
+1 Deserted Beach (FRA) 176
+1 Reflecting Pool (FRC) 23
+1 Starting Town (FIN) 289
+1 Prismatic Vista (SPG) 38
+1 Inspiring Vantage (OTJ) 269
+1 Shivan Reef (DMU) 255
+1 Riverglide Pathway // Lavaglide Pathway (ZNR) 264
+1 Secluded Courtyard (FDN) 267
+1 Plaza of Heroes (DMU) 252
+1 Seat of the Synod (J25) 773
+1 Ancient Den (AA2) 23
+1 Uthros, Titanic Godcore (EOE) 260
+1 Otawara, Soaring City (NEO) 271
+1 Ni'Var Science Academy (TRK) 287
+1 Federation Outpost (TRK) 282
+1 Gleaming Bastion (MSH) 267
+1 Rocky Roads (DFT) 261
+5 Plains (TRK) 317
+3 Island (TRK) 319
+3 Mountain (TRK) 323
+
+#~ +Lieutenant Commander Data | BENCH (builder vraska): cut for Padeem in round 21; a counter per noncreature spell, three counters for a card

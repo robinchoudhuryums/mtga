@@ -1789,6 +1789,84 @@ def unpriced_discount_cards(cards, carddata, mana):
             out.append((n, ", ".join(cheaper)))
     return out
 
+# REANIMATION CURVE DISCLOSURE (tooling plan D1, 2026-11-29). A deck that returns big
+# creatures from its graveyard for free plays below its printed curve: deck 109 (Celes)
+# discards its top end and brings it back, and every curve reading here books those cards at
+# their printed cost. Like G-85's unpriced discounts this is DISCLOSED, never priced into the
+# curve or `tier_band` (G-25 / G-60): what the deck pays depends on a graveyard the curve does
+# not have. Floor measured the same day across the 53 roster decks holding both an enabler
+# (as defined below — self-recursion and land-only returns excluded) and an MV 5+ creature:
+# enablers run p25 1 / p50 1 / p75 3 / max 24, big targets p25 4 / p50 6 / p75 9 / max 18.
+# The ENABLER count is the axis — one stray reanimator does not change how a deck plays — and
+# the floor is its p75, per 60 (scaled like the tier floor). It fires on 13 of 149 deck
+# files. A first measurement counted self-recursion (Bloodghast) and land returns (Lumra)
+# and read p75 4; reading the matched clause fixed both.
+_FREE_RETURN_FLOOR = 3
+_LAND_ONLY_RE = re.compile(r"\blands? cards?\b|\bland cards?\b")
+_SELF_RECUR_RE = re.compile(r"\bthis (?:card|creature)\b|\breturn (?:it|this)\b|\bthis card\b")
+
+
+def free_return_cards(cards, carddata, mana):
+    """(enablers, targets) for the reanimation disclosure, each a list of card names in deck
+    order. `enablers`: cards whose text puts a creature card from a graveyard onto the
+    battlefield — the `Reanimation` role's own patterns (the strict graveyard-clause set,
+    BS8-10), minus the self-recursion ones (persist, "return this from your graveyard"),
+    which bring back only themselves — and not capped below `_TARGET_FAT_MV` by `targets`'
+    MV-cap gate (G-66), so "return a creature card with mana value 3 or less" is not one.
+    `targets`: the deck's creature cards at mana value `_TARGET_FAT_MV`+ (front face)."""
+    pats = [p for p in _ROLE_PATTERNS["Reanimation"]
+            if "this|it|that card" not in p and "unearth" not in p]
+    cap = _TARGET_GATES[0][0]
+    enablers, targets, seen = [], [], set()
+    for _q, n, _s, _c in cards:
+        nl = n.lower()
+        if nl in BASICS or nl in seen:
+            continue
+        seen.add(nl)
+        cd = carddata.get(nl) or carddata.get(nl.split(" // ")[0]) or {}
+        text = _norm_role_text(cd.get("text") or "")
+        ftype = (cd.get("type") or "").split(" // ")[0]
+        e = mana.get(nl) or mana.get(nl.split(" // ")[0])
+        mv = e[1] if e else None
+        if "Creature" in ftype and mv is not None and mv >= _TARGET_FAT_MV:
+            targets.append(n)
+        # A clause about the card ITSELF ("return this card from your graveyard", or its own
+        # name) is self-recursion and returns nothing else; the broad graveyard pattern
+        # matches it too, so the matched clause is read, not just tested.
+        own = text.replace(_norm_role_text(cd.get("name") or n).split(" // ")[0], "this card")
+        # The match can START inside "this card" ("card from your graveyard to the
+        # battlefield"), so each clause carries the words just before it.
+        hits = [own[max(0, m.start() - 12):m.end()] for p in pats for m in re.finditer(p, own)]
+        # A land-only clause ("return all land cards from your graveyard") is land recursion,
+        # which the `Reanimation` role counts and this note must not (Lumra, Undergrowth Recon).
+        if any(not _SELF_RECUR_RE.search(h) and not (_LAND_ONLY_RE.search(h) and "creature" not in h)
+               for h in hits):
+            m = cap.search(text)
+            if m and int(m.group(1)) < _TARGET_FAT_MV:
+                continue
+            enablers.append(n)
+    return enablers, targets
+
+
+def free_return_note(meta, cards, carddata, mana):
+    """The one-line ⓘ disclosure, or None below the floor (`_FREE_RETURN_FLOOR` enablers per
+    60, and at least one big target). Shared by `stats`, `tier` and `consistency`, so the
+    three print the same sentence (G-40)."""
+    enablers, targets = free_return_cards(cards, carddata, mana)
+    q_by = {}
+    for q, n, _s, _c in cards:
+        q_by[n] = q_by.get(n, 0) + q
+    n_en = sum(q_by.get(n, 1) for n in enablers)
+    if not targets or n_en < _scale_count(_FREE_RETURN_FLOOR, deck_floor_scale(meta or {}, cards)):
+        return None
+    t = ", ".join(targets[:3]) + ("…" if len(targets) > 3 else "")
+    en = ", ".join(enablers[:3]) + ("…" if len(enablers) > 3 else "")
+    return (f"ⓘ {len(targets)} creature(s) at MV {_TARGET_FAT_MV}+ ({t}) can come back from the "
+            f"graveyard through {n_en} card(s) ({en}) — every curve figure books them at their "
+            "printed cost, so this deck plays below its curve. Not priced (it depends on the "
+            "graveyard).")
+
+
 def cheat_cost_cards(cards, carddata, mana):
     """Nonland cards carrying a printed alternative cost LOWER than their mana value ->
     [(name, printed_cost, keyword, alt_cost, alt_mv)], sorted, one entry per card.
@@ -1884,13 +1962,16 @@ ROLE_ORDER = ["Removal (spot)", "Sweeper", "Counter", "Card advantage",
 #   Origin of Metalbending / Seedship Impact — "Destroy target artifact or enchantment"
 #   Broken Wings                             — "Destroy target artifact, enchantment,
 #                                               or creature with flying"  → zero roles
-# Those three all count toward `_NONCREATURE_ANSWER_CUES` (the "can it answer a
-# planeswalker/enchantment/artifact" test) already, so the codebase treated them as
+# Those three all counted toward the noncreature-answer test (now `answer_types`, the
+# "can it answer a planeswalker/enchantment/artifact" read) already, so the codebase treated them as
 # answers everywhere EXCEPT the count the tier floor grades on. One list-aware pattern
 # replaces the hand-kept combinations, so a new templating can't slip through again.
 _PERM_TYPE = (r"(?:nonland permanent|artifact creature|artifact|enchantment|creature|"
               r"permanent|planeswalker|spacecraft|vehicle|land)")
 _PERM_TYPE_LIST = rf"{_PERM_TYPE}s?(?:,? (?:or |and )?{_PERM_TYPE}s?)*"
+# How many stun counters make a lockdown interaction rather than tempo (2026-11-30): three
+# or more, or a number that scales (X).
+_STUN_N = r"(?:three|four|five|six|seven|eight|nine|ten|x|twice x|that many|\d{2,}|[3-9])"
 
 # Shared tail for the targeted-removal patterns (BS8-27/28): not a permanent YOU
 # control/own (blink, self-sacrifice tricks) and not a CARD (graveyard hate).
@@ -2235,7 +2316,10 @@ _ROLE_PATTERNS = {
         # LIBRARY TUCK (BS8-28): "put target creature on top/bottom of its owner's
         # library" — the pattern below requires "into", so Condemn / Run Aground /
         # Anchor to the Aether (15 pool cards) scored nothing.
-        r"put (?:up to \w+ )?target (?:[a-z-]+ ){0,2}?(?:creature|permanent|nonland permanent)"
+        # Any permanent type and up to three qualifying words since 2026-11-30 (deck 110,
+        # the owner's call that tuck is interaction): "target ATTACKING OR BLOCKING creature"
+        # (Azorius Charm, Warrant // Warden) and "target ENCHANTMENT" (Mystic Repeal) missed.
+        rf"put (?:up to \w+ )?target (?:[a-z-]+ (?:or )?){{0,3}}?{_PERM_TYPE}"
         r"[^.]{0,40}?(?:on top|on the bottom|second from the top) of (?:its|their) owner'?s'? librar",
         # X-damage: the fixed patterns above require a DIGIT, so "deals X damage to target
         # creature" scored nothing (Hell to Pay).
@@ -2254,7 +2338,21 @@ _ROLE_PATTERNS = {
         # PUT-on-top/bottom pattern above already took any permanent — so Happy Hogan's
         # creature tuck scored and Wan Shi Tong's "target nonland permanent's owner puts it
         # into their library" did not (9 pool cards, Chaos Warp and Deem Inferior among them).
-        rf"target {_PERM_TYPE}[^.]{{0,80}}?into (?:their|its) (?:owner'?s? )?librar",
+        # 2026-11-30: a SPELL-or-permanent target (Commit // Memory) and a qualifier before
+        # the type ("target nonland HISTORIC permanent", Lost to Legend) both missed.
+        rf"target (?:spell or )?(?:[a-z-]+ ){{0,2}}?{_PERM_TYPE}[^.]{{0,80}}?into (?:their|its) (?:owner'?s? )?librar",
+        # The tuck in the sentence AFTER the target: "Choose target artifact or enchantment.
+        # Its owner shuffles it into their library." (Unravel the Aether, Living Library).
+        r"target [^.]{0,60}\. its owner shuffles it into (?:their|its owner's) library",
+        # THREE OR MORE STUN COUNTERS (2026-11-30, the owner's call): N counters keep a
+        # tapped creature down for N of its untap steps, and three turns is most of the
+        # midgame, close to the temporary exile that stays removal. 1-2 stay on the tempo
+        # line; X scales, so it counts. Scoped to a target, an enchanted creature or the
+        # opponents' creatures, so a card stunning ITSELF (Ambling Stormshell, Sleep-Cursed
+        # Faerie) stays out. 8 pool cards: Freeze in Place, Stall Out, Procrastinate.
+        rf"(?:target|enchanted|creatures? (?:your )?opponents? controls?|each creature (?:target player|an opponent) controls?)[^.]{{0,80}}?{_STUN_N} stun counters? on"
+        rf"|{_STUN_N} stun counters? on (?:target|enchanted|up to \w+ target|each creature (?:target player|an opponent|your opponents) controls?)"
+        rf"|target [^.\n]{{0,80}}\. put {_STUN_N} stun counters? on (?:it|them|each of those)",
     ],
     # SCOPED since BS8-11: "exile all" matched graveyards, hands, libraries and every
     # "End the turn" reminder (Rest in Peace, Hex Magic, Time Stop — 20 pool cards), and
@@ -2555,6 +2653,24 @@ _ROLE_PATTERNS = {
                        r"exile the top card of your library[^.]{0,40}\. (?:until (?:the )?end of (?:turn|your next turn), )?you may (?:play|cast) (?:it|that card)",
                        r"\bwhenever\b[^.]{0,80}?, you may (?!discard)[^.]{0,60}?\. if you do, [^.]{0,40}?draws? a card",
                        r"exile the top \w+ cards? of your library[^.]{0,60}\. (?:you may play|until )",
+                       # The impulse with the LIBRARY LEFT IMPLIED (2026-11-30): Urza, Lord
+                       # High Artificer's "{5}: Shuffle your library, then exile the top card.
+                       # Until end of turn, you may play that card without paying its mana
+                       # cost." The sentence names the library once, in the shuffle, so both
+                       # patterns above (which want "the top card OF YOUR LIBRARY") missed a
+                       # repeatable free card. Found reading deck 110. Measured: 1 pool card.
+                       r"exile the top card\. (?:until (?:the )?end of (?:turn|your next turn), )?"
+                       r"you may (?:play|cast) (?:it|that card)",
+                       # A FALLBACK DRAW ON A REPEATING TRIGGER (2026-11-30): Shiko and
+                       # Narset, Unified's flurry copies your second spell each turn "if it
+                       # targets a permanent or player … If you don't copy a spell this way,
+                       # draw a card." The draw is the trigger's second sentence, behind an
+                       # if-not, which no window above reaches. Fixed on the CLAUSE (G-67),
+                       # gated on WHENEVER and kept on one ability line: the same if-not
+                       # shape on a one-shot spell or a Saga chapter (Adventure Awaits,
+                       # Inscribed Tablet, Origin of the Avengers) is a cantrip and stays
+                       # out, by the rule the ETB draw follows. Measured: 1 pool card.
+                       r"\bwhenever\b[^\n]{0,200}?\. if you don't [^.\n]{0,80}, (?:you )?draws? a card",
                        # Impulse off EACH PLAYER'S library — Etali, Primal Storm exiles
                        # the top card of every library and lets you cast them. The two
                        # patterns above are scoped to "your library" and missed it.
@@ -2731,6 +2847,44 @@ _ROLE_PATTERNS = {
                        r"\bwhenever\b[^.]{0,100}?, (?:you may )?look at the top \w+ cards of"
                        r" your library\. you may reveal (?:an?|up to \w+) [^.]{0,60}?cards?"
                        r" from among them and put (?:it|them|that card|those cards) into your hand",
+                       # The same dig reached by PAYING A COST (2026-11-30): Tony Stark's
+                       # "{1}, {T}: Look at the top four cards of your library. You may reveal
+                       # an artifact card from among them and put it into your hand", Vivien
+                       # Reid's +1, Narset, Parter of Veils' −2, Search for Azcanta's flipped
+                       # land. The pattern above is WHENEVER-gated and K-14's activated draw
+                       # reads only "draw a card", so a repeatable dig behind a cost scored
+                       # nothing. It takes K-14's shape whole: the line anchor (a dig quoted
+                       # in reminder text stays out) and the cost-span exclusions (`discard`
+                       # is a rummage, `sacrifice this` / `exile this` a one-shot). Found
+                       # reading deck 110. Measured: 18 pool texts, all repeatable digs.
+                       r"(?m)^(?:[a-z][a-z']{2,14}(?: \d+)? [-—] )?"
+                       r"(?:[+-]?\d+|\{[^}]+\})(?:(?!discard|sacrifice this|exile this)[^.:\n])"
+                       r"{0,60}:[^.\n]{0,40}?look at the top \w+ cards of your library\. you may"
+                       r" reveal (?:an?|up to \w+) [^.]{0,60}?cards? from among them and put"
+                       r" (?:it|them|that card|those cards) into your hand",
+                       # Four more shapes from deck 110 (2026-11-30), each measured on the pool:
+                       # Deep Space 9's upkeep "exile the top four … put all permanent cards
+                       # exiled this way onto the battlefield" (1 text); a REPEATING recast of a
+                       # graveyard card, "whenever … exile … from your graveyard … you may cast
+                       # the copy" (Narset, Enlightened Exile; Demilich, Nashi, Kaervek: 4);
+                       # Improvisation Capstone's "exile cards from the top of your library until
+                       # … you may cast any number of spells from among them" (1: the Paradigm
+                       # KEYWORD was measured and REJECTED, since it also credited Germination
+                       # Practicum's counters and Echocasting Symposium's token copy, which put
+                       # no card in hand); and a DRAFT (a spellbook card to
+                       # hand) on a repeating trigger or behind a cost that does not discard
+                       # (Support Skyforge, Celestial Vault: 15; Experimental Pilot's
+                       # discard-two draft stays out, as a rummage does).
+                       r"exile the top \w+ cards of your library\. put (?:all|each|any number of)"
+                       r" [^.]{0,40}?cards? exiled this way onto the battlefield",
+                       r"\bwhenever\b[^\n]{0,160}?from (?:a|your|an opponent's|target player's) graveyard"
+                       r"[^\n]{0,40}?\. you may cast (?:the copy|it|that card|the exiled card)",
+                       r"exile cards from the top of your library until [^.]{0,80}\. (?:you may cast|cast)"
+                       r" (?:any number of |up to \w+ )?(?:spells|nonland cards|cards|it|them|that card)"
+                       r"[^.]{0,40}?(?:from among them|exiled this way)",
+                       r"\bwhenever\b[^.\n]{0,100}?, draft a card",
+                       r"(?m)^(?:[+-]?\d+|\{[^}]+\})(?:(?!discard|sacrifice this|exile this)[^.:\n])"
+                       r"{0,60}:[^.\n]{0,20}?draft a card",
                        # SEEK (Alchemy): "put one at random from your library into your
                        # hand" is a draw that also filters, and no pattern above read the
                        # keyword, so Quintorius's "−1: Seek a non-Quintorius planeswalker
@@ -3056,7 +3210,17 @@ _LOOT_RE = re.compile(
     r"|discards? (?:up to )?(?P<n>two|three|four|x|that many|any number of) cards,?"
     r" then draws? (?:(?P=n)|that many) cards(?! plus)"
     r"|discards? your hand,? then draws? that many cards(?! plus)"
-    r"|draws? (?P<m>two|three|four|x|that many) cards\.\s*(?:then )?discards? (?:(?P=m)|that many) cards")
+    r"|draws? (?P<m>two|three|four|x|that many) cards\.\s*(?:then )?discards? (?:(?P=m)|that many) cards"
+    # 2026-11-30 (deck 110 batch 4): the IF-YOU-DO form, equal counts only. "You may
+    # draw a card. If you do, discard a card" (Jeskai Ascendancy, Smuggler's Copter,
+    # 31 pool cards) and the rummage "you may discard a card. If you do, draw a card"
+    # (Sarkhan, Fireblood's +1) are the same card-neutral loot the comma form already
+    # filters; the "whenever … you may draw" trigger is what had been scoring them.
+    # `(?<!or )` keeps "sacrifice an artifact OR discard a card. If you do, draw a card"
+    # (Chandra, Spark Hunter's +2): sacrificing a token for a card is a real conversion,
+    # and "discard a card. If you do, draw TWO" stays advantage like the comma form.
+    r"|draws? a card\. if you do, discards? a card"
+    r"|(?<!or )discards? a card\. if you do, draws? a card(?! for each)")
 
 # Real PROTECTION for a permanent you control — deliberately NARROWER than the
 # "Protection / trick" role, which lumps a combat pump ("gets +2/+2 until end of turn")
@@ -3303,6 +3467,18 @@ _TEMPO_PATTERNS = (
         r"\btap (?:up to \w+ )?(?:other )?target (?:[a-z-]+ ){0,2}?"
         r"(?:creature|permanent|artifact|nonland permanent)s?(?! you control)"
         r"|doesn't untap during its controller's next untap step", re.I)),
+    # A ONE-TURN STEAL (2026-11-30, deck 110's Grilka): "gain control of target creature …
+    # until end of turn" is the Act of Treason family, a threat that comes back at end of
+    # turn. A permanent steal has no "until end of turn" and stays out. 44 pool cards.
+    ("steal", re.compile(
+        r"gain control of (?:up to (?:one|two) )?(?:another )?target [^.]{0,60}?"
+        r"until end of turn", re.I)),
+    # CAN'T BLOCK (2026-11-30, deck 110's There and Back Again chapter I): removes a blocker
+    # for the turn, the same one-turn answer as a tap-down. "can't BE blocked" is evasion
+    # and does not match. 48 pool cards.
+    ("can't block", re.compile(
+        r"(?:up to (?:one|two|three) )?(?:other )?target (?:[a-z-]+ )?creatures?"
+        r"(?: an opponent controls| defending player controls)? can't block", re.I)),
 )
 
 
@@ -3317,7 +3493,8 @@ def _tempo_note(counts):
 
 
 def tempo_effects(text):
-    """The TEMPO kind a card's text carries ('bounce' / 'stun' / 'tap'), or None.
+    """The TEMPO kind a card's text carries ('bounce' / 'stun' / 'tap' / 'steal' /
+    "can't block"), or None.
 
     Reminder-stripped and lower-cased the way `classify_roles` reads a card. Callers
     count it only for a card with NO interaction role — tempo is the complement of the
@@ -3740,7 +3917,9 @@ def role_coverage_flags(cards, carddata):
         # expensive). Stripping reminders can't create a blind spot, because the net
         # includes the precise patterns and the flag only fires when NO role was tagged
         # — anything a role pattern sees in reminder text is already a tagged role.
-        t = _REMINDER_RE.sub(" ", _norm_role_text(text))
+        # An ultimate's emblem is excluded from the floor roles on purpose (batch 4), so
+        # it must not come back here as a "missed" role either — same reason as the loot.
+        t = _ULTIMATE_EMBLEM_RE.sub(" ", _REMINDER_RE.sub(" ", _norm_role_text(text)))
         missed = []
         if any(p.search(t) for p in _INT_CUE_PATS) and not (roles & _INTERACTION_ROLES):
             missed.append("interaction")
@@ -3786,7 +3965,7 @@ _ROLE_MEMO = {"tables": None, "hits": {}}
 def classify_roles(text):
     """Return the set of functional-role labels a card's oracle text matches.
     Memoized per text; each call returns a NEW set, so callers may mutate it."""
-    tables = (_ROLE_COMPILED, _ROLE_COMPILED_MAP, _LOOT_RE, _REMINDER_RE)
+    tables = (_ROLE_COMPILED, _ROLE_COMPILED_MAP, _LOOT_RE, _REMINDER_RE, _ULTIMATE_EMBLEM_RE)
     memo = _ROLE_MEMO
     if memo["tables"] is None or any(a is not b for a, b in zip(memo["tables"], tables)):
         memo["tables"], memo["hits"] = tables, {}
@@ -3797,9 +3976,28 @@ def classify_roles(text):
     return set(hit)
 
 
+# A planeswalker ULTIMATE's emblem (loyalty cost 6 or more, above every starting
+# loyalty in the pool's emblem-makers) is a clause the deck reaches only after several
+# turns of protecting the walker, so it must not count toward the two axes the tier
+# floor grades on. Chandra, Spark Hunter's −7 ("this emblem deals 3 damage to any
+# target") read as spot removal, Jace, Unraveler of Secrets' −8 as a counter, and seven
+# −6/−8 emblems as card advantage. A cheap emblem stays (Gideon, Ally of Zendikar's −4 is
+# castable on entry). Only the FLOOR roles are re-tested; a payoff or anthem emblem keeps
+# its label, since nothing grades on it.
+_ULTIMATE_EMBLEM_RE = re.compile(
+    r'(?m)^-(?:[6-9]|1\d):[^\n]*?you get an emblem with ["\u201c][^"\u201d\n]*["\u201d]')
+_EMBLEM_GATED_ROLES = _INTERACTION_ROLES | {"Card advantage"}
+
+
 def _classify_roles_uncached(text):
     t = _norm_role_text(text)
     roles = {label for label, pats in _ROLE_COMPILED if any(p.search(t) for p in pats)}
+    if roles & _EMBLEM_GATED_ROLES and _ULTIMATE_EMBLEM_RE.search(t):
+        bare = _ULTIMATE_EMBLEM_RE.sub(" ", t)
+        for label in roles & _EMBLEM_GATED_ROLES:
+            if not any(p.search(bare) for p in _ROLE_COMPILED_MAP[label]):
+                roles.discard(label)
+        t = bare
     if "Card advantage" in roles and _LOOT_RE.search(t):
         # Blank the loot clause(s) and re-test: only drop the role when nothing ELSE
         # in the text is a real net-positive draw (a card can loot AND draw).
@@ -4037,6 +4235,11 @@ def _cuts_multiplier_adj(support, axis=None):
 # (a land is chosen for its mana first) — guarded by check_suggest anchor 9.
 _LAND_SYN_CAP = 2.0
 _LAND_SHORT_CAP = 1.5
+
+
+# Tags a basic fetch carries for how it WORKS (it sacrifices itself, some pay life, all are
+# tagged ramp), dropped from its land-synergy score; see suggest_lands.
+_FETCH_SELF_TAGS = frozenset({"sacrifice", "ramp", "pay life"})
 
 
 def _land_synergy_bonus(land_tags, theme_w):
@@ -4645,6 +4848,9 @@ def cmd_stats(args):
                     colors[ch] = colors.get(ch, 0) + q
 
     print(f"Deck {d['id']}: {d['name'] or d['path']}  ({total} cards)")
+    _sp = deck_size_problem(meta.get("format") or "", sum(q for q, _n, _s, _c in cards))
+    if _sp:
+        print(f"  ⚠ {_sp}")
     print("\nTypes:")
     for t, n in sorted(types.items(), key=lambda kv: -kv[1]):
         print(f"  {t:13} {n:3}  {'#' * n}")
@@ -4761,6 +4967,10 @@ def cmd_stats(args):
                   "Those shrink with the BOARD, which no curve reading can see — treat "
                   "the effective figure as an upper bound here.")
 
+    _fr = free_return_note(meta, cards, carddata, mana)
+    if _fr:
+        print("  " + _fr)
+
     # Functional roles: what jobs the nonland spells actually do. Heuristic from
     # oracle text (see classify_roles) so the tune-deck health scorecard can
     # MEASURE interaction / card advantage / ramp instead of eyeballing it.
@@ -4792,7 +5002,7 @@ def cmd_stats(args):
     print(f"  {'protection':20} {prot:3}  (ward/hexproof/indestructible-class — real "
           "answers to removal, not combat pumps)")
     print(f"  {'tempo':20} {_tempo_note(role_counts):>3}  (one-turn answers — bounce, stun, "
-          "tap-down — on cards with no interaction role; report-only, never in the tier "
+          "tap-down, a one-turn steal, can't block — on cards with no interaction role; report-only, never in the tier "
           "floor)")
     print(f"  {'hand attack':20} {role_counts.get('hand_attack', 0):3}  (opponent discards or "
           "exiles from hand; report-only, never in the tier floor)")
@@ -4843,11 +5053,31 @@ def cmd_stats(args):
     # artifact), and flag the gaps — measured, not eyeballed.
     ip = interaction_profile(cards, carddata)
     if ip["total"]:
-        print(f"\n  Interaction profile: {ip['total']} piece(s) — {ip['instant']} instant-speed"
+        gr = "".join(f" (+{n} with {g} in play)" for g, n in (ip.get("granted") or {}).items())
+        print(f"\n  Interaction profile: {ip['total']} piece(s) — {ip['instant']} instant-speed{gr}"
               f" / {ip['sorcery']} sorcery-speed · {ip['noncreature']} can answer a noncreature "
               "permanent (pw/ench/artifact)")
         for f in ip["flags"]:
             print(f"    ⚠ {f}")
+        ty = ip.get("types") or {}
+        print(f"    Answers by type: creature {ty.get('creature', 0)} · artifact "
+              f"{ty.get('artifact', 0)} · enchantment {ty.get('enchantment', 0)} · planeswalker "
+              f"{ty.get('planeswalker', 0)} · counters {ip.get('counters', 0)} · sweepers "
+              f"{ip.get('sweepers', 0)} · removes for good {ip.get('for_good', 0)}")
+        # Permanence (report-only): how long each answer keeps its target gone.
+        perm = ip.get("permanence") or {}
+        if perm:
+            parts = [f"{perm[k]} {_PERMANENCE_LABELS[k]}" for k in _PERMANENCE_LABELS if perm.get(k)]
+            print(f"    Permanence: {' · '.join(parts)}")
+            for k in _PERMANENCE_UNDOABLE:
+                names = ip["permanence_cards"].get(k) or []
+                if names:
+                    more = f" +{len(names) - 6} more" if len(names) > 6 else ""
+                    print(f"      ↳ {_PERMANENCE_LABELS[k]}: {', '.join(names[:6])}{more}"
+                          f" — {_PERMANENCE_UNDO[k]}")
+        rm = removal_multiplier_note(cards, carddata)
+        if rm:
+            print(f"    {rm[0].upper() + rm[1:]}")
 
     # Coverage self-audit (F15): the classifier is precise but misses phrasings, so a
     # count can silently UNDER-read. Surface the cards whose text reads like a role it
@@ -5338,51 +5568,360 @@ def count_conf(tally, key):
     return out
 
 
-# Text cues that an interaction spell can hit a NONCREATURE permanent (planeswalker /
-# enchantment / artifact) or any target — the "reach past creatures" test for #5.
-_NONCREATURE_ANSWER_CUES = [re.compile(p) for p in [
-    r"destroy target permanent", r"exile target permanent", r"return target permanent",
-    r"destroy target (artifact|enchantment)", r"destroy target artifact or enchantment",
-    r"exile target (artifact|enchantment)", r"target permanent you don't control",
-    r"destroy target[^.]*planeswalker", r"destroy target[^.]*or planeswalker",
-    r"exile target[^.]*planeswalker", r"destroy all permanents", r"destroy each",
-    r"any target",  # burn to any target answers a planeswalker (and the opponent)
-    r"deals? \d+ damage to any target", r"destroy target nonland permanent",
-    # The planeswalker rows above allow ANY text between "target" and the type
-    # (`[^.]*`, sentence-bounded); the artifact/enchantment rows required the type to
-    # follow "target" IMMEDIATELY. So "destroy target creature or PLANESWALKER" counted
-    # and "destroy target creature or ENCHANTMENT" did not — the same list, templated
-    # the other way round. Measured misses when this was found: Withering Torment and
-    # Feed the Swarm, i.e. the only two enchantment answers on the whole roster.
-    r"destroy target[^.]*\b(artifact|enchantment)", r"exile target[^.]*\b(artifact|enchantment)",
-    # Split template — see the Removal (spot) note on Quag Feast. "Choose target
-    # creature, planeswalker, or Vehicle … destroy the chosen permanent" reaches past
-    # creatures, but names the types a sentence away from the verb.
-    r"choose target[^.]*\b(planeswalker|artifact|enchantment|vehicle|spacecraft|permanent)",
-    # THE EXILE TWIN WAS MISSING, and the family-disagreement rule (G-67) is exactly
-    # what would have caught it: `destroy target nonland permanent` is listed above and
-    # `exile target nonland permanent` — the commonest white O-Ring templating there is —
-    # was not. It matched only BY ACCIDENT, when the word "artifact"/"enchantment"
-    # happened to appear later in the same sentence, which is why Banishing Light
-    # ("…until this ENCHANTMENT leaves the battlefield") counted and Sheltered by Ghosts
-    # ("…until this AURA leaves the battlefield") did not, on identical effects.
-    #
-    # "UP TO ONE" is the second half: every `exile target` / `destroy target` cue above
-    # requires the word "target" to follow the verb immediately, so the optional-target
-    # templating ("exile UP TO ONE target nonland permanent" — Prayer of Binding,
-    # Celebrate the Mountain-king, Cityscape Leveler) defeated all of them.
-    #
-    # Measured 2026-09-12: 63 pool cards exile a nonland permanent and 42 were missed;
-    # across the whole cue list, 102 interaction cards newly read as a noncreature
-    # answer, with 0 false positives — no card whose target is scoped to a permanent YOU
-    # control or to your own graveyard is admitted (checked explicitly, since "return up
-    # to one target permanent card FROM YOUR GRAVEYARD" is recursion, not an answer).
-    # This list feeds `interaction_profile` only, which is REPORT-ONLY (G-24) — no tier
-    # floor moves on it, and the roster diff confirmed none did.
-    r"exile (?:up to \w+ )?target[^.]{0,40}?nonland permanent",
-    r"destroy (?:up to \w+ )?target[^.]{0,40}?nonland permanent",
-    r"(?:exile|destroy|return) up to \w+ target[^.]{0,40}?\b(artifact|enchantment|planeswalker|permanent)",
-]]
+# The "reach past creatures" test is `answer_types` since 2026-12-01: the cue list that
+# lived here (`_NONCREATURE_ANSWER_CUES`) was retired once its last caller moved onto
+# the parser; its history and measurements are in docs/gotchas.md under G-24.
+
+
+# GRANTED FLASH (2026-11-30, deck 110's Gandalf the White). A permanent that lets you "cast
+# <class> spells as though they had flash" turns that class's sorcery-speed answers into
+# instant-speed ones WHILE IT IS IN PLAY. `interaction_profile` discloses how many it reaches
+# and never folds them into the instant count, because the granter has to be on the
+# battlefield first. "spells THIS TURN" (Borne Upon a Wind) and "this spell" are one-shots
+# and do not match: the class must sit directly before "spells as though".
+_FLASH_GRANT_RE = re.compile(
+    r"you may cast ((?:[a-z]+ (?:spells )?(?:, and |, or |, |and |or ))*[a-z]+ )?spells as though they had flash")
+
+
+def _flash_grant_classes(text):
+    """The spell classes a card lets you cast at flash speed ([] for every spell), or None
+    when it grants none."""
+    m = _FLASH_GRANT_RE.search(_norm_role_text(text or ""))
+    if not m:
+        return None
+    words = re.sub(r"\bspells\b", " ", m.group(1) or "")
+    return [w for w in re.split(r"[ ,]+(?:and|or)?[ ,]*|\s+", words) if w and w not in ("and", "or")]
+
+
+def _flash_class_covers(classes, type_line):
+    """True if a card with this (front-face) type line is in one of `classes`."""
+    if classes == []:
+        return True
+    tl = type_line.lower()
+    words = set(re.findall(r"[a-z]+", tl))
+    for c in classes:
+        if c == "noncreature" and "creature" not in words:
+            return True
+        if c == "historic" and (words & {"artifact", "legendary", "saga"}):
+            return True
+        if c in words:
+            return True
+    return False
+
+
+# REMOVAL PERMANENCE (deck 110 batch 4, 2026-11-30): HOW LONG an answer keeps its target
+# gone, beside the speed and noncreature-answer splits. REPORT-ONLY, never a `tier_band`
+# term: the owner's call is that temporary exile stays removal, because whether ANY
+# removal sticks depends on the opponent's answers (a destroyed creature can be
+# reanimated; an exile-until-leaves comes back when its source dies). So the nuance is
+# disclosed, not graded. One category per card, by the FIRST shape in `_PERMANENCE_ORDER`
+# that matches: the qualified shapes (returns on a set turn, until it leaves, into the
+# library) are tested before the plain exile they contain, and the graveyard shapes
+# (destroy, damage, sacrifice, -N/-N, fight) are the default.
+_PERMANENCE_TARGET = r"(?:up to (?:one|two|three|x) )?(?:another |other )?target"
+_PERMANENCE_PATTERNS = {
+    "temporary": re.compile(
+        r"exile " + _PERMANENCE_TARGET + r"[^.]{0,80}?(?:\.|,)[^.]{0,20}?(?:then )?return (?:it|that card|"
+        r"that creature|that permanent|the exiled card|those cards)"
+        r"|exile " + _PERMANENCE_TARGET + r"[^.]{0,80}? until (?:end of turn|your next turn)"),
+    "until-leaves": re.compile(
+        r"exile [^.]{0,120}?until [^.]{0,60}? leaves the battlefield"
+        r"|when [^.]{0,40}leaves the battlefield, return the exiled"),
+    "hand": re.compile(r"return (?:all|each) [^.]{0,50}?to (?:their|its) owners?(?:'s?)? hands?"),
+    "library-top": re.compile(
+        r"on top of (?:its owner's|their|its controller's) library|(?:second|third) from the top"),
+    "library-bottom": re.compile(
+        r"on the bottom of (?:its owner's|their|its controller's) library"
+        r"|shuffles? (?:it|them|that \w+|those \w+|\w+ and target [^.]{0,30}) into (?:its owner's|their|their owners') librar"
+        r"|into (?:its owner's|their) library"),
+    "neutralize": re.compile(
+        r"can't attack or block|can't attack, block|doesn't untap during its controller's"
+        r"|can't become untapped|loses all abilities(?! until end of turn)|stun counters?"
+        r"|gain control of|exchange control"
+        r"|you control enchanted|tap all nonland permanents"),
+    "exile": re.compile(
+        r"exile " + r"(?:up to (?:one|two|three|x) )?(?:another |other )?(?:target|each|all|those) "
+        r"(?:[a-z-]+,? (?:or |and/or )?){0,4}?"
+        r"(?:creatures?|permanents?|artifacts?|enchantments?|planeswalkers?|nonland|tokens?|spells?)"
+        r"|exile (?:it|that creature) instead"),
+    "graveyard": re.compile(
+        r"\bdestroy|\bdeals? (?:\d+|x|that much|damage)|damage equal to|sacrifices?"
+        r"|gets? -[\dx]+/-[\dx]+|\bfights?\b|-\d+/-\d+ counter|\bmills?\b"),
+}
+_PERMANENCE_ORDER = ("temporary", "until-leaves", "hand", "library-top", "library-bottom",
+                     "neutralize", "exile", "graveyard")
+_PERMANENCE_LABELS = {
+    "exile": "permanent exile",
+    "library-bottom": "to the library (bottom / shuffled)",
+    "graveyard": "to the graveyard (destroy / damage / sacrifice)",
+    "hand": "to hand (mass bounce)",
+    "until-leaves": "exiled until a permanent leaves",
+    "neutralize": "neutralized in play (aura / lock / steal)",
+    "library-top": "on top of the library",
+    "temporary": "temporary (returns on a set turn)",
+    "counter": "counter (on the stack)",
+    "unread": "unread",
+}
+# The categories an opponent undoes WITHOUT a graveyard answer, named per card in `stats`
+# with what undoes them, so a protection read (G-25) knows which permanents to defend.
+_PERMANENCE_UNDOABLE = ("until-leaves", "neutralize", "library-top", "temporary", "hand")
+_PERMANENCE_UNDO = {
+    "until-leaves": "back when that permanent leaves",
+    "neutralize": "undone by removing the aura / source",
+    "library-top": "back on their next draw",
+    "temporary": "back on a set turn",
+    "hand": "they recast it",
+}
+# A sentence about a CARD in a graveyard (Sundering Archaic's tuck, Thor's recast) and a
+# blink of your OWN creature (Go Ninja Go) say nothing about how the answer sticks.
+_PERMANENCE_SKIP_RE = re.compile(
+    r"[^.\n]*\btarget [a-z, -]{0,40}?cards? (?:from|in) (?:a|your|an opponent's|their|target player's)"
+    r" graveyards?[^.\n]*\."
+    r"|exile " + _PERMANENCE_TARGET + r" [^.]{0,40}?you control, then return[^.]*\.")
+
+
+def removal_permanence(text, roles=None):
+    """The permanence category of one interaction piece (keys of `_PERMANENCE_LABELS`),
+    or None when the card has no interaction role. Report-only; see the block above."""
+    roles = classify_roles(text) if roles is None else roles
+    if not (roles & _INTERACTION_ROLES):
+        return None
+    if not (roles & {"Removal (spot)", "Sweeper"}):
+        return "counter"
+    t = _PERMANENCE_SKIP_RE.sub(" ", _ULTIMATE_EMBLEM_RE.sub(" ", _norm_role_text(text)))
+    for kind in _PERMANENCE_ORDER:
+        if _PERMANENCE_PATTERNS[kind].search(t):
+            return kind
+    return "counter" if "Counter" in roles else "unread"
+
+
+# REMOVAL MULTIPLIERS (deck 110 batch 5, 2026-11-30): what REPEATS a deck's enters-trigger
+# removal. An interaction piece whose answer sits in its own enters trigger (Malfunctioning
+# Holodeck, Vault Guardsman) answers again every time it enters again, and five card shapes
+# make it do that: a trigger DOUBLER scoped to entering (Gandalf the White, Panharmonicon —
+# read through `doubler_axes`' own `triggers` pattern, with its power and type scope), a token
+# COPY when it enters (Ultron, Artificial Malevolence), a permanent-SPELL copier (Iron Man,
+# Bleeding Edge; Mendicant Core), an ENTER-AS-A-COPY creature (Dominion Saboteur) and
+# graveyard-to-battlefield RECURSION (Salvation Engine), plus an own BLINK. Each repeater
+# names the card types it reaches, and a piece counts as covered only when its front type
+# line carries one. REPORT-ONLY, like the profile it sits beside: never a `tier_band` term.
+_ENTER_TRIGGER_LINE_RE = re.compile(
+    r"^\s*when(?:ever)? (?:~|this [a-z]+)(?: or [^,\n]{0,40})? enters\b[^\n]*"
+    r"(?:\n\s*\u2022[^\n]*)*", re.M)     # a modal trigger's "• …" mode lines belong to it
+_CAST_GATED_RE = re.compile(r"\bif you cast it\b|was spent to cast it|if it was cast")
+_MULT_TYPE_WORDS = ("artifact", "creature", "enchantment", "planeswalker", "legendary",
+                    "permanent", "land")
+_MULT_PATTERNS = (
+    ("copy", re.compile(
+        r"whenever (?:another |a |an |one or more )?(?:nontoken )?([a-z ,]{0,40}?) "
+        r"(?:you control )?enters?\b[^\n]{0,80}?create a token that's a copy of (?:it|that)")),
+    ("spell copy", re.compile(
+        r"whenever you cast (?:an? |your first )?((?:[a-z]+ )?(?:artifact|creature|enchantment|"
+        r"planeswalker|permanent|legendary)[a-z ,]{0,20}?)spells?\b[^.]{0,80}?\.?"
+        r"[^.]{0,40}?\bcopy (?:it|that spell)\b(?! if it targets)")),
+    ("enter as copy", re.compile(r"enter as a copy of (?:any |target |an? )?([a-z ,]{0,40}?)"
+                                 r"(?: on the battlefield|,|\.)")),
+    ("recursion", re.compile(
+        r"return (?:up to (?:one|two|x) )?(?:target |an? |another )?(?!this )([a-z ,-]{0,40}?)"
+        r"cards? from your graveyard to the battlefield")),
+    ("blink", re.compile(
+        r"exile (?:up to (?:one|two) )?(?:another )?(?:target )?([a-z ,-]{0,40}?) "
+        r"(?:you control|you own)[^.]{0,30}?,? (?:then )?return")),
+)
+# A doubler names the EVENT it doubles: "if a(n) X ENTERING causes …" is ours; dying,
+# attacking, drawing or gaining life is not; with no event, "a triggered ability of <X>".
+_DOUBLER_EVENT_RE = re.compile(r"if ([^.]{0,100}?) causes a triggered ability")
+_DOUBLER_OF_RE = re.compile(r"triggered ability of ([^.]{0,50}?) (?:you control )?triggers")
+
+
+def _mult_covers(clause):
+    """The type words a repeater's clause names; a bare (or nonland) 'permanent' covers
+    every permanent, while a qualified one ("legendary permanent") covers its qualifier."""
+    c = re.sub(r"\b(legendary|artifact|creature|enchantment) permanents?\b", r"\1", clause or "")
+    # "a LEGENDARY CREATURE" needs both words (Annie Joins Up), unlike "a legendary
+    # permanent OR an artifact" (Gandalf), which is either.
+    both = {f"legendary {m}" for m in re.findall(r"\blegendary (creature|artifact|enchantment)s?\b", c)}
+    c = re.sub(r"\blegendary (?:creature|artifact|enchantment)s?\b", " ", c)
+    found = {w for w in _MULT_TYPE_WORDS if re.search(rf"\b{w}s?\b", c)} | both
+    if both:
+        return found
+    if found <= {"permanent"} and "noncreature" in c:     # Builder's Talent
+        return {"artifact", "enchantment", "planeswalker", "!creature"}
+    return found or {"permanent"}
+
+
+def _mult_reaches(covers, cd, max_power=None, types=None):
+    """True when a repeater with these covers reaches the piece `cd` (front face)."""
+    tl = (cd.get("type") or "").split(" // ")[0].lower()
+    if "!creature" in covers and "creature" in tl:       # a NONcreature scope
+        return False
+    if not ("permanent" in covers or any(all(x in tl for x in w.split()) for w in covers)):
+        return False
+    if types and not _has_any_subtype(cd, types):
+        return False
+    if max_power is not None:
+        p = card_power(cd.get("power"))
+        if "creature" not in tl or p is None or p > max_power:
+            return False
+    return True
+
+
+def removal_repeaters(text, name=""):
+    """[(kind, covers, max_power, types)] for each way this card repeats an enters trigger."""
+    t = strip_own_name(name, _REMINDER_RE.sub(" ", text or "")).lower()
+    out = []
+    # A doubler scoped to the EQUIPPED / ENCHANTED creature or what is ATTACHED to it
+    # (Wizard's Staff, Cloud) sees only that creature's triggers, and a piece's enters
+    # trigger fires before anything is attached.
+    if "triggers" in doubler_axes(text or "") and not re.search(
+            r"triggered ability of (?:equipped|enchanted) creature|attached to it triggers", t):
+        ev = _DOUBLER_EVENT_RE.search(t)
+        if ev:
+            covers = (_mult_covers(ev.group(1).split(" entering")[0])
+                      if " entering" in ev.group(1) else None)
+        else:
+            of = _DOUBLER_OF_RE.search(t)
+            covers = _mult_covers(of.group(1)) if of else {"permanent"}
+        if covers:
+            out.append(("doubler", covers, doubler_restriction(text), doubler_type_scope(text)))
+    for kind, rx in _MULT_PATTERNS:
+        m = rx.search(t)
+        if m:
+            out.append((kind, _mult_covers(m.group(1)), None, None))
+    return out
+
+
+def enter_removal_pieces(cards, carddata):
+    """{name: card} for the deck's interaction pieces whose answer sits in an own ENTERS
+    trigger — the trigger line alone carries an interaction role (`classify_roles`)."""
+    out = {}
+    for q, n, s, c in cards:
+        nl = n.lower()
+        cd = carddata.get(nl)
+        if nl in BASICS or not cd or "Land" in _primary_type(cd.get("type") or ""):
+            continue
+        t = strip_own_name(cd.get("name") or n, _REMINDER_RE.sub(" ", cd.get("text") or "")).lower()
+        # "if you cast it" / "if {R}{R} was spent to cast it" (Crystalline Entity, Vibrance)
+        # is met by a cast, never by a copy, a blink or a return, so it is not repeatable.
+        if any(classify_roles(m.group(0)) & _INTERACTION_ROLES
+               and not _CAST_GATED_RE.search(m.group(0))
+               for m in _ENTER_TRIGGER_LINE_RE.finditer(t)):
+            out[cd.get("name") or n] = cd
+    return out
+
+
+def removal_multipliers(cards, carddata):
+    """{'pieces': [names], 'repeaters': [(name, kind, [covered piece names])]} — what repeats
+    the deck's enters-trigger removal. Report-only (deck 110 batch 5)."""
+    pieces = enter_removal_pieces(cards, carddata)
+    reps = []
+    if pieces:
+        seen = set()
+        for q, n, s, c in cards:
+            nl = n.lower()
+            cd = carddata.get(nl)
+            if nl in BASICS or not cd or nl in seen:
+                continue
+            seen.add(nl)
+            nm = cd.get("name") or n
+            for kind, covers, mp, types in removal_repeaters(cd.get("text") or "", nm):
+                hit = sorted(p for p, pcd in pieces.items()
+                             if p != nm and _mult_reaches(covers, pcd, mp, types))
+                if hit:
+                    reps.append((nm, kind, hit))
+    reps.sort(key=lambda r: (-len(r[2]), r[0].lower(), r[1]))
+    return {"pieces": sorted(pieces), "repeaters": reps}
+
+
+# ANSWER TYPES (deck 110 batch 6, 2026-12-01): WHICH permanent types an interaction piece
+# can answer, so the profile can say "artifact 3 · enchantment 0 · planeswalker 4" instead of
+# one lumped noncreature count. Read per SENTENCE: a sentence carrying a removal verb (destroy,
+# exile, damage, an opponent's sacrifice, -N/-N, fight, a tuck, a bounce, a stun or a lock)
+# contributes the type words it names. A type word followed by "card" is a graveyard or hand
+# card, and one followed by "you control" is your own; neither is an answer. "Any target"
+# reaches creatures and planeswalkers; a bare or nonland "permanent" all four; a
+# "noncreature permanent" the three noncreature types; a Vehicle or Spacecraft is an artifact.
+# "THIS artifact" (the card itself; your own is caught by "you control"), "a permanent LEFT THE
+# BATTLEFIELD" (Fatal Push's revolt) and "each permanent DESTROYED THIS WAY" (a draw rider)
+# name no target, so they add nothing.
+_ANSWER_TYPES = ("creature", "artifact", "enchantment", "planeswalker")
+_ANSWER_VERB_RE = re.compile(
+    r"\bdestroy\b|\bexiles?\b|\bdeals? [^.]{0,40}?damage|\bsacrifices\b|gets? -[\dx]+/-[\dx]+"
+    r"|\bfights?\b|library|owner's hand|owners' hands|stun counter|can't attack|doesn't untap"
+    r"|loses all abilities|gain control|exchange control")
+_ANSWER_WORD_RE = re.compile(
+    r"(?<!this )"
+    r"\b(any target|targets(?= ?[.,])|noncreature,? (?:nonland )?permanents?|nonland permanents?|permanents?|"
+    r"creatures?|artifacts?|enchantments?|planeswalkers?|vehicles?|spacecraft)\b"
+    r"(?! cards?\b)(?![^.,]{0,20}\byou control)"
+    r"(?! (?:left the battlefield|destroyed this way|put into))")
+
+
+def answer_types(text, roles=None):
+    """Frozenset of `_ANSWER_TYPES` this piece can answer (empty for a counter-only card or a
+    card with no interaction role). Report-only; see the block above."""
+    roles = classify_roles(text) if roles is None else roles
+    if not (roles & {"Removal (spot)", "Sweeper"}):
+        return frozenset()
+    t = _PERMANENCE_SKIP_RE.sub(" ", _ULTIMATE_EMBLEM_RE.sub(" ", _norm_role_text(text)))
+    # A loyalty −6+ ULTIMATE line answers late if at all (Liliana, Dreadhorde General's −9
+    # read as the artifact and enchantment answer of six decks); read the walker's other
+    # lines first, and the ultimate only when nothing else answers anything.
+    bare = _ULTIMATE_LINE_RE.sub(" ", t)
+    if bare != t:
+        got = _answer_types_text(bare)
+        return got or _answer_types_text(t)
+    return _answer_types_text(t)
+
+
+_ULTIMATE_LINE_RE = re.compile(r"(?m)^-(?:[6-9]|1\d):[^\n]*")
+_ANSWER_COPY_RE = re.compile(r"\bcopy of (?:target |that |another |each )?[a-z ,]{0,30}?"
+                             r"(?:permanents?|creatures?|artifacts?|enchantments?)\b")
+
+
+def _answer_types_text(t):
+    # A COPY's object is what gets copied, not answered (Mythos of Illuna's "a copy of that
+    # permanent … fights up to one target creature" answers creatures alone).
+    t = _ANSWER_COPY_RE.sub(" ", t)
+    out = set()
+    prev = []
+    for sent in re.split(r"(?<=[.\n])", t):
+        words = [m.group(1) for m in _ANSWER_WORD_RE.finditer(sent)]
+        if not _ANSWER_VERB_RE.search(sent):
+            # Only a TAP carries its target into the next sentence; "create a token copy of
+            # target permanent. It fights …" (Mythos of Illuna) answers creatures alone.
+            prev = words if re.search(r"\btap\b", sent) else []
+            continue
+        # "Tap target creature. Put three stun counters ON IT": the verb's object is the
+        # previous sentence's target.
+        for w in (words or (prev if re.search(r"\b(?:it|that \w+)\b", sent) else [])):
+            if w in ("any target", "targets"):
+                out |= {"creature", "planeswalker"}
+            elif w.startswith("noncreature"):
+                out |= {"artifact", "enchantment", "planeswalker"}
+            elif w.startswith(("nonland permanent", "permanent")):
+                out |= set(_ANSWER_TYPES)
+            elif w.startswith(("vehicle", "spacecraft")):
+                out.add("artifact")
+            else:
+                out.add(w.rstrip("s"))
+        prev = words or prev
+    return frozenset(out & set(_ANSWER_TYPES))
+
+
+def removal_multiplier_note(cards, carddata, require_repeater=False):
+    """One report-only line naming the deck's enters-trigger removal and what repeats it, or
+    None (no pieces; or, with `require_repeater`, nothing repeats them)."""
+    r = removal_multipliers(cards, carddata)
+    if not r["pieces"] or (require_repeater and not r["repeaters"]):
+        return None
+    n = len(r["pieces"])
+    head = f"enters-trigger removal: {n} piece(s) answer again when they re-enter"
+    if not r["repeaters"]:
+        return head + " — nothing in the deck repeats them"
+    reps = ", ".join(f"{nm} ({kind}, {len(hit)} of {n})" for nm, kind, hit in r["repeaters"][:6])
+    more = f" +{len(r['repeaters']) - 6} more" if len(r["repeaters"]) > 6 else ""
+    return f"{head} — repeated by {reps}{more} (report-only — not in the tier floor)"
 
 
 def interaction_profile(cards, carddata):
@@ -5391,11 +5930,19 @@ def interaction_profile(cards, carddata):
     permanent (planeswalker / enchantment / artifact) — so 'thin against planeswalkers /
     all sorcery-speed' is measured, not eyeballed. Quantity-weighted, once per card.
 
-    Returns {total, instant, sorcery, noncreature, flags:[…]}. Heuristic: instant-speed =
+    Returns {total, instant, sorcery, noncreature, flags:[…], granted, types,
+    creature_only, sweepers, counters, for_good, permanence, permanence_cards} — `types` is
+    {creature/artifact/enchantment/planeswalker: qty} from `answer_types`, `permanence`
+    {category: qty} from `removal_permanence` (all report-only, never a tier term).
+    Heuristic: instant-speed =
     an Instant, a card with Flash, or a Counter (counters resolve at instant speed);
     noncreature-answer = a Counter (answers any spell) or a removal cue that reaches past
     creatures."""
     total = instant = sorcery = noncreature = 0
+    slow_pieces = []
+    permanence, permanence_cards = {}, {}
+    types = {k: 0 for k in _ANSWER_TYPES}
+    sweepers = counters = creature_only = 0
     # Quantity-weighted per card, summed ACROSS lines: a card split over two lines
     # (e.g. two printings) must count its full quantity, matching the canonical
     # role_tally — a `seen`-set + first-line q under-counted it (audit A11).
@@ -5422,6 +5969,9 @@ def interaction_profile(cards, carddata):
         if not (roles & _INTERACTION_ROLES):
             continue
         total += q
+        kind = removal_permanence(text, roles)
+        permanence[kind] = permanence.get(kind, 0) + q
+        permanence_cards.setdefault(kind, []).append(cd.get("name") or nl)
         tl = (cd.get("type") or "").lower()
         tx = text.lower()
         is_counter = "Counter" in roles
@@ -5431,16 +5981,58 @@ def interaction_profile(cards, carddata):
             instant += q
         else:
             sorcery += q
-        if is_counter or any(p.search(tx) for p in _NONCREATURE_ANSWER_CUES):
+            slow_pieces.append((nl, q))
+        # Reach is read by `answer_types` since 2026-12-01 (batch 6): the cue list missed
+        # "damage to target creature OR PLANESWALKER" and Vehicle answers, so the profile's
+        # noncreature figure and the per-type split now share one parser (G-70).
+        kinds = answer_types(text, roles)
+        for k in kinds:
+            types[k] += q
+        if "Sweeper" in roles:
+            sweepers += q
+        if is_counter:
+            counters += q
+        if is_counter or kinds & {"artifact", "enchantment", "planeswalker"}:
             noncreature += q
+        elif kinds <= {"creature"}:
+            creature_only += q
+    # Granted flash: which permanents in this deck reach which sorcery-speed answers.
+    granters = {}
+    for nl in qty_by_name:
+        cd = carddata.get(nl) or {}
+        tl0 = (cd.get("type") or "").split(" // ")[0]
+        if not tl0 or re.search(r"\b(?:Instant|Sorcery)\b", tl0):
+            continue
+        cls = _flash_grant_classes(cd.get("text") or "")
+        if cls is not None:
+            granters[cd.get("name") or nl] = (nl, cls)
+    granted = {}
+    for g, (gnl, cls) in sorted(granters.items()):
+        n = sum(q for nl, q in slow_pieces if nl != gnl
+                and _flash_class_covers(cls, ((carddata.get(nl) or {}).get("type") or "").split(" // ")[0]))
+        if n:
+            granted[g] = n
     flags = []
     if total >= 3 and instant == 0:
-        flags.append("all sorcery-speed — no instant-speed answers (you can't react)")
+        flags.append("all sorcery-speed — no instant-speed answers (you can't react)"
+                     + ("".join(f"; {n} with {g} in play" for g, n in granted.items())))
     if total >= 3 and noncreature == 0:
         flags.append("no answer to a noncreature permanent (planeswalkers / enchantments / "
                      "artifacts slip through)")
+    # THE MIX FLAG (batch 6): a suite that is almost all creature removal is a gap even with
+    # one artifact answer in it. Measured 2026-12-01 over the 139 decks with 5+ pieces: 80%+
+    # creature-only or at most one noncreature answer fires on 7 beyond the zero case above.
+    elif total >= 5 and (creature_only / total >= 0.8 or noncreature <= 1):
+        flags.append(f"thin interaction MIX — {creature_only} of {total} answer only creatures; "
+                     f"artifact {types['artifact']} · enchantment {types['enchantment']} · "
+                     f"planeswalker {types['planeswalker']}")
     return {"total": total, "instant": instant, "sorcery": sorcery,
-            "noncreature": noncreature, "flags": flags}
+            "noncreature": noncreature, "flags": flags, "granted": granted,
+            "types": types, "creature_only": creature_only, "sweepers": sweepers,
+            "counters": counters,
+            "for_good": permanence.get("exile", 0) + permanence.get("library-bottom", 0),
+            "permanence": permanence,
+            "permanence_cards": {k: sorted(v) for k, v in permanence_cards.items()}}
 
 
 def deck_role_counts(cards, carddata):
@@ -5486,7 +6078,27 @@ _LANE_CALIB = {
     "artifact payoffs": (5, 10),
     "counters multipliers": (2, 3),
     "tokens multipliers": (2, 3),
+    "blink effects": (6, 9),
 }
+# THE BLINK LANE (2026-11-29). A blink deck re-uses ENTER value, and nothing here read what a
+# card is worth to one: Deanna Troi ("other creatures you control enter with an additional
+# +1/+1 counter") turns every flicker in deck 95 into a counter. The deck side counts own-blink
+# cards by the tagger's `_blink` predicate run on each card's TEXT (K-04: never the tag).
+# Measured 2026-11-29 over 147 roster decks: 44 nonzero, p25 1 / p50 1 / p75 2 / p90 6 /
+# max 11 — so the floor is p90 (6) and the key 9, since p75 (2) is one incidental flicker
+# and would admit nine decks that are not blink decks.
+# Card side: an own ENTERS trigger on a CREATURE (blinking it re-fires the trigger), or a
+# payoff for OTHER creatures entering (every blink fires it). An "enters with N counters" on
+# ITSELF is the G-42 inverse — blink returns it as a new object with none (Mikaeus enters
+# with X: blinked, X is 0) — and earns no lane on that clause.
+_BLINK_OWN_ETB_RE = re.compile(
+    r"^\s*when(?:ever)? (?:~|this (?:creature|permanent))(?: or [^,\n]{0,30})? enters\b",
+    re.I | re.M)
+_BLINK_OTHERS_RE = re.compile(
+    r"whenever (?:another|a|one or more)(?: other)? (?:nontoken )?creatures? "
+    r"(?:you control )?enters?\b|other creatures you control enter with", re.I)
+_BLINK_SELF_COUNTERS_RE = re.compile(
+    r"(?:~|this (?:creature|permanent)) enters with [^.]{0,30}?counters? on it", re.I)
 _LANE_PER_SOURCE = 1.0
 _LANE_CAP = 12.0
 
@@ -5522,6 +6134,30 @@ def artifact_payoff(text):
     return bool(_ARTIFACT_MATTERS_RE.search(_clean_text(t))) or cost_scale_resource(t) == "artifact"
 
 
+def blink_enter_value(name, text, card_type):
+    """'own' (a creature whose own enters trigger re-fires on a blink), 'others' (a payoff
+    for other creatures entering), or None. Reminder text stripped; self-references by name
+    read as `~` through `strip_own_name`, the one definition of a card's own name."""
+    t = strip_own_name(name or "", _REMINDER_RE.sub(" ", text or ""))
+    if _BLINK_OTHERS_RE.search(t):
+        return "others"
+    if "Creature" in (card_type or "").split("//")[0] and _BLINK_OWN_ETB_RE.search(t):
+        return "own"
+    return None
+
+
+def blink_resets_counters(name, text):
+    """True when the card enters with counters ON ITSELF — a blink returns it with none."""
+    t = strip_own_name(name or "", _REMINDER_RE.sub(" ", text or ""))
+    return bool(_BLINK_SELF_COUNTERS_RE.search(t))
+
+
+def own_blink_count(cards, carddata):
+    """Quantity-weighted count of the deck's own-blink cards, read from TEXT (K-04)."""
+    from tag_synergies import _blink
+    return _lane_count(cards, carddata, lambda cd: _blink((cd.get("text") or "").lower()))
+
+
 def _lane_count(cards, carddata, pred):
     n = 0
     for q, name, _s, _c in cards:
@@ -5534,12 +6170,15 @@ def _lane_count(cards, carddata, pred):
     return n
 
 
-def resource_lane_hits(card_text, card_type, cards, carddata):
+def resource_lane_hits(card_text, card_type, cards, carddata, card_name=None):
     """Every resource/multiplier lane this card clears in THIS deck, as
     [(label, support, floor, key)], each at or above its floor. Empty when none fire.
+    `card_name` enables the blink lane (an own enters trigger is read by name).
 
     The deck-side counts read TYPE LINES and card TEXT, never synergy tags (K-04)."""
     out = []
+    if card_name is not None and blink_enter_value(card_name, card_text, card_type):
+        out.append(("blink effects", own_blink_count(cards, carddata)))
     ctype = (card_type or "").split("//")[0]
     if artifact_payoff(card_text):
         n = cost_scale_support("artifact", cards, carddata)
@@ -5592,7 +6231,89 @@ def needs_axis(text, card_type, card_colors_=None):
     return None
 
 
-def _needs_lane_rows(axis, cands, carddata, card_cd):
+# THE REMOVAL UPGRADE (2026-11-29, owner's call). The interaction branch below ranks by NEED,
+# so a premium answer never reaches a deck already above its A line (Sheoldred's Edict →
+# decks 98 / 87 / 92). A second path admits such a deck when the card BEATS that deck's
+# weakest interaction card on at least TWO of four axes — mana value lower, faster (instant /
+# flash / counter over sorcery speed), wider (reaches a noncreature permanent where the old
+# one cannot) and unconditional where the old one is conditional. Two of four is the owner's
+# bar; the label names the axes won so a sidegrade (two up, two down) reads as one.
+# Conditional = bounded by a size, a state or the opponent's choice: damage and -N/-N (toughness),
+# an MV/power cap, attacking/blocking/tapped/flying targets, a colour restriction ("monocolored",
+# "nonblack"), an edict, a payable tax, an "if" clause — plus every `_int_scaling` axis.
+_INT_CONDITIONAL_RE = re.compile(
+    r"deals? \d+ damage to (?:target|any|each|up to)|gets? -\d+/-\d+|"
+    r"with (?:mana value|power|toughness) \d+ or (?:less|greater)|"
+    r"target (?:attacking|blocking|tapped)|attacking or blocking|"
+    r"creature (?:an opponent controls )?with (?:flying|power|toughness)|"
+    r"(?:each|target) (?:opponent|player) sacrifices|"
+    r"unless its controller pays|\bif you (?:control|have|cast|attacked)\b|"
+    r"target (?:mono|multi)colored|target non(?:white|blue|black|red|green|artifact|legendary)",
+    re.I)
+_UPGRADE_MIN_AXES = 2
+_UPGRADE_MAX_ROWS = 2      # of the lane's `_NEEDS_LANE_K`
+
+
+def interaction_traits(cd, mv):
+    """(mv, fast, wide, unconditional) for one interaction card, or None if it is not one.
+    Speed and scope read exactly as `interaction_profile` reads them (one definition).
+    Only an INSTANT or SORCERY is an answer to replace. Anything else carries its removal
+    as one clause of a bigger card — a body, a planeswalker, an engine — and an instant in its
+    seat loses the rest: measured on Sheoldred's Edict, the weakest "answer" read Eradicator
+    Valkyrie, then Sorin, Vengeful Bloodlord and Theater of Horrors once creatures were out.
+    The candidate itself is read the same way, so a removal creature offers no upgrade."""
+    front = (cd or {}).get("type", "").split("//")[0]
+    if not cd or not re.search(r"\b(?:Instant|Sorcery)\b", front):
+        return None
+    text = cd.get("text") or ""
+    roles = classify_roles(text)
+    if not (roles & {"Removal (spot)", "Counter"}):
+        return None     # a sweeper does a different job; it is neither replaced nor a replacement
+    tl, tx = (cd.get("type") or "").lower(), _REMINDER_RE.sub(" ", text).lower()
+    counter = "Counter" in roles
+    fast = int("instant" in tl or bool(re.search(r"\bflash\b", tx)) or counter)
+    # Scope reads `answer_types`, the profile's own parser, since 2026-12-01 (G-70): the
+    # cue list missed "damage to target creature or planeswalker" and Vehicle answers, so
+    # the upgrade lane and `stats` disagreed about which answers reach past creatures.
+    wide = int(counter or bool(answer_types(text, roles) & {"artifact", "enchantment", "planeswalker"}))
+    uncond = int(not (_int_scaling(text) or _INT_CONDITIONAL_RE.search(tx)))
+    return (mv if mv is not None else 0, fast, wide, uncond)
+
+
+def weakest_interaction(cards, carddata, mana):
+    """(name, traits) of the deck's weakest interaction card — fewest of fast / wide /
+    unconditional, then the HIGHEST mana value, then the name (G-54) — or None."""
+    best = None
+    for _q, n, _s, _c in cards:
+        nl = n.lower()
+        if nl in BASICS:
+            continue
+        cd = carddata.get(nl) or carddata.get(nl.split(" // ")[0])
+        ent = mana.get(nl) or mana.get(nl.split(" // ")[0])
+        tr = interaction_traits(cd, ent[1] if ent else None)
+        if tr is None:
+            continue
+        key = (tr[1] + tr[2] + tr[3], -tr[0], n)
+        if best is None or key < best[0]:
+            best = (key, n, tr)
+    return (best[1], best[2]) if best else None
+
+
+def upgrade_axes(new, old):
+    """The axes on which traits `new` strictly beat `old`: 'MV', 'speed', 'scope', 'unconditional'."""
+    won = []
+    if new[0] < old[0]:
+        won.append("MV")
+    if new[1] > old[1]:
+        won.append("speed")
+    if new[2] > old[2]:
+        won.append("scope")
+    if new[3] > old[3]:
+        won.append("unconditional")
+    return won
+
+
+def _needs_lane_rows(axis, cands, carddata, card_cd, mana=None, card_mv=None):
     """[(fit, dd, dmeta, cards, pipwarn, label, strength)] for the `_NEEDS_LANE_K` decks that
     most want `axis` done, most-wanting first; ties break on the deck id (G-54).
 
@@ -5602,13 +6323,26 @@ def _needs_lane_rows(axis, cands, carddata, card_cd):
       ramp         decks whose curve wants acceleration (`_accel_want` ≥ 0.6), more colours
                    breaking ties toward a deck a mana rock also fixes; role-player.
       fixing       decks whose colours the land covers (two or more of them); role-player.
+
+    With `mana` given, an interaction card also reaches up to `_UPGRADE_MAX_ROWS` decks the
+    need ranking left out, where it beats the deck's weakest answer on `_UPGRADE_MIN_AXES`
+    of the four `upgrade_axes` — labelled `[upgrade: replaces X — MV, speed]`, role-player.
     """
     scored = []
+    upgrades = []
+    new_tr = (interaction_traits(card_cd, card_mv)
+              if axis == "interaction" and mana is not None else None)
     for dd, dmeta, cards, castable, d_mvs, pipwarn in cands:
         scale = deck_floor_scale(dmeta, cards)
         if axis == "interaction":
             d_int, _ca = deck_role_counts(cards, carddata)
             aline = floor_requirements({"floor_scale": scale}, "A")[0]
+            if new_tr is not None:
+                weak = weakest_interaction(cards, carddata, mana)
+                won = upgrade_axes(new_tr, weak[1]) if weak else []
+                if len(won) >= _UPGRADE_MIN_AXES:
+                    upgrades.append((len(won), dd["id"], dd, dmeta, cards, pipwarn,
+                                     f"[upgrade: replaces {weak[0]} — {', '.join(won)}]"))
             if d_int - aline > _NEEDS_INT_HEADROOM:
                 continue
             target = _scale_count(_NEEDS_INT_TARGET, scale)
@@ -5638,8 +6372,19 @@ def _needs_lane_rows(axis, cands, carddata, card_cd):
             label = f"[fixing: {covered} of {len(castable)} colours]"
         scored.append((want, dd["id"], dd, dmeta, cards, pipwarn, label, strength))
     scored.sort(key=lambda x: (-x[0], x[1]))
-    return [(round(max(1.0, w * 5 + 10), 1), dd, dmeta, cards, pw, label, st)
+    rows = [(round(max(1.0, w * 5 + 10), 1), dd, dmeta, cards, pw, label, st)
             for w, _id, dd, dmeta, cards, pw, label, st in scored[:_NEEDS_LANE_K]]
+    if upgrades:
+        taken = {r[1]["id"] for r in rows}
+        upgrades = sorted((u for u in upgrades if u[1] not in taken),
+                          key=lambda u: (-u[0], u[1]))[:_UPGRADE_MAX_ROWS]
+        if upgrades:
+            # The upgrade rows take their seats from the END of the need ranking, so the lane
+            # stays at `_NEEDS_LANE_K` rows in all.
+            rows = rows[:_NEEDS_LANE_K - len(upgrades)]
+            rows += [(round(10 + 5 * n, 1), dd, dmeta, cards, pw, label, "role-player")
+                     for n, _id, dd, dmeta, cards, pw, label in upgrades]
+    return rows
 
 
 def lane_boost(hit):
@@ -6701,6 +7446,17 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
                                    basic_types=deck_basic_types,
                                    gate_credit=_gate_credit(lp.get("gated")))
         tags = [t.strip() for t in (r.get("Synergies") or "").split(";") if t.strip()]
+        # A BASIC FETCH MAKES MANA THROUGH ITS BASIC (2026-11-30). Every land that taps for
+        # mana carries the `mana` tag and a fetch never says "Add", so in a deck whose central
+        # themes include `mana` every other land took the synergy nudge and every fetch took
+        # none: ~30 tapped duals outranked Prismatic Vista in deck 110. Dropping the tag from
+        # land synergy instead was measured and REJECTED: it changed the #1 pick in 96 of 147
+        # decks, letting incidental tags (`etb`) outrank fixing. This moves fetches only.
+        # Its OWN sacrifice (and the life Prismatic Vista pays, and the `ramp` every fetch
+        # carries) is how a fetch works, not a theme hit: left in, a fetch outranked an
+        # untapped shockland in two-colour sacrifice decks on synergy alone (deck 10).
+        if lib.fetch_delivery(txt):
+            tags = [t for t in tags if t not in _FETCH_SELF_TAGS] + ["mana"]
         syn = _land_synergy_bonus(tags, central_w)
         short = _land_shortfall_bonus(on_color, deficit)
         low = txt.lower()
@@ -6736,6 +7492,7 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
             "name": name, "rarity": (r.get("Rarity") or "").strip(), "owned": h,
             "in_deck": have_in_deck,
             "fix": fix, "syn": syn, "short": short, "score": round(fix + syn + short, 2),
+            "fetch": lib.fetch_delivery(txt),
             "util": util, "util_label": util_label,
             "produces": "".join(c for c in "WUBRG" if c in on_color),
             "tapped": tapped, "cond_tapped": cond_tapped, "cond_label": cond_label,
@@ -6757,7 +7514,11 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
     # siblings kept the old tiebreak, so at equal score the owned card always outranked a
     # possibly-better unowned one on exactly the wildcard-spend surfaces (BS4-36).
     # UTILITY breaks ties only — a rider never outranks fixing (see _LAND_UTILITY_CUES).
-    picks.sort(key=lambda p: (-p["score"], -p["util"], p["name"].lower()))
+    # On an exact tie, a land untapped from turn one comes before a fetch untapped only from
+    # turn four (Fabled Passage, half premium): left to the name, "Fabled" beat "Hallowed
+    # Fountain" and lost to "Blood Crypt" for no reason (14 of 31 #1 changes, 2026-11-30).
+    picks.sort(key=lambda p: (-p["score"], -p["util"], p.get("fetch") == "partial",
+                              p["name"].lower()))
     # Counted BEFORE the window cuts the list: the default view leads with craft targets,
     # so the owned options sat below it unseen (2026-10-20, deck 85 — the owned Boros duals
     # surfaced only once `--owned` was added by hand).
@@ -6935,7 +7696,86 @@ def suggest_mana(d, needs, unowned=False, owned=False, limit=20, fmt=None):
     return picks[:limit] if limit and limit > 0 else picks
 
 
-def suggest_interaction(d, needs, unowned=False, owned=False, limit=20, fmt=None):
+def _spell_payoff_count(cards, carddata, kind):
+    """Quantity-weighted count of the deck's spell-type CAST payoffs (`_STATE_GATES` row
+    `kind`: 'spells_nc' / 'spells_is'), on reminder-stripped text like `targets` reads it."""
+    rx = next(r for r, _l, k in _STATE_GATES if k == kind)
+    return _lane_count(cards, carddata,
+                       lambda cd: bool(rx.search(_REMINDER_RE.sub(" ", cd.get("text") or ""))))
+
+
+def interaction_context(cards, carddata):
+    """The deck-side facts `interaction_fit` reads, computed once per deck: the profile, its
+    gaps (instant / per-type / noncreature / for good), the spell-type payoff counts and the
+    deck's enters-trigger repeaters. Report-only (deck 110 batch 6)."""
+    ip = interaction_profile(cards, carddata)
+    tot = ip["total"]
+    gaps = set()
+    if tot == 0 or ip["instant"] / tot < 0.25:
+        gaps.add("instant")
+    for k in ("artifact", "enchantment", "planeswalker"):
+        if ip["types"][k] == 0:
+            gaps.add(k)
+    if tot == 0 or ip["noncreature"] <= 1 or ip["creature_only"] / tot >= 0.8:
+        gaps.add("noncreature")
+    if ip["for_good"] == 0:
+        gaps.add("for good")
+    reps = []
+    seen = set()
+    for q, n, _s, _c in cards:
+        nl = n.lower()
+        cd = carddata.get(nl)
+        if nl in BASICS or not cd or nl in seen:
+            continue
+        seen.add(nl)
+        for rep in removal_repeaters(cd.get("text") or "", cd.get("name") or n):
+            reps.append((cd.get("name") or n,) + rep)
+    return {"profile": ip, "gaps": gaps, "reps": reps, "cards": cards, "carddata": carddata,
+            "spells_nc": _spell_payoff_count(cards, carddata, "spells_nc"),
+            "spells_is": _spell_payoff_count(cards, carddata, "spells_is")}
+
+
+_SPELL_PAYOFF_FLOOR = 3      # fewer cast payoffs than this and a spell type is incidental
+
+
+def interaction_fit(name, card_type, text, roles, ctx):
+    """(fills, also) for one removal candidate in THIS deck. `fills` names the deck's own
+    gaps the card closes; `also` what else it does here — a cast payoff it feeds, a resource
+    lane it clears (`resource_lane_hits`, the same lanes `suggest-homes` reads) and the
+    repeaters that would re-fire its enters trigger. Report-only, never a score term."""
+    gaps, fills, also = ctx["gaps"], [], []
+    front = (card_type or "").split(" // ")[0]
+    tl = front.lower()
+    tx = _REMINDER_RE.sub(" ", text or "").lower()
+    if "instant" in gaps and ("instant" in tl or re.search(r"\bflash\b", tx) or "Counter" in roles):
+        fills.append("instant")
+    kinds = answer_types(text, roles)
+    typed = [k for k in ("artifact", "enchantment", "planeswalker") if k in gaps and k in kinds]
+    fills += typed
+    if "noncreature" in gaps and not typed and (
+            "Counter" in roles or kinds & {"artifact", "enchantment", "planeswalker"}):
+        fills.append("noncreature")
+    if "for good" in gaps and removal_permanence(text, roles) in ("exile", "library-bottom"):
+        fills.append("for good")
+    if "creature" not in tl:
+        if ctx["spells_nc"] >= _SPELL_PAYOFF_FLOOR:
+            also.append(f"noncreature spell ({ctx['spells_nc']} payoffs)")
+        elif re.search(r"\b(?:instant|sorcery)\b", tl) and ctx["spells_is"] >= _SPELL_PAYOFF_FLOOR:
+            also.append(f"instant/sorcery ({ctx['spells_is']} payoffs)")
+    for label, n, _f, _k in resource_lane_hits(text, card_type, ctx["cards"], ctx["carddata"],
+                                               card_name=name):
+        also.append(f"{label} {n}")
+    cd = {"name": name, "type": card_type, "text": text, "power": None}
+    if enter_removal_pieces([(1, name, "", "")], {name.lower(): cd}):
+        hit = sorted({r[0] for r in ctx["reps"] if r[0] != name and _mult_reaches(r[2], cd, r[3], r[4])})
+        if hit:
+            also.append(f"enters again via {len(hit)} ({', '.join(hit[:3])}"
+                        f"{'…' if len(hit) > 3 else ''})")
+    return fills, also
+
+
+def suggest_interaction(d, needs, unowned=False, owned=False, limit=20, fmt=None,
+                        sort="score"):
     """Recommend INTERACTION (removal / sweeper / counter) — including OFF-THEME cards that
     theme-suggest filters out. Per-card rank = impact role credit + a bounded SCALING boost for
     a board-dependent removal spell the deck's board supports (fight in an equipment deck,
@@ -6952,6 +7792,8 @@ def suggest_interaction(d, needs, unowned=False, owned=False, limit=20, fmt=None
     _, _, by_name_qty = load_collection()
     owned_of = lambda nl: owned_qty(by_name_qty, nl)
     pool_rot, _has_released = _pool_rotation_index()      # G-30 craft flag (BS4-11)
+    _cards = parse_deck_file(d["path"])[1]
+    ctx = interaction_context(_cards, load_card_data())
     picks = []
     for r in pool:
         name = (r.get("Card Name") or "").strip()
@@ -6986,7 +7828,9 @@ def suggest_interaction(d, needs, unowned=False, owned=False, limit=20, fmt=None
         # for answering more than one thing (modal / covers a noncreature permanent).
         flex = 0.5 if len(roles & _INTERACTION_ROLES) > 1 else 0.0
         score = round(power + boost + flex, 2)
+        fills, also = interaction_fit(name, r.get("Type") or "", txt, roles, ctx)
         picks.append({"name": name, "rarity": (r.get("Rarity") or "").strip(), "owned": h,
+                      "fills": fills, "also": also,
                       "roles": sorted(roles & _INTERACTION_ROLES), "axis": axis, "boost": boost,
                       "power": round(power, 1), "score": score, "text": txt,
                       "rot": craft_rot_note(name, pool_rot,   # G-30 (BS4-11)
@@ -6998,7 +7842,10 @@ def suggest_interaction(d, needs, unowned=False, owned=False, limit=20, fmt=None
     # counts in one session). It stays SHOWN on every row as `×N` / `craft`. These three
     # siblings kept the old tiebreak, so at equal score the owned card always outranked a
     # possibly-better unowned one on exactly the wildcard-spend surfaces (BS4-36).
-    picks.sort(key=lambda p: (-p["score"], p["name"].lower()))
+    if sort == "gap":     # opt-in: the deck's own gaps first, then the default score
+        picks.sort(key=lambda p: (-len(p["fills"]), -p["score"], p["name"].lower()))
+    else:
+        picks.sort(key=lambda p: (-p["score"], p["name"].lower()))
     return picks[:limit] if limit and limit > 0 else picks
 
 
@@ -7076,7 +7923,8 @@ def cmd_suggest_interaction(args, d):
     needs = deck_needs(d)
     fmt = _needs_fmt(args, needs)
     picks = suggest_interaction(d, needs, unowned=args.unowned, owned=getattr(args, "owned", False),
-                                limit=args.limit, fmt=fmt)
+                                limit=args.limit, fmt=fmt, sort=getattr(args, "sort", "score"))
+    ctx = interaction_context(parse_deck_file(d["path"])[1], load_card_data())
     it, tgt = needs["interaction"], needs["int_target"]
     # The target is printed in BOTH states: it is a MINIMUM (5 per 60, scaled for a
     # 100-card deck), not the tier floor, so "adequate" and a `tier --to A` gap on the
@@ -7088,6 +7936,10 @@ def cmd_suggest_interaction(args, d):
     if not needs["int_short"]:
         print("  (meets the needs minimum — showing anyway; a board-scaling pick may still "
               f"upgrade, and `deck.py tier {d['id']} --to A` prices the tier gap on this axis.)")
+    gaps = ", ".join(g for g in ("instant", "noncreature", "artifact", "enchantment",
+                                 "planeswalker", "for good") if g in ctx["gaps"])
+    print(f"Gaps in this deck's interaction: {gaps or 'none'}  (a pick's `fills` names the ones "
+          "it closes; `also` what else it does here — report-only, not in the score)")
     if not picks:
         print("\nNo on-color interaction to suggest.")
         return 0
@@ -7105,6 +7957,11 @@ def cmd_suggest_interaction(args, d):
         rotting += 1 if rot else 0
         print(f"  {have:5} {p['name'][:28]:28} {(p['rarity'] or '?')[:8]:8} {role:16} "
               f"{p['power']:>3.0f} {p['score']:>5.1f}  {scale}{rot}")
+        extra = "; ".join(x for x in (
+            ("fills: " + " · ".join(p["fills"])) if p.get("fills") else "",
+            ("also: " + " · ".join(p["also"])) if p.get("also") else "") if x)
+        if extra:
+            print(f"        ↳ {extra}")
     if rotting:
         print(f"\n⚠ {rotting} craft pick(s) rotate out of Standard this year or next — "
               "see `deck.py rotation` before spending a wildcard.")
@@ -8630,7 +9487,9 @@ def cmd_consistency(args):
     N = total
     coin = "on the play" if on_play else "on the draw"
 
-    print(f"Deck {d['id']}: {d['name'] or d['path']} — consistency ({N}-card deck, {coin})\n")
+    print(f"Deck {d['id']}: {d['name'] or d['path']} — consistency ({N}-card deck, {coin})")
+    _sp = deck_size_problem(meta.get("format") or "", sum(q for q, _n, _s, _c in cards))
+    print(f"  ⚠ {_sp}\n" if _sp else "")
 
     # #2 — opening hand + land drops.
     ls = opening_land_stats(N, nlands, on_play)
@@ -8763,6 +9622,9 @@ def cmd_consistency(args):
     _disc = dict(unpriced_discount_cards(cards, carddata, mana))
     rows.sort(key=lambda r: r[0])
     below = [r for r in rows if r[0] < target]
+    _fr_c = free_return_note(meta, cards, load_card_data(), mana)
+    if _fr_c:
+        print("\n" + _fr_c)
     print(f"\nCast-on-curve probability (turn = mana value, capped at {CAST_CAP}; "
           f"target {100*target:.0f}%):")
     if _x_rows:
@@ -11070,6 +11932,35 @@ def card_copy_limit(name, carddata, default):
     return default
 
 
+def deck_size_problem(fmt, total):
+    """The size rule `legal` enforces, as one sentence, or None when the size is fine: under
+    the format's minimum (100 for a big-deck format, else 60), or over it in a singleton
+    format, where the size is EXACT (BS11-02). ONE definition: `legality_report` and the
+    card-count line on every graded read (`deck_size_line`) both call it (G-70)."""
+    if not fmt:
+        return None
+    cfmt = normalize_format(fmt)
+    min_size = 100 if cfmt in BIG_DECK_FORMATS else 60
+    if total < min_size:
+        return f"deck has {total} cards — {fmt} minimum is {min_size}"
+    if cfmt in SINGLETON_FORMATS and total > min_size:
+        # Brawl and Commander decks are an EXACT size (60 / 100), not a minimum: a
+        # 107-card Historic Brawl list read "✓ No construction issues" (BS11-02).
+        return f"deck has {total} cards — {fmt} is exactly {min_size}"
+    return None
+
+
+def deck_size_line(meta, cards):
+    """The card count every graded read prints, with a ⚠ when `deck_size_problem` objects.
+    Found 2026-11-28: a scratch copy of a 100-card Brawl list was reported as "exactly 100"
+    while it held 99, because no graded read (`quality`, `consistency`, `tier`, `stats`)
+    printed the count; `legal` did, and was not run on the scratch path."""
+    total = sum(q for q, _n, _s, _c in cards)
+    fmt = (meta or {}).get("format") or ""
+    sp = deck_size_problem(fmt, total)
+    return f"Cards: {total}" + (f"  ⚠ {sp}" if sp else "")
+
+
 def legality_report(meta, cards, fmt, leg, carddata=None):
     """Pure legality computation shared by `legal` (verbose, one deck) and `audit`
     (one line per deck) so both apply IDENTICAL size/copy/format rules. Returns a
@@ -11118,12 +12009,9 @@ def legality_report(meta, cards, fmt, leg, carddata=None):
     min_size = 100 if cfmt in BIG_DECK_FORMATS else 60
 
     problems, unknown, notes = [], [], []
-    if fmt and total < min_size:
-        problems.append(f"deck has {total} cards — {fmt} minimum is {min_size}")
-    elif fmt and singleton and total > min_size:
-        # Brawl and Commander decks are an EXACT size (60 / 100), not a minimum: a
-        # 107-card Historic Brawl list read "✓ No construction issues" (BS11-02).
-        problems.append(f"deck has {total} cards — {fmt} is exactly {min_size}")
+    sp = deck_size_problem(fmt, total)
+    if sp:
+        problems.append(sp)
 
     for nl in order:
         limit = card_copy_limit(disp[nl], carddata, copy_limit)
@@ -14318,6 +15206,8 @@ def cmd_suggest_homes(args):
     # no deck as more than "tangential". A card whose job is structural is ranked instead by
     # how much each castable, legal deck wants that job done (see `_needs_lane_rows`).
     _needs_axis = needs_axis(_ctext, cd.get("type") or "", ccols)
+    _blink_value = blink_enter_value(card, _ctext, cd.get("type") or "")
+    _blink_resets = blink_resets_counters(card, _ctext)
     _needs_cands = []
     results = []
     skipped_illegal = 0
@@ -14385,7 +15275,7 @@ def cmd_suggest_homes(args):
         # promote a deck that already shared a theme — a card with no shared theme reached
         # no deck however strong the structural fit (Seat of the Synod → deck 84's 29
         # artifacts and 10 artifact payoffs; it shares no theme with anything).
-        lanes = resource_lane_hits(_ctext, cd.get("type"), cards, carddata)
+        lanes = resource_lane_hits(_ctext, cd.get("type"), cards, carddata, card_name=card)
         if not shared:
             already0 = _ms_key(card) in {_ms_key(n) for _, n, _, _ in cards}
             if lanes:
@@ -14459,6 +15349,27 @@ def cmd_suggest_homes(args):
                 strength, key_via = "KEY", key_via or f"doubler ({_daxis})"
             elif _dboost and strength == "tangential":
                 strength = "role-player"
+        # The BLINK overlay (2026-11-29), same contract: a card whose enter value repeats on
+        # a flicker is worth the deck's own-blink count, which theme overlap cannot see.
+        # Promotes tangential one step; KEY only for a payoff on OTHER creatures entering
+        # (every blink fires it) at the lane's key — an own-ETB creature stays role-player,
+        # since most creatures in the pool carry some enters trigger.
+        if _blink_value and not already:
+            _bn = own_blink_count(cards, carddata)
+            _bf, _bk = _LANE_CALIB["blink effects"]
+            if _bn >= _bf:
+                fit += lane_boost(("blink effects", _bn, _bf, _bk))
+                shared = list(shared) + [f"[{_bn} blink effects]"]
+                if _blink_value == "others" and _bn >= _bk:
+                    strength, key_via = "KEY", key_via or "lane (blink effects)"
+                elif strength == "tangential":
+                    strength = "role-player"
+        elif _blink_resets and not already:
+            # The G-42 inverse, printed rather than scored: in a blink deck a card that
+            # enters with counters on itself comes back with none (deck 63's question).
+            _bn = own_blink_count(cards, carddata)
+            if _bn >= _LANE_CALIB["blink effects"][0]:
+                shared = list(shared) + [f"[⚠ {_bn} blink effects reset its counters]"]
         # The cost-scaling overlay, same contract: bounded, only ever promotes, never
         # demotes and never overrides a KEY already earned on theme.
         csupport = cost_scale_support(_cscale, cards, carddata) if _cscale else 0
@@ -14521,17 +15432,23 @@ def cmd_suggest_homes(args):
     if _needs_axis and _needs_cands:
         _by_id = {r[1]: i for i, r in enumerate(results)}
         for need, dd, dmeta, cards, pipwarn, label, nstrength in _needs_lane_rows(
-                _needs_axis, _needs_cands, carddata, cd):
+                _needs_axis, _needs_cands, carddata, cd, mana=mana,
+                card_mv=_ce[1] if _ce else None):
             if dd["id"] in _by_id:
                 i = _by_id[dd["id"]]
                 r = list(results[i])
                 r[0] = max(r[0], need)
                 r[3] = [label] + list(r[3])
                 r[5] = nstrength
+                _up = re.match(r"\[upgrade: replaces (.+?) — ", label)
+                if _up:
+                    r[4] = _up.group(1)
                 r[10] = r[10] or "needs"
                 results[i] = tuple(r)
             else:
-                ncut = _weakest_cut(dmeta, cards, cardmeta, carddata, add_is_fixer=is_fixer)
+                _up = re.match(r"\[upgrade: replaces (.+?) — ", label)
+                ncut = (_up.group(1) if _up else
+                        _weakest_cut(dmeta, cards, cardmeta, carddata, add_is_fixer=is_fixer))
                 ngate = unmet_gate(card, cards, carddata, mana)
                 results.append((need, dd["id"], False, [label], ncut, nstrength, False,
                                 pipwarn, None, ngate, "needs"))
@@ -14912,6 +15829,7 @@ def cmd_quality(args):
         print(json.dumps(vec))
         return 0
     print(f"Quality — deck {d['id']}: {d['name'] or d['path']}")
+    print("  " + deck_size_line(*parse_deck_file(d["path"])))
     for k in ("buildable", "uncastable", "interaction", "card_advantage",
               "avg_mv", "early_drops", "central_themes"):
         print(f"  {k:15}: {_early_drops_note(vec) if k == 'early_drops' else vec[k]}")
@@ -17265,6 +18183,7 @@ def cmd_tier(args):
               "letter turns into an indefensible one. Nothing was changed.")
         return 0
     print(f"Tier — deck {d['id']}: {d['name'] or d['path']}")
+    print("  " + deck_size_line(meta, _cards))
     print(f"  claimed tier  : {claimed or '(untiered)'}")
     print(f"  metrics floor : {implied}   (measurable-only — blind to bombs/meta, so it under-rates)")
     _k = vec.get("floor_scale") or 1.0
@@ -17325,6 +18244,12 @@ def cmd_tier(args):
             _line += (f"; {len(_unpriced_t)} ◊ card(s) whose affinity/improvise discount "
                       "is NOT priced in either")
         print(_line + " — ADVISORY: the floor above is graded on the printed curve.")
+    _fr_t = free_return_note(meta, _cards, load_card_data(), load_mana())
+    if _fr_t:
+        print("  " + _fr_t)
+    _rm_t = removal_multiplier_note(_cards, load_card_data(), require_repeater=True)
+    if _rm_t:
+        print("  ⓘ " + _rm_t)
     # Protection is REPORTED, never fed into tier_band (the floor formula is anchored by
     # check_tier.py). A zero here is a judgment prompt, not a band change.
     if not vec.get("protection"):
@@ -18254,7 +19179,20 @@ _STATE_GATES = [
     # read as conflicts, decks 5 / 6 / 56 (1–2) as free. The G-42 shape, as a gate.
     (re.compile(r"attacks alone", re.I),
      "go-wide cards (a CONFLICT when many)", "alone"),
+    # SPELL-TYPE PAYOFFS (tooling plan C1, 2026-11-29): a card that pays off casting a spell
+    # TYPE is only as good as the deck's count of that type. Found on the deck 110 (Vraska)
+    # build, where eight instant/sorcery payoffs were graded and excluded by hand against six
+    # such spells in a 100-card list. Both match REMINDER-STRIPPED text (`_STATE_STRIPPED`),
+    # so a storm/rebound reminder is not a payoff, and both are counted PER 60 (`_STATE_SCALED`).
+    (re.compile(r"whenever you cast (?:or copy )?(?:an|your first|your second)? ?instant or sorcery"
+                r"|magecraft|instant and sorcery spells you cast|instant or sorcery spells? you cast", re.I),
+     "instants + sorceries (casting payoff)", "spells_is"),
+    (re.compile(r"whenever you cast a noncreature spell|\bprowess\b", re.I),
+     "noncreature spells (casting payoff)", "spells_nc"),
 ]
+# Matched on reminder-stripped text, and banded per 60 cards (scaled like the tier floor).
+_STATE_STRIPPED = {"spells_is", "spells_nc"}
+_STATE_SCALED = {"spells_is", "spells_nc"}
 # A gate whose failure is TOO MUCH of the proxy, not too little (see "alone" above).
 _STATE_INVERTED = {"alone"}
 
@@ -18278,6 +19216,17 @@ _STATE_INVERTED = {"alone"}
 #     (creature + instant + sorcery + land is already four). Fixing it means modelling
 #     yard-fill, which is a different piece of work.
 # `descended` was never written: 11 pool cards and a condition nearly every deck meets.
+#   • second spell each turn (flurry, "if you've cast another spell this turn") — measured
+#     2026-11-29 and DROPPED: 28 decks hold one, and the proxy (cheap spells, MV ≤ 2) runs
+#     min 5.4 / p25 9 / p50 11 / p75 13.75 per 60, never near empty — and, like delirium, it
+#     measures the wrong thing: casting two spells in a turn depends on mana and the hand,
+#     and a creature spell counts, so the list's composition barely decides it.
+#   The two SPELL-TYPE families that did earn rows, measured the same day (per 60, decks
+#   holding a payoff): instants + sorceries, 47 decks, min 2.4 / p25 5 / p50 8 / p75 10 /
+#   max 15; noncreature spells, 67 decks, min 5 / p25 13 / p50 15 / p75 18 / max 25. Both
+#   have real low outliers (deck 35's payoff against 3 instants/sorceries; deck 27's against
+#   5 noncreature spells), so both can be failed. Thin sits near p10, not p25, so the flag
+#   marks outliers rather than a quarter of the roster (G-07).
 
 # A gate with no stated number is graded against a band; one that states its own number
 # (exile) self-calibrates and needs none. Bands measured across the 116-deck roster.
@@ -18285,6 +19234,8 @@ _STATE_BANDS = {           # kind: (thin_at_or_below, free_at_or_above)
     "draw": (2, 8),
     "haste": (1, 5),       # roster p50 / p90 of haste sources (2026-09-06)
     "alone": (3, 9),       # INVERTED: free at/below p25, conflict at/above p75
+    "spells_is": (4, 10),  # per 60: thin near p10, free at p75 (2026-11-29)
+    "spells_nc": (10, 18), # per 60: thin near p10, free at p75 (2026-11-29)
 }
 
 
@@ -18293,11 +19244,18 @@ def _state_axis_counts(cards, carddata, mana):
     wherever a role already measures the axis, so a state gate and `stats` can never
     report different numbers for the same question."""
     tally = role_tally(cards, carddata)
-    exile = haste = wide = 0
+    exile = haste = wide = spells_is = spells_nc = 0
     for q, n, _s, _c in cards:
         if n.lower() in BASICS:
             continue
         cd = carddata.get(n.lower()) or carddata.get(n.lower().split(" // ")[0]) or {}
+        # Spell types from the FRONT face's type line (G-63): a modal land // spell is a land.
+        ftype = (cd.get("type") or "").split(" // ")[0]
+        if "Land" not in ftype or "Creature" in ftype:
+            if "Instant" in ftype or "Sorcery" in ftype:
+                spells_is += q
+            if "Creature" not in ftype and ftype:
+                spells_nc += q
         # An exile SOURCE here is anything that puts a card into the exile zone, because
         # the gate this feeds ("seven or more cards in exile") counts the ZONE and does
         # not care who filled it or from where. That is deliberately broader than
@@ -18313,10 +19271,10 @@ def _state_axis_counts(cards, carddata, mana):
         if any(p.search(stripped) for p in _WIDE_CUES):
             wide += q
     return {"draw": tally.get("Card advantage", 0), "exile": exile,
-            "haste": haste, "alone": wide}
+            "haste": haste, "alone": wide, "spells_is": spells_is, "spells_nc": spells_nc}
 
 
-def state_gate_counts(cards, carddata, mana):
+def state_gate_counts(cards, carddata, mana, scale=1.0):
     """[(card, label, count, need, verdict)] — for each card gated on a GAME STATE, the
     deck's count on the axis that produces it, and whether the gate is dead, thin or
     free.
@@ -18332,8 +19290,13 @@ def state_gate_counts(cards, carddata, mana):
         seen.add(n)
         cd = carddata.get(n.lower()) or carddata.get(n.lower().split(" // ")[0]) or {}
         text = cd.get("text") or ""
+        stripped = None
         for rx, label, kind in _STATE_GATES:
-            m = rx.search(text)
+            if kind in _STATE_STRIPPED:
+                stripped = _norm_role_text(text) if stripped is None else stripped
+                m = rx.search(stripped)
+            else:
+                m = rx.search(text)
             if not m:
                 continue
             groups = [g for g in (m.groups() or ()) if g is not None]
@@ -18349,6 +19312,8 @@ def state_gate_counts(cards, carddata, mana):
                 verdict = ("free" if count <= low else "conflict" if count >= high else "ok")
             else:
                 low, high = _STATE_BANDS[kind]
+                if kind in _STATE_SCALED:
+                    low, high = _scale_count(low, scale), _scale_count(high, scale)
                 verdict = ("dead" if count == 0 else "thin" if count <= low
                            else "free" if count >= high else "ok")
             disp = list(groups)
@@ -18508,13 +19473,13 @@ def cmd_targets(args):
     if not d:
         eprint(f"No deck with id {args.id!r}. Try: deck.py list")
         return 1
-    _meta, cards = parse_deck_file(d["path"])
+    meta, cards = parse_deck_file(d["path"])
     rows = target_counts(cards, load_card_data(), load_mana())
     print(f"Deck {d['id']}: {d['name'] or d['path']} — targets for its own effects")
     if not rows:
         print("  No gated effects detected (no MV cap, sacrifice cost or count threshold "
               "in this list's text).")
-        _print_state_gates(cards)
+        _print_state_gates(cards, meta)
         _print_legend_copies(cards)
         return 0
     print(f"  {'Card':32} {'What its text needs':42} {'in deck':>7}")
@@ -18535,7 +19500,7 @@ def cmd_targets(args):
     print(f"\n  {len(rows)} gated effect(s); {thin} thin or unmet. A gate with nothing "
           "behind it is a dead card, and a card graded in isolation cannot show you that "
           "(G-61). Counts exclude the card itself; read the list, not just the number.")
-    _print_state_gates(cards)
+    _print_state_gates(cards, meta)
     _print_legend_copies(cards)
     return 0
 
@@ -18588,12 +19553,13 @@ _STATE_FLAG = {"dead": "  ✗ CANNOT turn on", "thin": "  ⚠ thin",
                "free": "  ✓ free (deck always meets it)", "ok": ""}
 
 
-def _print_state_gates(cards):
+def _print_state_gates(cards, meta=None):
     """The second half of the targets report: gates on GAME STATE rather than on cards
     in the list. Prints both ends — a gate the deck cannot reach AND one it meets for
     free — because a free condition is not a condition, and reading one as a drawback is
     what nearly cut Lake-town Toymaker out of deck 43."""
-    rows = state_gate_counts(cards, load_card_data(), load_mana())
+    scale = deck_floor_scale(meta or {}, cards)
+    rows = state_gate_counts(cards, load_card_data(), load_mana(), scale)
     if not rows:
         return
     order = {"dead": 0, "thin": 1, "conflict": 1, "ok": 2, "free": 3}
@@ -18878,6 +19844,9 @@ def main():
                         "board-scaling boost (fight/'damage = creatures you control'), flagged")
     p.add_argument("--needs", action="store_true",
                    help="unified STRUCTURAL-NEEDS view: fixing · acceleration · interaction")
+    p.add_argument("--sort", choices=("score", "gap"), default="score",
+                   help="with --interaction: 'gap' puts picks that close more of this deck's "
+                        "interaction gaps first (default: score)")
     g = p.add_mutually_exclusive_group()
     g.add_argument("--unowned", action="store_true", help="only craftable suggestions")
     g.add_argument("--owned", action="store_true",

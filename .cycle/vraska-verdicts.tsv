@@ -1,0 +1,250 @@
+card	verdict	group	reason
+Inspirit, Flagship Vessel	★★★	Spacecraft	A Vraska trigger to cast; tokens station it (1 charge each). At 1+ it grows an artifact every combat; at 8+ every other artifact you control is hexproof and indestructible, Vraska's tokens and vehicles included.
+Flamehold Grappler	★	Monk	3/3 first strike; copies your next spell this turn. Good with a noncreature spell (two Vraska tokens) but a one-shot.
+Elsha, Threefold Master	★★	Monk	Prowess on every noncreature spell, then trample damage makes that many prowess Monks. A 1/1 body though; needs pump to matter.
+Jeskai Ascendancy	★★★	Spellslinger engine	Every noncreature spell: team +1/+1 and UNTAP (Vraska tokens re-tap for mana; crewed vehicles untap), plus a loot. Turns the token army into a real attack.
+Mantis Rider	★	Monk	Efficient flying haste vigilance 3-drop; no synergy beyond Monk type.
+Kilo, Apogee Mind	★★	Artifacts	Artifact creature, haste; proliferate whenever it taps (attacking, crewing, stationing) — adds charge counters to Spacecraft and counters to Inspirit targets.
+Vadrok, Apex of Thunder	★	Recursion	Mutate recasts a cheap noncreature card from the yard for free (a Vraska trigger). Flier, first strike.
+Xho Cai, Flickering Talon	★★	Monk	Flying haste vigilance; discounts the next noncreature spell; second spell each turn blinks a creature (re-ETB value, e.g. Seriema tutor).
+Cayth, Famed Mechanist	★★	Artifacts	Every nontoken creature fabricates 1 (Servo artifact creature or a counter); populate copies Vraska's Sculpture tokens; proliferate feeds station counters.
+Gandalf, Party Guest	△	Spells	Needs legendary Wizards (Vraska counts as one): casts a 2-MV instant or sorcery free each combat. Few cheap instants likely.
+Jean-Luc Picard, Luminary	★★	Card advantage	Draws when a historic permanent MV 3+ enters (legendary creatures, artifacts, vehicles, Spacecraft); second draw each turn adds a counter and two charge counters to a Spacecraft.
+Jeskai Brushmaster	★	Monk	Double strike + prowess body. Owned.
+Hinata, Dawn-Crowned	◇	Spells	Targeted spells cheaper, theirs pricier. Few multi-target spells.
+Kykar, Wind's Fury	★★	Tokens	A second Vraska: every noncreature spell makes a 1/1 flier Spirit, sacrifice for {R}. Fliers crew and station too.
+Narset of the Ancient Way	★★	Planeswalker	+1 ramps noncreature spells and gains life; -2 loots into removal; a planeswalker cast is itself a Vraska trigger. Owned.
+Narset, Enlightened Exile	★★★	Monk	ALL your creatures have prowess — Vraska's tokens become 2/2s each noncreature spell; attacks recast a cheap noncreature card from a graveyard free (another trigger).
+Shiko and Narset, Unified	★★	Card advantage	Flying vigilance 4/4; second spell each turn copies a targeted spell or draws a card. Owned.
+Whirlwind of Thought	★★★	Card advantage	Draw a card on EVERY noncreature spell — the card-advantage engine for this deck.
+Sokka, Tenacious Tactician	★★	Tokens	Another body per noncreature spell (Ally tokens with menace and prowess). Owned x2.
+Satya, Aetherflux Genius	★	Tokens	Attack-copies a creature (a vehicle once crewed, or Kilo). Energy-gated keep.
+New Way Forward	◇	Interaction	Situational damage prevention that draws. Narrow.
+Sage of the Inward Eye	★	Spellslinger	Team lifelink on each noncreature spell. Fine, not essential.
+Shiko, Paragon of the Way	★★	Recursion	Flying vigilance 4/5 that recasts a MV 3 or less nonland card free on entry (a Vraska trigger if noncreature). Owned.
+Flying Crane Technique	★	Finisher	Untap team, flying and double strike — a wide-board finisher with the token army.
+Narset, Enlightened Master	★★	Card advantage	Hexproof attacker; each attack casts noncreature spells from the top four free — each a Vraska token. Owned.
+Inspired Ultimatum	◇	Card advantage	7-mana UURRRWW: draw five, 5 damage, 5 life. Hard to cast on three colours.
+Federation Resupply	★★	Tutor	2-mana tutor for an Equipment or Spacecraft (Inspirit, Seriema, Lumen-Class Frigate); recastable from the graveyard (beam me up).
+The Seriema	★★	Spacecraft	Tutors a legendary creature on entry; tapped legends are indestructible at 7+. A Vraska trigger. Owned.
+Squadron Carrier	★	Spacecraft	Exhaust makes Starfighter Pilots; at 10+ the whole team flies. Owned.
+Network Marauder	★★	Artifacts	Every artifact MV 3+ entering perpetually grows all your artifact creature and Spacecraft cards (warp makes it cheap). Owned.
+Stoic Star-Captain	★★★	Crew	Every creature crews and stations as if power were 2 greater — Vraska's 1/1 tokens crew 3 each. Tutors Spacecraft (exhaust).
+Lumen-Class Frigate	★★★	Spacecraft	2-mana Spacecraft (a Vraska trigger): at station 2 (two tokens) all other creatures get +1/+1 — an anthem for the token army; 12+ flying lifelink 3/5.
+Candela, Aegis of Adagia	★	Spacecraft	1-mana flash Spacecraft (a Vraska trigger) that bounces and perpetually grows a creature; at 8+ hits cheat a cheap creature in.
+Hangarback Assembler	★★	Artifacts	2-mana artifact (trigger) that conjures a Hangarback Walker; at max speed every artifact creature and Vehicle gets a counter each end step (Vraska's tokens grow).
+Invasion of Kaladesh // Aetherwing, Golden-Scale Flagship	★★	Vehicles	2 mana, a Thopter on entry; flipped, a crew-1 flier with power = artifacts you control (tokens count). Owned.
+Dragonfly Pilot	◇	Crew	1-drop crewing as power 3 plus a conjured Dragonfly Suit. Vraska's tokens already crew.
+Voyager Glidecar	★	Vehicles	1-mana Vehicle (trigger), crew 1; taps three tokens to fly and grow.
+From Father to Son	★★	Tutor	2-mana Vehicle tutor; flashback puts it onto the battlefield.
+Interface Ace	★	Crew	0/4 that crews with toughness 4 and untaps once a turn: crews two vehicles a turn.
+Sram, Senior Edificer	★★	Card advantage	Draw on every Equipment, Aura or Vehicle cast. A 2-drop engine.
+Born to Drive	★	Vehicles	Aura pump scaling with creatures and Vehicles, or channel for two Pilot crew tokens.
+Lita, Mechanical Engineer	★★	Artifacts	Untaps other artifact creatures each end step (Vraska's tokens and crewed Vehicles reset; tokens tapped to crew come back as blockers); makes a 5/5 flying Zeppelin. Owned.
+One Last Job	★	Recursion	Returns a Vehicle (or creature) from the graveyard.
+Peacewalker Colossus	★	Vehicles	3-mana 6/6 crew 4 that animates another Vehicle without crew for {1}{W}.
+Perilous Snare	★★	Interaction	3-mana artifact (trigger) that exiles any nonland permanent; at max speed grows a creature or Vehicle.
+Unidentified Hovership	★★	Interaction	3-mana flying Vehicle that exiles a creature with toughness 5 or less on entry; crew 1.
+Alacrian Armory	★★	Vehicles	Team +0/+1 and vigilance; each combat animates a Vehicle with no crew. Owned.
+Ao, the Dawn Sky	★	Value	Flying vigilance 5/4; on death puts permanents into play or two counters on every creature and Vehicle.
+Mysterious Limousine	★★	Interaction	Vehicle that exiles a creature on entry and every attack. Owned.
+Salvation Engine	★★	Vehicles	Other artifact creatures +2/+2 (Vraska's tokens become 3/3); attacks return an artifact from the yard. Crew 6 is easy with tokens. Owned.
+Turbocharged Escape	★★	Interaction	One-sided-ish wipe: kills all non-Vehicle creatures (yours too, tokens included) and makes a Vehicle permanently a creature.
+Experimental Pilot	△	Crew	1-drop crew-as-3 with a spellbook. Owned.
+Mindlink Mech	★	Vehicles	Crew 1 flier that copies the creature that crewed it.
+Mu Yanling, Wind Rider	★★	Vehicles	Makes a Vehicle; all Vehicles fly; flying combat damage draws. Owned.
+Tezzeret, Betrayer of Flesh	★★	Planeswalker	+1 draw two (discard an artifact to keep both); cheaper artifact abilities; -2 animates an artifact. A Vraska trigger.
+Road Rage	★★	Interaction	1-mana instant: 2 damage plus 1 per Vehicle. Owned.
+Chandra, Spark Hunter	★★	Planeswalker	Animates a Vehicle with haste each combat; 0 makes Vehicle tokens; +2 rummages. Owned.
+Reckless Velocitaur	△	Crew	Pumps the Vehicle it crews. Owned.
+Hoard Hauler	◇	Vehicles	Treasures from opponents' artifacts on hit.
+Sky Cycle	★	Interaction	Flying Vehicle that deals 2x Vehicles damage on entry.
+Spire Mechcycle	◇	Vehicles	Hasty Vehicle that grows by tapping another Vehicle.
+Push the Limit	◇	Recursion	7-mana mass Vehicle return for one turn. Owned.
+Rocky Roads	★	Land	Red land; untapped with a Vehicle out; sacrifices for a Pilot. Owned x2.
+Support Skyforge	★★	Vehicles	Four Servo artifact creatures on entry; flying vigilance; attacks draft cards. A Vraska trigger. Owned.
+Prodigy's Prototype	★★	Vehicles	3-mana Vehicle (trigger): each Vehicle attack makes a Pilot that crews as power 3. Self-sustaining crew.
+Richlau, Headmaster	◇	Recursion	End-step: a dead artifact goes back on top of your library cheaper and bigger. Slow.
+Guidelight Pathmaker	★	Vehicles	6-mana Vehicle that tutors an artifact (onto the battlefield if MV 2 or less, e.g. Lumen-Class Frigate). Owned.
+Kylox's Voltstrider	◇	Vehicles	Casts exiled instants or sorceries on attack; needs collect evidence.
+Kolodin, Triumph Caster	★★★	Vehicles	2-mana: every Vehicle has haste and becomes a creature the turn it enters (no crew that turn). Vehicles attack immediately.
+Protean War Engine	◇	Vehicles	Copies a drafted creature when crewed. Random.
+Depala, Pilot Exemplar	★	Vehicles	Crewed Vehicles +1/+1; taps to dig for Vehicles.
+Tiana, Angelic Mechanic	◇	Vehicles	Legendary crew perpetually grows the Vehicle. Tokens are not legendary.
+Uthros, Titanic Godcore	★★	Land	A blue land; stationed to 12 with tokens it taps for U per artifact — big mana with Vraska's tokens. Owned x2.
+Station Monitor	★	Tokens	2-drop: second spell each turn makes a flying Drone artifact creature.
+Lam, Storm Crane Elder	★★★	Monk	Every noncreature spell conjures a Monastery Mentor onto the battlefield — each Mentor then makes Monks on later spells. Snowballs with Vraska.
+Monastery Mentor	★★★	Monk	Every noncreature spell makes a prowess Monk — a second Vraska trigger on the same spells.
+Rasaad, Monk of Selûne	★	Interaction	3-mana Monk that exiles a creature while it lives.
+Sage of the Skies	◇	Monk	Copies itself on the second spell; flying lifelink 2/3. Owned.
+Air Nomad Student	△	Monk	Grows when not attacking.
+The Restoration of Eiganjo // Architect of Restoration	★	Value	Saga (trigger): Plains, recursion, then a token-making creature.
+Dueling Coach	◇	Counters	Counter spreader; slow.
+Monk Gyatso	◇	Monk	Airbends (blinks) targeted creatures; protection-ish.
+Grand Master of Flowers	◇	Planeswalker	Tutors a specific card; becomes a 7/7 at 7 loyalty. Slow.
+Rally the Monastery	★	Monk	Cheap after a first spell: two Monks, a pump or removal for a power 4+ creature. Owned x2.
+Ojutai Exemplars	★★	Monk	Every noncreature spell: tap a creature, gain first strike and lifelink, or blink. Pressure plus soft interaction.
+Rhox Faithmender	△	Lifegain	Doubles lifegain. Off-plan.
+Wingblade Disciple	★	Monk	Flier; second spell each turn makes a flying Bird. Owned.
+Cori-Steel Cutter	★★	Equipment	2-mana Equipment (trigger): second spell each turn makes a prowess Monk and re-equips it (+1/+1, trample, haste).
+Firebending Student	◇	Monk	Prowess 2-drop that firebends mana. Owned.
+Sunset Strikemaster	△	Monk	Mana dork that kills a flier. Owned.
+Kari Zev, Crew of Two	★	Value	Menace haste; attacks conjure an attacking Ragavan.
+Jaya, Fiery Negotiator	★★	Planeswalker	+1 a prowess Monk every turn; -1 impulse; a planeswalker cast is a Vraska trigger.
+Monk Class	★★	Spellslinger	Second spell each turn costs 1 less; level 2 bounces; level 3 casts from exile. Each level-up is not a spell, but the Class cast is.
+Ishai, Ojutai Dragonspeaker	△	Monk	Grows on opponents' spells. Off-plan.
+Taigam, Ojutai Master	◇	Spellslinger	Rebound for instants/sorceries after attacking. Few instants.
+Oji, the Exquisite Blade	★	Monk	Scry and life; second spell each turn blinks a creature. Owned.
+Baral and Kari Zev	◇	Spells	Free cheaper instant/sorcery or a Monkey; instant-light deck. Owned.
+Cori Mountain Stalwart	★	Monk	Second spell each turn: drain 2. Owned x2.
+Gold-Forged Thopteryx	★	Artifacts	2-mana artifact flier; legends gain ward 2 (protects Vraska). Owned.
+Mendicant Core, Guidelight	★★	Artifacts	Power = artifacts you control (tokens count); at max speed copies artifact spells for {1} (a second Vraska trigger? no — copies are not cast, but the artifact copy is real). Owned.
+Abuelo, Ancestral Echo	◇	Blink	Blinks an artifact or creature at end of turn. Value with ETB Vehicles.
+Malcator, Purity Overseer	★★	Artifacts	3/3 Golem on entry; end step makes another if three artifacts entered — two noncreature spells plus anything hits that. Owned.
+The Mighty Thor, Jane Foster	★	Equipment	Flier; draws on Equipment entering; blinks on attack. Owned.
+Tidus, Blitzball Star	★	Artifacts	Grows on every artifact entering (each Vraska token); taps a blocker on attack. Owned.
+Cid, Timeless Artificer	★★	Artifacts	Artifact creatures +1/+1 per Artificer (itself, Vraska is a Wizard though); Vraska tokens grow. Cycles. Owned.
+Cephalopod Sentry	★★	Artifacts	Flying, power = artifacts you control. Big quickly with tokens.
+Urza, Prince of Kroog	★★★	Artifacts	Artifact creatures +2/+2 — every Vraska token is a 3/3 and crewed Vehicles get bigger; {6}: copy an artifact.
+Don & Leo, Problem Solvers	◇	Blink	End-step blink of an artifact and a creature. Owned.
+Worf, Honor-Bound Warrior	★	Artifacts	Taps two tokens to grow; doubles power with a big board. Owned.
+Arcbound Shikari	★	Artifacts	Counters on every other artifact creature on entry; modular.
+Anim Pakal, Thousandth Moon	★★	Tokens	Every attack makes attacking Gnome artifact creatures (more artifacts, more crew).
+Excava, the Risen Past	★	Recursion	Returns a cheap artifact on each attack as a 1/1 flier.
+Alibou, Ancient Witness	★★★	Artifacts	Other artifact creatures have haste (Vraska tokens and crewed Vehicles); every artifact attack deals X damage and scries X, X = tapped artifacts (crew/vigilance math: tokens tapped to crew count). Owned.
+Sami, Wildcat Captain	★★	Artifacts	Double strike vigilance; ALL your spells have affinity for artifacts — tokens make everything cheap. Owned.
+Tony Stark // The Invincible Iron Man	★	Artifacts	Digs for artifacts; flipped, drops an artifact each combat. Owned.
+Enthusiastic Mechanaut	★	Artifacts	Artifact spells cost 1 less; 2-mana flier.
+Saheeli, the Sun's Brilliance	★	Artifacts	Hasty copy of a creature or artifact each turn (a big Vehicle).
+Sokka, Bold Boomeranger	◇	Artifacts	Grows on artifact casts; loots on entry. Owned.
+Don & Raph, Hard Science	★	Artifacts	Attacks give the next noncreature spell affinity for artifacts. Owned.
+Breeches, the Blastmaker	◇	Spells	Sacrifice an artifact to maybe copy the second spell. Coin flip.
+Iron Lad, Young Avenger	★★	Cost reduction	3-mana artifact flier: noncreature spells cost 1 less — every Vraska trigger gets cheaper. Owned.
+Mm'menon, Uthros Exile	★	Artifacts	Counter on a creature each time an artifact enters (every Vraska token).
+Iron Man, Master of Machines	★★	Artifacts	Power grows with artifacts; attacks draw if an artifact entered (tokens). Owned.
+Iron Man, Titan of Innovation	★★	Artifacts	Flying haste; every attack makes a Treasure and can upgrade a noncreature artifact via tutor. Owned.
+Vision Quest	◇	Tutor	Tutors an artifact creature with counters. Owned.
+Neera, Wild Mage	◇	Value	Cascade-like once a turn. Owned.
+Kylox, Visionary Inventor	◇	Value	Sacrifices tokens to cast free instants/sorceries; instant-light deck.
+Bre of Clan Stoutarm	△	Lifegain	Lifegain-based free casts. Owned.
+Quintorius, Fate Splitter	★	Planeswalker	Proliferate (station counters), a team counter; a planeswalker cast is a trigger. Owned.
+Live Long and Prosper	◇	Card advantage	7 mana: doubles life and hand. Heavy.
+Prismari, the Inspiration	◇	Spells	Storm for instants/sorceries; instant-light deck. Owned.
+Mog, Moogle Warrior	◇	Value	End-step rummage that makes Moogles. Owned.
+Windcrag Siege	★★	Tokens	Jeskai mode: a hasty lifelink Goblin every upkeep (crew/station fodder); Mardu mode doubles attack triggers (Alibou, Prodigy's Prototype, vehicle attack triggers). A Vraska trigger. Owned.
+Aurelia, the Law Above	★★	Card advantage	Haste flier; draws whenever you attack with three or more (easy with tokens and Vehicles); five attackers drain 3.
+Zidane, Tantalus Thief	△	Value	Threaten effect. Owned.
+Firesong and Sunspeaker	✗	Spells	Needs red and white instants/sorceries.
+Sanar, Unfinished Genius // Wild Idea	◇	Treasure	Treasure when you cast an instant or sorcery; a tutor sorcery side.
+Bilbo, Retired Burglar	△	Treasure	Treasure on combat damage; Ring tempting.
+Galazeth Prismari	◇	Treasure	Artifacts tap for instant/sorcery mana; Treasure on entry. Instant-light deck.
+Ashling's Command	★	Card advantage	Draw two plus two Treasures (or a one-sided sweep of small creatures). Owned.
+The Belligerent	★★	Vehicles	Vehicle (trigger) that makes a Treasure and lets you play from the top of your library each attack. Crew 3 is three tokens.
+There and Back Again	◇	Value	Saga: a Mountain, then Smaug. Slow.
+Smothering Tithe	★	Treasure	Treasures off opponents' draws. A Vraska trigger.
+Echocasting Symposium	◇	Copy	6 mana to copy a creature. Owned.
+Magda, the Hoardmaster	◇	Treasure	Crime Treasures; sacrifice three for a 4/4 flier — Vraska's tokens are Treasures. Owned.
+Magda, Brazen Outlaw	◇	Treasure	Dwarf Treasures; sacrifice five Treasures to cheat an artifact — Vraska's tokens are Treasures.
+Prompto Argentum	△	Treasure	Treasure on 4+ mana noncreature spells. Owned.
+Savvy Profiteer	△	Treasure	Mana dork.
+Quark, Humble Proprietor	✗	Treasure	'You can't sacrifice Treasure tokens' stops Vraska's Sculpture tokens from making mana (rule 5 trap). Owned.
+Professional Face-Breaker	★	Treasure	Treasure on combat damage, and spends Treasures (Vraska's tokens) for impulse draw. Owned.
+Ancient Copper Dragon	◇	Treasure	6-mana flier with a d20 Treasure roll.
+Grilka, Widowed Warrior	△	Value	Threaten plus Treasures.
+Hit the Mother Lode	◇	Value	7 mana discover 10.
+Orcrist, Goblin-cleaver	◇	Equipment	Equipment (trigger) making Treasures per creature type; Sculpture type for the tokens. Owned.
+Luxurious Locomotive	★	Vehicles	Crew 1 Vehicle; each crewing creature makes a Treasure on attack (tap several tokens). Owned.
+Dragon-Cursed Halls	△	Land	Colorless utility land.
+Lion Sash	★	Artifacts	2-mana artifact creature/Equipment; graveyard hate that grows.
+Miles O'Brien, Transporter Ops	◇	Value	Bounce and draw. Owned.
+Forensic Gadgeteer	★★	Artifacts	Every artifact spell (Vehicles, Spacecraft, Equipment) makes a Clue; artifact abilities cost 1 less.
+Heiko Yamazaki, the General	△	Recursion	Recasts artifacts from the yard when a Warrior attacks alone.
+Chronicle of Victory	★	Anthem	6 mana: chosen type +2/+2 first strike trample and draws on casting that type. Sculpture (Vraska tokens) or Monk. Owned.
+Restoration Seminar	◇	Recursion	7 mana return any nonland permanent. Owned.
+Enlightened Tutor	★★	Tutor	1-mana instant (trigger) tutoring any artifact or enchantment to the top.
+Colossal Plow	◇	Vehicles	2-mana Vehicle, crew 6, attacks for WWW mana.
+Dedicated Dollmaker	◇	Value	Copy a permanent as an artifact token. Owned.
+Kami of Transmutation	◇	Artifacts	Perpetually makes hand cards artifacts (more affinity/artifact counts). Owned.
+Gran-Gran	◇	Cost reduction	Looter; discount needs Lessons. Owned.
+Stone by Sunlight	★	Interaction	2-mana instant: kill a power 4+ creature or protect one. Owned.
+Ashe, Princess of Dalmasca	★	Card advantage	Attacks dig five for an artifact.
+By Elspeth's Command	◇	Tokens	Alternating Soldier buffs or an artifact Soldier token.
+Haliya, Guided by Light	★	Lifegain	Gains on every creature or artifact entering (every token); draws at 3 life gained. Owned.
+Godsend	◇	Equipment	+3/+3 and exile blockers. 3-equip.
+Halo Fountain	★★	Tokens	Untap tapped creatures (tokens used to crew or station) for Citizens or cards; 15 untaps wins.
+Malfunctioning Holodeck	★★	Interaction	3-mana artifact (trigger) exiling any nonland permanent, with ward 2. Owned.
+Oltec Matterweaver	◇	Tokens	Creature spells make Gnomes or copy artifact tokens. Wrong trigger for Vraska (creature spells). Owned.
+Mondrak, Glory Dominus	★★★	Tokens	Doubles every token: two Sculptures per noncreature spell, two Monks per Mentor trigger. Owned.
+Primary Unimatrix Adjunct	★★	Artifacts	Artifact creatures have double strike — tokens and crewed Vehicles hit twice. Owned.
+Teleportation Circle	◇	Blink	End-step blink of an artifact or creature.
+The Wind Crystal	◇	Lifegain	White spells cheaper; lifegain doubling. Owned.
+Gandalf the White	★★	Artifacts	Artifacts and legends at flash speed; doubles triggers from artifacts entering (Network Marauder, Tidus, Iron Man, Mm'menon, Haliya). Owned.
+Machinist's Arsenal	★	Equipment	+2/+2 per artifact you control; job select makes a body. Owned.
+Platoon Dispenser	★	Artifacts	Draws each end step with two other creatures (tokens); makes Soldiers; unearth.
+The Arkenstone // Seek the Heart	★★	Anthem	Team +1/+1 and a card every end step; adventure tutors a legend. Owned.
+Austere Command	◇	Interaction	Flexible sweeper; kills your artifacts and tokens too unless modes are chosen carefully.
+Farewell	✗	Interaction	Exiles your own artifacts and tokens with theirs.
+The Eternal Wanderer	★	Planeswalker	Removal-ish +1, Samurai tokens, a one-creature-each wipe.
+Vault Guardsman	★★	Interaction	Convoke with tokens; exiles an artifact or creature on entry. Owned.
+Brilliant Restoration	◇	Recursion	WWWW mass artifact return.
+Dollmaker's Shop // Porcelain Gallery	★★	Tokens	Every attack makes a Toy artifact creature; Porcelain Gallery sets every creature's power to your creature count — the token army becomes huge. Owned.
+Parhelion II	★	Vehicles	8-mana Vehicle making two attacking 4/4 Angels each attack.
+Lady Octopus, Inspired Inventor	★	Artifacts	Cheats artifacts from hand as she charges. Owned.
+Improvisation Capstone	◇	Value	7-mana free casts. Owned.
+Data, New Life	◇	Artifacts	Grows per card drawn. Owned.
+Collector's Case	★	Interaction	2-mana artifact (trigger): stuns a creature two turns, later taps one.
+Does Machines	★	Card advantage	2-mana Class (trigger): draw two discard two; level 2 regrows two artifacts; level 3 animates and grows an artifact each combat.
+Glamdring, Foe-hammer // Gleam of Death	◇	Equipment	Instant/sorcery discount; instant-light deck.
+Shuri, Wakandan Inventor	★	Cost reduction	Artifact spells cost 1 less. Owned.
+The Key to the Vault	◇	Equipment	Free cast on combat damage. Owned.
+Wizard's Staff	◇	Equipment	Prowess and doubled triggers for one creature; equip {1} onto Vraska (a Wizard) doubles her token trigger! Owned.
+Chandra, Chill of Compliance	★★	Planeswalker	+1 mana for noncreature spells or card selection, -X stun removal; a planeswalker cast is a trigger. Owned.
+Donatello, Way with Machines	◇	Artifacts	Grows on artifacts entering. Owned.
+Donatello, Gadget Master	◇	Artifacts	Copies an artifact on combat damage. Owned.
+Lieutenant Commander Data	★	Artifacts	Grows on noncreature spells; removes counters to draw.
+Moonlit Meditation	★	Tokens	Turns the first token batch each turn into copies of an enchanted artifact (a Vehicle copy per noncreature spell). Owned.
+Simulacrum Synthesizer	★★	Artifacts	Every artifact MV 3+ entering makes a Construct that grows with artifacts. Owned.
+The Mechanist, Aerial Artisan	★★	Card advantage	Clue on every noncreature spell (more artifacts, cards later); turns an artifact token into a 3/1 flier. Owned.
+Unctus, Grand Metatect	★★	Artifacts	Other artifact creatures +1/+1; blue creatures loot when tapped (crewing/attacking).
+Arcum Dagsson	★★★	Tutor	Tap: sacrifice a Vraska token to put any noncreature artifact (Vehicle, Spacecraft, anthem artifact) from library onto the battlefield — every turn.
+Donatello, Mutant Mechanic	★	Artifacts	Animates an artifact with three counters each turn. Owned.
+Encroaching Mycosynth	★★	Artifacts	Every nonland permanent and card is an artifact: creatures become artifact creatures (vigilance from Vraska, artifact anthems apply), every permanent spell is an artifact spell.
+Tekuthal, Inquiry Dominus	★	Counters	Doubles proliferate (station counters). Owned.
+Traxos, Academy Guardian	★	Artifacts	Cheap after a noncreature spell; flying vigilance prowess artifact.
+Vesuvan Duplimancy	◇	Copy	Copies a targeted creature/artifact. Needs targeting spells.
+Data, Exploring Humanity	◇	Card advantage	Discover 4 on second draw.
+Dominion Saboteur	◇	Copy	Clone. Owned.
+Fateful Discovery	★★★	Card advantage	Draw a card whenever an artifact enters — every Vraska token, Servo, Thopter and Vehicle. The best card-advantage engine in the pile. Owned.
+Iron Man, Bleeding Edge	★★	Artifacts	Copies an artifact spell once a turn (a second Vehicle). Owned.
+Krang, the All-Powerful	◇	Card advantage	Doubles draw triggers. Owned.
+Mechan Assembler	★★	Artifacts	Once a turn, another artifact entering makes a 2/2 Robot (every Vraska token triggers it). Owned.
+Ironheart, Clever Champion	★★	Cost reduction	All noncreature spells have improvise — tap tokens to pay. Owned.
+Machinist's Dismissal	★	Interaction	Counter a noncreature spell, cheap with artifacts. Owned.
+Mm'menon, the Right Hand	★★	Card advantage	Cast artifacts from the top of the library; artifacts tap for blue to do it.
+Origin of Iron Man	★	Value	Saga (trigger): locks a creature, draws two, then cheats an artifact. Owned.
+Thoughtcast	★	Card advantage	Draw two, near free with artifact affinity (tokens).
+Cyberdrive Awakener	★★	Artifacts	All other artifact creatures fly (Vraska's tokens and crewed Vehicles); on entry every noncreature artifact becomes a 4/4 — Vehicles attack uncrewed. Owned.
+Kappa Cannoneer	★	Artifacts	Improvise (tap tokens), ward 4; grows and is unblockable when artifacts enter. Owned.
+Vision, Spectral Synthezoid	◇	Value	8 mana: a free noncreature spell each turn. Owned.
+Krang, Master Mind	◇	Card advantage	Affinity refill; 8-mana printed. Owned.
+Hulking Metamorph	◇	Copy	Prototype clone of an artifact or creature.
+Hide on the Ceiling	◇	Protection	Blink to dodge removal.
+Otawara, Soaring City	★★	Land	Blue land that channels as bounce (cheaper with Vraska and other legends). Owned.
+Improvised Arsenal	★	Equipment	+1/+0 per artifact; cheap equip. Owned.
+Legion Extruder	★	Artifacts	2 damage on entry (trigger); sacrifices a token for a 3/3 Golem. Owned.
+Slobad, Iron Goblin	◇	Ramp	Sacrifice artifacts for artifact-only mana.
+Tablet of Discovery	◇	Ramp	Rock with impulse on entry. Owned x2.
+Mjölnir, Hammer of Thor	★★	Interaction	Equipment (trigger): 4 damage on entry, doubles the wielder's damage, or a 2-damage sweep from hand. Owned.
+Storm-Kiln Artist	◇	Treasure	Power per artifact; magecraft needs instants/sorceries. Owned.
+The Vision and Scarlet Witch	★	Ramp	Every spell adds {R} and grows it. Owned.
+Broadcast Takeover	◇	Finisher	Steal all their artifacts for a turn. Owned.
+Draconic Visitor	★★★	Tokens	Artifact tokens become 5/5 flying Dragons instead — every Vraska trigger makes a 5/5 flier (lose the Treasure mana while it lives). Owned.
+Hew the Entwood	◇	Value	Land sacrifice for artifacts.
+Goldspan Dragon	★★	Treasure	Haste flier making Treasures; Vraska's Sculpture Treasures tap for TWO mana.
+Purphoros, Bronze-Blooded	★	Haste	Other creatures have haste (tokens attack the turn they arrive); cheats artifact creatures.
+Ni'Var Science Academy	★	Land	Blue land, untapped from turn 3. Owned.
+Federation Outpost	★	Land	White land, untapped from turn 3.
+Captain America, Living Legend	★★	Crew	Each creature untaps the first time it taps on your turn — tokens crew or station and still attack/block, or tap for mana twice? (Treasure sacrifice ends it). Owned.
+Teferi, Hero of Dominaria	★★	Planeswalker	Draw and untap two lands each turn; tuck removal. A planeswalker cast is a trigger.
+Gandalf the Grey	◇	Spells	Instant/sorcery triggers; instant-light deck. Owned.
+Kirol, Attentive First-Year	★★	Copy	Tap two creatures (Vraska tokens) to copy a triggered ability — copy Vraska's trigger, a Vehicle attack trigger, or Arcum. Owned.

@@ -9,3 +9,9 @@
 #
 # pytest is pure-Python (no compiled extensions), so it installs cleanly anywhere.
 pytest>=8.0
+
+# Pillow: scripts/builder.py builds the Builder board's thumbnail sprite with it, and
+# tests/test_builder.py::TestSpriteOrder pins that sprite's bytes. CI sets PYTEST_NO_SKIPS,
+# so the test's importorskip("PIL") FAILS the run unless Pillow is installed here.
+# Prebuilt wheels exist for every CI platform.
+Pillow>=10.0

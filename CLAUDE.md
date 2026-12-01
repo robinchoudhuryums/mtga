@@ -172,7 +172,7 @@ castability · curve · central-theme density), with the intangibles moving a de
   model can't see those), so it **under-rates by design.** An uncastable stray CAPS the floor at C
   rather than SETTING it, so a dead card can no longer RAISE a D-floor deck, and a card
   the deck's `#: uncastable-ok:` header declares intentional is not counted at all.
-- **A GOOD DECK CAN SIT AT A LOW FLOOR, AND THAT IS THE MODEL WORKING (investigated 2026-09-03, prompted by deck 78 playing above its B).** The floor reads TWO of the eleven terms `deck_quality_vector` produces; **21 of deck 78's 36 nonland cards contribute nothing to it** — 11 payoff/engine plus 10 with no role at all, Doubling Season / Starfield Vocalist / Katara among them, i.e. the entire trigger-doubling thesis. That is not deck-78-specific: the roster's MEDIAN deck has 71% of its nonland cards invisible to the floor (78 is 75%, rank 42 of 115). **A payoff-density term was simulated and DECLINED**: +1 per 4 payoff cards capped at +3 moved 16 decks, cut the C band 9→1 and pushed A to 62% — re-starting the saturation BS8-06 had just fixed — **and left deck 78 at B anyway.** So the answer to "does a well-playing deck mean the rubric is wrong" is no on both halves: the intended remedy is the human letter, which the rubric already lets sit ONE band above the floor. Three things say leave the table alone: the spread is healthy (A 95 / B 43 / C 3, the C band, empty since deck 73 left it, refilled on 2026-10-07 when single-target bounce moved from interaction to the report-only tempo line and took decks 22, 22-brawl, 67 and 68 there — top band 67% against the 85% alarm, after the 2026-11-05 power-only-shrink fix took decks 34 and 96 to B; the 2026-09-22 plan-header pass moved four decks A→B and widened it further, and the 2026-09-29 per-60 scaling moved one more, the 100-card 78-historic-brawl, which a removal add took back to A on 2026-09-30, and deck 55, whose 2026-10-01 swaps raised its curve and moved it A→B until a card-advantage add and a 25th land took it back to A the same day), the record cannot arbitrate (**79 matches, and int+ca correlates with winning at r = −0.03**; nothing clears the ±0.22 noise band, so this is not evidence the floor is wrong, it is evidence the sample sees nothing), and deck 78's 5-2 is one win above the 54% pooled baseline at n=7 against a 20-match floor. **Re-derive the table when `tier_floor_spread` says so; do not re-derive it because a deck outperformed its letter.**
+- **A GOOD DECK CAN SIT AT A LOW FLOOR, AND THAT IS THE MODEL WORKING (investigated 2026-09-03, prompted by deck 78 playing above its B).** The floor reads TWO of the eleven terms `deck_quality_vector` produces; **21 of deck 78's 36 nonland cards contribute nothing to it** — 11 payoff/engine plus 10 with no role at all, Doubling Season / Starfield Vocalist / Katara among them, i.e. the entire trigger-doubling thesis. That is not deck-78-specific: the roster's MEDIAN deck has 71% of its nonland cards invisible to the floor (78 is 75%, rank 42 of 115). **A payoff-density term was simulated and DECLINED**: +1 per 4 payoff cards capped at +3 moved 16 decks, cut the C band 9→1 and pushed A to 62% — re-starting the saturation BS8-06 had just fixed — **and left deck 78 at B anyway.** So the answer to "does a well-playing deck mean the rubric is wrong" is no on both halves: the intended remedy is the human letter, which the rubric already lets sit ONE band above the floor. Three things say leave the table alone: the spread is healthy (A 99 / B 45 / C 3, the C band, empty since deck 73 left it, refilled on 2026-10-07 when single-target bounce moved from interaction to the report-only tempo line and took decks 22, 22-brawl, 67 and 68 there — top band 67% against the 85% alarm, after the 2026-11-05 power-only-shrink fix took decks 34 and 96 to B; the 2026-09-22 plan-header pass moved four decks A→B and widened it further, and the 2026-09-29 per-60 scaling moved one more, the 100-card 78-historic-brawl, which a removal add took back to A on 2026-09-30, and deck 55, whose 2026-10-01 swaps raised its curve and moved it A→B until a card-advantage add and a 25th land took it back to A the same day), the record cannot arbitrate (**79 matches, and int+ca correlates with winning at r = −0.03**; nothing clears the ±0.22 noise band, so this is not evidence the floor is wrong, it is evidence the sample sees nothing), and deck 78's 5-2 is one win above the 54% pooled baseline at n=7 against a 20-match floor. **Re-derive the table when `tier_floor_spread` says so; do not re-derive it because a deck outperformed its letter.**
 - **The floor is ARCHETYPE-aware** (#4): an aggro deck closes on a fast clock, not an
   interaction suite, so for an **aggro** plan a bounded `_clock_score` (low curve +
   cheap threats + reach, 0–7) SUBSTITUTES for the interaction the resilience floor
@@ -524,8 +524,8 @@ is protecting.
   **THE LIST IS A WINDOW AND THE RANKING IS THEME FIT, so read a card's ABSENCE as neither
   (BS10-05).** The footer counted the TRUNCATION, so it read "20 suggestion(s)" whether the
   ranking held 20 candidates or 958; it now prints "top N of M ranked candidate(s)"
-  (`--limit 0` for all). Why it matters is measured, not asserted: across **2238 applied swaps
-  that recorded a rank for the card ADDED, the MEDIAN rank is 565** and only **7%** fell
+  (`--limit 0` for all). Why it matters is measured, not asserted: across **2543 applied swaps
+  that recorded a rank for the card ADDED, the MEDIAN rank is 603** and only **7%** fell
   inside the default top 20. `deck.py feedback` reports that distribution, and since
   2026-10-23 its PERCENTILE (rank ÷ candidates): raw rank tracks pool size (r 0.585), so a
   100-card Brawl deck's "median 1678" was the roster's ~21% — compare decks on the percentile. A card chosen for
@@ -550,7 +550,17 @@ is protecting.
   both shapes are cues now (25 decks' payoff counts rose, 0 flags changed). [G-23]
 - **`deck.py stats` prints an INTERACTION PROFILE** — the raw count treats all removal
   alike, so it splits by SPEED and by whether anything answers a NONCREATURE permanent,
-  flagging "all sorcery-speed" or "no noncreature answer". [G-24]
+  flagging "all sorcery-speed" or "no noncreature answer". **A FLASH GRANT is disclosed,
+  never counted** (2026-11-30): "1 instant-speed (+12 with Gandalf the White in play)" —
+  the granter must be in play first. 10 decks show one. **A PERMANENCE split since
+  2026-11-30** (`removal_permanence`, report-only): graveyard · exile · library bottom/top ·
+  until-leaves · neutralized in play · temporary · counter, naming the undoable pieces. 5
+  misreads in 325 roster cards read, all multi-mode. Temporary exile stays removal (owner).
+  **What REPEATS enters-trigger removal** (`removal_multipliers`, same day): entering-scoped
+  trigger doublers, copies, spell copiers, enter-as-a-copy, recursion and own blink, each
+  reaching only the types it names; `stats` and `tier`, never the floor. **Reach by TYPE
+  since 2026-12-01** (`answer_types`, one parser for the noncreature figure too): a MIX flag
+  at 80%+ creature-only or ≤1 noncreature answer (7 of 139 decks). [G-24]
 - **`stats` / `tier` measure a PROTECTION axis** — "can this deck protect the permanent
   it wins with?" Narrower than the "Protection / trick" role on purpose (a combat pump is
   not an answer to removal), and `regenerate` is excluded because "can't be regenerated"
@@ -564,7 +574,10 @@ is protecting.
   ATTACK is the second sibling since 2026-10-25** (`hand_attack_effects` — an opponent
   discards or exiles from hand): printed in the same three views, never in `tier_band`.
   14 of 127 decks run any; counting it as interaction would raise 9 decks and move 0
-  floors, and whether it should count is the owner's call. [G-25]
+  floors, and whether it should count is the owner's call. **The tempo line also reads a
+  ONE-TURN STEAL and CAN'T BLOCK since 2026-11-30** (Grilka, There and Back Again); **three or
+  more STUN counters left it for interaction** the same day (K-12). **A SHIELD counter is not
+  read as protection** (Proud Pack-Rhino, Cloudsculpt Armorer, 2026-12-01). [G-25]
 - **`tier --audit-rationale`'s SUPPRESSION RULES are the delicate part** — a citation is
   often legitimately not a claim about the current list. Keep the cue lists NARROW and
   **let a roster-wide sweep be the check**: a false positive is noisy and gets noticed, a
@@ -672,9 +685,9 @@ is protecting.
   meets its MULTIPLIERS (plus-one replacements count); and the NEEDS lane ranks removal,
   ramp and fixing into the ≤5 decks wanting it most. On a 101-card test set KEY
   fell 218 → 158 and known homes rose 4 → 11 of 16. **RESIDUALS (gotchas section):** a
-  ZERO-ROW result is a THEME miss, not a colour-identity fact; a blink deck's value for an
-  enters-with feeder (Deanna Troi in 95) is invisible; the needs lane ranks by NEED, so
-  premium removal skips a deck already above its A line. [G-31]
+  ZERO-ROW result is a THEME miss, not a colour-identity fact. **CLOSED 2026-11-29:**
+  removal UPGRADES (≤2 rows: beats the weakest instant/sorcery on two of four axes) and a
+  BLINK lane (own-blink text, floor 6). [G-31]
 - **Castability reads the PRINTED COST (`suggest-homes`, the last identity-subset holdout,
   converted 2026-08-20 — G-58) and says nothing about PIPS.** A `{W}{W}{W}{W}{W}` was KEY for
   decks with 10–11 white sources, roughly a 1% chance on turn five. `pip_depth_warning`
@@ -721,7 +734,9 @@ is protecting.
   into one READY/BLOCKED verdict; the gate runs `--cached`, so after `make postedit` it
   replays that green run instead of paying ~40 s again (a failure is never cached). `quality --json` before, `--vs FILE` after, flags
   regressions so a swap that worsens the deck self-catches — a SOFT guard, since an
-  intentional trade is fine. [G-34]
+  intentional trade is fine. **`quality`, `tier`, `stats` and `consistency` print the card
+  count against `legal`'s own size rule** (`deck_size_problem`, 2026-11-29) — a 99-card
+  scratch copy was once reported as exactly 100. [G-34]
 - **`deck.py mana` also lints color SOURCES, not just pip demand** — `△ Pip-intensive` flags
   strict pips thin against the deck's sources. **Sources are read
   from the land's TEXT through `lib.land_production` (BS8-01) — ONE count,
@@ -741,7 +756,7 @@ is protecting.
   against the deck's OWN lands' types (basics and typed nonbasics) since 2026-09-23 — pass
   `basic_types`, or it reads `check` for a deck that cannot meet it.**
   **NONLAND sources are DISCLOSED since 2026-09-18, never counted**: `consistency` prints
-  `ⓘ N NONLAND mana source(s) are NOT in the counts above` (**107 of 141 decks**). BOARD-dependent
+  `ⓘ N NONLAND mana source(s) are NOT in the counts above` (**112 of 147 decks**). BOARD-dependent
   colour (Vivid) and creature-GRANTED mana are labelled since 2026-10-06, as is a permanent making EVERY land any colour
   (`land_rainbow_enablers`) and firebending (`combat-only`), both 2026-10-25. IDENTITY is a
   fallback ONLY for a text printing no mana ability (Duskmantle's U/B is an activation COST).
@@ -775,18 +790,18 @@ is protecting.
   for SHOCKLANDS until 2026-09-04, and for FASTLANDS and met CHECKLANDS until 2026-09-20 — all three earn the premium
   and print `·shock` / `·fast` / `·check` (G-35, BS11-31). **The G-35 breadth credit re-ranks the #1 pick
   in 22 of 115 decks** — fetches beat untapped duals on FIXING; `_LAND_BREADTH_PER_COLOR`
-  is the dial; a TYPED fetch is priced only on the colours it reaches (three SNC hideouts
-  read as BRG tri-lands in deck 89 until 2026-10-23). **A LAND ALREADY IN THE DECK IS A PICK (2026-09-20)** — it had inherited
+  is the dial; a TYPED fetch is priced only on the colours it reaches. **A LAND ALREADY IN THE DECK IS A PICK (2026-09-20)** — it had inherited
   `suggest`'s skip-what-you-run filter (G-04's `+In` bug), so it could not propose a SECOND
   copy of an untapped dual you already run. Only the format copy limit and basics exclude now, and an `In` column labels
-  the duplicate. Roster: **58 of 112 decks' #1 pick is now another copy**, all singleton
-  untapped duals. **The RIDER breaks ties, and only ties (2026-09-06)**: `_land_utility` (creature /
+  the duplicate. **The RIDER breaks ties, and only ties (2026-09-06)**: `_land_utility` (creature /
   draw / scry / surveil / sink / ping / life; `sink~` = one creature type) is a SORT KEY
   after the score, never a score term — the smallest fixing step is 0.1, so any additive
   nudge would re-rank lands on something other than fixing. The default view footnotes
   the OWNED lands its window hid.
   **`/tune-deck` runs this EVERY run since 2026-09-23** — it was gated on a scorecard mana
-  deficit, which is the one deck this list has nothing to say to. [G-37]
+  deficit, which is the one deck this list has nothing to say to. **A FETCH is scored by how
+  its basic ARRIVES since 2026-11-30** (`lib.fetch_delivery`: untapped full premium, four-lands
+  half, tapped none, {1}-later −0.5). [G-37]
 - **`suggest --ramp / --interaction / --needs` are the NEEDS model** — the structural
   axes theme-`suggest` is blind to (fixing, acceleration, interaction). **If the scorecard
   says the deficit is interaction or mana, the fix comes from here, not from plain
@@ -799,7 +814,9 @@ is protecting.
   **`--needs`' source count was the last G-35 holdout, CLOSED 2026-10-01**: `deck_needs`
   summed land colour IDENTITY (an any-colour land read zero, a gated Verge full) and now
   reads `deck_color_sources`. 53 of 114 decks' headers changed; 0 disagree with
-  `consistency`; `deficit`, which `--ramp` ranks on, follows it. [G-38]
+  `consistency`; `deficit`, which `--ramp` ranks on, follows it. **`--interaction` prints
+  `fills:` (this deck's gaps a pick closes) and `also:` (cast payoffs, resource lanes, enter
+  repeaters) since 2026-12-01; `--sort gap` is opt-in, the score unchanged.** [G-38]
 - **`cuts` folds a card-QUALITY (power) co-signal**, so an on-theme-but-weak card sorts
   UP the cut list and an on-theme bomb is protected. Bounded and neutral-centred, so it
   only breaks near-ties; a `Pw` column shows it. Still grade from the oracle text, not
@@ -1025,7 +1042,9 @@ is protecting.
   priced, SEVEN of the nine decks holding one printed no advisory AT ALL. Its cheap cast
   buys the permanent and its enters trigger but NOT a creature for N turns, which
   `impending_delay_note` DISCLOSES rather than gates; it was also the one member of that
-  pattern missing from `CHEAPER_KW`, so ◊ and ⌁ disagreed. 0 floors moved.** [G-60]
+  pattern missing from `CHEAPER_KW`, so ◊ and ⌁ disagreed. 0 floors moved.** **A
+  REANIMATOR plays below its curve too** (`free_return_note`, 2026-11-29): `stats`, `tier`
+  and `consistency` disclose the MV 5+ creatures it can return free, never priced. [G-60]
 - **"EFFECTIVE AVG MV" PRICES ONLY THE PRINTED ALT COSTS, and said so nowhere (2026-09-14).**
   `effective_avg_mv` substitutes what `_ALT_COST_RE` finds — the ten printed alternative
   costs, Warp / Plot / Foretell / Impending among them — while `classify_cost` flags a much
@@ -1037,9 +1056,9 @@ is protecting.
   two primitives the ◊ list and the effective figure already use so the three cannot
   disagree (G-40). **DISCLOSURE, never pricing** — report-only for G-25/G-60's reason, and do
   not "finish" it by feeding `tier_band`. **`_UNPRICED_DISCLOSE_FLOOR = 3` is p75 of its own
-  axis, not 1**: across the **70 decks that print an effective figure** the unpriced count
+  axis, not 1**: across the **74 decks that print an effective figure** the unpriced count
   runs p25 1 / p50 2 / p75 3 / p90 5 / max 12, so a floor of 1 fires on 93% (the G-07
-  saturation shape) against **28 of 70 (40%)** at 3. BOTH figures are registered in
+  saturation shape) against **31 of 74 (42%)** at 3. BOTH figures are registered in
   `figure_drift`, which is what caught the population move when impending joined.
   **Until 2026-11-02 it read keywords from a field `load_card_data` never carries**, so
   every KEYWORD discount (convoke, affinity, improvise, delve) was invisible to it while the
@@ -1059,8 +1078,8 @@ is protecting.
   2026-09-03. `deck_quality_vector` publishes it, `tier_band` ignores it, and a test pins
   that two decks differing only in creature SIZE land in the same band. **THREE THINGS IT
   CANNOT SEE, disclosed rather than guessed at:** a printed `*`/X power is counted APART
-  and never coerced to 0 (G-16), which is no corner case — **82 of 141 decks** hold one,
-  so a bare sum would under-report on 58% of the roster; TOKENS and other created bodies
+  and never coerced to 0 (G-16), which is no corner case — **88 of 147 decks** hold one,
+  so a bare sum would under-report on 60% of the roster; TOKENS and other created bodies
   read ZERO, so a card making two 3/3s contributes nothing; and VEHICLES are counted
   apart, not being creatures until crewed. Read the figure as a FLOOR on what the deck can
   present, never a ceiling. [G-86]
@@ -1187,7 +1206,10 @@ is protecting.
   2026-09-06**: HASTE-gated evasion (Speed; proxy = haste sources, 52 decks hold zero) and
   ATTACKS ALONE — the first INVERTED family: always reachable, so it fails by CONFLICT in a
   go-wide deck (`_STATE_INVERTED`, proxy = `_WIDE_CUES`; decks 3 and 55 on Team Avatar).
-  **Residual: the live families are n=4 / 1 / 1 / 13** — read a band as provisional. [G-76]
+  **Residual: the live families are n=4 / 1 / 1 / 13** — read a band as provisional.
+  **SPELL-TYPE payoffs joined 2026-11-29**: instant/sorcery and noncreature-spell payoffs,
+  graded against that count PER 60 (deck 110 excluded eight by hand); FLURRY was measured
+  and dropped, its proxy the wrong question, like delirium. [G-76]
 - **A PREVIEWED SET IS IN SCRYFALL MONTHS BEFORE YOU CAN PLAY IT, and the pool took its
   printings.** Scryfall indexes spoiled cards immediately and `unique=cards` returns the
   NEWEST printing, so a reprint in an unreleased set became the ONLY printing the pool
@@ -1208,7 +1230,8 @@ is protecting.
   THE POOL COUNT**: Scryfall's search sits behind a 16-hour Cloudflare cache, so the
   canonical `game:arena date<=now` URL served a pre-release copy and the refresh rebuilt
   the OLD pool silently (2026-10-02, Reality Fracture); an equivalent reordered `--query`
-  is a different URL and fetched it. Unfixed in the tooling. [G-79]
+  is a different URL and fetched it. Unfixed in the tooling. A refetch can also MOVE an owned
+  card's printing (2026-12-01: MBC, INV-01b red); the pool stays on its last good build. [G-79]
 
 - **A CARD THAT GRANTS A KEYWORD IS A CARD ABOUT THAT KEYWORD, and the tagger only read
   what a card HAS.** Keyword tags came from Scryfall's `keywords` field, so a lord handing
@@ -1444,8 +1467,7 @@ is protecting.
   oracle text, owned counts, roles, each deck's floor / interaction / sources and `cuts` ranks
   are DERIVED at render. **A reason or VERDICT star is graded against a deck VERSION** (`graded_at`, a
   list hash); `builder.py check` and a soft `check_all` line call it stale only when a card
-  that entered or left the deck is its own card or is NAMED in its reason (2026-11-04: any
-  change had flagged all 426). Re-read it, never re-stamp. **The theme-fit grade is
+  that entered or left the deck is its own card or is NAMED in its reason. Re-read it, never re-stamp. **The theme-fit grade is
   NOT shown**: it misreads graveyard polarity (G-42). **The page edits nothing**: a pick is a
   request; `builder.py apply <slug> --db <dump>` turns the board's picks into a checked plan
   (dry run), writes it with `--apply` (swaps via `deck.py swap`; unpaired picks reach
@@ -1455,10 +1477,10 @@ is protecting.
   sends only what the owner changed, so neither erases the other. Suggested cuts are `sug`,
   never picks. Hidden roles sit beside the counted figures, never in the floor (G-25). Restyle
   the TEMPLATE; republish with `builder.py publish-plan <out>` (the
-  page AND its changed images, then `--mark`), since index.html alone left new cards blank. A
+  page AND its changed images, then `--mark`). A
   ONE-DECK build opens on Compare with verdict sections; Copy as text stays deck-named
   (`FULLLAB`). **Alternate printings are VIEW-ONLY**: a deck line keeps the pool's printing
-  (G-65). A board past the 511-file cap ships large images pile-first (`image_budget`); the rest show as text. `/pile-analysis` Stage 6 owns publishing and the request queue. [G-89]
+  (G-65). A board past the 511-file cap ships large images pile-first (`image_budget`); the rest show as text. A deckless pile boards on a SEED (`new --seed`, then `attach`). `/pile-analysis` Stage 6 owns publishing and the request queue. [G-89]
 
 ## Known Issues
 
@@ -1582,10 +1604,14 @@ Same convention as above — `[K-nn]` resolves in `docs/gotchas.md`.
   all. The castability lint reads the deck's `#: colors:` header, so a stale header
   manufactures phantom strays — a flag is a review signal, not a hard failure.
   **CONNIVE is an unread keyword here**, so a FLAT metric after a tune is not proof the
-  tune failed. **The dated widenings since 2026-10-07 are in the long form; the latest, 2026-11-23:** a draw
-  as the NEXT sentence of a loyalty/activated line (Garruk's −3), a WHENEVER dig to hand, a
-  creature put from HAND (cheat), mill-then-put (reanimation) and Poq's conjured land; a Map
-  token as card advantage was measured and DECLINED. Card advantage up in 2 decks, 0 floors. [K-12]
+  tune failed. **The dated widenings since 2026-10-07 are in the long form; the latest, 2026-11-30
+  (two passes):** a dig behind a COST, Urza's impulse, a WHENEVER fallback draw, Deep Space 9's
+  upkeep cheat, a repeating graveyard recast, a DRAFT, library TUCK variants, and **3+ stun
+  counters as REMOVAL** (1–2 stay tempo, the owner's call). The Paradigm keyword alone was
+  measured and REJECTED. 0 floors moved in either pass. **Over-counts, same day:** an
+  "if you do" LOOT is not card advantage, nor is a loyalty −6+ ULTIMATE's emblem a floor role;
+  deck 48's floor A→B (claimed B), with the owner. Unread: a draw behind "tap an artifact; if
+  you do" (Saheeli's +1). [K-12]
 - **A LITERAL TYPE-NAME SEARCH CANNOT SEE THE CHOOSE-A-TYPE CATEGORY, and a false negative
   there reads as a finished answer.** A sweep for "Robots you control get" / "for each
   Robot" returned zero and an archetype was declined in writing as "bodies without a
@@ -2023,7 +2049,10 @@ format.
     Copy as text; repeat at 390×844 and keyboard-only. Then: set Verdict and Decision
     filters and sort by verdict; on the claude.ai board, reply to a note (Claude writes
     `reply`) and confirm it shows under the note, Accept one dashed suggestion and Dismiss
-    another, check the deck panel's "N / 100 · K cuts to go" line, and mark a card WHILE
+    another (a suggested SWAP must mark, or clear, both of its cards at once, and one `u` undo
+    both), in Compare click a name in the swap package (its card image opens; ‹ › step through
+    the package), press ✉ Tell Claude once (one comment naming the new marks; a second press
+    with nothing new says so), check the deck panel's "N / 100 · K cuts to go" line, and mark a card WHILE
     Claude writes a reply to it (the reply must survive); on an added card open "Choose a cut", hover and arrow
     through it (the preview follows) and pick one; in Compare click a deck card (the pile
     card must stay selected); bulk-mark the shown cards, then press `u` once; queue a pile
@@ -2182,12 +2211,18 @@ is invisible, and a handoff nobody is told to read is the same failure one layer
   consolidated swap plan; it is TEMPORARY and says so, and it is deleted once the
   swaps land. Named here because a fresh session loads nothing else, and the whole
   point of committing it per batch is that it outlives one context window.
-  **TEN are live as of 2026-11-02**, each awaiting owner picks or sign-off:
-  `78-brawl-pile-analysis.md` (Tier 2/3 waves open), `54-from-54b-`, `84-marvel-`,
-  `86-fantastic-four-`, `fra-bant-`, `fra-bur-` and `fra-rgu-pile-analysis.md`, plus
-  `isshin-` (drafted as deck 93; the owner's open notes remain), `zimone-` (deck 94;
-  add-backs pending) and `sultai-pile-analysis.md` (decks 75-historic-brawl and 96 — its
-  Builder board `builds/sultai` is where the owner marks picks), and `rocco-pile-analysis.md` (drafted as deck 97 on 2026-11-05; its board `builds/rocco` holds the bench), and `pack-ingest-analysis.md` (homes for the 582 cards from the 2026-11-17 pack ingest, filled batch by batch), and `vivi-pile-analysis.md` (the pile behind deck 103, drafted 2026-11-18; its board `builds/vivi` holds the bench), and `dark-leo-pile-analysis.md` (the pile behind deck 104, drafted 2026-11-21; board `builds/dark-leo`), and `brawl-crafts-analysis.md` (craft triage of the eight unfinished Brawl decks; board `builds/brawl-crafts`); the bench for deck 105 (Sarulf Bears and Wolves, drafted 2026-11-22) is the board `builds/bear-wolf`, with no working doc; read each one's `Status:` line. `91-hashaton-` and `ozai-` were drafted into decks 91 and 92 and deleted 2026-10-25
+  **25 are live as of 2026-12-01** — read each one's `Status:` line, which is the only
+  authority on what is still open. Awaiting owner picks or sign-off: `78-brawl-` (Tier 2/3
+  waves open), `54-from-54b-`, `84-marvel-`, `86-fantastic-four-`, `fra-bant-`, `fra-bur-`,
+  `fra-rgu-`, `sultai-` (decks 75-historic-brawl and 96; board `builds/sultai`), `trek-`,
+  `zuko-`, `pack-ingest-analysis.md` (homes for the 2026-11-17 pack ingest) and
+  `brawl-crafts-analysis.md` (board `builds/brawl-crafts`). Partly applied, with open
+  picks: `bear-wolf-` (deck 105; 18 swaps applied, two adds held), `celes-` (9 swaps
+  applied), `feather-` (round 2 applied) and `vraska-` (deck 110; rounds 1-21 applied,
+  proposals on `builds/vraska`). Drafted into a deck, so candidates to fold into that
+  deck's `#: notes:` and delete: `isshin-` (93), `zimone-` (94), `rocco-` (97), `graha-`
+  (98), `jodah-` (102), `vivi-` (103), `dark-leo-` (104), `abzan-toughness-` (106) and
+  `kellan-` (107); each board holds that deck's bench. `91-hashaton-` and `ozai-` were drafted into decks 91 and 92 and deleted 2026-10-25
   (its bench and sequencing rule are in that deck's `#: notes:`; `git log` holds the rest). `deck89-tooling-plan.md` (a four-batch tooling plan) was completed and
   deleted 2026-10-23; its record is `.cycle/blocks/deck89-batch*.md`. `89-szarel-` was folded into deck 89 and deleted
   2026-10-23. `60-redline-pile-analysis.md`

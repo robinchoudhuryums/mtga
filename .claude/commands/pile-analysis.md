@@ -65,6 +65,20 @@ python3 scripts/builder.py new <slug> --decks <id> [<id> …] [--keys K …] --t
 python3 scripts/builder.py add <slug> --file <scratchpad>/pile-remaining.txt
 ```
 
+**A pile aimed at a deck that does not exist yet** (a new commander, a variant still to be
+drafted) boards on a SEED instead — a placeholder deck holding only the commander, kept at
+`builds/<slug>/seed.txt` and outside every roster view:
+
+```
+python3 scripts/builder.py new <slug> --seed --format "Historic Brawl" --colors WUB \
+    --commander "<commander>" --title "<pile name>"
+```
+
+The owner marks adds against the seed as the draft list; `apply` and `picks` do nothing to a
+seed. Once `/draft-deck` has written the deck, `python3 scripts/builder.py attach <slug> S <id>`
+swaps it in under the same key, so every mark and verdict carries over, and `check` then lists
+each reason as graded before the deck existed — re-read them against the real list.
+
 Commit both **before batch 1**. The commit is the point: a doc that only
 exists in chat does not survive compaction, and this process reliably outlives one
 context window.
@@ -263,6 +277,15 @@ the ranking cannot see it.
      version holds at most 511 files and one publish at most 255 files / 64 MB, so split the
      large images across publishes. After any deck change, re-render and republish the page
      (only new cards need their images sent). Give the owner the link.
+     **Send what `python3 scripts/builder.py publish-plan .cycle/board-<slug> --batches 25` lists**
+     (one JSON array per publish, the page and its thumbnail/art sheets in batch 1), read each
+     image before it goes up, then record exactly what went up:
+     `python3 scripts/builder.py publish-plan .cycle/board-<slug> --mark <path> …` (bare `--mark` =
+     everything). It refuses to record the page without a changed sprite sheet, or the reverse —
+     the page indexes those sheets by position. **Declare `capabilities: {db: {}, user: {}, comments: {}}`**
+     on a board's first publish (later publishes carry it forward): `comments` powers the page's
+     **✉ Tell Claude** button, which posts one comment naming the owner's new marks and notes
+     and sends it to Claude — the only board action that wakes this session.
    - **GitHub Pages**: nothing to run — the Pages job builds every project on the next merge
      to `main` (`builder.py site`), and the dashboard's Builder section links to it.
 5. **Read and apply the owner's picks.** On the claude.ai board, dump the `picks` collection
@@ -284,9 +307,15 @@ the ranking cannot see it.
    page shows), so a mark that leaves `picks` with no `done` entry is one the owner took back.
    **Reply to the owner's notes on the board**: the dry run lists the notes still waiting;
    answer each by updating that record's `reply` (the answer) and `replyTo` (the note text it
-   answers). **Propose cuts as suggestions, not picks**: when the owner asks for cut candidates,
-   write them to the card's record as `sug: [{v: "cut<KEY>", why: "<one line>"}]`; the page
-   draws them dashed and they count for nothing until the owner accepts one.
+   answers). **Propose cuts as suggestions, not picks**: the page draws a suggestion (`sug`)
+   dashed and it counts for nothing until the owner accepts one. **A suggested swap is two
+   halves** — an add on the incoming card and a cut on the card it replaces, each naming the
+   other in `pair` — and accepting or dismissing either half settles both. Write them with
+   `python3 scripts/builder.py suggest <slug> --db <dump> --swap "ADD=CUT" --why-add "…" --why-cut "…"`
+   (`--cut NAME --why-cut "…"` for a lone cut; `--file rows.tsv` for many; `--key K` on a
+   many-deck build): it writes `<dump>/suggest.json`, ONE ArtifactData `batch` — an `update`
+   of `sug` alone (with `if_version`) on a card that has a record, a `set` on one that does
+   not — and refuses a name that is not on the build or not in the deck.
    **Every write to a `picks` record is an ArtifactData `update` naming only the fields you
    own** (`reply` + `replyTo`; `sug`; the cleanup's `picks` + `pair` + `done`), never a `set`
    of the whole record: a `set` from a copy read minutes earlier erases a mark the owner made

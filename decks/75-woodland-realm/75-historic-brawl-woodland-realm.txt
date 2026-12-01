@@ -21,7 +21,7 @@
 #: archetype: plus the pool (the Sultai pile analysis, deleted 2026-11-01 — `git log --diff-filter=D -- .cycle/`).
 #: protect: Thranduil, the Elvenking; Dionus, Elvish Archdruid; Priest of Titania; Lathril, Blade of the Elves; Voice of the Woods; Fauna Shaman
 #: tier: A — owner's call, 2026-11-05, matching the metrics floor: the deck has interaction 13 and card advantage
-#: tier: 10, above the A line scaled to 100 cards. Thirteen answers, four of them instants and
+#: tier: 9, above the A line scaled to 100 cards. Thirteen answers, four of them instants and
 #: tier: ten that hit a noncreature permanent, most paid with a token (Killmonger, Skyfisher Spider, Annihilating
 #: tier: Glare, Chatterfang). What the floor cannot see: Yarok doubling Thranduil's draw-two and every landfall,
 #: tier: Leyline making every creature an Elf for Thranduil's borrowed abilities and the lords, and the recursion

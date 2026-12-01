@@ -99,7 +99,7 @@ The longest path, and the one that most needs a map.
 |---|---|---|
 | `text` | the full oracle text (read FIRST, always) | 0.3s |
 | `check` | do I own it | 0.3s |
-| `stats` | curve, roles, interaction profile, protection, count uncertainty | 0.7s |
+| `stats` | curve, roles, interaction profile (speed · answers by type · permanence · enters-trigger repeaters), protection, count uncertainty | 0.7s |
 | `consistency` | keepable %, land drops, P(cast on curve); `--tempo` adds what tapped lands cost on curve (simulated) | 0.6s (`--tempo` ~2s) |
 | `engines` | enabler ↔ payoff balance | 0.5s |
 | `shape` | wide vs tall | 0.3s |
@@ -109,7 +109,7 @@ The longest path, and the one that most needs a map.
 | `mana` | hybrid-aware pip demand + source lint | 0.3s |
 | `tribes` | type-matters payoffs | 0.3s |
 | `suggest --owned/--unowned` | on-theme adds | 0.9s |
-| `suggest --needs/--interaction/--ramp/--lands` | STRUCTURAL adds themes can't see | 1.6s |
+| `suggest --needs/--interaction/--ramp/--lands` | STRUCTURAL adds themes can't see; `--interaction` prints `fills:` (gaps closed) and `also:`, `--sort gap` opt-in | 1.6s |
 | `cuts` | ranked weakest-fit + full text | 0.8s |
 | `screen` / `flex` | candidate re-score / stale flex lines | ~1s |
 

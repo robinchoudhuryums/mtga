@@ -263,6 +263,31 @@ class TestInteractionProfile:
     def test_an_empty_suite_is_not_an_error(self):
         assert deck.interaction_profile(self._cards("Bear"), UNIVERSE)["total"] == 0
 
+    def test_a_flash_grant_is_disclosed_not_counted(self):
+        # Deck 110 (2026-11-30): Gandalf the White lets every artifact answer be cast at
+        # instant speed, but only while he is in play, so the count stays put.
+        u = dict(UNIVERSE)
+        u["gandalf the white"] = {"name": "Gandalf the White",
+                                  "type": "Legendary Creature — Avatar Wizard",
+                                  "text": "Flash\nYou may cast legendary spells and artifact "
+                                          "spells as though they had flash."}
+        u["glass casket"] = {"name": "Glass Casket", "type": "Artifact",
+                             "text": "When this artifact enters, exile target creature an "
+                                     "opponent controls with mana value 3 or less until "
+                                     "this artifact leaves the battlefield."}
+        p = deck.interaction_profile(
+            [(3, "Glass Casket", None, None), (1, "Slow Zap", None, None),
+             (1, "Gandalf the White", None, None)], u)
+        assert p["instant"] == 0 and p["sorcery"] == 4
+        assert p["granted"] == {"Gandalf the White": 3}      # the sorcery is not an artifact
+        assert any("Gandalf the White in play" in f for f in p["flags"])
+
+    def test_a_one_turn_flash_spell_is_not_a_grant(self):
+        assert deck._flash_grant_classes(
+            "You may cast spells this turn as though they had flash. Draw a card.") is None
+        assert deck._flash_grant_classes(
+            "You may cast aura and equipment spells as though they had flash.") == ["aura", "equipment"]
+
 
 class TestDeckRoleCounts:
     def test_matches_role_tally(self):
@@ -2023,6 +2048,93 @@ class TestHomesLanes:
         assert len(rows) <= deck._NEEDS_LANE_K
         assert ids[0] == "d0"                                 # fewest interaction first
         assert all(counts[i] - aline <= deck._NEEDS_INT_HEADROOM for i in ids)
+
+
+
+class TestRemovalUpgradeAndBlinkLanes:
+    """E1/E2 (2026-11-29): the needs lane's upgrade path and the blink enter-value lane."""
+
+    @staticmethod
+    def _cd(rows):
+        return {n.lower(): {"name": n, "type": t, "text": x, "power": "", "colors": "B"}
+                for n, t, x in rows}
+
+    # --- E1: the four axes ---
+    def test_traits_read_speed_scope_and_conditions(self):
+        cd = self._cd([("Murder", "Instant", "Destroy target creature."),
+                       ("Shock", "Instant", "Shock deals 2 damage to any target."),
+                       ("Verse", "Instant", "Exile target monocolored permanent."),
+                       ("Edict", "Sorcery", "Each opponent sacrifices a creature of their choice.")])
+        assert deck.interaction_traits(cd["murder"], 3) == (3, 1, 0, 1)
+        assert deck.interaction_traits(cd["shock"], 1) == (1, 1, 1, 0)    # damage is bounded
+        assert deck.interaction_traits(cd["verse"], 2)[2:] == (1, 0)      # wide, colour-scoped
+        assert deck.interaction_traits(cd["edict"], 2) == (2, 0, 0, 0)
+
+    def test_only_spells_are_answers_to_replace(self):
+        cd = self._cd([("Body", "Creature — Elf", "When this creature enters, destroy target creature."),
+                       ("Wipe", "Sorcery", "Destroy all creatures.")])
+        assert deck.interaction_traits(cd["body"], 3) is None      # removal riding on a body
+        assert deck.interaction_traits(cd["wipe"], 4) is None      # a sweeper is another job
+
+    def test_upgrade_axes_counts_strict_wins_only(self):
+        assert deck.upgrade_axes((2, 1, 0, 0), (3, 0, 0, 1)) == ["MV", "speed"]
+        assert deck.upgrade_axes((3, 0, 0, 1), (3, 0, 0, 1)) == []
+
+    def test_weakest_interaction_is_fewest_virtues_then_highest_mv(self):
+        cd = self._cd([("Murder", "Instant", "Destroy target creature."),
+                       ("Slow", "Sorcery", "Destroy target creature with power 4 or greater."),
+                       ("Slower", "Sorcery", "Destroy target creature with power 3 or less.")])
+        mana = {"murder": ("{1}{B}{B}", 3), "slow": ("{B}", 1), "slower": ("{3}{B}", 4)}
+        cards = [(1, "Murder", "", ""), (1, "Slow", "", ""), (1, "Slower", "", "")]
+        assert deck.weakest_interaction(cards, cd, mana)[0] == "Slower"
+
+    def test_upgrade_rows_reach_a_supplied_deck_and_are_bounded(self, monkeypatch):
+        aline = deck.TIER_FLOOR_REQ["A"][0]
+        monkeypatch.setattr(deck, "deck_role_counts", lambda cards, cd: (aline + 9, 0))
+        cd = self._cd([("Slow", "Sorcery", "Destroy target creature with power 4 or greater.")])
+        mana = {"slow": ("{3}{B}", 4)}
+        cands = [({"id": f"d{i}", "path": ""}, {"format": "Standard"}, [(1, "Slow", "", "")],
+                  {"B"}, [2], None) for i in range(4)]
+        new = {"type": "Instant", "text": "Destroy target creature.", "colors": "B"}
+        # without the mana table there is no upgrade path, and every deck is above headroom
+        assert deck._needs_lane_rows("interaction", cands, cd, new) == []
+        rows = deck._needs_lane_rows("interaction", cands, cd, new, mana=mana, card_mv=2)
+        assert len(rows) == deck._UPGRADE_MAX_ROWS
+        assert all(r[6] == "role-player" and "[upgrade: replaces Slow" in r[5] for r in rows)
+        # one axis is not enough (owner's bar: two of four)
+        assert deck._needs_lane_rows("interaction", cands, cd,
+                                     {"type": "Sorcery", "text": "Destroy target creature.",
+                                      "colors": "B"}, mana=mana, card_mv=5) == []
+
+    # --- E2: the blink lane ---
+    def test_blink_enter_value(self):
+        assert deck.blink_enter_value("Troi", "Other creatures you control enter with an "
+                                      "additional +1/+1 counter on them.", "Creature") == "others"
+        assert deck.blink_enter_value("Elf Seer", "When Elf Seer enters, draw a card.",
+                                      "Creature — Elf") == "own"
+        assert deck.blink_enter_value("Ring", "When this permanent enters, draw a card.",
+                                      "Artifact") is None          # not a creature to blink
+        assert deck.blink_enter_value("Bear", "Trample", "Creature") is None
+
+    def test_self_counters_are_reset_by_blink(self):
+        assert deck.blink_resets_counters("Mikaeus", "Mikaeus enters with X +1/+1 counters on it.")
+        assert deck.blink_enter_value("Mikaeus", "Mikaeus enters with X +1/+1 counters on it.",
+                                      "Creature") is None
+        assert not deck.blink_resets_counters("Troi", "Other creatures you control enter with "
+                                              "an additional +1/+1 counter on them.")
+
+    def test_blink_lane_floor_reads_text_not_tags(self):
+        floor = deck._LANE_CALIB["blink effects"][0]
+        blink = ("Exile target creature you control, then return that card to the "
+                 "battlefield under its owner's control.")
+        cd = self._cd([("Flicker", "Instant", blink)])
+        etb = "When Seer enters, draw a card."
+        below = [(floor - 1, "Flicker", "", "")]
+        at = [(floor, "Flicker", "", "")]
+        assert not deck.resource_lane_hits(etb, "Creature", at, cd)              # no name: off
+        assert not deck.resource_lane_hits(etb, "Creature", below, cd, card_name="Seer")
+        hits = deck.resource_lane_hits(etb, "Creature", at, cd, card_name="Seer")
+        assert hits and hits[0][:2] == ("blink effects", floor)
 
 
 class TestFixerActivationCost:

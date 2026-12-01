@@ -3,7 +3,7 @@
 #: colors: GUR
 #: plan: midrange
 #: tier: B — PROVISIONAL, GRADED 2026-08 on an UNBUILT list (5 craft targets, zero games).
-#: tier: ONE BAND UNDER the measurable floor, which reads A on interaction 7 plus card advantage 6
+#: tier: ONE BAND UNDER the measurable floor, which reads A on interaction 7 plus card advantage 7
 #: tier: since the 2026-09-02 re-derivation. The letter stays B pending a re-grade by the owner
 #: tier: (the list is unplayed). Against the rubric an A needs four things:
 #: tier:   A-FLOOR — yes since 2026-10-14: Weather Maker (landfall charges -> 3 damage) took

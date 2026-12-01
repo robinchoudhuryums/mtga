@@ -106,7 +106,10 @@ Stage 5** — grade it from the floor, don't guess.
 **If the deck was drafted from a pile that has a Builder project** (`/pile-analysis` keeps
 one; `python3 scripts/builder.py check <slug>` lists it), add the new deck to it so the page
 grades the pile against this list too:
-`python3 scripts/builder.py add-deck <slug> NN [--key K] [--label L]`, then `place` each
+`python3 scripts/builder.py add-deck <slug> NN [--key K] [--label L]` — or, when the board was
+started on a SEED for this deck (`builder.py check` names it; `new --seed`),
+`python3 scripts/builder.py attach <slug> <seed key> NN`, which keeps the key so the owner's
+marks carry over — then `place` each
 card the draft used or rejected on the right pile and write its `reason` (Stage 5's screen
 verdicts are the raw material). **If there is no project**, keep the bench as one:
 `python3 scripts/builder.py new <slug> --decks NN`, `add` the cards Stage 5 rejected with a

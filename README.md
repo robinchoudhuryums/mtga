@@ -511,7 +511,7 @@ python3 scripts/deck.py engines 20a    # enabler ↔ payoff balance for the deck
 python3 scripts/deck.py targets 20a    # TARGETS for its own gated effects (MV caps, sac costs) + STATE gates (dead / free / CONFLICT — an attacks-alone card in a go-wide deck) + LEGEND RULE (copy effects vs a legend-heavy list)
 python3 scripts/deck.py suggest 20a --owned   # pool cards that fit; --owned = 0-wildcard upgrades
 python3 scripts/deck.py suggest 20a --lands --owned  # MANABASE recommender: owned lands that fix your colors (fixing + synergy + scarce-color nudges; any-colour lands and basic fetches included). A land ALREADY in the deck is a candidate — an `In` column shows the copies you run, since "play a second one of that untapped dual" is the commonest real manabase fix; only the format copy limit and basics are excluded.
-python3 scripts/deck.py suggest 20a --needs   # STRUCTURAL needs the theme model can't see: fixing · acceleration (--ramp) · interaction (--interaction, board-scalers flagged); its colour sources are the same count `consistency` prints
+python3 scripts/deck.py suggest 20a --needs   # STRUCTURAL needs the theme model can't see: fixing · acceleration (--ramp) · interaction (--interaction, board-scalers flagged; each pick prints `fills:` for this deck's interaction gaps it closes and `also:` for what else it feeds, `--sort gap` ranks on that); its colour sources are the same count `consistency` prints
 python3 scripts/deck.py legal 20a      # construction lint: deck size, copy limits, format legality
 python3 scripts/deck.py shape 20a      # wide vs tall, fast vs slow — the structural read themes can't give
 python3 scripts/deck.py cuts 20a       # rank the deck's weakest-fit cards as cut candidates
@@ -831,6 +831,13 @@ was reporting every warded creature as a missed answer.) `stats` also prints an
 count treats all removal alike, so it breaks interaction down by **speed** (instant
 vs sorcery) and by whether it can answer a **noncreature permanent** (planeswalker /
 enchantment / artifact), flagging "all sorcery-speed" or "no noncreature answer".
+Since 2026-11-30 it also prints **Answers by type** (creature · artifact · enchantment ·
+planeswalker · counters · sweepers, with a MIX flag when 80%+ of the answers hit creatures
+only or at most one hits a noncreature), a **Permanence** split (graveyard · exiled until a
+permanent leaves · temporary · counter, naming the cards that come back), and the
+**enters-trigger removal** a deck repeats (doublers, copies, blink, recursion). A flash grant
+is shown as `+N with <card> in play`, never counted. All report-only; the tier floor still
+reads the bare interaction count.
 
 **Since 2026-10-07 single-target bounce is not interaction.** It hands the card back after
 a turn, so it now counts on a report-only **tempo** line beside protection — bounce, stun
@@ -1384,6 +1391,9 @@ when the page is built, so a page can never show stale deck figures.
 
 ```bash
 python3 scripts/builder.py new sultai --decks 75-historic-brawl 96 --keys T G
+python3 scripts/builder.py new borg --seed --format "Historic Brawl" --commander "Locutus of Borg"
+                                # a pile-first board: a seed deck until the real one is drafted
+python3 scripts/builder.py attach borg S 110    # …then swap the drafted deck in (marks carry over)
 python3 scripts/builder.py add sultai --file pile.txt --pile B     # Arena export lines work
 python3 scripts/builder.py reason sultai "Opt" --text "Scry, then draw" --group Draw
 python3 scripts/builder.py verdict sultai "Opt" G strong   # a per-deck star (★★★ ★★ ★ ◇ △ ✗); --file for many

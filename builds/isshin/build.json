@@ -1,0 +1,3868 @@
+{
+ "schema": 1,
+ "title": "Isshin, Two Heavens — bench and fixes",
+ "decks": [
+  {
+   "key": "I",
+   "id": "93",
+   "label": "Isshin"
+  }
+ ],
+ "piles": [
+  {
+   "key": "I",
+   "label": "Isshin's pile",
+   "deck": "I",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Stadium Headliner",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Sanguine Syphoner",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Vampire Gourmand",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Kavaron Harrier",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Phelia, Exuberant Shepherd",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Seasoned Consultant",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Anguished Unmaking",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Ruthless Lawbringer",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Worthy Cost",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Eaten Alive",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Banishing Light",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Stormplain Detainment",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Solitary Cell",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Venat, Heart of Hydaelyn",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Tinybones, the Pickpocket",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Black Widow, Super Spy",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Reno and Rude",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Tinybones, Bauble Burglar",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Deep-Cavern Bat",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Virus Beetle",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Corrupt Court Official",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Umbral Collar Zealot",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Sawblade Skinripper",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Raven Eagle",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Ninja of the Hand",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Shark Shredder, Killer Clone",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Black Cat, Cunning Thief",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Hama, the Bloodbender",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Cruelclaw's Heist",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Outrageous Robbery",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Dream Harvest",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Korvold and the Noble Thief",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Auntie's Sentence",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Psychic Whorl",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ozai's Cruelty",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Death in the Family",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Epic Downfall",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Feed the Swarm",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Cruel Alliance",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Phyrexian Arena",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Interdimensional Web Watch",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Terra, Herald of Hope",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Hazoret's Monument",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Hazoret the Fervent",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Hazoret, Godseeker",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Archon's Glory",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Mabel, Valley Hero",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Panicked Bystander // Cackling Culprit",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Oona's Blackguard",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Morbid Opportunist",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Rankle, Pitiless Trickster",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Locke, Treasure Hunter",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Annex Sentry",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Silver Sable, Mercenary Leader",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Omenport Vigilante",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Wild Pack Squad",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Brimstone Roundup",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Vial Smasher, Gleeful Grenadier",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ertha Jo, Frontier Mentor",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Form a Posse",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Murderous Redcap",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Shoot the Sheriff",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Caught in the Crossfire",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Hellspur Posse Boss",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Hellspur Brute",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ahn-Crop Invader",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Chandra's Spitfire",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Longhorn Sharpshooter",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Loyal Fire Sage",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Molecular Modifier",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Nahiri's Wrath",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Repercussion",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Seismic Wave",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Skewer the Critics",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Smelt-Ward Minotaur",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Tibalt, Rakish Instigator",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Toralf's Disciple",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Vaan, Street Thief",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Stoke the Flames",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Lecturing Scornmage",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Scalestorm Summoner",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Molten Lavamancer",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Marauding Mako",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ragavan, Nimble Pilferer",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Angrath, Minotaur Pirate",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Imperial Blademaster",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Tamiyo, Upriser Crowned",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Warren Warleader",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Fire Navy Trebuchet",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Overlord of the Mistmoors",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Overlord of the Balemurk",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Drakuseth, Maw of Flames",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Cosmic Cube",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Daredevil, Man Without Fear",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Etali, Primal Storm",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Sun Warriors",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Syr Vondam, the Lucent",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Cecil, Dark Knight",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Agrus Kos, Spirit of Justice",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Desert Were-Worm",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Seifer Almasy",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Team Avatar",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "S.H.I.E.L.D. Spy Kit",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Leader's Talent",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "The Kingpin of Crime",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Kor, Cause of Vengeance",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Mardu Ascendancy",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Adeline, Resplendent Cathar",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Anim Pakal, Thousandth Moon",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Preacher of the Schism",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Merry, Esquire of Rohan",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Gut, True Soul Zealot",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Worf, Defiant Commander",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Rabble Rousing",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Connecting the Dots",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Marshal of the Lost",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Audacious Thief",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Moonglove Extractor",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Lionheart Glimmer",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Path of Bravery",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Boros Charm",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Selfless Spirit",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Adept Watershaper",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "The Needs of the Many",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Duty Beyond Death",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Flare of Fortitude",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Combat Celebrant",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Shared Animosity",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "All-Out Assault",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Aggravated Assault",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Great Train Heist",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Mabel, Heir to Cragflame",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Seal from Existence",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Improvised Arsenal",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Elspeth, Storm Slayer",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Basri Ket",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Myrel, Shield of Argive",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Captain America, Skybound",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Gideon, the Oathsworn",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Firebender Ascension",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Misty Mountains Raider",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Tajic, Legion's Valor",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Skyknight Vanguard",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Grilka, Widowed Warrior",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "L'Rell, Fierce Visionary",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Worf, Honor-Bound Warrior",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Gowron, Eager for Battle",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Ankle Shanker",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Neriv, Crackling Vanguard",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Zurgo Helmsmasher",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Uglúk of the White Hand",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Marvel Boy, Noh-Varr",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "EPF Point Squad",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Bastion of Remembrance",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Sun-Blessed Guardian // Furnace-Blessed Conqueror",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Drana, Liberator of Malakir",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Heartless Pillage",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Vincent Valentine // Galian Beast",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Shredder, Shadow Master",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Tenured Inkcaster",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Grave Titan",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Witch-king, Bringer of Ruin",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "The Haunt of Hightower",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Legion Loyalist",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Old Hob, Alleycat Blues",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Alesha, Who Laughs at Fate",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Ares, God of War",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Gilded Ambusher",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Polterheist",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Kardur, Doomscourge",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Highway Reaver",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Cruel Administrator",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Olivia, Crimson Bride",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Ash, Party Crasher",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Honored Crop-Captain",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Jor Kadeen, First Goldwarden",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Recruit Instructor",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Response // Resurgence",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Kirk, Commanding Officer",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Windcrag Siege",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Ulder Ravengard, Marshal",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Blade Historian",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Bruse Tarl, Boorish Herder",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Iroas, God of Victory",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Tori D'Avenant, Fury Rider",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "The Neutrinos",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Winota, Joiner of Forces",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Aurelia, the Law Above",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Meddling Youths",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Shadowfax, Lord of Horses",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Swathcutter Giant",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Velomachus Lorehold",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Restless Bivouac",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Tsagan, Raider Warlord",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Bontu the Glorified",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Zurgo's Vanguard",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Dalkovan Outrider",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Venerated Stormsinger",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Avenger of the Fallen",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Waystone's Guidance",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Iroh, Dragon of the West",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Fire Nation Palace",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Zhao, Ruthless Admiral",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Archangel Elspeth",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Suki, Courageous Rescuer",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Super Shredder",
+   "pile": "I",
+   "src": "added"
+  },
+  {
+   "name": "Minthara of the Absolute",
+   "pile": "N",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Tinybones, the Pickpocket": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): 1-drop deathtouch; combat-damage recast (E1)",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Black Widow, Super Spy": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): menace 2-drop; combat-damage card advantage, not doubled",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Reno and Rude": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): menace 2-drop; damage impulse needs a sacrifice",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Tinybones, Bauble Burglar": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): payoff for the hand-attack sub-theme (O2) only",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Deep-Cavern Bat": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): evasive lifelink 2-drop + hand disruption",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Virus Beetle": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): ETB discard body",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Corrupt Court Official": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): ETB discard body",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Umbral Collar Zealot": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): sac outlet, surveil",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Sawblade Skinripper": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): sacrifice deck card",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Raven Eagle": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): flier; ATTACK trigger doubled — two graveyard exiles, two Clues off creatures",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Ninja of the Hand": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): deathtouch 3-drop, late discard",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Shark Shredder, Killer Clone": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): first strike 4/4; reanimates on damage (enters attacking — no trigger)",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Black Cat, Cunning Thief": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): ETB: two cards from their top nine — card advantage 2",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Hama, the Bloodbender": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): U/B hybrid — blue identity (E2)",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Cruelclaw's Heist": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): hand attack + steal; gift costs a card",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Outrageous Robbery": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): instant X impulse from their library",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Dream Harvest": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): U/B hybrid — blue identity (E2)",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Korvold and the Noble Thief": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): two Treasures then impulse 3",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Auntie's Sentence": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): cheap modal discard / -2/-2",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Psychic Whorl": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): discard two; no Rats",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Ozai's Cruelty": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): discard two + 2 damage",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Death in the Family": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): 2-mana instant exile, MV ≤3",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Epic Downfall": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): 2-mana exile, MV ≥3 (sorcery)",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Feed the Swarm": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): creature OR enchantment answer",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Cruel Alliance": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): teamwork taps your own attackers — fights the plan",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Phyrexian Arena": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): a card every upkeep",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Interdimensional Web Watch": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): 2 impulse + exile-only mana",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Terra, Herald of Hope": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): Mardu 3/3; flies each combat; reanimates on damage (beginning-of-combat, not doubled)",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Hazoret's Monument": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): red creature reducer + loot per creature cast",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Hazoret the Fervent": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): hellbent gate; discard ping",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Hazoret, Godseeker": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): makes a power-2 attacker unblockable; max-speed gate",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Archon's Glory": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): pump",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Mabel, Valley Hero": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): ETB counters",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Panicked Bystander // Cackling Culprit": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): death lifegain",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Oona's Blackguard": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): Rogue counters + damage discard",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Morbid Opportunist": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): draw on a death each turn",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Rankle, Pitiless Trickster": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): symmetric discard + edict ETB",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Locke, Treasure Hunter": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): ATTACK trigger doubled: four mills, Treasures off lands, cast up to two spells",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Annex Sentry": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): removal on a body (W)",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Silver Sable, Mercenary Leader": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): attack trigger doubles to nothing (E3)",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Omenport Vigilante": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): double strike after a crime (any targeted attack trigger counts)",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Wild Pack Squad": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): beginning-of-combat, not doubled",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Brimstone Roundup": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): second-spell tokens — a spells-deck card",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Ertha Jo, Frontier Mentor": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): copies ACTIVATED abilities, not triggers",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Form a Posse": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): X tokens = width for per-attacker triggers (R2)",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Murderous Redcap": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): ETB 2 damage, persists for another",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Shoot the Sheriff": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): 2-mana instant, non-outlaws only",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Caught in the Crossfire": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): modal sweeper; the outlaw half hits your own",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Hellspur Posse Boss": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): outlaws gain haste; two tokens",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Hellspur Brute": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): outlaw affinity trampler",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Ahn-Crop Invader": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix):",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Chandra's Spitfire": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix):",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Longhorn Sharpshooter": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): plot for 2 damage",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Loyal Fire Sage": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): firebending doubled = {R}{R} per attack (E4)",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Molecular Modifier": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): beginning-of-combat",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Nahiri's Wrath": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): discard-cost removal",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Repercussion": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): combo-ish damage redirect",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Seismic Wave": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): instant 2 to any target + 1 to their board",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Skewer the Critics": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): 3 damage, spectacle {R} after an attack",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Smelt-Ward Minotaur": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): spells deck",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Tibalt, Rakish Instigator": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): no lifegain for them; two Devils",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Toralf's Disciple": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): haste; doubled = eight Lightning Bolts shuffled in",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Vaan, Street Thief": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): Rogue/Pirate damage impulse",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Stoke the Flames": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): instant 4 damage, convoke",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Lecturing Scornmage": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix):",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Scalestorm Summoner": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): doubled = two 3/1s per attack while you control power 4+",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Molten Lavamancer": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix):",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Marauding Mako": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix):",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Ragavan, Nimble Pilferer": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): 1-drop, damage Treasure + impulse; dash",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Angrath, Minotaur Pirate": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): 6-mana walker; +2 pings their board",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Imperial Blademaster": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): Samurai double strike; lone attack doubled = two drafted cards (O4)",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Tamiyo, Upriser Crowned": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): 6-mana flying double strike haste; monarch = a card every end step",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Warren Warleader": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): two modes an attack: Rabbits or +1/+1 team",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Fire Navy Trebuchet": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): two 2/1 flying attackers a combat off a 0/4 wall",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Overlord of the Mistmoors": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): four 2/1 fliers an attack; impending {2}{W}{W}",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Overlord of the Balemurk": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): mill 4 + regrow twice an attack; impending {1}{B}",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Drakuseth, Maw of Flames": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): 7-drop; 4+3+3 damage twice an attack",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Cosmic Cube": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): two free casts from the top six an attack",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Daredevil, Man Without Fear": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): two impulse cards an attack",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Etali, Primal Storm": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): two free casts per player an attack",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Sun Warriors": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): firebending X = creature count, doubled",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Syr Vondam, the Lucent": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): team deathtouch +1/+0 on attack",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Cecil, Dark Knight": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): 1-drop; flipped side gives attackers indestructible",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Agrus Kos, Spirit of Justice": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): double strike; suspect then exile a creature",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Desert Were-Worm": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): extra combat at 12 attacking power",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Vial Smasher, Gleeful Grenadier": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): outlaw-ETB pings",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Seifer Almasy": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): attacks-alone support",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Team Avatar": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): attacks-alone support",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "S.H.I.E.L.D. Spy Kit": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix): attacks-alone support",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Leader's Talent": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix):",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "The Kingpin of Crime": {
+   "group": "Original pile",
+   "text": "Pile grade (Oct, before the sacrifice re-read and today's land fix):",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Stadium Headliner": {
+   "group": "Speed",
+   "text": "1-drop with mobilize 1; Isshin doubles it, so two attacking 1/1s every attack from turn 2. Fixes the deck's empty 1-slot and feeds the end-step sacrifice payoffs.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Sanguine Syphoner": {
+   "group": "Speed",
+   "text": "2-drop; 'whenever this creature attacks, each opponent loses 1 life and you gain 1' fires twice under Isshin. Cheap early pressure.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Vampire Gourmand": {
+   "group": "Speed / card advantage",
+   "text": "2-drop; on attack sacrifice another creature, draw a card and can't be blocked. Isshin doubles it: sacrifice two mobilize tokens that die at end step anyway, draw two. Fixes thin card draw and fires Vraan, Nightblade, Sothera, Dictate.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Kavaron Harrier": {
+   "group": "Speed",
+   "text": "1-drop; pay {2} on attack for a tapped-and-attacking 2/2 Robot. Doubled, but each copy costs {2} — mana-hungry.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Phelia, Exuberant Shepherd": {
+   "group": "Speed / interaction",
+   "text": "2-drop with flash; on attack exile another nonland permanent until end step. Doubled: can blink two of your ETB creatures, or remove two blockers for the turn.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Seasoned Consultant": {
+   "group": "Speed",
+   "text": "2-drop; +2/+0 when you attack with three or more, doubled to +4/+0. Easy to turn on with mobilize.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Anguished Unmaking": {
+   "group": "Answers",
+   "text": "{1}{W}{B} instant: exile target nonland permanent. The clean answer to a compounding engine the deck lost to.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Ruthless Lawbringer": {
+   "group": "Answers",
+   "text": "3-drop creature; ETB sacrifice another creature to destroy target nonland permanent. The sacrifice also fires the death payoffs; a body plus an answer.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Worthy Cost": {
+   "group": "Answers",
+   "text": "{B}: sacrifice a creature, exile target creature or planeswalker. In main phase 2, sacrifice a mobilize token that would die anyway — 1-mana exile removal that triggers the death payoffs.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Eaten Alive": {
+   "group": "Answers",
+   "text": "{B}: sacrifice a creature (or pay {3}{B}), exile target creature or planeswalker. Same token line as Worthy Cost, with a fallback cost.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Banishing Light": {
+   "group": "Answers",
+   "text": "{2}{W}: exile any nonland permanent an opponent controls. Answers enchantments, artifacts and planeswalkers the creature removal can't.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Stormplain Detainment": {
+   "group": "Answers",
+   "text": "{2}{W}: exile target nonland permanent an opponent controls. A second Banishing Light.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Solitary Cell": {
+   "group": "Answers",
+   "text": "{R}{W} artifact: exile a nonland permanent with MV 3 or less. Turn-2 answer to an early engine; misses big threats.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Venat, Heart of Hydaelyn": {
+   "group": "Card advantage",
+   "text": "3-drop; 'whenever you cast a legendary spell, draw a card', once each turn. Most of this deck's creatures are legendary, so it draws nearly every turn — the card-advantage fix.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Kor, Cause of Vengeance": {
+   "group": "Upgrade — draw",
+   "text": "{1}{R}{W}{B}: whenever you attack, sacrifice another creature to draw a card and give Klingons and Warriors +2/+2. Isshin doubles it: sacrifice two mobilize Warriors (they die at end step anyway) for two cards, and the surviving Warriors get +4/+4. Draw, death-payoff fuel and a pump in one card.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Mardu Ascendancy": {
+   "group": "Upgrade — width",
+   "text": "{R}{W}{B}: whenever a nontoken creature attacks, an attacking 1/1 Goblin. Per attacker AND doubled: three attackers make six tokens, each one fuel for Hellrider/Ingris on the next combat and for the end-step death payoffs.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Adeline, Resplendent Cathar": {
+   "group": "Upgrade — width",
+   "text": "{1}{W}{W}: whenever you attack, an attacking 1/1 Human per opponent; doubled, two a combat and four with an extra combat. Her power is your creature count.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Anim Pakal, Thousandth Moon": {
+   "group": "Upgrade — width",
+   "text": "{1}{R}{W}: whenever you attack with a non-Gnome, +1/+1 counter then X attacking Gnomes (X = counters). Doubled, it gains two counters a combat and the token counts climb fast.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Preacher of the Schism": {
+   "group": "Upgrade — draw",
+   "text": "{2}{B} deathtouch: attacking the life leader makes a lifelink 1/1; attacking while you lead draws a card. Doubled — two tokens or two cards a turn from a 3-drop.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Merry, Esquire of Rohan": {
+   "group": "Upgrade — draw",
+   "text": "{R}{W} haste 2-drop: attack with Merry and another legend, draw a card — doubled, two. Most of this deck's creatures are legendary, so it draws every attack from turn 3.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Gut, True Soul Zealot": {
+   "group": "Upgrade — sacrifice",
+   "text": "{2}{R}: whenever you attack, sacrifice another creature or artifact for an attacking 4/1 menace. Doubled: turn two doomed mobilize tokens into two 4/1s, and each sacrifice fires the death payoffs.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Worf, Defiant Commander": {
+   "group": "Upgrade — draw",
+   "text": "{2}{R}{W}{B}: a 2/1 haste token on entry; whenever you attack, exile the top card (one opponent) and play it until your next turn. Doubled, two cards of impulse draw every attack.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Rabble Rousing": {
+   "group": "Upgrade — width",
+   "text": "{4}{W}: whenever you attack, a 1/1 per attacker — doubled. Ten creatures casts the hideaway card free. Big on a wide board; 5 mana.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Connecting the Dots": {
+   "group": "Upgrade — draw",
+   "text": "{1}{R}, owned: each attacker exiles a card face down, doubled. Later discard your hand and sacrifice it to take them all. A burst-refill engine for a deck that empties its hand.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Marshal of the Lost": {
+   "group": "Upgrade — pump",
+   "text": "{2}{W}{B} deathtouch: whenever you attack, a creature gets +X/+X for X attackers — doubled, +2X.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Audacious Thief": {
+   "group": "Upgrade — draw",
+   "text": "{2}{B}: draw a card and lose 1 life when it attacks — doubled, two cards. Fragile 2/2.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Moonglove Extractor": {
+   "group": "Upgrade — draw",
+   "text": "{2}{B}: same as Audacious Thief (draw on attack, doubled).",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Lionheart Glimmer": {
+   "group": "Upgrade — pump",
+   "text": "{3}{W}{W} ward 2: whenever you attack, team +1/+1 — doubled, +2/+2.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Path of Bravery": {
+   "group": "Upgrade — lifegain",
+   "text": "{2}{W}: gain life per attacker (doubled) and an anthem while at or above starting life. Lifegain also turns on the drain payoffs' side value.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Boros Charm": {
+   "group": "Protection",
+   "text": "{R}{W}, owned: permanents you control gain indestructible — the answer to the board wipe that kills a go-wide deck; or 4 to the face.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Selfless Spirit": {
+   "group": "Protection",
+   "text": "{1}{W} flier: sacrifice it to give your creatures indestructible. The sacrifice also fires the death payoffs.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Adept Watershaper": {
+   "group": "Protection",
+   "text": "{2}{W} 3/4: other TAPPED creatures you control have indestructible — every attacker survives combat and instant-speed damage while tapped.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "The Needs of the Many": {
+   "group": "Protection",
+   "text": "{1}{W}: sacrifice a creature (a token) for hexproof and indestructible on your team and hexproof on you.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Duty Beyond Death": {
+   "group": "Protection",
+   "text": "{1}{W}, owned: sacrifice a creature for team indestructible plus a +1/+1 counter each.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Flare of Fortitude": {
+   "group": "Protection",
+   "text": "Owned: free by sacrificing a nontoken white creature; your life can't change and your permanents gain hexproof and indestructible this turn.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Combat Celebrant": {
+   "group": "Spice — extra combat",
+   "text": "{2}{R} 4/1: exert as it attacks to untap your team and add a combat. The exert trigger fires as it attacks, so Isshin may double it — confirm on first play.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Shared Animosity": {
+   "group": "Spice — pump",
+   "text": "{2}{R}: per attacker +1/+0 for each other attacker sharing a type — doubled. Every mobilize token is a Warrior, as are both Zurgos, Siegebreaker and Face-Breaker.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "All-Out Assault": {
+   "group": "Spice — extra combat",
+   "text": "{2}{R}{W}{B}: team +1/+1 and deathtouch, and an extra combat if cast in your main phase.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Aggravated Assault": {
+   "group": "Spice — extra combat",
+   "text": "{2}{R}: {3}{R}{R} for untap-and-extra-combat, repeatable. Fire Lord Zuko's attack mana can pay for it.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Great Train Heist": {
+   "group": "Spice — extra combat",
+   "text": "{R}, owned: spree — untap and extra combat for {2}{R} more, with optional pump and Treasure modes.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Windcrag Siege": {
+   "group": "Pasted pile — Engine",
+   "text": "Owned. Mardu mode is Isshin's own text: 'If a creature attacking causes a triggered ability… to trigger, that ability triggers an additional time.' With Isshin out every attack trigger fires THREE times, and it keeps the engine running when Isshin is removed. The single best add in the pile.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Elspeth, Storm Slayer": {
+   "group": "Pasted pile — Engine",
+   "text": "Owned. Doubles every token you create, so mobilize under Isshin makes four tokens per keyword; the 0 pumps and gives flying, the −3 is removal.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
+   "group": "Pasted pile — Sacrifice / draw",
+   "text": "Owned. Enters-or-attacks: sacrifice a creature, draw — doubled on attack. Each other death drains 1; the end-step mobilize sacrifices reach four deaths in a turn, flipping him to a flier that sacrifices any number to draw that many.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Venerated Stormsinger": {
+   "group": "Pasted pile — Sacrifice / width",
+   "text": "Owned. Mobilize 1 (doubled) plus 'whenever this or another creature you control dies, each opponent loses 1' — every doomed token becomes a drain.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Myrel, Shield of Argive": {
+   "group": "Pasted pile — Protection / width",
+   "text": "Opponents can't cast spells or activate creature/artifact/enchantment abilities during your turn — no instant-speed answers to your attack. Attack trigger makes Soldier tokens equal to your Soldiers; doubled, the second copy counts the first one's tokens.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Winota, Joiner of Forces": {
+   "group": "Pasted pile — Upgrade — cheat",
+   "text": "Owned. Each non-Human attacker (every mobilize Warrior token) looks at six and puts a Human attacking with indestructible — per attacker, doubled. The deck is Human-heavy (Isshin, Raiyuu, Smellerbee, Far Fortune, Combustion Man…).",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Ulder Ravengard, Marshal": {
+   "group": "Pasted pile — Card advantage",
+   "text": "Owned. Attack: conjure a duplicate of another attacking nontoken creature into your hand — two cards every attack under Isshin.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Gilded Ambusher": {
+   "group": "Pasted pile — Answers",
+   "text": "Owned. Attack: sacrifice another nonland permanent (a doomed token) and each opponent exiles a nonland, nontoken permanent — doubled, two exiles per attack. Removal the deck lacked, paid for by tokens.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Witch-king, Bringer of Ruin": {
+   "group": "Pasted pile — Answers",
+   "text": "Attack: defending player sacrifices their weakest creature — doubled, two edicts per attack from a 5/3 flier.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Aurelia, the Law Above": {
+   "group": "Pasted pile — Card advantage",
+   "text": "Attacking with three or more draws a card (doubled — two); five or more deals 3 to each opponent and gains 3 (doubled — six). Mobilize gets you to five easily.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Skyknight Vanguard": {
+   "group": "Pasted pile — Speed",
+   "text": "{R}{W} flier: attack makes an attacking 1/1 — two under Isshin, from turn 2.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Blade Historian": {
+   "group": "Pasted pile — Pump",
+   "text": "Attacking creatures you control have double strike — doubles all combat damage from a wide token board. Static, so Isshin adds nothing, but it doesn't need to. Hybrid {R/W}x4.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Grave Titan": {
+   "group": "Pasted pile — Width",
+   "text": "Enters or attacks: two 2/2 Zombies — four per attack under Isshin, on a 6/6 deathtouch.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Avenger of the Fallen": {
+   "group": "Pasted pile — Width",
+   "text": "Mobilize X = creature cards in your graveyard, doubled. Small early, big late.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Zurgo's Vanguard": {
+   "group": "Pasted pile — Width",
+   "text": "Owned. Mobilize 1 (doubled); its power equals your creature count.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Dalkovan Outrider": {
+   "group": "Pasted pile — Width",
+   "text": "Mobilize 2 (doubled) on a 3/4 for 3; its sacrifice clause is a small bonus.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Cruel Administrator": {
+   "group": "Pasted pile — Width",
+   "text": "Owned. Attack: a permanent 2/2 Soldier with firebending — two per attack, and they stay.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Gideon, the Oathsworn": {
+   "group": "Pasted pile — Pump",
+   "text": "Attacking with two or more puts a +1/+1 counter on each attacker — doubled.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Captain America, Skybound": {
+   "group": "Pasted pile — Protection",
+   "text": "Owned. Battalion: +1/+1 counter on each attacker and indestructible — doubled counters, and your whole attack survives blocks.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Firebender Ascension": {
+   "group": "Pasted pile — Engine",
+   "text": "Owned. Each attack trigger of an attacking creature adds a quest counter (twice under Isshin); at four it copies those triggers — a third multiplier. Plus a 2/2 on entry.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Honored Crop-Captain": {
+   "group": "Pasted pile — Speed",
+   "text": "{R}{W}: attack gives other attackers +1/+0 — +2 under Isshin.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Tori D'Avenant, Fury Rider": {
+   "group": "Pasted pile — Pump",
+   "text": "Attack: others +1/+1, red attackers trample, white attackers untap — doubled pump.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Tsagan, Raider Warlord": {
+   "group": "Pasted pile — Pump",
+   "text": "{R}{W}{B} double strike: attack gives +1/+0 per first/double striker (doubled); max speed (easy with drains) gives others first strike.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Bruse Tarl, Boorish Herder": {
+   "group": "Pasted pile — Pump",
+   "text": "Enters or attacks: a creature gains double strike and lifelink — two creatures per attack under Isshin.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Iroas, God of Victory": {
+   "group": "Pasted pile — Protection",
+   "text": "Your creatures have menace and damage to your attackers is prevented — attacks are free.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Swathcutter Giant": {
+   "group": "Pasted pile — Answers",
+   "text": "Attack: 1 damage to each creature they control — 2 under Isshin, a one-sided sweeper every attack. 6 mana.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Response // Resurgence": {
+   "group": "Pasted pile — Answers",
+   "text": "Response: 5 damage to an attacker or blocker for two hybrid mana. Resurgence: an extra combat.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Seal from Existence": {
+   "group": "Pasted pile — Answers",
+   "text": "Owned. Exile a nonland permanent; ward {3} keeps it there.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Recruit Instructor": {
+   "group": "Pasted pile — Card advantage",
+   "text": "{R}{W}: attack drafts a spellbook card — two cards per attack from a 2-drop.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Neriv, Crackling Vanguard": {
+   "group": "Pasted pile — Card advantage",
+   "text": "Flying deathtouch with two Goblins; attack exiles cards per differently named token, playable on turns you attacked with Isshin. Doubled.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "The Haunt of Hightower": {
+   "group": "Pasted pile — Card advantage",
+   "text": "Attack: defender discards (doubled), and it grows from every card they lose. 6 mana.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Alesha, Who Laughs at Fate": {
+   "group": "Pasted pile — Recursion",
+   "text": "Owned. Attack counter (doubled) and an end-step reanimation of a creature with MV up to her power.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Olivia, Crimson Bride": {
+   "group": "Pasted pile — Recursion",
+   "text": "Owned. Attack: return a creature from your graveyard tapped and attacking — two under Isshin. 6 mana; they leave if Olivia does.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Polterheist": {
+   "group": "Pasted pile — Card advantage",
+   "text": "Attack: heist the opponent's library — two stolen cards per attack. Ward—pay 3 life.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Bastion of Remembrance": {
+   "group": "Pasted pile — Sacrifice",
+   "text": "Every creature death drains 1; the mobilize end step alone is several a turn.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Waystone's Guidance": {
+   "group": "Pasted pile — Width",
+   "text": "Owned. Attacking tokens +1/+0, and your first creature spell each turn gains mobilize 1.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Suki, Courageous Rescuer": {
+   "group": "Pasted pile — Width",
+   "text": "Owned. Team +1/+0, and a permanent leaving on your turn makes a 1/1 Ally (once a turn).",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Super Shredder": {
+   "group": "Pasted pile — Speed",
+   "text": "Owned. {1}{B} menace that grows whenever any permanent leaves — every token sacrifice.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Fire Nation Palace": {
+   "group": "Pasted pile — Land",
+   "text": "Owned. A red land, untapped with a basic out; {1}{R} gives firebending 4, doubled to 8 red mana in combat.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Basri Ket": {
+   "group": "Pasted pile — Protection",
+   "text": "+1 counter and indestructible; the −2's token trigger is a delayed ability, which Isshin does NOT double.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Misty Mountains Raider": {
+   "group": "Pasted pile — Width",
+   "text": "Owned. Whenever you attack, amass 2 — doubled.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Legion Loyalist": {
+   "group": "Pasted pile — Speed",
+   "text": "1-drop: battalion gives the team first strike and trample and makes tokens unable to block.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Meddling Youths": {
+   "group": "Pasted pile — Card advantage",
+   "text": "Owned. Three or more attackers: investigate, doubled.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Shadowfax, Lord of Horses": {
+   "group": "Pasted pile — Cheat",
+   "text": "Attack: put a lesser-power creature from hand onto the battlefield attacking, doubled.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Kirk, Commanding Officer": {
+   "group": "Pasted pile — Card advantage",
+   "text": "Total power 8+: impulse a card on attack, doubled; sacrifice for artifact/enchantment removal.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "The Neutrinos": {
+   "group": "Pasted pile — Blink",
+   "text": "Owned. Attack: blink a creature tapped and attacking (re-fires its enters), doubled.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Tenured Inkcaster": {
+   "group": "Pasted pile — Drain",
+   "text": "Each attacker with a +1/+1 counter drains 1, doubled. Needs a counters package.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Gowron, Eager for Battle": {
+   "group": "Pasted pile — Sacrifice",
+   "text": "Owned. Grows on deaths; sacrificing a Klingon draws.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "L'Rell, Fierce Visionary": {
+   "group": "Pasted pile — Sacrifice",
+   "text": "Owned. A beginning-of-combat 2/1 token (not doubled) and a surveil sac outlet.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Ankle Shanker": {
+   "group": "Pasted pile — Pump",
+   "text": "Attack: team first strike and deathtouch (doubling adds nothing).",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Highway Reaver": {
+   "group": "Pasted pile — Recursion",
+   "text": "Enters or attacks: a graveyard creature gains unearth, doubled.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Marvel Boy, Noh-Varr": {
+   "group": "Pasted pile — Speed",
+   "text": "Hybrid 2-drop that grows with every creature entering — every token.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Drana, Liberator of Malakir": {
+   "group": "Pasted pile — Pump",
+   "text": "Combat-damage trigger (not doubled): +1/+1 counters on attackers.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Zhao, Ruthless Admiral": {
+   "group": "Pasted pile — Pump",
+   "text": "Owned. Firebending 2 doubled; sacrifices pump the team +1/+0.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Bontu the Glorified": {
+   "group": "Pasted pile — Sacrifice",
+   "text": "Indestructible menace sac outlet that drains; attacks once something died.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Kardur, Doomscourge": {
+   "group": "Pasted pile — Drain",
+   "text": "Attacking creatures dying drain; forces their creatures into you on entry.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Iroh, Dragon of the West": {
+   "group": "Pasted pile — Pump",
+   "text": "Haste; mentor doubled; countered creatures get firebending.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Archangel Elspeth": {
+   "group": "Pasted pile — Width",
+   "text": "Lifelink 1/1 a turn; −2 makes a flier.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Tajic, Legion's Valor": {
+   "group": "Pasted pile — Spice",
+   "text": "Beginning-of-combat conjure (not doubled); indestructible haste.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Ares, God of War": {
+   "group": "Pasted pile — Recursion",
+   "text": "Owned. Returns dying attackers to hand; tokens just die. Must attack.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Mabel, Heir to Cragflame": {
+   "group": "Pasted pile",
+   "text": "Owned. Mice payoff; the equipment token is the only part this deck uses.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Improvised Arsenal": {
+   "group": "Pasted pile",
+   "text": "Owned. Scales with artifacts; the deck has few.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Grilka, Widowed Warrior": {
+   "group": "Pasted pile",
+   "text": "6-mana threaten on entry.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Worf, Honor-Bound Warrior": {
+   "group": "Pasted pile",
+   "text": "Owned. A 1/1 that doubles its own power on attack.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Zurgo Helmsmasher": {
+   "group": "Pasted pile",
+   "text": "Must-attack 7/2; no trigger Isshin doubles.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Uglúk of the White Hand": {
+   "group": "Pasted pile",
+   "text": "Grows on deaths; Warrior tokens are not Orcs or Goblins.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "EPF Point Squad": {
+   "group": "Pasted pile",
+   "text": "Owned. Grows on creature entries; weaker than Marvel Boy.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Sun-Blessed Guardian // Furnace-Blessed Conqueror": {
+   "group": "Pasted pile",
+   "text": "Needs {5}{R/P} to transform before it does anything.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Heartless Pillage": {
+   "group": "Pasted pile",
+   "text": "Owned. Discard two plus a raid Treasure.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Vincent Valentine // Galian Beast": {
+   "group": "Pasted pile",
+   "text": "Owned. Grows off their creatures dying.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Shredder, Shadow Master": {
+   "group": "Pasted pile",
+   "text": "Copies only in multiplayer; the half-life hit is combat damage, not doubled.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Old Hob, Alleycat Blues": {
+   "group": "Pasted pile",
+   "text": "Owned. Beginning-of-combat token (not doubled).",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Ash, Party Crasher": {
+   "group": "Pasted pile",
+   "text": "Small celebration counters.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Jor Kadeen, First Goldwarden": {
+   "group": "Pasted pile",
+   "text": "Needs equipped creatures; the deck has two equipment.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Velomachus Lorehold": {
+   "group": "Pasted pile",
+   "text": "Casts instants and sorceries off the top; the deck runs few.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Restless Bivouac": {
+   "group": "Pasted pile",
+   "text": "Always tapped; the manland is slow.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  },
+  "Minthara of the Absolute": {
+   "group": "Pasted pile",
+   "text": "Intensify anthem, slow.",
+   "graded_at": {
+    "93": "bb3fe7013412"
+   }
+  }
+ },
+ "snapshots": {
+  "93": {
+   "bb3fe7013412": [
+    "Agrus Kos, Spirit of Justice",
+    "Akul the Unrepentant",
+    "All-Fates Stalker",
+    "Alpharael, Stonechosen",
+    "Angrath, the Flame-Chained",
+    "Arabella, Abandoned Doll",
+    "At Knifepoint",
+    "Aurelia, the Warleader",
+    "Bitter Triumph",
+    "Blazemire Verge",
+    "Bleachbone Verge",
+    "Blightstep Pathway // Searstep Pathway",
+    "Blood Crypt",
+    "Bone-Cairn Butcher",
+    "Boneyard Desecrator",
+    "Celes, Rune Knight",
+    "Clifftop Retreat",
+    "Combustion Man",
+    "Command Tower",
+    "Crucias, Titan of the Waves",
+    "Dalkovan Packbeasts",
+    "Dark Fortress",
+    "Dictate of Erebos",
+    "Djeru and Hazoret",
+    "Dragonskull Summit",
+    "Ertha Jo, Frontier Mentor",
+    "Evolving Wilds",
+    "Far Fortune, End Boss",
+    "Fire Lord Zuko",
+    "Genji Glove",
+    "Godless Shrine",
+    "Hellrider",
+    "Hero's Downfall",
+    "Ingris Stingerquill",
+    "Inspiring Vantage",
+    "Inti, Seneschal of the Sun",
+    "Isshin, Two Heavens as One",
+    "Kingpin, Wilson Fisk",
+    "Kinscaer Sentry",
+    "Kira Nerys, Firebrand",
+    "Laughing Jasper Flint",
+    "Liliana, Dreadhorde General",
+    "Living Laser",
+    "Long Goodbye",
+    "Mardu Siegebreaker",
+    "Mardu Thunderkite",
+    "Massacre Girl, Most Wanted",
+    "Mishra, Claimed by Gix",
+    "Mog, Moogle Warrior",
+    "Mountain",
+    "Nadier's Nightblade",
+    "Nico Minoru, Runaway",
+    "Nomad Outpost",
+    "Nowhere to Run",
+    "Olivia, Opulent Outlaw",
+    "Outlaws' Merriment",
+    "Overlord of the Boilerbilges",
+    "Phyrexian Dragon Engine",
+    "Pirate Peddlers",
+    "Plains",
+    "Prismatic Vista",
+    "Professional Face-Breaker",
+    "Pyre-Sledge Arsonist",
+    "Raiyuu, Storm's Edge",
+    "Rakdos, the Muscle",
+    "Raph & Leo, Sibling Rivals",
+    "Raucous Carnival",
+    "Razortrap Gorge",
+    "Sacred Foundry",
+    "Shattered Sanctum",
+    "Smellerbee, Rebel Fighter",
+    "Sothera, the Supervoid",
+    "Spider-Man, New Champion",
+    "Starting Town",
+    "Steal the Show",
+    "Stormforged Armor",
+    "Sunbaked Canyon",
+    "Sunbillow Verge",
+    "Swamp",
+    "The Infamous Cruelclaw",
+    "Voice of Victory",
+    "Vraan, Executioner Thane",
+    "War Effort",
+    "Zagras, Thief of Heartbeats",
+    "Zurgo Stormrender",
+    "Zurgo, Thunder's Decree"
+   ]
+  }
+ },
+ "verdicts": {
+  "Tinybones, the Pickpocket": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Black Widow, Super Spy": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Reno and Rude": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Tinybones, Bauble Burglar": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Deep-Cavern Bat": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Virus Beetle": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Corrupt Court Official": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Umbral Collar Zealot": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Sawblade Skinripper": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Raven Eagle": {
+   "I": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Ninja of the Hand": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Shark Shredder, Killer Clone": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Black Cat, Cunning Thief": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Hama, the Bloodbender": {
+   "I": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Cruelclaw's Heist": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Outrageous Robbery": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Dream Harvest": {
+   "I": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Korvold and the Noble Thief": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Auntie's Sentence": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Psychic Whorl": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Ozai's Cruelty": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Death in the Family": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Epic Downfall": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Feed the Swarm": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Cruel Alliance": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Phyrexian Arena": {
+   "I": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Interdimensional Web Watch": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Terra, Herald of Hope": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Hazoret's Monument": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Hazoret the Fervent": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Hazoret, Godseeker": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Archon's Glory": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Mabel, Valley Hero": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Panicked Bystander // Cackling Culprit": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Oona's Blackguard": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Morbid Opportunist": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Rankle, Pitiless Trickster": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Locke, Treasure Hunter": {
+   "I": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Annex Sentry": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Silver Sable, Mercenary Leader": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Omenport Vigilante": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Wild Pack Squad": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Brimstone Roundup": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Ertha Jo, Frontier Mentor": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Form a Posse": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Murderous Redcap": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Shoot the Sheriff": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Caught in the Crossfire": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Hellspur Posse Boss": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Hellspur Brute": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Ahn-Crop Invader": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Chandra's Spitfire": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Longhorn Sharpshooter": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Loyal Fire Sage": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Molecular Modifier": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Nahiri's Wrath": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Repercussion": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Seismic Wave": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Skewer the Critics": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Smelt-Ward Minotaur": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Tibalt, Rakish Instigator": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Toralf's Disciple": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Vaan, Street Thief": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Stoke the Flames": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Lecturing Scornmage": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Scalestorm Summoner": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Molten Lavamancer": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Marauding Mako": {
+   "I": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Ragavan, Nimble Pilferer": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Angrath, Minotaur Pirate": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Imperial Blademaster": {
+   "I": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Tamiyo, Upriser Crowned": {
+   "I": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Warren Warleader": {
+   "I": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Fire Navy Trebuchet": {
+   "I": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Overlord of the Mistmoors": {
+   "I": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Overlord of the Balemurk": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Drakuseth, Maw of Flames": {
+   "I": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Cosmic Cube": {
+   "I": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Daredevil, Man Without Fear": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Etali, Primal Storm": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Sun Warriors": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Syr Vondam, the Lucent": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Cecil, Dark Knight": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Agrus Kos, Spirit of Justice": {
+   "I": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Desert Were-Worm": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Vial Smasher, Gleeful Grenadier": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Seifer Almasy": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Team Avatar": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "S.H.I.E.L.D. Spy Kit": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Leader's Talent": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "The Kingpin of Crime": {
+   "I": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Stadium Headliner": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Sanguine Syphoner": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Vampire Gourmand": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Kavaron Harrier": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Phelia, Exuberant Shepherd": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Seasoned Consultant": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Anguished Unmaking": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Ruthless Lawbringer": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Worthy Cost": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Eaten Alive": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Banishing Light": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Stormplain Detainment": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Solitary Cell": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Venat, Heart of Hydaelyn": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Kor, Cause of Vengeance": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Mardu Ascendancy": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Adeline, Resplendent Cathar": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Anim Pakal, Thousandth Moon": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Preacher of the Schism": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Merry, Esquire of Rohan": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Gut, True Soul Zealot": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Worf, Defiant Commander": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Rabble Rousing": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Connecting the Dots": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Marshal of the Lost": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Audacious Thief": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Moonglove Extractor": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Lionheart Glimmer": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Path of Bravery": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Boros Charm": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Selfless Spirit": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Adept Watershaper": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "The Needs of the Many": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Duty Beyond Death": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Flare of Fortitude": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Combat Celebrant": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Shared Animosity": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "All-Out Assault": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Aggravated Assault": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Great Train Heist": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Windcrag Siege": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Elspeth, Storm Slayer": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Venerated Stormsinger": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Myrel, Shield of Argive": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Winota, Joiner of Forces": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Ulder Ravengard, Marshal": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Gilded Ambusher": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Witch-king, Bringer of Ruin": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Aurelia, the Law Above": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Skyknight Vanguard": {
+   "I": {
+    "m": "★★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Blade Historian": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Grave Titan": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Avenger of the Fallen": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Zurgo's Vanguard": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Dalkovan Outrider": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Cruel Administrator": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Gideon, the Oathsworn": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Captain America, Skybound": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Firebender Ascension": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Honored Crop-Captain": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Tori D'Avenant, Fury Rider": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Tsagan, Raider Warlord": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Bruse Tarl, Boorish Herder": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Iroas, God of Victory": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Swathcutter Giant": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Response // Resurgence": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Seal from Existence": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Recruit Instructor": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Neriv, Crackling Vanguard": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "The Haunt of Hightower": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Alesha, Who Laughs at Fate": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Olivia, Crimson Bride": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Polterheist": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Bastion of Remembrance": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Waystone's Guidance": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Suki, Courageous Rescuer": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Super Shredder": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Fire Nation Palace": {
+   "I": {
+    "m": "★★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Basri Ket": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Misty Mountains Raider": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Legion Loyalist": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Meddling Youths": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Shadowfax, Lord of Horses": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Kirk, Commanding Officer": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "The Neutrinos": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Tenured Inkcaster": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Gowron, Eager for Battle": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "L'Rell, Fierce Visionary": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Ankle Shanker": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Highway Reaver": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Marvel Boy, Noh-Varr": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Drana, Liberator of Malakir": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Zhao, Ruthless Admiral": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Bontu the Glorified": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Kardur, Doomscourge": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Iroh, Dragon of the West": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Archangel Elspeth": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Tajic, Legion's Valor": {
+   "I": {
+    "m": "★",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Ares, God of War": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Mabel, Heir to Cragflame": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Improvised Arsenal": {
+   "I": {
+    "m": "✗",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Grilka, Widowed Warrior": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Worf, Honor-Bound Warrior": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Zurgo Helmsmasher": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Uglúk of the White Hand": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "EPF Point Squad": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Sun-Blessed Guardian // Furnace-Blessed Conqueror": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Heartless Pillage": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Vincent Valentine // Galian Beast": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Shredder, Shadow Master": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Old Hob, Alleycat Blues": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Ash, Party Crasher": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Jor Kadeen, First Goldwarden": {
+   "I": {
+    "m": "✗",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Velomachus Lorehold": {
+   "I": {
+    "m": "✗",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Restless Bivouac": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  },
+  "Minthara of the Absolute": {
+   "I": {
+    "m": "◇",
+    "graded_at": "bb3fe7013412"
+   }
+  }
+ }
+}

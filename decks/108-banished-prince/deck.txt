@@ -1,0 +1,157 @@
+#: name: Banished Prince
+#: format: Historic Brawl
+#: colors: RWB
+#: commander: Fire Lord Zuko
+#: plan: midrange
+#: archetype: 100-card Brawl, MARDU DISCARD INTO EXILE around Fire Lord Zuko: "Whenever you cast a spell from
+#: archetype: exile and whenever a permanent you control enters from exile, put a +1/+1 counter on each creature
+#: archetype: you control." Discard and cast-from-exile are ONE engine here: a madness card is discarded INTO
+#: archetype: exile and cast from there (Terminal Agony), and Inti, Moonstone, Containment
+#: archetype: Construct and Party Thrasher turn a discard into a card played from exile.
+#: archetype: Impulse draw (Prosper, Laelia, Face-Breaker, Ragavan, Jasper Flint, Charred Foyer, Neriv Crackling Vanguard,
+#: archetype: Chandra, Rakdos, Daredevil, Theater of Horrors, Hidetsugu, Florian, Bonehoard), HEIST (Polterheist, Grenzo,
+#: archetype: Axavar, Impetuous Lootmonger; Nita adds a counter on every creature per heist, stacking with Zuko),
+#: archetype: foretell (Dream Devourer gives the
+#: archetype: whole hand foretell), warp (Axavar; Tannuk gives red creatures warp), discover (Trumpeting
+#: archetype: Carnosaur) and Teleportation Circle's end-step blink are more of the same. Payoffs: discard
+#: archetype: (Spider-Man, Living Laser, Bone Miser,
+#: archetype: Monument to Endurance, Archfiend of Ifnir) and exile casts (Quintorius Kand, Spider-Verse, Nico
+#: archetype: Minoru, Ob Nixilis Captive Kingpin). TREASURES are the ramp (Black Market Connections, Heroes for
+#: archetype: Hire, Goldspan Dragon, Ultimate Green Goblin, Crucias, Prosper, Magda off every heist crime; Dalkovan
+#: archetype: Outrider grows the library's creatures on every sacrifice), paying for the top end (Ruinous
+#: archetype: Ultimatum, Alpharael, whose void the sacrificed Treasures turn on). OUTLAWS are a light axis
+#: archetype: (Cruelclaw, Jasper Flint, Crucias, Nico, Prosper, Ragavan, Olivia). Neriv, Heart of the Storm doubles
+#: archetype: damage from creatures that entered this turn (the haste bodies, Tannuk's warps, attacking tokens).
+#: protect: Inti, Seneschal of the Sun; Moonstone, Harsh Mistress; Containment Construct; Nico Minoru, Runaway; Prosper, Tome-Bound
+#: notes: 2026-11-27 drafted from deck 93's off-plan cuts (Inti, Nico, Crucias, Celes, Cruelclaw, Jasper Flint,
+#: notes: Living Laser, Spider-Man, Steal the Show, Olivia, Face-Breaker, All-Fates Stalker, At Knifepoint) plus a
+#: notes: survey of Mardu discard / madness / impulse / adventure cards. PROVISIONAL first draft.
+#: notes: 2026-11-27 owner's board picks: -Jeska's Will +Tannuk, -Ephemerate +Teleportation Circle, -Faithless
+#: notes: Salvaging +Dream Devourer, -Chaos Warp +Chandra Torch of Defiance, -Anje's Ravager +Axavar, -Infernal
+#: notes: Grasp +Trumpeting Carnosaur, -Talisman of Hierarchy +Mog, -Talisman of Conviction +Rakdos the Muscle.
+#: notes: Talisman of Indulgence is also marked to cut: its slot goes to a Treasure maker (owner: a Treasure subtheme replaces the rocks).
+#: notes: 2026-11-27 board round 3 (owner's 12 cuts): -Arcane Signet +Black Market Connections, -Talisman of
+#: notes: Indulgence +The Mind Stone, -Bloodtithe Harvester +Polterheist, -Bonecrusher Giant +Lightning Axe, -Murderous
+#: notes: Rider +Tragic Trajectory, -Collective Brutality +Florian, -Fable +Ultimate Green Goblin, -Kolaghan's Command
+#: notes: +Bonehoard Dracosaur, -Light Up the Stage +Theater of Horrors, -Shadow of the Goblin +Hidetsugu Devouring Chaos,
+#: notes: -Steal the Show +The Legend of Roku, -Unstable Amulet +Ob Nixilis Captive Kingpin (owner chose it over Solphim).
+#: notes: -Celes +Archfiend of Ifnir: Celes leaves to command her own deck (graveyard casts), sharing this deck's board.
+#: notes: 2026-11-27 board round 5: -Big Score +Heroes for Hire, -Demon Bolt +Grenzo, -All-Fates Stalker +Nita, -Nalfeshnee
+#: notes: +Ruinous Ultimatum, -Giant Killer +Impetuous Lootmonger, -Lightning Helix +Kaya the Inexorable, -Stromkirk
+#: notes: Occultist +Alpharael, -Vindicate +Goldspan Dragon, -Plains +Eiganjo (heist and Treasures over spare removal).
+#: notes: 2026-11-27: -Fiery Temper +Avatar's Wrath, -Poison the Cup +Airbender Ascension, -Glint-Horn Buccaneer +Djeru
+#: notes: and Hazoret (owner's picks; airbending and free legend casts over two spot removal spells).
+#: notes: 2026-11-27: -Conspiracy Theorist +Magda, -At Knifepoint +Dalkovan Outrider, -Outpost Siege +Neriv, Crackling
+#: notes: Vanguard (owner's cuts; cheaper Treasure and sacrifice engines, token-count impulse).
+#: notes: 2026-11-28: -Cool but Rude +Daredevil, Man Without Fear (an impulse card every attack, Radar Sense sees it first).
+#: notes: 2026-11-28: -Magmakin Artillerist +Neriv, Heart of the Storm (Spider-Man does Magmakin's job at any
+#: notes: target; ~12 haste or enters-attacking creatures for the doubler). Run beside Crackling Vanguard, not instead.
+
+# Commander (leads from the command zone; also one of the 100)
+1 Fire Lord Zuko (TLA) 221
+
+# Discard into exile — the engine: each card cast from exile is a Zuko counter on every creature
+1 Inti, Seneschal of the Sun (LCI) 156
+1 Moonstone, Harsh Mistress (MSH) 107
+1 Containment Construct (NEO) 243
+1 Magda, the Hoardmaster (OTJ) 133
+1 Party Thrasher (MH3) 129
+1 The Infamous Cruelclaw (BLB) 219
+1 Nico Minoru, Runaway (MSC) 700
+1 Crucias, Titan of the Waves (YBRO) 18
+1 Axavar, Fate Thief (YEOE) 23
+1 Dream Devourer (KHM) 90
+1 Ultimate Green Goblin (SPM) 157
+1 Heroes for Hire (MSC) 688
+1 Polterheist (YDSK) 26
+1 The Legend of Roku // Avatar Roku (TLA) 145
+1 Liliana the Faultless (FRA) 200
+1 Mog, Moogle Warrior (FIC) 89
+
+# Impulse draw — exile from the library, cast from exile
+1 Prosper, Tome-Bound (SDS) 24
+1 Laelia, the Blade Reforged (MH3) 281
+1 Professional Face-Breaker (SNC) 116
+1 Laughing Jasper Flint (OTJ) 215
+1 Ragavan, Nimble Pilferer (FCA) 43
+1 Alpharael, Stonechosen (EOE) 87
+1 Tannuk, Steadfast Second (EOE) 162
+1 Theater of Horrors (RNA) 213
+1 Neriv, Crackling Vanguard (TDC) 6
+1 Charred Foyer (DSK) 129
+1 Nita, Forum Conciliator (SOS) 206
+1 Teleportation Circle (AFR) 39
+1 Rakdos, the Muscle (OTJ) 226
+1 Florian, Voldaren Scion (MID) 223
+1 Bonehoard Dracosaur (LCI) 134
+1 Grenzo, Crooked Jailer (YOTJ) 22
+1 Impetuous Lootmonger (YOTJ) 12
+1 Airbender Ascension (TLA) 6
+1 Daredevil, Man Without Fear (MSH) 213
+
+# Payoffs — for discarding, and for casting from exile
+1 Spider-Man, New Champion (MSC) 705
+1 Neriv, Heart of the Storm (TDM) 210
+1 Djeru and Hazoret (MOM) 221
+1 Living Laser (MSC) 55
+1 Bone Miser (SPG) 87
+1 Monument to Endurance (DFT) 237
+1 Quintorius Kand (LCI) 238
+1 Ruinous Ultimatum (IKO) 204
+1 Spider-Verse (SPM) 93
+1 Ob Nixilis, Captive Kingpin (MAT) 41
+1 Hidetsugu, Devouring Chaos (NEO) 99
+1 Olivia, Opulent Outlaw (OTC) 2
+1 Dalkovan Outrider (YTDM) 20
+1 Archfiend of Ifnir (AKR) 91
+
+# Interaction — madness, adventure and foretell answers are cast from exile too
+1 Terminal Agony (OTP) 55
+1 Avatar's Wrath (TLA) 12
+1 Tragic Trajectory (EOE) 122
+1 Lightning Axe (JMP) 341
+1 Kaya the Inexorable (KHM) 218
+1 Trumpeting Carnosaur (LCI) 171
+1 Chandra, Torch of Defiance (FRA) 244
+1 Bitter Triumph (SOA) 26
+1 Anguished Unmaking (OTP) 35
+1 Boros Charm (FDN) 721
+
+# Mana — Treasures and rocks
+1 Black Market Connections (HBG) 145
+1 The Mind Stone (MSH) 21
+1 Goldspan Dragon (KHM) 139
+
+# Lands (37)
+1 Command Tower (FRC) 22
+1 Nomad Outpost (TDM) 263
+1 Godless Shrine (EOE) 254
+1 Sacred Foundry (EOE) 256
+1 Blood Crypt (ECL) 262
+1 Starting Town (FIN) 289
+1 Bleachbone Verge (DFT) 250
+1 Sunbillow Verge (DFT) 264
+1 Blazemire Verge (DSK) 256
+1 Shattered Sanctum (SOS) 260
+1 Dark Fortress (MSH) 264
+1 Mana Confluence (EOS) 25
+1 Raucous Carnival (DSK) 266
+1 Sunbaked Canyon (TLE) 58
+1 Prismatic Vista (SPG) 38
+1 Inspiring Vantage (OTJ) 269
+1 Blightstep Pathway // Searstep Pathway (KHM) 252
+1 Clifftop Retreat (DOM) 239
+1 Evolving Wilds (ECL) 264
+2 Plains (FRA) 281
+1 Eiganjo, Seat of the Empire (NEO) 268
+8 Mountain (FRA) 287
+1 Dalkovan Encampment (TDM) 253
+1 Dragonskull Summit (XLN) 252
+5 Swamp (FRA) 285
+
+#~ +Alchemist's Greeting | BENCH (builder zuko): owner's bench pick
+#~ +Angrath, the Flame-Chained | BENCH (builder zuko): owner's bench pick
+#~ +Boneyard Desecrator | BENCH (builder zuko): owner's bench pick
+#~ +Ertha Jo, Frontier Mentor | BENCH (builder zuko): owner's bench pick
+#~ +Hellspur Posse Boss | BENCH (builder zuko): owner's bench pick
+#~ +Ivora, Insatiable Heir | BENCH (builder zuko): owner's bench pick

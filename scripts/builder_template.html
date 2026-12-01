@@ -49,6 +49,9 @@ button,select,input,textarea{font:inherit;color:inherit}
 .mast .homelink{margin-left:auto;color:var(--accent);font-size:.88rem;align-self:center}
 .mast .homelink:not([hidden]) ~ .undobtn{margin-left:0}
 .mast .undobtn{margin-left:auto}
+.mast .tellbtn:not([hidden]) ~ .undobtn{margin-left:0}
+.tellbtn{color:var(--accent);border-color:var(--accent)}
+.tellbtn:disabled{opacity:.55;cursor:not-allowed}
 .themebtn{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer;color:var(--muted);font-size:.84rem;white-space:nowrap}
 .themebtn:hover{color:var(--ink);border-color:var(--brass)}
 .pip{display:inline-grid;place-items:center;min-width:1.3em;height:1.3em;padding:0 .2em;border-radius:999px;font:700 .72rem/1 var(--ui);color:var(--pip-ink);background:var(--pC);border:1px solid rgba(0,0,0,.22)}
@@ -356,6 +359,7 @@ dialog#cmp::backdrop{background:rgba(0,0,0,.6)}
     <h1 id="title"></h1>
     <p id="subtitle"></p>
     <a class="homelink" id="homelink" hidden>← Dashboard</a>
+    <button type="button" class="undobtn tellbtn" id="tellbtn" hidden>✉ Tell Claude</button>
     <button type="button" class="undobtn" id="undobtn" disabled>↶ Undo</button>
     <button type="button" class="themebtn" id="themebtn"></button>
   </header>
@@ -965,12 +969,12 @@ function renderDecks(){ const compact=narrow();
     const delta=(x,y)=>x===y?`${x}`:`${x} → <span class="chg">${y}</span>`;
     return `<details class="deck" style="--dc:${d.dc}" ${compact?"":"open"}>
       <summary><span class="portrait"><img src="${esc(imgSrc(d.portrait,"s"))}" alt="" loading="lazy"></span><h2>${esc(d.full)}</h2>
-      <span class="sumline">${esc(d.label)} · floor ${esc(pr.f1)} · int ${pr.i1} · ca ${pr.c1}${sizeNote(k,pr)?` · ${sizeNote(k,pr)}`:""}${(a||c)?` · +${a}/−${c}`:""}${nc?` · ${nc} need a cut`:""}</span></summary>
-      <div class="dmeta">Deck ${esc(d.id)} · commander ${esc(d.cmd)} · ${d.size} cards · read from the deck file ${esc(META.refreshed||"")}</div>
-      ${ONE?`<div class="onegrid"><div class="onestat">`:""}<div class="kv"><span>Floor <b>${delta(pr.f0,pr.f1)}</b></span><span>Interaction <b>${delta(pr.i0,pr.i1)}</b>${hidI}</span><span>Card adv. <b>${delta(pr.c0,pr.c1)}</b>${hidC}</span><span>Sources <b>${esc(L.sources)}</b></span><span>Tapped-land cost <b>${esc(L.tapped)}</b></span><span>Avg MV <b>${delta(pr.mv0,pr.mv1)}</b></span>${sizeHTML(k,pr)}<span>Crafts <b>${delta(pr.cr0,pr.cr1)}</b></span><span>Your marks <b>+${a} / −${c}</b></span>${nc?`<span style="color:var(--warn)"><b style="color:var(--warn)">${nc}</b> need${nc>1?"":"s"} a cut</span>`:""}${nconf?`<span style="color:var(--warn)">⚠ <b style="color:var(--warn)">${nconf}</b> conflict${nconf>1?"s":""}</span>`:""}</div>
-      ${ONE?nextBandHTML(k,pr.i1,pr.c1):""}
+      <span class="sumline">${esc(d.label)}${L.seed?" · seed":` · floor ${esc(pr.f1)}`} · int ${pr.i1} · ca ${pr.c1}${sizeNote(k,pr)?` · ${sizeNote(k,pr)}`:""}${(a||c)?` · +${a}/−${c}`:""}${nc?` · ${nc} need a cut`:""}</span></summary>
+      <div class="dmeta">${L.seed?`<b>Seed deck</b> — a placeholder until the deck is drafted: your adds are the draft list, and nothing is applied until Claude attaches the real deck · commander ${esc(d.cmd)}`:`Deck ${esc(d.id)} · commander ${esc(d.cmd)} · ${d.size} cards · read from the deck file ${esc(META.refreshed||"")}`}</div>
+      ${ONE?`<div class="onegrid"><div class="onestat">`:""}<div class="kv">${L.seed?"":`<span>Floor <b>${delta(pr.f0,pr.f1)}</b></span>`}<span>Interaction <b>${delta(pr.i0,pr.i1)}</b>${hidI}</span><span>Card adv. <b>${delta(pr.c0,pr.c1)}</b>${hidC}</span><span>Sources <b>${esc(L.sources)}</b></span><span>Tapped-land cost <b>${esc(L.tapped)}</b></span><span>Avg MV <b>${delta(pr.mv0,pr.mv1)}</b></span>${sizeHTML(k,pr)}<span>Crafts <b>${delta(pr.cr0,pr.cr1)}</b></span><span>Your marks <b>+${a} / −${c}</b></span>${nc?`<span style="color:var(--warn)"><b style="color:var(--warn)">${nc}</b> need${nc>1?"":"s"} a cut</span>`:""}${nconf?`<span style="color:var(--warn)">⚠ <b style="color:var(--warn)">${nconf}</b> conflict${nconf>1?"s":""}</span>`:""}</div>
+      ${ONE&&!L.seed?nextBandHTML(k,pr.i1,pr.c1):""}
       <details class="protlist"><summary>Protected cards (${(L.protect||[]).length})</summary><p>${(L.protect||[]).map(esc).join(" · ")}</p></details>
-      ${L.arena?`<p class="arenacopy"><button type="button" class="ghost" data-arena="${esc(k)}">Copy Arena import</button> <span class="status" id="arenast-${esc(k)}" aria-live="polite">the deck file as of ${esc(META.refreshed||"this build")}, not your pending picks</span></p><details class="protlist"><summary>Arena import block</summary><textarea class="arenatxt" id="arenatxt-${esc(k)}" readonly rows="8" aria-label="Arena import block for ${esc(d.label)}">${esc(L.arena)}</textarea></details>`:""}${ONE?`</div>${curveHTML(k)}</div>`:""}</details>`; }).join(""); }
+      ${L.arena&&!L.seed?`<p class="arenacopy"><button type="button" class="ghost" data-arena="${esc(k)}">Copy Arena import</button> <span class="status" id="arenast-${esc(k)}" aria-live="polite">the deck file as of ${esc(META.refreshed||"this build")}, not your pending picks</span></p><details class="protlist"><summary>Arena import block</summary><textarea class="arenatxt" id="arenatxt-${esc(k)}" readonly rows="8" aria-label="Arena import block for ${esc(d.label)}">${esc(L.arena)}</textarea></details>`:""}${ONE?`</div>${curveHTML(k)}</div>`:""}</details>`; }).join(""); }
 function renderTabs(){ document.getElementById("tabs").innerHTML=PILES.map(p=>`<button class="tab ${p.tone?"pile":""}" role="tab" type="button" data-k="${esc(p.k)}" id="tab-${p.hash}" aria-selected="false" style="--tc:${p.tone||"var(--ink)"}">${esc(p.label)}<span class="n"></span></button>`).join(""); }
 function updateTabCounts(){
   if(ONE){ const sel=document.getElementById("cmppile"); if(sel) [...sel.options].forEach(o=>{ const p=PILEDEFS.find(x=>x.k===o.value); if(p) o.textContent=pileOptLabel(p); }); }
@@ -998,7 +1002,7 @@ function cmpLists(){ const k=CMP.deck, d=DECKS[k];
   COLIDS={L:L.map(c=>c.id),R:R.map(c=>c.id)}; return {L,R}; }
 function packageHTML(k){ const {paired,unpaired,cutsOnly}=packageOf(k), d=DECKS[k];
   if(!paired.length&&!unpaired.length&&!cutsOnly.length) return `<p class="status">No swaps for ${esc(d.label)} yet: mark adds in a pile, then choose each one's cut.</p>`;
-  const addB=id=>`<button type="button" class="linkish" data-pkgsel="${id}">${esc(nameOf(id))}</button>`, cutB=n=>{ const x=BYID[slug(n)]; return x?`<button type="button" class="linkish" data-pkginsp="${x.id}">${esc(n)}</button>`:esc(n); };
+  const addB=id=>`<button type="button" class="linkish" data-pkgsel="${id}" aria-haspopup="dialog" title="Show the card">${esc(nameOf(id))}</button>`, cutB=n=>{ const x=BYID[slug(n)]; return x?`<button type="button" class="linkish" data-pkginsp="${x.id}" aria-haspopup="dialog" title="Show the card">${esc(n)}</button>`:esc(n); };
   return `<details class="pkg" open><summary>Swap package · ${paired.length} paired${unpaired.length?` · <span class="need-t">${unpaired.length} need a cut</span>`:""}${cutsOnly.length?` · ${cutsOnly.length} cut with no add`:""}</summary><ul>
     ${paired.map(([id,cut])=>`<li>+ ${addB(id)} <span title="replaces">→</span> − ${cutB(cut)} <button type="button" class="mini" data-cmp="${id}" data-cut="${slug(cut)}">Compare</button></li>`).join("")}
     ${unpaired.map(id=>`<li>+ ${addB(id)} <span class="tag need">needs a cut</span></li>`).join("")}
@@ -1084,6 +1088,13 @@ function showZoom(){ const c=BYID[ZLIST[ZI]], im=document.getElementById("zoomim
   document.getElementById("zoomcap").textContent=c.n+(ZLIST.length>1?` · ${ZI+1} of ${ZLIST.length}`:"");
   document.getElementById("zoomprev").hidden=document.getElementById("zoomnext").hidden=ZLIST.length<2; document.getElementById("zoom").dataset.from=c.id; }
 function openZoom(id,list){ ZLIST=(list&&list.includes(id))?list.slice():[id]; ZI=ZLIST.indexOf(id); showZoom(); const d=document.getElementById("zoom"); if(!d.open&&d.showModal) d.showModal(); }
+/* The package's cards in reading order: each add then the cut it replaces, then the adds with no
+   cut, then the cuts with no add. Only cards on the board have an image to show. */
+function packageIds(k){ const {paired,unpaired,cutsOnly}=packageOf(k), out=[];
+  paired.forEach(([id,cut])=>{ out.push(id); const x=BYID[slug(cut)]; if(x) out.push(x.id); }); unpaired.forEach(id=>out.push(id)); cutsOnly.forEach(id=>out.push(id));
+  return [...new Set(out)]; }
+function pkgZoom(id,attr){ if(!BYID[id]) return; openZoom(id, packageIds(CMP.deck));
+  const d=document.getElementById("zoom"), from=document.querySelector(`.pkg [data-${attr}="${id}"]`)||mainEl(id,attr==="pkgsel"?"L":"R"); d._from=from; }
 function stepZoom(n){ if(ZLIST.length<2) return; ZI=(ZI+n+ZLIST.length)%ZLIST.length; showZoom(); }
 function openCompare(addId,cutId,from){ const side=(c,label)=>{ const r=reasonOf(c); return `<div class="cmpside"><p class="cmplab">${label}</p><img src="${esc(imgSrc(c,"l"))}" data-fb="${esc(fallbackOf(c))}" alt="${esc(c.n)}" loading="lazy">
   <h3 class="dname" style="font-size:1.1rem">${esc(c.n)} <span class="cost">${pips(c.c)}</span></h3><p class="dtype">${esc(c.t)}</p><div class="rules"><p>${sym(esc(c.x||""))}</p></div>${r?`<p class="reason" style="font-size:.9rem"><span class="seal">${esc(groupLabel(r.g))}</span>${fmt(r.w)}</p>`:""}</div>`; };
@@ -1104,6 +1115,60 @@ function doBulk(){ if(!canWrite){ banner("You can view this board but not save p
   const v=document.getElementById("bulkv").value, ids=bulkTargets(v);
   gesture(`${PICKLAB[v]}: ${ids.length} cards`, ()=>ids.forEach(id=>{ snapshot(id,""); const p=picks[id]||(picks[id]={picks:[],note:""}); p.picks=[...new Set([...(p.picks||[]),v])]; persist(id); }));
   render(); renderDecks(); toast(`${PICKLAB[v]}: ${ids.length} card(s). Press u to undo all of them.`); }
+
+/* ---------- Tell Claude ---------- */
+/* Marks on the board are database writes, and a database write does not wake Claude's session;
+   only a comment sent to Claude does. This button posts ONE comment summarising what changed
+   since the last send, naming the cards (owner's call, 2026-11-29), through the `comments`
+   capability's sendToClaude. Consent is asked once, at the first send. The baseline of the
+   last send is kept in this browser: it only decides what counts as "new", and a lost baseline
+   just lists every open mark. */
+const LST = `builder-${SLUG}-told`;
+const TELL_MAX = 3900;                               // under the 4 KiB comment limit, as UTF-8
+let comments=null, tellState="off";
+function tellSnapshot(ps){ const out={}; Object.keys(ps).forEach(id=>{ const p=ps[id]||{}, pk=(p.picks||[]).filter(v=>PICKLAB[v]);
+  if(pk.length||p.note) out[id]={picks:pk.slice().sort(),note:p.note||"",pair:Object.assign({},p.pair||{})}; }); return out; }
+function tellText(ps, base, title, since){
+  const now=tellSnapshot(ps), groups={}, back=[], notes=[], add=(lab,s)=>(groups[lab]=groups[lab]||[]).push(s);
+  Object.keys(now).sort((a,b)=>(nameOf(a)||a).localeCompare(nameOf(b)||b)).forEach(id=>{ const c=now[id], b=base[id]||{picks:[],note:""}, nm=nameOf(id)||id;
+    c.picks.filter(v=>!b.picks.includes(v)).forEach(v=>{ const k=deckOfPick(v), cut=kindOf(v)==="add"&&k?c.pair[k]:"";
+      add(FULLLAB[v]||v, cut?`${nm} (for ${cut})`:nm); });
+    if(c.note&&c.note!==b.note) notes.push(`${nm}: "${c.note.length>200?c.note.slice(0,199)+"…":c.note}"`); });
+  Object.keys(base).forEach(id=>{ const b=base[id], c=now[id]||{picks:[]}; b.picks.filter(v=>!c.picks.includes(v)).forEach(v=>back.push(`${FULLLAB[v]||v}: ${nameOf(id)||id}`)); });
+  const marks=Object.values(groups).reduce((a,x)=>a+x.length,0);
+  if(!marks&&!notes.length&&!back.length) return {text:"",n:0};
+  const lines=[`Board "${title}": ${marks} new mark(s), ${notes.length} note(s)${back.length?`, ${back.length} taken back`:""} since ${since||"the last read"}.`];
+  Object.keys(groups).sort().forEach(lab=>lines.push(`${lab}: ${groups[lab].join("; ")}`));
+  if(notes.length) lines.push("Notes — "+notes.join(" · "));
+  if(back.length) lines.push("Taken back — "+back.join("; "));
+  lines.push("Please read the board's picks and reply.");
+  const enc=new TextEncoder(); let text=lines.join("\n"), dropped=0;
+  while(enc.encode(text).length>TELL_MAX&&lines.length>2){ lines.splice(lines.length-2,1); dropped++; text=lines.concat(dropped?[`…and ${dropped} more line(s) — see the board.`]:[]).join("\n"); }
+  if(enc.encode(text).length>TELL_MAX) text=text.slice(0,TELL_MAX-20)+"… (see the board)";
+  return {text, n:marks+notes.length+back.length}; }
+const TELLWHY = {writers_only:"Only editors of this board can send to Claude.", no_session:"No Claude session can receive this right now.", off:"Sending to Claude is not offered here."};
+async function paintTell(){ const b=document.getElementById("tellbtn"); if(!comments){ b.hidden=true; return; }
+  try{ tellState=await comments.canSendToClaude(); }catch(e){ tellState="off"; }
+  if(tellState==="off"){ b.hidden=true; return; }
+  b.hidden=false; b.disabled=tellState!=="available";
+  b.title=tellState==="available"?"Send Claude a comment listing your new marks and notes":(TELLWHY[tellState]||TELLWHY.off); }
+async function tellClaude(){ const b=document.getElementById("tellbtn");
+  await paintTell(); if(!comments||tellState!=="available"){ toast(TELLWHY[tellState]||TELLWHY.off); return; }
+  const told=readJSON(LST), base=(told&&told.picks)||{}, since=told&&told.at?new Date(told.at).toLocaleString():"";
+  const {text,n}=tellText(picks, base, META.title||"Builder", since);
+  if(!n){ toast("Nothing new since your last send to Claude."); return; }
+  b.disabled=true;
+  try{ const anchor=await comments.anchorFor(document.getElementById("title"));
+    await comments.sendToClaude({anchor, text});
+    try{ localStorage.setItem(LST, JSON.stringify({at:new Date().toISOString(), picks:tellSnapshot(picks)})); }catch(e){}
+    toast(`Sent to Claude: ${n} change(s). The reply arrives in the comment thread.`); }
+  catch(e){ const c=e&&e.code;
+    if(c==="consent_required") toast("Not sent: allow this board to comment as you, then press Tell Claude again.");
+    else if(c==="claude_unavailable") toast("Not sent — Claude could not be reached, and nothing was posted. Try again later.");
+    else if(c==="rate_limited") toast("Not sent — too many sends just now. Wait a minute and try again.");
+    else if(c==="forbidden"||c==="not_granted"||c==="capability_disabled"||c==="capability_removed"){ comments=null; toast("Sending to Claude is not available on this board."); }
+    else toast("Not sent — something went wrong. Try again from the button."); }
+  finally{ paintTell(); } }
 
 /* ---------- persistence ---------- */
 function banner(msg){ const b=document.getElementById("banner"); if(msg){ b.textContent=msg; b.hidden=false; } else b.hidden=true; }
@@ -1136,7 +1201,31 @@ async function persist(id){ const p=picks[id]||{picks:[],note:""};
         SERVER[id]=Object.assign({},SERVER[id]||{},full); } }
   }catch(e){ if(e&&e.code==="invalid_argument"){ canWrite=false; banner("You can view this board but not save picks on it."); } else if(e&&e.code==="quota_exceeded") banner("The board's storage is full, so this pick was not saved."); else banner("A pick could not be saved just now. Try again."); }
   const again=writing[id].again; delete writing[id]; if(again) persist(id); else flashSaved(id); }
+/* A suggested SWAP is two suggestions, one on each card: an add on the incoming card and a cut on
+   the card it replaces. Claude writes the other card's name as `pair`; older suggestions carry it
+   only in their text ("Proposed for X." on the add, "(pair: Y)" on the cut), so both are read.
+   Accepting or dismissing either half settles both, as one undo step, and accepting also pairs
+   the add with its cut so the swap package shows it paired. */
+function sugPartnerName(g){ if(!g) return ""; if(g.pair) return String(g.pair);
+  const w=String(g.why||""); let m=w.match(/\(pair:\s*([^)]+)\)/i); if(m) return m[1].trim();
+  m=w.match(/^\s*Proposed for\s+(.+?)\.?\s*$/i); return m?m[1].trim():""; }
+function sugPartner(id,v){ const kd=kindOf(v), k=deckOfPick(v); if(!k||(kd!=="add"&&kd!=="cut")||!sugOf(id,v)) return null;
+  const pv=(kd==="add"?"cut":"add")+k; let pid=slug(sugPartnerName(sugOf(id,v)));
+  if(!sugPartnerName(sugOf(id,v))||!nameOf(pid)||pid===id)       // no name on this half: find the half that names this card
+    pid=Object.keys(picks).find(o=>o!==id&&sugOf(o,pv)&&slug(sugPartnerName(sugOf(o,pv)))===id)||"";
+  return pid&&nameOf(pid)?{id:pid,v:pv,k}:null; }
+let SETTLING=false;
+function settleSwap(id,v,pr,accept){ const addId=kindOf(v)==="add"?id:pr.id, cutId=addId===id?pr.id:id;
+  const label=`${accept?"accept":"dismiss"} swap: ${nameOf(addId)} for ${nameOf(cutId)}`;
+  const run=()=>{ if(accept){ togglePick(id,v); if(!hasPick(pr.id,pr.v)) togglePick(pr.id,pr.v);
+      else { snapshot(pr.id,""); const q=picks[pr.id]; q.sug=(q.sug||[]).filter(g=>g.v!==pr.v); persist(pr.id); }
+      snapshot(addId,""); const a=picks[addId]||(picks[addId]={picks:[],note:""}); a.pair=Object.assign({},a.pair||{},{[pr.k]:nameOf(cutId)}); persist(addId); }
+    else [[id,v],[pr.id,pr.v]].forEach(([x,xv])=>{ const q=picks[x]; if(!q||!sugOf(x,xv)) return; snapshot(x,""); q.sug=q.sug.filter(g=>g.v!==xv); persist(x); }); };
+  SETTLING=true; try{ GESTURE?run():gesture(label,run); } finally { SETTLING=false; }
+  refreshView(pr.id); refreshView(id);
+  toast(`${accept?"Accepted":"Dismissed"} the swap: ${nameOf(addId)} for ${nameOf(cutId)}${ONE?"":` in ${DECKS[pr.k].label}`}. Both cards ${accept?"are marked":"are cleared"}; press u to undo.`); }
 function togglePick(id,v){ if(!canWrite){ banner("You can view this board but not save picks on it."); return; }
+  if(!SETTLING&&!hasPick(id,v)){ const pr=sugPartner(id,v); if(pr){ settleSwap(id,v,pr,true); return; } }
   snapshot(id, `${hasPick(id,v)?"un-":""}${PICKLAB[v]||v}: ${nameOf(id)}`);
   const p=picks[id]||(picks[id]={picks:[],note:""}); const s=new Set(p.picks||[]);
   const k=deckOfPick(v), kd=kindOf(v), cleared=[];
@@ -1145,7 +1234,9 @@ function togglePick(id,v){ if(!canWrite){ banner("You can view this board but no
   p.picks=[...s]; persist(id);
   if(cleared.length&&!GESTURE) toast(`${PICKLAB[v]} — cleared ${cleared.join(" and ")} for ${nameOf(id)}.`); }
 function dismissSug(id,v){ if(!canWrite){ banner("You can view this board but not save picks on it."); return; }
-  const p=picks[id]; if(!p) return; snapshot(id,`dismiss suggestion: ${nameOf(id)}`);
+  const p=picks[id]; if(!p) return;
+  if(!SETTLING){ const pr=sugPartner(id,v); if(pr){ settleSwap(id,v,pr,false); return; } }
+  snapshot(id,`dismiss suggestion: ${nameOf(id)}`);
   p.sug=(p.sug||[]).filter(g=>g.v!==v); persist(id); refreshView(id); toast(`Dismissed: ${PICKLAB[v]||v} for ${nameOf(id)}.`); }
 /* b / o: Bench or Keep out for the pile's decks the card is not in. All on → all off. */
 function toggleScoped(id,kind){ const c=BYID[id]; if(!c) return; const ks=pileScope(c).filter(k=>!c["i"+k]);
@@ -1175,6 +1266,7 @@ document.addEventListener("click",e=>{
   if(e.target.closest("#themebtn")){ toggleTheme(); return; }
   if(e.target.closest("#panebtn")){ togglePane(); return; }
   if(e.target.closest("#undobtn")){ undo(); return; }
+  if(e.target.closest("#tellbtn")){ tellClaude(); return; }
   const t=e.target.closest(".tab"); if(t){ setView(t.dataset.k,true); return; }
   const pr=e.target.closest("[data-pair]"); if(pr){ pairWith(pr.dataset.pair); return; }
   const co=e.target.closest("[data-cutopen]"); if(co){ const key=co.dataset.cutopen, inSheet=!!co.closest("#sheet"); CUTOPEN=CUTOPEN===key?null:key; CUTQ=""; renderDetail();
@@ -1184,8 +1276,10 @@ document.addEventListener("click",e=>{
   if(e.target.closest("[data-inspclose]")){ INSPECT=null; if(ACTIVECOL==="R") ACTIVECOL="L"; paintCompareRows(); renderDetail(); const m=mainEl(SEL,"L"); if(m) m.focus(); return; }
   const vs=e.target.closest("[data-vsec]"); if(vs){ const m=vs.dataset.vsec; if(VCOLL.has(m)) VCOLL.delete(m); else VCOLL.add(m); savePrefs();
     paintCompareRows(); if(ACTIVECOL!=="R") VISIBLE=COLIDS.L; const again=document.querySelector(`[data-vsec="${CSS.escape(m)}"]`); if(again) again.focus({preventScroll:true}); return; }
-  const pk=e.target.closest("[data-pkgsel]"); if(pk){ const id=pk.dataset.pkgsel; if(ONE) revealCand(id); if(!COLIDS.L.includes(id)){ CMP.pile="all"; CMP.q=""; render(); } select(id,true,"L"); const m=mainEl(id,"L"); if(m) m.focus(); return; }
-  const pi=e.target.closest("[data-pkginsp]"); if(pi){ const id=pi.dataset.pkginsp; if(!COLIDS.R.includes(id)){ CMP.q=""; paintCompareRows(); } inspect(id,true); const m=mainEl(id,"R"); if(m) m.focus(); return; }
+  /* A name in the swap package selects that card in its column (behind) and opens its image in
+     the zoom, which steps through the whole package with ‹ ›; closing returns to the name. */
+  const pk=e.target.closest("[data-pkgsel]"); if(pk){ const id=pk.dataset.pkgsel; if(ONE) revealCand(id); if(!COLIDS.L.includes(id)){ CMP.pile="all"; CMP.q=""; render(); } select(id,true,"L"); pkgZoom(id,"pkgsel"); return; }
+  const pi=e.target.closest("[data-pkginsp]"); if(pi){ const id=pi.dataset.pkginsp; if(!COLIDS.R.includes(id)){ CMP.q=""; paintCompareRows(); } inspect(id,true); pkgZoom(id,"pkginsp"); return; }
   const ab=e.target.closest("[data-art]"); if(ab){ openArt(ab.dataset.art, +ab.dataset.ai, ab); return; }
   if(e.target.id==="artclose"||e.target.id==="artzoom"){ const d=document.getElementById("artzoom"); d.close(); if(d._from&&document.contains(d._from)) d._from.focus(); return; }
   const sg=e.target.closest(".seg [data-side]"); if(sg){ CMP.side=sg.dataset.side; const cc=document.getElementById("cmpcols"); if(cc) cc.dataset.side=CMP.side;
@@ -1300,6 +1394,8 @@ paintThemeBtn(); paintUndo(); applyPane(); renderTabs(); picks=loadLocal(); requ
   try{ api=window.claude&&window.claude.use?await window.claude.use("db"):null; }catch(e){ api=null; }
   if(!api){ banner(META.target==="pages" ? "Picks are saved in this browser only, apart from the claude.ai board's. To send them to Claude, open Your picks and use Copy as text; after Claude applies them, press Clear applied marks." : "Picks are saved in this browser only, so Claude cannot read them here. Open the board on claude.ai to share them."); return; }
   db=api;
+  try{ comments=await window.claude.use("comments"); }catch(e){ comments=null; }
+  paintTell();
   try{ const u=await window.claude.use("user"); if(u&&u.can){ const w=await u.can("data.write"); if(w===false){ canWrite=false; banner("You can view this board but not save picks on it."); } } }catch(e){}
   const timer=setTimeout(()=>banner("Saved picks have not loaded yet. Marks you make now still save."),10000);
   db.collection("picks").onSnapshot(snap=>{ if(!snap.metadata.fromCache){ clearTimeout(timer); if(canWrite) banner(""); }

@@ -976,3 +976,45 @@ class TestFetchesWithNoManaOfTheirOwnReadTapped:
         assert tapland_kind(self.HOBBIT) == "unconditional"
         assert tapland_kind(self.FABLED) == "conditional"      # untaps with four lands
         assert tapland_kind(self.LANDSCAPE) is None              # it taps for {C} now
+
+
+class TestFetchDelivery:
+    """2026-11-30 (deck 110): `suggest --lands` withheld the untapped premium from every
+    basic fetch, so Prismatic Vista tied Terramorphic Expanse and a land paying {1} later for
+    a TAPPED basic outranked an untapped painland. Real oracle texts."""
+
+    VISTA = ("{T}, Pay 1 life, Sacrifice this land: Search your library for a basic land "
+             "card, put it onto the battlefield, then shuffle.")
+    ELVEN = ("{T}, Pay 1 life, Sacrifice this land: Search your library for a basic land "
+             "card, put it onto the battlefield tapped, then shuffle. You may behold an Elf. "
+             "If you do, untap that land.")
+    VEIN = ("{T}: Add {C}.\n{1}, {T}, Sacrifice this land: Search your library for a basic "
+            "land card, put it onto the battlefield tapped, then shuffle.")
+    HIDEOUT = ("When this land enters, sacrifice it. When you do, search your library for a "
+               "basic Plains, Island, or Forest card, put it onto the battlefield tapped, then "
+               "shuffle.")
+
+    def test_kinds(self):
+        from lib import fetch_delivery
+        T = TestFetchesWithNoManaOfTheirOwnReadTapped
+        assert fetch_delivery(self.VISTA) == "untapped"
+        assert fetch_delivery(T.FABLED) == "partial"          # untapped from turn four
+        assert fetch_delivery(T.EVOLVING) == "tapped"
+        assert fetch_delivery(self.ELVEN) == "tapped"         # an Elf gate, not a land count
+        assert fetch_delivery(self.VEIN) == "delayed"         # {1} on top of the sacrifice
+        assert fetch_delivery(self.HIDEOUT) == "tapped"       # an enters trigger, no colon
+        assert fetch_delivery("{T}: Add {U} or {R}.") is None
+
+    def test_the_premium_orders_the_fetches(self):
+        import wishlist
+        row = lambda txt: {"Card Name": "X", "Card Text": txt, "Type": "Land",
+                           "Color(s)": "Colorless"}
+        T = TestFetchesWithNoManaOfTheirOwnReadTapped
+        cols = {"W", "U", "R"}
+        vista, fabled, wilds, vein = (wishlist._land_value(row(t), cols)
+                                      for t in (self.VISTA, T.FABLED, T.EVOLVING, self.VEIN))
+        assert vista > fabled > wilds > vein
+        # Below the 10-point cap (two colours), the steps are the stated premiums.
+        two = {"W", "U"}
+        v2, f2, w2 = (wishlist._land_value(row(t), two) for t in (self.VISTA, T.FABLED, T.EVOLVING))
+        assert abs((v2 - w2) - 1.5) < 0.06 and abs((f2 - w2) - 0.75) < 0.06

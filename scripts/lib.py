@@ -731,6 +731,37 @@ def tapland_check_types(text):
 TAPLAND_CONDITIONAL_KINDS = ("shock", "fast", "check", "conditional")
 
 
+# HOW FAST A FETCH DELIVERS (2026-11-30, deck 110). `suggest --lands` withheld the untapped
+# premium from EVERY basic fetch, so Prismatic Vista (the basic arrives untapped) scored what
+# Terramorphic Expanse (tapped) did, and a land that taps for colourless and later pays {1}
+# to fetch a TAPPED basic (Promising Vein) scored above an untapped dual-colour painland.
+_FETCH_ABILITY_RE = re.compile(
+    r"(?m)^([^:\n]*):[^\n]*search your library for (?:a|an|up to \w+|one or more) basic", re.I)
+_FETCH_MANA_COST_RE = re.compile(r"\{(?:\d+|[WUBRGC])\}", re.I)
+_FETCH_UNTAP_LANDS_RE = re.compile(
+    r"if you control (?:four|five|\w+) or more lands, untap that land", re.I)
+
+
+def fetch_delivery(text):
+    """For a land that fetches a basic: "untapped" (the basic arrives untapped — Prismatic
+    Vista), "partial" (tapped, untapped once you control four lands — Fabled Passage),
+    "tapped" (Evolving Wilds), or "delayed" (the fetch costs MANA on top of tapping and
+    sacrificing — Promising Vein's {1}). None for a land that fetches no basic."""
+    t = text or ""
+    m = _FETCH_ABILITY_RE.search(t)
+    if m:
+        if _FETCH_MANA_COST_RE.search(m.group(1)):
+            return "delayed"
+    elif not _FETCH_BASIC_RE.search(t):
+        return None          # an enters-trigger fetch (the SNC hideouts) falls through
+    if _FETCH_TAPPED_RE.search(t):
+        # Only a LAND-COUNT untap is "partial": it is true from turn four in every deck.
+        # Elven Passage untaps only if you behold an Elf, a fact about the deck this helper
+        # cannot see, so it reads "tapped" (scored conservatively, like `·tapped?`).
+        return "partial" if _FETCH_UNTAP_LANDS_RE.search(t) else "tapped"
+    return "untapped"
+
+
 def tapland_kind(text, basic_types=None):
     """None | "shock" | "fast" | "check" | "conditional" | "unconditional" — how a land enters.
 
