@@ -1752,9 +1752,9 @@
   },
   "Mindlink Mech": {
    "group": "Vehicles",
-   "text": "In the deck (round 6, for Ironheart). Crew-1 flier that becomes a copy of the creature that crewed it: a 4/3 flier off a Sculpture, or a copy of Elsha or Shiko and Narset.",
+   "text": "Cut in round 20 for Ironheart. It only copies a nonlegendary creature that crewed it, mostly 1/1 tokens here, so it was a 3-mana 4/3 flier.",
    "graded_at": {
-    "110": "98e5ee7587be"
+    "110": "f45efbbf1515"
    }
   },
   "Mu Yanling, Wind Rider": {
@@ -1864,9 +1864,9 @@
   },
   "Kolodin, Triumph Caster": {
    "group": "Vehicles",
-   "text": "In the draft. 2-mana: every Vehicle has haste and becomes a creature the turn it enters (no crew that turn). Vehicles attack immediately.",
+   "text": "Cut in round 20 for Haliya. With Mindlink Mech gone it served only 4 Vehicles plus Mu Yanling's token.",
    "graded_at": {
-    "110": "742fa1b5471a"
+    "110": "f45efbbf1515"
    }
   },
   "Protean War Engine": {
@@ -2578,9 +2578,9 @@
   },
   "Haliya, Guided by Light": {
    "group": "Card advantage",
-   "text": "Proposed (round 19). Gains 1 life on every creature or artifact entering: each Vraska token, Thopter or Servo. Three entries in a turn, routine with Elspeth doubling tokens, draws a card at end step. Warp {W} triggers it early. Owned.",
+   "text": "In the deck (round 20, for Kolodin). 1 life per creature or artifact entering (2 with Gandalf), so 3 in a turn is routine and she draws at end step. Warp {W} triggers it early. Owned.",
    "graded_at": {
-    "110": "7ba136dbcb82"
+    "110": "f45efbbf1515"
    }
   },
   "Godsend": {
@@ -2921,9 +2921,9 @@
   },
   "Ironheart, Clever Champion": {
    "group": "Cost reduction",
-   "text": "Cut in round 6 for Mindlink Mech; its improvise overlapped Shuri (since cut) and Urza, Lord High Artificer's token mana.",
+   "text": "In the deck (round 20, for Mindlink Mech). Improvise on herself and on every noncreature spell: Vraska's tokens and Treasures pay for the spells that make more tokens. Artifacts tapped this way can't block until your untap. Owned.",
    "graded_at": {
-    "110": "5f6eb96a92e3"
+    "110": "f45efbbf1515"
    }
   },
   "Machinist's Dismissal": {
@@ -3166,9 +3166,9 @@
   },
   "Ultron, Artificial Malevolence": {
    "group": "Artifacts",
-   "text": "In the deck (round 6, for The Seriema). Pay {2} to copy each nontoken artifact that enters; a copied non-legendary Vehicle (Mindlink Mech, Peacewalker, Bankbuster, Locomotive) becomes a creature that needs no crew, and a copied Wizard's Staff or Machinist's Arsenal is a second one. The copy stays legendary, so skip the payment for Dawnsire, Deep Space 9, Enterprise and the other legends.",
+   "text": "In the deck (round 6, for The Seriema). Pay {2} to copy each nontoken artifact that enters; a copied non-legendary Vehicle (Salvation Engine, Support Skyforge, Magmatic Galleon, Mechtitan Core) becomes a creature that needs no crew, and a copied Wizard's Staff or Machinist's Arsenal is a second one. Galleon and Skyforge copies repeat their enters trigger. The copy stays legendary, so skip the payment for Dawnsire, Deep Space 9, Enterprise and the other legends.",
    "graded_at": {
-    "110": "98e5ee7587be"
+    "110": "f45efbbf1515"
    }
   },
   "Dawnsire, Sunstar Dreadnought": {
@@ -4654,6 +4654,100 @@
     "Mechtitan Core",
     "Mendicant Core, Guidelight",
     "Mindlink Mech",
+    "Moonlit Meditation",
+    "Mountain",
+    "Mu Yanling, Wind Rider",
+    "Narset, Enlightened Exile",
+    "Network Marauder",
+    "Ni'Var Science Academy",
+    "Oltec Matterweaver",
+    "Otawara, Soaring City",
+    "Perilous Snare",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Prismatic Vista",
+    "Reflecting Pool",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Road Rage",
+    "Rocky Roads",
+    "Sacred Foundry",
+    "Saheeli, Filigree Master",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shiko and Narset, Unified",
+    "Shivan Reef",
+    "Spirebluff Canal",
+    "Starship Enterprise",
+    "Starting Town",
+    "Steam Vents",
+    "Stoic Star-Captain",
+    "Sunbillow Verge",
+    "Super-Adaptoid",
+    "Support Skyforge",
+    "The Eternal Wanderer",
+    "The Mightstone and Weakstone",
+    "There and Back Again",
+    "Tony Stark // The Invincible Iron Man",
+    "Ultron, Artificial Malevolence",
+    "Urza, Lord High Artificer",
+    "Urza, Lord Protector",
+    "Uthros, Titanic Godcore",
+    "Vault Guardsman",
+    "Vision, Spectral Synthezoid",
+    "Vraska, Soul of Stone",
+    "Warmaker Gunship",
+    "Wizard's Staff",
+    "Worf, Honor-Bound Warrior",
+    "Xho Cai, Flickering Talon"
+   ],
+   "f45efbbf1515": [
+    "Alibou, Ancient Witness",
+    "Ancient Den",
+    "Arcum Dagsson",
+    "Captain America, Living Legend",
+    "Cayth, Famed Mechanist",
+    "Chandra, Spark Hunter",
+    "Clifftop Retreat",
+    "Command Tower",
+    "Dawnsire, Sunstar Dreadnought",
+    "Deep Space 9",
+    "Deserted Beach",
+    "Dominion Saboteur",
+    "Elsha, Threefold Master",
+    "Elspeth, Storm Slayer",
+    "Encroaching Mycosynth",
+    "Fateful Discovery",
+    "Federation Outpost",
+    "Floodfarm Verge",
+    "Gandalf the White",
+    "Gleaming Bastion",
+    "Goldspan Dragon",
+    "Grilka, Widowed Warrior",
+    "Haliya, Guided by Light",
+    "Hallowed Fountain",
+    "Hangarback Assembler",
+    "Improvisation Capstone",
+    "Inspiring Vantage",
+    "Inspirit, Flagship Vessel",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Iron Spider, Stark Upgrade",
+    "Ironheart, Clever Champion",
+    "Island",
+    "Jeskai Ascendancy",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kilo, Apogee Mind",
+    "Lady Octopus, Inspired Inventor",
+    "Lam, Storm Crane Elder",
+    "Lieutenant Commander Data",
+    "Machinist's Arsenal",
+    "Magmatic Galleon",
+    "Malfunctioning Holodeck",
+    "Mechtitan Core",
+    "Mendicant Core, Guidelight",
     "Moonlit Meditation",
     "Mountain",
     "Mu Yanling, Wind Rider",
