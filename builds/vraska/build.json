@@ -1393,6 +1393,16 @@
    "name": "Cloudsculpt Armorer",
    "pile": "V",
    "src": "added"
+  },
+  {
+   "name": "Flux Channeler",
+   "pile": "V",
+   "src": "added"
+  },
+  {
+   "name": "Contagion Engine",
+   "pile": "V",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -3310,6 +3320,20 @@
   "Cloudsculpt Armorer": {
    "group": "Card advantage",
    "text": "Proposed. A shield counter on an artifact or creature when it enters, then a seek whenever counters leave your permanents: Saheeli -2/-4, Elspeth -3, Wanderer -4, Chandra -7, Iron Spider's draw, and any shield counter that breaks. Owned.",
+   "graded_at": {
+    "110": "85df81967104"
+   }
+  },
+  "Flux Channeler": {
+   "group": "Counters",
+   "text": "Proposed. Every noncreature spell proliferates, the same trigger Vraska runs on: loyalty on four walkers, charge on six station cards (Dawnsire, Deep Space 9, Enterprise), +1/+1 counters for Iron Spider's draw, lore on There and Back Again. Owned.",
+   "graded_at": {
+    "110": "85df81967104"
+   }
+  },
+  "Contagion Engine": {
+   "group": "Interaction",
+   "text": "Proposed. Enters putting a -1/-1 counter on each creature one player controls (twice with Gandalf once it is an artifact: -2/-2), a one-sided sweep the tools do not count as removal. {4},{T}: proliferate twice is a late mana sink. Mythic craft.",
    "graded_at": {
     "110": "85df81967104"
    }
@@ -6557,6 +6581,18 @@
    }
   },
   "Cloudsculpt Armorer": {
+   "V": {
+    "m": "★★",
+    "graded_at": "85df81967104"
+   }
+  },
+  "Flux Channeler": {
+   "V": {
+    "m": "★★★",
+    "graded_at": "85df81967104"
+   }
+  },
+  "Contagion Engine": {
    "V": {
     "m": "★★",
     "graded_at": "85df81967104"
