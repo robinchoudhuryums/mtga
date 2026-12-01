@@ -98,13 +98,26 @@ Core; enter-as-a-copy like Dominion Saboteur; artifact recursion like Salvation 
 Reuse the doubler primitives (`doubler_best`) rather than a new pattern set. Never a
 `tier_band` term. After batch 4, so the interaction set it reads is settled.
 
-### Batch 6 — "does two jobs" in the removal recommender
+### Batch 6 — "does two jobs" and "fills a gap" in the removal recommender
 
 `suggest --interaction` ranks removal without asking whether it also feeds the deck's
 engine. Add an `Also` column naming what else a pick does here (noncreature spell for a
 cast-trigger deck, artifact or Vehicle type, an enters trigger the deck can multiply,
 from batch 5's primitives). Column first; an opt-in sort only if the column proves useful.
 Not a score change in the default ranking.
+
+**Interaction MIX, folded in (owner, 2026-12-01).** The profile warns only at the extremes
+(zero instant-speed, zero noncreature answers), and `suggest --interaction` never reads it,
+so a creature-only suite is recommended more creature removal. Two parts, both report-only:
+- **Mix flag in `stats`:** widen the noncreature warning from "zero" to "80%+ creature-only
+  OR at most one noncreature answer" (measured 2026-12-01: 10 and 9 of the 139 decks with 5+
+  pieces), and print artifact / enchantment / planeswalker answer counts SEPARATELY, so
+  artifact-only coverage stops reading as covered. Sweepers, counters and "removes for good"
+  stay COUNTS, never warnings: as flags they fire on 70, 94 and 89 of 139 (the G-07 shape),
+  and whether a deck wants them is its plan's call.
+- **Gap-aware recommender:** the same column names which of THIS deck's gaps a pick fills
+  ("fills: noncreature · instant · exile"), read from the deck's own profile; an opt-in
+  `--sort gap`. Re-measure the flag's precision at this caller (G-40) before landing.
 
 ## Decisions (owner, 2026-11-30)
 
