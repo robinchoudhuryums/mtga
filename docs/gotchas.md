@@ -1631,6 +1631,15 @@ stun counter is a turn of tempo; N counters keep a tapped creature down for N un
 3+ (and X) now score `Removal (spot)` and leave this line, since tempo counts only cards with
 no interaction role. Measurement and scope in K-12's long form.
 
+**2026-12-01: shield counters are invisible to this axis.** Proud Pack-Rhino ("put a shield
+counter on target permanent") and Cloudsculpt Armorer ("put a shield counter on target artifact or
+creature") both left deck 110's protection at 4 in a swap preview, though a shield counter stops
+the next damage or destroy effect, which is exactly a wrath answer that Padeem's hexproof is not.
+`_PROTECTION_RE` names hexproof, indestructible, ward, protection from, can't-be-targeted,
+counter-a-spell-that-targets and phasing. Not widened: a shield counter is one-shot and lands on
+ONE permanent, so whether it belongs beside a team-wide hexproof grant is a scope question to
+measure (pool count, roster diff) before deciding.
+
 ## [G-26] `deck.py tier <id> --audit-rationale` catches a STALE tier argument
 
 **`deck.py tier <id> --audit-rationale` catches a STALE tier argument** — and its
@@ -6136,6 +6145,14 @@ grading one band under the floor), so the floor now meets the letter; the owner 
 before it landed, as the 2026-10-07 bounce move was. Deck 110 reads interaction 12, card
 advantage 18, still A at 100 cards (needs 12 and a sum of 19).
 
+**2026-12-01, unread draw behind a tap cost.** Saheeli, Filigree Master's "+1: Scry 1. You may
+tap an untapped artifact you control. If you do, draw a card." scores Team pump and Cost
+reduction but no card advantage, so deck 110 read card advantage 16 with it maindecked. The
+"if you do" loot exclusion is right for a discard; a TAP of an artifact costs no card, so this
+is a draw. Tezzeret's +1 under Encroaching Mycosynth was noted the same week and is the same
+family: the card the ability creates or taps is a cost the classifier cannot price. Measure the
+pool count before widening.
+
 ## [K-13] A literal type-name search cannot see the choose-a-type category — and the false negative reads as an answer
 
 **A literal type-name search cannot see the choose-a-creature-type category, and a false
@@ -8530,6 +8547,17 @@ stamp records that query, so the next `make refresh` refetches once on the canon
 it, after the refresh — do not trust the step announcing itself** (K-10's lesson, one
 cause over). A tooling fix (a cache-busting parameter, or a post-fetch "newest Released
 vs today" check) is not built.
+
+**2026-12-01: a refetch can MOVE an owned printing, not just add an unreleased one.** `make
+refresh`'s weekly reuse had expired, so `build_pool.py --all` refetched, and three Alchemy cards
+came back on older printings: Oracle of the Alpha MBC 64 -> YDMU 4, Case of the Lost Witness
+MBC 62 -> YMKM 4 (and Uncommon -> Mythic), Perforator Crocodile MBC -> YMKM. The library owns
+Oracle of the Alpha as `(MBC) 64`, so INV-01b (`check_library_printings`) went HARD red: no pool
+row carried MBC any more. The same refetch brought ~300 genuine oracle-text updates and 7
+legality changes. Resolution that day: `card-pool.csv` and `card-pool.build` were restored to
+the committed 2026-11-20 build (check_all green), and a fix was filed as a separate task: keep a
+printing the library owns, or make INV-01b robust to the pool keying a different one. Until it
+lands, a `make refresh` that refetches will break INV-01b the same way.
 
 ## [G-80] A card that grants a keyword is a card about that keyword
 

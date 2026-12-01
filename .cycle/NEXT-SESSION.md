@@ -23,10 +23,20 @@ The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran 
 2026-10-01 (BS11-65). The NEWEST stamp is always the first one; each supersedes the
 stamps below it where they disagree.
 
-> **STATE STAMP, 2026-11-30 (NEWEST — supersedes the stamps below where they disagree).**
+> **STATE STAMP, 2026-12-01 (NEWEST — supersedes the stamps below where they disagree).**
+> **The `interaction_traits` follow-on is DONE** (it reads its scope from `answer_types`; the old
+> noncreature cue list is deleted; record `.cycle/blocks/deck110-followon-interaction-traits-broad-implement.md`).
+> **Deck 110 (Stone Fleet):** owner rounds 15-21 applied (each in its `#: notes:`), and the deck was
+> ingested as fully crafted (`reconcile_crafts`, 26 cards; deck 102 became buildable too). Proud
+> Pack-Rhino (for Elsha) and Cloudsculpt Armorer (for Starship Enterprise) are board SUGGESTIONS only.
+> **Pool held at the 2026-11-20 build:** that day's refetch moved three Alchemy cards off MBC and broke
+> INV-01b (G-79 long form), so `card-pool.csv` was restored; a fix was filed as a separate task. A
+> `make refresh` that refetches will break it again until that fix lands.
+>
+> **STATE STAMP, 2026-11-30.**
 > **The six-batch deck-110 tooling plan is DONE (2026-12-01) and its doc deleted;** the record is
 > `.cycle/blocks/deck110-batch12-`, `-batch3-`, `-batch4-`, `-batch5-` and `-batch6-broad-implement.md`.
-> Open follow-on: `interaction_traits` still reads the old noncreature cue list (measure before moving it).
+> (Its open follow-on, `interaction_traits`, closed 2026-12-01.)
 >
 > **STATE STAMP, 2026-11-29.**
 > **The six-batch tooling plan of 2026-11-29 is DONE** (blocks `11-tooling-plan-AB/CD/EF/F-*`; the

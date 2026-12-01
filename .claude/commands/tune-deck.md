@@ -245,8 +245,9 @@ wildcard-tagged, with discrete swaps the user can accept or reject individually.
 mana base (sources vs. strict requirements, and the `consistency` cast-on-curve
 numbers where a color is thin) · curve fit (for this archetype's speed; credit ◊
 cost-reducers) · synergy density (theme/tribal count, payoff-to-enabler ratio from
-`engines`) · interaction (amount AND type — the `stats` profile splits it by SPEED
-and by whether anything answers a NONCREATURE permanent) · card advantage / reach ·
+`engines`) · interaction (amount AND type — the `stats` profile splits it by SPEED,
+by what it answers (`Answers by type`, with a MIX flag) and by PERMANENCE (graveyard vs
+exiled-until vs temporary); `suggest --interaction` names the gaps a pick `fills`) · card advantage / reach ·
 **protection** (can the deck defend the permanent it wins with? a ZERO against a
 `#: protect:` card is a real finding) · consistency (redundancy vs. singleton
 context) · **early game** — count from the Stage 1.0 text dump the interaction that
