@@ -895,6 +895,116 @@
    "name": "Haunted Ridge",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Urza, Lord High Artificer",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Prismatic Vista",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Fateful Discovery",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Teferi's Protection",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Padeem, Consul of Innovation",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Shuri, Wakandan Inventor",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Mondrak, Glory Dominus",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Krang, the All-Powerful",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Lieutenant Commander Data",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Arcum Dagsson",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Ultron, Artificial Malevolence",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Mindlink Mech",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Donatello, Mutant Mechanic",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Obscura Storefront",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Lita, Mechanical Engineer",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Lt. Cmdr. Geordi La Forge",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Data, New Life",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Organic Avulsion Unit",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Network Marauder",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Sen Triplets",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Krang, Master Mind",
+   "pile": "L",
+   "src": "added"
+  },
+  {
+   "name": "Ornithopter of Paradise",
+   "pile": "L",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1012,10 +1122,10 @@
   },
   "Test of Priorities": {
    "group": "Real",
-   "text": "IN deck 101. Modal instant: draw, or blink a creature to dodge removal; a dilemma either way.",
+   "text": "IN deck 101: modal instant, a dilemma either way. Cut from deck 100 (round 2) for Teferi's Protection.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Hemmer, Fixing What Is Broken": {
@@ -1092,10 +1202,10 @@
   },
   "Unctus, Grand Metatect": {
    "group": "Real",
-   "text": "+1/+1 to other artifact creatures; loots for blue creatures that tap.",
+   "text": "IN deck 100 (round 3, for Organic Avulsion Unit). +1/+1 to other artifact creatures; {U/P} makes a creature a blue artifact so it triggers Locutus. Rare craft.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Brokers' Safeguard": {
@@ -1116,10 +1226,10 @@
   },
   "Consider the Prime Directive": {
    "group": "Strong",
-   "text": "IN deck 100. Modal counter or stun-and-draw; a dilemma in Sisko.",
+   "text": "IN deck 101: modal counter or stun-and-draw, a dilemma. Cut from deck 100 (round 2) for Shuri; interaction 14 -> 13 there.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Malfunctioning Holodeck": {
@@ -1148,18 +1258,18 @@
   },
   "Flare of Fortitude": {
    "group": "Real",
-   "text": "IN deck 100. Free turn of protection for the team.",
+   "text": "Cut from deck 100 (round 4) for Ultron; Teferi's Protection and Padeem cover protection now.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Mirror Universe Intrusion": {
    "group": "Real",
-   "text": "IN deck 100. Copies their best creature.",
+   "text": "Cut from deck 100 (round 2) for Fateful Discovery. A 3-mana sorcery copy of their best creature.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "U.S.S. Excelsior, Cutting Edge": {
@@ -1604,10 +1714,10 @@
   },
   "Brad Boimler, Eager Ensign": {
    "group": "Real",
-   "text": "Re-read 2026-11-12, UPGRADED for Borg. Tapping him to station adds one extra charge counter (the counters land while he is tapped), and +1/+1 counters likewise. A 2-mana station booster beside Zefram and Warp Core.",
+   "text": "Cut from deck 100 (2026-12-02) for Urza, Lord High Artificer. His counter bonus only applies while he is tapped.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Iron Man, Modern Marvel": {
@@ -1628,10 +1738,10 @@
   },
   "Chrome Dome": {
    "group": "Strong",
-   "text": "OWNED. 2-mana artifact creature: other artifact creatures +1/+0, and {5} copies an artifact for a turn (Borg Cube, a Queen). Proposed for Data, New Life.",
+   "text": "Cut from deck 100 (round 2) for Arcum Dagsson. Its +1/+0 overlapped the other anthems and its {5} copy is slow.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Arcbound Condor": {
@@ -1780,10 +1890,10 @@
   },
   "Test of Conviction": {
    "group": "Real",
-   "text": "Added by owner. Modal: a +1/+1 counter on each creature (strong on a wide board), or you draw two and the opponent draws one.",
+   "text": "IN deck 101. Cut from deck 100 (round 4) for Mindlink Mech.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Replicator": {
@@ -1804,10 +1914,10 @@
   },
   "Kaito, Dancing Shadow": {
    "group": "Real",
-   "text": "Added by owner. Planeswalker: a deathtouch Drone artifact creature token, a lock-down +1 or a card each turn.",
+   "text": "Cut from deck 100 (round 2) for Padeem. Its combat trigger returns one of your own attackers to hand.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Haunt the Network": {
@@ -2265,6 +2375,182 @@
     "100": "113389f32e5c",
     "101": "a8ae53112148"
    }
+  },
+  "Urza, Lord High Artificer": {
+   "group": "Real",
+   "text": "IN deck 100 (2026-12-02, for Brad Boimler). Taps artifacts for {U} and his Construct is an artifact creature: speed for a deck that started slowly. Owned.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Prismatic Vista": {
+   "group": "Real",
+   "text": "IN deck 100 (2026-12-02, for Obscura Storefront). Fetches the same basics untapped for 1 life. Owned.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Fateful Discovery": {
+   "group": "Real",
+   "text": "IN deck 100 (round 2, for Mirror Universe Intrusion). Draws a card whenever an artifact you control enters, and every Borg token is one. Owned.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Teferi's Protection": {
+   "group": "Real",
+   "text": "IN deck 100 (round 2, for Test of Priorities). Phases the whole board out through a sweeper. Mythic craft.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Padeem, Consul of Innovation": {
+   "group": "Real",
+   "text": "IN deck 100 (round 2, for Kaito). Artifacts you control have hexproof (25 artifact creatures); draws each upkeep while you control your highest-MV artifact. Owned.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Shuri, Wakandan Inventor": {
+   "group": "Real",
+   "text": "IN deck 100 (round 2, for Consider the Prime Directive). Artifact spells cost {1} less; 39 artifacts. Owned.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Mondrak, Glory Dominus": {
+   "group": "Real",
+   "text": "IN deck 100 (round 2, for Lita). Doubles every token (Locutus's Borg, Antagonist Incorporator, Conquest Mission); can make itself indestructible. Owned.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Krang, the All-Powerful": {
+   "group": "Real",
+   "text": "IN deck 100 (round 2, for Geordi La Forge). Doubles draw-triggered abilities: Sheoldred drains 4 per opponent draw, Data, New Life-style growth. Owned.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Lieutenant Commander Data": {
+   "group": "Real",
+   "text": "IN deck 100 (round 2, for Data, New Life). A counter on every noncreature spell (27 of yours); three counters from among your creatures for a card. Mythic craft.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Arcum Dagsson": {
+   "group": "Real",
+   "text": "IN deck 100 (round 2, for Chrome Dome). Sacrifice a Borg token to put a noncreature artifact onto the battlefield: Holodeck, Excelsior, Dirgecraft (removal), Skyforge, Reliant, Borg Cube. Owned.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Ultron, Artificial Malevolence": {
+   "group": "Real",
+   "text": "IN deck 100 (round 4, for Flare of Fortitude). Pay {2} to copy each nontoken artifact; with Arcum the fetched removal fires twice. Skip paying for legendaries (legend rule). Owned.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Mindlink Mech": {
+   "group": "Real",
+   "text": "IN deck 100 (round 4, for Test of Conviction). Crewed by a nonlegendary Borg lord (Hive Mind Coprocessor, Bio-Asset Allocator) it becomes a 4/3 flying second copy. Rare craft.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Donatello, Mutant Mechanic": {
+   "group": "Real",
+   "text": "IN deck 100 (round 4, for Network Marauder). Three +1/+1 counters on an artifact each turn, turning a Signet or Replicator into a 3/3 body; counters move when an artifact dies. Owned.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Obscura Storefront": {
+   "group": "Real",
+   "text": "Cut from deck 100 (2026-12-02) for Prismatic Vista, which fetches the same basics untapped.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Lita, Mechanical Engineer": {
+   "group": "Real",
+   "text": "Cut from deck 100 (round 2) for Mondrak. Her end-step untap overlapped Command Subadjunct's vigilance.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Lt. Cmdr. Geordi La Forge": {
+   "group": "Real",
+   "text": "Cut from deck 100 (round 2) for Krang, the All-Powerful. Only doubles charge counters.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Data, New Life": {
+   "group": "Real",
+   "text": "Cut from deck 100 (round 2) for Lieutenant Commander Data, which draws as well as grows.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Organic Avulsion Unit": {
+   "group": "Real",
+   "text": "Cut from deck 100 (round 3) for Unctus. {2} menace each turn, where Cyberdrive Awakener and Borg Cube give flying.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Network Marauder": {
+   "group": "Real",
+   "text": "Cut from deck 100 (round 4) for Donatello, Mutant Mechanic. Its perpetual +1/+1 was the smallest effect among the anthems.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Sen Triplets": {
+   "group": "Real",
+   "text": "Proposed for deck 100 (Arena name Borg Queen, Hateful Legacy). On your turn the opponent cannot cast spells or activate abilities: no removal on your attackers. A 5-mana artifact creature. Mythic craft. Suggested cut: Death Is Irrelevant.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Krang, Master Mind": {
+   "group": "Real",
+   "text": "Proposed for deck 100. Affinity for artifacts (usually 2-4 mana); refills your hand to four, the rebuild after a sweeper. Owned. Suggested cut: Collation Trimatrix.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Ornithopter of Paradise": {
+   "group": "Real",
+   "text": "Proposed for deck 100. A 2-mana flying artifact creature that taps for any colour: ramp that also triggers Locutus. Common craft. Suggested cut: Arcane Signet.",
+   "graded_at": {
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
+   }
   }
  },
  "snapshots": {
@@ -2555,6 +2841,105 @@
     "Weather Maker",
     "Winter, Cursed Rider",
     "Zefram Cochrane, Warp Pioneer"
+   ],
+   "59ffcee0d199": [
+    "Alela, Artful Provocateur",
+    "Ancient Den",
+    "Anguished Unmaking",
+    "Antagonist Incorporator",
+    "Arcane Signet",
+    "Arcum Dagsson",
+    "Battle of Wolf 359",
+    "Bio-Asset Allocator",
+    "Bleachbone Verge",
+    "Borg Cube",
+    "Borg Queen, Perfection Manifest",
+    "Capital City",
+    "Castle Doom",
+    "Cid, Timeless Artificer",
+    "Collation Trimatrix",
+    "Collective Drone",
+    "Command Subadjunct",
+    "Command Tower",
+    "Conquest Mission",
+    "Crystalline Entity",
+    "Cyberdrive Awakener",
+    "Dawnsire, Sunstar Dreadnought",
+    "Deanna Troi, Psychic Counsel",
+    "Death Is Irrelevant",
+    "Deserted Beach",
+    "Doctor Doom",
+    "Donatello, Mutant Mechanic",
+    "Fateful Discovery",
+    "Floodfarm Verge",
+    "Gaseous Anomaly",
+    "Gleaming Bastion",
+    "Gloomlake Verge",
+    "Godless Shrine",
+    "Gold-Forged Thopteryx",
+    "Hallowed Fountain",
+    "Haunt the Network",
+    "Hidden Lair",
+    "Hive Mind Coprocessor",
+    "Infernal Grasp",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Iron Spider, Stark Upgrade",
+    "Island",
+    "Kappa Cannoneer",
+    "Krang, the All-Powerful",
+    "Lieutenant Commander Data",
+    "Locutus of Borg",
+    "Locutus, the One Who Speaks",
+    "Malcator, Purity Overseer",
+    "Malfunctioning Holodeck",
+    "Mana Confluence",
+    "Mendicant Core, Guidelight",
+    "Mikaeus, the Lunarch",
+    "Mindlink Mech",
+    "Mondrak, Glory Dominus",
+    "Mr. Spock, Science Officer",
+    "Noctis, Prince of Lucis",
+    "Overflow Submatrix",
+    "Padeem, Consul of Innovation",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Prismatic Vista",
+    "Reflecting Pool",
+    "Replicator",
+    "Resistance Is Futile",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Shattered Sanctum",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Shuri, Wakandan Inventor",
+    "Starting Town",
+    "Support Skyforge",
+    "Susurian Dirgecraft",
+    "Swamp",
+    "Teferi's Protection",
+    "Temple of Enlightenment",
+    "Temple of Silence",
+    "Tezzeret, Master of the Bridge",
+    "The Borg Queen",
+    "The Mycosynth Gardens",
+    "The Unicomplex",
+    "Tidus, Blitzball Star",
+    "U.S.S. Excelsior, Cutting Edge",
+    "U.S.S. Reliant, From Hell's Heart",
+    "Ultron, Artificial Malevolence",
+    "Unctus, Grand Metatect",
+    "Undercity Sewers",
+    "Urza, Lord High Artificer",
+    "Uthros, Titanic Godcore",
+    "Vanishing Verse",
+    "Vault of Whispers",
+    "Watery Grave",
+    "Weather Maker",
+    "Winter, Cursed Rider"
    ]
   },
   "101": {
@@ -2965,6 +3350,108 @@
     "Xander's Lounge",
     "Zagoth Triome",
     "Ziatora's Proving Ground"
+   ],
+   "6d8f667ca2d2": [
+    "Academy Instructor",
+    "Black Market Connections",
+    "Blood Crypt",
+    "Branchloft Pathway // Boulderloft Pathway",
+    "Breeding Pool",
+    "Brokers Charm",
+    "Captain Benjamin Sisko",
+    "Captain James T. Kirk",
+    "Captain Janeway, Endgame",
+    "Captain Jean-Luc Picard",
+    "Captain Kathryn Janeway",
+    "Casualties of War",
+    "Cayth, Famed Mechanist",
+    "Collective Effort",
+    "Command Tower",
+    "Consider the Prime Directive",
+    "Cosmogrand Zenith",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Dominion Saboteur",
+    "Dromoka's Command",
+    "Elder Gargaroth",
+    "Elim Garak, Simple Tailor",
+    "Elven Raft-Steerer",
+    "Excalbian Gamemaster",
+    "Fabled Passage",
+    "Felidar Retreat",
+    "Forest",
+    "Gala Greeters",
+    "Galadriel, Light of Valinor",
+    "Ghalta and Mavren",
+    "Glissa Sunslayer",
+    "Godless Shrine",
+    "Golos, Tireless Pilgrim",
+    "Hallowed Fountain",
+    "Indatha Triome",
+    "Infinite Guideline Station",
+    "Inscription of Abundance",
+    "Island",
+    "Isshin, Two Heavens as One",
+    "Jean-Luc Picard, Luminary",
+    "Jetmir's Garden",
+    "Jett Reno, Problem Solver",
+    "Kenrith, the Returned King",
+    "Ketria Triome",
+    "Kykar, Zephyr Awakener",
+    "Maestros Charm",
+    "Make It So",
+    "Mana Confluence",
+    "Melkotian Adjudicator",
+    "Mountain",
+    "Mr. Spock, Science Officer",
+    "Ni'Var Science Academy",
+    "Oltec Matterweaver",
+    "Operations Officer",
+    "Overgrown Tomb",
+    "Prismatic Vista",
+    "Q Continuum",
+    "Raffine's Tower",
+    "Raugrin Triome",
+    "Reflecting Pool",
+    "Riku of Many Paths",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riveteers Charm",
+    "Rok-Tahk, Budding Scientist",
+    "Sacred Foundry",
+    "Sarek, Federation Ambassador",
+    "Savai Triome",
+    "Scotty, Miracle Worker",
+    "Set Phasers to . . .",
+    "Seven of Nine",
+    "Seven of Nine, Unassimilated",
+    "Sheoldred, the Apocalypse",
+    "Spara's Headquarters",
+    "Stable Wormhole",
+    "Starting Town",
+    "Steam Vents",
+    "Stomping Ground",
+    "Subspace Anomaly",
+    "Sultai Charm",
+    "Swamp",
+    "Tal Shiar Operative",
+    "Temple Garden",
+    "Territorial Kavu",
+    "Test of Conviction",
+    "Test of Priorities",
+    "The Caretaker",
+    "The Fantastic Four",
+    "The Vision",
+    "Three Steps Ahead",
+    "U.S.S. Enterprise-A, Free Spirit",
+    "U.S.S. Enterprise-D, Galaxy-Class",
+    "Umezawa's Jitte",
+    "Vigorbloom Charm",
+    "Warp Speed",
+    "Watery Grave",
+    "Weather Maker",
+    "Xander's Lounge",
+    "Zagoth Triome",
+    "Ziatora's Proving Ground"
    ]
   }
  },
@@ -3211,8 +3698,8 @@
   },
   "Unctus, Grand Metatect": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4677,6 +5164,96 @@
    "L": {
     "m": "✗",
     "graded_at": "113389f32e5c"
+   }
+  },
+  "Urza, Lord High Artificer": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Fateful Discovery": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Teferi's Protection": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Padeem, Consul of Innovation": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Shuri, Wakandan Inventor": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Mondrak, Glory Dominus": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Krang, the All-Powerful": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Lieutenant Commander Data": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Arcum Dagsson": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Ultron, Artificial Malevolence": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Mindlink Mech": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Donatello, Mutant Mechanic": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Sen Triplets": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Krang, Master Mind": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Ornithopter of Paradise": {
+   "L": {
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
    }
   }
  }

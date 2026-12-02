@@ -3,7 +3,7 @@
 #: colors: WUB
 #: commander: Locutus of Borg
 #: plan: midrange
-#: tier: A — owner-graded 2026-11-13, at the metrics floor (interaction 13 and card advantage 11 against the 100-card A bar of 12 and a sum of 19). Strengths: one-sided sweepers while the board is artifact creatures, a deep anthem and evasion layer, and a commander that turns every connecting artifact creature into another body. Weakest axis: card advantage, which leans on the commander and the Coprocessor/Trimatrix draw.
+#: tier: A — owner-graded 2026-11-13, at the metrics floor (interaction 13 and card advantage 10 against the 100-card A bar of 12 and a sum of 19). Strengths: one-sided sweepers while the board is artifact creatures, a deep anthem and evasion layer, and a commander that turns every connecting artifact creature into another body. Weakest axis: card advantage, which leans on the commander and the Coprocessor/Trimatrix draw.
 #: archetype: 100-card Brawl (Arena's "Brawl" queue, Historic card pool), ESPER BORG ARTIFACT CREATURES around Locutus of Borg:
 #: archetype: every artifact creature that connects makes a 1/1 Borg token, so the commander alone turns a board into more
 #: archetype: board. The number that matters is ARTIFACT CREATURES: Borg Cube gets cheaper per artifact creature and steals
@@ -32,6 +32,10 @@
 #: notes: Tidus kept by the owner. Arcum's tutor and Teferi's phasing are not counted by the classifier.
 #: notes: 2026-12-02 round 3 (the owner's pick): −Organic Avulsion Unit +Unctus, Grand Metatect (+1/+1 to other
 #: notes: artifact creatures; its {U/P} makes a creature a blue artifact, so it can trigger Locutus).
+#: notes: 2026-12-02 round 4 (the owner's picks): −Flare of Fortitude +Ultron (copies each nontoken artifact for
+#: notes: {2}; with Arcum the fetched Holodeck/Dirgecraft/Excelsior fires twice; skip paying for legendaries), −Test of
+#: notes: Conviction +Mindlink Mech (crewed by Hive Mind Coprocessor or Bio-Asset Allocator it becomes a second one),
+#: notes: −Network Marauder +Donatello, Mutant Mechanic (turns a noncreature artifact into a 3/3 body; moves counters on death).
 
 # Commander
 1 Locutus of Borg (TRC) 97
@@ -63,7 +67,7 @@
 1 Support Skyforge (YDFT) 26
 1 Iron Man, Modern Marvel (MSC) 830
 1 Cyberdrive Awakener (MAR) 53
-1 Network Marauder (YEOE) 8
+1 Donatello, Mutant Mechanic (TMT) 36
 1 Krang, the All-Powerful (TMC) 13
 1 Mendicant Core, Guidelight (DFT) 213
 1 Mr. Spock, Science Officer (TRK) 74
@@ -76,6 +80,7 @@
 1 Mikaeus, the Lunarch (J25) 225
 1 Padeem, Consul of Innovation (J25) 62
 1 Shuri, Wakandan Inventor (MSH) 75
+1 Ultron, Artificial Malevolence (MSH) 252
 
 # Spacecraft
 1 Borg Cube (TRK) 227
@@ -90,7 +95,6 @@
 1 Death Is Irrelevant (TRK) 102
 1 Battle of Wolf 359 (TRC) 57
 1 Haunt the Network (DFT) 207
-1 Flare of Fortitude (MH3) 26
 1 Malfunctioning Holodeck (TRK) 22
 1 Iron Man, Bleeding Edge (MSC) 626
 1 Infernal Grasp (MID) 107
@@ -101,7 +105,7 @@
 1 Fateful Discovery (HOB) 40
 1 Arcane Signet (FRC) 20
 1 Replicator (TRK) 267
-1 Test of Conviction (TRK) 39
+1 Mindlink Mech (NEO) 62
 1 Teferi's Protection (MAR) 51
 1 Tezzeret, Master of the Bridge (WAR) 275
 1 Weather Maker (TMT) 182
