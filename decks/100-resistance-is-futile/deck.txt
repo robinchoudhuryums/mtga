@@ -9,8 +9,8 @@
 #: archetype: board. The number that matters is ARTIFACT CREATURES: Borg Cube gets cheaper per artifact creature and steals
 #: archetype: what it exiles (assimilate); The Borg Queen, Perfection Manifest, Iron Man, Cid, Salvation Engine and the other
 #: archetype: Locutus are anthems, Iron Man, Bleeding Edge copies an artifact spell each turn, and Deanna Troi, Mikaeus and Iron Spider add +1/+1 counters to the
-#: archetype: whole team; Primary Unimatrix Adjunct gives double strike, Organic Avulsion
-#: archetype: Unit menace, Cyberdrive Awakener flying; Hive Mind Coprocessor and Collation Trimatrix draw. Battle of Wolf 359
+#: archetype: whole team; Primary Unimatrix Adjunct gives double strike, Unctus +1/+1,
+#: archetype: Cyberdrive Awakener flying; Hive Mind Coprocessor and Collation Trimatrix draw. Battle of Wolf 359
 #: archetype: and Crystalline Entity are one-sided sweepers while the board is artifact creatures. Spacecraft become artifact
 #: archetype: creatures once stationed (Geordi doubles the counters). Winter gives every artifact ward.
 #: archetype: DISTINCT from the roster's Esper decks (43 hand-size control, 91 discard zombies, 98 spells and heroes).
@@ -30,6 +30,8 @@
 #: notes: Commander Data, −Chrome Dome +Arcum Dagsson (sacrifice a Borg token to put a noncreature artifact onto the
 #: notes: battlefield: Holodeck, Excelsior, Dirgecraft, Skyforge, Reliant). Replicator, Haunt the Network, Mikaeus and
 #: notes: Tidus kept by the owner. Arcum's tutor and Teferi's phasing are not counted by the classifier.
+#: notes: 2026-12-02 round 3 (the owner's pick): −Organic Avulsion Unit +Unctus, Grand Metatect (+1/+1 to other
+#: notes: artifact creatures; its {U/P} makes a creature a blue artifact, so it can trigger Locutus).
 
 # Commander
 1 Locutus of Borg (TRC) 97
@@ -47,7 +49,7 @@
 1 Collective Drone (TRK) 99
 1 Deanna Troi, Psychic Counsel (TRK) 11
 1 Hive Mind Coprocessor (TRK) 115
-1 Organic Avulsion Unit (TRK) 121
+1 Unctus, Grand Metatect (ONE) 75
 1 Overflow Submatrix (TRK) 122
 1 Bio-Asset Allocator (TRC) 196
 1 Cid, Timeless Artificer (FIN) 216

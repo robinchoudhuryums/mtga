@@ -519,6 +519,9 @@ Razorverge Thicket,Land,"This land enters tapped unless you control two or fewer
 {T}: Add {G} or {W}.",W/G,mana,ONE,257,Rare,95,,4.0,seed
 Seachrome Coast,Land,"This land enters tapped unless you control two or fewer other lands.
 {T}: Add {W} or {U}.",W/U,mana,ONE,258,Rare,95,,4.0,seed
+"Unctus, Grand Metatect",Legendary Artifact Creature — Phyrexian Vedalken,"Other blue creatures you control have ""Whenever this creature becomes tapped, draw a card, then discard a card.""
+Other artifact creatures you control get +1/+1.
+{U/P}: Until end of turn, target creature you control becomes a blue artifact in addition to its other colors and types. Activate only as a sorcery. ({U/P} can be paid with either {U} or 2 life.)",U,Phyrexian; Vedalken; card draw; artifacts; pump,ONE,75,Rare,100,,6.0,seed
 Cankerbloom,Creature — Phyrexian Fungus,"{1}, Sacrifice this creature: Choose one —
 • Destroy target artifact.
 • Destroy target enchantment.
