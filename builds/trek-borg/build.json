@@ -1010,10 +1010,10 @@
  "reasons": {
   "U.S.S. Enterprise-D, Galaxy-Class": {
    "group": "Real",
-   "text": "A card to play each turn you charge it; 4/5 flier at 7. Borg: Spacecraft slots went to ones that interact. Sisko: Captain Picard's seven-Officer tap puts it in with 7 counters, i.e. already a creature.",
+   "text": "IN deck 101. A card to play each turn you charge it; 4/5 flier at 7. Deck 100's Spacecraft slots went to ones that interact (Excelsior, Dirgecraft, Reliant).",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Romulan Bird-of-Prey": {
@@ -1066,26 +1066,26 @@
   },
   "Seven of Nine, Unassimilated": {
    "group": "Strong",
-   "text": "Draws every turn; the discard stops at five differently named lands. Sisko's singleton five-colour manabase has 30+ names, so it is a free card a turn, and she is an Officer. In Borg she is also an artifact creature.",
+   "text": "IN deck 101. UPGRADED for Borg 2026-12-02: deck 100 runs about 31 differently named lands, so from turn 5 she draws a free card every turn with no discard. A 2-mana artifact creature that adds card advantage early, where the deck is weakest. Owned. Cut candidates: Collation Trimatrix, Tidus.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Noctis, Prince of Lucis": {
    "group": "Strong",
-   "text": "Casts artifacts from the graveyard for 3 extra life (finality counter); strong recursion in the artifact deck, little in Sisko.",
+   "text": "IN deck 100. Casts artifacts from the graveyard for 3 extra life (finality counter): recursion after a sweeper.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Dominion Saboteur": {
-   "group": "Real",
-   "text": "Copies a creature or a charged Spacecraft with its counters. Fine in either.",
+   "group": "Situational",
+   "text": "IN deck 101. 5-mana copy of a creature or a charged Spacecraft; Ultron and Replicator already copy in deck 100.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Georgiou, Terran Emperor": {
@@ -1129,11 +1129,11 @@
    }
   },
   "Hemmer, Fixing What Is Broken": {
-   "group": "Real",
-   "text": "Spacecraft hexproof on your turn; loots whenever tapped (station taps it). Borg runs 8 Spacecraft, Sisko 3.",
+   "group": "Situational",
+   "text": "DOWNGRADED 2026-12-02. Spacecraft hexproof only on your turn, and Padeem already gives every artifact hexproof. The loot on tap is the only new effect.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Live Long and Prosper": {
@@ -1145,11 +1145,11 @@
    }
   },
   "Adagia, Windswept Bastion": {
-   "group": "Real",
-   "text": "W Planet; at 12 counters copies an artifact (Borg Cube, Conquest Mission).",
+   "group": "Situational",
+   "text": "DOWNGRADED 2026-12-02. A tapped W Planet; at 12 counters it copies an artifact. Tapped lands are what slow deck 100, and Ultron already copies artifacts.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Susur Secundi, Void Altar": {
@@ -1161,11 +1161,11 @@
    }
   },
   "Lost Jitte": {
-   "group": "Strong",
-   "text": "Equip 1. Each counter removed is a MODAL activation (untap a land / can't block / +1/+1), so in Sisko every counter is a dilemma and an Officer. Fine in Borg on an evasive drone.",
+   "group": "Real",
+   "text": "Equip 1, and a noncreature artifact Arcum can fetch. Each counter untaps a land, stops a blocker or adds a +1/+1 counter. Umezawa's Jitte does more from the same fetch.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Engineered Explosives": {
@@ -1185,19 +1185,19 @@
    }
   },
   "Workshop Elders": {
-   "group": "Real",
-   "text": "7 mana: artifact creatures fly; animates a noncreature artifact each combat.",
+   "group": "Situational",
+   "text": "DOWNGRADED 2026-12-02. 7 mana to give artifact creatures flying, which Cyberdrive Awakener already does for 4; animating one noncreature artifact a turn is the only new effect.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Salvation Engine": {
    "group": "Real",
-   "text": "OWNED. +2/+2 anthem Vehicle that returns an artifact each attack; crew 6.",
+   "text": "IN deck 100. +2/+2 anthem Vehicle that returns an artifact each attack; crew 6.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Unctus, Grand Metatect": {
@@ -1218,15 +1218,15 @@
   },
   "Mr. Spock, Science Officer": {
    "group": "Strong",
-   "text": "IN deck 100. Every draw becomes two: in Sisko that doubles Seven of Nine's per-dilemma draw, Make It So and the Tests. Pick a home for variety.",
+   "text": "IN decks 100 and 101. Every draw becomes two: Fateful Discovery, Krang's refill and Sheoldred's lifegain all double in Borg; in Sisko it doubles the per-dilemma draws.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Consider the Prime Directive": {
    "group": "Strong",
-   "text": "IN deck 101: modal counter or stun-and-draw, a dilemma. Cut from deck 100 (round 2) for Shuri; interaction 14 -> 13 there.",
+   "text": "IN deck 101: modal counter or stun-and-draw, a dilemma. Cut from deck 100 (round 2) for Shuri; still the best instant-speed answer if Borg wants one back.",
    "graded_at": {
     "100": "59ffcee0d199",
     "101": "6d8f667ca2d2"
@@ -1249,15 +1249,15 @@
    }
   },
   "Shields Up!": {
-   "group": "Real",
-   "text": "IN deck 100. Hexproof + indestructible on an artifact or creature.",
+   "group": "Situational",
+   "text": "Not in either deck. Hexproof + indestructible on one artifact or creature; Padeem's hexproof and Teferi's Protection now cover that in deck 100.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Flare of Fortitude": {
-   "group": "Real",
+   "group": "Situational",
    "text": "Cut from deck 100 (round 4) for Ultron; Teferi's Protection and Padeem cover protection now.",
    "graded_at": {
     "100": "59ffcee0d199",
@@ -1305,19 +1305,19 @@
    }
   },
   "Sublime Epiphany": {
-   "group": "Real",
-   "text": "IN deck 101. Choose-one-or-more counter, bounce, copy, draw.",
+   "group": "Situational",
+   "text": "Not in deck 101 now. Choose-one-or-more counter, bounce, copy, draw; six mana is a lot for deck 100.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Silumgar's Command": {
    "group": "Real",
-   "text": "IN deck 101. Two of counter / bounce / -3/-3 / kill a planeswalker. Esper-castable.",
+   "text": "Not in deck 101 now. Two of counter / bounce / -3/-3 / kill a planeswalker; Esper-castable instant interaction for deck 100 too.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Black Market Connections": {
@@ -1481,11 +1481,11 @@
    }
   },
   "Drill Too Deep": {
-   "group": "Situational",
-   "text": "Modal: five charge counters or destroy an artifact.",
+   "group": "Out",
+   "text": "Red: outside both commanders' identity for deck 100.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Archenemy's Charm": {
@@ -1633,11 +1633,11 @@
    }
   },
   "Scotty, Miracle Worker": {
-   "group": "Strong",
-   "text": "Re-read 2026-11-12, UPGRADED. During your main phase every instant and sorcery in your graveyard can be recast for its mana cost by returning another creature to hand. Sisko: return an Officer token (it is replaced at end step) to recast a charm or command, and each recast is a NEW dilemma, so a new Officer. About 30 of the deck's spells qualify. Borg: about 13 removal spells to recast, returning a Borg token.",
+   "group": "Situational",
+   "text": "IN deck 101. Recasts instants and sorceries from the graveyard; deck 100 runs eight, so it is narrow there.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Isshin, Two Heavens as One": {
@@ -1649,11 +1649,11 @@
    }
   },
   "Rimefire Torque": {
-   "group": "Real",
-   "text": "Re-read 2026-11-12, UPGRADED. Choose a creature type: a charge counter per permanent of that type entering; remove three to copy your next instant or sorcery that turn. Sisko names Officer (several enter every end step); Borg names Borg (Locutus and the token makers). Roughly a copy per turn in either deck. A copy keeps its modes but is not cast, so it is not a dilemma.",
+   "group": "Situational",
+   "text": "Charges fast on Borg (choose Borg), but its payoff copies an instant or sorcery and deck 100 runs eight.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Anthropological Mission": {
@@ -1682,10 +1682,10 @@
   },
   "Mikaeus, the Lunarch": {
    "group": "Strong",
-   "text": "Added by owner. {T}, remove a counter: +1/+1 counter on each other creature, every turn. A permanent anthem on a wide board. Proposed for Mind Stone.",
+   "text": "IN deck 100. {T}, remove a counter: +1/+1 counter on each other creature, every turn. A permanent anthem on a wide board.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "U.S.S. Voyager, Lone Wanderer": {
@@ -1713,8 +1713,8 @@
    }
   },
   "Brad Boimler, Eager Ensign": {
-   "group": "Real",
-   "text": "Cut from deck 100 (2026-12-02) for Urza, Lord High Artificer. His counter bonus only applies while he is tapped.",
+   "group": "Situational",
+   "text": "Cut from deck 100 for Urza, Lord High Artificer. His counter bonus only applies while he is tapped.",
    "graded_at": {
     "100": "59ffcee0d199",
     "101": "6d8f667ca2d2"
@@ -1722,23 +1722,23 @@
   },
   "Iron Man, Modern Marvel": {
    "group": "Strong",
-   "text": "OWNED. Flier; other artifact creatures +1/+1; draws a card each attack while you control another artifact creature. Proposed for Free Borg Revolutionaries.",
+   "text": "IN deck 100. Flier; other artifact creatures +1/+1; draws a card each attack while you control another artifact creature.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Doctor Doom": {
    "group": "Strong",
-   "text": "OWNED. Two 3/3 Doombot artifact creature tokens on entry, a card every end step, and indestructible while you control an artifact creature. Proposed for Badgey.",
+   "text": "IN deck 100. Two 3/3 Doombot artifact creatures on entry, a card every end step, and indestructible while you control an artifact creature.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Chrome Dome": {
-   "group": "Strong",
-   "text": "Cut from deck 100 (round 2) for Arcum Dagsson. Its +1/+0 overlapped the other anthems and its {5} copy is slow.",
+   "group": "Real",
+   "text": "Cut from deck 100 (round 2) for Arcum Dagsson. Its +1/+0 overlaps Unctus, Iron Man, Modern Marvel and Cid; its {5} copy is slow.",
    "graded_at": {
     "100": "59ffcee0d199",
     "101": "6d8f667ca2d2"
@@ -1746,146 +1746,146 @@
   },
   "Arcbound Condor": {
    "group": "Strong",
-   "text": "Flying artifact creature, modular 3; -1/-1 to an opposing creature whenever another artifact enters (every Borg token). Repeatable removal, so it replaces Make Disappear without dropping interaction.",
+   "text": "Flying artifact creature, modular 3. Whenever another artifact enters, an opposing creature gets -1/-1: Support Skyforge's four Servos, Doctor Doom's two Doombots and every Borg token each count, so it sweeps small boards. Repeatable removal on a body. Uncommon craft. Cut candidates: Tidus, Collation Trimatrix.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Kappa Cannoneer": {
    "group": "Strong",
-   "text": "Improvise, ward 4; a +1/+1 counter and unblockable whenever another artifact enters. Proposed for Lita (her end-step untap is redundant with Command Subadjunct's vigilance).",
+   "text": "IN deck 100. Improvise, ward 4; a +1/+1 counter and can't be blocked whenever another artifact enters.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Thought Monitor": {
-   "group": "Real",
-   "text": "Affinity for artifacts: often {U} or {1}{U} here; a 2/2 flying artifact creature that draws two. Proposed for Mind Stone.",
+   "group": "Strong",
+   "text": "UPGRADED 2026-12-02. Affinity for artifacts plus Shuri's {1} off: usually {U} by turn 4. A flying artifact creature that draws two, on the axis the deck is short on (card advantage 10). Rare craft. Cut candidates: Collation Trimatrix, Tidus.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Angel of Invention": {
    "group": "Real",
-   "text": "+1/+1 to all your other creatures plus two Servo artifact creatures or a 4/3 flying lifelink; {3}{W}{W}. An option if you want a fourth anthem.",
+   "text": "+1/+1 to your other creatures plus two Servo artifact creatures or a 4/3 flying lifelink; {3}{W}{W}. A fifth anthem; the deck has enough.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Krang, Utrom Warlord": {
    "group": "Situational",
-   "text": "SPICE, OWNED. 9 mana, but every artifact creature gains flying, trample, indestructible and haste: one swing ends the game. Proposed for Sharding Sphinx.",
+   "text": "SPICE, OWNED. 9 colourless mana, but every artifact creature gains flying, trample, indestructible and haste: one swing ends the game. Not affinity and not an artifact, so Shuri does not cut its cost.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Virulent Silencer": {
    "group": "Situational",
-   "text": "SPICE, OWNED. Two poison per hit by a NONTOKEN artifact creature: a second clock. Borg tokens do not count.",
+   "text": "SPICE, OWNED. Two poison per hit by a NONTOKEN artifact creature: a second clock. Borg tokens and Doombots do not count.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Karn's Bastion": {
    "group": "Situational",
-   "text": "SPICE. Land: {4},{T}: proliferate, adding charge counters to every Spacecraft and +1/+1 counters to Steel Overseer and Kappa Cannoneer. Colourless: it cost about 1.4 points of average on-curve chance when tested for a Swamp.",
+   "text": "SPICE. Land: {4},{T}: proliferate. Feeds Donatello's targets, Kappa Cannoneer, Lieutenant Commander Data and every Spacecraft's charge counters. Colourless, which cost about 1.4 points of average on-curve chance when tested for a Swamp.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Alela, Artful Provocateur": {
    "group": "Real",
-   "text": "SPICE. Flying deathtouch lifelink; a 1/1 flying Faerie per artifact spell; +1/+0 to fliers. The Faeries are not artifacts.",
+   "text": "IN deck 100. SPICE. Flying deathtouch lifelink; a 1/1 flying Faerie per artifact spell; +1/+0 to fliers. The Faeries are not artifacts.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Monoist Circuit-Feeder": {
    "group": "Real",
-   "text": "6-mana flying artifact creature: on entry, -0/-X to an opposing creature where X is your artifact count (usually lethal).",
+   "text": "6-mana flying artifact creature: on entry an opposing creature gets -0/-X (X = your artifacts), usually lethal. Removal on a body, but at six mana.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Resistance Is Futile": {
    "group": "Strong",
-   "text": "Added by owner 2026-11-13. {1}{B}: destroy a NONartifact creature, or return an artifact creature card with MV 3 or less to the battlefield. Cheap removal whose fail case is recursion. Proposed for Fatal Push (MV 2 or less without revolt).",
+   "text": "IN deck 100. {1}{B}: destroy a NONartifact creature, or return an artifact creature card with MV 3 or less to the battlefield. Cheap removal that is also recursion.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Winter, Cursed Rider": {
    "group": "Strong",
-   "text": "Added by owner. {U}{B}: every artifact you control gets 'Ward—Pay 2 life'; exhaust gives each other NONartifact creature -X/-X (X = artifact cards exiled from your graveyard), a one-sided sweeper here. Proposed for Make Disappear.",
+   "text": "IN deck 100. Your artifacts all have 'Ward—Pay 2 life'; exhaust ({2}{U}{B}, exile X artifact cards from your graveyard) gives each other NONartifact creature -X/-X: a one-sided sweeper.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Deanna Troi, Psychic Counsel": {
    "group": "Strong",
-   "text": "Added by owner. {1}{W}: other creatures enter with an extra +1/+1 counter, so every Borg token is a 2/2 and Lt. Cmdr. Data and Steel Overseer have counters to use. Proposed for Tenacious Drone.",
+   "text": "IN deck 100. {1}{W}: other creatures enter with an extra +1/+1 counter, so every Borg token is a 2/2 and Lieutenant Commander Data grows faster.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Gold-Forged Thopteryx": {
    "group": "Strong",
-   "text": "Added by owner, OWNED. 2-mana flying lifelink artifact creature; every legendary permanent you control gets ward {2} (Locutus, both Queens, Data, Seven, Spock, Urza…). Proposed for Vexing Drone.",
+   "text": "IN deck 100. 2-mana flying lifelink artifact creature; your legendary permanents get ward {2} (Locutus, both Queens, Urza, Doom, Sheoldred).",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Malcator, Purity Overseer": {
    "group": "Strong",
-   "text": "Added by owner. A 3/3 Golem artifact creature on entry, and another each end step that three or more artifacts entered (Borg tokens count). Proposed for Sharding Sphinx.",
+   "text": "IN deck 100. A 3/3 Golem on entry, and another each end step that three or more artifacts entered (Borg tokens count).",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Cid, Timeless Artificer": {
    "group": "Strong",
-   "text": "Added by owner, OWNED. Artifact creatures get +1/+1 per Artificer you control and in your graveyard: Cid, Urza, Geordi, Rutherford and Lita are Artificers. Proposed for Assault Drone (+1/+0 only).",
+   "text": "IN deck 100. Artifact creatures get +1/+1 per Artificer you control and in your graveyard: Cid, Urza, Arcum, Padeem and Shuri are Artificers.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Support Skyforge": {
    "group": "Strong",
-   "text": "Added by owner. Four 1/1 Servo artifact creatures on entry, and a flying crew-4 Vehicle that drafts a card each attack. Proposed for Mirror Universe Intrusion.",
+   "text": "IN deck 100. Four 1/1 Servo artifact creatures on entry, and a flying crew-4 Vehicle that drafts a card each attack.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Cephalopod Sentry": {
    "group": "Real",
-   "text": "Added by owner. 4-mana flying artifact creature, power equal to your artifact count (often 8+).",
+   "text": "Added by owner. 4-mana flying artifact creature with power equal to your artifacts (often 8+). Board power is already 99; this adds a body, not a missing axis.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Tezzeret, Master of the Bridge": {
    "group": "Real",
-   "text": "Added by owner. Creature spells get affinity for artifacts; +2 drains X = artifacts; -3 returns an artifact. 6 mana.",
+   "text": "IN deck 100. Creature spells get affinity for artifacts; +2 drains X = artifacts; -3 returns an artifact. 6 mana.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Test of Conviction": {
@@ -1898,22 +1898,22 @@
   },
   "Replicator": {
    "group": "Real",
-   "text": "Added by owner. Food, then {2},{T}: copy a token each turn (a Borg token, a Doombot, a Golem).",
+   "text": "IN deck 100 (owner keeps it). Food, then {2},{T}: copy a token each turn (a Borg token, a Doombot, a Golem).",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Y'shtola, Night's Blessed": {
    "group": "Real",
-   "text": "Added by owner. Drains 2 per noncreature spell of MV 3+ (about 15 here, the Spacecraft included); draws at end step if any player lost 4+ life.",
+   "text": "Added by owner. Drains 2 per noncreature spell of MV 3+ (about 15 here, the Spacecraft included) and draws at end step if any player lost 4+ life. Not an artifact creature.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Kaito, Dancing Shadow": {
-   "group": "Real",
+   "group": "Situational",
    "text": "Cut from deck 100 (round 2) for Padeem. Its combat trigger returns one of your own attackers to hand.",
    "graded_at": {
     "100": "59ffcee0d199",
@@ -1922,42 +1922,42 @@
   },
   "Haunt the Network": {
    "group": "Real",
-   "text": "Added by owner. Two Thopter artifact creatures, then a drain equal to your artifact count: a finisher.",
+   "text": "IN deck 100 (owner keeps it). Two Thopter artifact creatures, then a drain equal to your artifact count: a finisher.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Mendicant Core, Guidelight": {
    "group": "Real",
-   "text": "Added by owner. 2-mana artifact creature, power = artifacts; at max speed copies each artifact spell for {1}. Speed needs damage on your turn, which Locutus provides.",
+   "text": "IN deck 100. 2-mana artifact creature, power = artifacts; at max speed copies each artifact spell for {1}. Speed needs damage on your turn, which the fliers supply.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Tidus, Blitzball Star": {
    "group": "Situational",
-   "text": "Added by owner. A counter per artifact entering, taps a blocker on attack. Not an artifact creature.",
+   "text": "IN deck 100, the weakest fit now. A +1/+1 counter per artifact entering and taps a blocker on attack, but not an artifact creature. First cut for Thought Monitor, Krang, Master Mind or Seven of Nine.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "SP//dr, Piloted by Peni": {
    "group": "Situational",
-   "text": "Added by owner, OWNED. 5-mana artifact creature: draws when a modified creature connects. Good only beside Deanna / Mikaeus / Steel Overseer.",
+   "text": "Added by owner, OWNED. 5-mana artifact creature that draws when a modified creature deals combat damage. Deck 100 makes many modified creatures (Donatello, Deanna Troi, Lieutenant Commander Data, Kappa Cannoneer, Mikaeus), so it draws often, but at five mana.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Banish into Fable": {
    "group": "Situational",
    "text": "Added by owner. 6-mana instant bounce, copied once for controlling an artifact: two bounces and two Knights. Tempo, not removal.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Richlau, Headmaster": {
@@ -1978,74 +1978,74 @@
   },
   "Iron Spider, Stark Upgrade": {
    "group": "Strong",
-   "text": "OWNED (in decks 26, 47, 65, 84). {3} colourless legendary artifact creature: {T}: a +1/+1 counter on each artifact creature AND Vehicle (a second Steel Overseer that also reaches Support Skyforge and Salvation Engine); {2}, remove two counters from among artifacts: draw a card, a sink for Deanna / Mikaeus / Steel Overseer counters. Legendary, so Gold-Forged Thopteryx gives it ward. Proposed for Spock, Logical Choice (5 mana for a tap-to-draw).",
+   "text": "IN deck 100. {3} colourless artifact creature: {T}: a +1/+1 counter on each artifact creature AND Vehicle, every turn.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Iron Man, Bleeding Edge": {
    "group": "Strong",
-   "text": "OWNED. {3}{U}{U} flier: once a turn, copy an artifact spell you cast (the copy is a non-legendary token). Copies an artifact creature, Borg Cube or a Spacecraft every turn: as strong as Modern Marvel, but board growth instead of anthem + cards. Run it BESIDE Modern Marvel rather than instead of it.",
+   "text": "IN deck 100. Once a turn, copy an artifact spell you cast (the copy is a non-legendary token): a second Holodeck, Excelsior kill or Skyforge.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Iron Man, Futurist Paragon": {
-   "group": "Strong",
-   "text": "{4}{U}{U} flier: each combat a target artifact or creature becomes a 5/5 flying artifact creature with no end date, so every Borg token or unstationed Spacecraft is upgraded for good.",
+   "group": "Real",
+   "text": "Each combat a Borg token or unstationed Spacecraft becomes a permanent 5/5 flier. Strong, but a 6-drop: deck 100 already loses to slow starts and its top end is crowded (Krang, Sheoldred, Iron Man, Bleeding Edge). Rare craft.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "War Machine, James Rhodes": {
    "group": "Real",
-   "text": "{3}{W/U} hybrid flying artifact creature that taps a creature each attack. Solid, below Modern Marvel.",
+   "text": "{3}{W/U} flying artifact creature that taps a creature each attack. Solid filler; Rescue and Thought Monitor do more for the same slot.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Rescue, Pepper Potts": {
-   "group": "Real",
-   "text": "{1}{U} flash flying artifact creature; returns another of your artifacts or creatures to hand (re-use The Borg Queen or Malcator's entry) and grows if it was an artifact.",
+   "group": "Strong",
+   "text": "UPGRADED 2026-12-02. 2-mana flash flying artifact creature. On entry it returns one of your artifacts or creatures to hand: it saves one from removal, or replays Support Skyforge (four Servos), Doctor Doom (two Doombots) or U.S.S. Excelsior's kill. Uncommon craft.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Origin of Iron Man": {
    "group": "Real",
-   "text": "OWNED. Saga: locks a creature while it lasts, draws two, then puts an artifact of MV 5 or less from hand onto the battlefield.",
+   "text": "OWNED. Saga: locks a creature while it lasts, draws two, then puts an artifact of MV 5 or less from hand onto the battlefield. 5 mana and slow.",
    "graded_at": {
-    "100": "5fb30fd6b8b7",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Weather Maker": {
    "group": "Real",
-   "text": "OWNED, IN deck 101. 3-mana any-colour rock; a charge counter per land, and three counters shoot 3 damage at any target. Borg: the only rock beside Arcane Signet since Mind Stone left, plus slow repeatable removal (interaction 13 → 14); proposed for Flare of Fortitude. Sisko: fixing.",
+   "text": "IN decks 100 and 101. 3-mana any-colour rock; a charge counter per land, and three counters shoot 3 damage at any target. One of only two rocks in deck 100 (with Arcane Signet).",
    "graded_at": {
-    "100": "aa770b748ce8",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Umezawa's Jitte": {
    "group": "Strong",
-   "text": "Two charge counters per combat-damage hit, and EVERY counter removed is a modal activation (+2/+2, -1/-1 to any creature, or 2 life), so each hit is two dilemmas, two Officers and repeatable removal. Equip {2}. Proposed for Obsidian Order Operative.",
+   "text": "IN deck 101. UPGRADED for Borg 2026-12-02: a noncreature artifact, so Arcum Dagsson can fetch it by sacrificing a Borg token. On a flier (Cyberdrive Awakener gives your artifact creatures flying) it makes two counters a hit: repeatable -1/-1 removal or +2/+2. Owned.",
    "graded_at": {
-    "100": "113389f32e5c",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "The Vision": {
-   "group": "Strong",
-   "text": "{4} colourless 4/4 flying vigilance artifact creature: each noncreature spell is a dilemma (up to three a turn), one mode draws a card. Proposed for Excalbian Gamemaster.",
+   "group": "Real",
+   "text": "IN deck 101. {4} flying vigilance artifact creature ({3} with Shuri): the first noncreature spell each turn can draw a card, the next gives double strike or indestructible. Deck 100 runs 24 noncreature spells.",
    "graded_at": {
-    "100": "113389f32e5c",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Oltec Matterweaver": {
@@ -2106,10 +2106,10 @@
   },
   "Hylda of the Icy Crown": {
    "group": "Real",
-   "text": "Whenever you tap an opposing creature, pay {1}: a 4/4, team counters or scry-draw (a modal trigger). Tappers here: Dreamshackle Geist, Set Phasers, Consider the Prime Directive, Elven Raft-Steerer. Alternate repeatable.",
+   "text": "Whenever you tap an opposing creature, pay {1}: a 4/4, team counters or scry-draw (a modal trigger). Tappers in deck 101: Set Phasers, Consider the Prime Directive, Elven Raft-Steerer. Alternate repeatable.",
    "graded_at": {
-    "100": "113389f32e5c",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Cayth, Famed Mechanist": {
@@ -2121,27 +2121,27 @@
    }
   },
   "Spire of Industry": {
-   "group": "Real",
-   "text": "Land fix for deck 100: untapped, any colour for 1 life while you control an artifact (always here). Proposed for Obscura Storefront (tapped).",
+   "group": "Strong",
+   "text": "Land fix for deck 100: untapped, and any colour for 1 life while you control an artifact (always here). Replaces a tapped land (a Temple or Undercity Sewers) at no cost in colour sources. Rare craft.",
    "graded_at": {
-    "100": "113389f32e5c",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Mana Confluence": {
    "group": "Real",
-   "text": "Land fix for deck 100: untapped, any colour for 1 life. Proposed for Raffine's Tower (tapped).",
+   "text": "IN deck 100. Untapped, any colour for 1 life.",
    "graded_at": {
-    "100": "113389f32e5c",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Reflecting Pool": {
    "group": "Real",
-   "text": "OWNED. Land fix for deck 100: untapped, any colour your other lands make; brings the deck back to 36 lands. Proposed for Flare of Fortitude.",
+   "text": "IN deck 100. OWNED. Untapped, any colour your other lands make.",
    "graded_at": {
-    "100": "113389f32e5c",
-    "101": "5bc9c38778e6"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Requisition Raid": {
@@ -2210,10 +2210,10 @@
   },
   "Federation Outpost": {
    "group": "Real",
-   "text": "Modal land (W): enters untapped with two other lands and then you choose gain 2 or surveil 1, a dilemma. Tested for Fabled Passage: costs ~0.4 points of average on-curve chance.",
+   "text": "Modal land (W): enters untapped with two other lands and then you choose gain 2 or surveil 1, a dilemma. Tested for Fabled Passage (in deck 101): costs ~0.4 points of average on-curve chance.",
    "graded_at": {
-    "100": "113389f32e5c",
-    "101": "82d25e8383aa"
+    "100": "59ffcee0d199",
+    "101": "6d8f667ca2d2"
    }
   },
   "Quark's Bar": {
@@ -2481,15 +2481,15 @@
    }
   },
   "Obscura Storefront": {
-   "group": "Real",
-   "text": "Cut from deck 100 (2026-12-02) for Prismatic Vista, which fetches the same basics untapped.",
+   "group": "Out",
+   "text": "Cut from deck 100 for Prismatic Vista, which fetches the same basics untapped.",
    "graded_at": {
     "100": "59ffcee0d199",
     "101": "6d8f667ca2d2"
    }
   },
   "Lita, Mechanical Engineer": {
-   "group": "Real",
+   "group": "Situational",
    "text": "Cut from deck 100 (round 2) for Mondrak. Her end-step untap overlapped Command Subadjunct's vigilance.",
    "graded_at": {
     "100": "59ffcee0d199",
@@ -2497,23 +2497,23 @@
    }
   },
   "Lt. Cmdr. Geordi La Forge": {
-   "group": "Real",
-   "text": "Cut from deck 100 (round 2) for Krang, the All-Powerful. Only doubles charge counters.",
+   "group": "Situational",
+   "text": "Cut from deck 100 (round 2) for Krang, the All-Powerful. Doubles CHARGE counters only (Spacecraft, Weather Maker), not +1/+1 counters.",
    "graded_at": {
     "100": "59ffcee0d199",
     "101": "6d8f667ca2d2"
    }
   },
   "Data, New Life": {
-   "group": "Real",
-   "text": "Cut from deck 100 (round 2) for Lieutenant Commander Data, which draws as well as grows.",
+   "group": "Situational",
+   "text": "Cut from deck 100 (round 2) for Lieutenant Commander Data, which draws as well as grows. Krang, the All-Powerful would double its trigger, but it is still one small body.",
    "graded_at": {
     "100": "59ffcee0d199",
     "101": "6d8f667ca2d2"
    }
   },
   "Organic Avulsion Unit": {
-   "group": "Real",
+   "group": "Situational",
    "text": "Cut from deck 100 (round 3) for Unctus. {2} menace each turn, where Cyberdrive Awakener and Borg Cube give flying.",
    "graded_at": {
     "100": "59ffcee0d199",
@@ -2521,7 +2521,7 @@
    }
   },
   "Network Marauder": {
-   "group": "Real",
+   "group": "Situational",
    "text": "Cut from deck 100 (round 4) for Donatello, Mutant Mechanic. Its perpetual +1/+1 was the smallest effect among the anthems.",
    "graded_at": {
     "100": "59ffcee0d199",
@@ -2529,24 +2529,24 @@
    }
   },
   "Sen Triplets": {
-   "group": "Real",
-   "text": "Proposed for deck 100 (Arena name Borg Queen, Hateful Legacy). On your turn the opponent cannot cast spells or activate abilities: no removal on your attackers. A 5-mana artifact creature. Mythic craft. Suggested cut: Death Is Irrelevant.",
+   "group": "Strong",
+   "text": "Proposed for deck 100 (Arena name Borg Queen, Hateful Legacy). Every upkeep the opponent cannot cast spells or activate abilities this turn, so nothing answers your attackers or your Arcum activation; Padeem's hexproof covers their turn. 5-mana artifact creature. Mythic craft. Cut candidates: Death Is Irrelevant, Tidus.",
    "graded_at": {
     "100": "59ffcee0d199",
     "101": "6d8f667ca2d2"
    }
   },
   "Krang, Master Mind": {
-   "group": "Real",
-   "text": "Proposed for deck 100. Affinity for artifacts (usually 2-4 mana); refills your hand to four, the rebuild after a sweeper. Owned. Suggested cut: Collation Trimatrix.",
+   "group": "Strong",
+   "text": "Proposed for deck 100. Affinity for artifacts with 39 artifacts: usually {U}{U} to {2}{U}{U}. Refills your hand to four, which is the rebuild after a sweeper, the deck's worst loss. Owned. Cut candidates: Collation Trimatrix, Tidus.",
    "graded_at": {
     "100": "59ffcee0d199",
     "101": "6d8f667ca2d2"
    }
   },
   "Ornithopter of Paradise": {
-   "group": "Real",
-   "text": "Proposed for deck 100. A 2-mana flying artifact creature that taps for any colour: ramp that also triggers Locutus. Common craft. Suggested cut: Arcane Signet.",
+   "group": "Strong",
+   "text": "Proposed for deck 100. 2-mana flying artifact creature that taps for any colour. Deck 100 has 16 early drops and only one mana source among them, so this is the ramp it is shortest on; Shuri makes it {1}. Common craft. Cut candidate: Arcane Signet.",
    "graded_at": {
     "100": "59ffcee0d199",
     "101": "6d8f667ca2d2"
@@ -2647,102 +2647,6 @@
     "Vexing Drone",
     "Warp Core",
     "Watery Grave",
-    "Zefram Cochrane, Warp Pioneer"
-   ],
-   "aa770b748ce8": [
-    "Adarkar Wastes",
-    "Alela, Artful Provocateur",
-    "Ancient Den",
-    "Anguished Unmaking",
-    "Antagonist Incorporator",
-    "Arcane Signet",
-    "Battle of Wolf 359",
-    "Bio-Asset Allocator",
-    "Borg Cube",
-    "Borg Queen, Perfection Manifest",
-    "Brad Boimler, Eager Ensign",
-    "Brightclimb Pathway // Grimclimb Pathway",
-    "Caves of Koilos",
-    "Chief of the Foundry",
-    "Chrome Dome",
-    "Cid, Timeless Artificer",
-    "Clearwater Pathway // Murkwater Pathway",
-    "Collation Trimatrix",
-    "Collective Drone",
-    "Command Subadjunct",
-    "Command Tower",
-    "Concealed Courtyard",
-    "Conquest Mission",
-    "Consider the Prime Directive",
-    "Crystalline Entity",
-    "Cyberdrive Awakener",
-    "Darkslick Shores",
-    "Data, New Life",
-    "Dawnsire, Sunstar Dreadnought",
-    "Deanna Troi, Psychic Counsel",
-    "Death Is Irrelevant",
-    "Deserted Beach",
-    "Doctor Doom",
-    "Drowned Catacomb",
-    "Fabled Passage",
-    "Flare of Fortitude",
-    "Glacial Fortress",
-    "Godless Shrine",
-    "Gold-Forged Thopteryx",
-    "Hallowed Fountain",
-    "Haunt the Network",
-    "Hengegate Pathway // Mistgate Pathway",
-    "Hive Mind Coprocessor",
-    "Infernal Grasp",
-    "Iron Man, Modern Marvel",
-    "Iron Spider, Stark Upgrade",
-    "Island",
-    "Isolated Chapel",
-    "Kaito, Dancing Shadow",
-    "Kappa Cannoneer",
-    "Lita, Mechanical Engineer",
-    "Locutus of Borg",
-    "Locutus, the One Who Speaks",
-    "Lt. Cmdr. Geordi La Forge",
-    "Malcator, Purity Overseer",
-    "Malfunctioning Holodeck",
-    "Mendicant Core, Guidelight",
-    "Mikaeus, the Lunarch",
-    "Mirror Universe Intrusion",
-    "Mr. Spock, Science Officer",
-    "Noctis, Prince of Lucis",
-    "Obscura Storefront",
-    "Organic Avulsion Unit",
-    "Overflow Submatrix",
-    "Plains",
-    "Primary Unimatrix Adjunct",
-    "Raffine's Tower",
-    "Replicator",
-    "Resistance Is Futile",
-    "Salvation Engine",
-    "Seachrome Coast",
-    "Seat of the Synod",
-    "Shattered Sanctum",
-    "Sheoldred's Edict",
-    "Sheoldred, the Apocalypse",
-    "Shipwreck Marsh",
-    "Susurian Dirgecraft",
-    "Swamp",
-    "Tempered Steel",
-    "Test of Conviction",
-    "Test of Priorities",
-    "Tezzeret, Master of the Bridge",
-    "The Borg Queen",
-    "The Unicomplex",
-    "Tidus, Blitzball Star",
-    "U.S.S. Excelsior, Cutting Edge",
-    "U.S.S. Reliant, From Hell's Heart",
-    "Underground River",
-    "Uthros, Titanic Godcore",
-    "Vanishing Verse",
-    "Vault of Whispers",
-    "Watery Grave",
-    "Winter, Cursed Rider",
     "Zefram Cochrane, Warp Pioneer"
    ],
    "113389f32e5c": [
@@ -3459,7 +3363,7 @@
   "U.S.S. Enterprise-D, Galaxy-Class": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -3528,8 +3432,8 @@
   },
   "Seven of Nine, Unassimilated": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★★",
@@ -3539,7 +3443,7 @@
   "Noctis, Prince of Lucis": {
    "L": {
     "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -3548,8 +3452,8 @@
   },
   "Dominion Saboteur": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -3608,8 +3512,8 @@
   },
   "Hemmer, Fixing What Is Broken": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -3628,8 +3532,8 @@
   },
   "Adagia, Windswept Bastion": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -3649,7 +3553,7 @@
   "Lost Jitte": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★★",
@@ -3678,8 +3582,8 @@
   },
   "Workshop Elders": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -3689,7 +3593,7 @@
   "Salvation Engine": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -3719,7 +3623,7 @@
   "Mr. Spock, Science Officer": {
    "L": {
     "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★★",
@@ -3728,8 +3632,8 @@
   },
   "Consider the Prime Directive": {
    "L": {
-    "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "★",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★★",
@@ -3758,8 +3662,8 @@
   },
   "Shields Up!": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -3768,8 +3672,8 @@
   },
   "Flare of Fortitude": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -3779,7 +3683,7 @@
   "Mirror Universe Intrusion": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -3828,8 +3732,8 @@
   },
   "Sublime Epiphany": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -3839,7 +3743,7 @@
   "Silumgar's Command": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -4048,8 +3952,8 @@
   },
   "Drill Too Deep": {
    "L": {
-    "m": "◇",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "✗",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4238,8 +4142,8 @@
   },
   "Scotty, Miracle Worker": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★★",
@@ -4258,8 +4162,8 @@
   },
   "Rimefire Torque": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -4299,7 +4203,7 @@
   "Mikaeus, the Lunarch": {
    "L": {
     "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -4338,8 +4242,8 @@
   },
   "Brad Boimler, Eager Ensign": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4349,7 +4253,7 @@
   "Iron Man, Modern Marvel": {
    "L": {
     "m": "★★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4359,7 +4263,7 @@
   "Doctor Doom": {
    "L": {
     "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4368,8 +4272,8 @@
   },
   "Chrome Dome": {
    "L": {
-    "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "★",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4379,7 +4283,7 @@
   "Arcbound Condor": {
    "L": {
     "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4389,7 +4293,7 @@
   "Kappa Cannoneer": {
    "L": {
     "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4398,8 +4302,8 @@
   },
   "Thought Monitor": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4409,7 +4313,7 @@
   "Angel of Invention": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -4419,7 +4323,7 @@
   "Krang, Utrom Warlord": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4429,7 +4333,7 @@
   "Virulent Silencer": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4439,7 +4343,7 @@
   "Karn's Bastion": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -4449,7 +4353,7 @@
   "Alela, Artful Provocateur": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4459,7 +4363,7 @@
   "Monoist Circuit-Feeder": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4469,7 +4373,7 @@
   "Resistance Is Futile": {
    "L": {
     "m": "★★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★★",
@@ -4479,7 +4383,7 @@
   "Winter, Cursed Rider": {
    "L": {
     "m": "★★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4489,7 +4393,7 @@
   "Deanna Troi, Psychic Counsel": {
    "L": {
     "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -4499,7 +4403,7 @@
   "Gold-Forged Thopteryx": {
    "L": {
     "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -4509,7 +4413,7 @@
   "Malcator, Purity Overseer": {
    "L": {
     "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4519,7 +4423,7 @@
   "Cid, Timeless Artificer": {
    "L": {
     "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4529,7 +4433,7 @@
   "Support Skyforge": {
    "L": {
     "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4539,7 +4443,7 @@
   "Cephalopod Sentry": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4549,7 +4453,7 @@
   "Tezzeret, Master of the Bridge": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4559,7 +4463,7 @@
   "Test of Conviction": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★★",
@@ -4569,7 +4473,7 @@
   "Replicator": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4579,7 +4483,7 @@
   "Y'shtola, Night's Blessed": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4588,8 +4492,8 @@
   },
   "Kaito, Dancing Shadow": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4599,7 +4503,7 @@
   "Haunt the Network": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4609,7 +4513,7 @@
   "Mendicant Core, Guidelight": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4619,7 +4523,7 @@
   "Tidus, Blitzball Star": {
    "L": {
     "m": "◇",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4629,7 +4533,7 @@
   "SP//dr, Piloted by Peni": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4639,7 +4543,7 @@
   "Banish into Fable": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -4669,7 +4573,7 @@
   "Iron Spider, Stark Upgrade": {
    "L": {
     "m": "★★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4679,7 +4583,7 @@
   "Iron Man, Bleeding Edge": {
    "L": {
     "m": "★★★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4688,8 +4592,8 @@
   },
   "Iron Man, Futurist Paragon": {
    "L": {
-    "m": "★★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "★",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4699,7 +4603,7 @@
   "War Machine, James Rhodes": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4708,8 +4612,8 @@
   },
   "Rescue, Pepper Potts": {
    "L": {
-    "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4719,7 +4623,7 @@
   "Origin of Iron Man": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4729,7 +4633,7 @@
   "Weather Maker": {
    "L": {
     "m": "★",
-    "graded_at": "aa770b748ce8"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -4738,8 +4642,8 @@
   },
   "Umezawa's Jitte": {
    "L": {
-    "m": "★",
-    "graded_at": "113389f32e5c"
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★★★",
@@ -4748,8 +4652,8 @@
   },
   "The Vision": {
    "L": {
-    "m": "◇",
-    "graded_at": "113389f32e5c"
+    "m": "★",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★★",
@@ -4848,8 +4752,8 @@
   },
   "Spire of Industry": {
    "L": {
-    "m": "★",
-    "graded_at": "113389f32e5c"
+    "m": "★★",
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "◇",
@@ -4859,7 +4763,7 @@
   "Mana Confluence": {
    "L": {
     "m": "★",
-    "graded_at": "113389f32e5c"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -4869,7 +4773,7 @@
   "Reflecting Pool": {
    "L": {
     "m": "★",
-    "graded_at": "113389f32e5c"
+    "graded_at": "59ffcee0d199"
    },
    "S": {
     "m": "★",
@@ -5253,6 +5157,42 @@
   "Ornithopter of Paradise": {
    "L": {
     "m": "★★",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Lt. Cmdr. Geordi La Forge": {
+   "L": {
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Lita, Mechanical Engineer": {
+   "L": {
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Data, New Life": {
+   "L": {
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Organic Avulsion Unit": {
+   "L": {
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Network Marauder": {
+   "L": {
+    "m": "◇",
+    "graded_at": "59ffcee0d199"
+   }
+  },
+  "Obscura Storefront": {
+   "L": {
+    "m": "✗",
     "graded_at": "59ffcee0d199"
    }
   }
