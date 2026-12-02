@@ -401,6 +401,8 @@ Choose one —
 • Creatures you control gain double strike until end of turn.
 • Untap all creatures you control. After this phase, there is an additional combat phase.
 Entwine {1}{R} (Choose both if you pay the entwine cost.)",R,entwine; double strike; combat; aggro,MAR,26,Mythic,92,,4.5,seed
+Teferi's Protection,Instant,"Until your next turn, your life total can't change and you gain protection from everything. All permanents you control phase out. (While they're phased out, they're treated as though they don't exist. They phase in before you untap during your untap step.)
+Exile Teferi's Protection.",W,,MAR,51,Mythic,100,,5.0,seed
 Traumatize,Sorcery,"Target player mills half their library, rounded down.",U,mill; graveyard,MAR,15,Mythic,96,,4.5,seed
 Arid Mesa,Land,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Plains card, put it onto the battlefield, then shuffle.",Colorless,pay life; sacrifice; ramp,MH2,244,Rare,85,,3.0,seed
 Scalding Tarn,Land,"{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Mountain card, put it onto the battlefield, then shuffle.",Colorless,pay life; sacrifice; ramp,MH2,254,Rare,85,,3.0,seed
@@ -793,6 +795,8 @@ Draw two cards.",U,card draw; sneak; tempo; cost-reduction,TMT,39,Uncommon,54b,,
 Foot Headquarters,Land,"This land enters tapped.
 When this land enters, you gain 1 life.
 {T}: Add {W} or {B}.",W/B,lifegain; mana; etb,TMT,185,Common,41,"manabase: WB dual for a basic — +1 source to the off-colour, gain 1 life",2.0,seed
+Lieutenant Commander Data,Legendary Artifact Creature — Android Scientist,"Whenever a player casts a noncreature spell, put a +1/+1 counter on Lieutenant Commander Data.
+{1}, Remove three counters from among creatures you control: Draw a card.",U,Android; Scientist; counters; card draw,TRK,69,Mythic,100,,8.0,seed
 "Leovold, Emissary of Trest",Legendary Creature — Elf Advisor,"Each opponent can't draw more than one card each turn.
 Whenever you or a permanent you control becomes the target of a spell or ability an opponent controls, you may draw a card.",U/B/G,Elf; Advisor; card draw,UMA,202,Mythic,75-historic-brawl,,5.0,seed
 Necroduality,Enchantment,"Whenever a nontoken Zombie you control enters, create a token that's a copy of that creature.",U,tokens,VOW,70,Mythic,91,,6.5,seed
