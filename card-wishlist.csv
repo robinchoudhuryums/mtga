@@ -386,6 +386,8 @@ Poison Dart Frog,Creature — Frog,"Reach
 {2}: This creature gains deathtouch until end of turn.",G,Frog; mana; reach; defense,LCI,207,Common,50,,1.5,seed
 Ioreth of the Healing House,Legendary Creature — Human Cleric,"{T}: Untap another target permanent.
 {T}: Untap two other target legendary creatures.",U,Human; Cleric,LTR,56,Uncommon,75-historic-brawl,,2.5,seed
+"Goreclaw, Terror of Qal Sisma",Legendary Creature — Bear,"Creature spells you cast with power 4 or greater cost {2} less to cast.
+Whenever Goreclaw attacks, each creature you control with power 4 or greater gets +1/+1 and gains trample until end of turn.",G,Bear; cost-reduction; pump; trample; evasion,M19,186,Rare,111,deck 111: power-4+ creature spells cost {2} less,5.5,seed
 Psychic Corrosion,Enchantment,"Whenever you draw a card, each opponent mills two cards.",U,mill; card draw; graveyard,M19,68,Uncommon,96,,4.0,seed
 "Yarok, the Desecrated",Legendary Creature — Elemental Horror,"Deathtouch, lifelink
 If a permanent entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",U/B/G,Elemental; Horror; lifegain; lifelink; deathtouch; combat; removal,M20,220,Mythic,75-historic-brawl,,7.0,seed
