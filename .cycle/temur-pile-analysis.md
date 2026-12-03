@@ -2,7 +2,8 @@
 
 **Status: GRADED, awaiting the owner's commander and list picks (2026-12-03).** Delete once the
 deck is drafted and the findings are folded into its `#: notes:`. A scratchpad, not a source of
-truth — decks/ are. Board: `builds/temur` (seed deck, key E: Eshki, Temur's Roar).
+truth — decks/ are. Board: `builds/temur` (seed deck, key E: Eshki, Temur's Roar), published at
+https://claude.ai/artifact/6vrZSPtGEPgvrfyqevUHeT (large card images not uploaded; thumbnails are).
 
 **Source list:** the owner's 86-card paste (commander + 85), all Historic Brawl legal; 46 unowned
 (ownership is information only). 37 of the cards already sit in other decks, which is no reason to
