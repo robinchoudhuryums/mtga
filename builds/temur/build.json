@@ -1,0 +1,1570 @@
+{
+ "schema": 1,
+ "title": "Temur Dragons pile (Eshki, Temur's Roar)",
+ "decks": [
+  {
+   "key": "E",
+   "id": "builds/temur/seed.txt",
+   "label": "Eshki",
+   "seed": true
+  }
+ ],
+ "piles": [
+  {
+   "key": "E",
+   "label": "Eshki's pile",
+   "deck": "E",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Dathon, His Heart Open",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Averna, the Chaos Bloom",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Beluna Grandsquall // Seek Thrills",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Riku of Many Paths",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Temur Ascendancy",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Temur Battlecrier",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Temur Charm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Eshki Dragonclaw",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Omnath, Locus of the Roil",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Storm, Force of Nature",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Illuna, Apex of Wishes",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Loot, the Pathfinder",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Roar of Endless Song",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Surrak Dragonclaw",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan Unbroken",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonclaw Strike",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonback Assault",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Iroh, Grand Lotus",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Miirym, Sentinel Wyrm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Stonehide Ancient // Warning Tremor",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ureni of the Unwritten",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ureni, the Song Unending",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Genesis Ultimatum",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Frontier Bivouac",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ketria Triome",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan, Dragon Ascendant",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Magda, the Hoardmaster",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ran and Shaw",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "The Legend of Roku // Avatar Roku",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Smaug the Magnificent",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonhawk, Fate's Tempest",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Fang, Roku's Companion",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Kiora of Fire and Ashes",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Galazeth Prismari",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan, Soul Aflame",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Korlessa, Scale Singer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Thrakkus the Butcher",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonlord Atarka",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Goro-Goro, Disciple of Ryusei",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Iroh, Dragon of the West",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Scourge of Valkas",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Desolation of Smaug",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Fearsome Whelp",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "The Misty Mountains Cold",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Leyline Tyrant",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Breaching Dragonstorm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Cosmic Sovereign",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Draconic Visitor",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Goldspan Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mirrorwing Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Spinerock Tyrant",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Capricious Hellraiser",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Dracogenesis",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ancient Bronze Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Earthquake Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "North Wind Avatar",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Draconic Disciple",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Quandrix, the Proof",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Echocasting Symposium",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Germination Practicum",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Tireless Provisioner",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Goldvein Hydra",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Bilbo, Retired Burglar",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Whirlwing Stormbrood // Dynamic Soar",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Warp Speed",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "The Pride of Hull Clade",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Trap Essence",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Song of Creation",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ureni's Counsel",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Cunning Azurescale // Divining Dive",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Magda, Brazen Outlaw",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "There and Back Again",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan, Dragonsoul",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonstorm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Encroaching Dragonstorm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Maelstrom of the Spirit Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonweave Tapestry",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Lozhan, Dragons' Legacy",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ancient Copper Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragon-Cursed Halls",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Old Gnawbone",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Cavern-Hoard Dragon",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Lathliss, Dragon Queen",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonstorm Globe",
+   "pile": "E",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Dathon, His Heart Open": {
+   "group": "Situational",
+   "text": "Draws per ENCHANTMENT cast (about 12 in the pile, most of them Sagas or Dragonstorms). A 3/3 for 3, so it never triggers Eshki's draw (power 3).",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Averna, the Chaos Bloom": {
+   "group": "Out",
+   "text": "Pays only when you cascade; Quandrix, the Proof is the pile's one cascade source. Rule 6: off-plan.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Beluna Grandsquall // Seek Thrills": {
+   "group": "Marginal",
+   "text": "A 4/4 trample for 3 draws off Eshki, but its text pays for Adventures and the pile has none (Omens are not Adventures).",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Riku of Many Paths": {
+   "group": "Out",
+   "text": "OWNED. Pays per modal spell; the pile has Temur Charm and little else. Rule 6.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Temur Ascendancy": {
+   "group": "Strong",
+   "text": "Haste for every creature, and a draw whenever a power-4+ creature ENTERS, which also counts tokens and cheats Eshki cannot see (Rule 1). 35 creatures in the pile have power 4+.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Temur Battlecrier": {
+   "group": "Strong",
+   "text": "A 4/3 for 3 (Eshki draws) and, on your turn, spells cost {1} less per power-4+ creature you control. The pile's best cost reducer outside Dragons (Rule 2).",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Temur Charm": {
+   "group": "Real",
+   "text": "Instant: fight, soft counter, or a no-blocks turn for the small blockers. Cheap flexible interaction the pile is short on.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Eshki Dragonclaw": {
+   "group": "Real",
+   "text": "4/4 vigilance trample ward {1}; card + two counters on any turn you cast a creature AND a noncreature spell. Draws off Eshki (power 4).",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Omnath, Locus of the Roil": {
+   "group": "Marginal",
+   "text": "Counts Elementals (Omnath, Illuna, Earthquake Dragon): its enters damage is 1-3. Rule 6.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Storm, Force of Nature": {
+   "group": "Out",
+   "text": "OWNED. Gives storm to an instant or sorcery after combat damage; the pile runs a handful. Rule 6, spells cluster.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Illuna, Apex of Wishes": {
+   "group": "Real",
+   "text": "6/6 flying trample: a cast for its normal cost draws AND burns off Eshki. Mutate digs a permanent onto the battlefield (no Eshki trigger, Rule 1).",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Loot, the Pathfinder": {
+   "group": "Strong",
+   "text": "OWNED. One-shot exhausts: {G} adds three mana, {U} draws three, {R} deals 3 to any target. Ramp, cards and removal on a double-strike haste body. Power 2, so no Eshki draw.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Roar of Endless Song": {
+   "group": "Real",
+   "text": "Two 5/5 Elephants (Temur Ascendancy draws on each) and a turn that doubles the team. Tokens are not CAST, so Eshki sees none of it.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Surrak Dragonclaw": {
+   "group": "Strong",
+   "text": "Flash 6/6, can't be countered, your creature spells can't be countered, others get trample. A cast draws and burns off Eshki; trample makes the Dragon board connect.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Sarkhan Unbroken": {
+   "group": "Strong",
+   "text": "+1 draws a card AND adds a mana every turn; -2 makes a 4/4 Dragon; -8 puts every Dragon from the library onto the battlefield.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dragonclaw Strike": {
+   "group": "Real",
+   "text": "OWNED. Removal by fight after doubling a Dragon's power. {2/G}{2/U}{2/R} costs 3 on three colours. Sorcery.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dragonback Assault": {
+   "group": "Real",
+   "text": "OWNED. 3 damage to each creature (your 4-toughness Dragons live; Eshki dies unless he has grown) and a 4/4 flying Dragon per land drop after.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Iroh, Grand Lotus": {
+   "group": "Out",
+   "text": "OWNED. Flashback for instants and sorceries; the pile runs few. Rule 6.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Miirym, Sentinel Wyrm": {
+   "group": "Strong",
+   "text": "Copies every nontoken Dragon that enters (the copy's enters trigger fires again: Scourge, Atarka, Ureni). 6/6, so casting it draws and burns off Eshki. The commander alternative (see the doc).",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Stonehide Ancient // Warning Tremor": {
+   "group": "Situational",
+   "text": "6/6 flier that bounces every NON-Dragon creature, Eshki and your Humans included (Rule 5). The Omen half: 2 damage and the next Dragon costs {2} less.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Ureni of the Unwritten": {
+   "group": "Strong",
+   "text": "7/7 flier: casting it draws and burns off Eshki, and each enter or attack puts a Dragon from the top eight onto the battlefield.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Ureni, the Song Unending": {
+   "group": "Strong",
+   "text": "OWNED. 10/10 protection from white and black; on entry X damage divided among their creatures and planeswalkers, X = your lands. A sweeper and Eshki's biggest burn.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Genesis Ultimatum": {
+   "group": "Situational",
+   "text": "Five cards deep, permanents to the battlefield (no Eshki trigger). {G}{G}{U}{U}{U}{R}{R} is hard to cast in a three-colour 37-land deck.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Frontier Bivouac": {
+   "group": "Real",
+   "text": "OWNED. Tapped tri-land in exactly these colours.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Ketria Triome": {
+   "group": "Strong",
+   "text": "OWNED. Tapped tri-land with cycling {3}.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Sarkhan, Dragon Ascendant": {
+   "group": "Real",
+   "text": "OWNED. 2-drop: a Treasure if you behold a Dragon (about 30 in the list), and grows into a flying Dragon as Dragons enter.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Magda, the Hoardmaster": {
+   "group": "Marginal",
+   "text": "OWNED. Treasures off crimes (targeting an opponent's stuff), which this list does only through its removal.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Ran and Shaw": {
+   "group": "Real",
+   "text": "OWNED. 4/4 flying Dragon (Eshki draws); copies itself if three Dragon or Lesson cards sit in your graveyard; {3}{R} pumps every Dragon.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "The Legend of Roku // Avatar Roku": {
+   "group": "Real",
+   "text": "OWNED. Three cards to play, a mana, then an Avatar that makes 4/4 Dragons for {8}. Card flow and a late sink.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Smaug the Magnificent": {
+   "group": "Strong",
+   "text": "OWNED. A Treasure every upkeep (ramp) and attack damage equal to your Treasures. 4/3 haste flier: Eshki draws.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dragonhawk, Fate's Tempest": {
+   "group": "Strong",
+   "text": "OWNED. On enter and attack, impulse X cards where X counts your power-4+ creatures: card flow that scales with the deck's own number.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Fang, Roku's Companion": {
+   "group": "Real",
+   "text": "4/4 Dragon flier that returns once when it dies; pumps a legendary attacker (Eshki) by its power.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Kiora of Fire and Ashes": {
+   "group": "Situational",
+   "text": "A 2/2 and a 5/5 Dragon token for 6; the spell's power is 2, so Eshki sees nothing.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Galazeth Prismari": {
+   "group": "Marginal",
+   "text": "A Treasure and artifact mana for instants and sorceries only. Rule 6.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Sarkhan, Soul Aflame": {
+   "group": "Strong",
+   "text": "Dragon spells cost {1} less, and he becomes a copy of each Dragon that enters (a second enters trigger for Scourge or Atarka). Rule 2's best reducer.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Korlessa, Scale Singer": {
+   "group": "Strong",
+   "text": "A 2-drop that lets you look at and cast Dragons from the top of the library: card advantage, and each cast still triggers Eshki.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Thrakkus the Butcher": {
+   "group": "Real",
+   "text": "Doubles every Dragon's power on attack: a finisher in a Dragon board. 3/4, no Eshki draw.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dragonlord Atarka": {
+   "group": "Strong",
+   "text": "8/8 flying trample; 5 damage divided among their creatures and planeswalkers on entry. Removal that also draws and burns off Eshki.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Goro-Goro, Disciple of Ryusei": {
+   "group": "Real",
+   "text": "{R}: haste for the team; {3}{R}{R}: a 5/5 flying Dragon while an attacking creature is modified, and Eshki carries +1/+1 counters.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Iroh, Dragon of the West": {
+   "group": "Situational",
+   "text": "4/4 haste mentor (Eshki draws); creatures with counters get firebending 2. Fine, but not a Dragon.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Scourge of Valkas": {
+   "group": "Strong",
+   "text": "OWNED. Whenever it or another Dragon enters, X damage to any target, X = your Dragons. Repeatable removal and reach (tokens count).",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Desolation of Smaug": {
+   "group": "Strong",
+   "text": "3 damage to each NON-Dragon creature (watch Eshki, Rule 5), then four mana for Dragon spells: a sweeper that also casts the next threat.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Fearsome Whelp": {
+   "group": "Real",
+   "text": "2-drop hasty Dragon; each end step every Dragon in hand perpetually costs {1} less.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "The Misty Mountains Cold": {
+   "group": "Real",
+   "text": "OWNED. A Treasure a turn, then a 6/6 Dragon at four Treasures.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Leyline Tyrant": {
+   "group": "Situational",
+   "text": "OWNED. Keeps unspent red mana; on death, any red into damage. A 4/4 flying Dragon at 4 (Eshki draws), little else here.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Breaching Dragonstorm": {
+   "group": "Strong",
+   "text": "OWNED. Free-casts the next nonland card of MV 8 or less (a CAST, so a creature triggers Eshki), and returns to hand when a Dragon enters to do it again.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Cosmic Sovereign": {
+   "group": "Situational",
+   "text": "A random conjured creature each combat. Power 3, so no Eshki draw.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Draconic Visitor": {
+   "group": "Situational",
+   "text": "OWNED. Every artifact token becomes a 5/5 flying Dragon instead: it turns the Treasure ramp (Smaug, Goldspan, Misty Mountains) into bodies (Rule 5). Spice, not a staple.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Goldspan Dragon": {
+   "group": "Strong",
+   "text": "OWNED. Haste flier; Treasures on attack or when targeted, and every Treasure taps for two mana.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Mirrorwing Dragon": {
+   "group": "Situational",
+   "text": "Punishes targeted spells by copying them onto your other creatures. 4/5 flier (Eshki draws).",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Spinerock Tyrant": {
+   "group": "Real",
+   "text": "OWNED. 6/6 flier: casting it draws and burns off Eshki. The spell-copy half is off-plan.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Capricious Hellraiser": {
+   "group": "Marginal",
+   "text": "Wants nine cards in the graveyard and noncreature spells there to copy; neither is this deck.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dracogenesis": {
+   "group": "Strong",
+   "text": "OWNED. 8 mana, then every Dragon is free, and each is still CAST, so Eshki draws and burns per Dragon.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Ancient Bronze Dragon": {
+   "group": "Real",
+   "text": "OWNED. 7/7 flier: casting it draws and burns off Eshki; a hit puts d20 counters on two creatures.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Earthquake Dragon": {
+   "group": "Strong",
+   "text": "10/10 flying trample that costs {X} less, X = total mana value of your Dragons: often 5 or less. Draws and burns off Eshki; returns from the graveyard.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "North Wind Avatar": {
+   "group": "Situational",
+   "text": "OWNED. 5/5 flying Dragon; its outside-the-game card does nothing in Brawl, which has no sideboard.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Draconic Disciple": {
+   "group": "Real",
+   "text": "Mana dork of any colour on turn 3; late, a 5/5 Dragon for {7}.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Quandrix, the Proof": {
+   "group": "Real",
+   "text": "OWNED. 6/6 flying trample with cascade: the cascaded creature is CAST, so Eshki triggers twice.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Echocasting Symposium": {
+   "group": "Situational",
+   "text": "OWNED. A token copy of a creature, then a free copy each first main phase (paradigm). 6 mana before it repeats.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Germination Practicum": {
+   "group": "Situational",
+   "text": "OWNED. Two counters on each creature every turn after the first; a go-wide card in a deck of a few large fliers.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Tireless Provisioner": {
+   "group": "Real",
+   "text": "OWNED. A Treasure on each land drop: ramp from turn 3.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Goldvein Hydra": {
+   "group": "Marginal",
+   "text": "OWNED. An X spell whose printed power is 0, so Eshki never draws off it.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Bilbo, Retired Burglar": {
+   "group": "Out",
+   "text": "A 1/3 Ring-bearer; nothing here reads it.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Whirlwing Stormbrood // Dynamic Soar": {
+   "group": "Real",
+   "text": "OWNED. Flash 4/3 flier; sorceries and Dragons at instant speed (answer, then hold up a Dragon). The Omen half puts three counters on Eshki.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Warp Speed": {
+   "group": "Situational",
+   "text": "OWNED. Lands enter untapped; worth it only if the manabase is tapland-heavy.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "The Pride of Hull Clade": {
+   "group": "Out",
+   "text": "A defender for a toughness deck.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Trap Essence": {
+   "group": "Real",
+   "text": "Instant: counter a creature spell and put two counters on Eshki.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Song of Creation": {
+   "group": "Situational",
+   "text": "Draw two per spell, discard your hand each end step: a combo engine for cheap spells, not 5-drops.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Ureni's Counsel": {
+   "group": "Real",
+   "text": "Seeks a Dragon; costs {1} less per Dragon in the library (about 30), so it is usually {U} early.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Cunning Azurescale // Divining Dive": {
+   "group": "Real",
+   "text": "OWNED. Flash 5/5 flier (Eshki draws) that seeks two cards of the kind you choose; the Omen seeks one for 2.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Magda, Brazen Outlaw": {
+   "group": "Marginal",
+   "text": "Treasures when Dwarves tap; there are none here.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "There and Back Again": {
+   "group": "Real",
+   "text": "OWNED. A Mountain onto the battlefield (ramp), then Smaug, a 6/6 hasty flier that leaves fourteen Treasures.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Sarkhan, Dragonsoul": {
+   "group": "Strong",
+   "text": "+2: 1 damage to each opponent and each creature they control; -3: 4 to a player or planeswalker; -9: every Dragon onto the battlefield.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "The Dragon-Kami Reborn // Dragon-Kami's Egg": {
+   "group": "Real",
+   "text": "Two cards set aside, then free casts of them when a Dragon dies. Card flow at 3.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dragonstorm": {
+   "group": "Situational",
+   "text": "9 mana to put one Dragon onto the battlefield (no Eshki trigger); storm needs many spells in a turn.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Encroaching Dragonstorm": {
+   "group": "Strong",
+   "text": "OWNED. Two basics onto the battlefield, and it returns to hand when a Dragon enters to ramp again.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Maelstrom of the Spirit Dragon": {
+   "group": "Strong",
+   "text": "OWNED. Any colour for Dragons, and a late Dragon tutor.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dragonweave Tapestry": {
+   "group": "Strong",
+   "text": "A rock of any colour that draws whenever you cast a Dragon or Omen. It also conjures two more copies into your library.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Lozhan, Dragons' Legacy": {
+   "group": "Strong",
+   "text": "OWNED. Each Dragon cast deals its mana value to any non-commander target: removal and reach.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Ancient Copper Dragon": {
+   "group": "Real",
+   "text": "6/5 flier: casting it draws and burns off Eshki; a hit makes d20 Treasures.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dragon-Cursed Halls": {
+   "group": "Situational",
+   "text": "A colourless land in a three-colour deck.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Old Gnawbone": {
+   "group": "Strong",
+   "text": "7/7 flier: draws and burns off Eshki, and every combat-damage hit makes that many Treasures.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Cavern-Hoard Dragon": {
+   "group": "Situational",
+   "text": "Costs less and pays out by THEIR artifacts; in Brawl that is often zero.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Lathliss, Dragon Queen": {
+   "group": "Strong",
+   "text": "OWNED. A 5/5 flying Dragon whenever another nontoken Dragon enters, and {1}{R} pumps the Dragons. 6/6: Eshki draws and burns.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dragonstorm Globe": {
+   "group": "Strong",
+   "text": "OWNED. A 3-mana rock of any colour, and every Dragon enters with an extra +1/+1 counter.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/temur/seed.txt": {
+   "b1fe46791b4c": [
+    "Eshki, Temur's Roar"
+   ]
+  }
+ },
+ "verdicts": {
+  "Dathon, His Heart Open": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Averna, the Chaos Bloom": {
+   "E": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Beluna Grandsquall // Seek Thrills": {
+   "E": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Riku of Many Paths": {
+   "E": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Temur Ascendancy": {
+   "E": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Temur Battlecrier": {
+   "E": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Temur Charm": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Eshki Dragonclaw": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Omnath, Locus of the Roil": {
+   "E": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Storm, Force of Nature": {
+   "E": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Illuna, Apex of Wishes": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Loot, the Pathfinder": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Roar of Endless Song": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Surrak Dragonclaw": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Sarkhan Unbroken": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Dragonclaw Strike": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Dragonback Assault": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Iroh, Grand Lotus": {
+   "E": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Miirym, Sentinel Wyrm": {
+   "E": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Stonehide Ancient // Warning Tremor": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Ureni of the Unwritten": {
+   "E": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Ureni, the Song Unending": {
+   "E": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Genesis Ultimatum": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Frontier Bivouac": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Ketria Triome": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Sarkhan, Dragon Ascendant": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Magda, the Hoardmaster": {
+   "E": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Ran and Shaw": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "The Legend of Roku // Avatar Roku": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Smaug the Magnificent": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Dragonhawk, Fate's Tempest": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Fang, Roku's Companion": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Kiora of Fire and Ashes": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Galazeth Prismari": {
+   "E": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Sarkhan, Soul Aflame": {
+   "E": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Korlessa, Scale Singer": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Thrakkus the Butcher": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Dragonlord Atarka": {
+   "E": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Goro-Goro, Disciple of Ryusei": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Iroh, Dragon of the West": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Scourge of Valkas": {
+   "E": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Desolation of Smaug": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Fearsome Whelp": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "The Misty Mountains Cold": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Leyline Tyrant": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Breaching Dragonstorm": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Cosmic Sovereign": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Draconic Visitor": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Goldspan Dragon": {
+   "E": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Mirrorwing Dragon": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Spinerock Tyrant": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Capricious Hellraiser": {
+   "E": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Dracogenesis": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Ancient Bronze Dragon": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Earthquake Dragon": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "North Wind Avatar": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Draconic Disciple": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Quandrix, the Proof": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Echocasting Symposium": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Germination Practicum": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Tireless Provisioner": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Goldvein Hydra": {
+   "E": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Bilbo, Retired Burglar": {
+   "E": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Whirlwing Stormbrood // Dynamic Soar": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Warp Speed": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "The Pride of Hull Clade": {
+   "E": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Trap Essence": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Song of Creation": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Ureni's Counsel": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Cunning Azurescale // Divining Dive": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Magda, Brazen Outlaw": {
+   "E": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "There and Back Again": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Sarkhan, Dragonsoul": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "The Dragon-Kami Reborn // Dragon-Kami's Egg": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Dragonstorm": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Encroaching Dragonstorm": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Maelstrom of the Spirit Dragon": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Dragonweave Tapestry": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Lozhan, Dragons' Legacy": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Ancient Copper Dragon": {
+   "E": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Dragon-Cursed Halls": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Old Gnawbone": {
+   "E": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Cavern-Hoard Dragon": {
+   "E": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Lathliss, Dragon Queen": {
+   "E": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Dragonstorm Globe": {
+   "E": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  }
+ }
+}
