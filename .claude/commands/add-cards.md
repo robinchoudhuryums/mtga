@@ -82,7 +82,11 @@ For **every** card, in this order — never grade from a tag or a role label
    structural LANES add decks that share no theme at all: artifact payoffs / artifacts in a
    real artifact deck, counters or tokens feeders in a deck that multiplies them, and
    removal / ramp / fixing into the ≤5 decks that most need the job — each lane row shows
-   its count in brackets (G-31).
+   its count in brackets (G-31). Since 2026-11-29 two more: a removal card is offered as an
+   **upgrade** in up to two decks where it beats the weakest instant or sorcery answer on
+   two of four axes (mana cost, instant speed, reach past creatures, no condition), and a **blink** lane places
+   own-blink cards in decks with enough enters triggers to repeat. A row with no shared
+   theme came in through a lane; read its bracket before its label.
 3. For each real fit, grade it from the Stage-1.1 text against **this deck's
    engine** (a "downside" clause is often an upside in the matching deck — see
    CLAUDE.md's swap gotcha) and classify it:

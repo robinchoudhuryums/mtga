@@ -25,14 +25,29 @@ concept's signature theme, `--full` to read a card's text before including it).
 `deck.py suggest --lands --owned <existing-deck-in-colors>` is a quick owned-manabase
 scan if a same-color deck exists to borrow the land read from.
 
-## Stage 2 — Draft the ~60 and scaffold the lines
-Pick a coherent 60 (≈24–26 lands + ramp + card advantage + interaction + payoffs/
-finishers), leaning on owned cards, marking craft targets. Then turn the names into
-valid deck lines instead of hand-looking-up printings:
+**A 100-card Brawl deck** (most recent drafts: decks 100–110 are all Historic Brawl) also
+needs acceleration and fixing chosen up front, not discovered at the end. Run the role
+survey for `ramp` with `--unowned` too, and once a first list exists, `deck.py suggest NN
+--ramp` / `--needs` (Stage 5). Deck 100 shipped with 35 lands and two rocks and lost its
+games to slow starts: the fourth land on turn 4 was a 49% event. Pick the ramp while the
+list is still a draft.
+
+## Stage 2 — Draft the list and scaffold the lines
+Pick a coherent list, leaning on owned cards and marking craft targets:
+- **60-card** (Standard, Historic, Standard Brawl): ≈24–26 lands + ramp + card advantage
+  + interaction + payoffs/finishers.
+- **100-card Historic Brawl**: the commander plus 99, singleton, every card inside the
+  commander's colour identity, and **36–40 lands plus ramp** (the norm `consistency`
+  prints; Brawl's free first mulligan is already in its keepable figure). Count rocks
+  and mana creatures as ramp, never as lands.
+
+Then turn the names into valid deck lines instead of hand-looking-up printings:
 `python3 scripts/deck.py resolve <names…>`  (or pipe a name list on stdin; optional
 leading quantity per line). It reports unresolved/ambiguous names — fix those, don't
-guess. Pass `--expect 60`: the resolver prints a total-count line and hard-fails a
-miscount (the 59-card off-by-one shipped twice before that flag existed).
+guess. Pass `--expect 60` (or **`--expect 100`** for Historic Brawl, commander
+included): the resolver prints a total-count line and hard-fails a miscount (the
+59-card off-by-one shipped twice before that flag existed). Pass `--format "historic
+brawl"` too, so a card legal elsewhere but not in the deck's format is flagged now.
 
 ## Stage 3 — Create the deck file
 Next deck number + a short slug → `decks/NN-slug/deck.txt`. Paste the resolved lines
@@ -40,6 +55,12 @@ Next deck number + a short slug → `decks/NN-slug/deck.txt`. Paste the resolved
 `archetype` (state the PLAN and the intended DISTINCTIVENESS), `protect` (the
 signature cards the tooling must never propose cutting). **Leave `#: tier:` until
 Stage 5** — grade it from the floor, don't guess.
+
+**Brawl headers.** Add `#: commander: <name>` and put the commander's own line under a
+`# Commander` section (it counts toward the 100). Mind the inverted labels (G-09):
+Arena's 100-card "Brawl" is `#: format: Historic Brawl` here, and Arena's 60-card
+"Standard Brawl" is `#: format: Brawl`. Add `#: plan:` deliberately — it is a grading
+input, not a label (an `aggro` plan swaps the interaction floor for a clock score).
 
 ## Stage 4 — Read it, then validate
 0. `python3 scripts/deck.py resolve --check NN` — verify every `(SET) COLLECTOR#`
@@ -61,18 +82,36 @@ Stage 5** — grade it from the floor, don't guess.
 1. `python3 scripts/deck.py text NN` — read the FULL oracle text of the whole deck
    once now (cheapest time): catches mistyped/mismatched names (a wrong printing
    reads blank/wrong), off-color cards, and hidden `⚠` effects.
-2. `python3 scripts/deck.py legal NN` — size (60) + copy limit + format legality
-   (a craft target reads as `not in library`, not illegal — that's fine for a WIP).
+2. `python3 scripts/deck.py legal NN` — size (60, or exactly 100 for Historic Brawl) +
+   copy limit + format legality; a Brawl deck also validates `#: commander:` and every
+   card's colour identity (a craft target reads as `not in library`, not illegal — that's
+   fine for a WIP).
 3. `python3 scripts/deck.py preflight NN` — legal + owned/buildable + castability +
    integrity in one block; resolve any hard FAIL (illegal / uncastable / broken).
 4. `python3 scripts/deck.py mana NN` and `python3 scripts/deck.py consistency NN` —
-   confirm the manabase supports the colored/double-pip and X-cost costs.
+   confirm the manabase supports the colored/double-pip and X-cost costs. Read the
+   land-drop line (P of the fourth land by turn 4) and the land-count advice; a 100-card
+   deck below the 36–40 norm needs lands or ramp before it needs anything else. Then
+   **`consistency NN --tempo`** prices the turns the tapped lands cost (roster median
+   2.7 points of on-curve chance per card; above ~5 the manabase is losing games).
 5. `python3 scripts/deck.py targets NN` — does the list contain TARGETS for its own
    gated effects? A card whose text names a resource (an MV cap on what it can
    reanimate, a sacrifice cost, a count threshold) is only as good as the number of
    cards in THIS deck that satisfy it, and every other model here grades a card in
    isolation. A `✗ NOTHING` row is a dead card; a `⚠ thin` row is the shape that made
    deck 52's first draft hold 24 ways to return a creature against 8 worth returning.
+   **Read the STATE GATES block too, especially the casting payoffs** (2026-11-29): a
+   card that pays off "whenever you cast an instant or sorcery / a noncreature spell" is
+   counted against how many such spells the list holds, per 60 cards. A row of `⚠ thin`
+   payoffs means the draft is built around a resource it does not run — deck 37a holds
+   16 noncreature-spell payoffs on 10 noncreature spells. Fix it in the draft, either by
+   adding the spells or by cutting payoffs.
+6. `python3 scripts/deck.py stats NN` — read the **Interaction profile**, not just the
+   total: speed (instant vs sorcery), `Answers by type` (a `thin interaction MIX` flag
+   means almost every answer hits only creatures), and permanence (graveyard vs exiled
+   until a permanent leaves vs temporary). Its `Enters-trigger removal` line names what
+   repeats a removal-on-entry card (copies, blink, recursion) — a reason to prefer that
+   shape of removal in a deck that already copies or replays its permanents.
 
 ## Stage 5 — Tune for DISTINCTIVENESS + quality
 1. **`python3 scripts/deck.py similar NN`** — the whole point of a from-scratch deck:
@@ -93,8 +132,9 @@ Stage 5** — grade it from the floor, don't guess.
 3. `deck.py cuts NN` (weakest-fit, full text) + `deck.py suggest NN --owned --limit 0` /
    `--needs` — trim off-plan filler and slot owned upgrades. **`--limit 0`, not the
    default.** `suggest` prints a top-20 WINDOW ranked by THEME FIT, and measured across
-   783 applied swaps the median rank of the card actually added is **407** of ~950 — only
-   10% fell inside that window. It bites harder here than in a tune: a deck being drafted
+   2543 applied swaps the median rank of the card actually added is **603** — only 7%
+   fell inside that window (G-22; `deck.py feedback` reports the current figure, and its
+   percentile is the fair comparison across deck sizes). It bites harder here than in a tune: a deck being drafted
    has no existing list to anchor on, so the window is a larger share of what you see.
    The footer now names the window ("top N of M ranked candidate(s)"); scan past it. Honor the Player Profile
    (protect signature/spice, keep it flavorful). Preview any swap with `deck.py swap`.

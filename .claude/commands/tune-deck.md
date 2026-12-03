@@ -61,6 +61,13 @@ Read the actual card text — never judge by mana value or a single subtype:
    **protection** (real ward/hexproof/indestructible, not combat pumps): a ZERO
    against a `#: protect:` build-around is a finding, and it is reported but
    deliberately NOT in the tier floor, so only a human read surfaces it.
+   Two report-only lines are worth a sentence in the report when they print: the
+   **`Enters-trigger removal`** line names the cards that repeat a removal-on-entry
+   effect (spell copies, enter-as-a-copy, blink, recursion), which makes that SHAPE of
+   removal worth more in this deck than its single-card text suggests; and a
+   **reanimator** deck's `ⓘ … can come back from the graveyard` note says its curve
+   reads higher than it plays, because the big creatures it returns are booked at their
+   printed cost.
 2c. `python3 scripts/deck.py consistency <id>` — the PROBABILITY layer `mana`
    lacks: keepable %, screw/flood, land-drop consistency, and per-card P(cast on
    curve) with a Karsten-style source recommendation. Run it whenever a splash, a
@@ -82,6 +89,12 @@ Read the actual card text — never judge by mana value or a single subtype:
    confirmation from being cut as conditional while scoring fit 17 / power 2 / no
    detected role — its whole value was an interaction between three other cards. When
    a row says `free`, re-grade the card as if the clause were not there.
+   The same block also prices **casting payoffs** (2026-11-29): a card that pays off
+   "whenever you cast an instant or sorcery" or "a noncreature spell" is counted against
+   how many such spells the list holds, per 60 cards. A `⚠ thin` or `✗ CANNOT turn on`
+   row there is a payoff built for a resource the deck does not run — deck 37a holds 16
+   noncreature-spell payoffs on 10 noncreature spells. Read it before adding another
+   payoff, and as a cut signal for the payoffs (or an add signal for the spells).
    Its third block, LEGEND RULE, lists copy effects that keep legendary status: a
    `⚠ legend rule` row copies from a pool that is mostly your own legends, so each copy
    of one costs you a permanent. Read whether the card has other modes or targets before
@@ -122,8 +135,8 @@ Read the actual card text — never judge by mana value or a single subtype:
    targets (these feed Section 6 — always evaluate them, even for a fully-owned deck).
    **`--limit 0` ON BOTH HALVES, and the craft half is the one that used to be
    missing it.** The default prints a top-20 WINDOW, and the ranking is theme fit —
-   measured across 1018 applied swaps, the MEDIAN rank of the card actually added is
-   **360** of ~950 candidates and only **11%** fell inside that window. So a tune
+   measured across 2543 applied swaps, the MEDIAN rank of the card actually added is
+   **603** and only **7%** fell inside that window (G-22). So a tune
    that reads the default list is reading the page the eventual pick is usually not
    on. `suggest` now prints "top N of M ranked candidate(s)" so the window is
    visible; `deck.py feedback` reports the distribution. A card chosen for a
@@ -151,6 +164,13 @@ Read the actual card text — never judge by mana value or a single subtype:
    scorecard says the deficit is interaction or mana, the fix comes from here, not
    from plain `suggest`.** Board-dependent removal is FLAGGED `⚠ scales w/ <axis>`
    with the deck's strength on that axis — grade those from text.
+   `--interaction` prints two report-only columns per pick: `fills:` (the deck's
+   interaction gaps it closes — a card type nothing answers yet, instant speed, a
+   permanent answer) and `also:` (what else it does here: a noncreature spell for the
+   deck's cast payoffs, a resource lane such as the artifact count, the copy and
+   recursion effects that would fire its enters trigger again). **`--sort gap`** reorders by
+   gaps closed instead of score. Interaction that ALSO feeds the engine is the strongest
+   pick; deck 100's Reflection Net (a flash artifact that exiles) was chosen that way.
 5c. **`python3 scripts/deck.py suggest <id> --lands` EVERY RUN — it is not gated on the
    scorecard, and it used to be.** 5b's "if the scorecard says the deficit is … mana"
    is the right rule for `--ramp` and `--interaction`, and it was the wrong one for
@@ -198,6 +218,11 @@ Read the actual card text — never judge by mana value or a single subtype:
    both halves of the cut score were blind to it — Delney, which doubles the triggered
    ability of every small creature in deck 46's engine layer, ranked as that deck's
    WEAKEST card while `suggest-homes` scored it correctly off the same primitive.
+   **Before naming ANY cut, read the deck's `#: notes:` for cards the owner has already
+   chosen to keep** ("Tidus kept by the owner", "the owner keeps Hangarback Assembler"),
+   and treat them like `#: protect:`. A keep decision recorded in notes binds the next
+   tune; on 2026-12-02 a card the notes said the owner kept was proposed as a cut three
+   times in one session.
 6a. **`python3 scripts/deck.py screen <id> <cards you are considering>`** — score a
    batch of candidates against the deck AS IT IS NOW, rather than against whatever
    plan it had when you last looked at them. Flags a ★ STRICT UPGRADE of a card
@@ -275,8 +300,8 @@ goal is a tier climb, lead with the swaps that close the `deck.py tier --to` gap
 the next floor, so the block is aimed at the target, not scattered.
 
 **6. Craft upgrades** — ALWAYS run `deck.py suggest <id> --unowned --limit 0` (it
-auto-filters to the deck's `#: format:`; `--limit 0` for the median-360 reason in
-Stage 1.5 — the default top-20 holds the eventual pick 11% of the time) and surface the craftable cards that
+auto-filters to the deck's `#: format:`; `--limit 0` for the median-603 reason in
+Stage 1.5 — the default top-20 holds the eventual pick 7% of the time) and surface the craftable cards that
 would improve the deck, read from card text (don't trust the tag match). Do this
 **even when the deck is fully owned**. **Tag every pick with an explicit weight so
 the user never burns a wildcard on a lateral card:**

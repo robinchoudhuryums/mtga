@@ -22,14 +22,60 @@ Read the verdicts as a SHORTLIST, not a grade:
 - **review** — a soft flag: an off-color ABILITY (`Na` in the Cast column) or thin
   interaction. Worth a look, not a verdict. A hybrid you pay on-color shows as `Ns`
   and deliberately never reaches this bucket.
-- Add `--by-tier` to sort by competitive tier instead of verdict.
+- Add `--by-tier` to sort by competitive tier instead of verdict; ungraded decks sort
+  last with `·` in the Tier column. **List the untiered decks** in the report — a deck
+  with no letter is invisible to the tier guard (8 on 2026-12-02).
+- Two report-only columns: **`Crv`** counts cards casting on curve below 50% by turn 4
+  off a non-splash colour (`deck.py consistency <id>` explains each), and **`Pld`** counts
+  recorded matches — a COUNT for "which decks are still untested", never a win rate.
+
+### 1b. The integrity gate's roster sweeps
+
+`python3 scripts/check_all.py` — read its **SOFT WARNINGS** block, which is a roster
+pass the audit table does not repeat:
+- a claimed tier two bands above its floor, or below it with no argument for that
+  (the tier guard), and `#: tier:` prose citing a card or figure that has changed;
+- `tier floor spread` (one band holding over 85% of the roster: re-derive the table,
+  never a deck defect);
+- `castability` (the same under-50% cards as `Crv`, named);
+- `dead library search(es)` (a tutor whose resource the deck holds none of);
+- `builder <slug>: N reason(s) name a card that entered or left a deck` — a Builder board
+  graded against an older list; `python3 scripts/builder.py check <slug>` names them;
+- owned counts as LOWER BOUNDS (the collection-freshness line, G-10).
+
+### 1c. Per-deck model flags the audit does not carry
+
+Two report-only flags print only per deck, so sweep them across the roster:
+```
+python3 -c "import sys; sys.path.insert(0,'scripts'); import deck as D; print('\n'.join(r['id'] for r in D.roster_decks()))" > /tmp/ids.txt
+xargs -P 6 -I{} sh -c 'python3 scripts/deck.py stats {} 2>&1 | grep "thin interaction MIX" | sed "s/^/{}: /"' < /tmp/ids.txt
+xargs -P 6 -I{} sh -c 'python3 scripts/deck.py targets {} 2>&1 | grep -E "CANNOT turn on|CONFLICT|⚠ thin" | sed "s/^/{}: /"' < /tmp/ids.txt
+```
+The first finds decks whose removal almost all answers creatures only (7 on 2026-12-02).
+The second lists gated cards with too little behind them; the **casting payoff** rows
+("instants + sorceries" / "noncreature spells", counted per 60) are the ones that most
+often mean a real tune — deck 37a ran 16 noncreature-spell payoffs on 10 such spells.
+
+### 1d. After a tooling change: re-score the roster
+
+When `scripts/` changed what a model counts (a role pattern, the tier table, a tag rule),
+the question "does any deck need re-evaluating" is answered by scoring every deck with
+the OLD and NEW code against the SAME deck files, so every difference is the tooling's:
+`git worktree add <scratch>/oldtool <commit before the change>`, copy `decks/` and the
+four canonical CSVs into it, then run one script in each tree that prints each
+`roster_decks()` id with `deck_quality_vector`'s interaction and card advantage and
+`tier_band`, and diff the two. A moved floor against an unchanged claimed letter is the
+re-grade list (`deck.py tier <id>` for each); remove the worktree afterwards
+(`git worktree remove --force`). On 2026-12-02 this found 36 decks' counts changed and 2
+floors moved, both already settled.
 
 ## 2. Rotation exposure — what leaves Standard next
 
 `python3 scripts/deck.py rotation`
 
-Cards past the ~3-year window, rolled up by rotation year (soonest first), plus the
-most-exposed decks. Use it to decide what NOT to craft. If it prints a rebuild
+Cards that leave Standard, by STANDARD YEAR (the rotation the set belongs to, not
+release + 3 — G-30), soonest first, plus the most-exposed decks. **Historic Brawl does
+not rotate**, so those decks show nothing here; Standard Brawl rotates with Standard. Use it to decide what NOT to craft. If it prints a rebuild
 prompt, the pool predates the `Released` column — run `/refresh` first.
 
 ## 3. Craft plan — where the wildcards go
@@ -49,9 +95,11 @@ already own across every printing. Drop `--dedup` only when you want the per-dec
 breakdown of a specific deck's gap.
 Both views carry the `⚠rot` flag.
 
-`--rank` is the value-per-wildcard ranking. If you have a specific budget, prefer
-`wishlist.py --budget "9M 10R 38U 48C"`, which is the SPEND view and is the only
-one that shows every check — including the `⚠rot` flag on a card about to rotate.
+`--rank` is the value-per-wildcard ranking. **Do not ask for, or plan around, the
+current wildcard balance** — the Player Profile puts balances out of scope unless Robin
+raises them. If Robin does give a budget, `wishlist.py --budget "9M 10R 38U 48C"` is the
+SPEND view and the only one that shows every check, including the `⚠rot` flag on a card
+about to rotate.
 
 ## 4. Brawl conversions — cheap format wins
 
@@ -90,7 +138,8 @@ rewritten deck sat uncommitted in a dirty tree (BS8-25).
 Finish with a short prioritized summary — the point of this command is to end with
 a decision, not five tables:
 
-1. **Act now** — any ★ TUNE deck, and any deck that drifted from Arena.
+1. **Act now** — any ★ TUNE deck, any deck that drifted from Arena, any tier-guard
+   flag, and any deck with a row of thin casting payoffs (1c).
 2. **Spend on** — the top few craft targets, with anything `⚠rot` called out as a
    wildcard that won't last.
 3. **Watch** — decks with heavy rotation exposure this year or next.
