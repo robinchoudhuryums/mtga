@@ -7,6 +7,19 @@ Steps:
 1. Pick the next deck number and a short slug; create `decks/NN-slug/deck.txt`.
    Add a `#:` metadata header (name, format, colors, notes) and the card list
    (group nonland / lands for readability — grouping is cosmetic).
+   **A Brawl export** starts with a `Commander` block. Put the commander's line under a
+   `# Commander` section in the file (it counts toward the size) and add
+   `#: commander: <name>`. Mind the inverted format labels (G-09): Arena's 100-card
+   "Brawl" is `#: format: Historic Brawl` here, Arena's 60-card "Standard Brawl" is
+   `#: format: Brawl`. A `Sideboard` / `Companion` block is not maindeck; leave it out.
+1b. `python3 scripts/deck.py resolve --check NN` — every `(SET) COLLECTOR#` checked
+   against known printings, strictly. An export can carry a printing the pool no longer
+   holds (Scryfall moves printings, G-79); repair with `resolve --fix NN --apply`, never by
+   retyping the fields.
+1c. `python3 scripts/deck.py legal NN` — size (60, or exactly 100 for Historic Brawl),
+   copy limit, format legality, and for Brawl the commander and every card's colour
+   identity. A pasted Arena deck is legal in Arena by construction, so a failure here
+   usually means a wrong `#: format:` label.
 2. `python3 scripts/deck.py check NN` — see what's owned vs. flagged.
 2b. **`python3 scripts/deck.py text NN` — read the full oracle text of the whole
    deck once, now.** Ingestion is the cheapest time to actually read every card:
@@ -17,7 +30,8 @@ Steps:
    the `#: notes`.
 3. **Determine ownership intent.** If this is a deck the user has BUILT and
    owns, reconcile the catalog from it (a built deck is ownership evidence):
-   `python3 scripts/import_arena.py decks/NN-slug/deck.txt --skip-basics`
+   `python3 scripts/import_arena.py decks/NN-slug/deck.txt` (basics are skipped by
+   default since BS11-28; `--skip-basics` is still accepted)
    then **`make refresh`** — the ONE definition of the rebuild order (G-13): enrich,
    pool, `build_mana` (the card-mana.csv row INV-02 demands for every new card),
    tags, gallery, `check_all`. Never `enrich.py` alone: that left INV-02 red at the
@@ -41,5 +55,7 @@ Steps:
    instruction, which is how it missed every one of those rules.
 
 Watch for: cards that are a DIFFERENT printing of one already catalogued (new
-row, per one-row-per-printing); `//` double-faced names; the `--skip-basics`
-flag so basic lands don't pollute the collection.
+row, per one-row-per-printing); `//` double-faced names; the basics skip, on by
+default, so basic lands don't pollute the collection. For a deck ALREADY in the repo that
+drifted in Arena, use `deck.py sync` (dry run) or `deck.py verify <id>` instead of a new
+deck file.

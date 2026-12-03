@@ -142,6 +142,21 @@ For each `−cut / +add`:
    sitting idle, a candidate for another deck. Copies are fungible, so a cut here
    never "frees" a copy for elsewhere — it was already available everywhere; the
    note is just "nothing plays this now."
+5b. **Swap pages that pair against the cut.** A Builder swap page (`builds/<slug>/swaps.json`)
+   holds suggested pairs, each naming a deck card to cut. When your swap removes that
+   card, the page no longer builds: `test_repo_swap_board_renders_offline` fails CI for the
+   `packs` page (twice on 2026-12-03, from deck 100's Arcane Signet and Sheoldred's Edict
+   swaps), and the published site skips a broken page with a warning rather than failing. Find every pair aimed at this deck's cut:
+   `grep -l '"deck": "<id>"' builds/*/swaps.json`, then for each such page
+   `python3 scripts/builder.py swaps <slug> --out <scratch dir> --no-images` (about 25 s;
+   it exits with `deck <id> does not run <card>` per stale pair). Drop a pair the swap
+   superseded, or retarget its `cut` to the card that now fills that slot when the pair
+   still makes sense — say which in the commit. Edit the JSON with the file's own
+   one-space indent, so the diff is the pair and nothing else.
+5c. **Keeps recorded in `#: notes:`.** If the confirmed swap list cuts a card the deck's
+   notes say the owner chose to keep ("Tidus kept by the owner"), stop and ask — a keep
+   in notes binds like `#: protect:`, and a later message may simply have forgotten it.
+   When the owner confirms a new keep in chat, record it in the round's note line.
 
 ## Stage 3 — Grade the change with the quality guard (F10)
 

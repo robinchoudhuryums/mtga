@@ -4,6 +4,7 @@ Every test works on a scratch `builds/` directory and a scratch COPY of a deck f
 repo's own builds and decks are never written (G-88). The source deck is a frozen copy of deck
 96 in tests/fixtures/ — a real, legal 100-card list that the Builder board cannot edit.
 """
+import glob
 import json
 import re
 import os
@@ -1219,13 +1220,19 @@ class TestSwapBoard:
     """The pairs-only page (`builder.py swaps`): each candidate beside the one deck card it
     would replace, derived from builds/<slug>/swaps.json (2026-11-17)."""
 
-    def test_repo_swap_board_renders_offline(self, tmp_path):
-        if not os.path.exists(B.swaps_path("packs")):
-            pytest.skip("no packs swap board")
-        r = B.render_swaps("packs", str(tmp_path), images=False)
+    # EVERY committed swap page, not just `packs` (2026-12-03): the brawl-crafts page sat
+    # broken on main with 16 pairs whose cut had left its deck, because only `packs` was
+    # rendered here — and the published site skips a broken page with a warning.
+    @pytest.mark.parametrize("slug", sorted(
+        os.path.basename(os.path.dirname(p))
+        for p in glob.glob(os.path.join(B.REPO_ROOT, "builds", "*", "swaps.json"))) or ["packs"])
+    def test_repo_swap_board_renders_offline(self, tmp_path, slug):
+        if not os.path.exists(B.swaps_path(slug)):
+            pytest.skip(f"no {slug} swap board")
+        r = B.render_swaps(slug, str(tmp_path), images=False)
         page = open(r["page"], encoding="utf-8").read()
         assert r["swaps"] >= 1 and '"swaps"' in page and "__DATA__" not in page
-        data = B.swap_board_data("packs")
+        data = B.swap_board_data(slug)
         for s in data["swaps"]:
             assert s["add"] in data["cards"] and s["cut"] in data["cards"]
             assert s["deck"] in data["decks"]

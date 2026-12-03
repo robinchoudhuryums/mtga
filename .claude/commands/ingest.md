@@ -74,6 +74,13 @@ REFETCH=1` forces a full re-price, for an errata sweep.) If Scryfall is unreacha
 the batch DID add cards, say which steps were skipped and that INV-02 stays red until
 they run.
 
+**If the pool step prints a moved-printing WARNING** (G-79, 2026-12-01: Scryfall can stop
+listing a printing for Arena, as it did for MBC), the library or a deck still names a
+printing the refreshed pool no longer holds, and INV-01b turns red. The warning prints
+the repair: `python3 scripts/enrich.py --repoint --dry-run`, then without `--dry-run`, re-keys the
+owned rows, and `python3 scripts/deck.py resolve --fix <id> --apply` rewrites the deck
+lines. `/refresh` describes the same case.
+
 ## Stage 3b — Verify the ingest actually landed
 
 ```
