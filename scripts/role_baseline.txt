@@ -93,7 +93,6 @@ Charging Strifeknight
 Chatterfang, Squirrel General
 Chimil, the Inner Sun
 Claim Jumper
-Collective Drone
 Collector's Vault
 Colossification
 Combat Celebrant
@@ -431,6 +430,7 @@ Secret of Bloodbending
 Seedglaive Mentor
 Seismic Sense
 Seize the Day
+Sen Triplets
 Servant of the Stinger
 Shark Shredder, Killer Clone
 She-Hulk, Attorney-at-Law

@@ -3,7 +3,7 @@
 #: colors: WUB
 #: commander: Locutus of Borg
 #: plan: midrange
-#: tier: A — owner-graded 2026-11-13, at the metrics floor (interaction 13 and card advantage 11 against the 100-card A bar of 12 and a sum of 19). Strengths: one-sided sweepers while the board is artifact creatures, a deep anthem and evasion layer, and a commander that turns every connecting artifact creature into another body. Weakest axis: card advantage, which leans on the commander, the Coprocessor draw and Krang, Master Mind's refill.
+#: tier: A — owner-graded 2026-11-13, at the metrics floor (interaction 13 and card advantage 12 against the 100-card A bar of 12 and a sum of 19). Strengths: one-sided sweepers while the board is artifact creatures, a deep anthem and evasion layer, and a commander that turns every connecting artifact creature into another body. Weakest axis: card advantage, which leans on the commander, the Coprocessor draw and Krang, Master Mind's refill.
 #: archetype: 100-card Brawl (Arena's "Brawl" queue, Historic card pool), ESPER BORG ARTIFACT CREATURES around Locutus of Borg:
 #: archetype: every artifact creature that connects makes a 1/1 Borg token, so the commander alone turns a board into more
 #: archetype: board. The number that matters is ARTIFACT CREATURES: Borg Cube gets cheaper per artifact creature and steals
@@ -39,7 +39,9 @@
 #: notes: Round 5 (2026-12-03, owner-picked after a weakness pass: 35 lands and two rocks made the fourth land on turn 4 a
 #: notes: 49% event): −Arcane Signet +Relic of Legends (taps itself OR any of 29 legendary creatures for any colour, and
 #: notes: tapping is a cost, so a summoning-sick legend pays), −Collation Trimatrix +Krang, Master Mind (affinity; refills
-#: notes: the hand to four after a sweeper). Still open: Sen Triplets, Seven of Nine, Spire of Industry, a 36th/37th land.
+#: notes: the hand to four after a sweeper). Round 6 (2026-12-03): −Alela +Sen Triplets (Arena: Borg Queen, Hateful Legacy;
+#: notes: on your turn the opponent cannot cast spells or activate abilities), −Collective Drone +Seven of Nine (31 land
+#: notes: names, so a free card every turn from turn 5). Still open: Spire of Industry and a 36th/37th land.
 
 # Commander
 1 Locutus of Borg (TRC) 97
@@ -54,7 +56,7 @@
 1 Gold-Forged Thopteryx (MAT) 31
 1 Tidus, Blitzball Star (FIN) 246
 1 Krang, Master Mind (TMT) 43
-1 Collective Drone (TRK) 99
+1 Seven of Nine, Unassimilated (TRK) 80
 1 Deanna Troi, Psychic Counsel (TRK) 11
 1 Hive Mind Coprocessor (TRK) 115
 1 Unctus, Grand Metatect (ONE) 75
@@ -63,7 +65,7 @@
 1 Cid, Timeless Artificer (FIN) 216
 1 Locutus, the One Who Speaks (TRK) 245
 1 Crystalline Entity (TRK) 261
-1 Alela, Artful Provocateur (ELD) 324
+1 Sen Triplets (SDS) 16
 1 Urza, Lord High Artificer (MH1) 75
 1 Lieutenant Commander Data (TRK) 69
 1 Doctor Doom (MSH) 95

@@ -258,18 +258,8 @@
    "add": "Assembly Specialist",
    "cut": "Tidus, Blitzball Star",
    "verdict": "upgrade",
-   "why": "2 mana for two Borg artifact creatures, feeding Collation Trimatrix's tap-three draw and Borg Cube's affinity.",
+   "why": "2 mana for two Borg artifact creatures, feeding Borg Cube's affinity and Krang, Master Mind's affinity.",
    "cut_note": "not an artifact creature, so it feeds none of the deck's counts",
-   "confirmed": true
-  },
-  {
-   "id": "100-bronze-walrus",
-   "deck": "100",
-   "add": "Bronze Walrus",
-   "cut": "Arcane Signet",
-   "verdict": "upgrade",
-   "why": "A 3-mana artifact CREATURE that taps for any colour and scries 2; it counts for Borg Cube and Collation Trimatrix.",
-   "cut_note": "a rock that counts for neither",
    "confirmed": true
   },
   {
