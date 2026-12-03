@@ -847,6 +847,9 @@ Glacial Fortress,Land,"This land enters tapped unless you control a Plains or an
 Sunpetal Grove,Land,"This land enters tapped unless you control a Forest or a Plains.
 {T}: Add {G} or {W}.",W/G,mana,XLN,257,Rare,95,,4.0,seed
 Mycoid Resurrection,Sorcery,"Fathomless descent — Each creature card in your graveyard perpetually gets +X/+X, where X is the number of permanent cards in your graveyard. Then return a creature card from your graveyard to the battlefield.",B/G,reanimator; graveyard; pump; fathomless descent,YLCI,26,Rare,75-historic-brawl,Thranduil package 2026-11-05,5.5,seed
+Reflection Net,Artifact,"Flash
+When this artifact enters, exile target creature until this artifact leaves the battlefield.
+{2}: Target creature you control becomes a copy of a creature card exiled with this artifact. Activate only as a sorcery and only once.",W/U,removal; etb; flash; tempo,YLCI,27,Uncommon,100,deck 100 round 8: flash artifact removal for Infernal Grasp,3.5,seed
 "Oglor, Devoted Assistant",Legendary Creature — Homunculus,"At the beginning of your upkeep, look at the top two cards of your library, then put one of them into your graveyard.
 Whenever a creature card is put into your graveyard from your library or hand, it perpetually gains ""When this card leaves your graveyard, create a tapped 2/2 black Zombie creature token.""",U,Homunculus; graveyard; tokens; selection,YMID,20,Mythic,91,,5.0,seed
 Assemble from Parts,Instant,"Target creature card in your graveyard perpetually gains ""{1}{B}{B}, Exile this card from your graveyard: Shuffle it into its owner's library. Create a token that's a copy of it, except it's a 4/4 black Zombie in addition to its other types. Activate only as a sorcery.""",B,graveyard; tokens,YMID,25,Rare,91,,4.0,seed

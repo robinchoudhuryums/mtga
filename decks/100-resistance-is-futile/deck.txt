@@ -44,6 +44,8 @@
 #: notes: names, so a free card every turn from turn 5). Still open: Spire of Industry and a 36th/37th land.
 #: notes: Round 7 (2026-12-03): −Teferi's Protection +Restoration Magic (a mythic craft out for an owned card; {W} saves one
 #: notes: piece, {4}{W} gives every permanent hexproof and indestructible; it does not stop exile or -X/-X sweepers).
+#: notes: Round 8 (2026-12-03): −Infernal Grasp +Reflection Net (flash artifact: exiles a creature until it leaves, and as an
+#: notes: artifact spell it draws off Fateful Discovery, makes a Conquest Mission token, and Iron Man/Ultron/Mendicant copy it).
 
 # Commander
 1 Locutus of Borg (TRC) 97
@@ -105,7 +107,7 @@
 1 Haunt the Network (DFT) 207
 1 Malfunctioning Holodeck (TRK) 22
 1 Iron Man, Bleeding Edge (MSC) 626
-1 Infernal Grasp (MID) 107
+1 Reflection Net (YLCI) 27
 1 Vanishing Verse (STX) 244
 1 Anguished Unmaking (OTP) 35
 1 Resistance Is Futile (TRK) 125
