@@ -3,14 +3,14 @@
 #: colors: WUB
 #: commander: Locutus of Borg
 #: plan: midrange
-#: tier: A — owner-graded 2026-11-13, at the metrics floor (interaction 13 and card advantage 10 against the 100-card A bar of 12 and a sum of 19). Strengths: one-sided sweepers while the board is artifact creatures, a deep anthem and evasion layer, and a commander that turns every connecting artifact creature into another body. Weakest axis: card advantage, which leans on the commander and the Coprocessor/Trimatrix draw.
+#: tier: A — owner-graded 2026-11-13, at the metrics floor (interaction 13 and card advantage 11 against the 100-card A bar of 12 and a sum of 19). Strengths: one-sided sweepers while the board is artifact creatures, a deep anthem and evasion layer, and a commander that turns every connecting artifact creature into another body. Weakest axis: card advantage, which leans on the commander, the Coprocessor draw and Krang, Master Mind's refill.
 #: archetype: 100-card Brawl (Arena's "Brawl" queue, Historic card pool), ESPER BORG ARTIFACT CREATURES around Locutus of Borg:
 #: archetype: every artifact creature that connects makes a 1/1 Borg token, so the commander alone turns a board into more
 #: archetype: board. The number that matters is ARTIFACT CREATURES: Borg Cube gets cheaper per artifact creature and steals
 #: archetype: what it exiles (assimilate); The Borg Queen, Perfection Manifest, Iron Man, Cid, Salvation Engine and the other
 #: archetype: Locutus are anthems, Iron Man, Bleeding Edge copies an artifact spell each turn, and Deanna Troi, Mikaeus and Iron Spider add +1/+1 counters to the
 #: archetype: whole team; Primary Unimatrix Adjunct gives double strike, Unctus +1/+1,
-#: archetype: Cyberdrive Awakener flying; Hive Mind Coprocessor and Collation Trimatrix draw. Battle of Wolf 359
+#: archetype: Cyberdrive Awakener flying; Hive Mind Coprocessor draws; Krang, Master Mind refills the hand (Collation Trimatrix was CUT for it 2026-12-03). Battle of Wolf 359
 #: archetype: and Crystalline Entity are one-sided sweepers while the board is artifact creatures. Spacecraft become artifact
 #: archetype: creatures once stationed (Geordi doubles the counters). Winter gives every artifact ward.
 #: archetype: DISTINCT from the roster's Esper decks (43 hand-size control, 91 discard zombies, 98 spells and heroes).
@@ -36,6 +36,10 @@
 #: notes: {2}; with Arcum the fetched Holodeck/Dirgecraft/Excelsior fires twice; skip paying for legendaries), −Test of
 #: notes: Conviction +Mindlink Mech (crewed by Hive Mind Coprocessor or Bio-Asset Allocator it becomes a second one),
 #: notes: −Network Marauder +Donatello, Mutant Mechanic (turns a noncreature artifact into a 3/3 body; moves counters on death).
+#: notes: Round 5 (2026-12-03, owner-picked after a weakness pass: 35 lands and two rocks made the fourth land on turn 4 a
+#: notes: 49% event): −Arcane Signet +Relic of Legends (taps itself OR any of 29 legendary creatures for any colour, and
+#: notes: tapping is a cost, so a summoning-sick legend pays), −Collation Trimatrix +Krang, Master Mind (affinity; refills
+#: notes: the hand to four after a sweeper). Still open: Sen Triplets, Seven of Nine, Spire of Industry, a 36th/37th land.
 
 # Commander
 1 Locutus of Borg (TRC) 97
@@ -49,7 +53,7 @@
 1 Arcum Dagsson (SDS) 7
 1 Gold-Forged Thopteryx (MAT) 31
 1 Tidus, Blitzball Star (FIN) 246
-1 Collation Trimatrix (TRK) 98
+1 Krang, Master Mind (TMT) 43
 1 Collective Drone (TRK) 99
 1 Deanna Troi, Psychic Counsel (TRK) 11
 1 Hive Mind Coprocessor (TRK) 115
@@ -103,7 +107,7 @@
 1 Resistance Is Futile (TRK) 125
 1 Sheoldred's Edict (ONE) 108
 1 Fateful Discovery (HOB) 40
-1 Arcane Signet (FRC) 20
+1 Relic of Legends (DMU) 236
 1 Replicator (TRK) 267
 1 Mindlink Mech (NEO) 62
 1 Teferi's Protection (MAR) 51
