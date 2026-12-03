@@ -42,6 +42,14 @@
 #: notes: the hand to four after a sweeper). Round 6 (2026-12-03): −Alela +Sen Triplets (Arena: Borg Queen, Hateful Legacy;
 #: notes: on your turn the opponent cannot cast spells or activate abilities), −Collective Drone +Seven of Nine (31 land
 #: notes: names, so a free card every turn from turn 5). Still open: Spire of Industry and a 36th/37th land.
+#: notes: Round 7 (2026-12-03): −Teferi's Protection +Restoration Magic (a mythic craft out for an owned card; {W} saves one
+#: notes: piece, {4}{W} gives every permanent hexproof and indestructible; it does not stop exile or -X/-X sweepers).
+#: notes: Round 8 (2026-12-03): −Infernal Grasp +Reflection Net (flash artifact: exiles a creature until it leaves, and as an
+#: notes: artifact spell it draws off Fateful Discovery, makes a Conquest Mission token, and Iron Man/Ultron/Mendicant copy it).
+#: notes: Round 9 (2026-12-03): −Sheoldred's Edict +Void Rend (instant, can't be countered, destroys any nonland permanent
+#: notes: of your choosing, where the edict let the opponent choose; {W}{U}{B} is the price).
+#: notes: Round 10 (2026-12-03): −Malcator +Golbez, Crystal Collector (surveil 1 per artifact entering; at four or more
+#: notes: artifacts it returns a creature card to hand each end step, and drains its power at eight: recovery over bodies).
 
 # Commander
 1 Locutus of Borg (TRC) 97
@@ -80,7 +88,7 @@
 1 Iron Spider, Stark Upgrade (SPM) 166
 1 Sheoldred, the Apocalypse (DMU) 107
 1 Mondrak, Glory Dominus (ONE) 23
-1 Malcator, Purity Overseer (ONE) 208
+1 Golbez, Crystal Collector (FIN) 225
 1 Noctis, Prince of Lucis (FIN) 235
 1 Winter, Cursed Rider (DFT) 228
 1 Mikaeus, the Lunarch (J25) 225
@@ -103,16 +111,16 @@
 1 Haunt the Network (DFT) 207
 1 Malfunctioning Holodeck (TRK) 22
 1 Iron Man, Bleeding Edge (MSC) 626
-1 Infernal Grasp (MID) 107
+1 Reflection Net (YLCI) 27
 1 Vanishing Verse (STX) 244
 1 Anguished Unmaking (OTP) 35
 1 Resistance Is Futile (TRK) 125
-1 Sheoldred's Edict (ONE) 108
+1 Void Rend (SNC) 230
 1 Fateful Discovery (HOB) 40
 1 Relic of Legends (DMU) 236
 1 Replicator (TRK) 267
 1 Mindlink Mech (NEO) 62
-1 Teferi's Protection (MAR) 51
+1 Restoration Magic (FIN) 30
 1 Tezzeret, Master of the Bridge (WAR) 275
 1 Weather Maker (TMT) 182
 

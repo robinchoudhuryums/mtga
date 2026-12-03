@@ -271,16 +271,6 @@
    "why": "Counter a noncreature spell, {1} cheaper per artifact you control or hold; instant-speed interaction the deck lacks.",
    "cut_note": "same 5 mana; a sorcery drain where this is instant interaction",
    "confirmed": true
-  },
-  {
-   "id": "100-umbral-juke",
-   "deck": "100",
-   "add": "Umbral Juke",
-   "cut": "Sheoldred's Edict",
-   "verdict": "sidegrade",
-   "why": "Instant edict (creature or planeswalker), or a 2/1 flier.",
-   "cut_note": "2-mana instant edict",
-   "confirmed": true
   }
  ]
 }
