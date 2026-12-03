@@ -610,6 +610,8 @@ Whenever another Zombie you control dies, target opponent loses 1 life.",U/B,Zom
 Raffine's Tower,Land — Plains Island Swamp,"({T}: Add {W}, {U}, or {B}.)
 This land enters tapped.
 Cycling {3} ({3}, Discard this card: Draw a card.)",W/U/B,Plains; Island; Swamp; card draw; mana; cycling,SNC,254,Rare,91,,3.0,seed
+Void Rend,Instant,"This spell can't be countered.
+Destroy target nonland permanent.",W/U/B,removal,SNC,230,Rare,100,deck 100 round 9: any-permanent instant removal for Sheoldred's Edict,5.0,seed
 Cyclonic Rift,Instant,"Return target nonland permanent you don't control to its owner's hand.
 Overload {6}{U} (You may cast this spell for its overload cost. If you do, change ""target"" in its text to ""each."")",U,bounce; overload; spellslinger,SOA,14,Mythic,96,,4.5,seed
 Decorum Dissertation,Sorcery — Lesson,"Target player draws two cards and loses 2 life.
