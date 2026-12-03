@@ -48,6 +48,8 @@
 #: notes: artifact spell it draws off Fateful Discovery, makes a Conquest Mission token, and Iron Man/Ultron/Mendicant copy it).
 #: notes: Round 9 (2026-12-03): −Sheoldred's Edict +Void Rend (instant, can't be countered, destroys any nonland permanent
 #: notes: of your choosing, where the edict let the opponent choose; {W}{U}{B} is the price).
+#: notes: Round 10 (2026-12-03): −Malcator +Golbez, Crystal Collector (surveil 1 per artifact entering; at four or more
+#: notes: artifacts it returns a creature card to hand each end step, and drains its power at eight: recovery over bodies).
 
 # Commander
 1 Locutus of Borg (TRC) 97
@@ -86,7 +88,7 @@
 1 Iron Spider, Stark Upgrade (SPM) 166
 1 Sheoldred, the Apocalypse (DMU) 107
 1 Mondrak, Glory Dominus (ONE) 23
-1 Malcator, Purity Overseer (ONE) 208
+1 Golbez, Crystal Collector (FIN) 225
 1 Noctis, Prince of Lucis (FIN) 235
 1 Winter, Cursed Rider (DFT) 228
 1 Mikaeus, the Lunarch (J25) 225
