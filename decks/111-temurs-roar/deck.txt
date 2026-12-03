@@ -26,6 +26,8 @@
 #: notes: ({G}{G}{G}) read 38% on turn 5 and Scourge of Valkas ({R}{R}{R}) 52%: expect them a turn late.
 #: notes: Left out on purpose: Stonehide Ancient (bounces Eshki), Draconic Visitor (turns the Treasure ramp
 #: notes: into bodies), Niv-Mizzet, Parun ({U}{U}{U}{R}{R}{R} on 16 blue sources), Genesis Ultimatum.
+#: notes: 2026-12-03: −Draconic Disciple +Goreclaw, Terror of Qal Sisma (power-4+ creature spells cost {2} less: 28 of the
+#: notes: 37 creatures; a better ramp piece than a mana dork for this deck).
 
 # Commander
 1 Eshki, Temur's Roar (TDC) 3
@@ -55,7 +57,7 @@
 1 Spinerock Tyrant (ECL) 159
 1 Ancient Bronze Dragon (HBG) 199
 1 Earthquake Dragon (HBG) 209
-1 Draconic Disciple (M19) 215
+1 Goreclaw, Terror of Qal Sisma (M19) 186
 1 Quandrix, the Proof (SOS) 218
 1 Tireless Provisioner (J25) 728
 1 Whirlwing Stormbrood // Dynamic Soar (TDM) 234
