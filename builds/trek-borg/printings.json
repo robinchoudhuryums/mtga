@@ -1215,6 +1215,7 @@
  "Gix's Command": [],
  "Glissa Sunslayer": [],
  "Glorious Sunrise": [],
+ "Golbez, Crystal Collector": [],
  "Gold-Forged Thopteryx": [],
  "Golgari Charm": [],
  "Golos, Tireless Pilgrim": [],
@@ -2053,6 +2054,8 @@
    "y": "2026"
   }
  ],
+ "Reflection Net": [],
+ "Relic of Legends": [],
  "Replicator": [
   {
    "a": "William Phifer",
@@ -2146,6 +2149,7 @@
    "y": "2026"
   }
  ],
+ "Restoration Magic": [],
  "Retreat to Kazandu": [],
  "Richlau, Headmaster": [],
  "Riku of Many Paths": [],
@@ -2401,6 +2405,7 @@
  "Silumgar's Command": [],
  "Silverback Elder": [],
  "Smuggler's Surprise": [],
+ "Soul Diviner": [],
  "Spatial Anomaly": [],
  "Spire of Industry": [],
  "Spock, Logical Choice": [],
@@ -2743,6 +2748,46 @@
  "Vexing Drone": [],
  "Vigorbloom Charm": [],
  "Virulent Silencer": [],
+ "Void Rend": [
+  {
+   "a": "Rovina Cai",
+   "art": "https://cards.scryfall.io/art_crop/front/2/d/2daab74d-d66b-4164-aa19-24e8d5536f7d.jpg?1783923066",
+   "cn": "230",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/d/2daab74d-d66b-4164-aa19-24e8d5536f7d.jpg?1783923066",
+   "r": "R",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Krharts",
+   "art": "https://cards.scryfall.io/art_crop/front/4/1/41f2392d-7b1d-4521-b940-5ef44c464813.jpg?1783923018",
+   "cn": "338",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/4/1/41f2392d-7b1d-4521-b940-5ef44c464813.jpg?1783923018",
+   "r": "R",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "William Tempest",
+   "art": "https://cards.scryfall.io/art_crop/front/5/9/598f6fd1-51a3-4bb3-9696-911cd45367f9.jpg?1783911708",
+   "cn": "59",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/9/598f6fd1-51a3-4bb3-9696-911cd45367f9.jpg?1783911708",
+   "r": "R",
+   "set": "OTP",
+   "sn": "Breaking News",
+   "y": "2024"
+  }
+ ],
  "Vraska's Final Mercy": [],
  "Vv'viza, Orbital Overseer": [],
  "War Machine, James Rhodes": [],

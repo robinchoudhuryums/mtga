@@ -1005,6 +1005,11 @@
    "name": "Ornithopter of Paradise",
    "pile": "L",
    "src": "added"
+  },
+  {
+   "name": "Soul Diviner",
+   "pile": "L",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1066,9 +1071,9 @@
   },
   "Seven of Nine, Unassimilated": {
    "group": "Strong",
-   "text": "IN deck 101. UPGRADED for Borg 2026-12-02: deck 100 runs about 31 differently named lands, so from turn 5 she draws a free card every turn with no discard. A 2-mana artifact creature that adds card advantage early, where the deck is weakest. Owned. Cut candidates: Collation Trimatrix, Tidus.",
+   "text": "IN decks 100 (round 6, for Collective Drone) and 101. About 31 differently named lands, so from turn 5 she draws a free card every turn with no discard; a 2-mana artifact creature.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
@@ -1122,9 +1127,9 @@
   },
   "Test of Priorities": {
    "group": "Real",
-   "text": "IN deck 101: modal instant, a dilemma either way. Cut from deck 100 (round 2) for Teferi's Protection.",
+   "text": "IN deck 101: modal instant, a dilemma either way. Cut from deck 100 (round 2) for Teferi's Protection, which round 7 replaced with Restoration Magic.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
@@ -1250,17 +1255,17 @@
   },
   "Shields Up!": {
    "group": "Situational",
-   "text": "Not in either deck. Hexproof + indestructible on one artifact or creature; Padeem's hexproof and Teferi's Protection now cover that in deck 100.",
+   "text": "Not in either deck. Hexproof + indestructible on one artifact or creature; Padeem's hexproof and Restoration Magic cover that in deck 100.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
   "Flare of Fortitude": {
-   "group": "Situational",
-   "text": "Cut from deck 100 (round 4) for Ultron; Teferi's Protection and Padeem cover protection now.",
+   "group": "Real",
+   "text": "OWNED. Cut from deck 100 (round 4) for Ultron. Back in contention since Teferi's Protection left: free by sacrificing a nontoken white creature, hexproof + indestructible for every permanent, and your life can't change. Covers what Restoration Magic covers, not exile or -X/-X sweepers.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
@@ -1746,9 +1751,9 @@
   },
   "Arcbound Condor": {
    "group": "Strong",
-   "text": "Flying artifact creature, modular 3. Whenever another artifact enters, an opposing creature gets -1/-1: Support Skyforge's four Servos, Doctor Doom's two Doombots and every Borg token each count, so it sweeps small boards. Repeatable removal on a body. Uncommon craft. Cut candidates: Tidus, Collation Trimatrix.",
+   "text": "Flying artifact creature, modular 3. Whenever another artifact enters, an opposing creature gets -1/-1: Support Skyforge's four Servos, Doctor Doom's two Doombots and every Borg token each count. Repeatable removal on a body. Uncommon craft. Cut candidates: Tezzeret, Overflow Submatrix.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
@@ -1762,9 +1767,9 @@
   },
   "Thought Monitor": {
    "group": "Strong",
-   "text": "UPGRADED 2026-12-02. Affinity for artifacts plus Shuri's {1} off: usually {U} by turn 4. A flying artifact creature that draws two, on the axis the deck is short on (card advantage 10). Rare craft. Cut candidates: Collation Trimatrix, Tidus.",
+   "text": "Affinity for artifacts plus Shuri's {1} off: usually {U} by turn 4. A flying artifact creature that draws two. Rare craft. Cut candidates: Tezzeret, Overflow Submatrix.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
@@ -1802,9 +1807,9 @@
   },
   "Alela, Artful Provocateur": {
    "group": "Real",
-   "text": "IN deck 100. SPICE. Flying deathtouch lifelink; a 1/1 flying Faerie per artifact spell; +1/+0 to fliers. The Faeries are not artifacts.",
+   "text": "Cut from deck 100 (round 6) for Sen Triplets. Flying deathtouch lifelink; a 1/1 flying Faerie per artifact spell, but the Faeries are not artifacts.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
@@ -1850,9 +1855,9 @@
   },
   "Malcator, Purity Overseer": {
    "group": "Strong",
-   "text": "IN deck 100. A 3/3 Golem on entry, and another each end step that three or more artifacts entered (Borg tokens count).",
+   "text": "Cut from deck 100 (round 10) for Golbez, Crystal Collector: recursion and surveil over bodies. A 3/3 Golem on entry and another each end step that three or more artifacts entered. In no deck now.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
@@ -1938,9 +1943,9 @@
   },
   "Tidus, Blitzball Star": {
    "group": "Situational",
-   "text": "IN deck 100, the weakest fit now. A +1/+1 counter per artifact entering and taps a blocker on attack, but not an artifact creature. First cut for Thought Monitor, Krang, Master Mind or Seven of Nine.",
+   "text": "IN deck 100, kept by the owner. A +1/+1 counter per artifact entering and taps a blocker on attack, but not an artifact creature.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
@@ -2026,9 +2031,9 @@
   },
   "Weather Maker": {
    "group": "Real",
-   "text": "IN decks 100 and 101. 3-mana any-colour rock; a charge counter per land, and three counters shoot 3 damage at any target. One of only two rocks in deck 100 (with Arcane Signet).",
+   "text": "IN decks 100 and 101. 3-mana any-colour rock; a charge counter per land, and three counters shoot 3 damage at any target. Deck 100's other rock is Relic of Legends now.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
@@ -2274,10 +2279,10 @@
   },
   "Graviton, Fundamental Force": {
    "group": "Real",
-   "text": "OWNED. Your second draw each turn is a modal trigger (fly or tap); Seven of Nine draws per dilemma, so it fires most turns, and the tap feeds Hylda.",
+   "text": "OWNED. Your second draw each turn is a modal trigger (fly or tap); in deck 101, Seven of Nine and the per-dilemma draws make it fire most turns, and the tap feeds Hylda.",
    "graded_at": {
-    "100": "113389f32e5c",
-    "101": "29792de3e8e6"
+    "100": "18cc26569f43",
+    "101": "6d8f667ca2d2"
    }
   },
   "Gandalf the Grey": {
@@ -2402,9 +2407,9 @@
   },
   "Teferi's Protection": {
    "group": "Real",
-   "text": "IN deck 100 (round 2, for Test of Priorities). Phases the whole board out through a sweeper. Mythic craft.",
+   "text": "Cut from deck 100 (round 7) for Restoration Magic, an owned card in place of a mythic craft. Still the only card here that beats exile and -X/-X sweepers.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
@@ -2530,25 +2535,33 @@
   },
   "Sen Triplets": {
    "group": "Strong",
-   "text": "Proposed for deck 100 (Arena name Borg Queen, Hateful Legacy). Every upkeep the opponent cannot cast spells or activate abilities this turn, so nothing answers your attackers or your Arcum activation; Padeem's hexproof covers their turn. 5-mana artifact creature. Mythic craft. Cut candidates: Death Is Irrelevant, Tidus.",
+   "text": "IN deck 100 (round 6, for Alela; Arena name Borg Queen, Hateful Legacy). Every upkeep the opponent cannot cast spells or activate abilities this turn. Mythic craft.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
   "Krang, Master Mind": {
    "group": "Strong",
-   "text": "Proposed for deck 100. Affinity for artifacts with 39 artifacts: usually {U}{U} to {2}{U}{U}. Refills your hand to four, which is the rebuild after a sweeper, the deck's worst loss. Owned. Cut candidates: Collation Trimatrix, Tidus.",
+   "text": "IN deck 100 (round 5, for Collation Trimatrix). Affinity for artifacts; refills your hand to four after a sweeper. Owned.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   },
   "Ornithopter of Paradise": {
-   "group": "Strong",
-   "text": "Proposed for deck 100. 2-mana flying artifact creature that taps for any colour. Deck 100 has 16 early drops and only one mana source among them, so this is the ramp it is shortest on; Shuri makes it {1}. Common craft. Cut candidate: Arcane Signet.",
+   "group": "Real",
+   "text": "Arcane Signet left deck 100 for Relic of Legends (round 5), which also taps the legendary creatures. Still a 2-mana flying artifact creature that taps for any colour. Common craft.",
    "graded_at": {
-    "100": "59ffcee0d199",
+    "100": "18cc26569f43",
+    "101": "6d8f667ca2d2"
+   }
+  },
+  "Soul Diviner": {
+   "group": "Strong",
+   "text": "Proposed for deck 100. {T}, remove a counter from an artifact, creature, land or planeswalker you control: draw a card. Donatello adds three counters a turn and Iron Spider one per artifact creature, and Mr. Spock makes each draw two. Take +1/+1 counters, not a Spacecraft's charge counters. Rare craft. Cut candidates: Tezzeret, Death Is Irrelevant, Overflow Submatrix.",
+   "graded_at": {
+    "100": "18cc26569f43",
     "101": "6d8f667ca2d2"
    }
   }
@@ -2841,6 +2854,105 @@
     "Uthros, Titanic Godcore",
     "Vanishing Verse",
     "Vault of Whispers",
+    "Watery Grave",
+    "Weather Maker",
+    "Winter, Cursed Rider"
+   ],
+   "18cc26569f43": [
+    "Ancient Den",
+    "Anguished Unmaking",
+    "Antagonist Incorporator",
+    "Arcum Dagsson",
+    "Battle of Wolf 359",
+    "Bio-Asset Allocator",
+    "Bleachbone Verge",
+    "Borg Cube",
+    "Borg Queen, Perfection Manifest",
+    "Capital City",
+    "Castle Doom",
+    "Cid, Timeless Artificer",
+    "Command Subadjunct",
+    "Command Tower",
+    "Conquest Mission",
+    "Crystalline Entity",
+    "Cyberdrive Awakener",
+    "Dawnsire, Sunstar Dreadnought",
+    "Deanna Troi, Psychic Counsel",
+    "Death Is Irrelevant",
+    "Deserted Beach",
+    "Doctor Doom",
+    "Donatello, Mutant Mechanic",
+    "Fateful Discovery",
+    "Floodfarm Verge",
+    "Gaseous Anomaly",
+    "Gleaming Bastion",
+    "Gloomlake Verge",
+    "Godless Shrine",
+    "Golbez, Crystal Collector",
+    "Gold-Forged Thopteryx",
+    "Hallowed Fountain",
+    "Haunt the Network",
+    "Hidden Lair",
+    "Hive Mind Coprocessor",
+    "Iron Man, Bleeding Edge",
+    "Iron Man, Modern Marvel",
+    "Iron Spider, Stark Upgrade",
+    "Island",
+    "Kappa Cannoneer",
+    "Krang, Master Mind",
+    "Krang, the All-Powerful",
+    "Lieutenant Commander Data",
+    "Locutus of Borg",
+    "Locutus, the One Who Speaks",
+    "Malfunctioning Holodeck",
+    "Mana Confluence",
+    "Mendicant Core, Guidelight",
+    "Mikaeus, the Lunarch",
+    "Mindlink Mech",
+    "Mondrak, Glory Dominus",
+    "Mr. Spock, Science Officer",
+    "Noctis, Prince of Lucis",
+    "Overflow Submatrix",
+    "Padeem, Consul of Innovation",
+    "Plains",
+    "Plaza of Heroes",
+    "Primary Unimatrix Adjunct",
+    "Prismatic Vista",
+    "Reflecting Pool",
+    "Reflection Net",
+    "Relic of Legends",
+    "Replicator",
+    "Resistance Is Futile",
+    "Restoration Magic",
+    "Salvation Engine",
+    "Seat of the Synod",
+    "Secluded Courtyard",
+    "Sen Triplets",
+    "Seven of Nine, Unassimilated",
+    "Shattered Sanctum",
+    "Sheoldred, the Apocalypse",
+    "Shuri, Wakandan Inventor",
+    "Starting Town",
+    "Support Skyforge",
+    "Susurian Dirgecraft",
+    "Swamp",
+    "Temple of Enlightenment",
+    "Temple of Silence",
+    "Tezzeret, Master of the Bridge",
+    "The Borg Queen",
+    "The Mycosynth Gardens",
+    "The Unicomplex",
+    "Tidus, Blitzball Star",
+    "U.S.S. Excelsior, Cutting Edge",
+    "U.S.S. Reliant, From Hell's Heart",
+    "Ultron, Artificial Malevolence",
+    "Unctus, Grand Metatect",
+    "Undercity Sewers",
+    "Urza, Lord High Artificer",
+    "Uthros, Titanic Godcore",
+    "Vanishing Verse",
+    "Vault of Whispers",
+    "Void Rend",
     "Watery Grave",
     "Weather Maker",
     "Winter, Cursed Rider"
@@ -3433,7 +3545,7 @@
   "Seven of Nine, Unassimilated": {
    "L": {
     "m": "★★",
-    "graded_at": "59ffcee0d199"
+    "graded_at": "18cc26569f43"
    },
    "S": {
     "m": "★★",
@@ -3503,7 +3615,7 @@
   "Test of Priorities": {
    "L": {
     "m": "★",
-    "graded_at": "5fb30fd6b8b7"
+    "graded_at": "18cc26569f43"
    },
    "S": {
     "m": "★★",
@@ -3663,7 +3775,7 @@
   "Shields Up!": {
    "L": {
     "m": "◇",
-    "graded_at": "59ffcee0d199"
+    "graded_at": "18cc26569f43"
    },
    "S": {
     "m": "★",
@@ -3672,8 +3784,8 @@
   },
   "Flare of Fortitude": {
    "L": {
-    "m": "◇",
-    "graded_at": "59ffcee0d199"
+    "m": "★",
+    "graded_at": "18cc26569f43"
    },
    "S": {
     "m": "★",
@@ -4283,7 +4395,7 @@
   "Arcbound Condor": {
    "L": {
     "m": "★★",
-    "graded_at": "59ffcee0d199"
+    "graded_at": "18cc26569f43"
    },
    "S": {
     "m": "◇",
@@ -4303,7 +4415,7 @@
   "Thought Monitor": {
    "L": {
     "m": "★★",
-    "graded_at": "59ffcee0d199"
+    "graded_at": "18cc26569f43"
    },
    "S": {
     "m": "◇",
@@ -4353,7 +4465,7 @@
   "Alela, Artful Provocateur": {
    "L": {
     "m": "★",
-    "graded_at": "59ffcee0d199"
+    "graded_at": "18cc26569f43"
    },
    "S": {
     "m": "◇",
@@ -4413,7 +4525,7 @@
   "Malcator, Purity Overseer": {
    "L": {
     "m": "★★",
-    "graded_at": "59ffcee0d199"
+    "graded_at": "18cc26569f43"
    },
    "S": {
     "m": "◇",
@@ -4523,7 +4635,7 @@
   "Tidus, Blitzball Star": {
    "L": {
     "m": "◇",
-    "graded_at": "59ffcee0d199"
+    "graded_at": "18cc26569f43"
    },
    "S": {
     "m": "◇",
@@ -4633,7 +4745,7 @@
   "Weather Maker": {
    "L": {
     "m": "★",
-    "graded_at": "59ffcee0d199"
+    "graded_at": "18cc26569f43"
    },
    "S": {
     "m": "★",
@@ -4943,7 +5055,7 @@
   "Graviton, Fundamental Force": {
    "L": {
     "m": "✗",
-    "graded_at": "113389f32e5c"
+    "graded_at": "18cc26569f43"
    },
    "S": {
     "m": "★",
@@ -5085,7 +5197,7 @@
   "Teferi's Protection": {
    "L": {
     "m": "★★",
-    "graded_at": "59ffcee0d199"
+    "graded_at": "18cc26569f43"
    }
   },
   "Padeem, Consul of Innovation": {
@@ -5145,19 +5257,19 @@
   "Sen Triplets": {
    "L": {
     "m": "★★",
-    "graded_at": "59ffcee0d199"
+    "graded_at": "18cc26569f43"
    }
   },
   "Krang, Master Mind": {
    "L": {
     "m": "★★",
-    "graded_at": "59ffcee0d199"
+    "graded_at": "18cc26569f43"
    }
   },
   "Ornithopter of Paradise": {
    "L": {
-    "m": "★★",
-    "graded_at": "59ffcee0d199"
+    "m": "★",
+    "graded_at": "18cc26569f43"
    }
   },
   "Lt. Cmdr. Geordi La Forge": {
@@ -5194,6 +5306,12 @@
    "L": {
     "m": "✗",
     "graded_at": "59ffcee0d199"
+   }
+  },
+  "Soul Diviner": {
+   "L": {
+    "m": "★★",
+    "graded_at": "18cc26569f43"
    }
   }
  }
