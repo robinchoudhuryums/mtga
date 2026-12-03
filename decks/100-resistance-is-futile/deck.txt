@@ -42,6 +42,8 @@
 #: notes: the hand to four after a sweeper). Round 6 (2026-12-03): −Alela +Sen Triplets (Arena: Borg Queen, Hateful Legacy;
 #: notes: on your turn the opponent cannot cast spells or activate abilities), −Collective Drone +Seven of Nine (31 land
 #: notes: names, so a free card every turn from turn 5). Still open: Spire of Industry and a 36th/37th land.
+#: notes: Round 7 (2026-12-03): −Teferi's Protection +Restoration Magic (a mythic craft out for an owned card; {W} saves one
+#: notes: piece, {4}{W} gives every permanent hexproof and indestructible; it does not stop exile or -X/-X sweepers).
 
 # Commander
 1 Locutus of Borg (TRC) 97
@@ -112,7 +114,7 @@
 1 Relic of Legends (DMU) 236
 1 Replicator (TRK) 267
 1 Mindlink Mech (NEO) 62
-1 Teferi's Protection (MAR) 51
+1 Restoration Magic (FIN) 30
 1 Tezzeret, Master of the Bridge (WAR) 275
 1 Weather Maker (TMT) 182
 
