@@ -173,6 +173,7 @@ Fated Firepower
 Fauna Shaman
 Fear of Isolation
 Fearsome Goblin Pair
+Fearsome Whelp
 Felonious Rage
 Felothar, Dawn of the Abzan
 Festerleech
@@ -217,6 +218,7 @@ Gogo, Master of Mimicry
 Gold Rush
 Goldvein Hydra
 Goro-Goro and Satoru
+Goro-Goro, Disciple of Ryusei
 Gravelgill Scoundrel
 Great Ugly-Looking Goblin
 Green Goblin, Back for More
@@ -254,6 +256,7 @@ Hymn of the Faller
 Hyperion, Supreme Hero
 I Am Iron Man
 Identity Echo
+Illuna, Apex of Wishes
 Ingenious Leonin
 Insatiable Skittermaw
 Insurrection
@@ -412,6 +415,7 @@ Rhovanion Rampager
 Rise of the Dark Realms
 Rise of the Varmints
 Riverchurn Monument
+Roar of Endless Song
 Rockalanche
 Rustler Rampage
 Salvation Swan
@@ -473,6 +477,7 @@ Sun Warriors
 Sun-Spider, Nimble Webber
 Sunpearl Kirin
 Super-Soldier Serum
+Surrak Dragonclaw
 Swarm Saboteur
 Sweettooth Witch
 Swiftblade Vindicator
@@ -506,6 +511,7 @@ Think Twice
 Thor Odinson
 Thor, Asgard's Avenger
 Thor, Guardian of Midgard
+Thrakkus the Butcher
 Three Tree Scribe
 Thunderous Velocipede
 Tidings of War
@@ -537,6 +543,7 @@ Unnatural Growth
 Unstable Experiment
 Unstoppable Plan
 Unstoppable Slasher
+Ureni of the Unwritten
 Valentina Allegra de Fontaine
 Venomized Cat
 Verdant Kraken

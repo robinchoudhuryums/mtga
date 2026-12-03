@@ -4,9 +4,8 @@
  "decks": [
   {
    "key": "E",
-   "id": "builds/temur/seed.txt",
-   "label": "Eshki",
-   "seed": true
+   "id": "111",
+   "label": "Eshki"
   }
  ],
  "piles": [
@@ -1053,517 +1052,607 @@
    "b1fe46791b4c": [
     "Eshki, Temur's Roar"
    ]
+  },
+  "111": {
+   "8ae0cba3c128": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Arcane Signet",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cunning Azurescale // Divining Dive",
+    "Desolation of Smaug",
+    "Dracogenesis",
+    "Draconic Disciple",
+    "Dragonback Assault",
+    "Dragonclaw Strike",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Dragonweave Tapestry",
+    "Earthquake Dragon",
+    "Encroaching Dragonstorm",
+    "Eshki Dragonclaw",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Goldspan Dragon",
+    "Goro-Goro, Disciple of Ryusei",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Illuna, Apex of Wishes",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Lathliss, Dragon Queen",
+    "Loot, the Pathfinder",
+    "Lozhan, Dragons' Legacy",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Mountain",
+    "Old Gnawbone",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ran and Shaw",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Roar of Endless Song",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Dragonsoul",
+    "Sarkhan, Soul Aflame",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spinerock Tyrant",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Legend of Roku // Avatar Roku",
+    "The Misty Mountains Cold",
+    "There and Back Again",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Ureni of the Unwritten",
+    "Ureni's Counsel",
+    "Ureni, the Song Unending",
+    "Vivien Reid",
+    "Whirlwing Stormbrood // Dynamic Soar",
+    "Wistfulness",
+    "Yavimaya Coast"
+   ]
   }
  },
  "verdicts": {
   "Dathon, His Heart Open": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Averna, the Chaos Bloom": {
    "E": {
     "m": "✗",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Beluna Grandsquall // Seek Thrills": {
    "E": {
     "m": "△",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Riku of Many Paths": {
    "E": {
     "m": "✗",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Temur Ascendancy": {
    "E": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Temur Battlecrier": {
    "E": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Temur Charm": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Eshki Dragonclaw": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Omnath, Locus of the Roil": {
    "E": {
     "m": "△",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Storm, Force of Nature": {
    "E": {
     "m": "✗",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Illuna, Apex of Wishes": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Loot, the Pathfinder": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Roar of Endless Song": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Surrak Dragonclaw": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Sarkhan Unbroken": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Dragonclaw Strike": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Dragonback Assault": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Iroh, Grand Lotus": {
    "E": {
     "m": "✗",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Miirym, Sentinel Wyrm": {
    "E": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Stonehide Ancient // Warning Tremor": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Ureni of the Unwritten": {
    "E": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Ureni, the Song Unending": {
    "E": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Genesis Ultimatum": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Frontier Bivouac": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Ketria Triome": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Sarkhan, Dragon Ascendant": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Magda, the Hoardmaster": {
    "E": {
     "m": "△",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Ran and Shaw": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "The Legend of Roku // Avatar Roku": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Smaug the Magnificent": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Dragonhawk, Fate's Tempest": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Fang, Roku's Companion": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Kiora of Fire and Ashes": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Galazeth Prismari": {
    "E": {
     "m": "△",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Sarkhan, Soul Aflame": {
    "E": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Korlessa, Scale Singer": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Thrakkus the Butcher": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Dragonlord Atarka": {
    "E": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Goro-Goro, Disciple of Ryusei": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Iroh, Dragon of the West": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Scourge of Valkas": {
    "E": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Desolation of Smaug": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Fearsome Whelp": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "The Misty Mountains Cold": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Leyline Tyrant": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Breaching Dragonstorm": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Cosmic Sovereign": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Draconic Visitor": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Goldspan Dragon": {
    "E": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Mirrorwing Dragon": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Spinerock Tyrant": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Capricious Hellraiser": {
    "E": {
     "m": "△",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Dracogenesis": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Ancient Bronze Dragon": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Earthquake Dragon": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "North Wind Avatar": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Draconic Disciple": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Quandrix, the Proof": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Echocasting Symposium": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Germination Practicum": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Tireless Provisioner": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Goldvein Hydra": {
    "E": {
     "m": "△",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Bilbo, Retired Burglar": {
    "E": {
     "m": "✗",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Whirlwing Stormbrood // Dynamic Soar": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Warp Speed": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "The Pride of Hull Clade": {
    "E": {
     "m": "✗",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Trap Essence": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Song of Creation": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Ureni's Counsel": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Cunning Azurescale // Divining Dive": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Magda, Brazen Outlaw": {
    "E": {
     "m": "△",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "There and Back Again": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Sarkhan, Dragonsoul": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "The Dragon-Kami Reborn // Dragon-Kami's Egg": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Dragonstorm": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Encroaching Dragonstorm": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Maelstrom of the Spirit Dragon": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Dragonweave Tapestry": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Lozhan, Dragons' Legacy": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Ancient Copper Dragon": {
    "E": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Dragon-Cursed Halls": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Old Gnawbone": {
    "E": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Cavern-Hoard Dragon": {
    "E": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Lathliss, Dragon Queen": {
    "E": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   },
   "Dragonstorm Globe": {
    "E": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "8ae0cba3c128"
    }
   }
  }
