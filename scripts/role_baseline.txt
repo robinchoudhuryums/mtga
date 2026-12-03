@@ -93,8 +93,6 @@ Charging Strifeknight
 Chatterfang, Squirrel General
 Chimil, the Inner Sun
 Claim Jumper
-Collation Trimatrix
-Collective Drone
 Collector's Vault
 Colossification
 Combat Celebrant
@@ -300,7 +298,6 @@ Leyline of Transformation
 Lifecraft Engine
 Light-Paws, Emperor's Voice
 Lilysplash Mentor
-Lita, Mechanical Engineer
 Little Bear
 Living Brain, Mechanical Marvel
 Loki Laufeyson
@@ -363,7 +360,6 @@ Omnipresence
 Omniscience
 Omnivorous Flytrap
 Oracle of the Alpha
-Organic Avulsion Unit
 Ori, Keeper of Songs
 Origin of the Avengers
 Orphans of the Wheat
@@ -434,6 +430,7 @@ Secret of Bloodbending
 Seedglaive Mentor
 Seismic Sense
 Seize the Day
+Sen Triplets
 Servant of the Stinger
 Shark Shredder, Killer Clone
 She-Hulk, Attorney-at-Law
@@ -455,6 +452,7 @@ Song of Stupefaction
 Soul Diviner
 Souls of the Lost
 Sozin's Comet
+Spara's Bodyguard
 Spellchain Scatter
 Spider-Islanders
 Spider-Man, Web-Slinger

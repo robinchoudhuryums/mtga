@@ -257,6 +257,22 @@ class TestInv01bLibrarySetCodes:
         monkeypatch.setattr(ca, "POOL_CSV", str(tmp_path / "absent.csv"))
         assert ca.check_library_printings() == []
 
+    def test_a_moved_printing_names_the_pool_printing_and_the_repair(self, tmp_path, monkeypatch):
+        """2026-12-01 (G-79): a refetch dropped MBC, so an owned `(MBC) 64` was orphaned while
+        the pool still held the card under YDMU. The message used to call that 'fabricated'."""
+        lib = tmp_path / "card-library.csv"
+        pool = tmp_path / "card-pool.csv"
+        _write(lib, "Card Name,Type,Card Text,Color(s),Synergies,Set Code,Collector #,Quantity Owned\n"
+               "Oracle of the Alpha,,,,,MBC,64,1\n")
+        _write(pool, "Card Name,Type,Card Text,Color(s),Synergies,Set Code,Collector #,Rarity\n"
+               "Oracle of the Alpha,Creature,Flying,U,,YDMU,4,Mythic\n")
+        monkeypatch.setattr(ca, "DEFAULT_CSV", str(lib))
+        monkeypatch.setattr(ca, "POOL_CSV", str(pool))
+        errs = ca.check_library_printings()
+        assert len(errs) == 1 and "(MBC)" in errs[0]
+        assert "(YDMU) 4" in errs[0] and "enrich.py --repoint" in errs[0]
+        assert "fabricated" not in errs[0]
+
 
 class TestCollectionFreshnessReachesTheGate:
     """`lib.collection_stamp_note` had three states and three consumers, and the INTEGRITY

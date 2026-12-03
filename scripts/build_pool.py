@@ -25,13 +25,15 @@ import argparse
 import csv
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
-from lib import REPO_ROOT, eprint, atomic_write, csv_schema_error
+from lib import (REPO_ROOT, DEFAULT_CSV, eprint, atomic_write, csv_schema_error,
+                 load_rows, orphaned_printings)
 from enrich import color_shorthand, oracle_fields
 from tag_synergies import tags_for
 import scryfall
@@ -99,6 +101,54 @@ def fetch_all(query):
         url = data.get("next_page") if data.get("has_more") else None
         time.sleep(0.1)
     return cards
+
+
+DECK_LINE_RE = re.compile(r"^\s*\d+\s+(.+?)\s+\(([A-Za-z0-9]+)\)\s+(\S+)")
+
+
+def orphan_report(cards, library_path=DEFAULT_CSV, decks_dir=None):
+    """Lines warning that a REFETCH dropped a printing the repo still holds (G-79).
+
+    The pool keys one printing per card, and a refetch can MOVE it: on 2026-12-01 Scryfall
+    stopped listing three Mystery Booster Commander (MBC) reprints as Arena printings, so
+    the rebuilt pool carried no MBC row and INV-01b went red on an owned `(MBC) 64` with no
+    hint why. This names each library row and deck line whose Set Code the NEW pool lacks,
+    with the pool's printing and the command that re-keys it. Report-only: the pool is
+    still written, because Scryfall is the reference for what Arena prints."""
+    pool_rows = [{"Card Name": c.get("name", ""), "Set Code": c.get("set", "").upper(),
+                  "Collector #": c.get("collector_number", "")} for c in cards]
+    lines, rows, orphans = [], [], []
+    if os.path.exists(library_path):
+        _, rows = load_rows(library_path)
+        orphans = orphaned_printings(pool_rows, rows)
+    for o in orphans:
+        to = f"({o['pool_set']}) {o['pool_cn']}" if o["pool_set"] else "no pool printing at all"
+        lines.append(f"  library: {o['name']} ({o['set']}) {o['cn']} -> {to}")
+    pool_sets = {r["Set Code"].lower() for r in pool_rows if r["Set Code"]}
+    # A deck line passes INV-04 on a set code the pool OR the library holds — but not on
+    # one the repoint above is about to take out of the library.
+    lib_sets = ({(r.get("Set Code") or "").strip().lower() for r in rows}
+                - {o["set"].lower() for o in orphans})
+    decks_dir = decks_dir or os.path.join(REPO_ROOT, "decks")
+    deck_hits = []
+    for root, _dirs, files in os.walk(decks_dir):
+        for fn in sorted(files):
+            if not fn.endswith(".txt"):
+                continue
+            path = os.path.join(root, fn)
+            with open(path, encoding="utf-8") as fh:
+                for ln in fh:
+                    m = DECK_LINE_RE.match(ln)
+                    if m and m.group(2).lower() not in pool_sets | lib_sets:
+                        deck_hits.append(f"  deck: {os.path.relpath(path, REPO_ROOT)}: "
+                                         f"{m.group(1)} ({m.group(2).upper()}) {m.group(3)}")
+    lines += sorted(deck_hits)
+    if not lines:
+        return []
+    return (["WARNING: the new pool no longer carries these printings (INV-01b / INV-04 will "
+             "fail until they are re-keyed):"] + lines
+            + ["  repair: python3 scripts/enrich.py --repoint (library, dry run with "
+               "--dry-run), then python3 scripts/deck.py resolve --fix <id> --apply (decks)"])
 
 
 def corpus_keyword_frequencies(cards):
@@ -440,6 +490,9 @@ def main():
         for c in cards:
             writer.writerow(row_for(c, kw_freq, kw_corpus))
     atomic_write(args.out, _write)
+    if args.out == POOL_PATH:
+        for line in orphan_report(cards):
+            eprint(line)
     # Stamp the build date so suggest can flag a stale pool (rotation happened since),
     # plus the QUERY so the freshness skip above can tell a full-pool build from a
     # Standard-only one. Date stays on line 1 for `deck.pool_staleness_days`.

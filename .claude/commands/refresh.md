@@ -34,6 +34,11 @@ two):
 6. `python3 scripts/check_all.py` — confirm all invariants hold
 
 Notes:
+- If step 2 prints `WARNING: the new pool no longer carries these printings`, a refetch
+  moved a card the library or a deck still holds (G-79, 2026-12-01: MBC). Step 6 will
+  fail INV-01b / INV-04 until it is re-keyed: `python3 scripts/enrich.py --repoint
+  --dry-run`, then without `--dry-run`, then `python3 scripts/deck.py resolve --fix <id>
+  --apply` for each deck it names.
 - Skip step 1 if no new/blank cards were added. Step 2 does NOT depend on what you own
   (G-18): an ingest cannot change the pool, so card-library edits are no reason to run
   it. What stales it is time (`Legalities`, a new set) and a tag-pattern edit — both of

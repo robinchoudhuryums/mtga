@@ -687,7 +687,7 @@ Saboteur → A, interaction 7, card advantage 6, avg MV 3.57, early drops 9, leg
   card advantage 6, board power 86, average MV 3.52), keepable 81.2% (96.5% counting the free mulligan),
   sources W 21 / U 21 / B 22, shares at most 1 card with any other deck. Weak spot: the WW cards (Tempered
   Steel, The Seriema) cast on turn 3 only 60% of the time. Tier letter left for the owner. Bench of 26 graded cards in
-  Builder `builds/trek-borg`, board https://claude.ai/artifact/SEWP7enbuaTvr3nBk4mDDy. Empress Galina is
+  Builder `builds/trek-borg`, board https://claude.ai/artifact/TFxyKYRAAYoQhVzkFKzU6Q. Empress Galina is
   not on Arena (not in the pool), so it was skipped. Arcane Sanctum is not on Arena either; Obscura Storefront
   replaces it. The Sisko Brawl deck is still to do (after the 11-13 refresh).
 - 2026-11-12 classifier gaps (G-67, recorded only): Battle of Wolf 359 ("All nonartifact creatures get -X/-X
@@ -706,7 +706,7 @@ Saboteur → A, interaction 7, card advantage 6, avg MV 3.57, early drops 9, leg
   Kavu for Tectonic Giant (RR); four pathways replaced three KTK tri-lands + The World Tree (tempo sim: 42.4% vs 41.2% average
   on-curve, tapland cost 6.0 → 4.1 points a card). Spells shared with deck 100: only Seven of Nine and Enterprise-A. The
   trek-borg Builder now holds BOTH decks (L = 100, S = 101) with piles L / S / Either / Neither so the owner can split cards for
-  variety; board https://claude.ai/artifact/SEWP7enbuaTvr3nBk4mDDy (v2). Tier letter left for the owner.
+  variety; board https://claude.ai/artifact/TFxyKYRAAYoQhVzkFKzU6Q (v2). Tier letter left for the owner.
 - 2026-11-12 full re-read of the 132 cards left out of decks 100/101 (whole pile + board bench). Changed grades:
   Sisko UP — Scotty (◇→★★: recast a graveyard charm by bouncing an Officer token, a fresh dilemma each time), Isshin (◇→★★:
   doubles five modal attack triggers), Rimefire Torque naming Officer (◇→★), Anthropological Mission (◇→★), Sarek (△→★: the

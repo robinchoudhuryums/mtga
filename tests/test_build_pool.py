@@ -368,3 +368,35 @@ class TestNoiseFloorScoresTheCorpusBeingTagged:
                             "oracle_text": ""}, {"zorp": 1}, 9999)
         assert seen == {"freq": {"zorp": 1}, "corpus": 9999}, (
             "row_for dropped the corpus — the pool is still judged by card-mana.csv")
+
+
+class TestOrphanReport:
+    """A refetch that MOVES an owned printing used to land silently and leave INV-01b red
+    with no hint why (G-79, 2026-12-01, MBC). `orphan_report` names each library row and
+    deck line the new pool no longer carries, with the repair commands."""
+
+    def _lib(self, tmp_path, set_code):
+        p = tmp_path / "lib.csv"
+        p.write_text("Card Name,Type,Card Text,Color(s),Synergies,Set Code,Collector #,Quantity Owned\n"
+                     f"Oracle of the Alpha,,,,,{set_code},64,1\n", encoding="utf-8")
+        return str(p)
+
+    def _decks(self, tmp_path, line):
+        d = tmp_path / "decks" / "103-x"
+        d.mkdir(parents=True)
+        (d / "deck.txt").write_text(f"#: name: X\n{line}\n", encoding="utf-8")
+        return str(tmp_path / "decks")
+
+    CARDS = [{"name": "Oracle of the Alpha", "set": "ydmu", "collector_number": "4"}]
+
+    def test_names_library_row_and_deck_line(self, tmp_path):
+        out = build_pool.orphan_report(self.CARDS, self._lib(tmp_path, "MBC"),
+                                       self._decks(tmp_path, "1 Oracle of the Alpha (MBC) 64"))
+        text = "\n".join(out)
+        assert "Oracle of the Alpha (MBC) 64 -> (YDMU) 4" in text
+        assert "deck:" in text and "(MBC) 64" in text
+        assert "enrich.py --repoint" in text and "resolve --fix" in text
+
+    def test_quiet_when_every_printing_is_held(self, tmp_path):
+        assert build_pool.orphan_report(self.CARDS, self._lib(tmp_path, "YDMU"),
+                                        self._decks(tmp_path, "1 Oracle of the Alpha (YDMU) 4")) == []

@@ -6,7 +6,7 @@
 #: archetype: 100-card Brawl around Vraska, Soul of Stone: "Artifact creatures you control have vigilance. Whenever
 #: archetype: you cast a noncreature spell, create a 1/1 colorless Sculpture Treasure artifact creature token." Every
 #: archetype: Vehicle, Spacecraft, artifact, Equipment, enchantment and planeswalker is a noncreature spell, so it also
-#: archetype: makes a body that crews Vehicles (Stoic Star-Captain makes each crew as 3), stations Spacecraft, counts
+#: archetype: makes a body that crews Vehicles, stations Spacecraft (Flux Channeler proliferates their charge on each one), counts
 #: archetype: for artifact payoffs and taps for any colour. Monk engines fire on the same spells (Elsha,
 #: archetype: Lam, Narset Enlightened Exile, Jeskai Ascendancy, Shiko and Narset); Elspeth, Storm Slayer doubles the
 #: archetype: tokens, and Wizard's Staff on Vraska (a Wizard, equip {1}) makes her trigger twice. Urza, Lord High Artificer
@@ -15,7 +15,7 @@
 #: archetype: Engine and Machinist's Arsenal make the artifact army lethal; Alibou gives it haste. Fateful Discovery draws off the
 #: archetype: same triggers, and Moonlit Meditation turns Vraska's first token each turn into a copy of an enters-removal
 #: archetype: artifact; Arcum Dagsson trades a token for any noncreature artifact each turn.
-#: protect: Fateful Discovery; Arcum Dagsson; Stoic Star-Captain
+#: protect: Fateful Discovery; Arcum Dagsson
 #: notes: 2026-11-29 drafted from the owner's 249-card pile (.cycle/vraska-pile-analysis.md). PROVISIONAL first draft.
 #: notes: 2026-11-29 round 1 from the owner's board marks: 10 swaps (−Turbocharged Escape +The Eternal Wanderer, a
 #: notes: sweeper that no longer kills the Sculpture tokens; −Enlightened Tutor +Wizard's Staff; −Federation Resupply
@@ -91,6 +91,15 @@
 #: notes: 2026-12-01 round 21 (the owner's pick): −Lieutenant Commander Data (benched) +Padeem, Consul of Innovation.
 #: notes: Artifacts you control have hexproof, which under Encroaching Mycosynth is every nonland permanent, and it draws
 #: notes: each upkeep while you control your highest-MV artifact. Protection 3 -> 4; card advantage 17 unchanged.
+#: notes: 2026-12-01 round 22 (the owner's pick): −The Eternal Wanderer +Contagion Engine. Sweeper for sweeper at 6:
+#: notes: the Engine's -1/-1 counter on each creature one player controls (two with Gandalf, once Mycosynth makes it an
+#: notes: artifact) spares your own tokens, where Wanderer's -4 did not; {4},{T}: proliferate twice is the late sink.
+#: notes: The classifier does not read the Engine as removal, so interaction reads 12 -> 11 and the floor A -> B; in play
+#: notes: the deck traded one sweeper for another.
+#: notes: 2026-12-01 round 23 (the owner's picks): −Stoic Star-Captain +Flux Channeler (every noncreature spell
+#: notes: proliferates: walker loyalty, station charge, +1/+1 counters, Saga lore; it does most of Star-Captain's
+#: notes: station work); −Mu Yanling +Proud Pack-Rhino (a shield counter on any permanent or a proliferate, both with
+#: notes: Gandalf once Mycosynth makes it an artifact). Both cuts benched in #~. Star-Captain left #: protect:.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -102,10 +111,11 @@
 1 Dawnsire, Sunstar Dreadnought (EOE) 238
 1 Malfunctioning Holodeck (TRK) 22
 1 Vault Guardsman (MSC) 612
-1 The Eternal Wanderer (ONE) 11
+1 Contagion Engine (OTP) 61
 1 Warmaker Gunship (EOE) 167
 1 The Mightstone and Weakstone (BRO) 238
 1 Jin-Gitaxias, Progress Tyrant (NEO) 59
+1 Proud Pack-Rhino (MH3) 41
 
 # Card advantage
 1 Fateful Discovery (HOB) 40
@@ -125,6 +135,7 @@
 1 Xho Cai, Flickering Talon (YTDM) 28
 1 Wizard's Staff (HOB) 59
 1 Moonlit Meditation (EOE) 69
+1 Flux Channeler (WAR) 52
 
 # Artifact creature payoffs
 1 Alibou, Ancient Witness (MAR) 39
@@ -148,9 +159,7 @@
 # Vehicles and Spacecraft — noncreature spells Vraska's tokens crew and station
 1 Salvation Engine (DFT) 27
 1 Inspirit, Flagship Vessel (EOC) 2
-1 Stoic Star-Captain (YEOE) 3
 1 Support Skyforge (YDFT) 26
-1 Mu Yanling, Wind Rider (DFT) 52
 1 Hangarback Assembler (YDFT) 1
 1 Chandra, Spark Hunter (DFT) 116
 1 Magmatic Galleon (LCI) 157
@@ -201,3 +210,5 @@
 3 Mountain (TRK) 323
 
 #~ +Lieutenant Commander Data | BENCH (builder vraska): cut for Padeem in round 21; a counter per noncreature spell, three counters for a card
+#~ +Stoic Star-Captain | BENCH (builder vraska): cut for Flux Channeler in round 23; proliferate now does most of its station work
+#~ +Mu Yanling, Wind Rider | BENCH (builder vraska): cut for Proud Pack-Rhino in round 23; UU on turn 4, flying for four Vehicles, draws on flier damage

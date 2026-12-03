@@ -3,14 +3,14 @@
 #: colors: WUB
 #: commander: Locutus of Borg
 #: plan: midrange
-#: tier: A — owner-graded 2026-11-13, at the metrics floor (interaction 14 and card advantage 8 against the 100-card A bar of 12 and a sum of 19). Strengths: one-sided sweepers while the board is artifact creatures, a deep anthem and evasion layer, and a commander that turns every connecting artifact creature into another body. Weakest axis: card advantage, which leans on the commander and the Coprocessor/Trimatrix draw.
+#: tier: A — owner-graded 2026-11-13, at the metrics floor (interaction 13 and card advantage 12 against the 100-card A bar of 12 and a sum of 19). Strengths: one-sided sweepers while the board is artifact creatures, a deep anthem and evasion layer, and a commander that turns every connecting artifact creature into another body. Weakest axis: card advantage, which leans on the commander, the Coprocessor draw and Krang, Master Mind's refill.
 #: archetype: 100-card Brawl (Arena's "Brawl" queue, Historic card pool), ESPER BORG ARTIFACT CREATURES around Locutus of Borg:
 #: archetype: every artifact creature that connects makes a 1/1 Borg token, so the commander alone turns a board into more
 #: archetype: board. The number that matters is ARTIFACT CREATURES: Borg Cube gets cheaper per artifact creature and steals
-#: archetype: what it exiles (assimilate); The Borg Queen, Perfection Manifest, Iron Man, Cid, Chrome Dome and the other
+#: archetype: what it exiles (assimilate); The Borg Queen, Perfection Manifest, Iron Man, Cid, Salvation Engine and the other
 #: archetype: Locutus are anthems, Iron Man, Bleeding Edge copies an artifact spell each turn, and Deanna Troi, Mikaeus and Iron Spider add +1/+1 counters to the
-#: archetype: whole team; Primary Unimatrix Adjunct gives double strike, Organic Avulsion
-#: archetype: Unit menace, Cyberdrive Awakener flying; Hive Mind Coprocessor and Collation Trimatrix draw. Battle of Wolf 359
+#: archetype: whole team; Primary Unimatrix Adjunct gives double strike, Unctus +1/+1,
+#: archetype: Cyberdrive Awakener flying; Hive Mind Coprocessor draws; Krang, Master Mind refills the hand (Collation Trimatrix was CUT for it 2026-12-03). Battle of Wolf 359
 #: archetype: and Crystalline Entity are one-sided sweepers while the board is artifact creatures. Spacecraft become artifact
 #: archetype: creatures once stationed (Geordi doubles the counters). Winter gives every artifact ward.
 #: archetype: DISTINCT from the roster's Esper decks (43 hand-size control, 91 discard zombies, 98 spells and heroes).
@@ -21,6 +21,27 @@
 #: notes: Station reminder: a Spacecraft is an artifact creature only at its station number; until then it counts for
 #: notes: Conquest Mission (a nontoken artifact entering) but not for affinity or the anthems. Assimilate makes a stolen
 #: notes: creature a Borg artifact creature.
+#: notes: 2026-12-02 (the owner's picks, after reporting slow starts and disruption): −Brad Boimler +Urza, Lord High
+#: notes: Artificer (taps artifacts for {U}; his Construct is an artifact creature for Locutus); −Obscura Storefront
+#: notes: +Prismatic Vista (the same basics, untapped). Measured then: ramp 2, card advantage 8, tapped lands 2.3/card.
+#: notes: 2026-12-02 round 2 (the owner's picks, for speed, card flow and resilience): −Mirror Universe Intrusion
+#: notes: +Fateful Discovery, −Test of Priorities +Teferi's Protection, −Kaito +Padeem, −Consider the Prime Directive
+#: notes: +Shuri, −Lita +Mondrak, −Lt. Cmdr. Geordi La Forge +Krang, the All-Powerful, −Data, New Life +Lieutenant
+#: notes: Commander Data, −Chrome Dome +Arcum Dagsson (sacrifice a Borg token to put a noncreature artifact onto the
+#: notes: battlefield: Holodeck, Excelsior, Dirgecraft, Skyforge, Reliant). Replicator, Haunt the Network, Mikaeus and
+#: notes: Tidus kept by the owner. Arcum's tutor and Teferi's phasing are not counted by the classifier.
+#: notes: 2026-12-02 round 3 (the owner's pick): −Organic Avulsion Unit +Unctus, Grand Metatect (+1/+1 to other
+#: notes: artifact creatures; its {U/P} makes a creature a blue artifact, so it can trigger Locutus).
+#: notes: 2026-12-02 round 4 (the owner's picks): −Flare of Fortitude +Ultron (copies each nontoken artifact for
+#: notes: {2}; with Arcum the fetched Holodeck/Dirgecraft/Excelsior fires twice; skip paying for legendaries), −Test of
+#: notes: Conviction +Mindlink Mech (crewed by Hive Mind Coprocessor or Bio-Asset Allocator it becomes a second one),
+#: notes: −Network Marauder +Donatello, Mutant Mechanic (turns a noncreature artifact into a 3/3 body; moves counters on death).
+#: notes: Round 5 (2026-12-03, owner-picked after a weakness pass: 35 lands and two rocks made the fourth land on turn 4 a
+#: notes: 49% event): −Arcane Signet +Relic of Legends (taps itself OR any of 29 legendary creatures for any colour, and
+#: notes: tapping is a cost, so a summoning-sick legend pays), −Collation Trimatrix +Krang, Master Mind (affinity; refills
+#: notes: the hand to four after a sweeper). Round 6 (2026-12-03): −Alela +Sen Triplets (Arena: Borg Queen, Hateful Legacy;
+#: notes: on your turn the opponent cannot cast spells or activate abilities), −Collective Drone +Seven of Nine (31 land
+#: notes: names, so a free card every turn from turn 5). Still open: Spire of Industry and a 36th/37th land.
 
 # Commander
 1 Locutus of Borg (TRC) 97
@@ -31,38 +52,41 @@
 1 Antagonist Incorporator (TRK) 3
 1 Primary Unimatrix Adjunct (TRK) 30
 1 Command Subadjunct (TRK) 9
-1 Chrome Dome (TMT) 172
+1 Arcum Dagsson (SDS) 7
 1 Gold-Forged Thopteryx (MAT) 31
 1 Tidus, Blitzball Star (FIN) 246
-1 Collation Trimatrix (TRK) 98
-1 Collective Drone (TRK) 99
+1 Krang, Master Mind (TMT) 43
+1 Seven of Nine, Unassimilated (TRK) 80
 1 Deanna Troi, Psychic Counsel (TRK) 11
 1 Hive Mind Coprocessor (TRK) 115
-1 Organic Avulsion Unit (TRK) 121
+1 Unctus, Grand Metatect (ONE) 75
 1 Overflow Submatrix (TRK) 122
 1 Bio-Asset Allocator (TRC) 196
 1 Cid, Timeless Artificer (FIN) 216
 1 Locutus, the One Who Speaks (TRK) 245
 1 Crystalline Entity (TRK) 261
-1 Alela, Artful Provocateur (ELD) 324
-1 Brad Boimler, Eager Ensign (TRK) 5
-1 Data, New Life (TRK) 52
+1 Sen Triplets (SDS) 16
+1 Urza, Lord High Artificer (MH1) 75
+1 Lieutenant Commander Data (TRK) 69
 1 Doctor Doom (MSH) 95
 1 Kappa Cannoneer (MH3) 270
 1 Support Skyforge (YDFT) 26
 1 Iron Man, Modern Marvel (MSC) 830
 1 Cyberdrive Awakener (MAR) 53
-1 Network Marauder (YEOE) 8
-1 Lt. Cmdr. Geordi La Forge (TRK) 70
+1 Donatello, Mutant Mechanic (TMT) 36
+1 Krang, the All-Powerful (TMC) 13
 1 Mendicant Core, Guidelight (DFT) 213
 1 Mr. Spock, Science Officer (TRK) 74
 1 Iron Spider, Stark Upgrade (SPM) 166
 1 Sheoldred, the Apocalypse (DMU) 107
-1 Lita, Mechanical Engineer (TLE) 4
+1 Mondrak, Glory Dominus (ONE) 23
 1 Malcator, Purity Overseer (ONE) 208
 1 Noctis, Prince of Lucis (FIN) 235
 1 Winter, Cursed Rider (DFT) 228
 1 Mikaeus, the Lunarch (J25) 225
+1 Padeem, Consul of Innovation (J25) 62
+1 Shuri, Wakandan Inventor (MSH) 75
+1 Ultron, Artificial Malevolence (MSH) 252
 
 # Spacecraft
 1 Borg Cube (TRK) 227
@@ -77,21 +101,18 @@
 1 Death Is Irrelevant (TRK) 102
 1 Battle of Wolf 359 (TRC) 57
 1 Haunt the Network (DFT) 207
-1 Flare of Fortitude (MH3) 26
 1 Malfunctioning Holodeck (TRK) 22
-1 Kaito, Dancing Shadow (ONE) 204
 1 Iron Man, Bleeding Edge (MSC) 626
 1 Infernal Grasp (MID) 107
 1 Vanishing Verse (STX) 244
 1 Anguished Unmaking (OTP) 35
 1 Resistance Is Futile (TRK) 125
 1 Sheoldred's Edict (ONE) 108
-1 Mirror Universe Intrusion (TRK) 248
-1 Arcane Signet (FRC) 20
+1 Fateful Discovery (HOB) 40
+1 Relic of Legends (DMU) 236
 1 Replicator (TRK) 267
-1 Consider the Prime Directive (TRK) 51
-1 Test of Conviction (TRK) 39
-1 Test of Priorities (TRK) 85
+1 Mindlink Mech (NEO) 62
+1 Teferi's Protection (MAR) 51
 1 Tezzeret, Master of the Bridge (WAR) 275
 1 Weather Maker (TMT) 182
 
@@ -101,7 +122,7 @@
 1 Godless Shrine (EOE) 254
 1 Watery Grave (EOE) 261
 1 Capital City (FIN) 274
-1 Obscura Storefront (SNC) 252
+1 Prismatic Vista (SPG) 38
 1 Temple of Enlightenment (FDN) 698
 1 Temple of Silence (FDN) 704
 1 Undercity Sewers (PZA) 0

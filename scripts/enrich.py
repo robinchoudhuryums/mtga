@@ -27,6 +27,13 @@ Usage:
     python3 scripts/enrich.py --dry-run      # show what would change, write nothing
     python3 scripts/enrich.py --force        # also overwrite non-blank fields
     python3 scripts/enrich.py --only "Llanowar Elves"   # just matching rows
+    python3 scripts/enrich.py --repoint --dry-run   # re-key printings the pool dropped
+
+--repoint is OFFLINE: it reads card-pool.csv, not Scryfall. A library row whose Set Code
+no pool printing carries (INV-01b) is moved onto the pool's printing of that card, keeping
+its Quantity Owned (summed into an existing row for that printing, if there is one). It
+exists because a refetch can MOVE a card's only Arena printing — 2026-12-01, three Mystery
+Booster Commander (MBC) reprints stopped being Arena printings on Scryfall (G-79).
 """
 
 import argparse
@@ -37,8 +44,11 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from lib import (DEFAULT_CSV, load_rows, write_rows, eprint, csv_schema_error,
-                 alias_front)
+import csv
+import os
+
+from lib import (DEFAULT_CSV, REPO_ROOT, load_rows, write_rows, eprint, csv_schema_error,
+                 alias_front, orphaned_printings)
 import scryfall
 from scryfall import NotFound, ScryfallUnavailable
 
@@ -280,11 +290,70 @@ def enrich(path, dry_run=False, force=False, only=None):
     return 0
 
 
+POOL_CSV = os.path.join(REPO_ROOT, "card-pool.csv")
+
+
+def repoint(path, pool_path=POOL_CSV, dry_run=False):
+    """Re-key library rows whose printing left the pool onto the pool's printing.
+
+    A row whose card is absent from the pool entirely is REPORTED and left alone: there is
+    no printing to move it to, and a guess is the fabricated-printing case INV-01b exists to
+    catch. Returns 0 when nothing is left orphaned (or on a dry run), 1 otherwise."""
+    problem = csv_schema_error(path)
+    if problem:
+        eprint(f"ERROR: {problem}")
+        return 1
+    if not os.path.exists(pool_path):
+        eprint(f"ERROR: {pool_path} not found — build it first (make refresh).")
+        return 1
+    _, rows = load_rows(path)
+    with open(pool_path, newline="", encoding="utf-8") as fh:
+        orphans = orphaned_printings(csv.DictReader(fh), rows)
+    if not orphans:
+        print(f"No orphaned printings — every {path} Set Code is in the pool.")
+        return 0
+    stuck = [o for o in orphans if not o["pool_set"]]
+    movable = [o for o in orphans if o["pool_set"]]
+    by_printing = {((r.get("Card Name") or "").strip(), (r.get("Set Code") or "").strip().upper(),
+                    (r.get("Collector #") or "").strip()): r for r in rows}
+    drop = set()
+    for o in movable:
+        r = o["row"]
+        print(f"  {o['name']}: ({o['set']}) {o['cn'] or '?'} -> ({o['pool_set']}) {o['pool_cn'] or '?'}"
+              f"  x{(r.get('Quantity Owned') or '0').strip() or '0'}")
+        key = ((r.get("Card Name") or "").strip(), o["pool_set"], o["pool_cn"])
+        twin = by_printing.get(key)
+        if twin is not None and twin is not r:
+            q = int((twin.get("Quantity Owned") or "0").strip() or 0) \
+                + int((r.get("Quantity Owned") or "0").strip() or 0)
+            twin["Quantity Owned"] = str(q)
+            drop.add(id(r))
+            print(f"    merged into the existing ({o['pool_set']}) {o['pool_cn']} row (now x{q})")
+        else:
+            r["Set Code"], r["Collector #"] = o["pool_set"], o["pool_cn"]
+    for o in stuck:
+        print(f"  {o['name']}: ({o['set']}) {o['cn'] or '?'} — NOT in the pool at all; left "
+              f"as is (fix by hand or rebuild the pool)")
+    if dry_run:
+        print(f"(dry run) would re-key {len(movable)} row(s); {len(stuck)} left orphaned.")
+        return 0
+    if movable:
+        write_rows([r for r in rows if id(r) not in drop], path)
+        print(f"Re-keyed {len(movable)} row(s). Wrote {path}. Deck lines still naming the old "
+              f"printing: `python3 scripts/deck.py resolve --fix <id> --apply`.")
+    return 1 if stuck else 0
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description="Fill blank card fields from Scryfall (batched).")
     ap.add_argument("path", nargs="?", default=DEFAULT_CSV, help="CSV path")
     ap.add_argument("--dry-run", action="store_true", help="preview only, write nothing")
     ap.add_argument("--force", action="store_true", help="overwrite non-blank fields too")
     ap.add_argument("--only", metavar="SUBSTR", help="only rows whose name contains SUBSTR")
+    ap.add_argument("--repoint", action="store_true",
+                    help="OFFLINE: move rows whose Set Code is in no card-pool.csv printing "
+                         "onto the pool's printing of that card (INV-01b repair)")
     args = ap.parse_args()
+    if args.repoint:
+        sys.exit(repoint(args.path, dry_run=args.dry_run))
     sys.exit(enrich(args.path, dry_run=args.dry_run, force=args.force, only=args.only))

@@ -26,7 +26,8 @@ import os
 import re
 import sys
 
-from lib import DEFAULT_CSV, REPO_ROOT, load_rows, eprint, collection_stamp_note
+from lib import (DEFAULT_CSV, REPO_ROOT, load_rows, eprint, collection_stamp_note,
+                 orphaned_printings)
 from validate import validate
 import deck as deckmod
 
@@ -206,27 +207,35 @@ def check_decks():
 def check_library_printings():
     """INV-01b: every card-library.csv row's Set Code is one some card-pool.csv row
     carries. Returns hard-failure strings (empty when clean, or when the pool is absent —
-    INV-03 reports that on its own)."""
+    INV-03 reports that on its own).
+
+    The orphans come from `lib.orphaned_printings`, the same helper `build_pool` warns
+    with and `enrich.py --repoint` repairs from, so each message can name the printing the
+    pool holds now: a refetch can MOVE a card's only Arena printing (2026-12-01, MBC — G-79),
+    and "fabricated printing" was the wrong diagnosis for that case."""
     if not os.path.exists(POOL_CSV):
         return []
-    pool_sets = set()
     with open(POOL_CSV, newline="", encoding="utf-8") as fh:
-        for r in csv.DictReader(fh):
-            sc = (r.get("Set Code") or "").strip().lower()
-            if sc:
-                pool_sets.add(sc)
-    if not pool_sets:
+        pool_rows = list(csv.DictReader(fh))
+    if not any((r.get("Set Code") or "").strip() for r in pool_rows):
         return []
     _, rows = load_rows(DEFAULT_CSV)
     bad = {}
-    for r in rows:
-        sc = (r.get("Set Code") or "").strip().lower()
-        if sc and sc not in pool_sets:
-            bad.setdefault(sc, []).append((r.get("Card Name") or "?").strip())
-    return [f"card-library.csv: set code ({sc.upper()}) exists in no card-pool.csv printing "
-            f"— {len(names)} row(s), e.g. {', '.join(names[:3])} (a typo'd or fabricated "
-            f"printing became owned inventory; fix the row or rebuild the pool)"
-            for sc, names in sorted(bad.items())]
+    for o in orphaned_printings(pool_rows, rows):
+        bad.setdefault(o["set"], []).append(o)
+    out = []
+    for sc, group in sorted(bad.items()):
+        eg = ", ".join(f"{o['name']}" + (f" -> pool has ({o['pool_set']}) {o['pool_cn']}"
+                                         if o["pool_set"] else " (not in the pool)")
+                       for o in group[:3])
+        movable = any(o["pool_set"] for o in group)
+        fix = ("the pool now prints these elsewhere: `python3 scripts/enrich.py --repoint` "
+               "re-keys them (then `deck.py resolve --fix <id> --apply` for deck lines)"
+               if movable else "a typo'd or fabricated printing became owned inventory; "
+               "fix the row or rebuild the pool")
+        out.append(f"card-library.csv: set code ({sc}) exists in no card-pool.csv printing "
+                   f"— {len(group)} row(s), e.g. {eg} ({fix})")
+    return out
 
 
 def pool_legality_soft():
