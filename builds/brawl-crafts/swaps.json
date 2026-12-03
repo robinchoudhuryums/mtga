@@ -790,142 +790,12 @@
    "confirmed": true
   },
   {
-   "id": "93-vraan-executioner-thane-funeral-room-awakening-hall",
-   "deck": "93",
-   "add": "Funeral Room // Awakening Hall",
-   "cut": "Vraan, Executioner Thane",
-   "verdict": "upgrade",
-   "why": "Drains 1 per death instead of 2 once a turn: better from the third death on, and the back half is a mass reanimation.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "93-outlaws-merriment-warren-warleader",
-   "deck": "93",
-   "add": "Warren Warleader",
-   "cut": "Outlaws' Merriment",
-   "verdict": "upgrade",
-   "why": "Merriment's upkeep token is not an attack trigger; Warleader's token or pump is, so Isshin doubles it.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
    "id": "93-mardu-thunderkite-dragonback-lancer",
    "deck": "93",
    "add": "Dragonback Lancer",
    "cut": "Mardu Thunderkite",
    "verdict": "sidegrade",
    "why": "A flying mobilize body. Loses the perpetual keyword grant.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "93-professional-face-breaker-captain-lannery-storm",
-   "deck": "93",
-   "add": "Captain Lannery Storm",
-   "cut": "Professional Face-Breaker",
-   "verdict": "sidegrade",
-   "why": "A Treasure on every attack (doubled by Isshin) instead of on combat damage, with haste. Loses the impulse draw.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "93-phyrexian-dragon-engine-cosmic-cube",
-   "deck": "93",
-   "add": "Cosmic Cube",
-   "cut": "Phyrexian Dragon Engine",
-   "verdict": "upgrade",
-   "why": "The card the Dragon Engine replaced: whenever you attack, a free spell from the top six, doubled. The Mishra meld is optional.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "93-celes-rune-knight-captain-james-t-kirk",
-   "deck": "93",
-   "add": "Captain James T. Kirk",
-   "cut": "Celes, Rune Knight",
-   "verdict": "upgrade",
-   "why": "Loots, makes a token or pumps on entry and on every attack (doubled). Celes' counter half rarely fires here.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "93-crucias-titan-of-the-waves-cool-but-rude",
-   "deck": "93",
-   "add": "Cool but Rude",
-   "cut": "Crucias, Titan of the Waves",
-   "verdict": "upgrade",
-   "why": "An attack-triggered loot (doubled) for the discard engine; level 2 adds 2 damage per discard.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "93-living-laser-monument-to-endurance",
-   "deck": "93",
-   "add": "Monument to Endurance",
-   "cut": "Living Laser",
-   "verdict": "standin",
-   "why": "A discard payoff: draw, Treasure or drain 3 per turn. Loses the copy-attackers burst.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "93-living-laser-magmakin-artillerist",
-   "deck": "93",
-   "add": "Magmakin Artillerist",
-   "cut": "Living Laser",
-   "verdict": "standin",
-   "why": "Alternate: damage to each opponent per card discarded.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "93-rakdos-the-muscle-garna-bloodfist-of-keld",
-   "deck": "93",
-   "add": "Garna, Bloodfist of Keld",
-   "cut": "Rakdos, the Muscle",
-   "verdict": "upgrade",
-   "why": "Rakdos exiles cards equal to the sacrificed creature's mana value, so mobilize tokens (MV 0) give nothing. Garna draws or pings on every death.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "93-olivia-opulent-outlaw-olivia-crimson-bride",
-   "deck": "93",
-   "add": "Olivia, Crimson Bride",
-   "cut": "Olivia, Opulent Outlaw",
-   "verdict": "upgrade",
-   "why": "Flying and haste; reanimates tapped and attacking on attack, and Isshin doubles that.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "93-zagras-thief-of-heartbeats-drakuseth-maw-of-flames",
-   "deck": "93",
-   "add": "Drakuseth, Maw of Flames",
-   "cut": "Zagras, Thief of Heartbeats",
-   "verdict": "standin",
-   "why": "A different job: 10 damage split on attack (doubled) instead of team deathtouch.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "93-laughing-jasper-flint-daredevil-man-without-fear",
-   "deck": "93",
-   "add": "Daredevil, Man Without Fear",
-   "cut": "Laughing Jasper Flint",
-   "verdict": "standin",
-   "why": "Jasper scales with outlaws, which drop if the outlaw crafts above are replaced. Daredevil's whenever-you-attack impulse is doubled.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "93-angrath-the-flame-chained-involuntary-employment",
-   "deck": "93",
-   "add": "Involuntary Employment",
-   "cut": "Angrath, the Flame-Chained",
-   "verdict": "standin",
-   "why": "Keeps the steal-and-sacrifice line. The weakest exchange here: nothing owned matches a planeswalker.",
    "cut_note": "",
    "confirmed": true
   },
@@ -2370,16 +2240,6 @@
    "confirmed": true
   },
   {
-   "id": "89-hornet-queen-rampaging-baloths",
-   "deck": "89",
-   "add": "Rampaging Baloths",
-   "cut": "Hornet Queen",
-   "verdict": "standin",
-   "why": "A 4/4 on every land drop, and the deck replays lands every turn.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
    "id": "89-tyrranax-rex-etali-primal-conqueror-etali-primal-sick",
    "deck": "89",
    "add": "Etali, Primal Conqueror // Etali, Primal Sickness",
@@ -2396,16 +2256,6 @@
    "cut": "Rhonas the Indomitable",
    "verdict": "standin",
    "why": "A huge body that grows with lands. Loses indestructible deathtouch.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "89-daemogoth-titan-summon-titan",
-   "deck": "89",
-   "add": "Summon: Titan",
-   "cut": "Daemogoth Titan",
-   "verdict": "sidegrade",
-   "why": "A big body that also mills and returns lands.",
    "cut_note": "",
    "confirmed": true
   },
@@ -2476,16 +2326,6 @@
    "cut": "Hidetsugu, Devouring Chaos",
    "verdict": "upgrade",
    "why": "A sacrifice outlet that draws and kills, and proliferates poison.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "89-bontu-the-glorified-juri-master-of-the-revue",
-   "deck": "89",
-   "add": "Juri, Master of the Revue",
-   "cut": "Bontu the Glorified",
-   "verdict": "standin",
-   "why": "Grows per sacrifice and burns when it dies.",
    "cut_note": "",
    "confirmed": true
   },
