@@ -12,7 +12,7 @@
 **Source list:** the owner's 2026-11-28 paste appended to deck 109's list (114 cards);
 3 were already on the `builds/zuko` board (Astelli Reclaimer, Tinybones Bauble Burglar,
 Rakdos Joins Up), so **111 to evaluate**. Graded on the shared board
-https://claude.ai/artifact/LqgRVwYXwUiHyvSA5cGTCa (project `builds/zuko`, key C = deck 109).
+(claude.ai board deleted 2026-12-03 at the owner's request; re-render from builds/ to republish) (project `builds/zuko`, key C = deck 109).
 
 ## 1. The decision framework
 

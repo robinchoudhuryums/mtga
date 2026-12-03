@@ -27,6 +27,7 @@
    "y": "2025"
   }
  ],
+ "Ancient Silver Dragon": [],
  "Arcane Signet": [
   {
    "a": "Dan Murayama Scott",
@@ -125,6 +126,7 @@
    "y": "2026"
   }
  ],
+ "City on Fire": [],
  "Cosmic Sovereign": [],
  "Cunning Azurescale // Divining Dive": [],
  "Dathon, His Heart Open": [],
@@ -196,6 +198,33 @@
    "y": "2021"
   }
  ],
+ "Garruk's Uprising": [
+  {
+   "a": "Wisnu Tan",
+   "art": "https://cards.scryfall.io/art_crop/front/7/1/71a4860a-8bb6-45c0-b00a-b4a42da33ab9.jpg?1783930675",
+   "cn": "186",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/1/71a4860a-8bb6-45c0-b00a-b4a42da33ab9.jpg?1783930675",
+   "r": "U",
+   "set": "M21",
+   "sn": "Core Set 2021",
+   "y": "2020"
+  },
+  {
+   "a": "Harry Conway",
+   "art": "https://cards.scryfall.io/art_crop/front/7/9/7931a072-b688-4a0b-a32e-9a2082738745.jpg?1783914918",
+   "cn": "53",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/9/7931a072-b688-4a0b-a32e-9a2082738745.jpg?1783914918",
+   "r": "U",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  }
+ ],
  "Genesis Ultimatum": [
   {
    "a": "Jason Rainville",
@@ -225,6 +254,32 @@
  "Germination Practicum": [],
  "Goldspan Dragon": [],
  "Goldvein Hydra": [],
+ "Goreclaw, Terror of Qal Sisma": [
+  {
+   "a": "Svetlin Velinov",
+   "art": "https://cards.scryfall.io/art_crop/front/3/6/36d4574a-3266-4497-b145-fb25820d8a7f.jpg?1783934534",
+   "cn": "186",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/6/36d4574a-3266-4497-b145-fb25820d8a7f.jpg?1783934534",
+   "r": "R",
+   "set": "M19",
+   "sn": "Core Set 2019",
+   "y": "2018"
+  },
+  {
+   "a": "Domenico Cava",
+   "art": "https://cards.scryfall.io/art_crop/front/a/5/a5f3fddf-a82e-4297-8ee5-458981700d9e.jpg?1783916869",
+   "cn": "27",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/5/a5f3fddf-a82e-4297-8ee5-458981700d9e.jpg?1783916869",
+   "r": "R",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
  "Goro-Goro, Disciple of Ryusei": [
   {
    "a": "Mike Jordana",
@@ -406,6 +461,8 @@
    "y": "2025"
   }
  ],
+ "Monstrous Vortex": [],
+ "Niv-Mizzet, Visionary": [],
  "North Wind Avatar": [],
  "Old Gnawbone": [
   {
@@ -491,6 +548,7 @@
  ],
  "Roar of Endless Song": [],
  "Sarkhan Unbroken": [],
+ "Sarkhan's Unsealing": [],
  "Sarkhan, Dragon Ascendant": [],
  "Sarkhan, Dragonsoul": [],
  "Sarkhan, Soul Aflame": [],
@@ -502,6 +560,7 @@
  "Spinerock Tyrant": [],
  "Stonehide Ancient // Warning Tremor": [],
  "Storm, Force of Nature": [],
+ "Summon: Bahamut": [],
  "Surrak Dragonclaw": [],
  "Temur Ascendancy": [],
  "Temur Battlecrier": [
@@ -635,6 +694,7 @@
   }
  ],
  "Trap Essence": [],
+ "Twinflame Tyrant": [],
  "Ureni of the Unwritten": [],
  "Ureni's Counsel": [],
  "Ureni, the Song Unending": [],

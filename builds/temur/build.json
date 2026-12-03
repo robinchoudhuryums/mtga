@@ -448,6 +448,46 @@
    "name": "Dragonstorm Globe",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Niv-Mizzet, Visionary",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Twinflame Tyrant",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan's Unsealing",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Garruk's Uprising",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Monstrous Vortex",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Summon: Bahamut",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "City on Fire",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ancient Silver Dragon",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -844,10 +884,10 @@
    }
   },
   "Draconic Disciple": {
-   "group": "Real",
-   "text": "Mana dork of any colour on turn 3; late, a 5/5 Dragon for {7}.",
+   "group": "Situational",
+   "text": "Cut from deck 111 (2026-12-03) for Goreclaw, Terror of Qal Sisma: a {2} discount on 28 power-4+ creatures beats a mana dork here. Any-colour mana on turn 3, and a 5/5 Dragon for {7} late.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "d7b7a6d8a82b"
    }
   },
   "Quandrix, the Proof": {
@@ -1045,6 +1085,62 @@
    "graded_at": {
     "builds/temur/seed.txt": "b1fe46791b4c"
    }
+  },
+  "Niv-Mizzet, Visionary": {
+   "group": "Strong",
+   "text": "OWNED. 5/5 flying Dragon (Eshki draws). \"Whenever a source you control deals noncombat damage to an opponent, you draw that many cards\": each Eshki burn, and Terror of the Peaks / Scourge / Lozhan to the face, becomes that many cards. Cut candidates: Spinerock Tyrant, Ran and Shaw, Illuna.",
+   "graded_at": {
+    "111": "d7b7a6d8a82b"
+   }
+  },
+  "Twinflame Tyrant": {
+   "group": "Strong",
+   "text": "OWNED. 3/5 flying Dragon; every source of yours deals DOUBLE damage to the opponent and their permanents: Eshki's burn, Terror, Scourge, Atarka and Ureni's divided damage, Sarkhan, Dragonsoul. Power 3, so no Eshki draw. Cut candidates: Goro-Goro, Eshki Dragonclaw, Fearsome Whelp.",
+   "graded_at": {
+    "111": "d7b7a6d8a82b"
+   }
+  },
+  "Sarkhan's Unsealing": {
+   "group": "Strong",
+   "text": "A power 4-6 creature cast deals 4 to any target; power 7+ deals 4 to the opponent and each of their creatures and planeswalkers. Removal on the casts Eshki already rewards. Rare craft. Cut candidates: Dragonclaw Strike, The Misty Mountains Cold, The Dragon-Kami Reborn.",
+   "graded_at": {
+    "111": "d7b7a6d8a82b"
+   }
+  },
+  "Garruk's Uprising": {
+   "group": "Strong",
+   "text": "OWNED. Trample for the team and a card whenever a power-4+ creature enters (tokens too), doubling Temur Ascendancy's draw. Cut candidates: Tireless Provisioner, The Legend of Roku, Whirlwing Stormbrood.",
+   "graded_at": {
+    "111": "d7b7a6d8a82b"
+   }
+  },
+  "Monstrous Vortex": {
+   "group": "Real",
+   "text": "OWNED. SPICE. Casting a power-5+ creature discovers X: a free card of that mana value or less, and a free creature is still CAST, so Eshki triggers again. Cut candidates: Fang, Roku's Companion; Thrakkus the Butcher.",
+   "graded_at": {
+    "111": "d7b7a6d8a82b"
+   }
+  },
+  "Summon: Bahamut": {
+   "group": "Real",
+   "text": "OWNED. SPICE. 9/9 Dragon Saga: destroys two nonland permanents, draws two, then hits for the total mana value of your other permanents. The Dragon reducers and Dracogenesis pay for it. Cut candidates: Cunning Azurescale, Ureni's Counsel.",
+   "graded_at": {
+    "111": "d7b7a6d8a82b"
+   }
+  },
+  "City on Fire": {
+   "group": "Situational",
+   "text": "OWNED. SPICE. Your sources deal TRIPLE damage (convoke lets the board pay its 8). With Eshki's burn a finisher; it does nothing on its own. Cut candidates: There and Back Again, Roar of Endless Song.",
+   "graded_at": {
+    "111": "d7b7a6d8a82b"
+   }
+  },
+  "Ancient Silver Dragon": {
+   "group": "Real",
+   "text": "Mythic craft. 8/8 flier (Eshki draws and burns for the most of the three Ancients); a hit draws a d20 roll's worth of cards. {U}{U} on 16 blue sources: 56% by turn 5, higher by the turn you cast it. The swap is for Ancient Bronze Dragon; keep Ancient Copper (cheapest, Treasures).",
+   "graded_at": {
+    "111": "d7b7a6d8a82b"
+   }
   }
  },
  "snapshots": {
@@ -1085,6 +1181,94 @@
     "Forest",
     "Frontier Bivouac",
     "Goldspan Dragon",
+    "Goro-Goro, Disciple of Ryusei",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Illuna, Apex of Wishes",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Lathliss, Dragon Queen",
+    "Loot, the Pathfinder",
+    "Lozhan, Dragons' Legacy",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Mountain",
+    "Old Gnawbone",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ran and Shaw",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Roar of Endless Song",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Dragonsoul",
+    "Sarkhan, Soul Aflame",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spinerock Tyrant",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Legend of Roku // Avatar Roku",
+    "The Misty Mountains Cold",
+    "There and Back Again",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Ureni of the Unwritten",
+    "Ureni's Counsel",
+    "Ureni, the Song Unending",
+    "Vivien Reid",
+    "Whirlwing Stormbrood // Dynamic Soar",
+    "Wistfulness",
+    "Yavimaya Coast"
+   ],
+   "d7b7a6d8a82b": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Arcane Signet",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cunning Azurescale // Divining Dive",
+    "Desolation of Smaug",
+    "Dracogenesis",
+    "Dragonback Assault",
+    "Dragonclaw Strike",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Dragonweave Tapestry",
+    "Earthquake Dragon",
+    "Encroaching Dragonstorm",
+    "Eshki Dragonclaw",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
     "Goro-Goro, Disciple of Ryusei",
     "Herd Heirloom",
     "Hinterland Harbor",
@@ -1483,8 +1667,8 @@
   },
   "Draconic Disciple": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "d7b7a6d8a82b"
    }
   },
   "Quandrix, the Proof": {
@@ -1653,6 +1837,54 @@
    "E": {
     "m": "★★★",
     "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Niv-Mizzet, Visionary": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "d7b7a6d8a82b"
+   }
+  },
+  "Twinflame Tyrant": {
+   "E": {
+    "m": "★★",
+    "graded_at": "d7b7a6d8a82b"
+   }
+  },
+  "Sarkhan's Unsealing": {
+   "E": {
+    "m": "★★",
+    "graded_at": "d7b7a6d8a82b"
+   }
+  },
+  "Garruk's Uprising": {
+   "E": {
+    "m": "★★",
+    "graded_at": "d7b7a6d8a82b"
+   }
+  },
+  "Monstrous Vortex": {
+   "E": {
+    "m": "★",
+    "graded_at": "d7b7a6d8a82b"
+   }
+  },
+  "Summon: Bahamut": {
+   "E": {
+    "m": "★",
+    "graded_at": "d7b7a6d8a82b"
+   }
+  },
+  "City on Fire": {
+   "E": {
+    "m": "◇",
+    "graded_at": "d7b7a6d8a82b"
+   }
+  },
+  "Ancient Silver Dragon": {
+   "E": {
+    "m": "★",
+    "graded_at": "d7b7a6d8a82b"
    }
   }
  }

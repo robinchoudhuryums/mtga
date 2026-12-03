@@ -1,6 +1,6 @@
 # Dark Leo & Shredder pile — analysis (TEMPORARY working doc)
 
-**Status: DRAFTED as deck 104 (Way of the Foot), 2026-11-21; board round 2 APPLIED (14 swaps, §6b) the same day. The bench is the Builder board `builds/dark-leo` (https://claude.ai/artifact/NczS8xwUj3r6qX63Y6esve); delete this doc once the owner's board picks land and the findings are folded into deck 104's `#: notes:`.** For a NEW Orzhov Historic Brawl deck. Delete once the
+**Status: DRAFTED as deck 104 (Way of the Foot), 2026-11-21; board round 2 APPLIED (14 swaps, §6b) the same day. The bench is the Builder board `builds/dark-leo` ((claude.ai board deleted 2026-12-03 at the owner's request; re-render from builds/ to republish)); delete this doc once the owner's board picks land and the findings are folded into deck 104's `#: notes:`.** For a NEW Orzhov Historic Brawl deck. Delete once the
 deck is drafted and these findings are folded into its `#: notes:` block. A scratchpad, not a
 source of truth — decks/ are.
 

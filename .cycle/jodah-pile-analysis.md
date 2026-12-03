@@ -1,6 +1,6 @@
 # Jodah pile — analysis (TEMPORARY working doc)
 
-**Status: DRAFTED as deck 102 (2026-11-14); board https://claude.ai/artifact/T72nagEionydDJoJJeccw2 (builds/jodah) holds the bench.** Delete once the owner's picks land and the findings are folded into deck 102's `#: notes:`.
+**Status: DRAFTED as deck 102 (2026-11-14); board (claude.ai board deleted 2026-12-03 at the owner's request; re-render from builds/ to republish) (builds/jodah) holds the bench.** Delete once the owner's picks land and the findings are folded into deck 102's `#: notes:`.
 A scratchpad, not a source of truth — decks/ are.
 
 **Target:** a NEW Historic Brawl deck (deck 102), commander **Jodah, Archmage Eternal**
