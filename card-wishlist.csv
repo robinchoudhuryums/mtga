@@ -328,6 +328,9 @@ Ram Through,Instant,"Target creature you control deals damage equal to its power
 "Freyalise, Skyshroud Partisan",Legendary Planeswalker — Freyalise,"+1: Untap up to one target Elf. That Elf and a random Elf creature card in your hand perpetually get +1/+1.
 −1: Seek an Elf card.
 −6: Conjure a card named Regal Force onto the battlefield.",G,Freyalise; planeswalker; pump; seek; card draw; conjure,J21,26,Mythic,75-historic-brawl,Thranduil package 2026-11-05,8.5,seed
+"Sarkhan, Wanderer to Shiv",Legendary Planeswalker — Sarkhan,"+1: Dragon cards in your hand perpetually gain ""This spell costs {1} less to cast"", and ""You may pay {X} rather than pay this spell's mana cost, where X is its mana value.""
++1: Conjure a card named Shivan Dragon into your hand.
+−2: Sarkhan deals 3 damage to target creature.",R,Sarkhan; planeswalker; cost-reduction; burn; conjure,J21,22,Mythic,111,deck 111 (Eshki),8.5,seed
 "Ayula, Queen Among Bears",Legendary Creature — Bear,"Whenever another Bear you control enters, choose one —
 • Put two +1/+1 counters on target Bear.
 • Target Bear you control fights target creature you don't control.",G,Bear; counters; fight; removal; combat,J21,543,Rare,88,,6.5,seed
@@ -642,7 +645,7 @@ Postmortem Professor,Creature — Zombie Warlock,"This creature can't block.
 Whenever this creature attacks, each opponent loses 1 life and you gain 1 life.
 {1}{B}, Exile an instant or sorcery card from your graveyard: Return this card from your graveyard to the battlefield.",B,Zombie; Warlock; reanimator; graveyard; lifegain,SOS,93,Rare,11,reanimator Zombie — recurs creatures for the mono-black graveyard engine,5.0,hand
 Pox Plague,Sorcery,"Each player loses half their life, then discards half the cards in their hand, then sacrifices half the permanents they control of their choice. Round down each time.",B,sacrifice,SOS,94,Rare,11,symmetric pox — mono-black control rebuilds from the wreckage via tokens/reanimation,5.0,hand
-Slumbering Trudge,Creature — Plant Beast,"This creature enters with a number of stun counters on it equal to three minus X. If X is 2 or less, it enters tapped. (If a permanent with a stun counter would become untapped, remove one from it instead.)",G,Plant; Beast; counters,SOS,160,Rare,7,"broadly useful — best 7 (Earth's Mightiest); also 4,13,9",4.0,hand
+Slumbering Trudge,Creature — Plant Beast,"This creature enters with a number of stun counters on it equal to three minus X. If X is 2 or less, it enters tapped. (If a permanent with a stun counter would become untapped, remove one from it instead.)",G,Plant; Beast; counters,SOS,160,Rare,7; 111,"broadly useful — best 7 (Earth's Mightiest); also 4,13,9",4.0,hand
 Sundown Pass,Land,"This land enters tapped unless you control two or more other lands.
 {T}: Add {R} or {W}.",W/R,mana,SOS,264,Rare,general,"WR fixing land — generic fixing, not earthbend-specific",5.0,hand
 Together as One,Sorcery,"Converge — Target player draws X cards, Together as One deals X damage to any target, and you gain X life, where X is the number of colors of mana spent to cast this spell.",Colorless,burn; converge; multicolor,SOS,4,Rare,17,Converge payoff (draw/burn/gain X = colors spent) — rewards the 5-color manabase,4.5,hand
@@ -876,6 +879,7 @@ Advanced Floral Invocations,Enchantment — Class,"Landfall — Whenever a land 
 Whenever a land you control enters, creature cards in your graveyard perpetually get +1/+1.
 {4}{B/G}{B/G}: Level 3
 You may play lands and cast creature spells from your graveyard. If you cast a spell this way, that creature enters with a finality counter on it.",B/G,Class; counters; graveyard; mill; landfall; pump; lands,YSOS,13,Rare,75-historic-brawl,Thranduil package 2026-11-05,6.0,seed
+Hardened Bonds,Enchantment,"Whenever a +1/+1 counter is put on a creature you control, seek a creature card. That card perpetually gets +1/+1. This ability triggers only once each turn.",G,counters; pump; seek; card draw,YTDM,16,Rare,111,deck 111 (Eshki),5.0,seed
 Oasis of Renewal,Legendary Enchantment,"When Oasis of Renewal enters and whenever a land card leaves your graveyard, seek a land card. This ability triggers only once each turn.
 When Oasis of Renewal enters and whenever a nonland card leaves your graveyard, seek a nonland card. This ability triggers only once each turn.",U/B/G,graveyard; etb; seek,YTDM,24,Rare,75-historic-brawl,,7.0,seed
 "Moraug, Fury of Akoum",Legendary Creature — Minotaur Warrior,"Each creature you control gets +1/+0 for each time it has attacked this turn.

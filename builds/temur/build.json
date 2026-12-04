@@ -741,10 +741,10 @@
    }
   },
   "Eshki Dragonclaw": {
-   "group": "Real",
-   "text": "4/4 vigilance trample ward {1}; card + two counters on any turn you cast a creature AND a noncreature spell. Draws off Eshki (power 4).",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Tribute to the World Tree. 4/4 vigilance trample ward {1}; card + two counters on any turn you cast a creature AND a noncreature spell. Draws off Eshki (power 4).",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "68a482729aeb"
    }
   },
   "Omnath, Locus of the Roil": {
@@ -762,10 +762,10 @@
    }
   },
   "Illuna, Apex of Wishes": {
-   "group": "Real",
-   "text": "6/6 flying trample: a cast for its normal cost draws AND burns off Eshki. Mutate digs a permanent onto the battlefield (no Eshki trigger, Rule 1).",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Sarkhan, Wanderer to Shiv. 6/6 flying trample: a cast for its normal cost draws AND burns off Eshki. Mutate digs a permanent onto the battlefield (no Eshki trigger, Rule 1).",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "68a482729aeb"
    }
   },
   "Loot, the Pathfinder": {
@@ -776,10 +776,10 @@
    }
   },
   "Roar of Endless Song": {
-   "group": "Real",
-   "text": "Two 5/5 Elephants (Temur Ascendancy draws on each) and a turn that doubles the team. Tokens are not CAST, so Eshki sees none of it.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Anticausal Vestige. Two 5/5 Elephants (Temur Ascendancy draws on each) and a turn that doubles the team. Tokens are not CAST, so Eshki sees none of it.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "68a482729aeb"
    }
   },
   "Surrak Dragonclaw": {
@@ -888,10 +888,10 @@
    }
   },
   "The Legend of Roku // Avatar Roku": {
-   "group": "Real",
-   "text": "OWNED. Three cards to play, a mana, then an Avatar that makes 4/4 Dragons for {8}. Card flow and a late sink.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Mythweaver Poq. OWNED. Three cards to play, a mana, then an Avatar that makes 4/4 Dragons for {8}. Card flow and a late sink.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "68a482729aeb"
    }
   },
   "Smaug the Magnificent": {
@@ -993,10 +993,10 @@
    }
   },
   "The Misty Mountains Cold": {
-   "group": "Real",
-   "text": "OWNED. A Treasure a turn, then a 6/6 Dragon at four Treasures.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Hardened Bonds. OWNED. A Treasure a turn, then a 6/6 Dragon at four Treasures.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "68a482729aeb"
    }
   },
   "Leyline Tyrant": {
@@ -1112,10 +1112,10 @@
    }
   },
   "Tireless Provisioner": {
-   "group": "Real",
-   "text": "OWNED. A Treasure on each land drop: ramp from turn 3.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Overlord of the Hauntwoods. OWNED. A Treasure on each land drop: ramp from turn 3.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "68a482729aeb"
    }
   },
   "Goldvein Hydra": {
@@ -1133,10 +1133,10 @@
    }
   },
   "Whirlwing Stormbrood // Dynamic Soar": {
-   "group": "Real",
-   "text": "OWNED. Flash 4/3 flier; sorceries and Dragons at instant speed (answer, then hold up a Dragon). The Omen half puts three counters on Eshki.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Mine Security. OWNED. Flash 4/3 flier; sorceries and Dragons at instant speed (answer, then hold up a Dragon). The Omen half puts three counters on Eshki.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "68a482729aeb"
    }
   },
   "Warp Speed": {
@@ -1168,17 +1168,17 @@
    }
   },
   "Ureni's Counsel": {
-   "group": "Real",
-   "text": "Seeks a Dragon; costs {1} less per Dragon in the library (about 30), so it is usually {U} early.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Grow Old Together. Seeks a Dragon; costs {1} less per Dragon in the library (about 30), so it is usually {U} early.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "68a482729aeb"
    }
   },
   "Cunning Azurescale // Divining Dive": {
-   "group": "Real",
-   "text": "OWNED. Flash 5/5 flier (Eshki draws) that seeks two cards of the kind you choose; the Omen seeks one for 2.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Summon: Bahamut. OWNED. Flash 5/5 flier (Eshki draws) that seeks two cards of the kind you choose; the Omen seeks one for 2.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "68a482729aeb"
    }
   },
   "Magda, Brazen Outlaw": {
@@ -1231,10 +1231,10 @@
    }
   },
   "Dragonweave Tapestry": {
-   "group": "Strong",
-   "text": "A rock of any colour that draws whenever you cast a Dragon or Omen. It also conjures two more copies into your library.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for The Great Henge. A rock of any colour that draws whenever you cast a Dragon or Omen. It also conjures two more copies into your library.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "68a482729aeb"
    }
   },
   "Lozhan, Dragons' Legacy": {
@@ -1259,10 +1259,10 @@
    }
   },
   "Old Gnawbone": {
-   "group": "Strong",
-   "text": "7/7 flier: draws and burns off Eshki, and every combat-damage hit makes that many Treasures.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Slumbering Trudge. 7/7 flier: draws and burns off Eshki, and every combat-damage hit makes that many Treasures.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "68a482729aeb"
    }
   },
   "Cavern-Hoard Dragon": {
@@ -1295,9 +1295,9 @@
   },
   "Twinflame Tyrant": {
    "group": "Strong",
-   "text": "OWNED. 3/5 flying Dragon; every source of yours deals DOUBLE damage to the opponent and their permanents: Eshki's burn, Terror, Scourge, Atarka and Ureni's divided damage, Sarkhan, Dragonsoul. Power 3, so no Eshki draw. Cut candidates: Goro-Goro, Eshki Dragonclaw, Fearsome Whelp.",
+   "text": "OWNED. 3/5 flying Dragon; every source of yours deals DOUBLE damage to the opponent and their permanents: Eshki's burn, Terror, Scourge, Atarka and Ureni's divided damage, Sarkhan, Dragonsoul. Power 3, so no Eshki draw. Cut candidates: Goro-Goro, Disciple of Ryusei, Fearsome Whelp.",
    "graded_at": {
-    "111": "d7b7a6d8a82b"
+    "111": "68a482729aeb"
    }
   },
   "Sarkhan's Unsealing": {
@@ -1309,9 +1309,9 @@
   },
   "Garruk's Uprising": {
    "group": "Strong",
-   "text": "OWNED. Trample for the team and a card whenever a power-4+ creature enters (tokens too), doubling Temur Ascendancy's draw. Cut candidates: Tireless Provisioner, The Legend of Roku, Whirlwing Stormbrood.",
+   "text": "OWNED. Trample for the team and a card whenever a power-4+ creature enters (tokens too), doubling Temur Ascendancy's draw. Cut candidates: Goro-Goro, Disciple of Ryusei, Fang, Roku's Companion.",
    "graded_at": {
-    "111": "d7b7a6d8a82b"
+    "111": "68a482729aeb"
    }
   },
   "Monstrous Vortex": {
@@ -1323,16 +1323,16 @@
   },
   "Summon: Bahamut": {
    "group": "Real",
-   "text": "OWNED. SPICE. 9/9 Dragon Saga: destroys two nonland permanents, draws two, then hits for the total mana value of your other permanents. The Dragon reducers and Dracogenesis pay for it. Cut candidates: Cunning Azurescale, Ureni's Counsel.",
+   "text": "IN DECK (2026-12-04, for Cunning Azurescale). OWNED. SPICE. 9/9 Dragon Saga: destroys two nonland permanents, draws two, then hits for the total mana value of your other permanents. The Dragon reducers and Dracogenesis pay for it.",
    "graded_at": {
-    "111": "d7b7a6d8a82b"
+    "111": "68a482729aeb"
    }
   },
   "City on Fire": {
    "group": "Situational",
-   "text": "OWNED. SPICE. Your sources deal TRIPLE damage (convoke lets the board pay its 8). With Eshki's burn a finisher; it does nothing on its own. Cut candidates: There and Back Again, Roar of Endless Song.",
+   "text": "OWNED. SPICE. Your sources deal TRIPLE damage (convoke lets the board pay its 8). With Eshki's burn a finisher; it does nothing on its own. Cut candidate: There and Back Again.",
    "graded_at": {
-    "111": "d7b7a6d8a82b"
+    "111": "68a482729aeb"
    }
   },
   "Ancient Silver Dragon": {
@@ -1351,16 +1351,16 @@
   },
   "Slumbering Trudge": {
    "group": "Strong",
-   "text": "Rare craft. Cast it at X=0 for {G}: the spell is a 6/6, so one mana gives Eshki a counter, a card and his burn. The body enters with three stun counters and arrives later. Cut candidates: Old Gnawbone (7 mana, needs combat damage), Encroaching Dragonstorm.",
+   "text": "IN DECK (2026-12-04, for Old Gnawbone). Rare craft. Cast it at X=0 for {G}: the spell is a 6/6, so one mana gives Eshki a counter, a card and his burn. The body enters with three stun counters and arrives later.",
    "graded_at": {
-    "111": "d919f2105bdd"
+    "111": "68a482729aeb"
    }
   },
   "Bristlebane Battler": {
    "group": "Strong",
-   "text": "Rare craft. Printed 6/6 for {1}{G}; the -1/-1 counters only apply on the battlefield, so the cast is power 6 (Eshki draws and burns). Sheds a counter whenever another creature enters, so it grows into a 6/6 trample, ward {2}. Cut candidates: Encroaching Dragonstorm, Dragonweave Tapestry.",
+   "text": "Rare craft. Printed 6/6 for {1}{G}; the -1/-1 counters only apply on the battlefield, so the cast is power 6 (Eshki draws and burns). Sheds a counter whenever another creature enters, so it grows into a 6/6 trample, ward {2}. Cut candidate: Encroaching Dragonstorm.",
    "graded_at": {
-    "111": "d919f2105bdd"
+    "111": "68a482729aeb"
    }
   },
   "Loch Mare": {
@@ -1372,16 +1372,16 @@
   },
   "The Great Henge": {
    "group": "Strong",
-   "text": "OWNED mythic. Costs X less where X is the greatest power you control: about {1}{G}{G} beside a 6-power creature. Taps for {G}{G}; every nontoken creature that enters gets a counter and draws a card, not only Dragons. Cut candidates: Dragonweave Tapestry, Sarkhan, Dragonsoul.",
+   "text": "IN DECK (2026-12-04, for Dragonweave Tapestry). OWNED mythic. Costs X less where X is the greatest power you control: about {1}{G}{G} beside a 6-power creature. Taps for {G}{G}; every nontoken creature that enters gets a counter and draws a card, not only Dragons.",
    "graded_at": {
-    "111": "d919f2105bdd"
+    "111": "68a482729aeb"
    }
   },
   "Selvala, Heart of the Wilds": {
    "group": "Real",
-   "text": "OWNED mythic. {G},{T}: add X mana where X is your greatest power, so 6+ mana from one tap in this deck. The draw half is symmetric but your creatures are usually the biggest. Cut candidates: Encroaching Dragonstorm, Dragonweave Tapestry.",
+   "text": "OWNED mythic. {G},{T}: add X mana where X is your greatest power, so 6+ mana from one tap in this deck. The draw half is symmetric but your creatures are usually the biggest. Cut candidate: Encroaching Dragonstorm.",
    "graded_at": {
-    "111": "d919f2105bdd"
+    "111": "68a482729aeb"
    }
   },
   "Defend the Rider": {
@@ -1400,23 +1400,23 @@
   },
   "Ball Lightning": {
    "group": "Situational",
-   "text": "OWNED. SPICE. A 6-power cast for {R}{R}{R}: Eshki draws and burns, plus 6 hasty trample that is sacrificed at end of turn. Triple red on 24 red sources is the catch. Cut candidates: Old Gnawbone, Sarkhan, Dragonsoul.",
+   "text": "OWNED. SPICE. A 6-power cast for {R}{R}{R}: Eshki draws and burns, plus 6 hasty trample that is sacrificed at end of turn. Triple red on 24 red sources is the catch. Cut candidate: Sarkhan, Dragonsoul.",
    "graded_at": {
-    "111": "d919f2105bdd"
+    "111": "68a482729aeb"
    }
   },
   "Stingerback Terror": {
    "group": "Situational",
-   "text": "OWNED. SPICE. Plot it for {2}{R} and cast it free on a later turn, which still counts as a cast (power 7: Eshki draws and burns). A 7/7 flying trampler that gets -1/-1 per card in hand, which fights Eshki's draws. Cut candidates: Old Gnawbone, Encroaching Dragonstorm.",
+   "text": "OWNED. SPICE. Plot it for {2}{R} and cast it free on a later turn, which still counts as a cast (power 7: Eshki draws and burns). A 7/7 flying trampler that gets -1/-1 per card in hand, which fights Eshki's draws. Cut candidate: Encroaching Dragonstorm.",
    "graded_at": {
-    "111": "d919f2105bdd"
+    "111": "68a482729aeb"
    }
   },
   "Rishkar's Expertise": {
    "group": "Situational",
-   "text": "Rare craft. SPICE. Draws cards equal to your greatest power (usually 6+), then casts a spell of MV 5 or less free; if that spell is a creature, Eshki triggers. Six mana and a sorcery. Cut candidates: Sarkhan, Dragonsoul, Dragonweave Tapestry.",
+   "text": "Rare craft. SPICE. Draws cards equal to your greatest power (usually 6+), then casts a spell of MV 5 or less free; if that spell is a creature, Eshki triggers. Six mana and a sorcery. Cut candidates: Chaos Warp (your marked cut), Sarkhan, Dragonsoul.",
    "graded_at": {
-    "111": "d919f2105bdd"
+    "111": "68a482729aeb"
    }
   },
   "Wistfulness": {
@@ -1428,9 +1428,9 @@
   },
   "Overlord of the Hauntwoods": {
    "group": "Strong",
-   "text": "OWNED. Impending for {1}{G}{G}: the 'isn't a creature' clause applies only on the battlefield, so the spell is a power-6 creature spell for 3 mana (Eshki draws and burns). Creates a tapped land of every basic type when it enters and when it attacks. Cut candidate: Tireless Provisioner.",
+   "text": "IN DECK (2026-12-04, for Tireless Provisioner). OWNED. Impending for {1}{G}{G}: the 'isn't a creature' clause applies only on the battlefield, so the spell is a power-6 creature spell for 3 mana (Eshki draws and burns). Creates a tapped land of every basic type when it enters and when it attacks.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "68a482729aeb"
    }
   },
   "Bygone Colossus": {
@@ -1442,16 +1442,16 @@
   },
   "Grow Old Together": {
    "group": "Strong",
-   "text": "OWNED. Seeks two creature cards, then every creature card in hand perpetually gets +1/+1, which carries onto the stack: a 3-power card reaches Eshki's draw, a 5-power card reaches his burn. Cut candidate: Ureni's Counsel.",
+   "text": "IN DECK (2026-12-04, for Ureni's Counsel). OWNED. Seeks two creature cards, then every creature card in hand perpetually gets +1/+1, which carries onto the stack: a 3-power card reaches Eshki's draw, a 5-power card reaches his burn.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "68a482729aeb"
    }
   },
   "Anticausal Vestige": {
    "group": "Strong",
-   "text": "OWNED. Warp {4}: a power-7 cast for 4 mana. When it leaves at the end step it draws a card and may put a permanent from hand onto the battlefield (MV up to your land count); cast it again later from exile. Cut candidate: Roar of Endless Song.",
+   "text": "IN DECK (2026-12-04, for Roar of Endless Song). OWNED. Warp {4}: a power-7 cast for 4 mana. When it leaves at the end step it draws a card and may put a permanent from hand onto the battlefield (MV up to your land count); cast it again later from exile.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "68a482729aeb"
    }
   },
   "Overlord of the Floodpits": {
@@ -1477,9 +1477,9 @@
   },
   "Mythweaver Poq": {
    "group": "Strong",
-   "text": "OWNED. Power equals your lands: a {3}{G} power-4+ cast (Eshki draws). Once a turn, each nontoken land you play gets a conjured duplicate onto the battlefield, so it doubles your land drops. Cut candidate: The Legend of Roku // Avatar Roku.",
+   "text": "IN DECK (2026-12-04, for The Legend of Roku). OWNED. Power equals your lands: a {3}{G} power-4+ cast (Eshki draws). Once a turn, each nontoken land you play gets a conjured duplicate onto the battlefield, so it doubles your land drops.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "68a482729aeb"
    }
   },
   "Ghalta, Primal Hunger": {
@@ -1505,9 +1505,9 @@
   },
   "Hardened Bonds": {
    "group": "Real",
-   "text": "Rare craft. {G}: whenever a +1/+1 counter goes on your creature (Eshki gets one per creature cast), seek a creature card that perpetually gets +1/+1. Once a turn: a card and a power bump every turn you cast a creature. Cut candidate: The Misty Mountains Cold.",
+   "text": "IN DECK (2026-12-04, for The Misty Mountains Cold). Rare craft. {G}: whenever a +1/+1 counter goes on your creature (Eshki gets one per creature cast), seek a creature card that perpetually gets +1/+1. Once a turn: a card and a power bump every turn you cast a creature.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "68a482729aeb"
    }
   },
   "Rothga, Bonded Engulfer": {
@@ -1519,9 +1519,9 @@
   },
   "Mitotic Ultimus": {
    "group": "Real",
-   "text": "Mythic craft. Costs {X} less where X is your greatest power: about {1}{G}{G} beside a 6-power creature for a power-8 cast (Eshki draws and burns). Dies into two conjured Mitotic Slimes. Cut candidate: Old Gnawbone.",
+   "text": "Mythic craft. Costs {X} less where X is your greatest power: about {1}{G}{G} beside a 6-power creature for a power-8 cast (Eshki draws and burns). Dies into two conjured Mitotic Slimes. Cut candidate: Thrakkus the Butcher.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "68a482729aeb"
    }
   },
   "Trumpeting Carnosaur": {
@@ -1533,9 +1533,9 @@
   },
   "Tribute to the World Tree": {
    "group": "Strong",
-   "text": "OWNED. Whenever a creature you control enters, draw if its power is 3 or greater, otherwise two +1/+1 counters: nearly every creature here draws a card, tokens included. {G}{G}{G} on 20 green sources arrives a turn late. Cut candidate: Eshki Dragonclaw.",
+   "text": "IN DECK (2026-12-04, for Eshki Dragonclaw). OWNED. Whenever a creature you control enters, draw if its power is 3 or greater, otherwise two +1/+1 counters: nearly every creature here draws a card, tokens included. {G}{G}{G} on 20 green sources arrives a turn late.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "68a482729aeb"
    }
   },
   "Giant-Man, Gargantuan Genius": {
@@ -1554,16 +1554,16 @@
   },
   "Mine Security": {
    "group": "Real",
-   "text": "OWNED. A 2-mana power-3 cast (a counter only), but it conjures Flametongue Kavu into the top eight cards, castable for {0}: a free power-4 cast (Eshki draws) that deals 4 to a creature. Kavu's damage is mandatory and can hit your own creature if they have none. Cut candidate: Whirlwing Stormbrood // Dynamic Soar.",
+   "text": "IN DECK (2026-12-04, for Whirlwing Stormbrood). OWNED. A 2-mana power-3 cast (a counter only), but it conjures Flametongue Kavu into the top eight cards, castable for {0}: a free power-4 cast (Eshki draws) that deals 4 to a creature. Kavu's damage is mandatory and can hit your own creature if they have none.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "68a482729aeb"
    }
   },
   "Sarkhan, Wanderer to Shiv": {
    "group": "Strong",
-   "text": "Mythic craft. {3}{R} planeswalker. +1: conjure a Shivan Dragon (5/5 flier: a power-5 cast, Eshki draws). +1: Dragon cards in hand perpetually cost {1} less and can be cast for their mana value in generic. -2: 3 damage to a creature. Cut candidate: Illuna, Apex of Wishes.",
+   "text": "IN DECK (2026-12-04, for Illuna, Apex of Wishes). Mythic craft. {3}{R} planeswalker. +1: conjure a Shivan Dragon (5/5 flier: a power-5 cast, Eshki draws). +1: Dragon cards in hand perpetually cost {1} less and can be cast for their mana value in generic. -2: 3 damage to a creature.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "68a482729aeb"
    }
   },
   "Fountainport Charmer": {
@@ -1589,9 +1589,9 @@
   },
   "Leaf-Leap Guide": {
    "group": "Strong",
-   "text": "Mythic craft. {G}{U} 1/1. Each creature entering grows it and itself +1/+1 for good. {1},{T}: return another creature to hand, then recast it: another Eshki trigger, bigger each time, and its enter ability again (Overlords, Uro, Scourge). Cut candidate: Cunning Azurescale // Divining Dive.",
+   "text": "Mythic craft. {G}{U} 1/1. Each creature entering grows it and itself +1/+1 for good. {1},{T}: return another creature to hand, then recast it: another Eshki trigger, bigger each time, and its enter ability again (Overlords, Uro, Scourge). Cut candidate: Fang, Roku's Companion.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "68a482729aeb"
    }
   },
   "Ravenous Pursuit": {
@@ -1981,6 +1981,94 @@
     "Vivien Reid",
     "Whirlwing Stormbrood // Dynamic Soar",
     "Yavimaya Coast"
+   ],
+   "68a482729aeb": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Desolation of Smaug",
+    "Dracogenesis",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Encroaching Dragonstorm",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Genesis Ultimatum",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Lathliss, Dragon Queen",
+    "Lozhan, Dragons' Legacy",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Mine Security",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ran and Shaw",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Dragonsoul",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Slumbering Trudge",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "There and Back Again",
+    "Thrakkus the Butcher",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -2029,14 +2117,14 @@
   },
   "Eshki Dragonclaw": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "68a482729aeb"
    }
   },
   "Omnath, Locus of the Roil": {
    "E": {
     "m": "△",
-    "graded_at": "8ae0cba3c128"
+    "graded_at": "68a482729aeb"
    }
   },
   "Storm, Force of Nature": {
@@ -2047,8 +2135,8 @@
   },
   "Illuna, Apex of Wishes": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "68a482729aeb"
    }
   },
   "Loot, the Pathfinder": {
@@ -2059,8 +2147,8 @@
   },
   "Roar of Endless Song": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "68a482729aeb"
    }
   },
   "Surrak Dragonclaw": {
@@ -2155,8 +2243,8 @@
   },
   "The Legend of Roku // Avatar Roku": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "68a482729aeb"
    }
   },
   "Smaug the Magnificent": {
@@ -2245,8 +2333,8 @@
   },
   "The Misty Mountains Cold": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "68a482729aeb"
    }
   },
   "Leyline Tyrant": {
@@ -2347,8 +2435,8 @@
   },
   "Tireless Provisioner": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "68a482729aeb"
    }
   },
   "Goldvein Hydra": {
@@ -2365,8 +2453,8 @@
   },
   "Whirlwing Stormbrood // Dynamic Soar": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "68a482729aeb"
    }
   },
   "Warp Speed": {
@@ -2395,14 +2483,14 @@
   },
   "Ureni's Counsel": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "68a482729aeb"
    }
   },
   "Cunning Azurescale // Divining Dive": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "68a482729aeb"
    }
   },
   "Magda, Brazen Outlaw": {
@@ -2449,8 +2537,8 @@
   },
   "Dragonweave Tapestry": {
    "E": {
-    "m": "★★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "68a482729aeb"
    }
   },
   "Lozhan, Dragons' Legacy": {
@@ -2473,8 +2561,8 @@
   },
   "Old Gnawbone": {
    "E": {
-    "m": "★★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "68a482729aeb"
    }
   },
   "Cavern-Hoard Dragon": {
@@ -2528,7 +2616,7 @@
   "Summon: Bahamut": {
    "E": {
     "m": "★",
-    "graded_at": "d7b7a6d8a82b"
+    "graded_at": "68a482729aeb"
    }
   },
   "City on Fire": {
@@ -2552,7 +2640,7 @@
   "Slumbering Trudge": {
    "E": {
     "m": "★★",
-    "graded_at": "d919f2105bdd"
+    "graded_at": "68a482729aeb"
    }
   },
   "Bristlebane Battler": {
@@ -2570,7 +2658,7 @@
   "The Great Henge": {
    "E": {
     "m": "★★",
-    "graded_at": "d919f2105bdd"
+    "graded_at": "68a482729aeb"
    }
   },
   "Selvala, Heart of the Wilds": {
@@ -2618,7 +2706,7 @@
   "Overlord of the Hauntwoods": {
    "E": {
     "m": "★★★",
-    "graded_at": "c92f7d6cd8bf"
+    "graded_at": "68a482729aeb"
    }
   },
   "Bygone Colossus": {
@@ -2630,13 +2718,13 @@
   "Grow Old Together": {
    "E": {
     "m": "★★",
-    "graded_at": "c92f7d6cd8bf"
+    "graded_at": "68a482729aeb"
    }
   },
   "Anticausal Vestige": {
    "E": {
     "m": "★★",
-    "graded_at": "c92f7d6cd8bf"
+    "graded_at": "68a482729aeb"
    }
   },
   "Overlord of the Floodpits": {
@@ -2660,7 +2748,7 @@
   "Mythweaver Poq": {
    "E": {
     "m": "★★",
-    "graded_at": "c92f7d6cd8bf"
+    "graded_at": "68a482729aeb"
    }
   },
   "Ghalta, Primal Hunger": {
@@ -2684,7 +2772,7 @@
   "Hardened Bonds": {
    "E": {
     "m": "★",
-    "graded_at": "c92f7d6cd8bf"
+    "graded_at": "68a482729aeb"
    }
   },
   "Rothga, Bonded Engulfer": {
@@ -2708,7 +2796,7 @@
   "Tribute to the World Tree": {
    "E": {
     "m": "★★★",
-    "graded_at": "c92f7d6cd8bf"
+    "graded_at": "68a482729aeb"
    }
   },
   "Giant-Man, Gargantuan Genius": {
@@ -2726,13 +2814,13 @@
   "Mine Security": {
    "E": {
     "m": "★",
-    "graded_at": "c92f7d6cd8bf"
+    "graded_at": "68a482729aeb"
    }
   },
   "Sarkhan, Wanderer to Shiv": {
    "E": {
     "m": "★★",
-    "graded_at": "c92f7d6cd8bf"
+    "graded_at": "68a482729aeb"
    }
   },
   "Fountainport Charmer": {

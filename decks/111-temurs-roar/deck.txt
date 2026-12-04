@@ -5,7 +5,7 @@
 #: plan: midrange
 #: archetype: 100-card Historic Brawl, Temur DRAGONS AND BIG CREATURES around Eshki, Temur's Roar: every
 #: archetype: creature SPELL grows Eshki, a power-4+ spell draws a card and a power-6+ spell deals Eshki's
-#: archetype: power to each opponent (30 of the 37 creatures in the 99 have power 4+, 15 have 6+), so it casts big things as an
+#: archetype: power to each opponent (29 of the 37 creatures in the 99 have printed power 4+ and 17 have 6+; Mythweaver Poq's power is your land count), so it casts big things as an
 #: archetype: engine with a burn clock at 25 life. Only a CAST counts: free casts (Dracogenesis, Breaching
 #: archetype: Dragonstorm, Korlessa, Quandrix's cascade) feed Eshki, put-onto-battlefield cheats (Ureni's
 #: archetype: dig, Sarkhan's ultimate) do not. Dragon payoffs on top (Miirym, Lathliss, Scourge of Valkas,
@@ -13,7 +13,7 @@
 #: archetype: Dragonstorm Globe), and Silverback Elder turning each creature cast into an artifact/enchantment
 #: archetype: answer or a land. DISTINCT from deck 49 (Scaleforge, the roster's other Dragon deck): the
 #: archetype: commander's cast-power engine and three colours.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 18, card advantage 11)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 20, card advantage 12)
 #: protect: Eshki, Temur's Roar; Temur Ascendancy; Temur Battlecrier; Sarkhan, Soul Aflame; Dragonstorm Globe; Breaching Dragonstorm; Dracogenesis; Miirym, Sentinel Wyrm; Lathliss, Dragon Queen; Silverback Elder; Terror of the Peaks
 #: notes: DRAFTED 2026-12-03 from the owner's 86-card Temur pile (.cycle/temur-pile-analysis.md, board
 #: notes: builds/temur): the 52 nonland cards graded ★ or better, plus Terror of the Peaks, Silverback
@@ -39,14 +39,21 @@
 #: notes: Genesis was the owner's call against the measurement: {G}{G}{U}{U}{U}{R}{R} casts 14% on turn 5 on 16
 #: notes: blue sources, and it puts permanents onto the battlefield, which Eshki does not see. Wistfulness was one
 #: notes: of the artifact/enchantment answers (now 6) and one of two that exile (now 1). Interaction 20 -> 18.
+#: notes: 2026-12-04 (board round 3, cheap high-power casts): Eshki reads the creature SPELL's power, so
+#: notes: impending, warp, Gods, power-equals-lands creatures and perpetual hand boosts reach his draw and burn
+#: notes: for little mana (rules in .cycle/temur-pile-analysis.md section 6). In: Anticausal Vestige, Mine
+#: notes: Security, Sarkhan, Wanderer to Shiv, Tribute to the World Tree, Grow Old Together, Hardened Bonds,
+#: notes: Mythweaver Poq, Overlord of the Hauntwoods, The Great Henge, Summon: Bahamut, Slumbering Trudge.
+#: notes: Out: Roar of Endless Song, Whirlwing Stormbrood, Illuna, Eshki Dragonclaw, Ureni's Counsel, The Misty
+#: notes: Mountains Cold, The Legend of Roku, Tireless Provisioner, Dragonweave Tapestry, Cunning Azurescale,
+#: notes: Old Gnawbone. Pending on the board: Chaos Warp marked to cut (the deck's only exile answer) and four
+#: notes: marked adds (Draconic Visitor, Dreamtide Whale, Ghalta, Rishkar's Expertise) awaiting three more cuts.
 
 # Commander
 1 Eshki, Temur's Roar (TDC) 3
 
 # Creatures
 1 Temur Battlecrier (TDM) 228
-1 Eshki Dragonclaw (TDM) 182
-1 Illuna, Apex of Wishes (IKO) 190
 1 Uro, Titan of Nature's Wrath (THB) 229
 1 Surrak Dragonclaw (KTK) 206
 1 Miirym, Sentinel Wyrm (HBG) 242
@@ -70,37 +77,37 @@
 1 Earthquake Dragon (HBG) 209
 1 Goreclaw, Terror of Qal Sisma (M19) 186
 1 Quandrix, the Proof (SOS) 218
-1 Tireless Provisioner (J25) 728
-1 Whirlwing Stormbrood // Dynamic Soar (TDM) 234
-1 Cunning Azurescale // Divining Dive (YTDM) 4
+1 Overlord of the Hauntwoods (DSK) 194
+1 Mine Security (YEOE) 16
+1 Summon: Bahamut (FIN) 1
 1 Lozhan, Dragons' Legacy (HBG) 240
 1 Ancient Copper Dragon (FCA) 12
-1 Old Gnawbone (AFR) 197
+1 Slumbering Trudge (SOS) 160
 1 Lathliss, Dragon Queen (FDN) 627
 1 Terror of the Peaks (OTJ) 149
 1 Silverback Elder (DMU) 177
 1 Titan of Industry (SNC) 159
 1 Arixmethes, Slumbering Isle (MUL) 32
+1 Anticausal Vestige (EOE) 1
+1 Mythweaver Poq (YLCI) 19
 
 # Noncreature spells
 1 Temur Ascendancy (KTK) 207
 1 Temur Charm (KTK) 208
-1 Roar of Endless Song (TDM) 220
 1 Sarkhan Unbroken (PIO) 356
 1 Sarkhan's Unsealing (JMP) 361
 1 Dragonback Assault (TDM) 179
-1 The Legend of Roku // Avatar Roku (TLA) 145
 1 Desolation of Smaug (HOB) 93
-1 The Misty Mountains Cold (HOB) 104
+1 Hardened Bonds (YTDM) 16
 1 Breaching Dragonstorm (TDM) 101
 1 Dracogenesis (TDM) 105
 1 Trap Essence (KTK) 209
-1 Ureni's Counsel (YTDM) 6
+1 Grow Old Together (YWOE) 19
 1 There and Back Again (LTR) 151
 1 Sarkhan, Dragonsoul (M19) 296
 1 The Dragon-Kami Reborn // Dragon-Kami's Egg (NEO) 181
 1 Encroaching Dragonstorm (TDM) 142
-1 Dragonweave Tapestry (YTDM) 29
+1 The Great Henge (ELD) 161
 1 Dragonstorm Globe (TDM) 241
 1 Vivien Reid (FDN) 234
 1 Herd Heirloom (TDM) 144
@@ -108,6 +115,8 @@
 1 Seedship Impact (EOE) 205
 1 Pick Your Poison (SOA) 55
 1 Genesis Ultimatum (IKO) 189
+1 Sarkhan, Wanderer to Shiv (J21) 22
+1 Tribute to the World Tree (MOM) 211
 
 # Lands
 1 Frontier Bivouac (TDM) 256

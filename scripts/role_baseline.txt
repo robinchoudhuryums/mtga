@@ -257,7 +257,6 @@ Hymn of the Faller
 Hyperion, Supreme Hero
 I Am Iron Man
 Identity Echo
-Illuna, Apex of Wishes
 Ingenious Leonin
 Insatiable Skittermaw
 Insurrection
@@ -322,6 +321,7 @@ Miasmic Mummy
 Michelangelo, the Heart
 Mikaeus, the Lunarch
 Mind Transfer Protocol
+Mine Security
 Miner's Guidewing
 Mirkwood Pathmaker
 Mistbreath Elder
@@ -416,7 +416,6 @@ Rhovanion Rampager
 Rise of the Dark Realms
 Rise of the Varmints
 Riverchurn Monument
-Roar of Endless Song
 Rockalanche
 Rustler Rampage
 Salvation Swan
@@ -452,6 +451,7 @@ Skyskipper Duo
 Slick Imitator
 Slime Against Humanity
 Slumbering Keepguard
+Slumbering Trudge
 Song of Stupefaction
 Soul Diviner
 Souls of the Lost
