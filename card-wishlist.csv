@@ -320,6 +320,7 @@ Whenever Smaug is dealt noncombat damage, create that many Treasure tokens.",B/R
 Elvish Mystic,Creature — Elf Druid,{T}: Add {G}.,G,Elf; Druid; mana,HOC,205,Common,75-historic-brawl,,1.5,seed
 Fiend Artisan,Creature — Nightmare,"This creature gets +1/+1 for each creature card in your graveyard.
 {X}{B/G}, {T}, Sacrifice another creature: Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. Activate only as a sorcery.",B/G,Nightmare; graveyard; sacrifice; pump,IKO,220,Mythic,75-historic-brawl,Thranduil package 2026-11-05,5.0,seed
+Genesis Ultimatum,Sorcery,Look at the top five cards of your library. Put any number of permanent cards from among them onto the battlefield and the rest into your hand. Exile Genesis Ultimatum.,U/R/G,selection,IKO,189,Rare,111,deck 111 (Eshki),3.0,seed
 Zagoth Triome,Land — Swamp Forest Island,"({T}: Add {B}, {G}, or {U}.)
 This land enters tapped.
 Cycling {3} ({3}, Discard this card: Draw a card.)",U/B/G,Swamp; Forest; Island; card draw; mana; cycling,IKO,259,Rare,75-historic-brawl; 96,,3.0,seed
@@ -349,6 +350,8 @@ Bruvac the Grandiloquent,Legendary Creature — Human Advisor,"If an opponent wo
 "Drana, Liberator of Malakir",Legendary Creature — Vampire Ally,"Flying, first strike
 Whenever Drana deals combat damage to a player, put a +1/+1 counter on each attacking creature you control.",B,Vampire; Ally; counters; flying; evasion; first strike; combat,JMP,225,Mythic,92,,7.0,seed
 Ghoulcaller Gisa,Legendary Creature — Human Wizard,"{B}, {T}, Sacrifice another creature: Create X 2/2 black Zombie creature tokens, where X is the sacrificed creature's power.",B,Human; Wizard; sacrifice; tokens,JMP,236,Mythic,91,,5.0,seed
+Sarkhan's Unsealing,Enchantment,"Whenever you cast a creature spell with power 4, 5, or 6, this enchantment deals 4 damage to any target.
+Whenever you cast a creature spell with power 7 or greater, this enchantment deals 4 damage to each opponent and each creature and planeswalker they control.",R,burn; noncombat damage,JMP,361,Rare,111,deck 111 (Eshki),9.5,seed
 Miasmic Mummy,Creature — Zombie Jackal,"When this creature enters, each player discards a card.",B,Zombie; Jackal; etb; discard,JMP,256,Common,91,,1.0,seed
 Thought Collapse,Instant,Counter target spell. Its controller mills three cards.,U,counterspell; mill; graveyard,JMP,184,Common,96,,2.0,seed
 Barkchannel Pathway // Tidechannel Pathway,Land // Land,{T}: Add {G}. // {T}: Add {U}.,U/G,mana,KHM,251,Rare,95,,4.0,seed
@@ -721,6 +724,9 @@ Whenever a creature you control with a counter on it deals combat damage to a pl
 −11: Gain control of all creatures target opponent controls.",U/B,Ashiok; planeswalker; reanimator; graveyard; mill; card draw; theft,THB,274,Mythic,96,,10.0,seed
 Nyxbloom Ancient,Enchantment Creature — Elemental,"Trample
 If you tap a permanent for mana, it produces three times as much of that mana instead.",G,Elemental; trample; evasion,THB,190,Mythic,88,,4.5,seed
+"Uro, Titan of Nature's Wrath",Legendary Creature — Elder Giant,"When Uro enters, sacrifice it unless it escaped.
+Whenever Uro enters or attacks, you gain 3 life and draw a card, then you may put a land card from your hand onto the battlefield.
+Escape—{G}{G}{U}{U}, Exile five other cards from your graveyard. (You may cast this card from your graveyard for its escape cost.)",U/G,Elder; Giant; graveyard; lifegain; card draw; sacrifice; etb; escape; recursion,THB,229,Mythic,111,deck 111 (Eshki),10.0,seed
 Sphinx Mindbreaker,Creature — Sphinx,"Flying
 When this creature enters, each opponent mills ten cards.",U,Sphinx; mill; etb; flying; evasion; graveyard,THB,290,Rare,96,,3.0,seed
 The Fire Nation Drill,Legendary Artifact — Vehicle,"Trample

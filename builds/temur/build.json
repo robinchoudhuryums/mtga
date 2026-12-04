@@ -543,6 +543,11 @@
    "name": "Rishkar's Expertise",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Wistfulness",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -624,10 +629,10 @@
    }
   },
   "Loot, the Pathfinder": {
-   "group": "Strong",
-   "text": "OWNED. One-shot exhausts: {G} adds three mana, {U} draws three, {R} deals 3 to any target. Ramp, cards and removal on a double-strike haste body. Power 2, so no Eshki draw.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Uro. OWNED. One-shot exhausts: {G} adds three mana, {U} draws three, {R} deals 3 to any target. Ramp, cards and removal on a double-strike haste body, but a 5-mana cast at power 2: Eshki gets a counter and nothing else.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "c92f7d6cd8bf"
    }
   },
   "Roar of Endless Song": {
@@ -652,10 +657,10 @@
    }
   },
   "Dragonclaw Strike": {
-   "group": "Real",
-   "text": "OWNED. Removal by fight after doubling a Dragon's power. {2/G}{2/U}{2/R} costs 3 on three colours. Sorcery.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Sarkhan's Unsealing. OWNED. Removal by fight after doubling a Dragon's power. {2/G}{2/U}{2/R} costs 3 on three colours. Sorcery.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "c92f7d6cd8bf"
    }
   },
   "Dragonback Assault": {
@@ -702,9 +707,9 @@
   },
   "Genesis Ultimatum": {
    "group": "Situational",
-   "text": "Five cards deep, permanents to the battlefield (no Eshki trigger). {G}{G}{U}{U}{U}{R}{R} is hard to cast in a three-colour 37-land deck.",
+   "text": "IN DECK (2026-12-04, for Wistfulness; the owner's call). Rare craft. Five cards deep, permanents to the battlefield, the rest to hand: big card advantage, but the permanents are put, not cast, so Eshki gets nothing. {G}{G}{U}{U}{U}{R}{R} casts 14% on turn 5 on 16 blue sources; expect it late.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "c92f7d6cd8bf"
    }
   },
   "Frontier Bivouac": {
@@ -897,10 +902,10 @@
    }
   },
   "Spinerock Tyrant": {
-   "group": "Real",
-   "text": "OWNED. 6/6 flier: casting it draws and burns off Eshki. The spell-copy half is off-plan.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Niv-Mizzet, Visionary. OWNED. 6/6 flier: casting it draws and burns off Eshki. The spell-copy half is off-plan.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "c92f7d6cd8bf"
    }
   },
   "Capricious Hellraiser": {
@@ -1143,9 +1148,9 @@
   },
   "Niv-Mizzet, Visionary": {
    "group": "Strong",
-   "text": "OWNED. 5/5 flying Dragon (Eshki draws). \"Whenever a source you control deals noncombat damage to an opponent, you draw that many cards\": each Eshki burn, and Terror of the Peaks / Scourge / Lozhan to the face, becomes that many cards. Cut candidates: Spinerock Tyrant, Ran and Shaw, Illuna.",
+   "text": "IN DECK (2026-12-04, for Spinerock Tyrant). OWNED. 5/5 flying Dragon (Eshki draws). \"Whenever a source you control deals noncombat damage to an opponent, you draw that many cards\": each Eshki burn, and Terror of the Peaks / Scourge / Lozhan to the face, becomes that many cards.",
    "graded_at": {
-    "111": "d7b7a6d8a82b"
+    "111": "c92f7d6cd8bf"
    }
   },
   "Twinflame Tyrant": {
@@ -1157,9 +1162,9 @@
   },
   "Sarkhan's Unsealing": {
    "group": "Strong",
-   "text": "A power 4-6 creature cast deals 4 to any target; power 7+ deals 4 to the opponent and each of their creatures and planeswalkers. Removal on the casts Eshki already rewards. Rare craft. Cut candidates: Dragonclaw Strike, The Misty Mountains Cold, The Dragon-Kami Reborn.",
+   "text": "IN DECK (2026-12-04, for Dragonclaw Strike). Rare craft. A power 4-6 creature cast deals 4 to any target; power 7+ deals 4 to the opponent and each of their creatures and planeswalkers. Removal on the casts Eshki already rewards.",
    "graded_at": {
-    "111": "d7b7a6d8a82b"
+    "111": "c92f7d6cd8bf"
    }
   },
   "Garruk's Uprising": {
@@ -1199,9 +1204,9 @@
   },
   "Uro, Titan of Nature's Wrath": {
    "group": "Strong",
-   "text": "Mythic craft. A 3-mana cast at printed power 6, so Eshki draws and burns; Uro itself draws, gains 3 and puts a land down. It is sacrificed on entry, but Escape casts it again later for another full Eshki trigger. Cut candidates: Loot, the Pathfinder (5 mana, a 2-power cast: only a counter), Sarkhan, Dragonsoul.",
+   "text": "IN DECK (2026-12-04, for Loot, the Pathfinder). Mythic craft. A 3-mana cast at printed power 6, so Eshki draws and burns; Uro itself draws, gains 3 and puts a land down. It is sacrificed on entry, but Escape casts it again later for another full Eshki trigger. 71% on curve on turn 3.",
    "graded_at": {
-    "111": "d919f2105bdd"
+    "111": "c92f7d6cd8bf"
    }
   },
   "Slumbering Trudge": {
@@ -1272,6 +1277,13 @@
    "text": "Rare craft. SPICE. Draws cards equal to your greatest power (usually 6+), then casts a spell of MV 5 or less free; if that spell is a creature, Eshki triggers. Six mana and a sorcery. Cut candidates: Sarkhan, Dragonsoul, Dragonweave Tapestry.",
    "graded_at": {
     "111": "d919f2105bdd"
+   }
+  },
+  "Wistfulness": {
+   "group": "Strong",
+   "text": "CUT 2026-12-04 for Genesis Ultimatum (the owner's call). OWNED. With {G}{G} spent it exiles an opponent's artifact or enchantment (one of the deck's two exile answers); with {U}{U} it draws two and discards one. Evoke for {G/U}{G/U} is a 2-mana, 6-power cast, so Eshki draws and burns. First card back in if the deck needs an artifact or enchantment answer.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
    }
   }
  },
@@ -1545,6 +1557,94 @@
     "Whirlwing Stormbrood // Dynamic Soar",
     "Wistfulness",
     "Yavimaya Coast"
+   ],
+   "c92f7d6cd8bf": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cunning Azurescale // Divining Dive",
+    "Desolation of Smaug",
+    "Dracogenesis",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Dragonweave Tapestry",
+    "Earthquake Dragon",
+    "Encroaching Dragonstorm",
+    "Eshki Dragonclaw",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Genesis Ultimatum",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Illuna, Apex of Wishes",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Lathliss, Dragon Queen",
+    "Lozhan, Dragons' Legacy",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Mountain",
+    "Niv-Mizzet, Visionary",
+    "Old Gnawbone",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ran and Shaw",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Roar of Endless Song",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Dragonsoul",
+    "Sarkhan, Soul Aflame",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Legend of Roku // Avatar Roku",
+    "The Misty Mountains Cold",
+    "There and Back Again",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Ureni of the Unwritten",
+    "Ureni's Counsel",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Whirlwing Stormbrood // Dynamic Soar",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -1617,8 +1717,8 @@
   },
   "Loot, the Pathfinder": {
    "E": {
-    "m": "★★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "c92f7d6cd8bf"
    }
   },
   "Roar of Endless Song": {
@@ -1641,8 +1741,8 @@
   },
   "Dragonclaw Strike": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "c92f7d6cd8bf"
    }
   },
   "Dragonback Assault": {
@@ -1684,7 +1784,7 @@
   "Genesis Ultimatum": {
    "E": {
     "m": "◇",
-    "graded_at": "8ae0cba3c128"
+    "graded_at": "c92f7d6cd8bf"
    }
   },
   "Frontier Bivouac": {
@@ -1851,8 +1951,8 @@
   },
   "Spinerock Tyrant": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "c92f7d6cd8bf"
    }
   },
   "Capricious Hellraiser": {
@@ -2062,7 +2162,7 @@
   "Niv-Mizzet, Visionary": {
    "E": {
     "m": "★★★",
-    "graded_at": "d7b7a6d8a82b"
+    "graded_at": "c92f7d6cd8bf"
    }
   },
   "Twinflame Tyrant": {
@@ -2074,7 +2174,7 @@
   "Sarkhan's Unsealing": {
    "E": {
     "m": "★★",
-    "graded_at": "d7b7a6d8a82b"
+    "graded_at": "c92f7d6cd8bf"
    }
   },
   "Garruk's Uprising": {
@@ -2110,7 +2210,7 @@
   "Uro, Titan of Nature's Wrath": {
    "E": {
     "m": "★★★",
-    "graded_at": "d919f2105bdd"
+    "graded_at": "c92f7d6cd8bf"
    }
   },
   "Slumbering Trudge": {
@@ -2171,6 +2271,12 @@
    "E": {
     "m": "◇",
     "graded_at": "d919f2105bdd"
+   }
+  },
+  "Wistfulness": {
+   "E": {
+    "m": "★",
+    "graded_at": "c92f7d6cd8bf"
    }
   }
  }
