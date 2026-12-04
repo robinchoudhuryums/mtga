@@ -3,7 +3,7 @@
 **Status: DRAFTED as deck 111 (Temur's Roar, 2026-12-03); board attached (key E -> 111).** Delete once the
 deck is drafted and the findings are folded into its `#: notes:`. A scratchpad, not a source of
 truth — decks/ are. Board: `builds/temur` (seed deck, key E: Eshki, Temur's Roar), published at
-https://claude.ai/artifact/BZuPNeFfvPf3rmPcg5fpp2 (republished 2026-12-03 with the deck-111 candidates) (large card images not uploaded; thumbnails are).
+https://claude.ai/artifact/BZuPNeFfvPf3rmPcg5fpp2 (republished 2026-12-04: Arixmethes swapped in for Arcane Signet; 11 more candidates added, cheap high-power creature casts plus four spice picks, each with a dashed cut suggestion) (large card images not uploaded; thumbnails are).
 
 **Source list:** the owner's 86-card paste (commander + 85), all Historic Brawl legal; 46 unowned
 (ownership is information only). 37 of the cards already sit in other decks, which is no reason to

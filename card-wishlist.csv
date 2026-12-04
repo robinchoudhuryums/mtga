@@ -511,6 +511,10 @@ Each opponent's maximum hand size is reduced by seven.",U,Phyrexian; Praetor; ca
 "Sheoldred, Whispering One",Legendary Creature — Phyrexian Praetor,"Swampwalk (This creature can't be blocked as long as defending player controls a Swamp.)
 At the beginning of your upkeep, return target creature card from your graveyard to the battlefield.
 At the beginning of each opponent's upkeep, that player sacrifices a creature of their choice.",B,Phyrexian; Praetor; reanimator; graveyard; sacrifice; landwalk,MUL,16,Mythic,75-historic-brawl,,7.5,seed
+"Arixmethes, Slumbering Isle",Legendary Creature — Kraken,"Arixmethes enters tapped with five slumber counters on it.
+As long as Arixmethes has a slumber counter on it, it's a land. (It's not a creature.)
+Whenever you cast a spell, you may remove a slumber counter from Arixmethes.
+{T}: Add {G}{U}.",U/G,Kraken; counters; mana,MUL,32,Rare,111,deck 111: Eshki 12-power cast + land,6.0,seed
 Explosive Singularity,Sorcery,"As an additional cost to cast this spell, you may tap any number of untapped creatures you control. This spell costs {1} less to cast for each creature tapped this way.
 Explosive Singularity deals 10 damage to any target.",R,cost-reduction; burn,NEO,140,Mythic,92,,5.5,seed
 Mindlink Mech,Artifact — Vehicle,"Flying

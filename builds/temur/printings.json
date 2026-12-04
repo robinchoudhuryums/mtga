@@ -77,10 +77,40 @@
    "y": "2026"
   }
  ],
+ "Arixmethes, Slumbering Isle": [
+  {
+   "a": "Jason A. Engle",
+   "art": "https://cards.scryfall.io/art_crop/front/2/f/2fa20406-86ce-48a1-876d-c434cfca2237.jpg?1783916866",
+   "cn": "32",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/2/f/2fa20406-86ce-48a1-876d-c434cfca2237.jpg?1783916866",
+   "r": "R",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  },
+  {
+   "a": "Dimitar Marinski",
+   "art": "https://cards.scryfall.io/art_crop/front/d/a/da0c7bc5-3e3e-49f2-b7df-b98da3fe00a1.jpg?1783916841",
+   "cn": "97",
+   "fx": [
+    "etched"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/d/a/da0c7bc5-3e3e-49f2-b7df-b98da3fe00a1.jpg?1783916841",
+   "r": "R",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
  "Averna, the Chaos Bloom": [],
+ "Ball Lightning": [],
  "Beluna Grandsquall // Seek Thrills": [],
  "Bilbo, Retired Burglar": [],
  "Breaching Dragonstorm": [],
+ "Bristlebane Battler": [],
  "Capricious Hellraiser": [],
  "Cavern-Hoard Dragon": [],
  "Chaos Warp": [
@@ -130,6 +160,7 @@
  "Cosmic Sovereign": [],
  "Cunning Azurescale // Divining Dive": [],
  "Dathon, His Heart Open": [],
+ "Defend the Rider": [],
  "Desolation of Smaug": [],
  "Dracogenesis": [],
  "Draconic Disciple": [],
@@ -142,6 +173,7 @@
  "Dragonstorm": [],
  "Dragonstorm Globe": [],
  "Dragonweave Tapestry": [],
+ "Dreamtide Whale": [],
  "Earthquake Dragon": [],
  "Echocasting Symposium": [],
  "Encroaching Dragonstorm": [],
@@ -403,6 +435,7 @@
   }
  ],
  "Leyline Tyrant": [],
+ "Loch Mare": [],
  "Loot, the Pathfinder": [],
  "Lozhan, Dragons' Legacy": [],
  "Maelstrom of the Spirit Dragon": [],
@@ -546,6 +579,7 @@
    "y": "2026"
   }
  ],
+ "Rishkar's Expertise": [],
  "Roar of Endless Song": [],
  "Sarkhan Unbroken": [],
  "Sarkhan's Unsealing": [],
@@ -554,10 +588,13 @@
  "Sarkhan, Soul Aflame": [],
  "Scourge of Valkas": [],
  "Seedship Impact": [],
+ "Selvala, Heart of the Wilds": [],
  "Silverback Elder": [],
+ "Slumbering Trudge": [],
  "Smaug the Magnificent": [],
  "Song of Creation": [],
  "Spinerock Tyrant": [],
+ "Stingerback Terror": [],
  "Stonehide Ancient // Warning Tremor": [],
  "Storm, Force of Nature": [],
  "Summon: Bahamut": [],
@@ -638,6 +675,33 @@
    "y": "2022"
   }
  ],
+ "The Great Henge": [
+  {
+   "a": "Adam Paquette",
+   "art": "https://cards.scryfall.io/art_crop/front/a/f/af915ed2-1f34-43f6-85f5-2430325b720f.jpg?1783932609",
+   "cn": "161",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/f/af915ed2-1f34-43f6-85f5-2430325b720f.jpg?1783932609",
+   "r": "M",
+   "set": "ELD",
+   "sn": "Throne of Eldraine",
+   "y": "2019"
+  },
+  {
+   "a": "Viacom",
+   "art": "https://cards.scryfall.io/art_crop/front/5/e/5e861bb6-0841-4a84-9d65-1d45ea87e90d.jpg?1783904849",
+   "cn": "41",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/e/5e861bb6-0841-4a84-9d65-1d45ea87e90d.jpg?1783904849",
+   "r": "M",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  }
+ ],
  "The Legend of Roku // Avatar Roku": [],
  "The Misty Mountains Cold": [],
  "The Pride of Hull Clade": [],
@@ -698,6 +762,7 @@
  "Ureni of the Unwritten": [],
  "Ureni's Counsel": [],
  "Ureni, the Song Unending": [],
+ "Uro, Titan of Nature's Wrath": [],
  "Vivien Reid": [],
  "Warp Speed": [],
  "Whirlwing Stormbrood // Dynamic Soar": [],

@@ -488,6 +488,61 @@
    "name": "Ancient Silver Dragon",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Uro, Titan of Nature's Wrath",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Slumbering Trudge",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Bristlebane Battler",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Loch Mare",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "The Great Henge",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Selvala, Heart of the Wilds",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Defend the Rider",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dreamtide Whale",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ball Lightning",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Stingerback Terror",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Rishkar's Expertise",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1141,6 +1196,83 @@
    "graded_at": {
     "111": "d7b7a6d8a82b"
    }
+  },
+  "Uro, Titan of Nature's Wrath": {
+   "group": "Strong",
+   "text": "Mythic craft. A 3-mana cast at printed power 6, so Eshki draws and burns; Uro itself draws, gains 3 and puts a land down. It is sacrificed on entry, but Escape casts it again later for another full Eshki trigger. Cut candidates: Loot, the Pathfinder (5 mana, a 2-power cast: only a counter), Sarkhan, Dragonsoul.",
+   "graded_at": {
+    "111": "d919f2105bdd"
+   }
+  },
+  "Slumbering Trudge": {
+   "group": "Strong",
+   "text": "Rare craft. Cast it at X=0 for {G}: the spell is a 6/6, so one mana gives Eshki a counter, a card and his burn. The body enters with three stun counters and arrives later. Cut candidates: Old Gnawbone (7 mana, needs combat damage), Encroaching Dragonstorm.",
+   "graded_at": {
+    "111": "d919f2105bdd"
+   }
+  },
+  "Bristlebane Battler": {
+   "group": "Strong",
+   "text": "Rare craft. Printed 6/6 for {1}{G}; the -1/-1 counters only apply on the battlefield, so the cast is power 6 (Eshki draws and burns). Sheds a counter whenever another creature enters, so it grows into a 6/6 trample, ward {2}. Cut candidates: Encroaching Dragonstorm, Dragonweave Tapestry.",
+   "graded_at": {
+    "111": "d919f2105bdd"
+   }
+  },
+  "Loch Mare": {
+   "group": "Strong",
+   "text": "OWNED. A 4-power cast for {1}{U}, so Eshki draws on turn 2-3. Afterwards {1}{U}, remove a counter: draw a card (up to three), and the two-counter mode taps and stuns a creature. Cut candidates: Smaug the Magnificent, Lozhan, Dragons' Legacy.",
+   "graded_at": {
+    "111": "d919f2105bdd"
+   }
+  },
+  "The Great Henge": {
+   "group": "Strong",
+   "text": "OWNED mythic. Costs X less where X is the greatest power you control: about {1}{G}{G} beside a 6-power creature. Taps for {G}{G}; every nontoken creature that enters gets a counter and draws a card, not only Dragons. Cut candidates: Dragonweave Tapestry, Sarkhan, Dragonsoul.",
+   "graded_at": {
+    "111": "d919f2105bdd"
+   }
+  },
+  "Selvala, Heart of the Wilds": {
+   "group": "Real",
+   "text": "OWNED mythic. {G},{T}: add X mana where X is your greatest power, so 6+ mana from one tap in this deck. The draw half is symmetric but your creatures are usually the biggest. Cut candidates: Encroaching Dragonstorm, Dragonweave Tapestry.",
+   "graded_at": {
+    "111": "d919f2105bdd"
+   }
+  },
+  "Defend the Rider": {
+   "group": "Real",
+   "text": "OWNED. Eshki starts as a 2/2 and grows, so he draws removal; {G} at instant speed gives him hexproof and indestructible (or makes a 1/1 Pilot). The deck has 4 protection pieces. Cut candidates: Smaug the Magnificent, Lozhan, Dragons' Legacy.",
+   "graded_at": {
+    "111": "d919f2105bdd"
+   }
+  },
+  "Dreamtide Whale": {
+   "group": "Situational",
+   "text": "Rare craft. SPICE. A 7-power cast for {2}{U} (Eshki draws and burns). Proliferates whenever a player casts their second spell in a turn, which adds to Eshki's counters. Vanishing 2: it leaves after two upkeeps. Cut candidates: Smaug the Magnificent, Lozhan, Dragons' Legacy.",
+   "graded_at": {
+    "111": "d919f2105bdd"
+   }
+  },
+  "Ball Lightning": {
+   "group": "Situational",
+   "text": "OWNED. SPICE. A 6-power cast for {R}{R}{R}: Eshki draws and burns, plus 6 hasty trample that is sacrificed at end of turn. Triple red on 24 red sources is the catch. Cut candidates: Old Gnawbone, Sarkhan, Dragonsoul.",
+   "graded_at": {
+    "111": "d919f2105bdd"
+   }
+  },
+  "Stingerback Terror": {
+   "group": "Situational",
+   "text": "OWNED. SPICE. Plot it for {2}{R} and cast it free on a later turn, which still counts as a cast (power 7: Eshki draws and burns). A 7/7 flying trampler that gets -1/-1 per card in hand, which fights Eshki's draws. Cut candidates: Old Gnawbone, Encroaching Dragonstorm.",
+   "graded_at": {
+    "111": "d919f2105bdd"
+   }
+  },
+  "Rishkar's Expertise": {
+   "group": "Situational",
+   "text": "Rare craft. SPICE. Draws cards equal to your greatest power (usually 6+), then casts a spell of MV 5 or less free; if that spell is a creature, Eshki triggers. Six mana and a sorcery. Cut candidates: Sarkhan, Dragonsoul, Dragonweave Tapestry.",
+   "graded_at": {
+    "111": "d919f2105bdd"
+   }
   }
  },
  "snapshots": {
@@ -1242,6 +1374,94 @@
     "Ancient Bronze Dragon",
     "Ancient Copper Dragon",
     "Arcane Signet",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cunning Azurescale // Divining Dive",
+    "Desolation of Smaug",
+    "Dracogenesis",
+    "Dragonback Assault",
+    "Dragonclaw Strike",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Dragonweave Tapestry",
+    "Earthquake Dragon",
+    "Encroaching Dragonstorm",
+    "Eshki Dragonclaw",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Illuna, Apex of Wishes",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Lathliss, Dragon Queen",
+    "Loot, the Pathfinder",
+    "Lozhan, Dragons' Legacy",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Mountain",
+    "Old Gnawbone",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ran and Shaw",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Roar of Endless Song",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Dragonsoul",
+    "Sarkhan, Soul Aflame",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spinerock Tyrant",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Legend of Roku // Avatar Roku",
+    "The Misty Mountains Cold",
+    "There and Back Again",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Ureni of the Unwritten",
+    "Ureni's Counsel",
+    "Ureni, the Song Unending",
+    "Vivien Reid",
+    "Whirlwing Stormbrood // Dynamic Soar",
+    "Wistfulness",
+    "Yavimaya Coast"
+   ],
+   "d919f2105bdd": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Arixmethes, Slumbering Isle",
     "Breaching Dragonstorm",
     "Breeding Pool",
     "Chaos Warp",
@@ -1885,6 +2105,72 @@
    "E": {
     "m": "★",
     "graded_at": "d7b7a6d8a82b"
+   }
+  },
+  "Uro, Titan of Nature's Wrath": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "d919f2105bdd"
+   }
+  },
+  "Slumbering Trudge": {
+   "E": {
+    "m": "★★",
+    "graded_at": "d919f2105bdd"
+   }
+  },
+  "Bristlebane Battler": {
+   "E": {
+    "m": "★★",
+    "graded_at": "d919f2105bdd"
+   }
+  },
+  "Loch Mare": {
+   "E": {
+    "m": "★★",
+    "graded_at": "d919f2105bdd"
+   }
+  },
+  "The Great Henge": {
+   "E": {
+    "m": "★★",
+    "graded_at": "d919f2105bdd"
+   }
+  },
+  "Selvala, Heart of the Wilds": {
+   "E": {
+    "m": "★",
+    "graded_at": "d919f2105bdd"
+   }
+  },
+  "Defend the Rider": {
+   "E": {
+    "m": "★",
+    "graded_at": "d919f2105bdd"
+   }
+  },
+  "Dreamtide Whale": {
+   "E": {
+    "m": "◇",
+    "graded_at": "d919f2105bdd"
+   }
+  },
+  "Ball Lightning": {
+   "E": {
+    "m": "◇",
+    "graded_at": "d919f2105bdd"
+   }
+  },
+  "Stingerback Terror": {
+   "E": {
+    "m": "◇",
+    "graded_at": "d919f2105bdd"
+   }
+  },
+  "Rishkar's Expertise": {
+   "E": {
+    "m": "◇",
+    "graded_at": "d919f2105bdd"
    }
   }
  }
