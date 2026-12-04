@@ -25,7 +25,7 @@
 #: notes: points of on-curve chance per card (roster median 2.7). Silverback Elder and Titan of Industry
 #: notes: ({G}{G}{G}) read 38% on turn 5 and Scourge of Valkas ({R}{R}{R}) 52%: expect them a turn late.
 #: notes: Left out on purpose at the draft: Stonehide Ancient (bounces Eshki), Draconic Visitor (since added,
-#: notes: 2026-12-04), Niv-Mizzet, Parun ({U}{U}{U}{R}{R}{R} on 16 blue sources), Genesis Ultimatum (since added).
+#: notes: 2026-12-04), Niv-Mizzet, Parun ({U}{U}{U}{R}{R}{R} on 16 blue sources), Genesis Ultimatum (added, then cut for Monstrous Vortex).
 #: notes: 2026-12-03: −Draconic Disciple +Goreclaw, Terror of Qal Sisma (power-4+ creature spells cost {2} less: 28 of the
 #: notes: 37 creatures; a better ramp piece than a mana dork for this deck).
 #: notes: 2026-12-04: −Arcane Signet +Arixmethes, Slumbering Isle (ramp for ramp: it enters as a land tapping
@@ -60,6 +60,10 @@
 #: notes: Island or Grove of the Burnwillows for a Mountain (each about +0.6 points of colour access a card).
 #: notes: Pending on the board: Chaos Warp marked to cut; Dreamtide Whale, Rishkar's Expertise and Bristlebane
 #: notes: Battler marked to add.
+#: notes: 2026-12-04 (whole-deck regrade): −Herd Heirloom +Garruk's Uprising (a card per power-4+ creature
+#: notes: entering, team trample); −Genesis Ultimatum +Monstrous Vortex (discover off each power-5+ creature cast);
+#: notes: −Mine Security +Tireless Provisioner (a Treasure or Food per land, a 5/5 Dragon with Draconic Visitor);
+#: notes: −Pick Your Poison +Ravenous Pursuit (owner's call: artifact/enchantment answers 7 -> 6).
 #: notes: 2026-12-04: −Ran and Shaw +Kraven, Proud Predator (power = greatest mana value you control: a 3-mana
 #: notes: power-6 cast once a 6-drop is out); −There and Back Again +Selvala, Heart of the Wilds ({G},{T}: X mana
 #: notes: of any colours, X = your greatest power; her draw is symmetric but your creatures are the biggest).
@@ -93,7 +97,7 @@
 1 Goreclaw, Terror of Qal Sisma (M19) 186
 1 Quandrix, the Proof (SOS) 218
 1 Overlord of the Hauntwoods (DSK) 194
-1 Mine Security (YEOE) 16
+1 Tireless Provisioner (J25) 728
 1 Summon: Bahamut (FIN) 1
 1 Ancient Copper Dragon (FCA) 12
 1 Slumbering Trudge (SOS) 160
@@ -124,11 +128,11 @@
 1 The Great Henge (ELD) 161
 1 Dragonstorm Globe (TDM) 241
 1 Vivien Reid (FDN) 234
-1 Herd Heirloom (TDM) 144
+1 Garruk's Uprising (M21) 186
 1 Chaos Warp (MAR) 69
 1 Seedship Impact (EOE) 205
-1 Pick Your Poison (SOA) 55
-1 Genesis Ultimatum (IKO) 189
+1 Ravenous Pursuit (YMID) 54
+1 Monstrous Vortex (MH3) 162
 1 Sarkhan, Wanderer to Shiv (J21) 22
 1 Tribute to the World Tree (MOM) 211
 1 Defend the Rider (DFT) 157

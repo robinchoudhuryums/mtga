@@ -199,7 +199,6 @@ Galuf's Final Act
 Gangly Stompling
 Gas Guzzler
 Gastal Raider
-Genesis Ultimatum
 Germinate Recruits
 Germination Practicum
 Ghalta the Immovable
@@ -321,7 +320,6 @@ Miasmic Mummy
 Michelangelo, the Heart
 Mikaeus, the Lunarch
 Mind Transfer Protocol
-Mine Security
 Miner's Guidewing
 Mirkwood Pathmaker
 Mistbreath Elder

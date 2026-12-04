@@ -688,6 +688,31 @@
    "name": "Bonders' Enclave",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Herd Heirloom",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Pick Your Poison",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Beast Within",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Abrade",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Decisive Denial",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -847,9 +872,9 @@
   },
   "Genesis Ultimatum": {
    "group": "Situational",
-   "text": "IN DECK (2026-12-04, for Wistfulness; the owner's call). Rare craft. Five cards deep, permanents to the battlefield, the rest to hand: big card advantage, but the permanents are put, not cast, so Eshki gets nothing. {G}{G}{U}{U}{U}{R}{R} casts 14% on turn 5 on 16 blue sources; expect it late.",
+   "text": "CUT 2026-12-04 for Monstrous Vortex. Rare craft. Five cards deep, permanents to the battlefield, the rest to hand: big card advantage, but the permanents are put, not cast, so Eshki gets nothing. {G}{G}{U}{U}{U}{R}{R} casts 14% on turn 5 on 16 blue sources; expect it late.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "4fda95f6e8ef"
    }
   },
   "Frontier Bivouac": {
@@ -1113,9 +1138,9 @@
   },
   "Tireless Provisioner": {
    "group": "Strong",
-   "text": "OWNED. With Draconic Visitor out, every land drop (and every Mythweaver Poq duplicate) becomes a 5/5 flying Dragon that Terror of the Peaks and Scourge fire on; without it, a Treasure a turn for the triple pips. Strong, but the Dragon half needs Visitor.",
+   "text": "IN DECK (2026-12-04, for Mine Security). OWNED. With Draconic Visitor out, every land drop (and every Mythweaver Poq duplicate) becomes a 5/5 flying Dragon that Terror of the Peaks and Scourge fire on; without it, a Treasure a turn for the triple pips. Strong, but the Dragon half needs Visitor.",
    "graded_at": {
-    "111": "231ae6b32b68"
+    "111": "4fda95f6e8ef"
    }
   },
   "Goldvein Hydra": {
@@ -1136,7 +1161,7 @@
    "group": "Situational",
    "text": "CUT 2026-12-04 for Mine Security. Flash for Dragons and sorceries; the Omen half is three counters.",
    "graded_at": {
-    "111": "231ae6b32b68"
+    "111": "4fda95f6e8ef"
    }
   },
   "Warp Speed": {
@@ -1309,16 +1334,16 @@
   },
   "Garruk's Uprising": {
    "group": "Strong",
-   "text": "OWNED. Draws a card whenever a creature with power 4+ enters (30 of the 39 creatures qualify, plus Visitor's and Miirym's tokens), and gives the whole team trample, which turns every 6-12 power body into damage. Three mana, green, no commander needed; stacks with Tribute and Temur Ascendancy rather than replacing them.",
+   "text": "IN DECK (2026-12-04, for Herd Heirloom). OWNED. Draws a card whenever a creature with power 4+ enters (30 of the 39 creatures qualify, plus Visitor's and Miirym's tokens), and gives the whole team trample, which turns every 6-12 power body into damage. Three mana, green, no commander needed; stacks with Tribute and Temur Ascendancy rather than replacing them.",
    "graded_at": {
-    "111": "231ae6b32b68"
+    "111": "4fda95f6e8ef"
    }
   },
   "Monstrous Vortex": {
    "group": "Strong",
-   "text": "OWNED. Whenever you cast a creature spell with power 5+, discover X where X is its mana value: the deck has about 25 such creatures, so most big casts come with a free spell, and a free creature is another Eshki trigger. A 4-mana engine that pays off the deck's whole top end.",
+   "text": "IN DECK (2026-12-04, for Genesis Ultimatum). OWNED. Whenever you cast a creature spell with power 5+, discover X where X is its mana value: the deck has about 25 such creatures, so most big casts come with a free spell, and a free creature is another Eshki trigger. A 4-mana engine that pays off the deck's whole top end.",
    "graded_at": {
-    "111": "231ae6b32b68"
+    "111": "4fda95f6e8ef"
    }
   },
   "Summon: Bahamut": {
@@ -1430,7 +1455,7 @@
    "group": "Strong",
    "text": "IN DECK (2026-12-04, for Tireless Provisioner). OWNED. Impending for {1}{G}{G}: the 'isn't a creature' clause applies only on the battlefield, so the spell is a power-6 creature spell for 3 mana (Eshki draws and burns). Creates a tapped land of every basic type when it enters and when it attacks.",
    "graded_at": {
-    "111": "68a482729aeb"
+    "111": "4fda95f6e8ef"
    }
   },
   "Bygone Colossus": {
@@ -1553,10 +1578,10 @@
    }
   },
   "Mine Security": {
-   "group": "Real",
-   "text": "IN DECK (2026-12-04, for Whirlwing Stormbrood). OWNED. A 2-mana power-3 cast (a counter only), but it conjures Flametongue Kavu into the top eight cards, castable for {0}: a free power-4 cast (Eshki draws) that deals 4 to a creature. Kavu's damage is mandatory and can hit your own creature if they have none.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Tireless Provisioner. OWNED. A 2-mana power-3 cast (a counter only), but it conjures Flametongue Kavu into the top eight cards, castable for {0}: a free power-4 cast (Eshki draws) that deals 4 to a creature. Kavu's damage is mandatory and can hit your own creature if they have none.",
    "graded_at": {
-    "111": "68a482729aeb"
+    "111": "4fda95f6e8ef"
    }
   },
   "Sarkhan, Wanderer to Shiv": {
@@ -1595,10 +1620,10 @@
    }
   },
   "Ravenous Pursuit": {
-   "group": "Real",
-   "text": "Rare craft. {1}{G}: your creature deals its power to theirs; the excess grows a creature card in hand. Strong with a 6+ power board, dead without one; creatures only.",
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Pick Your Poison). Rare craft. {1}{G}: your creature deals its power to theirs; the excess grows a creature card in hand. Strong with a 6+ power board, dead without one; creatures only.",
    "graded_at": {
-    "111": "231ae6b32b68"
+    "111": "4fda95f6e8ef"
    }
   },
   "Mephit's Enthusiasm": {
@@ -1620,6 +1645,41 @@
    "text": "Rare craft. A colourless land that draws for {3} with a power-4+ creature out; costs a coloured source.",
    "graded_at": {
     "111": "231ae6b32b68"
+   }
+  },
+  "Herd Heirloom": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Garruk's Uprising. OWNED. {1}{G} rock: creature-only mana, and a power-4+ creature gains trample and draws on combat damage.",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
+   }
+  },
+  "Pick Your Poison": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Ravenous Pursuit (owner's call). {G}: each opponent sacrifices an artifact, an enchantment or a flier; edicts get past hexproof and ward. The first card back if artifact or enchantment answers run thin.",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
+   }
+  },
+  "Beast Within": {
+   "group": "Strong",
+   "text": "Mythic craft. {2}{G} instant: destroy ANY permanent (artifact, enchantment, planeswalker, creature, land); its controller gets a 3/3. The deck's most flexible answer, and at instant speed. Cut candidate: Trap Essence.",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
+   }
+  },
+  "Abrade": {
+   "group": "Strong",
+   "text": "OWNED. {1}{R} instant: 3 damage to a creature, or destroy an artifact. Instant speed and an artifact answer in one card. Cut candidate: Mephit's Enthusiasm (a sorcery, and an uncommon craft you don't own).",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
+   }
+  },
+  "Decisive Denial": {
+   "group": "Real",
+   "text": "OWNED. {G}{U} instant: your creature fights theirs, or counter a noncreature spell unless they pay {3}. Cheap and flexible; the counter catches planeswalkers, removal and wraths. Cut candidate: Trap Essence.",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
    }
   }
  },
@@ -1661,182 +1721,6 @@
     "Forest",
     "Frontier Bivouac",
     "Goldspan Dragon",
-    "Goro-Goro, Disciple of Ryusei",
-    "Herd Heirloom",
-    "Hinterland Harbor",
-    "Illuna, Apex of Wishes",
-    "Island",
-    "Karplusan Forest",
-    "Ketria Triome",
-    "Korlessa, Scale Singer",
-    "Lathliss, Dragon Queen",
-    "Loot, the Pathfinder",
-    "Lozhan, Dragons' Legacy",
-    "Maelstrom of the Spirit Dragon",
-    "Miirym, Sentinel Wyrm",
-    "Mountain",
-    "Old Gnawbone",
-    "Pick Your Poison",
-    "Prismatic Vista",
-    "Quandrix, the Proof",
-    "Ran and Shaw",
-    "Riverglide Pathway // Lavaglide Pathway",
-    "Roar of Endless Song",
-    "Rootbound Crag",
-    "Sarkhan Unbroken",
-    "Sarkhan, Dragon Ascendant",
-    "Sarkhan, Dragonsoul",
-    "Sarkhan, Soul Aflame",
-    "Scourge of Valkas",
-    "Seedship Impact",
-    "Shivan Reef",
-    "Silverback Elder",
-    "Smaug the Magnificent",
-    "Spinerock Tyrant",
-    "Spirebluff Canal",
-    "Steam Vents",
-    "Stomping Ground",
-    "Sulfur Falls",
-    "Surrak Dragonclaw",
-    "Temur Ascendancy",
-    "Temur Battlecrier",
-    "Temur Charm",
-    "Terror of the Peaks",
-    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
-    "The Legend of Roku // Avatar Roku",
-    "The Misty Mountains Cold",
-    "There and Back Again",
-    "Thrakkus the Butcher",
-    "Tireless Provisioner",
-    "Titan of Industry",
-    "Trap Essence",
-    "Ureni of the Unwritten",
-    "Ureni's Counsel",
-    "Ureni, the Song Unending",
-    "Vivien Reid",
-    "Whirlwing Stormbrood // Dynamic Soar",
-    "Wistfulness",
-    "Yavimaya Coast"
-   ],
-   "d7b7a6d8a82b": [
-    "Ancient Bronze Dragon",
-    "Ancient Copper Dragon",
-    "Arcane Signet",
-    "Breaching Dragonstorm",
-    "Breeding Pool",
-    "Chaos Warp",
-    "Cinder Glade",
-    "Command Tower",
-    "Copperline Gorge",
-    "Cragcrown Pathway // Timbercrown Pathway",
-    "Cunning Azurescale // Divining Dive",
-    "Desolation of Smaug",
-    "Dracogenesis",
-    "Dragonback Assault",
-    "Dragonclaw Strike",
-    "Dragonhawk, Fate's Tempest",
-    "Dragonlord Atarka",
-    "Dragonstorm Globe",
-    "Dragonweave Tapestry",
-    "Earthquake Dragon",
-    "Encroaching Dragonstorm",
-    "Eshki Dragonclaw",
-    "Eshki, Temur's Roar",
-    "Fabled Passage",
-    "Fang, Roku's Companion",
-    "Fearsome Whelp",
-    "Forest",
-    "Frontier Bivouac",
-    "Goldspan Dragon",
-    "Goreclaw, Terror of Qal Sisma",
-    "Goro-Goro, Disciple of Ryusei",
-    "Herd Heirloom",
-    "Hinterland Harbor",
-    "Illuna, Apex of Wishes",
-    "Island",
-    "Karplusan Forest",
-    "Ketria Triome",
-    "Korlessa, Scale Singer",
-    "Lathliss, Dragon Queen",
-    "Loot, the Pathfinder",
-    "Lozhan, Dragons' Legacy",
-    "Maelstrom of the Spirit Dragon",
-    "Miirym, Sentinel Wyrm",
-    "Mountain",
-    "Old Gnawbone",
-    "Pick Your Poison",
-    "Prismatic Vista",
-    "Quandrix, the Proof",
-    "Ran and Shaw",
-    "Riverglide Pathway // Lavaglide Pathway",
-    "Roar of Endless Song",
-    "Rootbound Crag",
-    "Sarkhan Unbroken",
-    "Sarkhan, Dragon Ascendant",
-    "Sarkhan, Dragonsoul",
-    "Sarkhan, Soul Aflame",
-    "Scourge of Valkas",
-    "Seedship Impact",
-    "Shivan Reef",
-    "Silverback Elder",
-    "Smaug the Magnificent",
-    "Spinerock Tyrant",
-    "Spirebluff Canal",
-    "Steam Vents",
-    "Stomping Ground",
-    "Sulfur Falls",
-    "Surrak Dragonclaw",
-    "Temur Ascendancy",
-    "Temur Battlecrier",
-    "Temur Charm",
-    "Terror of the Peaks",
-    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
-    "The Legend of Roku // Avatar Roku",
-    "The Misty Mountains Cold",
-    "There and Back Again",
-    "Thrakkus the Butcher",
-    "Tireless Provisioner",
-    "Titan of Industry",
-    "Trap Essence",
-    "Ureni of the Unwritten",
-    "Ureni's Counsel",
-    "Ureni, the Song Unending",
-    "Vivien Reid",
-    "Whirlwing Stormbrood // Dynamic Soar",
-    "Wistfulness",
-    "Yavimaya Coast"
-   ],
-   "d919f2105bdd": [
-    "Ancient Bronze Dragon",
-    "Ancient Copper Dragon",
-    "Arixmethes, Slumbering Isle",
-    "Breaching Dragonstorm",
-    "Breeding Pool",
-    "Chaos Warp",
-    "Cinder Glade",
-    "Command Tower",
-    "Copperline Gorge",
-    "Cragcrown Pathway // Timbercrown Pathway",
-    "Cunning Azurescale // Divining Dive",
-    "Desolation of Smaug",
-    "Dracogenesis",
-    "Dragonback Assault",
-    "Dragonclaw Strike",
-    "Dragonhawk, Fate's Tempest",
-    "Dragonlord Atarka",
-    "Dragonstorm Globe",
-    "Dragonweave Tapestry",
-    "Earthquake Dragon",
-    "Encroaching Dragonstorm",
-    "Eshki Dragonclaw",
-    "Eshki, Temur's Roar",
-    "Fabled Passage",
-    "Fang, Roku's Companion",
-    "Fearsome Whelp",
-    "Forest",
-    "Frontier Bivouac",
-    "Goldspan Dragon",
-    "Goreclaw, Terror of Qal Sisma",
     "Goro-Goro, Disciple of Ryusei",
     "Herd Heirloom",
     "Hinterland Harbor",
@@ -2333,6 +2217,94 @@
     "Uro, Titan of Nature's Wrath",
     "Vivien Reid",
     "Yavimaya Coast"
+   ],
+   "4fda95f6e8ef": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ravenous Pursuit",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Slumbering Trudge",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -2472,7 +2444,7 @@
   "Genesis Ultimatum": {
    "E": {
     "m": "◇",
-    "graded_at": "c92f7d6cd8bf"
+    "graded_at": "4fda95f6e8ef"
    }
   },
   "Frontier Bivouac": {
@@ -2700,7 +2672,7 @@
   "Tireless Provisioner": {
    "E": {
     "m": "★★",
-    "graded_at": "231ae6b32b68"
+    "graded_at": "4fda95f6e8ef"
    }
   },
   "Goldvein Hydra": {
@@ -2718,7 +2690,7 @@
   "Whirlwing Stormbrood // Dynamic Soar": {
    "E": {
     "m": "◇",
-    "graded_at": "231ae6b32b68"
+    "graded_at": "4fda95f6e8ef"
    }
   },
   "Warp Speed": {
@@ -2868,13 +2840,13 @@
   "Garruk's Uprising": {
    "E": {
     "m": "★★★",
-    "graded_at": "231ae6b32b68"
+    "graded_at": "4fda95f6e8ef"
    }
   },
   "Monstrous Vortex": {
    "E": {
     "m": "★★★",
-    "graded_at": "231ae6b32b68"
+    "graded_at": "4fda95f6e8ef"
    }
   },
   "Summon: Bahamut": {
@@ -2970,7 +2942,7 @@
   "Overlord of the Hauntwoods": {
    "E": {
     "m": "★★★",
-    "graded_at": "68a482729aeb"
+    "graded_at": "4fda95f6e8ef"
    }
   },
   "Bygone Colossus": {
@@ -3077,8 +3049,8 @@
   },
   "Mine Security": {
    "E": {
-    "m": "★",
-    "graded_at": "68a482729aeb"
+    "m": "◇",
+    "graded_at": "4fda95f6e8ef"
    }
   },
   "Sarkhan, Wanderer to Shiv": {
@@ -3114,7 +3086,7 @@
   "Ravenous Pursuit": {
    "E": {
     "m": "★",
-    "graded_at": "231ae6b32b68"
+    "graded_at": "4fda95f6e8ef"
    }
   },
   "Mephit's Enthusiasm": {
@@ -3133,6 +3105,36 @@
    "E": {
     "m": "◇",
     "graded_at": "231ae6b32b68"
+   }
+  },
+  "Herd Heirloom": {
+   "E": {
+    "m": "◇",
+    "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Pick Your Poison": {
+   "E": {
+    "m": "★",
+    "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Beast Within": {
+   "E": {
+    "m": "★★",
+    "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Abrade": {
+   "E": {
+    "m": "★★",
+    "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Decisive Denial": {
+   "E": {
+    "m": "★",
+    "graded_at": "4fda95f6e8ef"
    }
   }
  }
