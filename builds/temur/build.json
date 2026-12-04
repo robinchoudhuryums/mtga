@@ -548,6 +548,81 @@
    "name": "Wistfulness",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Overlord of the Hauntwoods",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Bygone Colossus",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Grow Old Together",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Anticausal Vestige",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Overlord of the Floodpits",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sandman, Shifting Scoundrel",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Kraven, Proud Predator",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mythweaver Poq",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ghalta, Primal Hunger",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Lumra, Bellow of the Woods",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Thassa, Deep-Dwelling",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Hardened Bonds",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Rothga, Bonded Engulfer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mitotic Ultimus",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Trumpeting Carnosaur",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1282,6 +1357,111 @@
   "Wistfulness": {
    "group": "Strong",
    "text": "CUT 2026-12-04 for Genesis Ultimatum (the owner's call). OWNED. With {G}{G} spent it exiles an opponent's artifact or enchantment (one of the deck's two exile answers); with {U}{U} it draws two and discards one. Evoke for {G/U}{G/U} is a 2-mana, 6-power cast, so Eshki draws and burns. First card back in if the deck needs an artifact or enchantment answer.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Overlord of the Hauntwoods": {
+   "group": "Strong",
+   "text": "OWNED. Impending for {1}{G}{G}: the 'isn't a creature' clause applies only on the battlefield, so the spell is a power-6 creature spell for 3 mana (Eshki draws and burns). Creates a tapped land of every basic type when it enters and when it attacks. Cut candidate: Tireless Provisioner.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Bygone Colossus": {
+   "group": "Strong",
+   "text": "OWNED. Warp {3}: a power-9 creature spell for 3 mana, so Eshki draws and burns. It is exiled at the next end step and can be cast again later from exile for {9}. Cut candidate: Thrakkus the Butcher.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Grow Old Together": {
+   "group": "Strong",
+   "text": "OWNED. Seeks two creature cards, then every creature card in hand perpetually gets +1/+1, which carries onto the stack: a 3-power card reaches Eshki's draw, a 5-power card reaches his burn. Cut candidate: Ureni's Counsel.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Anticausal Vestige": {
+   "group": "Strong",
+   "text": "OWNED. Warp {4}: a power-7 cast for 4 mana. When it leaves at the end step it draws a card and may put a permanent from hand onto the battlefield (MV up to your land count); cast it again later from exile. Cut candidate: Roar of Endless Song.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Overlord of the Floodpits": {
+   "group": "Strong",
+   "text": "OWNED. Impending for {1}{U}{U}: a power-5 creature spell for 3 mana (Eshki draws), and it draws two and discards one when it enters and when it attacks. Cut candidate: Goro-Goro, Disciple of Ryusei.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Sandman, Shifting Scoundrel": {
+   "group": "Strong",
+   "text": "OWNED. Power equals the lands you control, counted on the stack: a {1}{G}{G} cast at power 4 on turn 4 and power 6 from your sixth land. {3}{G}{G}: returns itself and a land from your graveyard. Cut candidate: There and Back Again.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Kraven, Proud Predator": {
+   "group": "Real",
+   "text": "OWNED. Power equals the greatest mana value among your permanents: with any 6-drop Dragon out it is a power-6 cast for {1}{R}{G}. Early it is small. Cut candidate: The Dragon-Kami Reborn // Dragon-Kami's Egg.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Mythweaver Poq": {
+   "group": "Strong",
+   "text": "OWNED. Power equals your lands: a {3}{G} power-4+ cast (Eshki draws). Once a turn, each nontoken land you play gets a conjured duplicate onto the battlefield, so it doubles your land drops. Cut candidate: The Legend of Roku // Avatar Roku.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Ghalta, Primal Hunger": {
+   "group": "Strong",
+   "text": "OWNED. Costs {X} less, where X is the total power of your creatures: beside Eshki and one big creature it costs {G}{G} for a power-12 cast, so Eshki draws and burns for his full power. Cut candidate: Sarkhan, Dragonsoul.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Lumra, Bellow of the Woods": {
+   "group": "Real",
+   "text": "OWNED. Power equals your lands, so power 6+ by the time you cast it for {4}{G}{G} (Eshki draws and burns). Enters, mills four and returns every land card from your graveyard to the battlefield. Cut candidate: Encroaching Dragonstorm.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Thassa, Deep-Dwelling": {
+   "group": "Real",
+   "text": "OWNED. The devotion clause applies only on the battlefield, so the spell is a power-6 creature for {3}{U} (Eshki draws and burns). Indestructible, and each end step it blinks another creature you control: an ETB Dragon or Overlord again. Cut candidate: Sarkhan, Dragon Ascendant.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Hardened Bonds": {
+   "group": "Real",
+   "text": "Rare craft. {G}: whenever a +1/+1 counter goes on your creature (Eshki gets one per creature cast), seek a creature card that perpetually gets +1/+1. Once a turn: a card and a power bump every turn you cast a creature. Cut candidate: The Misty Mountains Cold.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Rothga, Bonded Engulfer": {
+   "group": "Situational",
+   "text": "Mythic craft. Power-4 cast for {2}{G}{G} (Eshki draws). One-time boon: your next creature spell perpetually gets +X/+X where X is its power, doubling it. Order the triggers so the boon resolves before Eshki's. Cut candidate: Fearsome Whelp.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Mitotic Ultimus": {
+   "group": "Real",
+   "text": "Mythic craft. Costs {X} less where X is your greatest power: about {1}{G}{G} beside a 6-power creature for a power-8 cast (Eshki draws and burns). Dies into two conjured Mitotic Slimes. Cut candidate: Old Gnawbone.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Trumpeting Carnosaur": {
+   "group": "Real",
+   "text": "Rare craft. Power-7 cast for {4}{R}{R} (Eshki draws and burns), then discover 5: the free spell is CAST, so a creature found triggers Eshki again. Can be discarded for 3 damage to a creature. Cut candidate: Sarkhan, Dragonsoul.",
    "graded_at": {
     "111": "c92f7d6cd8bf"
    }
@@ -2274,6 +2454,96 @@
    }
   },
   "Wistfulness": {
+   "E": {
+    "m": "★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Overlord of the Hauntwoods": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Bygone Colossus": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Grow Old Together": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Anticausal Vestige": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Overlord of the Floodpits": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Sandman, Shifting Scoundrel": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Kraven, Proud Predator": {
+   "E": {
+    "m": "★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Mythweaver Poq": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Ghalta, Primal Hunger": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Lumra, Bellow of the Woods": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Thassa, Deep-Dwelling": {
+   "E": {
+    "m": "★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Hardened Bonds": {
+   "E": {
+    "m": "★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Rothga, Bonded Engulfer": {
+   "E": {
+    "m": "◇",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Mitotic Ultimus": {
+   "E": {
+    "m": "★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Trumpeting Carnosaur": {
    "E": {
     "m": "★",
     "graded_at": "c92f7d6cd8bf"

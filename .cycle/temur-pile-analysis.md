@@ -81,3 +81,19 @@ Breaching Dragonstorm and Dracogenesis (free CASTS feed Eshki, Rule 1), Lathliss
 
 **Next step:** the owner picks the commander and marks the board; `/draft-deck` then builds the
 100 and `builder.py attach temur E <id>` swaps the real deck in under the same key.
+
+## 6. Cheap high-power casts (2026-12-04)
+Eshki reads the creature SPELL'S power on the stack, so a big creature cast for little mana gets the draw
+and the burn. It does NOT trigger on a Vehicle or Spacecraft (an artifact spell until crewed or stationed),
+nor on anything put onto the battlefield (unearth, reanimation, discover's own put-into-hand). On the board:
+- Alternative costs: Overlord of the Hauntwoods / Floodpits (impending: the not-a-creature clause works only
+  on the battlefield), Bygone Colossus and Anticausal Vestige (warp), Uro (escape, in the deck).
+- Static "not a creature" on the battlefield only: Thassa, Deep-Dwelling (Gods), Arixmethes (in the deck).
+- Power counted on the stack: Sandman, Mythweaver Poq, Lumra (lands), Kraven, Proud Predator (greatest MV).
+- Cost reduced by power: Ghalta, Primal Hunger, Mitotic Ultimus.
+- Perpetual power in hand (Alchemy; perpetual changes ride onto the stack): Grow Old Together, Hardened
+  Bonds, Rothga (order its boon above Eshki's trigger).
+- Free casts: Trumpeting Carnosaur's discover (the found spell is cast).
+Considered and left off: Keranos, Nylea, Purphoros, Xenagos (more Gods), Zendikar Incarnate, Mirkwood
+Pathmaker, Veteran Charger, Garruk, Wrath of the Wilds, U.S.S. Discovery (a Spacecraft: no trigger itself,
+though its discover casts can).

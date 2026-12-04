@@ -28,6 +28,7 @@
   }
  ],
  "Ancient Silver Dragon": [],
+ "Anticausal Vestige": [],
  "Arcane Signet": [
   {
    "a": "Dan Murayama Scott",
@@ -111,6 +112,7 @@
  "Bilbo, Retired Burglar": [],
  "Breaching Dragonstorm": [],
  "Bristlebane Battler": [],
+ "Bygone Colossus": [],
  "Capricious Hellraiser": [],
  "Cavern-Hoard Dragon": [],
  "Chaos Warp": [
@@ -284,6 +286,41 @@
   }
  ],
  "Germination Practicum": [],
+ "Ghalta, Primal Hunger": [
+  {
+   "a": "Chase Stone",
+   "art": "https://cards.scryfall.io/art_crop/front/0/1/0104b5b3-9376-4ad7-9a77-3e564e9c42e6.jpg?1783935288",
+   "cn": "130",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/1/0104b5b3-9376-4ad7-9a77-3e564e9c42e6.jpg?1783935288",
+   "r": "R",
+   "set": "RIX",
+   "sn": "Rivals of Ixalan",
+   "y": "2018"
+  },
+  {
+   "a": "Johann Bodin",
+   "art": "https://cards.scryfall.io/art_crop/front/b/7/b720a1bf-d4e5-4291-863d-b4a1c143dabb.jpg?1783933573",
+   "cn": "7",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/7/b720a1bf-d4e5-4291-863d-b4a1c143dabb.jpg?1783933573",
+   "r": "R",
+   "set": "PANA",
+   "sn": "MTG Arena Promos",
+   "y": "2019"
+  },
+  {
+   "a": "Kemonomichi",
+   "art": "https://cards.scryfall.io/art_crop/front/3/5/3584c119-8302-40ed-8949-1a8de4b15e0d.jpg?1783908847",
+   "cn": "77",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/5/3584c119-8302-40ed-8949-1a8de4b15e0d.jpg?1783908847",
+   "r": "R",
+   "set": "J25",
+   "sn": "Foundations Jumpstart",
+   "y": "2024"
+  }
+ ],
  "Goldspan Dragon": [],
  "Goldvein Hydra": [],
  "Goreclaw, Terror of Qal Sisma": [
@@ -338,6 +375,8 @@
    "y": "2022"
   }
  ],
+ "Grow Old Together": [],
+ "Hardened Bonds": [],
  "Herd Heirloom": [],
  "Illuna, Apex of Wishes": [
   {
@@ -410,6 +449,7 @@
  ],
  "Kiora of Fire and Ashes": [],
  "Korlessa, Scale Singer": [],
+ "Kraven, Proud Predator": [],
  "Lathliss, Dragon Queen": [
   {
    "a": "Alex Konstad",
@@ -438,6 +478,7 @@
  "Loch Mare": [],
  "Loot, the Pathfinder": [],
  "Lozhan, Dragons' Legacy": [],
+ "Lumra, Bellow of the Woods": [],
  "Maelstrom of the Spirit Dragon": [],
  "Magda, Brazen Outlaw": [
   {
@@ -494,7 +535,9 @@
    "y": "2025"
   }
  ],
+ "Mitotic Ultimus": [],
  "Monstrous Vortex": [],
+ "Mythweaver Poq": [],
  "Niv-Mizzet, Visionary": [],
  "North Wind Avatar": [],
  "Old Gnawbone": [
@@ -524,6 +567,8 @@
   }
  ],
  "Omnath, Locus of the Roil": [],
+ "Overlord of the Floodpits": [],
+ "Overlord of the Hauntwoods": [],
  "Pick Your Poison": [
   {
    "a": "Julia Metzger",
@@ -581,6 +626,8 @@
  ],
  "Rishkar's Expertise": [],
  "Roar of Endless Song": [],
+ "Rothga, Bonded Engulfer": [],
+ "Sandman, Shifting Scoundrel": [],
  "Sarkhan Unbroken": [],
  "Sarkhan's Unsealing": [],
  "Sarkhan, Dragon Ascendant": [],
@@ -647,6 +694,32 @@
    "set": "OTJ",
    "sn": "Outlaws of Thunder Junction",
    "y": "2024"
+  }
+ ],
+ "Thassa, Deep-Dwelling": [
+  {
+   "a": "Zack Stella",
+   "art": "https://cards.scryfall.io/art_crop/front/c/8/c83ed3e0-82d0-4410-a6ca-b0f923eadf83.jpg?1783931576",
+   "cn": "71",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/8/c83ed3e0-82d0-4410-a6ca-b0f923eadf83.jpg?1783931576",
+   "r": "M",
+   "set": "THB",
+   "sn": "Theros Beyond Death",
+   "y": "2020"
+  },
+  {
+   "a": "Jason A. Engle",
+   "art": "https://cards.scryfall.io/art_crop/front/2/7/27b52628-de05-4ec1-9978-e998cf17bb26.jpg?1783931504",
+   "cn": "261",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/2/7/27b52628-de05-4ec1-9978-e998cf17bb26.jpg?1783931504",
+   "r": "M",
+   "set": "THB",
+   "sn": "Theros Beyond Death",
+   "y": "2020"
   }
  ],
  "The Dragon-Kami Reborn // Dragon-Kami's Egg": [
@@ -758,6 +831,7 @@
   }
  ],
  "Trap Essence": [],
+ "Trumpeting Carnosaur": [],
  "Twinflame Tyrant": [],
  "Ureni of the Unwritten": [],
  "Ureni's Counsel": [],
