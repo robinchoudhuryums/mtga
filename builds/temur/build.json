@@ -713,6 +713,81 @@
    "name": "Decisive Denial",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Railway Brawler",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Overlord of the Boilerbilges",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sawtusk Demolisher",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "The Lord of the Eagles",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Starwinder",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ghalta the Unstoppable",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Battle Mammoth",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Majestic Myriarch",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Molten Monstrosity",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ancient Imperiosaur",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mechanozoa",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Quakebringer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Impervious Greatwurm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Wildvine Pummeler",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Germinating Wurm",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1375,17 +1450,17 @@
    }
   },
   "Slumbering Trudge": {
-   "group": "Strong",
-   "text": "IN DECK (2026-12-04, for Old Gnawbone). Rare craft. Cast it at X=0 for {G}: the spell is a 6/6, so one mana gives Eshki a counter, a card and his burn. The body enters with three stun counters and arrives later.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Bristlebane Battler. Cast at X=0 for {G}: a 6/6 spell (Eshki draws and burns) that enters tapped with three stun counters.",
    "graded_at": {
-    "111": "68a482729aeb"
+    "111": "0b727de98d3d"
    }
   },
   "Bristlebane Battler": {
    "group": "Strong",
-   "text": "Rare craft. {1}{G} printed 6/6 (Eshki draws and burns), sheds a -1/-1 counter per creature entering, trample and ward {2}. A 2-drop that becomes a real body by turn 5.",
+   "text": "IN DECK (2026-12-04, for Slumbering Trudge). Rare craft. {1}{G} printed 6/6 (Eshki draws and burns), sheds a -1/-1 counter per creature entering, trample and ward {2}. A 2-drop that becomes a real body by turn 5.",
    "graded_at": {
-    "111": "231ae6b32b68"
+    "111": "0b727de98d3d"
    }
   },
   "Loch Mare": {
@@ -1680,6 +1755,111 @@
    "text": "OWNED. {G}{U} instant: your creature fights theirs, or counter a noncreature spell unless they pay {3}. Cheap and flexible; the counter catches planeswalkers, removal and wraths. Cut candidate: Trap Essence.",
    "graded_at": {
     "111": "4fda95f6e8ef"
+   }
+  },
+  "Railway Brawler": {
+   "group": "Strong",
+   "text": "OWNED. Plot {3}{G} now, cast free later (a cast, power 5: Eshki draws). Then \"whenever another creature you control enters, put X +1/+1 counters on it, where X is its power\": every 6-drop arrives as a 12/12, and with Terror of the Peaks (order Brawler's trigger first) the damage doubles too. The strongest whole-deck card in the sweep.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Overlord of the Boilerbilges": {
+   "group": "Strong",
+   "text": "OWNED. Impending {2}{R}{R}: a power-5 cast (Eshki draws) that 'deals 4 damage to any target' on entering and again on every attack. Repeatable removal or reach; becomes a 5/5 later.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Sawtusk Demolisher": {
+   "group": "Strong",
+   "text": "Rare craft. Mutate {3}{G} onto any non-Human creature (not Eshki): a power-6 cast (Eshki draws and burns) that destroys target NONCREATURE permanent, so artifacts, enchantments and planeswalkers. The answer type the deck is shortest on, on a body.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "The Lord of the Eagles": {
+   "group": "Strong",
+   "text": "OWNED. Flash; costs X less where X is the total power of your fliers. With one 6-power Dragon it is about {1}{U}{U} for an 8/8 flier (Eshki draws and burns), and it can be cast in the opponent's turn.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Starwinder": {
+   "group": "Strong",
+   "text": "OWNED. Warp {2}{U}{U}: a power-7 cast (Eshki draws and burns), and that turn 'whenever a creature you control deals combat damage to a player, you may draw that many cards'. Hard-cast at 7 it is a permanent card engine with 6-12 power attackers.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Ghalta the Unstoppable": {
+   "group": "Strong",
+   "text": "Uncommon craft. Costs X less where X is your greatest power: about {2}{G} beside a 6-power creature for an 8/8 trampler (Eshki draws and burns). The trample grant overlaps Garruk's Uprising.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Battle Mammoth": {
+   "group": "Real",
+   "text": "Mythic craft. Foretell for {2}, then {2}{G}{G} later: a 6/5 trampler (Eshki draws and burns) that draws whenever an opponent targets one of your permanents, which turns their removal into cards.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Majestic Myriarch": {
+   "group": "Real",
+   "text": "OWNED. Power is twice your creature count, counted on the stack: with three creatures out it is a power-6 cast for {4}{G}. It copies your team's keywords (flying, trample, haste) each combat.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Molten Monstrosity": {
+   "group": "Real",
+   "text": "Common craft. Costs X less where X is your greatest power: about {1}{R} beside a 6-power creature for a 5/5 trampler (Eshki draws).",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Ancient Imperiosaur": {
+   "group": "Real",
+   "text": "Rare craft. Convoke: your creatures pay most of the {5}{G}{G}. A power-6 cast (Eshki draws and burns) that enters with two +1/+1 counters per convoker, trample and ward {2}.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Mechanozoa": {
+   "group": "Real",
+   "text": "OWNED. Warp {2}{U}: a power-5 cast (Eshki draws) that taps and stuns an opposing creature or artifact. Tempo, not removal; returns to be cast again later.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Quakebringer": {
+   "group": "Situational",
+   "text": "Mythic craft. Foretell, then {2}{R}{R}: a power-5 cast; 2 damage to each opponent every upkeep and no lifegain for them. A clock, little else.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Impervious Greatwurm": {
+   "group": "Situational",
+   "text": "Mythic craft. Convoke for a 16/16 indestructible (Eshki burns for his power), but the {G}{G}{G} still has to come from green creatures or mana.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Wildvine Pummeler": {
+   "group": "Situational",
+   "text": "OWNED. Vivid: costs 1 less per colour among your permanents, usually {3}{G} for a 6/5 reach trampler (Eshki draws and burns).",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Germinating Wurm": {
+   "group": "Situational",
+   "text": "OWNED. Warp {1}{G}: a 2-mana power-5 cast (Eshki draws), exiled at end of turn and castable again later for {4}{G}.",
+   "graded_at": {
+    "111": "0b727de98d3d"
    }
   }
  },
@@ -2305,6 +2485,94 @@
     "Uro, Titan of Nature's Wrath",
     "Vivien Reid",
     "Yavimaya Coast"
+   ],
+   "0b727de98d3d": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ravenous Pursuit",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -2875,14 +3143,14 @@
   },
   "Slumbering Trudge": {
    "E": {
-    "m": "★★",
-    "graded_at": "68a482729aeb"
+    "m": "◇",
+    "graded_at": "0b727de98d3d"
    }
   },
   "Bristlebane Battler": {
    "E": {
     "m": "★★",
-    "graded_at": "231ae6b32b68"
+    "graded_at": "0b727de98d3d"
    }
   },
   "Loch Mare": {
@@ -3135,6 +3403,96 @@
    "E": {
     "m": "★",
     "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Railway Brawler": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Overlord of the Boilerbilges": {
+   "E": {
+    "m": "★★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Sawtusk Demolisher": {
+   "E": {
+    "m": "★★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "The Lord of the Eagles": {
+   "E": {
+    "m": "★★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Starwinder": {
+   "E": {
+    "m": "★★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Ghalta the Unstoppable": {
+   "E": {
+    "m": "★★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Battle Mammoth": {
+   "E": {
+    "m": "★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Majestic Myriarch": {
+   "E": {
+    "m": "★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Molten Monstrosity": {
+   "E": {
+    "m": "★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Ancient Imperiosaur": {
+   "E": {
+    "m": "★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Mechanozoa": {
+   "E": {
+    "m": "★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Quakebringer": {
+   "E": {
+    "m": "◇",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Impervious Greatwurm": {
+   "E": {
+    "m": "◇",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Wildvine Pummeler": {
+   "E": {
+    "m": "◇",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Germinating Wurm": {
+   "E": {
+    "m": "◇",
+    "graded_at": "0b727de98d3d"
    }
   }
  }

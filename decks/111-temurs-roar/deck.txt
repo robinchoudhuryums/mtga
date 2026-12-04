@@ -64,6 +64,7 @@
 #: notes: entering, team trample); −Genesis Ultimatum +Monstrous Vortex (discover off each power-5+ creature cast);
 #: notes: −Mine Security +Tireless Provisioner (a Treasure or Food per land, a 5/5 Dragon with Draconic Visitor);
 #: notes: −Pick Your Poison +Ravenous Pursuit (owner's call: artifact/enchantment answers 7 -> 6).
+#: notes: 2026-12-04: −Slumbering Trudge +Bristlebane Battler (same 6-power cheap cast, plus trample and ward {2}).
 #: notes: 2026-12-04: −Ran and Shaw +Kraven, Proud Predator (power = greatest mana value you control: a 3-mana
 #: notes: power-6 cast once a 6-drop is out); −There and Back Again +Selvala, Heart of the Wilds ({G},{T}: X mana
 #: notes: of any colours, X = your greatest power; her draw is symmetric but your creatures are the biggest).
@@ -100,7 +101,7 @@
 1 Tireless Provisioner (J25) 728
 1 Summon: Bahamut (FIN) 1
 1 Ancient Copper Dragon (FCA) 12
-1 Slumbering Trudge (SOS) 160
+1 Bristlebane Battler (ECL) 168
 1 Lathliss, Dragon Queen (FDN) 627
 1 Terror of the Peaks (OTJ) 149
 1 Silverback Elder (DMU) 177

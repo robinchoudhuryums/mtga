@@ -76,6 +76,7 @@
    "y": "2025"
   }
  ],
+ "Ancient Imperiosaur": [],
  "Ancient Silver Dragon": [],
  "Anticausal Vestige": [],
  "Arcane Signet": [
@@ -157,6 +158,32 @@
  ],
  "Averna, the Chaos Bloom": [],
  "Ball Lightning": [],
+ "Battle Mammoth": [
+  {
+   "a": "Jesper Ejsing",
+   "art": "https://cards.scryfall.io/art_crop/front/c/b/cb3377d9-eec3-49b9-a3a7-e540d2038f51.jpg?1783928221",
+   "cn": "160",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/b/cb3377d9-eec3-49b9-a3a7-e540d2038f51.jpg?1783928221",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Nicholas Gregory",
+   "art": "https://cards.scryfall.io/art_crop/front/1/b/1b87cd73-9149-4e48-acff-dcfce4bd1b11.jpg?1783928157",
+   "cn": "298",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/1/b/1b87cd73-9149-4e48-acff-dcfce4bd1b11.jpg?1783928157",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
  "Beast Within": [
   {
    "a": "Jesper Ejsing",
@@ -431,7 +458,9 @@
    "y": "2025"
   }
  ],
+ "Germinating Wurm": [],
  "Germination Practicum": [],
+ "Ghalta the Unstoppable": [],
  "Ghalta, Primal Hunger": [
   {
    "a": "Chase Stone",
@@ -565,6 +594,7 @@
    "y": "2020"
   }
  ],
+ "Impervious Greatwurm": [],
  "Iroh, Dragon of the West": [],
  "Iroh, Grand Lotus": [],
  "Jolene, Plundering Pugilist": [],
@@ -682,6 +712,8 @@
   }
  ],
  "Magda, the Hoardmaster": [],
+ "Majestic Myriarch": [],
+ "Mechanozoa": [],
  "Mephit's Enthusiasm": [],
  "Miirym, Sentinel Wyrm": [],
  "Mine Security": [],
@@ -713,6 +745,7 @@
   }
  ],
  "Mitotic Ultimus": [],
+ "Molten Monstrosity": [],
  "Monstrous Vortex": [],
  "Mythweaver Poq": [],
  "Niv-Mizzet, Visionary": [],
@@ -744,6 +777,7 @@
   }
  ],
  "Omnath, Locus of the Roil": [],
+ "Overlord of the Boilerbilges": [],
  "Overlord of the Floodpits": [],
  "Overlord of the Hauntwoods": [],
  "Pick Your Poison": [
@@ -773,7 +807,34 @@
    "y": "2026"
   }
  ],
+ "Quakebringer": [
+  {
+   "a": "Lucas Graciano",
+   "art": "https://cards.scryfall.io/art_crop/front/c/5/c5bbffb9-1f1c-40e5-97f4-29bf1fc68625.jpg?1783928225",
+   "cn": "145",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/5/c5bbffb9-1f1c-40e5-97f4-29bf1fc68625.jpg?1783928225",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Randy Vargas",
+   "art": "https://cards.scryfall.io/art_crop/front/8/e/8e2f7850-8fe6-4487-9b1e-52e27e9f7244.jpg?1783928156",
+   "cn": "297",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/e/8e2f7850-8fe6-4487-9b1e-52e27e9f7244.jpg?1783928156",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
  "Quandrix, the Proof": [],
+ "Railway Brawler": [],
  "Ran and Shaw": [],
  "Ravenous Pursuit": [],
  "Riku of Many Paths": [
@@ -812,6 +873,7 @@
  "Sarkhan, Dragonsoul": [],
  "Sarkhan, Soul Aflame": [],
  "Sarkhan, Wanderer to Shiv": [],
+ "Sawtusk Demolisher": [],
  "Scourge of Valkas": [],
  "Seedship Impact": [],
  "Selvala, Heart of the Wilds": [],
@@ -820,6 +882,7 @@
  "Smaug the Magnificent": [],
  "Song of Creation": [],
  "Spinerock Tyrant": [],
+ "Starwinder": [],
  "Stingerback Terror": [],
  "Stonehide Ancient // Warning Tremor": [],
  "Storm, Force of Nature": [],
@@ -955,6 +1018,7 @@
   }
  ],
  "The Legend of Roku // Avatar Roku": [],
+ "The Lord of the Eagles": [],
  "The Misty Mountains Cold": [],
  "The Pride of Hull Clade": [],
  "There and Back Again": [],
@@ -1020,5 +1084,6 @@
  "Vivien Reid": [],
  "Warp Speed": [],
  "Whirlwing Stormbrood // Dynamic Soar": [],
+ "Wildvine Pummeler": [],
  "Wistfulness": []
 }
