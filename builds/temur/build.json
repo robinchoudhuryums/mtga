@@ -881,10 +881,10 @@
    }
   },
   "Ran and Shaw": {
-   "group": "Real",
-   "text": "OWNED. 4/4 flying Dragon (Eshki draws); copies itself if three Dragon or Lesson cards sit in your graveyard; {3}{R} pumps every Dragon.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Kraven, Proud Predator. OWNED. 4/4 flying Dragon (Eshki draws); copies itself if three Dragon or Lesson cards sit in your graveyard; {3}{R} pumps every Dragon.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "231ae6b32b68"
    }
   },
   "The Legend of Roku // Avatar Roku": {
@@ -1189,10 +1189,10 @@
    }
   },
   "There and Back Again": {
-   "group": "Real",
-   "text": "OWNED. A Mountain onto the battlefield (ramp), then Smaug, a 6/6 hasty flier that leaves fourteen Treasures.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Selvala, Heart of the Wilds. OWNED. A Mountain onto the battlefield (ramp), then Smaug, a 6/6 hasty flier that leaves fourteen Treasures.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "231ae6b32b68"
    }
   },
   "Sarkhan, Dragonsoul": {
@@ -1330,9 +1330,9 @@
   },
   "City on Fire": {
    "group": "Situational",
-   "text": "OWNED. SPICE. Your sources deal TRIPLE damage (convoke lets the board pay its 8). With Eshki's burn a finisher; it does nothing on its own. Cut candidate: There and Back Again.",
+   "text": "OWNED. SPICE. Your sources deal TRIPLE damage (convoke lets the board pay its 8). With Eshki's burn a finisher; it does nothing on its own. Cut candidate: The Dragon-Kami Reborn // Dragon-Kami's Egg.",
    "graded_at": {
-    "111": "68a482729aeb"
+    "111": "231ae6b32b68"
    }
   },
   "Ancient Silver Dragon": {
@@ -1379,9 +1379,9 @@
   },
   "Selvala, Heart of the Wilds": {
    "group": "Real",
-   "text": "OWNED mythic. {G},{T}: add X mana where X is your greatest power, so 6+ mana from one tap in this deck. The draw half is symmetric but your creatures are usually the biggest. Cut candidate: Herd Heirloom.",
+   "text": "IN DECK (2026-12-04, for There and Back Again). OWNED mythic. {G},{T}: add X mana where X is your greatest power, so 6+ mana from one tap in this deck. The draw half is symmetric but your creatures are usually the biggest.",
    "graded_at": {
-    "111": "465bb58328d0"
+    "111": "231ae6b32b68"
    }
   },
   "Defend the Rider": {
@@ -1400,9 +1400,9 @@
   },
   "Ball Lightning": {
    "group": "Situational",
-   "text": "OWNED. SPICE. A 6-power cast for {R}{R}{R}: Eshki draws and burns, plus 6 hasty trample that is sacrificed at end of turn. Triple red on 24 red sources is the catch. Cut candidate: There and Back Again.",
+   "text": "OWNED. SPICE. A 6-power cast for {R}{R}{R}: Eshki draws and burns, plus 6 hasty trample that is sacrificed at end of turn. Triple red on 24 red sources is the catch. Cut candidate: Fearsome Whelp.",
    "graded_at": {
-    "111": "7dac1cce5bfa"
+    "111": "231ae6b32b68"
    }
   },
   "Stingerback Terror": {
@@ -1435,9 +1435,9 @@
   },
   "Bygone Colossus": {
    "group": "Strong",
-   "text": "OWNED. Warp {3}: a power-9 creature spell for 3 mana, so Eshki draws and burns. It is exiled at the next end step and can be cast again later from exile for {9}. Cut candidate: Thrakkus the Butcher.",
+   "text": "OWNED. Warp {3}: a power-9 creature spell for 3 mana, so Eshki draws and burns. It is exiled at the next end step and can be cast again later from exile for {9}. Cut candidate: Fang, Roku's Companion.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "231ae6b32b68"
    }
   },
   "Grow Old Together": {
@@ -1463,16 +1463,16 @@
   },
   "Sandman, Shifting Scoundrel": {
    "group": "Strong",
-   "text": "OWNED. Power equals the lands you control, counted on the stack: a {1}{G}{G} cast at power 4 on turn 4 and power 6 from your sixth land. {3}{G}{G}: returns itself and a land from your graveyard. Cut candidate: There and Back Again.",
+   "text": "OWNED. Power equals the lands you control, counted on the stack: a {1}{G}{G} cast at power 4 on turn 4 and power 6 from your sixth land. {3}{G}{G}: returns itself and a land from your graveyard. Cut candidate: Sarkhan, Dragon Ascendant.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "231ae6b32b68"
    }
   },
   "Kraven, Proud Predator": {
    "group": "Real",
-   "text": "OWNED. Power equals the greatest mana value among your permanents: with any 6-drop Dragon out it is a power-6 cast for {1}{R}{G}. Early it is small. Cut candidate: The Dragon-Kami Reborn // Dragon-Kami's Egg.",
+   "text": "IN DECK (2026-12-04, for Ran and Shaw). OWNED. Power equals the greatest mana value among your permanents: with any 6-drop Dragon out it is a power-6 cast for {1}{R}{G}. Early it is small.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "231ae6b32b68"
    }
   },
   "Mythweaver Poq": {
@@ -1491,9 +1491,9 @@
   },
   "Lumra, Bellow of the Woods": {
    "group": "Real",
-   "text": "OWNED. Power equals your lands, so power 6+ by the time you cast it for {4}{G}{G} (Eshki draws and burns). Enters, mills four and returns every land card from your graveyard to the battlefield. Cut candidate: Thrakkus the Butcher.",
+   "text": "OWNED. Power equals your lands, so power 6+ by the time you cast it for {4}{G}{G} (Eshki draws and burns). Enters, mills four and returns every land card from your graveyard to the battlefield. Cut candidate: Sarkhan, Dragon Ascendant.",
    "graded_at": {
-    "111": "465bb58328d0"
+    "111": "231ae6b32b68"
    }
   },
   "Thassa, Deep-Dwelling": {
@@ -1519,16 +1519,16 @@
   },
   "Mitotic Ultimus": {
    "group": "Real",
-   "text": "Mythic craft. Costs {X} less where X is your greatest power: about {1}{G}{G} beside a 6-power creature for a power-8 cast (Eshki draws and burns). Dies into two conjured Mitotic Slimes. Cut candidate: Thrakkus the Butcher.",
+   "text": "Mythic craft. Costs {X} less where X is your greatest power: about {1}{G}{G} beside a 6-power creature for a power-8 cast (Eshki draws and burns). Dies into two conjured Mitotic Slimes. Cut candidate: Fearsome Whelp.",
    "graded_at": {
-    "111": "68a482729aeb"
+    "111": "231ae6b32b68"
    }
   },
   "Trumpeting Carnosaur": {
    "group": "Real",
-   "text": "Rare craft. Power-7 cast for {4}{R}{R} (Eshki draws and burns), then discover 5: the free spell is CAST, so a creature found triggers Eshki again. Can be discarded for 3 damage to a creature. Cut candidate: Ran and Shaw.",
+   "text": "Rare craft. Power-7 cast for {4}{R}{R} (Eshki draws and burns), then discover 5: the free spell is CAST, so a creature found triggers Eshki again. Can be discarded for 3 damage to a creature. Cut candidate: Smaug the Magnificent.",
    "graded_at": {
-    "111": "7dac1cce5bfa"
+    "111": "231ae6b32b68"
    }
   },
   "Tribute to the World Tree": {
@@ -1540,9 +1540,9 @@
   },
   "Giant-Man, Gargantuan Genius": {
    "group": "Strong",
-   "text": "OWNED. A power-6 cast for {3}{G}{G} (Eshki draws and burns). Each first main phase adds {G} per creature you control with power 4 or greater: most of this deck. Cut candidate: Ran and Shaw.",
+   "text": "OWNED. A power-6 cast for {3}{G}{G} (Eshki draws and burns). Each first main phase adds {G} per creature you control with power 4 or greater: most of this deck. Cut candidate: Fang, Roku's Companion.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "231ae6b32b68"
    }
   },
   "Jolene, Plundering Pugilist": {
@@ -2245,6 +2245,94 @@
     "Uro, Titan of Nature's Wrath",
     "Vivien Reid",
     "Yavimaya Coast"
+   ],
+   "231ae6b32b68": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Genesis Ultimatum",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Mine Security",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Slumbering Trudge",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -2413,8 +2501,8 @@
   },
   "Ran and Shaw": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
    }
   },
   "The Legend of Roku // Avatar Roku": {
@@ -2677,8 +2765,8 @@
   },
   "There and Back Again": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
    }
   },
   "Sarkhan, Dragonsoul": {
@@ -2840,7 +2928,7 @@
   "Selvala, Heart of the Wilds": {
    "E": {
     "m": "★",
-    "graded_at": "d919f2105bdd"
+    "graded_at": "231ae6b32b68"
    }
   },
   "Defend the Rider": {
@@ -2918,7 +3006,7 @@
   "Kraven, Proud Predator": {
    "E": {
     "m": "★",
-    "graded_at": "c92f7d6cd8bf"
+    "graded_at": "231ae6b32b68"
    }
   },
   "Mythweaver Poq": {

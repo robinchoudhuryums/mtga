@@ -5,7 +5,7 @@
 #: plan: midrange
 #: archetype: 100-card Historic Brawl, Temur DRAGONS AND BIG CREATURES around Eshki, Temur's Roar: every
 #: archetype: creature SPELL grows Eshki, a power-4+ spell draws a card and a power-6+ spell deals Eshki's
-#: archetype: power to each opponent (29 of the 37 creatures in the 99 have printed power 4+ and 17 have 6+; Mythweaver Poq's power is your land count), so it casts big things as an
+#: archetype: power to each opponent (29 of the 39 creatures in the 99 have printed power 4+ and 18 have 6+; Mythweaver Poq's power is your land count, Kraven's the greatest mana value you control), so it casts big things as an
 #: archetype: engine with a burn clock at 25 life. Only a CAST counts: free casts (Dracogenesis, Breaching
 #: archetype: Dragonstorm, Korlessa, Quandrix's cascade) feed Eshki, put-onto-battlefield cheats (Ureni's
 #: archetype: dig, Sarkhan's ultimate) do not. Dragon payoffs on top (Miirym, Lathliss, Scourge of Valkas,
@@ -13,7 +13,7 @@
 #: archetype: Dragonstorm Globe), and Silverback Elder turning each creature cast into an artifact/enchantment
 #: archetype: answer or a land. DISTINCT from deck 49 (Scaleforge, the roster's other Dragon deck): the
 #: archetype: commander's cast-power engine and three colours.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 18, card advantage 12)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 18, card advantage 13)
 #: protect: Eshki, Temur's Roar; Temur Ascendancy; Temur Battlecrier; Sarkhan, Soul Aflame; Dragonstorm Globe; Breaching Dragonstorm; Dracogenesis; Miirym, Sentinel Wyrm; Lathliss, Dragon Queen; Silverback Elder; Terror of the Peaks
 #: notes: DRAFTED 2026-12-03 from the owner's 86-card Temur pile (.cycle/temur-pile-analysis.md, board
 #: notes: builds/temur): the 52 nonland cards graded ★ or better, plus Terror of the Peaks, Silverback
@@ -60,6 +60,9 @@
 #: notes: Island or Grove of the Burnwillows for a Mountain (each about +0.6 points of colour access a card).
 #: notes: Pending on the board: Chaos Warp marked to cut; Dreamtide Whale, Rishkar's Expertise and Bristlebane
 #: notes: Battler marked to add.
+#: notes: 2026-12-04: −Ran and Shaw +Kraven, Proud Predator (power = greatest mana value you control: a 3-mana
+#: notes: power-6 cast once a 6-drop is out); −There and Back Again +Selvala, Heart of the Wilds ({G},{T}: X mana
+#: notes: of any colours, X = your greatest power; her draw is symmetric but your creatures are the biggest).
 
 # Commander
 1 Eshki, Temur's Roar (TDC) 3
@@ -72,7 +75,7 @@
 1 Ureni of the Unwritten (TDC) 9
 1 Ureni, the Song Unending (TDM) 233
 1 Sarkhan, Dragon Ascendant (TDM) 118
-1 Ran and Shaw (TLA) 150
+1 Kraven, Proud Predator (SPM) 132
 1 Smaug the Magnificent (HOB) 110
 1 Dragonhawk, Fate's Tempest (BLB) 132
 1 Fang, Roku's Companion (TLE) 115
@@ -103,6 +106,7 @@
 1 Mythweaver Poq (YLCI) 19
 1 Draconic Visitor (FRA) 80
 1 Ghalta, Primal Hunger (FDN) 222
+1 Selvala, Heart of the Wilds (JMP) 429
 
 # Noncreature spells
 1 Temur Ascendancy (KTK) 207
@@ -116,7 +120,6 @@
 1 Dracogenesis (TDM) 105
 1 Trap Essence (KTK) 209
 1 Grow Old Together (YWOE) 19
-1 There and Back Again (LTR) 151
 1 The Dragon-Kami Reborn // Dragon-Kami's Egg (NEO) 181
 1 The Great Henge (ELD) 161
 1 Dragonstorm Globe (TDM) 241
