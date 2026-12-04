@@ -13,7 +13,7 @@
 #: archetype: Dragonstorm Globe), and Silverback Elder turning each creature cast into an artifact/enchantment
 #: archetype: answer or a land. DISTINCT from deck 49 (Scaleforge, the roster's other Dragon deck): the
 #: archetype: commander's cast-power engine and three colours.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 19, card advantage 12)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 18, card advantage 12)
 #: protect: Eshki, Temur's Roar; Temur Ascendancy; Temur Battlecrier; Sarkhan, Soul Aflame; Dragonstorm Globe; Breaching Dragonstorm; Dracogenesis; Miirym, Sentinel Wyrm; Lathliss, Dragon Queen; Silverback Elder; Terror of the Peaks
 #: notes: DRAFTED 2026-12-03 from the owner's 86-card Temur pile (.cycle/temur-pile-analysis.md, board
 #: notes: builds/temur): the 52 nonland cards graded ★ or better, plus Terror of the Peaks, Silverback
@@ -52,8 +52,14 @@
 #: notes: each, but the tokens are not cast, so Eshki ignores them); −Desolation of Smaug +Mephit's Enthusiasm
 #: notes: (Desolation dealt 3 to each non-Dragon, Eshki included); −Lozhan +Defend the Rider (hexproof and
 #: notes: indestructible on Eshki for {G}). The Island->Forest rebalance `consistency` offered with the full
-#: notes: package does not fire on this list, so the basics stay 8/6/3. Pending on the board: Chaos Warp marked to
-#: notes: cut, and Dreamtide Whale, Ghalta and Rishkar's Expertise marked to add (two more cuts needed).
+#: notes: package did not fire on that list, so the basics stayed 8/6/3 then.
+#: notes: 2026-12-04: −Sarkhan, Dragonsoul +Ghalta, Primal Hunger (usually {G}{G} for a power-12 cast; loses
+#: notes: the +2 one-damage sweep, interaction 19 -> 18). Then one Island -> Forest, the rebalance `consistency`
+#: notes: offered once green reached 49 pips against red's 51: sources U 15 / R 24 / G 21 (Tribute 26 -> 28% on T3,
+#: notes: Silverback and Titan 38 -> 42% on T5). Next land step, if green still lags: Botanical Sanctum for an
+#: notes: Island or Grove of the Burnwillows for a Mountain (each about +0.6 points of colour access a card).
+#: notes: Pending on the board: Chaos Warp marked to cut; Dreamtide Whale, Rishkar's Expertise and Bristlebane
+#: notes: Battler marked to add.
 
 # Commander
 1 Eshki, Temur's Roar (TDC) 3
@@ -96,6 +102,7 @@
 1 Anticausal Vestige (EOE) 1
 1 Mythweaver Poq (YLCI) 19
 1 Draconic Visitor (FRA) 80
+1 Ghalta, Primal Hunger (FDN) 222
 
 # Noncreature spells
 1 Temur Ascendancy (KTK) 207
@@ -110,7 +117,6 @@
 1 Trap Essence (KTK) 209
 1 Grow Old Together (YWOE) 19
 1 There and Back Again (LTR) 151
-1 Sarkhan, Dragonsoul (M19) 296
 1 The Dragon-Kami Reborn // Dragon-Kami's Egg (NEO) 181
 1 The Great Henge (ELD) 161
 1 Dragonstorm Globe (TDM) 241
@@ -146,8 +152,8 @@
 1 Prismatic Vista (SPG) 38
 1 Fabled Passage (BLB) 252
 8 Mountain (TRK) 323
-6 Forest (TRK) 325
-3 Island (TRK) 319
+7 Forest (TRK) 325
+2 Island (TRK) 319
 
 #~ +Stonehide Ancient // Warning Tremor | BENCH (builder temur): 6/6 flier that bounces every non-Dragon creature; a reset in a Dragon board, but it bounces Eshki too
 #~ +Wrenn and Realmbreaker | BENCH: every land taps for any colour; the fix if the triple pips misbehave
