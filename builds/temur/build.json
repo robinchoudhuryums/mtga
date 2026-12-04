@@ -623,6 +623,71 @@
    "name": "Trumpeting Carnosaur",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Tribute to the World Tree",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Giant-Man, Gargantuan Genius",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Jolene, Plundering Pugilist",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mine Security",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan, Wanderer to Shiv",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Fountainport Charmer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Bramblearmor Brawler",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Garruk, Wrath of the Wilds",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Leaf-Leap Guide",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ravenous Pursuit",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mephit's Enthusiasm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Lukka, Coppercoat Outcast",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Bonders' Enclave",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1462,6 +1527,97 @@
   "Trumpeting Carnosaur": {
    "group": "Real",
    "text": "Rare craft. Power-7 cast for {4}{R}{R} (Eshki draws and burns), then discover 5: the free spell is CAST, so a creature found triggers Eshki again. Can be discarded for 3 damage to a creature. Cut candidate: Sarkhan, Dragonsoul.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Tribute to the World Tree": {
+   "group": "Strong",
+   "text": "OWNED. Whenever a creature you control enters, draw if its power is 3 or greater, otherwise two +1/+1 counters: nearly every creature here draws a card, tokens included. {G}{G}{G} on 20 green sources arrives a turn late. Cut candidate: Eshki Dragonclaw.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Giant-Man, Gargantuan Genius": {
+   "group": "Strong",
+   "text": "OWNED. A power-6 cast for {3}{G}{G} (Eshki draws and burns). Each first main phase adds {G} per creature you control with power 4 or greater: most of this deck. Cut candidate: Ran and Shaw.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Jolene, Plundering Pugilist": {
+   "group": "Situational",
+   "text": "OWNED. A power-4 cast for {1}{R}{G} (Eshki draws). Attacking with a power-4+ creature makes a Treasure; {1}{R}, sacrifice a Treasure: 1 damage to any target. Cut candidate: Fang, Roku's Companion.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Mine Security": {
+   "group": "Real",
+   "text": "OWNED. A 2-mana power-3 cast (a counter only), but it conjures Flametongue Kavu into the top eight cards, castable for {0}: a free power-4 cast (Eshki draws) that deals 4 to a creature. Kavu's damage is mandatory and can hit your own creature if they have none. Cut candidate: Whirlwing Stormbrood // Dynamic Soar.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Sarkhan, Wanderer to Shiv": {
+   "group": "Strong",
+   "text": "Mythic craft. {3}{R} planeswalker. +1: conjure a Shivan Dragon (5/5 flier: a power-5 cast, Eshki draws). +1: Dragon cards in hand perpetually cost {1} less and can be cast for their mana value in generic. -2: 3 damage to a creature. Cut candidate: Illuna, Apex of Wishes.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Fountainport Charmer": {
+   "group": "Situational",
+   "text": "OWNED. {1}{G} 2/3 (power 2: a counter only). Creature cards in hand perpetually cost {1} less; Offspring {2} makes a token copy whose entry discounts them again. Cut candidate: Fearsome Whelp.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Bramblearmor Brawler": {
+   "group": "Situational",
+   "text": "OWNED. A power-5 cast for {2}{G}{G} (Eshki draws); can't be countered, trample. Each noncreature spell an opponent casts gives every creature card in your library +1/+1 for good, pushing 3s to 4 and 5s to 6. Cut candidate: Thrakkus the Butcher.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Garruk, Wrath of the Wilds": {
+   "group": "Real",
+   "text": "Mythic craft. {2}{G}{G}. +1 each turn: a creature card in hand perpetually gets +1/+1 and costs {1} less (a 5 becomes a 6). -1: a spellbook creature onto the battlefield (no Eshki trigger). -6: team +3/+3 and trample. Cut candidate: Sarkhan Unbroken.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Leaf-Leap Guide": {
+   "group": "Strong",
+   "text": "Mythic craft. {G}{U} 1/1. Each creature entering grows it and itself +1/+1 for good. {1},{T}: return another creature to hand, then recast it: another Eshki trigger, bigger each time, and its enter ability again (Overlords, Uro, Scourge). Cut candidate: Cunning Azurescale // Divining Dive.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Ravenous Pursuit": {
+   "group": "Strong",
+   "text": "Rare craft. {1}{G} sorcery: your creature deals damage equal to its power to their creature; the excess becomes +X/+X on a creature card in hand, for good. Cheap removal that also feeds Eshki's thresholds. Cut candidate: Dragonback Assault.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Mephit's Enthusiasm": {
+   "group": "Strong",
+   "text": "Uncommon craft. {1}{R} sorcery: 4 damage to a creature or planeswalker; excess damage becomes a boon giving your next creature spell +X/+0 for good. Cut candidate: Desolation of Smaug.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Lukka, Coppercoat Outcast": {
+   "group": "Strong",
+   "text": "OWNED. {3}{R}{R}. +1: exile the top three; creature cards among them can be cast from exile while you control a Lukka (casts feed Eshki). -2: exile your creature, put a bigger one onto the battlefield (no Eshki trigger). -7: each creature deals its power to each opponent. Cut candidate: Sarkhan, Dragonsoul.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Bonders' Enclave": {
+   "group": "Situational",
+   "text": "Rare craft. A colorless land: {3},{T}: draw a card while you control a power-4+ creature, which is most turns here. It costs a coloured source; take it for a Mountain (red has the most sources, 24). Cut candidate: Mountain.",
    "graded_at": {
     "111": "c92f7d6cd8bf"
    }
@@ -2546,6 +2702,84 @@
   "Trumpeting Carnosaur": {
    "E": {
     "m": "★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Tribute to the World Tree": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Giant-Man, Gargantuan Genius": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Jolene, Plundering Pugilist": {
+   "E": {
+    "m": "◇",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Mine Security": {
+   "E": {
+    "m": "★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Sarkhan, Wanderer to Shiv": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Fountainport Charmer": {
+   "E": {
+    "m": "◇",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Bramblearmor Brawler": {
+   "E": {
+    "m": "◇",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Garruk, Wrath of the Wilds": {
+   "E": {
+    "m": "★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Leaf-Leap Guide": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Ravenous Pursuit": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Mephit's Enthusiasm": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Lukka, Coppercoat Outcast": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Bonders' Enclave": {
+   "E": {
+    "m": "◇",
     "graded_at": "c92f7d6cd8bf"
    }
   }
