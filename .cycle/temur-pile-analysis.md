@@ -97,3 +97,11 @@ nor on anything put onto the battlefield (unearth, reanimation, discover's own p
 Considered and left off: Keranos, Nylea, Purphoros, Xenagos (more Gods), Zendikar Incarnate, Mirkwood
 Pathmaker, Veteran Charger, Garruk, Wrath of the Wilds, U.S.S. Discovery (a Spacecraft: no trigger itself,
 though its discover casts can).
+
+## 7. Whole-deck regrade (2026-12-04)
+All 78 off-deck board cards regraded against the current list, on what each does for the whole deck, not only
+Eshki. Top tier: Garruk's Uprising and Monstrous Vortex (both owned). Draconic Visitor changed several grades:
+every artifact token becomes a 5/5 flying Dragon, so Treasure and Food makers (Tireless Provisioner, The Misty
+Mountains Cold, Jolene, Old Gnawbone) now make Dragons. Cut pool, owner keeps aside: Herd Heirloom, Genesis
+Ultimatum, Earthquake Dragon, Trap Essence, Dragonback Assault (3 to each creature, yours too).
+
