@@ -979,10 +979,10 @@
    }
   },
   "Desolation of Smaug": {
-   "group": "Strong",
-   "text": "3 damage to each NON-Dragon creature (watch Eshki, Rule 5), then four mana for Dragon spells: a sweeper that also casts the next threat.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Mephit's Enthusiasm. 3 damage to each NON-Dragon creature (watch Eshki, Rule 5), then four mana for Dragon spells: a sweeper that also casts the next threat.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "465bb58328d0"
    }
   },
   "Fearsome Whelp": {
@@ -1021,10 +1021,10 @@
    }
   },
   "Draconic Visitor": {
-   "group": "Situational",
-   "text": "OWNED. Every artifact token becomes a 5/5 flying Dragon instead: it turns the Treasure ramp (Smaug, Goldspan, Misty Mountains) into bodies (Rule 5). Spice, not a staple.",
+   "group": "Real",
+   "text": "IN DECK (2026-12-04, for Encroaching Dragonstorm). OWNED. Every artifact token becomes a 5/5 flying Dragon instead: Goldspan's, Ancient Copper's and Sarkhan, Dragon Ascendant's Treasures become bodies, and Terror of the Peaks and Scourge of Valkas fire on each. The tokens are not cast, so Eshki ignores them.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "465bb58328d0"
    }
   },
   "Goldspan Dragon": {
@@ -1217,10 +1217,10 @@
    }
   },
   "Encroaching Dragonstorm": {
-   "group": "Strong",
-   "text": "OWNED. Two basics onto the battlefield, and it returns to hand when a Dragon enters to ramp again.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Draconic Visitor. OWNED. Two basics onto the battlefield, and it returns to hand when a Dragon enters to ramp again.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "465bb58328d0"
    }
   },
   "Maelstrom of the Spirit Dragon": {
@@ -1238,10 +1238,10 @@
    }
   },
   "Lozhan, Dragons' Legacy": {
-   "group": "Strong",
-   "text": "OWNED. Each Dragon cast deals its mana value to any non-commander target: removal and reach.",
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Defend the Rider. OWNED. Each Dragon cast deals its mana value to any non-commander target: removal and reach.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "465bb58328d0"
    }
   },
   "Ancient Copper Dragon": {
@@ -1288,9 +1288,9 @@
   },
   "Niv-Mizzet, Visionary": {
    "group": "Strong",
-   "text": "IN DECK (2026-12-04, for Spinerock Tyrant). OWNED. 5/5 flying Dragon (Eshki draws). \"Whenever a source you control deals noncombat damage to an opponent, you draw that many cards\": each Eshki burn, and Terror of the Peaks / Scourge / Lozhan to the face, becomes that many cards.",
+   "text": "IN DECK (2026-12-04, for Spinerock Tyrant). OWNED. 5/5 flying Dragon (Eshki draws). \"Whenever a source you control deals noncombat damage to an opponent, you draw that many cards\": each Eshki burn, and Terror of the Peaks / Scourge to the face, becomes that many cards.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "465bb58328d0"
    }
   },
   "Twinflame Tyrant": {
@@ -1358,16 +1358,16 @@
   },
   "Bristlebane Battler": {
    "group": "Strong",
-   "text": "Rare craft. Printed 6/6 for {1}{G}; the -1/-1 counters only apply on the battlefield, so the cast is power 6 (Eshki draws and burns). Sheds a counter whenever another creature enters, so it grows into a 6/6 trample, ward {2}. Cut candidate: Encroaching Dragonstorm.",
+   "text": "Rare craft. Printed 6/6 for {1}{G}; the -1/-1 counters only apply on the battlefield, so the cast is power 6 (Eshki draws and burns). Sheds a counter whenever another creature enters, so it grows into a 6/6 trample, ward {2}. Cut candidate: Goro-Goro, Disciple of Ryusei.",
    "graded_at": {
-    "111": "68a482729aeb"
+    "111": "465bb58328d0"
    }
   },
   "Loch Mare": {
    "group": "Strong",
-   "text": "OWNED. A 4-power cast for {1}{U}, so Eshki draws on turn 2-3. Afterwards {1}{U}, remove a counter: draw a card (up to three), and the two-counter mode taps and stuns a creature. Cut candidates: Smaug the Magnificent, Lozhan, Dragons' Legacy.",
+   "text": "OWNED. A 4-power cast for {1}{U}, so Eshki draws on turn 2-3. Afterwards {1}{U}, remove a counter: draw a card (up to three), and the two-counter mode taps and stuns a creature. Cut candidate: Smaug the Magnificent.",
    "graded_at": {
-    "111": "d919f2105bdd"
+    "111": "465bb58328d0"
    }
   },
   "The Great Henge": {
@@ -1379,23 +1379,23 @@
   },
   "Selvala, Heart of the Wilds": {
    "group": "Real",
-   "text": "OWNED mythic. {G},{T}: add X mana where X is your greatest power, so 6+ mana from one tap in this deck. The draw half is symmetric but your creatures are usually the biggest. Cut candidate: Encroaching Dragonstorm.",
+   "text": "OWNED mythic. {G},{T}: add X mana where X is your greatest power, so 6+ mana from one tap in this deck. The draw half is symmetric but your creatures are usually the biggest. Cut candidate: Herd Heirloom.",
    "graded_at": {
-    "111": "68a482729aeb"
+    "111": "465bb58328d0"
    }
   },
   "Defend the Rider": {
    "group": "Real",
-   "text": "OWNED. Eshki starts as a 2/2 and grows, so he draws removal; {G} at instant speed gives him hexproof and indestructible (or makes a 1/1 Pilot). The deck has 4 protection pieces. Cut candidates: Smaug the Magnificent, Lozhan, Dragons' Legacy.",
+   "text": "IN DECK (2026-12-04, for Lozhan). OWNED. Eshki starts as a 2/2 and grows, so he draws removal; {G} at instant speed gives him hexproof and indestructible (or makes a 1/1 Pilot). The deck has 4 protection pieces.",
    "graded_at": {
-    "111": "d919f2105bdd"
+    "111": "465bb58328d0"
    }
   },
   "Dreamtide Whale": {
    "group": "Situational",
-   "text": "Rare craft. SPICE. A 7-power cast for {2}{U} (Eshki draws and burns). Proliferates whenever a player casts their second spell in a turn, which adds to Eshki's counters. Vanishing 2: it leaves after two upkeeps. Cut candidates: Smaug the Magnificent, Lozhan, Dragons' Legacy.",
+   "text": "Rare craft. SPICE. A 7-power cast for {2}{U} (Eshki draws and burns). Proliferates whenever a player casts their second spell in a turn, which adds to Eshki's counters. Vanishing 2: it leaves after two upkeeps. Cut candidate: Smaug the Magnificent.",
    "graded_at": {
-    "111": "d919f2105bdd"
+    "111": "465bb58328d0"
    }
   },
   "Ball Lightning": {
@@ -1407,9 +1407,9 @@
   },
   "Stingerback Terror": {
    "group": "Situational",
-   "text": "OWNED. SPICE. Plot it for {2}{R} and cast it free on a later turn, which still counts as a cast (power 7: Eshki draws and burns). A 7/7 flying trampler that gets -1/-1 per card in hand, which fights Eshki's draws. Cut candidate: Encroaching Dragonstorm.",
+   "text": "OWNED. SPICE. Plot it for {2}{R} and cast it free on a later turn, which still counts as a cast (power 7: Eshki draws and burns). A 7/7 flying trampler that gets -1/-1 per card in hand, which fights Eshki's draws. Cut candidate: Fearsome Whelp.",
    "graded_at": {
-    "111": "68a482729aeb"
+    "111": "465bb58328d0"
    }
   },
   "Rishkar's Expertise": {
@@ -1491,9 +1491,9 @@
   },
   "Lumra, Bellow of the Woods": {
    "group": "Real",
-   "text": "OWNED. Power equals your lands, so power 6+ by the time you cast it for {4}{G}{G} (Eshki draws and burns). Enters, mills four and returns every land card from your graveyard to the battlefield. Cut candidate: Encroaching Dragonstorm.",
+   "text": "OWNED. Power equals your lands, so power 6+ by the time you cast it for {4}{G}{G} (Eshki draws and burns). Enters, mills four and returns every land card from your graveyard to the battlefield. Cut candidate: Thrakkus the Butcher.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "465bb58328d0"
    }
   },
   "Thassa, Deep-Dwelling": {
@@ -1603,9 +1603,9 @@
   },
   "Mephit's Enthusiasm": {
    "group": "Strong",
-   "text": "Uncommon craft. {1}{R} sorcery: 4 damage to a creature or planeswalker; excess damage becomes a boon giving your next creature spell +X/+0 for good. Cut candidate: Desolation of Smaug.",
+   "text": "IN DECK (2026-12-04, for Desolation of Smaug). Uncommon craft. {1}{R} sorcery: 4 damage to a creature or planeswalker; excess damage becomes a boon giving your next creature spell +X/+0 for good.",
    "graded_at": {
-    "111": "c92f7d6cd8bf"
+    "111": "465bb58328d0"
    }
   },
   "Lukka, Coppercoat Outcast": {
@@ -2069,6 +2069,94 @@
     "Uro, Titan of Nature's Wrath",
     "Vivien Reid",
     "Yavimaya Coast"
+   ],
+   "465bb58328d0": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Genesis Ultimatum",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Mine Security",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ran and Shaw",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Dragonsoul",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Slumbering Trudge",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "There and Back Again",
+    "Thrakkus the Butcher",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -2321,8 +2409,8 @@
   },
   "Desolation of Smaug": {
    "E": {
-    "m": "★★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "465bb58328d0"
    }
   },
   "Fearsome Whelp": {
@@ -2357,8 +2445,8 @@
   },
   "Draconic Visitor": {
    "E": {
-    "m": "◇",
-    "graded_at": "8ae0cba3c128"
+    "m": "★",
+    "graded_at": "465bb58328d0"
    }
   },
   "Goldspan Dragon": {
@@ -2525,8 +2613,8 @@
   },
   "Encroaching Dragonstorm": {
    "E": {
-    "m": "★★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "465bb58328d0"
    }
   },
   "Maelstrom of the Spirit Dragon": {
@@ -2543,8 +2631,8 @@
   },
   "Lozhan, Dragons' Legacy": {
    "E": {
-    "m": "★★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "465bb58328d0"
    }
   },
   "Ancient Copper Dragon": {
@@ -2670,7 +2758,7 @@
   "Defend the Rider": {
    "E": {
     "m": "★",
-    "graded_at": "d919f2105bdd"
+    "graded_at": "465bb58328d0"
    }
   },
   "Dreamtide Whale": {
@@ -2856,7 +2944,7 @@
   "Mephit's Enthusiasm": {
    "E": {
     "m": "★★",
-    "graded_at": "c92f7d6cd8bf"
+    "graded_at": "465bb58328d0"
    }
   },
   "Lukka, Coppercoat Outcast": {
