@@ -1,0 +1,1195 @@
+{
+ "schema": 1,
+ "title": "Slimefoot and Squee pile",
+ "decks": [
+  {
+   "key": "S",
+   "id": "builds/slimefoot/seed.txt",
+   "label": "Slimefoot",
+   "seed": true
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Slimefoot's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Coram, the Undertaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Riveteers Ascendancy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Eddie Brock",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mr. Orfeo, the Boulder",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Hearthhull, the Worldseed",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ognis, the Dragon's Lash",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Soul of Windgrace",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Winter, Misanthropic Guide",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Darigaaz, Shivan Champion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ziatora's Envoy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Korvold, Fae-Cursed King",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Disa the Restless",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Szarel, Genesis Shepherd",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "The Reaper, King No More",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ziatora, the Incinerator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Darigaaz Reincarnated",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Living End",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vat of Rebirth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Soulcoil Viper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Churning Reservoir",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Kuldotha Cackler",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Urabrask's Forge",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Urabrask's Anointer",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Evolving Adaptive",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Incubation Sac",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Gyox, Brutal Carnivora",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cinderslash Ravager",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Migloz, Maze Crusher",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Etali, Primal Conqueror // Etali, Primal Sickness",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Glissa Sunslayer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Glissa, Herald of Predation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Necrogen Rotpriest",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Evereth, Viceroy of Plunder",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ayara, Widow of the Realm // Ayara, Furnace Queen",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sporecrown Thallid",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Shroofus Sproutsire",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ferrafor, Young Yew",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nemata, Primeval Warden",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Mycotyrant",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Verdeloth the Ancient",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tendershoot Dryad",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Saurian Symbiote",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Verdant Embrace",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Slimefoot, the Stowaway",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thallid Soothsayer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Deathbonnet Sprout // Deathbonnet Hulk",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Propagator Primordium",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Slimy Piper",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tendril of the Mycotyrant",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Skullspore Nexus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Akawalli, the Seething Tower",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Slimefoot, Thallid Transplant",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rhizome Lurcher",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Molderhulk",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Badgermole Cub",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mole Man, Moloid Master",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bristly Bill, Spine Sower",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bayou Groff",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nissa, Voice of Zendikar",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Blooming Cactusfolk",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Verdant Kraken",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Insidious Roots",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cactusfolk Sureshot",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Phylath, World Sculptor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Blighted Nightmare",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Grim Reaper's Scythe",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Seer of Stolen Sight",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ninja Teen",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Darklight Phoenix",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Unforgiving One",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thran Vigil",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Undead Hand Ninja",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fang, Fearless l'Cie",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Isareth the Awakener",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Blastoneuron",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sela, Tal Shiar Paradox",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Soul Enervation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Defiled Crypt // Cadaver Lab",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Syr Konrad, the Grim",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Attuned Hunter",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dredger's Insight",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Chalk Outline",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hologram Stalker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vash, Freelance Archaeologist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Ooze",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sheoldred // The True Scriptures",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sheoldred, Whispering One",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gix, Yawgmoth Praetor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vorinclex // The Grand Evolution",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Realmbreaker, the Invasion Tree",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vorinclex, Voice of Hunger",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vorinclex, Monstrous Raider",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Urabrask the Hidden",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Urabrask // The Great Work",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Haunt of the Dead Marshes",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Quest for the Necropolis",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Reanimate",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Desperate Plea",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Emperor of Bones",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Grafted Butcher",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Soul Stone",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ichor Shade",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kami of Mourning",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Liliana, Heretical Healer // Liliana, Defiant Necromancer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ral Zarek, Guest Lecturer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Too Evil to Stay Dead",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Xu-Ifit, Osteoharmonist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Body Launderer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ruthless Technomancer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Terror of Towashi",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "U.S.S. Reliant, From Hell's Heart",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Long Reach of Night // Animus of Night's Reach",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Archpriest of Shadows",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Drana, the Last Bloodchief",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fire Nation Salvagers",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rescue from the Underworld",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tergrid, God of Fright // Tergrid's Lantern",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ultron the Annihilator",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Haunting Voyage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Rise of Sozin",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ancient Brass Dragon",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bringer of the Last Gift",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Virtue of Persistence // Locthwain Scorn",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Forgehammer Centurion",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jet Collector",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mister Immortal",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dr. Leonard \"Bones\" McCoy",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Avatar Destiny",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Shandalar // Leyline Surge",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ecological Appreciation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Alesha, Who Laughs at Fate",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Carnage, Crimson Chaos",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Charforger",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kardur's Vicious Return",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rakdos Joins Up",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Orcus, Prince of Undeath",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fiend Artisan",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Perennial Gravewarden",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Seedship Broodtender",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Grist, the Hunger Tide",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Long Feng, Grand Secretariat",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sméagol, Helpful Guide",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nissa of Shadowed Boughs",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tyvar, Jubilant Brawler",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rise of the Witch-king",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Diregraf Rebirth",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Badlands Revival",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ygra, Eater of All",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Back for More",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mycoid Resurrection",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ghost Vacuum",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Waking the Trolls",
+   "pile": null,
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Korvold, Fae-Cursed King": {
+   "group": "Strong",
+   "text": "OWNED. Its enter/attack sacrifice can be the commander itself (sending it to the graveyard to loop), and every Saproling or other sacrifice draws a card and grows it. The deck's best engine piece.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Etali, Primal Conqueror // Etali, Primal Sickness": {
+   "group": "Strong",
+   "text": "OWNED. The best reanimation target: returned free beside the commander, it casts every nonland card it exiles from each library. Hard-cast cost barely matters here (framework rule 3).",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Ziatora, the Incinerator": {
+   "group": "Strong",
+   "text": "OWNED. An end-step sacrifice outlet every turn (a Saproling, or the commander to set up the loop) that burns for the creature's power and makes three Treasures.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Soulcoil Viper": {
+   "group": "Strong",
+   "text": "{2}{B}: sacrifices itself to reanimate any creature (finality counter). A second reanimation line that does not need Saprolings.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Vat of Rebirth": {
+   "group": "Strong",
+   "text": "{B}: every Saproling or creature that dies adds an oil counter, and four counters reanimate any creature. Token deaths fuel it fast.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Glissa Sunslayer": {
+   "group": "Strong",
+   "text": "OWNED. First strike and deathtouch on a 3-drop; each hit draws, destroys an enchantment, or strips counters. Removal and card flow.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Eddie Brock": {
+   "group": "Real",
+   "text": "OWNED. Returns an MV 1 or less creature on entering (thin here); Venom's attack sacrifices a creature to draw cards equal to its mana value. A sacrifice outlet that pays.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Riveteers Ascendancy": {
+   "group": "Real",
+   "text": "Returns a lesser-MV creature when you sacrifice one, once a turn. Tokens are MV 0, so it needs a real creature sacrificed; the commander (MV 3) brings back an MV 2 or less.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Urabrask's Forge": {
+   "group": "Real",
+   "text": "A growing hasty trampler every combat that is sacrificed at end step: a death every turn for Korvold, Vat of Rebirth and sacrifice payoffs.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Coram, the Undertaker": {
+   "group": "Real",
+   "text": "Mills every player each attack and lets you cast from what was milled; grows with the biggest creature in any graveyard. Fills the yard (rule 4).",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Darigaaz, Shivan Champion": {
+   "group": "Real",
+   "text": "5/5 flier for 5 that conjures a free permanent every end step (arrives three upkeeps later). Slow value.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Migloz, Maze Crusher": {
+   "group": "Real",
+   "text": "4/4 for 3 that can destroy an artifact or enchantment ({3}, three oil counters). Cheap body plus an answer.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Darigaaz Reincarnated": {
+   "group": "Situational",
+   "text": "7/7 flying, trample, haste that returns from exile when it dies. A reanimation target, but the hasty body matters most when hard-cast.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Living End": {
+   "group": "Situational",
+   "text": "Mass reanimation of every graveyard, but it sacrifices our own board first and only arrives via suspend 3 ({2}{B}{B}) in this deck.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Winter, Misanthropic Guide": {
+   "group": "Situational",
+   "text": "OWNED. Each player draws two every upkeep: card flow for us, but symmetrical.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "The Reaper, King No More": {
+   "group": "Situational",
+   "text": "Puts -1/-1 counters on two creatures; steals opposing creatures with counters as they die. Removal for X/1s plus theft.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Ziatora's Envoy": {
+   "group": "Situational",
+   "text": "5/4 trampler; combat damage casts or plays the top card free. Blitz returns it each turn but does not set up the loop.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Gyox, Brutal Carnivora": {
+   "group": "Situational",
+   "text": "Oil counter each end step; a dying nontoken creature with oil conjures pumped copies into the library. Slow, off the main engine.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Cinderslash Ravager": {
+   "group": "Situational",
+   "text": "1 damage to each opposing creature: a one-sided sweeper against tokens. No oil support here, so it costs 6.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Szarel, Genesis Shepherd": {
+   "group": "Marginal",
+   "text": "OWNED. A land-sacrifice payoff (deck 89's commander); this deck sacrifices creatures.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Hearthhull, the Worldseed": {
+   "group": "Marginal",
+   "text": "OWNED. Land-sacrifice Spacecraft; needs a land-sacrifice deck.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Soul of Windgrace": {
+   "group": "Marginal",
+   "text": "Land recursion and land discard; does nothing for the creature graveyard.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Mr. Orfeo, the Boulder": {
+   "group": "Marginal",
+   "text": "Doubles one creature's power on attack; combat-only and off plan.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Ognis, the Dragon's Lash": {
+   "group": "Marginal",
+   "text": "Treasures from hasty attackers; few haste creatures here.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Disa the Restless": {
+   "group": "Marginal",
+   "text": "A Lhurgoyf package with no Lhurgoyfs in the pile.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Kuldotha Cackler": {
+   "group": "Out",
+   "text": "Oil-counter attacker; no oil support.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Churning Reservoir": {
+   "group": "Out",
+   "text": "Oil-counter enabler; no oil package.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Urabrask's Anointer": {
+   "group": "Out",
+   "text": "Damage equals oil permanents, which this deck will not have.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Evolving Adaptive": {
+   "group": "Out",
+   "text": "Oil-counter 1-drop; off plan.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Incubation Sac": {
+   "group": "Out",
+   "text": "{4} per 3/3 Golem token; slow and off plan.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/slimefoot/seed.txt": {
+   "a317b3080c3b": [
+    "Slimefoot and Squee"
+   ]
+  }
+ },
+ "verdicts": {
+  "Korvold, Fae-Cursed King": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Etali, Primal Conqueror // Etali, Primal Sickness": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Ziatora, the Incinerator": {
+   "S": {
+    "m": "★★",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Soulcoil Viper": {
+   "S": {
+    "m": "★★",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Vat of Rebirth": {
+   "S": {
+    "m": "★★",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Glissa Sunslayer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Eddie Brock": {
+   "S": {
+    "m": "★",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Riveteers Ascendancy": {
+   "S": {
+    "m": "★",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Urabrask's Forge": {
+   "S": {
+    "m": "★",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Coram, the Undertaker": {
+   "S": {
+    "m": "★",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Darigaaz, Shivan Champion": {
+   "S": {
+    "m": "★",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Migloz, Maze Crusher": {
+   "S": {
+    "m": "★",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Darigaaz Reincarnated": {
+   "S": {
+    "m": "◇",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Living End": {
+   "S": {
+    "m": "◇",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Winter, Misanthropic Guide": {
+   "S": {
+    "m": "◇",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "The Reaper, King No More": {
+   "S": {
+    "m": "◇",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Ziatora's Envoy": {
+   "S": {
+    "m": "◇",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Gyox, Brutal Carnivora": {
+   "S": {
+    "m": "◇",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Cinderslash Ravager": {
+   "S": {
+    "m": "◇",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Szarel, Genesis Shepherd": {
+   "S": {
+    "m": "△",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Hearthhull, the Worldseed": {
+   "S": {
+    "m": "△",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Soul of Windgrace": {
+   "S": {
+    "m": "△",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Mr. Orfeo, the Boulder": {
+   "S": {
+    "m": "△",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Ognis, the Dragon's Lash": {
+   "S": {
+    "m": "△",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Disa the Restless": {
+   "S": {
+    "m": "△",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Kuldotha Cackler": {
+   "S": {
+    "m": "✗",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Churning Reservoir": {
+   "S": {
+    "m": "✗",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Urabrask's Anointer": {
+   "S": {
+    "m": "✗",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Evolving Adaptive": {
+   "S": {
+    "m": "✗",
+    "graded_at": "a317b3080c3b"
+   }
+  },
+  "Incubation Sac": {
+   "S": {
+    "m": "✗",
+    "graded_at": "a317b3080c3b"
+   }
+  }
+ }
+}

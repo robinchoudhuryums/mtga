@@ -1,0 +1,8 @@
+#: name: Slimefoot and Squee pile (seed)
+#: status: placeholder — a Builder seed deck; `builder.py attach` replaces it with the real deck
+#: format: Historic Brawl
+#: colors: BRG
+#: commander: Slimefoot and Squee
+
+# Commander
+1 Slimefoot and Squee (MOC) 447
