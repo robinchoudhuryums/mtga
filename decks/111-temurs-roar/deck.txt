@@ -65,6 +65,8 @@
 #: notes: −Mine Security +Tireless Provisioner (a Treasure or Food per land, a 5/5 Dragon with Draconic Visitor);
 #: notes: −Pick Your Poison +Ravenous Pursuit (owner's call: artifact/enchantment answers 7 -> 6).
 #: notes: 2026-12-04: −Slumbering Trudge +Bristlebane Battler (same 6-power cheap cast, plus trample and ward {2}).
+#: notes: 2026-12-05: −Surrak Dragonclaw +Railway Brawler (Garruk's Uprising already gives trample; Brawler puts
+#: notes: +1/+1 counters equal to its power on each creature that enters). Lost: Surrak's 'can't be countered'.
 #: notes: 2026-12-04: −Ran and Shaw +Kraven, Proud Predator (power = greatest mana value you control: a 3-mana
 #: notes: power-6 cast once a 6-drop is out); −There and Back Again +Selvala, Heart of the Wilds ({G},{T}: X mana
 #: notes: of any colours, X = your greatest power; her draw is symmetric but your creatures are the biggest).
@@ -75,7 +77,7 @@
 # Creatures
 1 Temur Battlecrier (TDM) 228
 1 Uro, Titan of Nature's Wrath (THB) 229
-1 Surrak Dragonclaw (KTK) 206
+1 Railway Brawler (OTJ) 175
 1 Miirym, Sentinel Wyrm (HBG) 242
 1 Ureni of the Unwritten (TDC) 9
 1 Ureni, the Song Unending (TDM) 233

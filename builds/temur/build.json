@@ -793,6 +793,36 @@
    "name": "Radagast of Rhosgobel",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Inga and Esika",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Chandra, Torch of Defiance",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Kogla and Yidaro",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Prismari Command",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Voracious Greatshark",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Outcaster Trailblazer",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -888,10 +918,10 @@
    }
   },
   "Surrak Dragonclaw": {
-   "group": "Strong",
-   "text": "Flash 6/6, can't be countered, your creature spells can't be countered, others get trample. A cast draws and burns off Eshki; trample makes the Dragon board connect.",
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Railway Brawler. A 6/6 flash for 5 that makes your creature spells uncounterable and gives others trample (Garruk's Uprising now covers trample).",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "9334d195e5ab"
    }
   },
   "Sarkhan Unbroken": {
@@ -1743,9 +1773,9 @@
   },
   "Beast Within": {
    "group": "Strong",
-   "text": "Mythic craft. {2}{G} instant: destroy ANY permanent (artifact, enchantment, planeswalker, creature, land); its controller gets a 3/3. The deck's most flexible answer, and at instant speed. Cut candidate: Trap Essence.",
+   "text": "Mythic craft. {2}{G} instant: destroy any permanent (its controller gets a 3/3). The closest replacement for Chaos Warp's 'any permanent at instant speed'; it destroys rather than shuffles.",
    "graded_at": {
-    "111": "4fda95f6e8ef"
+    "111": "9334d195e5ab"
    }
   },
   "Abrade": {
@@ -1764,9 +1794,9 @@
   },
   "Railway Brawler": {
    "group": "Strong",
-   "text": "OWNED. Plot {3}{G} now, cast free later (a cast, power 5: Eshki draws). Then \"whenever another creature you control enters, put X +1/+1 counters on it, where X is its power\": every 6-drop arrives as a 12/12, and with Terror of the Peaks (order Brawler's trigger first) the damage doubles too. The strongest whole-deck card in the sweep.",
+   "text": "IN DECK (2026-12-05, for Surrak Dragonclaw). OWNED. Plot {3}{G} now, cast free later (a cast, power 5: Eshki draws). Then \"whenever another creature you control enters, put X +1/+1 counters on it, where X is its power\": every 6-drop arrives as a 12/12, and with Terror of the Peaks (order Brawler's trigger first) the damage doubles too. The strongest whole-deck card in the sweep.",
    "graded_at": {
-    "111": "0b727de98d3d"
+    "111": "9334d195e5ab"
    }
   },
   "Overlord of the Boilerbilges": {
@@ -1872,6 +1902,48 @@
    "text": "OWNED. {2}{G}{G}: 'The first creature spell you cast each turn costs {2} less to cast and can be cast as though it had flash.' Ramp every turn on its own, and the outlet for Iroh's firebending mana (red mana that lasts only until end of combat): attack, then flash in a big creature mid-combat and Eshki still triggers. Power 2, so a counter on Eshki. Cut candidate: Dragonhawk, Fate's Tempest.",
    "graded_at": {
     "111": "0b727de98d3d"
+   }
+  },
+  "Inga and Esika": {
+   "group": "Strong",
+   "text": "OWNED. {2}{G}{U} 4/4 (Eshki draws). 'Creatures you control have vigilance and \"{T}: Add one mana of any color. Spend this mana only to cast a creature spell.\"' and you draw whenever three or more mana from creatures pays for a creature spell. Ramp and fixing from every creature, plus card draw. Replaces Dragonstorm Globe's mana job far better (the Dragon counters are the loss).",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Chandra, Torch of Defiance": {
+   "group": "Strong",
+   "text": "OWNED. {2}{R}{R} planeswalker: +1 exile the top card and cast it (or 2 damage to the opponent), +1 add {R}{R}, -3 4 damage to a creature, -7 emblem. Removal, ramp and card advantage in one card; sorcery speed and 4 mana where Mephit's is 2.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Kogla and Yidaro": {
+   "group": "Real",
+   "text": "Rare craft. A 7/7 for {2}{R}{R}{G}{G} (Eshki draws and burns) that enters with haste and trample or fights a creature; from hand, {2}{R}{G} and discard destroys an artifact or enchantment at instant speed and draws a card. Three jobs, but {R}{R}{G}{G} is 58% on turn 5.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Prismari Command": {
+   "group": "Real",
+   "text": "Rare craft. {1}{U}{R} instant, choose two: 2 damage to any target, loot two, a Treasure (a 5/5 Dragon with Draconic Visitor), destroy an artifact.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Voracious Greatshark": {
+   "group": "Real",
+   "text": "Rare craft. Flash 5/4 for {3}{U}{U} (Eshki draws) that counters an artifact or creature spell when it enters: a counterspell on a body.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Outcaster Trailblazer": {
+   "group": "Real",
+   "text": "OWNED. {2}{G} 4/2 (Eshki draws): adds one mana of any colour on entering, draws whenever another power-4+ creature enters; plot {2}{G}. Overlaps Garruk's Uprising and Tribute.",
+   "graded_at": {
+    "111": "9334d195e5ab"
    }
   }
  },
@@ -2585,6 +2657,94 @@
     "Uro, Titan of Nature's Wrath",
     "Vivien Reid",
     "Yavimaya Coast"
+   ],
+   "9334d195e5ab": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ravenous Pursuit",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -2669,8 +2829,8 @@
   },
   "Surrak Dragonclaw": {
    "E": {
-    "m": "★★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
    }
   },
   "Sarkhan Unbroken": {
@@ -3402,7 +3562,7 @@
   "Beast Within": {
    "E": {
     "m": "★★",
-    "graded_at": "4fda95f6e8ef"
+    "graded_at": "9334d195e5ab"
    }
   },
   "Abrade": {
@@ -3420,7 +3580,7 @@
   "Railway Brawler": {
    "E": {
     "m": "★★★",
-    "graded_at": "0b727de98d3d"
+    "graded_at": "9334d195e5ab"
    }
   },
   "Overlord of the Boilerbilges": {
@@ -3511,6 +3671,42 @@
    "E": {
     "m": "★★",
     "graded_at": "0b727de98d3d"
+   }
+  },
+  "Inga and Esika": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Chandra, Torch of Defiance": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Kogla and Yidaro": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Prismari Command": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Voracious Greatshark": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Outcaster Trailblazer": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
    }
   }
  }
