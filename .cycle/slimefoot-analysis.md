@@ -45,7 +45,11 @@ The commander's text decides everything:
 
 ## 2. Standing error list
 
-- (none yet)
+- Nemata exiles opposing creatures that would die, so Tergrid (steals sacrificed permanents) gets
+  nothing while Nemata is out. Run one, not both; Nemata won (it is a Saproling source).
+- The pile holds no lands. The manabase is drawn from owned B/R/G lands (`suggest --lands --owned`).
+- Deck 109 (returners) reads 97% theme-similar (graveyard + reanimator) but shares 8 cards and is
+  a different commander and colour pair; similarity there is themes, not cards (G-47).
 
 ## 3. Cross-batch observations
 
@@ -56,6 +60,13 @@ The commander's text decides everything:
 ## 4. Running verdicts
 
 Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ marginal · ✗ out
+
+### Batches 2-5
+
+Graded on the board (`builds/slimefoot`, one reason and one verdict per card). Headline takes:
+Tendershoot Dryad, Slimefoot the Stowaway, Sheoldred (both), Grim Reaper's Scythe, Insidious Roots,
+Reanimate, Fiend Artisan, Grist and Virtue of Persistence at ★★★; the oil, land-sacrifice and
+Lhurgoyf clusters out.
 
 ### Batch 1 (cards 1-30)
 
@@ -90,4 +101,17 @@ Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ ma
 
 ## 5. Consolidated plan (live)
 
-(after the last batch)
+Draft 100 (scratch, measured): commander + 62 nonland + 37 lands. Floor A (interaction 15,
+card advantage 8, per-60 scaled), ramp 5, avg MV 3.86, sources B22 R19 G21, mean on-curve 50%.
+Three cards from outside the pile: Fang is in the pile; Arcane Signet and Herd Heirloom are owned ramp.
+
+**Nonland (62):** Fang, Fearless l'Cie; Arcane Signet; Herd Heirloom; Korvold, Fae-Cursed King; Etali, Primal Conqueror // Etali, Primal Sickness; Ziatora, the Incinerator; Soulcoil Viper; Glissa Sunslayer; Tendershoot Dryad; Slimefoot, the Stowaway; Evereth, Viceroy of Plunder; Ayara, Widow of the Realm // Ayara, Furnace Queen; Sporecrown Thallid; Nemata, Primeval Warden; The Mycotyrant; Verdeloth the Ancient; Thallid Soothsayer; Sheoldred // The True Scriptures; Sheoldred, Whispering One; Syr Konrad, the Grim; Vash, Freelance Archaeologist; Verdant Kraken; Vorinclex // The Grand Evolution; Vorinclex, Voice of Hunger; Urabrask the Hidden; Ruthless Technomancer; Fiend Artisan; Ancient Brass Dragon; Jet Collector; Alesha, Who Laughs at Fate; Orcus, Prince of Undeath; Seedship Broodtender; Saurian Symbiote; Shroofus Sproutsire; Deathbonnet Sprout // Deathbonnet Hulk; Eddie Brock // Venom, Lethal Protector; Migloz, Maze Crusher; Coram, the Undertaker; Seer of Stolen Sight; Vat of Rebirth; The Skullspore Nexus; Grim Reaper's Scythe; Insidious Roots; Blighted Nightmare; Ninja Teen; Soul Enervation; Reanimate; Desperate Plea; The Soul Stone; Too Evil to Stay Dead; Rescue from the Underworld; The Rise of Sozin // Fire Lord Sozin; Grist, the Hunger Tide; Virtue of Persistence // Locthwain Scorn; Invasion of Ikoria // Zilortha, Apex of Ikoria; Rakdos Joins Up; Rise of the Witch-king; Diregraf Rebirth; Back for More; Verdant Embrace; Dredger's Insight; The Long Reach of Night // Animus of Night's Reach.
+
+**Lands (37):** Blazemire Verge; Blightstep Pathway; Blood Crypt; Command Tower; Commercial District; Cragcrown Pathway // Timbercrown Pathway; Dark Fortress; Darkbore Pathway // Slitherbore Pathway; Dragonskull Summit; Fabled Passage; Mana Confluence; Overgrown Tomb; Prismatic Vista; Riveteers Overlook; Stomping Ground; Training Compound; Twisted Landscape; Wastewood Verge; Woodland Cemetery; Ziatora's Proving Ground; 7 Swamp (TRK) 321, 6 Forest (TRK) 325, 4 Mountain (TRK) 323.
+
+**Protect (the ranking cannot see these):** Tendershoot Dryad, Slimefoot the Stowaway, Insidious Roots
+(Saproling supply and mana for the commander's activation), Korvold, Fiend Artisan (outlets that
+put the commander in the graveyard).
+
+**Benched, next in line:** Tergrid (if Nemata goes), Fang's siblings Gix and Chalk Outline (card draw),
+Living End, Bringer of the Last Gift, Darklight Phoenix, Haunt of the Dead Marshes, Mister Immortal.
