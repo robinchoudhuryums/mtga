@@ -156,6 +156,7 @@
    "y": "2023"
   }
  ],
+ "Arni Slays the Troll": [],
  "Averna, the Chaos Bloom": [],
  "Ball Lightning": [],
  "Battle Mammoth": [
@@ -227,6 +228,7 @@
  ],
  "Beluna Grandsquall // Seek Thrills": [],
  "Bilbo, Retired Burglar": [],
+ "Biomancer's Familiar": [],
  "Bonders' Enclave": [
   {
    "a": "Cliff Childs",
@@ -253,12 +255,42 @@
    "y": "2025"
   }
  ],
+ "Bootleggers' Stash": [
+  {
+   "a": "Anastasia Ovchinnikova",
+   "art": "https://cards.scryfall.io/art_crop/front/8/0/80b5b7e1-52c2-4453-b3c0-efe2cebad6ce.jpg?1783923109",
+   "cn": "134",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/0/80b5b7e1-52c2-4453-b3c0-efe2cebad6ce.jpg?1783923109",
+   "r": "M",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Dominik Mayer",
+   "art": "https://cards.scryfall.io/art_crop/front/e/3/e32eb60a-14ac-4ea9-a4c5-6597194af0c1.jpg?1783923041",
+   "cn": "288",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/3/e32eb60a-14ac-4ea9-a4c5-6597194af0c1.jpg?1783923041",
+   "r": "M",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  }
+ ],
  "Bramblearmor Brawler": [],
+ "Braulios of Pheres Band": [],
+ "Brazen Bluff": [],
  "Breaching Dragonstorm": [],
  "Bristlebane Battler": [],
+ "Buster Sword": [],
  "Bygone Colossus": [],
  "Capricious Hellraiser": [],
  "Cavern-Hoard Dragon": [],
+ "Chandra's Ignition": [],
  "Chandra, Torch of Defiance": [
   {
    "a": "Magali Villeneuve",
@@ -327,6 +359,32 @@
   }
  ],
  "City on Fire": [],
+ "Colossification": [
+  {
+   "a": "Johan Grenier",
+   "art": "https://cards.scryfall.io/art_crop/front/7/b/7b6e6f2a-5015-44c6-aa8d-85188494d1a6.jpg?1783931039",
+   "cn": "148",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/b/7b6e6f2a-5015-44c6-aa8d-85188494d1a6.jpg?1783931039",
+   "r": "R",
+   "set": "IKO",
+   "sn": "Ikoria: Lair of Behemoths",
+   "y": "2020"
+  },
+  {
+   "a": "Mathias Kollros",
+   "art": "https://cards.scryfall.io/art_crop/front/6/f/6faa8a7b-d886-4005-950d-bad589b6e03a.jpg?1783930959",
+   "cn": "364",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/f/6faa8a7b-d886-4005-950d-bad589b6e03a.jpg?1783930959",
+   "r": "R",
+   "set": "IKO",
+   "sn": "Ikoria: Lair of Behemoths",
+   "y": "2020"
+  }
+ ],
+ "Combustion Man": [],
+ "Cosmic Cube": [],
  "Cosmic Sovereign": [],
  "Cunning Azurescale // Divining Dive": [],
  "Dathon, His Heart Open": [],
@@ -358,6 +416,7 @@
   }
  ],
  "Defend the Rider": [],
+ "Descendants' Path": [],
  "Desolation of Smaug": [],
  "Dracogenesis": [],
  "Draconic Disciple": [],
@@ -373,10 +432,13 @@
  "Dreamtide Whale": [],
  "Earthquake Dragon": [],
  "Echocasting Symposium": [],
+ "Eladamri, Korvecdal": [],
  "Encroaching Dragonstorm": [],
  "Eshki Dragonclaw": [],
+ "Exponential Growth": [],
  "Fang, Roku's Companion": [],
  "Fearsome Whelp": [],
+ "Fight Rigging": [],
  "Fountainport Charmer": [],
  "Frontier Bivouac": [
   {
@@ -402,6 +464,7 @@
    "y": "2025"
   }
  ],
+ "Fuel Tank Feaster": [],
  "Galazeth Prismari": [
   {
    "a": "Raymond Swanland",
@@ -774,6 +837,7 @@
  "Molten Monstrosity": [],
  "Monstrous Vortex": [],
  "Mythweaver Poq": [],
+ "Neyith of the Dire Hunt": [],
  "Niv-Mizzet, Visionary": [],
  "North Wind Avatar": [],
  "Old Gnawbone": [
@@ -803,10 +867,12 @@
   }
  ],
  "Omnath, Locus of the Roil": [],
+ "Orcrist, Goblin-cleaver": [],
  "Outcaster Trailblazer": [],
  "Overlord of the Boilerbilges": [],
  "Overlord of the Floodpits": [],
  "Overlord of the Hauntwoods": [],
+ "Pathbreaker Ibex": [],
  "Pick Your Poison": [
   {
    "a": "Julia Metzger",
@@ -834,7 +900,9 @@
    "y": "2026"
   }
  ],
+ "Primal Empathy": [],
  "Prismari Command": [],
+ "Professional Face-Breaker": [],
  "Quakebringer": [
   {
    "a": "Lucas Graciano",
@@ -864,8 +932,50 @@
  "Quandrix, the Proof": [],
  "Radagast of Rhosgobel": [],
  "Railway Brawler": [],
+ "Ram Through": [],
  "Ran and Shaw": [],
+ "Raph & Mikey, Troublemakers": [],
+ "Rashmi, Eternities Crafter": [],
  "Ravenous Pursuit": [],
+ "Renata, Called to the Hunt": [
+  {
+   "a": "Chris Rahn",
+   "art": "https://cards.scryfall.io/art_crop/front/2/b/2b27e6b2-13ad-42b2-a121-70935913723d.jpg?1783931530",
+   "cn": "196",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/b/2b27e6b2-13ad-42b2-a121-70935913723d.jpg?1783931530",
+   "r": "U",
+   "set": "THB",
+   "sn": "Theros Beyond Death",
+   "y": "2020"
+  },
+  {
+   "a": "Jason A. Engle",
+   "art": "https://cards.scryfall.io/art_crop/front/9/7/97ce113d-6757-45ac-8517-5fd531079ff9.jpg?1783931502",
+   "cn": "267",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/7/97ce113d-6757-45ac-8517-5fd531079ff9.jpg?1783931502",
+   "r": "U",
+   "set": "THB",
+   "sn": "Theros Beyond Death",
+   "y": "2020"
+  },
+  {
+   "a": "Jason A. Engle",
+   "art": "https://cards.scryfall.io/art_crop/front/1/9/1998356b-4eb3-43a7-8534-10eb212c7f2a.jpg?1783916868",
+   "cn": "28",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/1/9/1998356b-4eb3-43a7-8534-10eb212c7f2a.jpg?1783916868",
+   "r": "U",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
  "Riku of Many Paths": [
   {
    "a": "Denys Tsiperko",
@@ -907,8 +1017,10 @@
  "Seedship Impact": [],
  "Selvala, Heart of the Wilds": [],
  "Silverback Elder": [],
+ "Sita Varma, Masked Racer": [],
  "Slumbering Trudge": [],
  "Smaug the Magnificent": [],
+ "Smuggler's Surprise": [],
  "Song of Creation": [],
  "Spinerock Tyrant": [],
  "Starwinder": [],
@@ -1052,6 +1164,7 @@
  "The Pride of Hull Clade": [],
  "There and Back Again": [],
  "Thrakkus the Butcher": [],
+ "Tifa's Limit Break": [],
  "Tireless Provisioner": [
   {
    "a": "Wangjie Li",
@@ -1106,6 +1219,47 @@
  "Tribute to the World Tree": [],
  "Trumpeting Carnosaur": [],
  "Twinflame Tyrant": [],
+ "Unnatural Growth": [
+  {
+   "a": "Svetlin Velinov",
+   "art": "https://cards.scryfall.io/art_crop/front/6/7/6748a844-e185-4e3b-ac1d-8a735666d8ae.jpg?1783925569",
+   "cn": "206",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/7/6748a844-e185-4e3b-ac1d-8a735666d8ae.jpg?1783925569",
+   "r": "R",
+   "set": "MID",
+   "sn": "Innistrad: Midnight Hunt",
+   "y": "2021"
+  },
+  {
+   "a": "Francoyovich",
+   "art": "https://cards.scryfall.io/art_crop/front/6/f/6f32f0e3-9ff6-4e86-b7ec-24f6cee998b2.jpg?1783914915",
+   "cn": "62",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/f/6f32f0e3-9ff6-4e86-b7ec-24f6cee998b2.jpg?1783914915",
+   "r": "R",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Alex Ross",
+   "art": "https://cards.scryfall.io/art_crop/front/6/b/6b30090a-17b1-4e4d-a70c-bd232b5b3316.jpg?1783903310",
+   "cn": "84",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/b/6b30090a-17b1-4e4d-a70c-bd232b5b3316.jpg?1783903310",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  }
+ ],
  "Ureni of the Unwritten": [],
  "Ureni's Counsel": [],
  "Ureni, the Song Unending": [],
@@ -1115,5 +1269,7 @@
  "Warp Speed": [],
  "Whirlwing Stormbrood // Dynamic Soar": [],
  "Wildvine Pummeler": [],
- "Wistfulness": []
+ "Wistfulness": [],
+ "Wolverine, Best There Is": [],
+ "Xenagos, God of Revels": []
 }

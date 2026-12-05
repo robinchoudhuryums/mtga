@@ -823,6 +823,156 @@
    "name": "Outcaster Trailblazer",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Eladamri, Korvecdal",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ram Through",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Smuggler's Surprise",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Primal Empathy",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Rashmi, Eternities Crafter",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Cosmic Cube",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Buster Sword",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Fight Rigging",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Raph & Mikey, Troublemakers",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Xenagos, God of Revels",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Combustion Man",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Bootleggers' Stash",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Fuel Tank Feaster",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Arni Slays the Troll",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Unnatural Growth",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Pathbreaker Ibex",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Braulios of Pheres Band",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Neyith of the Dire Hunt",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Orcrist, Goblin-cleaver",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Chandra's Ignition",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Professional Face-Breaker",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Colossification",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Exponential Growth",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Renata, Called to the Hunt",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Descendants' Path",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sita Varma, Masked Racer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Brazen Bluff",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Tifa's Limit Break",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Wolverine, Best There Is",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Biomancer's Familiar",
+   "pile": "N",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1942,6 +2092,216 @@
   "Outcaster Trailblazer": {
    "group": "Real",
    "text": "OWNED. {2}{G} 4/2 (Eshki draws): adds one mana of any colour on entering, draws whenever another power-4+ creature enters; plot {2}{G}. Overlaps Garruk's Uprising and Tribute.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Eladamri, Korvecdal": {
+   "group": "Strong",
+   "text": "OWNED. {1}{G}{G}: look at the top card any time and 'cast creature spells from the top of your library'. With about 40 creatures that is a steady extra card, and every one is a cast, so Eshki triggers. Korlessa does the same for Dragons only; this is the upgrade. Cut candidate: Korlessa, Scale Singer.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Ram Through": {
+   "group": "Strong",
+   "text": "Common craft. {1}{G} INSTANT: your creature deals its power to theirs; with trample (Garruk's Uprising gives it to everything) the excess hits the opponent. Instant-speed removal that scales with your 6-12 power creatures. Cut candidate: Mephit's Enthusiasm or Ravenous Pursuit (both sorceries).",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Smuggler's Surprise": {
+   "group": "Strong",
+   "text": "OWNED. {G} instant spree: +{1} gives your power-4+ creatures hexproof and indestructible (team protection against removal and wraths); +{2} mills four and returns two creatures or lands; +{4}{G} puts two creatures from hand onto the battlefield (not cast, so no Eshki trigger). Protection 5 -> 6.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Primal Empathy": {
+   "group": "Strong",
+   "text": "Uncommon craft. {1}{G}{U}: each upkeep, draw a card if you control the biggest creature on the battlefield (almost always, here), otherwise a +1/+1 counter. A cheap card engine.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Rashmi, Eternities Crafter": {
+   "group": "Strong",
+   "text": "Mythic craft. {2}{G}{U}: the first spell each turn reveals your top card; cast it free if it costs less, otherwise it goes to your hand. Card advantage every turn, and a big creature cast first often flips a free creature (another Eshki trigger).",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Cosmic Cube": {
+   "group": "Strong",
+   "text": "OWNED. {5} artifact, ward {2}: whenever you attack, look at the top six and cast a spell with MV up to your biggest attacker's power free. With 6-12 power attackers that is a free spell every attack.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Buster Sword": {
+   "group": "Strong",
+   "text": "OWNED. {3} equipment, equip {2}: +3/+2; a combat-damage hit draws a card and casts a spell from hand with MV up to the damage dealt free. On a trampling 8-power creature it is a free big spell each hit.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Fight Rigging": {
+   "group": "Strong",
+   "text": "Rare craft. {2}{G}: hideaway 5; each combat a +1/+1 counter (Iroh's firebending, Hardened Bonds), and with a power-7+ creature (easy here) you cast the hidden card free.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Raph & Mikey, Troublemakers": {
+   "group": "Strong",
+   "text": "OWNED. {5}{R/G}{R/G} 7/7 trample haste (Eshki draws and burns); each attack puts the next creature from your library onto the battlefield attacking (put, not cast).",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Xenagos, God of Revels": {
+   "group": "Strong",
+   "text": "Mythic craft. {3}{R}{G}: a power-6 cast (Eshki draws and burns; Gods are creatures on the stack); each combat another creature gains haste and doubles its power. Indestructible.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Combustion Man": {
+   "group": "Real",
+   "text": "OWNED. {3}{R}{R} 4/6 (Eshki draws): each attack destroys a permanent unless its controller takes damage equal to his power. The opponent chooses, so it is pressure, not reliable removal.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Bootleggers' Stash": {
+   "group": "Real",
+   "text": "Mythic craft. {5}{G}: your lands tap for a Treasure. With Draconic Visitor out every land makes a 5/5 flying Dragon each turn; without it, huge ramp. Six mana.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Fuel Tank Feaster": {
+   "group": "Real",
+   "text": "OWNED. {1}{G} any-colour mana creature; each first main phase your biggest creature card in hand perpetually costs {1} less. Early ramp and fixing the 2-drop slot lacks (power 1).",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Arni Slays the Troll": {
+   "group": "Real",
+   "text": "OWNED. {R}{G} Saga: I fight (removal), II {R} and two +1/+1 counters, III gain life equal to your greatest power. Cheap removal plus value.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Unnatural Growth": {
+   "group": "Real",
+   "text": "Rare craft. {1}{G}{G}{G}{G}: doubles your team's power and toughness at every combat, yours and theirs. A finisher, but {G}{G}{G}{G} is hard here.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Pathbreaker Ibex": {
+   "group": "Real",
+   "text": "Mythic craft. {4}{G}{G} 3/3: each attack gives the team trample and +X/+X where X is your greatest power. Ends games; a 3-power cast.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Braulios of Pheres Band": {
+   "group": "Real",
+   "text": "Uncommon craft. {3}{G}{G}: power = lands (Eshki draws); each attack draws and lets you drop a land.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Neyith of the Dire Hunt": {
+   "group": "Situational",
+   "text": "Rare craft. {2}{G}{G} 3/3: draws when your creatures fight or get blocked; pay {2}{R/G} to double a creature's power.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Orcrist, Goblin-cleaver": {
+   "group": "Situational",
+   "text": "OWNED. {3} equipment: +2/+2 trample; a hit makes a Treasure per creature of a chosen type (Dragon), which Visitor turns into Dragons. Equip {3}.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Chandra's Ignition": {
+   "group": "Situational",
+   "text": "Mythic craft. {3}{R}{R}: one creature deals its power to each OTHER creature and each opponent: yours die too. A finisher or a reset, not one-sided.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Professional Face-Breaker": {
+   "group": "Situational",
+   "text": "OWNED. {2}{R} 2/3 menace: Treasures on combat damage, sacrifice one to impulse-draw (Visitor turns them into Dragons instead).",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Colossification": {
+   "group": "Situational",
+   "text": "OWNED. {5}{G}{G} aura: +20/+20 (and taps the creature). A one-shot finisher.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Exponential Growth": {
+   "group": "Situational",
+   "text": "Rare craft. {X}{X}{G}{G}: doubles a creature's power X times. A one-shot finisher.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Renata, Called to the Hunt": {
+   "group": "Situational",
+   "text": "Uncommon craft. {2}{G}{G}: other creatures enter with a +1/+1 counter; power = devotion to green.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Descendants' Path": {
+   "group": "Situational",
+   "text": "Rare craft. {2}{G}: each upkeep casts the top card free if it shares a creature type with yours; the deck's types are mixed (Dragons, Elementals, Humans), so it misses often.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Sita Varma, Masked Racer": {
+   "group": "Situational",
+   "text": "Rare craft. {G}{U} 2/3: a one-shot exhaust that sets every creature's base power to Sita's.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Brazen Bluff": {
+   "group": "Situational",
+   "text": "OWNED. {R}{R} instant: the opponent exiles their noncreature spell or lets you cast one free. They choose, so it is a soft counter.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Tifa's Limit Break": {
+   "group": "Situational",
+   "text": "OWNED. {G} instant pump: +2/+2, double, or triple a creature.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Wolverine, Best There Is": {
+   "group": "Marginal",
+   "text": "Mythic craft. {1}{R}{G} 2/2: doubles its own damage and regenerates. A 2-power cast.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Biomancer's Familiar": {
+   "group": "Out",
+   "text": "Rare craft. {G}{U}: cheaper creature activated abilities and adapt; the deck has few to use.",
    "graded_at": {
     "111": "9334d195e5ab"
    }
@@ -3706,6 +4066,186 @@
   "Outcaster Trailblazer": {
    "E": {
     "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Eladamri, Korvecdal": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Ram Through": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Smuggler's Surprise": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Primal Empathy": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Rashmi, Eternities Crafter": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Cosmic Cube": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Buster Sword": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Fight Rigging": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Raph & Mikey, Troublemakers": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Xenagos, God of Revels": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Combustion Man": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Bootleggers' Stash": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Fuel Tank Feaster": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Arni Slays the Troll": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Unnatural Growth": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Pathbreaker Ibex": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Braulios of Pheres Band": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Neyith of the Dire Hunt": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Orcrist, Goblin-cleaver": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Chandra's Ignition": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Professional Face-Breaker": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Colossification": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Exponential Growth": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Renata, Called to the Hunt": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Descendants' Path": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Sita Varma, Masked Racer": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Brazen Bluff": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Tifa's Limit Break": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Wolverine, Best There Is": {
+   "E": {
+    "m": "△",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Biomancer's Familiar": {
+   "E": {
+    "m": "✗",
     "graded_at": "9334d195e5ab"
    }
   }
