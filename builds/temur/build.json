@@ -1456,7 +1456,7 @@
    "group": "Situational",
    "text": "CUT 2026-12-04 for Grow Old Together. Seeks a Dragon; cost falls with Dragons in the library.",
    "graded_at": {
-    "111": "231ae6b32b68"
+    "111": "d32d7062387f"
    }
   },
   "Cunning Azurescale // Divining Dive": {
@@ -1726,10 +1726,10 @@
    }
   },
   "Grow Old Together": {
-   "group": "Strong",
-   "text": "IN DECK (2026-12-04, for Ureni's Counsel). OWNED. Seeks two creature cards, then every creature card in hand perpetually gets +1/+1, which carries onto the stack: a 3-power card reaches Eshki's draw, a 5-power card reaches his burn.",
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Primal Empathy. OWNED. Seeks two creature cards, then every creature card in hand perpetually gets +1/+1, which carries onto the stack: a 3-power card reaches Eshki's draw, a 5-power card reaches his burn.",
    "graded_at": {
-    "111": "68a482729aeb"
+    "111": "d32d7062387f"
    }
   },
   "Anticausal Vestige": {
@@ -1887,10 +1887,10 @@
    }
   },
   "Mephit's Enthusiasm": {
-   "group": "Strong",
-   "text": "IN DECK (2026-12-04, for Desolation of Smaug). Uncommon craft. {1}{R} sorcery: 4 damage to a creature or planeswalker; excess damage becomes a boon giving your next creature spell +X/+0 for good.",
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Arni Slays the Troll. Uncommon craft. {1}{R} sorcery: 4 damage to a creature or planeswalker; excess damage becomes a boon giving your next creature spell +X/+0 for good.",
    "graded_at": {
-    "111": "465bb58328d0"
+    "111": "d32d7062387f"
    }
   },
   "Lukka, Coppercoat Outcast": {
@@ -1930,9 +1930,9 @@
   },
   "Abrade": {
    "group": "Strong",
-   "text": "OWNED. {1}{R} instant: 3 damage to a creature, or destroy an artifact. Instant speed and an artifact answer in one card. Cut candidate: Mephit's Enthusiasm (a sorcery, and an uncommon craft you don't own).",
+   "text": "OWNED. {1}{R} instant: 3 damage to a creature, or destroy an artifact. Instant speed and an artifact answer in one card. Cut candidate: Trap Essence (counters only creature spells).",
    "graded_at": {
-    "111": "4fda95f6e8ef"
+    "111": "d32d7062387f"
    }
   },
   "Decisive Denial": {
@@ -2119,9 +2119,9 @@
   },
   "Primal Empathy": {
    "group": "Strong",
-   "text": "Uncommon craft. {1}{G}{U}: each upkeep, draw a card if you control the biggest creature on the battlefield (almost always, here), otherwise a +1/+1 counter. A cheap card engine.",
+   "text": "IN DECK (2026-12-05, for Grow Old Together). Uncommon craft. {1}{G}{U}: each upkeep, draw a card if you control the biggest creature on the battlefield (almost always, here), otherwise a +1/+1 counter. A cheap card engine.",
    "graded_at": {
-    "111": "9334d195e5ab"
+    "111": "d32d7062387f"
    }
   },
   "Rashmi, Eternities Crafter": {
@@ -2188,10 +2188,10 @@
    }
   },
   "Arni Slays the Troll": {
-   "group": "Real",
-   "text": "OWNED. {R}{G} Saga: I fight (removal), II {R} and two +1/+1 counters, III gain life equal to your greatest power. Cheap removal plus value.",
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Mephit's Enthusiasm). OWNED. {R}{G} Saga: I fight (removal), II {R} and two +1/+1 counters, III gain life equal to your greatest power. Cheap removal plus value.",
    "graded_at": {
-    "111": "9334d195e5ab"
+    "111": "d32d7062387f"
    }
   },
   "Unnatural Growth": {
@@ -3193,6 +3193,94 @@
     "Uro, Titan of Nature's Wrath",
     "Vivien Reid",
     "Yavimaya Coast"
+   ],
+   "d32d7062387f": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Arni Slays the Troll",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Primal Empathy",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -3608,7 +3696,7 @@
   "Ureni's Counsel": {
    "E": {
     "m": "◇",
-    "graded_at": "231ae6b32b68"
+    "graded_at": "d32d7062387f"
    }
   },
   "Cunning Azurescale // Divining Dive": {
@@ -3841,8 +3929,8 @@
   },
   "Grow Old Together": {
    "E": {
-    "m": "★★",
-    "graded_at": "68a482729aeb"
+    "m": "◇",
+    "graded_at": "d32d7062387f"
    }
   },
   "Anticausal Vestige": {
@@ -3979,8 +4067,8 @@
   },
   "Mephit's Enthusiasm": {
    "E": {
-    "m": "★★",
-    "graded_at": "465bb58328d0"
+    "m": "◇",
+    "graded_at": "d32d7062387f"
    }
   },
   "Lukka, Coppercoat Outcast": {
@@ -4178,7 +4266,7 @@
   "Primal Empathy": {
    "E": {
     "m": "★★",
-    "graded_at": "9334d195e5ab"
+    "graded_at": "d32d7062387f"
    }
   },
   "Rashmi, Eternities Crafter": {
@@ -4237,8 +4325,8 @@
   },
   "Arni Slays the Troll": {
    "E": {
-    "m": "★",
-    "graded_at": "9334d195e5ab"
+    "m": "★★",
+    "graded_at": "d32d7062387f"
    }
   },
   "Unnatural Growth": {

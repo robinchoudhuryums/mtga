@@ -71,6 +71,8 @@
 #: notes: 2026-12-05: −Korlessa +Eladamri, Korvecdal (cast ANY creature from the top, not just Dragons); −Ravenous
 #: notes: Pursuit +Ram Through (the same bite at instant speed; excess tramples over); −Dragonstorm Globe +Inga and
 #: notes: Esika (every creature taps for any colour toward creature spells; draws on big casts). Globe left the protect list.
+#: notes: 2026-12-05: −Grow Old Together +Primal Empathy (a draw nearly every upkeep while you have the biggest
+#: notes: creature); −Mephit's Enthusiasm +Arni Slays the Troll (fight, then {R} and two counters, then life).
 #: notes: 2026-12-04: −Ran and Shaw +Kraven, Proud Predator (power = greatest mana value you control: a 3-mana
 #: notes: power-6 cast once a 6-drop is out); −There and Back Again +Selvala, Heart of the Wilds ({G},{T}: X mana
 #: notes: of any colours, X = your greatest power; her draw is symmetric but your creatures are the biggest).
@@ -126,12 +128,12 @@
 1 Sarkhan Unbroken (PIO) 356
 1 Sarkhan's Unsealing (JMP) 361
 1 Dragonback Assault (TDM) 179
-1 Mephit's Enthusiasm (HBG) 60
+1 Arni Slays the Troll (KHM) 201
 1 Hardened Bonds (YTDM) 16
 1 Breaching Dragonstorm (TDM) 101
 1 Dracogenesis (TDM) 105
 1 Trap Essence (KTK) 209
-1 Grow Old Together (YWOE) 19
+1 Primal Empathy (IKO) 200
 1 The Dragon-Kami Reborn // Dragon-Kami's Egg (NEO) 181
 1 The Great Henge (ELD) 161
 1 Vivien Reid (FDN) 234
