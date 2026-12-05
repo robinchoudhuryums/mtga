@@ -328,7 +328,7 @@ Genesis Ultimatum,Sorcery,Look at the top five cards of your library. Put any nu
 Zagoth Triome,Land — Swamp Forest Island,"({T}: Add {B}, {G}, or {U}.)
 This land enters tapped.
 Cycling {3} ({3}, Discard this card: Draw a card.)",U/B/G,Swamp; Forest; Island; card draw; mana; cycling,IKO,259,Rare,75-historic-brawl; 96,,3.0,seed
-Ram Through,Instant,"Target creature you control deals damage equal to its power to target creature you don't control. If the creature you control has trample, excess damage is dealt to that creature's controller instead.",G,removal; trample; evasion,IKO,170,Common,88,,2.0,seed
+Ram Through,Instant,"Target creature you control deals damage equal to its power to target creature you don't control. If the creature you control has trample, excess damage is dealt to that creature's controller instead.",G,removal; trample; evasion,IKO,170,Common,88; 111,,2.0,seed
 "Freyalise, Skyshroud Partisan",Legendary Planeswalker — Freyalise,"+1: Untap up to one target Elf. That Elf and a random Elf creature card in your hand perpetually get +1/+1.
 −1: Seek an Elf card.
 −6: Conjure a card named Regal Force onto the battlefield.",G,Freyalise; planeswalker; pump; seek; card draw; conjure,J21,26,Mythic,75-historic-brawl,Thranduil package 2026-11-05,8.5,seed

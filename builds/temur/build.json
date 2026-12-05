@@ -1222,10 +1222,10 @@
    }
   },
   "Korlessa, Scale Singer": {
-   "group": "Strong",
-   "text": "A 2-drop that lets you look at and cast Dragons from the top of the library: card advantage, and each cast still triggers Eshki.",
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Eladamri. OWNED. {G}{U} 1/4: look at the top card any time and cast Dragon spells from the top of your library.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "ded8b1db4ce8"
    }
   },
   "Thrakkus the Butcher": {
@@ -1251,9 +1251,9 @@
   },
   "Iroh, Dragon of the West": {
    "group": "Real",
-   "text": "Rare craft. Haste 4/4 (Eshki draws) with mentor; each combat every creature with a counter gains firebending 2 (Eshki, Dragonstorm Globe's Dragons, Tribute's small creatures, Bristlebane's -1/-1 counters all count). The red mana only lasts until end of combat, so it wants Radagast's flash (or Surrak, Chaos Warp, Scourge and Lathliss pumps). Best as a pair with Radagast. Cut candidate: Sarkhan Unbroken.",
+   "text": "Rare craft. Haste 4/4 (Eshki draws) with mentor; each combat every creature with a counter gains firebending 2 (Eshki, Tribute's small creatures, Railway Brawler's buffed creatures, Bristlebane's -1/-1 counters all count). The red mana only lasts until end of combat, so it wants Radagast's flash (or Surrak, Chaos Warp, Scourge and Lathliss pumps). Best as a pair with Radagast. Cut candidate: Sarkhan Unbroken.",
    "graded_at": {
-    "111": "0b727de98d3d"
+    "111": "ded8b1db4ce8"
    }
   },
   "Scourge of Valkas": {
@@ -1565,10 +1565,10 @@
    }
   },
   "Dragonstorm Globe": {
-   "group": "Strong",
-   "text": "OWNED. A 3-mana rock of any colour, and every Dragon enters with an extra +1/+1 counter.",
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Inga and Esika. {3} rock: any-colour mana, and each Dragon enters with an extra +1/+1 counter.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "ded8b1db4ce8"
    }
   },
   "Niv-Mizzet, Visionary": {
@@ -1880,10 +1880,10 @@
    }
   },
   "Ravenous Pursuit": {
-   "group": "Strong",
-   "text": "IN DECK (2026-12-04, for Pick Your Poison). Rare craft. {1}{G}: your creature deals its power to theirs; the excess grows a creature card in hand. Strong with a 6+ power board, dead without one; creatures only.",
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Ram Through. Rare craft. {1}{G}: your creature deals its power to theirs; the excess grows a creature card in hand. Strong with a 6+ power board, dead without one; creatures only.",
    "graded_at": {
-    "111": "4fda95f6e8ef"
+    "111": "ded8b1db4ce8"
    }
   },
   "Mephit's Enthusiasm": {
@@ -1918,7 +1918,7 @@
    "group": "Situational",
    "text": "CUT 2026-12-04 for Ravenous Pursuit (owner's call). {G}: each opponent sacrifices an artifact, an enchantment or a flier; edicts get past hexproof and ward. The first card back if artifact or enchantment answers run thin.",
    "graded_at": {
-    "111": "4fda95f6e8ef"
+    "111": "ded8b1db4ce8"
    }
   },
   "Beast Within": {
@@ -2056,9 +2056,9 @@
   },
   "Inga and Esika": {
    "group": "Strong",
-   "text": "OWNED. {2}{G}{U} 4/4 (Eshki draws). 'Creatures you control have vigilance and \"{T}: Add one mana of any color. Spend this mana only to cast a creature spell.\"' and you draw whenever three or more mana from creatures pays for a creature spell. Ramp and fixing from every creature, plus card draw. Replaces Dragonstorm Globe's mana job far better (the Dragon counters are the loss).",
+   "text": "IN DECK (2026-12-05, for Dragonstorm Globe). OWNED. {2}{G}{U} 4/4 (Eshki draws). 'Creatures you control have vigilance and \"{T}: Add one mana of any color. Spend this mana only to cast a creature spell.\"' and you draw whenever three or more mana from creatures pays for a creature spell. Ramp and fixing from every creature, plus card draw. Replaces Dragonstorm Globe's mana job far better (the Dragon counters are the loss).",
    "graded_at": {
-    "111": "9334d195e5ab"
+    "111": "ded8b1db4ce8"
    }
   },
   "Chandra, Torch of Defiance": {
@@ -2098,16 +2098,16 @@
   },
   "Eladamri, Korvecdal": {
    "group": "Strong",
-   "text": "OWNED. {1}{G}{G}: look at the top card any time and 'cast creature spells from the top of your library'. With about 40 creatures that is a steady extra card, and every one is a cast, so Eshki triggers. Korlessa does the same for Dragons only; this is the upgrade. Cut candidate: Korlessa, Scale Singer.",
+   "text": "IN DECK (2026-12-05, for Korlessa). OWNED. {1}{G}{G}: look at the top card any time and 'cast creature spells from the top of your library'. With about 40 creatures that is a steady extra card, and every one is a cast, so Eshki triggers. Korlessa does the same for Dragons only; this is the upgrade.",
    "graded_at": {
-    "111": "9334d195e5ab"
+    "111": "ded8b1db4ce8"
    }
   },
   "Ram Through": {
    "group": "Strong",
-   "text": "Common craft. {1}{G} INSTANT: your creature deals its power to theirs; with trample (Garruk's Uprising gives it to everything) the excess hits the opponent. Instant-speed removal that scales with your 6-12 power creatures. Cut candidate: Mephit's Enthusiasm or Ravenous Pursuit (both sorceries).",
+   "text": "IN DECK (2026-12-05, for Ravenous Pursuit). Common craft. {1}{G} INSTANT: your creature deals its power to theirs; with trample (Garruk's Uprising gives it to everything) the excess hits the opponent. Instant-speed removal that scales with your 6-12 power creatures.",
    "graded_at": {
-    "111": "9334d195e5ab"
+    "111": "ded8b1db4ce8"
    }
   },
   "Smuggler's Surprise": {
@@ -2286,10 +2286,10 @@
    }
   },
   "Tifa's Limit Break": {
-   "group": "Situational",
-   "text": "OWNED. {G} instant pump: +2/+2, double, or triple a creature.",
+   "group": "Real",
+   "text": "OWNED. {G} instant, tiered: +2/+2, double ({2} more) or triple ({6}{G} more) a creature's power and toughness. With Eshki: cast it in response to his burn trigger and the damage to each opponent doubles or triples (a 12-power Eshki doubled is 24 of their 25 life). Also saves a creature from damage-based removal. A finisher that costs a slot of value.",
    "graded_at": {
-    "111": "9334d195e5ab"
+    "111": "ded8b1db4ce8"
    }
   },
   "Wolverine, Best There Is": {
@@ -3105,6 +3105,94 @@
     "Uro, Titan of Nature's Wrath",
     "Vivien Reid",
     "Yavimaya Coast"
+   ],
+   "ded8b1db4ce8": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -3321,8 +3409,8 @@
   },
   "Korlessa, Scale Singer": {
    "E": {
-    "m": "★★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "ded8b1db4ce8"
    }
   },
   "Thrakkus the Butcher": {
@@ -3346,7 +3434,7 @@
   "Iroh, Dragon of the West": {
    "E": {
     "m": "★",
-    "graded_at": "0b727de98d3d"
+    "graded_at": "ded8b1db4ce8"
    }
   },
   "Scourge of Valkas": {
@@ -3615,8 +3703,8 @@
   },
   "Dragonstorm Globe": {
    "E": {
-    "m": "★★★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "ded8b1db4ce8"
    }
   },
   "Niv-Mizzet, Visionary": {
@@ -3885,8 +3973,8 @@
   },
   "Ravenous Pursuit": {
    "E": {
-    "m": "★",
-    "graded_at": "4fda95f6e8ef"
+    "m": "◇",
+    "graded_at": "ded8b1db4ce8"
    }
   },
   "Mephit's Enthusiasm": {
@@ -3916,7 +4004,7 @@
   "Pick Your Poison": {
    "E": {
     "m": "★",
-    "graded_at": "4fda95f6e8ef"
+    "graded_at": "ded8b1db4ce8"
    }
   },
   "Beast Within": {
@@ -4036,7 +4124,7 @@
   "Inga and Esika": {
    "E": {
     "m": "★★★",
-    "graded_at": "9334d195e5ab"
+    "graded_at": "ded8b1db4ce8"
    }
   },
   "Chandra, Torch of Defiance": {
@@ -4072,13 +4160,13 @@
   "Eladamri, Korvecdal": {
    "E": {
     "m": "★★★",
-    "graded_at": "9334d195e5ab"
+    "graded_at": "ded8b1db4ce8"
    }
   },
   "Ram Through": {
    "E": {
     "m": "★★",
-    "graded_at": "9334d195e5ab"
+    "graded_at": "ded8b1db4ce8"
    }
   },
   "Smuggler's Surprise": {
@@ -4233,8 +4321,8 @@
   },
   "Tifa's Limit Break": {
    "E": {
-    "m": "◇",
-    "graded_at": "9334d195e5ab"
+    "m": "★",
+    "graded_at": "ded8b1db4ce8"
    }
   },
   "Wolverine, Best There Is": {

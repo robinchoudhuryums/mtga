@@ -5,16 +5,17 @@
 #: plan: midrange
 #: archetype: 100-card Historic Brawl, Temur DRAGONS AND BIG CREATURES around Eshki, Temur's Roar: every
 #: archetype: creature SPELL grows Eshki, a power-4+ spell draws a card and a power-6+ spell deals Eshki's
-#: archetype: power to each opponent (29 of the 39 creatures in the 99 have printed power 4+ and 18 have 6+; Mythweaver Poq's power is your land count, Kraven's the greatest mana value you control), so it casts big things as an
-#: archetype: engine with a burn clock at 25 life. Only a CAST counts: free casts (Dracogenesis, Breaching
-#: archetype: Dragonstorm, Korlessa, Quandrix's cascade) feed Eshki, put-onto-battlefield cheats (Ureni's
-#: archetype: dig, Sarkhan's ultimate) do not. Dragon payoffs on top (Miirym, Lathliss, Scourge of Valkas,
-#: archetype: Terror of the Peaks), cost reducers (Sarkhan, Soul Aflame, Temur Battlecrier,
-#: archetype: Dragonstorm Globe), and Silverback Elder turning each creature cast into an artifact/enchantment
-#: archetype: answer or a land. DISTINCT from deck 49 (Scaleforge, the roster's other Dragon deck): the
-#: archetype: commander's cast-power engine and three colours.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 18, card advantage 13)
-#: protect: Eshki, Temur's Roar; Temur Ascendancy; Temur Battlecrier; Sarkhan, Soul Aflame; Dragonstorm Globe; Breaching Dragonstorm; Dracogenesis; Miirym, Sentinel Wyrm; Lathliss, Dragon Queen; Silverback Elder; Terror of the Peaks
+#: archetype: power to each opponent (30 of the 40 creatures in the 99 have printed power 4+ and 17 have 6+;
+#: archetype: Mythweaver Poq's power is your land count, Kraven's the greatest mana value you control), so it casts big
+#: archetype: things as an engine with a burn clock at 25 life. Only a CAST counts: free casts (Dracogenesis,
+#: archetype: Breaching Dragonstorm, Eladamri's top-of-library casts, Quandrix's cascade, Monstrous Vortex's discover)
+#: archetype: feed Eshki, put-onto-battlefield cheats (Ureni's dig, Sarkhan's ultimate) do not. Dragon payoffs on top
+#: archetype: (Miirym, Lathliss, Scourge of Valkas, Terror of the Peaks), cost reducers (Sarkhan, Soul Aflame, Temur
+#: archetype: Battlecrier, Goreclaw), Inga and Esika turning every creature into mana, and Silverback Elder turning each
+#: archetype: creature cast into an artifact/enchantment answer or a land. DISTINCT from deck 49 (Scaleforge, the
+#: archetype: roster's other Dragon deck): the commander's cast-power engine and three colours.
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 18, card advantage 14)
+#: protect: Eshki, Temur's Roar; Temur Ascendancy; Temur Battlecrier; Sarkhan, Soul Aflame; Breaching Dragonstorm; Dracogenesis; Miirym, Sentinel Wyrm; Lathliss, Dragon Queen; Silverback Elder; Terror of the Peaks
 #: notes: DRAFTED 2026-12-03 from the owner's 86-card Temur pile (.cycle/temur-pile-analysis.md, board
 #: notes: builds/temur): the 52 nonland cards graded ★ or better, plus Terror of the Peaks, Silverback
 #: notes: Elder, Titan of Industry, Wistfulness, Vivien Reid, Chaos Warp, Seedship Impact and Pick Your
@@ -67,6 +68,9 @@
 #: notes: 2026-12-04: −Slumbering Trudge +Bristlebane Battler (same 6-power cheap cast, plus trample and ward {2}).
 #: notes: 2026-12-05: −Surrak Dragonclaw +Railway Brawler (Garruk's Uprising already gives trample; Brawler puts
 #: notes: +1/+1 counters equal to its power on each creature that enters). Lost: Surrak's 'can't be countered'.
+#: notes: 2026-12-05: −Korlessa +Eladamri, Korvecdal (cast ANY creature from the top, not just Dragons); −Ravenous
+#: notes: Pursuit +Ram Through (the same bite at instant speed; excess tramples over); −Dragonstorm Globe +Inga and
+#: notes: Esika (every creature taps for any colour toward creature spells; draws on big casts). Globe left the protect list.
 #: notes: 2026-12-04: −Ran and Shaw +Kraven, Proud Predator (power = greatest mana value you control: a 3-mana
 #: notes: power-6 cast once a 6-drop is out); −There and Back Again +Selvala, Heart of the Wilds ({G},{T}: X mana
 #: notes: of any colours, X = your greatest power; her draw is symmetric but your creatures are the biggest).
@@ -87,7 +91,7 @@
 1 Dragonhawk, Fate's Tempest (BLB) 132
 1 Fang, Roku's Companion (TLE) 115
 1 Sarkhan, Soul Aflame (MAT) 46
-1 Korlessa, Scale Singer (HBG) 238
+1 Eladamri, Korvecdal (MH3) 149
 1 Thrakkus the Butcher (HBG) 250
 1 Dragonlord Atarka (PIO) 216
 1 Goro-Goro, Disciple of Ryusei (NEO) 145
@@ -114,6 +118,7 @@
 1 Draconic Visitor (FRA) 80
 1 Ghalta, Primal Hunger (FDN) 222
 1 Selvala, Heart of the Wilds (JMP) 429
+1 Inga and Esika (MOM) 229
 
 # Noncreature spells
 1 Temur Ascendancy (KTK) 207
@@ -129,12 +134,11 @@
 1 Grow Old Together (YWOE) 19
 1 The Dragon-Kami Reborn // Dragon-Kami's Egg (NEO) 181
 1 The Great Henge (ELD) 161
-1 Dragonstorm Globe (TDM) 241
 1 Vivien Reid (FDN) 234
 1 Garruk's Uprising (M21) 186
 1 Chaos Warp (MAR) 69
 1 Seedship Impact (EOE) 205
-1 Ravenous Pursuit (YMID) 54
+1 Ram Through (IKO) 170
 1 Monstrous Vortex (MH3) 162
 1 Sarkhan, Wanderer to Shiv (J21) 22
 1 Tribute to the World Tree (MOM) 211
