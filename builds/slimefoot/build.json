@@ -4,9 +4,8 @@
  "decks": [
   {
    "key": "S",
-   "id": "builds/slimefoot/seed.txt",
-   "label": "Slimefoot",
-   "seed": true
+   "id": "112",
+   "label": "Slimefoot"
   }
  ],
  "piles": [
@@ -1869,925 +1868,1015 @@
    "a317b3080c3b": [
     "Slimefoot and Squee"
    ]
+  },
+  "112": {
+   "28b0b4e9c099": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Arcane Signet",
+    "Ayara, Widow of the Realm // Ayara, Furnace Queen",
+    "Back for More",
+    "Blazemire Verge",
+    "Blighted Nightmare",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Diregraf Rebirth",
+    "Dragonskull Summit",
+    "Dredger's Insight",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Fabled Passage",
+    "Fang, Fearless l'Cie",
+    "Fiend Artisan",
+    "Forest",
+    "Glissa Sunslayer",
+    "Grim Reaper's Scythe",
+    "Grist, the Hunger Tide",
+    "Herd Heirloom",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Jet Collector",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Mountain",
+    "Nemata, Primeval Warden",
+    "Ninja Teen",
+    "Orcus, Prince of Undeath",
+    "Overgrown Tomb",
+    "Prismatic Vista",
+    "Rakdos Joins Up",
+    "Reanimate",
+    "Rescue from the Underworld",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Saurian Symbiote",
+    "Seedship Broodtender",
+    "Sheoldred // The True Scriptures",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Soulcoil Viper",
+    "Sporecrown Thallid",
+    "Stomping Ground",
+    "Swamp",
+    "Syr Konrad, the Grim",
+    "Tendershoot Dryad",
+    "Thallid Soothsayer",
+    "The Long Reach of Night // Animus of Night's Reach",
+    "The Mycotyrant",
+    "The Rise of Sozin // Fire Lord Sozin",
+    "The Skullspore Nexus",
+    "The Soul Stone",
+    "Too Evil to Stay Dead",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask the Hidden",
+    "Vash, Freelance Archaeologist",
+    "Vat of Rebirth",
+    "Verdant Embrace",
+    "Verdant Kraken",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Vorinclex, Voice of Hunger",
+    "Wastewood Verge",
+    "Woodland Cemetery",
+    "Wrenn and Realmbreaker",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
+   ]
   }
  },
  "verdicts": {
   "Korvold, Fae-Cursed King": {
    "S": {
     "m": "★★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Etali, Primal Conqueror // Etali, Primal Sickness": {
    "S": {
     "m": "★★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ziatora, the Incinerator": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Soulcoil Viper": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Vat of Rebirth": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Glissa Sunslayer": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Eddie Brock": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Riveteers Ascendancy": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Urabrask's Forge": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Coram, the Undertaker": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Darigaaz, Shivan Champion": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Migloz, Maze Crusher": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Darigaaz Reincarnated": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Living End": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Winter, Misanthropic Guide": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "The Reaper, King No More": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ziatora's Envoy": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Gyox, Brutal Carnivora": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Cinderslash Ravager": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Szarel, Genesis Shepherd": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Hearthhull, the Worldseed": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Soul of Windgrace": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Mr. Orfeo, the Boulder": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ognis, the Dragon's Lash": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Disa the Restless": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Kuldotha Cackler": {
    "S": {
     "m": "✗",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Churning Reservoir": {
    "S": {
     "m": "✗",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Urabrask's Anointer": {
    "S": {
     "m": "✗",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Evolving Adaptive": {
    "S": {
     "m": "✗",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Incubation Sac": {
    "S": {
     "m": "✗",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Tendershoot Dryad": {
    "S": {
     "m": "★★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Slimefoot, the Stowaway": {
    "S": {
     "m": "★★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Evereth, Viceroy of Plunder": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ayara, Widow of the Realm // Ayara, Furnace Queen": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Sporecrown Thallid": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Nemata, Primeval Warden": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "The Mycotyrant": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Verdeloth the Ancient": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Thallid Soothsayer": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "The Skullspore Nexus": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Shroofus Sproutsire": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Saurian Symbiote": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Verdant Embrace": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Deathbonnet Sprout // Deathbonnet Hulk": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Propagator Primordium": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Molderhulk": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Bayou Groff": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Slimefoot, Thallid Transplant": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Glissa, Herald of Predation": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Akawalli, the Seething Tower": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Rhizome Lurcher": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Mole Man, Moloid Master": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Nissa, Voice of Zendikar": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Blooming Cactusfolk": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ferrafor, Young Yew": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Slimy Piper": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Tendril of the Mycotyrant": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Badgermole Cub": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Bristly Bill, Spine Sower": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Necrogen Rotpriest": {
    "S": {
     "m": "✗",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Sheoldred // The True Scriptures": {
    "S": {
     "m": "★★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Sheoldred, Whispering One": {
    "S": {
     "m": "★★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Grim Reaper's Scythe": {
    "S": {
     "m": "★★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Insidious Roots": {
    "S": {
     "m": "★★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Blighted Nightmare": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ninja Teen": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Soul Enervation": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Syr Konrad, the Grim": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Vash, Freelance Archaeologist": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Verdant Kraken": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Vorinclex // The Grand Evolution": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Seer of Stolen Sight": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Darklight Phoenix": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Undead Hand Ninja": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Fang, Fearless l'Cie": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Isareth the Awakener": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Defiled Crypt // Cadaver Lab": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Dredger's Insight": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Chalk Outline": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Gix, Yawgmoth Praetor": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Blastoneuron": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Unforgiving One": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Hologram Stalker": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Sela, Tal Shiar Paradox": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "The Ooze": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Cactusfolk Sureshot": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Thran Vigil": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Attuned Hunter": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Phylath, World Sculptor": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Realmbreaker, the Invasion Tree": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Reanimate": {
    "S": {
     "m": "★★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Vorinclex, Voice of Hunger": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Urabrask the Hidden": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Desperate Plea": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "The Soul Stone": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Too Evil to Stay Dead": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ruthless Technomancer": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Rescue from the Underworld": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Tergrid, God of Fright // Tergrid's Lantern": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "The Rise of Sozin": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Haunt of the Dead Marshes": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Quest for the Necropolis": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Emperor of Bones": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Liliana, Heretical Healer // Liliana, Defiant Necromancer": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ral Zarek, Guest Lecturer": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Body Launderer": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Terror of Towashi": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "U.S.S. Reliant, From Hell's Heart": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "The Long Reach of Night // Animus of Night's Reach": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Archpriest of Shadows": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Drana, the Last Bloodchief": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Haunting Voyage": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Vorinclex, Monstrous Raider": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Grafted Butcher": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Kami of Mourning": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Xu-Ifit, Osteoharmonist": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Fire Nation Salvagers": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ultron the Annihilator": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ichor Shade": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Urabrask // The Great Work": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Fiend Artisan": {
    "S": {
     "m": "★★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Grist, the Hunger Tide": {
    "S": {
     "m": "★★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Virtue of Persistence // Locthwain Scorn": {
    "S": {
     "m": "★★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ancient Brass Dragon": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Jet Collector": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Alesha, Who Laughs at Fate": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Rakdos Joins Up": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Orcus, Prince of Undeath": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Seedship Broodtender": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Rise of the Witch-king": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Diregraf Rebirth": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Back for More": {
    "S": {
     "m": "★★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Bringer of the Last Gift": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ecological Appreciation": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Mister Immortal": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Perennial Gravewarden": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Carnage, Crimson Chaos": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Kardur's Vicious Return": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Tyvar, Jubilant Brawler": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Badlands Revival": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Mycoid Resurrection": {
    "S": {
     "m": "★",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Dr. Leonard \"Bones\" McCoy": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Avatar Destiny": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Invasion of Shandalar // Leyline Surge": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Long Feng, Grand Secretariat": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Sméagol, Helpful Guide": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Nissa of Shadowed Boughs": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ygra, Eater of All": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Charforger": {
    "S": {
     "m": "◇",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Ghost Vacuum": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Forgehammer Centurion": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   },
   "Waking the Trolls": {
    "S": {
     "m": "△",
-    "graded_at": "a317b3080c3b"
+    "graded_at": "28b0b4e9c099"
    }
   }
  }

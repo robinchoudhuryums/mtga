@@ -22,6 +22,7 @@ Airbending Lesson
 Ajani, Caller of the Pride
 Altar of Dementia
 Ambitious Augmenter
+Ancient Brass Dragon
 Angel of Vitality
 Angelic Destiny
 Another Round
@@ -98,6 +99,7 @@ Colossification
 Combat Celebrant
 Command Subadjunct
 Conspiracy Unraveler
+Coram, the Undertaker
 Corrupt Court Official
 Craterclaw Colossus
 Craterhoof Behemoth
@@ -119,6 +121,7 @@ Darkstar Augur
 Data, Exploring Humanity
 Daydream
 Deanna Troi, Psychic Counsel
+Deathbonnet Sprout // Deathbonnet Hulk
 Deepchannel Duelist
 Deepmuck Desperado
 Deepway Navigator
@@ -260,6 +263,7 @@ Ingenious Leonin
 Insatiable Skittermaw
 Insurrection
 Interface Ace
+Invasion of Ikoria // Zilortha, Apex of Ikoria
 Ioreth of the Healing House
 Iroh, Dragon of the West
 Iron Hills Stalwart
@@ -421,6 +425,7 @@ Salvation Swan
 Samut, Hazoret's Champion
 Sanar, Innovative First-Year
 Sandstorm Salvager
+Saurian Symbiote
 Savage Beating
 Savage Land Dinosaur
 Savage Ventmaw
@@ -460,6 +465,7 @@ Spider-Islanders
 Spider-Man, Web-Slinger
 Spider-Punk
 Splash Portal
+Sporecrown Thallid
 Stalwart Successor
 Starfield Shepherd
 Stargaze
@@ -541,10 +547,13 @@ Unnatural Growth
 Unstable Experiment
 Unstoppable Plan
 Unstoppable Slasher
+Urabrask the Hidden
 Ureni of the Unwritten
 Valentina Allegra de Fontaine
 Venomized Cat
+Verdant Embrace
 Verdant Kraken
+Verdeloth the Ancient
 Veteran Ice Climber
 Virulent Silencer
 Virus Beetle

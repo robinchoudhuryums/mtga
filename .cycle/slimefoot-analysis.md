@@ -1,6 +1,6 @@
 # Slimefoot and Squee pile — analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS.** Delete once the deck is drafted and the findings are folded into its
+**Status: DRAFTED into deck 112 (2026-12-05); awaiting the owner's picks on the board.** Delete once the deck is drafted and the findings are folded into its
 `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
 **Source list:** the owner's 153-card pile (2026-12-05), commander Slimefoot and Squee (MOC),
@@ -100,6 +100,10 @@ Lhurgoyf clusters out.
 | Kuldotha Cackler, Churning Reservoir, Urabrask's Anointer, Evolving Adaptive, Incubation Sac | ✗ | oil cluster, no oil support |
 
 ## 5. Consolidated plan (live)
+
+Applied as deck 112 with two changes made while drafting: −Seer of Stolen Sight +Liliana, Dreadhorde
+General (a draw per creature death) and −Eddie Brock +Wrenn and Realmbreaker (any-colour lands, mill three).
+
 
 Draft 100 (scratch, measured): commander + 62 nonland + 37 lands. Floor A (interaction 15,
 card advantage 8, per-60 scaled), ramp 5, avg MV 3.86, sources B22 R19 G21, mean on-curve 50%.

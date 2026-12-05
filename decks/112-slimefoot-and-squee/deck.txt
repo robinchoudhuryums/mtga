@@ -1,0 +1,114 @@
+#: name: Slimefoot and Squee — Spore Return
+#: format: Historic Brawl
+#: colors: BRG
+#: commander: Slimefoot and Squee
+#: plan: midrange
+#: archetype: 100-card Historic Brawl, Jund SAPROLING REANIMATOR around Slimefoot and Squee. The commander's
+#: archetype: graveyard ability ({1}{B}{R}{G}, sacrifice a Saproling) returns ITSELF plus any creature card, so
+#: archetype: the deck sends its own commander to the graveyard (Korvold, Ziatora, Evereth, Ayara, Thallid
+#: archetype: Soothsayer, Fiend Artisan) and loops it, with Saproling makers (Tendershoot Dryad, Slimefoot the
+#: archetype: Stowaway, Nemata, Verdeloth, Saurian Symbiote, Shroofus, Verdant Embrace) keeping a token on hand
+#: archetype: and death payoffs (Syr Konrad, Ninja Teen, Insidious Roots) turning each sacrifice into value.
+#: archetype: The big creatures (Etali, both Sheoldreds, both Vorinclexes, Ancient Brass Dragon, Verdant Kraken)
+#: archetype: are reanimation targets first and hard casts second. DISTINCT from deck 109 (returners), which
+#: archetype: shares the graveyard and reanimator themes but not the commander, the colours or the Saproling engine.
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 16, card advantage 8)
+#: protect: Tendershoot Dryad; Slimefoot, the Stowaway; Insidious Roots; Korvold, Fae-Cursed King; Fiend Artisan
+#: notes: DRAFTED 2026-12-05 from the owner's 153-card pile (.cycle/slimefoot-analysis.md, board builds/slimefoot).
+#: notes: Nemata exiles opposing creatures that would die, so Tergrid was left out (it would steal nothing).
+#: notes: Arcane Signet, Herd Heirloom, Wrenn and Realmbreaker and Liliana, Dreadhorde General come from outside the
+#: notes: pile (owned). Ramp is the thin axis: the fourth land by turn 4 is a 54.5% event, so the next upgrades are rocks.
+
+# Commander
+1 Slimefoot and Squee (MOC) 447
+
+# Creatures
+1 Fang, Fearless l'Cie (FIN) 99
+1 Korvold, Fae-Cursed King (ELD) 329
+1 Etali, Primal Conqueror // Etali, Primal Sickness (MOM) 137
+1 Ziatora, the Incinerator (SNC) 231
+1 Soulcoil Viper (LCI) 120
+1 Glissa Sunslayer (ONE) 202
+1 Tendershoot Dryad (RIX) 147
+1 Slimefoot, the Stowaway (DOM) 205
+1 Evereth, Viceroy of Plunder (J25) 41
+1 Ayara, Widow of the Realm // Ayara, Furnace Queen (MOM) 90
+1 Sporecrown Thallid (J25) 718
+1 Nemata, Primeval Warden (DMU) 209
+1 The Mycotyrant (LCI) 235
+1 Verdeloth the Ancient (J25) 737
+1 Thallid Soothsayer (DOM) 107
+1 Sheoldred // The True Scriptures (MOM) 125
+1 Sheoldred, Whispering One (MUL) 16
+1 Syr Konrad, the Grim (ELD) 107
+1 Vash, Freelance Archaeologist (TRK) 255
+1 Verdant Kraken (FRA) 118
+1 Vorinclex // The Grand Evolution (MOM) 213
+1 Vorinclex, Voice of Hunger (MUL) 29
+1 Urabrask the Hidden (MUL) 23
+1 Ruthless Technomancer (J25) 484
+1 Fiend Artisan (IKO) 220
+1 Ancient Brass Dragon (HBG) 141
+1 Jet Collector (YOTJ) 18
+1 Alesha, Who Laughs at Fate (FDN) 115
+1 Orcus, Prince of Undeath (AFR) 229
+1 Seedship Broodtender (EOE) 227
+1 Saurian Symbiote (J25) 23
+1 Shroofus Sproutsire (J25) 54
+1 Deathbonnet Sprout // Deathbonnet Hulk (MID) 181
+1 Migloz, Maze Crusher (ONE) 210
+1 Coram, the Undertaker (M3C) 7
+
+# Noncreature spells
+1 Arcane Signet (FRC) 20
+1 Herd Heirloom (TDM) 144
+1 Vat of Rebirth (ONE) 113
+1 The Skullspore Nexus (LCI) 212
+1 Grim Reaper's Scythe (MSC) 658
+1 Insidious Roots (MKM) 208
+1 Blighted Nightmare (YECL) 8
+1 Ninja Teen (TMT) 67
+1 Soul Enervation (MKM) 106
+1 Reanimate (MAR) 20
+1 Desperate Plea (TLE) 103
+1 The Soul Stone (SPM) 66
+1 Too Evil to Stay Dead (MSH) 118
+1 Rescue from the Underworld (PIO) 105
+1 The Rise of Sozin // Fire Lord Sozin (TLA) 117
+1 Grist, the Hunger Tide (AA2) 16
+1 Virtue of Persistence // Locthwain Scorn (WOE) 115
+1 Invasion of Ikoria // Zilortha, Apex of Ikoria (MOM) 190
+1 Rakdos Joins Up (OTJ) 225
+1 Rise of the Witch-king (LTR) 221
+1 Diregraf Rebirth (MID) 220
+1 Back for More (IKO) 177
+1 Verdant Embrace (JMP) 441
+1 Dredger's Insight (DFT) 159
+1 The Long Reach of Night // Animus of Night's Reach (NEO) 109
+1 Liliana, Dreadhorde General (FDN) 176
+1 Wrenn and Realmbreaker (MOM) 217
+
+# Lands
+1 Prismatic Vista (SPG) 38
+1 Blood Crypt (ECL) 262
+1 Dark Fortress (MSH) 264
+1 Darkbore Pathway // Slitherbore Pathway (KHM) 254
+1 Dragonskull Summit (XLN) 252
+1 Overgrown Tomb (ECL) 266
+1 Woodland Cemetery (DOM) 248
+1 Wastewood Verge (DFT) 268
+1 Blazemire Verge (DSK) 256
+1 Cragcrown Pathway // Timbercrown Pathway (ZNR) 261
+1 Stomping Ground (EOE) 258
+1 Training Compound (MSH) 275
+1 Command Tower (FRC) 22
+1 Mana Confluence (EOS) 25
+1 Fabled Passage (BLB) 252
+1 Ziatora's Proving Ground (SNC) 261
+1 Riveteers Overlook (SNC) 255
+1 Commercial District (MKM) 259
+1 Twisted Landscape (MH3) 232
+7 Swamp (TRK) 321
+6 Forest (TRK) 325
+4 Mountain (TRK) 323
+1 Blightstep Pathway (KHM) 252
