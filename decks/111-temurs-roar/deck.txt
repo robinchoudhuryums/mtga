@@ -5,7 +5,7 @@
 #: plan: midrange
 #: archetype: 100-card Historic Brawl, Temur DRAGONS AND BIG CREATURES around Eshki, Temur's Roar: every
 #: archetype: creature SPELL grows Eshki, a power-4+ spell draws a card and a power-6+ spell deals Eshki's
-#: archetype: power to each opponent (31 of the 42 creatures in the 99 have printed power 4+ and 18 have 6+;
+#: archetype: power to each opponent (31 of the 42 creatures in the 99 have printed power 4+ and 19 have 6+;
 #: archetype: Mythweaver Poq's power is your land count, Kraven's the greatest mana value you control), so it casts big
 #: archetype: things as an engine with a burn clock at 25 life. Only a CAST counts: free casts (Dracogenesis,
 #: archetype: Breaching Dragonstorm, Eladamri's top-of-library casts, Quandrix's cascade, Monstrous Vortex's discover,
@@ -80,6 +80,8 @@
 #: notes: the Unstoppable (usually {2}{G} for an 8/8 that gives the team trample). Interaction 18 -> 16, protection
 #: notes: 5 -> 4. Owner's call: Tifa's Limit Break for Seedship Impact was declined (Seedship is an instant-speed
 #: notes: artifact/enchantment answer).
+#: notes: 2026-12-05: −Dragonhawk, Fate's Tempest +Raph & Mikey, Troublemakers (a power-7 cast, haste and trample, and
+#: notes: each attack puts the next creature from the top onto the battlefield attacking; not a cast, so no Eshki trigger).
 #: notes: 2026-12-04: −Ran and Shaw +Kraven, Proud Predator (power = greatest mana value you control: a 3-mana
 #: notes: power-6 cast once a 6-drop is out); −There and Back Again +Selvala, Heart of the Wilds ({G},{T}: X mana
 #: notes: of any colours, X = your greatest power; her draw is symmetric but your creatures are the biggest).
@@ -97,7 +99,7 @@
 1 Sarkhan, Dragon Ascendant (TDM) 118
 1 Kraven, Proud Predator (SPM) 132
 1 Smaug the Magnificent (HOB) 110
-1 Dragonhawk, Fate's Tempest (BLB) 132
+1 Raph & Mikey, Troublemakers (TMT) 167
 1 Fang, Roku's Companion (TLE) 115
 1 Sarkhan, Soul Aflame (MAT) 46
 1 Eladamri, Korvecdal (MH3) 149
