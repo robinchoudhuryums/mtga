@@ -978,6 +978,16 @@
    "name": "Chaos Warp",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Dr. Joseph M'Benga",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Seedship Impact",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1081,9 +1091,9 @@
   },
   "Sarkhan Unbroken": {
    "group": "Strong",
-   "text": "+1 draws a card AND adds a mana every turn; -2 makes a 4/4 Dragon; -8 puts every Dragon from the library onto the battlefield.",
+   "text": "CUT 2026-12-05 for Dr. Joseph M'Benga. +1 draws a card AND adds a mana every turn; -2 makes a 4/4 Dragon; -8 puts every Dragon from the library onto the battlefield.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "4461d3be33d0"
    }
   },
   "Dragonclaw Strike": {
@@ -1256,9 +1266,9 @@
   },
   "Iroh, Dragon of the West": {
    "group": "Real",
-   "text": "Rare craft. Haste 4/4 (Eshki draws) with mentor; each combat every creature with a counter gains firebending 2 (Eshki, Tribute's small creatures, Railway Brawler's buffed creatures, Fight Rigging's counter, Bristlebane's -1/-1 counters all count). The red mana only lasts until end of combat, so it wants Radagast's flash (or Scourge and Lathliss pumps). Best as a pair with Radagast. Cut candidate: Sarkhan Unbroken.",
+   "text": "Rare craft. Haste 4/4 (Eshki draws) with mentor; each combat every creature with a counter gains firebending 2 (Eshki, Tribute's small creatures, Railway Brawler's buffed creatures, Fight Rigging's counter, Bristlebane's -1/-1 counters all count; M'Benga's doubling makes more of them). The red mana only lasts until end of combat, so it wants Radagast's flash (or Scourge and Lathliss pumps). Best as a pair with Radagast. Its earlier cut candidate, Sarkhan Unbroken, went out for M'Benga; it needs a new slot.",
    "graded_at": {
-    "111": "6e4853d983bc"
+    "111": "4461d3be33d0"
    }
   },
   "Scourge of Valkas": {
@@ -2117,9 +2127,9 @@
   },
   "Smuggler's Surprise": {
    "group": "Strong",
-   "text": "OWNED. {G} instant spree: +{1} gives your power-4+ creatures hexproof and indestructible (team protection against removal and wraths); +{2} mills four and returns two creatures or lands; +{4}{G} puts two creatures from hand onto the battlefield (not cast, so no Eshki trigger). Protection 5 -> 6.",
+   "text": "IN DECK (2026-12-05, for Seedship Impact). OWNED. {G} instant spree: +{1} gives your power-4+ creatures hexproof and indestructible (team protection against removal and wraths); +{2} mills four and returns two creatures or lands; +{4}{G} puts two creatures from hand onto the battlefield (not cast, so no Eshki trigger).",
    "graded_at": {
-    "111": "9334d195e5ab"
+    "111": "4461d3be33d0"
    }
   },
   "Primal Empathy": {
@@ -2292,9 +2302,9 @@
   },
   "Tifa's Limit Break": {
    "group": "Real",
-   "text": "OWNED. {G} instant, tiered: +2/+2, double ({2} more) or triple ({6}{G} more) a creature's power and toughness. With Eshki: cast it in response to his burn trigger and the damage doubles or triples. Owner declined it for Seedship Impact 2026-12-05 (Seedship is an instant-speed artifact/enchantment answer).",
+   "text": "OWNED. {G} instant, tiered: +2/+2, double ({2} more) or triple ({6}{G} more) a creature's power and toughness. With Eshki: cast it in response to his burn trigger and the damage doubles or triples. Declined for Seedship Impact 2026-12-05; Seedship later went out for Smuggler's Surprise.",
    "graded_at": {
-    "111": "6e4853d983bc"
+    "111": "4461d3be33d0"
    }
   },
   "Wolverine, Best There Is": {
@@ -2316,6 +2326,20 @@
    "text": "CUT 2026-12-05 for Fight Rigging. {2}{R} instant: any permanent shuffled away (its owner may hit a permanent off the top). The deck's any-permanent instant answer; Beast Within is the like-for-like replacement if one is wanted back.",
    "graded_at": {
     "111": "6e4853d983bc"
+   }
+  },
+  "Dr. Joseph M'Benga": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Sarkhan Unbroken). Mythic craft. {2}{G}{G} 3/3: every counter you put on a creature is doubled (each Eshki trigger is two counters; Railway Brawler, Fight Rigging, Garruk's Uprising, Hardened Bonds' trigger all double) and other creatures with counters have hexproof, Eshki included.",
+   "graded_at": {
+    "111": "4461d3be33d0"
+   }
+  },
+  "Seedship Impact": {
+   "group": "Real",
+   "text": "CUT 2026-12-05 for Smuggler's Surprise. OWNED. {1}{G} instant: destroy an artifact or enchantment (a Lander token if it was MV 2 or less). One of the deck's few instant-speed artifact/enchantment answers.",
+   "graded_at": {
+    "111": "4461d3be33d0"
    }
   }
  },
@@ -3647,6 +3671,96 @@
     "Vivien Reid",
     "Waterlogged Grove",
     "Yavimaya Coast"
+   ],
+   "4461d3be33d0": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Arni Slays the Troll",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Buster Sword",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cosmic Cube",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Dr. Joseph M'Benga",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Fight Rigging",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pathbreaker Ibex",
+    "Primal Empathy",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Raph & Mikey, Troublemakers",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smuggler's Surprise",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Great Henge",
+    "The Lord of the Eagles",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Waterlogged Grove",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -3737,8 +3851,8 @@
   },
   "Sarkhan Unbroken": {
    "E": {
-    "m": "★★",
-    "graded_at": "8ae0cba3c128"
+    "m": "★",
+    "graded_at": "4461d3be33d0"
    }
   },
   "Dragonclaw Strike": {
@@ -3888,7 +4002,7 @@
   "Iroh, Dragon of the West": {
    "E": {
     "m": "★",
-    "graded_at": "6e4853d983bc"
+    "graded_at": "4461d3be33d0"
    }
   },
   "Scourge of Valkas": {
@@ -4626,7 +4740,7 @@
   "Smuggler's Surprise": {
    "E": {
     "m": "★★",
-    "graded_at": "9334d195e5ab"
+    "graded_at": "4461d3be33d0"
    }
   },
   "Primal Empathy": {
@@ -4776,7 +4890,7 @@
   "Tifa's Limit Break": {
    "E": {
     "m": "★",
-    "graded_at": "6e4853d983bc"
+    "graded_at": "4461d3be33d0"
    }
   },
   "Wolverine, Best There Is": {
@@ -4795,6 +4909,18 @@
    "E": {
     "m": "◇",
     "graded_at": "6e4853d983bc"
+   }
+  },
+  "Dr. Joseph M'Benga": {
+   "E": {
+    "m": "★★",
+    "graded_at": "4461d3be33d0"
+   }
+  },
+  "Seedship Impact": {
+   "E": {
+    "m": "◇",
+    "graded_at": "4461d3be33d0"
    }
   }
  }
