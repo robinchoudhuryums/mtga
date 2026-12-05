@@ -1444,10 +1444,10 @@
    }
   },
   "Trap Essence": {
-   "group": "Real",
-   "text": "Instant: counter a creature spell and put two counters on Eshki.",
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for The Lord of the Eagles. {G}{U}{R} instant: counter a creature spell and put two counters on a creature. The deck's only counterspell, creature spells only.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "9deccc2cb078"
    }
   },
   "Song of Creation": {
@@ -1935,16 +1935,16 @@
   },
   "Abrade": {
    "group": "Strong",
-   "text": "OWNED. {1}{R} instant: 3 damage to a creature, or destroy an artifact. Instant speed and an artifact answer in one card. Cut candidate: Trap Essence (counters only creature spells).",
+   "text": "OWNED. {1}{R} instant: 3 damage to a creature, or destroy an artifact. Instant speed and an artifact answer in one card. Its earlier cut candidate, Trap Essence, went out for Lord of the Eagles; it needs a new slot.",
    "graded_at": {
-    "111": "d32d7062387f"
+    "111": "9deccc2cb078"
    }
   },
   "Decisive Denial": {
    "group": "Real",
-   "text": "OWNED. {G}{U} instant: your creature fights theirs, or counter a noncreature spell unless they pay {3}. Cheap and flexible; the counter catches planeswalkers, removal and wraths. Cut candidate: Trap Essence.",
+   "text": "OWNED. {G}{U} instant: your creature fights theirs, or counter a noncreature spell unless they pay {3}. Cheap and flexible; the counter catches planeswalkers, removal and wraths. Its earlier cut candidate, Trap Essence, went out for Lord of the Eagles, so the deck now has no counterspell; this would be the one back.",
    "graded_at": {
-    "111": "4fda95f6e8ef"
+    "111": "9deccc2cb078"
    }
   },
   "Railway Brawler": {
@@ -1970,9 +1970,9 @@
   },
   "The Lord of the Eagles": {
    "group": "Strong",
-   "text": "OWNED. Flash; costs X less where X is the total power of your fliers (18 in the deck). With one 6-power Dragon it is about {1}{U}{U} for an 8/8 flier (Eshki draws and burns), cast in the opponent's turn. Proposed for Smaug (2026-12-05); Smaug is the stronger card here (a Treasure each upkeep, a 5/5 Dragon with Draconic Visitor), so Sarkhan Unbroken or Trap Essence are the better cuts.",
+   "text": "IN DECK (2026-12-05, for Trap Essence). OWNED. Flash; costs X less where X is the total power of your fliers (18 in the deck). With one 6-power Dragon it is about {1}{U}{U} for an 8/8 flier (Eshki draws and burns), cast in the opponent's turn. Needs {U}{U}: 52% on turn 5 with 15 blue sources.",
    "graded_at": {
-    "111": "062d030ac7e2"
+    "111": "9deccc2cb078"
    }
   },
   "Starwinder": {
@@ -3469,6 +3469,94 @@
     "Uro, Titan of Nature's Wrath",
     "Vivien Reid",
     "Yavimaya Coast"
+   ],
+   "9deccc2cb078": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Arni Slays the Troll",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Buster Sword",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Fight Rigging",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pathbreaker Ibex",
+    "Primal Empathy",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Raph & Mikey, Troublemakers",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Great Henge",
+    "The Lord of the Eagles",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -3871,8 +3959,8 @@
   },
   "Trap Essence": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "9deccc2cb078"
    }
   },
   "Song of Creation": {
@@ -4292,13 +4380,13 @@
   "Abrade": {
    "E": {
     "m": "★★",
-    "graded_at": "4fda95f6e8ef"
+    "graded_at": "9deccc2cb078"
    }
   },
   "Decisive Denial": {
    "E": {
     "m": "★",
-    "graded_at": "4fda95f6e8ef"
+    "graded_at": "9deccc2cb078"
    }
   },
   "Railway Brawler": {
@@ -4322,7 +4410,7 @@
   "The Lord of the Eagles": {
    "E": {
     "m": "★★",
-    "graded_at": "062d030ac7e2"
+    "graded_at": "9deccc2cb078"
    }
   },
   "Starwinder": {

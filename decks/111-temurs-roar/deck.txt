@@ -5,7 +5,7 @@
 #: plan: midrange
 #: archetype: 100-card Historic Brawl, Temur DRAGONS AND BIG CREATURES around Eshki, Temur's Roar: every
 #: archetype: creature SPELL grows Eshki, a power-4+ spell draws a card and a power-6+ spell deals Eshki's
-#: archetype: power to each opponent (31 of the 42 creatures in the 99 have printed power 4+ and 19 have 6+;
+#: archetype: power to each opponent (32 of the 43 creatures in the 99 have printed power 4+ and 20 have 6+;
 #: archetype: Mythweaver Poq's power is your land count, Kraven's the greatest mana value you control), so it casts big
 #: archetype: things as an engine with a burn clock at 25 life. Only a CAST counts: free casts (Dracogenesis,
 #: archetype: Breaching Dragonstorm, Eladamri's top-of-library casts, Quandrix's cascade, Monstrous Vortex's discover,
@@ -15,7 +15,7 @@
 #: archetype: Battlecrier, Goreclaw), Inga and Esika turning every creature into mana, and Silverback Elder turning each
 #: archetype: creature cast into an artifact/enchantment answer or a land. DISTINCT from deck 49 (Scaleforge, the
 #: archetype: roster's other Dragon deck): the commander's cast-power engine and three colours.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 16, card advantage 15)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 15, card advantage 15)
 #: protect: Eshki, Temur's Roar; Temur Ascendancy; Temur Battlecrier; Sarkhan, Soul Aflame; Breaching Dragonstorm; Dracogenesis; Miirym, Sentinel Wyrm; Lathliss, Dragon Queen; Silverback Elder; Terror of the Peaks
 #: notes: DRAFTED 2026-12-03 from the owner's 86-card Temur pile (.cycle/temur-pile-analysis.md, board
 #: notes: builds/temur): the 52 nonland cards graded ★ or better, plus Terror of the Peaks, Silverback
@@ -82,6 +82,8 @@
 #: notes: artifact/enchantment answer).
 #: notes: 2026-12-05: −Dragonhawk, Fate's Tempest +Raph & Mikey, Troublemakers (a power-7 cast, haste and trample, and
 #: notes: each attack puts the next creature from the top onto the battlefield attacking; not a cast, so no Eshki trigger).
+#: notes: 2026-12-05: −Trap Essence +The Lord of the Eagles (flash 8/8 flier, {X} less for your fliers' total power; the
+#: notes: deck's only counterspell went, interaction 16 -> 15). Smaug was proposed as the cut and kept.
 #: notes: 2026-12-04: −Ran and Shaw +Kraven, Proud Predator (power = greatest mana value you control: a 3-mana
 #: notes: power-6 cast once a 6-drop is out); −There and Back Again +Selvala, Heart of the Wilds ({G},{T}: X mana
 #: notes: of any colours, X = your greatest power; her draw is symmetric but your creatures are the biggest).
@@ -132,6 +134,7 @@
 1 Inga and Esika (MOM) 229
 1 Pathbreaker Ibex (SPG) 91
 1 Ghalta the Unstoppable (FRA) 260
+1 The Lord of the Eagles (HOB) 46
 
 # Noncreature spells
 1 Temur Ascendancy (KTK) 207
@@ -142,7 +145,6 @@
 1 Hardened Bonds (YTDM) 16
 1 Breaching Dragonstorm (TDM) 101
 1 Dracogenesis (TDM) 105
-1 Trap Essence (KTK) 209
 1 Primal Empathy (IKO) 200
 1 Buster Sword (FIN) 255
 1 The Great Henge (ELD) 161
