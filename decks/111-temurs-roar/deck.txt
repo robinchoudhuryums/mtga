@@ -92,6 +92,8 @@
 #: notes: creatures from hand onto the battlefield, or hexproof+indestructible for your power-4+ creatures); −Sarkhan Unbroken
 #: notes: +Dr. Joseph M'Benga (doubles every counter, so each Eshki trigger is two counters, and gives countered creatures
 #: notes: hexproof). Interaction 14 -> 13, card advantage 15 -> 14, protection 5 -> 7; artifact/enchantment answers lose Seedship.
+#: notes: 2026-12-05: −Mountain +Grove of the Burnwillows (untapped R/G; sources U17/R22/G23 -> U17/R22/G24, M'Benga
+#: notes: 72% -> 75% on curve; each opponent gains 1 life when it taps for colour).
 #: notes: 2026-12-04: −Ran and Shaw +Kraven, Proud Predator (power = greatest mana value you control: a 3-mana
 #: notes: power-6 cast once a 6-drop is out); −There and Back Again +Selvala, Heart of the Wilds ({G},{T}: X mana
 #: notes: of any colours, X = your greatest power; her draw is symmetric but your creatures are the biggest).
@@ -186,7 +188,8 @@
 1 Riverglide Pathway // Lavaglide Pathway (ZNR) 264
 1 Prismatic Vista (SPG) 38
 1 Fabled Passage (BLB) 252
-6 Mountain (TRK) 323
+5 Mountain (TRK) 323
+1 Grove of the Burnwillows (EOS) 17
 1 Waterlogged Grove (HA7) 25
 1 Barkchannel Pathway // Tidechannel Pathway (KHM) 251
 7 Forest (TRK) 325
