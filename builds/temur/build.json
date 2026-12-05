@@ -1186,9 +1186,9 @@
   },
   "Smaug the Magnificent": {
    "group": "Strong",
-   "text": "OWNED. A Treasure every upkeep (ramp) and attack damage equal to your Treasures. 4/3 haste flier: Eshki draws.",
+   "text": "CUT 2026-12-05 for Cosmic Cube (owner's call). OWNED. A Treasure every upkeep (a 5/5 Dragon with Draconic Visitor) and attack damage equal to your Treasures. 4/3 haste flier: Eshki draws.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "2782b4352408"
    }
   },
   "Dragonhawk, Fate's Tempest": {
@@ -2138,9 +2138,9 @@
   },
   "Cosmic Cube": {
    "group": "Strong",
-   "text": "OWNED. {5} artifact, ward {2}: whenever you attack, look at the top six and cast a spell with MV up to your biggest attacker's power free. With 6-12 power attackers that is a free spell every attack.",
+   "text": "IN DECK (2026-12-05, for Smaug). OWNED. {5} artifact, ward {2}: whenever you attack, look at the top six and cast a spell with MV up to your biggest attacker's power free; a creature cast that way triggers Eshki. With 6-12 power attackers that is a free spell every attack.",
    "graded_at": {
-    "111": "9334d195e5ab"
+    "111": "2782b4352408"
    }
   },
   "Buster Sword": {
@@ -3557,6 +3557,96 @@
     "Uro, Titan of Nature's Wrath",
     "Vivien Reid",
     "Yavimaya Coast"
+   ],
+   "2782b4352408": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Arni Slays the Troll",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Buster Sword",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cosmic Cube",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Fight Rigging",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pathbreaker Ibex",
+    "Primal Empathy",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Raph & Mikey, Troublemakers",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Great Henge",
+    "The Lord of the Eagles",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Waterlogged Grove",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -3738,7 +3828,7 @@
   "Smaug the Magnificent": {
    "E": {
     "m": "★★",
-    "graded_at": "8ae0cba3c128"
+    "graded_at": "2782b4352408"
    }
   },
   "Dragonhawk, Fate's Tempest": {
@@ -4554,7 +4644,7 @@
   "Cosmic Cube": {
    "E": {
     "m": "★★",
-    "graded_at": "9334d195e5ab"
+    "graded_at": "2782b4352408"
    }
   },
   "Buster Sword": {

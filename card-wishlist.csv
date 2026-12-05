@@ -314,7 +314,7 @@ Nurturing Peatland,Land,"{T}, Pay 1 life: Add {B} or {G}.
 Silent Clearing,Land,"{T}, Pay 1 life: Add {W} or {B}.
 {1}, {T}, Sacrifice this land: Draw a card.",W/B,pay life; card draw; sacrifice,HA7,24,Rare,91,,3.0,seed
 Waterlogged Grove,Land,"{T}, Pay 1 life: Add {G} or {U}.
-{1}, {T}, Sacrifice this land: Draw a card.",U/G,pay life; card draw; sacrifice,HA7,25,Rare,75-historic-brawl,Thranduil package 2026-11-05,3.0,seed
+{1}, {T}, Sacrifice this land: Draw a card.",U/G,pay life; card draw; sacrifice,HA7,25,Rare,75-historic-brawl; 111,Thranduil package 2026-11-05,3.0,seed
 "Kagha, Shadow Archdruid",Legendary Creature — Elf Druid,"Whenever Kagha attacks, it gains deathtouch until end of turn. Mill two cards. (Put the top two cards of your library into your graveyard.)
 Once during each of your turns, you may play a land or cast a permanent spell from among cards in your graveyard that were put there from your library this turn.",B/G,Elf; Druid; graveyard; mill; deathtouch; combat; removal,HBG,236,Uncommon,75-historic-brawl,,2.5,seed
 Mephit's Enthusiasm,Sorcery,"Mephit's Enthusiasm deals 4 damage to target creature or planeswalker. If excess damage was dealt this way, note that excess damage, then you get a one-time boon with ""When you cast a creature spell, it perpetually gets +X/+0, where X is the noted number.""",R,burn; pump,HBG,60,Uncommon,111,deck 111 (Eshki),3.0,seed
@@ -365,7 +365,7 @@ Sarkhan's Unsealing,Enchantment,"Whenever you cast a creature spell with power 4
 Whenever you cast a creature spell with power 7 or greater, this enchantment deals 4 damage to each opponent and each creature and planeswalker they control.",R,burn; noncombat damage,JMP,361,Rare,111,deck 111 (Eshki),9.5,seed
 Miasmic Mummy,Creature — Zombie Jackal,"When this creature enters, each player discards a card.",B,Zombie; Jackal; etb; discard,JMP,256,Common,91,,1.0,seed
 Thought Collapse,Instant,Counter target spell. Its controller mills three cards.,U,counterspell; mill; graveyard,JMP,184,Common,96,,2.0,seed
-Barkchannel Pathway // Tidechannel Pathway,Land // Land,{T}: Add {G}. // {T}: Add {U}.,U/G,mana,KHM,251,Rare,95,,4.0,seed
+Barkchannel Pathway // Tidechannel Pathway,Land // Land,{T}: Add {G}. // {T}: Add {U}.,U/G,mana,KHM,251,Rare,95; 111,,4.0,seed
 Harald Unites the Elves,Enchantment — Saga,"(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I — Mill three cards. You may put an Elf or Tyvar card from your graveyard onto the battlefield.
 II — Put a +1/+1 counter on each Elf you control.
