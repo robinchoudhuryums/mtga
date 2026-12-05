@@ -788,6 +788,11 @@
    "name": "Germinating Wurm",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Radagast of Rhosgobel",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1065,10 +1070,10 @@
    }
   },
   "Iroh, Dragon of the West": {
-   "group": "Situational",
-   "text": "Rare craft. Haste, mentor, and firebending for every creature with a counter (Eshki, Bristlebane, Dragonstorm Globe's Dragons): mana on attack.",
+   "group": "Real",
+   "text": "Rare craft. Haste 4/4 (Eshki draws) with mentor; each combat every creature with a counter gains firebending 2 (Eshki, Dragonstorm Globe's Dragons, Tribute's small creatures, Bristlebane's -1/-1 counters all count). The red mana only lasts until end of combat, so it wants Radagast's flash (or Surrak, Chaos Warp, Scourge and Lathliss pumps). Best as a pair with Radagast. Cut candidate: Sarkhan Unbroken.",
    "graded_at": {
-    "111": "231ae6b32b68"
+    "111": "0b727de98d3d"
    }
   },
   "Scourge of Valkas": {
@@ -1858,6 +1863,13 @@
   "Germinating Wurm": {
    "group": "Situational",
    "text": "OWNED. Warp {1}{G}: a 2-mana power-5 cast (Eshki draws), exiled at end of turn and castable again later for {4}{G}.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Radagast of Rhosgobel": {
+   "group": "Strong",
+   "text": "OWNED. {2}{G}{G}: 'The first creature spell you cast each turn costs {2} less to cast and can be cast as though it had flash.' Ramp every turn on its own, and the outlet for Iroh's firebending mana (red mana that lasts only until end of combat): attack, then flash in a big creature mid-combat and Eshki still triggers. Power 2, so a counter on Eshki. Cut candidate: Dragonhawk, Fate's Tempest.",
    "graded_at": {
     "111": "0b727de98d3d"
    }
@@ -2813,8 +2825,8 @@
   },
   "Iroh, Dragon of the West": {
    "E": {
-    "m": "◇",
-    "graded_at": "231ae6b32b68"
+    "m": "★",
+    "graded_at": "0b727de98d3d"
    }
   },
   "Scourge of Valkas": {
@@ -3492,6 +3504,12 @@
   "Germinating Wurm": {
    "E": {
     "m": "◇",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Radagast of Rhosgobel": {
+   "E": {
+    "m": "★★",
     "graded_at": "0b727de98d3d"
    }
   }
