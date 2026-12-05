@@ -15,7 +15,7 @@
 #: archetype: Battlecrier, Goreclaw), Inga and Esika turning every creature into mana, and Silverback Elder turning each
 #: archetype: creature cast into an artifact/enchantment answer or a land. DISTINCT from deck 49 (Scaleforge, the
 #: archetype: roster's other Dragon deck): the commander's cast-power engine and three colours.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 13, card advantage 14)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 14, card advantage 14)
 #: protect: Eshki, Temur's Roar; Temur Ascendancy; Temur Battlecrier; Sarkhan, Soul Aflame; Breaching Dragonstorm; Dracogenesis; Miirym, Sentinel Wyrm; Lathliss, Dragon Queen; Silverback Elder; Terror of the Peaks
 #: notes: DRAFTED 2026-12-03 from the owner's 86-card Temur pile (.cycle/temur-pile-analysis.md, board
 #: notes: builds/temur): the 52 nonland cards graded ★ or better, plus Terror of the Peaks, Silverback
@@ -94,6 +94,12 @@
 #: notes: hexproof). Interaction 14 -> 13, card advantage 15 -> 14, protection 5 -> 7; artifact/enchantment answers lose Seedship.
 #: notes: 2026-12-05: −Mountain +Grove of the Burnwillows (untapped R/G; sources U17/R22/G23 -> U17/R22/G24, M'Benga
 #: notes: 72% -> 75% on curve; each opponent gains 1 life when it taps for colour).
+#: notes: 2026-12-05: owner swapped the seven unowned rare duals for owned lands: −Cinder Glade +Stump Stomp // Burnwillow
+#: notes: Clearing (a one-sided fight spell or a tapped R/G land; interaction 13 -> 14), −Copperline Gorge +Rockfall Vale,
+#: notes: −Karplusan Forest +Thornspire Verge, −Rootbound Crag +Training Compound, −Barkchannel Pathway +Willowrush Verge,
+#: notes: −Hinterland Harbor +Vineglimmer Snarl, −Waterlogged Grove +Dreamroot Cascade. Measured with Stump Stomp priced as a
+#: notes: tapped land: G 24 -> 23, mean on-curve 45.7% -> 44.6%, tapped-land cost 1.7 -> 2.2 points a card. `consistency` reads
+#: notes: the spell face and counts 36 lands, so its figures for this deck run slightly low.
 #: notes: 2026-12-04: −Ran and Shaw +Kraven, Proud Predator (power = greatest mana value you control: a 3-mana
 #: notes: power-6 cast once a 6-drop is out); −There and Back Again +Selvala, Heart of the Wilds ({G},{T}: X mana
 #: notes: of any colours, X = your greatest power; her draw is symmetric but your creatures are the biggest).
@@ -166,6 +172,7 @@
 1 Sarkhan, Wanderer to Shiv (J21) 22
 1 Tribute to the World Tree (MOM) 211
 1 Cosmic Cube (MSH) 245
+1 Stump Stomp // Burnwillow Clearing (MH3) 259
 
 # Lands
 1 Frontier Bivouac (TDM) 256
@@ -173,14 +180,13 @@
 1 Maelstrom of the Spirit Dragon (TDM) 260
 1 Command Tower (FRC) 22
 1 Breeding Pool (EOE) 251
-1 Hinterland Harbor (DOM) 240
+1 Vineglimmer Snarl (STX) 274
 1 Yavimaya Coast (DMU) 261
 1 Stomping Ground (EOE) 258
 1 Cragcrown Pathway // Timbercrown Pathway (ZNR) 261
-1 Rootbound Crag (XLN) 256
-1 Cinder Glade (EA3) 21
-1 Copperline Gorge (ONE) 249
-1 Karplusan Forest (DMU) 250
+1 Training Compound (MSH) 275
+1 Rockfall Vale (FRA) 186
+1 Thornspire Verge (DSK) 270
 1 Steam Vents (ECL) 267
 1 Spirebluff Canal (OTJ) 270
 1 Shivan Reef (DMU) 255
@@ -190,8 +196,8 @@
 1 Fabled Passage (BLB) 252
 5 Mountain (TRK) 323
 1 Grove of the Burnwillows (EOS) 17
-1 Waterlogged Grove (HA7) 25
-1 Barkchannel Pathway // Tidechannel Pathway (KHM) 251
+1 Dreamroot Cascade (SOS) 254
+1 Willowrush Verge (DFT) 270
 7 Forest (TRK) 325
 2 Island (TRK) 319
 
