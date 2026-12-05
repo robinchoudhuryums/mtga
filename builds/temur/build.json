@@ -973,6 +973,11 @@
    "name": "Biomancer's Familiar",
    "pile": "N",
    "src": "added"
+  },
+  {
+   "name": "Chaos Warp",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1089,10 +1094,10 @@
    }
   },
   "Dragonback Assault": {
-   "group": "Real",
-   "text": "OWNED. 3 damage to each creature (your 4-toughness Dragons live; Eshki dies unless he has grown) and a 4/4 flying Dragon per land drop after.",
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Pathbreaker Ibex. 3 damage to each creature (Eshki dies unless he has grown) and a 4/4 flying Dragon per land drop after. One of the deck's two sweepers; the deck keeps one.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "6e4853d983bc"
    }
   },
   "Iroh, Grand Lotus": {
@@ -1251,9 +1256,9 @@
   },
   "Iroh, Dragon of the West": {
    "group": "Real",
-   "text": "Rare craft. Haste 4/4 (Eshki draws) with mentor; each combat every creature with a counter gains firebending 2 (Eshki, Tribute's small creatures, Railway Brawler's buffed creatures, Bristlebane's -1/-1 counters all count). The red mana only lasts until end of combat, so it wants Radagast's flash (or Surrak, Chaos Warp, Scourge and Lathliss pumps). Best as a pair with Radagast. Cut candidate: Sarkhan Unbroken.",
+   "text": "Rare craft. Haste 4/4 (Eshki draws) with mentor; each combat every creature with a counter gains firebending 2 (Eshki, Tribute's small creatures, Railway Brawler's buffed creatures, Fight Rigging's counter, Bristlebane's -1/-1 counters all count). The red mana only lasts until end of combat, so it wants Radagast's flash (or Scourge and Lathliss pumps). Best as a pair with Radagast. Cut candidate: Sarkhan Unbroken.",
    "graded_at": {
-    "111": "ded8b1db4ce8"
+    "111": "6e4853d983bc"
    }
   },
   "Scourge of Valkas": {
@@ -1488,10 +1493,10 @@
    }
   },
   "The Dragon-Kami Reborn // Dragon-Kami's Egg": {
-   "group": "Real",
-   "text": "Two cards set aside, then free casts of them when a Dragon dies. Card flow at 3.",
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Buster Sword. Two cards set aside, then free casts of them only when a Dragon dies; slow next to the Sword's free cast on every hit.",
    "graded_at": {
-    "builds/temur/seed.txt": "b1fe46791b4c"
+    "111": "6e4853d983bc"
    }
   },
   "Dragonstorm": {
@@ -1524,9 +1529,9 @@
   },
   "Lozhan, Dragons' Legacy": {
    "group": "Situational",
-   "text": "CUT 2026-12-04 for Defend the Rider. Dragon casts ping for their mana value, never a commander.",
+   "text": "CUT 2026-12-04 for Defend the Rider (itself cut 2026-12-05). Dragon casts ping for their mana value, never a commander.",
    "graded_at": {
-    "111": "231ae6b32b68"
+    "111": "6e4853d983bc"
    }
   },
   "Ancient Copper Dragon": {
@@ -1670,10 +1675,10 @@
    }
   },
   "Defend the Rider": {
-   "group": "Real",
-   "text": "IN DECK (2026-12-04, for Lozhan). OWNED. Eshki starts as a 2/2 and grows, so he draws removal; {G} at instant speed gives him hexproof and indestructible (or makes a 1/1 Pilot). The deck has 4 protection pieces.",
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Ghalta the Unstoppable. {G} instant: hexproof and indestructible for a turn, or a 1/1 Pilot. Protection 5 -> 4 without it.",
    "graded_at": {
-    "111": "465bb58328d0"
+    "111": "6e4853d983bc"
    }
   },
   "Dreamtide Whale": {
@@ -1706,9 +1711,9 @@
   },
   "Wistfulness": {
    "group": "Strong",
-   "text": "OWNED. With {G}{G} spent it exiles an artifact or enchantment (the deck now has one permanent answer, Chaos Warp); with {U}{U} it draws two. Evoke is a 2-mana power-6 cast. The best answer on the board.",
+   "text": "OWNED. With {G}{G} spent it exiles an artifact or enchantment (Chaos Warp, the deck's any-permanent answer, was cut 2026-12-05); with {U}{U} it draws two. Evoke is a 2-mana power-6 cast. The best answer on the board.",
    "graded_at": {
-    "111": "231ae6b32b68"
+    "111": "6e4853d983bc"
    }
   },
   "Overlord of the Hauntwoods": {
@@ -1923,9 +1928,9 @@
   },
   "Beast Within": {
    "group": "Strong",
-   "text": "Mythic craft. {2}{G} instant: destroy any permanent (its controller gets a 3/3). The closest replacement for Chaos Warp's 'any permanent at instant speed'; it destroys rather than shuffles.",
+   "text": "Mythic craft. {2}{G} instant: destroy any permanent (its controller gets a 3/3). Chaos Warp was cut 2026-12-05 for Fight Rigging; this is the closest any-permanent instant answer if one goes back in.",
    "graded_at": {
-    "111": "9334d195e5ab"
+    "111": "6e4853d983bc"
    }
   },
   "Abrade": {
@@ -1979,9 +1984,9 @@
   },
   "Ghalta the Unstoppable": {
    "group": "Strong",
-   "text": "Uncommon craft. Costs X less where X is your greatest power: about {2}{G} beside a 6-power creature for an 8/8 trampler (Eshki draws and burns). The trample grant overlaps Garruk's Uprising.",
+   "text": "IN DECK (2026-12-05, for Defend the Rider). Uncommon craft. Costs X less where X is your greatest power: about {2}{G} beside a 6-power creature for an 8/8 (Eshki counters, draws and burns), and the rest of the team gets trample.",
    "graded_at": {
-    "111": "0b727de98d3d"
+    "111": "6e4853d983bc"
    }
   },
   "Battle Mammoth": {
@@ -2140,16 +2145,16 @@
   },
   "Buster Sword": {
    "group": "Strong",
-   "text": "OWNED. {3} equipment, equip {2}: +3/+2; a combat-damage hit draws a card and casts a spell from hand with MV up to the damage dealt free. On a trampling 8-power creature it is a free big spell each hit.",
+   "text": "IN DECK (2026-12-05, for Dragon-Kami Reborn). OWNED. {3} equipment, equip {2}: +3/+2; a combat-damage hit draws a card and casts a spell from hand with MV up to the damage free, and that free creature cast still triggers Eshki.",
    "graded_at": {
-    "111": "9334d195e5ab"
+    "111": "6e4853d983bc"
    }
   },
   "Fight Rigging": {
    "group": "Strong",
-   "text": "Rare craft. {2}{G}: hideaway 5; each combat a +1/+1 counter (Iroh's firebending, Hardened Bonds), and with a power-7+ creature (easy here) you cast the hidden card free.",
+   "text": "IN DECK (2026-12-05, for Chaos Warp). Rare craft. {2}{G}: hideaway 5; each combat a +1/+1 counter (Hardened Bonds seeks off it), and with a power-7+ creature (10 in the deck) you play the hidden card free; a creature played that way is a cast for Eshki.",
    "graded_at": {
-    "111": "9334d195e5ab"
+    "111": "6e4853d983bc"
    }
   },
   "Raph & Mikey, Troublemakers": {
@@ -2203,9 +2208,9 @@
   },
   "Pathbreaker Ibex": {
    "group": "Real",
-   "text": "Mythic craft. {4}{G}{G} 3/3: each attack gives the team trample and +X/+X where X is your greatest power. Ends games; a 3-power cast.",
+   "text": "IN DECK (2026-12-05, for Dragonback Assault). Mythic craft. {4}{G}{G} 3/3: each attack gives the team trample and +X/+X where X is your greatest power. Ends games; only a 3-power cast for Eshki (a counter, no draw).",
    "graded_at": {
-    "111": "9334d195e5ab"
+    "111": "6e4853d983bc"
    }
   },
   "Braulios of Pheres Band": {
@@ -2287,9 +2292,9 @@
   },
   "Tifa's Limit Break": {
    "group": "Real",
-   "text": "OWNED. {G} instant, tiered: +2/+2, double ({2} more) or triple ({6}{G} more) a creature's power and toughness. With Eshki: cast it in response to his burn trigger and the damage to each opponent doubles or triples (a 12-power Eshki doubled is 24 of their 25 life). Also saves a creature from damage-based removal. A finisher that costs a slot of value.",
+   "text": "OWNED. {G} instant, tiered: +2/+2, double ({2} more) or triple ({6}{G} more) a creature's power and toughness. With Eshki: cast it in response to his burn trigger and the damage doubles or triples. Owner declined it for Seedship Impact 2026-12-05 (Seedship is an instant-speed artifact/enchantment answer).",
    "graded_at": {
-    "111": "ded8b1db4ce8"
+    "111": "6e4853d983bc"
    }
   },
   "Wolverine, Best There Is": {
@@ -2304,6 +2309,13 @@
    "text": "Rare craft. {G}{U}: cheaper creature activated abilities and adapt; the deck has few to use.",
    "graded_at": {
     "111": "9334d195e5ab"
+   }
+  },
+  "Chaos Warp": {
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Fight Rigging. {2}{R} instant: any permanent shuffled away (its owner may hit a permanent off the top). The deck's any-permanent instant answer; Beast Within is the like-for-like replacement if one is wanted back.",
+   "graded_at": {
+    "111": "6e4853d983bc"
    }
   }
  },
@@ -3281,6 +3293,94 @@
     "Uro, Titan of Nature's Wrath",
     "Vivien Reid",
     "Yavimaya Coast"
+   ],
+   "6e4853d983bc": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Arni Slays the Troll",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Buster Sword",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Fight Rigging",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pathbreaker Ibex",
+    "Primal Empathy",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -3383,8 +3483,8 @@
   },
   "Dragonback Assault": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "6e4853d983bc"
    }
   },
   "Iroh, Grand Lotus": {
@@ -3522,7 +3622,7 @@
   "Iroh, Dragon of the West": {
    "E": {
     "m": "★",
-    "graded_at": "ded8b1db4ce8"
+    "graded_at": "6e4853d983bc"
    }
   },
   "Scourge of Valkas": {
@@ -3725,8 +3825,8 @@
   },
   "The Dragon-Kami Reborn // Dragon-Kami's Egg": {
    "E": {
-    "m": "★",
-    "graded_at": "8ae0cba3c128"
+    "m": "◇",
+    "graded_at": "6e4853d983bc"
    }
   },
   "Dragonstorm": {
@@ -3756,7 +3856,7 @@
   "Lozhan, Dragons' Legacy": {
    "E": {
     "m": "◇",
-    "graded_at": "231ae6b32b68"
+    "graded_at": "6e4853d983bc"
    }
   },
   "Ancient Copper Dragon": {
@@ -3881,8 +3981,8 @@
   },
   "Defend the Rider": {
    "E": {
-    "m": "★",
-    "graded_at": "465bb58328d0"
+    "m": "◇",
+    "graded_at": "6e4853d983bc"
    }
   },
   "Dreamtide Whale": {
@@ -3912,7 +4012,7 @@
   "Wistfulness": {
    "E": {
     "m": "★★",
-    "graded_at": "231ae6b32b68"
+    "graded_at": "6e4853d983bc"
    }
   },
   "Overlord of the Hauntwoods": {
@@ -4098,7 +4198,7 @@
   "Beast Within": {
    "E": {
     "m": "★★",
-    "graded_at": "9334d195e5ab"
+    "graded_at": "6e4853d983bc"
    }
   },
   "Abrade": {
@@ -4146,7 +4246,7 @@
   "Ghalta the Unstoppable": {
    "E": {
     "m": "★★",
-    "graded_at": "0b727de98d3d"
+    "graded_at": "6e4853d983bc"
    }
   },
   "Battle Mammoth": {
@@ -4284,13 +4384,13 @@
   "Buster Sword": {
    "E": {
     "m": "★★",
-    "graded_at": "9334d195e5ab"
+    "graded_at": "6e4853d983bc"
    }
   },
   "Fight Rigging": {
    "E": {
     "m": "★★",
-    "graded_at": "9334d195e5ab"
+    "graded_at": "6e4853d983bc"
    }
   },
   "Raph & Mikey, Troublemakers": {
@@ -4338,7 +4438,7 @@
   "Pathbreaker Ibex": {
    "E": {
     "m": "★",
-    "graded_at": "9334d195e5ab"
+    "graded_at": "6e4853d983bc"
    }
   },
   "Braulios of Pheres Band": {
@@ -4410,7 +4510,7 @@
   "Tifa's Limit Break": {
    "E": {
     "m": "★",
-    "graded_at": "ded8b1db4ce8"
+    "graded_at": "6e4853d983bc"
    }
   },
   "Wolverine, Best There Is": {
@@ -4423,6 +4523,12 @@
    "E": {
     "m": "✗",
     "graded_at": "9334d195e5ab"
+   }
+  },
+  "Chaos Warp": {
+   "E": {
+    "m": "◇",
+    "graded_at": "6e4853d983bc"
    }
   }
  }
