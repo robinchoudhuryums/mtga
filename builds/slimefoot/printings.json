@@ -165,12 +165,15 @@
   }
  ],
  "Cactusfolk Sureshot": [],
+ "Cankerbloom": [],
  "Carnage, Crimson Chaos": [],
+ "Carnivorous Canopy": [],
  "Cauldron Familiar": [],
  "Chalk Outline": [],
  "Charforger": [],
  "Churning Reservoir": [],
  "Cinderslash Ravager": [],
+ "Contagion Engine": [],
  "Coram, the Undertaker": [],
  "Cryptolith Rite": [],
  "Culling Ritual": [
@@ -328,6 +331,7 @@
  "Dr. Leonard \"Bones\" McCoy": [],
  "Drana, the Last Bloodchief": [],
  "Dredger's Insight": [],
+ "Drown in Ichor": [],
  "Ecological Appreciation": [],
  "Eddie Brock": [],
  "Elven Chorus": [
@@ -360,7 +364,9 @@
  "Enduring Vitality": [],
  "Etali, Primal Conqueror // Etali, Primal Sickness": [],
  "Evereth, Viceroy of Plunder": [],
+ "Evolution Sage": [],
  "Evolving Adaptive": [],
+ "Expand the Sphere": [],
  "Fanatic of Rhonas": [],
  "Fang, Fearless l'Cie": [],
  "Farseek": [
@@ -494,6 +500,7 @@
  "Grafted Butcher": [],
  "Grim Reaper's Scythe": [],
  "Grist, the Hunger Tide": [],
+ "Gulping Scraptrap": [],
  "Gyox, Brutal Carnivora": [],
  "Haunt of the Dead Marshes": [],
  "Haunting Voyage": [
@@ -586,6 +593,7 @@
  "Jet Collector": [],
  "Kami of Mourning": [],
  "Kardur's Vicious Return": [],
+ "Karn's Bastion": [],
  "Korvold, Fae-Cursed King": [],
  "Kuldotha Cackler": [],
  "Liliana, Dreadhorde General": [
@@ -905,6 +913,7 @@
  ],
  "Ruthless Technomancer": [],
  "Saurian Symbiote": [],
+ "Scheming Aspirant": [],
  "Season of Gathering": [],
  "Seedship Broodtender": [],
  "Seer of Stolen Sight": [],
@@ -996,6 +1005,7 @@
  "Slimefoot, Thallid Transplant": [],
  "Slimefoot, the Stowaway": [],
  "Slimy Piper": [],
+ "Smell Fear": [],
  "Sméagol, Helpful Guide": [],
  "Song of Freyalise": [],
  "Soul Enervation": [],
@@ -1027,6 +1037,7 @@
  ],
  "Soulcoil Viper": [],
  "Sporecrown Thallid": [],
+ "Staff of Compleation": [],
  "Stitcher's Supplier": [],
  "Syr Konrad, the Grim": [
   {
@@ -1101,6 +1112,7 @@
  "Ultron the Annihilator": [],
  "Undead Hand Ninja": [],
  "Unforgiving One": [],
+ "Unnatural Restoration": [],
  "Urabrask // The Great Work": [],
  "Urabrask the Hidden": [
   {
@@ -1134,6 +1146,7 @@
  "Urabrask's Anointer": [],
  "Urabrask's Forge": [],
  "Vash, Freelance Archaeologist": [],
+ "Vat Emergence": [],
  "Vat of Rebirth": [],
  "Verdant Embrace": [],
  "Verdant Kraken": [],
@@ -1190,6 +1203,7 @@
   }
  ],
  "Virtue of Persistence // Locthwain Scorn": [],
+ "Volt Charge": [],
  "Vorinclex // The Grand Evolution": [],
  "Vorinclex, Monstrous Raider": [
   {
@@ -1248,12 +1262,40 @@
    "y": "2023"
   }
  ],
+ "Vraska, Betrayal's Sting": [],
  "Waking the Trolls": [],
  "Winter, Misanthropic Guide": [],
  "Witch's Oven": [],
  "Wrenn and Realmbreaker": [],
  "Xu-Ifit, Osteoharmonist": [],
  "Yavimaya Sapherd": [],
+ "Yawgmoth, Thran Physician": [
+  {
+   "a": "Mark Winters",
+   "art": "https://cards.scryfall.io/art_crop/front/f/9/f902a1cd-d04f-4a8c-9aed-a618d0a2e2fa.jpg?1783925786",
+   "cn": "405",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/9/f902a1cd-d04f-4a8c-9aed-a618d0a2e2fa.jpg?1783925786",
+   "r": "M",
+   "set": "J21",
+   "sn": "Jumpstart: Historic Horizons",
+   "y": "2021"
+  },
+  {
+   "a": "Yoshitaka Amano",
+   "art": "https://cards.scryfall.io/art_crop/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.jpg?1783906392",
+   "cn": "11",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.jpg?1783906392",
+   "r": "M",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  }
+ ],
  "Ygra, Eater of All": [],
  "Ziatora's Envoy": [
   {

@@ -953,6 +953,86 @@
    "name": "Song of Freyalise",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Yawgmoth, Thran Physician",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Drown in Ichor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vat Emergence",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cankerbloom",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Expand the Sphere",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vraska, Betrayal's Sting",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Volt Charge",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Unnatural Restoration",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Staff of Compleation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Smell Fear",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Carnivorous Canopy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Contagion Engine",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Karn's Bastion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Evolution Sage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gulping Scraptrap",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Scheming Aspirant",
+   "pile": "N",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2257,6 +2337,118 @@
    "graded_at": {
     "112": "28b0b4e9c099"
    }
+  },
+  "Yawgmoth, Thran Physician": {
+   "group": "Strong",
+   "text": "OWNED. Pay 1 life and sacrifice another creature: draw a card and put a -1/-1 counter on any creature. A free, instant-speed outlet that turns every Saproling into a card (and can send the commander to the graveyard), kills X/1s, and {B}{B}+discard proliferates: loyalty on Grist/Liliana/Wrenn, lore on the Sagas, +1/+1 on Korvold, -1/-1 on their creatures. Suggested cut: Fang, Fearless l'Cie.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Drown in Ichor": {
+   "group": "Strong",
+   "text": "{1}{B} sorcery: -4/-4 removal plus proliferate (a Saga chapter, a walker's loyalty, Korvold's counters, Propagator's spores). Needs no sacrifice. Suggested cut: Desperate Plea.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Vat Emergence": {
+   "group": "Strong",
+   "text": "{4}{B}: reanimate from ANY graveyard, then proliferate. A cheaper Mycoid Resurrection with a second effect; swap it for Mycoid among your marked adds.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Cankerbloom": {
+   "group": "Strong",
+   "text": "{1}{G} 3/2 Fungus that sacrifices ITSELF to destroy an artifact, destroy an enchantment, or proliferate: an answer to the noncreature permanents the deck is thin on (6 answers), a death for its payoffs, and a Fungus for Haunting Voyage. Suggested cut: Deathbonnet Sprout.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Expand the Sphere": {
+   "group": "Strong",
+   "text": "{3}{G}: up to two lands from the top six onto the battlefield tapped, proliferating for any it misses. Land ramp that counts as land drops, the one fix for the 53% fourth-land figure the creature mana cannot touch. Suggested cut: Ruthless Technomancer.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Vraska, Betrayal's Sting": {
+   "group": "Real",
+   "text": "OWNED. 0: draw a card, lose 1 life, proliferate (every turn); -2 turns a creature into a Treasure (removal that ramps). Six mana; spice with real card flow.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Volt Charge": {
+   "group": "Real",
+   "text": "OWNED. {2}{R} instant: 3 damage to any target, then proliferate. Instant-speed interaction, which the deck has little of.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Unnatural Restoration": {
+   "group": "Real",
+   "text": "{1}{G}: return any permanent card from the graveyard to hand, then proliferate. Cheap regrowth.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Staff of Compleation": {
+   "group": "Real",
+   "text": "{3} artifact: pay life to make mana, proliferate, draw, or destroy a permanent you OWN (a sacrifice outlet for the commander). Flexible, but every mode costs life.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Smell Fear": {
+   "group": "Situational",
+   "text": "{1}{G}: proliferate, then your creature fights one of theirs. Removal with a big reanimated creature.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Carnivorous Canopy": {
+   "group": "Situational",
+   "text": "{2}{G}: destroy an artifact, enchantment or flier; proliferates only if its MV was 3 or less.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Contagion Engine": {
+   "group": "Situational",
+   "text": "Six mana: a -1/-1 counter on each creature one player controls (wipes their tokens), then proliferate twice per activation. Strong late, slow.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Karn's Bastion": {
+   "group": "Situational",
+   "text": "OWNED. A colourless land with {4}, {T}: proliferate. A colourless source costs a three-colour deck more than it gives.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Evolution Sage": {
+   "group": "Situational",
+   "text": "OWNED. Proliferate on each land drop; a 3/2 that does nothing without counters already out.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Gulping Scraptrap": {
+   "group": "Marginal",
+   "text": "Five mana for a 4/4 that proliferates on entering and dying.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Scheming Aspirant": {
+   "group": "Marginal",
+   "text": "Drains 2 per proliferate; needs a deck that proliferates every turn.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
   }
  },
  "snapshots": {
@@ -3470,6 +3662,102 @@
   "Song of Freyalise": {
    "S": {
     "m": "◇",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Yawgmoth, Thran Physician": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Drown in Ichor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Vat Emergence": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Cankerbloom": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Expand the Sphere": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Vraska, Betrayal's Sting": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Volt Charge": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Unnatural Restoration": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Staff of Compleation": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Smell Fear": {
+   "S": {
+    "m": "◇",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Carnivorous Canopy": {
+   "S": {
+    "m": "◇",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Contagion Engine": {
+   "S": {
+    "m": "◇",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Karn's Bastion": {
+   "S": {
+    "m": "◇",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Evolution Sage": {
+   "S": {
+    "m": "◇",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Gulping Scraptrap": {
+   "S": {
+    "m": "△",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Scheming Aspirant": {
+   "S": {
+    "m": "△",
     "graded_at": "28b0b4e9c099"
    }
   }
