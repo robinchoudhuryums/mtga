@@ -1725,10 +1725,10 @@
    }
   },
   "Kami of Mourning": {
-   "group": "Situational",
-   "text": "Gives a creature perpetual recursion when something bigger dies.",
+   "group": "Real",
+   "text": "Its perpetual recursion can go on a card in the graveyard. On a cheap engine piece (Fiend Artisan, Pitiless Plunderer, the commander) that card returns whenever a bigger creature dies, which this deck does every time it sacrifices a reanimated 6-7 drop. Saprolings (MV 0) never trigger it. Upgraded on the owner's note.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "28b0b4e9c099"
    }
   },
   "Xu-Ifit, Osteoharmonist": {
@@ -2971,7 +2971,7 @@
   },
   "Kami of Mourning": {
    "S": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "28b0b4e9c099"
    }
   },
