@@ -1178,6 +1178,11 @@
    "name": "Winding Constrictor",
    "pile": "N",
    "src": "added"
+  },
+  {
+   "name": "Gitrog, Horror of Zhava",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1204,9 +1209,9 @@
   },
   "Soulcoil Viper": {
    "group": "Situational",
-   "text": "CUT 2026-12-06 for Terror of Towashi. One reanimation with a finality counter.",
+   "text": "CUT 2026-12-06 for Terror of Towashi (itself since cut for Vraska, Betrayal's Sting). One return from the graveyard with a finality counter.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "b140cac048d6"
    }
   },
   "Vat of Rebirth": {
@@ -1617,9 +1622,9 @@
   },
   "Grim Reaper's Scythe": {
    "group": "Strong",
-   "text": "{3}{B}, sacrifice two creatures (two Saprolings): reanimate any creature. Every reanimation also makes a 2/2 Zombie, more fodder.",
+   "text": "{3}{B}, sacrifice two creatures (two Saprolings): return any creature from the graveyard. Each return also makes a 2/2 Zombie, more fodder.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "b140cac048d6"
    }
   },
   "Insidious Roots": {
@@ -1728,10 +1733,10 @@
    }
   },
   "Chalk Outline": {
-   "group": "Real",
-   "text": "A Detective and a Clue each turn creature cards leave the graveyard, which the commander does every turn.",
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Reanimate). A Detective and a Clue each time creature cards leave the graveyard, exile included; the commander's ability alone triggers it every turn.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "b140cac048d6"
    }
   },
   "Gix, Yawgmoth Praetor": {
@@ -1812,10 +1817,10 @@
    }
   },
   "Reanimate": {
-   "group": "Strong",
-   "text": "{B}: any creature card from ANY graveyard. The cheapest reanimation there is; the life cost is the target's mana value.",
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Chalk Outline. One-mana reanimation of any creature for life equal to its MV; reanimation is the over-supplied effect.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "b140cac048d6"
    }
   },
   "Vorinclex, Voice of Hunger": {
@@ -1834,9 +1839,9 @@
   },
   "Desperate Plea": {
    "group": "Strong",
-   "text": "{1}{B} and a sacrifice (the commander to set up the loop): destroy a creature, reanimate one of no greater power, or both.",
+   "text": "{1}{B} and a sacrifice (the commander, to set up the loop): destroy a creature, return one of no greater power, or both.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "b140cac048d6"
    }
   },
   "The Soul Stone": {
@@ -1855,9 +1860,9 @@
   },
   "Ruthless Technomancer": {
    "group": "Strong",
-   "text": "On entering, sacrifice a creature for Treasures equal to its power (a reanimated 7-power creature is seven Treasures); Treasures then reanimate.",
+   "text": "On entering, sacrifice a creature for Treasures equal to its power (a returned 7-power creature is seven Treasures); Treasures then buy back a creature.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "b140cac048d6"
    }
   },
   "Rescue from the Underworld": {
@@ -1925,9 +1930,9 @@
   },
   "Terror of Towashi": {
    "group": "Real",
-   "text": "IN DECK (2026-12-06, for Soulcoil Viper). Deathtouch; each attack can pay {3}{B} to reanimate any creature, repeatably.",
+   "text": "CUT 2026-12-06 for Vraska, Betrayal's Sting. Deathtouch, and each attack can pay {3}{B} to reanimate.",
    "graded_at": {
-    "112": "0ce044ebaec3"
+    "112": "b140cac048d6"
    }
   },
   "U.S.S. Reliant, From Hell's Heart": {
@@ -1967,9 +1972,9 @@
   },
   "Vorinclex, Monstrous Raider": {
    "group": "Real",
-   "text": "Doubles counters on the deck's five planeswalkers, its sagas and +1/+1 counters, and is a haste trampler to reanimate.",
+   "text": "Doubles counters on the deck's six planeswalkers, Vat of Rebirth's and Gyox's oil and every +1/+1 counter, and is a hasty trampler worth returning from the graveyard.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "b140cac048d6"
    }
   },
   "Grafted Butcher": {
@@ -2109,7 +2114,7 @@
    "group": "Situational",
    "text": "CUT 2026-12-06 for Drown in Ichor. 6-mana instant reanimate-and-fight.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "b140cac048d6"
    }
   },
   "Bringer of the Last Gift": {
@@ -2519,10 +2524,10 @@
    }
   },
   "Vraska, Betrayal's Sting": {
-   "group": "Real",
-   "text": "Draws and proliferates every turn; turns a threat into a Treasure.",
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Terror of Towashi). 0: draw a card and proliferate (oil on Vat of Rebirth and Gyox, the other planeswalkers, itself); -2 turns a creature into a Treasure.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "b140cac048d6"
    }
   },
   "Volt Charge": {
@@ -2736,10 +2741,10 @@
    }
   },
   "Gorma, the Gullet": {
-   "group": "Situational",
-   "text": "Grows from deaths; a payoff, not fuel.",
+   "group": "Strong",
+   "text": "Re-graded up after the owner's note. Every Saproling or creature sacrificed grows it, and the commander's ability always sacrifices one first, so the two creatures it returns enter with at least one extra counter each (more after Korvold, Dina or Bombardment sacrifices). Doubling Season doubles those counters and Vraska's proliferate grows them. A 3-mana lifelink early drop.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "b140cac048d6"
    }
   },
   "Hollowmurk Siege": {
@@ -2751,9 +2756,9 @@
   },
   "Mephidross Slime": {
    "group": "Out",
-   "text": "When it dies it shuffles itself into the library, so it is never there to reanimate.",
+   "text": "When it dies it shuffles itself into the library, so it is never in the graveyard to bring back.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "b140cac048d6"
    }
   },
   "Urgent Necropsy": {
@@ -2796,6 +2801,13 @@
    "text": "IN DECK (2026-12-06, for Rakdos Joins Up). OWNED. 1-mana deathtouch that flips when a creature enters from your graveyard, which the commander's ability does every turn. The walker makes an Insect and mills two; −2 hits an artifact or enchantment.",
    "graded_at": {
     "112": "5fa45213ce36"
+   }
+  },
+  "Gitrog, Horror of Zhava": {
+   "group": "Strong",
+   "text": "Craft (rare), outside the pile. Every land you play perpetually gains \"{B}{G}, {T}, sacrifice this land: draw a card\", and perpetual abilities stay on the card, so World Shaper and Aftermath Analyst return those lands ready to cash in again. Its combat trigger lets an opponent sacrifice a nontoken creature to tap it, which gets you a land.",
+   "graded_at": {
+    "112": "b140cac048d6"
    }
   }
  },
@@ -3245,6 +3257,94 @@
     "Yawgmoth, Thran Physician",
     "Ziatora's Proving Ground",
     "Ziatora, the Incinerator"
+   ],
+   "b140cac048d6": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Archpriest of Shadows",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Chalk Outline",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Dina, Essence Brewer",
+    "Diregraf Rebirth",
+    "Distracted Botanist",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Drown in Ichor",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Grim Reaper's Scythe",
+    "Grist, Voracious Larva // Grist, the Plague Swarm",
+    "Grist, the Hunger Tide",
+    "Gyox, Brutal Carnivora",
+    "Haunt of the Dead Marshes",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Isareth the Awakener",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mortality Spear",
+    "Mountain",
+    "Mycoid Resurrection",
+    "Nemata, Primeval Warden",
+    "Ninja Teen",
+    "Overgrown Tomb",
+    "Perennial Gravewarden",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Stomping Ground",
+    "Swamp",
+    "Tendershoot Dryad",
+    "The Mycotyrant",
+    "The Skullspore Nexus",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask's Forge",
+    "Vash, Freelance Archaeologist",
+    "Vat of Rebirth",
+    "Verdant Force",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Vraska, Betrayal's Sting",
+    "Vraska, Golgari Queen",
+    "Wastewood Verge",
+    "Wight of the Reliquary",
+    "Woodland Cemetery",
+    "World Shaper",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
    ]
   }
  },
@@ -3270,7 +3370,7 @@
   "Soulcoil Viper": {
    "S": {
     "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "b140cac048d6"
    }
   },
   "Vat of Rebirth": {
@@ -3624,7 +3724,7 @@
   "Grim Reaper's Scythe": {
    "S": {
     "m": "★★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "b140cac048d6"
    }
   },
   "Insidious Roots": {
@@ -3719,8 +3819,8 @@
   },
   "Chalk Outline": {
    "S": {
-    "m": "★",
-    "graded_at": "5fa45213ce36"
+    "m": "★★",
+    "graded_at": "b140cac048d6"
    }
   },
   "Gix, Yawgmoth Praetor": {
@@ -3791,8 +3891,8 @@
   },
   "Reanimate": {
    "S": {
-    "m": "★★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "★",
+    "graded_at": "b140cac048d6"
    }
   },
   "Vorinclex, Voice of Hunger": {
@@ -3810,7 +3910,7 @@
   "Desperate Plea": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "b140cac048d6"
    }
   },
   "The Soul Stone": {
@@ -3828,7 +3928,7 @@
   "Ruthless Technomancer": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "b140cac048d6"
    }
   },
   "Rescue from the Underworld": {
@@ -3888,7 +3988,7 @@
   "Terror of Towashi": {
    "S": {
     "m": "★",
-    "graded_at": "0ce044ebaec3"
+    "graded_at": "b140cac048d6"
    }
   },
   "U.S.S. Reliant, From Hell's Heart": {
@@ -3924,7 +4024,7 @@
   "Vorinclex, Monstrous Raider": {
    "S": {
     "m": "★",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "b140cac048d6"
    }
   },
   "Grafted Butcher": {
@@ -4044,7 +4144,7 @@
   "Back for More": {
    "S": {
     "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "b140cac048d6"
    }
   },
   "Bringer of the Last Gift": {
@@ -4397,8 +4497,8 @@
   },
   "Vraska, Betrayal's Sting": {
    "S": {
-    "m": "★",
-    "graded_at": "5fa45213ce36"
+    "m": "★★",
+    "graded_at": "b140cac048d6"
    }
   },
   "Volt Charge": {
@@ -4583,8 +4683,8 @@
   },
   "Gorma, the Gullet": {
    "S": {
-    "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "m": "★★",
+    "graded_at": "b140cac048d6"
    }
   },
   "Hollowmurk Siege": {
@@ -4596,7 +4696,7 @@
   "Mephidross Slime": {
    "S": {
     "m": "✗",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "b140cac048d6"
    }
   },
   "Urgent Necropsy": {
@@ -4633,6 +4733,12 @@
    "S": {
     "m": "★★",
     "graded_at": "5fa45213ce36"
+   }
+  },
+  "Gitrog, Horror of Zhava": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b140cac048d6"
    }
   }
  }
