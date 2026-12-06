@@ -56,7 +56,7 @@
   },
   {
    "name": "Soul of Windgrace",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -1211,9 +1211,9 @@
   },
   "Vat of Rebirth": {
    "group": "Real",
-   "text": "CUT 2026-12-06 for Dina, Essence Brewer. Still a real card: every Saproling death adds oil toward a reanimation. Dina draws from the same deaths.",
+   "text": "IN DECK (2026-12-06, owner's pick, for Deadly Dispute). Every Saproling or creature death adds oil; four oil reanimates any creature, and proliferate speeds it.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Glissa Sunslayer": {
@@ -1239,9 +1239,9 @@
   },
   "Urabrask's Forge": {
    "group": "Real",
-   "text": "IN DECK (2026-12-06, for Urabrask the Hidden). A growing hasty trampler every combat that is sacrificed at end step: a death every turn for Pitiless Plunderer, Moldervine and Dina. Its tokens are not Saprolings; suggested cut for Wight of the Reliquary.",
+   "text": "IN DECK. A growing hasty trampler each combat, sacrificed at end step: a death every turn for Plunderer, Moldervine and Dina.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Coram, the Undertaker": {
@@ -1301,10 +1301,10 @@
    }
   },
   "Gyox, Brutal Carnivora": {
-   "group": "Situational",
-   "text": "Its duplicates go to the library, not the graveyard, and it needs oil counters the deck cannot make.",
+   "group": "Real",
+   "text": "IN DECK (2026-12-06, owner's pick, for Orcus). It puts an oil counter on a creature every end step itself, and proliferate grows them; when that creature dies, X perpetually pumped duplicates go into the library. (An earlier reason here wrongly said the deck could not make oil counters.)",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Cinderslash Ravager": {
@@ -1330,9 +1330,9 @@
   },
   "Soul of Windgrace": {
    "group": "Situational",
-   "text": "Puts a land from any graveyard onto the battlefield on entry and attack, which now has value (no lands-from-graveyard in the deck yet), but Aftermath Analyst and World Shaper do it for less.",
+   "text": "Puts a land from any graveyard onto the battlefield on entry and attack; World Shaper now covers that role more cheaply.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Mr. Orfeo, the Boulder": {
@@ -1477,9 +1477,9 @@
   },
   "Verdant Embrace": {
    "group": "Real",
-   "text": "+3/+3 and a Saproling every upkeep (each player's) on any creature. Strong fuel, but an Aura dies with its creature.",
+   "text": "CUT 2026-12-06 for Haunt of the Dead Marshes. +3/+3 and a Saproling every upkeep, but an Aura dies with its creature.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "f22df7cb8575"
    }
   },
   "Deathbonnet Sprout // Deathbonnet Hulk": {
@@ -1603,9 +1603,9 @@
   },
   "Sheoldred // The True Scriptures": {
    "group": "Strong",
-   "text": "OWNED. Enters with an edict (each opponent sacrifices a nontoken creature). Its Saga side's chapter III puts EVERY creature card from all graveyards onto the battlefield under your control.",
+   "text": "CUT 2026-12-06 for Isareth. An edict on entry, and the saga's chapter III takes every creature card from every graveyard.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "f22df7cb8575"
    }
   },
   "Sheoldred, Whispering One": {
@@ -1708,9 +1708,9 @@
   },
   "Isareth the Awakener": {
    "group": "Situational",
-   "text": "Attack-gated reanimation of an exact mana value, exiled if it leaves; reanimation is over-supplied.",
+   "text": "IN DECK (2026-12-06, owner's pick, for Sheoldred // The True Scriptures). Deathtouch; each attack can pay X to return a creature of exactly MV X, exiled if it leaves.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Defiled Crypt // Cadaver Lab": {
@@ -1722,9 +1722,9 @@
   },
   "Dredger's Insight": {
    "group": "Situational",
-   "text": "CUT for Expand the Sphere. Mill four once and take a card.",
+   "text": "CUT for Expand the Sphere (itself since cut). Mill four once and take a card.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Chalk Outline": {
@@ -1848,9 +1848,9 @@
   },
   "Too Evil to Stay Dead": {
    "group": "Situational",
-   "text": "CUT for Deadly Dispute. Reanimation, which the deck has plenty of.",
+   "text": "CUT for Deadly Dispute (itself since cut). Reanimation, which the deck has plenty of.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Ruthless Technomancer": {
@@ -1868,24 +1868,24 @@
    }
   },
   "Tergrid, God of Fright // Tergrid's Lantern": {
-   "group": "Real",
-   "text": "Steals what opponents sacrifice to Liliana, The Long Reach of Night and Rise of the Witch-king, but Nemata exiles dying opposing creatures, so the two conflict.",
+   "group": "Situational",
+   "text": "Steals what opponents sacrifice, but the deck's edicts are down to Liliana and Rise of the Witch-king, and Nemata exiles dying opposing creatures.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "The Rise of Sozin": {
    "group": "Strong",
-   "text": "OWNED. A wrath on chapter I (this deck rebuilds from the yard), then a menace body that steals creatures from their graveyard.",
+   "text": "CUT 2026-12-06 for World Shaper. \"Destroy all creatures\" was the deck's only clean wipe; Liliana's -4 is now the only mass answer.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "f22df7cb8575"
    }
   },
   "Haunt of the Dead Marshes": {
    "group": "Strong",
-   "text": "A 1-drop that returns itself from the graveyard for {2}{B} while the commander is out: endless sacrifice fodder for Korvold, Dina and the other outlets. Also an early drop.",
+   "text": "IN DECK (2026-12-06, for Verdant Embrace). A 1-drop that returns itself for {2}{B} while the commander is out: repeatable fodder for the outlets.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Quest for the Necropolis": {
@@ -1939,16 +1939,16 @@
   },
   "The Long Reach of Night // Animus of Night's Reach": {
    "group": "Real",
-   "text": "Two edicts (unless they discard), then a menace attacker. Feeds Tergrid.",
+   "text": "CUT 2026-12-06 for Archpriest of Shadows. Two edicts then a menace attacker; one of the deck's mass-ish answers.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "f22df7cb8575"
    }
   },
   "Archpriest of Shadows": {
    "group": "Situational",
-   "text": "Reanimates on combat damage; with about 20 reanimation effects already, this adds the least.",
+   "text": "IN DECK (2026-12-06, owner's pick, for The Long Reach of Night). Deathtouch, and combat damage reanimates any creature; backup 1 can hand that to a bigger attacker. Reanimation was already the deck's largest effect.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Drana, the Last Bloodchief": {
@@ -2051,9 +2051,9 @@
   },
   "Jet Collector": {
    "group": "Real",
-   "text": "CUT 2026-12-06 for Blightreaper Thallid. A 2-drop repeatable reanimator; reanimation is over-supplied.",
+   "text": "CUT 2026-12-06 for Blightreaper Thallid (itself since cut). A 2-drop repeatable reanimator; reanimation is over-supplied.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
@@ -2079,9 +2079,9 @@
   },
   "Orcus, Prince of Undeath": {
    "group": "Strong",
-   "text": "X reanimates creatures with total MV up to X (haste), or -X/-X to everything else as a sweeper.",
+   "text": "CUT 2026-12-06 for Gyox. X reanimates creatures with total MV up to X, or -X/-X to everything else: one of the deck's three mass answers.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "f22df7cb8575"
    }
   },
   "Seedship Broodtender": {
@@ -2170,9 +2170,9 @@
   },
   "Mycoid Resurrection": {
    "group": "Situational",
-   "text": "A big perpetual pump plus one reanimation; reanimation is over-supplied.",
+   "text": "IN DECK (2026-12-06, owner's pick, for Expand the Sphere). Every creature card in the graveyard perpetually gets +X/+X for each permanent card there, then one returns.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Dr. Leonard \"Bones\" McCoy": {
@@ -2261,9 +2261,9 @@
   },
   "Pitiless Plunderer": {
    "group": "Strong",
-   "text": "IN DECK (2026-12-06, for Vorinclex, Voice of Hunger). A Treasure whenever another creature you control dies: every Saproling sacrificed is a mana, and Treasures feed Evereth and Deadly Dispute.",
+   "text": "IN DECK. A Treasure whenever another creature you control dies: every Saproling sacrificed is a mana, and Treasures feed Evereth.",
    "graded_at": {
-    "112": "6d3475a170f2"
+    "112": "f22df7cb8575"
    }
   },
   "Goblin Bombardment": {
@@ -2295,10 +2295,10 @@
    }
   },
   "Deadly Dispute": {
-   "group": "Strong",
-   "text": "IN DECK (2026-12-06, for Too Evil to Stay Dead). OWNED. {1}{B} instant: sacrifice a creature or artifact (a Saproling, the commander, or a Treasure) to draw two and make a Treasure.",
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Vat of Rebirth. {1}{B} instant: sacrifice for two cards and a Treasure.",
    "graded_at": {
-    "112": "6d3475a170f2"
+    "112": "f22df7cb8575"
    }
   },
   "Priest of Forgotten Gods": {
@@ -2373,9 +2373,9 @@
   },
   "Village Rites": {
    "group": "Situational",
-   "text": "Sacrifice for two cards; Deadly Dispute is in the deck and outlets are saturated.",
+   "text": "Sacrifice for two cards at instant speed; with Deadly Dispute cut it is the closest replacement, but outlets are plentiful.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Izoni, Thousand-Eyed": {
@@ -2512,10 +2512,10 @@
    }
   },
   "Expand the Sphere": {
-   "group": "Strong",
-   "text": "IN DECK (2026-12-06, for Dredger's Insight). {3}{G}: up to two lands from the top six onto the battlefield tapped, proliferating for any it misses. Land ramp that counts as land drops.",
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Mycoid Resurrection. Two lands from the top six, or proliferate for each it misses.",
    "graded_at": {
-    "112": "6d3475a170f2"
+    "112": "f22df7cb8575"
    }
   },
   "Vraska, Betrayal's Sting": {
@@ -2618,16 +2618,16 @@
   },
   "Blightreaper Thallid // Blightsower Thallid": {
    "group": "Strong",
-   "text": "IN DECK (2026-12-06, for Jet Collector). Craft (uncommon). A 2-drop Saproling maker: a Phyrexian Saproling when it transforms ({3}{G/P}) and another when it dies, and again each time the commander returns it.",
+   "text": "CUT 2026-12-06 for Wight of the Reliquary. A 2-drop Saproling maker (on transform and on death); makers are now 8.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Dina, Essence Brewer": {
    "group": "Strong",
-   "text": "IN DECK (2026-12-06, for Vat of Rebirth). OWNED. {2},{T}, sacrifice another creature: a sacrifice outlet that can send the commander to the graveyard to loop, and \"whenever you sacrifice a creature, draw a card\" once a turn.",
+   "text": "IN DECK (2026-12-06, for Vat of Rebirth, since re-added). {2},{T}, sacrifice another creature: an outlet that can send the commander to the graveyard, and it draws once a turn on any sacrifice.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Mortality Spear": {
@@ -2653,9 +2653,9 @@
   },
   "Wight of the Reliquary": {
    "group": "Real",
-   "text": "A repeatable sacrifice outlet that ramps a land and grows with creature cards in your graveyard. Suggested for Urabrask's Forge.",
+   "text": "IN DECK (2026-12-06, for Blightreaper Thallid). Tap, sacrifice another creature: fetch a land. A repeatable outlet that ramps and grows with creature cards in the graveyard.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Aftermath Analyst": {
@@ -2667,9 +2667,9 @@
   },
   "World Shaper": {
    "group": "Strong",
-   "text": "Mills three on attack; when it dies every land in the graveyard returns. Sacrifice fodder that ramps.",
+   "text": "IN DECK (2026-12-06, for The Rise of Sozin). Mills three on attack; when it dies, every land in the graveyard returns. The deck's first lands-from-graveyard card.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "f22df7cb8575"
    }
   },
   "Lumra, Bellow of the Woods": {
@@ -3157,6 +3157,94 @@
     "Yawgmoth, Thran Physician",
     "Ziatora's Proving Ground",
     "Ziatora, the Incinerator"
+   ],
+   "f22df7cb8575": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Archpriest of Shadows",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Dina, Essence Brewer",
+    "Diregraf Rebirth",
+    "Distracted Botanist",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Drown in Ichor",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Grim Reaper's Scythe",
+    "Grist, Voracious Larva // Grist, the Plague Swarm",
+    "Grist, the Hunger Tide",
+    "Gyox, Brutal Carnivora",
+    "Haunt of the Dead Marshes",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Isareth the Awakener",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mortality Spear",
+    "Mountain",
+    "Mycoid Resurrection",
+    "Nemata, Primeval Warden",
+    "Ninja Teen",
+    "Overgrown Tomb",
+    "Perennial Gravewarden",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Reanimate",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Stomping Ground",
+    "Swamp",
+    "Tendershoot Dryad",
+    "Terror of Towashi",
+    "The Mycotyrant",
+    "The Skullspore Nexus",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask's Forge",
+    "Vash, Freelance Archaeologist",
+    "Vat of Rebirth",
+    "Verdant Force",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Vraska, Golgari Queen",
+    "Wastewood Verge",
+    "Wight of the Reliquary",
+    "Woodland Cemetery",
+    "World Shaper",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
    ]
   }
  },
@@ -3188,7 +3276,7 @@
   "Vat of Rebirth": {
    "S": {
     "m": "★",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Glissa Sunslayer": {
@@ -3212,7 +3300,7 @@
   "Urabrask's Forge": {
    "S": {
     "m": "★",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Coram, the Undertaker": {
@@ -3265,8 +3353,8 @@
   },
   "Gyox, Brutal Carnivora": {
    "S": {
-    "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "m": "★",
+    "graded_at": "f22df7cb8575"
    }
   },
   "Cinderslash Ravager": {
@@ -3290,7 +3378,7 @@
   "Soul of Windgrace": {
    "S": {
     "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Mr. Orfeo, the Boulder": {
@@ -3416,7 +3504,7 @@
   "Verdant Embrace": {
    "S": {
     "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Deathbonnet Sprout // Deathbonnet Hulk": {
@@ -3523,8 +3611,8 @@
   },
   "Sheoldred // The True Scriptures": {
    "S": {
-    "m": "★★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "★★",
+    "graded_at": "f22df7cb8575"
    }
   },
   "Sheoldred, Whispering One": {
@@ -3614,7 +3702,7 @@
   "Isareth the Awakener": {
    "S": {
     "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Defiled Crypt // Cadaver Lab": {
@@ -3626,7 +3714,7 @@
   "Dredger's Insight": {
    "S": {
     "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Chalk Outline": {
@@ -3734,7 +3822,7 @@
   "Too Evil to Stay Dead": {
    "S": {
     "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Ruthless Technomancer": {
@@ -3751,20 +3839,20 @@
   },
   "Tergrid, God of Fright // Tergrid's Lantern": {
    "S": {
-    "m": "★",
-    "graded_at": "5fa45213ce36"
+    "m": "◇",
+    "graded_at": "f22df7cb8575"
    }
   },
   "The Rise of Sozin": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Haunt of the Dead Marshes": {
    "S": {
     "m": "★★",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Quest for the Necropolis": {
@@ -3812,13 +3900,13 @@
   "The Long Reach of Night // Animus of Night's Reach": {
    "S": {
     "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Archpriest of Shadows": {
    "S": {
     "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Drana, the Last Bloodchief": {
@@ -3908,7 +3996,7 @@
   "Jet Collector": {
    "S": {
     "m": "★",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
@@ -3932,7 +4020,7 @@
   "Orcus, Prince of Undeath": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Seedship Broodtender": {
@@ -4010,7 +4098,7 @@
   "Mycoid Resurrection": {
    "S": {
     "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Dr. Leonard \"Bones\" McCoy": {
@@ -4087,8 +4175,8 @@
   },
   "Pitiless Plunderer": {
    "S": {
-    "m": "★★★",
-    "graded_at": "6d3475a170f2"
+    "m": "★★",
+    "graded_at": "f22df7cb8575"
    }
   },
   "Goblin Bombardment": {
@@ -4117,8 +4205,8 @@
   },
   "Deadly Dispute": {
    "S": {
-    "m": "★★",
-    "graded_at": "6d3475a170f2"
+    "m": "★",
+    "graded_at": "f22df7cb8575"
    }
   },
   "Priest of Forgotten Gods": {
@@ -4184,7 +4272,7 @@
   "Village Rites": {
    "S": {
     "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Izoni, Thousand-Eyed": {
@@ -4303,8 +4391,8 @@
   },
   "Expand the Sphere": {
    "S": {
-    "m": "★★",
-    "graded_at": "6d3475a170f2"
+    "m": "★",
+    "graded_at": "f22df7cb8575"
    }
   },
   "Vraska, Betrayal's Sting": {
@@ -4393,14 +4481,14 @@
   },
   "Blightreaper Thallid // Blightsower Thallid": {
    "S": {
-    "m": "★★★",
-    "graded_at": "5fa45213ce36"
+    "m": "★★",
+    "graded_at": "f22df7cb8575"
    }
   },
   "Dina, Essence Brewer": {
    "S": {
     "m": "★★★",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Mortality Spear": {
@@ -4424,7 +4512,7 @@
   "Wight of the Reliquary": {
    "S": {
     "m": "★",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Aftermath Analyst": {
@@ -4436,7 +4524,7 @@
   "World Shaper": {
    "S": {
     "m": "★★",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "f22df7cb8575"
    }
   },
   "Lumra, Bellow of the Woods": {

@@ -60,7 +60,6 @@ Biotech Specialist
 Black Widow, Double Agent
 Black Widow, Super Spy
 Blasphemous Edict
-Blightreaper Thallid // Blightsower Thallid
 Blitzball Shot
 Bloodthirsty Conqueror
 Blooming Cactusfolk
@@ -232,6 +231,7 @@ Group Project
 Growth Curve
 Guidelight Matrix
 Guiding Hydra
+Gyox, Brutal Carnivora
 Hama, the Bloodbender
 Hammerhead, Maggia Boss
 Hauntwoods Shrieker
@@ -549,7 +549,6 @@ Unstoppable Slasher
 Ureni of the Unwritten
 Valentina Allegra de Fontaine
 Venomized Cat
-Verdant Embrace
 Verdant Force
 Verdant Kraken
 Verdeloth the Ancient

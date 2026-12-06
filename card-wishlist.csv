@@ -8,6 +8,10 @@ Pathbreaker Ibex,Creature — Goat,"Whenever this creature attacks, creatures yo
 Cryptolith Rite,Enchantment,"Creatures you control have ""{T}: Add one mana of any color.""",G,mana,,,Rare,112,,4.0,seed
 Fight Rigging,Enchantment,"Hideaway 5 (When this enchantment enters, look at the top five cards of your library, exile one face down, then put the rest on the bottom in a random order.)
 At the beginning of combat on your turn, put a +1/+1 counter on target creature you control. Then if you control a creature with power 7 or greater, you may play the exiled card without paying its mana cost.",G,counters; etb; selection; hideaway; exile cast; card advantage,,,Rare,111,,7.0,seed
+"Gyox, Brutal Carnivora",Legendary Creature — Phyrexian Warlock,"At the beginning of your end step, put an oil counter on up to one target creature.
+Whenever a nontoken creature you control with one or more oil counters on it dies, conjure X duplicates of it into exile, where X is the number of oil counters on it. Those duplicates perpetually get +X/+X. Then shuffle those duplicates into your library.",B/G,Phyrexian; Warlock; counters; pump; conjure,,,Rare,112,,3.5,seed
+Isareth the Awakener,Legendary Creature — Human Wizard,"Deathtouch
+Whenever Isareth attacks, you may pay {X}. When you do, return target creature card with mana value X from your graveyard to the battlefield with a corpse counter on it. If that creature would leave the battlefield, exile it instead of putting it anywhere else.",B,Human; Wizard; counters; reanimator; graveyard; deathtouch; combat; removal,,,Rare,112,,6.5,seed
 Propagator Primordium,Creature — Fungus,"When this creature enters, conjure two cards named Propagator Primordium into your graveyard.
 At the beginning of your upkeep, put a spore counter on this creature.
 Remove three spore counters from this creature: Return target Fungus creature card from your graveyard to the battlefield.",G,Fungus; counters; reanimator; graveyard; etb; conjure,,,Rare,112,,6.0,seed
@@ -15,6 +19,9 @@ Terror of Towashi,Creature — Phyrexian Ogre,"Deathtouch
 Whenever this creature attacks, you may pay {3}{B}. When you do, return target creature card from your graveyard to the battlefield. It's a Phyrexian in addition to its other types.",B,Phyrexian; Ogre; reanimator; graveyard; deathtouch; combat; removal,,,Rare,112,,6.0,seed
 Urabrask's Forge,Artifact,"At the beginning of combat on your turn, put an oil counter on this artifact, then create an X/1 red Phyrexian Horror creature token with trample and haste, where X is the number of oil counters on this artifact. Sacrifice that token at the beginning of the next end step.",R,counters; sacrifice; tokens,,,Rare,112,,5.5,seed
 Verdant Force,Creature — Elemental,"At the beginning of each upkeep, create a 1/1 green Saproling creature token.",G,Elemental; tokens,,,Rare,112,,3.0,seed
+Wight of the Reliquary,Creature — Zombie Knight,"Vigilance
+This creature gets +1/+1 for each creature card in your graveyard.
+{T}, Sacrifice another creature: Search your library for a land card, put it onto the battlefield tapped, then shuffle.",B/G,Zombie; Knight; graveyard; sacrifice; ramp; pump; vigilance; combat,,,Rare,112,,4.5,seed
 Blightreaper Thallid // Blightsower Thallid,Creature — Fungus // Creature — Phyrexian Fungus,"{3}{G/P}: Transform this creature. Activate only as a sorcery. ({G/P} can be paid with either {G} or 2 life.) // When this creature transforms into Blightsower Thallid or dies, create a 1/1 green Phyrexian Saproling creature token.",B/G,Fungus; Phyrexian; tokens; transform,,,Uncommon,112,,2.0,seed
 Campus Composer // Aqueous Aria,Creature — Merfolk Bard // Sorcery,"Ward {2}
 This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Create a 3/3 blue and red Elemental creature token with flying.",U,Merfolk; Bard; tokens; prepared; spellslinger; tempo; ward; protection,,,Uncommon,51a,,2.5,seed
@@ -24,6 +31,10 @@ Mortality Spear,Instant,"This spell costs {2} less to cast if you gained life th
 Destroy target nonland permanent.",B/G,lifegain; cost-reduction; removal,,,Uncommon,112,,4.0,seed
 Pitiless Plunderer,Creature — Human Pirate,"Whenever another creature you control dies, create a Treasure token. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",B,Human; Pirate; tokens; treasure,,,Uncommon,112,,4.0,seed
 Vat Emergence,Sorcery,"Put target creature card from a graveyard onto the battlefield under your control. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,reanimator; graveyard; proliferate; counters,,,Uncommon,112,,5.0,seed
+Vat of Rebirth,Artifact,"Whenever another artifact or creature you control is put into a graveyard from the battlefield, put an oil counter on this artifact.
+{2}{B}, {T}, Remove four oil counters from this artifact: Return target creature card from your graveyard to the battlefield. Activate only as a sorcery.",B,counters; reanimator; graveyard,,,Uncommon,112,,5.0,seed
+Haunt of the Dead Marshes,Creature — Nightmare Elf,"When this creature enters, scry 1.
+{2}{B}: Return this card from your graveyard to the battlefield tapped. Activate only if you control a legendary creature.",B,Nightmare; Elf; reanimator; graveyard; etb; scry; selection,,,Common,112,,4.0,seed
 Talisman of Curiosity,Artifact,"{T}: Add {C}.
 {T}: Add {G} or {U}. This artifact deals 1 damage to you.",U/G,mana,AA1,19,Uncommon,96,,2.5,seed
 Talisman of Dominance,Artifact,"{T}: Add {C}.
@@ -521,7 +532,7 @@ II — Each opponent discards three cards, then mills three cards.
 III — Put all creature cards from all graveyards onto the battlefield under your control. Exile this Saga, then return it to the battlefield (front face up).",B,Phyrexian; Praetor; saga; graveyard; mill; sacrifice; etb; transform; menace; evasion,MOM,125,Mythic,75-historic-brawl; 96,,7.5,seed
 Archpriest of Shadows,Creature — Human Warlock,"Backup 1 (When this creature enters, put a +1/+1 counter on target creature. If that's another creature, it gains the following abilities until end of turn.)
 Deathtouch
-Whenever this creature deals combat damage to a player or battle, return target creature card from your graveyard to the battlefield.",B,Human; Warlock; counters; reanimator; graveyard; etb; backup; deathtouch; combat; removal,MOM,89,Rare,92,,6.0,seed
+Whenever this creature deals combat damage to a player or battle, return target creature card from your graveyard to the battlefield.",B,Human; Warlock; counters; reanimator; graveyard; etb; backup; deathtouch; combat; removal,MOM,89,Rare,92; 112,,6.0,seed
 Breach the Multiverse,Sorcery,"Each player mills ten cards. For each player, choose a creature or planeswalker card in that player's graveyard. Put those cards onto the battlefield under your control. Then each creature you control becomes a Phyrexian in addition to its other types.",B,graveyard; mill,MOM,94,Rare,96,,3.0,seed
 Invasion of Amonkhet // Lazotep Convert,Battle — Siege // Creature — Zombie,"(As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)
 When this Siege enters, each player mills three cards, then each opponent discards a card and you draw a card. (To mill three cards, a player puts the top three cards of their library into their graveyard.) // You may have this creature enter as a copy of any creature card in a graveyard, except it's a 4/4 black Zombie in addition to its other colors and types.",U/B,Siege; Zombie; Battle; graveyard; mill; card draw; etb; discard; transform,MOM,231,Uncommon,91,,4.0,seed
