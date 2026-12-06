@@ -1734,10 +1734,10 @@
    }
   },
   "Haunting Voyage": {
-   "group": "Real",
-   "text": "OWNED. Returns two (or, foretold, all) creature cards of one type; Fungus is the type this deck has most of.",
+   "group": "Strong",
+   "text": "OWNED. Foretold ({2} now, {5}{B}{B} later) it returns EVERY creature card of one type: Phyrexian (both Sheoldreds, Vorinclex, Glissa, Terror of Towashi) or Fungus (the commander, Mycotyrant, Slimefoot the Stowaway, Propagator and its conjured copies). The best mass recursion, the rebuild after a wipe; slower than Reanimate or the commander for one target. Upgraded on the owner's note.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "28b0b4e9c099"
    }
   },
   "Vorinclex, Monstrous Raider": {
@@ -3025,7 +3025,7 @@
   },
   "Haunting Voyage": {
    "S": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "28b0b4e9c099"
    }
   },
