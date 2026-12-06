@@ -119,3 +119,14 @@ put the commander in the graveyard).
 
 **Benched, next in line:** Tergrid (if Nemata goes), Fang's siblings Gix and Chalk Outline (card draw),
 Living End, Bringer of the Last Gift, Darklight Phoenix, Haunt of the Dead Marshes, Mister Immortal.
+
+### Outside the pile (2026-12-06)
+
+27 cards added to the board (owned and craft), graded against deck 112. Core package, written to the
+board as suggested swaps and measured (interaction 16 -> 18, avg MV 3.90 -> 3.67, ramp 5 -> 7):
+Ignoble Hierarch for Herd Heirloom, Pitiless Plunderer for Coram, Fanatic of Rhonas for Verdant Embrace,
+Assassin's Trophy for Migloz, Infernal Grasp for Rescue from the Underworld, Goblin Bombardment for Too
+Evil to Stay Dead, Deadly Dispute for Diregraf Rebirth, Priest of Forgotten Gods for Urabrask the Hidden.
+Reanimation is the over-supplied axis (about 20 effects), so three of the cuts come from it.
+Second tier: Molt Tender, Six, Moldervine Reclamation, Doubling Season, Sheoldred the Apocalypse, Minsc &
+Boo. Culling Ritual is out (it destroys our own Saprolings).

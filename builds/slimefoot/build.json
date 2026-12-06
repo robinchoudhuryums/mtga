@@ -788,6 +788,141 @@
    "name": "Waking the Trolls",
    "pile": "N",
    "src": "added"
+  },
+  {
+   "name": "Ignoble Hierarch",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pitiless Plunderer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goblin Bombardment",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Assassin's Trophy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fanatic of Rhonas",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Infernal Grasp",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Deadly Dispute",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Priest of Forgotten Gods",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Molt Tender",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Six",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Moldervine Reclamation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Doubling Season",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sheoldred, the Apocalypse",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Minsc & Boo, Timeless Heroes",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stitcher's Supplier",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Yavimaya Sapherd",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fungal Rebirth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Village Rites",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Izoni, Thousand-Eyed",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mayhem Devil",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ashnod's Altar",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Parallel Lives",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Season of Gathering",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cauldron Familiar",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Witch's Oven",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Portal to Phyrexia",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Culling Ritual",
+   "pile": "N",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1861,6 +1996,195 @@
    "graded_at": {
     "builds/slimefoot/seed.txt": "a317b3080c3b"
    }
+  },
+  "Ignoble Hierarch": {
+   "group": "Strong",
+   "text": "OUTSIDE THE PILE, rare craft. {G} dork that taps for B, R or G (exactly the commander's {1}{B}{R}{G}) on turn 1; exalted pumps a lone attacker. The ramp this deck is short on (fourth land on turn 4 is 54.5%). Suggested cut: Herd Heirloom, whose mana cannot pay the commander's activation.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Pitiless Plunderer": {
+   "group": "Strong",
+   "text": "OUTSIDE THE PILE, uncommon craft. A Treasure whenever another creature you control dies: every Saproling sacrificed is a mana, and Treasures feed Evereth and Ruthless Technomancer. Suggested cut: Coram, the Undertaker.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Goblin Bombardment": {
+   "group": "Strong",
+   "text": "OUTSIDE THE PILE, mythic craft. A free instant-speed sacrifice outlet: kill the commander in response to removal to set up the loop, and turn each Saproling into 1 damage. Suggested cut: Too Evil to Stay Dead (the deck has about 20 reanimation effects).",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Assassin's Trophy": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. {B}{G} instant that destroys ANY opposing permanent. The deck had 2 instant-speed answers and few that hit artifacts or enchantments. Suggested cut: Migloz, Maze Crusher.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Fanatic of Rhonas": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. A 1/4 dork that makes {G}{G}{G}{G} once you control a power-4 creature (most of the deck's fatties); eternalizes from the graveyard later. Suggested cut: Verdant Embrace.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Infernal Grasp": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. {1}{B} instant creature removal. Suggested cut: Rescue from the Underworld (reanimation is over-supplied).",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Deadly Dispute": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. {1}{B} instant: sacrifice a creature or artifact (a Saproling, the commander, or a Treasure) to draw two and make a Treasure. Suggested cut: Diregraf Rebirth.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Priest of Forgotten Gods": {
+   "group": "Strong",
+   "text": "OUTSIDE THE PILE, rare craft. Tap and sacrifice two Saprolings: each opponent loses 2 and sacrifices a creature, you add {B}{B} and draw. Turns token fuel into edicts, mana and cards. Suggested cut: Urabrask the Hidden.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Molt Tender": {
+   "group": "Strong",
+   "text": "OUTSIDE THE PILE, uncommon craft. {G} 1/1 that mills one a turn (fills the yard) or taps for any colour by exiling a graveyard card you do not need (a land or a spent spell, never a target).",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Six": {
+   "group": "Strong",
+   "text": "OUTSIDE THE PILE, rare craft. Mills three on each attack (keeping a land), and on your turn every nonland permanent card in your graveyard has retrace: discard a land to cast a creature from the yard. A second graveyard engine beside the commander.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Moldervine Reclamation": {
+   "group": "Strong",
+   "text": "OUTSIDE THE PILE, uncommon craft. Draw a card and gain 1 whenever a creature you control dies: every Saproling sacrifice is a card. Card advantage is the deck's thinnest axis (8).",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Doubling Season": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. Doubles every Saproling, Fungus and Insect token and every counter (Grist's loyalty, Propagator's spores). The deck's token count is its fuel.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Sheoldred, the Apocalypse": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. 4-mana deathtouch body: 2 life per card you draw, 2 damage per card they draw. Also a strong reanimation target.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Minsc & Boo, Timeless Heroes": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. A hasty Boo every upkeep; -2 sacrifices a creature for damage equal to its power (a reanimated 7-power creature is 7 damage, then comes back). Spice with real power.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Stitcher's Supplier": {
+   "group": "Real",
+   "text": "OUTSIDE THE PILE, uncommon craft. {B} 1/1 that mills three on entering AND on dying: sacrifice fodder that fills the yard twice.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Yavimaya Sapherd": {
+   "group": "Real",
+   "text": "OUTSIDE THE PILE, common craft. A 3-mana Fungus that makes a Saproling on entering: another cheap maker for the scarcest resource.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Fungal Rebirth": {
+   "group": "Real",
+   "text": "OUTSIDE THE PILE, uncommon craft. Instant regrowth of any permanent card, plus two Saprolings if a creature died this turn.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Village Rites": {
+   "group": "Real",
+   "text": "OWNED, outside the pile. {B} instant: sacrifice a creature, draw two. Cheaper than Deadly Dispute, no Treasure.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Izoni, Thousand-Eyed": {
+   "group": "Real",
+   "text": "OWNED, outside the pile. Insects equal to creature cards in your graveyard on entering; {B}{G}, sacrifice a creature: draw. Heavy pips ({B}{B}{G}{G}).",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Mayhem Devil": {
+   "group": "Real",
+   "text": "OWNED, outside the pile. 1 damage whenever ANY player sacrifices a permanent (Saprolings, Treasures, opposing edicts).",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Ashnod's Altar": {
+   "group": "Real",
+   "text": "OUTSIDE THE PILE, rare craft. Sacrifice a creature: add {C}{C}. A free outlet that also pays most of the commander's activation.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Parallel Lives": {
+   "group": "Real",
+   "text": "OWNED, outside the pile. Doubles tokens only; Doubling Season does more for the same job.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Season of Gathering": {
+   "group": "Situational",
+   "text": "OWNED, outside the pile. Draw cards equal to your biggest power (7+ with a fatty out), or destroy all artifacts or enchantments.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Cauldron Familiar": {
+   "group": "Situational",
+   "text": "OUTSIDE THE PILE, common craft. With Witch's Oven it is a sacrifice loop that draws with Korvold every turn; two cards for one engine.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Witch's Oven": {
+   "group": "Situational",
+   "text": "OUTSIDE THE PILE, uncommon craft. A free outlet that makes Food (two from a 4-toughness creature); the Cauldron Familiar half of a spice loop.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Portal to Phyrexia": {
+   "group": "Situational",
+   "text": "OWNED, outside the pile. Nine mana for three edicts and a reanimation every upkeep from any graveyard. Spice; the deck reaches nine slowly.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Culling Ritual": {
+   "group": "Out",
+   "text": "OWNED, outside the pile. Destroys every nonland permanent of MV 2 or less, our Saprolings and cheap engine pieces included.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
   }
  },
  "snapshots": {
@@ -2876,6 +3200,168 @@
   "Waking the Trolls": {
    "S": {
     "m": "△",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Ignoble Hierarch": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Pitiless Plunderer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Goblin Bombardment": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Assassin's Trophy": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Fanatic of Rhonas": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Infernal Grasp": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Deadly Dispute": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Priest of Forgotten Gods": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Molt Tender": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Six": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Moldervine Reclamation": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Doubling Season": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Sheoldred, the Apocalypse": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Minsc & Boo, Timeless Heroes": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Stitcher's Supplier": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Yavimaya Sapherd": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Fungal Rebirth": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Village Rites": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Izoni, Thousand-Eyed": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Mayhem Devil": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Ashnod's Altar": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Parallel Lives": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Season of Gathering": {
+   "S": {
+    "m": "◇",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Cauldron Familiar": {
+   "S": {
+    "m": "◇",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Witch's Oven": {
+   "S": {
+    "m": "◇",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Portal to Phyrexia": {
+   "S": {
+    "m": "◇",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Culling Ritual": {
+   "S": {
+    "m": "✗",
     "graded_at": "28b0b4e9c099"
    }
   }
