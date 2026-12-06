@@ -8,12 +8,12 @@
 #: archetype: the deck sends its own commander to the graveyard (Korvold, Ziatora, Evereth, Yawgmoth, Goblin
 #: archetype: Bombardment, Deadly Dispute, Fiend Artisan) and loops it, with Saproling makers (Tendershoot Dryad,
 #: archetype: Slimefoot the Stowaway, Nemata, Verdeloth, Shroofus, Verdant Embrace, doubled by Doubling Season) keeping a
-#: archetype: token on hand, Cryptolith Rite and Insidious Roots turning tokens into mana, and death payoffs (Syr Konrad,
+#: archetype: token on hand, Cryptolith Rite and Insidious Roots turning tokens into mana, and death payoffs (Dina, Essence Brewer,
 #: archetype: Ninja Teen, Pitiless Plunderer, Moldervine Reclamation) turning each sacrifice into value.
 #: archetype: The big creatures (Etali, both Sheoldreds, Vorinclex, Ancient Brass Dragon, Orcus)
 #: archetype: are reanimation targets first and hard casts second. DISTINCT from deck 109 (returners), which
 #: archetype: shares the graveyard and reanimator themes but not the commander, the colours or the Saproling engine.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 18, card advantage 8)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 19, card advantage 9)
 #: protect: Tendershoot Dryad; Slimefoot, the Stowaway; Insidious Roots; Korvold, Fae-Cursed King; Fiend Artisan
 #: notes: DRAFTED 2026-12-05 from the owner's 153-card pile (.cycle/slimefoot-analysis.md, board builds/slimefoot).
 #: notes: Nemata exiles opposing creatures that would die, so Tergrid was left out (it would steal nothing).
@@ -32,6 +32,9 @@
 #: notes: −Vat of Rebirth +Dina, Essence Brewer (sac outlet, draws once a turn); −Rakdos Joins Up +Grist, Voracious
 #: notes: Larva (flips off the commander's graveyard returns); −Verdant Kraken +Mortality Spear (instant, any nonland).
 #: notes: −The Soul Stone +Distracted Botanist (on death, every permanent card in the graveyard gains "enters: draw a card, gain 1 life").
+#: notes: −Vat Emergence +Verdant Force (a Saproling every upkeep, doubled by Doubling Season); −Syr Konrad +Vraska,
+#: notes: Golgari Queen (+2 trades a Saproling for a card; −3 removal). Pending on the board: Wight of the Reliquary for
+#: notes: Urabrask's Forge, Aftermath Analyst for Alesha, World Shaper for Haunting Voyage, Assassin's Trophy for Migloz.
 
 # Commander
 1 Slimefoot and Squee (MOC) 447
@@ -52,7 +55,6 @@
 1 Yawgmoth, Thran Physician (FCA) 11
 1 Sheoldred // The True Scriptures (MOM) 125
 1 Sheoldred, Whispering One (MUL) 16
-1 Syr Konrad, the Grim (ELD) 107
 1 Vash, Freelance Archaeologist (TRK) 255
 1 Vorinclex // The Grand Evolution (MOM) 213
 1 Pitiless Plunderer (J25) 476
@@ -71,6 +73,7 @@
 1 Dina, Essence Brewer (SOC) 1
 1 Grist, Voracious Larva // Grist, the Plague Swarm (MH3) 251
 1 Distracted Botanist (YSOS) 17
+1 Verdant Force (DOM) 187
 
 # Noncreature spells
 1 Cryptolith Rite (SIR) 192
@@ -83,7 +86,6 @@
 1 Reanimate (MAR) 20
 1 Desperate Plea (TLE) 103
 1 Deadly Dispute (FCA) 33
-1 Vat Emergence (ONE) 112
 1 The Rise of Sozin // Fire Lord Sozin (TLA) 117
 1 Grist, the Hunger Tide (AA2) 16
 1 Virtue of Persistence // Locthwain Scorn (WOE) 115
@@ -101,6 +103,7 @@
 1 Doubling Season (FDN) 216
 1 Urabrask's Forge (ONE) 153
 1 Mortality Spear (STX) 207
+1 Vraska, Golgari Queen (GRN) 213
 
 # Lands
 1 Prismatic Vista (SPG) 38

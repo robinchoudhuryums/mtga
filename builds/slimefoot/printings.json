@@ -1,4 +1,6 @@
 {
+ "Advanced Floral Invocations": [],
+ "Aftermath Analyst": [],
  "Akawalli, the Seething Tower": [],
  "Alesha, Who Laughs at Fate": [],
  "Ancient Brass Dragon": [],
@@ -135,6 +137,7 @@
  "Bayou Groff": [],
  "Blastoneuron": [],
  "Blighted Nightmare": [],
+ "Blightreaper Thallid // Blightsower Thallid": [],
  "Blooming Cactusfolk": [],
  "Body Launderer": [],
  "Bringer of the Last Gift": [],
@@ -203,6 +206,8 @@
    "y": "2026"
   }
  ],
+ "Daemogoth Titan": [],
+ "Daemogoth Woe-Eater": [],
  "Darigaaz Reincarnated": [],
  "Darigaaz, Shivan Champion": [],
  "Darklight Phoenix": [],
@@ -272,8 +277,37 @@
  "Deathbonnet Sprout // Deathbonnet Hulk": [],
  "Defiled Crypt // Cadaver Lab": [],
  "Desperate Plea": [],
+ "Dina, Essence Brewer": [],
+ "Dina, Soul Steeper": [
+  {
+   "a": "Chris Rahn",
+   "art": "https://cards.scryfall.io/art_crop/front/9/c/9cd2b567-0cf7-4441-b3ce-e31141dd91c8.jpg?1783927318",
+   "cn": "178",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/c/9cd2b567-0cf7-4441-b3ce-e31141dd91c8.jpg?1783927318",
+   "r": "U",
+   "set": "STX",
+   "sn": "Strixhaven: School of Mages",
+   "y": "2021"
+  },
+  {
+   "a": "Benjamin Ee",
+   "art": "https://cards.scryfall.io/art_crop/front/8/d/8d07b9f4-7a92-41ee-bdd8-2c8dbe247ac5.jpg?1783916865",
+   "cn": "37",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/d/8d07b9f4-7a92-41ee-bdd8-2c8dbe247ac5.jpg?1783916865",
+   "r": "U",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
  "Diregraf Rebirth": [],
  "Disa the Restless": [],
+ "Distracted Botanist": [],
  "Doubling Season": [
   {
    "a": "Eva Eskelinen",
@@ -360,6 +394,7 @@
    "y": "2026"
   }
  ],
+ "Elvish Elegy": [],
  "Emperor of Bones": [],
  "Enduring Vitality": [],
  "Etali, Primal Conqueror // Etali, Primal Sickness": [],
@@ -497,8 +532,11 @@
    "y": "2025"
   }
  ],
+ "Gorma, the Gullet": [],
  "Grafted Butcher": [],
  "Grim Reaper's Scythe": [],
+ "Grist, Voracious Larva": [],
+ "Grist, Voracious Larva // Grist, the Plague Swarm": [],
  "Grist, the Hunger Tide": [],
  "Gulping Scraptrap": [],
  "Gyox, Brutal Carnivora": [],
@@ -531,7 +569,9 @@
  ],
  "Hearthhull, the Worldseed": [],
  "Herd Heirloom": [],
+ "Hollowmurk Siege": [],
  "Hologram Stalker": [],
+ "Icetill Explorer": [],
  "Ichor Shade": [],
  "Ignoble Hierarch": [],
  "Incubation Sac": [],
@@ -591,6 +631,7 @@
  ],
  "Izoni, Thousand-Eyed": [],
  "Jet Collector": [],
+ "Kagha, Shadow Archdruid": [],
  "Kami of Mourning": [],
  "Kardur's Vicious Return": [],
  "Karn's Bastion": [],
@@ -623,7 +664,33 @@
  "Liliana, Heretical Healer // Liliana, Defiant Necromancer": [],
  "Living End": [],
  "Long Feng, Grand Secretariat": [],
+ "Lumra, Bellow of the Woods": [],
+ "Maelstrom Pulse": [
+  {
+   "a": "Anthony Francisco",
+   "art": "https://cards.scryfall.io/art_crop/front/8/a/8a31fdec-babb-41e4-81ed-b99c0b942189.jpg?1783931295",
+   "cn": "16",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/a/8a31fdec-babb-41e4-81ed-b99c0b942189.jpg?1783931295",
+   "r": "R",
+   "set": "HA2",
+   "sn": "Historic Anthology 2",
+   "y": "2020"
+  },
+  {
+   "a": "John Avon",
+   "art": "https://cards.scryfall.io/art_crop/front/0/1/019e8d47-a086-4e9f-8130-8c3b2dc50179.jpg?1783908910",
+   "cn": "661",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/1/019e8d47-a086-4e9f-8130-8c3b2dc50179.jpg?1783908910",
+   "r": "R",
+   "set": "FDN",
+   "sn": "Foundations",
+   "y": "2024"
+  }
+ ],
  "Mayhem Devil": [],
+ "Mephidross Slime": [],
  "Migloz, Maze Crusher": [],
  "Minsc & Boo, Timeless Heroes": [],
  "Mister Immortal": [],
@@ -631,6 +698,7 @@
  "Moldervine Reclamation": [],
  "Mole Man, Moloid Master": [],
  "Molt Tender": [],
+ "Mortality Spear": [],
  "Mr. Orfeo, the Boulder": [
   {
    "a": "Daarken",
@@ -714,6 +782,7 @@
   }
  ],
  "Nissa, Voice of Zendikar": [],
+ "Nog, Ambitious Cadet": [],
  "Ognis, the Dragon's Lash": [
   {
    "a": "Andreas Zafiratos",
@@ -825,6 +894,7 @@
  "Pitiless Plunderer": [],
  "Portal to Phyrexia": [],
  "Priest of Forgotten Gods": [],
+ "Primal Witchstalker": [],
  "Propagator Primordium": [],
  "Quest for the Necropolis": [],
  "Rakdos Joins Up": [],
@@ -1145,6 +1215,8 @@
  ],
  "Urabrask's Anointer": [],
  "Urabrask's Forge": [],
+ "Urgent Necropsy": [],
+ "Valentin, Dean of the Vein // Lisette, Dean of the Root": [],
  "Vash, Freelance Archaeologist": [],
  "Vat Emergence": [],
  "Vat of Rebirth": [],
@@ -1264,9 +1336,36 @@
   }
  ],
  "Vraska, Betrayal's Sting": [],
+ "Vraska, Golgari Queen": [
+  {
+   "a": "Livia Prima",
+   "art": "https://cards.scryfall.io/art_crop/front/0/e/0e2de47c-828e-4e09-996d-b4c360af2d2f.jpg?1783934222",
+   "cn": "3",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/e/0e2de47c-828e-4e09-996d-b4c360af2d2f.jpg?1783934222",
+   "r": "M",
+   "set": "PANA",
+   "sn": "MTG Arena Promos",
+   "y": "2018"
+  },
+  {
+   "a": "Magali Villeneuve",
+   "art": "https://cards.scryfall.io/art_crop/front/a/3/a36d3ea7-0f18-4865-b47b-755673db065e.jpg?1783934118",
+   "cn": "213",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/3/a36d3ea7-0f18-4865-b47b-755673db065e.jpg?1783934118",
+   "r": "M",
+   "set": "GRN",
+   "sn": "Guilds of Ravnica",
+   "y": "2018"
+  }
+ ],
  "Waking the Trolls": [],
+ "Wight of the Reliquary": [],
+ "Winding Constrictor": [],
  "Winter, Misanthropic Guide": [],
  "Witch's Oven": [],
+ "World Shaper": [],
  "Wrenn and Realmbreaker": [],
  "Xu-Ifit, Osteoharmonist": [],
  "Yavimaya Sapherd": [],
