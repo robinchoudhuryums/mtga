@@ -2,12 +2,18 @@ Card Name,Type,Card Text,Color(s),Synergies,Set Code,Collector #,Rarity,Target,N
 Dr. Joseph M'Benga,Legendary Creature — Human Doctor,"Other creatures you control with counters on them have hexproof.
 If you would put one or more counters on a creature you control, put twice that many of each of those kinds of counters on that creature instead.",G,Human; Doctor; counters; hexproof; protection,,,Mythic,111,,7.5,seed
 Goblin Bombardment,Enchantment,Sacrifice a creature: This enchantment deals 1 damage to any target.,R,sacrifice; burn; noncombat damage,,,Mythic,112,,6.0,seed
+"Gorma, the Gullet",Legendary Creature — Pest Frog,"Lifelink
+Whenever another creature you control dies, put a +1/+1 counter on Gorma.
+Nontoken creatures you control enter with an additional +1/+1 counter on them for each creature that died under your control this turn.",B/G,Pest; Frog; counters; lifegain; lifelink,,,Mythic,112,,7.0,seed
 Grove of the Burnwillows,Land,"{T}: Add {C}.
 {T}: Add {R} or {G}. Each opponent gains 1 life.",R/G,mana,,,Mythic,111,,5.0,seed
 Pathbreaker Ibex,Creature — Goat,"Whenever this creature attacks, creatures you control gain trample and get +X/+X until end of turn, where X is the greatest power among creatures you control.",G,Goat; pump; trample; evasion,,,Mythic,111,,4.5,seed
 Cryptolith Rite,Enchantment,"Creatures you control have ""{T}: Add one mana of any color.""",G,mana,,,Rare,112,,4.0,seed
 Fight Rigging,Enchantment,"Hideaway 5 (When this enchantment enters, look at the top five cards of your library, exile one face down, then put the rest on the bottom in a random order.)
 At the beginning of combat on your turn, put a +1/+1 counter on target creature you control. Then if you control a creature with power 7 or greater, you may play the exiled card without paying its mana cost.",G,counters; etb; selection; hideaway; exile cast; card advantage,,,Rare,111,,7.0,seed
+"Gitrog, Horror of Zhava",Legendary Creature — Frog Horror,"Menace
+At the beginning of each combat, if Gitrog is untapped, any opponent may sacrifice a nontoken creature of their choice. If they do, tap Gitrog, then seek a land card and put it onto the battlefield tapped.
+Landfall — Whenever a land you control enters, it perpetually gains ""{B}{G}, {T}, Sacrifice this land: Draw a card.""",B/G,Frog; Horror; card draw; sacrifice; landfall; seek; menace; evasion; lands,,,Rare,112,,7.5,seed
 "Gyox, Brutal Carnivora",Legendary Creature — Phyrexian Warlock,"At the beginning of your end step, put an oil counter on up to one target creature.
 Whenever a nontoken creature you control with one or more oil counters on it dies, conjure X duplicates of it into exile, where X is the number of oil counters on it. Those duplicates perpetually get +X/+X. Then shuffle those duplicates into your library.",B/G,Phyrexian; Warlock; counters; pump; conjure,,,Rare,112,,3.5,seed
 Isareth the Awakener,Legendary Creature — Human Wizard,"Deathtouch

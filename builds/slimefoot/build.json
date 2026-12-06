@@ -1544,10 +1544,10 @@
    }
   },
   "Mole Man, Moloid Master": {
-   "group": "Real",
-   "text": "Lets you play lands from the graveyard for 3 mana, which the deck lacks, and each land drop makes a Minion token for the sacrifice outlets.",
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Isareth). Plays lands from the graveyard, so fetchlands and Gitrog's sacrificed lands come back as land drops, and every landfall makes a Minion to sacrifice.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "3a7e0dfc28ab"
    }
   },
   "Nissa, Voice of Zendikar": {
@@ -1642,10 +1642,10 @@
    }
   },
   "Ninja Teen": {
-   "group": "Strong",
-   "text": "OWNED. Each creature leaving play drains 1 (every Saproling sacrificed); level 3 lets you cast creatures from the yard for {3}{B}.",
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Gorma. A drain on every creature leaving; Gorma pays off the same deaths.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "3a7e0dfc28ab"
    }
   },
   "Soul Enervation": {
@@ -1657,9 +1657,9 @@
   },
   "Syr Konrad, the Grim": {
    "group": "Real",
-   "text": "CUT 2026-12-06 for Vraska, Golgari Queen. Still pings on every death and graveyard return; Plunderer and Ninja Teen cover the role.",
+   "text": "CUT 2026-12-06 for Vraska, Golgari Queen. Still pings on every death and graveyard return; Pitiless Plunderer, Gorma and Moldervine pay off deaths now.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "3a7e0dfc28ab"
    }
   },
   "Vash, Freelance Archaeologist": {
@@ -1713,9 +1713,9 @@
   },
   "Isareth the Awakener": {
    "group": "Situational",
-   "text": "IN DECK (2026-12-06, owner's pick, for Sheoldred // The True Scriptures). Deathtouch; each attack can pay X to return a creature of exactly MV X, exiled if it leaves.",
+   "text": "CUT 2026-12-06 for Mole Man. Attack-gated return of an exact mana value.",
    "graded_at": {
-    "112": "f22df7cb8575"
+    "112": "3a7e0dfc28ab"
    }
   },
   "Defiled Crypt // Cadaver Lab": {
@@ -2091,9 +2091,9 @@
   },
   "Seedship Broodtender": {
    "group": "Situational",
-   "text": "CUT for Perennial Gravewarden. Mill three and a 5-mana sacrifice reanimation.",
+   "text": "CUT for Perennial Gravewarden (itself since cut for Gitrog). Mill three and a 5-mana sacrifice return.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "3a7e0dfc28ab"
    }
   },
   "Rise of the Witch-king": {
@@ -2139,10 +2139,10 @@
    }
   },
   "Perennial Gravewarden": {
-   "group": "Real",
-   "text": "IN DECK (2026-12-06, for Seedship Broodtender). OWNED. Menace 2-drop that comes back whenever a creature entered and one died this turn, which a Saproling deck does most turns.",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Gitrog. A 2-drop that only brings itself back.",
    "graded_at": {
-    "112": "6d3475a170f2"
+    "112": "3a7e0dfc28ab"
    }
   },
   "Carnage, Crimson Chaos": {
@@ -2223,10 +2223,10 @@
    }
   },
   "Ygra, Eater of All": {
-   "group": "Situational",
-   "text": "Turns every creature into Food; off-plan.",
+   "group": "Strong",
+   "text": "Re-graded up with Gorma, Mole Man and Chalk Outline in. Every creature becomes a Food artifact, so each death (Saproling, Minion, Detective, opposing creature) puts two counters on Ygra, four with Doubling Season. Migloz and Grist's -2 then destroy creatures, Ruthless Technomancer can sacrifice creatures as artifacts, and every creature can sacrifice itself for {2} and 3 life (a self-outlet for the commander). Opposing creatures get the same ability.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "3a7e0dfc28ab"
    }
   },
   "Charforger": {
@@ -2742,9 +2742,9 @@
   },
   "Gorma, the Gullet": {
    "group": "Strong",
-   "text": "Re-graded up after the owner's note. Every Saproling or creature sacrificed grows it, and the commander's ability always sacrifices one first, so the two creatures it returns enter with at least one extra counter each (more after Korvold, Dina or Bombardment sacrifices). Doubling Season doubles those counters and Vraska's proliferate grows them. A 3-mana lifelink early drop.",
+   "text": "IN DECK (2026-12-06, for Ninja Teen). Grows on every death, and creatures the commander returns enter with extra counters (doubled by Doubling Season). Lifelink turns on Mortality Spear's discount.",
    "graded_at": {
-    "112": "b140cac048d6"
+    "112": "3a7e0dfc28ab"
    }
   },
   "Hollowmurk Siege": {
@@ -2805,9 +2805,9 @@
   },
   "Gitrog, Horror of Zhava": {
    "group": "Strong",
-   "text": "Craft (rare), outside the pile. Every land you play perpetually gains \"{B}{G}, {T}, sacrifice this land: draw a card\", and perpetual abilities stay on the card, so World Shaper and Aftermath Analyst return those lands ready to cash in again. Its combat trigger lets an opponent sacrifice a nontoken creature to tap it, which gets you a land.",
+   "text": "IN DECK (2026-12-06, for Perennial Gravewarden). Every land you play perpetually gains \"{B}{G}, {T}, sacrifice this land: draw a card\"; Mole Man and World Shaper replay those lands from the graveyard. A 6/6 menace for 4.",
    "graded_at": {
-    "112": "b140cac048d6"
+    "112": "3a7e0dfc28ab"
    }
   }
  },
@@ -3345,6 +3345,94 @@
     "Yawgmoth, Thran Physician",
     "Ziatora's Proving Ground",
     "Ziatora, the Incinerator"
+   ],
+   "3a7e0dfc28ab": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Archpriest of Shadows",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Chalk Outline",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Dina, Essence Brewer",
+    "Diregraf Rebirth",
+    "Distracted Botanist",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Drown in Ichor",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Gitrog, Horror of Zhava",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Gorma, the Gullet",
+    "Grim Reaper's Scythe",
+    "Grist, Voracious Larva // Grist, the Plague Swarm",
+    "Grist, the Hunger Tide",
+    "Gyox, Brutal Carnivora",
+    "Haunt of the Dead Marshes",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mole Man, Moloid Master",
+    "Mortality Spear",
+    "Mountain",
+    "Mycoid Resurrection",
+    "Nemata, Primeval Warden",
+    "Overgrown Tomb",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Stomping Ground",
+    "Swamp",
+    "Tendershoot Dryad",
+    "The Mycotyrant",
+    "The Skullspore Nexus",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask's Forge",
+    "Vash, Freelance Archaeologist",
+    "Vat of Rebirth",
+    "Verdant Force",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Vraska, Betrayal's Sting",
+    "Vraska, Golgari Queen",
+    "Wastewood Verge",
+    "Wight of the Reliquary",
+    "Woodland Cemetery",
+    "World Shaper",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
    ]
   }
  },
@@ -3657,8 +3745,8 @@
   },
   "Mole Man, Moloid Master": {
    "S": {
-    "m": "★",
-    "graded_at": "5fa45213ce36"
+    "m": "★★",
+    "graded_at": "3a7e0dfc28ab"
    }
   },
   "Nissa, Voice of Zendikar": {
@@ -3741,8 +3829,8 @@
   },
   "Ninja Teen": {
    "S": {
-    "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "★",
+    "graded_at": "3a7e0dfc28ab"
    }
   },
   "Soul Enervation": {
@@ -3754,7 +3842,7 @@
   "Syr Konrad, the Grim": {
    "S": {
     "m": "★",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "3a7e0dfc28ab"
    }
   },
   "Vash, Freelance Archaeologist": {
@@ -3802,7 +3890,7 @@
   "Isareth the Awakener": {
    "S": {
     "m": "◇",
-    "graded_at": "f22df7cb8575"
+    "graded_at": "3a7e0dfc28ab"
    }
   },
   "Defiled Crypt // Cadaver Lab": {
@@ -4126,7 +4214,7 @@
   "Seedship Broodtender": {
    "S": {
     "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "3a7e0dfc28ab"
    }
   },
   "Rise of the Witch-king": {
@@ -4167,8 +4255,8 @@
   },
   "Perennial Gravewarden": {
    "S": {
-    "m": "★",
-    "graded_at": "6d3475a170f2"
+    "m": "◇",
+    "graded_at": "3a7e0dfc28ab"
    }
   },
   "Carnage, Crimson Chaos": {
@@ -4239,8 +4327,8 @@
   },
   "Ygra, Eater of All": {
    "S": {
-    "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "m": "★★",
+    "graded_at": "3a7e0dfc28ab"
    }
   },
   "Charforger": {
@@ -4684,7 +4772,7 @@
   "Gorma, the Gullet": {
    "S": {
     "m": "★★",
-    "graded_at": "b140cac048d6"
+    "graded_at": "3a7e0dfc28ab"
    }
   },
   "Hollowmurk Siege": {
@@ -4738,7 +4826,7 @@
   "Gitrog, Horror of Zhava": {
    "S": {
     "m": "★★",
-    "graded_at": "b140cac048d6"
+    "graded_at": "3a7e0dfc28ab"
    }
   }
  }
