@@ -26,6 +26,8 @@
 #: notes: +Doubling Season; −Sporecrown Thallid +Propagator Primordium; −Urabrask the Hidden +Urabrask's Forge; −Vorinclex,
 #: notes: Voice of Hunger +Pitiless Plunderer. Card advantage reads 8 -> 7, but the classifier misses Yawgmoth's draw on
 #: notes: every sacrifice. Swaps 15-24 of the same package are still open on the board.
+#: notes: 2026-12-06: −Back for More +Drown in Ichor ({1}{B} -4/-4 plus proliferate); −Soulcoil Viper +Terror of
+#: notes: Towashi (deathtouch; each attack can pay {3}{B} to reanimate any creature).
 
 # Commander
 1 Slimefoot and Squee (MOC) 447
@@ -34,7 +36,7 @@
 1 Korvold, Fae-Cursed King (ELD) 329
 1 Etali, Primal Conqueror // Etali, Primal Sickness (MOM) 137
 1 Ziatora, the Incinerator (SNC) 231
-1 Soulcoil Viper (LCI) 120
+1 Terror of Towashi (MOM) 331
 1 Glissa Sunslayer (ONE) 202
 1 Tendershoot Dryad (RIX) 147
 1 Slimefoot, the Stowaway (DOM) 205
@@ -85,7 +87,7 @@
 1 Rakdos Joins Up (OTJ) 225
 1 Rise of the Witch-king (LTR) 221
 1 Diregraf Rebirth (MID) 220
-1 Back for More (IKO) 177
+1 Drown in Ichor (ONE) 91
 1 Verdant Embrace (JMP) 441
 1 Expand the Sphere (ONE) 168
 1 The Long Reach of Night // Animus of Night's Reach (NEO) 109

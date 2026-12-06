@@ -11,6 +11,8 @@ At the beginning of combat on your turn, put a +1/+1 counter on target creature 
 Propagator Primordium,Creature — Fungus,"When this creature enters, conjure two cards named Propagator Primordium into your graveyard.
 At the beginning of your upkeep, put a spore counter on this creature.
 Remove three spore counters from this creature: Return target Fungus creature card from your graveyard to the battlefield.",G,Fungus; counters; reanimator; graveyard; etb; conjure,,,Rare,112,,6.0,seed
+Terror of Towashi,Creature — Phyrexian Ogre,"Deathtouch
+Whenever this creature attacks, you may pay {3}{B}. When you do, return target creature card from your graveyard to the battlefield. It's a Phyrexian in addition to its other types.",B,Phyrexian; Ogre; reanimator; graveyard; deathtouch; combat; removal,,,Rare,112,,6.0,seed
 Urabrask's Forge,Artifact,"At the beginning of combat on your turn, put an oil counter on this artifact, then create an X/1 red Phyrexian Horror creature token with trample and haste, where X is the number of oil counters on this artifact. Sacrifice that token at the beginning of the next end step.",R,counters; sacrifice; tokens,,,Rare,112,,5.5,seed
 Campus Composer // Aqueous Aria,Creature — Merfolk Bard // Sorcery,"Ward {2}
 This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Create a 3/3 blue and red Elemental creature token with flying.",U,Merfolk; Bard; tokens; prepared; spellslinger; tempo; ward; protection,,,Uncommon,51a,,2.5,seed
@@ -567,7 +569,7 @@ Cankerbloom,Creature — Phyrexian Fungus,"{1}, Sacrifice this creature: Choose 
 • Destroy target artifact.
 • Destroy target enchantment.
 • Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",G,Phyrexian; Fungus; sacrifice; removal; proliferate; counters,ONE,161,Uncommon,89,deck 89 tune 2026-10-23,3.5,seed
-Drown in Ichor,Sorcery,"Target creature gets -4/-4 until end of turn. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,removal; proliferate; counters,ONE,91,Uncommon,89,deck 89 tune 2026-10-23,3.0,seed
+Drown in Ichor,Sorcery,"Target creature gets -4/-4 until end of turn. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,removal; proliferate; counters,ONE,91,Uncommon,89; 112,deck 89 tune 2026-10-23,3.0,seed
 Tyvar's Stand,Instant,"Target creature you control gets +X/+X and gains hexproof and indestructible until end of turn. (It can't be the target of spells or abilities your opponents control. Damage and effects that say ""destroy"" don't destroy it.)",G,pump; hexproof; protection; indestructible; resilience,ONE,190,Uncommon,75-historic-brawl,Thranduil package 2026-11-05,2.5,seed
 Annihilating Glare,Sorcery,"As an additional cost to cast this spell, pay {4} or sacrifice an artifact or creature.
 Destroy target creature or planeswalker.",B,sacrifice; removal,ONE,80,Common,75-historic-brawl,Thranduil package 2026-11-05,3.0,seed

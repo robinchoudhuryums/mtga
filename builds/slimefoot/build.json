@@ -1043,6 +1043,11 @@
    "name": "Arcane Signet",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Verdant Force",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1068,10 +1073,10 @@
    }
   },
   "Soulcoil Viper": {
-   "group": "Strong",
-   "text": "{2}{B}: sacrifices itself to reanimate any creature (finality counter). A second reanimation line that does not need Saprolings.",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Terror of Towashi. A one-shot sorcery-speed reanimation.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "0ce044ebaec3"
    }
   },
   "Vat of Rebirth": {
@@ -1790,9 +1795,9 @@
   },
   "Terror of Towashi": {
    "group": "Real",
-   "text": "Deathtouch; each attack can pay {3}{B} to reanimate any creature.",
+   "text": "IN DECK (2026-12-06, for Soulcoil Viper). Deathtouch; each attack can pay {3}{B} to reanimate any creature, repeatably.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "0ce044ebaec3"
    }
   },
   "U.S.S. Reliant, From Hell's Heart": {
@@ -1811,9 +1816,9 @@
   },
   "Archpriest of Shadows": {
    "group": "Real",
-   "text": "Deathtouch; combat damage reanimates any creature. Backup can grant it to a bigger attacker.",
+   "text": "Deathtouch; combat damage reanimates any creature, and backup can give that to a bigger attacker. Proposed for The Long Reach of Night, but that cut costs an edict (interaction 16 -> 15); Vat of Rebirth or Jet Collector is the cleaner cut.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "0ce044ebaec3"
    }
   },
   "Drana, the Last Bloodchief": {
@@ -1971,10 +1976,10 @@
    }
   },
   "Back for More": {
-   "group": "Strong",
-   "text": "OWNED. Instant reanimation that fights an opposing creature: removal and a body in one card.",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Drown in Ichor. A 6-mana instant reanimate-and-fight.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "0ce044ebaec3"
    }
   },
   "Bringer of the Last Gift": {
@@ -2357,9 +2362,9 @@
   },
   "Drown in Ichor": {
    "group": "Strong",
-   "text": "{1}{B} sorcery: -4/-4 removal plus proliferate (a Saga chapter, a walker's loyalty, Korvold's counters, Propagator's spores). Needs no sacrifice. Suggested cut: Desperate Plea.",
+   "text": "IN DECK (2026-12-06, for Back for More). {1}{B} sorcery: -4/-4 removal plus proliferate (a Saga chapter, a walker's loyalty, Korvold's counters, Propagator's spores).",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "0ce044ebaec3"
    }
   },
   "Vat Emergence": {
@@ -2472,6 +2477,13 @@
    "text": "CUT 2026-12-06 for Fanatic of Rhonas. A 2-mana rock for the commander's colours; the deck now ramps through creature mana instead.",
    "graded_at": {
     "112": "6d3475a170f2"
+   }
+  },
+  "Verdant Force": {
+   "group": "Strong",
+   "text": "OUTSIDE THE PILE, rare craft. A Saproling at the beginning of EACH upkeep, the commander's scarcest fuel, doubled by Doubling Season; an 8-mana body that is a reanimation target first. Suggested cut: Verdant Kraken (its tentacles are lands, not Saprolings).",
+   "graded_at": {
+    "112": "0ce044ebaec3"
    }
   }
  },
@@ -2657,6 +2669,94 @@
     "Yawgmoth, Thran Physician",
     "Ziatora's Proving Ground",
     "Ziatora, the Incinerator"
+   ],
+   "0ce044ebaec3": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deadly Dispute",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Diregraf Rebirth",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Drown in Ichor",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Expand the Sphere",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Grim Reaper's Scythe",
+    "Grist, the Hunger Tide",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Jet Collector",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mountain",
+    "Nemata, Primeval Warden",
+    "Ninja Teen",
+    "Orcus, Prince of Undeath",
+    "Overgrown Tomb",
+    "Perennial Gravewarden",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Rakdos Joins Up",
+    "Reanimate",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred // The True Scriptures",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Stomping Ground",
+    "Swamp",
+    "Syr Konrad, the Grim",
+    "Tendershoot Dryad",
+    "Terror of Towashi",
+    "The Long Reach of Night // Animus of Night's Reach",
+    "The Mycotyrant",
+    "The Rise of Sozin // Fire Lord Sozin",
+    "The Skullspore Nexus",
+    "The Soul Stone",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask's Forge",
+    "Vash, Freelance Archaeologist",
+    "Vat Emergence",
+    "Vat of Rebirth",
+    "Verdant Embrace",
+    "Verdant Kraken",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Wastewood Verge",
+    "Woodland Cemetery",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
    ]
   }
  },
@@ -2681,8 +2781,8 @@
   },
   "Soulcoil Viper": {
    "S": {
-    "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "0ce044ebaec3"
    }
   },
   "Vat of Rebirth": {
@@ -3300,7 +3400,7 @@
   "Terror of Towashi": {
    "S": {
     "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "0ce044ebaec3"
    }
   },
   "U.S.S. Reliant, From Hell's Heart": {
@@ -3318,7 +3418,7 @@
   "Archpriest of Shadows": {
    "S": {
     "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "0ce044ebaec3"
    }
   },
   "Drana, the Last Bloodchief": {
@@ -3455,8 +3555,8 @@
   },
   "Back for More": {
    "S": {
-    "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "0ce044ebaec3"
    }
   },
   "Bringer of the Last Gift": {
@@ -3786,7 +3886,7 @@
   "Drown in Ichor": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "0ce044ebaec3"
    }
   },
   "Vat Emergence": {
@@ -3883,6 +3983,12 @@
    "S": {
     "m": "◇",
     "graded_at": "6d3475a170f2"
+   }
+  },
+  "Verdant Force": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "0ce044ebaec3"
    }
   }
  }
