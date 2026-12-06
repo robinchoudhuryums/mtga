@@ -923,6 +923,36 @@
    "name": "Culling Ritual",
    "pile": "N",
    "src": "added"
+  },
+  {
+   "name": "Enduring Vitality",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cryptolith Rite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elven Chorus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nature's Lore",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Farseek",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Song of Freyalise",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1998,8 +2028,8 @@
    }
   },
   "Ignoble Hierarch": {
-   "group": "Strong",
-   "text": "OUTSIDE THE PILE, rare craft. {G} dork that taps for B, R or G (exactly the commander's {1}{B}{R}{G}) on turn 1; exalted pumps a lone attacker. The ramp this deck is short on (fourth land on turn 4 is 54.5%). Suggested cut: Herd Heirloom, whose mana cannot pay the commander's activation.",
+   "group": "Real",
+   "text": "OUTSIDE THE PILE, rare craft. {G} dork that taps for B, R or G on turn 1; exalted pumps a lone attacker. Superseded as the Herd Heirloom replacement by Enduring Vitality (owner's call), which turns every Saproling into a mana source.",
    "graded_at": {
     "112": "28b0b4e9c099"
    }
@@ -2182,6 +2212,48 @@
   "Culling Ritual": {
    "group": "Out",
    "text": "OWNED, outside the pile. Destroys every nonland permanent of MV 2 or less, our Saprolings and cheap engine pieces included.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Enduring Vitality": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. Every creature you control, Saprolings included, taps for any colour, so the token stream pays the commander's {1}{B}{R}{G} (tap a Saproling for mana, then sacrifice it). When it dies it comes back as an enchantment and keeps the effect. Suggested cut: Herd Heirloom.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Cryptolith Rite": {
+   "group": "Strong",
+   "text": "OUTSIDE THE PILE, rare craft. {1}{G} enchantment: the same \"every creature taps for any colour\" as Enduring Vitality, one mana cheaper and off the creature-removal axis. Redundancy for the token-mana plan.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Elven Chorus": {
+   "group": "Strong",
+   "text": "OUTSIDE THE PILE, rare craft. Every creature taps for any colour AND you may cast creature spells from the top of your library: ramp plus card advantage (the thinnest axis) in a 36-creature deck. Seeing the top card also tells you what you will mill.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Nature's Lore": {
+   "group": "Strong",
+   "text": "OUTSIDE THE PILE, uncommon craft. {1}{G} sorcery: a Forest CARD onto the battlefield UNTAPPED, and Overgrown Tomb, Stomping Ground and Ziatora's Proving Ground are Forests. Land ramp counts as a land drop, which the dorks do not (fourth land by turn 4 is 54.5%).",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Farseek": {
+   "group": "Real",
+   "text": "OUTSIDE THE PILE, uncommon craft. {1}{G}: a Swamp or Mountain card (Blood Crypt, Overgrown Tomb, Stomping Ground, the Proving Ground) onto the battlefield tapped. Fixing and a land drop; weaker than Nature's Lore only because it enters tapped.",
+   "graded_at": {
+    "112": "28b0b4e9c099"
+   }
+  },
+  "Song of Freyalise": {
+   "group": "Situational",
+   "text": "OWNED, outside the pile. Two turns of every creature tapping for any colour, then a team pump with indestructible. Temporary where Enduring Vitality and Cryptolith Rite are permanent.",
    "graded_at": {
     "112": "28b0b4e9c099"
    }
@@ -3205,7 +3277,7 @@
   },
   "Ignoble Hierarch": {
    "S": {
-    "m": "★★★",
+    "m": "★",
     "graded_at": "28b0b4e9c099"
    }
   },
@@ -3362,6 +3434,42 @@
   "Culling Ritual": {
    "S": {
     "m": "✗",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Enduring Vitality": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Cryptolith Rite": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Elven Chorus": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Nature's Lore": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Farseek": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Song of Freyalise": {
+   "S": {
+    "m": "◇",
     "graded_at": "28b0b4e9c099"
    }
   }
