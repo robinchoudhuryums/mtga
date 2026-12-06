@@ -13,7 +13,7 @@
 #: archetype: The big creatures (Etali, Sheoldred, Vorinclex, Ancient Brass Dragon, Verdant Force)
 #: archetype: are reanimation targets first and hard casts second. DISTINCT from deck 109 (returners), which
 #: archetype: shares the graveyard and reanimator themes but not the commander, the colours or the Saproling engine.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 15, card advantage 8)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 15, card advantage 10)
 #: protect: Tendershoot Dryad; Slimefoot, the Stowaway; Insidious Roots; Korvold, Fae-Cursed King; Fiend Artisan
 #: notes: DRAFTED 2026-12-05 from the owner's 153-card pile (.cycle/slimefoot-analysis.md, board builds/slimefoot).
 #: notes: Nemata exiles opposing creatures that would die, so Tergrid was left out (it would steal nothing).
@@ -39,6 +39,8 @@
 #: notes: Scriptures +Isareth the Awakener; −Orcus +Gyox, Brutal Carnivora; −Expand the Sphere +Mycoid Resurrection; −Deadly
 #: notes: Dispute +Vat of Rebirth; −Blightreaper Thallid +Wight of the Reliquary; −The Rise of Sozin +World Shaper; −Verdant
 #: notes: Embrace +Haunt of the Dead Marshes. Interaction 19->15; Liliana's -4 is now the only mass answer.
+#: notes: −Reanimate +Chalk Outline (a Detective and a Clue each time creature cards leave the graveyard); −Terror of
+#: notes: Towashi +Vraska, Betrayal's Sting (draw and proliferate every turn; -2 turns a creature into a Treasure).
 
 # Commander
 1 Slimefoot and Squee (MOC) 447
@@ -47,7 +49,6 @@
 1 Korvold, Fae-Cursed King (ELD) 329
 1 Etali, Primal Conqueror // Etali, Primal Sickness (MOM) 137
 1 Ziatora, the Incinerator (SNC) 231
-1 Terror of Towashi (MOM) 331
 1 Glissa Sunslayer (ONE) 202
 1 Tendershoot Dryad (RIX) 147
 1 Slimefoot, the Stowaway (DOM) 205
@@ -90,7 +91,7 @@
 1 Haunting Voyage (KHM) 98
 1 Ninja Teen (TMT) 67
 1 Soul Enervation (MKM) 106
-1 Reanimate (MAR) 20
+1 Chalk Outline (MKM) 157
 1 Desperate Plea (TLE) 103
 1 Vat of Rebirth (ONE) 113
 1 Grist, the Hunger Tide (AA2) 16
@@ -108,6 +109,7 @@
 1 Urabrask's Forge (ONE) 153
 1 Mortality Spear (STX) 207
 1 Vraska, Golgari Queen (GRN) 213
+1 Vraska, Betrayal's Sting (ONE) 115
 
 # Lands
 1 Prismatic Vista (SPG) 38
