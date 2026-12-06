@@ -31,6 +31,7 @@
 #: notes: 2026-12-06 round 3: −Jet Collector +Blightreaper Thallid (Saproling on transform and on death);
 #: notes: −Vat of Rebirth +Dina, Essence Brewer (sac outlet, draws once a turn); −Rakdos Joins Up +Grist, Voracious
 #: notes: Larva (flips off the commander's graveyard returns); −Verdant Kraken +Mortality Spear (instant, any nonland).
+#: notes: −The Soul Stone +Distracted Botanist (on death, every permanent card in the graveyard gains "enters: draw a card, gain 1 life").
 
 # Commander
 1 Slimefoot and Squee (MOC) 447
@@ -69,6 +70,7 @@
 1 Fanatic of Rhonas (MH3) 152
 1 Dina, Essence Brewer (SOC) 1
 1 Grist, Voracious Larva // Grist, the Plague Swarm (MH3) 251
+1 Distracted Botanist (YSOS) 17
 
 # Noncreature spells
 1 Cryptolith Rite (SIR) 192
@@ -80,7 +82,6 @@
 1 Soul Enervation (MKM) 106
 1 Reanimate (MAR) 20
 1 Desperate Plea (TLE) 103
-1 The Soul Stone (SPM) 66
 1 Deadly Dispute (FCA) 33
 1 Vat Emergence (ONE) 112
 1 The Rise of Sozin // Fire Lord Sozin (TLA) 117
