@@ -425,7 +425,6 @@ Salvation Swan
 Samut, Hazoret's Champion
 Sanar, Innovative First-Year
 Sandstorm Salvager
-Saurian Symbiote
 Savage Beating
 Savage Land Dinosaur
 Savage Ventmaw
@@ -465,7 +464,6 @@ Spider-Islanders
 Spider-Man, Web-Slinger
 Spider-Punk
 Splash Portal
-Sporecrown Thallid
 Stalwart Successor
 Starfield Shepherd
 Stargaze
@@ -547,7 +545,6 @@ Unnatural Growth
 Unstable Experiment
 Unstoppable Plan
 Unstoppable Slasher
-Urabrask the Hidden
 Ureni of the Unwritten
 Valentina Allegra de Fontaine
 Venomized Cat

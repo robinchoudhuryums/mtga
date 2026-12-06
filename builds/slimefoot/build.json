@@ -1033,6 +1033,16 @@
    "name": "Scheming Aspirant",
    "pile": "N",
    "src": "added"
+  },
+  {
+   "name": "Herd Heirloom",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arcane Signet",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1094,9 +1104,9 @@
   },
   "Urabrask's Forge": {
    "group": "Real",
-   "text": "A growing hasty trampler every combat that is sacrificed at end step: a death every turn for Korvold, Vat of Rebirth and sacrifice payoffs.",
+   "text": "IN DECK (2026-12-06, for Urabrask the Hidden). A growing hasty trampler every combat that is sacrificed at end step: a death every turn for Pitiless Plunderer, Moldervine and Syr Konrad.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Coram, the Undertaker": {
@@ -1268,17 +1278,17 @@
    }
   },
   "Ayara, Widow of the Realm // Ayara, Furnace Queen": {
-   "group": "Strong",
-   "text": "{T}, sacrifice a creature or artifact: drains for its mana value (sacrifice a reanimated fatty for 6-7). The back face reanimates a creature each combat.",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Goblin Bombardment. A tap-and-sacrifice drain; Bombardment and Yawgmoth do the outlet job for free.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Sporecrown Thallid": {
-   "group": "Strong",
-   "text": "OWNED. +1/+1 to every other Fungus and Saproling, the commander included (it is a Fungus Goblin).",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Propagator Primordium. +1/+1 to Fungi and Saprolings.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Nemata, Primeval Warden": {
@@ -1303,10 +1313,10 @@
    }
   },
   "Thallid Soothsayer": {
-   "group": "Strong",
-   "text": "OWNED. {2}, sacrifice a creature: draw. An instant-speed outlet that can send the commander to the graveyard.",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Yawgmoth, Thran Physician. {2}, sacrifice a creature: draw. Yawgmoth's outlet is free.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "The Skullspore Nexus": {
@@ -1324,10 +1334,10 @@
    }
   },
   "Saurian Symbiote": {
-   "group": "Real",
-   "text": "A 4-mana Fungus that makes a Saproling on entering. Cheap fuel.",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Doubling Season. A 4-mana Saproling maker; Doubling Season doubles the remaining makers.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Verdant Embrace": {
@@ -1346,9 +1356,9 @@
   },
   "Propagator Primordium": {
    "group": "Real",
-   "text": "A 2-mana 3/3 Fungus that conjures two copies into the graveyard and returns Fungus creatures over time.",
+   "text": "IN DECK (2026-12-06, for Sporecrown Thallid). A 2-mana 3/3 Fungus that conjures two copies into the graveyard and returns Fungus creatures over time; proliferate speeds its spore counters.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Molderhulk": {
@@ -1485,10 +1495,10 @@
    }
   },
   "Blighted Nightmare": {
-   "group": "Strong",
-   "text": "Pumps every creature card in the yard perpetually; bounces itself to reanimate one (MV up to your biggest toughness), then can be recast.",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Haunting Voyage. A slow reanimation loop.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Ninja Teen": {
@@ -1555,10 +1565,10 @@
    }
   },
   "Fang, Fearless l'Cie": {
-   "group": "Real",
-   "text": "Draws once a turn when cards leave the yard.",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Moldervine Reclamation. Draws once a turn when cards leave the graveyard.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Isareth the Awakener": {
@@ -1576,10 +1586,10 @@
    }
   },
   "Dredger's Insight": {
-   "group": "Real",
-   "text": "OWNED. Mills four and keeps a creature or land; lifegain on reanimation. Yard filler (rule 4).",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Expand the Sphere. Mill four once and take a card.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Chalk Outline": {
@@ -1674,17 +1684,17 @@
    }
   },
   "Vorinclex, Voice of Hunger": {
-   "group": "Strong",
-   "text": "A reanimation target that doubles your land mana and freezes each land an opponent taps.",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Pitiless Plunderer. An 8-mana ramp payoff.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Urabrask the Hidden": {
-   "group": "Strong",
-   "text": "Haste for every creature (reanimated fatties attack at once) and opposing creatures enter tapped.",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Urabrask's Forge. A {R}{R} haste lord.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Desperate Plea": {
@@ -1702,10 +1712,10 @@
    }
   },
   "Too Evil to Stay Dead": {
-   "group": "Strong",
-   "text": "OWNED. Reanimates MV 4 or less, or anything if you tap creatures with total power 4 (Saprolings count).",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Deadly Dispute. Reanimation, which the deck has plenty of.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Ruthless Technomancer": {
@@ -1716,10 +1726,10 @@
    }
   },
   "Rescue from the Underworld": {
-   "group": "Strong",
-   "text": "Instant: sacrifice a creature and return it plus another creature next upkeep. Sacrificing the commander brings it back with a fatty.",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Vat Emergence. Five mana and a turn's delay for its reanimation.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Tergrid, God of Fright // Tergrid's Lantern": {
@@ -1815,9 +1825,9 @@
   },
   "Haunting Voyage": {
    "group": "Strong",
-   "text": "OWNED. Foretold ({2} now, {5}{B}{B} later) it returns EVERY creature card of one type: Phyrexian (both Sheoldreds, Vorinclex, Glissa, Terror of Towashi) or Fungus (the commander, Mycotyrant, Slimefoot the Stowaway, Propagator and its conjured copies). The best mass recursion, the rebuild after a wipe; slower than Reanimate or the commander for one target. Upgraded on the owner's note.",
+   "text": "IN DECK (2026-12-06, for Blighted Nightmare). OWNED. Foretold ({2} now, {5}{B}{B} later) it returns EVERY creature card of one type: Phyrexian (both Sheoldreds, Vorinclex, Glissa) or Fungus (the commander, Mycotyrant, Slimefoot the Stowaway, Propagator and its conjured copies). The rebuild after a wipe.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Vorinclex, Monstrous Raider": {
@@ -1836,9 +1846,9 @@
   },
   "Kami of Mourning": {
    "group": "Real",
-   "text": "Its perpetual recursion can go on a card in the graveyard. On a cheap engine piece (Fiend Artisan, Pitiless Plunderer, the commander) that card returns whenever a bigger creature dies, which this deck does every time it sacrifices a reanimated 6-7 drop. Saprolings (MV 0) never trigger it. Upgraded on the owner's note.",
+   "text": "Its perpetual recursion can go on a card in the graveyard. On a cheap engine piece (Fiend Artisan, Pitiless Plunderer, the commander) that card returns whenever a bigger creature dies, which this deck does every time it sacrifices a reanimated 6-7 drop. Saprolings (MV 0) never trigger it.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Xu-Ifit, Osteoharmonist": {
@@ -1940,10 +1950,10 @@
    }
   },
   "Seedship Broodtender": {
-   "group": "Strong",
-   "text": "OWNED. Mills three on entering (rule 4); sacrifices itself to reanimate any creature.",
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Perennial Gravewarden. Mill three, and a 5-mana sacrifice reanimation.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Rise of the Witch-king": {
@@ -1990,9 +2000,9 @@
   },
   "Perennial Gravewarden": {
    "group": "Real",
-   "text": "OWNED. Menace 2-drop that comes back whenever a creature entered and one died this turn.",
+   "text": "IN DECK (2026-12-06, for Seedship Broodtender). OWNED. Menace 2-drop that comes back whenever a creature entered and one died this turn, which a Saproling deck does most turns.",
    "graded_at": {
-    "builds/slimefoot/seed.txt": "a317b3080c3b"
+    "112": "6d3475a170f2"
    }
   },
   "Carnage, Crimson Chaos": {
@@ -2109,23 +2119,23 @@
   },
   "Ignoble Hierarch": {
    "group": "Real",
-   "text": "OUTSIDE THE PILE, rare craft. {G} dork that taps for B, R or G on turn 1; exalted pumps a lone attacker. Superseded as the Herd Heirloom replacement by Enduring Vitality (owner's call), which turns every Saproling into a mana source.",
+   "text": "OUTSIDE THE PILE, rare craft. {G} dork that taps for B, R or G on turn 1; exalted pumps a lone attacker. The ramp slot went to Cryptolith Rite and Fanatic of Rhonas instead.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Pitiless Plunderer": {
    "group": "Strong",
-   "text": "OUTSIDE THE PILE, uncommon craft. A Treasure whenever another creature you control dies: every Saproling sacrificed is a mana, and Treasures feed Evereth and Ruthless Technomancer. Suggested cut: Coram, the Undertaker.",
+   "text": "IN DECK (2026-12-06, for Vorinclex, Voice of Hunger). A Treasure whenever another creature you control dies: every Saproling sacrificed is a mana, and Treasures feed Evereth and Deadly Dispute.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Goblin Bombardment": {
    "group": "Strong",
-   "text": "OUTSIDE THE PILE, mythic craft. A free instant-speed sacrifice outlet: kill the commander in response to removal to set up the loop, and turn each Saproling into 1 damage. Suggested cut: Too Evil to Stay Dead (the deck has about 20 reanimation effects).",
+   "text": "IN DECK (2026-12-06, for Ayara). A free instant-speed sacrifice outlet: kill the commander in response to removal to set up the loop, and turn each Saproling into 1 damage.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Assassin's Trophy": {
@@ -2137,30 +2147,30 @@
   },
   "Fanatic of Rhonas": {
    "group": "Strong",
-   "text": "OWNED, outside the pile. A 1/4 dork that makes {G}{G}{G}{G} once you control a power-4 creature (most of the deck's fatties); eternalizes from the graveyard later. Suggested cut: Verdant Embrace.",
+   "text": "IN DECK (2026-12-06, for Arcane Signet). OWNED. A 1/4 dork that makes {G}{G}{G}{G} once you control a power-4 creature; eternalizes from the graveyard later.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Infernal Grasp": {
    "group": "Strong",
-   "text": "OWNED, outside the pile. {1}{B} instant creature removal. Suggested cut: Rescue from the Underworld (reanimation is over-supplied).",
+   "text": "OWNED, outside the pile. {1}{B} instant creature removal. Its suggested cut, Rescue from the Underworld, went out for Vat Emergence; it needs a new slot if wanted.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Deadly Dispute": {
    "group": "Strong",
-   "text": "OWNED, outside the pile. {1}{B} instant: sacrifice a creature or artifact (a Saproling, the commander, or a Treasure) to draw two and make a Treasure. Suggested cut: Diregraf Rebirth.",
+   "text": "IN DECK (2026-12-06, for Too Evil to Stay Dead). OWNED. {1}{B} instant: sacrifice a creature or artifact (a Saproling, the commander, or a Treasure) to draw two and make a Treasure.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Priest of Forgotten Gods": {
    "group": "Strong",
-   "text": "OUTSIDE THE PILE, rare craft. Tap and sacrifice two Saprolings: each opponent loses 2 and sacrifices a creature, you add {B}{B} and draw. Turns token fuel into edicts, mana and cards. Suggested cut: Urabrask the Hidden.",
+   "text": "OUTSIDE THE PILE, rare craft. Tap and sacrifice two Saprolings: each opponent loses 2 and sacrifices a creature, you add {B}{B} and draw. Its suggested cut, Urabrask the Hidden, went out for Urabrask's Forge.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Molt Tender": {
@@ -2179,16 +2189,16 @@
   },
   "Moldervine Reclamation": {
    "group": "Strong",
-   "text": "OUTSIDE THE PILE, uncommon craft. Draw a card and gain 1 whenever a creature you control dies: every Saproling sacrifice is a card. Card advantage is the deck's thinnest axis (8).",
+   "text": "IN DECK (2026-12-06, for Fang, Fearless l'Cie). Draw a card and gain 1 whenever a creature you control dies: every Saproling sacrifice is a card.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Doubling Season": {
    "group": "Strong",
-   "text": "OWNED, outside the pile. Doubles every Saproling, Fungus and Insect token and every counter (Grist's loyalty, Propagator's spores). The deck's token count is its fuel.",
+   "text": "IN DECK (2026-12-06, for Saurian Symbiote). OWNED. Doubles every Saproling, Fungus and Insect token and every counter (Grist's loyalty, Propagator's spores, proliferate).",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Sheoldred, the Apocalypse": {
@@ -2228,9 +2238,9 @@
   },
   "Village Rites": {
    "group": "Real",
-   "text": "OWNED, outside the pile. {B} instant: sacrifice a creature, draw two. Cheaper than Deadly Dispute, no Treasure.",
+   "text": "OWNED, outside the pile. {B} instant: sacrifice a creature, draw two. Deadly Dispute is in the deck and does more.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Izoni, Thousand-Eyed": {
@@ -2256,9 +2266,9 @@
   },
   "Parallel Lives": {
    "group": "Real",
-   "text": "OWNED, outside the pile. Doubles tokens only; Doubling Season does more for the same job.",
+   "text": "OWNED, outside the pile. Doubles tokens only; Doubling Season is in the deck and does more.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Season of Gathering": {
@@ -2298,16 +2308,16 @@
   },
   "Enduring Vitality": {
    "group": "Strong",
-   "text": "OWNED, outside the pile. Every creature you control, Saprolings included, taps for any colour, so the token stream pays the commander's {1}{B}{R}{G} (tap a Saproling for mana, then sacrifice it). When it dies it comes back as an enchantment and keeps the effect. Suggested cut: Herd Heirloom.",
+   "text": "OWNED, outside the pile. Every creature taps for any colour and it returns as an enchantment when it dies. Cryptolith Rite took the slot; this is redundancy if the token-mana plan wants a second piece.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Cryptolith Rite": {
    "group": "Strong",
-   "text": "OUTSIDE THE PILE, rare craft. {1}{G} enchantment: the same \"every creature taps for any colour\" as Enduring Vitality, one mana cheaper and off the creature-removal axis. Redundancy for the token-mana plan.",
+   "text": "IN DECK (2026-12-06, for Herd Heirloom). {1}{G} enchantment: every creature, Saprolings included, taps for any colour, so the token stream pays the commander's {1}{B}{R}{G}. Off the creature-removal axis.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Elven Chorus": {
@@ -2333,16 +2343,16 @@
   },
   "Song of Freyalise": {
    "group": "Situational",
-   "text": "OWNED, outside the pile. Two turns of every creature tapping for any colour, then a team pump with indestructible. Temporary where Enduring Vitality and Cryptolith Rite are permanent.",
+   "text": "OWNED, outside the pile. Two turns of every creature tapping for any colour, then a team pump. Temporary where Cryptolith Rite (in the deck) is permanent.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Yawgmoth, Thran Physician": {
    "group": "Strong",
-   "text": "OWNED. Pay 1 life and sacrifice another creature: draw a card and put a -1/-1 counter on any creature. A free, instant-speed outlet that turns every Saproling into a card (and can send the commander to the graveyard), kills X/1s, and {B}{B}+discard proliferates: loyalty on Grist/Liliana/Wrenn, lore on the Sagas, +1/+1 on Korvold, -1/-1 on their creatures. Suggested cut: Fang, Fearless l'Cie.",
+   "text": "IN DECK (2026-12-06, for Thallid Soothsayer). OWNED. Pay 1 life and sacrifice another creature: draw a card and put a -1/-1 counter on any creature. A free instant-speed outlet that turns every Saproling into a card and can send the commander to the graveyard; {B}{B} and a discard proliferates. The role classifier misses its draw.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Drown in Ichor": {
@@ -2354,23 +2364,23 @@
   },
   "Vat Emergence": {
    "group": "Strong",
-   "text": "{4}{B}: reanimate from ANY graveyard, then proliferate. A cheaper Mycoid Resurrection with a second effect; swap it for Mycoid among your marked adds.",
+   "text": "IN DECK (2026-12-06, for Rescue from the Underworld). {4}{B}: reanimate from ANY graveyard, then proliferate. Mycoid Resurrection is still marked as an add; Vat Emergence does the same job a mana cheaper.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Cankerbloom": {
    "group": "Strong",
-   "text": "{1}{G} 3/2 Fungus that sacrifices ITSELF to destroy an artifact, destroy an enchantment, or proliferate: an answer to the noncreature permanents the deck is thin on (6 answers), a death for its payoffs, and a Fungus for Haunting Voyage. Suggested cut: Deathbonnet Sprout.",
+   "text": "{1}{G} 3/2 Fungus that sacrifices ITSELF to destroy an artifact, destroy an enchantment, or proliferate: an answer to the noncreature permanents the deck is thin on, a death for its payoffs, and a Fungus for Haunting Voyage (now in the deck). Suggested cut: Deathbonnet Sprout.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Expand the Sphere": {
    "group": "Strong",
-   "text": "{3}{G}: up to two lands from the top six onto the battlefield tapped, proliferating for any it misses. Land ramp that counts as land drops, the one fix for the 53% fourth-land figure the creature mana cannot touch. Suggested cut: Ruthless Technomancer.",
+   "text": "IN DECK (2026-12-06, for Dredger's Insight). {3}{G}: up to two lands from the top six onto the battlefield tapped, proliferating for any it misses. Land ramp that counts as land drops.",
    "graded_at": {
-    "112": "28b0b4e9c099"
+    "112": "6d3475a170f2"
    }
   },
   "Vraska, Betrayal's Sting": {
@@ -2448,6 +2458,20 @@
    "text": "Drains 2 per proliferate; needs a deck that proliferates every turn.",
    "graded_at": {
     "112": "28b0b4e9c099"
+   }
+  },
+  "Herd Heirloom": {
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Cryptolith Rite. Its mana only casts creature spells, so it cannot pay the commander's activation.",
+   "graded_at": {
+    "112": "6d3475a170f2"
+   }
+  },
+  "Arcane Signet": {
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Fanatic of Rhonas. A 2-mana rock for the commander's colours; the deck now ramps through creature mana instead.",
+   "graded_at": {
+    "112": "6d3475a170f2"
    }
   }
  },
@@ -2545,6 +2569,94 @@
     "Wrenn and Realmbreaker",
     "Ziatora's Proving Ground",
     "Ziatora, the Incinerator"
+   ],
+   "6d3475a170f2": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Back for More",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deadly Dispute",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Diregraf Rebirth",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Expand the Sphere",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Grim Reaper's Scythe",
+    "Grist, the Hunger Tide",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Jet Collector",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mountain",
+    "Nemata, Primeval Warden",
+    "Ninja Teen",
+    "Orcus, Prince of Undeath",
+    "Overgrown Tomb",
+    "Perennial Gravewarden",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Rakdos Joins Up",
+    "Reanimate",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred // The True Scriptures",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Soulcoil Viper",
+    "Stomping Ground",
+    "Swamp",
+    "Syr Konrad, the Grim",
+    "Tendershoot Dryad",
+    "The Long Reach of Night // Animus of Night's Reach",
+    "The Mycotyrant",
+    "The Rise of Sozin // Fire Lord Sozin",
+    "The Skullspore Nexus",
+    "The Soul Stone",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask's Forge",
+    "Vash, Freelance Archaeologist",
+    "Vat Emergence",
+    "Vat of Rebirth",
+    "Verdant Embrace",
+    "Verdant Kraken",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Wastewood Verge",
+    "Woodland Cemetery",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
    ]
   }
  },
@@ -2600,7 +2712,7 @@
   "Urabrask's Forge": {
    "S": {
     "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Coram, the Undertaker": {
@@ -2749,14 +2861,14 @@
   },
   "Ayara, Widow of the Realm // Ayara, Furnace Queen": {
    "S": {
-    "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   },
   "Sporecrown Thallid": {
    "S": {
-    "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   },
   "Nemata, Primeval Warden": {
@@ -2779,8 +2891,8 @@
   },
   "Thallid Soothsayer": {
    "S": {
-    "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   },
   "The Skullspore Nexus": {
@@ -2797,8 +2909,8 @@
   },
   "Saurian Symbiote": {
    "S": {
-    "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   },
   "Verdant Embrace": {
@@ -2816,7 +2928,7 @@
   "Propagator Primordium": {
    "S": {
     "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Molderhulk": {
@@ -2935,8 +3047,8 @@
   },
   "Blighted Nightmare": {
    "S": {
-    "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   },
   "Ninja Teen": {
@@ -2995,8 +3107,8 @@
   },
   "Fang, Fearless l'Cie": {
    "S": {
-    "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   },
   "Isareth the Awakener": {
@@ -3013,8 +3125,8 @@
   },
   "Dredger's Insight": {
    "S": {
-    "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   },
   "Chalk Outline": {
@@ -3097,14 +3209,14 @@
   },
   "Vorinclex, Voice of Hunger": {
    "S": {
-    "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   },
   "Urabrask the Hidden": {
    "S": {
-    "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   },
   "Desperate Plea": {
@@ -3121,8 +3233,8 @@
   },
   "Too Evil to Stay Dead": {
    "S": {
-    "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   },
   "Ruthless Technomancer": {
@@ -3133,8 +3245,8 @@
   },
   "Rescue from the Underworld": {
    "S": {
-    "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   },
   "Tergrid, God of Fright // Tergrid's Lantern": {
@@ -3218,7 +3330,7 @@
   "Haunting Voyage": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Vorinclex, Monstrous Raider": {
@@ -3236,7 +3348,7 @@
   "Kami of Mourning": {
    "S": {
     "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Xu-Ifit, Osteoharmonist": {
@@ -3325,8 +3437,8 @@
   },
   "Seedship Broodtender": {
    "S": {
-    "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   },
   "Rise of the Witch-king": {
@@ -3368,7 +3480,7 @@
   "Perennial Gravewarden": {
    "S": {
     "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Carnage, Crimson Chaos": {
@@ -3470,19 +3582,19 @@
   "Ignoble Hierarch": {
    "S": {
     "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Pitiless Plunderer": {
    "S": {
     "m": "★★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Goblin Bombardment": {
    "S": {
     "m": "★★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Assassin's Trophy": {
@@ -3494,25 +3606,25 @@
   "Fanatic of Rhonas": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Infernal Grasp": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Deadly Dispute": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Priest of Forgotten Gods": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Molt Tender": {
@@ -3530,13 +3642,13 @@
   "Moldervine Reclamation": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Doubling Season": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Sheoldred, the Apocalypse": {
@@ -3572,7 +3684,7 @@
   "Village Rites": {
    "S": {
     "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Izoni, Thousand-Eyed": {
@@ -3596,7 +3708,7 @@
   "Parallel Lives": {
    "S": {
     "m": "★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Season of Gathering": {
@@ -3631,14 +3743,14 @@
   },
   "Enduring Vitality": {
    "S": {
-    "m": "★★★",
-    "graded_at": "28b0b4e9c099"
+    "m": "★★",
+    "graded_at": "6d3475a170f2"
    }
   },
   "Cryptolith Rite": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Elven Chorus": {
@@ -3662,13 +3774,13 @@
   "Song of Freyalise": {
    "S": {
     "m": "◇",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Yawgmoth, Thran Physician": {
    "S": {
     "m": "★★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Drown in Ichor": {
@@ -3680,19 +3792,19 @@
   "Vat Emergence": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Cankerbloom": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Expand the Sphere": {
    "S": {
     "m": "★★",
-    "graded_at": "28b0b4e9c099"
+    "graded_at": "6d3475a170f2"
    }
   },
   "Vraska, Betrayal's Sting": {
@@ -3759,6 +3871,18 @@
    "S": {
     "m": "△",
     "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Herd Heirloom": {
+   "S": {
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
+   }
+  },
+  "Arcane Signet": {
+   "S": {
+    "m": "◇",
+    "graded_at": "6d3475a170f2"
    }
   }
  }

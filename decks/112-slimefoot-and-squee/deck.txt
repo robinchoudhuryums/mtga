@@ -5,25 +5,32 @@
 #: plan: midrange
 #: archetype: 100-card Historic Brawl, Jund SAPROLING REANIMATOR around Slimefoot and Squee. The commander's
 #: archetype: graveyard ability ({1}{B}{R}{G}, sacrifice a Saproling) returns ITSELF plus any creature card, so
-#: archetype: the deck sends its own commander to the graveyard (Korvold, Ziatora, Evereth, Ayara, Thallid
-#: archetype: Soothsayer, Fiend Artisan) and loops it, with Saproling makers (Tendershoot Dryad, Slimefoot the
-#: archetype: Stowaway, Nemata, Verdeloth, Saurian Symbiote, Shroofus, Verdant Embrace) keeping a token on hand
-#: archetype: and death payoffs (Syr Konrad, Ninja Teen, Insidious Roots) turning each sacrifice into value.
-#: archetype: The big creatures (Etali, both Sheoldreds, both Vorinclexes, Ancient Brass Dragon, Verdant Kraken)
+#: archetype: the deck sends its own commander to the graveyard (Korvold, Ziatora, Evereth, Yawgmoth, Goblin
+#: archetype: Bombardment, Deadly Dispute, Fiend Artisan) and loops it, with Saproling makers (Tendershoot Dryad,
+#: archetype: Slimefoot the Stowaway, Nemata, Verdeloth, Shroofus, Verdant Embrace, doubled by Doubling Season) keeping a
+#: archetype: token on hand, Cryptolith Rite and Insidious Roots turning tokens into mana, and death payoffs (Syr Konrad,
+#: archetype: Ninja Teen, Pitiless Plunderer, Moldervine Reclamation) turning each sacrifice into value.
+#: archetype: The big creatures (Etali, both Sheoldreds, Vorinclex, Ancient Brass Dragon, Verdant Kraken)
 #: archetype: are reanimation targets first and hard casts second. DISTINCT from deck 109 (returners), which
 #: archetype: shares the graveyard and reanimator themes but not the commander, the colours or the Saproling engine.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 16, card advantage 8)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 16, card advantage 7)
 #: protect: Tendershoot Dryad; Slimefoot, the Stowaway; Insidious Roots; Korvold, Fae-Cursed King; Fiend Artisan
 #: notes: DRAFTED 2026-12-05 from the owner's 153-card pile (.cycle/slimefoot-analysis.md, board builds/slimefoot).
 #: notes: Nemata exiles opposing creatures that would die, so Tergrid was left out (it would steal nothing).
 #: notes: Arcane Signet, Herd Heirloom, Wrenn and Realmbreaker and Liliana, Dreadhorde General come from outside the
 #: notes: pile (owned). Ramp is the thin axis: the fourth land by turn 4 is a 54.5% event, so the next upgrades are rocks.
+#: notes: 2026-12-06: owner's round 1 from the board (14 swaps): −Herd Heirloom +Cryptolith Rite; −Arcane Signet +Fanatic
+#: notes: of Rhonas; −Thallid Soothsayer +Yawgmoth, Thran Physician; −Fang +Moldervine Reclamation; −Ayara +Goblin Bombardment;
+#: notes: −Too Evil to Stay Dead +Deadly Dispute; −Rescue from the Underworld +Vat Emergence; −Blighted Nightmare +Haunting
+#: notes: Voyage; −Seedship Broodtender +Perennial Gravewarden; −Dredger's Insight +Expand the Sphere; −Saurian Symbiote
+#: notes: +Doubling Season; −Sporecrown Thallid +Propagator Primordium; −Urabrask the Hidden +Urabrask's Forge; −Vorinclex,
+#: notes: Voice of Hunger +Pitiless Plunderer. Card advantage reads 8 -> 7, but the classifier misses Yawgmoth's draw on
+#: notes: every sacrifice. Swaps 15-24 of the same package are still open on the board.
 
 # Commander
 1 Slimefoot and Squee (MOC) 447
 
 # Creatures
-1 Fang, Fearless l'Cie (FIN) 99
 1 Korvold, Fae-Cursed King (ELD) 329
 1 Etali, Primal Conqueror // Etali, Primal Sickness (MOM) 137
 1 Ziatora, the Incinerator (SNC) 231
@@ -32,48 +39,45 @@
 1 Tendershoot Dryad (RIX) 147
 1 Slimefoot, the Stowaway (DOM) 205
 1 Evereth, Viceroy of Plunder (J25) 41
-1 Ayara, Widow of the Realm // Ayara, Furnace Queen (MOM) 90
-1 Sporecrown Thallid (J25) 718
+1 Propagator Primordium (YLCI) 20
 1 Nemata, Primeval Warden (DMU) 209
 1 The Mycotyrant (LCI) 235
 1 Verdeloth the Ancient (J25) 737
-1 Thallid Soothsayer (DOM) 107
+1 Yawgmoth, Thran Physician (FCA) 11
 1 Sheoldred // The True Scriptures (MOM) 125
 1 Sheoldred, Whispering One (MUL) 16
 1 Syr Konrad, the Grim (ELD) 107
 1 Vash, Freelance Archaeologist (TRK) 255
 1 Verdant Kraken (FRA) 118
 1 Vorinclex // The Grand Evolution (MOM) 213
-1 Vorinclex, Voice of Hunger (MUL) 29
-1 Urabrask the Hidden (MUL) 23
+1 Pitiless Plunderer (J25) 476
 1 Ruthless Technomancer (J25) 484
 1 Fiend Artisan (IKO) 220
 1 Ancient Brass Dragon (HBG) 141
 1 Jet Collector (YOTJ) 18
 1 Alesha, Who Laughs at Fate (FDN) 115
 1 Orcus, Prince of Undeath (AFR) 229
-1 Seedship Broodtender (EOE) 227
-1 Saurian Symbiote (J25) 23
+1 Perennial Gravewarden (YECL) 24
 1 Shroofus Sproutsire (J25) 54
 1 Deathbonnet Sprout // Deathbonnet Hulk (MID) 181
 1 Migloz, Maze Crusher (ONE) 210
 1 Coram, the Undertaker (M3C) 7
+1 Fanatic of Rhonas (MH3) 152
 
 # Noncreature spells
-1 Arcane Signet (FRC) 20
-1 Herd Heirloom (TDM) 144
+1 Cryptolith Rite (SIR) 192
 1 Vat of Rebirth (ONE) 113
 1 The Skullspore Nexus (LCI) 212
 1 Grim Reaper's Scythe (MSC) 658
 1 Insidious Roots (MKM) 208
-1 Blighted Nightmare (YECL) 8
+1 Haunting Voyage (KHM) 98
 1 Ninja Teen (TMT) 67
 1 Soul Enervation (MKM) 106
 1 Reanimate (MAR) 20
 1 Desperate Plea (TLE) 103
 1 The Soul Stone (SPM) 66
-1 Too Evil to Stay Dead (MSH) 118
-1 Rescue from the Underworld (PIO) 105
+1 Deadly Dispute (FCA) 33
+1 Vat Emergence (ONE) 112
 1 The Rise of Sozin // Fire Lord Sozin (TLA) 117
 1 Grist, the Hunger Tide (AA2) 16
 1 Virtue of Persistence // Locthwain Scorn (WOE) 115
@@ -83,10 +87,14 @@
 1 Diregraf Rebirth (MID) 220
 1 Back for More (IKO) 177
 1 Verdant Embrace (JMP) 441
-1 Dredger's Insight (DFT) 159
+1 Expand the Sphere (ONE) 168
 1 The Long Reach of Night // Animus of Night's Reach (NEO) 109
 1 Liliana, Dreadhorde General (FDN) 176
 1 Wrenn and Realmbreaker (MOM) 217
+1 Moldervine Reclamation (M20) 214
+1 Goblin Bombardment (MAR) 23
+1 Doubling Season (FDN) 216
+1 Urabrask's Forge (ONE) 153
 
 # Lands
 1 Prismatic Vista (SPG) 38
