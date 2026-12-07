@@ -1,0 +1,1768 @@
+{
+ "schema": 1,
+ "title": "Ria Ivor pile",
+ "decks": [
+  {
+   "key": "S",
+   "id": "builds/ria/seed.txt",
+   "label": "Ria",
+   "seed": true
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Ria's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Seething Skitter-Priest",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Aron, Benalia's Ruin",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sculpted Perfection",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elas il-Kor, Sadistic Pilgrim",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Skrelv, Defector Mite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Infested Fleshcutter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Skrelv's Hive",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Charge of the Mites",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mite Overseer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "White Sun's Twilight",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Basilica Shepherd",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sinew Dancer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bladed Ambassador",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jawbone Duelist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Metastatic Evangel",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Norn's Fetchling",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Norn's Inquisitor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Annex Sentry",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Blade Splicer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Phyrexian Awakening",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nettling Host",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Phyrexian Censor",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Phyrexian Unlife",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Elesh Norn // The Argent Etchings",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mondrak, Glory Dominus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Phyrexian Vindicator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tiller of Flesh",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elesh Norn, Mother of Machines",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Essence of Orthodoxy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Alabaster Host Intercessor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elesh Norn, Grand Cenobite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Progenitor Exarch",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Evolved Sleeper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Etched Slith",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Grafted Butcher",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vraan, Executioner Thane",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bloated Processor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gix, Yawgmoth Praetor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Phyrexian Obliterator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Parasitic Implant",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Terror of Towashi",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Drivnod, Carnage Dominus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Skithiryx, the Blight Dragon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Massacre Wurm",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Breach the Multiverse",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Phyrexian Fleshgorger",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Phyrexian Tower",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sheoldred, Whispering One",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shaile, Dean of Radiance",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pearl Collector",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sheoldred's Restoration",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rodolf Duskbringer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Scintillating Encore",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Amalia Benavides Aguirre",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Arvad, Weatherlight Smuggler",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ayli, Eternal Pilgrim",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Consecrate // Consume",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Despark",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Edgar, Ancient Bloodlord",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dire Tactics",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Invasion of New Capenna // Holy Frazzle-Cannon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mischievous Lookout",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rite of Oblivion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Revival // Revenge",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Veko, Death's Doorkeeper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Anguished Unmaking",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Athreos, God of Passage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hardened Tactician",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kaya, Geist Hunter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kambal, Consul of Allocation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kambal, Profiteering Mayor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lurrus of the Dream-Den",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Legions to Ashes",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tomik, Wielder of Law",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Baron Bertram Graywater",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Drana and Linvala",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elenda, the Dusk Rose",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kaya, Spirits' Justice",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Teysa Karlov",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wispdrinker Vampire",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vito, Fanatic of Aclazotz",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kaya the Inexorable",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Syr Vondam, the Lucent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The City on the Edge of Forever",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Athreos, Shroud-Veiled",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Niv-Mizzet, Ghost Counsel",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Borg Cube",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kaya, Intangible Slayer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Syr Vondam, Sunstar Exemplar",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gul Dukat, Colonial Prefect",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Concerted Effort",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sunfall",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ichor Drinker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Compleated Huntmaster",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Profane Procession // Tomb of the Dusk Rose",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight",
+   "pile": "S",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Seething Skitter-Priest": {
+   "group": "Strong",
+   "text": "Every creature you control and every creature card in hand perpetually gains \"when this dies, create a Mite\". Sacrifice fodder that replaces itself; a Phyrexian with toxic.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Aron, Benalia's Ruin": {
+   "group": "Strong",
+   "text": "A 3-mana menace attacker (a Ria target) and a sacrifice outlet: {W}{B}, tap, sacrifice a Mite: +1/+1 counter on every creature you control.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Sculpted Perfection": {
+   "group": "Strong",
+   "text": "Phyrexians get +1/+1, and Mites and transformed Incubators are Phyrexians; it also incubates 2.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Elas il-Kor, Sadistic Pilgrim": {
+   "group": "Strong",
+   "text": "A 2-drop that gains 1 life per creature entering and drains 1 per creature dying; every Mite pays both ways.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Skrelv, Defector Mite": {
+   "group": "Strong",
+   "text": "The enabler Ria needs: for {W} or 2 life it makes Ria's target unblockable by a colour and hexproof from it, so the prevented damage reliably becomes Mites. A 1-drop.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Infested Fleshcutter": {
+   "group": "Strong",
+   "text": "+2 power on Ria's target (two more Mites) and a Mite every time the equipped creature attacks.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Skrelv's Hive": {
+   "group": "Strong",
+   "text": "A Mite every upkeep; at three poison counters on an opponent, every toxic creature has lifelink.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Charge of the Mites": {
+   "group": "Strong",
+   "text": "Instant: damage equal to your creature count to a creature or planeswalker (removal that scales with the Mites), or two Mites.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Mite Overseer": {
+   "group": "Strong",
+   "text": "On your turn tokens get +1/+0 and first strike, and it makes Mites as a mana sink.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "White Sun's Twilight": {
+   "group": "Real",
+   "text": "X Mites and X life; at X 5+ it destroys every other creature, ours included, while the new Mites survive. A reset when behind.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Basilica Shepherd": {
+   "group": "Strong",
+   "text": "A 3/3 flier (an evasive Ria target) plus two Mites on entry.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Sinew Dancer": {
+   "group": "Real",
+   "text": "A 1-drop tapper: tapping a blocker lets Ria's target connect; it gets cheap once an opponent has three poison.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Bladed Ambassador": {
+   "group": "Situational",
+   "text": "A 3/1 for 2 that can go indestructible once; a plain body.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Jawbone Duelist": {
+   "group": "Situational",
+   "text": "A double-striking 1/1 toxic for 2 poison a hit; small.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Metastatic Evangel": {
+   "group": "Strong",
+   "text": "Proliferate whenever another nontoken creature enters: poison, Incubator and +1/+1 counters, and planeswalker loyalty all grow.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Norn's Fetchling": {
+   "group": "Situational",
+   "text": "A toxic 1/1 that conjures a Plains, or seeks a nonland card at three poison.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Norn's Inquisitor": {
+   "group": "Real",
+   "text": "Incubate 2 on a 2-drop, and every Incubator that transforms gets a +1/+1 counter.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Annex Sentry": {
+   "group": "Strong",
+   "text": "Exiles an opposing artifact or creature of MV 3 or less on a toxic Phyrexian body.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Blade Splicer": {
+   "group": "Real",
+   "text": "A 3/3 first-strike Golem plus a 1/1 for 3; Mondrak doubles the Golem.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Awakening": {
+   "group": "Real",
+   "text": "Incubate 4 (a 4/4 Phyrexian for {2} more) and vigilance for every Phyrexian.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Nettling Host": {
+   "group": "Situational",
+   "text": "A 3/3 toxic 2 for 3; its Nettlecyst needs three poison.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Censor": {
+   "group": "Situational",
+   "text": "Symmetric: each player casts only one non-Phyrexian spell a turn, and this deck's removal and Orzhov payoffs are non-Phyrexian.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Unlife": {
+   "group": "Marginal",
+   "text": "Lets you survive at 0 life, but damage then gives you poison; no engine here uses it.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Elesh Norn // The Argent Etchings": {
+   "group": "Strong",
+   "text": "Taxes every source that damages you, and sacrificing three Mites flips it: the saga makes five Phyrexian 2/2s, gives the team double strike, then destroys every permanent that is not an artifact, land or Phyrexian (the Mites survive).",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Mondrak, Glory Dominus": {
+   "group": "Strong",
+   "text": "Doubles every token: Ria's Mites, every Mite maker and every Incubator.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Vindicator": {
+   "group": "Strong",
+   "text": "The best Ria target in the pile: a 5/5 flier for five Mites a hit, and damage to it is redirected. {W}{W}{W}{W} is hard in two colours (17% on curve), so it is a turn-6 card.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Tiller of Flesh": {
+   "group": "Situational",
+   "text": "Incubates when you cast a spell that targets; too few cheap targeted spells to drive it.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Elesh Norn, Mother of Machines": {
+   "group": "Strong",
+   "text": "Doubles every entering trigger (Essence of Orthodoxy, Kambal, Wispdrinker, Elas, Annex Sentry) and shuts off the opponent's.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Essence of Orthodoxy": {
+   "group": "Strong",
+   "text": "Incubate 2 whenever a Phyrexian enters, and every Mite is a Phyrexian: five Mites from Ria are five Incubators. A flier too.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Alabaster Host Intercessor": {
+   "group": "Real",
+   "text": "Six-mana exile removal on a body, or plainscycling for {2} early.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Elesh Norn, Grand Cenobite": {
+   "group": "Strong",
+   "text": "+2/+2 to the team (Mites become 3/3) and -2/-2 to the opponent's, which kills their tokens and small creatures.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Progenitor Exarch": {
+   "group": "Real",
+   "text": "A scalable Incubator maker (X 3/3s), doubled by Mondrak, and it transforms them itself.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Evolved Sleeper": {
+   "group": "Real",
+   "text": "A 1-drop mana sink that becomes a deathtouch Phyrexian and then draws.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Etched Slith": {
+   "group": "Situational",
+   "text": "A menace 1/1 that grows on hits; its counter removal can also strip an opponent's poison by mistake.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Grafted Butcher": {
+   "group": "Strong",
+   "text": "A Phyrexian lord (+1/+1 to Mites), menace for the team on entry, and it returns itself from the graveyard.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Vraan, Executioner Thane": {
+   "group": "Strong",
+   "text": "Drain 2 once a turn when creatures die; Drivnod and Teysa double it.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Bloated Processor": {
+   "group": "Situational",
+   "text": "Sacrifices Phyrexians to grow, and incubates its power on death; slow.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Gix, Yawgmoth Praetor": {
+   "group": "Strong",
+   "text": "A card for 1 life every time a creature connects, Mites included: the deck's best draw engine.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Obliterator": {
+   "group": "Real",
+   "text": "A 5/5 trampler that punishes blocks, but {B}{B}{B}{B} is 19% on curve here; Skithiryx took its slot.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Parasitic Implant": {
+   "group": "Situational",
+   "text": "Slow removal (the creature dies next upkeep) plus a Myr.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Terror of Towashi": {
+   "group": "Situational",
+   "text": "Deathtouch, and paid reanimation on attack; the deck does not run a graveyard plan.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Drivnod, Carnage Dominus": {
+   "group": "Strong",
+   "text": "Doubles death triggers (Vraan, Elas, Elenda, Skitter-Priest's Mites), and its 8 power makes eight Mites as Ria's target.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Skithiryx, the Blight Dragon": {
+   "group": "Real",
+   "text": "A hasty infect flier: four poison a hit, or a Ria target (its damage then becomes Mites instead of poison).",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Massacre Wurm": {
+   "group": "Strong",
+   "text": "One-sided -2/-2 and 2 life per opposing creature that dies; a 6/5 Ria target.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Breach the Multiverse": {
+   "group": "Situational",
+   "text": "Seven mana to mill ten each and steal the best creature from each graveyard.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Fleshgorger": {
+   "group": "Strong",
+   "text": "A 3-mana 3/3 menace lifelink with a heavy ward, or a 7/5 later; menace makes it a Ria target.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Tower": {
+   "group": "Strong",
+   "text": "A land that sacrifices a Mite for {B}{B}: ramp and a free outlet.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Sheoldred, Whispering One": {
+   "group": "Situational",
+   "text": "An edict every opposing upkeep and reanimation, but 7 mana in a deck that wants to go wide first.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Shaile, Dean of Radiance": {
+   "group": "Real",
+   "text": "A 2-mana flier that taps to put a +1/+1 counter on every creature that entered this turn, which catches all of Ria's Mites in the second main phase.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Pearl Collector": {
+   "group": "Situational",
+   "text": "A deathtouch lifelinker that grants lifelink; off-plan.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Sheoldred's Restoration": {
+   "group": "Situational",
+   "text": "One reanimation; the deck has no graveyard plan.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Rodolf Duskbringer": {
+   "group": "Situational",
+   "text": "A 6-mana lifelink flier that reanimates by life gained.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Scintillating Encore": {
+   "group": "Situational",
+   "text": "A permanent +2/+0 on Ria's target for 1 mana, plus death protection; small.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Amalia Benavides Aguirre": {
+   "group": "Marginal",
+   "text": "A lifegain-explore engine whose wipe at power 20 is a different deck.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Arvad, Weatherlight Smuggler": {
+   "group": "Real",
+   "text": "A 2-drop deathtouch lifelinker that grows by the number of creatures that died each turn, even from the graveyard.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Ayli, Eternal Pilgrim": {
+   "group": "Real",
+   "text": "A sacrifice outlet for life, and exile removal once you are 10 life up.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Consecrate // Consume": {
+   "group": "Real",
+   "text": "A cheap cantrip that exiles a graveyard card, or an edict on their biggest creature.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Despark": {
+   "group": "Strong",
+   "text": "{W}{B} instant exile of any permanent with MV 4 or more.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Edgar, Ancient Bloodlord": {
+   "group": "Situational",
+   "text": "A paid sacrifice outlet that grows; Aron and Tower do it better.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Dire Tactics": {
+   "group": "Strong",
+   "text": "{W}{B} instant exile of any creature; you lose life equal to its toughness without a Human.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Invasion of New Capenna // Holy Frazzle-Cannon": {
+   "group": "Strong",
+   "text": "Sacrifice a Mite to exile an artifact or creature; the back face pumps a creature type (Phyrexian) on attack.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Mischievous Lookout": {
+   "group": "Situational",
+   "text": "Recasts noncreature permanents from the graveyard; few targets here.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Rite of Oblivion": {
+   "group": "Strong",
+   "text": "Sacrifice a Mite to exile any nonland permanent, and again with flashback.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Revival // Revenge": {
+   "group": "Situational",
+   "text": "A small reanimation or a late life swing.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Veko, Death's Doorkeeper": {
+   "group": "Situational",
+   "text": "Extort and a slow regrowth outlet.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Anguished Unmaking": {
+   "group": "Strong",
+   "text": "Instant exile of any nonland permanent for 3 life.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Athreos, God of Passage": {
+   "group": "Situational",
+   "text": "Death taxes the opponent in life; rarely a creature here.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Hardened Tactician": {
+   "group": "Strong",
+   "text": "{1}, sacrifice a token: draw a card. Every spare Mite becomes a card.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Kaya, Geist Hunter": {
+   "group": "Strong",
+   "text": "+1 gives the team deathtouch and grows a token; -2 doubles tokens for a turn, Ria's Mites included if used before combat.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Kambal, Consul of Allocation": {
+   "group": "Situational",
+   "text": "Drains on the opponent's noncreature spells; a hate piece, not engine.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Kambal, Profiteering Mayor": {
+   "group": "Strong",
+   "text": "Drain 1 each time tokens enter, and copies the opponent's tokens.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Lurrus of the Dream-Den": {
+   "group": "Situational",
+   "text": "Recasts a 2-drop permanent from the graveyard each turn; a lifelink 3/2.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Legions to Ashes": {
+   "group": "Strong",
+   "text": "Exile any nonland permanent and every token with its name.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Tomik, Wielder of Law": {
+   "group": "Situational",
+   "text": "Punishes attacks on you; a defensive flier.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Baron Bertram Graywater": {
+   "group": "Strong",
+   "text": "A lifelink Vampire whenever tokens enter (once a turn), and a sacrifice outlet that draws.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Drana and Linvala": {
+   "group": "Situational",
+   "text": "Steals and shuts off activated abilities; matchup-dependent.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Elenda, the Dusk Rose": {
+   "group": "Strong",
+   "text": "Grows on every death (Mites, both sides) and leaves that many lifelink Vampires.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Kaya, Spirits' Justice": {
+   "group": "Real",
+   "text": "Flying Spirit tokens, surveil, and a one-sided exile on its -2.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Teysa Karlov": {
+   "group": "Strong",
+   "text": "Doubles death triggers, and every token has vigilance and lifelink.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Wispdrinker Vampire": {
+   "group": "Strong",
+   "text": "Drain 1 per creature of power 2 or less entering: every Mite.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Vito, Fanatic of Aclazotz": {
+   "group": "Strong",
+   "text": "A 4/4 flier (a Ria target) that turns three sacrifices a turn into life, a drain and a 4/3 flying token.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Kaya the Inexorable": {
+   "group": "Strong",
+   "text": "-3 exiles any nonland permanent; +1 protects a key creature.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Syr Vondam, the Lucent": {
+   "group": "Strong",
+   "text": "On entering and attacking, the team gets +1/+0 and deathtouch, so every Mite trades with anything.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "The City on the Edge of Forever": {
+   "group": "Situational",
+   "text": "Phases out all artifacts and creatures, the Mites included; symmetric.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Athreos, Shroud-Veiled": {
+   "group": "Situational",
+   "text": "Coin-counter recursion at 6 mana; slow.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Niv-Mizzet, Ghost Counsel": {
+   "group": "Real",
+   "text": "Turns life gained into cards; with Teysa's lifelink Mites or Skrelv's Hive that is a lot of cards. {W}{W}{B}{B} is costly.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Borg Cube": {
+   "group": "Strong",
+   "text": "Mites are artifact creatures, so its affinity makes it cheap; it exiles a creature on entry and attack, and at 12 station every artifact creature flies (the Mites, which cannot block anyway, are free crew).",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Kaya, Intangible Slayer": {
+   "group": "Situational",
+   "text": "A 7-mana hexproof planeswalker; strong but heavy.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Syr Vondam, Sunstar Exemplar": {
+   "group": "Strong",
+   "text": "A 2-drop menace that grows on every death or exile and destroys a nonland permanent when it dies at 4+ power.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Gul Dukat, Colonial Prefect": {
+   "group": "Situational",
+   "text": "Doubles life loss each end step; 7 mana.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Concerted Effort": {
+   "group": "Situational",
+   "text": "Shares flying, first strike and the rest across the team; strong only with several keyword sources out.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Sunfall": {
+   "group": "Situational",
+   "text": "Exiles every creature, ours too, for one big Incubator; fights a go-wide deck.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Ichor Drinker": {
+   "group": "Situational",
+   "text": "A lifelink 1-drop that later incubates 2 from the graveyard.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Compleated Huntmaster": {
+   "group": "Real",
+   "text": "Sacrifice a Mite to incubate 3: a 1/1 becomes a 3/3 Phyrexian.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Profane Procession // Tomb of the Dusk Rose": {
+   "group": "Real",
+   "text": "Repeatable 5-mana exile that flips into a land that returns what it exiled.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight": {
+   "group": "Strong",
+   "text": "A 5/5 lifelink flier (five Mites as Ria's target), and convoke lets Mites, which cannot block anyway, tap to cast creatures; Isilu gives nontoken creatures persist.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/ria/seed.txt": {
+   "cb3454c4f2be": [
+    "Ria Ivor, Bane of Bladehold"
+   ]
+  }
+ },
+ "verdicts": {
+  "Seething Skitter-Priest": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Aron, Benalia's Ruin": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Sculpted Perfection": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Elas il-Kor, Sadistic Pilgrim": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Skrelv, Defector Mite": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Infested Fleshcutter": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Skrelv's Hive": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Charge of the Mites": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Mite Overseer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "White Sun's Twilight": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Basilica Shepherd": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Sinew Dancer": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Bladed Ambassador": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Jawbone Duelist": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Metastatic Evangel": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Norn's Fetchling": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Norn's Inquisitor": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Annex Sentry": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Blade Splicer": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Awakening": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Nettling Host": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Censor": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Unlife": {
+   "S": {
+    "m": "△",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Elesh Norn // The Argent Etchings": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Mondrak, Glory Dominus": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Vindicator": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Tiller of Flesh": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Elesh Norn, Mother of Machines": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Essence of Orthodoxy": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Alabaster Host Intercessor": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Elesh Norn, Grand Cenobite": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Progenitor Exarch": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Evolved Sleeper": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Etched Slith": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Grafted Butcher": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Vraan, Executioner Thane": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Bloated Processor": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Gix, Yawgmoth Praetor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Obliterator": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Parasitic Implant": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Terror of Towashi": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Drivnod, Carnage Dominus": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Skithiryx, the Blight Dragon": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Massacre Wurm": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Breach the Multiverse": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Fleshgorger": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Phyrexian Tower": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Sheoldred, Whispering One": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Shaile, Dean of Radiance": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Pearl Collector": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Sheoldred's Restoration": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Rodolf Duskbringer": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Scintillating Encore": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Amalia Benavides Aguirre": {
+   "S": {
+    "m": "△",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Arvad, Weatherlight Smuggler": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Ayli, Eternal Pilgrim": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Consecrate // Consume": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Despark": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Edgar, Ancient Bloodlord": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Dire Tactics": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Invasion of New Capenna // Holy Frazzle-Cannon": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Mischievous Lookout": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Rite of Oblivion": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Revival // Revenge": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Veko, Death's Doorkeeper": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Anguished Unmaking": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Athreos, God of Passage": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Hardened Tactician": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Kaya, Geist Hunter": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Kambal, Consul of Allocation": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Kambal, Profiteering Mayor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Lurrus of the Dream-Den": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Legions to Ashes": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Tomik, Wielder of Law": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Baron Bertram Graywater": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Drana and Linvala": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Elenda, the Dusk Rose": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Kaya, Spirits' Justice": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Teysa Karlov": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Wispdrinker Vampire": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Vito, Fanatic of Aclazotz": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Kaya the Inexorable": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Syr Vondam, the Lucent": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "The City on the Edge of Forever": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Athreos, Shroud-Veiled": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Niv-Mizzet, Ghost Counsel": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Borg Cube": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Kaya, Intangible Slayer": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Syr Vondam, Sunstar Exemplar": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Gul Dukat, Colonial Prefect": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Concerted Effort": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Sunfall": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Ichor Drinker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Compleated Huntmaster": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Profane Procession // Tomb of the Dusk Rose": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  }
+ }
+}
