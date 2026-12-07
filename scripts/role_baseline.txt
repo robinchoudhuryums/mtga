@@ -43,7 +43,6 @@ Arwen, Weaver of Hope
 As Foretold
 Ashaya, Soul of the Wild
 Ashiok, Nightmare Weaver
-Ashnod's Altar
 Ashroot Animist
 Aurelia, the Warleader
 Aurora Awakener
@@ -101,6 +100,7 @@ Collector's Vault
 Colossification
 Combat Celebrant
 Command Subadjunct
+Concerted Effort
 Conspiracy Unraveler
 Coram, the Undertaker
 Corrupt Court Official

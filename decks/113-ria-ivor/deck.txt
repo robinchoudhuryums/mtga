@@ -8,11 +8,11 @@
 #: archetype: them: Mondrak, Elspeth Storm Slayer, Exalted Sunborn, and Ojer Taq tripling. Every Mite is a Phyrexian
 #: archetype: artifact creature that enters and dies, so Essence of Orthodoxy incubates per Mite, Elesh Norn Mother of
 #: archetype: Machines doubles the entering triggers (Kambal, Wispdrinker, Elas il-Kor), Cathars' Crusade and the
-#: archetype: anthems (Elesh Norn Grand Cenobite, Intangible Virtue, Sculpted Perfection, Grafted Butcher) grow the swarm,
+#: archetype: anthems (Elesh Norn Grand Cenobite, Intangible Virtue, Grafted Butcher, Patchwork Banner) grow the swarm,
 #: archetype: and the death payoffs (Liliana Dreadhorde General, Vraan, Teysa, Drivnod, Elenda, Vito) cash it in. Two
 #: archetype: clocks from one board: combat damage and poison. DISTINCT from the roster's other W/B decks: the Mite
 #: archetype: engine and the Phyrexian token payoffs are its own.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 20, card advantage 6)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 19, card advantage 7)
 #: protect: Skrelv, Defector Mite; Mondrak, Glory Dominus; Elesh Norn, Mother of Machines; Essence of Orthodoxy
 #: notes: 2026-12-07 drafted from the owner's Ria Ivor pile (.cycle/ria-analysis.md; board builds/ria) plus outside cards:
 #: notes: Liliana Dreadhorde General, Elspeth Storm Slayer, Exalted Sunborn, Infernal Grasp, Vanishing Verse, Intangible
@@ -45,16 +45,15 @@
 1 Gix, Yawgmoth Praetor (BRO) 95
 1 Drivnod, Carnage Dominus (ONE) 90
 1 Massacre Wurm (FDN) 714
-1 Phyrexian Fleshgorger (BRO) 121
-1 Hardened Tactician (TDM) 191
+1 Rodolf Duskbringer (J25) 482
+1 Niv-Mizzet, Ghost Counsel (FRC) 10
 1 Kambal, Profiteering Mayor (OTJ) 211
 1 Baron Bertram Graywater (OTJ) 195
 1 Elenda, the Dusk Rose (RIX) 157
 1 Teysa Karlov (RNA) 212
 1 Wispdrinker Vampire (MKM) 243
 1 Vito, Fanatic of Aclazotz (LCI) 243
-1 Syr Vondam, the Lucent (EOE) 232
-1 Syr Vondam, Sunstar Exemplar (EOE) 231
+1 Drana and Linvala (MOM) 222
 1 Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (ECL) 13
 1 Pitiless Plunderer (J25) 476
 1 Shaile, Dean of Radiance (STX) 158
@@ -64,9 +63,10 @@
 1 Exalted Sunborn (EOE) 15
 1 Ojer Taq, Deepest Foundation // Temple of Civilization (LCI) 26
 1 Athreos, God of Passage (PIO) 303
+1 Tomik, Wielder of Law (MKM) 431
 
 # Noncreature spells
-1 Sculpted Perfection (MOM) 253
+1 Concerted Effort (MAR) 42
 1 Infested Fleshcutter (ONE) 17
 1 Skrelv's Hive (ONE) 34
 1 Charge of the Mites (ONE) 6
@@ -89,7 +89,7 @@
 1 Intangible Virtue (WOT) 6
 1 Black Market Connections (HBG) 145
 1 Cathars' Crusade (JMP) 95
-1 Ashnod's Altar (BRR) 4
+1 Vraska, Betrayal's Sting (ONE) 115
 
 # Lands
 1 Rogue's Passage (HOC) 212
