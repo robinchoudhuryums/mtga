@@ -1,0 +1,109 @@
+#: name: Ria Ivor — Mite Legion
+#: format: Historic Brawl
+#: colors: WB
+#: commander: Ria Ivor, Bane of Bladehold
+#: plan: aggro
+#: archetype: Go-wide Phyrexian Mites. Ria Ivor turns one big evasive hit each combat into that many 1/1 Phyrexian Mite
+#: archetype: tokens with toxic (Skrelv, Rogue's Passage and the fliers make the hit connect), and token doublers multiply
+#: archetype: them: Mondrak, Elspeth Storm Slayer, Exalted Sunborn, and Ojer Taq tripling. Every Mite is a Phyrexian
+#: archetype: artifact creature that enters and dies, so Essence of Orthodoxy incubates per Mite, Elesh Norn Mother of
+#: archetype: Machines doubles the entering triggers (Kambal, Wispdrinker, Elas il-Kor), Cathars' Crusade and the
+#: archetype: anthems (Elesh Norn Grand Cenobite, Intangible Virtue, Sculpted Perfection, Grafted Butcher) grow the swarm,
+#: archetype: and the death payoffs (Liliana Dreadhorde General, Vraan, Teysa, Drivnod, Elenda, Vito) cash it in. Two
+#: archetype: clocks from one board: combat damage and poison. DISTINCT from the roster's other W/B decks: the Mite
+#: archetype: engine and the Phyrexian token payoffs are its own.
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 20, card advantage 5)
+#: protect: Skrelv, Defector Mite; Mondrak, Glory Dominus; Elesh Norn, Mother of Machines; Essence of Orthodoxy
+#: notes: 2026-12-07 drafted from the owner's Ria Ivor pile (.cycle/ria-analysis.md; board builds/ria) plus outside cards:
+#: notes: Liliana Dreadhorde General, Elspeth Storm Slayer, Exalted Sunborn, Infernal Grasp, Vanishing Verse, Intangible
+#: notes: Virtue, Talisman of Hierarchy, Rogue's Passage, Ojer Taq, Cathars' Crusade, Mirrex, Arcane Signet, Patchwork Banner.
+
+# Commander
+1 Ria Ivor, Bane of Bladehold (ONE) 214
+
+# Creatures
+1 Skrelv, Defector Mite (ONE) 33
+1 Elesh Norn // The Argent Etchings (MOM) 12
+1 Mondrak, Glory Dominus (ONE) 23
+1 Elesh Norn, Mother of Machines (ONE) 10
+1 Essence of Orthodoxy (MOM) 323
+1 Elesh Norn, Grand Cenobite (MUL) 3
+1 Seething Skitter-Priest (YONE) 27
+1 Aron, Benalia's Ruin (DMU) 193
+1 Elas il-Kor, Sadistic Pilgrim (DMU) 198
+1 Mite Overseer (ONE) 404
+1 Basilica Shepherd (ONE) 4
+1 Metastatic Evangel (MH3) 35
+1 Annex Sentry (ONE) 2
+1 Phyrexian Vindicator (ONE) 27
+1 Grafted Butcher (MOM) 109
+1 Vraan, Executioner Thane (ONE) 114
+1 Gix, Yawgmoth Praetor (BRO) 95
+1 Drivnod, Carnage Dominus (ONE) 90
+1 Massacre Wurm (FDN) 714
+1 Phyrexian Fleshgorger (BRO) 121
+1 Hardened Tactician (TDM) 191
+1 Kambal, Profiteering Mayor (OTJ) 211
+1 Baron Bertram Graywater (OTJ) 195
+1 Elenda, the Dusk Rose (RIX) 157
+1 Teysa Karlov (RNA) 212
+1 Wispdrinker Vampire (MKM) 243
+1 Vito, Fanatic of Aclazotz (LCI) 243
+1 Syr Vondam, the Lucent (EOE) 232
+1 Syr Vondam, Sunstar Exemplar (EOE) 231
+1 Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (ECL) 13
+1 Blade Splicer (J21) 54
+1 Progenitor Exarch (MOM) 32
+1 Shaile, Dean of Radiance (STX) 158
+1 Arvad, Weatherlight Smuggler (YDMU) 20
+1 Ayli, Eternal Pilgrim (FDN) 652
+1 Skithiryx, the Blight Dragon (MAR) 22
+1 Exalted Sunborn (EOE) 15
+1 Ojer Taq, Deepest Foundation // Temple of Civilization (LCI) 26
+
+# Noncreature spells
+1 Sculpted Perfection (MOM) 253
+1 Infested Fleshcutter (ONE) 17
+1 Skrelv's Hive (ONE) 34
+1 Charge of the Mites (ONE) 6
+1 Despark (WAR) 190
+1 Dire Tactics (IKO) 183
+1 Invasion of New Capenna // Holy Frazzle-Cannon (MOM) 238
+1 Rite of Oblivion (MID) 237
+1 Anguished Unmaking (OTP) 35
+1 Kaya, Geist Hunter (VOW) 240
+1 Legions to Ashes (BRO) 215
+1 Kaya the Inexorable (KHM) 218
+1 Borg Cube (TRK) 227
+1 White Sun's Twilight (ONE) 38
+1 Phyrexian Awakening (MOM) 30
+1 Arcane Signet (FRC) 20
+1 Patchwork Banner (BLB) 247
+1 Liliana, Dreadhorde General (FDN) 176
+1 Elspeth, Storm Slayer (TDM) 11
+1 Infernal Grasp (MID) 107
+1 Vanishing Verse (STX) 244
+1 Intangible Virtue (WOT) 6
+1 Talisman of Hierarchy (AA1) 21
+1 Cathars' Crusade (JMP) 95
+
+# Lands
+1 Rogue's Passage (HOC) 212
+1 Phyrexian Tower (MH3) 303
+1 Bleachbone Verge (DFT) 250
+1 Godless Shrine (EOE) 254
+1 Prismatic Vista (SPG) 38
+1 Fabled Passage (BLB) 252
+1 Command Tower (FRC) 22
+1 Mana Confluence (EOS) 25
+1 Reflecting Pool (FRC) 23
+1 Great Arashin City (TDM) 257
+1 Realm of Koh (TLA) 276
+1 Dalkovan Encampment (TDM) 253
+1 Abandoned Air Temple (TLA) 263
+1 Ifnir Deadlands (AKR) 302
+1 Ancient Den (AA2) 23
+1 Scoured Barrens (M21) 250
+10 Plains (TRK) 318
+10 Swamp (TRK) 321
+1 Mirrex (ONE) 254

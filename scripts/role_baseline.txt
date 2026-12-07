@@ -38,6 +38,7 @@ Arcum Dagsson
 Armament Dragon
 Army of the Damned
 Arnim Zola, Bio-Fanatic
+Aron, Benalia's Ruin
 Arwen, Weaver of Hope
 As Foretold
 Ashaya, Soul of the Wild
@@ -49,6 +50,7 @@ Avenger of the Fallen
 Azula, Cunning Usurper
 Badgermole
 Ball Lightning
+Basilica Shepherd
 Battle of Wolf 359
 Baxter Stockman
 Bejeweled Warg
@@ -59,6 +61,7 @@ Biogenic Upgrade
 Biotech Specialist
 Black Widow, Double Agent
 Black Widow, Super Spy
+Blade Splicer
 Blasphemous Edict
 Blitzball Shot
 Bloodthirsty Conqueror
@@ -168,6 +171,7 @@ Entropic Battlecruiser
 Entrust the Spark
 Ephemerate
 Epic Experiment
+Essence of Orthodoxy
 Eternal Skylord
 Exuberant Wolfbear
 Fallen Shinobi
@@ -384,6 +388,7 @@ Peter Parker
 Peter Parker // Amazing Spider-Man
 Petrify
 Photon, Lady of Light
+Phyrexian Awakening
 Picard, Leading by Example
 Picklock Prankster // Free the Fae
 Pond Prophet
@@ -392,6 +397,7 @@ Prideful Parent
 Primal Adversary
 Primary Unimatrix Adjunct
 Primo, the Unbounded
+Progenitor Exarch
 Prophet of the Planeswalker
 Psychic Whorl
 Pym Particles
@@ -417,6 +423,7 @@ Restoration Angel
 Restorative Technique
 Retrieve the Esper
 Rhovanion Rampager
+Ria Ivor, Bane of Bladehold
 Rise of the Dark Realms
 Rise of the Varmints
 Riverchurn Monument
@@ -435,6 +442,7 @@ Scarlet Spider, Kaine
 Season of Weaving
 Secret of Bloodbending
 Seedglaive Mentor
+Seething Skitter-Priest
 Seismic Sense
 Seize the Day
 Sen Triplets
@@ -450,6 +458,7 @@ Silvergill Mentor
 Silverquill, the Disputant
 Simic Ascendancy
 Sinister Cryologist
+Skithiryx, the Blight Dragon
 Skyblade's Boon
 Skyskipper Duo
 Slick Imitator

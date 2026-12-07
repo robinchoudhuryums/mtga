@@ -1,6 +1,6 @@
 # Ria Ivor pile — analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS — plan presented, awaiting the owner's picks; then `/draft-deck`.** Delete once
+**Status: DRAFTED into deck 113 (2026-12-07); awaiting the owner's picks on the board.** Delete once
 the deck is drafted and the findings are folded into its `#: notes:` block. A scratchpad, not a
 source of truth — decks/ are.
 
@@ -91,3 +91,5 @@ Second tier and spice: Ojer Taq (triples creature tokens), Cathars' Crusade, Mir
 Gideon Blackblade, Vraska Betrayal's Sting, Mox Amber, Ashnod's Altar, The Meathook Massacre.
 Midnight Reaper is out (it draws only on nontoken deaths); Divine Visitation turns Mites into Angels that
 lose toxic and are not Phyrexian.
+
+**Drafted (2026-12-07):** the plan above plus the core outside package, and the owner's Ojer Taq, Cathars' Crusade and Mirrex (for Niv-Mizzet, Compleated Huntmaster and Shire Terrace). Measured: floor A, interaction 20 (6 instant-speed), card advantage 5, ramp 4, avg MV 3.49, sources W21/B22, fourth land by turn 4 54.5%.

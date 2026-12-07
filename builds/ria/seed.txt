@@ -1,8 +1,0 @@
-#: name: Ria Ivor pile (seed)
-#: status: placeholder — a Builder seed deck; `builder.py attach` replaces it with the real deck
-#: format: Historic Brawl
-#: colors: WB
-#: commander: Ria Ivor, Bane of Bladehold
-
-# Commander
-1 Ria Ivor, Bane of Bladehold (ONE) 214
