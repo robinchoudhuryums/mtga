@@ -1,4 +1,7 @@
 Card Name,Type,Card Text,Color(s),Synergies,Set Code,Collector #,Rarity,Target,Note,Power,Power Source
+"Athreos, God of Passage",Legendary Enchantment Creature — God,"Indestructible
+As long as your devotion to white and black is less than seven, Athreos isn't a creature.
+Whenever another creature you own dies, return it to your hand unless target opponent pays 3 life.",W/B,God; indestructible; resilience,,,Mythic,113,,8.0,seed
 Dr. Joseph M'Benga,Legendary Creature — Human Doctor,"Other creatures you control with counters on them have hexproof.
 If you would put one or more counters on a creature you control, put twice that many of each of those kinds of counters on that creature instead.",G,Human; Doctor; counters; hexproof; protection,,,Mythic,111,,7.5,seed
 Goblin Bombardment,Enchantment,Sacrifice a creature: This enchantment deals 1 damage to any target.,R,sacrifice; burn; noncombat damage,,,Mythic,112,,6.0,seed
@@ -7,7 +10,9 @@ Whenever another creature you control dies, put a +1/+1 counter on Gorma.
 Nontoken creatures you control enter with an additional +1/+1 counter on them for each creature that died under your control this turn.",B/G,Pest; Frog; counters; lifegain; lifelink,,,Mythic,112,,7.0,seed
 Grove of the Burnwillows,Land,"{T}: Add {C}.
 {T}: Add {R} or {G}. Each opponent gains 1 life.",R/G,mana,,,Mythic,111,,5.0,seed
+Mox Amber,Legendary Artifact,{T}: Add one mana of any color among legendary creatures and planeswalkers you control.,Colorless,mana,,,Mythic,113,,5.5,seed
 Pathbreaker Ibex,Creature — Goat,"Whenever this creature attacks, creatures you control gain trample and get +X/+X until end of turn, where X is the greatest power among creatures you control.",G,Goat; pump; trample; evasion,,,Mythic,111,,4.5,seed
+Ashnod's Altar,Artifact,Sacrifice a creature: Add {C}{C}.,Colorless,sacrifice,,,Rare,113,,3.0,seed
 Cryptolith Rite,Enchantment,"Creatures you control have ""{T}: Add one mana of any color.""",G,mana,,,Rare,112,,4.0,seed
 Fight Rigging,Enchantment,"Hideaway 5 (When this enchantment enters, look at the top five cards of your library, exile one face down, then put the rest on the bottom in a random order.)
 At the beginning of combat on your turn, put a +1/+1 counter on target creature you control. Then if you control a creature with power 7 or greater, you may play the exiled card without paying its mana cost.",G,counters; etb; selection; hideaway; exile cast; card advantage,,,Rare,111,,7.0,seed
@@ -18,6 +23,8 @@ Landfall — Whenever a land you control enters, it perpetually gains ""{B}{G}, 
 Whenever a nontoken creature you control with one or more oil counters on it dies, conjure X duplicates of it into exile, where X is the number of oil counters on it. Those duplicates perpetually get +X/+X. Then shuffle those duplicates into your library.",B/G,Phyrexian; Warlock; counters; pump; conjure,,,Rare,112,,3.5,seed
 Isareth the Awakener,Legendary Creature — Human Wizard,"Deathtouch
 Whenever Isareth attacks, you may pay {X}. When you do, return target creature card with mana value X from your graveyard to the battlefield with a corpse counter on it. If that creature would leave the battlefield, exile it instead of putting it anywhere else.",B,Human; Wizard; counters; reanimator; graveyard; deathtouch; combat; removal,,,Rare,112,,6.5,seed
+Kinzu of the Bleak Coven,Legendary Creature — Phyrexian Vampire,"Flying
+Whenever another nontoken creature you control dies, you may pay 2 life and exile it. If you do, create a token that's a copy of that creature, except it's 1/1 and has toxic 1. (Players dealt combat damage by it also get a poison counter.)",B,Phyrexian; Vampire; pay life; tokens; flying; evasion,,,Rare,113,,5.5,seed
 Propagator Primordium,Creature — Fungus,"When this creature enters, conjure two cards named Propagator Primordium into your graveyard.
 At the beginning of your upkeep, put a spore counter on this creature.
 Remove three spore counters from this creature: Return target Fungus creature card from your graveyard to the battlefield.",G,Fungus; counters; reanimator; graveyard; etb; conjure,,,Rare,112,,6.0,seed
@@ -35,7 +42,7 @@ Expand the Sphere,Sorcery,"Look at the top six cards of your library. Put up to 
 Moldervine Reclamation,Enchantment,"Whenever a creature you control dies, you gain 1 life and draw a card.",B/G,lifegain; card draw,,,Uncommon,112,,5.5,seed
 Mortality Spear,Instant,"This spell costs {2} less to cast if you gained life this turn.
 Destroy target nonland permanent.",B/G,lifegain; cost-reduction; removal,,,Uncommon,112,,4.0,seed
-Pitiless Plunderer,Creature — Human Pirate,"Whenever another creature you control dies, create a Treasure token. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",B,Human; Pirate; tokens; treasure,,,Uncommon,112,,4.0,seed
+Pitiless Plunderer,Creature — Human Pirate,"Whenever another creature you control dies, create a Treasure token. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",B,Human; Pirate; tokens; treasure,,,Uncommon,112; 113,,4.0,seed
 Vat Emergence,Sorcery,"Put target creature card from a graveyard onto the battlefield under your control. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,reanimator; graveyard; proliferate; counters,,,Uncommon,112,,5.0,seed
 Vat of Rebirth,Artifact,"Whenever another artifact or creature you control is put into a graveyard from the battlefield, put an oil counter on this artifact.
 {2}{B}, {T}, Remove four oil counters from this artifact: Return target creature card from your graveyard to the battlefield. Activate only as a sorcery.",B,counters; reanimator; graveyard,,,Uncommon,112,,5.0,seed

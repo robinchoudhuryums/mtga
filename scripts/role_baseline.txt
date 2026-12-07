@@ -43,6 +43,7 @@ Arwen, Weaver of Hope
 As Foretold
 Ashaya, Soul of the Wild
 Ashiok, Nightmare Weaver
+Ashnod's Altar
 Ashroot Animist
 Aurelia, the Warleader
 Aurora Awakener
@@ -61,7 +62,6 @@ Biogenic Upgrade
 Biotech Specialist
 Black Widow, Double Agent
 Black Widow, Super Spy
-Blade Splicer
 Blasphemous Edict
 Blitzball Shot
 Bloodthirsty Conqueror
@@ -388,7 +388,6 @@ Peter Parker
 Peter Parker // Amazing Spider-Man
 Petrify
 Photon, Lady of Light
-Phyrexian Awakening
 Picard, Leading by Example
 Picklock Prankster // Free the Fae
 Pond Prophet
@@ -397,7 +396,6 @@ Prideful Parent
 Primal Adversary
 Primary Unimatrix Adjunct
 Primo, the Unbounded
-Progenitor Exarch
 Prophet of the Planeswalker
 Psychic Whorl
 Pym Particles
@@ -458,7 +456,6 @@ Silvergill Mentor
 Silverquill, the Disputant
 Simic Ascendancy
 Sinister Cryologist
-Skithiryx, the Blight Dragon
 Skyblade's Boon
 Skyskipper Duo
 Slick Imitator

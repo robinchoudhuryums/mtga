@@ -12,11 +12,15 @@
 #: archetype: and the death payoffs (Liliana Dreadhorde General, Vraan, Teysa, Drivnod, Elenda, Vito) cash it in. Two
 #: archetype: clocks from one board: combat damage and poison. DISTINCT from the roster's other W/B decks: the Mite
 #: archetype: engine and the Phyrexian token payoffs are its own.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 20, card advantage 5)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 20, card advantage 6)
 #: protect: Skrelv, Defector Mite; Mondrak, Glory Dominus; Elesh Norn, Mother of Machines; Essence of Orthodoxy
 #: notes: 2026-12-07 drafted from the owner's Ria Ivor pile (.cycle/ria-analysis.md; board builds/ria) plus outside cards:
 #: notes: Liliana Dreadhorde General, Elspeth Storm Slayer, Exalted Sunborn, Infernal Grasp, Vanishing Verse, Intangible
 #: notes: Virtue, Talisman of Hierarchy, Rogue's Passage, Ojer Taq, Cathars' Crusade, Mirrex, Arcane Signet, Patchwork Banner.
+#: notes: 2026-12-07 round 1 (owner board marks): −Skithiryx +Kinzu of the Bleak Coven; −Phyrexian Awakening +Athreos,
+#: notes: God of Passage; −Talisman of Hierarchy +Black Market Connections; −Arcane Signet +Mox Amber; −Progenitor Exarch
+#: notes: +Ashnod's Altar; −Blade Splicer +Pitiless Plunderer. Ramp now converts Mites into mana (Altar, Plunderer) beside
+#: notes: Amber, Black Market Connections, Patchwork Banner and Phyrexian Tower. Pearl Collector passed (one-time Mox Pearl).
 
 # Commander
 1 Ria Ivor, Bane of Bladehold (ONE) 214
@@ -52,14 +56,14 @@
 1 Syr Vondam, the Lucent (EOE) 232
 1 Syr Vondam, Sunstar Exemplar (EOE) 231
 1 Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (ECL) 13
-1 Blade Splicer (J21) 54
-1 Progenitor Exarch (MOM) 32
+1 Pitiless Plunderer (J25) 476
 1 Shaile, Dean of Radiance (STX) 158
 1 Arvad, Weatherlight Smuggler (YDMU) 20
 1 Ayli, Eternal Pilgrim (FDN) 652
-1 Skithiryx, the Blight Dragon (MAR) 22
+1 Kinzu of the Bleak Coven (ONE) 406
 1 Exalted Sunborn (EOE) 15
 1 Ojer Taq, Deepest Foundation // Temple of Civilization (LCI) 26
+1 Athreos, God of Passage (PIO) 303
 
 # Noncreature spells
 1 Sculpted Perfection (MOM) 253
@@ -76,16 +80,16 @@
 1 Kaya the Inexorable (KHM) 218
 1 Borg Cube (TRK) 227
 1 White Sun's Twilight (ONE) 38
-1 Phyrexian Awakening (MOM) 30
-1 Arcane Signet (FRC) 20
+1 Mox Amber (DOM) 224
 1 Patchwork Banner (BLB) 247
 1 Liliana, Dreadhorde General (FDN) 176
 1 Elspeth, Storm Slayer (TDM) 11
 1 Infernal Grasp (MID) 107
 1 Vanishing Verse (STX) 244
 1 Intangible Virtue (WOT) 6
-1 Talisman of Hierarchy (AA1) 21
+1 Black Market Connections (HBG) 145
 1 Cathars' Crusade (JMP) 95
+1 Ashnod's Altar (BRR) 4
 
 # Lands
 1 Rogue's Passage (HOC) 212
@@ -107,3 +111,19 @@
 10 Plains (TRK) 318
 10 Swamp (TRK) 321
 1 Mirrex (ONE) 254
+
+#~ +Bloated Processor | BENCH (builder ria): benched on the board
+#~ +Breach the Multiverse | BENCH (builder ria): benched on the board
+#~ +Compleated Huntmaster | BENCH (builder ria): benched on the board
+#~ +Concerted Effort | BENCH (builder ria): benched on the board
+#~ +Divine Visitation | BENCH (builder ria): benched on the board
+#~ +Drana and Linvala | BENCH (builder ria): benched on the board
+#~ +Gideon Blackblade | BENCH (builder ria): benched on the board
+#~ +Gul Dukat, Colonial Prefect | BENCH (builder ria): benched on the board
+#~ +Kambal, Consul of Allocation | BENCH (builder ria): benched on the board
+#~ +Niv-Mizzet, Ghost Counsel | BENCH (builder ria): benched on the board
+#~ +Norn's Fetchling | BENCH (builder ria): benched on the board
+#~ +Norn's Inquisitor | BENCH (builder ria): benched on the board
+#~ +Phyrexian Obliterator | BENCH (builder ria): benched on the board
+#~ +Sunfall | BENCH (builder ria): benched on the board
+#~ +Tomik, Wielder of Law | BENCH (builder ria): benched on the board
