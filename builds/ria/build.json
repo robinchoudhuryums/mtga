@@ -291,7 +291,7 @@
   },
   {
    "name": "Amalia Benavides Aguirre",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -970,8 +970,8 @@
    }
   },
   "Pearl Collector": {
-   "group": "Situational",
-   "text": "A deathtouch lifelinker that grants lifelink; off-plan.",
+   "group": "Real",
+   "text": "Re-graded up after the owner's note. A 3-mana deathtouch lifelinker; the deck gains 4 life in a turn easily (Elas, Wispdrinker and Kambal each trigger per Mite), which conjures one Mox Pearl. {2}{W} gives a creature lifelink permanently. Mox Pearl is a single conjured card, not repeatable ramp. Suggested for Progenitor Exarch.",
    "graded_at": {
     "113": "aa38e64dd9e0"
    }
@@ -998,8 +998,8 @@
    }
   },
   "Amalia Benavides Aguirre": {
-   "group": "Marginal",
-   "text": "A lifegain-explore engine whose wipe at power 20 is a different deck.",
+   "group": "Situational",
+   "text": "Re-graded after the owner's note: the deck gains life many times a turn (Elas, Wispdrinker, Kambal, Skrelv's Hive, Teysa), so it explores often, for lands to hand and counters. But at exactly 20 power it destroys every other creature, ours included, and Cathars' Crusade and proliferate add counters to it you do not choose.",
    "graded_at": {
     "113": "aa38e64dd9e0"
    }
@@ -1089,8 +1089,8 @@
    }
   },
   "Athreos, God of Passage": {
-   "group": "Situational",
-   "text": "Death taxes the opponent in life; rarely a creature here.",
+   "group": "Strong",
+   "text": "Re-graded up after the owner's note. Every nontoken creature that dies returns to hand unless the opponent pays 3 life, so the sacrifice outlets (Aron, Phyrexian Tower, Ayli, Elesh Norn) replay enter triggers or tax 3 life of 25 each time. Indestructible, and a 5/4 once W/B devotion reaches seven. Overlaps Kinzu: each death goes to one or the other. Suggested for Phyrexian Awakening.",
    "graded_at": {
     "113": "aa38e64dd9e0"
    }
@@ -1432,8 +1432,8 @@
    }
   },
   "Kinzu of the Bleak Coven": {
-   "group": "Situational",
-   "text": "Craft (rare). Nontoken deaths become 1/1 toxic copies; a 5-mana flier.",
+   "group": "Strong",
+   "text": "Re-graded up after the owner's note. A 5/4 flier for 5, so a real Ria target (five Mites a hit), and each nontoken creature that dies can come back as a 1/1 toxic token copy for 2 life, re-running its enter trigger (Annex Sentry, Basilica Shepherd, Blade Splicer, Massacre Wurm). Suggested for Skithiryx, the other 5-mana black flier.",
    "graded_at": {
     "113": "aa38e64dd9e0"
    }
@@ -1853,7 +1853,7 @@
   },
   "Pearl Collector": {
    "S": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "aa38e64dd9e0"
    }
   },
@@ -1877,7 +1877,7 @@
   },
   "Amalia Benavides Aguirre": {
    "S": {
-    "m": "△",
+    "m": "◇",
     "graded_at": "aa38e64dd9e0"
    }
   },
@@ -1955,7 +1955,7 @@
   },
   "Athreos, God of Passage": {
    "S": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "aa38e64dd9e0"
    }
   },
@@ -2249,7 +2249,7 @@
   },
   "Kinzu of the Bleak Coven": {
    "S": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "aa38e64dd9e0"
    }
   },
