@@ -78,3 +78,16 @@ Norn Mother of Machines (doublers), Essence of Orthodoxy (Mite to Incubator engi
 
 **Benched, next in line:** Phyrexian Obliterator (if the black sources grow), Lurrus, Sheoldred
 Whispering One, Kaya Intangible Slayer, Concerted Effort, Scintillating Encore.
+
+### Outside the pile (2026-12-07)
+
+24 cards added to the board (owned and craft), graded against the draft. Core package, measured on the
+scratch draft (interaction 20 -> 20 with instant-speed 5 -> 6, card advantage 5 -> 6, avg MV 3.38 -> 3.46,
+floor A): Liliana, Dreadhorde General for Consecrate // Consume; Elspeth, Storm Slayer for Kaya, Spirits'
+Justice; Exalted Sunborn for Alabaster Host Intercessor; Infernal Grasp for Profane Procession; Vanishing
+Verse for Sinew Dancer; Intangible Virtue for Evolved Sleeper; Talisman of Hierarchy for Norn's Inquisitor;
+Rogue's Passage for Promising Vein. Liliana, Elspeth, Sunborn, Grasp, Verse and Passage are owned.
+Second tier and spice: Ojer Taq (triples creature tokens), Cathars' Crusade, Mirrex (a Mite-making land),
+Gideon Blackblade, Vraska Betrayal's Sting, Mox Amber, Ashnod's Altar, The Meathook Massacre.
+Midnight Reaper is out (it draws only on nontoken deaths); Divine Visitation turns Mites into Angels that
+lose toxic and are not Phyrexian.

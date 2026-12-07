@@ -504,6 +504,126 @@
    "name": "Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Liliana, Dreadhorde General",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elspeth, Storm Slayer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Exalted Sunborn",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Infernal Grasp",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vanishing Verse",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Intangible Virtue",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Talisman of Hierarchy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rogue's Passage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ojer Taq, Deepest Foundation // Temple of Civilization",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cathars' Crusade",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mirrex",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Anointed Procession",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Meathook Massacre",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gideon Blackblade",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vraska, Betrayal's Sting",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mox Amber",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mox Opal",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ashnod's Altar",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wurmcoil Engine",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kinzu of the Bleak Coven",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Midnight Reaper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Divine Visitation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sword of Truth and Justice",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ajani, Strength of the Pride",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -586,7 +706,7 @@
   },
   "Sinew Dancer": {
    "group": "Real",
-   "text": "A 1-drop tapper: tapping a blocker lets Ria's target connect; it gets cheap once an opponent has three poison.",
+   "text": "A 1-drop tapper: tapping a blocker lets Ria's target connect. Suggested cut for Vanishing Verse; Rogue's Passage takes over the connecting job.",
    "graded_at": {
     "builds/ria/seed.txt": "cb3454c4f2be"
    }
@@ -621,7 +741,7 @@
   },
   "Norn's Inquisitor": {
    "group": "Real",
-   "text": "Incubate 2 on a 2-drop, and every Incubator that transforms gets a +1/+1 counter.",
+   "text": "Incubate 2 on a 2-drop, and every Incubator that transforms gets a +1/+1 counter. Suggested cut for Talisman of Hierarchy.",
    "graded_at": {
     "builds/ria/seed.txt": "cb3454c4f2be"
    }
@@ -712,7 +832,7 @@
   },
   "Alabaster Host Intercessor": {
    "group": "Real",
-   "text": "Six-mana exile removal on a body, or plainscycling for {2} early.",
+   "text": "Six-mana exile removal on a body, or plainscycling for {2} early. Suggested cut for Exalted Sunborn.",
    "graded_at": {
     "builds/ria/seed.txt": "cb3454c4f2be"
    }
@@ -733,7 +853,7 @@
   },
   "Evolved Sleeper": {
    "group": "Real",
-   "text": "A 1-drop mana sink that becomes a deathtouch Phyrexian and then draws.",
+   "text": "A 1-drop mana sink that becomes a deathtouch Phyrexian and then draws. Suggested cut for Intangible Virtue.",
    "graded_at": {
     "builds/ria/seed.txt": "cb3454c4f2be"
    }
@@ -901,7 +1021,7 @@
   },
   "Consecrate // Consume": {
    "group": "Real",
-   "text": "A cheap cantrip that exiles a graveyard card, or an edict on their biggest creature.",
+   "text": "A cheap cantrip that exiles a graveyard card, or an edict on their biggest creature. Suggested cut for Liliana, Dreadhorde General.",
    "graded_at": {
     "builds/ria/seed.txt": "cb3454c4f2be"
    }
@@ -1048,7 +1168,7 @@
   },
   "Kaya, Spirits' Justice": {
    "group": "Real",
-   "text": "Flying Spirit tokens, surveil, and a one-sided exile on its -2.",
+   "text": "Flying Spirit tokens, surveil, and a one-sided exile on its -2. Suggested cut for Elspeth, Storm Slayer, which makes tokens double instead.",
    "graded_at": {
     "builds/ria/seed.txt": "cb3454c4f2be"
    }
@@ -1167,7 +1287,7 @@
   },
   "Profane Procession // Tomb of the Dusk Rose": {
    "group": "Real",
-   "text": "Repeatable 5-mana exile that flips into a land that returns what it exiled.",
+   "text": "Repeatable 5-mana exile that flips into a land that returns what it exiled. Suggested cut for Infernal Grasp (cheaper and instant).",
    "graded_at": {
     "builds/ria/seed.txt": "cb3454c4f2be"
    }
@@ -1175,6 +1295,174 @@
   "Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight": {
    "group": "Strong",
    "text": "A 5/5 lifelink flier (five Mites as Ria's target), and convoke lets Mites, which cannot block anyway, tap to cast creatures; Isilu gives nontoken creatures persist.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Liliana, Dreadhorde General": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. \"Whenever a creature you control dies, draw a card\" counts every Mite, which fixes the deck's thin card advantage; +1 makes a body, -4 is a two-creature edict both sides (sacrifice Mites). Suggested for Consecrate // Consume.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Elspeth, Storm Slayer": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. A second Mondrak (doubles every token) on a planeswalker; its 0 gives every creature a +1/+1 counter and flying, so Ria's target and all the Mites fly over; -3 kills a 3+ MV creature. Suggested for Kaya, Spirits' Justice.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Exalted Sunborn": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. Doubles tokens; warp it for {1}{W} before combat to double Ria's Mites that turn, then recast the 4/5 lifelink flier later. Suggested for Alabaster Host Intercessor.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Infernal Grasp": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. {1}{B} instant creature removal; instant-speed answers are what the draft is short of. Suggested for Profane Procession.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Vanishing Verse": {
+   "group": "Strong",
+   "text": "OWNED, outside the pile. {W}{B} instant exile of any monocolored permanent. Suggested for Sinew Dancer.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Intangible Virtue": {
+   "group": "Strong",
+   "text": "Craft (uncommon), outside the pile. Two mana: every Mite and Incubator token is +1/+1, doubling a Mite's damage. Suggested for Evolved Sleeper.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Talisman of Hierarchy": {
+   "group": "Strong",
+   "text": "Craft (uncommon), outside the pile. Untapped two-colour rock on turn two; ramp is the draft's thinnest axis. Suggested for Norn's Inquisitor.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Rogue's Passage": {
+   "group": "Strong",
+   "text": "OWNED land, outside the pile. {4}: target creature cannot be blocked, which makes Ria's target connect when Skrelv is not out. Suggested for Promising Vein.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Ojer Taq, Deepest Foundation // Temple of Civilization": {
+   "group": "Strong",
+   "text": "Craft (mythic), spice. Triples creature tokens: a 5-power Ria hit is fifteen Mites, and with Mondrak thirty. Returns as a land when it dies.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Cathars' Crusade": {
+   "group": "Strong",
+   "text": "Craft (rare), spice. Each creature entering puts a +1/+1 counter on every creature you control; five Mites from Ria is five counters on the whole board.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Mirrex": {
+   "group": "Strong",
+   "text": "Craft (rare) land. {3}, tap: create a Mite. A land that makes the deck's token every turn; its colour only works the turn it enters.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Anointed Procession": {
+   "group": "Real",
+   "text": "Craft (rare). A third token doubler; Mondrak, Elspeth and Exalted Sunborn already cover it.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "The Meathook Massacre": {
+   "group": "Real",
+   "text": "Craft (mythic). Each of your creatures dying drains 1, every Mite included; the X sweep also hits our own Mites, so keep X small (G-42).",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Gideon Blackblade": {
+   "group": "Real",
+   "text": "OWNED, outside the pile. A 3-mana 4/4 indestructible attacker on your turn (four Mites as Ria's target), and +1 gives another creature lifelink or indestructible.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Vraska, Betrayal's Sting": {
+   "group": "Real",
+   "text": "OWNED, outside the pile. 0: draw and proliferate every turn, which pushes opponents' poison; -9 sets them to nine poison. 6 mana.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Mox Amber": {
+   "group": "Real",
+   "text": "Craft (mythic), spice. Free mana whenever a legendary creature or planeswalker is out, and Ria is one, with about 20 more legends in the draft.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Mox Opal": {
+   "group": "Situational",
+   "text": "Craft (mythic). Mites are artifacts, so metalcraft turns on easily, but only after the tokens arrive.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Ashnod's Altar": {
+   "group": "Real",
+   "text": "Craft (rare). Free sacrifice outlet for {C}{C} per Mite: ramp, and fodder for Vraan, Elas and Liliana.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Wurmcoil Engine": {
+   "group": "Situational",
+   "text": "Craft (mythic). A 6/6 deathtouch lifelink Phyrexian that leaves two 3/3s; no evasion, so a weak Ria target.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Kinzu of the Bleak Coven": {
+   "group": "Situational",
+   "text": "Craft (rare). Nontoken deaths become 1/1 toxic copies; a 5-mana flier.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Midnight Reaper": {
+   "group": "Situational",
+   "text": "OWNED, outside the pile. Draws only on NONTOKEN deaths, so the Mites do not count.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Divine Visitation": {
+   "group": "Situational",
+   "text": "Craft (mythic), spice. Mites become 4/4 flying Angels, which can block but lose toxic and are no longer Phyrexian, turning off Essence of Orthodoxy and the poison plan.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Sword of Truth and Justice": {
+   "group": "Situational",
+   "text": "Craft (mythic). Proliferate on a hit, but a hit Ria prevents does not trigger it.",
+   "graded_at": {
+    "builds/ria/seed.txt": "cb3454c4f2be"
+   }
+  },
+  "Ajani, Strength of the Pride": {
+   "group": "Situational",
+   "text": "OWNED, outside the pile. Lifegain and a one-sided exile at +15 life; off the main plan.",
    "graded_at": {
     "builds/ria/seed.txt": "cb3454c4f2be"
    }
@@ -1761,6 +2049,150 @@
   "Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight": {
    "S": {
     "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Liliana, Dreadhorde General": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Elspeth, Storm Slayer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Exalted Sunborn": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Infernal Grasp": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Vanishing Verse": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Intangible Virtue": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Talisman of Hierarchy": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Rogue's Passage": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Ojer Taq, Deepest Foundation // Temple of Civilization": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Cathars' Crusade": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Mirrex": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Anointed Procession": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "The Meathook Massacre": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Gideon Blackblade": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Vraska, Betrayal's Sting": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Mox Amber": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Mox Opal": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Ashnod's Altar": {
+   "S": {
+    "m": "★",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Wurmcoil Engine": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Kinzu of the Bleak Coven": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Midnight Reaper": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Divine Visitation": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Sword of Truth and Justice": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cb3454c4f2be"
+   }
+  },
+  "Ajani, Strength of the Pride": {
+   "S": {
+    "m": "◇",
     "graded_at": "cb3454c4f2be"
    }
   }
