@@ -47,6 +47,8 @@
 #: notes: −Urabrask's Forge +Ygra, Eater of All (every creature a Food artifact: two counters per death, Migloz and
 #: notes: Grist's -2 hit creatures, Technomancer sacrifices creatures as artifacts). Basics 7/6/4 -> 7/7/3 (one Mountain to
 #: notes: Forest): red needs 9 pips over 8 cards; sources B23 R18 G22. A second Mountain swap was measured and declined (Etali 59%).
+#: notes: −1 Forest +Evolving Wilds: Mole Man replays it from the graveyard, so each land drop puts two lands in
+#: notes: (two Minions, two Gitrog draw-lands). Sources B23 R19 G22.
 
 # Commander
 1 Slimefoot and Squee (MOC) 447
@@ -138,6 +140,7 @@
 1 Commercial District (MKM) 259
 1 Twisted Landscape (MH3) 232
 7 Swamp (TRK) 321
-7 Forest (TRK) 325
+6 Forest (TRK) 325
+1 Evolving Wilds (ECL) 264
 3 Mountain (TRK) 323
 1 Blightstep Pathway (KHM) 252
