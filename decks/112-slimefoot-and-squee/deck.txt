@@ -44,6 +44,9 @@
 #: notes: −Perennial Gravewarden +Gitrog, Horror of Zhava (lands perpetually gain "{B}{G}, sacrifice: draw");
 #: notes: −Ninja Teen +Gorma, the Gullet; −Isareth +Mole Man, Moloid Master (plays lands from the graveyard, a Minion
 #: notes: per landfall). Gitrog + Mole Man + World Shaper + the four fetchlands make lands a repeatable card engine.
+#: notes: −Urabrask's Forge +Ygra, Eater of All (every creature a Food artifact: two counters per death, Migloz and
+#: notes: Grist's -2 hit creatures, Technomancer sacrifices creatures as artifacts). Basics 7/6/4 -> 7/7/3 (one Mountain to
+#: notes: Forest): red needs 9 pips over 8 cards; sources B23 R18 G22. A second Mountain swap was measured and declined (Etali 59%).
 
 # Commander
 1 Slimefoot and Squee (MOC) 447
@@ -86,6 +89,7 @@
 1 World Shaper (RIX) 151
 1 Haunt of the Dead Marshes (HOC) 186
 1 Gorma, the Gullet (SOC) 3
+1 Ygra, Eater of All (BLB) 241
 
 # Noncreature spells
 1 Cryptolith Rite (SIR) 192
@@ -109,7 +113,6 @@
 1 Moldervine Reclamation (M20) 214
 1 Goblin Bombardment (MAR) 23
 1 Doubling Season (FDN) 216
-1 Urabrask's Forge (ONE) 153
 1 Mortality Spear (STX) 207
 1 Vraska, Golgari Queen (GRN) 213
 1 Vraska, Betrayal's Sting (ONE) 115
@@ -135,6 +138,6 @@
 1 Commercial District (MKM) 259
 1 Twisted Landscape (MH3) 232
 7 Swamp (TRK) 321
-6 Forest (TRK) 325
-4 Mountain (TRK) 323
+7 Forest (TRK) 325
+3 Mountain (TRK) 323
 1 Blightstep Pathway (KHM) 252

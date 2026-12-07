@@ -1244,9 +1244,9 @@
   },
   "Urabrask's Forge": {
    "group": "Real",
-   "text": "IN DECK. A growing hasty trampler each combat, sacrificed at end step: a death every turn for Plunderer, Moldervine and Dina.",
+   "text": "CUT 2026-12-07 for Ygra. A growing hasty token each combat; Mole Man, Chalk Outline and Haunt of the Dead Marshes now supply the fodder, and cutting red let one Mountain become a Forest.",
    "graded_at": {
-    "112": "f22df7cb8575"
+    "112": "dfd4968f6dc5"
    }
   },
   "Coram, the Undertaker": {
@@ -1832,9 +1832,9 @@
   },
   "Urabrask the Hidden": {
    "group": "Situational",
-   "text": "CUT for Urabrask's Forge. A haste lord that slows opposing creatures.",
+   "text": "CUT for Urabrask's Forge (itself since cut for Ygra). A {R}{R} haste lord that makes opposing creatures enter tapped; red is now the deck's thinnest colour.",
    "graded_at": {
-    "112": "5fa45213ce36"
+    "112": "dfd4968f6dc5"
    }
   },
   "Desperate Plea": {
@@ -2224,9 +2224,9 @@
   },
   "Ygra, Eater of All": {
    "group": "Strong",
-   "text": "Re-graded up with Gorma, Mole Man and Chalk Outline in. Every creature becomes a Food artifact, so each death (Saproling, Minion, Detective, opposing creature) puts two counters on Ygra, four with Doubling Season. Migloz and Grist's -2 then destroy creatures, Ruthless Technomancer can sacrifice creatures as artifacts, and every creature can sacrifice itself for {2} and 3 life (a self-outlet for the commander). Opposing creatures get the same ability.",
+   "text": "IN DECK (2026-12-07, for Urabrask's Forge). Every other creature is a Food artifact: each death puts two counters on Ygra (four with Doubling Season), Migloz and Grist's -2 destroy creatures, Ruthless Technomancer sacrifices creatures as its artifacts, and every creature can sacrifice itself for {2} and 3 life. Opposing creatures get that ability too.",
    "graded_at": {
-    "112": "3a7e0dfc28ab"
+    "112": "dfd4968f6dc5"
    }
   },
   "Charforger": {
@@ -3433,6 +3433,94 @@
     "Yawgmoth, Thran Physician",
     "Ziatora's Proving Ground",
     "Ziatora, the Incinerator"
+   ],
+   "dfd4968f6dc5": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Archpriest of Shadows",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Chalk Outline",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Dina, Essence Brewer",
+    "Diregraf Rebirth",
+    "Distracted Botanist",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Drown in Ichor",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Gitrog, Horror of Zhava",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Gorma, the Gullet",
+    "Grim Reaper's Scythe",
+    "Grist, Voracious Larva // Grist, the Plague Swarm",
+    "Grist, the Hunger Tide",
+    "Gyox, Brutal Carnivora",
+    "Haunt of the Dead Marshes",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mole Man, Moloid Master",
+    "Mortality Spear",
+    "Mountain",
+    "Mycoid Resurrection",
+    "Nemata, Primeval Warden",
+    "Overgrown Tomb",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Stomping Ground",
+    "Swamp",
+    "Tendershoot Dryad",
+    "The Mycotyrant",
+    "The Skullspore Nexus",
+    "Training Compound",
+    "Twisted Landscape",
+    "Vash, Freelance Archaeologist",
+    "Vat of Rebirth",
+    "Verdant Force",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Vraska, Betrayal's Sting",
+    "Vraska, Golgari Queen",
+    "Wastewood Verge",
+    "Wight of the Reliquary",
+    "Woodland Cemetery",
+    "World Shaper",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ygra, Eater of All",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
    ]
   }
  },
@@ -3488,7 +3576,7 @@
   "Urabrask's Forge": {
    "S": {
     "m": "★",
-    "graded_at": "f22df7cb8575"
+    "graded_at": "dfd4968f6dc5"
    }
   },
   "Coram, the Undertaker": {
@@ -3992,7 +4080,7 @@
   "Urabrask the Hidden": {
    "S": {
     "m": "◇",
-    "graded_at": "5fa45213ce36"
+    "graded_at": "dfd4968f6dc5"
    }
   },
   "Desperate Plea": {
@@ -4328,7 +4416,7 @@
   "Ygra, Eater of All": {
    "S": {
     "m": "★★",
-    "graded_at": "3a7e0dfc28ab"
+    "graded_at": "dfd4968f6dc5"
    }
   },
   "Charforger": {
