@@ -1000,9 +1000,9 @@
   },
   "Rodolf Duskbringer": {
    "group": "Situational",
-   "text": "A 6-mana lifelink flier that reanimates by life gained.",
+   "text": "A 6-mana flying deathtouch lifelinker; each end step it returns a creature with MV up to the life gained that turn. PAIRING: cut Phyrexian Fleshgorger; alternates Elenda, Kambal.",
    "graded_at": {
-    "113": "aa38e64dd9e0"
+    "113": "24a7360284aa"
    }
   },
   "Scintillating Encore": {
@@ -1154,9 +1154,9 @@
   },
   "Tomik, Wielder of Law": {
    "group": "Situational",
-   "text": "Punishes attacks on you; a defensive flier.",
+   "text": "A 3-mana flier; when an opponent attacks you with two or more creatures, they lose 3 and you draw. The Mites can't block, so you will be attacked. A legend for Mox Amber. PAIRING: cut Arvad; alternates Grafted Butcher (−1 early drop), Ayli (−1 interaction).",
    "graded_at": {
-    "113": "aa38e64dd9e0"
+    "113": "24a7360284aa"
    }
   },
   "Baron Bertram Graywater": {
@@ -1168,9 +1168,9 @@
   },
   "Drana and Linvala": {
    "group": "Situational",
-   "text": "Steals and shuts off activated abilities; matchup-dependent.",
+   "text": "A 4-mana flier that shuts off opposing creatures' activated abilities and uses them herself; matchup-dependent. PAIRING: cut Infested Fleshcutter; alternates Wispdrinker Vampire, Syr Vondam Sunstar Exemplar (−1 interaction, −1 Mox Amber legend).",
    "graded_at": {
-    "113": "aa38e64dd9e0"
+    "113": "24a7360284aa"
    }
   },
   "Elenda, the Dusk Rose": {
@@ -1238,9 +1238,9 @@
   },
   "Niv-Mizzet, Ghost Counsel": {
    "group": "Real",
-   "text": "Turns life gained into cards; with Teysa's lifelink Mites or Skrelv's Hive that is a lot of cards. {W}{W}{B}{B} is costly. CUT from the draft for Ojer Taq.",
+   "text": "Turns every lifelink and drain hit into cards. {W}{W}{B}{B} is costly. PAIRING: cut Metastatic Evangel (card advantage 6→7); alternates Baron Bertram Graywater, Hardened Tactician.",
    "graded_at": {
-    "113": "aa38e64dd9e0"
+    "113": "24a7360284aa"
    }
   },
   "Borg Cube": {
@@ -1273,9 +1273,9 @@
   },
   "Concerted Effort": {
    "group": "Situational",
-   "text": "Shares flying, first strike and the rest across the team; strong only with several keyword sources out.",
+   "text": "Each upkeep the Mites gain the flying, vigilance and first strike your other creatures carry. PAIRING: cut Shaile; alternates Sculpted Perfection, Mite Overseer (no figure moves for any).",
    "graded_at": {
-    "113": "aa38e64dd9e0"
+    "113": "24a7360284aa"
    }
   },
   "Sunfall": {
@@ -1413,9 +1413,9 @@
   },
   "Vraska, Betrayal's Sting": {
    "group": "Real",
-   "text": "OWNED, outside the pile. 0: draw and proliferate every turn, which pushes opponents' poison; -9 sets them to nine poison. 6 mana.",
+   "text": "OWNED, outside the pile. 0: draw and proliferate every turn, which pushes opponents' poison; −2 answers a creature; −9 sets them to nine poison. 6 mana. PAIRING: cut Seething Skitter-Priest; alternates Syr Vondam the Lucent, White Sun's Twilight (−1 interaction).",
    "graded_at": {
-    "113": "aa38e64dd9e0"
+    "113": "24a7360284aa"
    }
   },
   "Mox Amber": {
