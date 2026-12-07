@@ -1000,7 +1000,7 @@
   },
   "Rodolf Duskbringer": {
    "group": "Situational",
-   "text": "A 6-mana flying deathtouch lifelinker; each end step it returns a creature with MV up to the life gained that turn. PAIRING: cut Phyrexian Fleshgorger; alternates Elenda, Kambal.",
+   "text": "A 6-mana flying deathtouch lifelinker; each end step it returns a creature with MV up to the life gained that turn. Proposed cut: Phyrexian Fleshgorger (avg MV falls); alternates Elenda, Kambal.",
    "graded_at": {
     "113": "24a7360284aa"
    }
@@ -1154,7 +1154,7 @@
   },
   "Tomik, Wielder of Law": {
    "group": "Situational",
-   "text": "A 3-mana flier; when an opponent attacks you with two or more creatures, they lose 3 and you draw. The Mites can't block, so you will be attacked. A legend for Mox Amber. PAIRING: cut Arvad; alternates Grafted Butcher (−1 early drop), Ayli (−1 interaction).",
+   "text": "A 3-mana flier; when an opponent attacks you with two or more creatures, they lose 3 and you draw. The Mites can't block, so you will be attacked. A legend for Mox Amber. Proposed cut: Ashnod's Altar (already marked cut; no figure moves). Grafted Butcher and Ayli were withdrawn: Butcher is one of the last Phyrexian anthems, and Ayli's {1}, sacrifice: gain life becomes a draw engine with Niv-Mizzet.",
    "graded_at": {
     "113": "24a7360284aa"
    }
@@ -1168,7 +1168,7 @@
   },
   "Drana and Linvala": {
    "group": "Situational",
-   "text": "A 4-mana flier that shuts off opposing creatures' activated abilities and uses them herself; matchup-dependent. PAIRING: cut Infested Fleshcutter; alternates Wispdrinker Vampire, Syr Vondam Sunstar Exemplar (−1 interaction, −1 Mox Amber legend).",
+   "text": "A 4-mana flier that shuts off opposing creatures' activated abilities and uses them herself; matchup-dependent. PAIRED on the board with Syr Vondam, Sunstar Exemplar (−1 interaction, −1 cheap Mox Amber legend).",
    "graded_at": {
     "113": "24a7360284aa"
    }
@@ -1238,7 +1238,7 @@
   },
   "Niv-Mizzet, Ghost Counsel": {
    "group": "Real",
-   "text": "Turns every lifelink and drain hit into cards. {W}{W}{B}{B} is costly. PAIRING: cut Metastatic Evangel (card advantage 6→7); alternates Baron Bertram Graywater, Hardened Tactician.",
+   "text": "Turns every lifelink and drain hit into cards. {W}{W}{B}{B} is costly. PAIRED on the board with Hardened Tactician.",
    "graded_at": {
     "113": "24a7360284aa"
    }
@@ -1273,7 +1273,7 @@
   },
   "Concerted Effort": {
    "group": "Situational",
-   "text": "Each upkeep the Mites gain the flying, vigilance and first strike your other creatures carry. PAIRING: cut Shaile; alternates Sculpted Perfection, Mite Overseer (no figure moves for any).",
+   "text": "Each upkeep the Mites gain the flying, vigilance and first strike your other creatures carry. PAIRED on the board with Sculpted Perfection (the owner's pick).",
    "graded_at": {
     "113": "24a7360284aa"
    }
@@ -1413,7 +1413,7 @@
   },
   "Vraska, Betrayal's Sting": {
    "group": "Real",
-   "text": "OWNED, outside the pile. 0: draw and proliferate every turn, which pushes opponents' poison; −2 answers a creature; −9 sets them to nine poison. 6 mana. PAIRING: cut Seething Skitter-Priest; alternates Syr Vondam the Lucent, White Sun's Twilight (−1 interaction).",
+   "text": "OWNED, outside the pile. 0: draw and proliferate every turn, which pushes opponents' poison; −2 answers a creature; −9 sets them to nine poison. 6 mana. PAIRED on the board with Syr Vondam, the Lucent.",
    "graded_at": {
     "113": "24a7360284aa"
    }
