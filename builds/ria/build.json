@@ -951,9 +951,9 @@
   },
   "Breach the Multiverse": {
    "group": "Situational",
-   "text": "SLIGHTLY WORSE after the 2026-12-07 swaps: Sculpted Perfection, the strongest payoff for making everything Phyrexian, is gone; the self-mill helps Rodolf a little. 7 mana in an aggro deck. Lean skip; if wanted, Elenda or Seething Skitter-Priest (avg MV 3.65).",
+   "text": "RE-GRADED, unchanged (2026-12-08): a 7-mana sorcery that steals the best creature or planeswalker from each player's top ten. Making everything Phyrexian turns Grafted Butcher into a team anthem, but Sculpted Perfection is gone; the self-mill helps Rodolf and Grafted Butcher. Screen reads it tangential. Lean skip; if taken, cut Vito (alternates Elenda, Infested Fleshcutter).",
    "graded_at": {
-    "113": "501c80333ef1"
+    "113": "6c7b657fd257"
    }
   },
   "Phyrexian Fleshgorger": {
@@ -1265,10 +1265,10 @@
    }
   },
   "Gul Dukat, Colonial Prefect": {
-   "group": "Situational",
-   "text": "Doubles life loss each end step; 7 mana.",
+   "group": "Real",
+   "text": "RE-GRADED UP (2026-12-08). At each end step every opponent loses again what they lost that turn and you gain it, which doubles the deck's ten drain cards and the Mites' combat damage. The gain feeds Niv-Mizzet (cards) and Rodolf (order Dukat's trigger first and Rodolf returns a bigger creature); Teysa's lifelink Mites stack on it. Cost: 7 mana with {B}{B}{B}, realistically a turn 8-9 play (Eirdu's convoke helps). Proposed cut: Elenda; alternates Vito, Mite Overseer (no figure moves for any).",
    "graded_at": {
-    "113": "aa38e64dd9e0"
+    "113": "6c7b657fd257"
    }
   },
   "Concerted Effort": {
