@@ -8,11 +8,11 @@
 #: archetype: them: Mondrak, Elspeth Storm Slayer, Exalted Sunborn, and Ojer Taq tripling. Every Mite is a Phyrexian
 #: archetype: artifact creature that enters and dies, so Essence of Orthodoxy incubates per Mite, Elesh Norn Mother of
 #: archetype: Machines doubles the entering triggers (Kambal, Wispdrinker, Elas il-Kor), Cathars' Crusade and the
-#: archetype: anthems (Elesh Norn Grand Cenobite, Intangible Virtue, Grafted Butcher, Patchwork Banner) grow the swarm,
+#: archetype: anthems (Elesh Norn Grand Cenobite, Intangible Virtue, Grafted Butcher, Chronicle of Victory naming Phyrexian) grow the swarm,
 #: archetype: and the death payoffs (Liliana Dreadhorde General, Vraan, Teysa, Drivnod, Elenda, Vito) cash it in. Two
 #: archetype: clocks from one board: combat damage and poison. DISTINCT from the roster's other W/B decks: the Mite
 #: archetype: engine and the Phyrexian token payoffs are its own.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 19, card advantage 7)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 19, card advantage 8)
 #: protect: Skrelv, Defector Mite; Mondrak, Glory Dominus; Elesh Norn, Mother of Machines; Essence of Orthodoxy
 #: notes: 2026-12-07 drafted from the owner's Ria Ivor pile (.cycle/ria-analysis.md; board builds/ria) plus outside cards:
 #: notes: Liliana Dreadhorde General, Elspeth Storm Slayer, Exalted Sunborn, Infernal Grasp, Vanishing Verse, Intangible
@@ -21,6 +21,12 @@
 #: notes: God of Passage; −Talisman of Hierarchy +Black Market Connections; −Arcane Signet +Mox Amber; −Progenitor Exarch
 #: notes: +Ashnod's Altar; −Blade Splicer +Pitiless Plunderer. Ramp now converts Mites into mana (Altar, Plunderer) beside
 #: notes: Amber, Black Market Connections, Patchwork Banner and Phyrexian Tower. Pearl Collector passed (one-time Mox Pearl).
+#: notes: 2026-12-07/08 rounds 2-5 (owner board marks): −Sculpted Perfection +Concerted Effort; −Syr Vondam Sunstar
+#: notes: Exemplar +Drana and Linvala; −Hardened Tactician +Niv-Mizzet Ghost Counsel; −Syr Vondam the Lucent +Vraska
+#: notes: Betrayal's Sting; −Ashnod's Altar +Tomik; −Phyrexian Fleshgorger +Rodolf; −Seething Skitter-Priest +Phyrexian
+#: notes: Obliterator, then −Obliterator +Gul Dukat; −Basilica Shepherd +Skithiryx; −Charge of the Mites +Sunfall;
+#: notes: −Patchwork Banner +Chronicle of Victory (name Phyrexian; also the team's trample source for Concerted Effort).
+#: notes: Lifegain engine: Niv-Mizzet draws, Rodolf reanimates and Gul Dukat doubles life loss; order Dukat before Rodolf.
 
 # Commander
 1 Ria Ivor, Bane of Bladehold (ONE) 214
@@ -81,7 +87,7 @@
 1 Borg Cube (TRK) 227
 1 White Sun's Twilight (ONE) 38
 1 Mox Amber (DOM) 224
-1 Patchwork Banner (BLB) 247
+1 Chronicle of Victory (ECL) 253
 1 Liliana, Dreadhorde General (FDN) 176
 1 Elspeth, Storm Slayer (TDM) 11
 1 Infernal Grasp (MID) 107
