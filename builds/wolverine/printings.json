@@ -755,6 +755,7 @@
  ],
  "Origin of Metalbending": [],
  "Origin of Thor": [],
+ "Ouroboroid": [],
  "Outmuscle": [],
  "Overprotect": [],
  "Pain for All": [],
@@ -842,6 +843,7 @@
  "Pyrewood Gearhulk": [],
  "Quartzwood Crasher": [],
  "Questing Beast": [],
+ "Quilled Greatwurm": [],
  "Radha, Coalition Warlord": [
   {
    "a": "Randy Vargas",
@@ -994,6 +996,7 @@
  "Ruby, Daring Tracker": [],
  "Samut, Vizier of Naktamun": [],
  "Seifer Almasy": [],
+ "Self-Destruct": [],
  "Sif's Spearmaster": [],
  "Sigil of Valor": [
   {
@@ -1029,6 +1032,44 @@
  "Stump Stomp // Burnwillow Clearing": [],
  "Sunder Shaman": [],
  "Surtland Flinger": [],
+ "Swiftfoot Boots": [
+  {
+   "a": "Svetlin Velinov",
+   "art": "https://cards.scryfall.io/art_crop/front/e/5/e5a412b9-5cab-486f-a0d3-3f73b33b93ca.jpg?1783919730",
+   "cn": "121",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/5/e5a412b9-5cab-486f-a0d3-3f73b33b93ca.jpg?1783919730",
+   "r": "U",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  },
+  {
+   "a": "Svetlin Velinov",
+   "art": "https://cards.scryfall.io/art_crop/front/4/1/41040541-b129-4cf4-9411-09b1d9d32c19.jpg?1783909047",
+   "cn": "258",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/1/41040541-b129-4cf4-9411-09b1d9d32c19.jpg?1783909047",
+   "r": "U",
+   "set": "FDN",
+   "sn": "Foundations",
+   "y": "2024"
+  },
+  {
+   "a": "Barbara Rosiak",
+   "art": "https://cards.scryfall.io/art_crop/front/a/f/aff074f2-6ad9-4c0c-88e2-fc622772d2a1.jpg?1783904750",
+   "cn": "317",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/f/aff074f2-6ad9-4c0c-88e2-fc622772d2a1.jpg?1783904750",
+   "r": "R",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  }
+ ],
  "Tandem Takedown": [],
  "Targ Nar, Demon-Fang Gnoll": [],
  "Temur Battle Rage": [],
