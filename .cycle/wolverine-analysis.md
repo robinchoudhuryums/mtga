@@ -1,6 +1,6 @@
 # Wolverine, Best There Is — pile analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS.** Delete once the deck is drafted and the findings are folded into its
+**Status: GRADED, awaiting owner picks** (board https://claude.ai/artifact/5G3gYxop8AX1ocJ4PU9uay — the recommended 64 are posted as dashed add suggestions). Delete once the deck is drafted and the findings are folded into its
 `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
 **Source list:** the owner's 179-card pile (2026-12-08). Board project `builds/wolverine`, a
