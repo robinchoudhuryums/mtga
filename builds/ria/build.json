@@ -1539,7 +1539,7 @@
   },
   "Chronicle of Victory": {
    "group": "Trample (Concerted Effort)",
-   "text": "OWNED, outside the pile (trample search). Name Phyrexian: the deck's 20 Phyrexians and every Mite get +2/+2, first strike and trample, and each Phyrexian spell you cast draws a card. Concerted Effort then spreads that first strike and trample to the non-Phyrexians. 6 mana, colourless.",
+   "text": "OWNED, outside the pile (trample search). Name Phyrexian: the deck's 20 Phyrexians and every Mite get +2/+2, first strike and trample, and each Phyrexian spell you cast draws a card (card advantage 7→8). Concerted Effort then spreads that first strike and trample to the non-Phyrexians. 6 mana, colourless. Proposed cut: Patchwork Banner (avg MV 3.73); alternates Intangible Virtue (3.75, −1 early drop), Elenda (3.71).",
    "graded_at": {
     "113": "edf64ba877d5"
    }
