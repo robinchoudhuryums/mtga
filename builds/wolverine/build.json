@@ -918,6 +918,86 @@
    "name": "Nylea, Keen-Eyed",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Embercleave",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Garruk's Uprising",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dr. Joseph M'Benga",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hard-Won Jitte",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chocobo Kick",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Colossal Majesty",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rishkar's Expertise",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Solphim, Mayhem Dominus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kogla, the Titan Ape",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Llanowar Elves",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Blossoming Defense",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Legolas's Quick Reflexes",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Branching Evolution",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Earth Crystal",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Two-Handed Axe // Sweeping Cleave",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ghalta, Primal Hunger",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2173,12 +2253,209 @@
    "graded_at": {
     "builds/wolverine/seed.txt": "342139c50c1c"
    }
+  },
+  "Embercleave": {
+   "group": "Outside the pile",
+   "text": "UPGRADE for Temur Battle Rage. Flash; costs {1} less per attacker; attaches on entry: +1/+1, double strike and trample for good. On Wolverine every hit lands twice, each doubled. Craft mythic.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Garruk's Uprising": {
+   "group": "Outside the pile",
+   "text": "OWNED. UPGRADE for Khenra Charioteer: the whole team has trample (on an enchantment, not a 3/3), and every power 4+ creature that enters draws a card. Card advantage 8→9.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Dr. Joseph M'Benga": {
+   "group": "Outside the pile",
+   "text": "UPGRADE for Smuggler's Surprise. Other creatures with counters have hexproof: Wolverine has one after his first fight, so he is permanently hexproof. Doubles every counter he gets (end-step growth, Halana and Alena, Troll Negotiations).",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Hard-Won Jitte": {
+   "group": "Outside the pile",
+   "text": "OWNED. Permanent double strike on Wolverine for equip {2}: every attack is two doubled hits. Swap for Bulk Up.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Chocobo Kick": {
+   "group": "Outside the pile",
+   "text": "OWNED. A 2-mana bite; kicked (return a land) Wolverine deals TWICE his power, then doubled again: 4×. Swap for Tifa's Limit Break.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Colossal Majesty": {
+   "group": "Outside the pile",
+   "text": "Draws a card every upkeep while you control a power 4+ creature; a grown Wolverine keeps it on. Card advantage 8→9. Swap for Fiendlash.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Rishkar's Expertise": {
+   "group": "Outside the pile",
+   "text": "Draws cards equal to Wolverine's power, then casts a spell of MV 5 or less free. A refill that scales with him. Swap for Cosmic Cube.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Solphim, Mayhem Dominus": {
+   "group": "Outside the pile",
+   "text": "OWNED. Doubles NONCOMBAT damage to opponents and their permanents, and fights and bites are noncombat: Wolverine's removal goes 4×. Overlaps Raphael, the Muscle; a cheaper doubler.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Kogla, the Titan Ape": {
+   "group": "Outside the pile",
+   "text": "ETB fight with a 7/6 and destroys an artifact or enchantment on each attack (R/G's weak answer). {G}{G}{G}. Swap for Bionic Blow if you want a body.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Llanowar Elves": {
+   "group": "Outside the pile",
+   "text": "OWNED. A turn-one dork; a small upgrade on Spider Manifestation.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Blossoming Defense": {
+   "group": "Outside the pile",
+   "text": "One-mana +2/+2 and hexproof: the cheapest counter to removal aimed at Wolverine in response to a fight.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Legolas's Quick Reflexes": {
+   "group": "Outside the pile",
+   "text": "SPICE. Split second: untap Wolverine, give him reach and hexproof, and every time he taps this turn he bites a creature (his attack is a free doubled bite).",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Branching Evolution": {
+   "group": "Outside the pile",
+   "text": "OWNED. Doubles +1/+1 counters, so Wolverine grows by two each turn; M'Benga does the same and adds hexproof.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "The Earth Crystal": {
+   "group": "Outside the pile",
+   "text": "OWNED. Green spells cost {1} less and +1/+1 counters double; ramp and growth together.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Two-Handed Axe // Sweeping Cleave": {
+   "group": "Outside the pile",
+   "text": "SPICE. Equipped creature doubles its power on each attack (then Wolverine doubles the damage); the adventure half grants double strike.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
+  },
+  "Ghalta, Primal Hunger": {
+   "group": "Outside the pile",
+   "text": "OWNED. Costs less by your total power; a 12/12 trampler once Wolverine is big. A second fighter for when he is gone.",
+   "graded_at": {
+    "114": "63c3b4087212"
+   }
   }
  },
  "snapshots": {
   "builds/wolverine/seed.txt": {
    "342139c50c1c": [
     "Wolverine, Best There Is"
+   ]
+  },
+  "114": {
+   "63c3b4087212": [
+    "Absorbing Man and Titania",
+    "Algorithmic Ferocity",
+    "Arcane Signet",
+    "Arni Slays the Troll",
+    "Ashroot Animist",
+    "Bionic Blow",
+    "Bitter Work",
+    "Black Tom Cassidy",
+    "Boseiju, Who Endures",
+    "Bulk Up",
+    "Chandra's Ignition",
+    "Cinder Glade",
+    "Collective Resistance",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cosmic Cube",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Domri Rade",
+    "Domri, Anarch of Bolas",
+    "Epic Fight",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiendlash",
+    "Forest",
+    "Garruk, Savage Herald",
+    "Gratuitous Violence",
+    "Grove of the Burnwillows",
+    "Halana and Alena, Partners",
+    "Herd Heirloom",
+    "Heroic Intervention",
+    "Hull Breach",
+    "Hunter's Talent",
+    "Inscription of Abundance",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Karplusan Forest",
+    "Kazuul's Fury // Kazuul's Cliffs",
+    "Khenra Charioteer",
+    "Konstrari Charm",
+    "Mana Confluence",
+    "Meltstrider's Resolve",
+    "Mjölnir, Hammer of Thor",
+    "Mountain",
+    "Neyith of the Dire Hunt",
+    "Nibelheim Aflame",
+    "Nylea, Keen-Eyed",
+    "Origin of Metalbending",
+    "Overprotect",
+    "Pain for All",
+    "Primal Might",
+    "Prismatic Vista",
+    "Questing Beast",
+    "Ram Through",
+    "Raphael, the Muscle",
+    "Raphael, the Nightwatcher",
+    "Restless Ridgeline",
+    "Return of the Wildspeaker",
+    "Rogue's Passage",
+    "Rootbound Crag",
+    "Ruby, Daring Tracker",
+    "Signature Slam",
+    "Smuggler's Surprise",
+    "Spider Manifestation",
+    "Stomping Ground",
+    "Strength of Will",
+    "Stump Stomp // Burnwillow Clearing",
+    "Tandem Takedown",
+    "Temur Battle Rage",
+    "Terror of the Peaks",
+    "The Great Henge",
+    "The Last Agni Kai",
+    "Thornspire Verge",
+    "Tifa's Limit Break",
+    "Training Compound",
+    "Troll Negotiations",
+    "Twinflame Tyrant",
+    "Unnatural Growth",
+    "Vorinclex // The Grand Evolution",
+    "Wolverine, Best There Is",
+    "Wolverine, Claws Out",
+    "Wolverine, Fierce Fighter",
+    "Xenagos, God of Revels"
    ]
   }
  },
@@ -3255,6 +3532,102 @@
    "S": {
     "m": "★★",
     "graded_at": "342139c50c1c"
+   }
+  },
+  "Embercleave": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Garruk's Uprising": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Dr. Joseph M'Benga": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Hard-Won Jitte": {
+   "S": {
+    "m": "★★",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Chocobo Kick": {
+   "S": {
+    "m": "★★",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Colossal Majesty": {
+   "S": {
+    "m": "★★",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Rishkar's Expertise": {
+   "S": {
+    "m": "★★",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Solphim, Mayhem Dominus": {
+   "S": {
+    "m": "★★",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Kogla, the Titan Ape": {
+   "S": {
+    "m": "★★",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Llanowar Elves": {
+   "S": {
+    "m": "★",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Blossoming Defense": {
+   "S": {
+    "m": "★",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Legolas's Quick Reflexes": {
+   "S": {
+    "m": "◇",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Branching Evolution": {
+   "S": {
+    "m": "◇",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "The Earth Crystal": {
+   "S": {
+    "m": "◇",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Two-Handed Axe // Sweeping Cleave": {
+   "S": {
+    "m": "◇",
+    "graded_at": "63c3b4087212"
+   }
+  },
+  "Ghalta, Primal Hunger": {
+   "S": {
+    "m": "◇",
+    "graded_at": "63c3b4087212"
    }
   }
  }

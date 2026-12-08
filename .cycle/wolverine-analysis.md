@@ -334,3 +334,12 @@ Pain for All, Strength of Will, Fiendlash.
 Growth — check sources; (b) outside-the-pile ramp and lands (Arcane Signet, R/G duals, fetches)
 are not in the pile; (c) 21 creatures is enough with the commander always available, but rule 6
 says count high-power bodies after the draft.
+
+## 6. Outside the pile (2026-12-08, on the board as group "Outside the pile")
+
+Searched the pool by effect shape (R/G, Historic Brawl). Upgrades: Embercleave (for Temur Battle
+Rage), Garruk's Uprising (owned, for Khenra Charioteer; card advantage +1), Dr. Joseph M'Benga (for
+Smuggler's Surprise; permanent hexproof for Wolverine once he has a counter). Strong: Hard-Won
+Jitte, Chocobo Kick, Colossal Majesty, Rishkar's Expertise, Solphim, Kogla, Llanowar Elves,
+Blossoming Defense. Spice: Legolas's Quick Reflexes, Branching Evolution, The Earth Crystal,
+Two-Handed Axe, Ghalta. 60+ extra bite/fight commons exist; none beat what is in.

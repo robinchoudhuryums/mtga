@@ -84,7 +84,55 @@
  "Bionic Blow": [],
  "Bitter Work": [],
  "Black Tom Cassidy": [],
+ "Blossoming Defense": [
+  {
+   "a": "Anastasia Ovchinnikova",
+   "art": "https://cards.scryfall.io/art_crop/front/f/4/f466278e-1d5f-4af8-9c88-02b156e121bc.jpg?1783928980",
+   "cn": "155",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/4/f466278e-1d5f-4af8-9c88-02b156e121bc.jpg?1783928980",
+   "r": "U",
+   "set": "KLR",
+   "sn": "Kaladesh Remastered",
+   "y": "2020"
+  },
+  {
+   "a": "Eelis Kyttanen",
+   "art": "https://cards.scryfall.io/art_crop/front/3/c/3cce80d0-b937-4325-a603-1278c110f244.jpg?1783904434",
+   "cn": "167",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/c/3cce80d0-b937-4325-a603-1278c110f244.jpg?1783904434",
+   "r": "U",
+   "set": "ECL",
+   "sn": "Lorwyn Eclipsed",
+   "y": "2026"
+  }
+ ],
  "Bonded Herdbeast // Plated Kilnbeast": [],
+ "Branching Evolution": [
+  {
+   "a": "Tomasz Jedruszek",
+   "art": "https://cards.scryfall.io/art_crop/front/4/a/4a6971ad-cbb4-4f66-9bc4-b407c5805e85.jpg?1783930499",
+   "cn": "29",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/a/4a6971ad-cbb4-4f66-9bc4-b407c5805e85.jpg?1783930499",
+   "r": "R",
+   "set": "JMP",
+   "sn": "Jumpstart",
+   "y": "2020"
+  },
+  {
+   "a": "Lucas Graciano",
+   "art": "https://cards.scryfall.io/art_crop/front/c/0/c0f1a736-8b12-4f58-a031-bf1733f65c51.jpg?1783911212",
+   "cn": "285",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/0/c0f1a736-8b12-4f58-a031-bf1733f65c51.jpg?1783911212",
+   "r": "R",
+   "set": "MH3",
+   "sn": "Modern Horizons 3",
+   "y": "2024"
+  }
+ ],
  "Bulk Up": [
   {
    "a": "Warren Mahy",
@@ -120,9 +168,11 @@
  "Chandra's Ignition": [],
  "Charging Tuskodon": [],
  "Cheering Crowd": [],
+ "Chocobo Kick": [],
  "Collective Inferno": [],
  "Collective Resistance": [],
  "Colossal Growth": [],
+ "Colossal Majesty": [],
  "Colossification": [
   {
    "a": "Johan Grenier",
@@ -220,6 +270,7 @@
   }
  ],
  "Domri, Chaos Bringer": [],
+ "Dr. Joseph M'Benga": [],
  "Eater of Virtue": [
   {
    "a": "Tuan Duong Chu",
@@ -248,6 +299,32 @@
  ],
  "Efflorescence": [],
  "Efreet Flamepainter": [],
+ "Embercleave": [
+  {
+   "a": "Joe Slucher",
+   "art": "https://cards.scryfall.io/art_crop/front/a/a/aaae15dd-11b6-4421-99e9-365c7fe4a5d6.jpg?1783932625",
+   "cn": "120",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/a/aaae15dd-11b6-4421-99e9-365c7fe4a5d6.jpg?1783932625",
+   "r": "M",
+   "set": "ELD",
+   "sn": "Throne of Eldraine",
+   "y": "2019"
+  },
+  {
+   "a": "Wylie Beckert",
+   "art": "https://cards.scryfall.io/art_crop/front/3/2/32bee083-859e-407c-99ad-3fb74b1d4233.jpg?1783908597",
+   "cn": "77",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/3/2/32bee083-859e-407c-99ad-3fb74b1d4233.jpg?1783908597",
+   "r": "M",
+   "set": "SPG",
+   "sn": "Special Guests",
+   "y": "2024"
+  }
+ ],
  "Epic Fight": [],
  "Exponential Growth": [],
  "Exuberant Wolfbear": [],
@@ -300,7 +377,69 @@
  "Galion, Elvenking's Butler": [],
  "Galuf's Final Act": [],
  "Gangly Stompling": [],
+ "Garruk's Uprising": [
+  {
+   "a": "Wisnu Tan",
+   "art": "https://cards.scryfall.io/art_crop/front/7/1/71a4860a-8bb6-45c0-b00a-b4a42da33ab9.jpg?1783930675",
+   "cn": "186",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/1/71a4860a-8bb6-45c0-b00a-b4a42da33ab9.jpg?1783930675",
+   "r": "U",
+   "set": "M21",
+   "sn": "Core Set 2021",
+   "y": "2020"
+  },
+  {
+   "a": "Harry Conway",
+   "art": "https://cards.scryfall.io/art_crop/front/7/9/7931a072-b688-4a0b-a32e-9a2082738745.jpg?1783914918",
+   "cn": "53",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/9/7931a072-b688-4a0b-a32e-9a2082738745.jpg?1783914918",
+   "r": "U",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  }
+ ],
  "Garruk, Savage Herald": [],
+ "Ghalta, Primal Hunger": [
+  {
+   "a": "Chase Stone",
+   "art": "https://cards.scryfall.io/art_crop/front/0/1/0104b5b3-9376-4ad7-9a77-3e564e9c42e6.jpg?1783935288",
+   "cn": "130",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/1/0104b5b3-9376-4ad7-9a77-3e564e9c42e6.jpg?1783935288",
+   "r": "R",
+   "set": "RIX",
+   "sn": "Rivals of Ixalan",
+   "y": "2018"
+  },
+  {
+   "a": "Johann Bodin",
+   "art": "https://cards.scryfall.io/art_crop/front/b/7/b720a1bf-d4e5-4291-863d-b4a1c143dabb.jpg?1783933573",
+   "cn": "7",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/7/b720a1bf-d4e5-4291-863d-b4a1c143dabb.jpg?1783933573",
+   "r": "R",
+   "set": "PANA",
+   "sn": "MTG Arena Promos",
+   "y": "2019"
+  },
+  {
+   "a": "Kemonomichi",
+   "art": "https://cards.scryfall.io/art_crop/front/3/5/3584c119-8302-40ed-8949-1a8de4b15e0d.jpg?1783908847",
+   "cn": "77",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/5/3584c119-8302-40ed-8949-1a8de4b15e0d.jpg?1783908847",
+   "r": "R",
+   "set": "J25",
+   "sn": "Foundations Jumpstart",
+   "y": "2024"
+  }
+ ],
  "Goblin Anarchomancer": [],
  "Goblin Goliath": [],
  "God-Eternal Rhonas": [],
@@ -337,6 +476,7 @@
    "y": "2021"
   }
  ],
+ "Hard-Won Jitte": [],
  "Heiko Yamazaki, the General": [
   {
    "a": "Magali Villeneuve",
@@ -496,8 +636,56 @@
   }
  ],
  "Khenra Charioteer": [],
+ "Kogla, the Titan Ape": [],
  "Konstrari Charm": [],
  "Kraven, Proud Predator": [],
+ "Legolas's Quick Reflexes": [],
+ "Llanowar Elves": [
+  {
+   "a": "Chris Rahn",
+   "art": "https://cards.scryfall.io/art_crop/front/5/8/581b7327-3215-4a4f-b4ae-d9d4002ba882.jpg?1783934977",
+   "cn": "168",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/8/581b7327-3215-4a4f-b4ae-d9d4002ba882.jpg?1783934977",
+   "r": "C",
+   "set": "DOM",
+   "sn": "Dominaria",
+   "y": "2018"
+  },
+  {
+   "a": "Victor Adame Minguez",
+   "art": "https://cards.scryfall.io/art_crop/front/2/7/27a21d19-5631-43f8-817d-51ccb5aa0f05.jpg?1783934903",
+   "cn": "168",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/7/27a21d19-5631-43f8-817d-51ccb5aa0f05.jpg?1783934903",
+   "r": "C",
+   "set": "PDOM",
+   "sn": "Dominaria Promos",
+   "y": "2018"
+  },
+  {
+   "a": "Kev Walker",
+   "art": "https://cards.scryfall.io/art_crop/front/6/a/6a0b230b-d391-4998-a3f7-7b158a0ec2cd.jpg?1783909057",
+   "cn": "227",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/a/6a0b230b-d391-4998-a3f7-7b158a0ec2cd.jpg?1783909057",
+   "r": "C",
+   "set": "FDN",
+   "sn": "Foundations",
+   "y": "2024"
+  },
+  {
+   "a": "Eric Wilkerson",
+   "art": "https://cards.scryfall.io/art_crop/front/d/9/d9c02310-6a14-45c2-ae8c-b0fff7245673.jpg?1783908822",
+   "cn": "149",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/9/d9c02310-6a14-45c2-ae8c-b0fff7245673.jpg?1783908822",
+   "r": "C",
+   "set": "J25",
+   "sn": "Foundations Jumpstart",
+   "y": "2024"
+  }
+ ],
  "Lukamina, Moon Druid": [],
  "Lukka, Coppercoat Outcast": [
   {
@@ -799,6 +987,7 @@
    "y": "2026"
   }
  ],
+ "Rishkar's Expertise": [],
  "Rubblebelt Raiders": [],
  "Rubblebelt Rioters": [],
  "Ruby, Daring Tracker": [],
@@ -832,6 +1021,7 @@
  "Signature Slam": [],
  "Smellerbee, Rebel Fighter": [],
  "Smuggler's Surprise": [],
+ "Solphim, Mayhem Dominus": [],
  "Song of Freyalise": [],
  "Spider Manifestation": [],
  "Strength of Will": [],
@@ -865,6 +1055,7 @@
    "y": "2024"
   }
  ],
+ "The Earth Crystal": [],
  "The Great Henge": [
   {
    "a": "Adam Paquette",
@@ -928,6 +1119,7 @@
  ],
  "Troll Negotiations": [],
  "Twinflame Tyrant": [],
+ "Two-Handed Axe // Sweeping Cleave": [],
  "Tyvar's Stand": [],
  "Tyvar, the Pummeler": [],
  "Ulrich of the Krallenhorde // Ulrich, Uncontested Alpha": [],
