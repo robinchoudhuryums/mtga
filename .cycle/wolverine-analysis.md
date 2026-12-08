@@ -1,6 +1,6 @@
 # Wolverine, Best There Is — pile analysis (TEMPORARY working doc)
 
-**Status: GRADED, awaiting owner picks** (board https://claude.ai/artifact/5G3gYxop8AX1ocJ4PU9uay — the recommended 64 are posted as dashed add suggestions). Delete once the deck is drafted and the findings are folded into its
+**Status: DRAFTED into deck 114 (2026-12-08); awaiting owner picks for tuning** (board https://claude.ai/artifact/5G3gYxop8AX1ocJ4PU9uay — the recommended 64 are posted as dashed add suggestions). Delete once the deck is drafted and the findings are folded into its
 `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
 **Source list:** the owner's 179-card pile (2026-12-08). Board project `builds/wolverine`, a
@@ -316,6 +316,11 @@ Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ ma
   Ikoria, Vorinclex, Kazuul's Fury.
 - **Bodies / evasion (5):** Questing Beast, Terror of the Peaks, Khenra Charioteer, Wolverine
   Claws Out, Cactusfolk Sureshot.
+
+**Draft changes vs the 64 (deck 114):** OUT for lands and ramp — Collective Inferno (6th doubler),
+Gaea's Gift and Tyvar's Stand (5th/6th protection), Cactusfolk Sureshot, Goblin Anarchomancer,
+Mightform Harmonizer. IN from outside the pile (owned) — The Great Henge, Herd Heirloom, Fanatic of
+Rhonas, Arcane Signet; 37 lands (4th land by turn 4: 54.5%, plus four rocks/dorks).
 
 **Bench (next in, ★★):** Seifer Almasy, Colossification, Exponential Growth, Origin of Thor,
 World War Hulk, Fight Rigging, Tyvar the Pummeler, Minsc & Boo, Bilbo's Ring, Outmuscle,

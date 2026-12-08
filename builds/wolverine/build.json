@@ -4,9 +4,8 @@
  "decks": [
   {
    "key": "S",
-   "id": "builds/wolverine/seed.txt",
-   "label": "Wolverine",
-   "seed": true
+   "id": "114",
+   "label": "Wolverine"
   }
  ],
  "piles": [

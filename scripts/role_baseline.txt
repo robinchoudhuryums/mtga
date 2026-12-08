@@ -288,6 +288,7 @@ Karolina Dean, Runaway
 Katara, Water Tribe's Hope
 Kav Landseeker
 Kavaron Skywarden
+Khenra Charioteer
 Kiora's Follower
 Kirol, Attentive First-Year
 Kitsune's Technique
@@ -400,6 +401,7 @@ Prophet of the Planeswalker
 Psychic Whorl
 Pym Particles
 Quaketusk Boar
+Questing Beast
 Quicksilver, Brash Blur
 Quina, Qu Gourmet
 Radiant Lotus
@@ -581,6 +583,7 @@ Whirlwing Stormbrood // Dynamic Soar
 White Tiger, Ava Ayala
 Wisecrack
 Witch-king, Bringer of Ruin
+Wolverine, Best There Is
 Wolverine, Claws Out
 Wonder Man, Hollywood Hero
 Woodwork Prodigy // Soul Tether

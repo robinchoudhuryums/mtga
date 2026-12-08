@@ -1,0 +1,98 @@
+#: name: Wolverine — Best There Is
+#: format: Historic Brawl
+#: colors: RG
+#: commander: Wolverine, Best There Is
+#: plan: midrange
+#: archetype: Commander-centred fight/bite deck. Wolverine doubles all damage he deals and grows a +1/+1 counter each turn he damages a creature, so every fight or bite through him is removal at twice his power. Power doublers (Xenagos, Unnatural Growth) and damage doublers (Gratuitous Violence, Absorbing Man and Titania, Twinflame Tyrant, Mjolnir) multiply on top; protection (Heroic Intervention, Overprotect) keeps him alive; Neyith and Return of the Wildspeaker refill.
+#: protect: Neyith of the Dire Hunt; Xenagos, God of Revels; Unnatural Growth; Mjölnir, Hammer of Thor; Pain for All; Strength of Will
+#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor A: interaction 29, card advantage 8. The interaction count is mostly fights and bites, so it depends on having a creature (Wolverine first); its one clear weakness is card advantage per 60.
+#: notes: 2026-12-08 drafted from the owner's Wolverine pile (.cycle/wolverine-analysis.md; board builds/wolverine) plus owned cards from outside the pile: The Great Henge, Herd Heirloom, Fanatic of Rhonas, Arcane Signet and the manabase.
+#: notes: Colour tension: Unnatural Growth ({G}{G}{G}{G}) casts on turn 5 about 34% and Gratuitous Violence ({R}{R}{R}) about 49% on 27 G / 23 R sources; both are late-game plays.
+#: notes: Unrivaled Lethality doubles only damage WOLVERINE deals: spells (Fling-type), planeswalker abilities and the other Wolverine cards are not doubled.
+
+# Commander
+1 Wolverine, Best There Is (MAR) 97
+
+# Nonland
+1 Algorithmic Ferocity (YSOS) 10
+1 Arni Slays the Troll (KHM) 201
+1 Bionic Blow (MSC) 680
+1 Domri, Anarch of Bolas (WAR) 191
+1 Epic Fight (MSH) 166
+1 Garruk, Savage Herald (M21) 336
+1 Hunter's Talent (BLB) 179
+1 Inscription of Abundance (ZNR) 186
+1 Meltstrider's Resolve (EOE) 199
+1 Pain for All (EOE) 151
+1 Primal Might (FDN) 766
+1 Ram Through (IKO) 170
+1 Signature Slam (MH3) 168
+1 Strength of Will (SPM) 118
+1 Stump Stomp // Burnwillow Clearing (MH3) 259
+1 Tandem Takedown (MOM) 208
+1 The Last Agni Kai (TLA) 144
+1 Troll Negotiations (HOB) 138
+1 Wolverine, Fierce Fighter (MSH) 240
+1 Absorbing Man and Titania (MSC) 510
+1 Gratuitous Violence (FDN) 715
+1 Mjölnir, Hammer of Thor (MSH) 146
+1 Twinflame Tyrant (FDN) 97
+1 Raphael, the Muscle (TMC) 4
+1 Halana and Alena, Partners (VOW) 239
+1 Unnatural Growth (MID) 206
+1 Xenagos, God of Revels (PIO) 318
+1 Ashroot Animist (FDN) 117
+1 Bulk Up (SOA) 40
+1 Tifa's Limit Break (FIN) 207
+1 Raphael, the Nightwatcher (TMT) 103
+1 Temur Battle Rage (EA1) 10
+1 Neyith of the Dire Hunt (JMP) 30
+1 Return of the Wildspeaker (ELD) 172
+1 Bitter Work (TLA) 210
+1 Domri Rade (PIO) 353
+1 Nylea, Keen-Eyed (THB) 185
+1 Cosmic Cube (MSH) 245
+1 Heroic Intervention (M21) 188
+1 Overprotect (BLB) 185
+1 Smuggler's Surprise (OTJ) 180
+1 Collective Resistance (MH3) 147
+1 Konstrari Charm (FRA) 138
+1 Hull Breach (SDS) 18
+1 Origin of Metalbending (TLA) 187
+1 Chandra's Ignition (SPG) 89
+1 Nibelheim Aflame (FIN) 146
+1 Black Tom Cassidy (MSC) 715
+1 Ruby, Daring Tracker (FDN) 245
+1 Spider Manifestation (SPM) 148
+1 Invasion of Ikoria // Zilortha, Apex of Ikoria (MOM) 190
+1 Vorinclex // The Grand Evolution (MOM) 213
+1 Kazuul's Fury // Kazuul's Cliffs (ZNR) 146
+1 Questing Beast (ELD) 171
+1 Terror of the Peaks (OTJ) 149
+1 Khenra Charioteer (AKR) 241
+1 Wolverine, Claws Out (MSC) 737
+1 Fiendlash (HBG) 182
+1 The Great Henge (ELD) 161
+1 Herd Heirloom (TDM) 144
+1 Fanatic of Rhonas (MH3) 152
+1 Arcane Signet (FRC) 20
+
+# Lands
+1 Stomping Ground (EOE) 258
+1 Cragcrown Pathway // Timbercrown Pathway (ZNR) 261
+1 Thornspire Verge (DSK) 270
+1 Training Compound (MSH) 275
+1 Cinder Glade (EA3) 21
+1 Rootbound Crag (XLN) 256
+1 Copperline Gorge (ONE) 249
+1 Karplusan Forest (DMU) 250
+1 Grove of the Burnwillows (EOS) 17
+1 Restless Ridgeline (LCI) 283
+1 Mana Confluence (EOS) 25
+1 Command Tower (FRC) 22
+1 Prismatic Vista (SPG) 38
+1 Fabled Passage (BLB) 252
+1 Rogue's Passage (HOC) 212
+1 Boseiju, Who Endures (NEO) 266
+12 Forest (TRK) 325
+9 Mountain (TRK) 323
