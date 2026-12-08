@@ -1129,9 +1129,9 @@
   },
   "Targ Nar, Demon-Fang Gnoll": {
    "group": "Bodies",
-   "text": "Small R/G 2-drop; its pump is expensive.",
+   "text": "RE-GRADED (owner's note): a cheap body with a repeatable pump, but the pump doubles only Targ Nar, not Wolverine; pack tactics needs 6 attacking power.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw": {
@@ -1240,10 +1240,10 @@
    }
   },
   "Cacophony Scamp": {
-   "group": "Off-plan",
-   "text": "A small proliferate/sacrifice piece with no home here.",
+   "group": "Bodies",
+   "text": "RE-GRADED UP (owner's point). A 1-drop the deck grows (Halana and Alena, M'Benga doubling); its death damage equals its power (doubled by Absorbing Man and Titania or Twinflame Tyrant), and a hit proliferates Wolverine's counters (doubled by M'Benga).",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Convenient Target": {
@@ -1401,10 +1401,10 @@
    }
   },
   "Lukamina, Moon Druid": {
-   "group": "Ramp / tutor",
-   "text": "Seeks a land on cast; marginal ramp.",
+   "group": "Bodies",
+   "text": "RE-GRADED UP (2026-12-08). Seeks a land on cast. At six lands, specialize ({3} + a discarded card): green/Forest gives Bear Form, a 4/4 trampler giving your other creatures +1/+1 and trample; red/Mountain gives Wolf Form, a 4/4 menace that makes a 2/2 Wolf on specializing and each attack. Dies, unspecializes, returns tapped.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Eater of Virtue": {
@@ -1626,9 +1626,9 @@
   },
   "Ashaya, Soul of the Wild": {
    "group": "Ramp / tutor",
-   "text": "Makes nontoken creatures Forests (mana) and is huge on its own; odd but real ramp.",
+   "text": "RE-GRADED UP: nontoken creatures become Forests, so with ~25 creatures every body taps for mana; a huge body besides.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Greensleeves, Maro-Sorcerer": {
@@ -1738,9 +1738,9 @@
   },
   "Fight Rigging": {
    "group": "Power doubling",
-   "text": "A +1/+1 counter on Wolverine every combat, and once he reaches 7 power a free card from hideaway.",
+   "text": "Now better: M'Benga doubles its counter, so Wolverine gets two per combat and reaches 7 power (free hideaway card) faster.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Pitiless Fists": {
@@ -1857,9 +1857,9 @@
   },
   "Redshift, Rocketeer Chief": {
    "group": "Ramp / tutor",
-   "text": "Taps for mana that only pays ability costs, which covers Wolverine's {1}{G} regenerate and Skullspore's doubling; narrow.",
+   "text": "RE-GRADED UP (owner's point). Grown, it taps for a lot of ability-only mana (regenerate, equips, Hunter's Talent levels); at 12 power its exhaust puts the whole hand onto the battlefield. Slow build-up.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Ruby, Daring Tracker": {
@@ -2353,10 +2353,10 @@
    }
   },
   "Two-Handed Axe // Sweeping Cleave": {
-   "group": "Outside the pile",
-   "text": "SPICE. Equipped creature doubles its power on each attack (then Wolverine doubles the damage); the adventure half grants double strike.",
+   "group": "Power doubling",
+   "text": "RE-GRADED UP with Embercleave in: the Axe doubles Wolverine's power on each attack, Embercleave gives double strike, then his own doubling. Equip {1}{R}; the adventure half is a one-shot double strike.",
    "graded_at": {
-    "114": "63c3b4087212"
+    "114": "03acf1ec990a"
    }
   },
   "Ghalta, Primal Hunger": {
@@ -2455,6 +2455,89 @@
     "Wolverine, Best There Is",
     "Wolverine, Claws Out",
     "Wolverine, Fierce Fighter",
+    "Xenagos, God of Revels"
+   ],
+   "03acf1ec990a": [
+    "Absorbing Man and Titania",
+    "Arni Slays the Troll",
+    "Ashroot Animist",
+    "Bitter Work",
+    "Black Tom Cassidy",
+    "Boseiju, Who Endures",
+    "Cabaretti Revels",
+    "Chandra's Ignition",
+    "Cinder Glade",
+    "Collective Inferno",
+    "Collective Resistance",
+    "Colossus, Steel Stalwart",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cosmic Cube",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Darwin, Adaptive Mutant",
+    "Domri, Anarch of Bolas",
+    "Dr. Joseph M'Benga",
+    "Embercleave",
+    "Epic Fight",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiendlash",
+    "Forest",
+    "Garruk, Savage Herald",
+    "Grand Warlord Radha",
+    "Grove of the Burnwillows",
+    "Halana and Alena, Partners",
+    "Herd Heirloom",
+    "Heroic Intervention",
+    "Hunter's Talent",
+    "Inscription of Abundance",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Karplusan Forest",
+    "Kazuul's Fury // Kazuul's Cliffs",
+    "Khenra Charioteer",
+    "Konstrari Charm",
+    "Legolas's Quick Reflexes",
+    "Mana Confluence",
+    "Minsc & Boo, Timeless Heroes",
+    "Mjölnir, Hammer of Thor",
+    "Mona Lisa, Science Geek",
+    "Mountain",
+    "Neyith of the Dire Hunt",
+    "Nibelheim Aflame",
+    "Origin of Metalbending",
+    "Origin of Thor",
+    "Overprotect",
+    "Pain for All",
+    "Primal Might",
+    "Prismatic Vista",
+    "Quartzwood Crasher",
+    "Questing Beast",
+    "Radha, Heart of Keld",
+    "Ram Through",
+    "Raphael, the Muscle",
+    "Raphael, the Nightwatcher",
+    "Restless Ridgeline",
+    "Rogue's Passage",
+    "Rootbound Crag",
+    "Signature Slam",
+    "Smuggler's Surprise",
+    "Stomping Ground",
+    "Strength of Will",
+    "Stump Stomp // Burnwillow Clearing",
+    "Temur Battle Rage",
+    "Terror of the Peaks",
+    "The Great Henge",
+    "The Last Agni Kai",
+    "Thornspire Verge",
+    "Tifa's Limit Break",
+    "Training Compound",
+    "Twinflame Tyrant",
+    "Unnatural Growth",
+    "Vorinclex // The Grand Evolution",
+    "Wolverine, Best There Is",
+    "Wolverine, Claws Out",
+    "Wolverine, Fierce Fighter",
+    "X-23, Deadly Weapon",
     "Xenagos, God of Revels"
    ]
   }
@@ -2570,8 +2653,8 @@
   },
   "Targ Nar, Demon-Fang Gnoll": {
    "S": {
-    "m": "△",
-    "graded_at": "342139c50c1c"
+    "m": "◇",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw": {
@@ -2666,8 +2749,8 @@
   },
   "Cacophony Scamp": {
    "S": {
-    "m": "△",
-    "graded_at": "342139c50c1c"
+    "m": "★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Convenient Target": {
@@ -2804,8 +2887,8 @@
   },
   "Lukamina, Moon Druid": {
    "S": {
-    "m": "△",
-    "graded_at": "342139c50c1c"
+    "m": "★★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Eater of Virtue": {
@@ -2996,8 +3079,8 @@
   },
   "Ashaya, Soul of the Wild": {
    "S": {
-    "m": "◇",
-    "graded_at": "342139c50c1c"
+    "m": "★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Greensleeves, Maro-Sorcerer": {
@@ -3093,7 +3176,7 @@
   "Fight Rigging": {
    "S": {
     "m": "★★",
-    "graded_at": "342139c50c1c"
+    "graded_at": "03acf1ec990a"
    }
   },
   "Pitiless Fists": {
@@ -3194,8 +3277,8 @@
   },
   "Redshift, Rocketeer Chief": {
    "S": {
-    "m": "◇",
-    "graded_at": "342139c50c1c"
+    "m": "★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Ruby, Daring Tracker": {
@@ -3620,8 +3703,8 @@
   },
   "Two-Handed Axe // Sweeping Cleave": {
    "S": {
-    "m": "◇",
-    "graded_at": "63c3b4087212"
+    "m": "★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Ghalta, Primal Hunger": {

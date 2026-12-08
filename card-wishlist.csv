@@ -375,6 +375,8 @@ Elvish Mystic,Creature — Elf Druid,{T}: Add {G}.,G,Elf; Druid; mana,HOC,205,Co
 Fiend Artisan,Creature — Nightmare,"This creature gets +1/+1 for each creature card in your graveyard.
 {X}{B/G}, {T}, Sacrifice another creature: Search your library for a creature card with mana value X or less, put it onto the battlefield, then shuffle. Activate only as a sorcery.",B/G,Nightmare; graveyard; sacrifice; pump,IKO,220,Mythic,75-historic-brawl,Thranduil package 2026-11-05,5.0,seed
 Genesis Ultimatum,Sorcery,Look at the top five cards of your library. Put any number of permanent cards from among them onto the battlefield and the rest into your hand. Exile Genesis Ultimatum.,U/R/G,selection,IKO,189,Rare,111,deck 111 (Eshki),3.0,seed
+Quartzwood Crasher,Creature — Dinosaur Beast,"Trample
+Whenever one or more creatures you control with trample deal combat damage to a player, create an X/X green Dinosaur Beast creature token with trample, where X is the amount of damage those creatures dealt to that player.",R/G,Dinosaur; Beast; tokens; trample; evasion,IKO,201,Rare,114,,5.5,seed
 Zagoth Triome,Land — Swamp Forest Island,"({T}: Add {B}, {G}, or {U}.)
 This land enters tapped.
 Cycling {3} ({3}, Discard this card: Draw a card.)",U/B/G,Swamp; Forest; Island; card draw; mana; cycling,IKO,259,Rare,75-historic-brawl; 96,,3.0,seed
@@ -960,6 +962,7 @@ Assemble from Parts,Instant,"Target creature card in your graveyard perpetually 
 Ravenous Pursuit,Sorcery,"Target creature you control deals damage equal to its power to target creature you don't control. Choose a creature card in your hand. It perpetually gets +X/+X, where X is the amount of excess damage dealt this way.",G,pump; removal,YMID,54,Rare,111,deck 111 (Eshki),4.5,seed
 Blooming Cactusfolk,Creature — Plant Druid,"Trample
 At the beginning of your end step, nonland cards in your hand perpetually gain ""This spell costs {1} less to cast.""",G,Plant; Druid; cost-reduction; trample; evasion,YOTJ,16,Rare,75-historic-brawl,Thranduil package 2026-11-05,3.0,seed
+Cabaretti Revels,Enchantment,"Whenever you cast a creature spell, seek a creature card with lesser mana value, then put it onto the battlefield.",R/G,seek; card draw,YSNC,21,Rare,114,,5.5,seed
 Advanced Floral Invocations,Enchantment — Class,"Landfall — Whenever a land you control enters, mill two cards.
 {B/G}: Level 2
 Whenever a land you control enters, creature cards in your graveyard perpetually get +1/+1.
