@@ -986,7 +986,7 @@
   },
   "Breach the Multiverse": {
    "group": "Situational",
-   "text": "RE-GRADED (2026-12-08): a 7-mana sorcery stealing the best creature or planeswalker from each player's top ten; with Chronicle of Victory naming Phyrexian, Breach turns every creature you control into a Phyrexian that gets +2/+2, first strike and trample. If taken: cut Legions to Ashes (interaction 19→18, keeps all instant-speed answers); alternates Vito, Elenda. Curve warning: it would be the deck's fourth 7-drop.",
+   "text": "RE-GRADED (2026-12-08): a 7-mana sorcery stealing the best creature or planeswalker from each player's top ten; with Chronicle of Victory naming Phyrexian, Breach turns every creature you control into a Phyrexian that gets +2/+2, first strike and trample. If taken: cut Annex Sentry (its exile is MV 3 or less and ends when Sentry leaves, which this sacrifice deck causes; interaction 19→18); alternates Legions to Ashes, Vito. Curve warning: it would be the deck's fourth 7-drop.",
    "graded_at": {
     "113": "faae492b1d30"
    }
