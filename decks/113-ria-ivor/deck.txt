@@ -28,6 +28,7 @@
 #: notes: −Patchwork Banner +Chronicle of Victory (name Phyrexian; also the team's trample source for Concerted Effort).
 #: notes: Lifegain engine: Niv-Mizzet draws, Rodolf reanimates and Gul Dukat doubles life loss; order Dukat before Rodolf.
 #: notes: 2026-12-08: −Annex Sentry +Breach the Multiverse (with Chronicle naming Phyrexian, Breach makes the whole team Phyrexian).
+#: notes: 2026-12-08 manabase: −Ancient Den +Caves of Koilos; −Great Arashin City +Concealed Courtyard; −Plains +Isolated Chapel; −Swamp +Brightclimb Pathway (sources W 21→23, B 22→24). Optional next: −Rogue's Passage +Silent Clearing.
 
 # Commander
 1 Ria Ivor, Bane of Bladehold (ONE) 214
@@ -108,15 +109,17 @@
 1 Command Tower (FRC) 22
 1 Mana Confluence (EOS) 25
 1 Reflecting Pool (FRC) 23
-1 Great Arashin City (TDM) 257
+1 Concealed Courtyard (OTJ) 268
 1 Realm of Koh (TLA) 276
 1 Dalkovan Encampment (TDM) 253
 1 Abandoned Air Temple (TLA) 263
 1 Ifnir Deadlands (AKR) 302
-1 Ancient Den (AA2) 23
+1 Caves of Koilos (DMU) 244
 1 Scoured Barrens (M21) 250
-10 Plains (TRK) 318
-10 Swamp (TRK) 321
+9 Plains (TRK) 318
+1 Isolated Chapel (DOM) 241
+9 Swamp (TRK) 321
+1 Brightclimb Pathway // Grimclimb Pathway (ZNR) 259
 1 Mirrex (ONE) 254
 
 #~ +Bloated Processor | BENCH (builder ria): benched on the board

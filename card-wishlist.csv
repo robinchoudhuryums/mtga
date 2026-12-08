@@ -136,7 +136,7 @@ Liliana of the Veil,Legendary Planeswalker — Liliana,"+1: Each player discards
 Adarkar Wastes,Land,"{T}: Add {C}.
 {T}: Add {W} or {U}. This land deals 1 damage to you.",W/U,mana,DMU,243,Rare,91; 85; 95,,4.0,seed
 Caves of Koilos,Land,"{T}: Add {C}.
-{T}: Add {W} or {B}. This land deals 1 damage to you.",W/B,mana,DMU,244,Rare,91,,4.0,seed
+{T}: Add {W} or {B}. This land deals 1 damage to you.",W/B,mana,DMU,244,Rare,91; 113,,4.0,seed
 Relic of Legends,Artifact,"{T}: Add one mana of any color.
 Tap an untapped legendary creature you control: Add one mana of any color.",Colorless,mana,DMU,236,Uncommon,100,deck 100 round 5: ramp (taps 29 legendary creatures),2.5,seed
 "Teferi, Hero of Dominaria",Legendary Planeswalker — Teferi,"+1: Draw a card. At the beginning of the next end step, untap up to two lands.
@@ -145,7 +145,7 @@ Tap an untapped legendary creature you control: Add one mana of any color.",Colo
 Hinterland Harbor,Land,"This land enters tapped unless you control a Forest or an Island.
 {T}: Add {G} or {U}.",U/G,mana,DOM,240,Rare,95; 75-historic-brawl; 96,,4.0,seed
 Isolated Chapel,Land,"This land enters tapped unless you control a Plains or a Swamp.
-{T}: Add {W} or {B}.",W/B,mana,DOM,241,Rare,91,,4.0,seed
+{T}: Add {W} or {B}.",W/B,mana,DOM,241,Rare,91; 113,,4.0,seed
 Kamahl's Druidic Vow,Legendary Sorcery,"(You may cast a legendary sorcery only if you control a legendary creature or planeswalker.)
 Look at the top X cards of your library. You may put any number of land and/or legendary permanent cards with mana value X or less from among them onto the battlefield. Put the rest into your graveyard.",G,graveyard; selection,DOM,166,Rare,75-historic-brawl,,3.5,seed
 "Marwyn, the Nurturer",Legendary Creature — Elf Druid,"Whenever another Elf you control enters, put a +1/+1 counter on Marwyn.
@@ -631,7 +631,7 @@ Blooming Marsh,Land,"This land enters tapped unless you control two or fewer oth
 Botanical Sanctum,Land,"This land enters tapped unless you control two or fewer other lands.
 {T}: Add {G} or {U}.",U/G,mana,OTJ,267,Rare,95; 75-historic-brawl; 96,,4.0,seed
 Concealed Courtyard,Land,"This land enters tapped unless you control two or fewer other lands.
-{T}: Add {W} or {B}.",W/B,mana,OTJ,268,Rare,21; 6; 91; 93,Manabase upgrade: de-tapland Gastromancer (21) B->A; reusable across WB/BG/GW decks. Also de-taplands + firms black in deck 20 (Honor Among Thieves) — fungible. | Also Abzan reanimator deck 6 (Dead or Alive) — same WBG fixing; fungible craft.,6.5,hand
+{T}: Add {W} or {B}.",W/B,mana,OTJ,268,Rare,21; 6; 91; 93; 113,Manabase upgrade: de-tapland Gastromancer (21) B->A; reusable across WB/BG/GW decks. Also de-taplands + firms black in deck 20 (Honor Among Thieves) — fungible. | Also Abzan reanimator deck 6 (Dead or Alive) — same WBG fixing; fungible craft.,6.5,hand
 "Fblthp, Lost on the Range",Legendary Creature — Homunculus,"Ward {2}
 You may look at the top card of your library any time.
 The top card of your library has plot. The plot cost is equal to its mana cost.
@@ -958,6 +958,7 @@ Oasis of Renewal,Legendary Enchantment,"When Oasis of Renewal enters and wheneve
 When Oasis of Renewal enters and whenever a nonland card leaves your graveyard, seek a nonland card. This ability triggers only once each turn.",U/B/G,graveyard; etb; seek,YTDM,24,Rare,75-historic-brawl,,7.0,seed
 "Moraug, Fury of Akoum",Legendary Creature — Minotaur Warrior,"Each creature you control gets +1/+0 for each time it has attacked this turn.
 Landfall — Whenever a land you control enters, if it's your main phase, there's an additional combat phase after this phase. At the beginning of that combat, untap all creatures you control.",R,Minotaur; Warrior; landfall; pump; lands,ZNR,150,Mythic,92,,7.0,seed
+Brightclimb Pathway // Grimclimb Pathway,Land // Land,{T}: Add {W}. // {T}: Add {B}.,W/B,mana,ZNR,259,Rare,113,,4.0,seed
 Clearwater Pathway // Murkwater Pathway,Land // Land,{T}: Add {U}. // {T}: Add {B}.,U/B,mana,ZNR,260,Rare,91; 75-historic-brawl; 96,,4.0,seed
 Maddening Cacophony,Sorcery,"Kicker {3}{U}
 Each opponent mills eight cards. If this spell was kicked, instead each opponent mills half their library, rounded up.",U,mill; graveyard; kicker; value,ZNR,67,Rare,96,,3.0,seed
