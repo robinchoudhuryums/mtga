@@ -472,6 +472,10 @@ Choose one —
 • Creatures you control gain double strike until end of turn.
 • Untap all creatures you control. After this phase, there is an additional combat phase.
 Entwine {1}{R} (Choose both if you pay the entwine cost.)",R,entwine; double strike; combat; aggro,MAR,26,Mythic,92,,4.5,seed
+"Skithiryx, the Blight Dragon",Legendary Creature — Phyrexian Dragon Skeleton,"Flying
+Infect (This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)
+{B}: Skithiryx gains haste until end of turn.
+{B}{B}: Regenerate Skithiryx.",B,Phyrexian; Dragon; Skeleton; counters; flying; evasion; regenerate; haste; aggro,MAR,22,Mythic,113,,5.0,seed
 Teferi's Protection,Instant,"Until your next turn, your life total can't change and you gain protection from everything. All permanents you control phase out. (While they're phased out, they're treated as though they don't exist. They phase in before you untap during your untap step.)
 Exile Teferi's Protection.",W,,MAR,51,Mythic,100,,5.0,seed
 Traumatize,Sorcery,"Target player mills half their library, rounded down.",U,mill; graveyard,MAR,15,Mythic,96,,4.5,seed
@@ -595,6 +599,8 @@ Crew 1",U,vehicle; flying; evasion; crew; vehicles,NEO,62,Rare,100,,5.5,seed
 +1: Until your next turn, up to one target creature gets -3/-0.
 −2: Target player mills three cards. Then if a graveyard has twenty or more cards in it, you draw three cards. Otherwise, you draw a card.
 −X: Target player mills three times X cards.",U,Jace; planeswalker; graveyard; mill; card draw; compleated,ONE,57,Mythic,96,,10.0,seed
+Phyrexian Obliterator,Creature — Phyrexian Horror,"Trample
+Whenever a source deals damage to this creature, that source's controller sacrifices that many permanents of their choice.",B,Phyrexian; Horror; sacrifice; trample; evasion,ONE,105,Mythic,113,,4.5,seed
 Blackcleave Cliffs,Land,"This land enters tapped unless you control two or fewer other lands.
 {T}: Add {B} or {R}.",B/R,mana,ONE,248,Rare,93,,4.0,seed
 Darkslick Shores,Land,"This land enters tapped unless you control two or fewer other lands.

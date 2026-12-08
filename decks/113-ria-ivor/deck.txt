@@ -32,11 +32,11 @@
 1 Elesh Norn, Mother of Machines (ONE) 10
 1 Essence of Orthodoxy (MOM) 323
 1 Elesh Norn, Grand Cenobite (MUL) 3
-1 Seething Skitter-Priest (YONE) 27
+1 Phyrexian Obliterator (ONE) 105
 1 Aron, Benalia's Ruin (DMU) 193
 1 Elas il-Kor, Sadistic Pilgrim (DMU) 198
 1 Mite Overseer (ONE) 404
-1 Basilica Shepherd (ONE) 4
+1 Skithiryx, the Blight Dragon (MAR) 22
 1 Metastatic Evangel (MH3) 35
 1 Annex Sentry (ONE) 2
 1 Phyrexian Vindicator (ONE) 27
@@ -69,7 +69,7 @@
 1 Concerted Effort (MAR) 42
 1 Infested Fleshcutter (ONE) 17
 1 Skrelv's Hive (ONE) 34
-1 Charge of the Mites (ONE) 6
+1 Sunfall (MOM) 40
 1 Despark (WAR) 190
 1 Dire Tactics (IKO) 183
 1 Invasion of New Capenna // Holy Frazzle-Cannon (MOM) 238
@@ -115,15 +115,15 @@
 #~ +Bloated Processor | BENCH (builder ria): benched on the board
 #~ +Breach the Multiverse | BENCH (builder ria): benched on the board
 #~ +Compleated Huntmaster | BENCH (builder ria): benched on the board
-#~ +Concerted Effort | BENCH (builder ria): benched on the board
 #~ +Divine Visitation | BENCH (builder ria): benched on the board
-#~ +Drana and Linvala | BENCH (builder ria): benched on the board
 #~ +Gideon Blackblade | BENCH (builder ria): benched on the board
 #~ +Gul Dukat, Colonial Prefect | BENCH (builder ria): benched on the board
 #~ +Kambal, Consul of Allocation | BENCH (builder ria): benched on the board
-#~ +Niv-Mizzet, Ghost Counsel | BENCH (builder ria): benched on the board
 #~ +Norn's Fetchling | BENCH (builder ria): benched on the board
 #~ +Norn's Inquisitor | BENCH (builder ria): benched on the board
-#~ +Phyrexian Obliterator | BENCH (builder ria): benched on the board
-#~ +Sunfall | BENCH (builder ria): benched on the board
-#~ +Tomik, Wielder of Law | BENCH (builder ria): benched on the board
+#~ +Jawbone Duelist | BENCH (builder ria): benched on the board
+#~ +Phyrexian Awakening | BENCH (builder ria): benched on the board
+#~ +Progenitor Exarch | BENCH (builder ria): benched on the board
+#~ +Sinew Dancer | BENCH (builder ria): benched on the board
+#~ +Terror of Towashi | BENCH (builder ria): benched on the board
+#~ +The Meathook Massacre | BENCH (builder ria): benched on the board

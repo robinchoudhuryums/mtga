@@ -50,7 +50,6 @@ Avenger of the Fallen
 Azula, Cunning Usurper
 Badgermole
 Ball Lightning
-Basilica Shepherd
 Battle of Wolf 359
 Baxter Stockman
 Bejeweled Warg
@@ -388,6 +387,7 @@ Peter Parker
 Peter Parker // Amazing Spider-Man
 Petrify
 Photon, Lady of Light
+Phyrexian Obliterator
 Picard, Leading by Example
 Picklock Prankster // Free the Fae
 Pond Prophet
@@ -440,7 +440,6 @@ Scarlet Spider, Kaine
 Season of Weaving
 Secret of Bloodbending
 Seedglaive Mentor
-Seething Skitter-Priest
 Seismic Sense
 Seize the Day
 Sen Triplets
@@ -456,6 +455,7 @@ Silvergill Mentor
 Silverquill, the Disputant
 Simic Ascendancy
 Sinister Cryologist
+Skithiryx, the Blight Dragon
 Skyblade's Boon
 Skyskipper Duo
 Slick Imitator
