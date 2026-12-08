@@ -343,3 +343,14 @@ Smuggler's Surprise; permanent hexproof for Wolverine once he has a counter). St
 Jitte, Chocobo Kick, Colossal Majesty, Rishkar's Expertise, Solphim, Kogla, Llanowar Elves,
 Blossoming Defense. Spice: Legolas's Quick Reflexes, Branching Evolution, The Earth Crystal,
 Two-Handed Axe, Ghalta. 60+ extra bite/fight commons exist; none beat what is in.
+
+## 7. Re-grade against deck 114 after rounds 1-2 (2026-12-08)
+
+The deck now runs Dr. Joseph M'Benga (doubles counters), 10 Mutants with Collective Inferno, and
+four Equipment. Up: Michelangelo Mutant BFF, Hulk Brutal Brawler, Casey Jones, Goldvein Hydra,
+Thorin (★★); World War Hulk, Troll Negotiations (★★★); Big Bertha, Renata, Voldaren Thrillseeker,
+Raubahn (★); Lukamina (★★), Cacophony Scamp, Redshift, Two-Handed Axe, Ashaya (★) from the owner's
+notes. Proposed package (on the board): WWH/Ashroot, Kogla/Khenra, Lukamina/Invasion of Ikoria,
+Michelangelo/Fierce Fighter, Hulk/Terror, Casey/Questing Beast, Seifer/Origin of Metalbending,
+Sunder/Vorinclex (owner's). Measured: interaction 22, card advantage 9, avg MV 3.41, 26 creatures,
+10 Mutants, floor A.

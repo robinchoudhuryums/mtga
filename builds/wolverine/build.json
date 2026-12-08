@@ -1087,9 +1087,9 @@
   },
   "World War Hulk": {
    "group": "Power doubling",
-   "text": "Free R/G creature, three +1/+1 counters, then double power with trample: a three-turn plan that ends in a big hit.",
+   "text": "RE-GRADED UP: chapter II's three +1/+1 counters become six under M'Benga, then chapter III doubles power with trample. Chapter I casts a creature free.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Neyith of the Dire Hunt": {
@@ -1290,9 +1290,9 @@
   },
   "Michelangelo, Mutant BFF": {
    "group": "Mutant support",
-   "text": "Creatures with counters can be blocked by only one creature, and Mutagen tokens are a counter source. A 4/4 Mutant.",
+   "text": "RE-GRADED UP (2026-12-08, deck 114 now runs M'Benga and 10 Mutants): creatures with counters can't be blocked by more than one, which reaches Wolverine every turn; Mutagen tokens are more counters for M'Benga to double. A 4/4 Mutant.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Questing Beast": {
@@ -1325,9 +1325,9 @@
   },
   "Casey Jones, Back Alley Brute": {
    "group": "Bodies",
-   "text": "Pings an opponent whenever you put +1/+1 counters on a creature, which Wolverine does every turn he fights.",
+   "text": "RE-GRADED UP: whenever you put +1/+1 counters on a creature, Casey deals that much damage to an opponent. M'Benga doubles the counters; Halana and Alena, Hulk and Fight Rigging trigger it every turn; Absorbing Man and Twinflame double the damage.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Red Hulk": {
@@ -1346,9 +1346,9 @@
   },
   "Hulk, Brutal Brawler": {
    "group": "Bodies",
-   "text": "Must attack, but every attack puts a +1/+1 counter on each other creature, Wolverine included (+2 damage per counter).",
+   "text": "RE-GRADED UP: each attack puts a +1/+1 counter on every other creature (two each with M'Benga), feeding Raphael the Muscle (creatures with counters deal double), Michelangelo and Casey Jones. Must attack each combat.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Heiko Yamazaki, the General": {
@@ -1437,9 +1437,9 @@
   },
   "Raubahn, Bull of Ala Mhigo": {
    "group": "Equipment",
-   "text": "Moves an Equipment onto an attacker for free; only as good as the Equipment count (Mjölnir, Fiendlash, Bilbo's Ring).",
+   "text": "RE-GRADED UP: moves Embercleave, Mjölnir or Fiendlash onto an attacker for free each combat.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Iron Fist, Living Weapon": {
@@ -1479,9 +1479,9 @@
   },
   "Voldaren Thrillseeker": {
    "group": "Bodies",
-   "text": "Backup puts two +1/+1 counters on Wolverine (+4 damage per hit), but the granted sacrifice ability should never be used on him.",
+   "text": "RE-GRADED UP: backup 2 puts four counters on Wolverine under M'Benga. Never use the granted sacrifice on him.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Sif's Spearmaster": {
@@ -1500,9 +1500,9 @@
   },
   "Thorin, Mountain-king": {
    "group": "Equipment",
-   "text": "Attaches every Equipment at once and then bites; needs the Equipment package.",
+   "text": "RE-GRADED UP: the deck now runs Embercleave, Mjölnir, Fiendlash and Herd Heirloom, so Thorin attaches them all to Wolverine at once and then bites with him (doubled, and doubled again by Mjölnir).",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Combustion Man": {
@@ -1619,9 +1619,9 @@
   },
   "Renata, Called to the Hunt": {
    "group": "Bodies",
-   "text": "Your other creatures enter with a +1/+1 counter, Wolverine's recasts included.",
+   "text": "RE-GRADED UP: every other creature enters with an extra counter, doubled by M'Benga (Wolverine's recasts included).",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Ashaya, Soul of the Wild": {
@@ -1647,9 +1647,9 @@
   },
   "Goldvein Hydra": {
    "group": "Bodies",
-   "text": "Scales with X, has haste and trample, and leaves Treasures when it dies. Flexible.",
+   "text": "RE-GRADED UP: X counters doubled by M'Benga, so X=3 is a 6/6 haste trampler for four, leaving Treasures when it dies.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Arni Slays the Troll": {
@@ -1759,9 +1759,9 @@
   },
   "Troll Negotiations": {
    "group": "Fight / bite",
-   "text": "Two counters, then fight: he hits for 8 from a 2/2 and keeps the counters.",
+   "text": "RE-GRADED UP: its two +1/+1 counters become four under M'Benga before the fight. (Cut by the owner earlier.)",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Vorinclex // The Grand Evolution": {
@@ -2151,9 +2151,9 @@
   },
   "Big Bertha": {
    "group": "Bodies",
-   "text": "An X-sized Mutant that grows itself; mana sink.",
+   "text": "RE-GRADED UP: a Mutant whose X counters and {1}{G} counter are doubled by M'Benga; a mana sink that grows fast.",
    "graded_at": {
-    "builds/wolverine/seed.txt": "342139c50c1c"
+    "114": "03acf1ec990a"
    }
   },
   "Smuggler's Surprise": {
@@ -2617,8 +2617,8 @@
   },
   "World War Hulk": {
    "S": {
-    "m": "★★",
-    "graded_at": "342139c50c1c"
+    "m": "★★★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Neyith of the Dire Hunt": {
@@ -2791,8 +2791,8 @@
   },
   "Michelangelo, Mutant BFF": {
    "S": {
-    "m": "★",
-    "graded_at": "342139c50c1c"
+    "m": "★★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Questing Beast": {
@@ -2821,8 +2821,8 @@
   },
   "Casey Jones, Back Alley Brute": {
    "S": {
-    "m": "◇",
-    "graded_at": "342139c50c1c"
+    "m": "★★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Red Hulk": {
@@ -2839,8 +2839,8 @@
   },
   "Hulk, Brutal Brawler": {
    "S": {
-    "m": "★",
-    "graded_at": "342139c50c1c"
+    "m": "★★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Heiko Yamazaki, the General": {
@@ -2917,8 +2917,8 @@
   },
   "Raubahn, Bull of Ala Mhigo": {
    "S": {
-    "m": "◇",
-    "graded_at": "342139c50c1c"
+    "m": "★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Iron Fist, Living Weapon": {
@@ -2953,8 +2953,8 @@
   },
   "Voldaren Thrillseeker": {
    "S": {
-    "m": "◇",
-    "graded_at": "342139c50c1c"
+    "m": "★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Sif's Spearmaster": {
@@ -2971,8 +2971,8 @@
   },
   "Thorin, Mountain-king": {
    "S": {
-    "m": "★",
-    "graded_at": "342139c50c1c"
+    "m": "★★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Combustion Man": {
@@ -3073,8 +3073,8 @@
   },
   "Renata, Called to the Hunt": {
    "S": {
-    "m": "◇",
-    "graded_at": "342139c50c1c"
+    "m": "★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Ashaya, Soul of the Wild": {
@@ -3097,8 +3097,8 @@
   },
   "Goldvein Hydra": {
    "S": {
-    "m": "★",
-    "graded_at": "342139c50c1c"
+    "m": "★★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Arni Slays the Troll": {
@@ -3193,8 +3193,8 @@
   },
   "Troll Negotiations": {
    "S": {
-    "m": "★★",
-    "graded_at": "342139c50c1c"
+    "m": "★★★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Vorinclex // The Grand Evolution": {
@@ -3529,8 +3529,8 @@
   },
   "Big Bertha": {
    "S": {
-    "m": "◇",
-    "graded_at": "342139c50c1c"
+    "m": "★",
+    "graded_at": "03acf1ec990a"
    }
   },
   "Smuggler's Surprise": {
