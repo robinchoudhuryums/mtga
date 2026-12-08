@@ -12,7 +12,7 @@
 #: archetype: and the death payoffs (Liliana Dreadhorde General, Vraan, Teysa, Drivnod, Elenda, Vito) cash it in. Two
 #: archetype: clocks from one board: combat damage and poison. DISTINCT from the roster's other W/B decks: the Mite
 #: archetype: engine and the Phyrexian token payoffs are its own.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 19, card advantage 8)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 18, card advantage 8)
 #: protect: Skrelv, Defector Mite; Mondrak, Glory Dominus; Elesh Norn, Mother of Machines; Essence of Orthodoxy
 #: notes: 2026-12-07 drafted from the owner's Ria Ivor pile (.cycle/ria-analysis.md; board builds/ria) plus outside cards:
 #: notes: Liliana Dreadhorde General, Elspeth Storm Slayer, Exalted Sunborn, Infernal Grasp, Vanishing Verse, Intangible
@@ -27,6 +27,7 @@
 #: notes: Obliterator, then −Obliterator +Gul Dukat; −Basilica Shepherd +Skithiryx; −Charge of the Mites +Sunfall;
 #: notes: −Patchwork Banner +Chronicle of Victory (name Phyrexian; also the team's trample source for Concerted Effort).
 #: notes: Lifegain engine: Niv-Mizzet draws, Rodolf reanimates and Gul Dukat doubles life loss; order Dukat before Rodolf.
+#: notes: 2026-12-08: −Annex Sentry +Breach the Multiverse (with Chronicle naming Phyrexian, Breach makes the whole team Phyrexian).
 
 # Commander
 1 Ria Ivor, Bane of Bladehold (ONE) 214
@@ -44,7 +45,6 @@
 1 Mite Overseer (ONE) 404
 1 Skithiryx, the Blight Dragon (MAR) 22
 1 Metastatic Evangel (MH3) 35
-1 Annex Sentry (ONE) 2
 1 Phyrexian Vindicator (ONE) 27
 1 Grafted Butcher (MOM) 109
 1 Vraan, Executioner Thane (ONE) 114
@@ -96,6 +96,7 @@
 1 Black Market Connections (HBG) 145
 1 Cathars' Crusade (JMP) 95
 1 Vraska, Betrayal's Sting (ONE) 115
+1 Breach the Multiverse (MOM) 94
 
 # Lands
 1 Rogue's Passage (HOC) 212
