@@ -27,899 +27,3236 @@
  "cards": [
   {
    "name": "Wolverine, Claws Out",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Wolverine, Fierce Fighter",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Bulk Up",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tifa's Limit Break",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Devilish Valet",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Temur Battle Rage",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tifa Lockhart",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Epic Fight",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mightform Harmonizer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Reckless Amplimancer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "God-Eternal Rhonas",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Unnatural Growth",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "World War Hulk",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Neyith of the Dire Hunt",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Skullspore Nexus",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Exponential Growth",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Zopandrel, Hunger Dominus",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Grunn, the Lonely King",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Targ Nar, Demon-Fang Gnoll",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Markov Blademaster",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Mjölnir, Hammer of Thor",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Efreet Flamepainter",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Calamity Bearer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Seifer Almasy",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Charging Tuskodon",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Collective Inferno",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Raphael, the Muscle",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Gratuitous Violence",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Twinflame Tyrant",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Fiendish Duo",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Goblin Goliath",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Absorbing Man and Titania",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Artillery Enthusiast",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Cacophony Scamp",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Convenient Target",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Garruk, Savage Herald",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Thorn Elemental",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Invasion of Ikoria // Zilortha, Apex of Ikoria",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Proud Wildbonder",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Gornog, the Red Reaper",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Michelangelo, Mutant BFF",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Questing Beast",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Full Steam Ahead",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Flopsie, Bumi's Buddy",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sunder Shaman",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Casey Jones, Back Alley Brute",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Red Hulk",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "X-23, Deadly Weapon",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hulk, Brutal Brawler",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Heiko Yamazaki, the General",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Sigil of Valor",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Bilbo's Ring",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Demonic Ruckus",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ferocious Tigorilla",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Wilson, Bear Comrade",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mutable Pupa",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Lukamina, Moon Druid",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Eater of Virtue",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Crystalline Giant",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Fiendlash",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Fling",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Raubahn, Bull of Ala Mhigo",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Iron Fist, Living Weapon",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Jack of Hearts, Volatile Hero",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Kazuul's Fury // Kazuul's Cliffs",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Origin of Thor",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Pain for All",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Voldaren Thrillseeker",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sif's Spearmaster",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Nibelheim Aflame",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Thorin, Mountain-king",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Combustion Man",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Chandra's Ignition",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Lukka, Coppercoat Outcast",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Surtland Flinger",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Terror of the Peaks",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Bionic Blow",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Galuf's Final Act",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hunter's Talent",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ram Through",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Marwyn, the Nurturer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Signature Slam",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tandem Takedown",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Topiary Lecturer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Exuberant Wolfbear",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Galion, Elvenking's Butler",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Momentous Fall",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Renata, Called to the Hunt",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ashaya, Soul of the Wild",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Greensleeves, Maro-Sorcerer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Return of the Wildspeaker",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Goldvein Hydra",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Arni Slays the Troll",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Stump Stomp // Burnwillow Clearing",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ravenous Tyrannosaurus",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Cosmic Cube",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Song of Freyalise",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Thunderous Velocipede",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Cheering Crowd",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "The Last Agni Kai",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Smellerbee, Rebel Fighter",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Algorithmic Ferocity",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Meltstrider's Resolve",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Inscription of Abundance",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Fight Rigging",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Pitiless Fists",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Outmuscle",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Troll Negotiations",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Vorinclex // The Grand Evolution",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Primal Might",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Domri, Anarch of Bolas",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Domri Rade",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ulrich of the Krallenhorde // Ulrich, Uncontested Alpha",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Colossal Growth",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Yavimaya Iconoclast",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Bonded Herdbeast // Plated Kilnbeast",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Goblin Anarchomancer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hajar, Loyal Bodyguard",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hull Breach",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Kessig Naturalist // Lord of the Ulvenwald",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Konstrari Charm",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Redshift, Rocketeer Chief",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ruby, Daring Tracker",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Spider Manifestation",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Bitter Work",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Cabaretti Revels",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Gangly Stompling",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hit It!",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Khenra Charioteer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Kraven, Proud Predator",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Jolene, Plundering Pugilist",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Radha, Heart of Keld",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Rhythm of the Wild",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Rubblebelt Rioters",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Samut, Vizier of Naktamun",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tovolar, Dire Overlord // Tovolar, the Midnight Scourge",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ashroot Animist",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Cactusfolk Sureshot",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Domri, Chaos Bringer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Halana and Alena, Partners",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Grand Warlord Radha",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Minsc & Boo, Timeless Heroes",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Radha, Coalition Warlord",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Raggadragga, Goreguts Boss",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Rubblebelt Raiders",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Quartzwood Crasher",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Zilortha, Strength Incarnate",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Xenagos, God of Revels",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Pyrewood Gearhulk",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Phylath, World Sculptor",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Rhino, Barreling Brute",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Worldsoul's Rage",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Colossus, Steel Stalwart",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Colossification",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Raph & Mikey, Troublemakers",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Dal R'El, Augment Orphan",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Whirlwind, Killer Cyclone",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Raphael, the Nightwatcher",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Black Tom Cassidy",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Darwin, Adaptive Mutant",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mona Lisa, Science Geek",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Michelangelo, Improviser",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Rampaging Ursaguana",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Big Bertha",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Smuggler's Surprise",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Heroic Intervention",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Overprotect",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Collective Resistance",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Gaea's Gift",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tyvar's Stand",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Yuan-Ti Scaleshield",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Purphoros, Bronze-Blooded",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Origin of Metalbending",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Invasion of Ixalan // Belligerent Regisaur",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Strength of Will",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Efflorescence",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tyvar, the Pummeler",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Nylea, Keen-Eyed",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   }
  ],
- "reasons": {}
+ "reasons": {
+  "Wolverine, Claws Out": {
+   "group": "Mutant support",
+   "text": "Doubles the power of every attacking Mutant, and the commander is one: he attacks at twice his power and his damage doubles again (4×). Also deals his own damage as though unblocked. A 2/5 body that survives most fights.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Wolverine, Fierce Fighter": {
+   "group": "Fight / bite",
+   "text": "Haste 3/5 whose ETB fight is a removal spell on a body (rule 6: a second fighter when the commander is away). Not the commander, so his own damage is not doubled.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Bulk Up": {
+   "group": "Power doubling",
+   "text": "Instant: double his power before a bite or combat, so the doubled damage doubles again. Flashback makes it two uses.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Tifa's Limit Break": {
+   "group": "Power doubling",
+   "text": "One mana flexible trick: +2/+2 to win a fight, double for {2} more, triple late. Saves him from damage-based removal too.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Devilish Valet": {
+   "group": "Off-plan",
+   "text": "Doubles only its own power off creature entries; the deck is not a creature-flood engine.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Temur Battle Rage": {
+   "group": "Finisher",
+   "text": "Double strike plus trample on Wolverine: two hits, each doubled. With any power doubler it is lethal from a mid-size Wolverine.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Tifa Lockhart": {
+   "group": "Bodies",
+   "text": "A landfall-doubling 2-drop with trample; fine early pressure, but it doubles only itself.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Epic Fight": {
+   "group": "Fight / bite",
+   "text": "Choose both: double his power and toughness, THEN he fights. A 2/2 becomes 4/4 and deals 8. Core engine card (rule 1, rule 8).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Mightform Harmonizer": {
+   "group": "Power doubling",
+   "text": "Every land drop doubles a target creature's power; aim it at Wolverine before combat. Warp {2}{G} gets the trigger early.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Reckless Amplimancer": {
+   "group": "Bodies",
+   "text": "Doubles only itself for five mana; filler.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "God-Eternal Rhonas": {
+   "group": "Bodies",
+   "text": "ETB doubles the team's power (one turn), deathtouch 5/5, comes back third from the top. A good body, not an engine.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Unnatural Growth": {
+   "group": "Power doubling",
+   "text": "Doubles every creature's power and toughness at EVERY combat, both players' — Wolverine attacks at 2× and blocks at 2×. {G}{G}{G}{G} wants a green-heavy base.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "World War Hulk": {
+   "group": "Power doubling",
+   "text": "Free R/G creature, three +1/+1 counters, then double power with trample: a three-turn plan that ends in a big hit.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Neyith of the Dire Hunt": {
+   "group": "Card advantage",
+   "text": "Draws whenever your creatures fight or become blocked: every fight spell becomes a cantrip (rule 7). Its lure (double power, must be blocked) makes the blocker die to doubled damage and triggers his counter.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "The Skullspore Nexus": {
+   "group": "Power doubling",
+   "text": "Costs less by his power; {2},{T} doubles power every turn; dead nontoken creatures become big Fungus Dinosaurs. Slow but repeatable.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Exponential Growth": {
+   "group": "Finisher",
+   "text": "X=2 quadruples his power, then his damage doubles: a kill from a 4/4 with trample or evasion.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Zopandrel, Hunger Dominus": {
+   "group": "Power doubling",
+   "text": "The Unnatural Growth effect on a 7-mana body with reach. Strong but slow; pick one of the two if the curve is tight.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Grunn, the Lonely King": {
+   "group": "Bodies",
+   "text": "Big kicked body that doubles attacking alone; competes with Wolverine for the solo attack.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Targ Nar, Demon-Fang Gnoll": {
+   "group": "Bodies",
+   "text": "Small R/G 2-drop; its pump is expensive.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw": {
+   "group": "Off-plan",
+   "text": "Wants Wolves and Werewolves to cast what it exiles.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Markov Blademaster": {
+   "group": "Bodies",
+   "text": "Double-strike grower; only itself.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Mjölnir, Hammer of Thor": {
+   "group": "Damage doubling",
+   "text": "ETB deals 4 to a creature (removal) and doubles all damage the equipped creature deals: on Wolverine that is 4×, fights included.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Efreet Flamepainter": {
+   "group": "Card advantage",
+   "text": "Double strike recasts a spell from the graveyard on a hit; good value if it connects, fragile 1/4.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Calamity Bearer": {
+   "group": "Damage doubling",
+   "text": "Giants only; Wolverine is a Mutant Berserker Hero (rule 2).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Seifer Almasy": {
+   "group": "Finisher",
+   "text": "Attacking alone grants double strike (Wolverine as the solo attacker), and a hit recasts an instant or sorcery with MV 3 or less from the graveyard: Epic Fight again.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Charging Tuskodon": {
+   "group": "Bodies",
+   "text": "Doubles only its own damage to players.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Collective Inferno": {
+   "group": "Damage doubling",
+   "text": "Name Mutant: Wolverine and every Mutant deal double, so he deals 4×. Convoke makes it cheap.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Raphael, the Muscle": {
+   "group": "Damage doubling",
+   "text": "Creatures with counters deal double damage; Wolverine collects +1/+1 counters every turn he damages a creature, so 4×. A Mutant himself.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Gratuitous Violence": {
+   "group": "Damage doubling",
+   "text": "Every creature you control deals double, fights included: Wolverine 4×. {R}{R}{R} pulls against Unnatural Growth's {G}{G}{G}{G}; check sources at draft.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Twinflame Tyrant": {
+   "group": "Damage doubling",
+   "text": "Double damage to opponents and their permanents (fights count) on a 3/5 flier that blocks the fliers R/G struggles with (rule 7).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Fiendish Duo": {
+   "group": "Damage doubling",
+   "text": "Doubles damage to opponents only, so it reaches his attacks but not his fights (rule 2). A 6-mana first striker.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Goblin Goliath": {
+   "group": "Damage doubling",
+   "text": "An activated opponent-only doubler on a Goblin Mutant (Collective Inferno naming Mutant covers it). Costly to use.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Absorbing Man and Titania": {
+   "group": "Damage doubling",
+   "text": "Doubles damage from every creature you control, fights included: Wolverine 4×. An on-colour 4/5 for five.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Artillery Enthusiast": {
+   "group": "Evasion",
+   "text": "A 1-drop that gives modified creatures menace; Wolverine is modified the first time he gets a counter.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Cacophony Scamp": {
+   "group": "Off-plan",
+   "text": "A small proliferate/sacrifice piece with no home here.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Convenient Target": {
+   "group": "Evasion",
+   "text": "One-mana aura: +1/+1 and suspect (menace) on Wolverine, and it returns from the graveyard. Gives up his blocking.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Garruk, Savage Herald": {
+   "group": "Fight / bite",
+   "text": "+1 digs a creature into hand every turn (rule 7), −2 is a bite through Wolverine at 2×. Card advantage and removal on one card.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Thorn Elemental": {
+   "group": "Bodies",
+   "text": "Seven mana for a 7/7 that ignores blockers.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
+   "group": "Ramp / tutor",
+   "text": "X tutors any non-Human creature straight onto the battlefield (Unnatural Growth is an enchantment, but Absorbing Man, Questing Beast, Neyith are all reachable). The back face lets non-Humans, Wolverine included, ignore blockers.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Proud Wildbonder": {
+   "group": "Evasion",
+   "text": "Creatures with trample ignore blockers; Wolverine needs a trample source first.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Gornog, the Red Reaper": {
+   "group": "Off-plan",
+   "text": "A Warrior payoff; Wolverine is a Berserker.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Michelangelo, Mutant BFF": {
+   "group": "Mutant support",
+   "text": "Creatures with counters can be blocked by only one creature, and Mutagen tokens are a counter source. A 4/4 Mutant.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Questing Beast": {
+   "group": "Bodies",
+   "text": "Haste, deathtouch, vigilance 4/4; deathtouch makes it a fight card when he is away (rule 6), and its no-prevention clause beats fogs.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Full Steam Ahead": {
+   "group": "Finisher",
+   "text": "Team +2/+2, trample and one-blocker-only for a turn; a go-wide finisher in a deck that goes tall.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Flopsie, Bumi's Buddy": {
+   "group": "Evasion",
+   "text": "One-blocker-only for power 4+; six mana.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Sunder Shaman": {
+   "group": "Interaction",
+   "text": "A 5/5 that destroys an artifact or enchantment each hit: one of R/G's few noncreature answers (rule 7). {R}{R}{G}{G}.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Casey Jones, Back Alley Brute": {
+   "group": "Bodies",
+   "text": "Pings an opponent whenever you put +1/+1 counters on a creature, which Wolverine does every turn he fights.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Red Hulk": {
+   "group": "Bodies",
+   "text": "Enrage grows him and shoots on every damage event; a fighter of his own, at six mana.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "X-23, Deadly Weapon": {
+   "group": "Mutant support",
+   "text": "Grows with each Mutant entering; only as good as the Mutant count.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Hulk, Brutal Brawler": {
+   "group": "Bodies",
+   "text": "Must attack, but every attack puts a +1/+1 counter on each other creature, Wolverine included (+2 damage per counter).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Heiko Yamazaki, the General": {
+   "group": "Off-plan",
+   "text": "Samurai/Warrior artifact recursion; no artifacts to recur.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Sigil of Valor": {
+   "group": "Evasion",
+   "text": "Wolverine attacking alone gets +1/+1 per other creature; cheap equip, needs a board.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Bilbo's Ring": {
+   "group": "Protection",
+   "text": "During your turn, hexproof and unblockable: his fight spells cannot be answered in response, and his doubled damage connects. Attacking alone draws a card (rule 7). Equip {4} is steep.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Demonic Ruckus": {
+   "group": "Evasion",
+   "text": "+1/+1, menace and trample on Wolverine, and it draws a card when it leaves.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Ferocious Tigorilla": {
+   "group": "Bodies",
+   "text": "Vanilla-plus 4-drop.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Wilson, Bear Comrade": {
+   "group": "Bodies",
+   "text": "A ward 2-drop with reach and trample; filler.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Mutable Pupa": {
+   "group": "Off-plan",
+   "text": "Copies keywords from creatures entering; too slow.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Lukamina, Moon Druid": {
+   "group": "Ramp / tutor",
+   "text": "Seeks a land on cast; marginal ramp.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Eater of Virtue": {
+   "group": "Off-plan",
+   "text": "Wants creatures dying with keywords.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Crystalline Giant": {
+   "group": "Bodies",
+   "text": "Random counters on a 3/3 artifact.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Fiendlash": {
+   "group": "Fight / bite",
+   "text": "+2/+0 and reach on Wolverine; whenever he is dealt damage (every fight) he deals his power to a player, doubled. Turns each fight into face damage too.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Fling": {
+   "group": "Off-plan",
+   "text": "The damage source is Fling, not Wolverine, so nothing doubles, and it costs a creature.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Raubahn, Bull of Ala Mhigo": {
+   "group": "Equipment",
+   "text": "Moves an Equipment onto an attacker for free; only as good as the Equipment count (Mjölnir, Fiendlash, Bilbo's Ring).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Iron Fist, Living Weapon": {
+   "group": "Bodies",
+   "text": "Taps to shoot when you target your own creature; the deck does that often, but it is a 2/3.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Jack of Hearts, Volatile Hero": {
+   "group": "Bodies",
+   "text": "Flying, haste, a death sweep and a costly refill; awkward here.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Kazuul's Fury // Kazuul's Cliffs": {
+   "group": "Ramp / tutor",
+   "text": "A land that is also a Fling. The Fling half is not doubled (the spell is the source), but a modal land costs no slot.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Origin of Thor": {
+   "group": "Finisher",
+   "text": "Loots, grows a creature per spell, then chapter III has Wolverine deal his power to EACH opponent, doubled.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Pain for All": {
+   "group": "Fight / bite",
+   "text": "On Wolverine: an ETB bite at 2× (creature or face), then every time he is dealt damage (each fight) he deals that much to each opponent, doubled.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Voldaren Thrillseeker": {
+   "group": "Bodies",
+   "text": "Backup puts two +1/+1 counters on Wolverine (+4 damage per hit), but the granted sacrifice ability should never be used on him.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Sif's Spearmaster": {
+   "group": "Bodies",
+   "text": "Taps to ping for its own power; small.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Nibelheim Aflame": {
+   "group": "Interaction",
+   "text": "Wolverine deals his power to EACH other creature, doubled: a sweeper that spares him (it hits your other creatures too). Flashback refills four cards.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Thorin, Mountain-king": {
+   "group": "Equipment",
+   "text": "Attaches every Equipment at once and then bites; needs the Equipment package.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Combustion Man": {
+   "group": "Interaction",
+   "text": "Attack trigger destroys a permanent unless its controller takes damage; the opponent chooses.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Chandra's Ignition": {
+   "group": "Interaction",
+   "text": "Wolverine deals his power to each other creature AND each opponent, doubled: a one-sided-feeling wipe plus a burn finish.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Lukka, Coppercoat Outcast": {
+   "group": "Card advantage",
+   "text": "+1 exiles three to cast creatures from; −2 exiles your own creature for a bigger one. Clunky here.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Surtland Flinger": {
+   "group": "Off-plan",
+   "text": "Its sacrifice damage is Giant-scaled; the deck has no Giants.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Terror of the Peaks": {
+   "group": "Bodies",
+   "text": "Every creature entering shoots for its power, and spells targeting it cost 3 life. Strong on its own merits.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Bionic Blow": {
+   "group": "Fight / bite",
+   "text": "X pump, then a one-sided bite: Wolverine deals (power + X) × 2 without taking damage back (rule 8).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Galuf's Final Act": {
+   "group": "Protection",
+   "text": "+1/+0 and a death clause that passes his power as counters to another creature; a consolation, not protection.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Hunter's Talent": {
+   "group": "Fight / bite",
+   "text": "ETB bite at 2×, level 2 gives an attacker trample every turn, level 3 draws each end step with a power 4+ creature (rule 7). Three useful modes.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Ram Through": {
+   "group": "Fight / bite",
+   "text": "Two-mana instant bite at 2×; with trample the excess hits the player.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Marwyn, the Nurturer": {
+   "group": "Ramp / tutor",
+   "text": "Grows off Elves; the deck has none.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Signature Slam": {
+   "group": "Fight / bite",
+   "text": "Instant: a +1/+1 counter on Wolverine, then each modified creature bites the same target. Grows him and removes at 2×.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Tandem Takedown": {
+   "group": "Fight / bite",
+   "text": "Instant: two of your creatures each bite; Wolverine's half is doubled. Can split across two targets.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Topiary Lecturer": {
+   "group": "Ramp / tutor",
+   "text": "Taps for green equal to its power; grows with increment.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Exuberant Wolfbear": {
+   "group": "Off-plan",
+   "text": "Copies its size onto a Human; Wolverine is not Human.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Galion, Elvenking's Butler": {
+   "group": "Bodies",
+   "text": "Sets another attacker's base size to 4/4; a small boost to a 2/2 Wolverine early.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Momentous Fall": {
+   "group": "Card advantage",
+   "text": "Sacrifice a big creature to draw its power in cards; a refill when a creature is about to die anyway.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Renata, Called to the Hunt": {
+   "group": "Bodies",
+   "text": "Your other creatures enter with a +1/+1 counter, Wolverine's recasts included.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Ashaya, Soul of the Wild": {
+   "group": "Ramp / tutor",
+   "text": "Makes nontoken creatures Forests (mana) and is huge on its own; odd but real ramp.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Greensleeves, Maro-Sorcerer": {
+   "group": "Bodies",
+   "text": "Land-sized body and a 3/3 Badger per land drop; strong in a vacuum, off the Wolverine plan.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Return of the Wildspeaker": {
+   "group": "Card advantage",
+   "text": "Draws cards equal to the greatest power among your non-Humans, and Wolverine is not Human: a grown commander refills the hand (rule 7). The other mode is a team pump.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Goldvein Hydra": {
+   "group": "Bodies",
+   "text": "Scales with X, has haste and trample, and leaves Treasures when it dies. Flexible.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Arni Slays the Troll": {
+   "group": "Fight / bite",
+   "text": "Two-mana saga: chapter I fights (Wolverine at 2×), II ramps a red mana and adds two +1/+1 counters, III gains life. Every chapter helps.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Stump Stomp // Burnwillow Clearing": {
+   "group": "Fight / bite",
+   "text": "A one-sided bite at 2× that is also a dual land when you need a land.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Ravenous Tyrannosaurus": {
+   "group": "Bodies",
+   "text": "Bites on every attack with excess to the player; six mana.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Cosmic Cube": {
+   "group": "Card advantage",
+   "text": "Every attack casts a free spell from the top six with MV up to Wolverine's power. Card advantage that scales with him; ward {2}.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Song of Freyalise": {
+   "group": "Ramp / tutor",
+   "text": "Two turns of creature mana, then a team counter and indestructible turn.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Thunderous Velocipede": {
+   "group": "Bodies",
+   "text": "Your creatures enter with extra counters, so Wolverine's recasts arrive bigger; a 5/5 trample vehicle besides.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Cheering Crowd": {
+   "group": "Ramp / tutor",
+   "text": "Opponents can also use it to ramp.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "The Last Agni Kai": {
+   "group": "Fight / bite",
+   "text": "Two-mana instant fight; excess damage from his doubled hit becomes red mana to keep casting.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Smellerbee, Rebel Fighter": {
+   "group": "Card advantage",
+   "text": "Haste for everything else, and an attack refill; better in a wide deck.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Algorithmic Ferocity": {
+   "group": "Fight / bite",
+   "text": "One mana: indestructible, then fight. The indestructible makes a fight free of the regenerate tax (rule 3, rule 8).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Meltstrider's Resolve": {
+   "group": "Fight / bite",
+   "text": "One-mana aura: ETB fight, +0/+2 so he survives it, and only one creature can block him afterwards.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Inscription of Abundance": {
+   "group": "Fight / bite",
+   "text": "Instant: two +1/+1 counters, life, or a fight; kicked does all three. Counters first, then the fight, is the ideal order.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Fight Rigging": {
+   "group": "Power doubling",
+   "text": "A +1/+1 counter on Wolverine every combat, and once he reaches 7 power a free card from hideaway.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Pitiless Fists": {
+   "group": "Fight / bite",
+   "text": "ETB fight and a permanent +2/+2 on him; four mana.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Outmuscle": {
+   "group": "Fight / bite",
+   "text": "Counter then fight; with three green spent he is also indestructible for the fight.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Troll Negotiations": {
+   "group": "Fight / bite",
+   "text": "Two counters, then fight: he hits for 8 from a 2/2 and keeps the counters.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Vorinclex // The Grand Evolution": {
+   "group": "Ramp / tutor",
+   "text": "A 6/6 reach trampler that puts two Forests in hand; late it becomes a saga that turns your creatures into repeatable fighters.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Primal Might": {
+   "group": "Fight / bite",
+   "text": "X pump then fight: scales from early removal to a late blowout.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Domri, Anarch of Bolas": {
+   "group": "Fight / bite",
+   "text": "Static +1/+0 (+2 damage for him), +1 ramps, −2 fights. Three useful modes at three mana.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Domri Rade": {
+   "group": "Card advantage",
+   "text": "+1 digs for creatures (rule 7), −2 fights.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Ulrich of the Krallenhorde // Ulrich, Uncontested Alpha": {
+   "group": "Bodies",
+   "text": "+4/+4 on entry and a fight when it transforms; depends on spell counts each turn.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Colossal Growth": {
+   "group": "Power doubling",
+   "text": "Instant +3/+3, or +4/+4 with trample and haste kicked: +8 damage through him.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Yavimaya Iconoclast": {
+   "group": "Bodies",
+   "text": "A kicked 3/2 trampler; filler.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Bonded Herdbeast // Plated Kilnbeast": {
+   "group": "Bodies",
+   "text": "A 4/5 that can later gain menace; filler.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Goblin Anarchomancer": {
+   "group": "Ramp / tutor",
+   "text": "Every red or green spell costs {1} less; acts as ramp from turn two.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Hajar, Loyal Bodyguard": {
+   "group": "Protection",
+   "text": "Sacrifice for indestructible on legendary creatures; covers what regenerate already covers.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Hull Breach": {
+   "group": "Interaction",
+   "text": "Destroys an artifact, an enchantment, or both: one of R/G's few noncreature answers (rule 7).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Kessig Naturalist // Lord of the Ulvenwald": {
+   "group": "Ramp / tutor",
+   "text": "Attack-time mana and a Werewolf lord; the deck has no Werewolves to back it.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Konstrari Charm": {
+   "group": "Interaction",
+   "text": "Instant: 6 to a flier (R/G's flier problem, rule 7), two +1/+1 counters and trample on Wolverine, or three mana. Every mode is live.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Redshift, Rocketeer Chief": {
+   "group": "Ramp / tutor",
+   "text": "Taps for mana that only pays ability costs, which covers Wolverine's {1}{G} regenerate and Skullspore's doubling; narrow.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Ruby, Daring Tracker": {
+   "group": "Ramp / tutor",
+   "text": "A hasty two-mana dork that grows when a power 4+ creature is out.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Spider Manifestation": {
+   "group": "Ramp / tutor",
+   "text": "A reach mana dork that untaps after a 4+ MV spell.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Bitter Work": {
+   "group": "Card advantage",
+   "text": "Draws a card each time you attack with a power 4+ creature; a grown Wolverine qualifies every turn (rule 7).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Cabaretti Revels": {
+   "group": "Card advantage",
+   "text": "Every creature spell brings a cheaper creature with it. Value, though it does not interact with Wolverine.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Gangly Stompling": {
+   "group": "Mutant support",
+   "text": "A changeling (counts as a Mutant for Collective Inferno and Claws Out) 4/2 trampler.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Hit It!": {
+   "group": "Ramp / tutor",
+   "text": "Team haste plus a land from the top five; the rest is milled.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Khenra Charioteer": {
+   "group": "Evasion",
+   "text": "Gives every other creature trample, Wolverine included, so his doubled damage carries through blockers (rule 4).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Kraven, Proud Predator": {
+   "group": "Bodies",
+   "text": "Power equals your biggest mana value permanent; middling.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Jolene, Plundering Pugilist": {
+   "group": "Ramp / tutor",
+   "text": "Treasure whenever a power 4+ creature attacks, and pings with them.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Radha, Heart of Keld": {
+   "group": "Card advantage",
+   "text": "Play lands off the top: steady card advantage for a creature deck.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Rhythm of the Wild": {
+   "group": "Evasion",
+   "text": "Riot on every recast of Wolverine (haste or a counter) and uncounterable creatures.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Rubblebelt Rioters": {
+   "group": "Bodies",
+   "text": "Attacks at the size of your biggest creature; a decent follow-up body.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Samut, Vizier of Naktamun": {
+   "group": "Card advantage",
+   "text": "Draws when a creature that entered this turn connects; needs haste.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Tovolar, Dire Overlord // Tovolar, the Midnight Scourge": {
+   "group": "Off-plan",
+   "text": "Wolf/Werewolf payoffs; none here.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Ashroot Animist": {
+   "group": "Power doubling",
+   "text": "Each attack gives Wolverine trample and +4/+4 (+8 damage through him).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Cactusfolk Sureshot": {
+   "group": "Evasion",
+   "text": "Power 4+ creatures get trample and haste every combat; a reach, ward 4/4 body.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Domri, Chaos Bringer": {
+   "group": "Card advantage",
+   "text": "+1 ramps, −3 digs two creatures (rule 7).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Halana and Alena, Partners": {
+   "group": "Power doubling",
+   "text": "Every combat puts +1/+1 counters equal to their power on Wolverine and gives haste: +4 damage per hit from the first turn.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Grand Warlord Radha": {
+   "group": "Ramp / tutor",
+   "text": "Mana for each attacker; best with a wide attack.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Minsc & Boo, Timeless Heroes": {
+   "group": "Power doubling",
+   "text": "+1 puts three counters on a creature with trample or haste (Boo always qualifies; Wolverine needs a trample or haste source). The −2 is not doubled (Minsc deals it).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Radha, Coalition Warlord": {
+   "group": "Power doubling",
+   "text": "Domain pump; a two-colour deck reaches only +2/+2.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Raggadragga, Goreguts Boss": {
+   "group": "Bodies",
+   "text": "Pumps mana creatures; marginal here.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Rubblebelt Raiders": {
+   "group": "Bodies",
+   "text": "Grows by attacker count; small.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Quartzwood Crasher": {
+   "group": "Bodies",
+   "text": "A 6/6 trampler that turns trample damage into Dinosaur tokens; Wolverine's doubled trample hits make huge ones.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Zilortha, Strength Incarnate": {
+   "group": "Protection",
+   "text": "Lethal damage to your creatures is judged by power, so a big-power Wolverine survives fights he would otherwise lose.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Xenagos, God of Revels": {
+   "group": "Power doubling",
+   "text": "Every combat Wolverine gets +X/+X equal to his power (double) and haste, then his damage doubles: 4×. Indestructible enchantment, hard to remove.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Pyrewood Gearhulk": {
+   "group": "Bodies",
+   "text": "A 7/7 that gives the team +2/+2 and menace on entry.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Phylath, World Sculptor": {
+   "group": "Bodies",
+   "text": "A Plant-token landfall engine; unrelated to Wolverine.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Rhino, Barreling Brute": {
+   "group": "Bodies",
+   "text": "A 7-mana trampling haste body that draws with big spells.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Worldsoul's Rage": {
+   "group": "Interaction",
+   "text": "Flexible X burn to any target plus lands from hand or graveyard. Not doubled (the spell deals it), but removal and ramp in one.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Colossus, Steel Stalwart": {
+   "group": "Mutant support",
+   "text": "Other Mutants, Wolverine included, get +1/+1 (+2 damage per hit); indestructible on your turn.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Colossification": {
+   "group": "Finisher",
+   "text": "+20/+20 on Wolverine: every fight or hit after that deals 44+. Seven mana and it taps him on entry.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Raph & Mikey, Troublemakers": {
+   "group": "Bodies",
+   "text": "A 7-mana Mutant that cheats a creature into play on each attack.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Dal R'El, Augment Orphan": {
+   "group": "Ramp / tutor",
+   "text": "A Mutant that ramps on landfall and cycles spare lands.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Whirlwind, Killer Cyclone": {
+   "group": "Evasion",
+   "text": "Stops a blocker when a creature that entered this turn attacks; a Mutant.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Raphael, the Nightwatcher": {
+   "group": "Finisher",
+   "text": "Attacking creatures have double strike: Wolverine hits twice, each hit doubled. Sneak makes him cheap; a Mutant.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Black Tom Cassidy": {
+   "group": "Ramp / tutor",
+   "text": "A 2-mana green dork; a Mutant, so it gains life alongside Wolverine.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Darwin, Adaptive Mutant": {
+   "group": "Mutant support",
+   "text": "An evolve Mutant that trades counters for indestructible; small.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Mona Lisa, Science Geek": {
+   "group": "Ramp / tutor",
+   "text": "A reach dork that taps for its power in one colour; a Mutant.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Michelangelo, Improviser": {
+   "group": "Card advantage",
+   "text": "On a hit, drops a creature and a land from hand; a Mutant. Better with evasion.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Rampaging Ursaguana": {
+   "group": "Bodies",
+   "text": "A ward, trample, haste Mutant that grows each attack; six mana.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Big Bertha": {
+   "group": "Bodies",
+   "text": "An X-sized Mutant that grows itself; mana sink.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Smuggler's Surprise": {
+   "group": "Protection",
+   "text": "Spree: dig two cards, cheat two creatures in, and/or give power 4+ creatures hexproof and indestructible. The protection mode alone is {1}{G}.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Heroic Intervention": {
+   "group": "Protection",
+   "text": "Hexproof and indestructible for everything: answers targeted removal and destroy-wraths in one card (rule 3).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Overprotect": {
+   "group": "Protection",
+   "text": "+3/+3, trample, hexproof and indestructible on Wolverine for two mana: protection and +6 damage.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Collective Resistance": {
+   "group": "Interaction",
+   "text": "Escalate: destroy an artifact, an enchantment, and/or protect Wolverine. Covers two of R/G's holes at once (rule 7).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Gaea's Gift": {
+   "group": "Protection",
+   "text": "A +1/+1 counter, reach, trample, hexproof and indestructible on Wolverine.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Tyvar's Stand": {
+   "group": "Protection",
+   "text": "X pump plus hexproof and indestructible; scales late.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Yuan-Ti Scaleshield": {
+   "group": "Protection",
+   "text": "Heroic Intervention at three mana, with a seek bonus; take only if more protection is wanted.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Purphoros, Bronze-Blooded": {
+   "group": "Bodies",
+   "text": "Haste for other creatures and cheats red creatures in; few red creatures in the deck.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Origin of Metalbending": {
+   "group": "Interaction",
+   "text": "Destroy an artifact or enchantment, or a +1/+1 counter and indestructible on Wolverine. Two modes the deck needs.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Invasion of Ixalan // Belligerent Regisaur": {
+   "group": "Card advantage",
+   "text": "Digs five for a permanent; the back is a 5/5 trample Dinosaur.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Strength of Will": {
+   "group": "Fight / bite",
+   "text": "Indestructible, and every point of damage dealt to Wolverine becomes a +1/+1 counter: cast before a fight and he grows from the damage he takes.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Efflorescence": {
+   "group": "Power doubling",
+   "text": "Two counters; trample and indestructible only after lifegain, which the deck rarely does.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Tyvar, the Pummeler": {
+   "group": "Power doubling",
+   "text": "{3}{G}{G}: the team gets +X/+X where X is the biggest power (Wolverine's), so he doubles. Indestructible on demand.",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  },
+  "Nylea, Keen-Eyed": {
+   "group": "Card advantage",
+   "text": "Creature spells cost {1} less and {2}{G} digs a creature into hand each time (rule 7).",
+   "graded_at": {
+    "builds/wolverine/seed.txt": "342139c50c1c"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/wolverine/seed.txt": {
+   "342139c50c1c": [
+    "Wolverine, Best There Is"
+   ]
+  }
+ },
+ "verdicts": {
+  "Wolverine, Claws Out": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Wolverine, Fierce Fighter": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Bulk Up": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Tifa's Limit Break": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Devilish Valet": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Temur Battle Rage": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Tifa Lockhart": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Epic Fight": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Mightform Harmonizer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Reckless Amplimancer": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "God-Eternal Rhonas": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Unnatural Growth": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "World War Hulk": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Neyith of the Dire Hunt": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "The Skullspore Nexus": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Exponential Growth": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Zopandrel, Hunger Dominus": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Grunn, the Lonely King": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Targ Nar, Demon-Fang Gnoll": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Markov Blademaster": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Mjölnir, Hammer of Thor": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Efreet Flamepainter": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Calamity Bearer": {
+   "S": {
+    "m": "✗",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Seifer Almasy": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Charging Tuskodon": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Collective Inferno": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Raphael, the Muscle": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Gratuitous Violence": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Twinflame Tyrant": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Fiendish Duo": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Goblin Goliath": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Absorbing Man and Titania": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Artillery Enthusiast": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Cacophony Scamp": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Convenient Target": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Garruk, Savage Herald": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Thorn Elemental": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Proud Wildbonder": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Gornog, the Red Reaper": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Michelangelo, Mutant BFF": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Questing Beast": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Full Steam Ahead": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Flopsie, Bumi's Buddy": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Sunder Shaman": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Casey Jones, Back Alley Brute": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Red Hulk": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "X-23, Deadly Weapon": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Hulk, Brutal Brawler": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Heiko Yamazaki, the General": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Sigil of Valor": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Bilbo's Ring": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Demonic Ruckus": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Ferocious Tigorilla": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Wilson, Bear Comrade": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Mutable Pupa": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Lukamina, Moon Druid": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Eater of Virtue": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Crystalline Giant": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Fiendlash": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Fling": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Raubahn, Bull of Ala Mhigo": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Iron Fist, Living Weapon": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Jack of Hearts, Volatile Hero": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Kazuul's Fury // Kazuul's Cliffs": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Origin of Thor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Pain for All": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Voldaren Thrillseeker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Sif's Spearmaster": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Nibelheim Aflame": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Thorin, Mountain-king": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Combustion Man": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Chandra's Ignition": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Lukka, Coppercoat Outcast": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Surtland Flinger": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Terror of the Peaks": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Bionic Blow": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Galuf's Final Act": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Hunter's Talent": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Ram Through": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Marwyn, the Nurturer": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Signature Slam": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Tandem Takedown": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Topiary Lecturer": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Exuberant Wolfbear": {
+   "S": {
+    "m": "✗",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Galion, Elvenking's Butler": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Momentous Fall": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Renata, Called to the Hunt": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Ashaya, Soul of the Wild": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Greensleeves, Maro-Sorcerer": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Return of the Wildspeaker": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Goldvein Hydra": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Arni Slays the Troll": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Stump Stomp // Burnwillow Clearing": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Ravenous Tyrannosaurus": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Cosmic Cube": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Song of Freyalise": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Thunderous Velocipede": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Cheering Crowd": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "The Last Agni Kai": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Smellerbee, Rebel Fighter": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Algorithmic Ferocity": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Meltstrider's Resolve": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Inscription of Abundance": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Fight Rigging": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Pitiless Fists": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Outmuscle": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Troll Negotiations": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Vorinclex // The Grand Evolution": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Primal Might": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Domri, Anarch of Bolas": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Domri Rade": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Ulrich of the Krallenhorde // Ulrich, Uncontested Alpha": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Colossal Growth": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Yavimaya Iconoclast": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Bonded Herdbeast // Plated Kilnbeast": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Goblin Anarchomancer": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Hajar, Loyal Bodyguard": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Hull Breach": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Kessig Naturalist // Lord of the Ulvenwald": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Konstrari Charm": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Redshift, Rocketeer Chief": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Ruby, Daring Tracker": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Spider Manifestation": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Bitter Work": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Cabaretti Revels": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Gangly Stompling": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Hit It!": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Khenra Charioteer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Kraven, Proud Predator": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Jolene, Plundering Pugilist": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Radha, Heart of Keld": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Rhythm of the Wild": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Rubblebelt Rioters": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Samut, Vizier of Naktamun": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Tovolar, Dire Overlord // Tovolar, the Midnight Scourge": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Ashroot Animist": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Cactusfolk Sureshot": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Domri, Chaos Bringer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Halana and Alena, Partners": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Grand Warlord Radha": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Minsc & Boo, Timeless Heroes": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Radha, Coalition Warlord": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Raggadragga, Goreguts Boss": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Rubblebelt Raiders": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Quartzwood Crasher": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Zilortha, Strength Incarnate": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Xenagos, God of Revels": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Pyrewood Gearhulk": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Phylath, World Sculptor": {
+   "S": {
+    "m": "△",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Rhino, Barreling Brute": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Worldsoul's Rage": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Colossus, Steel Stalwart": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Colossification": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Raph & Mikey, Troublemakers": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Dal R'El, Augment Orphan": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Whirlwind, Killer Cyclone": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Raphael, the Nightwatcher": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Black Tom Cassidy": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Darwin, Adaptive Mutant": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Mona Lisa, Science Geek": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Michelangelo, Improviser": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Rampaging Ursaguana": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Big Bertha": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Smuggler's Surprise": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Heroic Intervention": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Overprotect": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Collective Resistance": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Gaea's Gift": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Tyvar's Stand": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Yuan-Ti Scaleshield": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Purphoros, Bronze-Blooded": {
+   "S": {
+    "m": "◇",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Origin of Metalbending": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Invasion of Ixalan // Belligerent Regisaur": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Strength of Will": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Efflorescence": {
+   "S": {
+    "m": "★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Tyvar, the Pummeler": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  },
+  "Nylea, Keen-Eyed": {
+   "S": {
+    "m": "★★",
+    "graded_at": "342139c50c1c"
+   }
+  }
+ }
 }
