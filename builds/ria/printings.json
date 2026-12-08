@@ -155,6 +155,7 @@
  "Breach the Multiverse": [],
  "Cathars' Crusade": [],
  "Charge of the Mites": [],
+ "Chronicle of Victory": [],
  "Compleated Huntmaster": [],
  "Concerted Effort": [],
  "Consecrate // Consume": [],
@@ -462,6 +463,7 @@
  "Kaya, Spirits' Justice": [],
  "Kinzu of the Bleak Coven": [],
  "Legions to Ashes": [],
+ "Leyline Axe": [],
  "Liliana, Dreadhorde General": [
   {
    "a": "Chris Rallis",
@@ -674,9 +676,37 @@
    "y": "2026"
   }
  ],
+ "Rot-Curse Rakshasa": [],
  "Scintillating Encore": [],
  "Sculpted Perfection": [],
  "Seething Skitter-Priest": [],
+ "Shadowspear": [
+  {
+   "a": "Yeong-Hao Han",
+   "art": "https://cards.scryfall.io/art_crop/front/9/3/939c6e19-4b27-4023-bb9c-ae440f91e21c.jpg?1783931515",
+   "cn": "236",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/3/939c6e19-4b27-4023-bb9c-ae440f91e21c.jpg?1783931515",
+   "r": "R",
+   "set": "THB",
+   "sn": "Theros Beyond Death",
+   "y": "2020"
+  },
+  {
+   "a": "David Petersen",
+   "art": "https://cards.scryfall.io/art_crop/front/9/0/90de17d0-1783-48f3-8aef-0b85df6da730.jpg?1783904176",
+   "cn": "17",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/0/90de17d0-1783-48f3-8aef-0b85df6da730.jpg?1783904176",
+   "r": "M",
+   "set": "PZA",
+   "sn": "Teenage Mutant Ninja Turtles Source Material",
+   "y": "2026"
+  }
+ ],
  "Shaile, Dean of Radiance": [],
  "Sheoldred's Restoration": [],
  "Sheoldred, Whispering One": [
@@ -752,8 +782,10 @@
  ],
  "Skrelv's Hive": [],
  "Skrelv, Defector Mite": [],
+ "Spawn of Mayhem": [],
  "Sunfall": [],
  "Sword of Truth and Justice": [],
+ "Sword of Vengeance": [],
  "Syr Vondam, Sunstar Exemplar": [],
  "Syr Vondam, the Lucent": [],
  "Talisman of Hierarchy": [],
@@ -788,6 +820,7 @@
  "The Meathook Massacre": [],
  "Tiller of Flesh": [],
  "Tomik, Wielder of Law": [],
+ "Tragedy Feaster": [],
  "Vanishing Verse": [
   {
    "a": "Chris Seaman",

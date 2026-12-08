@@ -32,7 +32,7 @@
 1 Elesh Norn, Mother of Machines (ONE) 10
 1 Essence of Orthodoxy (MOM) 323
 1 Elesh Norn, Grand Cenobite (MUL) 3
-1 Phyrexian Obliterator (ONE) 105
+1 Gul Dukat, Colonial Prefect (TRK) 113
 1 Aron, Benalia's Ruin (DMU) 193
 1 Elas il-Kor, Sadistic Pilgrim (DMU) 198
 1 Mite Overseer (ONE) 404
