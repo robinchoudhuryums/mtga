@@ -1266,7 +1266,7 @@
   },
   "Gul Dukat, Colonial Prefect": {
    "group": "Real",
-   "text": "RE-GRADED UP (2026-12-08). At each end step every opponent loses again what they lost that turn and you gain it, which doubles the deck's ten drain cards and the Mites' combat damage. The gain feeds Niv-Mizzet (cards) and Rodolf (order Dukat's trigger first and Rodolf returns a bigger creature); Teysa's lifelink Mites stack on it. Cost: 7 mana with {B}{B}{B}, realistically a turn 8-9 play (Eirdu's convoke helps). Proposed cut: Elenda; alternates Vito, Mite Overseer (no figure moves for any).",
+   "text": "RE-GRADED UP (2026-12-08). At each end step every opponent loses again what they lost that turn and you gain it, which doubles the deck's ten drain cards and the Mites' combat damage. The gain feeds Niv-Mizzet (cards) and Rodolf (order Dukat's trigger first and Rodolf returns a bigger creature); Teysa's lifelink Mites stack on it. Cost: 7 mana with {B}{B}{B}, realistically a turn 8-9 play (Eirdu's convoke helps). Proposed cut: Phyrexian Obliterator (the {B}{B}{B}{B} card the deck casts least reliably); alternates Elenda, Vito.",
    "graded_at": {
     "113": "6c7b657fd257"
    }
