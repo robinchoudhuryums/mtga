@@ -5,12 +5,13 @@
 #: plan: midrange
 #: archetype: Commander-centred fight/bite deck. Wolverine doubles all damage he deals and grows a +1/+1 counter each turn he damages a creature, so every fight or bite through him is removal at twice his power. Power doublers (Xenagos, Unnatural Growth) and damage doublers (Collective Inferno naming Mutant, Absorbing Man and Titania, Twinflame Tyrant, Mjolnir) multiply on top; protection (Heroic Intervention, Overprotect, Dr. Joseph M'Benga) keeps him alive; Neyith, Minsc & Boo and Radha, Heart of Keld refill.
 #: protect: Neyith of the Dire Hunt; Xenagos, God of Revels; Unnatural Growth; Mjölnir, Hammer of Thor; Pain for All; Strength of Will
-#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor A: interaction 24, card advantage 8. The interaction count is mostly fights and bites, so it depends on having a creature (Wolverine first); its one clear weakness is card advantage per 60.
+#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor A: interaction 22, card advantage 8. The interaction count is mostly fights and bites, so it depends on having a creature (Wolverine first); its one clear weakness is card advantage per 60.
 #: notes: 2026-12-08 drafted from the owner's Wolverine pile (.cycle/wolverine-analysis.md; board builds/wolverine) plus owned cards from outside the pile: The Great Henge, Herd Heirloom, Fanatic of Rhonas, Arcane Signet and the manabase.
 #: notes: Colour tension: Unnatural Growth ({G}{G}{G}{G}) casts on turn 5 about 34% on 27 G sources; a late-game play. Gratuitous Violence ({R}{R}{R}, 49%) was CUT for Collective Inferno (named Mutant, 78%).
 #: notes: Unrivaled Lethality doubles only damage WOLVERINE deals: spells (Fling-type), planeswalker abilities and the other Wolverine cards are not doubled.
 #: notes: 2026-12-08 round 1 (owner board marks): −Domri Rade +Domri, Chaos Bringer; −Ruby +Dr. Joseph M'Benga; −Spider Manifestation +Embercleave; −Troll Negotiations +Minsc & Boo; −Algorithmic Ferocity +Radha, Heart of Keld; −Bionic Blow +Legolas's Quick Reflexes; −Hull Breach +Grand Warlord Radha; −Meltstrider's Resolve +Darwin; −Arcane Signet +Mona Lisa; −Nylea +Colossus; −Return of the Wildspeaker +Origin of Thor.
 #: notes: 2026-12-08 round 2 (owner): −Gratuitous Violence +Collective Inferno (name Mutant); −Domri, Chaos Bringer +Cabaretti Revels; −Bulk Up +Quartzwood Crasher; −Tandem Takedown +X-23.
+#: notes: 2026-12-08 round 3 (owner): −Invasion of Ikoria +World War Hulk; −Vorinclex +Sunder Shaman; −Kazuul's Fury +Hulk, Brutal Brawler; −Terror of the Peaks +Ravenous Tyrannosaurus; −Origin of Metalbending +Seifer Almasy. Counters engine: M'Benga doubles, Halana and Alena, Hulk and World War Hulk place them, Raphael the Muscle doubles their damage.
 
 # Commander
 1 Wolverine, Best There Is (MAR) 97
@@ -60,17 +61,17 @@
 1 Collective Resistance (MH3) 147
 1 Konstrari Charm (FRA) 138
 1 Grand Warlord Radha (DOM) 195
-1 Origin of Metalbending (TLA) 187
+1 Seifer Almasy (FIN) 156
 1 Chandra's Ignition (SPG) 89
 1 Nibelheim Aflame (FIN) 146
 1 Black Tom Cassidy (MSC) 715
 1 Dr. Joseph M'Benga (TRK) 196
 1 Embercleave (ELD) 120
-1 Invasion of Ikoria // Zilortha, Apex of Ikoria (MOM) 190
-1 Vorinclex // The Grand Evolution (MOM) 213
-1 Kazuul's Fury // Kazuul's Cliffs (ZNR) 146
+1 World War Hulk (MSH) 197
+1 Sunder Shaman (RNA) 210
+1 Hulk, Brutal Brawler (MSC) 833
 1 Questing Beast (ELD) 171
-1 Terror of the Peaks (OTJ) 149
+1 Ravenous Tyrannosaurus (MAR) 93
 1 Khenra Charioteer (AKR) 241
 1 Wolverine, Claws Out (MSC) 737
 1 Fiendlash (HBG) 182
