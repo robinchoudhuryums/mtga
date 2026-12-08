@@ -1,0 +1,925 @@
+{
+ "schema": 1,
+ "title": "Wolverine, Best There Is — pile",
+ "decks": [
+  {
+   "key": "S",
+   "id": "builds/wolverine/seed.txt",
+   "label": "Wolverine",
+   "seed": true
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Wolverine's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Wolverine, Claws Out",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wolverine, Fierce Fighter",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bulk Up",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tifa's Limit Break",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Devilish Valet",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Temur Battle Rage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tifa Lockhart",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Epic Fight",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mightform Harmonizer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Reckless Amplimancer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "God-Eternal Rhonas",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Unnatural Growth",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "World War Hulk",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Neyith of the Dire Hunt",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Skullspore Nexus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Exponential Growth",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Zopandrel, Hunger Dominus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Grunn, the Lonely King",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Targ Nar, Demon-Fang Gnoll",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Markov Blademaster",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mjölnir, Hammer of Thor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Efreet Flamepainter",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Calamity Bearer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Seifer Almasy",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Charging Tuskodon",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Collective Inferno",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Raphael, the Muscle",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gratuitous Violence",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Twinflame Tyrant",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fiendish Duo",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Goblin Goliath",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Absorbing Man and Titania",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Artillery Enthusiast",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cacophony Scamp",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Convenient Target",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Garruk, Savage Herald",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thorn Elemental",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Proud Wildbonder",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gornog, the Red Reaper",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Michelangelo, Mutant BFF",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Questing Beast",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Full Steam Ahead",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Flopsie, Bumi's Buddy",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sunder Shaman",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Casey Jones, Back Alley Brute",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Red Hulk",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "X-23, Deadly Weapon",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hulk, Brutal Brawler",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Heiko Yamazaki, the General",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sigil of Valor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bilbo's Ring",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Demonic Ruckus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ferocious Tigorilla",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wilson, Bear Comrade",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mutable Pupa",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lukamina, Moon Druid",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Eater of Virtue",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Crystalline Giant",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fiendlash",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fling",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Raubahn, Bull of Ala Mhigo",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Iron Fist, Living Weapon",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jack of Hearts, Volatile Hero",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kazuul's Fury // Kazuul's Cliffs",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Origin of Thor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pain for All",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Voldaren Thrillseeker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sif's Spearmaster",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nibelheim Aflame",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thorin, Mountain-king",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Combustion Man",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Chandra's Ignition",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lukka, Coppercoat Outcast",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Surtland Flinger",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Terror of the Peaks",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bionic Blow",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Galuf's Final Act",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hunter's Talent",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ram Through",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Marwyn, the Nurturer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Signature Slam",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tandem Takedown",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Topiary Lecturer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Exuberant Wolfbear",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Galion, Elvenking's Butler",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Momentous Fall",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Renata, Called to the Hunt",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ashaya, Soul of the Wild",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Greensleeves, Maro-Sorcerer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Return of the Wildspeaker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Goldvein Hydra",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Arni Slays the Troll",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Stump Stomp // Burnwillow Clearing",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ravenous Tyrannosaurus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cosmic Cube",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Song of Freyalise",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thunderous Velocipede",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cheering Crowd",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Last Agni Kai",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Smellerbee, Rebel Fighter",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Algorithmic Ferocity",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Meltstrider's Resolve",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Inscription of Abundance",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fight Rigging",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pitiless Fists",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Outmuscle",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Troll Negotiations",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vorinclex // The Grand Evolution",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Primal Might",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Domri, Anarch of Bolas",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Domri Rade",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ulrich of the Krallenhorde // Ulrich, Uncontested Alpha",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Colossal Growth",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Yavimaya Iconoclast",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bonded Herdbeast // Plated Kilnbeast",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Goblin Anarchomancer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hajar, Loyal Bodyguard",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hull Breach",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kessig Naturalist // Lord of the Ulvenwald",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Konstrari Charm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Redshift, Rocketeer Chief",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ruby, Daring Tracker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Spider Manifestation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bitter Work",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cabaretti Revels",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gangly Stompling",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hit It!",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Khenra Charioteer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kraven, Proud Predator",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jolene, Plundering Pugilist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Radha, Heart of Keld",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rhythm of the Wild",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rubblebelt Rioters",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Samut, Vizier of Naktamun",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tovolar, Dire Overlord // Tovolar, the Midnight Scourge",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ashroot Animist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cactusfolk Sureshot",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Domri, Chaos Bringer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Halana and Alena, Partners",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Grand Warlord Radha",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Minsc & Boo, Timeless Heroes",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Radha, Coalition Warlord",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Raggadragga, Goreguts Boss",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rubblebelt Raiders",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Quartzwood Crasher",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Zilortha, Strength Incarnate",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Xenagos, God of Revels",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pyrewood Gearhulk",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Phylath, World Sculptor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rhino, Barreling Brute",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Worldsoul's Rage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Colossus, Steel Stalwart",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Colossification",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Raph & Mikey, Troublemakers",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dal R'El, Augment Orphan",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Whirlwind, Killer Cyclone",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Raphael, the Nightwatcher",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Black Tom Cassidy",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Darwin, Adaptive Mutant",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mona Lisa, Science Geek",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Michelangelo, Improviser",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rampaging Ursaguana",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Big Bertha",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Smuggler's Surprise",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Heroic Intervention",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Overprotect",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Collective Resistance",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gaea's Gift",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tyvar's Stand",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Yuan-Ti Scaleshield",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Purphoros, Bronze-Blooded",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Origin of Metalbending",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Ixalan // Belligerent Regisaur",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Strength of Will",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Efflorescence",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tyvar, the Pummeler",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nylea, Keen-Eyed",
+   "pile": null,
+   "src": "added"
+  }
+ ],
+ "reasons": {}
+}

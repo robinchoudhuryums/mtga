@@ -1,0 +1,8 @@
+#: name: Wolverine, Best There Is — pile (seed)
+#: status: placeholder — a Builder seed deck; `builder.py attach` replaces it with the real deck
+#: format: Historic Brawl
+#: colors: RG
+#: commander: Wolverine, Best There Is
+
+# Commander
+1 Wolverine, Best There Is (MAR) 97
