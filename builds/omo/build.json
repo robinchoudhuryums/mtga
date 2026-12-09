@@ -1552,10 +1552,10 @@
    }
   },
   "Goldberry, River-Daughter": {
-   "group": "Bodies",
-   "text": "Moves counters around and draws; moving an everything counter onto Goldberry and back is possible but slow.",
+   "group": "Copies",
+   "text": "Can take an everything counter off one permanent and give it to another (and draw a card when it gives): move a LAND's everything counter onto a creature, so one Omo trigger marks two creatures, or bank counters on Goldberry until new creatures arrive. Slow: each half taps her. (Re-graded from ◇ on the owner's note.)",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "77be0bc390ee"
    }
   },
   "Namor, Scourge of the Seas": {
@@ -1931,9 +1931,9 @@
   },
   "The Notary Hobbits": {
    "group": "Ramp",
-   "text": "Three Halflings that tap for {C} per Halfling, and all-types creatures are Halflings; five mana and colourless.",
+   "text": "Enters as three Halflings (two token copies), and each taps for {C} per Halfling you control: every all-types creature is a Halfling, so with five of them out the three Hobbits make 24 colourless mana. Limits: colourless only, and the tokens tap from your next turn. Sinks: Maskwood Nexus ({3}: a changeling), generic costs, Mutavault. (Re-graded from ◇ on the owner's note — the first grade missed that all-types creatures count.)",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "77be0bc390ee"
    }
   },
   "Tendershoot Dryad": {
@@ -2078,9 +2078,9 @@
   },
   "Waterbending Scroll": {
    "group": "Card advantage",
-   "text": "A repeatable draw that gets cheap with many Islands; slow.",
+   "text": "{6},{T}: draw, {1} less per Island: 12 Island basics, Breeding Pool and every land Omo marks are Islands, so mid-game it draws a card a turn for free. (Re-graded from ◇ on the owner's note.)",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "77be0bc390ee"
    }
   },
   "Arcane Adaptation": {
@@ -3077,8 +3077,8 @@
   },
   "Goldberry, River-Daughter": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "77be0bc390ee"
    }
   },
   "Namor, Scourge of the Seas": {
@@ -3401,8 +3401,8 @@
   },
   "The Notary Hobbits": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
    }
   },
   "Tendershoot Dryad": {
@@ -3527,8 +3527,8 @@
   },
   "Waterbending Scroll": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "77be0bc390ee"
    }
   },
   "Arcane Adaptation": {

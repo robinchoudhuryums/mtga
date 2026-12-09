@@ -373,3 +373,13 @@ Sludge Monster ★, Marwyn ★ (owned), Turtle Lair ★ (owned), Invasion Tactic
 **Trap: "non-Human" payoffs** (Keeper of Fables, Return of the Wildspeaker, Sage of the Falls,
 Mistford River Turtle, Wildborn Preserver, Wingspan Mentor, Hornbash Mentor) skip every all-types
 creature, since it is a Human — the Zookeeper error again.
+
+**Round 2 marks (2026-12-09):** owner added most outside finds and noted four cards. Re-grades
+from the notes: The Notary Hobbits ◇→★★ (all-types creatures are Halflings, so each Hobbit taps
+for {C} per Halfling — the first grade missed it), Goldberry ◇→★ (moves an everything counter,
+e.g. a land's onto a creature), Waterbending Scroll ◇→★ (Islands include marked lands). Glister
+Bairn stays △: land types give no colour. Second package posted as pairs (both packages together:
+floor A, interaction 13, card advantage 13, avg MV 3.51): Wizard's Retort/Spell Stutter, Savage
+Stomp/Expansive Reapplication, Thing Swing/Echocasting Symposium, Roaming Throne/Transdimensional
+Bovine, Reflections of Littjara/Augmenter Pugilist, Chronicle of Victory/Innkeeper's Talent, Urza's
+Incubator/Changeling Wayfinder, Notary Hobbits/Tendershoot Dryad, Ayula/Vodalian Hexcatcher.
