@@ -1,6 +1,6 @@
 # Omo, Queen of Vesuva — pile analysis (TEMPORARY working doc)
 
-**Status: GRADED (2026-12-09); awaiting owner picks** (board https://claude.ai/artifact/G1QAVu1PtBZELnnAmzNHzp — the recommended 99 are posted as dashed add suggestions). Delete once the deck is drafted and the findings are folded
+**Status: DRAFTED into deck 115 (2026-12-09); awaiting owner tuning** (board https://claude.ai/artifact/G1QAVu1PtBZELnnAmzNHzp, now graded against 115). Draft = the recommended 99 with Oko, Lorwyn Liege benched (Arcane Adaptation in its slot) and 37 lands (Mutant Town and Pym Technologies in, Spider-Ham and Howlpack Resurgence out). Delete once the deck is drafted and the findings are folded
 into its `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
 **Source list:** the owner's pile (2026-12-09), built from deck 34 (Zoologist, Standard G/U

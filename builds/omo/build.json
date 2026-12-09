@@ -4,9 +4,8 @@
  "decks": [
   {
    "key": "S",
-   "id": "builds/omo/seed.txt",
-   "label": "Omo",
-   "seed": true
+   "id": "115",
+   "label": "Omo"
   }
  ],
  "piles": [
@@ -919,6 +918,16 @@
    "name": "Evendo, Waking Haven",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Mutant Town",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pym Technologies",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1120,9 +1129,9 @@
   },
   "Spider-Ham, Peter Porker": {
    "group": "Payoffs",
-   "text": "One lord for eighteen animal types: +1/+1 to every all-types creature (once, not per type) and a Food.",
+   "text": "Cut in the draft to make room for the 36th and 37th lands: one +1/+1 for all-types creatures is the smallest lord effect in the list.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "77be0bc390ee"
    }
   },
   "Bartz and Boko": {
@@ -1659,9 +1668,9 @@
   },
   "Howlpack Resurgence": {
    "group": "Payoffs",
-   "text": "Flash anthem plus trample for Wolves and Werewolves, i.e. every all-types creature.",
+   "text": "Cut in the draft to make room for lands: a flash anthem whose trample is already on several bodies.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "77be0bc390ee"
    }
   },
   "Squirrel Mob": {
@@ -1911,9 +1920,9 @@
   },
   "Arcane Adaptation": {
    "group": "Enablers",
-   "text": "Makes every creature one chosen type, including the ones that are not all types: name Elf or Merfolk to put your best lords on the whole board.",
+   "text": "Holds Oko's slot (benched on the board): name Merfolk and every creature, including the ones that are not all types (Great Divide Guide, Priest of Titania, Pol Jamaar), is a Merfolk, so Kumena, Attuma and Svyelun count it and Summon: Leviathan leaves it on the battlefield.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "77be0bc390ee"
    }
   },
   "Geralf, Visionary Stitcher": {
@@ -2174,12 +2183,108 @@
    "graded_at": {
     "builds/omo/seed.txt": "b0a8af3fa1b7"
    }
+  },
+  "Mutant Town": {
+   "group": "Lands",
+   "text": "Tapped U/G dual with a life; added in the draft to bring the deck to 37 lands.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Pym Technologies": {
+   "group": "Lands",
+   "text": "Tapped U/G dual with a life; added in the draft to bring the deck to 37 lands.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
   }
  },
  "snapshots": {
   "builds/omo/seed.txt": {
    "b0a8af3fa1b7": [
     "Omo, Queen of Vesuva"
+   ]
+  },
+  "115": {
+   "77be0bc390ee": [
+    "Absorb Identity",
+    "Arcane Adaptation",
+    "Attuma, Atlantean Warlord",
+    "Augmenter Pugilist // Echoing Equation",
+    "Bartz and Boko",
+    "Beorn the Fierce",
+    "Biogenic Ooze",
+    "Bite Down",
+    "Bloom Tender",
+    "Breeding Pool",
+    "Captain Kathryn Janeway",
+    "Champions of the Perfect",
+    "Changeling Wayfinder",
+    "Chomping Changeling",
+    "Dreamroot Cascade",
+    "Echocasting Symposium",
+    "Eclipsed Realms",
+    "Elvish Archdruid",
+    "Enduring Curiosity",
+    "Evendo, Waking Haven",
+    "Expansive Reapplication",
+    "Forest",
+    "Glen Elendra's Answer",
+    "Great Divide Guide",
+    "Imperious Perfect",
+    "Innkeeper's Talent",
+    "Island",
+    "Kira, Great Glass-Spinner",
+    "Koma, Cosmos Serpent",
+    "Kumena, Tyrant of Orazca",
+    "Lord of the Unreal",
+    "Mana Sculpt",
+    "Masked Vandal",
+    "Maskwood Nexus",
+    "Master of the Pearl Trident",
+    "Mikey & Don, Party Planners",
+    "Minas Tirith Garrison",
+    "Mistwalker",
+    "Moonlight Hunt",
+    "Mutable Explorer",
+    "Mutant Town",
+    "Mutavault",
+    "Mysterio, Master of Illusion",
+    "Oakhollow Village",
+    "Oko, the Ringleader",
+    "Old Fat Spider Can't See Me",
+    "Omni-Changeling",
+    "Omo, Queen of Vesuva",
+    "Origin of Metalbending",
+    "Orvar, the All-Form",
+    "Otawara, Soaring City",
+    "Pol Jamaar, Illusionist",
+    "Priest of Titania",
+    "Progenitor Mimic",
+    "Pym Technologies",
+    "Quandrix Charm",
+    "Realmwalker",
+    "Rofellos, Llanowar Emissary",
+    "Sakashima of a Thousand Faces",
+    "Spell Stutter",
+    "Stalactite Dagger",
+    "Summon: Leviathan",
+    "Svyelun of Sea and Sky",
+    "Temple of Mystery",
+    "Tendershoot Dryad",
+    "The Bears of Littjara",
+    "The Theorist, Jace Beleren",
+    "Thornwood Falls",
+    "Thranduil's Company",
+    "Three Tree Mascot",
+    "Transdimensional Bovine",
+    "Traveling Chocobo",
+    "Undercover Skrull",
+    "Unforgiving Aim",
+    "Vizier of the Menagerie",
+    "Vodalian Hexcatcher",
+    "Willowrush Verge",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -2354,8 +2459,8 @@
   },
   "Spider-Ham, Peter Porker": {
    "S": {
-    "m": "★",
-    "graded_at": null
+    "m": "◇",
+    "graded_at": "77be0bc390ee"
    }
   },
   "Bartz and Boko": {
@@ -2816,8 +2921,8 @@
   },
   "Howlpack Resurgence": {
    "S": {
-    "m": "★",
-    "graded_at": null
+    "m": "◇",
+    "graded_at": "77be0bc390ee"
    }
   },
   "Squirrel Mob": {
@@ -3032,8 +3137,8 @@
   },
   "Arcane Adaptation": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "77be0bc390ee"
    }
   },
   "Geralf, Visionary Stitcher": {
@@ -3256,6 +3361,18 @@
    "S": {
     "m": "★",
     "graded_at": null
+   }
+  },
+  "Mutant Town": {
+   "S": {
+    "m": "★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Pym Technologies": {
+   "S": {
+    "m": "★",
+    "graded_at": "77be0bc390ee"
    }
   }
  }

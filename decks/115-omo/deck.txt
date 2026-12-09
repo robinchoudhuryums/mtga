@@ -1,0 +1,108 @@
+#: name: Omo — Everything Counters
+#: format: Historic Brawl
+#: colors: GU
+#: commander: Omo, Queen of Vesuva
+#: plan: midrange
+#: archetype: Simic all-types tribal. Omo puts an everything counter on a creature (and a land) each time she enters or attacks, Maskwood Nexus and Arcane Adaptation make the whole team a type, and changelings are every type already. Every lord of every tribe then pumps every all-types creature, so lords stack (Elf, Merfolk, Bear, Illusion, Ooze, Saproling, Wolf), and the tribes' engines (Priest of Titania, Elvish Archdruid, Kumena, Attuma, Svyelun, Minas Tirith Garrison) count the whole board. Summon: Leviathan and Moonlight Hunt are one-sided because of types. Distinct from deck 34 (Standard changelings): 100-card singleton, lord-stacking rather than Diligent Zookeeper, which skips all-types creatures (they are Humans).
+#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor A: interaction 13, card advantage 13 (the classifier also misses Moonlight Hunt, which is removal). Its clear weakness is that the type engine needs Omo or Maskwood Nexus in play: without them only the changelings are all types, and the lords shrink to ordinary anthems.
+#: protect: Maskwood Nexus; Lord of the Unreal; Summon: Leviathan; Kumena, Tyrant of Orazca
+#: notes: 2026-12-09 drafted from the owner's pile (.cycle/omo-analysis.md; board builds/omo) plus owned cards from outside it: Realmwalker, Three Tree Mascot, Changeling Wayfinder, Yavimaya Coast, Thornwood Falls, Otawara, Eclipsed Realms, Evendo; crafts Maskwood Nexus, Masked Vandal, Mistwalker, Mutavault.
+#: notes: Owner benched Oko, Lorwyn Liege on the board; Arcane Adaptation (name Merfolk) holds the slot, which also keeps non-changeling creatures through Summon: Leviathan.
+#: notes: Manabase drafted at 37 lands (Mutant Town and Pym Technologies added, Spider-Ham and Howlpack Resurgence cut) after the 35-land first pass read 48.8% for a fourth land on turn 4; 12 Forest / 12 Island measured best.
+#: notes: Copies and blink do not keep an everything counter (a copy of a changeling stays a changeling); aim copy effects at changelings and lords.
+
+# Commander
+1 Omo, Queen of Vesuva (M3C) 2
+
+# Enablers — make creatures every type
+1 Maskwood Nexus (KHM) 240
+1 Arcane Adaptation (XLN) 46
+1 Omni-Changeling (ECL) 62
+1 Mutable Explorer (ECL) 186
+1 Chomping Changeling (ECL) 172
+1 Stalactite Dagger (ECL) 261
+1 The Bears of Littjara (KHM) 205
+1 Orvar, the All-Form (KHM) 70
+1 Undercover Skrull (MSH) 194
+1 Realmwalker (KHM) 188
+1 Three Tree Mascot (FDN) 682
+1 Changeling Wayfinder (ECL) 1
+1 Masked Vandal (KHM) 184
+1 Mistwalker (KHM) 68
+1 Augmenter Pugilist // Echoing Equation (STX) 147
+
+# Lords and type payoffs
+1 Beorn the Fierce (HOB) 119
+1 Attuma, Atlantean Warlord (MSH) 47
+1 Imperious Perfect (FDN) 719
+1 Kumena, Tyrant of Orazca (RIX) 162
+1 Svyelun of Sea and Sky (J21) 259
+1 Lord of the Unreal (J25) 322
+1 Biogenic Ooze (RNA) 122
+1 Tendershoot Dryad (RIX) 147
+1 Innkeeper's Talent (BLB) 180
+1 Master of the Pearl Trident (J21) 214
+1 Vodalian Hexcatcher (DMU) 75
+1 Bartz and Boko (FIN) 175
+
+# Ramp
+1 Great Divide Guide (TLA) 181
+1 Priest of Titania (MH3) 286
+1 Elvish Archdruid (FDN) 219
+1 Rofellos, Llanowar Emissary (AA2) 15
+1 Bloom Tender (ECL) 166
+1 Captain Kathryn Janeway (TRK) 187
+1 Transdimensional Bovine (TMT) 134
+1 Thranduil's Company (HOB) 168
+
+# Card advantage
+1 Vizier of the Menagerie (FDN) 649
+1 Traveling Chocobo (FIN) 210
+1 Mikey & Don, Party Planners (TMT) 157
+1 Champions of the Perfect (ECL) 171
+1 Pol Jamaar, Illusionist (J25) 38
+1 The Theorist, Jace Beleren (FRA) 43
+1 Enduring Curiosity (DSK) 51
+1 Minas Tirith Garrison (HOC) 180
+1 Oko, the Ringleader (OTJ) 223
+
+# Interaction
+1 Bite Down (FDN) 212
+1 Moonlight Hunt (SIR) 205
+1 Quandrix Charm (SOS) 217
+1 Glen Elendra's Answer (ECL) 52
+1 Summon: Leviathan (FIN) 77
+1 Unforgiving Aim (ECL) 200
+1 Origin of Metalbending (TLA) 187
+1 Mana Sculpt (SOS) 57
+1 Spell Stutter (WOE) 69
+1 Absorb Identity (KHM) 383
+1 Expansive Reapplication (YSOS) 18
+
+# Copies, protection and bombs
+1 Echocasting Symposium (SOS) 44
+1 Progenitor Mimic (PIO) 238
+1 Sakashima of a Thousand Faces (TLE) 18
+1 Kira, Great Glass-Spinner (JMP) 154
+1 Old Fat Spider Can't See Me (HOB) 50
+1 Mysterio, Master of Illusion (SPM) 37
+1 Koma, Cosmos Serpent (KHM) 221
+
+# Lands
+1 Breeding Pool (EOE) 251
+1 Yavimaya Coast (DMU) 261
+1 Dreamroot Cascade (SOS) 254
+1 Willowrush Verge (DFT) 270
+1 Temple of Mystery (FDN) 702
+1 Thornwood Falls (FDN) 269
+1 Otawara, Soaring City (NEO) 271
+1 Oakhollow Village (BLB) 258
+1 Eclipsed Realms (ECL) 263
+1 Evendo, Waking Haven (EOE) 253
+1 Mutavault (EOS) 28
+1 Mutant Town (TMT) 187
+1 Pym Technologies (MSH) 271
+12 Forest (TRK) 325
+12 Island (TRK) 319
+
+#~ +Oko, Lorwyn Liege // Oko, Shadowmoor Scion | BENCH (builder omo): benched on the board

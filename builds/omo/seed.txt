@@ -1,8 +1,0 @@
-#: name: Omo, Queen of Vesuva (seed)
-#: status: placeholder — a Builder seed deck; `builder.py attach` replaces it with the real deck
-#: format: Historic Brawl
-#: colors: UG
-#: commander: Omo, Queen of Vesuva
-
-# Commander
-1 Omo, Queen of Vesuva (M3C) 2

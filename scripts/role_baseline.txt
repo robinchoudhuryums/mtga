@@ -31,6 +31,7 @@ Anticausal Vestige
 Antiquities on the Loose
 Anzrag, the Quake-Mole
 Appa, Loyal Sky Bison
+Arcane Adaptation
 Archangel of Tithes
 Archfiend of Ifnir
 Archon of the Wild Rose
@@ -44,6 +45,7 @@ As Foretold
 Ashaya, Soul of the Wild
 Ashiok, Nightmare Weaver
 Ashroot Animist
+Augmenter Pugilist // Echoing Equation
 Aurelia, the Warleader
 Aurora Awakener
 Avenger of the Fallen
@@ -323,6 +325,7 @@ Mai, Scornful Striker
 Malboro
 Mardu Devotee
 Masked Meower
+Maskwood Nexus
 Master Pakku
 Master's Councillors
 Mechanical Mobster
@@ -333,12 +336,14 @@ Mind Transfer Protocol
 Miner's Guidewing
 Mirkwood Pathmaker
 Mistbreath Elder
+Mistwalker
 Misty Mountains Raider
 Mob Lookout
 Mobile Homestead
 Molten Man, Inferno Incarnate
 Momo, Playful Pet
 Monk Gyatso
+Moonlight Hunt
 Moonshadow
 Moonshaker Cavalry
 Morcant's Eyes
@@ -370,6 +375,7 @@ Okoye, Dora Milaje Leader
 Omnipresence
 Omniscience
 Omnivorous Flytrap
+Omo, Queen of Vesuva
 Oracle of the Alpha
 Ori, Keeper of Songs
 Origin of the Avengers
@@ -416,6 +422,7 @@ Raph & Leo, Sibling Rivals
 Raph & Mikey, Troublemakers
 Raphael, the Muscle
 Raphael, the Nightwatcher
+Realmwalker
 Reckless Velocitaur
 Reno and Rude
 Resentful Revelation
@@ -506,6 +513,7 @@ Territorial Kavu
 Test of Priorities
 Tetsuko Umezawa, Pursuer
 The Ancient One
+The Bears of Littjara
 The Boulder, Ready to Rumble
 The Cave of Two Lovers
 The Doctor, EMH
