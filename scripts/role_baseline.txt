@@ -31,7 +31,6 @@ Anticausal Vestige
 Antiquities on the Loose
 Anzrag, the Quake-Mole
 Appa, Loyal Sky Bison
-Arcane Adaptation
 Archangel of Tithes
 Archfiend of Ifnir
 Archon of the Wild Rose
@@ -295,6 +294,7 @@ Kiora's Follower
 Kirol, Attentive First-Year
 Kitsune's Technique
 Klaw, Sonic Subjugator
+Kopala, Warden of Waves
 Koya, Death from Above
 Kraven, Proud Predator
 Krenko, Mob Boss

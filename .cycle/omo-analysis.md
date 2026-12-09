@@ -408,3 +408,5 @@ BASIC, so "basic Island" counts (Tempest Djinn) ignore them. Added to the board:
 Yavimaya, Cradle of Growth ★★, Nissa, Who Shakes the World ★★, Territorial Maro ★★, Sphinx of Clear
 Skies ★, Herd Migration ★, Jodah's Codex ★, Nishoba Brawler ★, Castle Vantress ★, Castle Garenbrig ★,
 Sapling Nursery ★ (owned), Loading Zone ★ (owned), Tempest Djinn ◇, Carpet of Flowers ◇.
+
+**Round 2 applied (2026-12-09):** Reflections/Echocasting, Kopala/Hexcatcher, Ayula/Unforgiving Aim, Chronicle/Arcane Adaptation, Notary Hobbits/Champions. Measured floor A→B (interaction 11: Hexcatcher and Unforgiving Aim counted, Kopala and Ayula don't); A kept one band above, see the tier text.

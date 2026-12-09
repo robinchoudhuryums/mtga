@@ -454,6 +454,8 @@ III — Whenever an Elf you control attacks this turn, target creature an oppone
 Hengegate Pathway // Mistgate Pathway,Land // Land,{T}: Add {W}. // {T}: Add {U}.,W/U,mana,KHM,260,Rare,95,,4.0,seed
 Maskwood Nexus,Artifact,"Creatures you control are every creature type. The same is true for creature spells you control and creature cards you own that aren't on the battlefield.
 {3}, {T}: Create a 2/2 blue Shapeshifter creature token with changeling. (It is every creature type.)",Colorless,tokens,KHM,240,Rare,115,,3.0,seed
+Reflections of Littjara,Enchantment,"As this enchantment enters, choose a creature type.
+Whenever you cast a spell of the chosen type, copy that spell. (A copy of a permanent spell becomes a token.)",U,spell copy,KHM,73,Rare,115,,5.5,seed
 The Bears of Littjara,Enchantment — Saga,"(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I — Create a 2/2 blue Shapeshifter creature token with changeling.
 II — Any number of target Shapeshifter creatures you control have base power and toughness 4/4.
@@ -1025,6 +1027,8 @@ Drowned Catacomb,Land,"This land enters tapped unless you control an Island or a
 {T}: Add {U} or {B}.",U/B,mana,XLN,253,Rare,91; 75-historic-brawl; 96,,4.0,seed
 Glacial Fortress,Land,"This land enters tapped unless you control a Plains or an Island.
 {T}: Add {W} or {U}.",W/U,mana,XLN,255,Rare,91; 85; 95,,4.0,seed
+"Kopala, Warden of Waves",Legendary Creature — Merfolk Wizard,"Spells your opponents cast that target a Merfolk you control cost {2} more to cast.
+Abilities your opponents activate that target a Merfolk you control cost {2} more to activate.",U,Merfolk; Wizard,XLN,61,Rare,115,,3.5,seed
 Sunpetal Grove,Land,"This land enters tapped unless you control a Forest or a Plains.
 {T}: Add {G} or {W}.",W/G,mana,XLN,257,Rare,95,,4.0,seed
 Mycoid Resurrection,Sorcery,"Fathomless descent — Each creature card in your graveyard perpetually gets +X/+X, where X is the number of permanent cards in your graveyard. Then return a creature card from your graveyard to the battlefield.",B/G,reanimator; graveyard; pump; fathomless descent,YLCI,26,Rare,75-historic-brawl,Thranduil package 2026-11-05,5.5,seed
