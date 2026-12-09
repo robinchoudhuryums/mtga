@@ -390,3 +390,10 @@ Realmwalker, Undercover Skrull paired with Savage Stomp, Hamlet Vanguard, Rikku,
 Vandal went to Savage Stomp, not Chronicle, to keep interaction at 12 (A floor). 17 benches
 written as #~ lines. Watch: changeling creatures are down to 4 (Mutable Explorer, Chomping
 Changeling, Orvar, Three Tree Mascot) and ramp to 9.
+
+**Round 2 cuts proposed (2026-12-09, not applied):** owner cut Arcane Adaptation, Champions of the
+Perfect, Echocasting Symposium, Unforgiving Aim, Vodalian Hexcatcher (Thing Swing and Ayula pairs
+accepted). Package: Thing Swing/Echocasting, Ayula/Hexcatcher, Raise the Palisade/Unforgiving Aim,
+Chronicle of Victory/Arcane Adaptation, Kindred Discovery/Champions — floor A, interaction 13, card
+advantage 13. Hexcatcher and Unforgiving Aim both count as interaction: replacing both with
+non-interaction cards (Serpent of Yawning Depths + Devil Dinosaur) drops the floor to B.
