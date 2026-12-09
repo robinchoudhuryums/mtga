@@ -383,3 +383,10 @@ floor A, interaction 13, card advantage 13, avg MV 3.51): Wizard's Retort/Spell 
 Stomp/Expansive Reapplication, Thing Swing/Echocasting Symposium, Roaming Throne/Transdimensional
 Bovine, Reflections of Littjara/Augmenter Pugilist, Chronicle of Victory/Innkeeper's Talent, Urza's
 Incubator/Changeling Wayfinder, Notary Hobbits/Tendershoot Dryad, Ayula/Vodalian Hexcatcher.
+
+**Round 1 applied to deck 115 (2026-12-09):** 12 swaps from the owner's marks (6 accepted pairs,
+Bite Down→Oko LL, Mistwalker→Docent, and the owner's own cuts Masked Vandal, Omni-Changeling,
+Realmwalker, Undercover Skrull paired with Savage Stomp, Hamlet Vanguard, Rikku, Mayor). Masked
+Vandal went to Savage Stomp, not Chronicle, to keep interaction at 12 (A floor). 17 benches
+written as #~ lines. Watch: changeling creatures are down to 4 (Mutable Explorer, Chomping
+Changeling, Orvar, Three Tree Mascot) and ramp to 9.

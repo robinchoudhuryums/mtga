@@ -336,7 +336,6 @@ Mind Transfer Protocol
 Miner's Guidewing
 Mirkwood Pathmaker
 Mistbreath Elder
-Mistwalker
 Misty Mountains Raider
 Mob Lookout
 Mobile Homestead
@@ -422,7 +421,6 @@ Raph & Leo, Sibling Rivals
 Raph & Mikey, Troublemakers
 Raphael, the Muscle
 Raphael, the Nightwatcher
-Realmwalker
 Reckless Velocitaur
 Reno and Rude
 Resentful Revelation
@@ -432,6 +430,7 @@ Restorative Technique
 Retrieve the Esper
 Rhovanion Rampager
 Ria Ivor, Bane of Bladehold
+Rikku, Resourceful Guardian
 Rise of the Dark Realms
 Rise of the Varmints
 Riverchurn Monument
