@@ -1,6 +1,6 @@
 # Omo, Queen of Vesuva — pile analysis (TEMPORARY working doc)
 
-**Status: GRADED (2026-12-09); consolidated plan posted, awaiting owner picks.** Delete once the deck is drafted and the findings are folded
+**Status: GRADED (2026-12-09); awaiting owner picks** (board https://claude.ai/artifact/G1QAVu1PtBZELnnAmzNHzp — the recommended 99 are posted as dashed add suggestions). Delete once the deck is drafted and the findings are folded
 into its `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
 **Source list:** the owner's pile (2026-12-09), built from deck 34 (Zoologist, Standard G/U
