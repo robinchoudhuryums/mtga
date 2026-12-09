@@ -5,6 +5,7 @@
  "Ambassador of Evendo": [],
  "Ant-Man, Colony Commander": [],
  "Applied Geometry": [],
+ "April O'Neil, Live on the Scene": [],
  "Arachnogenesis": [
   {
    "a": "Johannes Voss",
@@ -37,6 +38,7 @@
  "Astute Terraformer": [],
  "Attuma, Atlantean Warlord": [],
  "Augmenter Pugilist // Echoing Equation": [],
+ "Ayula, Queen Among Bears": [],
  "Bartz and Boko": [],
  "Beorn the Fierce": [],
  "Beorn's Hospitality": [],
@@ -159,6 +161,7 @@
   }
  ],
  "Dwynen, Gilt-Leaf Daen": [],
+ "Earthshaker Dreadmaw": [],
  "Echocasting Symposium": [],
  "Eclipsed Realms": [],
  "Eluge, the Shoreless Sea": [],
@@ -194,6 +197,7 @@
  "Firdoch Core": [],
  "Flow of Knowledge": [],
  "Gangly Stompling": [],
+ "Gargos, Vicious Watcher": [],
  "Genghis Frog": [],
  "Geralf, Visionary Stitcher": [
   {
@@ -291,6 +295,7 @@
  ],
  "Imperious Perfect": [],
  "Innkeeper's Talent": [],
+ "Invasion Tactics": [],
  "Irma, Part-Time Mutant": [],
  "Jace, Reality Sculptor": [],
  "Jackal, Genius Geneticist": [],
@@ -378,6 +383,7 @@
    "y": "2025"
   }
  ],
+ "Kopala, Warden of Waves": [],
  "Krang, the All-Powerful": [],
  "Krovikan Mist": [],
  "Kumena, Tyrant of Orazca": [],
@@ -389,6 +395,7 @@
  "Mana Sculpt": [],
  "Manaweft Sliver": [],
  "Marit Lage's Slumber": [],
+ "Marwyn, the Nurturer": [],
  "Masked Vandal": [],
  "Maskwood Nexus": [],
  "Master of Waves": [],
@@ -434,6 +441,8 @@
  "Mysterio, Master of Illusion": [],
  "Namor the Sub-Mariner": [],
  "Namor, Scourge of the Seas": [],
+ "Nebelgast Herald": [],
+ "Necroduality": [],
  "Nissa, Steward of Elements": [],
  "Oakhollow Village": [],
  "Oko, Lorwyn Liege // Oko, Shadowmoor Scion": [],
@@ -618,11 +627,14 @@
  "Sab-Sunen, Luxa Embodied": [],
  "Sage of Ancient Lore // Werewolf of Ancient Hunger": [],
  "Sakashima of a Thousand Faces": [],
+ "Savage Stomp": [],
  "Seafloor Oracle": [],
+ "Serpent of Yawning Depths": [],
  "Sita Varma, Masked Racer": [],
  "Skatewing Spy": [],
  "Skyreaping": [],
  "Skystrike Officer": [],
+ "Sludge Monster": [],
  "Spell Stutter": [],
  "Spider-Ham, Peter Porker": [],
  "Sporecrown Thallid": [],
@@ -685,6 +697,7 @@
    "y": "2026"
   }
  ],
+ "Tawnos, the Toymaker": [],
  "Teferi, Temporal Pilgrim": [
   {
    "a": "Magali Villeneuve",
@@ -719,6 +732,7 @@
  "The Notary Hobbits": [],
  "The Theorist, Jace Beleren": [],
  "The Watcher in the Water": [],
+ "Thing Swing": [],
  "Thornwood Falls": [
   {
    "a": "Eytan Zana",
@@ -817,7 +831,9 @@
  "Torgal, A Fine Hound": [],
  "Transdimensional Bovine": [],
  "Traveling Chocobo": [],
+ "Turtle Lair": [],
  "Undercover Skrull": [],
+ "Unesh, Criosphinx Sovereign": [],
  "Unforgiving Aim": [],
  "Unnatural Growth": [
   {
@@ -912,6 +928,7 @@
  ],
  "Willowrush Verge": [],
  "Wizard Class": [],
+ "Wizard's Retort": [],
  "Yavimaya Coast": [
   {
    "a": "Jesper Ejsing",

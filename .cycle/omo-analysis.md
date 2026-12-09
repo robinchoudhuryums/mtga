@@ -362,3 +362,14 @@ Academy) count creature types among NON-BORG creatures — an all-types creature
 they ignore the whole engine.
 **Classifier hole (G-67), not fixed:** Moonlight Hunt and Self-Destruct-style "each creature
 you control that's a Wolf deals damage" read as no role.
+
+**Type-reference sweep (2026-12-09):** every one of the tagger's 366 creature types was searched
+in U/G Brawl-legal oracle text for a payoff shape ("for each X", "Xs you control", "if you control
+an X", "X spells", "another/target X", "Xs get/have"), token-creation clauses excluded; 107 types
+had at least one hit. Added to the board: Necroduality ★★★, Ayula ★★, Gargos ★★, Kopala ★★,
+Serpent of Yawning Depths ★★, April O'Neil ★★, Unesh ★★ (owned), Earthshaker Dreadmaw ★★ (owned),
+Wizard's Retort ★★ (owned), Thing Swing ★★, Savage Stomp ★★, Tawnos ★, Nebelgast Herald ★,
+Sludge Monster ★, Marwyn ★ (owned), Turtle Lair ★ (owned), Invasion Tactics ★ (owned).
+**Trap: "non-Human" payoffs** (Keeper of Fables, Return of the Wildspeaker, Sage of the Falls,
+Mistford River Turtle, Wildborn Preserver, Wingspan Mentor, Hornbash Mentor) skip every all-types
+creature, since it is a Human — the Zookeeper error again.

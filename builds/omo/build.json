@@ -1008,6 +1008,91 @@
    "name": "Stormtide Leviathan",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Necroduality",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ayula, Queen Among Bears",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gargos, Vicious Watcher",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kopala, Warden of Waves",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Serpent of Yawning Depths",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "April O'Neil, Live on the Scene",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Unesh, Criosphinx Sovereign",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Earthshaker Dreadmaw",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wizard's Retort",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thing Swing",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Savage Stomp",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tawnos, the Toymaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nebelgast Herald",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sludge Monster",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Marwyn, the Nurturer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Turtle Lair",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Invasion Tactics",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2389,6 +2474,125 @@
    "graded_at": {
     "115": "77be0bc390ee"
    }
+  },
+  "Necroduality": {
+   "group": "Copies",
+   "text": "\"Whenever a nontoken Zombie you control enters, create a token that's a copy of that creature\": every changeling is a Zombie, and with Maskwood Nexus out every creature is, so each creature you cast arrives twice. A mythic craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Ayula, Queen Among Bears": {
+   "group": "Interaction",
+   "text": "Whenever another Bear enters (every changeling, every creature under Maskwood Nexus), put two counters on a Bear or have a Bear FIGHT an opposing creature: a removal engine. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Gargos, Vicious Watcher": {
+   "group": "Ramp",
+   "text": "Hydra spells cost {4} less (changelings, or every creature under Maskwood Nexus), and it fights whenever you target your own creature with a spell. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Kopala, Warden of Waves": {
+   "group": "Protection",
+   "text": "Opposing spells and abilities that target a Merfolk you control cost {2} more: a tax on removal aimed at any all-types creature. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Serpent of Yawning Depths": {
+   "group": "Payoffs",
+   "text": "Krakens, Leviathans, Octopuses and Serpents can't be blocked except by those types: every all-types creature is all four, so the team is near-unblockable. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "April O'Neil, Live on the Scene": {
+   "group": "Card advantage",
+   "text": "A Clue whenever a Mutant, Ninja or Turtle enters, which every all-types creature is. A mythic craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Unesh, Criosphinx Sovereign": {
+   "group": "Card advantage",
+   "text": "Sphinx spells cost {2} less (changelings) and every Sphinx entering reveals four cards for a split: card advantage on each changeling. Owned.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Earthshaker Dreadmaw": {
+   "group": "Card advantage",
+   "text": "Draws a card for each other Dinosaur, i.e. each all-types creature you control. Owned.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Wizard's Retort": {
+   "group": "Interaction",
+   "text": "A hard counter for {1}{U} with any Wizard out (every all-types creature). Owned.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Thing Swing": {
+   "group": "Interaction",
+   "text": "An instant bite for TWICE the power, {2} cheaper when it targets a Hero (every all-types creature). A common craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Savage Stomp": {
+   "group": "Interaction",
+   "text": "Counter plus fight, {2} cheaper targeting a Dinosaur (every all-types creature): one-mana removal. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Tawnos, the Toymaker": {
+   "group": "Copies",
+   "text": "Copies every Beast or Bird creature spell, which every changeling is. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Nebelgast Herald": {
+   "group": "Interaction",
+   "text": "Flash flier that taps an opposing creature whenever it or another Spirit enters, i.e. on every all-types arrival. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Sludge Monster": {
+   "group": "Interaction",
+   "text": "Slime counters turn non-Horror creatures into vanilla 2/2s, and your all-types creatures are Horrors, so it only ever hurts theirs. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Marwyn, the Nurturer": {
+   "group": "Ramp",
+   "text": "Grows with every Elf entering (all-types creatures count) and taps for {G} equal to its power. Owned.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Turtle Lair": {
+   "group": "Lands",
+   "text": "Any-colour mana for Ninja and Turtle spells (every changeling) and makes one unblockable for {3}. Owned.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Invasion Tactics": {
+   "group": "Card advantage",
+   "text": "+2/+2 to the team on entry and a card whenever Allies (all-types creatures) connect. Owned.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
   }
  },
  "snapshots": {
@@ -3660,6 +3864,108 @@
   "Stormtide Leviathan": {
    "S": {
     "m": "◇",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Necroduality": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Ayula, Queen Among Bears": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Gargos, Vicious Watcher": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Kopala, Warden of Waves": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Serpent of Yawning Depths": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "April O'Neil, Live on the Scene": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Unesh, Criosphinx Sovereign": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Earthshaker Dreadmaw": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Wizard's Retort": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Thing Swing": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Savage Stomp": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Tawnos, the Toymaker": {
+   "S": {
+    "m": "★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Nebelgast Herald": {
+   "S": {
+    "m": "★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Sludge Monster": {
+   "S": {
+    "m": "★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Marwyn, the Nurturer": {
+   "S": {
+    "m": "★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Turtle Lair": {
+   "S": {
+    "m": "★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Invasion Tactics": {
+   "S": {
+    "m": "★",
     "graded_at": "77be0bc390ee"
    }
   }
