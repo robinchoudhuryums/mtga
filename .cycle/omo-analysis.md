@@ -397,3 +397,14 @@ accepted). Package: Thing Swing/Echocasting, Ayula/Hexcatcher, Raise the Palisad
 Chronicle of Victory/Arcane Adaptation, Kindred Discovery/Champions — floor A, interaction 13, card
 advantage 13. Hexcatcher and Unforgiving Aim both count as interaction: replacing both with
 non-interaction cards (Serpent of Yawning Depths + Devil Dinosaur) drops the floor to B.
+
+**Land-type sweep (2026-12-09):** searched the 5 basic land types plus Desert, Gate, Lair, Locus,
+Mine, Power-Plant, Tower, Cave, Sphere, Town, Planet and Cloud, and "domain / basic land types".
+Key rule: a land with an everything counter has ALL FIVE basic land types, so one Omo trigger on
+your own land maxes DOMAIN (Territorial Maro 10/10, Herd Migration five Beasts, Jodah's Codex free
+draw, Sphinx of Clear Skies reveal 5, Nishoba Brawler 5 power). It is also every nonbasic land type,
+but only ever one or two lands, so Gate/Desert/Cave count payoffs stay weak. Marked lands are not
+BASIC, so "basic Island" counts (Tempest Djinn) ignore them. Added to the board: Hinterland Harbor ★★,
+Yavimaya, Cradle of Growth ★★, Nissa, Who Shakes the World ★★, Territorial Maro ★★, Sphinx of Clear
+Skies ★, Herd Migration ★, Jodah's Codex ★, Nishoba Brawler ★, Castle Vantress ★, Castle Garenbrig ★,
+Sapling Nursery ★ (owned), Loading Zone ★ (owned), Tempest Djinn ◇, Carpet of Flowers ◇.

@@ -1093,6 +1093,76 @@
    "name": "Invasion Tactics",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Hinterland Harbor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Yavimaya, Cradle of Growth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nissa, Who Shakes the World",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Territorial Maro",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sphinx of Clear Skies",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Herd Migration",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jodah's Codex",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nishoba Brawler",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Castle Vantress",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Castle Garenbrig",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sapling Nursery",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Loading Zone",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tempest Djinn",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Carpet of Flowers",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2593,6 +2663,104 @@
    "graded_at": {
     "115": "77be0bc390ee"
    }
+  },
+  "Hinterland Harbor": {
+   "group": "Lands",
+   "text": "U/G checkland: untapped with a Forest or Island, which almost every land here is. A rare craft.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Yavimaya, Cradle of Growth": {
+   "group": "Lands",
+   "text": "\"Each land is a Forest\": Rofellos then taps for {G} per land you control, Willowrush Verge always makes green, and every land counts for Forest payoffs. A rare craft.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Nissa, Who Shakes the World": {
+   "group": "Ramp",
+   "text": "Every Forest you tap makes an extra {G} (12 Forests, more with Yavimaya), and +1 turns a land into a hasty 3/3 each turn. A rare craft.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Territorial Maro": {
+   "group": "Payoffs",
+   "text": "Power and toughness are twice your basic land types: a land with an everything counter is all five, so it's a 10/10 for five mana once Omo has marked one of your lands (4/4 before). A craft.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Sphinx of Clear Skies": {
+   "group": "Card advantage",
+   "text": "5/5 flying ward 2; on combat damage it reveals X cards (X = basic land types, so 5 with a marked land) for a pile split. A mythic craft.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Herd Migration": {
+   "group": "Bodies",
+   "text": "One 3/3 Beast per basic land type: five with a marked land. Or cycle it for a basic and 3 life. A craft.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Jodah's Codex": {
+   "group": "Card advantage",
+   "text": "{5},{T}: draw, {1} less per basic land type: free with a marked land, a card every turn. A craft.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Nishoba Brawler": {
+   "group": "Bodies",
+   "text": "Power equals your basic land types: a 2-mana 5/3 trampler once a land is marked. A craft.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Castle Vantress": {
+   "group": "Lands",
+   "text": "Untapped with an Island, scry 2 as a mana sink. A craft.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Castle Garenbrig": {
+   "group": "Lands",
+   "text": "Untapped with a Forest; {2}{G}{G},{T} makes six green for creature spells and creature abilities. A craft.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Sapling Nursery": {
+   "group": "Bodies",
+   "text": "A 3/4 reach Treefolk every land drop, and affinity for Forests makes it cheap. Owned.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Loading Zone": {
+   "group": "Payoffs",
+   "text": "Doubles counters placed on your creatures (Biogenic Ooze, Hamlet Vanguard, Innkeeper's Talent, Hulk's doubling). Owned.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Tempest Djinn": {
+   "group": "Bodies",
+   "text": "+1/+0 per BASIC Island (12 here; marked lands don't count, they aren't basic): a 4-mana flier around 6/4 mid-game. A craft.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
+  },
+  "Carpet of Flowers": {
+   "group": "Ramp",
+   "text": "Mana equal to the Islands an opponent controls, and Omo can make one of their lands an Island; spice, since it relies on their lands. A craft.",
+   "graded_at": {
+    "115": "db09df186c29"
+   }
   }
  },
  "snapshots": {
@@ -2680,6 +2848,86 @@
     "Vizier of the Menagerie",
     "Vodalian Hexcatcher",
     "Willowrush Verge",
+    "Yavimaya Coast"
+   ],
+   "db09df186c29": [
+    "Absorb Identity",
+    "Arcane Adaptation",
+    "Attuma, Atlantean Warlord",
+    "Augmenter Pugilist // Echoing Equation",
+    "Bartz and Boko",
+    "Beorn the Fierce",
+    "Biogenic Ooze",
+    "Breeding Pool",
+    "Captain Kathryn Janeway",
+    "Champions of the Perfect",
+    "Chomping Changeling",
+    "Docent of Perfection // Final Iteration",
+    "Dreamroot Cascade",
+    "Echocasting Symposium",
+    "Eclipsed Realms",
+    "Elvish Archdruid",
+    "Enduring Curiosity",
+    "Evendo, Waking Haven",
+    "Expansive Reapplication",
+    "Forest",
+    "Glen Elendra's Answer",
+    "Great Divide Guide",
+    "Hamlet Vanguard",
+    "Imperious Perfect",
+    "Innkeeper's Talent",
+    "Island",
+    "Kiora, Sovereign of the Deep",
+    "Kira, Great Glass-Spinner",
+    "Koma, Cosmos Serpent",
+    "Kumena, Tyrant of Orazca",
+    "Lord of the Unreal",
+    "Mana Sculpt",
+    "Maskwood Nexus",
+    "Master of the Pearl Trident",
+    "Mayor of Avabruck // Howlpack Alpha",
+    "Mikey & Don, Party Planners",
+    "Minas Tirith Garrison",
+    "Moonlight Hunt",
+    "Mutable Explorer",
+    "Mutant Town",
+    "Mutavault",
+    "Mysterio, Master of Illusion",
+    "Oakhollow Village",
+    "Oko, Lorwyn Liege // Oko, Shadowmoor Scion",
+    "Omo, Queen of Vesuva",
+    "Origin of Metalbending",
+    "Orvar, the All-Form",
+    "Otawara, Soaring City",
+    "Pol Jamaar, Illusionist",
+    "Priest of Titania",
+    "Progenitor Mimic",
+    "Pym Technologies",
+    "Quandrix Charm",
+    "Rikku, Resourceful Guardian",
+    "Roaming Throne",
+    "Rofellos, Llanowar Emissary",
+    "Sakashima of a Thousand Faces",
+    "Savage Stomp",
+    "Seafloor Oracle",
+    "Stalactite Dagger",
+    "Summon: Leviathan",
+    "Svyelun of Sea and Sky",
+    "Temple of Mystery",
+    "Tendershoot Dryad",
+    "The Bears of Littjara",
+    "The Theorist, Jace Beleren",
+    "Thornwood Falls",
+    "Thranduil's Company",
+    "Three Tree Mascot",
+    "Torgal, A Fine Hound",
+    "Traveling Chocobo",
+    "Unforgiving Aim",
+    "Urza's Incubator",
+    "Vizier of the Menagerie",
+    "Vodalian Hexcatcher",
+    "Willowrush Verge",
+    "Wizard's Retort",
     "Yavimaya Coast"
    ]
   }
@@ -3967,6 +4215,90 @@
    "S": {
     "m": "★",
     "graded_at": "77be0bc390ee"
+   }
+  },
+  "Hinterland Harbor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Yavimaya, Cradle of Growth": {
+   "S": {
+    "m": "★★",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Nissa, Who Shakes the World": {
+   "S": {
+    "m": "★★",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Territorial Maro": {
+   "S": {
+    "m": "★★",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Sphinx of Clear Skies": {
+   "S": {
+    "m": "★",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Herd Migration": {
+   "S": {
+    "m": "★",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Jodah's Codex": {
+   "S": {
+    "m": "★",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Nishoba Brawler": {
+   "S": {
+    "m": "★",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Castle Vantress": {
+   "S": {
+    "m": "★",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Castle Garenbrig": {
+   "S": {
+    "m": "★",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Sapling Nursery": {
+   "S": {
+    "m": "★",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Loading Zone": {
+   "S": {
+    "m": "★",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Tempest Djinn": {
+   "S": {
+    "m": "◇",
+    "graded_at": "db09df186c29"
+   }
+  },
+  "Carpet of Flowers": {
+   "S": {
+    "m": "◇",
+    "graded_at": "db09df186c29"
    }
   }
  }
