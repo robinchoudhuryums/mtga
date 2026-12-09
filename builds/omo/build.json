@@ -27,832 +27,897 @@
  "cards": [
   {
    "name": "Diligent Zookeeper",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Vizier of the Menagerie",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Viv Vision, Teen Synthezoid",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Oko, Lorwyn Liege // Oko, Shadowmoor Scion",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Omni-Changeling",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mutable Explorer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Beorn's Hospitality",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Thranduil's Company",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mirror Room // Fractured Realm",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Undercover Skrull",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Beorn the Fierce",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Traveling Chocobo",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ray Fillet, Man Ray",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Gangly Stompling",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Jackal, Genius Geneticist",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Absorbing Man",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Chomping Changeling",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Attuma, Atlantean Warlord",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Oko, the Ringleader",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Echocasting Symposium",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Imperious Perfect",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Verdant Kraken",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Applied Geometry",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Summoner's Grimoire",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Stalactite Dagger",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Transdimensional Bovine",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Legend of Kyoshi // Avatar Kyoshi",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Champions of the Perfect",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Spider-Ham, Peter Porker",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Bartz and Boko",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Genghis Frog",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Bite Down",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Unforgiving Aim",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Old Fat Spider Can't See Me",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Quandrix Charm",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Origin of Metalbending",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hall of Echoes",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Dreamroot Cascade",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Willowrush Verge",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Breeding Pool",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Temple of Mystery",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Augmenter Pugilist // Echoing Equation",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Warp Speed",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ambassador of Evendo",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Biomancer's Familiar",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Prime Speaker Vannifar",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mikey & Don, Party Planners",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Lilysplash Mentor",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Jolrael, Voice of Zhalfir",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "All Good Things...",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Glister Bairn",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Imoti, Celebrant of Bounty",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Kiora, Sovereign of the Deep",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sab-Sunen, Luxa Embodied",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tatyova, Benthic Druid",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Bonny Pall, Clearcutter",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Oko, the Trickster",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Progenitor Mimic",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Koma, Cosmos Serpent",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Omega, Heartless Evolution",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Doppelgang",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Expansive Reapplication",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Nissa, Steward of Elements",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ornate Imitations",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Daughter of the Deep",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Goldberry, River-Daughter",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Namor, Scourge of the Seas",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Krovikan Mist",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Living Lies of Loki",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Geralf, the Fleshwright",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Jadzi, Steward of Fate // Oracle's Gift",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Kira, Great Glass-Spinner",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Moonlit Meditation",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Paradox Haze",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Whirlwind Denial",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Eluge, the Shoreless Sea",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Glen Elendra's Answer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Homunculus Horde",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mindsplice Apparatus",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Minas Tirith Garrison",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mysterio, Master of Illusion",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Reservoir Kraken",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Blue Spirit",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Theorist, Jace Beleren",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Flow of Knowledge",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Jace, Reality Sculptor",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Krang, the All-Powerful",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Pol Jamaar, Illusionist",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Summon: Leviathan",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Astute Terraformer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Bloom Tender",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Great Divide Guide",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Innkeeper's Talent",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mayor of Avabruck // Howlpack Alpha",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Moonlight Hunt",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Priest of Titania",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Rofellos, Llanowar Emissary",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Skyreaping",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sporecrown Thallid",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Torgal, A Fine Hound",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Arachnogenesis",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Chitterspitter",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Elvish Archdruid",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hamlet Vanguard",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Honored Dreyleader",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Howlpack Resurgence",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Squirrel Mob",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tale of Katara and Toph",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Captain Kathryn Janeway",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Dionus, Elvish Archdruid",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Dwynen, Gilt-Leaf Daen",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Elven Ambush",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hulk, Strongest There Is",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ashaya, Soul of the Wild",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Biogenic Ooze",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Greensleeves, Maro-Sorcerer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Pummeler for Hire",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Part in Friendship",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sage of Ancient Lore // Werewolf of Ancient Hunger",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Notary Hobbits",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tendershoot Dryad",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Unnatural Growth",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Veteran Adventurer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ferrafor, Young Yew",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Oakhollow Village",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sita Varma, Masked Racer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ant-Man, Colony Commander",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Biomathematician",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Kumena, Tyrant of Orazca",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Bears of Littjara",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Rashmi, Eternities Crafter",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mindspring Merfolk",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Wizard Class",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Absorb Identity",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Deeproot Pilgrimage",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Lord of the Unreal",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Marit Lage's Slumber",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Master of the Pearl Trident",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Spell Stutter",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Vodalian Hexcatcher",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Waterbending Scroll",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Arcane Adaptation",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Geralf, Visionary Stitcher",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Irma, Part-Time Mutant",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Lookout's Dispersal",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mana Sculpt",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Namor the Sub-Mariner",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Prosperous Thief",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Rikku, Resourceful Guardian",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Rimewall Protector",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Skystrike Officer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Svyelun of Sea and Sky",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Valley Floodcaller",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Enduring Curiosity",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Herald of Secret Streams",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Master of Waves",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Orvar, the All-Form",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sakashima of a Thousand Faces",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Seafloor Oracle",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Skatewing Spy",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sure-Footed Infiltrator",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Docent of Perfection // Final Iteration",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mesmerizing Benthid",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Teferi, Temporal Pilgrim",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Watcher in the Water",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hall of Storm Giants",
-   "pile": null,
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Maskwood Nexus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Realmwalker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Three Tree Mascot",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Changeling Wayfinder",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Masked Vandal",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mistwalker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Firdoch Core",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mutavault",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Yavimaya Coast",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thornwood Falls",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Otawara, Soaring City",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Eclipsed Realms",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Evendo, Waking Haven",
+   "pile": "S",
    "src": "added"
   }
  ],
@@ -1066,6 +1131,1049 @@
    "graded_at": {
     "builds/omo/seed.txt": "b0a8af3fa1b7"
    }
+  },
+  "Genghis Frog": {
+   "group": "Payoffs",
+   "text": "All-types creatures are Mutants, so each one entering makes a Mutagen (a +1/+1 counter later); a 2-drop that turns the enabler count into counters.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Bite Down": {
+   "group": "Interaction",
+   "text": "Two-mana instant bite; lords make the biter big, so it scales with the engine and takes no damage back.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Unforgiving Aim": {
+   "group": "Interaction",
+   "text": "Kills a flier or an enchantment, or makes an Elf: covers U/G's two weakest answers.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Old Fat Spider Can't See Me": {
+   "group": "Protection",
+   "text": "Hexproof on one creature (Omo or a lord) for the Saga's life, neutralises an attacker, then draws two.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Quandrix Charm": {
+   "group": "Interaction",
+   "text": "A soft counter, enchantment removal or a 5/5 base: flexible two-mana interaction.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Origin of Metalbending": {
+   "group": "Interaction",
+   "text": "Artifact or enchantment removal, or a counter plus indestructible to save a lord.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Hall of Echoes": {
+   "group": "Lands",
+   "text": "A land that becomes a copy of your best creature for {5} (a lord, or a changeling); a colourless land in a two-colour deck, so one at most.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Dreamroot Cascade": {
+   "group": "Lands",
+   "text": "U/G dual, untapped from turn 3.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Willowrush Verge": {
+   "group": "Lands",
+   "text": "U/G dual, untapped; its green needs a Forest or Island, which the basics (and Omo's land counter) supply.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Breeding Pool": {
+   "group": "Lands",
+   "text": "Untapped U/G dual with both basic types (fetchable, checkland-friendly).",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Temple of Mystery": {
+   "group": "Lands",
+   "text": "Tapped U/G dual with scry 1.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Augmenter Pugilist // Echoing Equation": {
+   "group": "Copies",
+   "text": "Echoing Equation turns every other creature into a copy of one: aim it at a changeling and the whole board is all types, or at a lord and every creature becomes that lord for the turn. The front is a 3-mana trampler that gets +5/+5 at eight lands.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Warp Speed": {
+   "group": "Ramp",
+   "text": "Fetches a basic and untaps future lands; the draw-two needs many differently named lands.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Ambassador of Evendo": {
+   "group": "Card advantage",
+   "text": "Landfall slowly turns lands in the library into cantrip lands; slow value.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Biomancer's Familiar": {
+   "group": "Bodies",
+   "text": "Cheapens activated abilities (Mutavault, Imperious Perfect, Hall of Echoes) but never below one mana; little to reduce here.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Prime Speaker Vannifar": {
+   "group": "Bodies",
+   "text": "Sacrifice a creature to fetch one costing one more: a toolbox chain that needs an unbroken curve of creatures in a singleton deck.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Mikey & Don, Party Planners": {
+   "group": "Card advantage",
+   "text": "Changelings are Mutants, Ninjas and Turtles, so you play them and lands from the top of the library, each entering with an extra +1/+1 counter.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Lilysplash Mentor": {
+   "group": "Bodies",
+   "text": "Blinks a creature with a counter; a blinked creature LOSES its everything counter (new object), so aim it only at enter-trigger changelings.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Jolrael, Voice of Zhalfir": {
+   "group": "Card advantage",
+   "text": "Animates a land as a flying Bird each combat and draws when land creatures connect; cute with an all-types land, slow otherwise.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "All Good Things...": {
+   "group": "Card advantage",
+   "text": "Draws six over three turns (exiling three); solid card advantage.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Glister Bairn": {
+   "group": "Bodies",
+   "text": "Vivid reads colours among your permanents, two at most here: +2/+2 a turn for five mana.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Imoti, Celebrant of Bounty": {
+   "group": "Bodies",
+   "text": "Cascade on mana value 6+; the deck has few such spells.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Kiora, Sovereign of the Deep": {
+   "group": "Card advantage",
+   "text": "Changelings are Krakens, Octopi and Serpents, so each one cast from hand looks at the top X and casts a cheaper spell free; a 4/5 Merfolk with ward 3.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Sab-Sunen, Luxa Embodied": {
+   "group": "Card advantage",
+   "text": "Indestructible 6/6 that draws two every other turn; an everything counter on it changes the parity, so you can choose which turns it attacks.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Tatyova, Benthic Druid": {
+   "group": "Card advantage",
+   "text": "A card and a life per land drop; a Merfolk for the lords.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Bonny Pall, Clearcutter": {
+   "group": "Card advantage",
+   "text": "Draws and puts a land in on every attack, and makes a land-count Ox; six mana.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Oko, the Trickster": {
+   "group": "Bodies",
+   "text": "Six mana for two counters a turn or a copy of your best creature; behind the other Okos.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Progenitor Mimic": {
+   "group": "Copies",
+   "text": "Copies the best creature and makes another token copy every upkeep: copy a changeling and you get a new changeling each turn, or copy a lord.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Koma, Cosmos Serpent": {
+   "group": "Bodies",
+   "text": "Uncounterable bomb: a 3/3 Serpent every upkeep (each player's), tap-down or indestructible on demand.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Omega, Heartless Evolution": {
+   "group": "Bodies",
+   "text": "Seven mana 8/8 that taps and stuns; the stun count is nonbasic lands, which a U/G Brawl manabase has a fair number of.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Doppelgang": {
+   "group": "Copies",
+   "text": "X copies of each of X permanents: at X=2 (eight mana) two copies each of two changelings or lords. A late-game multiplier.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Expansive Reapplication": {
+   "group": "Interaction",
+   "text": "A hard counterspell that leaves a random creature of mana value X behind.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Nissa, Steward of Elements": {
+   "group": "Ramp",
+   "text": "An X planeswalker whose 0 puts a land or cheap creature onto the battlefield; it needs a big X to matter.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Ornate Imitations": {
+   "group": "Bodies",
+   "text": "Conjures random creatures of each mana value up to X; value with no type synergy.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Daughter of the Deep": {
+   "group": "Payoffs",
+   "text": "\"{U}, {T}: Target Merfolk can't be blocked\" reaches every all-types creature (and Omo once she has a counter on herself); Merfolk tokens on a second draw.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Goldberry, River-Daughter": {
+   "group": "Bodies",
+   "text": "Moves counters around and draws; moving an everything counter onto Goldberry and back is possible but slow.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Namor, Scourge of the Seas": {
+   "group": "Card advantage",
+   "text": "Connives each combat (filter and a +1/+1 counter); a Merfolk Mutant itself.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Krovikan Mist": {
+   "group": "Payoffs",
+   "text": "Its size is the number of Illusions on the battlefield, and every all-types creature is an Illusion: a 2-drop flier that grows with the engine.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Living Lies of Loki": {
+   "group": "Payoffs",
+   "text": "+1/+0 per other Illusion (all-types creatures count) and draws on death; a small payoff.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Geralf, the Fleshwright": {
+   "group": "Bodies",
+   "text": "Rewards a second spell each turn with Zombies; a spells deck card, not a types one.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Jadzi, Steward of Fate // Oracle's Gift": {
+   "group": "Card advantage",
+   "text": "Loots two on entry, then casts its Fractal spell later; flexible value at three mana.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Kira, Great Glass-Spinner": {
+   "group": "Protection",
+   "text": "The first targeted spell or ability on each of your creatures each turn is countered: protects Omo and the lords from spot removal.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Moonlit Meditation": {
+   "group": "Copies",
+   "text": "Turns your first token each turn into a copy of the enchanted creature; on a lord or changeling with a token maker (Imperious Perfect, Koma) it copies the engine.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Paradox Haze": {
+   "group": "Bodies",
+   "text": "An extra upkeep each turn: doubles Koma, Verdant Kraken and Progenitor Mimic, little else.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Whirlwind Denial": {
+   "group": "Interaction",
+   "text": "Counters each opposing spell and ability unless they pay four; a soft counter that also stops removal-ability triggers.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Eluge, the Shoreless Sea": {
+   "group": "Payoffs",
+   "text": "Size is your Islands; Omo's land counter and its own flood counters both make Islands, and it discounts your first instant or sorcery each turn.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Glen Elendra's Answer": {
+   "group": "Interaction",
+   "text": "Uncounterable: counters every opposing spell and ability on the stack and makes a flying Faerie for each.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Homunculus Horde": {
+   "group": "Bodies",
+   "text": "Copies itself on your second draw each turn; needs a draw engine to matter.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Mindsplice Apparatus": {
+   "group": "Bodies",
+   "text": "Discounts instants and sorceries; the deck plays few.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Minas Tirith Garrison": {
+   "group": "Card advantage",
+   "text": "Every all-types creature is a Human, so on attack you tap them to draw a card each: card draw that scales with the engine.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Mysterio, Master of Illusion": {
+   "group": "Payoffs",
+   "text": "Makes a 3/3 Illusion for each nontoken Villain, and every all-types creature is a Villain.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Reservoir Kraken": {
+   "group": "Bodies",
+   "text": "A 4-mana 6/6 trample with ward 2; the opponent can tap it down by giving you a Fish.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "The Blue Spirit": {
+   "group": "Card advantage",
+   "text": "Flash for your first creature each turn and a card when a nontoken creature enters during combat; works with flash play.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "The Theorist, Jace Beleren": {
+   "group": "Card advantage",
+   "text": "Draws you a card on each opponent's draw step, makes Illusions (which Krovikan Mist counts) and bounces a creature or artifact.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Flow of Knowledge": {
+   "group": "Card advantage",
+   "text": "Draws one per Island; Breeding Pool, Islands and Omo's everything-counter land all count.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Jace, Reality Sculptor": {
+   "group": "Card advantage",
+   "text": "Empowers by Islands and slows attacks with −3; weaker than The Theorist.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Krang, the All-Powerful": {
+   "group": "Bodies",
+   "text": "Doubles draw triggers (Daughter of the Deep, Homunculus Horde); few here.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Pol Jamaar, Illusionist": {
+   "group": "Card advantage",
+   "text": "Choose a creature type and draw one per creature of that type: every all-types creature counts, plus the type's natives. A big refill.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Summon: Leviathan": {
+   "group": "Interaction",
+   "text": "Chapter I bounces every creature that is not a Kraken, Leviathan, Merfolk, Octopus or Serpent, and every all-types creature is all of those: a one-sided board reset, then draws on attacks.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Astute Terraformer": {
+   "group": "Bodies",
+   "text": "A 2/2 with an expensive pump; filler.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Bloom Tender": {
+   "group": "Ramp",
+   "text": "A 2-drop that taps for {G}{U} once you have a blue permanent out.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Great Divide Guide": {
+   "group": "Ramp",
+   "text": "Each land and Ally taps for any colour, and every all-types creature is an Ally: it turns the engine into mana dorks.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Innkeeper's Talent": {
+   "group": "Payoffs",
+   "text": "A +1/+1 counter every combat; level 2 gives ward 1 to anything with a counter (an everything counter counts, so Omo's targets get ward); level 3 doubles counters.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Mayor of Avabruck // Howlpack Alpha": {
+   "group": "Payoffs",
+   "text": "Human lord (all-types creatures are Humans), then a Wolf lord that makes a 2/2 Wolf every end step.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Moonlight Hunt": {
+   "group": "Interaction",
+   "text": "Every Wolf or Werewolf you control deals its power to one creature, and every all-types creature is both: instant removal that grows with the engine.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Priest of Titania": {
+   "group": "Ramp",
+   "text": "Taps for {G} per Elf on the battlefield, and all-types creatures are Elves.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Rofellos, Llanowar Emissary": {
+   "group": "Ramp",
+   "text": "Taps for {G} per Forest: about ten basics plus Breeding Pool, plus any land with an everything counter.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Skyreaping": {
+   "group": "Interaction",
+   "text": "Damages every flier by your devotion to green; a narrow sweeper.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Sporecrown Thallid": {
+   "group": "Payoffs",
+   "text": "Fungus and Saproling lord, which reaches every all-types creature; a cheap stacking anthem.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Torgal, A Fine Hound": {
+   "group": "Ramp",
+   "text": "A mana dork of any colour; its Human-counters clause counts Dogs and Wolves, which all-types creatures are.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Arachnogenesis": {
+   "group": "Protection",
+   "text": "A fog that leaves reach Spiders; a defensive answer to one big attack.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Chitterspitter": {
+   "group": "Payoffs",
+   "text": "Makes Squirrels and grows every Squirrel (all-types creatures included) by eating a token each upkeep.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Elvish Archdruid": {
+   "group": "Ramp",
+   "text": "Elf lord and {G} per Elf: ramp and an anthem on one 3-drop.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Hamlet Vanguard": {
+   "group": "Payoffs",
+   "text": "Enters with two +1/+1 counters per other nontoken Human, which all-types creatures are, and has ward 2.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Honored Dreyleader": {
+   "group": "Payoffs",
+   "text": "Grows when Squirrels or Food enter; all-types creatures entering count as Squirrels.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Howlpack Resurgence": {
+   "group": "Payoffs",
+   "text": "Flash anthem plus trample for Wolves and Werewolves, i.e. every all-types creature.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Squirrel Mob": {
+   "group": "Payoffs",
+   "text": "+1/+1 per other Squirrel on the battlefield, counting all-types creatures.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Tale of Katara and Toph": {
+   "group": "Payoffs",
+   "text": "A +1/+1 counter whenever each creature first taps on your turn; slow growth.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Captain Kathryn Janeway": {
+   "group": "Ramp",
+   "text": "Extra land drop, and every creature that enters explores (a land to hand or a +1/+1 counter).",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Dionus, Elvish Archdruid": {
+   "group": "Ramp",
+   "text": "Elves untap the first time they tap on your turn, with a counter: Priest of Titania and Elvish Archdruid tap twice.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Dwynen, Gilt-Leaf Daen": {
+   "group": "Payoffs",
+   "text": "Elf lord with reach and life on attack.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Elven Ambush": {
+   "group": "Bodies",
+   "text": "An instant that makes a 1/1 per Elf (all-types creatures count); a surprise blocker wall.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Hulk, Strongest There Is": {
+   "group": "Payoffs",
+   "text": "All-types creatures are Gamma, so every upkeep it doubles the +1/+1 counters on each of them.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Ashaya, Soul of the Wild": {
+   "group": "Ramp",
+   "text": "Makes every nontoken creature a Forest land: Rofellos and Great Divide Guide then turn the whole board into mana. Creatures also become land targets for Omo.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Biogenic Ooze": {
+   "group": "Payoffs",
+   "text": "All-types creatures are Oozes, so each end step every one of them gets a +1/+1 counter, and it makes more Oozes.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Greensleeves, Maro-Sorcerer": {
+   "group": "Bodies",
+   "text": "A 3/3 Badger every land drop and a land-count body; strong standalone.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Pummeler for Hire": {
+   "group": "Bodies",
+   "text": "A 4/4 reach ward body; filler.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Part in Friendship": {
+   "group": "Card advantage",
+   "text": "Replaces a dead nontoken creature once a turn; grindy.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Sage of Ancient Lore // Werewolf of Ancient Hunger": {
+   "group": "Bodies",
+   "text": "A hand-size body that cantrips; filler.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "The Notary Hobbits": {
+   "group": "Ramp",
+   "text": "Three Halflings that tap for {C} per Halfling, and all-types creatures are Halflings; five mana and colourless.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Tendershoot Dryad": {
+   "group": "Payoffs",
+   "text": "A Saproling every upkeep (each player's), and with ten permanents Saprolings get +2/+2, which reaches every all-types creature.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Unnatural Growth": {
+   "group": "Payoffs",
+   "text": "Doubles your team's power and toughness each combat; {G}{G}{G}{G} makes it a late play.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Veteran Adventurer": {
+   "group": "Bodies",
+   "text": "A party discount where an all-types creature fills only one role; a 5/5 vigilance.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Ferrafor, Young Yew": {
+   "group": "Bodies",
+   "text": "Seven mana: Saprolings per counter on a player's creatures and a counter doubler; slow.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Oakhollow Village": {
+   "group": "Lands",
+   "text": "Creature-only green, plus +1/+1 counters on Frogs, Rabbits, Raccoons and Squirrels that entered this turn (all-types creatures are each).",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Sita Varma, Masked Racer": {
+   "group": "Bodies",
+   "text": "A one-shot exhaust that sets the team's base size; narrow.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Ant-Man, Colony Commander": {
+   "group": "Bodies",
+   "text": "Counters on attack and an Insect once a turn; small value.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Biomathematician": {
+   "group": "Payoffs",
+   "text": "All-types creatures are Fractals, so its entry puts a +1/+1 counter on each of them, plus a Fractal token.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Kumena, Tyrant of Orazca": {
+   "group": "Payoffs",
+   "text": "Every all-types creature is a Merfolk: tap them for unblockable Kumena, card draw, or counters on every Merfolk.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "The Bears of Littjara": {
+   "group": "Payoffs",
+   "text": "A changeling token, then every Shapeshifter (changelings and everything-counter creatures) becomes a 4/4, then every power-4 creature hits one target: removal from the engine.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Rashmi, Eternities Crafter": {
+   "group": "Card advantage",
+   "text": "Your first spell each turn reveals and may cast a cheaper card free.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Mindspring Merfolk": {
+   "group": "Card advantage",
+   "text": "A 1-drop whose exhaust draws X and puts a counter on every Merfolk (all-types creatures).",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Wizard Class": {
+   "group": "Card advantage",
+   "text": "One mana now, draw two at level 2, and level 3 puts a counter on a creature for every card drawn.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Absorb Identity": {
+   "group": "Interaction",
+   "text": "Bounces a creature, and your Shapeshifters (changelings, everything-counter creatures) can become copies of it for the turn.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Deeproot Pilgrimage": {
+   "group": "Payoffs",
+   "text": "Hexproof Merfolk tokens whenever nontoken Merfolk tap (attack); steady but small.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Lord of the Unreal": {
+   "group": "Protection",
+   "text": "Illusions get +1/+1 and HEXPROOF, and every all-types creature is an Illusion: Omo (once she puts a counter on herself) and the lords become hard to remove.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Marit Lage's Slumber": {
+   "group": "Out",
+   "text": "Needs ten snow permanents; the deck has none.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Master of the Pearl Trident": {
+   "group": "Payoffs",
+   "text": "Merfolk lord with islandwalk; the islandwalk matters only against Island decks.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Spell Stutter": {
+   "group": "Interaction",
+   "text": "Counters unless they pay {2} plus {1} per Faerie, and all-types creatures are Faeries: a near-hard counter late.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Vodalian Hexcatcher": {
+   "group": "Payoffs",
+   "text": "Flash Merfolk lord that can sacrifice a Merfolk to tax a noncreature spell.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Waterbending Scroll": {
+   "group": "Card advantage",
+   "text": "A repeatable draw that gets cheap with many Islands; slow.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Arcane Adaptation": {
+   "group": "Enablers",
+   "text": "Makes every creature one chosen type, including the ones that are not all types: name Elf or Merfolk to put your best lords on the whole board.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Geralf, Visionary Stitcher": {
+   "group": "Bodies",
+   "text": "Sacrifice creatures for Zombie tokens; off plan.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Irma, Part-Time Mutant": {
+   "group": "Copies",
+   "text": "Becomes a copy of another creature each combat and grows: copy a lord or a changeling.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Lookout's Dispersal": {
+   "group": "Interaction",
+   "text": "Costs two with a Pirate in play (all-types creatures are Pirates): a soft counter.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Mana Sculpt": {
+   "group": "Interaction",
+   "text": "Hard counter, and with a Wizard (any all-types creature) it refunds the mana next turn.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Namor the Sub-Mariner": {
+   "group": "Payoffs",
+   "text": "Power equals your Merfolk (all-types creatures count), plus Merfolk tokens off blue noncreature spells.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Prosperous Thief": {
+   "group": "Bodies",
+   "text": "Ninjutsu and Treasure when Ninjas or Rogues connect (all-types creatures are both); small.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Rikku, Resourceful Guardian": {
+   "group": "Payoffs",
+   "text": "Any creature that gets a counter can't be blocked that turn, so Omo's everything counter on an attacker makes it unblockable.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Rimewall Protector": {
+   "group": "Bodies",
+   "text": "A 3/4 ward body that spreads ward to Giants and Wizards; filler.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Skystrike Officer": {
+   "group": "Card advantage",
+   "text": "Tap three Soldiers to draw, and every all-types creature is a Soldier; a flier that makes a Soldier each attack.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Svyelun of Sea and Sky": {
+   "group": "Payoffs",
+   "text": "Indestructible with two other Merfolk (all-types creatures), draws on every attack, and gives other Merfolk ward 1.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Valley Floodcaller": {
+   "group": "Payoffs",
+   "text": "Flash for noncreature spells, and each one pumps and untaps Birds, Frogs, Otters and Rats (all-types creatures); the deck casts few noncreature spells.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Enduring Curiosity": {
+   "group": "Card advantage",
+   "text": "A card for every creature that connects, and it comes back as an enchantment when it dies.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Herald of Secret Streams": {
+   "group": "Payoffs",
+   "text": "Creatures with +1/+1 counters can't be blocked; the deck makes counters in several places (Biogenic Ooze, Innkeeper's Talent).",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Master of Waves": {
+   "group": "Payoffs",
+   "text": "Elemental lord (reaching all-types creatures) and a burst of Elemental tokens by blue devotion.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Orvar, the All-Form": {
+   "group": "Enablers",
+   "text": "A changeling that makes a token copy of your permanent whenever an instant or sorcery of yours targets it (Bite Down, Quandrix Charm, Origin of Metalbending).",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Sakashima of a Thousand Faces": {
+   "group": "Copies",
+   "text": "Enters as a copy of your best creature and turns off the legend rule, so it can copy a legendary lord.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Seafloor Oracle": {
+   "group": "Card advantage",
+   "text": "A card whenever a Merfolk connects, and every all-types creature is a Merfolk.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Skatewing Spy": {
+   "group": "Payoffs",
+   "text": "Creatures with +1/+1 counters fly; an expensive adapt to start it.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Sure-Footed Infiltrator": {
+   "group": "Card advantage",
+   "text": "Taps a Rogue (any all-types creature) to go unblocked and draws on damage; a small evasive drawer.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Docent of Perfection // Final Iteration": {
+   "group": "Bodies",
+   "text": "Wants instants and sorceries the deck does not play enough of.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Mesmerizing Benthid": {
+   "group": "Protection",
+   "text": "Two Illusion blockers that lock attackers down, and hexproof while you have an Illusion (all-types creatures count).",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Teferi, Temporal Pilgrim": {
+   "group": "Card advantage",
+   "text": "Draws a card a turn and makes Spirits that grow on each draw; a value walker.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "The Watcher in the Water": {
+   "group": "Bodies",
+   "text": "A 9/9 that starts with nine stun counters; Tentacles on off-turn draws (The Theorist gives one each opponent turn).",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Hall of Storm Giants": {
+   "group": "Lands",
+   "text": "A blue land that becomes a 7/7 ward Giant; it enters tapped once you have two other lands.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Maskwood Nexus": {
+   "group": "Enablers",
+   "text": "\"Creatures you control are every creature type\", in play, in hand and in the library: every creature you cast is an all-types creature. The single best card for this deck; a rare craft.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Realmwalker": {
+   "group": "Enablers",
+   "text": "A changeling that lets you cast creatures of a chosen type from the top of the library; name a big tribe and every changeling also counts.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Three Tree Mascot": {
+   "group": "Enablers",
+   "text": "A 2-mana changeling that makes one mana of any colour a turn: an enabler and fixing.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Changeling Wayfinder": {
+   "group": "Enablers",
+   "text": "A changeling that fetches a basic land: an enabler that ramps.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Masked Vandal": {
+   "group": "Interaction",
+   "text": "A changeling that exiles an artifact or enchantment (exiling a creature card from your graveyard); a craft.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Mistwalker": {
+   "group": "Enablers",
+   "text": "A 2-mana flying changeling that pumps; cheap evasion on an all-types body; a craft.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Firdoch Core": {
+   "group": "Enablers",
+   "text": "A changeling mana rock that becomes a 4/4 creature; a craft.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Mutavault": {
+   "group": "Lands",
+   "text": "A land that becomes an all-types 2/2: an enabler in the land slot; a mythic craft.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Yavimaya Coast": {
+   "group": "Lands",
+   "text": "Untapped G/U (pain) land; owned.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Thornwood Falls": {
+   "group": "Lands",
+   "text": "Tapped G/U dual with a life; owned.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Otawara, Soaring City": {
+   "group": "Lands",
+   "text": "An Island that can be cast as bounce removal from hand; owned.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Eclipsed Realms": {
+   "group": "Lands",
+   "text": "Name Elf or Merfolk: any-colour mana for spells of that type, which every changeling is; owned.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Evendo, Waking Haven": {
+   "group": "Lands",
+   "text": "A green land that, once stationed with 12 power, taps for {G} per creature; owned.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
   }
  },
  "snapshots": {
@@ -1253,6 +2361,900 @@
   "Bartz and Boko": {
    "S": {
     "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Genghis Frog": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Bite Down": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Unforgiving Aim": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Old Fat Spider Can't See Me": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Quandrix Charm": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Origin of Metalbending": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Hall of Echoes": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Dreamroot Cascade": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Willowrush Verge": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Breeding Pool": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Temple of Mystery": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Augmenter Pugilist // Echoing Equation": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Warp Speed": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Ambassador of Evendo": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Biomancer's Familiar": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Prime Speaker Vannifar": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Mikey & Don, Party Planners": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Lilysplash Mentor": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Jolrael, Voice of Zhalfir": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "All Good Things...": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Glister Bairn": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Imoti, Celebrant of Bounty": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Kiora, Sovereign of the Deep": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Sab-Sunen, Luxa Embodied": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Tatyova, Benthic Druid": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Bonny Pall, Clearcutter": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Oko, the Trickster": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Progenitor Mimic": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Koma, Cosmos Serpent": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Omega, Heartless Evolution": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Doppelgang": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Expansive Reapplication": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Nissa, Steward of Elements": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Ornate Imitations": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Daughter of the Deep": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Goldberry, River-Daughter": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Namor, Scourge of the Seas": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Krovikan Mist": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Living Lies of Loki": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Geralf, the Fleshwright": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Jadzi, Steward of Fate // Oracle's Gift": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Kira, Great Glass-Spinner": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Moonlit Meditation": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Paradox Haze": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Whirlwind Denial": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Eluge, the Shoreless Sea": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Glen Elendra's Answer": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Homunculus Horde": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Mindsplice Apparatus": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Minas Tirith Garrison": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Mysterio, Master of Illusion": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Reservoir Kraken": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "The Blue Spirit": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "The Theorist, Jace Beleren": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Flow of Knowledge": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Jace, Reality Sculptor": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Krang, the All-Powerful": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Pol Jamaar, Illusionist": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Summon: Leviathan": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Astute Terraformer": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Bloom Tender": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Great Divide Guide": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Innkeeper's Talent": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Mayor of Avabruck // Howlpack Alpha": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Moonlight Hunt": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Priest of Titania": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Rofellos, Llanowar Emissary": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Skyreaping": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Sporecrown Thallid": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Torgal, A Fine Hound": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Arachnogenesis": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Chitterspitter": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Elvish Archdruid": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Hamlet Vanguard": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Honored Dreyleader": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Howlpack Resurgence": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Squirrel Mob": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Tale of Katara and Toph": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Captain Kathryn Janeway": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Dionus, Elvish Archdruid": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Dwynen, Gilt-Leaf Daen": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Elven Ambush": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Hulk, Strongest There Is": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Ashaya, Soul of the Wild": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Biogenic Ooze": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Greensleeves, Maro-Sorcerer": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Pummeler for Hire": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Part in Friendship": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Sage of Ancient Lore // Werewolf of Ancient Hunger": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "The Notary Hobbits": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Tendershoot Dryad": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Unnatural Growth": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Veteran Adventurer": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Ferrafor, Young Yew": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Oakhollow Village": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Sita Varma, Masked Racer": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Ant-Man, Colony Commander": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Biomathematician": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Kumena, Tyrant of Orazca": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "The Bears of Littjara": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Rashmi, Eternities Crafter": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Mindspring Merfolk": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Wizard Class": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Absorb Identity": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Deeproot Pilgrimage": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Lord of the Unreal": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Marit Lage's Slumber": {
+   "S": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Master of the Pearl Trident": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Spell Stutter": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Vodalian Hexcatcher": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Waterbending Scroll": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Arcane Adaptation": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Geralf, Visionary Stitcher": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Irma, Part-Time Mutant": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Lookout's Dispersal": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Mana Sculpt": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Namor the Sub-Mariner": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Prosperous Thief": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Rikku, Resourceful Guardian": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Rimewall Protector": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Skystrike Officer": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Svyelun of Sea and Sky": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Valley Floodcaller": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Enduring Curiosity": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Herald of Secret Streams": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Master of Waves": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Orvar, the All-Form": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Sakashima of a Thousand Faces": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Seafloor Oracle": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Skatewing Spy": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Sure-Footed Infiltrator": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Docent of Perfection // Final Iteration": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Mesmerizing Benthid": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Teferi, Temporal Pilgrim": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "The Watcher in the Water": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Hall of Storm Giants": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Maskwood Nexus": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Realmwalker": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Three Tree Mascot": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Changeling Wayfinder": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Masked Vandal": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Mistwalker": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Firdoch Core": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Mutavault": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Yavimaya Coast": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Thornwood Falls": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Otawara, Soaring City": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Eclipsed Realms": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Evendo, Waking Haven": {
+   "S": {
+    "m": "★",
     "graded_at": null
    }
   }

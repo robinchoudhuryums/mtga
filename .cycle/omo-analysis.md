@@ -1,6 +1,6 @@
 # Omo, Queen of Vesuva — pile analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS (grading).** Delete once the deck is drafted and the findings are folded
+**Status: GRADED (2026-12-09); consolidated plan posted, awaiting owner picks.** Delete once the deck is drafted and the findings are folded
 into its `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
 **Source list:** the owner's pile (2026-12-09), built from deck 34 (Zoologist, Standard G/U
@@ -54,6 +54,25 @@ nonland creature with an everything counter on it is every creature type."
 
 ## 3. Cross-batch observations
 
+- **The pile is payoff-heavy and enabler-light — the G-59 shape reversed.** Lords and type
+  payoffs: ~25 good ones (Elf, Merfolk, Bear, Illusion, Ooze, Saproling, Wolf, Squirrel, Human…).
+  Cards that MAKE all-types creatures: about 8 in the pile (Oko, Lorwyn Liege; Omni-Changeling;
+  Mutable Explorer; Chomping Changeling; Stalactite Dagger; The Bears of Littjara; Orvar;
+  Undercover Skrull) plus Omo. Every payoff's value is that count, so the plan pulls seven more
+  from the collection (Maskwood Nexus, Realmwalker, Three Tree Mascot, Changeling Wayfinder,
+  Masked Vandal, Mistwalker, Mutavault) and caps the lords at the strongest ~14.
+- **Merfolk is the deepest tribe in the pile** (Attuma, Kumena, Svyelun, Master of the Pearl
+  Trident, Vodalian Hexcatcher, Namor ×2, Seafloor Oracle, Tatyova, Kiora) and Elves second
+  (Imperious Perfect, Elvish Archdruid, Priest of Titania, Dwynen, Champions). Every all-types
+  creature is both, so the two tribes' mana and draw engines (Priest, Archdruid, Kumena, Attuma,
+  Svyelun) are the best payoffs, not just the anthems.
+- **Two one-sided "sweepers" come from types:** Summon: Leviathan bounces everything that is not
+  a Kraken/Leviathan/Merfolk/Octopus/Serpent (all-types creatures stay) and Moonlight Hunt has
+  every Wolf (all-types creatures) hit one creature. U/G has no other sweepers.
+- **Blink and copies erase everything counters** (rule 3): Lilysplash Mentor, Mirror Room and
+  Progenitor Mimic's tokens copy only printed changeling, so aim copies at changelings and lords.
+- **Deck 34's headline is a rules misread** (error list): Diligent Zookeeper skips every
+  changeling. Worth fixing there too; tell the owner.
 - **Batch 1:** the engine reads as Oko, Lorwyn Liege + Omo (everything) + changelings + lords; Zookeeper (deck 34's headline) does not touch all-types creatures. Copies (Echocasting Symposium, Omni-Changeling) multiply lords.
 
 ## 4. Running verdicts
@@ -96,4 +115,217 @@ Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ ma
 | Spider-Ham, Peter Porker | ★ |
 | Bartz and Boko | ★★ |
 
+### Batch 2 (cards 31–60)
+
+| Card | S |
+|---|---|
+| Genghis Frog | ★ |
+| Bite Down | ★★ |
+| Unforgiving Aim | ★ |
+| Old Fat Spider Can't See Me | ★ |
+| Quandrix Charm | ★★ |
+| Origin of Metalbending | ★ |
+| Hall of Echoes | ◇ |
+| Dreamroot Cascade | ★★ |
+| Willowrush Verge | ★★ |
+| Breeding Pool | ★★★ |
+| Temple of Mystery | ★ |
+| Augmenter Pugilist | ★★ |
+| Warp Speed | △ |
+| Ambassador of Evendo | ◇ |
+| Biomancer's Familiar | △ |
+| Prime Speaker Vannifar | ◇ |
+| Mikey & Don, Party Planners | ★★ |
+| Lilysplash Mentor | ◇ |
+| Jolrael, Voice of Zhalfir | ◇ |
+| All Good Things... | ★ |
+| Glister Bairn | △ |
+| Imoti, Celebrant of Bounty | △ |
+| Kiora, Sovereign of the Deep | ★ |
+| Sab-Sunen, Luxa Embodied | ★ |
+| Tatyova, Benthic Druid | ★ |
+| Bonny Pall, Clearcutter | ★ |
+| Oko, the Trickster | ◇ |
+| Progenitor Mimic | ★★ |
+| Koma, Cosmos Serpent | ★★ |
+| Omega, Heartless Evolution | ◇ |
+
+### Batch 3 (cards 61–90)
+
+| Card | S |
+|---|---|
+| Doppelgang | ★ |
+| Expansive Reapplication | ★ |
+| Nissa, Steward of Elements | ◇ |
+| Ornate Imitations | ◇ |
+| Daughter of the Deep | ★ |
+| Goldberry, River-Daughter | ◇ |
+| Namor, Scourge of the Seas | ★ |
+| Krovikan Mist | ◇ |
+| Living Lies of Loki | ◇ |
+| Geralf, the Fleshwright | △ |
+| Jadzi, Steward of Fate | ★ |
+| Kira, Great Glass-Spinner | ★ |
+| Moonlit Meditation | ◇ |
+| Paradox Haze | ◇ |
+| Whirlwind Denial | ★ |
+| Eluge, the Shoreless Sea | ★ |
+| Glen Elendra's Answer | ★★ |
+| Homunculus Horde | ◇ |
+| Mindsplice Apparatus | △ |
+| Minas Tirith Garrison | ★ |
+| Mysterio, Master of Illusion | ★ |
+| Reservoir Kraken | ◇ |
+| The Blue Spirit | ◇ |
+| The Theorist, Jace Beleren | ★★ |
+| Flow of Knowledge | ★ |
+| Jace, Reality Sculptor | ◇ |
+| Krang, the All-Powerful | ◇ |
+| Pol Jamaar, Illusionist | ★★ |
+| Summon: Leviathan | ★★ |
+| Astute Terraformer | △ |
+
+### Batch 4 (cards 91–120)
+
+| Card | S |
+|---|---|
+| Bloom Tender | ★ |
+| Great Divide Guide | ★★ |
+| Innkeeper's Talent | ★★ |
+| Mayor of Avabruck | ★ |
+| Moonlight Hunt | ★★ |
+| Priest of Titania | ★★ |
+| Rofellos, Llanowar Emissary | ★★ |
+| Skyreaping | ◇ |
+| Sporecrown Thallid | ★ |
+| Torgal, A Fine Hound | ★ |
+| Arachnogenesis | ◇ |
+| Chitterspitter | ★ |
+| Elvish Archdruid | ★★ |
+| Hamlet Vanguard | ★ |
+| Honored Dreyleader | ◇ |
+| Howlpack Resurgence | ★ |
+| Squirrel Mob | ★ |
+| Tale of Katara and Toph | ◇ |
+| Captain Kathryn Janeway | ★★ |
+| Dionus, Elvish Archdruid | ★ |
+| Dwynen, Gilt-Leaf Daen | ★ |
+| Elven Ambush | ◇ |
+| Hulk, Strongest There Is | ★ |
+| Ashaya, Soul of the Wild | ★ |
+| Biogenic Ooze | ★★ |
+| Greensleeves, Maro-Sorcerer | ★ |
+| Pummeler for Hire | ◇ |
+| Part in Friendship | ◇ |
+| Sage of Ancient Lore | ◇ |
+| The Notary Hobbits | ◇ |
+
+### Batch 5 (cards 121–150)
+
+| Card | S |
+|---|---|
+| Tendershoot Dryad | ★★ |
+| Unnatural Growth | ★ |
+| Veteran Adventurer | ◇ |
+| Ferrafor, Young Yew | ◇ |
+| Oakhollow Village | ★ |
+| Sita Varma, Masked Racer | ◇ |
+| Ant-Man, Colony Commander | ◇ |
+| Biomathematician | ★ |
+| Kumena, Tyrant of Orazca | ★★ |
+| The Bears of Littjara | ★★ |
+| Rashmi, Eternities Crafter | ★ |
+| Mindspring Merfolk | ★ |
+| Wizard Class | ★ |
+| Absorb Identity | ★ |
+| Deeproot Pilgrimage | ◇ |
+| Lord of the Unreal | ★★ |
+| Marit Lage's Slumber | ✗ |
+| Master of the Pearl Trident | ★ |
+| Spell Stutter | ★ |
+| Vodalian Hexcatcher | ★ |
+| Waterbending Scroll | ◇ |
+| Arcane Adaptation | ◇ |
+| Geralf, Visionary Stitcher | ◇ |
+| Irma, Part-Time Mutant | ★ |
+| Lookout's Dispersal | ★ |
+| Mana Sculpt | ★ |
+| Namor the Sub-Mariner | ★ |
+| Prosperous Thief | ◇ |
+| Rikku, Resourceful Guardian | ★ |
+| Rimewall Protector | ◇ |
+
+### Batch 6 (cards 151–166)
+
+| Card | S |
+|---|---|
+| Skystrike Officer | ★ |
+| Svyelun of Sea and Sky | ★★ |
+| Valley Floodcaller | ◇ |
+| Enduring Curiosity | ★★ |
+| Herald of Secret Streams | ★ |
+| Master of Waves | ★ |
+| Orvar, the All-Form | ★ |
+| Sakashima of a Thousand Faces | ★ |
+| Seafloor Oracle | ★ |
+| Skatewing Spy | ◇ |
+| Sure-Footed Infiltrator | ◇ |
+| Docent of Perfection | ◇ |
+| Mesmerizing Benthid | ◇ |
+| Teferi, Temporal Pilgrim | ★ |
+| The Watcher in the Water | ◇ |
+| Hall of Storm Giants | ◇ |
+
+### Outside-the-pile finds (owned unless marked a craft)
+
+| Card | S |
+|---|---|
+| Maskwood Nexus | ★★★ |
+| Realmwalker | ★★ |
+| Three Tree Mascot | ★★ |
+| Changeling Wayfinder | ★ |
+| Masked Vandal | ★ |
+| Mistwalker | ★ |
+| Firdoch Core | ◇ |
+| Mutavault | ★ |
+| Yavimaya Coast | ★★ |
+| Thornwood Falls | ★ |
+| Otawara, Soaring City | ★★ |
+| Eclipsed Realms | ★ |
+| Evendo, Waking Haven | ★ |
+
 ## 5. Consolidated plan (live)
+
+**Recommended 99** (64 spells + 35 lands; ★ crafts marked `craft`). Posted on the board as
+dashed add suggestions.
+
+- **Enablers (15):** Oko, Lorwyn Liege · Maskwood Nexus `craft` · Omni-Changeling · Mutable
+  Explorer · Chomping Changeling · Stalactite Dagger · The Bears of Littjara `craft` · Orvar, the All-Form
+  `craft` · Undercover Skrull · Realmwalker · Three Tree Mascot · Changeling Wayfinder · Masked
+  Vandal `craft` · Mistwalker `craft` · Augmenter Pugilist // Echoing Equation `craft`
+- **Lords and type payoffs (14):** Beorn the Fierce · Attuma · Imperious Perfect · Kumena ·
+  Svyelun · Lord of the Unreal `craft` · Biogenic Ooze `craft` · Tendershoot Dryad `craft` ·
+  Innkeeper's Talent · Master of the Pearl Trident `craft` · Vodalian Hexcatcher `craft` ·
+  Spider-Ham · Howlpack Resurgence `craft` · Bartz and Boko
+- **Ramp (8):** Great Divide Guide · Priest of Titania · Elvish Archdruid · Rofellos `craft` ·
+  Bloom Tender · Captain Kathryn Janeway · Transdimensional Bovine · Thranduil's Company
+- **Card advantage (9):** Vizier of the Menagerie · Traveling Chocobo · Mikey & Don ·
+  Champions of the Perfect · Pol Jamaar `craft` · The Theorist, Jace Beleren · Enduring
+  Curiosity · Minas Tirith Garrison `craft` · Oko, the Ringleader
+- **Interaction (11):** Bite Down · Moonlight Hunt `craft` · Quandrix Charm · Glen Elendra's
+  Answer · Summon: Leviathan · Unforgiving Aim · Origin of Metalbending · Mana Sculpt · Spell
+  Stutter `craft` · Absorb Identity `craft` · Expansive Reapplication
+- **Copies, protection, bombs (7):** Echocasting Symposium · Progenitor Mimic `craft` · Sakashima
+  `craft` · Kira `craft` · Old Fat Spider Can't See Me · Mysterio · Koma `craft`
+- **Lands (35):** Breeding Pool · Yavimaya Coast · Dreamroot Cascade · Willowrush Verge · Temple
+  of Mystery · Thornwood Falls · Otawara · Oakhollow Village · Eclipsed Realms · Evendo · Mutavault
+  `craft` · 14 Forest · 10 Island
+
+**Close calls left out:** Diligent Zookeeper (rule 2 — owner's signature in deck 34), Kiora,
+Sovereign of the Deep, Namor the Sub-Mariner, Dwynen, Mayor of Avabruck, Sporecrown Thallid,
+Hulk, Strongest There Is, Daughter of the Deep, Rikku, Seafloor Oracle, Tatyova, Teferi, Doppelgang,
+Mirror Room, Arcane Adaptation, Ashaya.
+
+**Protect list:** Oko, Lorwyn Liege and Maskwood Nexus (the enablers every payoff counts on;
+`cuts` sees them as low-power), Lord of the Unreal (hexproof for the all-types board is
+unindexed), Summon: Leviathan (its one-sidedness depends on types, invisible to the tools).
