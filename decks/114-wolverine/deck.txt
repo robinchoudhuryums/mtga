@@ -5,7 +5,7 @@
 #: plan: midrange
 #: archetype: Commander-centred fight/bite deck. Wolverine doubles all damage he deals and grows a +1/+1 counter each turn he damages a creature, so every fight or bite through him is removal at twice his power. Power doublers (Xenagos, Unnatural Growth) and damage doublers (Collective Inferno naming Mutant, Absorbing Man and Titania, Twinflame Tyrant, Mjolnir) multiply on top; protection (Heroic Intervention, Overprotect, Dr. Joseph M'Benga) keeps him alive; Neyith, Minsc & Boo and Radha, Heart of Keld refill.
 #: protect: Neyith of the Dire Hunt; Xenagos, God of Revels; Unnatural Growth; Mjölnir, Hammer of Thor; Pain for All; Strength of Will
-#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor A: interaction 18, card advantage 9 (the classifier misses Self-Destruct, so real interaction is one higher). The interaction count is mostly fights and bites, so it depends on having a creature (Wolverine first); its one clear weakness is card advantage per 60.
+#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor A: interaction 18, card advantage 10 (the classifier misses Self-Destruct, so real interaction is one higher). The interaction count is mostly fights and bites, so it depends on having a creature (Wolverine first); its one clear weakness is card advantage per 60.
 #: notes: 2026-12-08 drafted from the owner's Wolverine pile (.cycle/wolverine-analysis.md; board builds/wolverine) plus owned cards from outside the pile: The Great Henge, Herd Heirloom, Fanatic of Rhonas, Arcane Signet and the manabase.
 #: notes: Colour tension: Unnatural Growth ({G}{G}{G}{G}) casts on turn 5 about 34% on 27 G sources; a late-game play. Gratuitous Violence ({R}{R}{R}, 49%) was CUT for Collective Inferno (named Mutant, 78%).
 #: notes: Unrivaled Lethality doubles only damage WOLVERINE deals: spells (Fling-type), planeswalker abilities and the other Wolverine cards are not doubled.
@@ -15,6 +15,7 @@
 #: notes: 2026-12-08 round 4 (owner): −Garruk, Savage Herald +Casey Jones, Back Alley Brute; −Black Tom Cassidy +Buster Sword; −Smuggler's Surprise +Fight Rigging. Casey turns every counter placed (M'Benga doubles them) into face damage; Fight Rigging places one each combat and gives Wolverine M'Benga's hexproof; Buster Sword on Wolverine connects for double damage, so its free cast covers almost any spell. Questing Beast was KEPT over Garruk: it is the deck's only DEATHTOUCH creature, so every fight or bite through it kills whatever it hits (about 15 fight/bite effects), and with the trample granters it needs to assign only 1 damage per blocker.
 #: notes: 2026-12-08 round 5 (owner; cards found in deck 56a): −Raphael, the Nightwatcher +Ouroboroid; −Konstrari Charm +Swiftfoot Boots; −Chandra's Ignition +Quilled Greatwurm; −Primal Might +Self-Destruct. Ouroboroid puts counters on every creature each combat, so Casey pings once per creature and M'Benga doubles each placement. Chandra's Ignition left because through Wolverine it also kills your own board, which the counters plan makes bigger every turn. Self-Destruct through Wolverine hits his own body for double too: hold {1}{G} to regenerate.
 #: notes: 2026-12-08 round 6 (owner): −Temur Battle Rage +Red Hulk. Double strike was the most redundant effect (Embercleave, Seifer). Red Hulk's enrage shoots on every damage event: fights, Self-Destruct (6 to a target and 6 to himself, which he survives at 7 toughness), Pain for All, Strength of Will; M'Benga doubles his counters and Absorbing Man doubles his shots. He is a Villain, so Mjölnir's worthy equip does not apply.
+#: notes: 2026-12-08 round 7 (owner): −Fanatic of Rhonas +Selvala, Heart of the Wilds. Selvala taps for the greatest power among your creatures, in any colours, and draws when a creature bigger than every other enters. Nonland mana sources are down to 4 (from 7 at the draft), so a 38th land is the open manabase question.
 
 # Commander
 1 Wolverine, Best There Is (MAR) 97
@@ -80,7 +81,7 @@
 1 Fiendlash (HBG) 182
 1 The Great Henge (ELD) 161
 1 Herd Heirloom (TDM) 144
-1 Fanatic of Rhonas (MH3) 152
+1 Selvala, Heart of the Wilds (JMP) 429
 1 Mona Lisa, Science Geek (TMT) 123
 
 # Lands
