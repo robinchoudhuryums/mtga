@@ -1540,7 +1540,7 @@
   },
   "Summon: Leviathan": {
    "group": "Interaction",
-   "text": "Chapter I bounces every creature that is not a Kraken, Leviathan, Merfolk, Octopus or Serpent, and every all-types creature is all of those: a one-sided board reset, then draws on attacks.",
+   "text": "Chapter I bounces every creature that is not a Kraken, Leviathan, Merfolk, Octopus or Serpent; every all-types creature is all of those, so it stays, and chapters II and III draw a card for each one that attacks. Cast it once most of your board is all types (after Maskwood Nexus is best): your non-typed creatures (Great Divide Guide, Priest of Titania, Pol Jamaar) are bounced too, and Omo herself only stays if she has given herself an everything counter. Koma and its Coil tokens are Serpents and stay.",
    "graded_at": {
     "builds/omo/seed.txt": "b0a8af3fa1b7"
    }
