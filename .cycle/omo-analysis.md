@@ -410,3 +410,12 @@ Skies ★, Herd Migration ★, Jodah's Codex ★, Nishoba Brawler ★, Castle Va
 Sapling Nursery ★ (owned), Loading Zone ★ (owned), Tempest Djinn ◇, Carpet of Flowers ◇.
 
 **Round 2 applied (2026-12-09):** Reflections/Echocasting, Kopala/Hexcatcher, Ayula/Unforgiving Aim, Chronicle/Arcane Adaptation, Notary Hobbits/Champions. Measured floor A→B (interaction 11: Hexcatcher and Unforgiving Aim counted, Kopala and Ayula don't); A kept one band above, see the tier text.
+
+**Full re-grade against deck 115 after round 2 (2026-12-09):** all 228 board cards re-stamped.
+Drivers: only four changeling creatures remain, interaction sits at 11 (floor B), and Unforgiving
+Aim / Masked Vandal left, so noncreature answers are Chomping Changeling, Quandrix Charm and Origin of
+Metalbending only. Up: Chomping Changeling ★★★, Origin of Metalbending ★★, Hamlet Vanguard ★★, Masked
+Vandal ★★ (changeling + answer). Down: Traveling Chocobo and Mikey & Don ★ (cast-from-top finds few
+changelings until Maskwood), Kopala ★, Echocasting Symposium ★, Champions ★, Arcane Adaptation ◇.
+Owner keeps Tendershoot Dryad (agreed: +2/+2 Saproling anthem reaches all-types) and Augmenter
+Pugilist. Best floor-restoring swap: Masked Vandal for Mysterio (interaction 12, +1 early drop).
