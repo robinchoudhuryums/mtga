@@ -1,0 +1,1260 @@
+{
+ "schema": 1,
+ "title": "Omo, Queen of Vesuva",
+ "decks": [
+  {
+   "key": "S",
+   "id": "builds/omo/seed.txt",
+   "label": "Omo",
+   "seed": true
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Omo's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Diligent Zookeeper",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vizier of the Menagerie",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Viv Vision, Teen Synthezoid",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Oko, Lorwyn Liege // Oko, Shadowmoor Scion",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Omni-Changeling",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mutable Explorer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Beorn's Hospitality",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thranduil's Company",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mirror Room // Fractured Realm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Undercover Skrull",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Beorn the Fierce",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Traveling Chocobo",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ray Fillet, Man Ray",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gangly Stompling",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jackal, Genius Geneticist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Absorbing Man",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Chomping Changeling",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Attuma, Atlantean Warlord",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Oko, the Ringleader",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Echocasting Symposium",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Imperious Perfect",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Verdant Kraken",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Applied Geometry",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Summoner's Grimoire",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Stalactite Dagger",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Transdimensional Bovine",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Legend of Kyoshi // Avatar Kyoshi",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Champions of the Perfect",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Spider-Ham, Peter Porker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bartz and Boko",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Genghis Frog",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bite Down",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Unforgiving Aim",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Old Fat Spider Can't See Me",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Quandrix Charm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Origin of Metalbending",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hall of Echoes",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dreamroot Cascade",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Willowrush Verge",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Breeding Pool",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Temple of Mystery",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Augmenter Pugilist // Echoing Equation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Warp Speed",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ambassador of Evendo",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Biomancer's Familiar",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Prime Speaker Vannifar",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mikey & Don, Party Planners",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lilysplash Mentor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jolrael, Voice of Zhalfir",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "All Good Things...",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Glister Bairn",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Imoti, Celebrant of Bounty",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kiora, Sovereign of the Deep",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sab-Sunen, Luxa Embodied",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tatyova, Benthic Druid",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bonny Pall, Clearcutter",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Oko, the Trickster",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Progenitor Mimic",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Koma, Cosmos Serpent",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Omega, Heartless Evolution",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Doppelgang",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Expansive Reapplication",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nissa, Steward of Elements",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ornate Imitations",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Daughter of the Deep",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Goldberry, River-Daughter",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Namor, Scourge of the Seas",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Krovikan Mist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Living Lies of Loki",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Geralf, the Fleshwright",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jadzi, Steward of Fate // Oracle's Gift",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kira, Great Glass-Spinner",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Moonlit Meditation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Paradox Haze",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Whirlwind Denial",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Eluge, the Shoreless Sea",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Glen Elendra's Answer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Homunculus Horde",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mindsplice Apparatus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Minas Tirith Garrison",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mysterio, Master of Illusion",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Reservoir Kraken",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Blue Spirit",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Theorist, Jace Beleren",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Flow of Knowledge",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jace, Reality Sculptor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Krang, the All-Powerful",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pol Jamaar, Illusionist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Summon: Leviathan",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Astute Terraformer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bloom Tender",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Great Divide Guide",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Innkeeper's Talent",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mayor of Avabruck // Howlpack Alpha",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Moonlight Hunt",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Priest of Titania",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rofellos, Llanowar Emissary",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Skyreaping",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sporecrown Thallid",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Torgal, A Fine Hound",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Arachnogenesis",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Chitterspitter",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Elvish Archdruid",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hamlet Vanguard",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Honored Dreyleader",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Howlpack Resurgence",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Squirrel Mob",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tale of Katara and Toph",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Captain Kathryn Janeway",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dionus, Elvish Archdruid",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dwynen, Gilt-Leaf Daen",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Elven Ambush",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hulk, Strongest There Is",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ashaya, Soul of the Wild",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Biogenic Ooze",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Greensleeves, Maro-Sorcerer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pummeler for Hire",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Part in Friendship",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sage of Ancient Lore // Werewolf of Ancient Hunger",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Notary Hobbits",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tendershoot Dryad",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Unnatural Growth",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Veteran Adventurer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ferrafor, Young Yew",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Oakhollow Village",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sita Varma, Masked Racer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ant-Man, Colony Commander",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Biomathematician",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kumena, Tyrant of Orazca",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Bears of Littjara",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rashmi, Eternities Crafter",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mindspring Merfolk",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wizard Class",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Absorb Identity",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Deeproot Pilgrimage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lord of the Unreal",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Marit Lage's Slumber",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Master of the Pearl Trident",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Spell Stutter",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vodalian Hexcatcher",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Waterbending Scroll",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Arcane Adaptation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Geralf, Visionary Stitcher",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Irma, Part-Time Mutant",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lookout's Dispersal",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mana Sculpt",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Namor the Sub-Mariner",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Prosperous Thief",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rikku, Resourceful Guardian",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rimewall Protector",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Skystrike Officer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Svyelun of Sea and Sky",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Valley Floodcaller",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Enduring Curiosity",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Herald of Secret Streams",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Master of Waves",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Orvar, the All-Form",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sakashima of a Thousand Faces",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Seafloor Oracle",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Skatewing Spy",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sure-Footed Infiltrator",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Docent of Perfection // Final Iteration",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mesmerizing Benthid",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Teferi, Temporal Pilgrim",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Watcher in the Water",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hall of Storm Giants",
+   "pile": null,
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Diligent Zookeeper": {
+   "group": "Payoffs",
+   "text": "Pumps NON-HUMAN creatures by their type count, and every changeling or everything-counter creature is a Human, so it skips the deck's whole engine. It pays only multi-typed non-Humans (Elf Warrior, Plant Kraken) for +2/+2 or so.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Vizier of the Menagerie": {
+   "group": "Card advantage",
+   "text": "Cast creatures from the top of the library and spend any mana on them: card advantage and fixing in a deck that is mostly creatures.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Viv Vision, Teen Synthezoid": {
+   "group": "Bodies",
+   "text": "A 3-mana flier that draws only at power 4+; lords help, but it is a Robot Hero with no type payoff of its own.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Oko, Lorwyn Liege // Oko, Shadowmoor Scion": {
+   "group": "Enablers",
+   "text": "+2 gives a creature all creature types permanently, every turn: a second everything-counter engine beside Omo, plus -2/-0 defence; the back face mills for permanents, makes Elks and has a type emblem.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Omni-Changeling": {
+   "group": "Enablers",
+   "text": "Enters as a copy of the best creature on the battlefield, but keeps changeling: copy a lord and it is a second lord that is also all types. Convoke makes it cheap on a wide board.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Mutable Explorer": {
+   "group": "Enablers",
+   "text": "A changeling that also leaves a Mutavault, a land that becomes an all-types 2/2: two enablers and a land for three mana.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Beorn's Hospitality": {
+   "group": "Bodies",
+   "text": "Landfall counters on one creature a turn; slow, and its late-game Bear mode is seven mana.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Thranduil's Company": {
+   "group": "Ramp",
+   "text": "An all-types creature is an Elf, so the extra land drop is nearly always on; two counters per landfall on top.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Mirror Room // Fractured Realm": {
+   "group": "Copies",
+   "text": "Mirror Room copies a creature (a changeling copy stays a changeling); Fractured Realm doubles every trigger, Omo's attack trigger included, at seven mana.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Undercover Skrull": {
+   "group": "Ramp",
+   "text": "A 2-mana dork of any colour that becomes all types (and 3/3) once two creature cards are in the graveyard.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Beorn the Fierce": {
+   "group": "Payoffs",
+   "text": "Other Bears +2/+2 reaches every all-types creature; each combat it makes another creature a Bear and draws two once you have three Bears, which all-types creatures count as.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Traveling Chocobo": {
+   "group": "Card advantage",
+   "text": "Changelings are Birds, so you can play them and lands from the top of the library, and their enter triggers (Mutable Explorer, Chomping Changeling) and landfall trigger twice.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Ray Fillet, Man Ray": {
+   "group": "Bodies",
+   "text": "A 4-mana flier with a Mutagen; its card draw costs a +1/+1 counter, which this deck makes only in places.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Gangly Stompling": {
+   "group": "Out",
+   "text": "Illegal: its {R/G} hybrid puts red in its colour identity, outside Omo's U/G.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Jackal, Genius Geneticist": {
+   "group": "Copies",
+   "text": "Copies a creature spell whose mana value matches its power; it grows by one each time, so it hits a different curve slot each turn. Fiddly in a singleton list.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Absorbing Man": {
+   "group": "Bodies",
+   "text": "A 3-mana 4/4 vigilance that copies an artifact, enchantment or land each turn; good stats, little to do with types.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Chomping Changeling": {
+   "group": "Enablers",
+   "text": "A changeling that destroys an artifact or enchantment on entry: an enabler that is also one of U/G's few noncreature answers.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Attuma, Atlantean Warlord": {
+   "group": "Payoffs",
+   "text": "Merfolk lord, and draws whenever Merfolk attack, which every all-types creature is: a lord and repeatable card draw.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Oko, the Ringleader": {
+   "group": "Card advantage",
+   "text": "+1 draws two (discards one or two), −1 makes Elks, and each combat he copies a creature (a changeling copy keeps changeling). Solid value walker.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Echocasting Symposium": {
+   "group": "Copies",
+   "text": "Six mana once, then Paradigm recasts it free every first main phase: a token copy of your best creature every turn. A changeling or a lord is the target.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Imperious Perfect": {
+   "group": "Payoffs",
+   "text": "Elf lord that reaches every all-types creature, plus a 1/1 Elf every turn.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Verdant Kraken": {
+   "group": "Bodies",
+   "text": "Seven mana for a 6/6 that makes a 3/3 land creature every upkeep (each player's); strong late, too slow here.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Applied Geometry": {
+   "group": "Copies",
+   "text": "Copies any non-Aura permanent as a 6/6-plus Fractal: copy a changeling and it stays all types, or copy a lord.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Summoner's Grimoire": {
+   "group": "Bodies",
+   "text": "Puts a creature from hand onto the battlefield on attack; slow setup for a deck whose creatures are mostly cheap.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Stalactite Dagger": {
+   "group": "Enablers",
+   "text": "Two mana for a changeling token plus Equipment that makes its wearer all types: two enablers, and it moves.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Transdimensional Bovine": {
+   "group": "Ramp",
+   "text": "A 3-mana flier that taps for two of any one colour: real ramp that also blocks fliers.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "The Legend of Kyoshi // Avatar Kyoshi": {
+   "group": "Card advantage",
+   "text": "Chapter I draws cards equal to the greatest power, which lords make large; the back face taps for that much mana.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Champions of the Perfect": {
+   "group": "Card advantage",
+   "text": "Behold an Elf (any all-types creature) for a 6/6 that draws on every creature spell.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Spider-Ham, Peter Porker": {
+   "group": "Payoffs",
+   "text": "One lord for eighteen animal types: +1/+1 to every all-types creature (once, not per type) and a Food.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  },
+  "Bartz and Boko": {
+   "group": "Interaction",
+   "text": "Affinity for Birds (all-types creatures count) and an entry trigger where each other Bird deals its power to an opposing creature: removal that scales with the engine.",
+   "graded_at": {
+    "builds/omo/seed.txt": "b0a8af3fa1b7"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/omo/seed.txt": {
+   "b0a8af3fa1b7": [
+    "Omo, Queen of Vesuva"
+   ]
+  }
+ },
+ "verdicts": {
+  "Diligent Zookeeper": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Vizier of the Menagerie": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Viv Vision, Teen Synthezoid": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Oko, Lorwyn Liege // Oko, Shadowmoor Scion": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Omni-Changeling": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Mutable Explorer": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Beorn's Hospitality": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Thranduil's Company": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Mirror Room // Fractured Realm": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Undercover Skrull": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Beorn the Fierce": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Traveling Chocobo": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Ray Fillet, Man Ray": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Gangly Stompling": {
+   "S": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Jackal, Genius Geneticist": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Absorbing Man": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Chomping Changeling": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Attuma, Atlantean Warlord": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Oko, the Ringleader": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Echocasting Symposium": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Imperious Perfect": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Verdant Kraken": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Applied Geometry": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Summoner's Grimoire": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Stalactite Dagger": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Transdimensional Bovine": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "The Legend of Kyoshi // Avatar Kyoshi": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Champions of the Perfect": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Spider-Ham, Peter Porker": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Bartz and Boko": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  }
+ }
+}
