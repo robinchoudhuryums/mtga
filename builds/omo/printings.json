@@ -107,12 +107,16 @@
   }
  ],
  "Captain Kathryn Janeway": [],
+ "Cavern of Souls": [],
  "Champions of the Perfect": [],
  "Changeling Wayfinder": [],
  "Chitterspitter": [],
  "Chomping Changeling": [],
+ "Chronicle of Victory": [],
  "Daughter of the Deep": [],
  "Deeproot Pilgrimage": [],
+ "Descendants' Path": [],
+ "Devil Dinosaur": [],
  "Diligent Zookeeper": [],
  "Dionus, Elvish Archdruid": [],
  "Docent of Perfection // Final Iteration": [],
@@ -292,6 +296,46 @@
  "Jackal, Genius Geneticist": [],
  "Jadzi, Steward of Fate // Oracle's Gift": [],
  "Jolrael, Voice of Zhalfir": [],
+ "Kindred Discovery": [
+  {
+   "a": "Vincent Christiaens",
+   "art": "https://cards.scryfall.io/art_crop/front/3/f/3f208590-dc11-49e6-85ec-2feb9ef0146d.jpg?1783922064",
+   "cn": "126",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/f/3f208590-dc11-49e6-85ec-2feb9ef0146d.jpg?1783922064",
+   "r": "R",
+   "set": "HBG",
+   "sn": "Alchemy Horizons: Baldur's Gate",
+   "y": "2022"
+  },
+  {
+   "a": "Serena Malyon",
+   "art": "https://cards.scryfall.io/art_crop/front/0/d/0db7f9e6-4f27-4743-a456-1386f24dbd5f.jpg?1783914928",
+   "cn": "22",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/d/0db7f9e6-4f27-4743-a456-1386f24dbd5f.jpg?1783914928",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Yuchi Yuki",
+   "art": "https://cards.scryfall.io/art_crop/front/7/d/7d0ee324-bc35-4419-ad20-ebdfdb147473.jpg?1783914913",
+   "cn": "69",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/d/7d0ee324-bc35-4419-ad20-ebdfdb147473.jpg?1783914913",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  }
+ ],
  "Kiora, Sovereign of the Deep": [],
  "Kira, Great Glass-Spinner": [],
  "Koma, Cosmos Serpent": [
@@ -340,8 +384,10 @@
  "Lilysplash Mentor": [],
  "Living Lies of Loki": [],
  "Lookout's Dispersal": [],
+ "Lord of Atlantis": [],
  "Lord of the Unreal": [],
  "Mana Sculpt": [],
+ "Manaweft Sliver": [],
  "Marit Lage's Slumber": [],
  "Masked Vandal": [],
  "Maskwood Nexus": [],
@@ -485,6 +531,7 @@
  "Pummeler for Hire": [],
  "Pym Technologies": [],
  "Quandrix Charm": [],
+ "Raise the Palisade": [],
  "Rashmi, Eternities Crafter": [],
  "Ray Fillet, Man Ray": [],
  "Realmwalker": [
@@ -513,9 +560,60 @@
    "y": "2021"
   }
  ],
+ "Reflections of Littjara": [
+  {
+   "a": "Aaron Miller",
+   "art": "https://cards.scryfall.io/art_crop/front/e/a/eadee447-ce9a-4dea-a074-bfd04197548e.jpg?1783928257",
+   "cn": "73",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/a/eadee447-ce9a-4dea-a074-bfd04197548e.jpg?1783928257",
+   "r": "R",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Cristi Balanescu",
+   "art": "https://cards.scryfall.io/art_crop/front/4/e/4ebaa07d-68f6-4cdb-a5cd-cd715e50abf5.jpg?1783928112",
+   "cn": "400",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/e/4ebaa07d-68f6-4cdb-a5cd-cd715e50abf5.jpg?1783928112",
+   "r": "R",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
  "Reservoir Kraken": [],
  "Rikku, Resourceful Guardian": [],
  "Rimewall Protector": [],
+ "Roaming Throne": [
+  {
+   "a": "Cristi Balanescu",
+   "art": "https://cards.scryfall.io/art_crop/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg?1783913723",
+   "cn": "258",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg?1783913723",
+   "r": "R",
+   "set": "LCI",
+   "sn": "The Lost Caverns of Ixalan",
+   "y": "2023"
+  },
+  {
+   "a": "Alex Ross",
+   "art": "https://cards.scryfall.io/art_crop/front/6/d/6d3c06a5-a0b2-47a2-a583-d579c24a44c9.jpg?1783903305",
+   "cn": "99",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/d/6d3c06a5-a0b2-47a2-a583-d579c24a44c9.jpg?1783903305",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  }
+ ],
  "Rofellos, Llanowar Emissary": [],
  "Sab-Sunen, Luxa Embodied": [],
  "Sage of Ancient Lore // Werewolf of Ancient Hunger": [],
@@ -555,6 +653,7 @@
   }
  ],
  "Stalactite Dagger": [],
+ "Stormtide Leviathan": [],
  "Summon: Leviathan": [],
  "Summoner's Grimoire": [],
  "Sure-Footed Infiltrator": [],
@@ -711,7 +810,10 @@
   }
  ],
  "Thranduil's Company": [],
+ "Thranduil, Sindarin Liege // Silvan Rally": [],
+ "Three Tree City": [],
  "Three Tree Mascot": [],
+ "Thrumming Hivepool": [],
  "Torgal, A Fine Hound": [],
  "Transdimensional Bovine": [],
  "Traveling Chocobo": [],
@@ -758,7 +860,9 @@
    "y": "2026"
   }
  ],
+ "Urza's Incubator": [],
  "Valley Floodcaller": [],
+ "Vanquisher's Banner": [],
  "Verdant Kraken": [],
  "Veteran Adventurer": [],
  "Viv Vision, Teen Synthezoid": [],

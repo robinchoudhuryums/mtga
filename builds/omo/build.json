@@ -928,6 +928,86 @@
    "name": "Pym Technologies",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Roaming Throne",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Reflections of Littjara",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kindred Discovery",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thrumming Hivepool",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chronicle of Victory",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Urza's Incubator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Three Tree City",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thranduil, Sindarin Liege // Silvan Rally",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Descendants' Path",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lord of Atlantis",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Raise the Palisade",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Devil Dinosaur",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Manaweft Sliver",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vanquisher's Banner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cavern of Souls",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stormtide Leviathan",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1654,9 +1734,9 @@
   },
   "Hamlet Vanguard": {
    "group": "Payoffs",
-   "text": "Enters with two +1/+1 counters per other nontoken Human, which all-types creatures are, and has ward 2.",
+   "text": "Two +1/+1 counters per other nontoken Human: every all-types creature is a Human, plus 8 printed Humans in the list, so it often enters at 9/9 or more with ward 2.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "77be0bc390ee"
    }
   },
   "Honored Dreyleader": {
@@ -1738,9 +1818,9 @@
   },
   "Greensleeves, Maro-Sorcerer": {
    "group": "Bodies",
-   "text": "A 3/3 Badger every land drop and a land-count body; strong standalone.",
+   "text": "Lands-count body making a 3/3 per land drop; an everything counter on an opposing creature makes it a Wizard, so Greensleeves has protection from it (unblockable by it, immune to its damage).",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "77be0bc390ee"
    }
   },
   "Pummeler for Hire": {
@@ -1892,9 +1972,9 @@
   },
   "Master of the Pearl Trident": {
    "group": "Payoffs",
-   "text": "Merfolk lord with islandwalk; the islandwalk matters only against Island decks.",
+   "text": "Omo's land counter can go on an OPPONENT'S land, which then is an Island, so this card's islandwalk makes every other all-types creature unblockable against that player. (Re-graded from ★ on the owner's note.)",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "77be0bc390ee"
    }
   },
   "Spell Stutter": {
@@ -1926,10 +2006,10 @@
    }
   },
   "Geralf, Visionary Stitcher": {
-   "group": "Bodies",
-   "text": "Sacrifice creatures for Zombie tokens; off plan.",
+   "group": "Payoffs",
+   "text": "\"Zombies you control have flying\" reaches every all-types creature; the sacrifice-for-a-big-Zombie ability is a bonus. (Re-graded from ◇ on the owner's note.)",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "77be0bc390ee"
    }
   },
   "Irma, Part-Time Mutant": {
@@ -2059,10 +2139,10 @@
    }
   },
   "Docent of Perfection // Final Iteration": {
-   "group": "Bodies",
-   "text": "Wants instants and sorceries the deck does not play enough of.",
+   "group": "Payoffs",
+   "text": "Every all-types creature is a Wizard, so the first instant or sorcery with two of them out transforms it. The back face gives Wizards +2/+1 and FLYING, i.e. the whole engine flies, and every instant or sorcery makes a Human Wizard. The deck plays 11 instants and sorceries. (Re-graded from ◇ on the owner's note.)",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "77be0bc390ee"
    }
   },
   "Mesmerizing Benthid": {
@@ -2194,6 +2274,118 @@
   "Pym Technologies": {
    "group": "Lands",
    "text": "Tapped U/G dual with a life; added in the draft to bring the deck to 37 lands.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Roaming Throne": {
+   "group": "Payoffs",
+   "text": "Name Shapeshifter and every trigger of Omo (a Shapeshifter) happens twice: two creatures and two lands get everything counters each time she enters or attacks. It also doubles the all-types creatures' own triggers (Svyelun and Attuma draws, Beorn, Biogenic Ooze). A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Reflections of Littjara": {
+   "group": "Copies",
+   "text": "Copies every spell of the chosen type; changelings are every type, and with Maskwood Nexus out every creature spell is, so every creature you cast comes with a token copy (Sakashima turns off the legend rule for legendary ones). A craft; spice.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Kindred Discovery": {
+   "group": "Card advantage",
+   "text": "A card whenever a creature of the chosen type enters or attacks: every all-types creature counts, so it draws on every entry and every attack. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Thrumming Hivepool": {
+   "group": "Payoffs",
+   "text": "Every all-types creature is a Sliver: double strike and haste for the whole engine, two Sliver tokens each upkeep, and affinity for Slivers makes it cheap. A craft; spice.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Chronicle of Victory": {
+   "group": "Payoffs",
+   "text": "Name any type: the all-types creatures get +2/+2, first strike and trample, and every spell of that type draws a card. Owned.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Urza's Incubator": {
+   "group": "Ramp",
+   "text": "Creature spells of the chosen type cost {2} less: every changeling, and every creature spell at all once Maskwood Nexus is out. Owned.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Three Tree City": {
+   "group": "Lands",
+   "text": "Taps for mana equal to your creatures of the chosen type, which counts every all-types creature. Owned; colourless until activated.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Thranduil, Sindarin Liege // Silvan Rally": {
+   "group": "Payoffs",
+   "text": "Elf lord plus an Elf token on each land drop; the Adventure side digs for lands. Owned.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Descendants' Path": {
+   "group": "Card advantage",
+   "text": "Each upkeep, casts the top card free if it is a creature sharing a type with one you control, and an all-types creature shares a type with almost every creature card. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Lord of Atlantis": {
+   "group": "Payoffs",
+   "text": "Merfolk lord with islandwalk: put Omo's land counter on an opponent's land (it becomes an Island) and every all-types creature is unblockable. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Raise the Palisade": {
+   "group": "Interaction",
+   "text": "Choose a type and bounce every creature that is not that type: with an all-types board, a one-sided mass bounce of the opponent's. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Devil Dinosaur": {
+   "group": "Protection",
+   "text": "Other Dinosaurs get +1/+1 and HEXPROOF, and every all-types creature is a Dinosaur. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Manaweft Sliver": {
+   "group": "Ramp",
+   "text": "Every all-types creature (a Sliver) taps for any colour; the same job as Great Divide Guide. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Vanquisher's Banner": {
+   "group": "Payoffs",
+   "text": "+1/+1 to the chosen type and a card on each creature spell of that type. A craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Cavern of Souls": {
+   "group": "Lands",
+   "text": "Any colour, and uncounterable, for creature spells of the chosen type; any changeling qualifies. A mythic craft.",
+   "graded_at": {
+    "115": "77be0bc390ee"
+   }
+  },
+  "Stormtide Leviathan": {
+   "group": "Interaction",
+   "text": "Makes every land an Island and stops every creature without flying or islandwalk from attacking: with Lord of Atlantis or Master of the Pearl Trident your Merfolk still attack and theirs mostly cannot. Spice lock; a craft.",
    "graded_at": {
     "115": "77be0bc390ee"
    }
@@ -2910,7 +3102,7 @@
   "Hamlet Vanguard": {
    "S": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "77be0bc390ee"
    }
   },
   "Honored Dreyleader": {
@@ -2982,7 +3174,7 @@
   "Greensleeves, Maro-Sorcerer": {
    "S": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "77be0bc390ee"
    }
   },
   "Pummeler for Hire": {
@@ -3113,8 +3305,8 @@
   },
   "Master of the Pearl Trident": {
    "S": {
-    "m": "★",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
    }
   },
   "Spell Stutter": {
@@ -3143,8 +3335,8 @@
   },
   "Geralf, Visionary Stitcher": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "77be0bc390ee"
    }
   },
   "Irma, Part-Time Mutant": {
@@ -3257,8 +3449,8 @@
   },
   "Docent of Perfection // Final Iteration": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
    }
   },
   "Mesmerizing Benthid": {
@@ -3372,6 +3564,102 @@
   "Pym Technologies": {
    "S": {
     "m": "★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Roaming Throne": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Reflections of Littjara": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Kindred Discovery": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Thrumming Hivepool": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Chronicle of Victory": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Urza's Incubator": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Three Tree City": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Thranduil, Sindarin Liege // Silvan Rally": {
+   "S": {
+    "m": "★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Descendants' Path": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Lord of Atlantis": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Raise the Palisade": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Devil Dinosaur": {
+   "S": {
+    "m": "★★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Manaweft Sliver": {
+   "S": {
+    "m": "★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Vanquisher's Banner": {
+   "S": {
+    "m": "★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Cavern of Souls": {
+   "S": {
+    "m": "★",
+    "graded_at": "77be0bc390ee"
+   }
+  },
+  "Stormtide Leviathan": {
+   "S": {
+    "m": "◇",
     "graded_at": "77be0bc390ee"
    }
   }

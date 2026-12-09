@@ -329,3 +329,36 @@ Mirror Room, Arcane Adaptation, Ashaya.
 **Protect list:** Oko, Lorwyn Liege and Maskwood Nexus (the enablers every payoff counts on;
 `cuts` sees them as low-power), Lord of the Unreal (hexproof for the all-types board is
 unindexed), Summon: Leviathan (its one-sidedness depends on types, invisible to the tools).
+
+## 6. Round 1 on deck 115 (2026-12-09) — owner marks and outside finds
+
+**Rule added to the framework (from the owner's notes): Omo can mark an OPPONENT'S land and
+creature** — her trigger says "up to one target land and up to one target creature", with no
+"you control". An opposing land with an everything counter is an Island, so islandwalk
+(Master of the Pearl Trident, Lord of Atlantis) makes all-types creatures unblockable; an
+opposing creature with one is a Wizard (Greensleeves' protection) but also a Merfolk/Kraken/
+Serpent, so Summon: Leviathan stops bouncing it. A basic land stays basic (supertype, not
+type), so Omega's nonbasic count does not change.
+
+**Re-grades:** Docent of Perfection ◇→★★ (back face: Wizards +2/+1 and flying = every
+all-types creature flies), Master of the Pearl Trident ★→★★, Geralf, Visionary Stitcher ◇→★
+(Zombies fly), Greensleeves ★, Hamlet Vanguard ★ (8 printed Humans plus every all-types
+creature).
+
+**Proposed package (posted as dashed pairs; floor stays A, interaction 13→12, card advantage
+13→12, board power 102→111):** Oko, Lorwyn Liege for Bite Down · Docent for Mistwalker ·
+Hamlet Vanguard for Absorb Identity · Kiora for Oko, the Ringleader · Seafloor Oracle for Old
+Fat Spider · Rikku for Thranduil's Company · Torgal for Bloom Tender · Mayor of Avabruck for
+Mysterio. Keeping Spell Stutter (cutting it with Bite Down drops the floor to B).
+
+**Outside finds (on the board):** Roaming Throne ★★★ (name Shapeshifter: Omo triggers twice),
+Reflections of Littjara ★★★, Kindred Discovery ★★★, Thrumming Hivepool ★★ (all-types are
+Slivers: double strike + haste), Chronicle of Victory ★★ (owned), Urza's Incubator ★★ (owned),
+Three Tree City ★★ (owned), Descendants' Path ★★, Lord of Atlantis ★★, Raise the Palisade ★★,
+Devil Dinosaur ★★ (Dinosaurs hexproof), Thranduil, Sindarin Liege ★ (owned), Manaweft Sliver ★,
+Vanquisher's Banner ★, Cavern of Souls ★, Stormtide Leviathan ◇.
+**Trap:** the Star Trek "Federation" cards (Captain Jonathan Archer, Hoshi Sato, Starfleet
+Academy) count creature types among NON-BORG creatures — an all-types creature is a Borg, so
+they ignore the whole engine.
+**Classifier hole (G-67), not fixed:** Moonlight Hunt and Self-Destruct-style "each creature
+you control that's a Wolf deals damage" read as no role.
