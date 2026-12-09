@@ -14,6 +14,7 @@
 #: notes: 2026-12-08 round 3 (owner): −Invasion of Ikoria +World War Hulk; −Vorinclex +Sunder Shaman; −Kazuul's Fury +Hulk, Brutal Brawler; −Terror of the Peaks +Ravenous Tyrannosaurus; −Origin of Metalbending +Seifer Almasy. Counters engine: M'Benga doubles, Halana and Alena, Hulk and World War Hulk place them, Raphael the Muscle doubles their damage.
 #: notes: 2026-12-08 round 4 (owner): −Garruk, Savage Herald +Casey Jones, Back Alley Brute; −Black Tom Cassidy +Buster Sword; −Smuggler's Surprise +Fight Rigging. Casey turns every counter placed (M'Benga doubles them) into face damage; Fight Rigging places one each combat and gives Wolverine M'Benga's hexproof; Buster Sword on Wolverine connects for double damage, so its free cast covers almost any spell. Questing Beast was KEPT over Garruk: it is the deck's only DEATHTOUCH creature, so every fight or bite through it kills whatever it hits (about 15 fight/bite effects), and with the trample granters it needs to assign only 1 damage per blocker.
 #: notes: 2026-12-08 round 5 (owner; cards found in deck 56a): −Raphael, the Nightwatcher +Ouroboroid; −Konstrari Charm +Swiftfoot Boots; −Chandra's Ignition +Quilled Greatwurm; −Primal Might +Self-Destruct. Ouroboroid puts counters on every creature each combat, so Casey pings once per creature and M'Benga doubles each placement. Chandra's Ignition left because through Wolverine it also kills your own board, which the counters plan makes bigger every turn. Self-Destruct through Wolverine hits his own body for double too: hold {1}{G} to regenerate.
+#: notes: 2026-12-08 round 6 (owner): −Temur Battle Rage +Red Hulk. Double strike was the most redundant effect (Embercleave, Seifer). Red Hulk's enrage shoots on every damage event: fights, Self-Destruct (6 to a target and 6 to himself, which he survives at 7 toughness), Pain for All, Strength of Will; M'Benga doubles his counters and Absorbing Man doubles his shots. He is a Villain, so Mjölnir's worthy equip does not apply.
 
 # Commander
 1 Wolverine, Best There Is (MAR) 97
@@ -50,7 +51,7 @@
 1 Quartzwood Crasher (IKO) 201
 1 Tifa's Limit Break (FIN) 207
 1 Ouroboroid (EOE) 201
-1 Temur Battle Rage (EA1) 10
+1 Red Hulk (MSH) 149
 1 Neyith of the Dire Hunt (JMP) 30
 1 Origin of Thor (MSC) 701
 1 Bitter Work (TLA) 210
