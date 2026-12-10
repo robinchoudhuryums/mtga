@@ -4,9 +4,10 @@
 #: commander: Goro-Goro and Satoru
 #: plan: midrange
 #: archetype: Grixis haste-and-evasion. Goro-Goro and Satoru makes a 5/5 flying Dragon whenever a creature that entered this turn connects, and {1}{R} gives the team haste. The list is built around NEW creatures that connect the turn they arrive: two- and three-drop fliers with haste, unblockable makers (both Kaitos, Storm Fleet Sprinter, Hazoret), blocker removal on attack (Whirlwind, Spider-Man), tokens that arrive attacking (Maestros Diabolist, Kari Zev) and hasty copies of a flier (Orthion, Cursed Mirror, Chandra, Flameshaper). Flying haste Dragons (Goldspan, Glorybringer, Nova Hellkite, Smaug) are the top end, and Brudiclad turns every token into a Dragon Spirit copy. Distinct from deck 87 (Grixis villains): this one is a hasty evasion and Dragon-token deck.
-#: tier: A — PROVISIONAL (new build, grade after a play session). At the metrics floor: interaction 19 (Glorybringer, Nova Hellkite, the walkers' removal modes and ten removal spells) and card advantage 8, sum 27 against the 100-card A bar of 12 and 19. The weakness is card advantage: it refuels through Rogue Class, Cruelclaw, The Theorist, The Locust God and the Kaitos, and leans on Dragon tokens to close before it runs out.
+#: tier: A — PROVISIONAL (new build, grade after a play session). At the metrics floor: interaction 20 (Glorybringer, Nova Hellkite, Scourge of Valkas, Elektra, the walkers' removal modes and ten removal spells) and card advantage 6, sum 26 against the 100-card A bar of 12 and 19. The weakness is counted card advantage: refuel comes from Rogue Class, Cruelclaw, The Theorist, The Locust God and the Kaitos, plus Satoru Umezawa's dig and Ragavan's steals, which the tools do not count; the deck leans on Dragon tokens to close.
 #: protect: Whirlwind, Killer Cyclone; Brudiclad, Telchor Engineer; Kaito, Cunning Infiltrator; Storm Fleet Sprinter
 #: notes: 2026-12-10 drafted from the owner's Goro-Goro pile (.cycle/goro-analysis.md; board builds/goro). Outside the pile: removal (Lightning Bolt, Fatal Push, Infernal Grasp, Heartless Act, Go for the Throat, Bedevil, Kolaghan's Command, Fiery Confluence, Bonecrusher Giant), rocks (Arcane Signet, two Talismans) and the manabase.
+#: notes: 2026-12-10 round 1 (owner): −Laelia +Satoru Umezawa; −Enduring Courage +Embercleave; −Ugin +Raphael, the Nightwatcher; −Talisman of Creativity +Scourge of Valkas; −Dragonlord Kolaghan +Elektra, Daughter of the Hand; −The Fire Crystal +Ragavan, Nimble Pilferer. Talisman of Indulgence kept for ramp. Thousand-Faced Shadow and Pick Up the Pace still need cuts.
 # Commander
 1 Goro-Goro and Satoru (MOC) 445
 
@@ -26,12 +27,13 @@
 1 Nova Hellkite (EOE) 148
 1 Cosmic Sovereign (YEOE) 14
 1 Iron Man, Titan of Innovation (MAR) 91
-1 Dragonlord Kolaghan (PIO) 218
+1 Elektra, Daughter of the Hand (MSH) 97
 1 Olivia, Crimson Bride (VOW) 245
 1 Zagras, Thief of Heartbeats (ZNR) 241
 1 Shivan Devastator (DMU) 143
 1 Screaming Nemesis (DSK) 157
-1 Laelia, the Blade Reforged (MH3) 281
+1 Satoru Umezawa (NEO) 234
+1 Scourge of Valkas (PIO) 155
 
 # Enablers — tokens, copies, blockers removed
 1 Whirlwind, Killer Cyclone (MSC) 709
@@ -47,10 +49,11 @@
 1 Orthion, Hero of Lavabrink (MOM) 334
 1 Brudiclad, Telchor Engineer (MUL) 36
 1 The Locust God (AKR) 243
-1 Enduring Courage (DSK) 133
+1 Embercleave (ELD) 120
 1 Frostcliff Siege (TDM) 187
 1 Tannuk, Steadfast Second (EOE) 162
-1 The Fire Crystal (FIN) 135
+1 Ragavan, Nimble Pilferer (FCA) 43
+1 Raphael, the Nightwatcher (TMT) 103
 
 # Planeswalkers
 1 Kaito Shizuki (NEO) 226
@@ -60,7 +63,6 @@
 1 Sarkhan, the Dragonspeaker (KTK) 119
 1 Ajani Unrelenting (FRA) 242
 1 Chandra, Flameshaper (FDN) 81
-1 Ugin, Eye of the Storms (TDM) 1
 
 # Card advantage
 1 Rogue Class (AFR) 230
@@ -81,7 +83,6 @@
 # Ramp
 1 Arcane Signet (FRC) 20
 1 Talisman of Indulgence (AA1) 23
-1 Talisman of Creativity (AA1) 18
 1 Cursed Mirror (MH3) 279
 
 # Lands

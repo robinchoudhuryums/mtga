@@ -1175,9 +1175,9 @@
   },
   "Ugin, Eye of the Storms": {
    "group": "Planeswalkers",
-   "text": "IN the list (draft). Seven mana, but casting it exiles a coloured permanent, and it gains life and draws. Removal at the top end.",
+   "text": "CUT in round 1 (owner) for Raphael; seven mana was the clumsiest slot.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "Sanctum Lurker": {
@@ -1210,9 +1210,9 @@
   },
   "Dragonlord Kolaghan": {
    "group": "Evasive threats",
-   "text": "IN the list (draft). 6/5 flying haste and team haste; a Dragon that connects the turn it lands.",
+   "text": "CUT in round 1 for Elektra; its −10 clause practically never triggers in singleton Brawl.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "Darklight Phoenix": {
@@ -1609,9 +1609,9 @@
   },
   "Laelia, the Blade Reforged": {
    "group": "Haste and speed",
-   "text": "IN the list (draft). Haste and card flow on every attack.",
+   "text": "CUT in round 1 (owner) for Satoru Umezawa.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "Krenko, Baron of Tin Street": {
@@ -1686,9 +1686,9 @@
   },
   "Enduring Courage": {
    "group": "Anthems and haste",
-   "text": "IN the list (draft). Every creature that enters gets +2/+0 and haste, and it comes back as an enchantment when it dies.",
+   "text": "CUT in round 1 (owner) for Embercleave; its haste duplicated the commander.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "Hellspur Posse Boss": {
@@ -1714,16 +1714,16 @@
   },
   "Kari Zev, Crew of Two": {
    "group": "Token makers",
-   "text": "IN the list (draft). Menace haste, and every attack conjures Ragavan tapped and attacking (it entered this turn): a Dragon chance each turn.",
+   "text": "IN the list. Menace haste; each attack conjures Ragavan tapped and attacking, but only while you control no legendary Monkey, so it does nothing on turns the real Ragavan is out.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "Ogre Battledriver": {
    "group": "Anthems and haste",
-   "text": "Each entering creature gets +2/+0 and haste; Enduring Courage does this and returns.",
+   "text": "Each entering creature gets +2/+0 and haste; Enduring Courage (now cut) did this, and the commander gives haste.",
    "graded_at": {
-    "builds/goro/seed.txt": "d0f82b903df8"
+    "116": "4294af9c0ef5"
    }
   },
   "Manaform Hellkite": {
@@ -1805,9 +1805,9 @@
   },
   "The Fire Crystal": {
    "group": "Anthems and haste",
-   "text": "IN the list (draft). Red spells cost {1} less and the team has haste: mana for the commander's other costs.",
+   "text": "CUT in round 1 for Ragavan.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "The Whizzer, Classic Speedster": {
@@ -2155,9 +2155,9 @@
   },
   "Satoru Umezawa": {
    "group": "Ninjutsu and extra combats",
-   "text": "Every creature card in hand gains ninjutsu {2}{U}{B}: swap an unblocked attacker for a Dragon from hand, which enters attacking and unblocked, so it is a guaranteed Dragon trigger. Digs three cards each turn you ninjutsu.",
+   "text": "IN the list (round 1). Ninjutsu {2}{U}{B} on every creature in hand: a guaranteed Dragon trigger, plus a three-card dig each turn.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "Combat Celebrant": {
@@ -2197,16 +2197,16 @@
   },
   "Embercleave": {
    "group": "Double strike",
-   "text": "Flash during combat, cheaper per attacker: double strike and trample on a new creature means two damage steps and two Dragons.",
+   "text": "IN the list (round 1). Flash double strike and trample on a new creature: two Dragons.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "Raphael, the Nightwatcher": {
    "group": "Double strike",
-   "text": "Owned. Attacking creatures have double strike, so every combat with a new creature connecting makes two Dragons; sneak puts him in attacking (entered this turn).",
+   "text": "IN the list (round 1). Attackers have double strike: two Dragons per connecting combat.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "Fury": {
@@ -2253,9 +2253,9 @@
   },
   "Scourge of Valkas": {
    "group": "Dragon payoffs",
-   "text": "Owned. Each Dragon entering, the commander's Dragon Spirits included, deals damage equal to your Dragon count: removal that repeats every combat.",
+   "text": "IN the list (round 1). Every Dragon entering, Dragon Spirits included, deals damage equal to your Dragon count.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "Lathliss, Dragon Queen": {
@@ -2337,9 +2337,9 @@
   },
   "Elektra, Daughter of the Hand": {
    "group": "Sneak and dash",
-   "text": "Owned. Sneak {1}{B}{B} puts her in attacking and unblocked (a guaranteed Dragon), and her entry destroys a creature with power 3 or less: removal and a trigger in one card.",
+   "text": "IN the list (round 1). Sneak puts her in attacking and unblocked (a guaranteed Dragon), and her entry destroys a creature with power 3 or less.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "Splinter, Hamato Yoshi": {
@@ -2379,9 +2379,9 @@
   },
   "Ragavan, Nimble Pilferer": {
    "group": "Sneak and dash",
-   "text": "Dash {1}{R} every turn: it re-enters each turn with haste, so it is a fresh Dragon trigger every turn, plus a Treasure and their top card when it connects.",
+   "text": "IN the list (round 1). Dash re-enters him every turn with haste: a fresh Dragon trigger, a Treasure and their top card. Switches off Kari Zev's Ragavan conjure while he is out.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "Goblin Heelcutter": {
@@ -2609,6 +2609,98 @@
     "Whirlwind, Killer Cyclone",
     "Xander's Lounge",
     "Zagras, Thief of Heartbeats"
+   ],
+   "4294af9c0ef5": [
+    "Ajani Unrelenting",
+    "Arcane Signet",
+    "Ashiok, Nightmare Muse",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bonecrusher Giant // Stomp",
+    "Brudiclad, Telchor Engineer",
+    "Chandra, Flameshaper",
+    "Command Tower",
+    "Cosmic Sovereign",
+    "Cursed Mirror",
+    "Darkslick Shores",
+    "Dragonskull Summit",
+    "Dragonwing Glider",
+    "Drowned Catacomb",
+    "Elektra, Daughter of the Hand",
+    "Embercleave",
+    "Fabled Passage",
+    "Fatal Push",
+    "Fiery Confluence",
+    "Fiery Islet",
+    "Frostcliff Siege",
+    "Glorybringer",
+    "Go for the Throat",
+    "Goldspan Dragon",
+    "Goro-Goro and Satoru",
+    "Goro-Goro, Disciple of Ryusei",
+    "Haunted Ridge",
+    "Hazoret, Godseeker",
+    "Heartless Act",
+    "Infernal Grasp",
+    "Ingris Stingerquill",
+    "Iron Man, Titan of Innovation",
+    "Island",
+    "Kaito Shizuki",
+    "Kaito, Cunning Infiltrator",
+    "Kari Zev, Crew of Two",
+    "Kaza, Roil Chaser",
+    "Kolaghan's Command",
+    "L'Rell, Fierce Visionary",
+    "Lightning Bolt",
+    "Lightning Stormkin",
+    "Maestros Diabolist",
+    "Malcolm, the Eyes",
+    "Mana Confluence",
+    "Manaform Hellkite",
+    "Mountain",
+    "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+    "Nova Hellkite",
+    "Olivia, Crimson Bride",
+    "Orthion, Hero of Lavabrink",
+    "Prismatic Vista",
+    "Ragavan, Nimble Pilferer",
+    "Raphael, the Nightwatcher",
+    "Rekindling Phoenix",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rogue Class",
+    "Saheeli, Jewel of Avishkar",
+    "Samurai's Katana",
+    "Sarkhan, the Dragonspeaker",
+    "Satoru Umezawa",
+    "Scourge of Valkas",
+    "Screaming Nemesis",
+    "Shipwreck Marsh",
+    "Shivan Devastator",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Smoldering Marsh",
+    "Spider-Man, Web-Spinner",
+    "Spirebluff Canal",
+    "Sprite Dragon",
+    "Steam Vents",
+    "Stingerquill Charm",
+    "Storm Fleet Sprinter",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Talisman of Indulgence",
+    "Tannuk, Steadfast Second",
+    "Terminate",
+    "The Infamous Cruelclaw",
+    "The Locust God",
+    "The Theorist, Jace Beleren",
+    "Underground River",
+    "Watery Grave",
+    "Whirlwind, Killer Cyclone",
+    "Xander's Lounge",
+    "Zagras, Thief of Heartbeats"
    ]
   }
  },
@@ -2712,7 +2804,7 @@
   "Ugin, Eye of the Storms": {
    "S": {
     "m": "★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Sanctum Lurker": {
@@ -2742,7 +2834,7 @@
   "Dragonlord Kolaghan": {
    "S": {
     "m": "★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Darklight Phoenix": {
@@ -3084,7 +3176,7 @@
   "Laelia, the Blade Reforged": {
    "S": {
     "m": "★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Krenko, Baron of Tin Street": {
@@ -3150,7 +3242,7 @@
   "Enduring Courage": {
    "S": {
     "m": "★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Hellspur Posse Boss": {
@@ -3174,13 +3266,13 @@
   "Kari Zev, Crew of Two": {
    "S": {
     "m": "★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Ogre Battledriver": {
    "S": {
     "m": "★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Manaform Hellkite": {
@@ -3252,7 +3344,7 @@
   "The Fire Crystal": {
    "S": {
     "m": "★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "The Whizzer, Classic Speedster": {
@@ -3552,7 +3644,7 @@
   "Satoru Umezawa": {
    "S": {
     "m": "★★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Combat Celebrant": {
@@ -3588,13 +3680,13 @@
   "Embercleave": {
    "S": {
     "m": "★★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Raphael, the Nightwatcher": {
    "S": {
     "m": "★★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Fury": {
@@ -3636,7 +3728,7 @@
   "Scourge of Valkas": {
    "S": {
     "m": "★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Lathliss, Dragon Queen": {
@@ -3708,7 +3800,7 @@
   "Elektra, Daughter of the Hand": {
    "S": {
     "m": "★★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Splinter, Hamato Yoshi": {
@@ -3744,7 +3836,7 @@
   "Ragavan, Nimble Pilferer": {
    "S": {
     "m": "★★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Goblin Heelcutter": {

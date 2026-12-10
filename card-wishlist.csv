@@ -252,7 +252,7 @@ Embercleave,Legendary Artifact — Equipment,"Flash
 This spell costs {1} less to cast for each attacking creature you control.
 When Embercleave enters, attach it to target creature you control.
 Equipped creature gets +1/+1 and has double strike and trample.
-Equip {3}",R,equipment; cost-reduction; etb; pump; equip; flash; tempo; trample; evasion; double strike; combat; aggro,ELD,120,Mythic,92; 114,,5.0,seed
+Equip {3}",R,equipment; cost-reduction; etb; pump; equip; flash; tempo; trample; evasion; double strike; combat; aggro,ELD,120,Mythic,92; 114; 116,,5.0,seed
 Bonecrusher Giant // Stomp,Creature — Giant // Instant — Adventure,"Whenever this creature becomes the target of a spell, this creature deals 2 damage to that spell's controller. // Damage can't be prevented this turn. Stomp deals 2 damage to any target.",R,Giant; Adventure; exile cast; burn,ELD,115,Rare,116,,5.0,seed
 Drown in the Loch,Instant,"Choose one —
 • Counter target spell with mana value less than or equal to the number of cards in its controller's graveyard.
@@ -274,6 +274,8 @@ Mutavault,Land,"{T}: Add {C}.
 {1}: This land becomes a 2/2 creature with all creature types until end of turn. It's still a land.",Colorless,mana,EOS,28,Mythic,115,,5.0,seed
 Ancient Copper Dragon,Creature — Elder Dragon,"Flying
 Whenever this creature deals combat damage to a player, roll a d20. You create a number of Treasure tokens equal to the result.",R,Elder; Dragon; tokens; treasure; flying; evasion,FCA,12,Mythic,92,,6.5,seed
+"Ragavan, Nimble Pilferer",Legendary Creature — Monkey Pirate,"Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.
+Dash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",R,Monkey; Pirate; heist; tokens; treasure; dash; aggro,FCA,43,Mythic,116,,7.0,seed
 "Yawgmoth, Thran Physician",Legendary Creature — Human Cleric,"Protection from Humans
 Pay 1 life, Sacrifice another creature: Put a -1/-1 counter on up to one target creature and draw a card.
 {B}{B}, Discard a card: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,Human; Cleric; counters; card draw; sacrifice; protection; proliferate,FCA,11,Mythic,75-historic-brawl,,5.0,seed
@@ -734,6 +736,8 @@ Kaito Shizuki,Legendary Planeswalker — Kaito,"At the beginning of your end ste
 Mindlink Mech,Artifact — Vehicle,"Flying
 Whenever this Vehicle becomes crewed for the first time each turn, until end of turn, this Vehicle becomes a copy of target nonlegendary creature that crewed it this turn, except it's 4/3, it's a Vehicle artifact in addition to its other types, and it has flying.
 Crew 1",U,vehicle; flying; evasion; crew; vehicles,NEO,62,Rare,100,,5.5,seed
+Satoru Umezawa,Legendary Creature — Human Ninja,"Whenever you activate a ninjutsu ability, look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. This ability triggers only once each turn.
+Each creature card in your hand has ninjutsu {2}{U}{B}.",U/B,Human; Ninja; selection,NEO,234,Rare,116,,3.5,seed
 "Jace, the Perfected Mind",Legendary Planeswalker — Jace,"Compleated ({U/P} can be paid with {U} or 2 life. If life was paid, this planeswalker enters with two fewer loyalty counters.)
 +1: Until your next turn, up to one target creature gets -3/-0.
 −2: Target player mills three cards. Then if a graveyard has twenty or more cards in it, you draw three cards. Otherwise, you draw a card.
