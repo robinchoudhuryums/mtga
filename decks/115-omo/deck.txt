@@ -16,6 +16,7 @@
 #: notes: 2026-12-10 round 4 (owner): −Minas Tirith Garrison +Kindred Discovery; −Seafloor Oracle +Herald of Secret Streams; −Kopala, Warden of Waves +Goldberry, River-Daughter; −Sakashima of a Thousand Faces +Irma, Part-Time Mutant; −Enduring Curiosity +Rashmi, Eternities Crafter; −Mayor of Avabruck +Dionus, Elvish Archdruid; −Territorial Maro +The Watcher in the Water. Owner keeps Mysterio, Absorb Identity, Imperious Perfect, Thranduil's Company, Torgal, Mana Sculpt and Master of the Pearl Trident. Without Sakashima the legend rule is back on, so a copy of a legendary creature dies.
 #: notes: 2026-12-10 round 5 (owner): −Urza's Incubator +Thing Swing; −Kiora +Kellan; −Progenitor Mimic +Serpent of Yawning Depths; −Rofellos +Daughter of the Deep; −Glen Elendra's Answer +Greensleeves; −Thornwood Falls +Prosperous Thief (36 lands); −The Bears of Littjara +Krovikan Mist; −Priest of Titania +Quina, Qu Gourmet. Floor back to A (interaction 12).
 #: notes: 2026-12-10 round 6 (owner): −Koma +Clement, the Worrywort; −Bartz and Boko +Sharktocrab; −Great Divide Guide +Spectral Adversary; −Reflections of Littjara +Adrix and Nev; −Stalactite Dagger +Devil Dinosaur; −Vizier of the Menagerie +Xolatoyac; −The Watcher in the Water +Hulk. Measured floor fell to B (Bartz and Boko was counted removal); the owner chose it over keeping Bartz.
+#: notes: 2026-12-10 lands: −Turtle Lair +Prismatic Vista; −Eclipsed Realms +Hinterland Harbor. Blue and green sources 20→22 each; cards under 90% on curve 52→40. Kept Mutavault, Three Tree City and Oakhollow Village for their abilities.
 
 # Commander
 1 Omo, Queen of Vesuva (M3C) 2
@@ -103,7 +104,7 @@
 1 Temple of Mystery (FDN) 702
 1 Otawara, Soaring City (NEO) 271
 1 Oakhollow Village (BLB) 258
-1 Eclipsed Realms (ECL) 263
+1 Hinterland Harbor (DOM) 240
 1 Evendo, Waking Haven (EOE) 253
 1 Mutavault (EOS) 28
 1 Mutant Town (TMT) 187
@@ -111,7 +112,7 @@
 11 Forest (TRK) 325
 1 Three Tree City (BLB) 260
 11 Island (TRK) 319
-1 Turtle Lair (TMT) 190
+1 Prismatic Vista (SPG) 38
 
 #~ +Ant-Man, Colony Commander | BENCH (builder omo): benched on the board
 #~ +Ashaya, Soul of the Wild | BENCH (builder omo): benched on the board

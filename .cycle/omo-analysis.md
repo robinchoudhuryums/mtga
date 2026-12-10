@@ -456,3 +456,6 @@ Owner's six cuts: Koma, Bartz and Boko, Great Divide Guide, Reflections of Littj
 ### 2026-12-10 — round 6 applied + land check
 Applied (owner): −Koma +Clement; −Bartz and Boko +Sharktocrab; −Great Divide Guide +Spectral Adversary; −Reflections of Littjara +Adrix and Nev; −Stalactite Dagger +Devil Dinosaur; −Vizier of the Menagerie +Xolatoyac; −The Watcher in the Water +Hulk. Floor B (interaction 11, card advantage 10); letter A kept, one band above. Wishlist: +Sharktocrab, Spectral Adversary, Hulk, Devil Dinosaur, Greensleeves (Greensleeves is NOT owned; an earlier reply said it was).
 Land check (proposed): sources 20/20 with five colourless or spend-restricted lands; 52 cards under 90% on curve. Option A −Turtle Lair +Prismatic Vista (owned), −Eclipsed Realms +Hinterland Harbor: sources 22/22, 40 cards under 90%, colour access 77.6%→81.6%. Option B adds −Mutant Town +Botanical Sanctum, −Pym Technologies +Waterlogged Grove: tapped-land cost 1.1→0.6 points a card. Manaweft Sliver (craft) is the creature-side fixing replacement for Great Divide Guide.
+
+### 2026-12-10 — lands applied (Option A)
+−Turtle Lair +Prismatic Vista; −Eclipsed Realms +Hinterland Harbor. Sources 22/22, 40 cards under 90%.
