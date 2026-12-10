@@ -1373,6 +1373,91 @@
    "name": "Quina, Qu Gourmet",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Clement, the Worrywort",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bred for the Hunt",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Leaf-Leap Guide",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Adrix and Nev, Twincasters",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ezuri, Claw of Progress",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sharktocrab",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tanazir Quandrix",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Xolatoyac, the Smiling Flood",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vodalian Tide Mage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Deepfathom Echo",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Restless Vinestalk",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fractal Tender",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arixmethes, Slumbering Isle",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nael, Avizoa Aeronaut",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Body of Research",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kruphix, God of Horizons",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wastescape Battlemage",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2238,10 +2323,10 @@
    }
   },
   "Ferrafor, Young Yew": {
-   "group": "Bodies",
-   "text": "Seven mana: Saprolings per counter on a player's creatures and a counter doubler; slow.",
+   "group": "Copies, protection and bombs",
+   "text": "Seven mana: Saprolings equal to counters on your creatures (everything counters count), and {T} doubles each counter kind on a creature. The Koma slot's cost without Koma's safety.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "f505650178f4"
    }
   },
   "Oakhollow Village": {
@@ -3262,6 +3347,125 @@
   "Quina, Qu Gourmet": {
    "group": "Lords and type payoffs",
    "text": "IN the list (round 5, for Priest of Titania). A Frog on every token event: Tendershoot, Koma, Biogenic Ooze, Docent, The Theorist, Kellan's Clue, Greensleeves' Badgers.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Clement, the Worrywort": {
+   "group": "Ramp",
+   "text": "Owned. Frogs tap for {G} or {U} for creature spells, and every all-types creature and every Quina Frog is a Frog: it replaces the cut Priest and Rofellos many times over. The enter-bounce is optional (up to one), so it can rebuy an enters trigger; a bounced creature loses its everything counter.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Bred for the Hunt": {
+   "group": "Card advantage",
+   "text": "Draw when a creature with a +1/+1 counter connects: Dionus puts a counter on each attacker, Herald then makes it unblockable, so it draws per attacker.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Leaf-Leap Guide": {
+   "group": "Lords and type payoffs",
+   "text": "Every creature entering grows itself and the new one by +1/+1 perpetually (Quina Frogs, Tendershoot Saprolings count); {1},{T} rebuys an enters trigger or saves a creature (the everything counter is lost). Alchemy, legal in Historic Brawl; a mythic craft.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Adrix and Nev, Twincasters": {
+   "group": "Lords and type payoffs",
+   "text": "Owned. Doubles every token event: Tendershoot, Koma's Coils, Biogenic Ooze, Greensleeves' Badgers, and Quina's Frog. Merfolk Wizard, ward 2.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Ezuri, Claw of Progress": {
+   "group": "Lords and type payoffs",
+   "text": "Owned. Experience for each power-2-or-less creature entering (every token, Frog and two-drop), then that many +1/+1 counters each combat: feeds Herald, Hulk and Bred for the Hunt.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Sharktocrab": {
+   "group": "Interaction",
+   "text": "Each time +1/+1 counters land on it, an opposing creature is tapped and skips an untap; Dionus and Innkeeper's Talent trigger it every turn. An Octopus, so Serpent and Summon: Leviathan treat it as one of yours. The tools count it as nothing.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Tanazir Quandrix": {
+   "group": "Copies, protection and bombs",
+   "text": "Flying trample; doubles +1/+1 counters on entry, and when it attacks the team's base power and toughness become 4/4 before lords.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Xolatoyac, the Smiling Flood": {
+   "group": "Copies, protection and bombs",
+   "text": "Owned. Untaps every permanent with a counter at your end step (Omo-marked creatures and lands, so mana open on their turn), and its flood counters make their lands Islands for Master of the Pearl Trident. A Serpent.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Vodalian Tide Mage": {
+   "group": "Card advantage",
+   "text": "A Merfolk Wizard that conjures a copy of a nontoken creature that connected; with the unblockable pieces it is a card a turn. Alchemy, legal in Historic Brawl.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Deepfathom Echo": {
+   "group": "Card advantage",
+   "text": "Explores every combat (a land or a +1/+1 counter) and can copy your best lord until end of turn. Merfolk Spirit.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Restless Vinestalk": {
+   "group": "Lands",
+   "text": "A G/U tapland that becomes a 5/5 trampler: a straight upgrade on Pym Technologies.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Fractal Tender": {
+   "group": "Lords and type payoffs",
+   "text": "Owned. Grows on expensive spells and makes a 3/3 Fractal at end step; ward 2, Elf Wizard.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Arixmethes, Slumbering Isle": {
+   "group": "Ramp",
+   "text": "A 4-mana land that taps for {G}{U}, waking into a 12/12 after five spells. A Kraken.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Nael, Avizoa Aeronaut": {
+   "group": "Card advantage",
+   "text": "Flier whose hit sets up the top card (five types once Omo marks a land); selection, not cards.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Body of Research": {
+   "group": "Copies, protection and bombs",
+   "text": "Owned. A huge Fractal, but {G}{G}{G}{U}{U}{U} on 20/20 sources is rarely castable on time.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Kruphix, God of Horizons": {
+   "group": "Ramp",
+   "text": "Mana carries over and no hand limit; rarely a creature at devotion seven.",
+   "graded_at": {
+    "115": "f505650178f4"
+   }
+  },
+  "Wastescape Battlemage": {
+   "group": "Interaction",
+   "text": "Exile an artifact/enchantment or bounce a creature on cast, but it needs {C} and only five lands make it.",
    "graded_at": {
     "115": "f505650178f4"
    }
@@ -4503,8 +4707,8 @@
   },
   "Ferrafor, Young Yew": {
    "S": {
-    "m": "◇",
-    "graded_at": "7d40ab11a151"
+    "m": "★",
+    "graded_at": "f505650178f4"
    }
   },
   "Oakhollow Village": {
@@ -5380,6 +5584,108 @@
   "Quina, Qu Gourmet": {
    "S": {
     "m": "★★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Clement, the Worrywort": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Bred for the Hunt": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Leaf-Leap Guide": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Adrix and Nev, Twincasters": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Ezuri, Claw of Progress": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Sharktocrab": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Tanazir Quandrix": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Xolatoyac, the Smiling Flood": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Vodalian Tide Mage": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Deepfathom Echo": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Restless Vinestalk": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Fractal Tender": {
+   "S": {
+    "m": "★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Arixmethes, Slumbering Isle": {
+   "S": {
+    "m": "★",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Nael, Avizoa Aeronaut": {
+   "S": {
+    "m": "◇",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Body of Research": {
+   "S": {
+    "m": "◇",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Kruphix, God of Horizons": {
+   "S": {
+    "m": "◇",
+    "graded_at": "f505650178f4"
+   }
+  },
+  "Wastescape Battlemage": {
+   "S": {
+    "m": "◇",
     "graded_at": "f505650178f4"
    }
   }

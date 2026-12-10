@@ -2,6 +2,7 @@
  "Absorb Identity": [],
  "Absorbing Man": [],
  "Acidic Slime": [],
+ "Adrix and Nev, Twincasters": [],
  "All Good Things...": [],
  "Ambassador of Evendo": [],
  "Ant-Man, Colony Commander": [],
@@ -36,6 +37,34 @@
  ],
  "Arcane Adaptation": [],
  "Archdruid's Charm": [],
+ "Arixmethes, Slumbering Isle": [
+  {
+   "a": "Jason A. Engle",
+   "art": "https://cards.scryfall.io/art_crop/front/2/f/2fa20406-86ce-48a1-876d-c434cfca2237.jpg?1783916866",
+   "cn": "32",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/2/f/2fa20406-86ce-48a1-876d-c434cfca2237.jpg?1783916866",
+   "r": "R",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  },
+  {
+   "a": "Dimitar Marinski",
+   "art": "https://cards.scryfall.io/art_crop/front/d/a/da0c7bc5-3e3e-49f2-b7df-b98da3fe00a1.jpg?1783916841",
+   "cn": "97",
+   "fx": [
+    "etched"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/d/a/da0c7bc5-3e3e-49f2-b7df-b98da3fe00a1.jpg?1783916841",
+   "r": "R",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
  "Ashaya, Soul of the Wild": [],
  "Astute Terraformer": [],
  "Attuma, Atlantean Warlord": [],
@@ -75,6 +104,7 @@
    "y": "2026"
   }
  ],
+ "Body of Research": [],
  "Bonny Pall, Clearcutter": [],
  "Boseiju, Who Endures": [
   {
@@ -102,6 +132,7 @@
    "y": "2022"
   }
  ],
+ "Bred for the Hunt": [],
  "Breeding Pool": [
   {
    "a": "Ravenna Tran",
@@ -150,10 +181,12 @@
  "Chitterspitter": [],
  "Chomping Changeling": [],
  "Chronicle of Victory": [],
+ "Clement, the Worrywort": [],
  "Combine Guildmage": [],
  "Concerted Defense": [],
  "Cytoplast Manipulator": [],
  "Daughter of the Deep": [],
+ "Deepfathom Echo": [],
  "Deeproot Pilgrimage": [],
  "Descendants' Path": [],
  "Devil Dinosaur": [],
@@ -233,10 +266,40 @@
  "Eternal Witness": [],
  "Evendo, Waking Haven": [],
  "Expansive Reapplication": [],
+ "Ezuri, Claw of Progress": [
+  {
+   "a": "JungShan",
+   "art": "https://cards.scryfall.io/art_crop/front/7/0/703b9b74-e1f3-4218-b504-07bba71187c8.jpg?1783916864",
+   "cn": "38",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/0/703b9b74-e1f3-4218-b504-07bba71187c8.jpg?1783916864",
+   "r": "M",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  },
+  {
+   "a": "James Ryman",
+   "art": "https://cards.scryfall.io/art_crop/front/0/5/05b55c95-a04e-424e-ab53-889b44067ca2.jpg?1783916840",
+   "cn": "103",
+   "fx": [
+    "etched"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/5/05b55c95-a04e-424e-ab53-889b44067ca2.jpg?1783916840",
+   "r": "M",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
  "Ferrafor, Young Yew": [],
  "Firdoch Core": [],
  "Floodpits Drowner": [],
  "Flow of Knowledge": [],
+ "Fractal Tender": [],
  "Frilled Mystic": [],
  "Gangly Stompling": [],
  "Gargos, Vicious Watcher": [],
@@ -578,7 +641,9 @@
  "Kopala, Warden of Waves": [],
  "Krang, the All-Powerful": [],
  "Krovikan Mist": [],
+ "Kruphix, God of Horizons": [],
  "Kumena, Tyrant of Orazca": [],
+ "Leaf-Leap Guide": [],
  "Leyline of Transformation": [],
  "Lilysplash Mentor": [],
  "Living Lies of Loki": [],
@@ -633,6 +698,32 @@
   }
  ],
  "Mysterio, Master of Illusion": [],
+ "Nael, Avizoa Aeronaut": [
+  {
+   "a": "Miguel Mercado",
+   "art": "https://cards.scryfall.io/art_crop/front/5/d/5da59e8f-cbe5-4c14-a5a9-28d56048dc23.jpg?1783921281",
+   "cn": "207",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/d/5da59e8f-cbe5-4c14-a5a9-28d56048dc23.jpg?1783921281",
+   "r": "U",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  },
+  {
+   "a": "Lisa Heidhoff",
+   "art": "https://cards.scryfall.io/art_crop/front/5/c/5cd2081c-d53b-4a5e-976b-0b28465c0be8.jpg?1783921214",
+   "cn": "347",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/c/5cd2081c-d53b-4a5e-976b-0b28465c0be8.jpg?1783921214",
+   "r": "U",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  }
+ ],
  "Namor the Sub-Mariner": [],
  "Namor, Scourge of the Seas": [],
  "Nebelgast Herald": [],
@@ -857,6 +948,7 @@
   }
  ],
  "Reservoir Kraken": [],
+ "Restless Vinestalk": [],
  "Rikku, Resourceful Guardian": [],
  "Rimewall Protector": [],
  "Roaming Throne": [
@@ -897,6 +989,7 @@
  "Seafloor Stalker": [],
  "Season of Gathering": [],
  "Serpent of Yawning Depths": [],
+ "Sharktocrab": [],
  "Silkguard": [
   {
    "a": "Dan Murayama Scott",
@@ -971,6 +1064,32 @@
  "Sure-Footed Infiltrator": [],
  "Svyelun of Sea and Sky": [],
  "Tale of Katara and Toph": [],
+ "Tanazir Quandrix": [
+  {
+   "a": "Raymond Swanland",
+   "art": "https://cards.scryfall.io/art_crop/front/3/b/3bd62ee4-e654-44ba-a650-889782cc9ac3.jpg?1783927287",
+   "cn": "240",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/b/3bd62ee4-e654-44ba-a650-889782cc9ac3.jpg?1783927287",
+   "r": "M",
+   "set": "STX",
+   "sn": "Strixhaven: School of Mages",
+   "y": "2021"
+  },
+  {
+   "a": "Kekai Kotaki",
+   "art": "https://cards.scryfall.io/art_crop/front/a/5/a5c7241c-c053-440b-b91c-f7298080d626.jpg?1783927264",
+   "cn": "284",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/5/a5c7241c-c053-440b-b91c-f7298080d626.jpg?1783927264",
+   "r": "M",
+   "set": "STX",
+   "sn": "Strixhaven: School of Mages",
+   "y": "2021"
+  }
+ ],
  "Tatyova, Benthic Druid": [
   {
    "a": "Mathias Kollros",
@@ -1215,7 +1334,9 @@
  "Viv Vision, Teen Synthezoid": [],
  "Vizier of the Menagerie": [],
  "Vodalian Hexcatcher": [],
+ "Vodalian Tide Mage": [],
  "Warp Speed": [],
+ "Wastescape Battlemage": [],
  "Waterbending Scroll": [],
  "Weather Maker": [],
  "Whirlwind Denial": [
@@ -1261,6 +1382,7 @@
  "Willowrush Verge": [],
  "Wizard Class": [],
  "Wizard's Retort": [],
+ "Xolatoyac, the Smiling Flood": [],
  "Yavimaya Coast": [
   {
    "a": "Jesper Ejsing",
