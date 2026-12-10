@@ -67,3 +67,6 @@ Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ ma
 
 ### Batch 3 (cards 61–90)
 ★★★ Whirlwind, Killer Cyclone (entered-this-turn attackers make a blocker unable to block). ★★ Goro-Goro, Disciple of Ryusei; Hazoret, Godseeker; Cursed Mirror; Screaming Nemesis; Samurai's Katana; Enduring Courage. ★ Resilient Roadrunner; Samut; Captain Lannery Storm; Chandra, Acolyte of Flame; Howlsquad Heavy; Laelia. ◇/△ the rest.
+
+### Batch 4 (cards 91–120)
+★★★ Spider-Man, Web-Spinner (double strike = two Dragons), Glorybringer, Goldspan Dragon, Nova Hellkite (warp recasts). ★★ Kari Zev; Manaform Hellkite; Orthion; Rekindling Phoenix; Smaug; Tannuk; The Fire Crystal; Cosmic Sovereign; Dragonwing Glider. ★ Iroh; Jaxis; Ogre Battledriver; Smellerbee; Sneak Attack; Splinter Twin; Thundering Raiju; Zariel; Purphoros. ◇/△ the rest.

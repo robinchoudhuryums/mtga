@@ -1436,6 +1436,216 @@
    "graded_at": {
     "builds/goro/seed.txt": "d0f82b903df8"
    }
+  },
+  "Hellspur Posse Boss": {
+   "group": "Token makers",
+   "text": "Two Mercenary tokens and outlaw haste; ground tokens.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Iroh, Dragon of the West": {
+   "group": "Haste and speed",
+   "text": "A 4/4 haste with mentor and firebending mana on countered creatures.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Jaxis, the Troublemaker": {
+   "group": "Copy effects",
+   "text": "{R}, discard: a hasty copy of a creature that draws when it dies; copy a flier for a Dragon.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Kari Zev, Crew of Two": {
+   "group": "Token makers",
+   "text": "Menace haste, and every attack conjures Ragavan tapped and attacking (it entered this turn): a Dragon chance each turn.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ogre Battledriver": {
+   "group": "Anthems and haste",
+   "text": "Each entering creature gets +2/+0 and haste; Enduring Courage does this and returns.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Manaform Hellkite": {
+   "group": "Token makers",
+   "text": "Every noncreature spell (each walker) makes an X/X flying haste Dragon token that enters and connects; a Dragon itself.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Orthion, Hero of Lavabrink": {
+   "group": "Copy effects",
+   "text": "{1}{R}: a hasty copy of another creature each turn; copy a flier and it connects for a Dragon.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Rekindling Phoenix": {
+   "group": "Evasive threats",
+   "text": "A 4/3 flier that comes back with haste the upkeep after it dies (entering again).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Red Tiger Mechan": {
+   "group": "Haste and speed",
+   "text": "A warp haste 3/3; ground.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Smellerbee, Rebel Fighter": {
+   "group": "Anthems and haste",
+   "text": "Team haste and a hand refill when attacking with many creatures.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Spider-Man, Web-Spinner": {
+   "group": "Evasive threats",
+   "text": "Double strike and haste, and his attack stops one blocker: two combat-damage steps, so up to two Dragons the turn he lands (rule 2).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Smaug the Magnificent": {
+   "group": "Evasive threats",
+   "text": "4/3 flying haste Dragon; a Treasure each upkeep and damage on attack.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Sneak Attack": {
+   "group": "Copy effects",
+   "text": "{R}: put a creature from hand into play with haste (it entered this turn); sacrificed at end of turn.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Splinter Twin": {
+   "group": "Copy effects",
+   "text": "A hasty copy every turn from the enchanted creature; on a flier, a Dragon each turn, but an Aura is fragile.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Stormsplitter": {
+   "group": "Copy effects",
+   "text": "Copies off instants and sorceries; few here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Tannuk, Steadfast Second": {
+   "group": "Anthems and haste",
+   "text": "Team haste, and warp {2}{R} on red creatures: cast a big flier cheaply, attack, recast it later.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "The Fire Crystal": {
+   "group": "Anthems and haste",
+   "text": "Red spells cost {1} less and the team has haste: mana for the commander's other costs.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "The Whizzer, Classic Speedster": {
+   "group": "Haste and speed",
+   "text": "A vanilla first strike haste 3/3.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Thundering Raiju": {
+   "group": "Haste and speed",
+   "text": "Haste 3/3 that pings per modified creature.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Wartime Protestors": {
+   "group": "Haste and speed",
+   "text": "Ally payoff; few Allies.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Zariel, Archduke of Avernus": {
+   "group": "Planeswalkers",
+   "text": "+1 team haste, 0 a Devil token; −6 extra combats.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Éomer, Marshal of Rohan": {
+   "group": "Haste and speed",
+   "text": "Extra combat when attacking legends die.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Broadcast Takeover": {
+   "group": "Copy effects",
+   "text": "Steals their artifacts for a turn.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Cosmic Sovereign": {
+   "group": "Evasive threats",
+   "text": "Flying haste Dragon that conjures a random hasty creature each combat (it entered this turn).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Dragonwing Glider": {
+   "group": "Token makers",
+   "text": "Makes a 2/2 Rebel equipped to a 4/4 flying haste: a token that enters and connects for a Dragon the turn you cast it.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Glorybringer": {
+   "group": "Interaction",
+   "text": "Flying haste 4/4 that deals 4 to a creature when exerted: removal and a Dragon trigger the turn it lands.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Goldspan Dragon": {
+   "group": "Evasive threats",
+   "text": "Flying haste, Treasure on attack, double-mana Treasures: ramp and a Dragon trigger.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Living Laser": {
+   "group": "Copy effects",
+   "text": "Copies tapped and attacking per card discarded this turn; needs a discard engine.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Nova Hellkite": {
+   "group": "Interaction",
+   "text": "Flying haste, pings a creature on entry, and warp {2}{R} lets you cast it cheaply every other turn: it enters and connects again and again.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Purphoros, Bronze-Blooded": {
+   "group": "Copy effects",
+   "text": "Team haste and {2}{R}: put a red creature in for a turn (it entered).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
   }
  },
  "snapshots": {
@@ -1983,6 +2193,186 @@
   "Enduring Courage": {
    "S": {
     "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Hellspur Posse Boss": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Iroh, Dragon of the West": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Jaxis, the Troublemaker": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Kari Zev, Crew of Two": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Ogre Battledriver": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Manaform Hellkite": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Orthion, Hero of Lavabrink": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Rekindling Phoenix": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Red Tiger Mechan": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Smellerbee, Rebel Fighter": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Spider-Man, Web-Spinner": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Smaug the Magnificent": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Sneak Attack": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Splinter Twin": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Stormsplitter": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Tannuk, Steadfast Second": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "The Fire Crystal": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "The Whizzer, Classic Speedster": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Thundering Raiju": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Wartime Protestors": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Zariel, Archduke of Avernus": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Éomer, Marshal of Rohan": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Broadcast Takeover": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Cosmic Sovereign": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Dragonwing Glider": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Glorybringer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Goldspan Dragon": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Living Laser": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Nova Hellkite": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Purphoros, Bronze-Blooded": {
+   "S": {
+    "m": "★",
     "graded_at": null
    }
   }
