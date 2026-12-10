@@ -419,3 +419,6 @@ Vandal ★★ (changeling + answer). Down: Traveling Chocobo and Mikey & Don ★
 changelings until Maskwood), Kopala ★, Echocasting Symposium ★, Champions ★, Arcane Adaptation ◇.
 Owner keeps Tendershoot Dryad (agreed: +2/+2 Saproling anthem reaches all-types) and Augmenter
 Pugilist. Best floor-restoring swap: Masked Vandal for Mysterio (interaction 12, +1 early drop).
+
+### 2026-12-10 — weakness pass added to the board (34 cards)
+Three chat passes (interaction with a second job; cards hitting two or more of the six weaknesses — lord enablers, wipe recovery, interaction, double pips, fliers, counter payoffs; counter movers) put 34 new cards on the board with reasons and grades. Top owned: Dreamdew Entrancer and Weather Maker (each restores the A floor alone), Glen Elendra Guardian, Heroic Intervention, Haven of the Spirit Dragon and Nesting Grounds (land slots). Top crafts: The Ozolith (everything counters survive a wipe), Spectral Adversary (four weaknesses; phasing is not counted, floor stays B). Nothing applied; awaiting owner marks.

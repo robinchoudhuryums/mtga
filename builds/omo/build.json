@@ -1163,6 +1163,176 @@
    "name": "Carpet of Flowers",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Dreamdew Entrancer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Weather Maker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Glen Elendra Guardian",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tishana's Tidebinder",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Reclamation Sage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Floodpits Drowner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Spectral Adversary",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kellan, Inquisitive Prodigy // Tail the Suspect",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Heroic Intervention",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Ozolith",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Haven of the Spirit Dragon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nesting Grounds",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cytoplast Manipulator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Avabruck Caretaker // Hollowhenge Huntmaster",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Silkguard",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Patchwork Banner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Leyline of Transformation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chitinous Graspling",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bridgeworks Battle // Tanglespan Bridgeworks",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jwari Disruption // Jwari Ruins",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sink into Stupor // Soporific Springs",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Khalni Ambush // Khalni Territory",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Boseiju, Who Endures",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Frilled Mystic",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Venser, Shaper Savant",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Steelbane Hydra",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Acidic Slime",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Inscription of Abundance",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Season of Gathering",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Quandrix Command",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Archdruid's Charm",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hullbreaker Horror",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Eternal Witness",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Combine Guildmage",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2760,6 +2930,244 @@
    "text": "Mana equal to the Islands an opponent controls, and Omo can make one of their lands an Island; spice, since it relies on their lands. A craft.",
    "graded_at": {
     "115": "db09df186c29"
+   }
+  },
+  "Dreamdew Entrancer": {
+   "group": "Interaction",
+   "text": "Owned. Stun their creature (counts as removal) or stun your own to draw two: the only add that raises both floor axes (interaction 12, card advantage 13). Reach, a Wizard, and its enters trigger repeats via Roaming Throne / Mimic / Sakashima.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Weather Maker": {
+   "group": "Interaction",
+   "text": "Owned. Any-colour rock for the double pips, and three charge counters (one per land drop, doubled by Innkeeper's Talent) deal 3 to any target: the only non-fight removal, and it reaches fliers and planeswalkers. Restores the A floor.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Glen Elendra Guardian": {
+   "group": "Interaction",
+   "text": "Owned. Flash flying Wizard; every counter on it is a counterspell, and Innkeeper's Talent refills one each combat. Never spend the everything counter. Restores the A floor.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Tishana's Tidebinder": {
+   "group": "Interaction",
+   "text": "Owned. Flash Merfolk Wizard that counters an ability and blanks that permanent (opposing commander, enters triggers). Kumena, Attuma, Pearl Trident and Svyelun count it; Summon: Leviathan spares it.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Reclamation Sage": {
+   "group": "Interaction",
+   "text": "Owned. Elf that destroys an artifact or enchantment on entry (only three such answers in the list); copies repeat it.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Floodpits Drowner": {
+   "group": "Interaction",
+   "text": "Owned. Flash Merfolk two-drop: stun now, shuffle the stunned creature away later (beats indestructible). Innkeeper doubles the stun.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Spectral Adversary": {
+   "group": "Interaction",
+   "text": "Flash flier that phases out any number of artifacts, creatures or enchantments on either side and grows by that many +1/+1 counters: save your board from a wipe or remove blockers. Four weaknesses on one 2-drop; the tools don't count phasing, so the floor stays B.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Kellan, Inquisitive Prodigy // Tail the Suspect": {
+   "group": "Interaction",
+   "text": "Flier that destroys an artifact each attack; the adventure investigates and gives an extra land drop. Restores the A floor and card advantage 13; only answers artifacts.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Heroic Intervention": {
+   "group": "Protection",
+   "text": "Owned. Team hexproof and indestructible for a turn: the clean answer to a destroy wipe, and it covers Maskwood Nexus and Omo.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "The Ozolith": {
+   "group": "Protection",
+   "text": "Counters from your creatures that leave play move onto it and come back onto a creature each combat, so a wipe no longer erases everything counters. Fixes the rebuild gap and the enabler gap for {1}.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Haven of the Spirit Dragon": {
+   "group": "Lands",
+   "text": "Owned. Changeling cards are Dragons, and with Maskwood Nexus out so is every creature card you own: recursion from a land slot, and its mana casts those spells. Colourless, so one colour drops a source.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Nesting Grounds": {
+   "group": "Lands",
+   "text": "Owned. Moves a counter at sorcery speed: put the land's everything counter on a creature (two creatures per Omo trigger), or push stun counters from a Dreamdew-stunned creature of yours onto theirs. Colourless.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Cytoplast Manipulator": {
+   "group": "Interaction",
+   "text": "Steals any creature with a +1/+1 counter; graft, Rikku or Nesting Grounds can put one there. Human Wizard Mutant. Restores the A floor; the steal ends if it dies.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Avabruck Caretaker // Hollowhenge Huntmaster": {
+   "group": "Protection",
+   "text": "Night side gives your other permanents hexproof and two +1/+1 counters to every creature each combat; Human Werewolf for Mayor and Hamlet Vanguard. Six mana.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Silkguard": {
+   "group": "Protection",
+   "text": "Everything counters make a creature modified, so every Omo-marked creature gains hexproof; plus X +1/+1 counters. Stops targeted removal, not wipes.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Patchwork Banner": {
+   "group": "Ramp",
+   "text": "Owned. Any-colour rock plus +1/+1 to a named type (Merfolk reaches 7 natural Merfolk and every all-types creature).",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Leyline of Transformation": {
+   "group": "Enablers",
+   "text": "Owned. A second Maskwood Nexus for one named type, as an enchantment, so artifact removal cannot take both. Free from the opening hand.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Chitinous Graspling": {
+   "group": "Enablers",
+   "text": "Owned. Changeling with reach on a hybrid cost; plain, but it adds a changeling and a blocker for fliers.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Bridgeworks Battle // Tanglespan Bridgeworks": {
+   "group": "Lands",
+   "text": "Owned. +2/+2 and a fight, or an untapped Forest-slot land for 3 life: interaction without cutting a spell. The tools read it as a nonland.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Jwari Disruption // Jwari Ruins": {
+   "group": "Lands",
+   "text": "Owned. Soft counter, or a tapped Island-slot land. Interaction from a land slot.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Sink into Stupor // Soporific Springs": {
+   "group": "Lands",
+   "text": "Bounce a spell or permanent, or an untapped Island-slot land for 3 life.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Khalni Ambush // Khalni Territory": {
+   "group": "Lands",
+   "text": "Instant fight, or a tapped Forest-slot land.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Boseiju, Who Endures": {
+   "group": "Lands",
+   "text": "Untapped Forest-slot land that channels away an artifact, enchantment or nonbasic land, {1} cheaper per legendary creature (21 in the list). Lands are not counted as interaction.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Frilled Mystic": {
+   "group": "Interaction",
+   "text": "Flash hard counter on an Elf Wizard body; GGUU is hard to cast early.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Venser, Shaper Savant": {
+   "group": "Interaction",
+   "text": "Flash Human Wizard that bounces a spell or permanent; copies repeat it.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Steelbane Hydra": {
+   "group": "Interaction",
+   "text": "Spends +1/+1 counters to destroy artifacts and enchantments; Innkeeper's Talent keeps it fed.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Acidic Slime": {
+   "group": "Interaction",
+   "text": "Ooze that Biogenic Ooze grows; hits an artifact, enchantment or land. Five mana.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Inscription of Abundance": {
+   "group": "Interaction",
+   "text": "Owned. Two-mana instant: counters, a fight or life; kicked, all three. Early drop.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Season of Gathering": {
+   "group": "Interaction",
+   "text": "Owned. Counts for interaction and card advantage, but its sweep destroys your own Maskwood Nexus, Roaming Throne and Incubator, or Innkeeper's Talent and Reflections.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Quandrix Command": {
+   "group": "Interaction",
+   "text": "Two of bounce, counter an artifact or enchantment spell, or two +1/+1 counters.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Archdruid's Charm": {
+   "group": "Interaction",
+   "text": "GGG: tutor a creature, a counter-plus-bite, or exile an artifact or enchantment.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Hullbreaker Horror": {
+   "group": "Interaction",
+   "text": "A Kraken, so Summon: Leviathan spares it; seven mana.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Eternal Witness": {
+   "group": "Protection",
+   "text": "Human that returns any card; copies repeat it.",
+   "graded_at": {
+    "115": "7d40ab11a151"
+   }
+  },
+  "Combine Guildmage": {
+   "group": "Ramp",
+   "text": "Merfolk Wizard two-drop that moves only +1/+1 counters; no weakness addressed.",
+   "graded_at": {
+    "115": "7d40ab11a151"
    }
   }
  },
@@ -4378,6 +4786,210 @@
   "Carpet of Flowers": {
    "S": {
     "m": "◇",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Dreamdew Entrancer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Weather Maker": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Glen Elendra Guardian": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Tishana's Tidebinder": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Reclamation Sage": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Floodpits Drowner": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Spectral Adversary": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Kellan, Inquisitive Prodigy // Tail the Suspect": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Heroic Intervention": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "The Ozolith": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Haven of the Spirit Dragon": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Nesting Grounds": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Cytoplast Manipulator": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Avabruck Caretaker // Hollowhenge Huntmaster": {
+   "S": {
+    "m": "★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Silkguard": {
+   "S": {
+    "m": "★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Patchwork Banner": {
+   "S": {
+    "m": "★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Leyline of Transformation": {
+   "S": {
+    "m": "★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Chitinous Graspling": {
+   "S": {
+    "m": "★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Bridgeworks Battle // Tanglespan Bridgeworks": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Jwari Disruption // Jwari Ruins": {
+   "S": {
+    "m": "★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Sink into Stupor // Soporific Springs": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Khalni Ambush // Khalni Territory": {
+   "S": {
+    "m": "★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Boseiju, Who Endures": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Frilled Mystic": {
+   "S": {
+    "m": "★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Venser, Shaper Savant": {
+   "S": {
+    "m": "★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Steelbane Hydra": {
+   "S": {
+    "m": "★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Acidic Slime": {
+   "S": {
+    "m": "◇",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Inscription of Abundance": {
+   "S": {
+    "m": "★★",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Season of Gathering": {
+   "S": {
+    "m": "◇",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Quandrix Command": {
+   "S": {
+    "m": "◇",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Archdruid's Charm": {
+   "S": {
+    "m": "◇",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Hullbreaker Horror": {
+   "S": {
+    "m": "◇",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Eternal Witness": {
+   "S": {
+    "m": "◇",
+    "graded_at": "7d40ab11a151"
+   }
+  },
+  "Combine Guildmage": {
+   "S": {
+    "m": "△",
     "graded_at": "7d40ab11a151"
    }
   }
