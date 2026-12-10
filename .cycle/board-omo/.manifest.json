@@ -36,6 +36,7 @@
 "img/lg/bridgeworks-battle-tanglespan-bridgeworks.jpg",
 "img/lg/captain-kathryn-janeway.jpg",
 "img/lg/carpet-of-flowers.jpg",
+"img/lg/cascade-seer.jpg",
 "img/lg/castle-garenbrig.jpg",
 "img/lg/castle-vantress.jpg",
 "img/lg/cavern-of-souls.jpg",
@@ -46,6 +47,7 @@
 "img/lg/chomping-changeling.jpg",
 "img/lg/chronicle-of-victory.jpg",
 "img/lg/combine-guildmage.jpg",
+"img/lg/concerted-defense.jpg",
 "img/lg/cytoplast-manipulator.jpg",
 "img/lg/daughter-of-the-deep.jpg",
 "img/lg/deeproot-pilgrimage.jpg",
@@ -157,6 +159,7 @@
 "img/lg/nebelgast-herald.jpg",
 "img/lg/necroduality.jpg",
 "img/lg/nesting-grounds.jpg",
+"img/lg/nimble-trapfinder.jpg",
 "img/lg/nishoba-brawler.jpg",
 "img/lg/nissa-steward-of-elements.jpg",
 "img/lg/nissa-who-shakes-the-world.jpg",
@@ -202,7 +205,9 @@
 "img/lg/sakashima-of-a-thousand-faces.jpg",
 "img/lg/sapling-nursery.jpg",
 "img/lg/savage-stomp.jpg",
+"img/lg/sea-gate-colossus.jpg",
 "img/lg/seafloor-oracle.jpg",
+"img/lg/seafloor-stalker.jpg",
 "img/lg/season-of-gathering.jpg",
 "img/lg/serpent-of-yawning-depths.jpg",
 "img/lg/silkguard.jpg",
@@ -210,6 +215,7 @@
 "img/lg/sink-into-stupor-soporific-springs.jpg",
 "img/lg/sita-varma-masked-racer.jpg",
 "img/lg/skatewing-spy.jpg",
+"img/lg/skyclave-plunder.jpg",
 "img/lg/skyreaping.jpg",
 "img/lg/skystrike-officer.jpg",
 "img/lg/sludge-monster.jpg",
@@ -222,6 +228,7 @@
 "img/lg/stalactite-dagger.jpg",
 "img/lg/steelbane-hydra.jpg",
 "img/lg/stormtide-leviathan.jpg",
+"img/lg/strength-of-solidarity.jpg",
 "img/lg/summon-leviathan.jpg",
 "img/lg/summoner-s-grimoire.jpg",
 "img/lg/sure-footed-infiltrator.jpg",
@@ -281,6 +288,7 @@
 ],
 "prunable": [
 "Gangly Stompling",
-"Marit Lage's Slumber"
+"Marit Lage's Slumber",
+"Sea Gate Colossus"
 ]
 }

@@ -1333,6 +1333,41 @@
    "name": "Combine Guildmage",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Nimble Trapfinder",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Concerted Defense",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Skyclave Plunder",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Strength of Solidarity",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cascade Seer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Seafloor Stalker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sea Gate Colossus",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -3168,6 +3203,55 @@
    "text": "Merfolk Wizard two-drop that moves only +1/+1 counters; no weakness addressed.",
    "graded_at": {
     "115": "7d40ab11a151"
+   }
+  },
+  "Nimble Trapfinder": {
+   "group": "Card advantage",
+   "text": "Party pass find. Every all-types creature is a Cleric, Rogue, Warrior and Wizard, so it is unblockable whenever one enters that turn, and with a full party (four creatures) every creature draws on combat damage. Pairs with Herald and Serpent's unblockability.",
+   "graded_at": {
+    "115": "b2cbb19df767"
+   }
+  },
+  "Concerted Defense": {
+   "group": "Interaction",
+   "text": "Party pass find. A 1-mana soft counter for noncreature spells, taxing {1} plus one per party member (up to {5}).",
+   "graded_at": {
+    "115": "b2cbb19df767"
+   }
+  },
+  "Skyclave Plunder": {
+   "group": "Card advantage",
+   "text": "Party pass find. Five mana: look at up to seven, keep three.",
+   "graded_at": {
+    "115": "b2cbb19df767"
+   }
+  },
+  "Strength of Solidarity": {
+   "group": "Lords and type payoffs",
+   "text": "Party pass find. Up to four +1/+1 counters on one creature for {G}; doubled by Innkeeper's Talent.",
+   "graded_at": {
+    "115": "b2cbb19df767"
+   }
+  },
+  "Cascade Seer": {
+   "group": "Card advantage",
+   "text": "Party pass find. A Merfolk Wizard that scries up to 4.",
+   "graded_at": {
+    "115": "b2cbb19df767"
+   }
+  },
+  "Seafloor Stalker": {
+   "group": "Lords and type payoffs",
+   "text": "Party pass find. A Merfolk Rogue that makes itself unblockable for {U} with a full party.",
+   "graded_at": {
+    "115": "b2cbb19df767"
+   }
+  },
+  "Sea Gate Colossus": {
+   "group": "Copies, protection and bombs",
+   "text": "Party pass find. A 5/5 for {3} with a full party; nothing the deck needs.",
+   "graded_at": {
+    "115": "b2cbb19df767"
    }
   }
  },
@@ -5073,6 +5157,48 @@
    "S": {
     "m": "△",
     "graded_at": "7d40ab11a151"
+   }
+  },
+  "Nimble Trapfinder": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b2cbb19df767"
+   }
+  },
+  "Concerted Defense": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b2cbb19df767"
+   }
+  },
+  "Skyclave Plunder": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b2cbb19df767"
+   }
+  },
+  "Strength of Solidarity": {
+   "S": {
+    "m": "△",
+    "graded_at": "b2cbb19df767"
+   }
+  },
+  "Cascade Seer": {
+   "S": {
+    "m": "△",
+    "graded_at": "b2cbb19df767"
+   }
+  },
+  "Seafloor Stalker": {
+   "S": {
+    "m": "△",
+    "graded_at": "b2cbb19df767"
+   }
+  },
+  "Sea Gate Colossus": {
+   "S": {
+    "m": "✗",
+    "graded_at": "b2cbb19df767"
    }
   }
  }
