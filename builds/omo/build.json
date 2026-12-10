@@ -1368,6 +1368,11 @@
    "name": "Sea Gate Colossus",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Quina, Qu Gourmet",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1695,9 +1700,9 @@
   },
   "Mikey & Don, Party Planners": {
    "group": "Card advantage",
-   "text": "CUT in round 3 for Territorial Maro; its top-of-library casting reached mostly the four changelings.",
+   "text": "CUT in round 3 for Territorial Maro (itself cut in round 4); top-of-library casting reaches mostly the four changelings.",
    "graded_at": {
-    "115": "b2cbb19df767"
+    "115": "45d1ec01a3f8"
    }
   },
   "Lilysplash Mentor": {
@@ -1827,10 +1832,10 @@
    }
   },
   "Goldberry, River-Daughter": {
-   "group": "Copies",
-   "text": "Can take an everything counter off one permanent and give it to another (and draw a card when it gives): move a LAND's everything counter onto a creature, so one Omo trigger marks two creatures, or bank counters on Goldberry until new creatures arrive. Slow: each half taps her. (Re-graded from ◇ on the owner's note.)",
+   "group": "Card advantage",
+   "text": "IN the list (round 4). Moves a land's everything counter onto a creature, or banks counters; draws when it gives.",
    "graded_at": {
-    "115": "77be0bc390ee"
+    "115": "45d1ec01a3f8"
    }
   },
   "Namor, Scourge of the Seas": {
@@ -1926,9 +1931,9 @@
   },
   "Minas Tirith Garrison": {
    "group": "Card advantage",
-   "text": "Every all-types creature is a Human, so on attack you tap them to draw a card each: card draw that scales with the engine.",
+   "text": "CUT in round 4 for Kindred Discovery.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "45d1ec01a3f8"
    }
   },
   "Mysterio, Master of Illusion": {
@@ -1989,9 +1994,9 @@
   },
   "Summon: Leviathan": {
    "group": "Interaction",
-   "text": "Chapter I bounces every creature that is not a Kraken, Leviathan, Merfolk, Octopus or Serpent; every all-types creature is all of those, so it stays, and chapters II and III draw a card for each one that attacks. Cast it once most of your board is all types (after Maskwood Nexus is best): your non-typed creatures (Great Divide Guide, Priest of Titania, Territorial Maro, Earthshaker Dreadmaw) are bounced too, and Omo herself only stays if she has given herself an everything counter. Koma and its Coil tokens are Serpents and stay.",
+   "text": "Chapter I bounces every creature that is not a Kraken, Leviathan, Merfolk, Octopus or Serpent; every all-types creature is all of those, so it stays, and chapters II and III draw for each one that attacks. Cast it once most of your board is all types: unmarked creatures (Great Divide Guide, Priest of Titania, Earthshaker Dreadmaw) bounce too. Koma, its Coils and the Watcher are Serpents/Krakens and stay.",
    "graded_at": {
-    "115": "b2cbb19df767"
+    "115": "45d1ec01a3f8"
    }
   },
   "Astute Terraformer": {
@@ -2023,10 +2028,10 @@
    }
   },
   "Mayor of Avabruck // Howlpack Alpha": {
-   "group": "Payoffs",
-   "text": "Human lord (all-types creatures are Humans), then a Wolf lord that makes a 2/2 Wolf every end step.",
+   "group": "Lords and type payoffs",
+   "text": "CUT in round 4 for Dionus.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "45d1ec01a3f8"
    }
   },
   "Moonlight Hunt": {
@@ -2094,9 +2099,9 @@
   },
   "Hamlet Vanguard": {
    "group": "Lords and type payoffs",
-   "text": "Two counters per other nontoken Human: about eight printed Humans remain (Pol Jamaar and Minas Tirith Garrison's count has dropped by one) on top of every all-types creature; ward 2.",
+   "text": "Two counters per other nontoken Human: about seven printed Humans remain on top of every all-types creature; ward 2. Proposed cut for Quina.",
    "graded_at": {
-    "115": "b2cbb19df767"
+    "115": "45d1ec01a3f8"
    }
   },
   "Honored Dreyleader": {
@@ -2136,9 +2141,9 @@
   },
   "Dionus, Elvish Archdruid": {
    "group": "Lords and type payoffs",
-   "text": "Every all-types creature is an Elf, so each one untaps the first time it taps on your turn and gets a +1/+1 counter: team pseudo-vigilance, counters for Herald and Hulk, and Elf dorks tap twice.",
+   "text": "IN the list (round 4). Every all-types creature is an Elf: each untaps once on your turn with a +1/+1 counter, and with Rikku every attacker becomes unblockable.",
    "graded_at": {
-    "115": "b2cbb19df767"
+    "115": "45d1ec01a3f8"
    }
   },
   "Dwynen, Gilt-Leaf Daen": {
@@ -2283,9 +2288,9 @@
   },
   "Rashmi, Eternities Crafter": {
    "group": "Card advantage",
-   "text": "Your first spell each turn is worth a card: a free spell if the top card is cheaper, else it goes to hand. The tools read it as a cheat, so card advantage reads one low.",
+   "text": "IN the list (round 4). Your first spell each turn is worth a card (a free cast or a draw); the tools read it as a cheat.",
    "graded_at": {
-    "115": "b2cbb19df767"
+    "115": "45d1ec01a3f8"
    }
   },
   "Mindspring Merfolk": {
@@ -2373,10 +2378,10 @@
    }
   },
   "Irma, Part-Time Mutant": {
-   "group": "Copies",
-   "text": "Becomes a copy of another creature each combat and grows: copy a lord or a changeling.",
+   "group": "Copies, protection and bombs",
+   "text": "IN the list (round 4). Copies another creature each combat under its own name, so the legend rule never hits it.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "45d1ec01a3f8"
    }
   },
   "Lookout's Dispersal": {
@@ -2444,16 +2449,16 @@
   },
   "Enduring Curiosity": {
    "group": "Card advantage",
-   "text": "A card for every creature that connects, and it comes back as an enchantment when it dies.",
+   "text": "CUT in round 4 (owner) for Rashmi.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "45d1ec01a3f8"
    }
   },
   "Herald of Secret Streams": {
-   "group": "Payoffs",
-   "text": "Creatures with +1/+1 counters can't be blocked; the deck makes counters in several places (Biogenic Ooze, Innkeeper's Talent).",
+   "group": "Lords and type payoffs",
+   "text": "IN the list (round 4). Creatures with +1/+1 counters can't be blocked; Dionus, Innkeeper's Talent, Biogenic Ooze and Janeway's explores supply the counters.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "45d1ec01a3f8"
    }
   },
   "Master of Waves": {
@@ -2471,17 +2476,17 @@
    }
   },
   "Sakashima of a Thousand Faces": {
-   "group": "Copies",
-   "text": "Enters as a copy of your best creature and turns off the legend rule, so it can copy a legendary lord.",
+   "group": "Copies, protection and bombs",
+   "text": "CUT in round 4 (owner) for Irma; the legend rule is back on for copies of legends.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "45d1ec01a3f8"
    }
   },
   "Seafloor Oracle": {
    "group": "Card advantage",
-   "text": "A card whenever a Merfolk connects, and every all-types creature is a Merfolk.",
+   "text": "CUT in round 4 (owner) for Herald of Secret Streams.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "45d1ec01a3f8"
    }
   },
   "Skatewing Spy": {
@@ -2521,9 +2526,9 @@
   },
   "The Watcher in the Water": {
    "group": "Copies, protection and bombs",
-   "text": "All-types creatures are Tentacles and Krakens: each of yours that dies de-stuns the Watcher and stuns an opposing nonland permanent, so a wipe becomes a mass stun.",
+   "text": "IN the list (round 4). All-types creatures are Tentacles and Krakens: each one of yours that dies de-stuns it and stuns an opposing nonland permanent.",
    "graded_at": {
-    "115": "b2cbb19df767"
+    "115": "45d1ec01a3f8"
    }
   },
   "Hall of Storm Giants": {
@@ -2654,9 +2659,9 @@
   },
   "Kindred Discovery": {
    "group": "Card advantage",
-   "text": "A card whenever a creature of the chosen type enters or attacks: every all-types creature counts, so it draws on every entry and every attack. A craft.",
+   "text": "IN the list (round 4). Draws whenever a creature of the chosen type enters or attacks, which is every all-types creature.",
    "graded_at": {
-    "115": "77be0bc390ee"
+    "115": "45d1ec01a3f8"
    }
   },
   "Thrumming Hivepool": {
@@ -2772,10 +2777,10 @@
    }
   },
   "Kopala, Warden of Waves": {
-   "group": "Protection",
-   "text": "Taxes removal aimed at any Merfolk (every all-types creature) by {2}. Graded down from ★★ in this list: it replaced counted interaction (Vodalian Hexcatcher), which dropped the measured floor to B.",
+   "group": "Copies, protection and bombs",
+   "text": "CUT in round 4 for Goldberry.",
    "graded_at": {
-    "115": "7d40ab11a151"
+    "115": "45d1ec01a3f8"
    }
   },
   "Serpent of Yawning Depths": {
@@ -2892,9 +2897,9 @@
   },
   "Territorial Maro": {
    "group": "Copies, protection and bombs",
-   "text": "IN the list (round 3). Twice your basic land types: 10/10 once Omo marks one of your lands, 4/4 before. The tools give it no role, so it counts for nothing in the floor.",
+   "text": "CUT in round 4 (owner) for The Watcher in the Water; still a 10/10 for five once Omo marks a land.",
    "graded_at": {
-    "115": "b2cbb19df767"
+    "115": "45d1ec01a3f8"
    }
   },
   "Sphinx of Clear Skies": {
@@ -3253,6 +3258,13 @@
    "graded_at": {
     "115": "b2cbb19df767"
    }
+  },
+  "Quina, Qu Gourmet": {
+   "group": "Lords and type payoffs",
+   "text": "Owned. Every token event also makes a 1/1 Frog: Tendershoot's Saproling each upkeep, Koma's Coil every upkeep, Biogenic Ooze, Imperious Perfect, Docent's Wizards, The Theorist's Illusions, Kellan's Clue and the Notary Hobbits' copies. Frogs are all types under Maskwood Nexus, and {2} plus a Frog puts a +1/+1 counter on Quina for Herald and Hulk.",
+   "graded_at": {
+    "115": "45d1ec01a3f8"
+   }
   }
  },
  "snapshots": {
@@ -3583,6 +3595,88 @@
     "Willowrush Verge",
     "Wizard's Retort",
     "Yavimaya Coast"
+   ],
+   "45d1ec01a3f8": [
+    "Absorb Identity",
+    "Attuma, Atlantean Warlord",
+    "Augmenter Pugilist // Echoing Equation",
+    "Ayula, Queen Among Bears",
+    "Bartz and Boko",
+    "Beorn the Fierce",
+    "Biogenic Ooze",
+    "Breeding Pool",
+    "Captain Kathryn Janeway",
+    "Chomping Changeling",
+    "Chronicle of Victory",
+    "Descendants' Path",
+    "Dionus, Elvish Archdruid",
+    "Docent of Perfection // Final Iteration",
+    "Dreamroot Cascade",
+    "Earthshaker Dreadmaw",
+    "Eclipsed Realms",
+    "Elvish Archdruid",
+    "Evendo, Waking Haven",
+    "Forest",
+    "Glen Elendra Guardian",
+    "Glen Elendra's Answer",
+    "Goldberry, River-Daughter",
+    "Great Divide Guide",
+    "Hamlet Vanguard",
+    "Herald of Secret Streams",
+    "Imperious Perfect",
+    "Innkeeper's Talent",
+    "Irma, Part-Time Mutant",
+    "Island",
+    "Kindred Discovery",
+    "Kiora, Sovereign of the Deep",
+    "Kira, Great Glass-Spinner",
+    "Koma, Cosmos Serpent",
+    "Kumena, Tyrant of Orazca",
+    "Lord of the Unreal",
+    "Mana Sculpt",
+    "Maskwood Nexus",
+    "Master of the Pearl Trident",
+    "Moonlight Hunt",
+    "Mutable Explorer",
+    "Mutant Town",
+    "Mutavault",
+    "Mysterio, Master of Illusion",
+    "Oakhollow Village",
+    "Oko, Lorwyn Liege // Oko, Shadowmoor Scion",
+    "Omo, Queen of Vesuva",
+    "Origin of Metalbending",
+    "Orvar, the All-Form",
+    "Otawara, Soaring City",
+    "Priest of Titania",
+    "Progenitor Mimic",
+    "Pym Technologies",
+    "Quandrix Charm",
+    "Rashmi, Eternities Crafter",
+    "Reflections of Littjara",
+    "Rikku, Resourceful Guardian",
+    "Roaming Throne",
+    "Rofellos, Llanowar Emissary",
+    "Savage Stomp",
+    "Stalactite Dagger",
+    "Summon: Leviathan",
+    "Svyelun of Sea and Sky",
+    "Temple of Mystery",
+    "Tendershoot Dryad",
+    "The Bears of Littjara",
+    "The Notary Hobbits",
+    "The Theorist, Jace Beleren",
+    "The Watcher in the Water",
+    "Thornwood Falls",
+    "Thranduil's Company",
+    "Three Tree City",
+    "Three Tree Mascot",
+    "Torgal, A Fine Hound",
+    "Turtle Lair",
+    "Urza's Incubator",
+    "Vizier of the Menagerie",
+    "Willowrush Verge",
+    "Wizard's Retort",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -3866,7 +3960,7 @@
   "Mikey & Don, Party Planners": {
    "S": {
     "m": "★",
-    "graded_at": "b2cbb19df767"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Lilysplash Mentor": {
@@ -3980,7 +4074,7 @@
   "Goldberry, River-Daughter": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Namor, Scourge of the Seas": {
@@ -4064,7 +4158,7 @@
   "Minas Tirith Garrison": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Mysterio, Master of Illusion": {
@@ -4118,7 +4212,7 @@
   "Summon: Leviathan": {
    "S": {
     "m": "★★",
-    "graded_at": "b2cbb19df767"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Astute Terraformer": {
@@ -4148,7 +4242,7 @@
   "Mayor of Avabruck // Howlpack Alpha": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Moonlight Hunt": {
@@ -4208,7 +4302,7 @@
   "Hamlet Vanguard": {
    "S": {
     "m": "★★",
-    "graded_at": "b2cbb19df767"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Honored Dreyleader": {
@@ -4244,7 +4338,7 @@
   "Dionus, Elvish Archdruid": {
    "S": {
     "m": "★★",
-    "graded_at": "b2cbb19df767"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Dwynen, Gilt-Leaf Daen": {
@@ -4370,7 +4464,7 @@
   "Rashmi, Eternities Crafter": {
    "S": {
     "m": "★★",
-    "graded_at": "b2cbb19df767"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Mindspring Merfolk": {
@@ -4448,7 +4542,7 @@
   "Irma, Part-Time Mutant": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Lookout's Dispersal": {
@@ -4508,13 +4602,13 @@
   "Enduring Curiosity": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Herald of Secret Streams": {
    "S": {
-    "m": "★",
-    "graded_at": "7d40ab11a151"
+    "m": "★★",
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Master of Waves": {
@@ -4532,13 +4626,13 @@
   "Sakashima of a Thousand Faces": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Seafloor Oracle": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Skatewing Spy": {
@@ -4574,7 +4668,7 @@
   "The Watcher in the Water": {
    "S": {
     "m": "★",
-    "graded_at": "b2cbb19df767"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Hall of Storm Giants": {
@@ -4688,7 +4782,7 @@
   "Kindred Discovery": {
    "S": {
     "m": "★★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Thrumming Hivepool": {
@@ -4790,7 +4884,7 @@
   "Kopala, Warden of Waves": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Serpent of Yawning Depths": {
@@ -4892,7 +4986,7 @@
   "Territorial Maro": {
    "S": {
     "m": "★★",
-    "graded_at": "b2cbb19df767"
+    "graded_at": "45d1ec01a3f8"
    }
   },
   "Sphinx of Clear Skies": {
@@ -5199,6 +5293,12 @@
    "S": {
     "m": "✗",
     "graded_at": "b2cbb19df767"
+   }
+  },
+  "Quina, Qu Gourmet": {
+   "S": {
+    "m": "★★",
+    "graded_at": "45d1ec01a3f8"
    }
   }
  }

@@ -3,8 +3,8 @@
 #: colors: GU
 #: commander: Omo, Queen of Vesuva
 #: plan: midrange
-#: archetype: Simic all-types tribal. Omo puts an everything counter on a creature (and a land) each time she enters or attacks, Maskwood Nexus makes the whole team every type, Oko, Lorwyn Liege adds another all-types creature each turn, Roaming Throne makes Omo trigger twice, and changelings are every type already. Every lord of every tribe then pumps every all-types creature, so lords stack (Elf, Merfolk, Bear, Illusion, Ooze, Saproling, Wolf), and the tribes' engines (Priest of Titania, Elvish Archdruid, Kumena, Attuma, Svyelun, Minas Tirith Garrison) count the whole board. Summon: Leviathan and Moonlight Hunt are one-sided because of types. Distinct from deck 34 (Standard changelings): 100-card singleton, lord-stacking rather than Diligent Zookeeper, which skips all-types creatures (they are Humans).
-#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor B: interaction 11, card advantage 11 (the classifier misses Moonlight Hunt and Ayula's fights, both removal; counting them, interaction would sit at the A floor). The A sits one band above the measured floor on that basis; re-grade after games. Its clear weakness is that the type engine needs Omo or Maskwood Nexus in play: without them only the changelings are all types, and the lords shrink to ordinary anthems.
+#: archetype: Simic all-types tribal. Omo puts an everything counter on a creature (and a land) each time she enters or attacks, Maskwood Nexus makes the whole team every type, Oko, Lorwyn Liege adds another all-types creature each turn, Roaming Throne makes Omo trigger twice, and changelings are every type already. Every lord of every tribe then pumps every all-types creature, so lords stack (Elf, Merfolk, Bear, Illusion, Ooze, Saproling, Wolf), and the tribes' engines (Priest of Titania, Elvish Archdruid, Kumena, Attuma, Svyelun, Dionus, Kindred Discovery) count the whole board. Summon: Leviathan and Moonlight Hunt are one-sided because of types. Distinct from deck 34 (Standard changelings): 100-card singleton, lord-stacking rather than Diligent Zookeeper, which skips all-types creatures (they are Humans).
+#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor B: interaction 11, card advantage 10 (the classifier misses Rashmi's card a turn, and Moonlight Hunt and Ayula's fights, both removal; counting them, interaction would sit at the A floor). The A sits one band above the measured floor on that basis; re-grade after games. Its clear weakness is that the type engine needs Omo or Maskwood Nexus in play: without them only the changelings are all types, and the lords shrink to ordinary anthems.
 #: protect: Maskwood Nexus; Lord of the Unreal; Summon: Leviathan; Kumena, Tyrant of Orazca
 #: notes: 2026-12-09 drafted from the owner's pile (.cycle/omo-analysis.md; board builds/omo) plus owned cards from outside it: Realmwalker, Three Tree Mascot, Changeling Wayfinder, Yavimaya Coast, Thornwood Falls, Otawara, Eclipsed Realms, Evendo; crafts Maskwood Nexus, Masked Vandal, Mistwalker, Mutavault.
 #: notes: Owner benched Oko, Lorwyn Liege on the board; Arcane Adaptation (name Merfolk) holds the slot, which also keeps non-changeling creatures through Summon: Leviathan.
@@ -13,6 +13,7 @@
 #: notes: 2026-12-09 round 2 (owner): −Echocasting Symposium +Reflections of Littjara; −Vodalian Hexcatcher +Kopala, Warden of Waves; −Unforgiving Aim +Ayula, Queen Among Bears; −Arcane Adaptation +Chronicle of Victory; −Champions of the Perfect +The Notary Hobbits. Hexcatcher and Unforgiving Aim were counted interaction, so the measured floor fell A→B.
 #: notes: Copies and blink do not keep an everything counter (a copy of a changeling stays a changeling); aim copy effects at changelings and lords.
 #: notes: 2026-12-10 round 3 (owner): −Expansive Reapplication +Glen Elendra Guardian; −Pol Jamaar, Illusionist +Earthshaker Dreadmaw; −Mikey & Don, Party Planners +Territorial Maro; −Traveling Chocobo +Descendants' Path; −Forest +Three Tree City; −Island +Turtle Lair. Card advantage fell 12→11 (Descendants' Path free-casts a creature each upkeep, which the classifier reads as a cheat, not a draw); interaction unchanged.
+#: notes: 2026-12-10 round 4 (owner): −Minas Tirith Garrison +Kindred Discovery; −Seafloor Oracle +Herald of Secret Streams; −Kopala, Warden of Waves +Goldberry, River-Daughter; −Sakashima of a Thousand Faces +Irma, Part-Time Mutant; −Enduring Curiosity +Rashmi, Eternities Crafter; −Mayor of Avabruck +Dionus, Elvish Archdruid; −Territorial Maro +The Watcher in the Water. Owner keeps Mysterio, Absorb Identity, Imperious Perfect, Thranduil's Company, Torgal, Mana Sculpt and Master of the Pearl Trident. Without Sakashima the legend rule is back on, so a copy of a legendary creature dies.
 
 # Commander
 1 Omo, Queen of Vesuva (M3C) 2
@@ -44,8 +45,9 @@
 1 Docent of Perfection // Final Iteration (SIR) 61
 1 Hamlet Vanguard (VOW) 201
 1 Rikku, Resourceful Guardian (FIC) 41
-1 Mayor of Avabruck // Howlpack Alpha (SIS) 53
+1 Dionus, Elvish Archdruid (J25) 52
 1 Chronicle of Victory (ECL) 253
+1 Herald of Secret Streams (XLN) 59
 
 # Ramp
 1 Great Divide Guide (TLA) 181
@@ -63,10 +65,9 @@
 1 Descendants' Path (TLE) 167
 1 Earthshaker Dreadmaw (LCI) 183
 1 The Theorist, Jace Beleren (FRA) 43
-1 Enduring Curiosity (DSK) 51
-1 Minas Tirith Garrison (HOC) 180
+1 Rashmi, Eternities Crafter (KLR) 202
+1 Kindred Discovery (WOT) 22
 1 Kiora, Sovereign of the Deep (MAT) 35
-1 Seafloor Oracle (RIX) 51
 
 # Interaction
 1 Moonlight Hunt (SIR) 205
@@ -84,12 +85,12 @@
 # Copies, protection and bombs
 1 Reflections of Littjara (KHM) 73
 1 Progenitor Mimic (PIO) 238
-1 Sakashima of a Thousand Faces (TLE) 18
+1 Irma, Part-Time Mutant (TMC) 12
 1 Kira, Great Glass-Spinner (JMP) 154
 1 Mysterio, Master of Illusion (SPM) 37
 1 Koma, Cosmos Serpent (KHM) 221
-1 Kopala, Warden of Waves (XLN) 61
-1 Territorial Maro (DMU) 184
+1 Goldberry, River-Daughter (LTR) 52
+1 The Watcher in the Water (LTR) 75
 
 # Lands
 1 Breeding Pool (EOE) 251

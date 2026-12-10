@@ -294,7 +294,6 @@ Kiora's Follower
 Kirol, Attentive First-Year
 Kitsune's Technique
 Klaw, Sonic Subjugator
-Kopala, Warden of Waves
 Koya, Death from Above
 Kraven, Proud Predator
 Krenko, Mob Boss
@@ -509,7 +508,6 @@ Temur Battle Rage
 Tenured Tethermage
 Terrapact Intimidator
 Territorial Kavu
-Territorial Maro
 Test of Priorities
 Tetsuko Umezawa, Pursuer
 The Ancient One

@@ -146,7 +146,6 @@ Other Merfolk you control get +1/+1.
 Sacrifice a Merfolk: Counter target noncreature spell unless its controller pays {1}.",U,Merfolk; Wizard; counterspell; sacrifice; pump; flash; tempo,DMU,75,Rare,115,,4.0,seed
 Relic of Legends,Artifact,"{T}: Add one mana of any color.
 Tap an untapped legendary creature you control: Add one mana of any color.",Colorless,mana,DMU,236,Uncommon,100,deck 100 round 5: ramp (taps 29 legendary creatures),2.5,seed
-Territorial Maro,Creature — Elemental,Domain — Territorial Maro's power and toughness are each equal to twice the number of basic land types among lands you control.,G,Elemental; domain; lands,DMU,184,Uncommon,115,,2.0,seed
 "Teferi, Hero of Dominaria",Legendary Planeswalker — Teferi,"+1: Draw a card. At the beginning of the next end step, untap up to two lands.
 −3: Put target nonland permanent into its owner's library third from the top.
 −8: You get an emblem with ""Whenever you draw a card, exile target permanent an opponent controls.""",W/U,Teferi; planeswalker; card draw,DOM,207,Mythic,86,"Not craftable on Arena (owner, 2026-10-24); dropped from deck 90 for Golos.",10.0,seed
@@ -467,6 +466,7 @@ When this creature enters, you may exile a creature card from your graveyard. If
 Mistwalker,Creature — Shapeshifter,"Changeling (This card is every creature type.)
 Flying
 {1}{U}: This creature gets +1/-1 until end of turn.",U,Shapeshifter; pump; removal; changeling; tribal; flying; evasion,KHM,68,Common,115,,1.0,seed
+"Rashmi, Eternities Crafter",Legendary Creature — Elf Druid,"Whenever you cast your first spell each turn, reveal the top card of your library. You may cast it without paying its mana cost if it's a spell with lesser mana value. If you don't cast it, put it into your hand.",U/G,Elf; Druid,KLR,202,Mythic,115,,8.5,seed
 "Sarkhan, the Dragonspeaker",Legendary Planeswalker — Sarkhan,"+1: Until end of turn, Sarkhan becomes a legendary 4/4 red Dragon creature with flying, indestructible, and haste. (He doesn't lose loyalty while he's not a planeswalker.)
 −3: Sarkhan deals 4 damage to target creature.
 −6: You get an emblem with ""At the beginning of your draw step, draw two additional cards"" and ""At the beginning of your end step, discard your hand.""",R,Sarkhan; planeswalker; burn,KTK,119,Mythic,92,,9.0,seed
@@ -496,6 +496,8 @@ Poison Dart Frog,Creature — Frog,"Reach
 {2}: This creature gains deathtouch until end of turn.",G,Frog; mana; reach; defense,LCI,207,Common,50,,1.5,seed
 Legolas's Quick Reflexes,Instant,"Split second (As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)
 Untap target creature. Until end of turn, it gains reach, hexproof, and ""Whenever this creature becomes tapped, it deals damage equal to its power to up to one target creature.""",G,split second; hexproof; protection; reach; defense,LTC,493,Rare,114,,4.5,seed
+"Goldberry, River-Daughter",Legendary Creature — Nymph,"{T}: Move a counter of each kind not on Goldberry from another target permanent you control onto Goldberry.
+{U}, {T}: Move one or more counters from Goldberry onto another target permanent you control. If you do, draw a card.",U,Nymph; counters; card draw,LTR,52,Rare,115,,5.5,seed
 Ioreth of the Healing House,Legendary Creature — Human Cleric,"{T}: Untap another target permanent.
 {T}: Untap two other target legendary creatures.",U,Human; Cleric,LTR,56,Uncommon,75-historic-brawl,,2.5,seed
 "Goreclaw, Terror of Qal Sisma",Legendary Creature — Bear,"Creature spells you cast with power 4 or greater cost {2} less to cast.
@@ -964,6 +966,7 @@ Brainstorm,Instant,"Draw three cards, then put two cards from your hand on top o
 Waste Not,Enchantment,"Whenever an opponent discards a creature card, create a 2/2 black Zombie creature token.
 Whenever an opponent discards a land card, add {B}{B}.
 Whenever an opponent discards a noncreature, nonland card, draw a card.",B,card draw; tokens; discard,TMC,132,Mythic,91,,8.0,seed
+"Irma, Part-Time Mutant",Legendary Creature — Human Mutant Shapeshifter,"At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her.",U,Human; Mutant; Shapeshifter; counters,TMC,12,Rare,115,,5.5,seed
 Bebop & Rocksteady,Legendary Creature — Boar Rhino Mutant,"Whenever Bebop & Rocksteady attack or block, sacrifice a permanent unless you discard a card.",B/G,Boar; Rhino; Mutant; sacrifice,TMT,140,Rare,8,"best 8 (Sacrifices); also 21,21a,5",3.5,hand
 "Madame Null, Power Broker",Legendary Creature — Demon Advisor,"Deathtouch
 Whenever another creature you control enters, you may pay life equal to its power. If you do, put that many +1/+1 counters on it.",B,Demon; Advisor; counters; deathtouch; combat; removal,TMT,66,Rare,31,"retargeted 2026-09-11 (20b retired): best 31 Pox — `suggest-homes` rates it KEY at 57, a clear lead over 42 at 32; also 11,8,21",5.5,hand
@@ -1022,6 +1025,8 @@ Rootrider Faun,Creature — Satyr Scout,"{T}: Add {G}.
 {1}, {T}: Add one mana of any color.",G,Satyr; Scout; mana,WOE,182,Common,50,,1.5,seed
 Spell Stutter,Instant,Counter target spell unless its controller pays {2} plus an additional {1} for each Faerie you control.,U,counterspell,WOE,69,Common,115,,2.0,seed
 Stormkeld Prowler,Creature — Human Rogue,"Whenever you cast a spell with mana value 5 or greater, put two +1/+1 counters on this creature.",U,Human; Rogue; counters,WOE,71,Common,51,Deck 51: two-drop that gets +2/+2 whenever you cast MV>=5 - the deck runs 11 such. Cheap clock that scales with the top end it already had.,6.2,hand
+Kindred Discovery,Enchantment,"As this enchantment enters, choose a creature type.
+Whenever a creature you control of the chosen type enters or attacks, draw a card.",U,card draw,WOT,22,Mythic,115,,8.0,seed
 Aggravated Assault,Enchantment,"{3}{R}{R}: Untap all creatures you control. After this main phase, there is an additional combat phase followed by an additional main phase. Activate only as a sorcery.",R,,WOT,39,Rare,92,,3.0,seed
 Fraying Sanity,Enchantment — Aura Curse,"Enchant player
 At the beginning of each end step, enchanted player mills X cards, where X is the number of cards put into their graveyard from anywhere this turn.",U,aura; Curse; graveyard; mill; enchant,WOT,19,Rare,96,,3.0,seed
