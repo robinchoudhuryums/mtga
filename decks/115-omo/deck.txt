@@ -3,8 +3,8 @@
 #: colors: GU
 #: commander: Omo, Queen of Vesuva
 #: plan: midrange
-#: archetype: Simic all-types tribal. Omo puts an everything counter on a creature (and a land) each time she enters or attacks, Maskwood Nexus makes the whole team every type, Oko, Lorwyn Liege adds another all-types creature each turn, Roaming Throne makes Omo trigger twice, and changelings are every type already. Every lord of every tribe then pumps every all-types creature, so lords stack (Elf, Merfolk, Bear, Illusion, Ooze, Saproling, Wolf), and the tribes' engines (Priest of Titania, Elvish Archdruid, Kumena, Attuma, Svyelun, Dionus, Kindred Discovery) count the whole board. Summon: Leviathan and Moonlight Hunt are one-sided because of types. Distinct from deck 34 (Standard changelings): 100-card singleton, lord-stacking rather than Diligent Zookeeper, which skips all-types creatures (they are Humans).
-#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor B: interaction 11, card advantage 10 (the classifier misses Rashmi's card a turn, and Moonlight Hunt and Ayula's fights, both removal; counting them, interaction would sit at the A floor). The A sits one band above the measured floor on that basis; re-grade after games. Its clear weakness is that the type engine needs Omo or Maskwood Nexus in play: without them only the changelings are all types, and the lords shrink to ordinary anthems.
+#: archetype: Simic all-types tribal. Omo puts an everything counter on a creature (and a land) each time she enters or attacks, Maskwood Nexus makes the whole team every type, Oko, Lorwyn Liege adds another all-types creature each turn, Roaming Throne makes Omo trigger twice, and changelings are every type already. Every lord of every tribe then pumps every all-types creature, so lords stack (Elf, Merfolk, Bear, Illusion, Ooze, Saproling, Wolf), and the tribes' engines (Elvish Archdruid, Kumena, Attuma, Svyelun, Dionus, Kindred Discovery) count the whole board. Summon: Leviathan and Moonlight Hunt are one-sided because of types. Distinct from deck 34 (Standard changelings): 100-card singleton, lord-stacking rather than Diligent Zookeeper, which skips all-types creatures (they are Humans).
+#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor A: interaction 12 with Thing Swing and Kellan in, card advantage 11 (the classifier also misses Rashmi's card a turn, and Moonlight Hunt and Ayula's fights, both removal). The letter matches the floor; re-grade after games. Its clear weakness is that the type engine needs Omo or Maskwood Nexus in play: without them only the changelings are all types, and the lords shrink to ordinary anthems. Acceleration is thinner after round 5 (Elvish Archdruid, Torgal and Three Tree Mascot are the creature mana; 36 lands).
 #: protect: Maskwood Nexus; Lord of the Unreal; Summon: Leviathan; Kumena, Tyrant of Orazca
 #: notes: 2026-12-09 drafted from the owner's pile (.cycle/omo-analysis.md; board builds/omo) plus owned cards from outside it: Realmwalker, Three Tree Mascot, Changeling Wayfinder, Yavimaya Coast, Thornwood Falls, Otawara, Eclipsed Realms, Evendo; crafts Maskwood Nexus, Masked Vandal, Mistwalker, Mutavault.
 #: notes: Owner benched Oko, Lorwyn Liege on the board; Arcane Adaptation (name Merfolk) holds the slot, which also keeps non-changeling creatures through Summon: Leviathan.
@@ -14,6 +14,7 @@
 #: notes: Copies and blink do not keep an everything counter (a copy of a changeling stays a changeling); aim copy effects at changelings and lords.
 #: notes: 2026-12-10 round 3 (owner): −Expansive Reapplication +Glen Elendra Guardian; −Pol Jamaar, Illusionist +Earthshaker Dreadmaw; −Mikey & Don, Party Planners +Territorial Maro; −Traveling Chocobo +Descendants' Path; −Forest +Three Tree City; −Island +Turtle Lair. Card advantage fell 12→11 (Descendants' Path free-casts a creature each upkeep, which the classifier reads as a cheat, not a draw); interaction unchanged.
 #: notes: 2026-12-10 round 4 (owner): −Minas Tirith Garrison +Kindred Discovery; −Seafloor Oracle +Herald of Secret Streams; −Kopala, Warden of Waves +Goldberry, River-Daughter; −Sakashima of a Thousand Faces +Irma, Part-Time Mutant; −Enduring Curiosity +Rashmi, Eternities Crafter; −Mayor of Avabruck +Dionus, Elvish Archdruid; −Territorial Maro +The Watcher in the Water. Owner keeps Mysterio, Absorb Identity, Imperious Perfect, Thranduil's Company, Torgal, Mana Sculpt and Master of the Pearl Trident. Without Sakashima the legend rule is back on, so a copy of a legendary creature dies.
+#: notes: 2026-12-10 round 5 (owner): −Urza's Incubator +Thing Swing; −Kiora +Kellan; −Progenitor Mimic +Serpent of Yawning Depths; −Rofellos +Daughter of the Deep; −Glen Elendra's Answer +Greensleeves; −Thornwood Falls +Prosperous Thief (36 lands); −The Bears of Littjara +Krovikan Mist; −Priest of Titania +Quina, Qu Gourmet. Floor back to A (interaction 12).
 
 # Commander
 1 Omo, Queen of Vesuva (M3C) 2
@@ -23,7 +24,7 @@
 1 Mutable Explorer (ECL) 186
 1 Chomping Changeling (ECL) 172
 1 Stalactite Dagger (ECL) 261
-1 The Bears of Littjara (KHM) 205
+1 Krovikan Mist (J25) 319
 1 Orvar, the All-Form (KHM) 70
 1 Three Tree Mascot (FDN) 682
 1 Augmenter Pugilist // Echoing Equation (STX) 147
@@ -48,17 +49,17 @@
 1 Dionus, Elvish Archdruid (J25) 52
 1 Chronicle of Victory (ECL) 253
 1 Herald of Secret Streams (XLN) 59
+1 Daughter of the Deep (MSC) 618
+1 Quina, Qu Gourmet (FIN) 194
 
 # Ramp
 1 Great Divide Guide (TLA) 181
-1 Priest of Titania (MH3) 286
 1 Elvish Archdruid (FDN) 219
-1 Rofellos, Llanowar Emissary (AA2) 15
 1 Torgal, A Fine Hound (FIN) 208
 1 Captain Kathryn Janeway (TRK) 187
 1 Thranduil's Company (HOB) 168
-1 Urza's Incubator (MH3) 297
 1 The Notary Hobbits (HOB) 131
+1 Prosperous Thief (J25) 346
 
 # Card advantage
 1 Vizier of the Menagerie (FDN) 649
@@ -67,12 +68,11 @@
 1 The Theorist, Jace Beleren (FRA) 43
 1 Rashmi, Eternities Crafter (KLR) 202
 1 Kindred Discovery (WOT) 22
-1 Kiora, Sovereign of the Deep (MAT) 35
+1 Kellan, Inquisitive Prodigy // Tail the Suspect (MKM) 212
 
 # Interaction
 1 Moonlight Hunt (SIR) 205
 1 Quandrix Charm (SOS) 217
-1 Glen Elendra's Answer (ECL) 52
 1 Summon: Leviathan (FIN) 77
 1 Ayula, Queen Among Bears (J21) 543
 1 Origin of Metalbending (TLA) 187
@@ -81,16 +81,18 @@
 1 Absorb Identity (KHM) 383
 1 Glen Elendra Guardian (ECL) 51
 1 Savage Stomp (J25) 710
+1 Thing Swing (MSC) 564
 
 # Copies, protection and bombs
 1 Reflections of Littjara (KHM) 73
-1 Progenitor Mimic (PIO) 238
+1 Serpent of Yawning Depths (THB) 291
 1 Irma, Part-Time Mutant (TMC) 12
 1 Kira, Great Glass-Spinner (JMP) 154
 1 Mysterio, Master of Illusion (SPM) 37
 1 Koma, Cosmos Serpent (KHM) 221
 1 Goldberry, River-Daughter (LTR) 52
 1 The Watcher in the Water (LTR) 75
+1 Greensleeves, Maro-Sorcerer (DMC) 27
 
 # Lands
 1 Breeding Pool (EOE) 251
@@ -98,7 +100,6 @@
 1 Dreamroot Cascade (SOS) 254
 1 Willowrush Verge (DFT) 270
 1 Temple of Mystery (FDN) 702
-1 Thornwood Falls (FDN) 269
 1 Otawara, Soaring City (NEO) 271
 1 Oakhollow Village (BLB) 258
 1 Eclipsed Realms (ECL) 263
@@ -113,18 +114,15 @@
 
 #~ +Ant-Man, Colony Commander | BENCH (builder omo): benched on the board
 #~ +Ashaya, Soul of the Wild | BENCH (builder omo): benched on the board
-#~ +Dionus, Elvish Archdruid | BENCH (builder omo): benched on the board
 #~ +Gargos, Vicious Watcher | BENCH (builder omo): benched on the board
 #~ +Geralf, the Fleshwright | BENCH (builder omo): benched on the board
 #~ +Geralf, Visionary Stitcher | BENCH (builder omo): benched on the board
-#~ +Greensleeves, Maro-Sorcerer | BENCH (builder omo): benched on the board
 #~ +Jackal, Genius Geneticist | BENCH (builder omo): benched on the board
 #~ +Krang, the All-Powerful | BENCH (builder omo): benched on the board
 #~ +Master of Waves | BENCH (builder omo): benched on the board
 #~ +Skystrike Officer | BENCH (builder omo): benched on the board
 #~ +Sporecrown Thallid | BENCH (builder omo): benched on the board
 #~ +Teferi, Temporal Pilgrim | BENCH (builder omo): benched on the board
-#~ +The Watcher in the Water | BENCH (builder omo): benched on the board
 #~ +Valley Floodcaller | BENCH (builder omo): benched on the board
 #~ +Veteran Adventurer | BENCH (builder omo): benched on the board
 #~ +Wizard Class | BENCH (builder omo): benched on the board

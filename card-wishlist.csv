@@ -426,8 +426,12 @@ Go for the Throat,Instant,Destroy target nonartifact creature.,B,removal,J25,447
 Morbid Opportunist,Creature — Human Rogue,"Whenever one or more other creatures die, draw a card. This ability triggers only once each turn.",B,Human; Rogue; card draw,J25,464,Uncommon,93,,5.5,seed
 Paradise Druid,Creature — Elf Druid,"This creature has hexproof as long as it's untapped. (It can't be the target of spells or abilities your opponents control.)
 {T}: Add one mana of any color.",G,Elf; Druid; mana; hexproof; protection,J25,698,Uncommon,75-historic-brawl; 96,,3.0,seed
+Prosperous Thief,Creature — Human Ninja,"Ninjutsu {1}{U} ({1}{U}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)
+Whenever one or more Ninja or Rogue creatures you control deal combat damage to a player, create a Treasure token. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",U,Human; Ninja; Rogue; tokens; treasure; ninjutsu; evasion; tempo,J25,346,Uncommon,115,,2.0,seed
 Savage Stomp,Sorcery,"This spell costs {2} less to cast if it targets a Dinosaur you control.
 Put a +1/+1 counter on target creature you control. Then that creature fights target creature you don't control. (Each deals damage equal to its power to the other.)",G,counters; cost-reduction; fight; removal; combat,J25,710,Uncommon,115,,3.0,seed
+Krovikan Mist,Creature — Illusion,"Flying
+Krovikan Mist's power and toughness are each equal to the number of Illusions on the battlefield.",U,Illusion; flying; evasion,J25,319,Common,115,,1.0,seed
 Bruvac the Grandiloquent,Legendary Creature — Human Advisor,"If an opponent would mill one or more cards, they mill twice that many cards instead. (To mill a card, a player puts the top card of their library into their graveyard.)",U,Human; Advisor; graveyard; mill,JMP,10,Mythic,96,,7.0,seed
 "Drana, Liberator of Malakir",Legendary Creature — Vampire Ally,"Flying, first strike
 Whenever Drana deals combat damage to a player, put a +1/+1 counter on each attacking creature you control.",B,Vampire; Ally; counters; flying; evasion; first strike; combat,JMP,225,Mythic,92,,7.0,seed
@@ -581,6 +585,8 @@ Ill-Timed Explosion,Sorcery,"Draw two cards. Then you may discard two cards. Whe
 "Izoni, Center of the Web",Legendary Creature — Elf Detective,"Menace
 Whenever Izoni enters or attacks, you may collect evidence 4. If you do, create two 2/1 black and green Spider creature tokens with menace and reach.
 Sacrifice four tokens: Surveil 2, then draw two cards. You gain 2 life.",B/G,Elf; Detective; lifegain; card draw; sacrifice; tokens; collect evidence; graveyard; surveil; menace; evasion,MKM,209,Rare,31,"Card-advantage engine for deck 31 (Golgari Elf/poison) — Elf Detective, collect evidence -> Spider tokens, sac 4 tokens: surveil 2, draw 2, gain 2. Fills the deck-31 card-advantage gap (was 1) + on-theme tokens/graveyard/sac.",6.5,hand
+"Kellan, Inquisitive Prodigy // Tail the Suspect",Legendary Creature — Human Faerie Detective // Sorcery — Adventure,"Flying, vigilance
+Whenever Kellan attacks, destroy up to one target artifact. If you controlled that permanent, draw a card. // Investigate. You may play an additional land this turn. (Then exile this card. You may cast the creature later from exile.)",U/G,Human; Faerie; Detective; Adventure; exile cast; card draw; clue; flying; evasion; investigate; tokens; vigilance; combat,MKM,212,Rare,115,,7.0,seed
 "Krenko, Baron of Tin Street",Legendary Creature — Goblin,"Haste
 {T}, Sacrifice an artifact: Put a +1/+1 counter on each Goblin you control.
 Whenever an artifact is put into a graveyard from the battlefield, you may pay {R}. If you do, create a 1/1 red Goblin creature token. It gains haste until end of turn.",R,Goblin; counters; reanimator; graveyard; sacrifice; tokens; haste; aggro,MKM,135,Rare,10,Goblin/artifact-aristocrats engine (sac artifact -> pump; artifact death -> Goblin) — fits Mad Villainy BR artifacts,6.0,hand
@@ -632,6 +638,8 @@ Grim Reaper's Scythe,Legendary Artifact,"Whenever one or more creature cards lea
 Remove two +1/+1 counters from Darwin: He gains indestructible until end of turn. (Damage and effects that say ""destroy"" don't destroy him.)",G,Mutant; Hero; counters; evolve; indestructible; resilience,MSC,718,Uncommon,114,,2.5,seed
 Crossover Collaboration,Instant,"Teamwork 2 (As an additional cost to cast this spell, you may tap any number of creatures you control with total power 2 or more.)
 Exile the top two cards of your library. Until the end of your next turn, you may play those cards. If this spell was cast using teamwork, create a Treasure token. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",R,tokens; treasure; impulse; teamwork; go-wide; combat,MSC,684,Common,85,,2.5,seed
+Thing Swing,Instant,"This spell costs {2} less to cast if it targets a Hero you control.
+Target creature you control deals damage equal to twice its power to target creature an opponent controls.",G,cost-reduction,MSC,564,Common,115,,2.0,seed
 Thriving Bluff,Land,"This land enters tapped. As it enters, choose a color other than red.
 {T}: Add {R} or one mana of the chosen color.",R,mana,MSC,578,Common,92,,1.5,seed
 Thriving Moor,Land,"This land enters tapped. As it enters, choose a color other than black.
@@ -887,6 +895,7 @@ If you tap a permanent for mana, it produces three times as much of that mana in
 "Uro, Titan of Nature's Wrath",Legendary Creature — Elder Giant,"When Uro enters, sacrifice it unless it escaped.
 Whenever Uro enters or attacks, you gain 3 life and draw a card, then you may put a land card from your hand onto the battlefield.
 Escape—{G}{G}{U}{U}, Exile five other cards from your graveyard. (You may cast this card from your graveyard for its escape cost.)",U/G,Elder; Giant; graveyard; lifegain; card draw; sacrifice; etb; escape; recursion,THB,229,Mythic,111,deck 111 (Eshki),10.0,seed
+Serpent of Yawning Depths,Enchantment Creature — Serpent,"Krakens, Leviathans, Octopuses, and Serpents you control can't be blocked except by Krakens, Leviathans, Octopuses, and Serpents.",U,Serpent,THB,291,Rare,115,,3.0,seed
 Sphinx Mindbreaker,Creature — Sphinx,"Flying
 When this creature enters, each opponent mills ten cards.",U,Sphinx; mill; etb; flying; evasion; graveyard,THB,290,Rare,96,,3.0,seed
 The Fire Nation Drill,Legendary Artifact — Vehicle,"Trample

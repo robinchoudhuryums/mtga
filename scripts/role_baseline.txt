@@ -297,6 +297,7 @@ Klaw, Sonic Subjugator
 Koya, Death from Above
 Kraven, Proud Predator
 Krenko, Mob Boss
+Krovikan Mist
 Krumar Initiate
 Kumena, Tyrant of Orazca
 Kyoshi Warriors
@@ -402,6 +403,7 @@ Primal Adversary
 Primary Unimatrix Adjunct
 Primo, the Unbounded
 Prophet of the Planeswalker
+Prosperous Thief
 Psychic Whorl
 Pym Particles
 Quaketusk Boar
@@ -451,6 +453,7 @@ Seedglaive Mentor
 Seismic Sense
 Seize the Day
 Sen Triplets
+Serpent of Yawning Depths
 Servant of the Stinger
 Shark Shredder, Killer Clone
 She-Hulk, Attorney-at-Law
@@ -511,7 +514,6 @@ Territorial Kavu
 Test of Priorities
 Tetsuko Umezawa, Pursuer
 The Ancient One
-The Bears of Littjara
 The Boulder, Ready to Rumble
 The Cave of Two Lovers
 The Doctor, EMH
