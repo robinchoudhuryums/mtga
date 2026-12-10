@@ -105,6 +105,7 @@ Concerted Effort
 Conspiracy Unraveler
 Coram, the Undertaker
 Corrupt Court Official
+Cosmic Sovereign
 Craterclaw Colossus
 Craterhoof Behemoth
 Crime // Punishment
@@ -285,6 +286,7 @@ Joo Dee, One of Many
 K'un-Lun Warrior
 Kamahl's Druidic Vow
 Kang the Conqueror
+Kari Zev, Crew of Two
 Karolina Dean, Runaway
 Katara, Water Tribe's Hope
 Kav Landseeker
@@ -311,6 +313,7 @@ Leyline of Mutation
 Leyline of Transformation
 Lifecraft Engine
 Light-Paws, Emperor's Voice
+Lightning Stormkin
 Lilysplash Mentor
 Little Bear
 Living Brain, Mechanical Marvel
@@ -458,6 +461,7 @@ Servant of the Stinger
 Shark Shredder, Killer Clone
 She-Hulk, Attorney-at-Law
 Sheriff of Safe Passage
+Shivan Devastator
 Shredder, Unrelenting
 Shrike Force
 Sif's Spearmaster
@@ -493,6 +497,7 @@ Stickytongue Sentinel
 Stingerback Terror
 Stingerquill Voxmancer // Vicious Verse
 Stony-Voiced Goblins
+Storm Fleet Sprinter
 Storm, Force of Nature
 Sultai Devotee
 Sun Warriors
@@ -588,6 +593,7 @@ Weapons Vendor
 Web-Warriors
 Welcome to Sweettooth
 Whiplash Wordsmith // Vicious Verse
+Whirlwind, Killer Cyclone
 Whirlwing Stormbrood
 Whirlwing Stormbrood // Dynamic Soar
 White Tiger, Ava Ayala
@@ -601,4 +607,5 @@ Worf, Honor-Bound Warrior
 Wraith, Vicious Vigilante
 Xolatoyac, the Smiling Flood
 Y'shtola Rhul
+Zagras, Thief of Heartbeats
 Zurgo, Thunder's Decree

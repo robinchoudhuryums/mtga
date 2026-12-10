@@ -1,6 +1,6 @@
 # Goro-Goro and Satoru pile — analysis (TEMPORARY working doc)
 
-**Status: GRADED (156/156); board published at https://claude.ai/artifact/Kbra8caMe4zF74oha9Azsd — awaiting owner marks, then /draft-deck.** Delete once the deck is drafted and the findings are folded into its
+**Status: DRAFTED into deck 116 (decks/116-goro-goro); board https://claude.ai/artifact/Kbra8caMe4zF74oha9Azsd attached to it. Awaiting owner tuning.** Delete once the deck is drafted and the findings are folded into its
 `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
 **Source list:** `/tmp/claude-0/s/267464313961/scratchpad/goro-pile.txt` (156 cards plus the
@@ -100,3 +100,7 @@ That is 50 cards. A 100-card list is about 36 lands + 63 spells, so the core and
 **Gaps for the draft:** cheap instant-speed removal (target 12 interaction), a Grixis manabase, and card advantage (the pile has Theorist, Rogue Class, Cruelclaw, Locust God, Kaito Shizuki).
 
 **Protect (when drafted):** the commander's enablers the ranking cannot see — Whirlwind (its text only reads "entered this turn" attackers), Brudiclad (a token copier), Kaito, Cunning Infiltrator.
+
+
+### 2026-12-10 — drafted as deck 116
+From the pile: 49 cards from the ★★★/★★ tiers plus Laelia. From outside: Lightning Bolt, Fatal Push, Infernal Grasp, Heartless Act, Go for the Throat, Terminate, Kolaghan's Command, Fiery Confluence, Bonecrusher Giant; Arcane Signet, Talisman of Indulgence, Talisman of Creativity; 37 lands. Left out of the ★★ tier: Nicol Bolas, Dragon-God ({B}{B}{B} in a red-heavy base). Changed in drafting: Bedevil (swapped for Terminate, {B}{B}{R} read 48% on turn 3) and Satoru (swapped for a 37th land). Measured: floor A (interaction 19, card advantage 8), avg MV 3.54, fourth land by turn 4 54.5%, sources U 20 / B 19 / R 27, tapped lands cost 2.1 points a card. Plan header set to midrange, not aggro: the curve runs to six-drops.

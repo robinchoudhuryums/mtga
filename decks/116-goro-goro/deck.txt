@@ -1,0 +1,114 @@
+#: name: Goro-Goro and Satoru — Dragon Rush
+#: format: Historic Brawl
+#: colors: UBR
+#: commander: Goro-Goro and Satoru
+#: plan: midrange
+#: archetype: Grixis haste-and-evasion. Goro-Goro and Satoru makes a 5/5 flying Dragon whenever a creature that entered this turn connects, and {1}{R} gives the team haste. The list is built around NEW creatures that connect the turn they arrive: two- and three-drop fliers with haste, unblockable makers (both Kaitos, Storm Fleet Sprinter, Hazoret), blocker removal on attack (Whirlwind, Spider-Man), tokens that arrive attacking (Maestros Diabolist, Kari Zev) and hasty copies of a flier (Orthion, Cursed Mirror, Chandra, Flameshaper). Flying haste Dragons (Goldspan, Glorybringer, Nova Hellkite, Smaug) are the top end, and Brudiclad turns every token into a Dragon Spirit copy. Distinct from deck 87 (Grixis villains): this one is a hasty evasion and Dragon-token deck.
+#: tier: A — PROVISIONAL (new build, grade after a play session). At the metrics floor: interaction 19 (Glorybringer, Nova Hellkite, the walkers' removal modes and ten removal spells) and card advantage 8, sum 27 against the 100-card A bar of 12 and 19. The weakness is card advantage: it refuels through Rogue Class, Cruelclaw, The Theorist, The Locust God and the Kaitos, and leans on Dragon tokens to close before it runs out.
+#: protect: Whirlwind, Killer Cyclone; Brudiclad, Telchor Engineer; Kaito, Cunning Infiltrator; Storm Fleet Sprinter
+#: notes: 2026-12-10 drafted from the owner's Goro-Goro pile (.cycle/goro-analysis.md; board builds/goro). Outside the pile: removal (Lightning Bolt, Fatal Push, Infernal Grasp, Heartless Act, Go for the Throat, Bedevil, Kolaghan's Command, Fiery Confluence, Bonecrusher Giant), rocks (Arcane Signet, two Talismans) and the manabase.
+# Commander
+1 Goro-Goro and Satoru (MOC) 445
+
+# Evasive threats — connect the turn they arrive
+1 Kaza, Roil Chaser (ZNR) 225
+1 Lightning Stormkin (M20) 213
+1 Sprite Dragon (IKO) 211
+1 Malcolm, the Eyes (OTJ) 219
+1 Storm Fleet Sprinter (RIX) 172
+1 Ingris Stingerquill (FRA) 137
+1 Spider-Man, Web-Spinner (MSC) 832
+1 Rekindling Phoenix (RIX) 111
+1 Smaug the Magnificent (HOB) 110
+1 Nicol Bolas, the Ravager // Nicol Bolas, the Arisen (M19) 218
+1 Glorybringer (AKR) 157
+1 Goldspan Dragon (KHM) 139
+1 Nova Hellkite (EOE) 148
+1 Cosmic Sovereign (YEOE) 14
+1 Iron Man, Titan of Innovation (MAR) 91
+1 Dragonlord Kolaghan (PIO) 218
+1 Olivia, Crimson Bride (VOW) 245
+1 Zagras, Thief of Heartbeats (ZNR) 241
+1 Shivan Devastator (DMU) 143
+1 Screaming Nemesis (DSK) 157
+1 Laelia, the Blade Reforged (MH3) 281
+
+# Enablers — tokens, copies, blockers removed
+1 Whirlwind, Killer Cyclone (MSC) 709
+1 Hazoret, Godseeker (DFT) 133
+1 Goro-Goro, Disciple of Ryusei (NEO) 145
+1 L'Rell, Fierce Visionary (TRK) 247
+1 Maestros Diabolist (SNC) 200
+1 Kari Zev, Crew of Two (YDFT) 14
+1 Samurai's Katana (FIN) 154
+1 Dragonwing Glider (ONE) 128
+1 Manaform Hellkite (VOW) 170
+1 Saheeli, Jewel of Avishkar (FRA) 275
+1 Orthion, Hero of Lavabrink (MOM) 334
+1 Brudiclad, Telchor Engineer (MUL) 36
+1 The Locust God (AKR) 243
+1 Enduring Courage (DSK) 133
+1 Frostcliff Siege (TDM) 187
+1 Tannuk, Steadfast Second (EOE) 162
+1 The Fire Crystal (FIN) 135
+
+# Planeswalkers
+1 Kaito Shizuki (NEO) 226
+1 Kaito, Cunning Infiltrator (FDN) 44
+1 The Theorist, Jace Beleren (FRA) 43
+1 Ashiok, Nightmare Muse (THB) 208
+1 Sarkhan, the Dragonspeaker (KTK) 119
+1 Ajani Unrelenting (FRA) 242
+1 Chandra, Flameshaper (FDN) 81
+1 Ugin, Eye of the Storms (TDM) 1
+
+# Card advantage
+1 Rogue Class (AFR) 230
+1 The Infamous Cruelclaw (BLB) 219
+
+# Interaction
+1 Lightning Bolt (MSC) 806
+1 Fatal Push (FCA) 9
+1 Stingerquill Charm (FRA) 150
+1 Infernal Grasp (MID) 107
+1 Heartless Act (TLA) 103
+1 Go for the Throat (J25) 447
+1 Terminate (MAR) 40
+1 Kolaghan's Command (HA5) 20
+1 Bonecrusher Giant // Stomp (ELD) 115
+1 Fiery Confluence (TLE) 165
+
+# Ramp
+1 Arcane Signet (FRC) 20
+1 Talisman of Indulgence (AA1) 23
+1 Talisman of Creativity (AA1) 18
+1 Cursed Mirror (MH3) 279
+
+# Lands
+1 Command Tower (FRC) 22
+1 Xander's Lounge (SNC) 260
+1 Mana Confluence (EOS) 25
+1 Fabled Passage (BLB) 252
+1 Prismatic Vista (SPG) 38
+1 Steam Vents (ECL) 267
+1 Blood Crypt (ECL) 262
+1 Watery Grave (EOE) 261
+1 Shivan Reef (DMU) 255
+1 Sulfurous Springs (DMU) 256
+1 Underground River (BRO) 267
+1 Fiery Islet (HA7) 21
+1 Spirebluff Canal (OTJ) 270
+1 Blackcleave Cliffs (ONE) 248
+1 Darkslick Shores (ONE) 250
+1 Sulfur Falls (DOM) 247
+1 Dragonskull Summit (XLN) 252
+1 Drowned Catacomb (XLN) 253
+1 Stormcarved Coast (SOS) 263
+1 Haunted Ridge (FRA) 180
+1 Shipwreck Marsh (FRA) 189
+1 Riverglide Pathway // Lavaglide Pathway (ZNR) 264
+1 Blightstep Pathway (KHM) 252
+8 Mountain (TRK) 323
+3 Island (TRK) 319
+2 Swamp (TRK) 321
+1 Smoldering Marsh (EA3) 22
