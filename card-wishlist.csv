@@ -146,6 +146,7 @@ Other Merfolk you control get +1/+1.
 Sacrifice a Merfolk: Counter target noncreature spell unless its controller pays {1}.",U,Merfolk; Wizard; counterspell; sacrifice; pump; flash; tempo,DMU,75,Rare,115,,4.0,seed
 Relic of Legends,Artifact,"{T}: Add one mana of any color.
 Tap an untapped legendary creature you control: Add one mana of any color.",Colorless,mana,DMU,236,Uncommon,100,deck 100 round 5: ramp (taps 29 legendary creatures),2.5,seed
+Territorial Maro,Creature — Elemental,Domain — Territorial Maro's power and toughness are each equal to twice the number of basic land types among lands you control.,G,Elemental; domain; lands,DMU,184,Uncommon,115,,2.0,seed
 "Teferi, Hero of Dominaria",Legendary Planeswalker — Teferi,"+1: Draw a card. At the beginning of the next end step, untap up to two lands.
 −3: Put target nonland permanent into its owner's library third from the top.
 −8: You get an emblem with ""Whenever you draw a card, exile target permanent an opponent controls.""",W/U,Teferi; planeswalker; card draw,DOM,207,Mythic,86,"Not craftable on Arena (owner, 2026-10-24); dropped from deck 90 for Golos.",10.0,seed
@@ -926,6 +927,7 @@ Whenever a Mountain you control enters, if you control at least five other Mount
 "Zuko, Firebending Master",Legendary Creature — Human Noble Ally,"First strike
 Firebending X, where X is the number of experience counters you have. (Whenever this creature attacks, add X {R}. This mana lasts until end of combat.)
 Whenever you cast a spell during combat, you get an experience counter.",R,Human; Noble; Ally; first strike; combat; firebending; bending,TLE,127,Mythic,92,,7.0,seed
+Descendants' Path,Enchantment,"At the beginning of your upkeep, reveal the top card of your library. If it's a creature card that shares a creature type with a creature you control, you may cast it without paying its mana cost. If you don't cast it, put it on the bottom of your library.",G,,TLE,167,Rare,115,,5.5,seed
 "Fang, Roku's Companion",Legendary Creature — Dragon,"Flying
 Whenever Fang attacks, another target legendary creature you control gets +X/+0 until end of turn, where X is Fang's power.
 When Fang dies, if he wasn't a Spirit, return this card to the battlefield under your control. He's a Spirit in addition to his other types.",R,Dragon; pump; flying; evasion,TLE,115,Rare,92,,3.5,seed

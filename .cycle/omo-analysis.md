@@ -425,3 +425,6 @@ Three chat passes (interaction with a second job; cards hitting two or more of t
 
 ### 2026-12-10 — a cut for each of the owner's 35 add marks (board suggestions)
 Each add got one distinct cut, written to the board as a dashed suggested swap (`sug`). Tiers: the first ten (Thing Swing, Glen Elendra Guardian, Kindred Discovery, Earthshaker Dreadmaw, Devil Dinosaur, Serpent of Yawning Depths, Territorial Maro, Descendants' Path, Three Tree City, Goldberry) measure interaction 12, floor A, avg MV 3.60. Through the first 24: card advantage 11, early drops 12. All 35: floor B, card advantage 8 — the last eleven adds (◇/△) land on real cards, and the recommendation is to unmark those adds instead. Nothing applied.
+
+### 2026-12-10 — round 3 applied (owner)
+−Expansive Reapplication +Glen Elendra Guardian; −Pol Jamaar +Earthshaker Dreadmaw; −Mikey & Don +Territorial Maro (moved to the bombs section); −Traveling Chocobo +Descendants' Path; −Forest +Three Tree City; −Island +Turtle Lair. Interaction 11 (floor B), card advantage 12→11 (Descendants' Path reads as a cheat), avg MV 3.52, early drops 15. Territorial Maro and Descendants' Path wishlisted (Target 115). Board: marks settled into done, suggestions on the twelve cards cleared, reasons re-read, v12 published.

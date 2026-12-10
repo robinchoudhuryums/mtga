@@ -1415,9 +1415,9 @@
   },
   "Traveling Chocobo": {
    "group": "Card advantage",
-   "text": "Down from ★★: casting Birds from the top now finds only four changelings, or every creature once Maskwood Nexus is out; still plays lands from the top and doubles landfall.",
+   "text": "CUT in round 3 for Descendants' Path, which casts any type-sharing creature free instead of Birds only.",
    "graded_at": {
-    "115": "7d40ab11a151"
+    "115": "b2cbb19df767"
    }
   },
   "Ray Fillet, Man Ray": {
@@ -1660,9 +1660,9 @@
   },
   "Mikey & Don, Party Planners": {
    "group": "Card advantage",
-   "text": "Down from ★★: Mutants, Ninjas and Turtles from the top means the four changelings, or everything under Maskwood Nexus; lands from the top still work.",
+   "text": "CUT in round 3 for Territorial Maro; its top-of-library casting reached mostly the four changelings.",
    "graded_at": {
-    "115": "7d40ab11a151"
+    "115": "b2cbb19df767"
    }
   },
   "Lilysplash Mentor": {
@@ -1765,9 +1765,9 @@
   },
   "Expansive Reapplication": {
    "group": "Interaction",
-   "text": "A hard counterspell that leaves a random creature of mana value X behind.",
+   "text": "CUT in round 3 (owner's mark) for Glen Elendra Guardian, a repeatable counter on a flying body.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "b2cbb19df767"
    }
   },
   "Nissa, Steward of Elements": {
@@ -1947,16 +1947,16 @@
   },
   "Pol Jamaar, Illusionist": {
    "group": "Card advantage",
-   "text": "Choose a creature type and draw one per creature of that type: every all-types creature counts, plus the type's natives. A big refill.",
+   "text": "CUT in round 3 for Earthshaker Dreadmaw: the same draw-per-creature-of-a-type at six, moved from {U}{U} to {G}{G} with a trampling 6/6.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "b2cbb19df767"
    }
   },
   "Summon: Leviathan": {
    "group": "Interaction",
-   "text": "Chapter I bounces every creature that is not a Kraken, Leviathan, Merfolk, Octopus or Serpent; every all-types creature is all of those, so it stays, and chapters II and III draw a card for each one that attacks. Cast it once most of your board is all types (after Maskwood Nexus is best): your non-typed creatures (Great Divide Guide, Priest of Titania, Pol Jamaar) are bounced too, and Omo herself only stays if she has given herself an everything counter. Koma and its Coil tokens are Serpents and stay.",
+   "text": "Chapter I bounces every creature that is not a Kraken, Leviathan, Merfolk, Octopus or Serpent; every all-types creature is all of those, so it stays, and chapters II and III draw a card for each one that attacks. Cast it once most of your board is all types (after Maskwood Nexus is best): your non-typed creatures (Great Divide Guide, Priest of Titania, Territorial Maro, Earthshaker Dreadmaw) are bounced too, and Omo herself only stays if she has given herself an everything counter. Koma and its Coil tokens are Serpents and stay.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "b2cbb19df767"
    }
   },
   "Astute Terraformer": {
@@ -2058,10 +2058,10 @@
    }
   },
   "Hamlet Vanguard": {
-   "group": "Payoffs",
-   "text": "Up from ★: two counters per other nontoken Human, and the list has about nine printed Humans (Great Divide Guide, Janeway, Pol Jamaar, Minas Tirith Garrison, Sakashima, Mysterio, Lord of the Unreal, Bartz and Boko, Mayor) on top of every all-types creature; ward 2.",
+   "group": "Lords and type payoffs",
+   "text": "Two counters per other nontoken Human: about eight printed Humans remain (Pol Jamaar and Minas Tirith Garrison's count has dropped by one) on top of every all-types creature; ward 2.",
    "graded_at": {
-    "115": "7d40ab11a151"
+    "115": "b2cbb19df767"
    }
   },
   "Honored Dreyleader": {
@@ -2647,9 +2647,9 @@
   },
   "Three Tree City": {
    "group": "Lands",
-   "text": "Taps for mana equal to your creatures of the chosen type, which counts every all-types creature. Owned; colourless until activated.",
+   "text": "IN the list (round 3, for a Forest). Mana equal to your creatures of the chosen type; name a type the all-types board shares.",
    "graded_at": {
-    "115": "77be0bc390ee"
+    "115": "b2cbb19df767"
    }
   },
   "Thranduil, Sindarin Liege // Silvan Rally": {
@@ -2661,9 +2661,9 @@
   },
   "Descendants' Path": {
    "group": "Card advantage",
-   "text": "Each upkeep, casts the top card free if it is a creature sharing a type with one you control, and an all-types creature shares a type with almost every creature card. A craft.",
+   "text": "IN the list (round 3). Casts the top creature free each upkeep when it shares a type with one you control; all-types creatures share with nearly anything. Read as a cheat, not card advantage, so card advantage fell to 11.",
    "graded_at": {
-    "115": "77be0bc390ee"
+    "115": "b2cbb19df767"
    }
   },
   "Lord of Atlantis": {
@@ -2766,9 +2766,9 @@
   },
   "Earthshaker Dreadmaw": {
    "group": "Card advantage",
-   "text": "Draws a card for each other Dinosaur, i.e. each all-types creature you control. Owned.",
+   "text": "IN the list (round 3). Draws one per other Dinosaur, i.e. per all-types creature; a 6/6 trampler on {G}{G}.",
    "graded_at": {
-    "115": "77be0bc390ee"
+    "115": "b2cbb19df767"
    }
   },
   "Wizard's Retort": {
@@ -2822,9 +2822,9 @@
   },
   "Turtle Lair": {
    "group": "Lands",
-   "text": "Any-colour mana for Ninja and Turtle spells (every changeling) and makes one unblockable for {3}. Owned.",
+   "text": "IN the list (round 3, for an Island). Any-colour mana for Ninja and Turtle spells (every changeling, every creature under Maskwood Nexus); {3}: one can't be blocked.",
    "graded_at": {
-    "115": "77be0bc390ee"
+    "115": "b2cbb19df767"
    }
   },
   "Invasion Tactics": {
@@ -2856,10 +2856,10 @@
    }
   },
   "Territorial Maro": {
-   "group": "Payoffs",
-   "text": "Power and toughness are twice your basic land types: a land with an everything counter is all five, so it's a 10/10 for five mana once Omo has marked one of your lands (4/4 before). A craft.",
+   "group": "Copies, protection and bombs",
+   "text": "IN the list (round 3). Twice your basic land types: 10/10 once Omo marks one of your lands, 4/4 before. The tools give it no role, so it counts for nothing in the floor.",
    "graded_at": {
-    "115": "db09df186c29"
+    "115": "b2cbb19df767"
    }
   },
   "Sphinx of Clear Skies": {
@@ -2948,9 +2948,9 @@
   },
   "Glen Elendra Guardian": {
    "group": "Interaction",
-   "text": "Owned. Flash flying Wizard; every counter on it is a counterspell, and Innkeeper's Talent refills one each combat. Never spend the everything counter. Restores the A floor.",
+   "text": "IN the list (round 3). Every counter on it is a counterspell for a noncreature spell, and Innkeeper's Talent refills one each combat; never spend the everything counter.",
    "graded_at": {
-    "115": "7d40ab11a151"
+    "115": "b2cbb19df767"
    }
   },
   "Tishana's Tidebinder": {
@@ -3417,6 +3417,88 @@
     "Willowrush Verge",
     "Wizard's Retort",
     "Yavimaya Coast"
+   ],
+   "b2cbb19df767": [
+    "Absorb Identity",
+    "Attuma, Atlantean Warlord",
+    "Augmenter Pugilist // Echoing Equation",
+    "Ayula, Queen Among Bears",
+    "Bartz and Boko",
+    "Beorn the Fierce",
+    "Biogenic Ooze",
+    "Breeding Pool",
+    "Captain Kathryn Janeway",
+    "Chomping Changeling",
+    "Chronicle of Victory",
+    "Descendants' Path",
+    "Docent of Perfection // Final Iteration",
+    "Dreamroot Cascade",
+    "Earthshaker Dreadmaw",
+    "Eclipsed Realms",
+    "Elvish Archdruid",
+    "Enduring Curiosity",
+    "Evendo, Waking Haven",
+    "Forest",
+    "Glen Elendra Guardian",
+    "Glen Elendra's Answer",
+    "Great Divide Guide",
+    "Hamlet Vanguard",
+    "Imperious Perfect",
+    "Innkeeper's Talent",
+    "Island",
+    "Kiora, Sovereign of the Deep",
+    "Kira, Great Glass-Spinner",
+    "Koma, Cosmos Serpent",
+    "Kopala, Warden of Waves",
+    "Kumena, Tyrant of Orazca",
+    "Lord of the Unreal",
+    "Mana Sculpt",
+    "Maskwood Nexus",
+    "Master of the Pearl Trident",
+    "Mayor of Avabruck // Howlpack Alpha",
+    "Minas Tirith Garrison",
+    "Moonlight Hunt",
+    "Mutable Explorer",
+    "Mutant Town",
+    "Mutavault",
+    "Mysterio, Master of Illusion",
+    "Oakhollow Village",
+    "Oko, Lorwyn Liege // Oko, Shadowmoor Scion",
+    "Omo, Queen of Vesuva",
+    "Origin of Metalbending",
+    "Orvar, the All-Form",
+    "Otawara, Soaring City",
+    "Priest of Titania",
+    "Progenitor Mimic",
+    "Pym Technologies",
+    "Quandrix Charm",
+    "Reflections of Littjara",
+    "Rikku, Resourceful Guardian",
+    "Roaming Throne",
+    "Rofellos, Llanowar Emissary",
+    "Sakashima of a Thousand Faces",
+    "Savage Stomp",
+    "Seafloor Oracle",
+    "Stalactite Dagger",
+    "Summon: Leviathan",
+    "Svyelun of Sea and Sky",
+    "Temple of Mystery",
+    "Tendershoot Dryad",
+    "Territorial Maro",
+    "The Bears of Littjara",
+    "The Notary Hobbits",
+    "The Theorist, Jace Beleren",
+    "Thornwood Falls",
+    "Thranduil's Company",
+    "Three Tree City",
+    "Three Tree Mascot",
+    "Torgal, A Fine Hound",
+    "Turtle Lair",
+    "Urza's Incubator",
+    "Vizier of the Menagerie",
+    "Willowrush Verge",
+    "Wizard's Retort",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -3490,7 +3572,7 @@
   "Traveling Chocobo": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Ray Fillet, Man Ray": {
@@ -3700,7 +3782,7 @@
   "Mikey & Don, Party Planners": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Lilysplash Mentor": {
@@ -3790,7 +3872,7 @@
   "Expansive Reapplication": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Nissa, Steward of Elements": {
@@ -3946,13 +4028,13 @@
   "Pol Jamaar, Illusionist": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Summon: Leviathan": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Astute Terraformer": {
@@ -4042,7 +4124,7 @@
   "Hamlet Vanguard": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Honored Dreyleader": {
@@ -4546,7 +4628,7 @@
   "Three Tree City": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Thranduil, Sindarin Liege // Silvan Rally": {
@@ -4558,7 +4640,7 @@
   "Descendants' Path": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Lord of Atlantis": {
@@ -4648,7 +4730,7 @@
   "Earthshaker Dreadmaw": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Wizard's Retort": {
@@ -4696,7 +4778,7 @@
   "Turtle Lair": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Invasion Tactics": {
@@ -4726,7 +4808,7 @@
   "Territorial Maro": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Sphinx of Clear Skies": {
@@ -4804,7 +4886,7 @@
   "Glen Elendra Guardian": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Tishana's Tidebinder": {

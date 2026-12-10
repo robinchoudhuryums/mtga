@@ -4,7 +4,7 @@
 #: commander: Omo, Queen of Vesuva
 #: plan: midrange
 #: archetype: Simic all-types tribal. Omo puts an everything counter on a creature (and a land) each time she enters or attacks, Maskwood Nexus makes the whole team every type, Oko, Lorwyn Liege adds another all-types creature each turn, Roaming Throne makes Omo trigger twice, and changelings are every type already. Every lord of every tribe then pumps every all-types creature, so lords stack (Elf, Merfolk, Bear, Illusion, Ooze, Saproling, Wolf), and the tribes' engines (Priest of Titania, Elvish Archdruid, Kumena, Attuma, Svyelun, Minas Tirith Garrison) count the whole board. Summon: Leviathan and Moonlight Hunt are one-sided because of types. Distinct from deck 34 (Standard changelings): 100-card singleton, lord-stacking rather than Diligent Zookeeper, which skips all-types creatures (they are Humans).
-#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor B: interaction 11, card advantage 12 (the classifier misses Moonlight Hunt and Ayula's fights, both removal; counting them, interaction would sit at the A floor). The A sits one band above the measured floor on that basis; re-grade after games. Its clear weakness is that the type engine needs Omo or Maskwood Nexus in play: without them only the changelings are all types, and the lords shrink to ordinary anthems.
+#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor B: interaction 11, card advantage 11 (the classifier misses Moonlight Hunt and Ayula's fights, both removal; counting them, interaction would sit at the A floor). The A sits one band above the measured floor on that basis; re-grade after games. Its clear weakness is that the type engine needs Omo or Maskwood Nexus in play: without them only the changelings are all types, and the lords shrink to ordinary anthems.
 #: protect: Maskwood Nexus; Lord of the Unreal; Summon: Leviathan; Kumena, Tyrant of Orazca
 #: notes: 2026-12-09 drafted from the owner's pile (.cycle/omo-analysis.md; board builds/omo) plus owned cards from outside it: Realmwalker, Three Tree Mascot, Changeling Wayfinder, Yavimaya Coast, Thornwood Falls, Otawara, Eclipsed Realms, Evendo; crafts Maskwood Nexus, Masked Vandal, Mistwalker, Mutavault.
 #: notes: Owner benched Oko, Lorwyn Liege on the board; Arcane Adaptation (name Merfolk) holds the slot, which also keeps non-changeling creatures through Summon: Leviathan.
@@ -12,6 +12,7 @@
 #: notes: 2026-12-09 round 1 (owner board marks): −Oko, the Ringleader +Kiora, Sovereign of the Deep; −Old Fat Spider Can't See Me +Seafloor Oracle; −Bloom Tender +Torgal, A Fine Hound; −Spell Stutter +Wizard's Retort; −Transdimensional Bovine +Roaming Throne (name Shapeshifter: Omo triggers twice); −Changeling Wayfinder +Urza's Incubator; −Bite Down +Oko, Lorwyn Liege; −Mistwalker +Docent of Perfection; −Masked Vandal +Savage Stomp; −Omni-Changeling +Hamlet Vanguard; −Realmwalker +Rikku; −Undercover Skrull +Mayor of Avabruck. Masked Vandal paired with Savage Stomp (not Chronicle of Victory) to hold interaction at 12, the A floor. Omo can mark an OPPONENT'S land (an Island for islandwalk) or creature.
 #: notes: 2026-12-09 round 2 (owner): −Echocasting Symposium +Reflections of Littjara; −Vodalian Hexcatcher +Kopala, Warden of Waves; −Unforgiving Aim +Ayula, Queen Among Bears; −Arcane Adaptation +Chronicle of Victory; −Champions of the Perfect +The Notary Hobbits. Hexcatcher and Unforgiving Aim were counted interaction, so the measured floor fell A→B.
 #: notes: Copies and blink do not keep an everything counter (a copy of a changeling stays a changeling); aim copy effects at changelings and lords.
+#: notes: 2026-12-10 round 3 (owner): −Expansive Reapplication +Glen Elendra Guardian; −Pol Jamaar, Illusionist +Earthshaker Dreadmaw; −Mikey & Don, Party Planners +Territorial Maro; −Traveling Chocobo +Descendants' Path; −Forest +Three Tree City; −Island +Turtle Lair. Card advantage fell 12→11 (Descendants' Path free-casts a creature each upkeep, which the classifier reads as a cheat, not a draw); interaction unchanged.
 
 # Commander
 1 Omo, Queen of Vesuva (M3C) 2
@@ -59,9 +60,8 @@
 
 # Card advantage
 1 Vizier of the Menagerie (FDN) 649
-1 Traveling Chocobo (FIN) 210
-1 Mikey & Don, Party Planners (TMT) 157
-1 Pol Jamaar, Illusionist (J25) 38
+1 Descendants' Path (TLE) 167
+1 Earthshaker Dreadmaw (LCI) 183
 1 The Theorist, Jace Beleren (FRA) 43
 1 Enduring Curiosity (DSK) 51
 1 Minas Tirith Garrison (HOC) 180
@@ -78,7 +78,7 @@
 1 Mana Sculpt (SOS) 57
 1 Wizard's Retort (JMP) 198
 1 Absorb Identity (KHM) 383
-1 Expansive Reapplication (YSOS) 18
+1 Glen Elendra Guardian (ECL) 51
 1 Savage Stomp (J25) 710
 
 # Copies, protection and bombs
@@ -89,6 +89,7 @@
 1 Mysterio, Master of Illusion (SPM) 37
 1 Koma, Cosmos Serpent (KHM) 221
 1 Kopala, Warden of Waves (XLN) 61
+1 Territorial Maro (DMU) 184
 
 # Lands
 1 Breeding Pool (EOE) 251
@@ -104,8 +105,10 @@
 1 Mutavault (EOS) 28
 1 Mutant Town (TMT) 187
 1 Pym Technologies (MSH) 271
-12 Forest (TRK) 325
-12 Island (TRK) 319
+11 Forest (TRK) 325
+1 Three Tree City (BLB) 260
+11 Island (TRK) 319
+1 Turtle Lair (TMT) 190
 
 #~ +Ant-Man, Colony Commander | BENCH (builder omo): benched on the board
 #~ +Ashaya, Soul of the Wild | BENCH (builder omo): benched on the board
