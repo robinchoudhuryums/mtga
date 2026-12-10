@@ -1646,6 +1646,258 @@
    "graded_at": {
     "builds/goro/seed.txt": "d0f82b903df8"
    }
+  },
+  "Razorkin Hordecaller": {
+   "group": "Token makers",
+   "text": "A Gremlin token when you attack (it does not attack that turn).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Rionya, Fire Dancer": {
+   "group": "Copy effects",
+   "text": "Hasty copies scale with instants and sorceries; one copy otherwise.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Sarkhan, the Dragonspeaker": {
+   "group": "Planeswalkers",
+   "text": "−3 deals 4 to a creature; +1 becomes a 4/4 flying Dragon. Removal plus a threat.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Sethron, Hurloon General": {
+   "group": "Token makers",
+   "text": "Minotaur tokens; few Minotaurs.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "There and Back Again": {
+   "group": "Token makers",
+   "text": "Chapter III makes a 6/6 flying haste Smaug token (it entered); chapter I stops a blocker.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "The Shattered States Era // Nameless Conqueror": {
+   "group": "Copy effects",
+   "text": "Steals a creature (error 2), then a trample haste body.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Urabrask the Hidden": {
+   "group": "Anthems and haste",
+   "text": "Team haste and their creatures enter tapped (fewer blockers for your new creatures).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Calamity, Galloping Inferno": {
+   "group": "Copy effects",
+   "text": "Saddled, makes tapped-and-attacking copies; needs non-legendary saddlers.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Dracosaur Auxiliary": {
+   "group": "Evasive threats",
+   "text": "Flying haste Dragon; saddled, deals 2 to any target.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Grilka, Widowed Warrior": {
+   "group": "Copy effects",
+   "text": "Steals a creature for a turn (error 2).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Kindred Charge": {
+   "group": "Copy effects",
+   "text": "Hasty copies of one type; six mana.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Venser, Fervent Forger": {
+   "group": "Copy effects",
+   "text": "Copies their spells or permanents with haste; six mana.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Chandra, Flameshaper": {
+   "group": "Planeswalkers",
+   "text": "+1 makes a hasty copy of a creature each turn (copy a flier for a Dragon); −4 is 8 damage divided; +2 ramps and draws.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Pah-Wraith": {
+   "group": "Haste and speed",
+   "text": "Seven mana first strike haste.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Cavern-Hoard Dragon": {
+   "group": "Evasive threats",
+   "text": "Nine mana unless they have artifacts.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Shivan Devastator": {
+   "group": "Evasive threats",
+   "text": "An X flying haste Dragon: any size, connects the turn it lands.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Dominion Infiltration": {
+   "group": "Copy effects",
+   "text": "Hasty changeling copies of their creatures; expensive.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Cryptcaller Chariot": {
+   "group": "Token makers",
+   "text": "Zombies from discards.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Spider-Punk": {
+   "group": "Haste and speed",
+   "text": "Riot two-drop; your spells can't be countered.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "How to Start a Riot": {
+   "group": "Anthems and haste",
+   "text": "Menace and a team pump trick.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Arcbound Slasher": {
+   "group": "Haste and speed",
+   "text": "Riot artifact; ground.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Thundering Chariot": {
+   "group": "Haste and speed",
+   "text": "A crewable first strike haste vehicle.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Kels, Fight Fixer": {
+   "group": "Sacrifice",
+   "text": "Sacrifice payoff.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Satoru, the Infiltrator": {
+   "group": "Card advantage",
+   "text": "A menace two-drop that draws when creatures enter without being cast (tokens don't count; warp and Sneak Attack do).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Rogue Class": {
+   "group": "Card advantage",
+   "text": "Exiles their top card on every connection (you can play them at level 3), and level 2 gives the team menace.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Mirror Universe Intrusion": {
+   "group": "Copy effects",
+   "text": "Copies their creatures with menace; the tokens enter this turn but have no haste.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Gleaming Overseer": {
+   "group": "Token makers",
+   "text": "Zombie tokens get hexproof and menace; little to amass.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Xande, Dark Mage": {
+   "group": "Evasive threats",
+   "text": "Menace body that grows with noncreature cards in the graveyard.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Don & Raph, Hard Science": {
+   "group": "Evasive threats",
+   "text": "Menace three-drop with an artifact discount.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Body Dropper": {
+   "group": "Sacrifice",
+   "text": "Sacrifice payoff.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Invasion of Azgol // Ashen Reaper": {
+   "group": "Interaction",
+   "text": "Two-mana edict: removal that also leaves a body.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Mauhúr, Uruk-hai Captain": {
+   "group": "Haste and speed",
+   "text": "Counter booster for Goblins/Orcs/Armies.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Dazzling Flameweaver": {
+   "group": "Card advantage",
+   "text": "Menace and ward; conjures a card whenever creatures connect.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "The Infamous Cruelclaw": {
+   "group": "Card advantage",
+   "text": "Menace three-drop; each connection casts a free spell from the top.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Obeka, Splitter of Seconds": {
+   "group": "Card advantage",
+   "text": "Extra upkeeps on damage; doubles Smaug's Treasure and Phoenix returns.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Doctor Doom, King of Latveria": {
+   "group": "Card advantage",
+   "text": "Connives on Villains; few Villains here (deck 87's theme).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
   }
  },
  "snapshots": {
@@ -2373,6 +2625,222 @@
   "Purphoros, Bronze-Blooded": {
    "S": {
     "m": "★",
+    "graded_at": null
+   }
+  },
+  "Razorkin Hordecaller": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Rionya, Fire Dancer": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Sarkhan, the Dragonspeaker": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Sethron, Hurloon General": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "There and Back Again": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "The Shattered States Era // Nameless Conqueror": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Urabrask the Hidden": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Calamity, Galloping Inferno": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Dracosaur Auxiliary": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Grilka, Widowed Warrior": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Kindred Charge": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Venser, Fervent Forger": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Chandra, Flameshaper": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Pah-Wraith": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Cavern-Hoard Dragon": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Shivan Devastator": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Dominion Infiltration": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Cryptcaller Chariot": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Spider-Punk": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "How to Start a Riot": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Arcbound Slasher": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Thundering Chariot": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Kels, Fight Fixer": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Satoru, the Infiltrator": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Rogue Class": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Mirror Universe Intrusion": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Gleaming Overseer": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Xande, Dark Mage": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Don & Raph, Hard Science": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Body Dropper": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Invasion of Azgol // Ashen Reaper": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Mauhúr, Uruk-hai Captain": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Dazzling Flameweaver": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "The Infamous Cruelclaw": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Obeka, Splitter of Seconds": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Doctor Doom, King of Latveria": {
+   "S": {
+    "m": "◇",
     "graded_at": null
    }
   }

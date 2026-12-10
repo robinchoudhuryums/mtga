@@ -1,6 +1,6 @@
 # Goro-Goro and Satoru pile — analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS.** Delete once the deck is drafted and the findings are folded into its
+**Status: GRADED (156/156); board published at https://claude.ai/artifact/Kbra8caMe4zF74oha9Azsd — awaiting owner marks, then /draft-deck.** Delete once the deck is drafted and the findings are folded into its
 `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
 **Source list:** `/tmp/claude-0/s/267464313961/scratchpad/goro-pile.txt` (156 cards plus the
@@ -70,3 +70,33 @@ Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ ma
 
 ### Batch 4 (cards 91–120)
 ★★★ Spider-Man, Web-Spinner (double strike = two Dragons), Glorybringer, Goldspan Dragon, Nova Hellkite (warp recasts). ★★ Kari Zev; Manaform Hellkite; Orthion; Rekindling Phoenix; Smaug; Tannuk; The Fire Crystal; Cosmic Sovereign; Dragonwing Glider. ★ Iroh; Jaxis; Ogre Battledriver; Smellerbee; Sneak Attack; Splinter Twin; Thundering Raiju; Zariel; Purphoros. ◇/△ the rest.
+
+### Batch 5 (cards 121–156)
+★★ Sarkhan, the Dragonspeaker; Chandra, Flameshaper; Shivan Devastator; Rogue Class; The Infamous Cruelclaw. ★ There and Back Again; Urabrask; Dracosaur Auxiliary; Spider-Punk; Satoru; Invasion of Azgol; Dazzling Flameweaver. ◇/△ the rest.
+
+## 3. Cross-batch observations (filled after batch 5)
+
+- **The pile is red with a blue/black rim.** Almost every creature is red; blue and black arrive as walkers and gold cards. The mana should be red-heavy with a smaller blue/black share, which the draft's land pass has to measure.
+- **Haste is oversupplied** (20+ granters). Rule 4 put most at ◇/★: the commander already gives haste. The scarce resource is a way for a NEW creature to connect: fliers with haste, unblockable makers (Kaito ×2, Storm Fleet Sprinter, Hazoret), blocker removal on attack (Whirlwind, Spider-Man), and tokens that arrive attacking.
+- **Flying haste Dragons are the spine**: Goldspan, Glorybringer, Nova Hellkite, Smaug, Shivan Devastator, Cosmic Sovereign, Kolaghan, Sprite Dragon, Manaform Hellkite, plus the commander's own Dragon Spirits. Brudiclad can turn every token into a Dragon Spirit copy.
+- **Interaction in the pile is about 10 pieces at ★★ or better** (Glorybringer, Nova Hellkite, Stingerquill Charm, Bolas Dragon-God, Sarkhan, Chandra Flameshaper, Ugin, Ajani's sweeper, Bolas the Ravager's flip side) plus Invasion of Azgol. The A floor needs 12 per 100, so the draft should add cheap instant removal from outside the pile.
+- **Variant signal: Grixis superfriends.** Seventeen walkers sit in the pile (three Bolases, two Ashioks, two Teferis, two Jaces, Tasha, Karn, Ugin, Ob Nixilis, Angrath, plus Sanctum Lurker). Most do nothing for this commander; together they are a different deck. Not built here — noted for the owner.
+- **Distinct from deck 87** (Loki villains): this list wins with hasty evasive creatures and Dragon tokens, not villain synergies.
+
+## 5. Consolidated plan (live)
+
+**Core (★★★, 9):** Kaito Shizuki, Kaito, Cunning Infiltrator, Storm Fleet Sprinter, Whirlwind, Spider-Man, Web-Spinner, Glorybringer, Goldspan Dragon, Nova Hellkite, Brudiclad.
+
+**Strong (★★, 41)**, by role:
+- Evasive hasty threats: Kaza, Lightning Stormkin, Sprite Dragon, Malcolm, Iron Man, Ingris, Olivia, Zagras, Kolaghan, Rekindling Phoenix, Smaug, Cosmic Sovereign, Shivan Devastator, Nicol Bolas the Ravager, Hazoret, Screaming Nemesis.
+- Tokens that enter and connect: L'Rell, Maestros Diabolist, Kari Zev, Saheeli, The Locust God, Manaform Hellkite, Samurai's Katana, Dragonwing Glider.
+- Copies: Cursed Mirror, Orthion, Chandra, Flameshaper.
+- Haste/cost engines: Goro-Goro, Disciple; Tannuk; The Fire Crystal; Enduring Courage; Frostcliff Siege.
+- Walkers and interaction: Ashiok, Nightmare Muse; Nicol Bolas, Dragon-God; The Theorist; Ajani Unrelenting; Ugin; Sarkhan; Stingerquill Charm.
+- Card advantage: Rogue Class, The Infamous Cruelclaw.
+
+That is 50 cards. A 100-card list is about 36 lands + 63 spells, so the core and strong tiers fill most of it; the rest comes from ★ picks (Invasion of Azgol for interaction, Samut or Urabrask for haste, Satoru, Laelia) and outside interaction.
+
+**Gaps for the draft:** cheap instant-speed removal (target 12 interaction), a Grixis manabase, and card advantage (the pile has Theorist, Rogue Class, Cruelclaw, Locust God, Kaito Shizuki).
+
+**Protect (when drafted):** the commander's enablers the ranking cannot see — Whirlwind (its text only reads "entered this turn" attackers), Brudiclad (a token copier), Kaito, Cunning Infiltrator.
