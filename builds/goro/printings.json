@@ -108,6 +108,7 @@
   }
  ],
  "Ashiok, Nightmare Weaver": [],
+ "Avenger of the Fallen": [],
  "Ayara, Widow of the Realm // Ayara, Furnace Queen": [],
  "Banescale Serpent": [],
  "Big Spender": [],
@@ -224,17 +225,21 @@
  "Cunning Coyote": [],
  "Cursed Mirror": [],
  "D-7 Battle Cruiser": [],
+ "Dalkovan Outrider": [],
  "Darklight Phoenix": [],
  "Dazzling Flameweaver": [],
+ "Death-Greeter's Champion": [],
  "Devilish Valet": [],
  "Doctor Doom, King of Latveria": [],
  "Dominion Infiltration": [],
  "Don & Raph, Hard Science": [],
+ "Donatello, Gadget Master": [],
  "Draconautics Engineer": [],
  "Dracosaur Auxiliary": [],
  "Dragonlord Kolaghan": [],
  "Dragonwing Glider": [],
  "Dreadhorde Butcher": [],
+ "Elektra, Daughter of the Hand": [],
  "Embercleave": [
   {
    "a": "Joe Slucher",
@@ -322,6 +327,7 @@
  "Glorybringer": [],
  "Go for the Throat": [],
  "Goblin Bushwhacker": [],
+ "Goblin Heelcutter": [],
  "Goddric, Cloaked Reveler": [],
  "Goldspan Dragon": [],
  "Gornog, the Red Reaper": [],
@@ -381,6 +387,7 @@
   }
  ],
  "Hellspur Posse Boss": [],
+ "Highway Reaver": [],
  "How to Start a Riot": [],
  "Howlsquad Heavy": [],
  "Infernal Grasp": [
@@ -687,6 +694,7 @@
  "Malcolm, the Eyes": [],
  "Manaform Hellkite": [],
  "Mauhúr, Uruk-hai Captain": [],
+ "Mayhem Patrol": [],
  "Mirror Universe Intrusion": [],
  "Moku, Meandering Drummer": [],
  "Moon-Circuit Hacker": [
@@ -741,6 +749,7 @@
    "y": "2020"
   }
  ],
+ "Muddle, the Ever-Changing": [],
  "Nicol Bolas, Dragon-God": [
   {
    "a": "Raymond Swanland",
@@ -767,6 +776,7 @@
  ],
  "Nicol Bolas, God-Pharaoh": [],
  "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen": [],
+ "Nightblade Brigade": [],
  "Nova Hellkite": [],
  "Ob Nixilis, the Adversary": [
   {
@@ -849,9 +859,12 @@
   }
  ],
  "Olivia, Mobilized for War": [],
+ "Oroku Saki, Shredder Rising": [],
  "Orthion, Hero of Lavabrink": [],
  "Pah-Wraith": [],
  "Pick Up the Pace": [],
+ "Pinnacle Emissary": [],
+ "Possibility Technician": [],
  "Purphoros, Bronze-Blooded": [
   {
    "a": "Eric Deschamps",
@@ -879,6 +892,48 @@
   }
  ],
  "Rabbit Battery": [],
+ "Ragavan, Nimble Pilferer": [
+  {
+   "a": "Magali Villeneuve",
+   "art": "https://cards.scryfall.io/art_crop/front/f/c/fc898fec-4cc6-4587-b556-c5a8d38ccbd0.jpg?1783916872",
+   "cn": "21",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/c/fc898fec-4cc6-4587-b556-c5a8d38ccbd0.jpg?1783916872",
+   "r": "M",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  },
+  {
+   "a": "Simon Dominic",
+   "art": "https://cards.scryfall.io/art_crop/front/e/9/e90f19e0-2461-4233-80ef-dd9c582726a2.jpg?1783916847",
+   "cn": "86",
+   "fx": [
+    "etched"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/9/e90f19e0-2461-4233-80ef-dd9c582726a2.jpg?1783916847",
+   "r": "M",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  },
+  {
+   "a": "Shuko Murase",
+   "art": "https://cards.scryfall.io/art_crop/front/a/7/a71d1ec3-2d7a-4749-8936-8bf7a8b83d84.jpg?1783906379",
+   "cn": "43",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/7/a71d1ec3-2d7a-4749-8936-8bf7a8b83d84.jpg?1783906379",
+   "r": "M",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  }
+ ],
  "Rankle, Pitiless Trickster": [],
  "Raphael, the Nightwatcher": [],
  "Razorkin Hordecaller": [],
@@ -942,6 +997,7 @@
    "y": "2022"
   }
  ],
+ "Riveteers Provocateur": [],
  "Rogue Class": [],
  "Rootha, Mastering the Moment": [],
  "Saheeli, Jewel of Avishkar": [],
@@ -1021,7 +1077,33 @@
  "Scourge of Valkas": [],
  "Screaming Nemesis": [],
  "Sethron, Hurloon General": [],
+ "Shark Shredder, Killer Clone": [
+  {
+   "a": "Nicholas Gregory",
+   "art": "https://cards.scryfall.io/art_crop/front/8/f/8f946b3d-7d2a-4210-a909-d16078757e3b.jpg?1783904104",
+   "cn": "73",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/f/8f946b3d-7d2a-4210-a909-d16078757e3b.jpg?1783904104",
+   "r": "R",
+   "set": "TMT",
+   "sn": "Teenage Mutant Ninja Turtles",
+   "y": "2026"
+  },
+  {
+   "a": "Adam Volker",
+   "art": "https://cards.scryfall.io/art_crop/front/f/2/f2bc8cc8-715b-42a3-83fe-25972b5cbfe1.jpg?1783904020",
+   "cn": "320",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/2/f2bc8cc8-715b-42a3-83fe-25972b5cbfe1.jpg?1783904020",
+   "r": "R",
+   "set": "TMT",
+   "sn": "Teenage Mutant Ninja Turtles",
+   "y": "2026"
+  }
+ ],
  "Shivan Devastator": [],
+ "Shock Brigade": [],
+ "Shredder, Unrelenting": [],
  "Silver-Fur Master": [
   {
    "a": "Fukuzo Katsura",
@@ -1096,6 +1178,7 @@
  "Spider-Man, Web-Spinner": [],
  "Spider-Punk": [],
  "Splinter Twin": [],
+ "Splinter, Hamato Yoshi": [],
  "Sprite Dragon": [
   {
    "a": "Gabor Szikszai",
@@ -1122,6 +1205,7 @@
    "y": "2020"
   }
  ],
+ "Stadium Headliner": [],
  "Stingerquill Charm": [],
  "Storm Fleet Sprinter": [],
  "Stormcatch Mentor": [],
@@ -1221,6 +1305,32 @@
   }
  ],
  "Tempestra, Dame of Games": [],
+ "Tenacious Underdog": [
+  {
+   "a": "Zara Alfonso",
+   "art": "https://cards.scryfall.io/art_crop/front/9/b/9b6a6d00-3e00-4827-8420-13343ac3d0fd.jpg?1783923123",
+   "cn": "97",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/b/9b6a6d00-3e00-4827-8420-13343ac3d0fd.jpg?1783923123",
+   "r": "R",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Jason A. Engle",
+   "art": "https://cards.scryfall.io/art_crop/front/a/1/a102db09-fae9-4714-951c-bbdf9d4658d7.jpg?1783923015",
+   "cn": "345",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/1/a102db09-fae9-4714-951c-bbdf9d4658d7.jpg?1783923015",
+   "r": "R",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  }
+ ],
  "Terminate": [
   {
    "a": "Wayne Reynolds",
@@ -1366,9 +1476,11 @@
    "y": "2023"
   }
  ],
+ "Venerated Stormsinger": [],
  "Venser, Fervent Forger": [],
  "Vision Quest": [],
  "Wartime Protestors": [],
+ "Weftstalker Ardent": [],
  "Whirlwind, Killer Cyclone": [],
  "Worf, Intelligence Contractor": [],
  "Xande, Dark Mage": [],
@@ -1399,5 +1511,7 @@
    "y": "2021"
   }
  ],
+ "Zurgo Bellstriker": [],
+ "Zurgo's Vanguard": [],
  "Éomer, Marshal of Rohan": []
 }

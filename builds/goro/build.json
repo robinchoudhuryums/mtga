@@ -933,6 +933,131 @@
    "name": "Tilonalli's Summoner",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Elektra, Daughter of the Hand",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Splinter, Hamato Yoshi",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Oroku Saki, Shredder Rising",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shark Shredder, Killer Clone",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shredder, Unrelenting",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Donatello, Gadget Master",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ragavan, Nimble Pilferer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goblin Heelcutter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Death-Greeter's Champion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Zurgo Bellstriker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stadium Headliner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shock Brigade",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Zurgo's Vanguard",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dalkovan Outrider",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Avenger of the Fallen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nightblade Brigade",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Venerated Stormsinger",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tenacious Underdog",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Riveteers Provocateur",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mayhem Patrol",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Highway Reaver",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Possibility Technician",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Weftstalker Ardent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pinnacle Emissary",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Muddle, the Ever-Changing",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2209,6 +2334,181 @@
    "graded_at": {
     "116": "97d6efef1740"
    }
+  },
+  "Elektra, Daughter of the Hand": {
+   "group": "Sneak and dash",
+   "text": "Owned. Sneak {1}{B}{B} puts her in attacking and unblocked (a guaranteed Dragon), and her entry destroys a creature with power 3 or less: removal and a trigger in one card.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Splinter, Hamato Yoshi": {
+   "group": "Sneak and dash",
+   "text": "Owned. Sneak for {B}: a one-mana guaranteed Dragon trigger off any unblocked attacker; menace and a Ninja lord.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Oroku Saki, Shredder Rising": {
+   "group": "Sneak and dash",
+   "text": "Owned. Sneak {1}{B}, enters attacking unblocked, and draws a card when it connects: a Dragon plus a card.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Shark Shredder, Killer Clone": {
+   "group": "Sneak and dash",
+   "text": "Owned. Sneak {3}{B}{B}; on a hit, steals a creature from their graveyard tapped and attacking.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Shredder, Unrelenting": {
+   "group": "Sneak and dash",
+   "text": "Owned. Sneak {3}{B}, deathtouch for itself and another creature.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Donatello, Gadget Master": {
+   "group": "Sneak and dash",
+   "text": "Owned. Sneak {1}{U}; copies an artifact on a hit (few here).",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Ragavan, Nimble Pilferer": {
+   "group": "Sneak and dash",
+   "text": "Dash {1}{R} every turn: it re-enters each turn with haste, so it is a fresh Dragon trigger every turn, plus a Treasure and their top card when it connects.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Goblin Heelcutter": {
+   "group": "Sneak and dash",
+   "text": "Dash {2}{R} each turn: re-enters with haste and stops a blocker every attack.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Death-Greeter's Champion": {
+   "group": "Sneak and dash",
+   "text": "Dash {3}{R}: a double striker that also gives another creature double strike (two damage steps, two Dragons).",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Zurgo Bellstriker": {
+   "group": "Sneak and dash",
+   "text": "A one-drop with dash; a 2/2 body only.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Stadium Headliner": {
+   "group": "Mobilize",
+   "text": "A one-drop whose attack adds a tapped-and-attacking Warrior, and {1}{R}, sacrifice: damage equal to your creature count to a creature. Removal on a one-drop.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Shock Brigade": {
+   "group": "Mobilize",
+   "text": "A two-drop with menace and a tapped-and-attacking Warrior each attack.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Zurgo's Vanguard": {
+   "group": "Mobilize",
+   "text": "Mobilize 1 on a body as big as your creature count.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Dalkovan Outrider": {
+   "group": "Mobilize",
+   "text": "Mobilize 2 on a three-drop: two attacking tokens every swing.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Avenger of the Fallen": {
+   "group": "Mobilize",
+   "text": "Mobilize X off creature cards in your graveyard; low here.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Nightblade Brigade": {
+   "group": "Mobilize",
+   "text": "Owned. Deathtouch, mobilize 1, surveil on entry.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Venerated Stormsinger": {
+   "group": "Mobilize",
+   "text": "Owned. Mobilize 1 and a drain on deaths.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Tenacious Underdog": {
+   "group": "Sneak and dash",
+   "text": "Blitz from the graveyard every turn: re-enters with haste and draws when it dies.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Riveteers Provocateur": {
+   "group": "Sneak and dash",
+   "text": "Gives a creature in hand blitz; haste the commander already provides.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Mayhem Patrol": {
+   "group": "Sneak and dash",
+   "text": "Owned. A blitz two-drop with menace.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Highway Reaver": {
+   "group": "Dragon payoffs",
+   "text": "A 4-mana flying Dragon that gives a graveyard creature unearth on entry and attack; an unearthed creature returns with haste (entered this turn).",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Possibility Technician": {
+   "group": "Card advantage",
+   "text": "Warp {1}{R} recasts and exiles a card to play each time.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Weftstalker Ardent": {
+   "group": "Token makers",
+   "text": "Owned. Warp {R}; pings when creatures enter.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Pinnacle Emissary": {
+   "group": "Token makers",
+   "text": "Owned. Warp; flying Drones from artifact spells.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Muddle, the Ever-Changing": {
+   "group": "Copy effects",
+   "text": "Myriad copies need extra opponents; in 1v1 Brawl it is only a copy effect off instants.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
   }
  },
  "snapshots": {
@@ -3400,6 +3700,156 @@
    }
   },
   "Tilonalli's Summoner": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Elektra, Daughter of the Hand": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Splinter, Hamato Yoshi": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Oroku Saki, Shredder Rising": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Shark Shredder, Killer Clone": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Shredder, Unrelenting": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Donatello, Gadget Master": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Ragavan, Nimble Pilferer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Goblin Heelcutter": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Death-Greeter's Champion": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Zurgo Bellstriker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Stadium Headliner": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Shock Brigade": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Zurgo's Vanguard": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Dalkovan Outrider": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Avenger of the Fallen": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Nightblade Brigade": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Venerated Stormsinger": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Tenacious Underdog": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Riveteers Provocateur": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Mayhem Patrol": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Highway Reaver": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Possibility Technician": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Weftstalker Ardent": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Pinnacle Emissary": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Muddle, the Ever-Changing": {
    "S": {
     "m": "◇",
     "graded_at": "97d6efef1740"
