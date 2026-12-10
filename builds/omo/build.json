@@ -2702,9 +2702,9 @@
   },
   "Eclipsed Realms": {
    "group": "Lands",
-   "text": "Name Elf or Merfolk: any-colour mana for spells of that type, which every changeling is; owned.",
+   "text": "CUT (lands pass) for Hinterland Harbor: colourless, or any colour only for one chosen type.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "02e975177337"
    }
   },
   "Evendo, Waking Haven": {
@@ -2947,9 +2947,9 @@
   },
   "Turtle Lair": {
    "group": "Lands",
-   "text": "IN the list (round 3, for an Island). Any-colour mana for Ninja and Turtle spells (every changeling, every creature under Maskwood Nexus); {3}: one can't be blocked.",
+   "text": "CUT (lands pass) for Prismatic Vista: its coloured mana only cast Ninja and Turtle spells.",
    "graded_at": {
-    "115": "b2cbb19df767"
+    "115": "02e975177337"
    }
   },
   "Invasion Tactics": {
@@ -2961,9 +2961,9 @@
   },
   "Hinterland Harbor": {
    "group": "Lands",
-   "text": "U/G checkland: untapped with a Forest or Island, which almost every land here is. A rare craft.",
+   "text": "IN the list (lands pass, for Eclipsed Realms): untapped with a Forest or Island out, adding a blue and a green source.",
    "graded_at": {
-    "115": "db09df186c29"
+    "115": "02e975177337"
    }
   },
   "Yavimaya, Cradle of Growth": {
@@ -4045,6 +4045,88 @@
     "Wizard's Retort",
     "Xolatoyac, the Smiling Flood",
     "Yavimaya Coast"
+   ],
+   "02e975177337": [
+    "Absorb Identity",
+    "Adrix and Nev, Twincasters",
+    "Attuma, Atlantean Warlord",
+    "Augmenter Pugilist // Echoing Equation",
+    "Ayula, Queen Among Bears",
+    "Beorn the Fierce",
+    "Biogenic Ooze",
+    "Breeding Pool",
+    "Captain Kathryn Janeway",
+    "Chomping Changeling",
+    "Chronicle of Victory",
+    "Clement, the Worrywort",
+    "Daughter of the Deep",
+    "Descendants' Path",
+    "Devil Dinosaur",
+    "Dionus, Elvish Archdruid",
+    "Docent of Perfection // Final Iteration",
+    "Dreamroot Cascade",
+    "Earthshaker Dreadmaw",
+    "Elvish Archdruid",
+    "Evendo, Waking Haven",
+    "Forest",
+    "Glen Elendra Guardian",
+    "Goldberry, River-Daughter",
+    "Greensleeves, Maro-Sorcerer",
+    "Hamlet Vanguard",
+    "Herald of Secret Streams",
+    "Hinterland Harbor",
+    "Hulk, Strongest There Is",
+    "Imperious Perfect",
+    "Innkeeper's Talent",
+    "Irma, Part-Time Mutant",
+    "Island",
+    "Kellan, Inquisitive Prodigy // Tail the Suspect",
+    "Kindred Discovery",
+    "Kira, Great Glass-Spinner",
+    "Krovikan Mist",
+    "Kumena, Tyrant of Orazca",
+    "Lord of the Unreal",
+    "Mana Sculpt",
+    "Maskwood Nexus",
+    "Master of the Pearl Trident",
+    "Moonlight Hunt",
+    "Mutable Explorer",
+    "Mutant Town",
+    "Mutavault",
+    "Mysterio, Master of Illusion",
+    "Oakhollow Village",
+    "Oko, Lorwyn Liege // Oko, Shadowmoor Scion",
+    "Omo, Queen of Vesuva",
+    "Origin of Metalbending",
+    "Orvar, the All-Form",
+    "Otawara, Soaring City",
+    "Prismatic Vista",
+    "Prosperous Thief",
+    "Pym Technologies",
+    "Quandrix Charm",
+    "Quina, Qu Gourmet",
+    "Rashmi, Eternities Crafter",
+    "Rikku, Resourceful Guardian",
+    "Roaming Throne",
+    "Savage Stomp",
+    "Serpent of Yawning Depths",
+    "Sharktocrab",
+    "Spectral Adversary",
+    "Summon: Leviathan",
+    "Svyelun of Sea and Sky",
+    "Temple of Mystery",
+    "Tendershoot Dryad",
+    "The Notary Hobbits",
+    "The Theorist, Jace Beleren",
+    "Thing Swing",
+    "Thranduil's Company",
+    "Three Tree City",
+    "Three Tree Mascot",
+    "Torgal, A Fine Hound",
+    "Willowrush Verge",
+    "Wizard's Retort",
+    "Xolatoyac, the Smiling Flood",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -5114,7 +5196,7 @@
   "Eclipsed Realms": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "02e975177337"
    }
   },
   "Evendo, Waking Haven": {
@@ -5324,7 +5406,7 @@
   "Turtle Lair": {
    "S": {
     "m": "★",
-    "graded_at": "b2cbb19df767"
+    "graded_at": "02e975177337"
    }
   },
   "Invasion Tactics": {
@@ -5336,7 +5418,7 @@
   "Hinterland Harbor": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "02e975177337"
    }
   },
   "Yavimaya, Cradle of Growth": {
