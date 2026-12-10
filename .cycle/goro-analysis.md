@@ -1,0 +1,62 @@
+# Goro-Goro and Satoru pile — analysis (TEMPORARY working doc)
+
+**Status: IN PROGRESS.** Delete once the deck is drafted and the findings are folded into its
+`#: notes:` block. A scratchpad, not a source of truth — decks/ are.
+
+**Source list:** `/tmp/claude-0/s/267464313961/scratchpad/goro-pile.txt` (156 cards plus the
+commander; all resolve, all are Historic Brawl legal and inside U/B/R identity). Board:
+`builds/goro` (seed deck, key S). No cards were removed for being in other decks: this is a
+NEW deck, and decks share the collection.
+
+**Neighbour:** deck 87 (Loki's Legion, the owner's other Grixis brawl deck — a Villains
+deck). This build must be distinct: haste, cast-and-attack, Dragon tokens.
+
+## 1. The decision framework
+
+The commander, read in full:
+
+> Whenever one or more creatures you control that entered this turn deal combat damage to a
+> player, create a 5/5 red Dragon Spirit creature token with flying.
+> {1}{R}: Creatures you control gain haste until end of turn.
+
+1. **The number that decides a creature is "can it connect the turn it arrives?"** A creature
+   that entered this turn must deal combat damage to a PLAYER. So the axes are: evasion
+   (flying, menace, can't be blocked, trample), haste (its own, or the commander's {1}{R}),
+   and arriving ATTACKING (ninjutsu, "enters tapped and attacking" tokens). A big ground
+   creature with no evasion is graded on its own merits, not as an engine piece.
+2. **One trigger per combat-damage step, not per creature.** "One or more" means a second
+   creature connecting in the same step makes no second Dragon. More Dragons come from more
+   combat-damage steps (first strike / double strike makes two steps), extra combats, or a
+   second Goro-type effect. Grade "two attackers that entered" as redundancy, not as two
+   Dragons.
+3. **Ninjutsu and enter-attacking are the best enablers.** A ninjutsu creature enters the turn
+   it is put in, attacking and already unblocked, so it guarantees the trigger (Satoru, the
+   Infiltrator, Goro-Goro, Disciple of Ryusei are this family). Tokens created attacking count
+   as "entered this turn" too.
+4. **Haste is the commander's job at {1}{R}; a card's own haste saves that mana.** Haste
+   granters for the team are redundancy, not new effects — rate them below evasion.
+5. **Cheap creatures matter more than big ones.** The trigger wants a creature cast that turn;
+   two-drops and three-drops let you cast one AND pay {1}{R}. Track the creature count and
+   curve.
+6. **Planeswalkers are a separate axis.** The pile is walker-heavy. A walker that makes
+   evasive creature tokens (an unblockable Ninja, a flier) feeds rule 1 every turn and is an
+   engine; a walker that does neither is graded as card advantage / removal only. A
+   superfriends variant may be signalled — note it in §3, decide at the end.
+7. **Dragon Spirit tokens are 5/5 fliers** — Dragon payoffs (Dragon lords, "Dragons you
+   control") pay off the commander's output, so count them as engine pieces.
+8. **Interaction in Grixis brawl:** the 100-card A floor needs interaction 12 and a sum of 19
+   with card advantage. Track both from the first draft.
+9. **Ownership and craft cost are information only** (Player Profile). Rotation does not apply
+   (Historic Brawl does not rotate).
+
+## 2. Standing error list
+
+(none yet)
+
+## 3. Cross-batch observations
+
+## 4. Running verdicts
+
+Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ marginal · ✗ out
+
+## 5. Consolidated plan (live)

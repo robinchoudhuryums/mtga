@@ -1,0 +1,8 @@
+#: name: Goro-Goro and Satoru pile (seed)
+#: status: placeholder — a Builder seed deck; `builder.py attach` replaces it with the real deck
+#: format: Historic Brawl
+#: colors: UBR
+#: commander: Goro-Goro and Satoru
+
+# Commander
+1 Goro-Goro and Satoru (MOC) 445

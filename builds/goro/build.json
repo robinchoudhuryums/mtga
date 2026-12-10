@@ -1,0 +1,810 @@
+{
+ "schema": 1,
+ "title": "Goro-Goro and Satoru pile",
+ "decks": [
+  {
+   "key": "S",
+   "id": "builds/goro/seed.txt",
+   "label": "Goro-Goro",
+   "seed": true
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Goro-Goro's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Kaito Shizuki",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ashiok, Nightmare Weaver",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tasha, Unholy Archmage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ashiok, Nightmare Muse",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ob Nixilis, the Adversary",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nicol Bolas, Dragon-God",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nicol Bolas, God-Pharaoh",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Angrath, the Flame-Chained",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kaito, Cunning Infiltrator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Theorist, Jace Beleren",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Teferi, Master of Time",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Teferi, Temporal Pilgrim",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jace, Arcane Strategist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ajani Unrelenting",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Karn, the Great Creator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ugin, Eye of the Storms",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sanctum Lurker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ayara, Widow of the Realm // Ayara, Furnace Queen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kaza, Roil Chaser",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "L'Rell, Fierce Visionary",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dragonlord Kolaghan",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Darklight Phoenix",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lightning Stormkin",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stormcatch Mentor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sprite Dragon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Malcolm, the Eyes",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Frostbite Pyromental",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Frostcliff Siege",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sala, Deck Boss",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gray and Adira, Forever Joined",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Storm Fleet Sprinter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rootha, Mastering the Moment",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Saheeli, Jewel of Avishkar",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Banescale Serpent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Iron Man, Titan of Innovation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Locust God",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Brudiclad, Telchor Engineer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vision Quest",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dreadhorde Butcher",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gastal Thrillseeker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stingerquill Charm",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Duras Sisters",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ingris Stingerquill",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chainer, Nightmare Adept",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Olivia, Crimson Bride",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Zagras, Thief of Heartbeats",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Maestros Diabolist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cormela, Glamour Thief",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bloodlust Inciter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goblin Bushwhacker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hammerhand",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rabbit Battery",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Swiftspear's Teachings",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Alex Wilder, Runaway",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Big Spender",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Choreographed Sparks",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cunning Coyote",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "D-7 Battle Cruiser",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Draconautics Engineer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gallia, the Merrymaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goro-Goro, Disciple of Ryusei",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hazoret, Godseeker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Magda, the Hoardmaster",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Moku, Meandering Drummer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Resilient Roadrunner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Reverberating Summons",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Samut, Hazoret's Champion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Speed, Young Avenger",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tasha Yar, Out of Time",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tempestra, Dame of Games",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chandra's Emberling",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Captain Lannery Storm",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chandra, Acolyte of Flame",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cursed Mirror",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Devilish Valet",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gornog, the Red Reaper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Howlsquad Heavy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Laelia, the Blade Reforged",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Krenko, Baron of Tin Street",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Loki, God of Lies",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Relic Robber",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rhuk, Hexgold Nabber",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Screaming Nemesis",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Samurai's Katana",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Valduk, Keeper of the Flame",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Worf, Intelligence Contractor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Whirlwind, Killer Cyclone",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chandra, Spark Hunter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Enduring Courage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hellspur Posse Boss",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Iroh, Dragon of the West",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jaxis, the Troublemaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kari Zev, Crew of Two",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ogre Battledriver",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Manaform Hellkite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Orthion, Hero of Lavabrink",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rekindling Phoenix",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Red Tiger Mechan",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Smellerbee, Rebel Fighter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Spider-Man, Web-Spinner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Smaug the Magnificent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sneak Attack",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Splinter Twin",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stormsplitter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tannuk, Steadfast Second",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Fire Crystal",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Whizzer, Classic Speedster",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thundering Raiju",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wartime Protestors",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Zariel, Archduke of Avernus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Éomer, Marshal of Rohan",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Broadcast Takeover",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cosmic Sovereign",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dragonwing Glider",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Glorybringer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goldspan Dragon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Living Laser",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nova Hellkite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Purphoros, Bronze-Blooded",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Razorkin Hordecaller",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rionya, Fire Dancer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan, the Dragonspeaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sethron, Hurloon General",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "There and Back Again",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Shattered States Era // Nameless Conqueror",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Urabrask the Hidden",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Calamity, Galloping Inferno",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dracosaur Auxiliary",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Grilka, Widowed Warrior",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kindred Charge",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Venser, Fervent Forger",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chandra, Flameshaper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pah-Wraith",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cavern-Hoard Dragon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shivan Devastator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dominion Infiltration",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cryptcaller Chariot",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Spider-Punk",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "How to Start a Riot",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arcbound Slasher",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thundering Chariot",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kels, Fight Fixer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Satoru, the Infiltrator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rogue Class",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mirror Universe Intrusion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gleaming Overseer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Xande, Dark Mage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Don & Raph, Hard Science",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Body Dropper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Azgol // Ashen Reaper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mauhúr, Uruk-hai Captain",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dazzling Flameweaver",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Infamous Cruelclaw",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Obeka, Splitter of Seconds",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Doctor Doom, King of Latveria",
+   "pile": "S",
+   "src": "added"
+  }
+ ],
+ "reasons": {}
+}
