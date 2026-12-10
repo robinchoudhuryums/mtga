@@ -806,5 +806,405 @@
    "src": "added"
   }
  ],
- "reasons": {}
+ "reasons": {
+  "Kaito Shizuki": {
+   "group": "Planeswalkers",
+   "text": "−2 makes a 1/1 Ninja that can't be blocked; give it haste with {1}{R} and it connects the turn it is made, so a Dragon every other turn. +1 draws without a discard once you attacked.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ashiok, Nightmare Weaver": {
+   "group": "Planeswalkers",
+   "text": "Mills the opponent and cheats one of their creatures out later; slow, and nothing it makes attacks the turn it arrives.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Tasha, Unholy Archmage": {
+   "group": "Planeswalkers",
+   "text": "Steals a creature from their graveyard; the creature enters this turn but has no haste unless you pay {1}{R}. Situational.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ashiok, Nightmare Muse": {
+   "group": "Planeswalkers",
+   "text": "+1 makes a 2/3 Nightmare every turn (enters this turn; ground), −3 bounces a nonland permanent. A token engine with interaction.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ob Nixilis, the Adversary": {
+   "group": "Planeswalkers",
+   "text": "−2 makes a Devil token; casualty copies the walker off a sacrificed creature. Modest.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Nicol Bolas, Dragon-God": {
+   "group": "Planeswalkers",
+   "text": "+1 draws and taxes, −3 destroys a creature or walker. Strong, but {U}{B}{B}{B}{R} wants three black sources in a red-heavy pile.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Nicol Bolas, God-Pharaoh": {
+   "group": "Planeswalkers",
+   "text": "Seven mana: free spells off their library, 7 damage, hand attack. Powerful top end, slow here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Angrath, the Flame-Chained": {
+   "group": "Planeswalkers",
+   "text": "+1 discard and drain; −3 steals a creature (it did not enter, so no Dragon — error 2).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen": {
+   "group": "Evasive threats",
+   "text": "A 4/4 flier for four that discards on entry; with {1}{R} it connects the turn it lands. Flips late into a removal walker.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Kaito, Cunning Infiltrator": {
+   "group": "Planeswalkers",
+   "text": "+1 makes a creature unblockable each turn: the new creature you just gave haste connects for a Dragon. −2 adds a 2/1 Ninja. Grows when creatures connect.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "The Theorist, Jace Beleren": {
+   "group": "Planeswalkers",
+   "text": "Draws every opponent turn, +1 Illusion token, −2 bounce. Card advantage that also blocks.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Teferi, Master of Time": {
+   "group": "Planeswalkers",
+   "text": "Loots on both turns, −3 phases out a blocker or threat at instant speed.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Teferi, Temporal Pilgrim": {
+   "group": "Planeswalkers",
+   "text": "Five mana of draw and a growing Spirit token; little for the commander.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Jace, Arcane Strategist": {
+   "group": "Planeswalkers",
+   "text": "Card draw, and −7 makes the team unblockable once.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ajani Unrelenting": {
+   "group": "Planeswalkers",
+   "text": "Every loyalty activation makes a 2/2 Cadet; +1 gives the team +1/+0 and haste, so the new Cadet attacks too. −3 sweeps everything but your tokens.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Karn, the Great Creator": {
+   "group": "Planeswalkers",
+   "text": "An artifact toolbox with no artifacts to fetch here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ugin, Eye of the Storms": {
+   "group": "Planeswalkers",
+   "text": "Seven mana, but casting it exiles a coloured permanent, and it gains life and draws. Removal at the top end.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Sanctum Lurker": {
+   "group": "Planeswalkers",
+   "text": "Keeps walkers alive at 0 loyalty: a superfriends card, not a Goro card.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ayara, Widow of the Realm // Ayara, Furnace Queen": {
+   "group": "Sacrifice",
+   "text": "The flipped side returns a creature each combat with haste (it entered, so it counts), but the flip costs {5}{R/P}.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Kaza, Roil Chaser": {
+   "group": "Evasive threats",
+   "text": "A two-drop with flying and haste: cast it and it connects that turn for a Dragon.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "L'Rell, Fierce Visionary": {
+   "group": "Token makers",
+   "text": "A 2/1 haste token every combat (it entered this turn); needs a lane to connect, and doubles as a sacrifice outlet.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Dragonlord Kolaghan": {
+   "group": "Evasive threats",
+   "text": "6/5 flying haste and team haste; a Dragon that connects the turn it lands.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Darklight Phoenix": {
+   "group": "Evasive threats",
+   "text": "A 3/2 flying haste that returns at combat (entering again) after two creatures died.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Lightning Stormkin": {
+   "group": "Evasive threats",
+   "text": "A two-drop 2/2 with flying and haste: an early Dragon.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Stormcatch Mentor": {
+   "group": "Haste and speed",
+   "text": "A 1/1 haste that discounts instants and sorceries; few here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Sprite Dragon": {
+   "group": "Evasive threats",
+   "text": "A two-drop flying haste Dragon that grows with every noncreature spell (walkers count).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Malcolm, the Eyes": {
+   "group": "Evasive threats",
+   "text": "A two-drop 2/2 flying haste that makes Clues on your second spell.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Frostbite Pyromental": {
+   "group": "Evasive threats",
+   "text": "4/4 trample haste that draws two when it connects, then dies; a one-shot.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Frostcliff Siege": {
+   "group": "Anthems and haste",
+   "text": "Temur mode: team +1/+0, trample and haste; Jeskai mode: a card when creatures connect. Either mode fits.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Sala, Deck Boss": {
+   "group": "Haste and speed",
+   "text": "Exhaust copier; the pile has one exhaust card.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/goro/seed.txt": {
+   "d0f82b903df8": [
+    "Goro-Goro and Satoru"
+   ]
+  }
+ },
+ "verdicts": {
+  "Kaito Shizuki": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Ashiok, Nightmare Weaver": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Tasha, Unholy Archmage": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Ashiok, Nightmare Muse": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Ob Nixilis, the Adversary": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Nicol Bolas, Dragon-God": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Nicol Bolas, God-Pharaoh": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Angrath, the Flame-Chained": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Kaito, Cunning Infiltrator": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "The Theorist, Jace Beleren": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Teferi, Master of Time": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Teferi, Temporal Pilgrim": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Jace, Arcane Strategist": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Ajani Unrelenting": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Karn, the Great Creator": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Ugin, Eye of the Storms": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Sanctum Lurker": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Ayara, Widow of the Realm // Ayara, Furnace Queen": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Kaza, Roil Chaser": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "L'Rell, Fierce Visionary": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Dragonlord Kolaghan": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Darklight Phoenix": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Lightning Stormkin": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Stormcatch Mentor": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Sprite Dragon": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Malcolm, the Eyes": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Frostbite Pyromental": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Frostcliff Siege": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Sala, Deck Boss": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  }
+ }
 }

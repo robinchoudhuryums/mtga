@@ -22,17 +22,14 @@ The commander, read in full:
 1. **The number that decides a creature is "can it connect the turn it arrives?"** A creature
    that entered this turn must deal combat damage to a PLAYER. So the axes are: evasion
    (flying, menace, can't be blocked, trample), haste (its own, or the commander's {1}{R}),
-   and arriving ATTACKING (ninjutsu, "enters tapped and attacking" tokens). A big ground
+   and arriving ATTACKING ("tapped and attacking" tokens, hasty copies). A big ground
    creature with no evasion is graded on its own merits, not as an engine piece.
-2. **One trigger per combat-damage step, not per creature.** "One or more" means a second
+2. **One trigger per combat-damage step, not per creature.** Double strike and first strike make TWO damage steps, so a double striker that entered this turn can make two Dragons (Spider-Man, Web-Spinner). "One or more" means a second
    creature connecting in the same step makes no second Dragon. More Dragons come from more
    combat-damage steps (first strike / double strike makes two steps), extra combats, or a
    second Goro-type effect. Grade "two attackers that entered" as redundancy, not as two
    Dragons.
-3. **Ninjutsu and enter-attacking are the best enablers.** A ninjutsu creature enters the turn
-   it is put in, attacking and already unblocked, so it guarantees the trigger (Satoru, the
-   Infiltrator, Goro-Goro, Disciple of Ryusei are this family). Tokens created attacking count
-   as "entered this turn" too.
+3. **Arriving ATTACKING, or as a hasty copy, is the best enabler.** Tokens created "tapped and attacking" (Maestros Diabolist's Devil, Kari Zev's Ragavan, Olivia's returned creature, Calamity's copies) entered this turn and are already attacking, so only blockers stand between them and a Dragon. Hasty copy-makers (Orthion, Splinter Twin, Chandra, Flameshaper +1, Cursed Mirror, Gray and Adira) make a copy of your best FLIER enter each turn. The pile holds no ninjutsu card (see error 1).
 4. **Haste is the commander's job at {1}{R}; a card's own haste saves that mana.** Haste
    granters for the team are redundancy, not new effects — rate them below evasion.
 5. **Cheap creatures matter more than big ones.** The trigger wants a creature cast that turn;
@@ -51,7 +48,8 @@ The commander, read in full:
 
 ## 2. Standing error list
 
-(none yet)
+1. **No ninjutsu in the pile.** Satoru, the Infiltrator draws when creatures enter without being cast; Goro-Goro, Disciple of Ryusei is haste for {R} and a Dragon maker. Framework rule 3 was rewritten around enter-attacking tokens and hasty copies.
+2. **Stealing a creature is not "entering".** Angrath's −3, Worf, Grilka, The Shattered States Era and Loki gain control of a creature; it did not enter this turn, so it does not satisfy the commander.
 
 ## 3. Cross-batch observations
 
@@ -60,3 +58,6 @@ The commander, read in full:
 Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ marginal · ✗ out
 
 ## 5. Consolidated plan (live)
+
+### Batch 1 (cards 1–30)
+★★★ Kaito Shizuki, Kaito, Cunning Infiltrator (unblockable Ninja / unblockable new creature). ★★ Ashiok, Nightmare Muse; Nicol Bolas, Dragon-God; Nicol Bolas, the Ravager; The Theorist; Ajani Unrelenting; Ugin, Eye of the Storms; Kaza; L'Rell; Dragonlord Kolaghan; Lightning Stormkin; Sprite Dragon; Malcolm; Frostcliff Siege. ★ Ob Nixilis; Bolas God-Pharaoh; Angrath; Teferi, Master of Time; Jace, Arcane Strategist; Darklight Phoenix; Frostbite Pyromental. ◇ Ashiok, Nightmare Weaver; Tasha; Teferi, Temporal Pilgrim; Sanctum Lurker; Ayara; Stormcatch Mentor. △ Karn, the Great Creator; Sala.
