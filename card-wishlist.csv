@@ -134,6 +134,9 @@ Amonkhet Raceway,Land,"Start your engines! (If you have no speed, it starts at 1
 Max speed — {T}: Target creature gains haste until end of turn.",Colorless,mana; max speed; speed; aggro; start your engines!; haste,DFT,248,Uncommon,88,,2.5,seed
 Ghost Quarter,Land,"{T}: Add {C}.
 {T}, Sacrifice this land: Destroy target land. Its controller may search their library for a basic land card, put it onto the battlefield, then shuffle.",Colorless,sacrifice; removal; mana,DIS,173,Uncommon,89,,4.5,seed
+"Greensleeves, Maro-Sorcerer",Legendary Creature — Elemental Sorcerer,"Protection from planeswalkers and from Wizards
+Greensleeves's power and toughness are each equal to the number of lands you control.
+Landfall — Whenever a land you control enters, create a 3/3 green Badger creature token.",G,Elemental; Sorcerer; tokens; landfall; protection; lands,DMC,27,Mythic,115,,7.5,seed
 Liliana of the Veil,Legendary Planeswalker — Liliana,"+1: Each player discards a card.
 −2: Target player sacrifices a creature.
 −6: Separate all permanents target player controls into two piles. That player sacrifices all permanents in the pile of their choice.",B,Liliana; planeswalker; sacrifice; discard,DMU,97,Mythic,91,,8.5,seed
@@ -559,6 +562,9 @@ Revitalizing Repast // Old-Growth Grove,Instant // Land,"Put a +1/+1 counter on 
 Sheltering Landscape,Land,"{T}: Add {C}.
 {T}, Sacrifice this land: Search your library for a basic Mountain, Forest, or Plains card, put it onto the battlefield tapped, then shuffle.
 Cycling {R}{G}{W} ({R}{G}{W}, Discard this card: Draw a card.)",W/R/G,card draw; sacrifice; ramp; mana; cycling,MH3,227,Common,88,,1.5,seed
+Spectral Adversary,Creature — Spirit,"Flash
+Flying
+When this creature enters, you may pay {1}{U} any number of times. When you pay this cost one or more times, put that many +1/+1 counters on this creature, then up to that many other target artifacts, creatures, and/or enchantments phase out.",U,Spirit; counters; etb; flying; evasion; flash; tempo,MID,77,Mythic,115,,4.5,seed
 Wrenn and Seven,Legendary Planeswalker — Wrenn,"+1: Reveal the top four cards of your library. Put all land cards revealed this way into your hand and the rest into your graveyard.
 0: Put any number of land cards from your hand onto the battlefield tapped.
 −3: Create a green Treefolk creature token with reach and ""This token's power and toughness are each equal to the number of lands you control.""
@@ -632,8 +638,13 @@ Activated abilities of creatures your opponents control can't be activated.
 Drana and Linvala has all activated abilities of all creatures your opponents control. You may spend mana as though it were mana of any color to activate those abilities.",W/B,Vampire; Angel; ramp; flying; evasion; vigilance; combat,MOM,222,Rare,113,,4.0,seed
 Invasion of Amonkhet // Lazotep Convert,Battle — Siege // Creature — Zombie,"(As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)
 When this Siege enters, each player mills three cards, then each opponent discards a card and you draw a card. (To mill three cards, a player puts the top three cards of their library into their graveyard.) // You may have this creature enter as a copy of any creature card in a graveyard, except it's a 4/4 black Zombie in addition to its other colors and types.",U/B,Siege; Zombie; Battle; graveyard; mill; card draw; etb; discard; transform,MOM,231,Uncommon,91,,4.0,seed
+Devil Dinosaur,Legendary Creature — Dinosaur,"Trample
+Other Dinosaurs you control get +1/+1 and have hexproof. (They can't be the targets of spells or abilities your opponents control.)",G,Dinosaur; pump; trample; evasion; hexproof; protection,MSC,719,Rare,115,,4.5,seed
 Grim Reaper's Scythe,Legendary Artifact,"Whenever one or more creature cards leave your graveyard, create a 2/2 black Zombie creature token.
 {3}{B}, {T}, Sacrifice two creatures: Return target creature card from your graveyard to the battlefield with a finality counter on it. Activate only as a sorcery. (If a creature with a finality counter on it would die, exile it instead.)",B,counters; reanimator; graveyard; sacrifice; tokens,MSC,658,Rare,91,,8.0,seed
+"Hulk, Strongest There Is",Legendary Creature — Gamma Berserker Hero,"Trample
+Hulk enters with a +1/+1 counter on him.
+At the beginning of your upkeep, double the number of +1/+1 counters on each Gamma creature you control.",G,Gamma; Berserker; Hero; counters; trample; evasion; double,MSC,724,Rare,115,,3.5,seed
 "Darwin, Adaptive Mutant",Legendary Creature — Mutant Hero,"Evolve (Whenever a creature you control enters, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)
 Remove two +1/+1 counters from Darwin: He gains indestructible until end of turn. (Damage and effects that say ""destroy"" don't destroy him.)",G,Mutant; Hero; counters; evolve; indestructible; resilience,MSC,718,Uncommon,114,,2.5,seed
 Crossover Collaboration,Instant,"Teamwork 2 (As an additional cost to cast this spell, you may tap any number of creatures you control with total power 2 or more.)
@@ -754,6 +765,8 @@ At the beginning of your end step, put a +1/+1 counter on each Ooze you control.
 "Domri, Chaos Bringer",Legendary Planeswalker — Domri,"+1: Add {R} or {G}. If that mana is spent on a creature spell, it gains riot. (It enters with your choice of a +1/+1 counter or haste.)
 −3: Look at the top four cards of your library. You may reveal up to two creature cards from among them and put them into your hand. Put the rest on the bottom of your library in a random order.
 −8: You get an emblem with ""At the beginning of each end step, create a 4/4 red and green Beast creature token with trample.""",R/G,Domri; planeswalker; counters; tokens; selection,RNA,166,Mythic,114,,8.5,seed
+Sharktocrab,Creature — Shark Octopus Crab,"{2}{G}{U}: Adapt 1. (If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.)
+Whenever one or more +1/+1 counters are put on this creature, tap target creature an opponent controls. That creature doesn't untap during its controller's next untap step.",U/G,Shark; Octopus; Crab; counters; adapt,RNA,206,Uncommon,115,,2.0,seed
 Sunder Shaman,Creature — Giant Shaman,"This creature can't be blocked by more than one creature.
 Whenever this creature deals combat damage to a player, destroy target artifact or enchantment that player controls.",R/G,Giant; Shaman; removal,RNA,210,Uncommon,114,,4.5,seed
 Skewer the Critics,Sorcery,"Spectacle {R} (You may cast this spell for its spectacle cost rather than its mana cost if an opponent lost life this turn.)

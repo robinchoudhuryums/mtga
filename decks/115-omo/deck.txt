@@ -4,7 +4,7 @@
 #: commander: Omo, Queen of Vesuva
 #: plan: midrange
 #: archetype: Simic all-types tribal. Omo puts an everything counter on a creature (and a land) each time she enters or attacks, Maskwood Nexus makes the whole team every type, Oko, Lorwyn Liege adds another all-types creature each turn, Roaming Throne makes Omo trigger twice, and changelings are every type already. Every lord of every tribe then pumps every all-types creature, so lords stack (Elf, Merfolk, Bear, Illusion, Ooze, Saproling, Wolf), and the tribes' engines (Elvish Archdruid, Kumena, Attuma, Svyelun, Dionus, Kindred Discovery) count the whole board. Summon: Leviathan and Moonlight Hunt are one-sided because of types. Distinct from deck 34 (Standard changelings): 100-card singleton, lord-stacking rather than Diligent Zookeeper, which skips all-types creatures (they are Humans).
-#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor A: interaction 12 with Thing Swing and Kellan in, card advantage 11 (the classifier also misses Rashmi's card a turn, and Moonlight Hunt and Ayula's fights, both removal). The letter matches the floor; re-grade after games. Its clear weakness is that the type engine needs Omo or Maskwood Nexus in play: without them only the changelings are all types, and the lords shrink to ordinary anthems. Acceleration is thinner after round 5 (Elvish Archdruid, Torgal and Three Tree Mascot are the creature mana; 36 lands).
+#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor B: interaction 11, card advantage 10. The A sits one band above the floor on interaction the classifier cannot see: Spectral Adversary's phasing, Sharktocrab's repeated tap-downs, Moonlight Hunt and Ayula's fights, and Rashmi's card a turn. Re-grade after games. Its clear weakness is that the type engine needs Omo or Maskwood Nexus in play: without them only the changelings are all types, and the lords shrink to ordinary anthems. Creature mana is now Clement (every Frog taps for creature spells), Elvish Archdruid, Torgal and Three Tree Mascot, with 36 lands.
 #: protect: Maskwood Nexus; Lord of the Unreal; Summon: Leviathan; Kumena, Tyrant of Orazca
 #: notes: 2026-12-09 drafted from the owner's pile (.cycle/omo-analysis.md; board builds/omo) plus owned cards from outside it: Realmwalker, Three Tree Mascot, Changeling Wayfinder, Yavimaya Coast, Thornwood Falls, Otawara, Eclipsed Realms, Evendo; crafts Maskwood Nexus, Masked Vandal, Mistwalker, Mutavault.
 #: notes: Owner benched Oko, Lorwyn Liege on the board; Arcane Adaptation (name Merfolk) holds the slot, which also keeps non-changeling creatures through Summon: Leviathan.
@@ -15,6 +15,7 @@
 #: notes: 2026-12-10 round 3 (owner): −Expansive Reapplication +Glen Elendra Guardian; −Pol Jamaar, Illusionist +Earthshaker Dreadmaw; −Mikey & Don, Party Planners +Territorial Maro; −Traveling Chocobo +Descendants' Path; −Forest +Three Tree City; −Island +Turtle Lair. Card advantage fell 12→11 (Descendants' Path free-casts a creature each upkeep, which the classifier reads as a cheat, not a draw); interaction unchanged.
 #: notes: 2026-12-10 round 4 (owner): −Minas Tirith Garrison +Kindred Discovery; −Seafloor Oracle +Herald of Secret Streams; −Kopala, Warden of Waves +Goldberry, River-Daughter; −Sakashima of a Thousand Faces +Irma, Part-Time Mutant; −Enduring Curiosity +Rashmi, Eternities Crafter; −Mayor of Avabruck +Dionus, Elvish Archdruid; −Territorial Maro +The Watcher in the Water. Owner keeps Mysterio, Absorb Identity, Imperious Perfect, Thranduil's Company, Torgal, Mana Sculpt and Master of the Pearl Trident. Without Sakashima the legend rule is back on, so a copy of a legendary creature dies.
 #: notes: 2026-12-10 round 5 (owner): −Urza's Incubator +Thing Swing; −Kiora +Kellan; −Progenitor Mimic +Serpent of Yawning Depths; −Rofellos +Daughter of the Deep; −Glen Elendra's Answer +Greensleeves; −Thornwood Falls +Prosperous Thief (36 lands); −The Bears of Littjara +Krovikan Mist; −Priest of Titania +Quina, Qu Gourmet. Floor back to A (interaction 12).
+#: notes: 2026-12-10 round 6 (owner): −Koma +Clement, the Worrywort; −Bartz and Boko +Sharktocrab; −Great Divide Guide +Spectral Adversary; −Reflections of Littjara +Adrix and Nev; −Stalactite Dagger +Devil Dinosaur; −Vizier of the Menagerie +Xolatoyac; −The Watcher in the Water +Hulk. Measured floor fell to B (Bartz and Boko was counted removal); the owner chose it over keeping Bartz.
 
 # Commander
 1 Omo, Queen of Vesuva (M3C) 2
@@ -23,7 +24,6 @@
 1 Maskwood Nexus (KHM) 240
 1 Mutable Explorer (ECL) 186
 1 Chomping Changeling (ECL) 172
-1 Stalactite Dagger (ECL) 261
 1 Krovikan Mist (J25) 319
 1 Orvar, the All-Form (KHM) 70
 1 Three Tree Mascot (FDN) 682
@@ -41,7 +41,6 @@
 1 Tendershoot Dryad (RIX) 147
 1 Innkeeper's Talent (BLB) 180
 1 Master of the Pearl Trident (J21) 214
-1 Bartz and Boko (FIN) 175
 1 Roaming Throne (LCI) 258
 1 Docent of Perfection // Final Iteration (SIR) 61
 1 Hamlet Vanguard (VOW) 201
@@ -51,18 +50,19 @@
 1 Herald of Secret Streams (XLN) 59
 1 Daughter of the Deep (MSC) 618
 1 Quina, Qu Gourmet (FIN) 194
+1 Devil Dinosaur (MSC) 719
+1 Hulk, Strongest There Is (MSC) 724
 
 # Ramp
-1 Great Divide Guide (TLA) 181
 1 Elvish Archdruid (FDN) 219
 1 Torgal, A Fine Hound (FIN) 208
 1 Captain Kathryn Janeway (TRK) 187
 1 Thranduil's Company (HOB) 168
 1 The Notary Hobbits (HOB) 131
 1 Prosperous Thief (J25) 346
+1 Clement, the Worrywort (BLB) 209
 
 # Card advantage
-1 Vizier of the Menagerie (FDN) 649
 1 Descendants' Path (TLE) 167
 1 Earthshaker Dreadmaw (LCI) 183
 1 The Theorist, Jace Beleren (FRA) 43
@@ -82,17 +82,18 @@
 1 Glen Elendra Guardian (ECL) 51
 1 Savage Stomp (J25) 710
 1 Thing Swing (MSC) 564
+1 Sharktocrab (RNA) 206
+1 Spectral Adversary (MID) 77
 
 # Copies, protection and bombs
-1 Reflections of Littjara (KHM) 73
+1 Adrix and Nev, Twincasters (SPG) 156
 1 Serpent of Yawning Depths (THB) 291
 1 Irma, Part-Time Mutant (TMC) 12
 1 Kira, Great Glass-Spinner (JMP) 154
 1 Mysterio, Master of Illusion (SPM) 37
-1 Koma, Cosmos Serpent (KHM) 221
 1 Goldberry, River-Daughter (LTR) 52
-1 The Watcher in the Water (LTR) 75
 1 Greensleeves, Maro-Sorcerer (DMC) 27
+1 Xolatoyac, the Smiling Flood (LCC) 8
 
 # Lands
 1 Breeding Pool (EOE) 251

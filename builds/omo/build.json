@@ -1470,9 +1470,9 @@
   },
   "Vizier of the Menagerie": {
    "group": "Card advantage",
-   "text": "Cast creatures from the top of the library and spend any mana on them: card advantage and fixing in a deck that is mostly creatures.",
+   "text": "CUT in round 6 (owner) for Xolatoyac.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "7992a098c279"
    }
   },
   "Viv Vision, Teen Synthezoid": {
@@ -1595,10 +1595,10 @@
    }
   },
   "Echocasting Symposium": {
-   "group": "Copies",
-   "text": "Down from ★★: Reflections of Littjara now does the copy job every turn for less.",
+   "group": "Copies, protection and bombs",
+   "text": "A copy engine at six mana up front; Reflections of Littjara (now cut) did the job cheaper.",
    "graded_at": {
-    "115": "7d40ab11a151"
+    "115": "7992a098c279"
    }
   },
   "Imperious Perfect": {
@@ -1631,9 +1631,9 @@
   },
   "Stalactite Dagger": {
    "group": "Enablers",
-   "text": "Two mana for a changeling token plus Equipment that makes its wearer all types: two enablers, and it moves.",
+   "text": "CUT in round 6 (owner) for Devil Dinosaur.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "7992a098c279"
    }
   },
   "Transdimensional Bovine": {
@@ -1665,10 +1665,10 @@
    }
   },
   "Bartz and Boko": {
-   "group": "Interaction",
-   "text": "Affinity for Birds (all-types creatures count) and an entry trigger where each other Bird deals its power to an opposing creature: removal that scales with the engine.",
+   "group": "Lords and type payoffs",
+   "text": "CUT in round 6 (owner) for Sharktocrab; it was counted removal, so the floor fell to B.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "7992a098c279"
    }
   },
   "Genghis Frog": {
@@ -1868,10 +1868,10 @@
    }
   },
   "Koma, Cosmos Serpent": {
-   "group": "Bodies",
-   "text": "Uncounterable bomb: a 3/3 Serpent every upkeep (each player's), tap-down or indestructible on demand.",
+   "group": "Copies, protection and bombs",
+   "text": "CUT in round 6 (owner) for Clement.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "7992a098c279"
    }
   },
   "Omega, Heartless Evolution": {
@@ -1966,17 +1966,17 @@
    }
   },
   "Moonlit Meditation": {
-   "group": "Copies",
-   "text": "Turns your first token each turn into a copy of the enchanted creature; on a lord or changeling with a token maker (Imperious Perfect, Koma) it copies the engine.",
+   "group": "Copies, protection and bombs",
+   "text": "Turns your first token each turn into a copy of the enchanted creature; with Tendershoot and Quina making tokens every turn it copies a lord, but it is an aura.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "7992a098c279"
    }
   },
   "Paradox Haze": {
    "group": "Copies, protection and bombs",
-   "text": "An extra upkeep each turn: doubles Koma and Tendershoot's upkeep triggers; little else.",
+   "text": "An extra upkeep each turn: doubles Tendershoot's Saproling and Hulk's counter doubling; little else.",
    "graded_at": {
-    "115": "f505650178f4"
+    "115": "7992a098c279"
    }
   },
   "Whirlwind Denial": {
@@ -2079,9 +2079,9 @@
   },
   "Summon: Leviathan": {
    "group": "Interaction",
-   "text": "Chapter I bounces every creature that is not a Kraken, Leviathan, Merfolk, Octopus or Serpent; every all-types creature is all of those, so it stays, and chapters II and III draw for each one that attacks. Unmarked creatures (Great Divide Guide, Quina, Greensleeves, Earthshaker Dreadmaw) bounce too; Koma, its Coils, Serpent of Yawning Depths and the Watcher stay.",
+   "text": "Chapter I bounces every creature that is not a Kraken, Leviathan, Merfolk, Octopus or Serpent; every all-types creature is all of those, so it stays, and chapters II and III draw for each one that attacks. Unmarked creatures (Quina, Greensleeves, Clement, Earthshaker Dreadmaw) bounce too; Serpent of Yawning Depths, Sharktocrab and Xolatoyac stay.",
    "graded_at": {
-    "115": "f505650178f4"
+    "115": "7992a098c279"
    }
   },
   "Astute Terraformer": {
@@ -2100,9 +2100,9 @@
   },
   "Great Divide Guide": {
    "group": "Ramp",
-   "text": "Each land and Ally taps for any colour, and every all-types creature is an Ally: it turns the engine into mana dorks.",
+   "text": "CUT in round 6 (owner) for Spectral Adversary; Manaweft Sliver is the replacement if fixing runs short.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "7992a098c279"
    }
   },
   "Innkeeper's Talent": {
@@ -2184,9 +2184,9 @@
   },
   "Hamlet Vanguard": {
    "group": "Lords and type payoffs",
-   "text": "Two counters per other nontoken Human, on top of every all-types creature; ward 2. Proposed cut for Devil Dinosaur (Hulk would double its counters, so cut it for Devil, not Hulk).",
+   "text": "Kept in round 6: two counters per other nontoken Human, which Hulk doubles every upkeep; ward 2.",
    "graded_at": {
-    "115": "f505650178f4"
+    "115": "7992a098c279"
    }
   },
   "Honored Dreyleader": {
@@ -2246,17 +2246,17 @@
    }
   },
   "Hulk, Strongest There Is": {
-   "group": "Payoffs",
-   "text": "All-types creatures are Gamma, so every upkeep it doubles the +1/+1 counters on each of them.",
+   "group": "Lords and type payoffs",
+   "text": "IN the list (round 6). Every upkeep doubles the +1/+1 counters on each all-types creature (they are all Gamma); Dionus, Innkeeper's Talent and Hamlet Vanguard supply them.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "7992a098c279"
    }
   },
   "Ashaya, Soul of the Wild": {
    "group": "Ramp",
-   "text": "Fights Omo: nontoken creatures become lands, and Omo only makes NONLAND creatures all types. The land half pays only through Great Divide Guide now that Rofellos is cut.",
+   "text": "Fights Omo: nontoken creatures become lands, and Omo only makes NONLAND creatures all types; with Great Divide Guide and Rofellos cut, its land half pays nothing.",
    "graded_at": {
-    "115": "f505650178f4"
+    "115": "7992a098c279"
    }
   },
   "Biogenic Ooze": {
@@ -2324,9 +2324,9 @@
   },
   "Ferrafor, Young Yew": {
    "group": "Copies, protection and bombs",
-   "text": "Seven mana: Saprolings equal to counters on your creatures (everything counters count), and {T} doubles each counter kind on a creature. The Koma slot's cost without Koma's safety.",
+   "text": "Seven mana: Saprolings equal to counters on your creatures, and {T} doubles each counter kind on a creature. Hulk took the counter-doubling job for four.",
    "graded_at": {
-    "115": "f505650178f4"
+    "115": "7992a098c279"
    }
   },
   "Oakhollow Village": {
@@ -2611,9 +2611,9 @@
   },
   "The Watcher in the Water": {
    "group": "Copies, protection and bombs",
-   "text": "IN the list (round 4). All-types creatures are Tentacles and Krakens: each one of yours that dies de-stuns it and stuns an opposing nonland permanent.",
+   "text": "CUT in round 6 for Hulk.",
    "graded_at": {
-    "115": "45d1ec01a3f8"
+    "115": "7992a098c279"
    }
   },
   "Hall of Storm Giants": {
@@ -2736,10 +2736,10 @@
    }
   },
   "Reflections of Littjara": {
-   "group": "Copies",
-   "text": "Copies every spell of the chosen type; changelings are every type, and with Maskwood Nexus out every creature spell is, so every creature you cast comes with a token copy (Sakashima turns off the legend rule for legendary ones). A craft; spice.",
+   "group": "Copies, protection and bombs",
+   "text": "CUT in round 6 (owner) for Adrix and Nev.",
    "graded_at": {
-    "115": "7d40ab11a151"
+    "115": "7992a098c279"
    }
   },
   "Kindred Discovery": {
@@ -2806,17 +2806,17 @@
    }
   },
   "Devil Dinosaur": {
-   "group": "Protection",
-   "text": "Other Dinosaurs get +1/+1 and HEXPROOF, and every all-types creature is a Dinosaur. A craft.",
+   "group": "Lords and type payoffs",
+   "text": "IN the list (round 6). +1/+1 and hexproof to every all-types creature.",
    "graded_at": {
-    "115": "77be0bc390ee"
+    "115": "7992a098c279"
    }
   },
   "Manaweft Sliver": {
    "group": "Ramp",
-   "text": "Every all-types creature (a Sliver) taps for any colour; the same job as Great Divide Guide. A craft.",
+   "text": "Every all-types creature is a Sliver and taps for any colour: with Great Divide Guide and Vizier cut, this is the colour fixing they did, for noncreature spells too. A craft.",
    "graded_at": {
-    "115": "77be0bc390ee"
+    "115": "7992a098c279"
    }
   },
   "Vanquisher's Banner": {
@@ -2982,9 +2982,9 @@
   },
   "Territorial Maro": {
    "group": "Copies, protection and bombs",
-   "text": "CUT in round 4 (owner) for The Watcher in the Water; still a 10/10 for five once Omo marks a land.",
+   "text": "CUT in round 4 (owner); still a 10/10 for five once Omo marks a land.",
    "graded_at": {
-    "115": "45d1ec01a3f8"
+    "115": "7992a098c279"
    }
   },
   "Sphinx of Clear Skies": {
@@ -3101,9 +3101,9 @@
   },
   "Spectral Adversary": {
    "group": "Interaction",
-   "text": "Flash flier that phases out any number of artifacts, creatures or enchantments on either side and grows by that many +1/+1 counters: save your board from a wipe or remove blockers. Four weaknesses on one 2-drop; the tools don't count phasing, so the floor stays B.",
+   "text": "IN the list (round 6). Flash: phase out their blockers or threats, or your own board in response to a wipe, and grow by the same amount.",
    "graded_at": {
-    "115": "7d40ab11a151"
+    "115": "7992a098c279"
    }
   },
   "Kellan, Inquisitive Prodigy // Tail the Suspect": {
@@ -3346,16 +3346,16 @@
   },
   "Quina, Qu Gourmet": {
    "group": "Lords and type payoffs",
-   "text": "IN the list (round 5, for Priest of Titania). A Frog on every token event: Tendershoot, Koma, Biogenic Ooze, Docent, The Theorist, Kellan's Clue, Greensleeves' Badgers.",
+   "text": "IN the list (round 5). A Frog on every token event (Tendershoot, Biogenic Ooze, Docent, The Theorist, Kellan's Clue, Greensleeves' Badgers), doubled with Adrix and Nev; Clement makes every Frog tap for creature mana.",
    "graded_at": {
-    "115": "f505650178f4"
+    "115": "7992a098c279"
    }
   },
   "Clement, the Worrywort": {
    "group": "Ramp",
-   "text": "Owned. Frogs tap for {G} or {U} for creature spells, and every all-types creature and every Quina Frog is a Frog: it replaces the cut Priest and Rofellos many times over. The enter-bounce is optional (up to one), so it can rebuy an enters trigger; a bounced creature loses its everything counter.",
+   "text": "IN the list (round 6, for Koma). Every all-types creature and every Quina Frog is a Frog, so all of them tap for {G} or {U} for creature spells.",
    "graded_at": {
-    "115": "f505650178f4"
+    "115": "7992a098c279"
    }
   },
   "Bred for the Hunt": {
@@ -3374,23 +3374,23 @@
   },
   "Adrix and Nev, Twincasters": {
    "group": "Lords and type payoffs",
-   "text": "Owned. Doubles every token event: Tendershoot, Koma's Coils, Biogenic Ooze, Greensleeves' Badgers, and Quina's Frog. Merfolk Wizard, ward 2.",
+   "text": "IN the list (round 6). Doubles every token event: Tendershoot, Biogenic Ooze, Greensleeves' Badgers and Quina's Frog. Merfolk Wizard, ward 2.",
    "graded_at": {
-    "115": "f505650178f4"
+    "115": "7992a098c279"
    }
   },
   "Ezuri, Claw of Progress": {
    "group": "Lords and type payoffs",
-   "text": "Owned. Experience for each power-2-or-less creature entering (every token, Frog and two-drop), then that many +1/+1 counters each combat: feeds Herald, Hulk and Bred for the Hunt.",
+   "text": "Owned. Experience for each power-2-or-less creature entering (every token, Frog and two-drop), then that many +1/+1 counters each combat: feeds Herald, Hulk and Sharktocrab.",
    "graded_at": {
-    "115": "f505650178f4"
+    "115": "7992a098c279"
    }
   },
   "Sharktocrab": {
    "group": "Interaction",
-   "text": "Each time +1/+1 counters land on it, an opposing creature is tapped and skips an untap; Dionus and Innkeeper's Talent trigger it every turn. An Octopus, so Serpent and Summon: Leviathan treat it as one of yours. The tools count it as nothing.",
+   "text": "IN the list (round 6). Each time +1/+1 counters land on it (Dionus, Innkeeper's Talent, Ezuri if added, Hulk's doubling) an opposing creature is locked down a turn; an Octopus for Serpent and Summon: Leviathan.",
    "graded_at": {
-    "115": "f505650178f4"
+    "115": "7992a098c279"
    }
   },
   "Tanazir Quandrix": {
@@ -3402,9 +3402,9 @@
   },
   "Xolatoyac, the Smiling Flood": {
    "group": "Copies, protection and bombs",
-   "text": "Owned. Untaps every permanent with a counter at your end step (Omo-marked creatures and lands, so mana open on their turn), and its flood counters make their lands Islands for Master of the Pearl Trident. A Serpent.",
+   "text": "IN the list (round 6). Untaps every permanent with a counter at your end step (marked creatures and lands), and flood counters make their lands Islands for Master of the Pearl Trident.",
    "graded_at": {
-    "115": "f505650178f4"
+    "115": "7992a098c279"
    }
   },
   "Vodalian Tide Mage": {
@@ -3963,6 +3963,88 @@
     "Willowrush Verge",
     "Wizard's Retort",
     "Yavimaya Coast"
+   ],
+   "7992a098c279": [
+    "Absorb Identity",
+    "Adrix and Nev, Twincasters",
+    "Attuma, Atlantean Warlord",
+    "Augmenter Pugilist // Echoing Equation",
+    "Ayula, Queen Among Bears",
+    "Beorn the Fierce",
+    "Biogenic Ooze",
+    "Breeding Pool",
+    "Captain Kathryn Janeway",
+    "Chomping Changeling",
+    "Chronicle of Victory",
+    "Clement, the Worrywort",
+    "Daughter of the Deep",
+    "Descendants' Path",
+    "Devil Dinosaur",
+    "Dionus, Elvish Archdruid",
+    "Docent of Perfection // Final Iteration",
+    "Dreamroot Cascade",
+    "Earthshaker Dreadmaw",
+    "Eclipsed Realms",
+    "Elvish Archdruid",
+    "Evendo, Waking Haven",
+    "Forest",
+    "Glen Elendra Guardian",
+    "Goldberry, River-Daughter",
+    "Greensleeves, Maro-Sorcerer",
+    "Hamlet Vanguard",
+    "Herald of Secret Streams",
+    "Hulk, Strongest There Is",
+    "Imperious Perfect",
+    "Innkeeper's Talent",
+    "Irma, Part-Time Mutant",
+    "Island",
+    "Kellan, Inquisitive Prodigy // Tail the Suspect",
+    "Kindred Discovery",
+    "Kira, Great Glass-Spinner",
+    "Krovikan Mist",
+    "Kumena, Tyrant of Orazca",
+    "Lord of the Unreal",
+    "Mana Sculpt",
+    "Maskwood Nexus",
+    "Master of the Pearl Trident",
+    "Moonlight Hunt",
+    "Mutable Explorer",
+    "Mutant Town",
+    "Mutavault",
+    "Mysterio, Master of Illusion",
+    "Oakhollow Village",
+    "Oko, Lorwyn Liege // Oko, Shadowmoor Scion",
+    "Omo, Queen of Vesuva",
+    "Origin of Metalbending",
+    "Orvar, the All-Form",
+    "Otawara, Soaring City",
+    "Prosperous Thief",
+    "Pym Technologies",
+    "Quandrix Charm",
+    "Quina, Qu Gourmet",
+    "Rashmi, Eternities Crafter",
+    "Rikku, Resourceful Guardian",
+    "Roaming Throne",
+    "Savage Stomp",
+    "Serpent of Yawning Depths",
+    "Sharktocrab",
+    "Spectral Adversary",
+    "Summon: Leviathan",
+    "Svyelun of Sea and Sky",
+    "Temple of Mystery",
+    "Tendershoot Dryad",
+    "The Notary Hobbits",
+    "The Theorist, Jace Beleren",
+    "Thing Swing",
+    "Thranduil's Company",
+    "Three Tree City",
+    "Three Tree Mascot",
+    "Torgal, A Fine Hound",
+    "Turtle Lair",
+    "Willowrush Verge",
+    "Wizard's Retort",
+    "Xolatoyac, the Smiling Flood",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -3976,7 +4058,7 @@
   "Vizier of the Menagerie": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "7992a098c279"
    }
   },
   "Viv Vision, Teen Synthezoid": {
@@ -4084,7 +4166,7 @@
   "Echocasting Symposium": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "7992a098c279"
    }
   },
   "Imperious Perfect": {
@@ -4113,8 +4195,8 @@
   },
   "Stalactite Dagger": {
    "S": {
-    "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "m": "★",
+    "graded_at": "7992a098c279"
    }
   },
   "Transdimensional Bovine": {
@@ -4144,7 +4226,7 @@
   "Bartz and Boko": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "7992a098c279"
    }
   },
   "Genghis Frog": {
@@ -4318,7 +4400,7 @@
   "Koma, Cosmos Serpent": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "7992a098c279"
    }
   },
   "Omega, Heartless Evolution": {
@@ -4402,13 +4484,13 @@
   "Moonlit Meditation": {
    "S": {
     "m": "◇",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "7992a098c279"
    }
   },
   "Paradox Haze": {
    "S": {
     "m": "◇",
-    "graded_at": "f505650178f4"
+    "graded_at": "7992a098c279"
    }
   },
   "Whirlwind Denial": {
@@ -4498,7 +4580,7 @@
   "Summon: Leviathan": {
    "S": {
     "m": "★★",
-    "graded_at": "f505650178f4"
+    "graded_at": "7992a098c279"
    }
   },
   "Astute Terraformer": {
@@ -4516,7 +4598,7 @@
   "Great Divide Guide": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "7992a098c279"
    }
   },
   "Innkeeper's Talent": {
@@ -4588,7 +4670,7 @@
   "Hamlet Vanguard": {
    "S": {
     "m": "★★",
-    "graded_at": "f505650178f4"
+    "graded_at": "7992a098c279"
    }
   },
   "Honored Dreyleader": {
@@ -4641,14 +4723,14 @@
   },
   "Hulk, Strongest There Is": {
    "S": {
-    "m": "★",
-    "graded_at": "7d40ab11a151"
+    "m": "★★",
+    "graded_at": "7992a098c279"
    }
   },
   "Ashaya, Soul of the Wild": {
    "S": {
     "m": "◇",
-    "graded_at": "f505650178f4"
+    "graded_at": "7992a098c279"
    }
   },
   "Biogenic Ooze": {
@@ -4708,7 +4790,7 @@
   "Ferrafor, Young Yew": {
    "S": {
     "m": "★",
-    "graded_at": "f505650178f4"
+    "graded_at": "7992a098c279"
    }
   },
   "Oakhollow Village": {
@@ -4954,7 +5036,7 @@
   "The Watcher in the Water": {
    "S": {
     "m": "★",
-    "graded_at": "45d1ec01a3f8"
+    "graded_at": "7992a098c279"
    }
   },
   "Hall of Storm Giants": {
@@ -5061,8 +5143,8 @@
   },
   "Reflections of Littjara": {
    "S": {
-    "m": "★★★",
-    "graded_at": "7d40ab11a151"
+    "m": "★★",
+    "graded_at": "7992a098c279"
    }
   },
   "Kindred Discovery": {
@@ -5122,13 +5204,13 @@
   "Devil Dinosaur": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "7992a098c279"
    }
   },
   "Manaweft Sliver": {
    "S": {
-    "m": "★",
-    "graded_at": "7d40ab11a151"
+    "m": "★★",
+    "graded_at": "7992a098c279"
    }
   },
   "Vanquisher's Banner": {
@@ -5272,7 +5354,7 @@
   "Territorial Maro": {
    "S": {
     "m": "★★",
-    "graded_at": "45d1ec01a3f8"
+    "graded_at": "7992a098c279"
    }
   },
   "Sphinx of Clear Skies": {
@@ -5374,7 +5456,7 @@
   "Spectral Adversary": {
    "S": {
     "m": "★★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "7992a098c279"
    }
   },
   "Kellan, Inquisitive Prodigy // Tail the Suspect": {
@@ -5584,13 +5666,13 @@
   "Quina, Qu Gourmet": {
    "S": {
     "m": "★★",
-    "graded_at": "f505650178f4"
+    "graded_at": "7992a098c279"
    }
   },
   "Clement, the Worrywort": {
    "S": {
     "m": "★★★",
-    "graded_at": "f505650178f4"
+    "graded_at": "7992a098c279"
    }
   },
   "Bred for the Hunt": {
@@ -5608,19 +5690,19 @@
   "Adrix and Nev, Twincasters": {
    "S": {
     "m": "★★",
-    "graded_at": "f505650178f4"
+    "graded_at": "7992a098c279"
    }
   },
   "Ezuri, Claw of Progress": {
    "S": {
     "m": "★★",
-    "graded_at": "f505650178f4"
+    "graded_at": "7992a098c279"
    }
   },
   "Sharktocrab": {
    "S": {
     "m": "★★",
-    "graded_at": "f505650178f4"
+    "graded_at": "7992a098c279"
    }
   },
   "Tanazir Quandrix": {
@@ -5632,7 +5714,7 @@
   "Xolatoyac, the Smiling Flood": {
    "S": {
     "m": "★★",
-    "graded_at": "f505650178f4"
+    "graded_at": "7992a098c279"
    }
   },
   "Vodalian Tide Mage": {
