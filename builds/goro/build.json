@@ -803,6 +803,136 @@
    "name": "Doctor Doom, King of Latveria",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Satoru Umezawa",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Combat Celebrant",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Aggravated Assault",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Relentless Assault",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Savage Beating",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Moraug, Fury of Akoum",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Embercleave",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Raphael, the Nightwatcher",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fury",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Spider-Man 2099",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thousand-Faced Shadow",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Moon-Circuit Hacker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Silver-Fur Master",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kaito, Bane of Nightmares",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Scourge of Valkas",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lathliss, Dragon Queen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goddric, Cloaked Reveler",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan, Soul Aflame",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rivaz of the Claw",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pick Up the Pace",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rankle, Pitiless Trickster",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Olivia, Mobilized for War",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Slickshot Show-Off",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stormchaser Mage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hanweir Garrison",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tilonalli's Summoner",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1897,6 +2027,188 @@
    "graded_at": {
     "builds/goro/seed.txt": "d0f82b903df8"
    }
+  },
+  "Satoru Umezawa": {
+   "group": "Ninjutsu and extra combats",
+   "text": "Every creature card in hand gains ninjutsu {2}{U}{B}: swap an unblocked attacker for a Dragon from hand, which enters attacking and unblocked, so it is a guaranteed Dragon trigger. Digs three cards each turn you ninjutsu.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Combat Celebrant": {
+   "group": "Ninjutsu and extra combats",
+   "text": "Exert to untap everything and take an extra combat: creatures that entered this turn connect again (a second Dragon), and the Dragon Spirit from the first combat attacks too with {1}{R} haste.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Aggravated Assault": {
+   "group": "Ninjutsu and extra combats",
+   "text": "{3}{R}{R}, repeatable: untap and take another combat every turn; a late-game Dragon engine.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Relentless Assault": {
+   "group": "Ninjutsu and extra combats",
+   "text": "A one-shot extra combat for four.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Savage Beating": {
+   "group": "Ninjutsu and extra combats",
+   "text": "During combat: double strike for the team, an extra combat, or both entwined. Each extra damage step is another Dragon.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Moraug, Fury of Akoum": {
+   "group": "Ninjutsu and extra combats",
+   "text": "Landfall extra combats; six mana and needs a land drop each combat.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Embercleave": {
+   "group": "Double strike",
+   "text": "Flash during combat, cheaper per attacker: double strike and trample on a new creature means two damage steps and two Dragons.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Raphael, the Nightwatcher": {
+   "group": "Double strike",
+   "text": "Owned. Attacking creatures have double strike, so every combat with a new creature connecting makes two Dragons; sneak puts him in attacking (entered this turn).",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Fury": {
+   "group": "Double strike",
+   "text": "4 damage divided on entry (removal) on a double striker; evoke for free removal.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Spider-Man 2099": {
+   "group": "Double strike",
+   "text": "Owned. A two-mana double striker with vigilance, but not castable in your first three turns.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Thousand-Faced Shadow": {
+   "group": "Ninjutsu and extra combats",
+   "text": "Owned. A flying ninja that enters attacking and makes a tapped-and-attacking token copy of another attacker after blocks, so the copy is unblocked and connects for a Dragon.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Moon-Circuit Hacker": {
+   "group": "Ninjutsu and extra combats",
+   "text": "Ninjutsu for {U}; draws without a discard the turn it enters.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Silver-Fur Master": {
+   "group": "Ninjutsu and extra combats",
+   "text": "Cheaper ninjutsu and a Ninja/Rogue lord; few ninjas here.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Kaito, Bane of Nightmares": {
+   "group": "Ninjutsu and extra combats",
+   "text": "Owned. A ninjutsu walker that is a 3/4 hexproof creature on your turn and draws when opponents lost life.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Scourge of Valkas": {
+   "group": "Dragon payoffs",
+   "text": "Owned. Each Dragon entering, the commander's Dragon Spirits included, deals damage equal to your Dragon count: removal that repeats every combat.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Lathliss, Dragon Queen": {
+   "group": "Dragon payoffs",
+   "text": "Owned. Each nontoken Dragon entering makes a 5/5 flying Dragon token, and {1}{R} pumps every Dragon.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Goddric, Cloaked Reveler": {
+   "group": "Dragon payoffs",
+   "text": "A haste three-drop that becomes a 4/4 flying Dragon once two permanents entered that turn.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Sarkhan, Soul Aflame": {
+   "group": "Dragon payoffs",
+   "text": "Dragon cost reduction and a copy; a 3-mana body with no evasion.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Rivaz of the Claw": {
+   "group": "Dragon payoffs",
+   "text": "Dragon mana and one Dragon recast from the graveyard each turn; menace.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Pick Up the Pace": {
+   "group": "Card advantage",
+   "text": "When a creature that entered this turn attacks, exile your top card to play: card flow keyed to exactly what this deck does each turn. The tools do not count it.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Rankle, Pitiless Trickster": {
+   "group": "Evasive threats",
+   "text": "A three-mana flier whose entry makes each player discard and sacrifice; haste only if they have no creatures.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Olivia, Mobilized for War": {
+   "group": "Evasive threats",
+   "text": "A flier that gives each entering creature haste and a counter for a discard.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Slickshot Show-Off": {
+   "group": "Evasive threats",
+   "text": "A two-drop flying haste; plot to cast it free later.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Stormchaser Mage": {
+   "group": "Evasive threats",
+   "text": "Owned. A two-drop flying haste with prowess.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Hanweir Garrison": {
+   "group": "Token makers",
+   "text": "Two tapped-and-attacking tokens on every attack.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Tilonalli's Summoner": {
+   "group": "Token makers",
+   "text": "X tapped-and-attacking tokens per attack; mana-hungry.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
   }
  },
  "snapshots": {
@@ -2932,6 +3244,162 @@
    }
   },
   "Doctor Doom, King of Latveria": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Satoru Umezawa": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Combat Celebrant": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Aggravated Assault": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Relentless Assault": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Savage Beating": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Moraug, Fury of Akoum": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Embercleave": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Raphael, the Nightwatcher": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Fury": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Spider-Man 2099": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Thousand-Faced Shadow": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Moon-Circuit Hacker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Silver-Fur Master": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Kaito, Bane of Nightmares": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Scourge of Valkas": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Lathliss, Dragon Queen": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Goddric, Cloaked Reveler": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Sarkhan, Soul Aflame": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Rivaz of the Claw": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Pick Up the Pace": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Rankle, Pitiless Trickster": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Olivia, Mobilized for War": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Slickshot Show-Off": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Stormchaser Mage": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Hanweir Garrison": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Tilonalli's Summoner": {
    "S": {
     "m": "◇",
     "graded_at": "97d6efef1740"
