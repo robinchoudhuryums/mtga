@@ -1226,6 +1226,216 @@
    "graded_at": {
     "builds/goro/seed.txt": "d0f82b903df8"
    }
+  },
+  "Gallia, the Merrymaker": {
+   "group": "Haste and speed",
+   "text": "Puts a counter on a creature that entered this turn (a modification for Goro-Goro, Disciple); otherwise haste redundancy.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Goro-Goro, Disciple of Ryusei": {
+   "group": "Haste and speed",
+   "text": "Team haste for {R}, cheaper than the commander's {1}{R}, and a 5/5 flying Dragon Spirit for {3}{R}{R} with an attacking modified creature.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Hazoret, Godseeker": {
+   "group": "Evasive threats",
+   "text": "{1},{T}: a power-2-or-less creature can't be blocked: cast a two-drop, give it haste and make it unblockable for a Dragon. Hazoret itself rarely attacks.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Magda, the Hoardmaster": {
+   "group": "Token makers",
+   "text": "Treasure on crimes, and three Treasures make a 4/4 flying haste Dragon; slow.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Moku, Meandering Drummer": {
+   "group": "Haste and speed",
+   "text": "Team haste on a noncreature spell for {1}; redundant.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Resilient Roadrunner": {
+   "group": "Evasive threats",
+   "text": "Haste, and {3} makes it unblockable except by haste creatures.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Reverberating Summons": {
+   "group": "Haste and speed",
+   "text": "A 3/3 haste after two spells in a turn.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Samut, Hazoret's Champion": {
+   "group": "Haste and speed",
+   "text": "Team haste on a two-drop, saving the commander's {1}{R} every turn.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Speed, Young Avenger": {
+   "group": "Evasive threats",
+   "text": "Makes a haste creature unblockable by non-haste creatures after a noncreature spell, for {1}.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Tasha Yar, Out of Time": {
+   "group": "Haste and speed",
+   "text": "A haste two-drop with a small death bonus.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Tempestra, Dame of Games": {
+   "group": "Copy effects",
+   "text": "Hasty copies, but each costs an artifact.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Chandra's Emberling": {
+   "group": "Haste and speed",
+   "text": "A haste three-drop that grows on noncreature spells.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Captain Lannery Storm": {
+   "group": "Haste and speed",
+   "text": "Haste and a Treasure every attack.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Chandra, Acolyte of Flame": {
+   "group": "Planeswalkers",
+   "text": "Two 1/1 haste Elementals every turn (they entered this turn), but ground and short-lived.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Cursed Mirror": {
+   "group": "Copy effects",
+   "text": "A mana rock that can enter as a hasty copy of your best flier, which connects for a Dragon.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Devilish Valet": {
+   "group": "Haste and speed",
+   "text": "Trample haste whose power doubles per entering creature; a combo piece.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Gornog, the Red Reaper": {
+   "group": "Haste and speed",
+   "text": "Warrior evasion; few Warriors.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Howlsquad Heavy": {
+   "group": "Token makers",
+   "text": "A Goblin token each combat that must attack (it entered this turn); ground.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Laelia, the Blade Reforged": {
+   "group": "Haste and speed",
+   "text": "Haste and card flow on every attack.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Krenko, Baron of Tin Street": {
+   "group": "Token makers",
+   "text": "Goblins from artifacts dying; few artifacts.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Loki, God of Lies": {
+   "group": "Copy effects",
+   "text": "Steals creatures your spells target; stolen creatures did not enter (error 2).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Relic Robber": {
+   "group": "Haste and speed",
+   "text": "Haste three-drop that gives them a bad token.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Rhuk, Hexgold Nabber": {
+   "group": "Haste and speed",
+   "text": "Equipment-mover with few Equipment.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Screaming Nemesis": {
+   "group": "Haste and speed",
+   "text": "A three-drop haste that punishes blocks and removal by redirecting damage.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Samurai's Katana": {
+   "group": "Token makers",
+   "text": "Makes a 1/1 Hero equipped to +2/+2, trample and haste: a token that enters, attacks and tramples over for a Dragon; also a modification for Goro-Goro, Disciple.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Valduk, Keeper of the Flame": {
+   "group": "Token makers",
+   "text": "Hasty Elementals only with Auras or Equipment attached.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Worf, Intelligence Contractor": {
+   "group": "Copy effects",
+   "text": "Steals small creatures; they did not enter (error 2).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Whirlwind, Killer Cyclone": {
+   "group": "Evasive threats",
+   "text": "When creatures that entered this turn attack, target creature can't block: written for this commander. A haste three-drop.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Chandra, Spark Hunter": {
+   "group": "Planeswalkers",
+   "text": "Vehicle tokens that need crewing.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Enduring Courage": {
+   "group": "Anthems and haste",
+   "text": "Every creature that enters gets +2/+0 and haste, and it comes back as an enchantment when it dies.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
   }
  },
  "snapshots": {
@@ -1593,6 +1803,186 @@
   "Draconautics Engineer": {
    "S": {
     "m": "★",
+    "graded_at": null
+   }
+  },
+  "Gallia, the Merrymaker": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Goro-Goro, Disciple of Ryusei": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Hazoret, Godseeker": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Magda, the Hoardmaster": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Moku, Meandering Drummer": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Resilient Roadrunner": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Reverberating Summons": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Samut, Hazoret's Champion": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Speed, Young Avenger": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Tasha Yar, Out of Time": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Tempestra, Dame of Games": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Chandra's Emberling": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Captain Lannery Storm": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Chandra, Acolyte of Flame": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Cursed Mirror": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Devilish Valet": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Gornog, the Red Reaper": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Howlsquad Heavy": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Laelia, the Blade Reforged": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Krenko, Baron of Tin Street": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Loki, God of Lies": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Relic Robber": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Rhuk, Hexgold Nabber": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Screaming Nemesis": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Samurai's Katana": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Valduk, Keeper of the Flame": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Worf, Intelligence Contractor": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Whirlwind, Killer Cyclone": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Chandra, Spark Hunter": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Enduring Courage": {
+   "S": {
+    "m": "★★",
     "graded_at": null
    }
   }

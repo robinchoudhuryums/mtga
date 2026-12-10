@@ -64,3 +64,6 @@ Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ ma
 
 ### Batch 2 (cards 31–60)
 ★★★ Storm Fleet Sprinter (haste + unblockable), Brudiclad (turns every token into a 5/5 flying Dragon Spirit). ★★ Saheeli, Jewel of Avishkar; Iron Man; The Locust God; Stingerquill Charm; Ingris Stingerquill; Olivia; Zagras; Maestros Diabolist. ★ Gray and Adira; Rootha; Banescale Serpent; Dreadhorde Butcher; Duras Sisters; Choreographed Sparks; Cunning Coyote; D-7 Battle Cruiser; Draconautics Engineer. ◇/△ the rest (haste granters redundant with the commander, rule 4).
+
+### Batch 3 (cards 61–90)
+★★★ Whirlwind, Killer Cyclone (entered-this-turn attackers make a blocker unable to block). ★★ Goro-Goro, Disciple of Ryusei; Hazoret, Godseeker; Cursed Mirror; Screaming Nemesis; Samurai's Katana; Enduring Courage. ★ Resilient Roadrunner; Samut; Captain Lannery Storm; Chandra, Acolyte of Flame; Howlsquad Heavy; Laelia. ◇/△ the rest.
