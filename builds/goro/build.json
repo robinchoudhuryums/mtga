@@ -1016,6 +1016,216 @@
    "graded_at": {
     "builds/goro/seed.txt": "d0f82b903df8"
    }
+  },
+  "Gray and Adira, Forever Joined": {
+   "group": "Copy effects",
+   "text": "After a noncreature spell (walkers count), copies a creature each combat with haste; a copy of a flier enters and connects for a Dragon.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Storm Fleet Sprinter": {
+   "group": "Evasive threats",
+   "text": "Haste and can't be blocked on a three-drop: the cleanest guaranteed Dragon the turn it is cast.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Rootha, Mastering the Moment": {
+   "group": "Token makers",
+   "text": "A flying haste Elemental token after an instant or sorcery; few such spells here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Saheeli, Jewel of Avishkar": {
+   "group": "Token makers",
+   "text": "Every noncreature spell (each walker) makes a 1/1 flying Thopter with haste: a token that enters and connects.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Banescale Serpent": {
+   "group": "Evasive threats",
+   "text": "5/5 vigilance haste with protection from their most common type; often unblockable in practice, but five mana for no other text.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Iron Man, Titan of Innovation": {
+   "group": "Evasive threats",
+   "text": "4/4 flying haste that makes a Treasure each attack.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "The Locust God": {
+   "group": "Token makers",
+   "text": "Every card drawn makes a 1/1 flying haste Insect: draw on your turn before combat and each one is a Dragon trigger. Returns when it dies.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Brudiclad, Telchor Engineer": {
+   "group": "Token makers",
+   "text": "Makes a Myr each combat, gives tokens haste, and can turn every token into a copy of one: make them all 5/5 flying Dragon Spirits, and the new Myr connects for another Dragon.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Vision Quest": {
+   "group": "Copy effects",
+   "text": "An artifact-creature tutor with few artifact creatures to find.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Dreadhorde Butcher": {
+   "group": "Haste and speed",
+   "text": "A two-drop with haste that grows; ground, so it needs help to connect.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Gastal Thrillseeker": {
+   "group": "Haste and speed",
+   "text": "Haste only at max speed.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Stingerquill Charm": {
+   "group": "Interaction",
+   "text": "3 damage, a deathtouch trick, or a haste Cadet: removal that can also be a Dragon trigger.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "The Duras Sisters": {
+   "group": "Token makers",
+   "text": "A two-drop that leaves a 2/1 haste token when it dies.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ingris Stingerquill": {
+   "group": "Evasive threats",
+   "text": "A flier that pings each opponent per attacker; {4} makes a Cadet and gives the team haste.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Chainer, Nightmare Adept": {
+   "group": "Recursion",
+   "text": "Recasts creatures from the graveyard with haste; a discard engine, not this plan.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Olivia, Crimson Bride": {
+   "group": "Evasive threats",
+   "text": "Flying haste; each attack returns a creature tapped and attacking (it entered this turn), so every swing is a Dragon chance.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Zagras, Thief of Heartbeats": {
+   "group": "Evasive threats",
+   "text": "Flying deathtouch haste that gives the team deathtouch, which makes blocking your new creatures costly.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Maestros Diabolist": {
+   "group": "Token makers",
+   "text": "Each attack makes a tapped-and-attacking Devil (entered this turn); with deathtouch and haste on a three-drop.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Cormela, Glamour Thief": {
+   "group": "Haste and speed",
+   "text": "Spell mana for instants and sorceries; few here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Bloodlust Inciter": {
+   "group": "Haste and speed",
+   "text": "A one-drop haste granter; the commander already does this.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Goblin Bushwhacker": {
+   "group": "Haste and speed",
+   "text": "Kicked, team +1/+0 and haste; redundant with the commander's ability (rule 4).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Hammerhand": {
+   "group": "Anthems and haste",
+   "text": "One creature can't block this turn and the enchanted one has haste.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Rabbit Battery": {
+   "group": "Haste and speed",
+   "text": "A haste one-drop that becomes haste equipment; counts as a modification for Goro-Goro, Disciple.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Swiftspear's Teachings": {
+   "group": "Haste and speed",
+   "text": "One creature gains haste and you draw; a cantrip.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Alex Wilder, Runaway": {
+   "group": "Haste and speed",
+   "text": "Pumps creatures not cast from hand; few here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Big Spender": {
+   "group": "Haste and speed",
+   "text": "A two-drop haste that makes Treasure when blocked.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Choreographed Sparks": {
+   "group": "Copy effects",
+   "text": "Copies a creature spell with haste: a copy of a flier enters and connects.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Cunning Coyote": {
+   "group": "Haste and speed",
+   "text": "A haste two-drop that gives another creature haste and +1/+1; plot lets it arrive free later.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "D-7 Battle Cruiser": {
+   "group": "Token makers",
+   "text": "Once stationed, a 2/1 haste Klingon every combat.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Draconautics Engineer": {
+   "group": "Token makers",
+   "text": "{R}: team haste; {3}{R}: a 4/4 flying Dragon token once.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
   }
  },
  "snapshots": {
@@ -1203,6 +1413,186 @@
   "Sala, Deck Boss": {
    "S": {
     "m": "△",
+    "graded_at": null
+   }
+  },
+  "Gray and Adira, Forever Joined": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Storm Fleet Sprinter": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Rootha, Mastering the Moment": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Saheeli, Jewel of Avishkar": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Banescale Serpent": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Iron Man, Titan of Innovation": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "The Locust God": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Brudiclad, Telchor Engineer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Vision Quest": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Dreadhorde Butcher": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Gastal Thrillseeker": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Stingerquill Charm": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "The Duras Sisters": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Ingris Stingerquill": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Chainer, Nightmare Adept": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Olivia, Crimson Bride": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Zagras, Thief of Heartbeats": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Maestros Diabolist": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Cormela, Glamour Thief": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Bloodlust Inciter": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Goblin Bushwhacker": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Hammerhand": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Rabbit Battery": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Swiftspear's Teachings": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Alex Wilder, Runaway": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Big Spender": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Choreographed Sparks": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Cunning Coyote": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "D-7 Battle Cruiser": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Draconautics Engineer": {
+   "S": {
+    "m": "★",
     "graded_at": null
    }
   }

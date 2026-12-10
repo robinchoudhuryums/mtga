@@ -61,3 +61,6 @@ Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ ma
 
 ### Batch 1 (cards 1–30)
 ★★★ Kaito Shizuki, Kaito, Cunning Infiltrator (unblockable Ninja / unblockable new creature). ★★ Ashiok, Nightmare Muse; Nicol Bolas, Dragon-God; Nicol Bolas, the Ravager; The Theorist; Ajani Unrelenting; Ugin, Eye of the Storms; Kaza; L'Rell; Dragonlord Kolaghan; Lightning Stormkin; Sprite Dragon; Malcolm; Frostcliff Siege. ★ Ob Nixilis; Bolas God-Pharaoh; Angrath; Teferi, Master of Time; Jace, Arcane Strategist; Darklight Phoenix; Frostbite Pyromental. ◇ Ashiok, Nightmare Weaver; Tasha; Teferi, Temporal Pilgrim; Sanctum Lurker; Ayara; Stormcatch Mentor. △ Karn, the Great Creator; Sala.
+
+### Batch 2 (cards 31–60)
+★★★ Storm Fleet Sprinter (haste + unblockable), Brudiclad (turns every token into a 5/5 flying Dragon Spirit). ★★ Saheeli, Jewel of Avishkar; Iron Man; The Locust God; Stingerquill Charm; Ingris Stingerquill; Olivia; Zagras; Maestros Diabolist. ★ Gray and Adira; Rootha; Banescale Serpent; Dreadhorde Butcher; Duras Sisters; Choreographed Sparks; Cunning Coyote; D-7 Battle Cruiser; Draconautics Engineer. ◇/△ the rest (haste granters redundant with the commander, rule 4).
