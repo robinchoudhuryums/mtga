@@ -1709,9 +1709,9 @@
   },
   "Sab-Sunen, Luxa Embodied": {
    "group": "Card advantage",
-   "text": "Indestructible 6/6 that draws two every other turn; an everything counter on it changes the parity, so you can choose which turns it attacks.",
+   "text": "Indestructible 6/6 that draws two on odd counter counts. Anti-synergy: Innkeeper's Talent level 3 doubles its counter to two, so the count stays even and it never draws (it can always attack).",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "b2cbb19df767"
    }
   },
   "Tatyova, Benthic Druid": {
@@ -1904,10 +1904,10 @@
    }
   },
   "Reservoir Kraken": {
-   "group": "Bodies",
-   "text": "A 4-mana 6/6 trample with ward 2; the opponent can tap it down by giving you a Fish.",
+   "group": "Copies, protection and bombs",
+   "text": "A 4-mana 6/6 trample ward 2 and a Kraken spell for Kiora; the opponent decides when to hand you an unblockable Fish.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "b2cbb19df767"
    }
   },
   "The Blue Spirit": {
@@ -2100,10 +2100,10 @@
    }
   },
   "Dionus, Elvish Archdruid": {
-   "group": "Ramp",
-   "text": "Elves untap the first time they tap on your turn, with a counter: Priest of Titania and Elvish Archdruid tap twice.",
+   "group": "Lords and type payoffs",
+   "text": "Every all-types creature is an Elf, so each one untaps the first time it taps on your turn and gets a +1/+1 counter: team pseudo-vigilance, counters for Herald and Hulk, and Elf dorks tap twice.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "b2cbb19df767"
    }
   },
   "Dwynen, Gilt-Leaf Daen": {
@@ -2129,9 +2129,9 @@
   },
   "Ashaya, Soul of the Wild": {
    "group": "Ramp",
-   "text": "Makes every nontoken creature a Forest land: Rofellos and Great Divide Guide then turn the whole board into mana. Creatures also become land targets for Omo.",
+   "text": "Fights Omo: nontoken creatures become lands, and Omo only makes NONLAND creatures all types, so her counters stop granting types while Ashaya is out. The land half pays (Great Divide Guide makes every creature tap for any colour; Rofellos counts them as Forests).",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "b2cbb19df767"
    }
   },
   "Biogenic Ooze": {
@@ -2240,17 +2240,17 @@
    }
   },
   "The Bears of Littjara": {
-   "group": "Payoffs",
-   "text": "A changeling token, then every Shapeshifter (changelings and everything-counter creatures) becomes a 4/4, then every power-4 creature hits one target: removal from the engine.",
+   "group": "Enablers",
+   "text": "Keep: one of the few changeling sources (a changeling token), chapter II makes Shapeshifters base 4/4, and chapter III is the list's only planeswalker answer.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "b2cbb19df767"
    }
   },
   "Rashmi, Eternities Crafter": {
    "group": "Card advantage",
-   "text": "Your first spell each turn reveals and may cast a cheaper card free.",
+   "text": "Your first spell each turn is worth a card: a free spell if the top card is cheaper, else it goes to hand. The tools read it as a cheat, so card advantage reads one low.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "b2cbb19df767"
    }
   },
   "Mindspring Merfolk": {
@@ -2485,10 +2485,10 @@
    }
   },
   "The Watcher in the Water": {
-   "group": "Bodies",
-   "text": "A 9/9 that starts with nine stun counters; Tentacles on off-turn draws (The Theorist gives one each opponent turn).",
+   "group": "Copies, protection and bombs",
+   "text": "All-types creatures are Tentacles and Krakens: each of yours that dies de-stuns the Watcher and stuns an opposing nonland permanent, so a wipe becomes a mass stun.",
    "graded_at": {
-    "builds/omo/seed.txt": "b0a8af3fa1b7"
+    "115": "b2cbb19df767"
    }
   },
   "Hall of Storm Giants": {
@@ -3824,7 +3824,7 @@
   "Sab-Sunen, Luxa Embodied": {
    "S": {
     "m": "★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Tatyova, Benthic Druid": {
@@ -3991,8 +3991,8 @@
   },
   "Reservoir Kraken": {
    "S": {
-    "m": "◇",
-    "graded_at": "7d40ab11a151"
+    "m": "★",
+    "graded_at": "b2cbb19df767"
    }
   },
   "The Blue Spirit": {
@@ -4159,8 +4159,8 @@
   },
   "Dionus, Elvish Archdruid": {
    "S": {
-    "m": "★",
-    "graded_at": "7d40ab11a151"
+    "m": "★★",
+    "graded_at": "b2cbb19df767"
    }
   },
   "Dwynen, Gilt-Leaf Daen": {
@@ -4183,8 +4183,8 @@
   },
   "Ashaya, Soul of the Wild": {
    "S": {
-    "m": "★",
-    "graded_at": "7d40ab11a151"
+    "m": "◇",
+    "graded_at": "b2cbb19df767"
    }
   },
   "Biogenic Ooze": {
@@ -4280,13 +4280,13 @@
   "The Bears of Littjara": {
    "S": {
     "m": "★★",
-    "graded_at": "7d40ab11a151"
+    "graded_at": "b2cbb19df767"
    }
   },
   "Rashmi, Eternities Crafter": {
    "S": {
-    "m": "★",
-    "graded_at": "7d40ab11a151"
+    "m": "★★",
+    "graded_at": "b2cbb19df767"
    }
   },
   "Mindspring Merfolk": {
@@ -4489,8 +4489,8 @@
   },
   "The Watcher in the Water": {
    "S": {
-    "m": "◇",
-    "graded_at": "7d40ab11a151"
+    "m": "★",
+    "graded_at": "b2cbb19df767"
    }
   },
   "Hall of Storm Giants": {
