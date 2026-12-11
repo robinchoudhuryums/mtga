@@ -1253,10 +1253,10 @@
    }
   },
   "Lightning Stormkin": {
-   "group": "Evasive threats",
-   "text": "IN the list (draft). A two-drop 2/2 with flying and haste: an early Dragon.",
+   "group": "Haste and speed",
+   "text": "CUT in round 3 for Spider-Punk: a 2/1 flying haste body with nothing else.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "fab54fb493bd"
    }
   },
   "Stormcatch Mentor": {
@@ -1317,9 +1317,9 @@
   },
   "Rootha, Mastering the Moment": {
    "group": "Token makers",
-   "text": "A flying haste Elemental token after an instant or sorcery; few such spells here.",
+   "text": "IN the list (round 3). After a precombat instant or sorcery, a flying haste Elemental enters at combat.",
    "graded_at": {
-    "builds/goro/seed.txt": "d0f82b903df8"
+    "116": "fab54fb493bd"
    }
   },
   "Saheeli, Jewel of Avishkar": {
@@ -1337,10 +1337,10 @@
    }
   },
   "Iron Man, Titan of Innovation": {
-   "group": "Evasive threats",
-   "text": "IN the list (draft). 4/4 flying haste that makes a Treasure each attack.",
+   "group": "Haste and speed",
+   "text": "CUT in round 3 for Highway Reaver, which does the same flying job for one mana less; the artifact chain rarely had targets.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "fab54fb493bd"
    }
   },
   "The Locust God": {
@@ -1499,9 +1499,9 @@
   },
   "D-7 Battle Cruiser": {
    "group": "Token makers",
-   "text": "Once stationed, a 2/1 haste Klingon every combat.",
+   "text": "IN the list (round 3). Stationed to 3, it makes a hasty 2/1 Klingon at every combat: a fresh creature each turn that can trigger Goro.",
    "graded_at": {
-    "builds/goro/seed.txt": "d0f82b903df8"
+    "116": "fab54fb493bd"
    }
   },
   "Draconautics Engineer": {
@@ -1534,9 +1534,9 @@
   },
   "Magda, the Hoardmaster": {
    "group": "Token makers",
-   "text": "Treasure on crimes, and three Treasures make a 4/4 flying haste Dragon; slow.",
+   "text": "IN the list (round 3). A Treasure on each crime (removal aimed at their side), and three Treasures make a 4/4 flying haste Dragon before combat.",
    "graded_at": {
-    "builds/goro/seed.txt": "d0f82b903df8"
+    "116": "fab54fb493bd"
    }
   },
   "Moku, Meandering Drummer": {
@@ -1597,9 +1597,9 @@
   },
   "Captain Lannery Storm": {
    "group": "Mana and fixing",
-   "text": "Haste, so it triggers Goro the turn it lands, and a Treasure every attack: any-colour mana on a body that fits the plan. Pick for the Cursed Mirror slot; Mirror's hasty copy is on-plan too, so this one is closer.",
+   "text": "Haste, so it triggers Goro the turn it lands, and a Treasure every attack. Passed over for Professional Face-Breaker in round 3; still the best spare Treasure creature.",
    "graded_at": {
-    "116": "14c008528a70"
+    "116": "fab54fb493bd"
    }
   },
   "Chandra, Acolyte of Flame": {
@@ -1610,17 +1610,17 @@
    }
   },
   "Cursed Mirror": {
-   "group": "Copy effects",
-   "text": "IN the list (draft). A mana rock that can enter as a hasty copy of your best flier, which connects for a Dragon.",
+   "group": "Mana and fixing",
+   "text": "CUT in round 3 for Professional Face-Breaker. Its hasty copy did fit the plan; the slot went to a Treasure maker.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "fab54fb493bd"
    }
   },
   "Devilish Valet": {
    "group": "Haste and speed",
-   "text": "Trample haste whose power doubles per entering creature; a combo piece.",
+   "text": "IN the list (round 3). Trample and haste, and its power doubles for every creature that enters: the Klingons, Rootha's Elemental and Kari Zev's Ragavan all arrive at combat.",
    "graded_at": {
-    "builds/goro/seed.txt": "d0f82b903df8"
+    "116": "fab54fb493bd"
    }
   },
   "Gornog, the Red Reaper": {
@@ -1827,10 +1827,10 @@
    }
   },
   "Tannuk, Steadfast Second": {
-   "group": "Anthems and haste",
-   "text": "IN the list (draft). Team haste, and warp {2}{R} on red creatures: cast a big flier cheaply, attack, recast it later.",
+   "group": "Haste and speed",
+   "text": "CUT in round 3 for Thousand-Faced Shadow.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "fab54fb493bd"
    }
   },
   "The Fire Crystal": {
@@ -1849,9 +1849,9 @@
   },
   "Thundering Raiju": {
    "group": "Haste and speed",
-   "text": "Haste 3/3 that pings per modified creature.",
+   "text": "IN the list (round 3). Haste; each attack puts a counter on a creature and drains for every modified creature.",
    "graded_at": {
-    "builds/goro/seed.txt": "d0f82b903df8"
+    "116": "fab54fb493bd"
    }
   },
   "Wartime Protestors": {
@@ -1891,9 +1891,9 @@
   },
   "Dragonwing Glider": {
    "group": "Token makers",
-   "text": "IN the list (draft). Makes a 2/2 Rebel equipped to a 4/4 flying haste: a token that enters and connects for a Dragon the turn you cast it.",
+   "text": "CUT in round 3 for Thundering Raiju: five mana, and a five-mana equip.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "fab54fb493bd"
    }
   },
   "Glorybringer": {
@@ -2016,10 +2016,10 @@
    }
   },
   "Chandra, Flameshaper": {
-   "group": "Planeswalkers",
-   "text": "IN the list (draft). +1 makes a hasty copy of a creature each turn (copy a flier for a Dragon); −4 is 8 damage divided; +2 ramps and draws.",
+   "group": "Token makers",
+   "text": "CUT in round 3 for Rootha: seven mana for a hasty copy that Rootha and Orthion make for four.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "fab54fb493bd"
    }
   },
   "Pah-Wraith": {
@@ -2059,9 +2059,9 @@
   },
   "Spider-Punk": {
    "group": "Haste and speed",
-   "text": "Riot two-drop; your spells can't be countered.",
+   "text": "IN the list (round 3). Riot gives haste; stops counterspells and damage prevention.",
    "graded_at": {
-    "builds/goro/seed.txt": "d0f82b903df8"
+    "116": "fab54fb493bd"
    }
   },
   "How to Start a Riot": {
@@ -2192,9 +2192,9 @@
   },
   "Combat Celebrant": {
    "group": "Ninjutsu and extra combats",
-   "text": "Exert to untap everything and take an extra combat: creatures that entered this turn connect again (a second Dragon), and the Dragon Spirit from the first combat attacks too with {1}{R} haste.",
+   "text": "IN the list (round 3). Exert to untap everything and take an extra combat: creatures that entered this turn connect again for a second Dragon.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "fab54fb493bd"
    }
   },
   "Aggravated Assault": {
@@ -2255,9 +2255,9 @@
   },
   "Thousand-Faced Shadow": {
    "group": "Ninjutsu and extra combats",
-   "text": "Owned. A flying ninja that enters attacking and makes a tapped-and-attacking token copy of another attacker after blocks, so the copy is unblocked and connects for a Dragon.",
+   "text": "IN the list (round 3). Ninjutsu puts it in attacking and unblocked, and it copies another attacker, which enters attacking too.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "fab54fb493bd"
    }
   },
   "Moon-Circuit Hacker": {
@@ -2506,10 +2506,10 @@
    }
   },
   "Highway Reaver": {
-   "group": "Dragon payoffs",
-   "text": "A 4-mana flying Dragon that gives a graveyard creature unearth on entry and attack; an unearthed creature returns with haste (entered this turn).",
+   "group": "Haste and speed",
+   "text": "IN the list (round 3). Flying; unearth brings a dead creature back with haste, and it counts as entering this turn.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "fab54fb493bd"
    }
   },
   "Possibility Technician": {
@@ -2542,23 +2542,23 @@
   },
   "Dragon's Hoard": {
    "group": "Mana and fixing",
-   "text": "Taps for any colour, and every Dragon entering adds a gold counter: Goro's Dragon Spirits, Magda's Scorpion Dragons and ten Dragon cards. Each counter is a card. Fixing that turns into card advantage once the engine runs. Best replacement for Arcane Signet.",
+   "text": "IN the list (round 3). Any colour, and every Dragon entering (Goro's Dragon Spirits, Magda's Dragons, ten Dragon cards) becomes a card later. The deck's only rock now.",
    "graded_at": {
-    "116": "14c008528a70"
+    "116": "fab54fb493bd"
    }
   },
   "Professional Face-Breaker": {
    "group": "Mana and fixing",
-   "text": "Its trigger is the same event as Goro's (creatures dealing combat damage to a player): a Treasure each such combat, and Treasures turn into impulse draws. Menace helps it connect. No haste of its own.",
+   "text": "IN the list (round 3). A Treasure on the same event Goro triggers on, and Treasures turn into impulse draws.",
    "graded_at": {
-    "116": "14c008528a70"
+    "116": "fab54fb493bd"
    }
   },
   "Prosperous Thief": {
    "group": "Mana and fixing",
-   "text": "Ninjutsu {1}{U}, cheaper than Satoru's, so it enters attacking: a sure Goro trigger, plus a Treasure when it or another Ninja connects. Ninjas here: Thousand-Faced Shadow, Satoru Umezawa, Kaito's tokens.",
+   "text": "Ninjutsu {1}{U}, cheaper than Satoru's: a sure Goro trigger, plus a Treasure when a Ninja connects (Thousand-Faced Shadow, Satoru, Kaito's tokens). Owner wants it in; first-choice cut is Ashiok.",
    "graded_at": {
-    "116": "14c008528a70"
+    "116": "fab54fb493bd"
    }
   },
   "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
@@ -2570,9 +2570,9 @@
   },
   "Dragonstorm Globe": {
    "group": "Mana and fixing",
-   "text": "Any colour, and Dragons enter with a +1/+1 counter, which makes them modified for Thundering Raiju. Owned. Weaker than Dragon's Hoard: a counter instead of a card.",
+   "text": "Any colour, and Dragons enter with a counter, which makes them modified for Thundering Raiju. Owned. A counter instead of Dragon's Hoard's card.",
    "graded_at": {
-    "116": "14c008528a70"
+    "116": "fab54fb493bd"
    }
   },
   "Relic of Legends": {
@@ -2865,6 +2865,98 @@
     "Whirlwind, Killer Cyclone",
     "Xander's Lounge",
     "Zagras, Thief of Heartbeats"
+   ],
+   "fab54fb493bd": [
+    "Ajani Unrelenting",
+    "Ashiok, Nightmare Muse",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Brudiclad, Telchor Engineer",
+    "Combat Celebrant",
+    "Command Tower",
+    "Cosmic Sovereign",
+    "D-7 Battle Cruiser",
+    "Darkslick Shores",
+    "Devilish Valet",
+    "Dragon's Hoard",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Elektra, Daughter of the Hand",
+    "Embercleave",
+    "Fabled Passage",
+    "Fiery Confluence",
+    "Fiery Islet",
+    "Frostcliff Siege",
+    "Glorybringer",
+    "Go for the Throat",
+    "Goldspan Dragon",
+    "Goro-Goro and Satoru",
+    "Goro-Goro, Disciple of Ryusei",
+    "Haunted Ridge",
+    "Hazoret, Godseeker",
+    "Heartless Act",
+    "Highway Reaver",
+    "Ingris Stingerquill",
+    "Island",
+    "Kaito Shizuki",
+    "Kaito, Cunning Infiltrator",
+    "Kari Zev, Crew of Two",
+    "Kaza, Roil Chaser",
+    "Kolaghan's Command",
+    "L'Rell, Fierce Visionary",
+    "Lightning Bolt",
+    "Maestros Diabolist",
+    "Magda, the Hoardmaster",
+    "Malcolm, the Eyes",
+    "Mana Confluence",
+    "Manaform Hellkite",
+    "Mountain",
+    "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+    "Nova Hellkite",
+    "Olivia, Crimson Bride",
+    "Orthion, Hero of Lavabrink",
+    "Pick Up the Pace",
+    "Prismatic Vista",
+    "Professional Face-Breaker",
+    "Ragavan, Nimble Pilferer",
+    "Raphael, the Nightwatcher",
+    "Rekindling Phoenix",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rogue Class",
+    "Rootha, Mastering the Moment",
+    "Samurai's Katana",
+    "Sarkhan, the Dragonspeaker",
+    "Satoru Umezawa",
+    "Scourge of Valkas",
+    "Screaming Nemesis",
+    "Shipwreck Marsh",
+    "Shivan Devastator",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Smoldering Marsh",
+    "Spider-Man, Web-Spinner",
+    "Spider-Punk",
+    "Spirebluff Canal",
+    "Sprite Dragon",
+    "Steam Vents",
+    "Stingerquill Charm",
+    "Storm Fleet Sprinter",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Terminate",
+    "The Infamous Cruelclaw",
+    "The Locust God",
+    "The Theorist, Jace Beleren",
+    "Thousand-Faced Shadow",
+    "Thundering Raiju",
+    "Underground River",
+    "Watery Grave",
+    "Whirlwind, Killer Cyclone",
+    "Xander's Lounge",
+    "Zagras, Thief of Heartbeats"
    ]
   }
  },
@@ -3009,8 +3101,8 @@
   },
   "Lightning Stormkin": {
    "S": {
-    "m": "★★",
-    "graded_at": "97d6efef1740"
+    "m": "◇",
+    "graded_at": "fab54fb493bd"
    }
   },
   "Stormcatch Mentor": {
@@ -3064,7 +3156,7 @@
   "Rootha, Mastering the Moment": {
    "S": {
     "m": "★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "fab54fb493bd"
    }
   },
   "Saheeli, Jewel of Avishkar": {
@@ -3081,8 +3173,8 @@
   },
   "Iron Man, Titan of Innovation": {
    "S": {
-    "m": "★★",
-    "graded_at": "97d6efef1740"
+    "m": "★",
+    "graded_at": "fab54fb493bd"
    }
   },
   "The Locust God": {
@@ -3220,7 +3312,7 @@
   "D-7 Battle Cruiser": {
    "S": {
     "m": "★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "fab54fb493bd"
    }
   },
   "Draconautics Engineer": {
@@ -3249,8 +3341,8 @@
   },
   "Magda, the Hoardmaster": {
    "S": {
-    "m": "◇",
-    "graded_at": "97d6efef1740"
+    "m": "★★",
+    "graded_at": "fab54fb493bd"
    }
   },
   "Moku, Meandering Drummer": {
@@ -3304,7 +3396,7 @@
   "Captain Lannery Storm": {
    "S": {
     "m": "★★",
-    "graded_at": "14c008528a70"
+    "graded_at": "fab54fb493bd"
    }
   },
   "Chandra, Acolyte of Flame": {
@@ -3315,14 +3407,14 @@
   },
   "Cursed Mirror": {
    "S": {
-    "m": "★★",
-    "graded_at": "97d6efef1740"
+    "m": "★",
+    "graded_at": "fab54fb493bd"
    }
   },
   "Devilish Valet": {
    "S": {
-    "m": "◇",
-    "graded_at": "97d6efef1740"
+    "m": "★★",
+    "graded_at": "fab54fb493bd"
    }
   },
   "Gornog, the Red Reaper": {
@@ -3501,8 +3593,8 @@
   },
   "Tannuk, Steadfast Second": {
    "S": {
-    "m": "★★",
-    "graded_at": "97d6efef1740"
+    "m": "◇",
+    "graded_at": "fab54fb493bd"
    }
   },
   "The Fire Crystal": {
@@ -3520,7 +3612,7 @@
   "Thundering Raiju": {
    "S": {
     "m": "★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "fab54fb493bd"
    }
   },
   "Wartime Protestors": {
@@ -3555,8 +3647,8 @@
   },
   "Dragonwing Glider": {
    "S": {
-    "m": "★★",
-    "graded_at": "97d6efef1740"
+    "m": "◇",
+    "graded_at": "fab54fb493bd"
    }
   },
   "Glorybringer": {
@@ -3663,8 +3755,8 @@
   },
   "Chandra, Flameshaper": {
    "S": {
-    "m": "★★",
-    "graded_at": "97d6efef1740"
+    "m": "◇",
+    "graded_at": "fab54fb493bd"
    }
   },
   "Pah-Wraith": {
@@ -3700,7 +3792,7 @@
   "Spider-Punk": {
    "S": {
     "m": "★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "fab54fb493bd"
    }
   },
   "How to Start a Riot": {
@@ -3814,7 +3906,7 @@
   "Combat Celebrant": {
    "S": {
     "m": "★★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "fab54fb493bd"
    }
   },
   "Aggravated Assault": {
@@ -3868,7 +3960,7 @@
   "Thousand-Faced Shadow": {
    "S": {
     "m": "★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "fab54fb493bd"
    }
   },
   "Moon-Circuit Hacker": {
@@ -4084,7 +4176,7 @@
   "Highway Reaver": {
    "S": {
     "m": "★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "fab54fb493bd"
    }
   },
   "Possibility Technician": {
@@ -4114,19 +4206,19 @@
   "Dragon's Hoard": {
    "S": {
     "m": "★★★",
-    "graded_at": "14c008528a70"
+    "graded_at": "fab54fb493bd"
    }
   },
   "Professional Face-Breaker": {
    "S": {
     "m": "★★",
-    "graded_at": "14c008528a70"
+    "graded_at": "fab54fb493bd"
    }
   },
   "Prosperous Thief": {
    "S": {
     "m": "★★",
-    "graded_at": "14c008528a70"
+    "graded_at": "fab54fb493bd"
    }
   },
   "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
@@ -4138,7 +4230,7 @@
   "Dragonstorm Globe": {
    "S": {
     "m": "★",
-    "graded_at": "14c008528a70"
+    "graded_at": "fab54fb493bd"
    }
   },
   "Relic of Legends": {

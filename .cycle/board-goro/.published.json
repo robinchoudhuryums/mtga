@@ -1,11 +1,10 @@
 {
 "img/arts-0.jpg": "1651376:47962e303844bf95",
-"img/arts-1.jpg": "1279528:ecd33fd4d73d273c",
+"img/arts-1.jpg": "1099582:8db01edf448803f9",
 "img/lg/aggravated-assault.jpg": "184398:b855d7fc1380119c",
 "img/lg/ajani-unrelenting.jpg": "130331:ad17f3c4f4f4eef8",
 "img/lg/alex-wilder-runaway.jpg": "117744:e265522939e92c1c",
 "img/lg/angrath-the-flame-chained.jpg": "149867:827cd4273dfb56a4",
-"img/lg/arcane-signet.jpg": "118806:17c4c6b2253b846e",
 "img/lg/arcbound-slasher.jpg": "148705:64aa79f2f9866ca4",
 "img/lg/ashiok-nightmare-muse.jpg": "166709:f9e63c6475292166",
 "img/lg/ashiok-nightmare-weaver.jpg": "141952:90f4e6d82bdedf23",
@@ -16,7 +15,6 @@
 "img/lg/big-spender.jpg": "96029:35e6d590175588bf",
 "img/lg/bloodlust-inciter.jpg": "129561:a6dfd4764289abca",
 "img/lg/body-dropper.jpg": "157720:b25229dd260acee0",
-"img/lg/bonecrusher-giant-stomp.jpg": "140350:f81e17590c79ff59",
 "img/lg/broadcast-takeover.jpg": "120457:3efb7862579e9364",
 "img/lg/brudiclad-telchor-engineer.jpg": "132519:4e4d6145f04888f4",
 "img/lg/calamity-galloping-inferno.jpg": "133198:c9daf2285f481682",
@@ -57,7 +55,6 @@
 "img/lg/enduring-courage.jpg": "131898:8791984f78ee1654",
 "img/lg/fable-of-the-mirror-breaker-reflection-of-kiki-jiki--back.jpg": "163796:f91754a2161ffa86",
 "img/lg/fable-of-the-mirror-breaker-reflection-of-kiki-jiki.jpg": "156528:0b3b05119599b526",
-"img/lg/fatal-push.jpg": "133876:f65f192f9c3396d9",
 "img/lg/fiery-confluence.jpg": "131564:9d55370ff828d955",
 "img/lg/frostbite-pyromental.jpg": "128954:9f50ed96ef6c2835",
 "img/lg/frostcliff-siege.jpg": "136941:34154d42b8ceb0b5",
@@ -84,7 +81,6 @@
 "img/lg/highway-reaver.jpg": "112034:df7e94b489b6ebf6",
 "img/lg/how-to-start-a-riot.jpg": "123459:e69bd7803f86639d",
 "img/lg/howlsquad-heavy.jpg": "137614:51a838fc4e379cd1",
-"img/lg/infernal-grasp.jpg": "98890:213b44716494b8e1",
 "img/lg/ingris-stingerquill.jpg": "123927:37e9c10241b2fe7d",
 "img/lg/invasion-of-azgol-ashen-reaper--back.jpg": "155913:fbf4527ccab8fec1",
 "img/lg/invasion-of-azgol-ashen-reaper.jpg": "150714:756d6a99d13a2754",
@@ -194,7 +190,6 @@
 "img/lg/stormchaser-mage.jpg": "174722:6a22e9b6e15807bf",
 "img/lg/stormsplitter.jpg": "126731:11380bd9b44c9987",
 "img/lg/swiftspear-s-teachings.jpg": "112947:0bcd1ff1e1902a41",
-"img/lg/talisman-of-indulgence.jpg": "123520:606d69b1d7f81a1f",
 "img/lg/tannuk-steadfast-second.jpg": "142904:ed8561734cf38e87",
 "img/lg/tasha-unholy-archmage.jpg": "110693:366530b28c27276e",
 "img/lg/tasha-yar-out-of-time.jpg": "127089:5ea65d71838803bd",
@@ -231,6 +226,6 @@
 "img/lg/zariel-archduke-of-avernus.jpg": "150742:1c7b220125806cf3",
 "img/lg/zurgo-bellstriker.jpg": "183811:abaafbf4499c1a50",
 "img/lg/zurgo-s-vanguard.jpg": "137796:6291674bd2ed289e",
-"img/thumbs.jpg": "550903:59f4db65b90ba9c6",
-"index.html": "361164:24cc16b8c0bd8b9a"
+"img/thumbs.jpg": "536415:5661744535717e80",
+"index.html": "356019:091f5b089150b36b"
 }

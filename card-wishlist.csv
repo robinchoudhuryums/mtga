@@ -447,6 +447,7 @@ Master of the Pearl Trident,Creature — Merfolk,Other Merfolk creatures you con
 Lazotep Chancellor,Creature — Zombie Wizard,"Whenever you discard a card, you may pay {1}. If you do, amass Zombies 2. (Put two +1/+1 counters on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)",U/B,Zombie; Wizard; counters; tokens; amass; go-wide,J21,702,Uncommon,91,,2.0,seed
 Army of the Damned,Sorcery,"Create thirteen tapped 2/2 black Zombie creature tokens.
 Flashback {7}{B}{B}{B} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",B,graveyard; tokens; flashback; recursion; spellslinger,J25,399,Mythic,91,,4.5,seed
+Combat Celebrant,Creature — Human Warrior,"If this creature hasn't been exerted this turn, you may exert it as it attacks. When you do, untap all other creatures you control and after this phase, there is an additional combat phase. (An exerted creature won't untap during your next untap step.)",R,Human; Warrior; exert,J25,531,Mythic,116,,4.5,seed
 "Liliana, Death's Majesty",Legendary Planeswalker — Liliana,"+1: Create a 2/2 black Zombie creature token. Mill two cards.
 −3: Return target creature card from your graveyard to the battlefield. That creature is a black Zombie in addition to its other colors and types.
 −7: Destroy all non-Zombie creatures.",B,Liliana; planeswalker; reanimator; graveyard; mill; tokens,J25,458,Mythic,91,,10.0,seed
@@ -549,6 +550,9 @@ When Nicol Bolas enters, each opponent discards a card.
 −3: Nicol Bolas deals 10 damage to target creature or planeswalker.
 −4: Put target creature or planeswalker card from a graveyard onto the battlefield under your control.
 −12: Exile all but the bottom card of target player's library.",U/B/R,Elder; Dragon; Bolas; planeswalker; reanimator; graveyard; card draw; burn; etb; discard; flying; evasion; transform,M19,218,Mythic,116,,10.0,seed
+Dragon's Hoard,Artifact,"Whenever a Dragon you control enters, put a gold counter on this artifact.
+{T}, Remove a gold counter from this artifact: Draw a card.
+{T}: Add one mana of any color.",Colorless,counters; card draw; mana,M19,232,Rare,116,,7.0,seed
 "Goreclaw, Terror of Qal Sisma",Legendary Creature — Bear,"Creature spells you cast with power 4 or greater cost {2} less to cast.
 Whenever Goreclaw attacks, each creature you control with power 4 or greater gets +1/+1 and gains trample until end of turn.",G,Bear; cost-reduction; pump; trample; evasion,M19,186,Rare,111,deck 111: power-4+ creature spells cost {2} less,5.5,seed
 Psychic Corrosion,Enchantment,"Whenever you draw a card, each opponent mills two cards.",U,mill; card draw; graveyard,M19,68,Uncommon,96,,4.0,seed
@@ -740,6 +744,8 @@ Whenever this Vehicle becomes crewed for the first time each turn, until end of 
 Crew 1",U,vehicle; flying; evasion; crew; vehicles,NEO,62,Rare,100,,5.5,seed
 Satoru Umezawa,Legendary Creature — Human Ninja,"Whenever you activate a ninjutsu ability, look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order. This ability triggers only once each turn.
 Each creature card in your hand has ninjutsu {2}{U}{B}.",U/B,Human; Ninja; selection,NEO,234,Rare,116,,3.5,seed
+Thundering Raiju,Creature — Spirit,"Haste
+Whenever this creature attacks, put a +1/+1 counter on target creature you control. Then this creature deals X damage to each opponent, where X is the number of modified creatures you control other than this creature. (Equipment, Auras you control, and counters are modifications.)",R,Spirit; counters; burn; noncombat damage; haste; aggro,NEO,166,Rare,116,,5.5,seed
 "Jace, the Perfected Mind",Legendary Planeswalker — Jace,"Compleated ({U/P} can be paid with {U} or 2 life. If life was paid, this planeswalker enters with two fewer loyalty counters.)
 +1: Until your next turn, up to one target creature gets -3/-0.
 −2: Target player mills three cards. Then if a graveyard has twenty or more cards in it, you draw three cards. Otherwise, you draw a card.
@@ -869,6 +875,8 @@ At the beginning of each upkeep, if a player cast two or more spells last turn, 
 Diregraf Captain,Creature — Zombie Soldier,"Deathtouch
 Other Zombie creatures you control get +1/+1.
 Whenever another Zombie you control dies, target opponent loses 1 life.",U/B,Zombie; Soldier; pump; deathtouch; combat; removal,SIS,59,Uncommon,91,,6.0,seed
+Devilish Valet,Creature — Devil Warrior,"Trample, haste
+Alliance — Whenever another creature you control enters, double this creature's power until end of turn.",R,Devil; Warrior; alliance; aggro; value; haste; trample; evasion; double,SNC,105,Rare,116,,5.5,seed
 Maestros Diabolist,Creature — Vampire Warrior,"Deathtouch, haste
 Whenever this creature attacks, if you don't control a Devil token, create a tapped and attacking 1/1 red Devil creature token with ""When this token dies, it deals 1 damage to any target.""",U/B/R,Vampire; Warrior; tokens; burn; noncombat damage; haste; aggro; deathtouch; combat; removal,SNC,200,Rare,116,,6.5,seed
 Raffine's Tower,Land — Plains Island Swamp,"({T}: Add {W}, {U}, or {B}.)
@@ -1090,6 +1098,9 @@ If you would put one or more counters on a creature you control, put twice that 
 At the beginning of each end step, each opponent loses life equal to the life that player lost this turn. You gain life equal to the life lost this way. (Damage causes loss of life.)",B,Cardassian; Rogue; lifegain; menace; evasion,TRK,113,Mythic,113,,6.0,seed
 Lieutenant Commander Data,Legendary Artifact Creature — Android Scientist,"Whenever a player casts a noncreature spell, put a +1/+1 counter on Lieutenant Commander Data.
 {1}, Remove three counters from among creatures you control: Draw a card.",U,Android; Scientist; counters; card draw,TRK,69,Mythic,100,,8.0,seed
+D-7 Battle Cruiser,Artifact — Spacecraft,"Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 8+.)
+3+ | At the beginning of combat on your turn, create a 2/1 red Klingon Warrior creature token with haste. Sacrifice it at the beginning of the next end step.
+8+ | Flying",R,Spacecraft; sacrifice; tokens; station; counters; artifacts,TRK,145,Rare,116,,5.5,seed
 "Leovold, Emissary of Trest",Legendary Creature — Elf Advisor,"Each opponent can't draw more than one card each turn.
 Whenever you or a permanent you control becomes the target of a spell or ability an opponent controls, you may draw a card.",U/B/G,Elf; Advisor; card draw,UMA,202,Mythic,75-historic-brawl,,5.0,seed
 Manaform Hellkite,Creature — Dragon,"Flying
@@ -1141,6 +1152,10 @@ Sunpetal Grove,Land,"This land enters tapped unless you control a Forest or a Pl
 {T}: Add {G} or {W}.",W/G,mana,XLN,257,Rare,95,,4.0,seed
 "Kari Zev, Crew of Two",Legendary Creature — Human Pirate,"Menace, Haste
 Whenever Kari Zev attacks while you don't control a legendary Monkey, conjure a card named Ragavan, Nimble Pilferer onto the battlefield tapped and attacking. At the beginning of the next end step, if that card is on the battlefield, return it to its owner's hand.",R,Human; Pirate; bounce; haste; aggro; menace; evasion; conjure,YDFT,14,Mythic,116,,5.0,seed
+Highway Reaver,Creature — Scorpion Dragon,"Flying
+Start your engines!
+Whenever this creature enters or attacks, target creature card in your graveyard without unearth perpetually gains unearth. The unearth cost is equal to its mana cost.
+Max speed — You may pay {0} rather than pay the unearth cost of the first unearth ability you activate each turn.",B/R,Scorpion; Dragon; reanimator; graveyard; flying; evasion; max speed; speed; aggro; start your engines!,YDFT,22,Rare,116,,6.0,seed
 Cosmic Sovereign,Creature — Dragon,"Flying, Haste
 {R}: This creature gets +1/+0 until end of turn.
 At the beginning of combat on your turn, conjure a random creature card with mana value X onto the battlefield, where X is this creature's power. That creature gains haste. Exile it at the beginning of the next end step.",R,Dragon; pump; flying; evasion; haste; aggro; conjure,YEOE,14,Mythic,116,,4.5,seed
