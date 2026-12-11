@@ -1553,9 +1553,9 @@
   },
   "Tempestra, Dame of Games": {
    "group": "Copy effects",
-   "text": "Hasty copies, but each costs an artifact.",
+   "text": "{2}{R}, tap, sacrifice an artifact: a hasty non-legendary copy of another creature (it entered this turn, so a Dragon chance); copies legends too. Fuel: Treasures from Goldspan, Smaug and Ragavan, Malcolm's Clues, the rocks and equipment.",
    "graded_at": {
-    "builds/goro/seed.txt": "d0f82b903df8"
+    "116": "4294af9c0ef5"
    }
   },
   "Chandra's Emberling": {
@@ -3127,8 +3127,8 @@
   },
   "Tempestra, Dame of Games": {
    "S": {
-    "m": "◇",
-    "graded_at": "97d6efef1740"
+    "m": "★",
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Chandra's Emberling": {
