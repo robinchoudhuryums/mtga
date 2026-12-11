@@ -20,8 +20,10 @@ Agrus Kos, Spirit of Justice
 Ainok Wayfarer
 Airbending Lesson
 Ajani, Caller of the Pride
+All That Glitters
 Altar of Dementia
 Ambitious Augmenter
+Ancestral Mask
 Ancient Brass Dragon
 Angel of Vitality
 Angelic Destiny
@@ -72,6 +74,7 @@ Bone-Cairn Butcher
 Boneclub Berserker
 Boneyard Desecrator
 Bosco, Just a Bear
+Botanical Brawler
 Brass's Bounty
 Breach the Multiverse
 Brightspear Zealot
@@ -175,6 +178,7 @@ Ephemerate
 Epic Experiment
 Essence of Orthodoxy
 Eternal Skylord
+Ethereal Armor
 Exuberant Wolfbear
 Fallen Shinobi
 Fang, Roku's Companion
@@ -314,6 +318,7 @@ Leyline of Transformation
 Lifecraft Engine
 Light-Paws, Emperor's Voice
 Lilysplash Mentor
+Lion Umbra
 Little Bear
 Living Brain, Mechanical Marvel
 Loki Laufeyson
@@ -420,6 +425,7 @@ Rage into the Valley
 Raging Goblinoids
 Rainveil Rejuvenator
 Raiyuu, Storm's Edge
+Rancor
 Rapacious Dragon
 Raph & Leo, Sibling Rivals
 Raph & Mikey, Troublemakers
@@ -453,8 +459,10 @@ Scarlet Spider, Ben Reilly
 Scarlet Spider, Kaine
 Season of Weaving
 Secret of Bloodbending
+Secure Detention
 Seedglaive Mentor
 Seismic Sense
+Seismic Tutelage
 Seize the Day
 Sen Triplets
 Serpent of Yawning Depths
@@ -558,6 +566,7 @@ Tree of Perdition
 Treeguard Duo
 Treetop Snarespinner
 Triceraton Commander
+Trostani, Three Whispers
 Twilight Diviner
 Tyvar the Bellicose
 U.S.S. Discovery, at Black Alert
@@ -571,6 +580,7 @@ Unstable Experiment
 Unstoppable Plan
 Unstoppable Slasher
 Ureni of the Unwritten
+Utopia Sprawl
 Valentina Allegra de Fontaine
 Venomized Cat
 Verdant Force
@@ -608,5 +618,6 @@ Worf, Honor-Bound Warrior
 Wraith, Vicious Vigilante
 Xolatoyac, the Smiling Flood
 Y'shtola Rhul
+Yenna, Redtooth Regent
 Zagras, Thief of Heartbeats
 Zurgo, Thunder's Decree
