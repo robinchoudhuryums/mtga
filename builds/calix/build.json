@@ -2508,7 +2508,7 @@
   },
   "Omnipresence": {
    "group": "Spice",
-   "text": "Eight mana; free spells up to your creature count, which voltron keeps low.",
+   "text": "Free spells from hand up to your creature count. 40 of deck 117's 63 nonland cards cost 3 or less, and 57 cost 4 or less, so with four creatures out (Psemilla, Archon and Sandwurm make tokens) almost every card is free. The catch: eight mana with {G}{G}{G}, and by then most of your hand is spent. Starfield Mystic, Jukai and Pearl-Ear take {3} or more off, and the enchantress draw refills your hand. A nonlegendary enchantment, so Calix can copy it, though one is enough.",
    "graded_at": {
     "117": "dd7aa80bdec4"
    }
@@ -3970,7 +3970,7 @@
   },
   "Omnipresence": {
    "S": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "dd7aa80bdec4"
    }
   },
