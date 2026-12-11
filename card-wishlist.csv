@@ -694,6 +694,8 @@ Grim Reaper's Scythe,Legendary Artifact,"Whenever one or more creature cards lea
 "Hulk, Strongest There Is",Legendary Creature — Gamma Berserker Hero,"Trample
 Hulk enters with a +1/+1 counter on him.
 At the beginning of your upkeep, double the number of +1/+1 counters on each Gamma creature you control.",G,Gamma; Berserker; Hero; counters; trample; evasion; double,MSC,724,Rare,115,,3.5,seed
+Pick Up the Pace,Enchantment,"Whenever a creature you control that entered this turn attacks, exile the top card of your library.
+You may play cards exiled with this enchantment as long as you attacked this turn.",R,impulse,MSC,702,Rare,116,,3.0,seed
 "Darwin, Adaptive Mutant",Legendary Creature — Mutant Hero,"Evolve (Whenever a creature you control enters, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)
 Remove two +1/+1 counters from Darwin: He gains indestructible until end of turn. (Damage and effects that say ""destroy"" don't destroy him.)",G,Mutant; Hero; counters; evolve; indestructible; resilience,MSC,718,Uncommon,114,,2.5,seed
 Lightning Bolt,Instant,Lightning Bolt deals 3 damage to any target.,R,burn,MSC,806,Uncommon,116,,3.0,seed

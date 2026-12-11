@@ -1058,6 +1058,36 @@
    "name": "Muddle, the Ever-Changing",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Dragon's Hoard",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Professional Face-Breaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Prosperous Thief",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dragonstorm Globe",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Relic of Legends",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1294,9 +1324,9 @@
   },
   "Saheeli, Jewel of Avishkar": {
    "group": "Token makers",
-   "text": "IN the list (draft). Every noncreature spell (each walker) makes a 1/1 flying Thopter with haste: a token that enters and connects.",
+   "text": "CUT in round 2 for Pick Up the Pace. Her hasty Thopters trigger Goro only off a noncreature spell cast before combat.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "14c008528a70"
    }
   },
   "Banescale Serpent": {
@@ -1566,10 +1596,10 @@
    }
   },
   "Captain Lannery Storm": {
-   "group": "Haste and speed",
-   "text": "Haste and a Treasure every attack.",
+   "group": "Mana and fixing",
+   "text": "Haste, so it triggers Goro the turn it lands, and a Treasure every attack: any-colour mana on a body that fits the plan. Pick for the Cursed Mirror slot; Mirror's hasty copy is on-plan too, so this one is closer.",
    "graded_at": {
-    "builds/goro/seed.txt": "d0f82b903df8"
+    "116": "14c008528a70"
    }
   },
   "Chandra, Acolyte of Flame": {
@@ -2288,9 +2318,9 @@
   },
   "Pick Up the Pace": {
    "group": "Card advantage",
-   "text": "When a creature that entered this turn attacks, exile your top card to play: card flow keyed to exactly what this deck does each turn. The tools do not count it.",
+   "text": "IN the list (round 2). Each creature that entered this turn exiles a card when it attacks, and you can play those cards that turn. Card flow from the commander's own plan; the tools do not count it.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "14c008528a70"
    }
   },
   "Rankle, Pitiless Trickster": {
@@ -2509,6 +2539,48 @@
    "graded_at": {
     "116": "97d6efef1740"
    }
+  },
+  "Dragon's Hoard": {
+   "group": "Mana and fixing",
+   "text": "Taps for any colour, and every Dragon entering adds a gold counter: Goro's Dragon Spirits, Magda's Scorpion Dragons and ten Dragon cards. Each counter is a card. Fixing that turns into card advantage once the engine runs. Best replacement for Arcane Signet.",
+   "graded_at": {
+    "116": "14c008528a70"
+   }
+  },
+  "Professional Face-Breaker": {
+   "group": "Mana and fixing",
+   "text": "Its trigger is the same event as Goro's (creatures dealing combat damage to a player): a Treasure each such combat, and Treasures turn into impulse draws. Menace helps it connect. No haste of its own.",
+   "graded_at": {
+    "116": "14c008528a70"
+   }
+  },
+  "Prosperous Thief": {
+   "group": "Mana and fixing",
+   "text": "Ninjutsu {1}{U}, cheaper than Satoru's, so it enters attacking: a sure Goro trigger, plus a Treasure when it or another Ninja connects. Ninjas here: Thousand-Faced Shadow, Satoru Umezawa, Kaito's tokens.",
+   "graded_at": {
+    "116": "14c008528a70"
+   }
+  },
+  "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
+   "group": "Mana and fixing",
+   "text": "The Goblin makes Treasure on attacks, chapter II loots, and the flipped Reflection copies a nonlegendary creature with haste every turn. A copy that entered this turn is a Goro trigger. Fixing is the smallest part of it.",
+   "graded_at": {
+    "116": "14c008528a70"
+   }
+  },
+  "Dragonstorm Globe": {
+   "group": "Mana and fixing",
+   "text": "Any colour, and Dragons enter with a +1/+1 counter, which makes them modified for Thundering Raiju. Owned. Weaker than Dragon's Hoard: a counter instead of a card.",
+   "graded_at": {
+    "116": "14c008528a70"
+   }
+  },
+  "Relic of Legends": {
+   "group": "Mana and fixing",
+   "text": "Any colour, plus extra mana from tapping a legendary creature. The legends here mostly want to attack, so the second ability is rarely free.",
+   "graded_at": {
+    "116": "14c008528a70"
+   }
   }
  },
  "snapshots": {
@@ -2670,6 +2742,98 @@
     "Riverglide Pathway // Lavaglide Pathway",
     "Rogue Class",
     "Saheeli, Jewel of Avishkar",
+    "Samurai's Katana",
+    "Sarkhan, the Dragonspeaker",
+    "Satoru Umezawa",
+    "Scourge of Valkas",
+    "Screaming Nemesis",
+    "Shipwreck Marsh",
+    "Shivan Devastator",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Smoldering Marsh",
+    "Spider-Man, Web-Spinner",
+    "Spirebluff Canal",
+    "Sprite Dragon",
+    "Steam Vents",
+    "Stingerquill Charm",
+    "Storm Fleet Sprinter",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Talisman of Indulgence",
+    "Tannuk, Steadfast Second",
+    "Terminate",
+    "The Infamous Cruelclaw",
+    "The Locust God",
+    "The Theorist, Jace Beleren",
+    "Underground River",
+    "Watery Grave",
+    "Whirlwind, Killer Cyclone",
+    "Xander's Lounge",
+    "Zagras, Thief of Heartbeats"
+   ],
+   "14c008528a70": [
+    "Ajani Unrelenting",
+    "Arcane Signet",
+    "Ashiok, Nightmare Muse",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bonecrusher Giant // Stomp",
+    "Brudiclad, Telchor Engineer",
+    "Chandra, Flameshaper",
+    "Command Tower",
+    "Cosmic Sovereign",
+    "Cursed Mirror",
+    "Darkslick Shores",
+    "Dragonskull Summit",
+    "Dragonwing Glider",
+    "Drowned Catacomb",
+    "Elektra, Daughter of the Hand",
+    "Embercleave",
+    "Fabled Passage",
+    "Fatal Push",
+    "Fiery Confluence",
+    "Fiery Islet",
+    "Frostcliff Siege",
+    "Glorybringer",
+    "Go for the Throat",
+    "Goldspan Dragon",
+    "Goro-Goro and Satoru",
+    "Goro-Goro, Disciple of Ryusei",
+    "Haunted Ridge",
+    "Hazoret, Godseeker",
+    "Heartless Act",
+    "Infernal Grasp",
+    "Ingris Stingerquill",
+    "Iron Man, Titan of Innovation",
+    "Island",
+    "Kaito Shizuki",
+    "Kaito, Cunning Infiltrator",
+    "Kari Zev, Crew of Two",
+    "Kaza, Roil Chaser",
+    "Kolaghan's Command",
+    "L'Rell, Fierce Visionary",
+    "Lightning Bolt",
+    "Lightning Stormkin",
+    "Maestros Diabolist",
+    "Malcolm, the Eyes",
+    "Mana Confluence",
+    "Manaform Hellkite",
+    "Mountain",
+    "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+    "Nova Hellkite",
+    "Olivia, Crimson Bride",
+    "Orthion, Hero of Lavabrink",
+    "Pick Up the Pace",
+    "Prismatic Vista",
+    "Ragavan, Nimble Pilferer",
+    "Raphael, the Nightwatcher",
+    "Rekindling Phoenix",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rogue Class",
     "Samurai's Katana",
     "Sarkhan, the Dragonspeaker",
     "Satoru Umezawa",
@@ -2905,8 +3069,8 @@
   },
   "Saheeli, Jewel of Avishkar": {
    "S": {
-    "m": "★★",
-    "graded_at": "97d6efef1740"
+    "m": "◇",
+    "graded_at": "14c008528a70"
    }
   },
   "Banescale Serpent": {
@@ -3139,8 +3303,8 @@
   },
   "Captain Lannery Storm": {
    "S": {
-    "m": "★",
-    "graded_at": "97d6efef1740"
+    "m": "★★",
+    "graded_at": "14c008528a70"
    }
   },
   "Chandra, Acolyte of Flame": {
@@ -3758,7 +3922,7 @@
   "Pick Up the Pace": {
    "S": {
     "m": "★★",
-    "graded_at": "97d6efef1740"
+    "graded_at": "14c008528a70"
    }
   },
   "Rankle, Pitiless Trickster": {
@@ -3945,6 +4109,42 @@
    "S": {
     "m": "◇",
     "graded_at": "97d6efef1740"
+   }
+  },
+  "Dragon's Hoard": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "14c008528a70"
+   }
+  },
+  "Professional Face-Breaker": {
+   "S": {
+    "m": "★★",
+    "graded_at": "14c008528a70"
+   }
+  },
+  "Prosperous Thief": {
+   "S": {
+    "m": "★★",
+    "graded_at": "14c008528a70"
+   }
+  },
+  "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
+   "S": {
+    "m": "★★",
+    "graded_at": "14c008528a70"
+   }
+  },
+  "Dragonstorm Globe": {
+   "S": {
+    "m": "★",
+    "graded_at": "14c008528a70"
+   }
+  },
+  "Relic of Legends": {
+   "S": {
+    "m": "◇",
+    "graded_at": "14c008528a70"
    }
   }
  }

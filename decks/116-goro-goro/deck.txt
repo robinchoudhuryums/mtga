@@ -8,6 +8,7 @@
 #: protect: Whirlwind, Killer Cyclone; Brudiclad, Telchor Engineer; Kaito, Cunning Infiltrator; Storm Fleet Sprinter
 #: notes: 2026-12-10 drafted from the owner's Goro-Goro pile (.cycle/goro-analysis.md; board builds/goro). Outside the pile: removal (Lightning Bolt, Fatal Push, Infernal Grasp, Heartless Act, Go for the Throat, Bedevil, Kolaghan's Command, Fiery Confluence, Bonecrusher Giant), rocks (Arcane Signet, two Talismans) and the manabase.
 #: notes: 2026-12-10 round 1 (owner): −Laelia +Satoru Umezawa; −Enduring Courage +Embercleave; −Ugin +Raphael, the Nightwatcher; −Talisman of Creativity +Scourge of Valkas; −Dragonlord Kolaghan +Elektra, Daughter of the Hand; −The Fire Crystal +Ragavan, Nimble Pilferer. Talisman of Indulgence kept for ramp. Thousand-Faced Shadow and Pick Up the Pace still need cuts.
+#: notes: 2026-12-11 round 2 (owner): −Saheeli, Jewel of Avishkar +Pick Up the Pace (each attacker that entered this turn exiles a card you may play).
 # Commander
 1 Goro-Goro and Satoru (MOC) 445
 
@@ -45,7 +46,6 @@
 1 Samurai's Katana (FIN) 154
 1 Dragonwing Glider (ONE) 128
 1 Manaform Hellkite (VOW) 170
-1 Saheeli, Jewel of Avishkar (FRA) 275
 1 Orthion, Hero of Lavabrink (MOM) 334
 1 Brudiclad, Telchor Engineer (MUL) 36
 1 The Locust God (AKR) 243
@@ -67,6 +67,7 @@
 # Card advantage
 1 Rogue Class (AFR) 230
 1 The Infamous Cruelclaw (BLB) 219
+1 Pick Up the Pace (MSC) 702
 
 # Interaction
 1 Lightning Bolt (MSC) 806
