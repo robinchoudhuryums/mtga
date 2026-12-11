@@ -5,6 +5,7 @@
  "Airbender Ascension": [],
  "Ajani, Mentor of Heroes": [],
  "All That Glitters": [],
+ "Alpha Authority": [],
  "Alseid of Life's Bounty": [],
  "Ancestral Mask": [],
  "Angelic Destiny": [],
@@ -171,6 +172,30 @@
    "y": "2026"
   }
  ],
+ "Blanchwood Armor": [
+  {
+   "a": "Paolo Parente",
+   "art": "https://cards.scryfall.io/art_crop/front/1/b/1b01d243-9f68-47c7-980b-1418e5f2f3e9.jpg?1783934542",
+   "cn": "169",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/b/1b01d243-9f68-47c7-980b-1418e5f2f3e9.jpg?1783934542",
+   "r": "U",
+   "set": "M19",
+   "sn": "Core Set 2019",
+   "y": "2018"
+  },
+  {
+   "a": "Manuel Castañón",
+   "art": "https://cards.scryfall.io/art_crop/front/9/7/9755c1da-f1ed-4328-b85f-e905b7468504.jpg?1783919953",
+   "cn": "384",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/7/9755c1da-f1ed-4328-b85f-e905b7468504.jpg?1783919953",
+   "r": "U",
+   "set": "BRO",
+   "sn": "The Brothers' War",
+   "y": "2022"
+  }
+ ],
  "Blind Obedience": [],
  "Boon Satyr": [],
  "Boseiju, Who Endures": [
@@ -200,6 +225,30 @@
   }
  ],
  "Botanical Brawler": [],
+ "Branching Evolution": [
+  {
+   "a": "Tomasz Jedruszek",
+   "art": "https://cards.scryfall.io/art_crop/front/4/a/4a6971ad-cbb4-4f66-9bc4-b407c5805e85.jpg?1783930499",
+   "cn": "29",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/a/4a6971ad-cbb4-4f66-9bc4-b407c5805e85.jpg?1783930499",
+   "r": "R",
+   "set": "JMP",
+   "sn": "Jumpstart",
+   "y": "2020"
+  },
+  {
+   "a": "Lucas Graciano",
+   "art": "https://cards.scryfall.io/art_crop/front/c/0/c0f1a736-8b12-4f58-a031-bf1733f65c51.jpg?1783911212",
+   "cn": "285",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/0/c0f1a736-8b12-4f58-a031-bf1733f65c51.jpg?1783911212",
+   "r": "R",
+   "set": "MH3",
+   "sn": "Modern Horizons 3",
+   "y": "2024"
+  }
+ ],
  "Brilliant Restoration": [
   {
    "a": "Wylie Beckert",
@@ -226,6 +275,7 @@
    "y": "2022"
   }
  ],
+ "Bronzehide Lion": [],
  "Buried in the Garden": [
   {
    "a": "Tom Babbey",
@@ -282,8 +332,11 @@
  "Caradora, Heart of Alacria": [],
  "Cartouche of Solidarity": [],
  "Cartouche of Strength": [],
+ "Case of the Trampled Garden": [],
  "Cast Out": [],
  "Chains of Custody": [],
+ "Claim the Kingdom": [],
+ "Clash of the Eikons": [],
  "Colossification": [
   {
    "a": "Johan Grenier",
@@ -312,6 +365,9 @@
  "Conclave Guildmage": [],
  "Conclave Mentor": [],
  "Creeping Crystal Coating": [],
+ "Cryptolith Rite": [],
+ "Crystal Carapace": [],
+ "Crystal Fragments // Summon: Alexander": [],
  "Crystalline Armor": [],
  "Danitha Capashen, Paragon": [
   {
@@ -378,9 +434,92 @@
    "y": "2026"
   }
  ],
+ "Daxos, Blessed by the Sun": [
+  {
+   "a": "Lius Lasahido",
+   "art": "https://cards.scryfall.io/art_crop/front/0/f/0fd2adb3-a6f4-448e-af2a-15ca92b1de63.jpg?1783931602",
+   "cn": "9",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/f/0fd2adb3-a6f4-448e-af2a-15ca92b1de63.jpg?1783931602",
+   "r": "U",
+   "set": "THB",
+   "sn": "Theros Beyond Death",
+   "y": "2020"
+  },
+  {
+   "a": "Jason A. Engle",
+   "art": "https://cards.scryfall.io/art_crop/front/f/5/f5770e8a-045d-42bc-b6aa-17b89488c9d4.jpg?1783931504",
+   "cn": "258",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/5/f5770e8a-045d-42bc-b6aa-17b89488c9d4.jpg?1783931504",
+   "r": "U",
+   "set": "THB",
+   "sn": "Theros Beyond Death",
+   "y": "2020"
+  },
+  {
+   "a": "Jason A. Engle",
+   "art": "https://cards.scryfall.io/art_crop/front/4/2/42496543-db8c-4053-aaf5-8e96948bafb9.jpg?1783916878",
+   "cn": "2",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/4/2/42496543-db8c-4053-aaf5-8e96948bafb9.jpg?1783916878",
+   "r": "U",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
+ "Defense of the Heart": [
+  {
+   "a": "Olena Richards",
+   "art": "https://cards.scryfall.io/art_crop/front/6/1/61c15767-1ddd-4bea-a23e-1598708434f6.jpg?1783914919",
+   "cn": "51",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/1/61c15767-1ddd-4bea-a23e-1598708434f6.jpg?1783914919",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Hisashi Momose",
+   "art": "https://cards.scryfall.io/art_crop/front/7/5/7589fee1-b17d-4958-8b12-4f9c551c2e52.jpg?1783914909",
+   "cn": "80",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/5/7589fee1-b17d-4958-8b12-4f9c551c2e52.jpg?1783914909",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Nick Cardy",
+   "art": "https://cards.scryfall.io/art_crop/front/6/6/66fe10bb-9f05-400b-a8b7-6d6affe8c0f8.jpg?1783903311",
+   "cn": "76",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/6/66fe10bb-9f05-400b-a8b7-6d6affe8c0f8.jpg?1783903311",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  }
+ ],
  "Destiny Spinner": [],
  "Dimensional Exile": [],
  "Dina, Flesh Sower": [],
+ "Dormant Grove // Gnarled Grovestrider": [],
  "Doubling Season": [
   {
    "a": "Eva Eskelinen",
@@ -435,6 +574,7 @@
    "y": "2026"
   }
  ],
+ "Dromoka's Command": [],
  "Due Diligence": [],
  "Effie, Fast Learner": [],
  "Eidolon of Blossoms": [],
@@ -465,8 +605,35 @@
   }
  ],
  "Elspeth Conquers Death": [],
+ "Elven Chorus": [
+  {
+   "a": "Anato Finnstark",
+   "art": "https://cards.scryfall.io/art_crop/front/6/1/616cfb94-3faf-44fe-bf04-e90643765e48.jpg?1783916271",
+   "cn": "160",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/1/616cfb94-3faf-44fe-bf04-e90643765e48.jpg?1783916271",
+   "r": "R",
+   "set": "LTR",
+   "sn": "The Lord of the Rings: Tales of Middle-earth",
+   "y": "2023"
+  },
+  {
+   "a": "Stephen L. Walsh",
+   "art": "https://cards.scryfall.io/art_crop/front/c/e/ceb93bf0-ed21-4963-b87b-1b5b76ca5b1a.jpg?1784894997",
+   "cn": "26",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/e/ceb93bf0-ed21-4963-b87b-1b5b76ca5b1a.jpg?1784894997",
+   "r": "M",
+   "set": "HOC",
+   "sn": "The Hobbit Eternal",
+   "y": "2026"
+  }
+ ],
  "Emmara, Voice of the Conclave": [],
  "Enchantress's Presence": [],
+ "Enduring Vitality": [],
  "Ethereal Armor": [
   {
    "a": "Daarken",
@@ -492,6 +659,33 @@
   }
  ],
  "Faith Unbroken": [],
+ "Fall of the Impostor": [],
+ "Fang of Shigeki": [
+  {
+   "a": "Yigit Koroglu",
+   "art": "https://cards.scryfall.io/art_crop/front/2/d/2dd0fef1-209f-4de5-a736-8f9bca2faa0a.jpg?1783923851",
+   "cn": "183",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/d/2dd0fef1-209f-4de5-a736-8f9bca2faa0a.jpg?1783923851",
+   "r": "C",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Murakami Hisashi",
+   "art": "https://cards.scryfall.io/art_crop/front/9/4/94c8e2d5-2706-4137-bfdc-d65f1cd33bda.jpg?1783923785",
+   "cn": "347",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/4/94c8e2d5-2706-4137-bfdc-d65f1cd33bda.jpg?1783923785",
+   "r": "C",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  }
+ ],
  "Felidar Retreat": [
   {
    "a": "Ralph Horsley",
@@ -518,6 +712,7 @@
    "y": "2020"
   }
  ],
+ "Fight Rigging": [],
  "Flowering of the White Tree": [
   {
    "a": "Erikas Perl",
@@ -544,9 +739,67 @@
    "y": "2026"
   }
  ],
+ "Force of Vigor": [
+  {
+   "a": "Adam Volker",
+   "art": "https://cards.scryfall.io/art_crop/front/3/d/3d98d6a5-36a0-441f-ac64-9d02b2dbb773.jpg?1783911719",
+   "cn": "29",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/3/d/3d98d6a5-36a0-441f-ac64-9d02b2dbb773.jpg?1783911719",
+   "r": "M",
+   "set": "OTP",
+   "sn": "Breaking News",
+   "y": "2024"
+  },
+  {
+   "a": "Alex Ross",
+   "art": "https://cards.scryfall.io/art_crop/front/e/5/e507e356-6241-4347-bd56-e0609954f378.jpg?1783903311",
+   "cn": "77",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/5/e507e356-6241-4347-bd56-e0609954f378.jpg?1783903311",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  }
+ ],
  "Frondland Felidar": [],
  "Garnet, Princess of Alexandria": [],
+ "Garruk's Uprising": [
+  {
+   "a": "Wisnu Tan",
+   "art": "https://cards.scryfall.io/art_crop/front/7/1/71a4860a-8bb6-45c0-b00a-b4a42da33ab9.jpg?1783930675",
+   "cn": "186",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/1/71a4860a-8bb6-45c0-b00a-b4a42da33ab9.jpg?1783930675",
+   "r": "U",
+   "set": "M21",
+   "sn": "Core Set 2021",
+   "y": "2020"
+  },
+  {
+   "a": "Harry Conway",
+   "art": "https://cards.scryfall.io/art_crop/front/7/9/7931a072-b688-4a0b-a32e-9a2082738745.jpg?1783914918",
+   "cn": "53",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/9/7931a072-b688-4a0b-a32e-9a2082738745.jpg?1783914918",
+   "r": "U",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  }
+ ],
  "Generous Visitor": [],
+ "God-Eternal Oketra": [],
  "Gods Willing": [
   {
    "a": "Mark Winters",
@@ -587,6 +840,7 @@
    "y": "2021"
   }
  ],
+ "Godsend": [],
  "Golden-Tail Trainer": [],
  "Greater Auramancy": [
   {
@@ -682,6 +936,33 @@
    "y": "2024"
   }
  ],
+ "Halvar, God of Battle // Sword of the Realms": [
+  {
+   "a": "Lie Setiawan",
+   "art": "https://cards.scryfall.io/art_crop/front/9/7/97502411-5c93-434c-b77b-ceb2c32feae7.jpg?1783928291",
+   "cn": "15",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/7/97502411-5c93-434c-b77b-ceb2c32feae7.jpg?1783928291",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Milivoj Ćeran",
+   "art": "https://cards.scryfall.io/art_crop/front/f/e/feddb683-a8f8-4def-bd3e-6d630c42cd34.jpg?1783928162",
+   "cn": "299",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/e/feddb683-a8f8-4def-bd3e-6d630c42cd34.jpg?1783928162",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
+ "Hardened Bonds": [],
  "Hardened Scales": [
   {
    "a": "Mark Winters",
@@ -709,6 +990,7 @@
    "y": "2023"
   }
  ],
+ "Heliod, God of the Sun": [],
  "Heliod, Sun-Crowned": [
   {
    "a": "Lius Lasahido",
@@ -759,9 +1041,64 @@
    "y": "2023"
   }
  ],
+ "Hydra's Growth": [],
+ "Innkeeper's Talent": [],
+ "Inspire Awe": [],
  "Jennifer Walters": [],
  "Jukai Naturalist": [],
+ "Kami of Transience": [
+  {
+   "a": "Steve Prescott",
+   "art": "https://cards.scryfall.io/art_crop/front/7/d/7d038a59-e589-45f4-b5ef-6d2f9875d560.jpg?1783923846",
+   "cn": "197",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/d/7d038a59-e589-45f4-b5ef-6d2f9875d560.jpg?1783923846",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Kemonomichi",
+   "art": "https://cards.scryfall.io/art_crop/front/7/1/71f10049-8fd2-48f4-9319-d747546cf22d.jpg?1783923770",
+   "cn": "391",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/1/71f10049-8fd2-48f4-9319-d747546cf22d.jpg?1783923770",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  }
+ ],
  "Karametra, God of Harvests": [],
+ "Katilda, Dawnhart Martyr // Katilda's Rising Dawn": [
+  {
+   "a": "Manuel Castañón",
+   "art": "https://cards.scryfall.io/art_crop/front/0/e/0ef240aa-2a88-4ec4-888a-918466372adb.jpg?1783924922",
+   "cn": "21",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/e/0ef240aa-2a88-4ec4-888a-918466372adb.jpg?1783924922",
+   "r": "R",
+   "set": "VOW",
+   "sn": "Innistrad: Crimson Vow",
+   "y": "2021"
+  },
+  {
+   "a": "Joao Ruas",
+   "art": "https://cards.scryfall.io/art_crop/front/8/6/866828f0-71f7-454b-93a7-2f2ea707f53d.jpg?1783924766",
+   "cn": "317",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/6/866828f0-71f7-454b-93a7-2f2ea707f53d.jpg?1783924766",
+   "r": "R",
+   "set": "VOW",
+   "sn": "Innistrad: Crimson Vow",
+   "y": "2021"
+  }
+ ],
  "Katilda, Dawnhart Prime": [
   {
    "a": "Bryan Sola",
@@ -789,6 +1126,7 @@
   }
  ],
  "Kenrith's Transformation": [],
+ "Kogla, the Titan Ape": [],
  "Kor Spiritdancer": [],
  "Kwia Vigorbloom": [],
  "Land Tax": [
@@ -848,6 +1186,7 @@
    "y": "2023"
   }
  ],
+ "Leatherhead, Swamp Stalker": [],
  "Leyline Binding": [
   {
    "a": "Cristi Balanescu",
@@ -887,6 +1226,34 @@
    "set": "MAR",
    "sn": "Marvel Universe",
    "y": "2025"
+  }
+ ],
+ "Leyline Immersion": [],
+ "Leyline of Abundance": [
+  {
+   "a": "Noah Bradley",
+   "art": "https://cards.scryfall.io/art_crop/front/c/6/c68e8342-78d2-4826-a287-64c371b97d19.jpg?1783932962",
+   "cn": "179",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/6/c68e8342-78d2-4826-a287-64c371b97d19.jpg?1783932962",
+   "r": "R",
+   "set": "M20",
+   "sn": "Core Set 2020",
+   "y": "2019"
+  },
+  {
+   "a": "BEMOCS",
+   "art": "https://cards.scryfall.io/art_crop/front/6/0/607157a4-4fe8-46b9-86e1-0a30f040116b.jpg?1783914918",
+   "cn": "56",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/0/607157a4-4fe8-46b9-86e1-0a30f040116b.jpg?1783914918",
+   "r": "R",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
   }
  ],
  "Light of Promise": [
@@ -944,7 +1311,37 @@
  ],
  "Lion Umbra": [],
  "Loxodon Smiter": [],
+ "Master's Guidance": [],
  "Mikey & Leo, Chaos & Order": [],
+ "Nature's Will": [
+  {
+   "a": "Matteo Bassini",
+   "art": "https://cards.scryfall.io/art_crop/front/c/e/ce7785c2-0b3f-4952-8b2d-71fe73cf64e0.jpg?1783914919",
+   "cn": "57",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/e/ce7785c2-0b3f-4952-8b2d-71fe73cf64e0.jpg?1783914919",
+   "r": "R",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Dai-XT",
+   "art": "https://cards.scryfall.io/art_crop/front/e/1/e17dc4ea-dda8-4384-9f87-af853eba2f66.jpg?1783914910",
+   "cn": "82",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/1/e17dc4ea-dda8-4384-9f87-af853eba2f66.jpg?1783914910",
+   "r": "R",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  }
+ ],
  "New Horizons": [
   {
    "a": "Noah Bradley",
@@ -969,10 +1366,40 @@
    "y": "2019"
   }
  ],
+ "Nylea, Keen-Eyed": [
+  {
+   "a": "Chris Rahn",
+   "art": "https://cards.scryfall.io/art_crop/front/b/d/bdf894d4-1a06-4952-a481-22786ab87a73.jpg?1783931534",
+   "cn": "185",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/d/bdf894d4-1a06-4952-a481-22786ab87a73.jpg?1783931534",
+   "r": "M",
+   "set": "THB",
+   "sn": "Theros Beyond Death",
+   "y": "2020"
+  },
+  {
+   "a": "Jason A. Engle",
+   "art": "https://cards.scryfall.io/art_crop/front/2/a/2a022e36-5074-4875-ac30-aaa09b7ef421.jpg?1783931502",
+   "cn": "266",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/2/a/2a022e36-5074-4875-ac30-aaa09b7ef421.jpg?1783931502",
+   "r": "M",
+   "set": "THB",
+   "sn": "Theros Beyond Death",
+   "y": "2020"
+  }
+ ],
+ "Nyxborn Hydra": [],
  "Oath of Ajani": [],
+ "Ojer Taq, Deepest Foundation // Temple of Civilization": [],
  "Old-Growth Troll": [],
+ "Omnipresence": [],
  "On Serra's Wings": [],
  "Ordeal of Nylea": [],
+ "Origin of Metalbending": [],
  "Ossification": [],
  "Overgrown Farmland": [
   {
@@ -1011,24 +1438,145 @@
    "y": "2026"
   }
  ],
+ "Overlord of the Hauntwoods": [],
+ "Paladin Class": [],
  "Pariah": [],
+ "Part in Friendship": [],
+ "Path of Discovery": [],
+ "Pearl-Ear, Imperial Advisor": [],
  "Phlox, Unorthodox Doctor": [],
  "Pitiless Fists": [],
  "Prayer of Binding": [],
+ "Primal Vigor": [
+  {
+   "a": "Maël Ollivier-Henry",
+   "art": "https://cards.scryfall.io/art_crop/front/8/6/86c63e02-41a8-4915-9e0d-fbabd916dbe7.jpg?1783914916",
+   "cn": "59",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/6/86c63e02-41a8-4915-9e0d-fbabd916dbe7.jpg?1783914916",
+   "r": "R",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "John Buscema & Frank Giacoia",
+   "art": "https://cards.scryfall.io/art_crop/front/3/8/38d16f3a-a20f-4e98-8085-e4e09bc525d6.jpg?1783903309",
+   "cn": "81",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/3/8/38d16f3a-a20f-4e98-8085-e4e09bc525d6.jpg?1783903309",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  }
+ ],
+ "Primeval Bounty": [],
  "Privileged Position": [],
  "Psemilla, Meletian Poet": [],
  "Quantum Entanglement": [],
  "Radiant Destiny": [],
+ "Radiant Grace // Radiant Restraints": [],
+ "Raffine's Guidance": [],
  "Rancor": [],
+ "Reidane, God of the Worthy // Valkmira, Protector's Shield": [
+  {
+   "a": "Jason Rainville",
+   "art": "https://cards.scryfall.io/art_crop/front/3/6/3606519e-5677-4c21-a34e-be195b6669fa.jpg?1783928288",
+   "cn": "21",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/6/3606519e-5677-4c21-a34e-be195b6669fa.jpg?1783928288",
+   "r": "R",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Andy Brase",
+   "art": "https://cards.scryfall.io/art_crop/front/c/7/c717b484-4b88-4073-a185-71b6085e7324.jpg?1783928160",
+   "cn": "300",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/7/c717b484-4b88-4073-a185-71b6085e7324.jpg?1783928160",
+   "r": "R",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
+ "Runaway Growth": [],
  "Sage's Reverie": [],
  "Sanctum Weaver": [],
+ "Sandwurm Convergence": [],
+ "Sapling Nursery": [],
+ "Satsuki, the Living Lore": [
+  {
+   "a": "Ryan Pancoast",
+   "art": "https://cards.scryfall.io/art_crop/front/0/1/0152575b-31b0-4142-9cc2-b87a81bd51a8.jpg?1783923830",
+   "cn": "235",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/1/0152575b-31b0-4142-9cc2-b87a81bd51a8.jpg?1783923830",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Domco.",
+   "art": "https://cards.scryfall.io/art_crop/front/a/0/a0dd5813-8c6e-4fa3-b11d-e13f14ce8c4e.jpg?1783923765",
+   "cn": "399",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/0/a0dd5813-8c6e-4fa3-b11d-e13f14ce8c4e.jpg?1783923765",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  }
+ ],
  "Satyr Enchanter": [],
  "Seal from Existence": [],
+ "Season of Growth": [
+  {
+   "a": "Randy Vargas",
+   "art": "https://cards.scryfall.io/art_crop/front/6/5/65b9a718-01b9-46b2-85eb-55f6206ee5e4.jpg?1783932959",
+   "cn": "191",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/5/65b9a718-01b9-46b2-85eb-55f6206ee5e4.jpg?1783932959",
+   "r": "U",
+   "set": "M20",
+   "sn": "Core Set 2020",
+   "y": "2019"
+  },
+  {
+   "a": "Maël Ollivier-Henry",
+   "art": "https://cards.scryfall.io/art_crop/front/7/4/742f2d20-0f6b-488e-ae37-54a41522c191.jpg?1783914916",
+   "cn": "61",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/4/742f2d20-0f6b-488e-ae37-54a41522c191.jpg?1783914916",
+   "r": "U",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  }
+ ],
  "Secure Detention": [],
  "Seismic Tutelage": [],
  "Serah Farron // Crystallized Serah": [],
  "Setessan Champion": [],
  "Shalai, Voice of Plenty": [],
+ "Shambling Suit": [],
  "Shardmage's Rescue": [],
  "She-Hulk, Attorney-at-Law": [],
  "Sheltered by Ghosts": [],
@@ -1036,7 +1584,39 @@
  "Sigardian Paladin": [],
  "Sigil of the Empty Throne": [],
  "Siona, Captain of the Pyleas": [],
+ "Sixth Sense": [],
+ "Sky-Blessed Samurai": [
+  {
+   "a": "Victor Adame Minguez",
+   "art": "https://cards.scryfall.io/art_crop/front/c/9/c9c7ba6f-c58e-4347-92e4-51ae8f2d5a88.jpg?1783923912",
+   "cn": "37",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/9/c9c7ba6f-c58e-4347-92e4-51ae8f2d5a88.jpg?1783923912",
+   "r": "U",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Misei Ito",
+   "art": "https://cards.scryfall.io/art_crop/front/9/1/91d6a843-a1b7-4862-a2bf-8f8f66788126.jpg?1783923800",
+   "cn": "314",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/1/91d6a843-a1b7-4862-a2bf-8f8f66788126.jpg?1783923800",
+   "r": "U",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  }
+ ],
+ "Slumbering Keepguard": [],
+ "Song of Freyalise": [],
  "Sovereign Okinec Ahau": [],
+ "Sphere of Safety": [],
+ "Springheart Nantuko": [],
+ "Sprouting Renewal": [],
  "Sram, Senior Edificer": [
   {
    "a": "Adam Paquette",
@@ -1104,9 +1684,12 @@
    "y": "2024"
   }
  ],
+ "Steelbane Hydra": [],
  "Sterling Grove": [],
+ "Stocking the Pantry": [],
  "Storm, Windrider": [],
  "Strength of the Harvest // Haven of the Harvest": [],
+ "Summoner's Grimoire": [],
  "Sundering Growth": [],
  "Super Strength": [],
  "Swiftfoot Boots": [
@@ -1149,7 +1732,10 @@
  ],
  "Syr Armont, the Redeemer": [],
  "Sythis, Harvest's Hand": [],
+ "Tale of Katara and Toph": [],
  "The Inner Light": [],
+ "The Legend of Kyoshi": [],
+ "The World Spell": [],
  "Thran Power Suit": [],
  "Torens, Fist of the Angels": [
   {
@@ -1191,6 +1777,7 @@
   }
  ],
  "Transcendent Envoy": [],
+ "Tribute to the World Tree": [],
  "Trostani, Three Whispers": [],
  "Unflinching Courage": [],
  "Utopia Sprawl": [
@@ -1220,8 +1807,39 @@
    "y": "2023"
   }
  ],
+ "Valor of the Worthy": [],
+ "Verdant Rejuvenation": [],
+ "Weaver of Harmony": [
+  {
+   "a": "Tuan Duong Chu",
+   "art": "https://cards.scryfall.io/art_crop/front/d/1/d1682673-e947-44e2-b9c9-cbcb9a16892b.jpg?1783923838",
+   "cn": "213",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/1/d1682673-e947-44e2-b9c9-cbcb9a16892b.jpg?1783923838",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Miyaki Hajime",
+   "art": "https://cards.scryfall.io/art_crop/front/7/e/7e8c4b17-a804-4340-bb7e-5cd3183ecbef.jpg?1783923768",
+   "cn": "395",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/e/7e8c4b17-a804-4340-bb7e-5cd3183ecbef.jpg?1783923768",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  }
+ ],
+ "Web of Life and Destiny": [],
  "With Great Power . . .": [],
  "Wolfwillow Haven": [],
+ "World War Hulk": [],
+ "Worldweave": [],
  "Yasharn, Implacable Earth": [],
  "Yenna, Redtooth Regent": [],
  "Yuna, Hope of Spira": []
