@@ -1093,6 +1093,11 @@
    "name": "Dragonkin Berserker",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Malcolm, Alluring Scoundrel",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1279,10 +1284,10 @@
    }
   },
   "Malcolm, the Eyes": {
-   "group": "Evasive threats",
-   "text": "IN the list (draft). A two-drop 2/2 flying haste that makes Clues on your second spell.",
+   "group": "Haste and speed",
+   "text": "CUT in round 3 for Dragonkin Berserker (owner). A flying haste two-drop that investigates on your second spell each turn.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "f3dbb83ce620"
    }
   },
   "Frostbite Pyromental": {
@@ -2589,9 +2594,16 @@
   },
   "Dragonkin Berserker": {
    "group": "Dragon payoffs",
-   "text": "A first-strike two-drop. Once it has attacked, boast makes a 5/5 flying Dragon, once a turn, and each Dragon you control takes {1} off the cost: with Goro's Dragon Spirits out it costs {R}. Each new Dragon feeds Scourge of Valkas and Dragon's Hoard. The token arrives after attackers are declared, so it attacks the next turn, or in Combat Celebrant's extra combat. The body is a 2/2 that has to survive its attack (first strike helps).",
+   "text": "IN the list (round 3, for Malcolm, the Eyes). Once it has attacked, boast makes a 5/5 flying Dragon, once a turn, and each Dragon you control takes {1} off the cost: with Goro's Dragon Spirits out it costs {R}. Each new Dragon feeds Scourge of Valkas and Dragon's Hoard.",
    "graded_at": {
-    "116": "0b28b467cc2a"
+    "116": "f3dbb83ce620"
+   }
+  },
+  "Malcolm, Alluring Scoundrel": {
+   "group": "Haste and speed",
+   "text": "Flash flier with no haste. Flashed in on their turn, it no longer counts as entering this turn by your combat, so it triggers Goro only if you cast it on your own turn and pay {1}{R}. Its loot is card selection, not card advantage, and the free cast needs four connections. It earns a slot as a cheap unblocked attacker to return for ninjutsu (Satoru, Thousand-Faced Shadow, Prosperous Thief). Malcolm, the Eyes had haste built in.",
+   "graded_at": {
+    "116": "f3dbb83ce620"
    }
   }
  },
@@ -3061,6 +3073,98 @@
     "Whirlwind, Killer Cyclone",
     "Xander's Lounge",
     "Zagras, Thief of Heartbeats"
+   ],
+   "f3dbb83ce620": [
+    "Ajani Unrelenting",
+    "Ashiok, Nightmare Muse",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Brudiclad, Telchor Engineer",
+    "Combat Celebrant",
+    "Command Tower",
+    "Cosmic Sovereign",
+    "D-7 Battle Cruiser",
+    "Darkslick Shores",
+    "Devilish Valet",
+    "Dragon's Hoard",
+    "Dragonkin Berserker",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Elektra, Daughter of the Hand",
+    "Embercleave",
+    "Fabled Passage",
+    "Fiery Confluence",
+    "Fiery Islet",
+    "Frostcliff Siege",
+    "Glorybringer",
+    "Go for the Throat",
+    "Goldspan Dragon",
+    "Goro-Goro and Satoru",
+    "Goro-Goro, Disciple of Ryusei",
+    "Haunted Ridge",
+    "Hazoret, Godseeker",
+    "Heartless Act",
+    "Highway Reaver",
+    "Ingris Stingerquill",
+    "Island",
+    "Kaito Shizuki",
+    "Kaito, Cunning Infiltrator",
+    "Kari Zev, Crew of Two",
+    "Kaza, Roil Chaser",
+    "Kolaghan's Command",
+    "L'Rell, Fierce Visionary",
+    "Lightning Bolt",
+    "Maestros Diabolist",
+    "Magda, the Hoardmaster",
+    "Mana Confluence",
+    "Manaform Hellkite",
+    "Mountain",
+    "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+    "Nova Hellkite",
+    "Olivia, Crimson Bride",
+    "Orthion, Hero of Lavabrink",
+    "Pick Up the Pace",
+    "Prismatic Vista",
+    "Professional Face-Breaker",
+    "Prosperous Thief",
+    "Ragavan, Nimble Pilferer",
+    "Raphael, the Nightwatcher",
+    "Rekindling Phoenix",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rogue Class",
+    "Rootha, Mastering the Moment",
+    "Samurai's Katana",
+    "Sarkhan, the Dragonspeaker",
+    "Satoru Umezawa",
+    "Scourge of Valkas",
+    "Screaming Nemesis",
+    "Shipwreck Marsh",
+    "Shivan Devastator",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Smoldering Marsh",
+    "Spider-Man, Web-Spinner",
+    "Spider-Punk",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stingerquill Charm",
+    "Storm Fleet Sprinter",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Terminate",
+    "The Infamous Cruelclaw",
+    "The Locust God",
+    "The Theorist, Jace Beleren",
+    "Thousand-Faced Shadow",
+    "Thundering Raiju",
+    "Underground River",
+    "Watery Grave",
+    "Whirlwind, Killer Cyclone",
+    "Xander's Lounge",
+    "Zagras, Thief of Heartbeats"
    ]
   }
  },
@@ -3223,8 +3327,8 @@
   },
   "Malcolm, the Eyes": {
    "S": {
-    "m": "★★",
-    "graded_at": "97d6efef1740"
+    "m": "★",
+    "graded_at": "f3dbb83ce620"
    }
   },
   "Frostbite Pyromental": {
@@ -4346,7 +4450,13 @@
   "Dragonkin Berserker": {
    "S": {
     "m": "★★",
-    "graded_at": "0b28b467cc2a"
+    "graded_at": "f3dbb83ce620"
+   }
+  },
+  "Malcolm, Alluring Scoundrel": {
+   "S": {
+    "m": "★",
+    "graded_at": "f3dbb83ce620"
    }
   }
  }

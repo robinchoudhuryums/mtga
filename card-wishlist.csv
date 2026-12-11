@@ -491,6 +491,9 @@ Sacrifice another Serpent: Choose one —
 Whenever you cast an instant or sorcery spell, if it targets one or more other permanents you control, create a token that's a copy of one of those permanents.
 When a spell or ability an opponent controls causes you to discard this card, create a token that's a copy of target permanent.",U,Shapeshifter; tokens; spellslinger; changeling; tribal,KHM,70,Mythic,115,,7.0,seed
 Barkchannel Pathway // Tidechannel Pathway,Land // Land,{T}: Add {G}. // {T}: Add {U}.,U/G,mana,KHM,251,Rare,95; 111,,4.0,seed
+Dragonkin Berserker,Creature — Human Berserker,"First strike
+Boast abilities you activate cost {1} less to activate for each Dragon you control.
+Boast — {4}{R}: Create a 5/5 red Dragon creature token with flying. (Activate only if this creature attacked this turn and only once each turn.)",R,Human; Berserker; cost-reduction; tokens; first strike; combat; boast; payoff,KHM,131,Rare,116,,5.5,seed
 Harald Unites the Elves,Enchantment — Saga,"(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I — Mill three cards. You may put an Elf or Tyvar card from your graveyard onto the battlefield.
 II — Put a +1/+1 counter on each Elf you control.
