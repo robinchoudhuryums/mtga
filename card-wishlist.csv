@@ -274,6 +274,8 @@ Bonecrusher Giant // Stomp,Creature — Giant // Instant — Adventure,"Whenever
 Castle Ardenvale,Land,"This land enters tapped unless you control a Plains.
 {T}: Add {W}.
 {2}{W}{W}, {T}: Create a 1/1 white Human creature token.",W,tokens; mana,ELD,238,Rare,117,,4.0,seed
+Steelbane Hydra,Creature — Turtle Hydra,"This creature enters with X +1/+1 counters on it.
+{2}{G}, Remove a +1/+1 counter from this creature: Destroy target artifact or enchantment.",G,Turtle; Hydra; counters; removal,ELD,322,Rare,117,,5.5,seed
 All That Glitters,Enchantment — Aura,"Enchant creature
 Enchanted creature gets +1/+1 for each artifact and/or enchantment you control.",W,aura; artifacts; pump; enchant,ELD,2,Uncommon,117,,2.0,seed
 Drown in the Loch,Instant,"Choose one —
@@ -504,6 +506,8 @@ Paradise Druid,Creature — Elf Druid,"This creature has hexproof as long as it'
 {T}: Add one mana of any color.",G,Elf; Druid; mana; hexproof; protection,J25,698,Uncommon,75-historic-brawl; 96,,3.0,seed
 Prosperous Thief,Creature — Human Ninja,"Ninjutsu {1}{U} ({1}{U}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)
 Whenever one or more Ninja or Rogue creatures you control deal combat damage to a player, create a Treasure token. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",U,Human; Ninja; Rogue; tokens; treasure; ninjutsu; evasion; tempo,J25,346,Uncommon,115; 116,,2.0,seed
+"Psemilla, Meletian Poet",Legendary Creature — Human Bard,"Whenever you cast your first enchantment spell each turn, create a 2/2 white Nymph enchantment creature token.
+At the beginning of each combat, if you control five or more enchantments, Psemilla gets +4/+4 and gains lifelink until end of turn. (Damage dealt by this creature also causes you to gain that much life.)",W,Human; Bard; mill; lifegain; tokens; enchantments; pump; lifelink,J25,31,Uncommon,117,,4.5,seed
 Savage Stomp,Sorcery,"This spell costs {2} less to cast if it targets a Dinosaur you control.
 Put a +1/+1 counter on target creature you control. Then that creature fights target creature you don't control. (Each deals damage equal to its power to the other.)",G,counters; cost-reduction; fight; removal; combat,J25,710,Uncommon,115,,3.0,seed
 Chains of Custody,Enchantment — Aura,"Enchant creature you control
@@ -663,6 +667,9 @@ Verdant Catacombs,Land,"{T}, Pay 1 life, Sacrifice this land: Search your librar
 Bloodstained Mire,Land,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Mountain card, put it onto the battlefield, then shuffle.",Colorless,pay life; sacrifice; ramp,MH3,216,Rare,89,,3.0,seed
 Cursed Mirror,Artifact,"{T}: Add {R}.
 As this artifact enters, you may have it become a copy of any creature on the battlefield until end of turn, except it has haste.",R,mana; haste; aggro,MH3,279,Rare,116,,4.0,seed
+"Pearl-Ear, Imperial Advisor",Legendary Creature — Fox Advisor,"Lifelink
+Enchantment spells you cast have affinity for Auras. (They cost {1} less to cast for each Aura you control.)
+Whenever you cast an Aura spell that targets a modified permanent you control, draw a card. (Equipment, Auras you control, and counters are modifications.)",W,Fox; Advisor; lifegain; cost-reduction; card draw; enchantments; lifelink; affinity; artifacts,MH3,39,Rare,117,,9.0,seed
 Psychic Frog,Creature — Frog,"Whenever this creature deals combat damage to a player or planeswalker, draw a card.
 Discard a card: Put a +1/+1 counter on this creature.
 Exile three cards from your graveyard: This creature gains flying until end of turn.",U/B,Frog; counters; graveyard; card draw; flying; evasion,MH3,199,Rare,91,,7.5,seed
@@ -832,6 +839,8 @@ Satoru Umezawa,Legendary Creature — Human Ninja,"Whenever you activate a ninju
 Each creature card in your hand has ninjutsu {2}{U}{B}.",U/B,Human; Ninja; selection,NEO,234,Rare,116,,3.5,seed
 Thundering Raiju,Creature — Spirit,"Haste
 Whenever this creature attacks, put a +1/+1 counter on target creature you control. Then this creature deals X damage to each opponent, where X is the number of modified creatures you control other than this creature. (Equipment, Auras you control, and counters are modifications.)",R,Spirit; counters; burn; noncombat damage; haste; aggro,NEO,166,Rare,116,,5.5,seed
+Weaver of Harmony,Enchantment Creature — Snake Druid,"Other enchantment creatures you control get +1/+1.
+{G}, {T}: Copy target activated or triggered ability you control from an enchantment source. You may choose new targets for the copy. (Mana abilities can't be targeted.)",G,Snake; Druid; enchantments; pump,NEO,213,Rare,117,,4.0,seed
 Jukai Naturalist,Enchantment Creature — Human Monk,"Lifelink
 Enchantment spells you cast cost {1} less to cast.",W/G,Human; Monk; lifegain; cost-reduction; enchantments; lifelink,NEO,225,Uncommon,117,,4.5,seed
 "Jace, the Perfected Mind",Legendary Planeswalker — Jace,"Compleated ({U/P} can be paid with {U} or 2 life. If life was paid, this planeswalker enters with two fewer loyalty counters.)
@@ -908,6 +917,9 @@ When Dragonlord Silumgar enters, gain control of target creature or planeswalker
 "Jace, Memory Adept",Legendary Planeswalker — Jace,"+1: Draw a card. Target player mills a card.
 0: Target player mills ten cards.
 −7: Any number of target players each draw twenty cards.",U,Jace; planeswalker; mill; card draw; graveyard,PIO,330,Mythic,96,,8.5,seed
+"Karametra, God of Harvests",Legendary Enchantment Creature — God,"Indestructible
+As long as your devotion to green and white is less than seven, Karametra isn't a creature.
+Whenever you cast a creature spell, you may search your library for a Forest or Plains card, put it onto the battlefield tapped, then shuffle.",W/G,God; indestructible; resilience,PIO,310,Mythic,117,,7.5,seed
 "Liliana, Heretical Healer // Liliana, Defiant Necromancer",Legendary Creature — Human Cleric // Legendary Planeswalker — Liliana,"Lifelink
 Whenever another nontoken creature you control dies, exile Liliana, Heretical Healer, then return her to the battlefield transformed under her owner's control. If you do, create a 2/2 black Zombie creature token. // +2: Each player discards a card.
 −X: Return target nonlegendary creature card with mana value X from your graveyard to the battlefield.
@@ -1218,6 +1230,11 @@ Whenever you cast a noncreature spell, create an X/X red Dragon Illusion creatur
 Necroduality,Enchantment,"Whenever a nontoken Zombie you control enters, create a token that's a copy of that creature.",U,tokens,VOW,70,Mythic,91,,6.5,seed
 Hamlet Vanguard,Creature — Human Warrior,"Ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)
 This creature enters with two +1/+1 counters on it for each other nontoken Human you control.",G,Human; Warrior; counters; ward; protection,VOW,201,Rare,115,,3.5,seed
+"Katilda, Dawnhart Martyr // Katilda's Rising Dawn",Legendary Creature — Spirit Warlock // Legendary Enchantment — Aura,"Flying, lifelink, protection from Vampires
+Katilda's power and toughness are each equal to the number of permanents you control that are Spirits and/or enchantments.
+Disturb {3}{W}{W} (You may cast this card from your graveyard transformed for its disturb cost.) // Enchant creature
+Enchanted creature has flying, lifelink, and protection from Vampires, and it gets +X/+X, where X is the number of permanents you control that are Spirits and/or enchantments.
+If Katilda's Rising Dawn would be put into a graveyard from anywhere, exile it instead.",W,Spirit; Warlock; aura; reanimator; graveyard; lifegain; pump; flying; evasion; lifelink; transform; protection; enchant; disturb; recursion,VOW,21,Rare,117,,6.5,seed
 God-Eternal Oketra,Legendary Creature — Zombie God,"Double strike
 Whenever you cast a creature spell, create a 4/4 black Zombie Warrior creature token with vigilance.
 When God-Eternal Oketra dies or is put into exile from the battlefield, you may put it into its owner's library third from the top.",W,Zombie; God; tokens; double strike; combat; aggro,WAR,16,Mythic,91,,7.0,seed

@@ -74,7 +74,6 @@ Bone-Cairn Butcher
 Boneclub Berserker
 Boneyard Desecrator
 Bosco, Just a Bear
-Botanical Brawler
 Brass's Bounty
 Breach the Multiverse
 Brightspear Zealot
@@ -180,6 +179,7 @@ Essence of Orthodoxy
 Eternal Skylord
 Ethereal Armor
 Exuberant Wolfbear
+Fall of the Impostor
 Fallen Shinobi
 Fang, Roku's Companion
 Fated Firepower

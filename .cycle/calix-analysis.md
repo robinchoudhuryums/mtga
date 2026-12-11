@@ -110,3 +110,21 @@ Stable Wormhole (owned) ★★ replaces Birds of Paradise as the suggested ramp 
 Selvala, Heart of the Wilds (owned) ★★★: taps for the biggest creature's power, and a voltron carrier is 8–15, so it pays for Sandwurm, Omnipresence or Brilliant Restoration in one tap. Its card draw is symmetric. Suggested over Satyr Enchanter: card advantage holds at 12, since Enchantress's Presence does Satyr's job and is copyable.
 Also: Faeburrow Elder and Bloom Tender (owned) ★★, each tapping for {G}{W}; Enduring Vitality (owned) ★★ makes tokens into mana; Dryad ★; Nissa, Who Shakes the World ★. ◇: Ashaya (creatures become Forests, five mana), Growing Rites (needs four creatures), Prismatic Omen.
 Package with Wormhole, Overlord and Selvala (19 swaps): floor A, interaction 14, card advantage 12, protection 8, board power 67, avg MV 3.25, ramp 5 by the classifier (Wormhole and Selvala are counted; the reducers are not).
+
+### 2026-12-11 — round 1 applied to deck 117
+Applied (owner): −Alseid +Katilda; −Arcane Signet +Karametra; −Botanical Brawler +Weaver of Harmony; −Cartouche of Strength +Fall of the Impostor; −Kenrith's Transformation +Steelbane Hydra; −Pitiless Fists +Dromoka's Command; −Storm +Psemilla; −Transcendent Envoy +Pearl-Ear. Measured: floor A, interaction 15→14 (guard flag, an intentional trade), card advantage 13, protection 10, avg MV 3.06. Tier prose updated, preflight READY, six unowned adds wishlisted. Alpha Authority suggestion withdrawn (Alseid is gone).
+Remaining 11 swaps with alternates (each alternate measured as a single swap; "—" = no measured change):
+| Add | Primary cut | Alt 1 | Alt 2 |
+| Brilliant Restoration | Starfield of Nyx — | Trostani — | Stasis Snare (int 14→13) |
+| Crystalline Armor | Ancestral Mask — | All That Glitters — | Gryff's Boon — |
+| Sage's Reverie | Golden-Tail Trainer (CA 13→14) | Kor Spiritdancer — | Seismic Tutelage (CA 13→14) |
+| Aragorn and Arwen, Wed | Sovereign Okinec Ahau (prot 10→9) | Siona — | Conclave Mentor — |
+| Hydra's Growth | Sram (CA 13→12) | Danitha Capashen — | Mikey & Leo (CA 13→12) |
+| Sandwurm Convergence | Ajani (CA 13→12) | Golden-Tail Trainer — | Prayer of Binding (int 14→13) |
+| Starfield Mystic | Utopia Sprawl — | Golden-Tail Trainer — | Kor Spiritdancer (CA 13→12) |
+| In Search of Greatness | Hardened Scales — | Sram (CA 13→12) | Mikey & Leo (CA 13→12) |
+| Stable Wormhole | Privileged Position (prot 10→9) | Trostani — | Enchantress's Presence (CA 13→12) |
+| Overlord of the Hauntwoods | Restless Prairie — | Castle Ardenvale — | Stasis Snare (int 14→13) |
+| Selvala | Satyr Enchanter — | Enchantress's Presence — | Siona (CA 13→14) |
+| (optional) Halvar | Trostani — | Sovereign Okinec Ahau (prot 10→9) | Golden-Tail Trainer — |
+All 11 primaries together: floor A, interaction 14, card advantage 12, protection 8, board power 67, avg MV 3.25.

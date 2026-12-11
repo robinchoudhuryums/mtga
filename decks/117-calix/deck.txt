@@ -4,9 +4,10 @@
 #: commander: Calix, Guided by Fate
 #: plan: midrange
 #: archetype: Selesnya enchantments-voltron. Calix puts a +1/+1 counter on a creature whenever an enchantment enters, and when Calix or an enchanted creature connects it copies a NONLEGENDARY enchantment. The copy enters, so its entry effect repeats: the 16 removal pieces are exile-on-entry enchantments and Auras (Sheltered by Ghosts, Seal from Existence, Chains of Custody, Faith Unbroken, Banishing Light, Buried in the Garden), so every connection is another removal spell. Protection (Shalai, Sigarda, Privileged Position, Jennifer Walters, Lion Umbra) keeps the carrier alive; enchantress draw (Sythis, Eidolon of Blossoms, Setessan Champion, Satyr Enchanter, Enchantress's Presence, Sram) refuels; Doubling Season doubles both the copies and the counters. Distinct from deck 29 (Naya Enchantress around Yuna): this one wins by connecting with one big enchanted creature and turning each hit into removal.
-#: tier: A — PROVISIONAL (new build, grade after a play session). At the metrics floor: interaction 15 (sixteen removal pieces, twelve of them exile-on-entry enchantments or Auras that Calix's copy repeats; Secure Detention is a lock the classifier does not count) and card advantage 12 (Sythis, Eidolon of Blossoms, Setessan Champion, Satyr Enchanter, Enchantress's Presence, Sram, Mikey & Leo, Phlox), sum 27 against the 100-card A bar of 12 and 19. The weaknesses: no sweeper, only 3 instant-speed answers, and a low board (power 56) that leans on one enchanted carrier connecting; protection (Shalai, Sigarda, Privileged Position, Jennifer Walters, Lion Umbra, Alseid) is what holds the letter.
+#: tier: A — PROVISIONAL (new build, grade after a play session). At the metrics floor: interaction 14 (sixteen removal pieces, Fall of the Impostor's exile chapter and Steelbane Hydra among them, twelve of them exile-on-entry enchantments or Auras that Calix's copy repeats; Secure Detention is a lock the classifier does not count) and card advantage 13 (Sythis, Eidolon of Blossoms, Setessan Champion, Satyr Enchanter, Enchantress's Presence, Sram, Pearl-Ear, Mikey & Leo, Phlox), sum 27 against the 100-card A bar of 12 and 19. The weaknesses: no sweeper, only 4 instant-speed answers (Dromoka's Command joined them), and a low board (power 62) that leans on one enchanted carrier connecting; protection (Shalai, Sigarda, Privileged Position, Jennifer Walters, Lion Umbra) is what holds the letter.
 #: protect: Yenna, Redtooth Regent; Sheltered by Ghosts; Seal from Existence; Chains of Custody; Ethereal Armor; Seismic Tutelage; Doubling Season
 #: notes: 2026-12-11 drafted from the owner's Calix pile (.cycle/calix-analysis.md; board builds/calix). Outside the pile: Chains of Custody, Faith Unbroken, Banishing Light, Ossification, Cast Out, Stasis Snare, Prayer of Binding, Kenrith's Transformation, Elspeth Conquers Death, Cartouche of Strength, Lion Umbra, Alseid of Life's Bounty, Eidolon of Blossoms, Setessan Champion, Enchantress's Presence, Sram, Starfield of Nyx, Ajani, Mentor of Heroes, Rancor, Gryff's Boon, All That Glitters, Ancestral Mask, Kor Spiritdancer, Archon of Sun's Grace, Doubling Season, Hardened Scales, Utopia Sprawl, Sanctum Weaver, Arcane Signet, New Horizons, and the manabase. Land pass at draft: Temple of Plenty, Scattered Groves, Lush Portico and Stirring Wildwood swapped for Mana Confluence, Reflecting Pool and two Plains (tapped lands cost 4.4 → 2.0 points a card).
+#: notes: 2026-12-11 round 1 (owner): −Alseid of Life's Bounty +Katilda, Dawnhart Martyr; −Arcane Signet +Karametra; −Botanical Brawler +Weaver of Harmony; −Cartouche of Strength +Fall of the Impostor; −Kenrith's Transformation +Steelbane Hydra; −Pitiless Fists +Dromoka's Command; −Storm, Windrider +Psemilla; −Transcendent Envoy +Pearl-Ear.
 # Commander
 1 Calix, Guided by Fate (MAT) 26
 
@@ -20,13 +21,13 @@
 1 Banishing Light (EOE) 6
 1 Ossification (ONE) 26
 1 Secure Detention (MSC) 608
-1 Pitiless Fists (ECL) 187
+1 Dromoka's Command (HA5) 22
 1 Cast Out (AKR) 9
 1 Stasis Snare (FDN) 581
 1 Prayer of Binding (FDN) 739
-1 Kenrith's Transformation (ELD) 164
+1 Steelbane Hydra (ELD) 322
 1 Elspeth Conquers Death (THB) 13
-1 Cartouche of Strength (AKR) 184
+1 Fall of the Impostor (KHM) 208
 
 # Protection and evasion
 1 Shalai, Voice of Plenty (DOM) 35
@@ -34,8 +35,8 @@
 1 Privileged Position (MAR) 92
 1 Jennifer Walters (MSH) 18
 1 Lion Umbra (MH3) 160
-1 Alseid of Life's Bounty (THB) 1
-1 Storm, Windrider (MSH) 230
+1 Katilda, Dawnhart Martyr // Katilda's Rising Dawn (VOW) 21
+1 Psemilla, Meletian Poet (J25) 31
 1 Trostani, Three Whispers (MKM) 238
 
 # Card flow
@@ -68,11 +69,11 @@
 1 Danitha Capashen, Paragon (J25) 59
 1 Kor Spiritdancer (JMP) 116
 1 Jukai Naturalist (NEO) 225
-1 Transcendent Envoy (THB) 40
+1 Pearl-Ear, Imperial Advisor (MH3) 39
 1 Golden-Tail Trainer (MH3) 187
 1 Siona, Captain of the Pyleas (THB) 226
 1 Conclave Mentor (M21) 216
-1 Botanical Brawler (MOM) 220
+1 Weaver of Harmony (NEO) 213
 1 Sovereign Okinec Ahau (LCI) 240
 1 Archon of Sun's Grace (J25) 167
 1 Doubling Season (FDN) 216
@@ -81,7 +82,7 @@
 # Ramp
 1 Utopia Sprawl (DIS) 99
 1 Sanctum Weaver (J21) 627
-1 Arcane Signet (FRC) 20
+1 Karametra, God of Harvests (PIO) 310
 1 New Horizons (FDN) 557
 
 # Lands
