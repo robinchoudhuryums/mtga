@@ -337,6 +337,7 @@
  "Chains of Custody": [],
  "Claim the Kingdom": [],
  "Clash of the Eikons": [],
+ "Collector's Cage": [],
  "Colossification": [
   {
    "a": "Johan Grenier",
@@ -516,6 +517,7 @@
    "y": "2026"
   }
  ],
+ "Descendants' Path": [],
  "Destiny Spinner": [],
  "Dimensional Exile": [],
  "Dina, Flesh Sower": [],
@@ -1042,6 +1044,7 @@
   }
  ],
  "Hydra's Growth": [],
+ "In Search of Greatness": [],
  "Innkeeper's Talent": [],
  "Inspire Awe": [],
  "Jennifer Walters": [],
@@ -1392,11 +1395,52 @@
    "y": "2020"
   }
  ],
+ "Nyx Lotus": [],
  "Nyxborn Hydra": [],
  "Oath of Ajani": [],
  "Ojer Taq, Deepest Foundation // Temple of Civilization": [],
  "Old-Growth Troll": [],
  "Omnipresence": [],
+ "Omniscience": [
+  {
+   "a": "Justin Hernandez & Alexis Hernandez",
+   "art": "https://cards.scryfall.io/art_crop/front/a/3/a3c11195-144e-44c4-aaa9-c534037748ea.jpg?1783914927",
+   "cn": "24",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/3/a3c11195-144e-44c4-aaa9-c534037748ea.jpg?1783914927",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Yakotakos",
+   "art": "https://cards.scryfall.io/art_crop/front/5/2/5249f9dc-d5e2-4e1f-b7da-8fcbf574f276.jpg?1783914913",
+   "cn": "70",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/2/5249f9dc-d5e2-4e1f-b7da-8fcbf574f276.jpg?1783914913",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Jason Chan",
+   "art": "https://cards.scryfall.io/art_crop/front/d/3/d33d91d0-1506-45e4-9def-975bf901815e.jpg?1783909079",
+   "cn": "161",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/3/d33d91d0-1506-45e4-9def-975bf901815e.jpg?1783909079",
+   "r": "M",
+   "set": "FDN",
+   "sn": "Foundations",
+   "y": "2024"
+  }
+ ],
  "On Serra's Wings": [],
  "Ordeal of Nylea": [],
  "Origin of Metalbending": [],
@@ -1481,6 +1525,7 @@
  "Privileged Position": [],
  "Psemilla, Meletian Poet": [],
  "Quantum Entanglement": [],
+ "Rabble Rousing": [],
  "Radiant Destiny": [],
  "Radiant Grace // Radiant Restraints": [],
  "Raffine's Guidance": [],
@@ -1511,6 +1556,7 @@
    "y": "2021"
   }
  ],
+ "Rishkar's Expertise": [],
  "Runaway Growth": [],
  "Sage's Reverie": [],
  "Sanctum Weaver": [],
@@ -1617,6 +1663,7 @@
  "Sphere of Safety": [],
  "Springheart Nantuko": [],
  "Sprouting Renewal": [],
+ "Sram's Expertise": [],
  "Sram, Senior Edificer": [
   {
    "a": "Adam Paquette",
@@ -1659,6 +1706,7 @@
    "y": "2025"
   }
  ],
+ "Starfield Mystic": [],
  "Starfield of Nyx": [],
  "Stasis Snare": [
   {

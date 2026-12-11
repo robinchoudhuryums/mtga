@@ -1093,6 +1093,51 @@
    "name": "The World Spell",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Omniscience",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Starfield Mystic",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "In Search of Greatness",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rishkar's Expertise",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sram's Expertise",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nyx Lotus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Collector's Cage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rabble Rousing",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Descendants' Path",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2593,6 +2638,69 @@
    "graded_at": {
     "117": "dd7aa80bdec4"
    }
+  },
+  "Omniscience": {
+   "group": "Other",
+   "text": "Blue ({7}{U}{U}{U}), so it is outside Calix's G/W colour identity: illegal in this Brawl deck whatever it costs.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Starfield Mystic": {
+   "group": "Cost reducers",
+   "text": "A second Jukai Naturalist: enchantment spells cost {1} less on a two-drop, and it grows whenever one of your enchantments dies.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "In Search of Greatness": {
+   "group": "Cost reducers",
+   "text": "Each upkeep, cast a permanent from hand for free if its mana value is 1 more than your biggest other permanent. A curve of 2-, 3- and 4-drops climbs into free 5s and 6s (Doubling Season, Elspeth Conquers Death, Aragorn and Arwen) and, past a 7, Sandwurm Convergence. Spice.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Rishkar's Expertise": {
+   "group": "Enchantress engines",
+   "text": "Draws cards equal to your biggest creature's power (a voltron carrier is often 8+), then casts a spell of mana value 5 or less for free (Doubling Season, Elspeth Conquers Death).",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Sram's Expertise": {
+   "group": "Other",
+   "text": "Three Servos plus a free spell of mana value 3 or less; a small tempo swing, nothing expensive.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Nyx Lotus": {
+   "group": "Ramp",
+   "text": "Taps for your devotion to green or white (often 8+ by midgame), enough to cast Sandwurm Convergence the turn after. Legendary artifact, enters tapped.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Collector's Cage": {
+   "group": "Other",
+   "text": "Hideaway free card needs three creatures with different powers; a counter each turn meanwhile.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Rabble Rousing": {
+   "group": "Other",
+   "text": "Citizen tokens on attack; the free card needs ten creatures, which a voltron deck rarely has.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Descendants' Path": {
+   "group": "Other",
+   "text": "Free creatures off the top that share a type; this list has no tribe.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
   }
  },
  "snapshots": {
@@ -3969,6 +4077,60 @@
    }
   },
   "The World Spell": {
+   "S": {
+    "m": "◇",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Omniscience": {
+   "S": {
+    "m": "✗",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Starfield Mystic": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "In Search of Greatness": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Rishkar's Expertise": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Sram's Expertise": {
+   "S": {
+    "m": "◇",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Nyx Lotus": {
+   "S": {
+    "m": "★",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Collector's Cage": {
+   "S": {
+    "m": "◇",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Rabble Rousing": {
+   "S": {
+    "m": "◇",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Descendants' Path": {
    "S": {
     "m": "◇",
     "graded_at": "dd7aa80bdec4"
