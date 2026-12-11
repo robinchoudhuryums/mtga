@@ -137,3 +137,10 @@ Feedback: (1) Eidolon of Blossoms is the best draw engine here (draws on every e
 ### 2026-12-11 — round 2 applied to deck 117
 Applied (owner): −Ajani +Aragorn and Arwen, Wed; −Eidolon of Blossoms +Crystalline Armor; −Trostani +Halvar; −Sram +Hydra's Growth; −Hardened Scales +In Search of Greatness; −New Horizons +Omnipresence; −Satyr Enchanter +Sage's Reverie; −Sovereign Okinec Ahau +Sandwurm Convergence; −Utopia Sprawl +Selvala; −Privileged Position +Stable Wormhole. Measured: floor A, interaction 14, card advantage 13→11 (guard flag: Eidolon and Satyr out), protection 8, avg MV 3.29, board power 58; preflight READY; tier/archetype prose updated; seven unowned adds wishlisted. Kor Spiritdancer suggestion withdrawn, since Eidolon is cut.
 Still open (owner considering): Brilliant Restoration ⇄ Starfield of Nyx; Overlord ⇄ Restless Prairie; Starfield Mystic ⇄ Siona; The World Spell ⇄ Danitha Capashen; Verdant Rejuvenation ⇄ Conclave Mentor.
+Alternates for the five open swaps (each measured as a single swap on the live deck; "—" = no change to interaction, card advantage or protection):
+| Add | Suggested cut | Alt 1 | Alt 2 |
+| Brilliant Restoration | Starfield of Nyx — | Unflinching Courage — | Seismic Tutelage — |
+| Overlord of the Hauntwoods | Restless Prairie — | Castle Ardenvale — | Gryff's Boon — |
+| Starfield Mystic | Siona — | Danitha, New Benalia's Light — | Kor Spiritdancer (CA 11→10) |
+| The World Spell | Danitha Capashen — | All That Glitters — | Stasis Snare (int 14→13) |
+| Verdant Rejuvenation | Conclave Mentor (CA 11→12) | Mikey & Leo — | Ancestral Mask (CA 11→12) |
