@@ -1088,6 +1088,11 @@
    "name": "Relic of Legends",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Dragonkin Berserker",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2580,6 +2585,13 @@
    "text": "Any colour, plus extra mana from tapping a legendary creature. The legends here mostly want to attack, so the second ability is rarely free.",
    "graded_at": {
     "116": "14c008528a70"
+   }
+  },
+  "Dragonkin Berserker": {
+   "group": "Dragon payoffs",
+   "text": "A first-strike two-drop. Once it has attacked, boast makes a 5/5 flying Dragon, once a turn, and each Dragon you control takes {1} off the cost: with Goro's Dragon Spirits out it costs {R}. Each new Dragon feeds Scourge of Valkas and Dragon's Hoard. The token arrives after attackers are declared, so it attacks the next turn, or in Combat Celebrant's extra combat. The body is a 2/2 that has to survive its attack (first strike helps).",
+   "graded_at": {
+    "116": "0b28b467cc2a"
    }
   }
  },
@@ -4329,6 +4341,12 @@
    "S": {
     "m": "◇",
     "graded_at": "14c008528a70"
+   }
+  },
+  "Dragonkin Berserker": {
+   "S": {
+    "m": "★★",
+    "graded_at": "0b28b467cc2a"
    }
   }
  }
