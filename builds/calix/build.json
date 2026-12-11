@@ -1138,6 +1138,11 @@
    "name": "Descendants' Path",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Birds of Paradise",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2473,7 +2478,7 @@
   },
   "Overlord of the Hauntwoods": {
    "group": "Ramp",
-   "text": "Owned. Impending for {1}{G}{G}: an enchantment (constellation) that makes a rainbow land; nonlegendary, so a copy makes another.",
+   "text": "Owned. Impending for {1}{G}{G}: an enchantment (a constellation counter) that makes a tapped land of every basic type, so it is a land drop plus a spell. A nonlegendary enchantment, so each Calix copy makes another land; it becomes a 6/5 that makes more lands four turns later.",
    "graded_at": {
     "117": "dd7aa80bdec4"
    }
@@ -2698,6 +2703,13 @@
   "Descendants' Path": {
    "group": "Other",
    "text": "Free creatures off the top that share a type; this list has no tribe.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Birds of Paradise": {
+   "group": "Ramp",
+   "text": "Turn-one ramp and fixing, and a flier: the classic evasive Aura carrier (Birds with Angelic Destiny or Ethereal Armor connects for Calix's copy). Dies to everything, so it carries cheap Auras, not the big ones.",
    "graded_at": {
     "117": "dd7aa80bdec4"
    }
@@ -3940,7 +3952,7 @@
   },
   "Overlord of the Hauntwoods": {
    "S": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "dd7aa80bdec4"
    }
   },
@@ -4133,6 +4145,12 @@
   "Descendants' Path": {
    "S": {
     "m": "◇",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Birds of Paradise": {
+   "S": {
+    "m": "★★",
     "graded_at": "dd7aa80bdec4"
    }
   }

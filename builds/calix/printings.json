@@ -172,6 +172,32 @@
    "y": "2026"
   }
  ],
+ "Birds of Paradise": [
+  {
+   "a": "Ben Wootten",
+   "art": "https://cards.scryfall.io/art_crop/front/4/5/45835349-99c3-4071-95d1-7191110bfd9f.jpg?1786423921",
+   "cn": "235",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/5/45835349-99c3-4071-95d1-7191110bfd9f.jpg?1786423921",
+   "r": "R",
+   "set": "LTC",
+   "sn": "Tales of Middle-earth Commander",
+   "y": "2023"
+  },
+  {
+   "a": "Javier Charro",
+   "art": "https://cards.scryfall.io/art_crop/front/4/c/4c72e177-d95d-41df-91b3-4e489175b6aa.jpg?1783910712",
+   "cn": "81",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/4/c/4c72e177-d95d-41df-91b3-4e489175b6aa.jpg?1783910712",
+   "r": "R",
+   "set": "BLC",
+   "sn": "Bloomburrow Commander",
+   "y": "2024"
+  }
+ ],
  "Blanchwood Armor": [
   {
    "a": "Paolo Parente",
