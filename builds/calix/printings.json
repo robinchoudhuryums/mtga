@@ -115,6 +115,7 @@
    "y": "2026"
   }
  ],
+ "Ashaya, Soul of the Wild": [],
  "Banishing Light": [
   {
    "a": "Zoltan Boros",
@@ -223,6 +224,32 @@
   }
  ],
  "Blind Obedience": [],
+ "Bloom Tender": [
+  {
+   "a": "Julie Dillon",
+   "art": "https://cards.scryfall.io/art_crop/front/e/f/ef1b78d9-8f09-4d67-ac6b-45204e525b35.jpg?1783908595",
+   "cn": "79",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/f/ef1b78d9-8f09-4d67-ac6b-45204e525b35.jpg?1783908595",
+   "r": "M",
+   "set": "SPG",
+   "sn": "Special Guests",
+   "y": "2024"
+  },
+  {
+   "a": "Nils Hamm",
+   "art": "https://cards.scryfall.io/art_crop/front/b/a/ba86688d-18f0-4b5c-a797-42bf125a6c9f.jpg?1783904436",
+   "cn": "166",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/a/ba86688d-18f0-4b5c-a797-42bf125a6c9f.jpg?1783904436",
+   "r": "M",
+   "set": "ECL",
+   "sn": "Lorwyn Eclipsed",
+   "y": "2026"
+  }
+ ],
  "Boon Satyr": [],
  "Boseiju, Who Endures": [
   {
@@ -603,6 +630,7 @@
   }
  ],
  "Dromoka's Command": [],
+ "Dryad of the Ilysian Grove": [],
  "Due Diligence": [],
  "Effie, Fast Learner": [],
  "Eidolon of Blossoms": [],
@@ -686,6 +714,7 @@
    "y": "2024"
   }
  ],
+ "Faeburrow Elder": [],
  "Faith Unbroken": [],
  "Fall of the Impostor": [],
  "Fang of Shigeki": [
@@ -934,6 +963,30 @@
    "r": "U",
    "set": "WOT",
    "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  }
+ ],
+ "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun": [
+  {
+   "a": "Grzegorz Rutkowski",
+   "art": "https://cards.scryfall.io/art_crop/front/b/3/b3b87bfc-f97f-4734-94f6-e3e2f335fc4d.jpg?1783935735",
+   "cn": "191",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/3/b3b87bfc-f97f-4734-94f6-e3e2f335fc4d.jpg?1783935735",
+   "r": "R",
+   "set": "XLN",
+   "sn": "Ixalan",
+   "y": "2017"
+  },
+  {
+   "a": "Josu Hernaiz",
+   "art": "https://cards.scryfall.io/art_crop/front/0/0/004524bf-b249-4dac-9c10-44d57143feb9.jpg?1783913751",
+   "cn": "188",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/0/004524bf-b249-4dac-9c10-44d57143feb9.jpg?1783913751",
+   "r": "R",
+   "set": "LCI",
+   "sn": "The Lost Caverns of Ixalan",
    "y": "2023"
   }
  ],
@@ -1395,6 +1448,43 @@
    "y": "2019"
   }
  ],
+ "Nissa, Who Shakes the World": [
+  {
+   "a": "Chris Rallis",
+   "art": "https://cards.scryfall.io/art_crop/front/f/8/f857bbe4-5619-4733-a0c7-69700f2ef4f3.jpg?1783933410",
+   "cn": "169",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/8/f857bbe4-5619-4733-a0c7-69700f2ef4f3.jpg?1783933410",
+   "r": "R",
+   "set": "WAR",
+   "sn": "War of the Spark",
+   "y": "2019"
+  },
+  {
+   "a": "Hitowa",
+   "art": "https://cards.scryfall.io/art_crop/front/2/5/25d63632-c019-4f34-926a-42f829a4665c.jpg?1783933409",
+   "cn": "169★",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/5/25d63632-c019-4f34-926a-42f829a4665c.jpg?1783933409",
+   "r": "R",
+   "set": "WAR",
+   "sn": "War of the Spark",
+   "y": "2019"
+  },
+  {
+   "a": "Adam Vehige",
+   "art": "https://cards.scryfall.io/art_crop/front/1/d/1dadea9c-1f50-4e5e-9fb0-ab20c707150f.jpg?1783910712",
+   "cn": "84",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/1/d/1dadea9c-1f50-4e5e-9fb0-ab20c707150f.jpg?1783910712",
+   "r": "R",
+   "set": "BLC",
+   "sn": "Bloomburrow Commander",
+   "y": "2024"
+  }
+ ],
  "Nylea, Keen-Eyed": [
   {
    "a": "Chris Rahn",
@@ -1548,6 +1638,33 @@
   }
  ],
  "Primeval Bounty": [],
+ "Prismatic Omen": [
+  {
+   "a": "John Avon",
+   "art": "https://cards.scryfall.io/art_crop/front/e/7/e75594cc-de47-49f2-9a8b-ba76c576368e.jpg?1783942741",
+   "cn": "126",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/7/e75594cc-de47-49f2-9a8b-ba76c576368e.jpg?1783942741",
+   "r": "R",
+   "set": "SHM",
+   "sn": "Shadowmoor",
+   "y": "2008"
+  },
+  {
+   "a": "Qianjiao Ma",
+   "art": "https://cards.scryfall.io/art_crop/front/9/7/97bd2780-f132-46dc-a33e-611dd7845bc4.jpg?1783914917",
+   "cn": "60",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/7/97bd2780-f132-46dc-a33e-611dd7845bc4.jpg?1783914917",
+   "r": "R",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  }
+ ],
  "Privileged Position": [],
  "Psemilla, Meletian Poet": [],
  "Quantum Entanglement": [],
@@ -1645,6 +1762,7 @@
  ],
  "Secure Detention": [],
  "Seismic Tutelage": [],
+ "Selvala, Heart of the Wilds": [],
  "Serah Farron // Crystallized Serah": [],
  "Setessan Champion": [],
  "Shalai, Voice of Plenty": [],
@@ -1732,6 +1850,7 @@
    "y": "2025"
   }
  ],
+ "Stable Wormhole": [],
  "Starfield Mystic": [],
  "Starfield of Nyx": [],
  "Stasis Snare": [

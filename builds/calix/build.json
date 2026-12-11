@@ -1143,6 +1143,51 @@
    "name": "Birds of Paradise",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Stable Wormhole",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Selvala, Heart of the Wilds",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Faeburrow Elder",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bloom Tender",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ashaya, Soul of the Wild",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nissa, Who Shakes the World",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dryad of the Ilysian Grove",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Prismatic Omen",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2352,7 +2397,7 @@
   },
   "Enduring Vitality": {
    "group": "Ramp",
-   "text": "Every creature taps for any colour; comes back as an enchantment when it dies.",
+   "text": "Owned. Every creature taps for any colour, so Psemilla's Nymphs, Archon's Pegasi and Sandwurm's Wurms become mana. An enchantment creature (copyable), and it returns as an enchantment when it dies. The carrier still wants to attack, not tap.",
    "graded_at": {
     "117": "dd7aa80bdec4"
    }
@@ -2710,6 +2755,69 @@
   "Birds of Paradise": {
    "group": "Ramp",
    "text": "Turn-one ramp and fixing, and a flier: the classic evasive Aura carrier (Birds with Angelic Destiny or Ethereal Armor connects for Calix's copy). Dies to everything, so it carries cheap Auras, not the big ones.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Stable Wormhole": {
+   "group": "Ramp",
+   "text": "Owned. A tapped any-colour land token every turn you attack, which this deck does every turn. It is an enchantment (a constellation counter) and nonlegendary, so a Calix copy makes two lands per attack; it can't be killed by creature removal. Better than Birds here; the cost is three mana and lands that arrive tapped.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Selvala, Heart of the Wilds": {
+   "group": "Ramp",
+   "text": "Owned. {G}, tap: add mana equal to your biggest creature's power. A voltron carrier is often 8–15 power, so Selvala pays for Sandwurm Convergence, Omnipresence or Brilliant Restoration in one tap. The card draw on a big creature entering is symmetric, so it can help the opponent too.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Faeburrow Elder": {
+   "group": "Ramp",
+   "text": "Owned. A three-mana vigilance body that taps for {G}{W} (two mana) and grows to 4/5.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Bloom Tender": {
+   "group": "Ramp",
+   "text": "Owned. A two-drop that taps for {G}{W} once you control a green and a white permanent: two mana a turn from turn three.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Ashaya, Soul of the Wild": {
+   "group": "Ramp",
+   "text": "Turns your nontoken creatures into Forests (each taps for {G}); five mana, and it makes every creature vulnerable to land removal.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Nissa, Who Shakes the World": {
+   "group": "Ramp",
+   "text": "Forests tap for an extra {G} (9 basics plus the typed duals) and animates lands. Five mana and green-heavy.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun": {
+   "group": "Ramp",
+   "text": "Digs for a creature; the mana land needs four creatures, which voltron rarely holds.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Dryad of the Ilysian Grove": {
+   "group": "Ramp",
+   "text": "Owned. An extra land drop each turn on a copyable enchantment creature.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Prismatic Omen": {
+   "group": "Ramp",
+   "text": "Every land is every basic type; fixing a two-colour deck does not need.",
    "graded_at": {
     "117": "dd7aa80bdec4"
    }
@@ -3844,7 +3952,7 @@
   },
   "Enduring Vitality": {
    "S": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "dd7aa80bdec4"
    }
   },
@@ -4151,6 +4259,60 @@
   "Birds of Paradise": {
    "S": {
     "m": "★★",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Stable Wormhole": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Selvala, Heart of the Wilds": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Faeburrow Elder": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Bloom Tender": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Ashaya, Soul of the Wild": {
+   "S": {
+    "m": "◇",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Nissa, Who Shakes the World": {
+   "S": {
+    "m": "★",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun": {
+   "S": {
+    "m": "◇",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Dryad of the Ilysian Grove": {
+   "S": {
+    "m": "★",
+    "graded_at": "dd7aa80bdec4"
+   }
+  },
+  "Prismatic Omen": {
+   "S": {
+    "m": "◇",
     "graded_at": "dd7aa80bdec4"
    }
   }
