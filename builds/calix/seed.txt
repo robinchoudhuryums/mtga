@@ -1,0 +1,8 @@
+#: name: Calix pile (seed)
+#: status: placeholder — a Builder seed deck; `builder.py attach` replaces it with the real deck
+#: format: Historic Brawl
+#: colors: GW
+#: commander: Calix, Guided by Fate
+
+# Commander
+1 Calix, Guided by Fate (MAT) 26
