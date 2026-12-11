@@ -46,7 +46,7 @@
   },
   {
    "name": "Loxodon Smiter",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -301,7 +301,7 @@
   },
   {
    "name": "Pariah",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -1126,9 +1126,9 @@
   },
   "Loxodon Smiter": {
    "group": "Creatures",
-   "text": "A 4/4 for three with no text that touches enchantments or counters.",
+   "text": "A 4/4 for three that can't be countered: above rate, with no enchantment text, so it competes with carriers that grow from Auras.",
    "graded_at": {
-    "builds/calix/seed.txt": "260779295e78"
+    "117": "dd7aa80bdec4"
    }
   },
   "Shalai, Voice of Plenty": {
@@ -1231,9 +1231,9 @@
   },
   "Emmara, Voice of the Conclave": {
    "group": "Creatures",
-   "text": "Convoke and an unknown spellbook draft; nothing that reads enchantments.",
+   "text": "A 2/3 convoke body that drafts a card from a convoke-themed spellbook (per the MTG Wiki; the full list could not be fetched). A real two-for-one, but convoke is weak with about 28 creatures and few tokens, and tapping a carrier to convoke means it doesn't attack.",
    "graded_at": {
-    "builds/calix/seed.txt": "260779295e78"
+    "117": "dd7aa80bdec4"
    }
   },
   "Effie, Fast Learner": {
@@ -1252,9 +1252,9 @@
   },
   "Serah Farron // Crystallized Serah": {
    "group": "Creatures",
-   "text": "Legend discounts and an anthem once three legends are out; the list is legend-heavy, but nothing ties it to Auras.",
+   "text": "Deck 117 runs 16 legendary creatures, so the {2} discount on the first one each turn is usually live; with two other legends at combat it flips into an artifact anthem (+2/+2 to legends) that keeps the discount.",
    "graded_at": {
-    "builds/calix/seed.txt": "260779295e78"
+    "117": "dd7aa80bdec4"
    }
   },
   "Satyr Enchanter": {
@@ -1476,9 +1476,9 @@
   },
   "Pariah": {
    "group": "Auras",
-   "text": "Redirects damage to the enchanted creature; a defensive trick with no place here.",
+   "text": "On an indestructible creature it stops nearly all damage to you. The deck has no permanently indestructible creature; Bronzehide Lion ({G}{W} indestructible) is the partner. Without one, your carrier soaks every hit.",
    "graded_at": {
-    "builds/calix/seed.txt": "260779295e78"
+    "117": "dd7aa80bdec4"
    }
   },
   "Angelic Destiny": {
@@ -2716,7 +2716,7 @@
   },
   "Loxodon Smiter": {
    "S": {
-    "m": "△",
+    "m": "◇",
     "graded_at": "dd7aa80bdec4"
    }
   },
@@ -2812,7 +2812,7 @@
   },
   "Emmara, Voice of the Conclave": {
    "S": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "dd7aa80bdec4"
    }
   },
@@ -2830,7 +2830,7 @@
   },
   "Serah Farron // Crystallized Serah": {
    "S": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "dd7aa80bdec4"
    }
   },
@@ -3022,7 +3022,7 @@
   },
   "Pariah": {
    "S": {
-    "m": "△",
+    "m": "◇",
     "graded_at": "dd7aa80bdec4"
    }
   },
