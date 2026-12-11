@@ -2,6 +2,8 @@
 
 **Status: IN PROGRESS.** Delete once the deck is drafted and the findings are folded into its `#: notes:`. A scratchpad, not a source of truth — decks/ are.
 
+**Board:** https://claude.ai/artifact/6NAgUKejZDCsnJFEj8KCxV
+
 **Source list:** the owner's 82-card pile (2026-12-11), commander Calix, Guided by Fate (G/W, Historic Brawl). 29 of the 82 already sit in other decks — irrelevant here, since copies are shared across decks. Board: `builds/calix` (seed S → deck 117 once drafted).
 
 ## 1. The decision framework
@@ -36,3 +38,22 @@ Commander text: *Constellation — whenever Calix or another enchantment you con
 | ◇ | Appeal // Authority; Conclave Guildmage; Dina, Flesh Sower; Garnet, Princess of Alexandria; Katilda, Dawnhart Prime; Oath of Ajani; Emmara, Voice of the Conclave; Effie, Fast Learner; Serah Farron // Crystallized Serah; Torens, Fist of the Angels; Aerith, Last Ancient; Frondland Felidar; Lathiel, the Bounteous Dawn; Sigardian Paladin; Yasharn, Implacable Earth; Arming Gala; Kwia Vigorbloom; Light of Promise; Creeping Crystal Coating; Old-Growth Troll; Land Tax; Airbender Ascension; Blind Obedience; Griffin Aerie; Radiant Destiny |
 | △ | Loxodon Smiter; Aang, A Lot to Learn; Pariah |
 | ✗ | Quantum Entanglement |
+
+### Outside fits (sweep of Historic Brawl G/W cards)
+Searched for: exile-on-entry enchantments, umbra armor, enchantment-cast payoffs, constellation, Aura tutors and discounts, hexproof, and land-Aura ramp. 28 added to the board.
+- ★★★ Chains of Custody, Faith Unbroken, Banishing Light (owned), Setessan Champion (owned), Eidolon of Blossoms.
+- ★★ Kor Spiritdancer, Archon of Sun's Grace, Ossification, Cast Out, Stasis Snare (owned), Prayer of Binding (owned), Lion Umbra, Sage's Reverie, Enchantress's Presence, Sigil of the Empty Throne, Utopia Sprawl, Sanctum Weaver.
+- ★ Dimensional Exile, Leyline Binding (owned), Light-Paws, Shardmage's Rescue, A Tale for the Ages, Hallowed Haunting, New Horizons (owned), Wolfwillow Haven, Generous Visitor, Swiftfoot Boots (owned). ◇ Greater Auramancy (its shroud also blocks your own Auras: the G-42 shape).
+
+## 5. Consolidated plan (live) — for /draft-deck
+About 62 nonland cards and 37 lands. The core, by job:
+- **Repeatable removal (13, rule 1):** Calix, Destiny's Hand; Sheltered by Ghosts; Seal from Existence; Buried in the Garden; Chains of Custody; Faith Unbroken; Banishing Light; Ossification; Secure Detention; Pitiless Fists; Cast Out; Stasis Snare; Prayer of Binding. That is the interaction floor (12 at 100 cards) from enchantments alone, and every one is a nonlegendary copy target.
+- **Protection and evasion (6):** Shalai, Sigarda, Privileged Position, Jennifer Walters, Lion Umbra, Storm.
+- **Card flow (9):** Sythis, Eidolon of Blossoms, Setessan Champion, Satyr Enchanter, Enchantress's Presence, Mikey & Leo, Phlox, Yenna, Yuna.
+- **Voltron Auras (7):** Angelic Destiny, Ethereal Armor, Unflinching Courage, Strength of the Harvest (also a land), With Great Power, Seismic Tutelage, Sage's Reverie.
+- **Carriers and support (13):** Danitha, New Benalia's Light; Danitha Capashen; Kor Spiritdancer; Jukai Naturalist; Transcendent Envoy; Golden-Tail Trainer; Siona; Psemilla; Conclave Mentor; Botanical Brawler; Sovereign Okinec Ahau; Archon of Sun's Grace; Trostani.
+- **Ramp (4):** Utopia Sprawl, Sanctum Weaver, Ordeal of Nylea or New Horizons, Arcane Signet.
+- Remaining slots from the ★ tier: Caradora, Sigil of the Empty Throne, Syr Armont, The Inner Light, Crystalline Armor, Colossification, Thran Power Suit, Dawn of a New Age, Concerted Effort, Karametra, She-Hulk.
+
+**Protect list (the ranking cannot see these):** Yenna (her value is copies of other cards), Sheltered by Ghosts / Seal from Existence / Chains of Custody (removal that reads as an Aura or a plain enchantment), Ethereal Armor (scales with enchantment count), Seismic Tutelage (scales with counters).
+**Watch:** Light-Paws and Greater Auramancy each work against parts of the plan; Quantum Entanglement and Airbender Ascension blink off Auras.

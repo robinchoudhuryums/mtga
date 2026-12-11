@@ -434,6 +434,146 @@
    "name": "Karametra, God of Harvests",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Chains of Custody",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Faith Unbroken",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Banishing Light",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Setessan Champion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Eidolon of Blossoms",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kor Spiritdancer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Archon of Sun's Grace",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ossification",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dimensional Exile",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cast Out",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stasis Snare",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Prayer of Binding",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Leyline Binding",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lion Umbra",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sage's Reverie",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Enchantress's Presence",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sigil of the Empty Throne",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Light-Paws, Emperor's Voice",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shardmage's Rescue",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "A Tale for the Ages",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hallowed Haunting",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Utopia Sprawl",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sanctum Weaver",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "New Horizons",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wolfwillow Haven",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Generous Visitor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Greater Auramancy",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1010,6 +1150,202 @@
    "graded_at": {
     "builds/calix/seed.txt": "260779295e78"
    }
+  },
+  "Chains of Custody": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile. Three mana: exiles any nonland permanent on entry and gives the carrier ward {2}. Each Calix copy exiles another and stacks more ward.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Faith Unbroken": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile. Exiles a creature on entry and gives the carrier +2/+2; each copy does both again.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Banishing Light": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile, owned. Three-mana exile of any nonland permanent; nonlegendary, so Calix copies it.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Setessan Champion": {
+   "group": "Counter payoffs",
+   "text": "Outside the pile, owned. A card and a +1/+1 counter for every enchantment that enters, copies included.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Eidolon of Blossoms": {
+   "group": "Enchantress engines",
+   "text": "Outside the pile. A card for every enchantment entering, and it is a nonlegendary enchantment creature: a Calix copy is a second Eidolon, so every later enchantment draws two.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Kor Spiritdancer": {
+   "group": "Enchantress engines",
+   "text": "Outside the pile. A card per Aura cast and +2/+2 per Aura on it; the classic voltron carrier.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Archon of Sun's Grace": {
+   "group": "Enchantress engines",
+   "text": "Outside the pile. A 2/2 flying Pegasus for every enchantment entering, copies included; a lifelink flier itself.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Ossification": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile. Two mana: exiles a creature or planeswalker, attached to your basic land. Copies attach to another basic.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Dimensional Exile": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile. Ossification's creature-only twin.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Cast Out": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile. Flash exile of any nonland permanent, or cycle it for {W}.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Stasis Snare": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile, owned. Flash exile of a creature.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Prayer of Binding": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile, owned. Flash exile of any nonland permanent and 2 life.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Leyline Binding": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile, owned. Two basic types here (Forest, Plains), so it costs {3}{W} with flash.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Lion Umbra": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile. +3/+3, reach and vigilance on a modified creature, and umbra armor: the Aura dies instead of the creature.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Sage's Reverie": {
+   "group": "Auras",
+   "text": "Outside the pile. Draws a card for each Aura attached to your creatures, and grows with them.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Enchantress's Presence": {
+   "group": "Enchantress engines",
+   "text": "Outside the pile. A card for every enchantment cast; nonlegendary, so a copy doubles it.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Sigil of the Empty Throne": {
+   "group": "Enchantress engines",
+   "text": "Outside the pile. A 4/4 flying Angel for every enchantment cast. Five mana.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Light-Paws, Emperor's Voice": {
+   "group": "Aura support",
+   "text": "Outside the pile. Each Aura cast fetches a cheaper Aura onto Light-Paws itself. Strong in a pure Aura deck; it stacks everything on one 2/2.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Shardmage's Rescue": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile. Flash hexproof for a turn: counters one removal spell aimed at the carrier.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "A Tale for the Ages": {
+   "group": "Aura support",
+   "text": "Outside the pile. Enchanted creatures get +2/+2.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Hallowed Haunting": {
+   "group": "Enchantress engines",
+   "text": "Outside the pile. A growing Spirit per enchantment cast; team flying at seven enchantments.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Utopia Sprawl": {
+   "group": "Ramp",
+   "text": "Outside the pile. One-mana ramp that is an Aura (a constellation counter), and a Calix copy enchants another Forest.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Sanctum Weaver": {
+   "group": "Ramp",
+   "text": "Outside the pile. Taps for one mana per enchantment you control; an enchantment creature.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "New Horizons": {
+   "group": "Ramp",
+   "text": "Outside the pile, owned. Ramp plus a +1/+1 counter on entry.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Wolfwillow Haven": {
+   "group": "Ramp",
+   "text": "Outside the pile. Two-mana land-Aura ramp with a late Wolf.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Generous Visitor": {
+   "group": "Counter payoffs",
+   "text": "Outside the pile. A counter per enchantment cast for one mana.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Swiftfoot Boots": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile, owned. Hexproof and haste for an equip of {1}; an Equipment, so it neither triggers nor gets copied.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Greater Auramancy": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile. Shroud on your enchanted creatures also stops YOUR next Aura from targeting them; Calix copies still attach.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
   }
  },
  "snapshots": {
@@ -1509,6 +1845,174 @@
   "Karametra, God of Harvests": {
    "S": {
     "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Chains of Custody": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Faith Unbroken": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Banishing Light": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Setessan Champion": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Eidolon of Blossoms": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Kor Spiritdancer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Archon of Sun's Grace": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Ossification": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Dimensional Exile": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Cast Out": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Stasis Snare": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Prayer of Binding": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Leyline Binding": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Lion Umbra": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Sage's Reverie": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Enchantress's Presence": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Sigil of the Empty Throne": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Light-Paws, Emperor's Voice": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Shardmage's Rescue": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "A Tale for the Ages": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Hallowed Haunting": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Utopia Sprawl": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Sanctum Weaver": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "New Horizons": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Wolfwillow Haven": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Generous Visitor": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Swiftfoot Boots": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Greater Auramancy": {
+   "S": {
+    "m": "◇",
     "graded_at": "260779295e78"
    }
   }
