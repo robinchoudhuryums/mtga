@@ -86,6 +86,8 @@ Glorybringer,Creature — Dragon,"Flying, haste
 You may exert this creature as it attacks. When you do, it deals 4 damage to target non-Dragon creature an opponent controls. (An exerted creature won't untap during your next untap step.)",R,Dragon; burn; flying; evasion; haste; aggro; exert,AKR,157,Rare,116,,5.0,seed
 Never // Return,Sorcery // Sorcery,"Destroy target creature or planeswalker. // Aftermath (Cast this spell only from your graveyard. Then exile it.)
 Exile target card from a graveyard. Create a 2/2 black Zombie creature token.",B,graveyard; tokens; removal; aftermath; recursion,AKR,118,Rare,91,,5.0,seed
+Sandwurm Convergence,Enchantment,"Creatures with flying can't attack you or planeswalkers you control.
+At the beginning of your end step, create a 5/5 green Wurm creature token.",G,tokens,AKR,215,Rare,117,,5.5,seed
 Aven Wind Guide,Creature — Bird Warrior,"Flying, vigilance
 Creature tokens you control have flying and vigilance.
 Embalm {4}{W}{U} ({4}{W}{U}, Exile this card from your graveyard: Create a token that's a copy of it, except it's a white Zombie Bird Warrior with no mana cost. Embalm only as a sorcery.)",W/U,Bird; Warrior; reanimator; graveyard; tokens; flying; evasion; vigilance; combat; embalm,AKR,228,Uncommon,91,,4.0,seed
@@ -385,7 +387,7 @@ Summon — {X}, {T}: Return target Saga card with mana value X from your graveya
 Balamb T-Rexaur,Creature — Dinosaur,"Trample
 When this creature enters, you gain 3 life.
 Forestcycling {2} ({2}, Discard this card: Search your library for a Forest card, reveal it, put it into your hand, then shuffle.)",G,Dinosaur; lifegain; etb; landcycling; card draw; lands; trample; evasion; forestcycling; typecycling; cycling,FIN,173,Common,28,,2.0,hand
-Omnipresence,Enchantment,You may cast spells with mana value less than or equal to the number of creatures you control from your hand without paying their mana costs.,G,,FRA,110,Mythic,50,,4.5,seed
+Omnipresence,Enchantment,You may cast spells with mana value less than or equal to the number of creatures you control from your hand without paying their mana costs.,G,,FRA,110,Mythic,50; 117,,4.5,seed
 Carnivorous Cultivator // Enroot,Creature — Elf Warlock // Sorcery,"Deathtouch
 This creature enters prepared.
 Whenever this creature deals combat damage to a player, return target land card from your graveyard to your hand. // Search your library for a land card, put it into your graveyard, then shuffle.",G,Elf; Warlock; graveyard; ramp; prepared; spellslinger; tempo; deathtouch; combat; removal,FRA,100,Rare,83a,,4.5,seed
@@ -527,6 +529,10 @@ Sarkhan's Unsealing,Enchantment,"Whenever you cast a creature spell with power 4
 Whenever you cast a creature spell with power 7 or greater, this enchantment deals 4 damage to each opponent and each creature and planeswalker they control.",R,burn; noncombat damage,JMP,361,Rare,111,deck 111 (Eshki),9.5,seed
 Miasmic Mummy,Creature — Zombie Jackal,"When this creature enters, each player discards a card.",B,Zombie; Jackal; etb; discard,JMP,256,Common,91,,1.0,seed
 Thought Collapse,Instant,Counter target spell. Its controller mills three cards.,U,counterspell; mill; graveyard,JMP,184,Common,96,,2.0,seed
+"Halvar, God of Battle // Sword of the Realms",Legendary Creature — God // Legendary Artifact — Equipment,"Creatures you control that are enchanted or equipped have double strike.
+At the beginning of each combat, you may attach target Aura or Equipment attached to a creature you control to target creature you control. // Equipped creature gets +2/+0 and has vigilance.
+Whenever equipped creature dies, return it to its owner's hand.
+Equip {1}{W}",W,God; equipment; pump; bounce; equip; vigilance; combat; double strike; aggro,KHM,15,Mythic,117,,7.0,seed
 "Koma, Cosmos Serpent",Legendary Creature — Serpent,"This spell can't be countered.
 At the beginning of each upkeep, create a 3/3 blue Serpent creature token named Koma's Coil.
 Sacrifice another Serpent: Choose one —
@@ -544,6 +550,7 @@ I — Mill three cards. You may put an Elf or Tyvar card from your graveyard ont
 II — Put a +1/+1 counter on each Elf you control.
 III — Whenever an Elf you control attacks this turn, target creature an opponent controls gets -1/-1 until end of turn.",B/G,saga; counters; reanimator; graveyard; mill; removal,KHM,213,Rare,75-historic-brawl,,7.0,seed
 Hengegate Pathway // Mistgate Pathway,Land // Land,{T}: Add {W}. // {T}: Add {U}.,W/U,mana,KHM,260,Rare,95,,4.0,seed
+In Search of Greatness,Enchantment,"At the beginning of your upkeep, you may cast a permanent spell from your hand with mana value equal to 1 plus the greatest mana value among other permanents you control without paying its mana cost. If you don't, scry 1.",G,scry; selection,KHM,177,Rare,117,,5.5,seed
 Maskwood Nexus,Artifact,"Creatures you control are every creature type. The same is true for creature spells you control and creature cards you own that aren't on the battlefield.
 {3}, {T}: Create a 2/2 blue Shapeshifter creature token with changeling. (It is every creature type.)",Colorless,tokens,KHM,240,Rare,115,,3.0,seed
 Reflections of Littjara,Enchantment,"As this enchantment enters, choose a creature type.
@@ -594,6 +601,8 @@ Poison Dart Frog,Creature — Frog,"Reach
 {2}: This creature gains deathtouch until end of turn.",G,Frog; mana; reach; defense,LCI,207,Common,50,,1.5,seed
 Legolas's Quick Reflexes,Instant,"Split second (As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)
 Untap target creature. Until end of turn, it gains reach, hexproof, and ""Whenever this creature becomes tapped, it deals damage equal to its power to up to one target creature.""",G,split second; hexproof; protection; reach; defense,LTC,493,Rare,114,,4.5,seed
+"Aragorn and Arwen, Wed",Legendary Creature — Human Elf Noble,"Vigilance
+Whenever Aragorn and Arwen enters or attacks, put a +1/+1 counter on each other creature you control. You gain 1 life for each other creature you control.",W/G,Human; Elf; Noble; counters; lifegain; vigilance; combat,LTR,287,Mythic,117,,7.0,seed
 "Goldberry, River-Daughter",Legendary Creature — Nymph,"{T}: Move a counter of each kind not on Goldberry from another target permanent you control onto Goldberry.
 {U}, {T}: Move one or more counters from Goldberry onto another target permanent you control. If you do, draw a card.",U,Nymph; counters; card draw,LTR,52,Rare,115,,5.5,seed
 Ioreth of the Healing House,Legendary Creature — Human Cleric,"{T}: Untap another target permanent.
@@ -932,6 +941,9 @@ Notion Thief,Creature — Human Rogue,"Flash
 If an opponent would draw a card except the first one they draw in each of their draw steps, instead that player skips that draw and you draw a card.",U/B,Human; Rogue; card draw; flash; tempo,PIO,235,Rare,96,,3.0,seed
 Starfield of Nyx,Enchantment,"At the beginning of your upkeep, you may return target enchantment card from your graveyard to the battlefield.
 As long as you control five or more enchantments, each other non-Aura enchantment you control is a creature in addition to its other types and has base power and base toughness each equal to its mana value.",W,reanimator; graveyard; enchantments,PIO,36,Rare,117,,6.0,seed
+Sage's Reverie,Enchantment — Aura,"Enchant creature
+When this Aura enters, draw a card for each Aura you control that's attached to a creature.
+Enchanted creature gets +1/+1 for each Aura you control that's attached to a creature.",W,aura; card draw; etb; pump; enchant,PIO,324,Uncommon,117,,4.0,seed
 Sphinx's Tutelage,Enchantment,"Whenever you draw a card, target opponent mills two cards. If two nonland cards that share a color were milled this way, repeat this process.
 {5}{U}: Draw a card, then discard a card.",U,mill; card draw; graveyard,PIO,287,Uncommon,96,,4.0,seed
 "Journey to Eternity // Atzal, Cave of Eternity",Legendary Enchantment — Aura // Legendary Land,"Enchant creature you control
@@ -1155,6 +1167,8 @@ Whenever a Mountain you control enters, if you control at least five other Mount
 "Zuko, Firebending Master",Legendary Creature — Human Noble Ally,"First strike
 Firebending X, where X is the number of experience counters you have. (Whenever this creature attacks, add X {R}. This mana lasts until end of combat.)
 Whenever you cast a spell during combat, you get an experience counter.",R,Human; Noble; Ally; first strike; combat; firebending; bending,TLE,127,Mythic,92,,7.0,seed
+Crystalline Armor,Enchantment — Aura,"Enchant creature
+Enchanted creature gets +1/+1 for each land you control and has trample.",G,aura; pump; enchant; trample; evasion,TLE,137,Rare,117,,3.0,seed
 Descendants' Path,Enchantment,"At the beginning of your upkeep, reveal the top card of your library. If it's a creature card that shares a creature type with a creature you control, you may cast it without paying its mana cost. If you don't cast it, put it on the bottom of your library.",G,,TLE,167,Rare,115,,5.5,seed
 "Fang, Roku's Companion",Legendary Creature — Dragon,"Flying
 Whenever Fang attacks, another target legendary creature you control gets +X/+0 until end of turn, where X is Fang's power.

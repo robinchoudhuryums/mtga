@@ -116,6 +116,7 @@ Cruelclaw's Heist
 Crustacean Commando
 Cryogen Relic
 Crypt Feaster
+Crystalline Armor
 Cuboid Colony
 Cut Your Losses
 Cyberdrive Awakener
@@ -266,6 +267,7 @@ How to Start a Riot
 Hulk, Strongest There Is
 Human Torch
 HYDRA Troopers
+Hydra's Growth
 Hymn of the Faller
 Hyperion, Supreme Hero
 I Am Iron Man
@@ -566,7 +568,6 @@ Tree of Perdition
 Treeguard Duo
 Treetop Snarespinner
 Triceraton Commander
-Trostani, Three Whispers
 Twilight Diviner
 Tyvar the Bellicose
 U.S.S. Discovery, at Black Alert
@@ -580,7 +581,6 @@ Unstable Experiment
 Unstoppable Plan
 Unstoppable Slasher
 Ureni of the Unwritten
-Utopia Sprawl
 Valentina Allegra de Fontaine
 Venomized Cat
 Verdant Force
