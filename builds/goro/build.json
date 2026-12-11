@@ -2190,9 +2190,9 @@
   },
   "Moraug, Fury of Akoum": {
    "group": "Ninjutsu and extra combats",
-   "text": "Landfall extra combats; six mana and needs a land drop each combat.",
+   "text": "A land played in a main phase adds a combat and untaps your team, and creatures that entered this turn trigger Goro again (so does the first Dragon Spirit, with {1}{R} haste). A fetch lands twice, so two extra combats. Cast it before your land drop. The catch is the land: at 37 lands, you have one to play on only about half your turns from turn 6 (54% on turn 6, 39% on turn 10). Six mana, and a 2/6 body with no evasion or haste.",
    "graded_at": {
-    "116": "97d6efef1740"
+    "116": "4294af9c0ef5"
    }
   },
   "Embercleave": {
@@ -3673,8 +3673,8 @@
   },
   "Moraug, Fury of Akoum": {
    "S": {
-    "m": "★",
-    "graded_at": "97d6efef1740"
+    "m": "★★",
+    "graded_at": "4294af9c0ef5"
    }
   },
   "Embercleave": {
