@@ -3,12 +3,12 @@
 #: colors: GW
 #: commander: Calix, Guided by Fate
 #: plan: midrange
-#: archetype: Selesnya enchantments-voltron. Calix puts a +1/+1 counter on a creature whenever an enchantment enters, and when Calix or an enchanted creature connects it copies a NONLEGENDARY enchantment. The copy enters, so its entry effect repeats: the 16 removal pieces are exile-on-entry enchantments and Auras (Sheltered by Ghosts, Seal from Existence, Chains of Custody, Faith Unbroken, Banishing Light, Buried in the Garden), so every connection is another removal spell. Protection (Shalai, Sigarda, Jennifer Walters, Lion Umbra) keeps the carrier alive and Halvar gives every enchanted creature double strike; enchantress draw (Sythis, Setessan Champion, Enchantress's Presence, Pearl-Ear, Sage's Reverie) refuels; Doubling Season doubles both the copies and the counters. Ramp (Selvala, Stable Wormhole, Sanctum Weaver, Karametra) and cheats (In Search of Greatness, Omnipresence) carry the top end, Sandwurm Convergence among it. Distinct from deck 29 (Naya Enchantress around Yuna): this one wins by connecting with one big enchanted creature and turning each hit into removal.
-#: tier: A — PROVISIONAL (new build, grade after a play session). At the metrics floor: interaction 14 (sixteen removal pieces, Fall of the Impostor's exile chapter and Steelbane Hydra among them, twelve of them exile-on-entry enchantments or Auras that Calix's copy repeats; Secure Detention is a lock the classifier does not count) and card advantage 11 (Sythis, Setessan Champion, Enchantress's Presence, Pearl-Ear, Sage's Reverie, Mikey & Leo, Phlox, Selvala), sum 25 against the 100-card A bar of 12 and 19. The weaknesses: no sweeper, only 4 instant-speed answers (Dromoka's Command joined them), a heavier top end (avg MV 3.29; Sandwurm and Omnipresence at 8), and a low board (power 58) that leans on one enchanted carrier connecting; protection (Shalai, Sigarda, Jennifer Walters, Lion Umbra) and Halvar's double strike are what hold the letter.
+#: archetype: Selesnya enchantments-voltron. Calix puts a +1/+1 counter on a creature whenever an enchantment enters, and when Calix or an enchanted creature connects it copies a NONLEGENDARY enchantment. The copy enters, so its entry effect repeats: the 16 removal pieces are exile-on-entry enchantments and Auras (Sheltered by Ghosts, Seal from Existence, Chains of Custody, Faith Unbroken, Banishing Light, Buried in the Garden), so every connection is another removal spell. Protection (Shalai, Sigarda, Jennifer Walters, Lion Umbra) keeps the carrier alive and Halvar gives every enchanted creature double strike; enchantress draw (Sythis, Setessan Champion, Enchantress's Presence, Pearl-Ear, Sage's Reverie) refuels; Doubling Season doubles both the copies and the counters. Ramp (Selvala, Stable Wormhole, Overlord of the Hauntwoods, Sanctum Weaver, Karametra) and cheats (In Search of Greatness, The World Spell, Omnipresence) carry the top end, Sandwurm Convergence among it. Distinct from deck 29 (Naya Enchantress around Yuna): this one wins by connecting with one big enchanted creature and turning each hit into removal.
+#: tier: A — PROVISIONAL (new build, grade after a play session). At the metrics floor: interaction 13 (fifteen removal pieces, Fall of the Impostor's exile chapter and Steelbane Hydra among them, twelve of them exile-on-entry enchantments or Auras that Calix's copy repeats; Secure Detention is a lock the classifier does not count) and card advantage 11 (Sythis, Setessan Champion, Enchantress's Presence, Pearl-Ear, Sage's Reverie, Mikey & Leo, Phlox, Selvala), sum 24 against the 100-card A bar of 12 and 19. The weaknesses: no sweeper, only 4 instant-speed answers (Dromoka's Command joined them), a heavier top end (avg MV 3.41; Sandwurm and Omnipresence at 8), and a low board (power 64) that leans on one enchanted carrier connecting; protection (Shalai, Sigarda, Jennifer Walters, Lion Umbra) and Halvar's double strike are what hold the letter.
 #: protect: Yenna, Redtooth Regent; Sheltered by Ghosts; Seal from Existence; Chains of Custody; Ethereal Armor; Seismic Tutelage; Doubling Season
 #: notes: 2026-12-11 drafted from the owner's Calix pile (.cycle/calix-analysis.md; board builds/calix). Outside the pile: Chains of Custody, Faith Unbroken, Banishing Light, Ossification, Cast Out, Stasis Snare, Prayer of Binding, Kenrith's Transformation, Elspeth Conquers Death, Cartouche of Strength, Lion Umbra, Alseid of Life's Bounty, Eidolon of Blossoms, Setessan Champion, Enchantress's Presence, Sram, Starfield of Nyx, Ajani, Mentor of Heroes, Rancor, Gryff's Boon, All That Glitters, Ancestral Mask, Kor Spiritdancer, Archon of Sun's Grace, Doubling Season, Hardened Scales, Utopia Sprawl, Sanctum Weaver, Arcane Signet, New Horizons, and the manabase. Land pass at draft: Temple of Plenty, Scattered Groves, Lush Portico and Stirring Wildwood swapped for Mana Confluence, Reflecting Pool and two Plains (tapped lands cost 4.4 → 2.0 points a card).
 #: notes: 2026-12-11 round 1 (owner): −Alseid of Life's Bounty +Katilda, Dawnhart Martyr; −Arcane Signet +Karametra; −Botanical Brawler +Weaver of Harmony; −Cartouche of Strength +Fall of the Impostor; −Kenrith's Transformation +Steelbane Hydra; −Pitiless Fists +Dromoka's Command; −Storm, Windrider +Psemilla; −Transcendent Envoy +Pearl-Ear.
-#: notes: 2026-12-11 round 2 (owner): −Ajani +Aragorn and Arwen, Wed; −Eidolon of Blossoms +Crystalline Armor; −Trostani +Halvar; −Sram +Hydra's Growth; −Hardened Scales +In Search of Greatness; −New Horizons +Omnipresence; −Satyr Enchanter +Sage's Reverie; −Sovereign Okinec Ahau +Sandwurm Convergence; −Utopia Sprawl +Selvala; −Privileged Position +Stable Wormhole. Still being considered: Brilliant Restoration, Overlord of the Hauntwoods, Starfield Mystic, The World Spell, Verdant Rejuvenation.
+#: notes: 2026-12-11 round 2 (owner): −Ajani +Aragorn and Arwen, Wed; −Eidolon of Blossoms +Crystalline Armor; −Trostani +Halvar; −Sram +Hydra's Growth; −Hardened Scales +In Search of Greatness; −New Horizons +Omnipresence; −Satyr Enchanter +Sage's Reverie; −Sovereign Okinec Ahau +Sandwurm Convergence; −Utopia Sprawl +Selvala; −Privileged Position +Stable Wormhole. Then −Gryff's Boon +Overlord of the Hauntwoods; −Stasis Snare +The World Spell (read ahead to chapter III cheats Sandwurm or Omnipresence in from hand). Still being considered: Brilliant Restoration, Starfield Mystic, Verdant Rejuvenation.
 # Commander
 1 Calix, Guided by Fate (MAT) 26
 
@@ -24,7 +24,6 @@
 1 Secure Detention (MSC) 608
 1 Dromoka's Command (HA5) 22
 1 Cast Out (AKR) 9
-1 Stasis Snare (FDN) 581
 1 Prayer of Binding (FDN) 739
 1 Steelbane Hydra (ELD) 322
 1 Elspeth Conquers Death (THB) 13
@@ -49,6 +48,7 @@
 1 Yenna, Redtooth Regent (WOE) 219
 1 Yuna, Hope of Spira (FIN) 250
 1 Starfield of Nyx (PIO) 36
+1 The World Spell (DMU) 189
 
 # Voltron Auras
 1 Angelic Destiny (FDN) 565
@@ -57,7 +57,6 @@
 1 Strength of the Harvest // Haven of the Harvest (MH3) 258
 1 Seismic Tutelage (TLE) 254
 1 Rancor (MAR) 82
-1 Gryff's Boon (SIR) 31
 1 All That Glitters (ELD) 2
 1 Ancestral Mask (HA2) 13
 1 Crystalline Armor (TLE) 137
@@ -85,6 +84,7 @@
 1 Omnipresence (FRA) 110
 1 In Search of Greatness (KHM) 177
 1 Stable Wormhole (TRK) 215
+1 Overlord of the Hauntwoods (DSK) 194
 
 # Lands
 1 Command Tower (FRC) 22

@@ -169,6 +169,9 @@ Liliana of the Veil,Legendary Planeswalker — Liliana,"+1: Each player discards
 −6: Separate all permanents target player controls into two piles. That player sacrifices all permanents in the pile of their choice.",B,Liliana; planeswalker; sacrifice; discard,DMU,97,Mythic,91,,8.5,seed
 Shivan Devastator,Creature — Dragon Hydra,"Flying, haste
 This creature enters with X +1/+1 counters on it.",R,Dragon; Hydra; counters; flying; evasion; haste; aggro,DMU,143,Mythic,116,,4.5,seed
+The World Spell,Enchantment — Saga,"Read ahead (Choose a chapter and start with that many lore counters. Add one after your draw step. Skipped chapters don't trigger. Sacrifice after III.)
+I, II — Look at the top seven cards of your library. You may reveal a non-Saga permanent card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
+III — Put up to two non-Saga permanent cards from your hand onto the battlefield.",G,saga; selection; read ahead,DMU,189,Mythic,117,,6.5,seed
 Adarkar Wastes,Land,"{T}: Add {C}.
 {T}: Add {W} or {U}. This land deals 1 damage to you.",W/U,mana,DMU,243,Rare,91; 85; 95,,4.0,seed
 Caves of Koilos,Land,"{T}: Add {C}.

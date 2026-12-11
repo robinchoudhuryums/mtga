@@ -1837,9 +1837,9 @@
   },
   "Stasis Snare": {
    "group": "Repeatable removal",
-   "text": "IN the list (draft). Owned. Flash exile of a creature.",
+   "text": "CUT in round 3 for The World Spell. Flash exile of a creature.",
    "graded_at": {
-    "117": "dd7aa80bdec4"
+    "117": "d77fcab87b36"
    }
   },
   "Prayer of Binding": {
@@ -1998,9 +1998,9 @@
   },
   "Gryff's Boon": {
    "group": "Auras",
-   "text": "IN the list (draft). One-mana flying, and it comes back from the graveyard attached for {3}{W}: evasion that survives removal.",
+   "text": "CUT in round 3 for Overlord of the Hauntwoods. One-mana flying, and it comes back from the graveyard attached for {3}{W}: evasion that survives removal.",
    "graded_at": {
-    "117": "dd7aa80bdec4"
+    "117": "d77fcab87b36"
    }
   },
   "Cartouche of Strength": {
@@ -2523,9 +2523,9 @@
   },
   "Overlord of the Hauntwoods": {
    "group": "Ramp",
-   "text": "Owned. Impending for {1}{G}{G}: an enchantment (a constellation counter) that makes a tapped land of every basic type, so it is a land drop plus a spell. A nonlegendary enchantment, so each Calix copy makes another land; it becomes a 6/5 that makes more lands four turns later.",
+   "text": "IN the list (round 3, for Gryff's Boon). Owned. Impending for {1}{G}{G}: an enchantment (a constellation counter) that makes a tapped land of every basic type, so it is a land drop plus a spell. A nonlegendary enchantment, so each Calix copy makes another land; it becomes a 6/5 that makes more lands four turns later.",
    "graded_at": {
-    "117": "dd7aa80bdec4"
+    "117": "d77fcab87b36"
    }
   },
   "Part in Friendship": {
@@ -2684,9 +2684,9 @@
   },
   "The World Spell": {
    "group": "Other",
-   "text": "Seven-mana Saga that digs and cheats permanents.",
+   "text": "IN the list (round 3, for Stasis Snare). Read ahead to chapter III puts Sandwurm Convergence or Omnipresence in from hand. Seven-mana Saga that digs and cheats permanents.",
    "graded_at": {
-    "117": "dd7aa80bdec4"
+    "117": "d77fcab87b36"
    }
   },
   "Omniscience": {
@@ -3080,6 +3080,91 @@
     "Sunpetal Grove",
     "Sythis, Harvest's Hand",
     "Temple Garden",
+    "Unflinching Courage",
+    "Weaver of Harmony",
+    "Yenna, Redtooth Regent",
+    "Yuna, Hope of Spira"
+   ],
+   "d77fcab87b36": [
+    "All That Glitters",
+    "Ancestral Mask",
+    "Angelic Destiny",
+    "Aragorn and Arwen, Wed",
+    "Archon of Sun's Grace",
+    "Banishing Light",
+    "Boseiju, Who Endures",
+    "Branchloft Pathway",
+    "Brushland",
+    "Buried in the Garden",
+    "Calix, Destiny's Hand",
+    "Calix, Guided by Fate",
+    "Canopy Vista",
+    "Cast Out",
+    "Castle Ardenvale",
+    "Chains of Custody",
+    "Command Tower",
+    "Conclave Mentor",
+    "Crystalline Armor",
+    "Danitha Capashen, Paragon",
+    "Danitha, New Benalia's Light",
+    "Doubling Season",
+    "Dromoka's Command",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth Conquers Death",
+    "Enchantress's Presence",
+    "Ethereal Armor",
+    "Fabled Passage",
+    "Faith Unbroken",
+    "Fall of the Impostor",
+    "Forest",
+    "Golden-Tail Trainer",
+    "Halvar, God of Battle // Sword of the Realms",
+    "Hushwood Verge",
+    "Hydra's Growth",
+    "In Search of Greatness",
+    "Jennifer Walters",
+    "Jukai Naturalist",
+    "Karametra, God of Harvests",
+    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+    "Kor Spiritdancer",
+    "Lion Umbra",
+    "Mana Confluence",
+    "Mikey & Leo, Chaos & Order",
+    "Omnipresence",
+    "Ossification",
+    "Overgrown Farmland",
+    "Overlord of the Hauntwoods",
+    "Pearl-Ear, Imperial Advisor",
+    "Phlox, Unorthodox Doctor",
+    "Plains",
+    "Prayer of Binding",
+    "Prismatic Vista",
+    "Psemilla, Meletian Poet",
+    "Rancor",
+    "Razorverge Thicket",
+    "Reflecting Pool",
+    "Restless Prairie",
+    "Sage's Reverie",
+    "Sanctum Weaver",
+    "Sandwurm Convergence",
+    "Seal from Existence",
+    "Secure Detention",
+    "Seismic Tutelage",
+    "Selvala, Heart of the Wilds",
+    "Setessan Champion",
+    "Shalai, Voice of Plenty",
+    "Sheltered by Ghosts",
+    "Shifting Woodland",
+    "Sigarda, Font of Blessings",
+    "Siona, Captain of the Pyleas",
+    "Stable Wormhole",
+    "Starfield of Nyx",
+    "Steelbane Hydra",
+    "Strength of the Harvest // Haven of the Harvest",
+    "Sunpetal Grove",
+    "Sythis, Harvest's Hand",
+    "Temple Garden",
+    "The World Spell",
     "Unflinching Courage",
     "Weaver of Harmony",
     "Yenna, Redtooth Regent",
@@ -3643,7 +3728,7 @@
   "Stasis Snare": {
    "S": {
     "m": "★★",
-    "graded_at": "bdf4ec2ad9a6"
+    "graded_at": "d77fcab87b36"
    }
   },
   "Prayer of Binding": {
@@ -3781,7 +3866,7 @@
   "Gryff's Boon": {
    "S": {
     "m": "★★",
-    "graded_at": "bdf4ec2ad9a6"
+    "graded_at": "d77fcab87b36"
    }
   },
   "Cartouche of Strength": {
@@ -4231,7 +4316,7 @@
   "Overlord of the Hauntwoods": {
    "S": {
     "m": "★★",
-    "graded_at": "bdf4ec2ad9a6"
+    "graded_at": "d77fcab87b36"
    }
   },
   "Part in Friendship": {
@@ -4368,8 +4453,8 @@
   },
   "The World Spell": {
    "S": {
-    "m": "◇",
-    "graded_at": "bdf4ec2ad9a6"
+    "m": "★",
+    "graded_at": "d77fcab87b36"
    }
   },
   "Omniscience": {
