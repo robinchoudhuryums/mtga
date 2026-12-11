@@ -9,14 +9,14 @@
 #: notes: 2026-12-10 drafted from the owner's Goro-Goro pile (.cycle/goro-analysis.md; board builds/goro). Outside the pile: removal (Lightning Bolt, Fatal Push, Infernal Grasp, Heartless Act, Go for the Throat, Bedevil, Kolaghan's Command, Fiery Confluence, Bonecrusher Giant), rocks (Arcane Signet, two Talismans) and the manabase.
 #: notes: 2026-12-10 round 1 (owner): −Laelia +Satoru Umezawa; −Enduring Courage +Embercleave; −Ugin +Raphael, the Nightwatcher; −Talisman of Creativity +Scourge of Valkas; −Dragonlord Kolaghan +Elektra, Daughter of the Hand; −The Fire Crystal +Ragavan, Nimble Pilferer. Talisman of Indulgence kept for ramp. Thousand-Faced Shadow and Pick Up the Pace still need cuts.
 #: notes: 2026-12-11 round 2 (owner): −Saheeli, Jewel of Avishkar +Pick Up the Pace (each attacker that entered this turn exiles a card you may play).
-#: notes: 2026-12-11 round 3 (owner): −Fatal Push +Devilish Valet; −Infernal Grasp +Magda, the Hoardmaster; −Talisman of Indulgence +D-7 Battle Cruiser; −Tannuk +Thousand-Faced Shadow; −Chandra, Flameshaper +Rootha; −Lightning Stormkin +Spider-Punk; −Dragonwing Glider +Thundering Raiju; −Bonecrusher Giant +Combat Celebrant; −Iron Man +Highway Reaver; −Arcane Signet +Dragon's Hoard; −Cursed Mirror +Professional Face-Breaker. Benched: Iroh (no cut taken). Pending: Prosperous Thief needs a cut. Ramp is now Dragon's Hoard plus Treasure creatures (Goldspan, Magda, Ragavan, Face-Breaker).
+#: notes: 2026-12-11 round 3 (owner): −Fatal Push +Devilish Valet; −Infernal Grasp +Magda, the Hoardmaster; −Talisman of Indulgence +D-7 Battle Cruiser; −Tannuk +Thousand-Faced Shadow; −Chandra, Flameshaper +Rootha; −Lightning Stormkin +Spider-Punk; −Dragonwing Glider +Thundering Raiju; −Bonecrusher Giant +Combat Celebrant; −Iron Man +Highway Reaver; −Arcane Signet +Dragon's Hoard; −Cursed Mirror +Professional Face-Breaker. Benched: Iroh (no cut taken). Then −Sprite Dragon +Prosperous Thief; lands checked after (no change needed: a basic rebalance raised the summed cast-on-curve shortfall either way, and Xander's Lounge → Reflecting Pool measured +0.4 points, inside the noise). Ramp is now Dragon's Hoard plus Treasure creatures (Goldspan, Magda, Ragavan, Face-Breaker).
 # Commander
 1 Goro-Goro and Satoru (MOC) 445
 
 # Evasive threats — connect the turn they arrive
 1 Kaza, Roil Chaser (ZNR) 225
 1 Spider-Punk (SPM) 92
-1 Sprite Dragon (IKO) 211
+1 Prosperous Thief (J25) 346
 1 Malcolm, the Eyes (OTJ) 219
 1 Storm Fleet Sprinter (RIX) 172
 1 Ingris Stingerquill (FRA) 137

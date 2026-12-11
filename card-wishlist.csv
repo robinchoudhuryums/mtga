@@ -467,7 +467,7 @@ Morbid Opportunist,Creature — Human Rogue,"Whenever one or more other creature
 Paradise Druid,Creature — Elf Druid,"This creature has hexproof as long as it's untapped. (It can't be the target of spells or abilities your opponents control.)
 {T}: Add one mana of any color.",G,Elf; Druid; mana; hexproof; protection,J25,698,Uncommon,75-historic-brawl; 96,,3.0,seed
 Prosperous Thief,Creature — Human Ninja,"Ninjutsu {1}{U} ({1}{U}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)
-Whenever one or more Ninja or Rogue creatures you control deal combat damage to a player, create a Treasure token. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",U,Human; Ninja; Rogue; tokens; treasure; ninjutsu; evasion; tempo,J25,346,Uncommon,115,,2.0,seed
+Whenever one or more Ninja or Rogue creatures you control deal combat damage to a player, create a Treasure token. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",U,Human; Ninja; Rogue; tokens; treasure; ninjutsu; evasion; tempo,J25,346,Uncommon,115; 116,,2.0,seed
 Savage Stomp,Sorcery,"This spell costs {2} less to cast if it targets a Dinosaur you control.
 Put a +1/+1 counter on target creature you control. Then that creature fights target creature you don't control. (Each deals damage equal to its power to the other.)",G,counters; cost-reduction; fight; removal; combat,J25,710,Uncommon,115,,3.0,seed
 Krovikan Mist,Creature — Illusion,"Flying
