@@ -574,6 +574,136 @@
    "name": "Greater Auramancy",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Doubling Season",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Anointed Procession",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hardened Scales",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kenrith's Transformation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rancor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gryff's Boon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cartouche of Strength",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cartouche of Solidarity",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "All That Glitters",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ancestral Mask",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elspeth Conquers Death",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "History of Benalia",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Starfield of Nyx",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sram, Senior Edificer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "On Serra's Wings",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Alseid of Life's Bounty",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gods Willing",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Destiny Spinner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Boon Satyr",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ajani, Mentor of Heroes",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Heliod, Sun-Crowned",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Brilliant Restoration",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Felidar Retreat",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sterling Grove",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Boseiju, Who Endures",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Eiganjo, Seat of the Empire",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1346,6 +1476,188 @@
    "graded_at": {
     "builds/calix/seed.txt": "260779295e78"
    }
+  },
+  "Doubling Season": {
+   "group": "Spice",
+   "text": "Outside the pile, owned. Calix's copy is a token, so it doubles: two copies of Sheltered by Ghosts exile two permanents. Every constellation counter doubles too. The best spice in the pool for this commander.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Anointed Procession": {
+   "group": "Spice",
+   "text": "Outside the pile. Doubles Calix's copy tokens (two removal copies a turn) and every Role or Nymph token, without Doubling Season's counter half.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Hardened Scales": {
+   "group": "Counter payoffs",
+   "text": "Outside the pile, owned. One mana: every constellation counter becomes two.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Kenrith's Transformation": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile. Draws a card and turns a threat into a vanilla 3/3. A token copy can attach to another opposing creature, so each Calix copy neuters one more and draws again.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Rancor": {
+   "group": "Auras",
+   "text": "Outside the pile. One mana: +2/+0 and trample, and it returns to hand when it leaves. The Aura that never costs a card.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Gryff's Boon": {
+   "group": "Auras",
+   "text": "Outside the pile. One-mana flying, and it comes back from the graveyard attached for {3}{W}: evasion that survives removal.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Cartouche of Strength": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile. A fight on entry plus +1/+1 and trample; each copy fights again.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Cartouche of Solidarity": {
+   "group": "Auras",
+   "text": "Outside the pile. One mana: first strike, +1/+1 and a 1/1 token, with a token per copy.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "All That Glitters": {
+   "group": "Auras",
+   "text": "Outside the pile. +1/+1 per artifact and enchantment you control for two mana; it grows with every copy.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Ancestral Mask": {
+   "group": "Auras",
+   "text": "Outside the pile. +2/+2 per other enchantment on the battlefield (both sides). Usually +12 or more by mid-game.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Elspeth Conquers Death": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile, owned. Exiles a permanent with mana value 3+, taxes their noncreature spells, then reanimates. A nonlegendary Saga, so a Calix copy starts over at chapter I.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "History of Benalia": {
+   "group": "Spice",
+   "text": "Outside the pile. Two 2/2 vigilance Knights; a copy restarts it for two more.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Starfield of Nyx": {
+   "group": "Enchantress engines",
+   "text": "Outside the pile. Returns an enchantment from the graveyard each upkeep (re-running its entry: removal again). At five enchantments your non-Aura enchantments become creatures, so Seal from Existence becomes a 3/3 body to enchant.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Sram, Senior Edificer": {
+   "group": "Enchantress engines",
+   "text": "Outside the pile. A card for every Aura cast; a two-mana carrier.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "On Serra's Wings": {
+   "group": "Auras",
+   "text": "Outside the pile, owned. Flying, vigilance, lifelink and +1/+1 on one creature. Legendary, so never copied (rule 2), but it is the best evasion Aura.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Alseid of Life's Bounty": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile. A one-mana enchantment creature that sacrifices to give protection from a colour: answers one removal spell aimed at the carrier.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Gods Willing": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile. One-mana protection from a colour, and scry 1.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Destiny Spinner": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile. Your creature and enchantment spells can't be countered; late, it animates a land as an X/X (X = enchantments).",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Boon Satyr": {
+   "group": "Auras",
+   "text": "Outside the pile. Flash +4/+2 Aura (bestow), or a 4/2 body when nothing needs it.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Ajani, Mentor of Heroes": {
+   "group": "Enchantress engines",
+   "text": "Outside the pile. +1 digs four for an Aura or creature; the other +1 hands out three counters.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Heliod, Sun-Crowned": {
+   "group": "Counter payoffs",
+   "text": "Outside the pile, owned. A counter whenever you gain life (lifelink Auras), and lifelink on demand.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Brilliant Restoration": {
+   "group": "Spice",
+   "text": "Outside the pile. Seven mana: every enchantment in your graveyard returns, each re-running its entry. A comeback card after a wrath.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Felidar Retreat": {
+   "group": "Counter payoffs",
+   "text": "Outside the pile, owned. A Cat or a team counter on every land drop.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Sterling Grove": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile. Shroud protects your enchantments, but also stops Yenna and Calix's walker from targeting them (rule 5's opposite); the tutor half is fine.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Boseiju, Who Endures": {
+   "group": "Lands",
+   "text": "Outside the pile. A Forest that channels into artifact or enchantment removal; cheaper with legends out.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Eiganjo, Seat of the Empire": {
+   "group": "Lands",
+   "text": "Outside the pile. A Plains that channels into 4 damage to an attacker or blocker.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
   }
  },
  "snapshots": {
@@ -2013,6 +2325,162 @@
   "Greater Auramancy": {
    "S": {
     "m": "◇",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Doubling Season": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Anointed Procession": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Hardened Scales": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Kenrith's Transformation": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Rancor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Gryff's Boon": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Cartouche of Strength": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Cartouche of Solidarity": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "All That Glitters": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Ancestral Mask": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Elspeth Conquers Death": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "History of Benalia": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Starfield of Nyx": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Sram, Senior Edificer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "On Serra's Wings": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Alseid of Life's Bounty": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Gods Willing": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Destiny Spinner": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Boon Satyr": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Ajani, Mentor of Heroes": {
+   "S": {
+    "m": "★★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Heliod, Sun-Crowned": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Brilliant Restoration": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Felidar Retreat": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Sterling Grove": {
+   "S": {
+    "m": "◇",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Boseiju, Who Endures": {
+   "S": {
+    "m": "★",
+    "graded_at": "260779295e78"
+   }
+  },
+  "Eiganjo, Seat of the Empire": {
+   "S": {
+    "m": "★",
     "graded_at": "260779295e78"
    }
   }
