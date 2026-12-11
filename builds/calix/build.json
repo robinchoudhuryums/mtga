@@ -2469,8 +2469,8 @@
    }
   },
   "Sandwurm Convergence": {
-   "group": "Other",
-   "text": "Eight mana: flyer lock and a 5/5 each turn.",
+   "group": "Enchantress engines",
+   "text": "A 5/5 Wurm every end step and no attacks from fliers. Nonlegendary, so each Calix copy is another Wurm a turn, and Doubling Season doubles both the copy and the Wurms. Pearl-Ear (−1 per Aura you control) and Jukai Naturalist cut its cost, and Sanctum Weaver taps for one mana per enchantment. With one of those three it lands around turn 6; without, turn 7–8. Wurms are big carriers for Auras.",
    "graded_at": {
     "117": "dd7aa80bdec4"
    }
@@ -3868,7 +3868,7 @@
   },
   "Sandwurm Convergence": {
    "S": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "dd7aa80bdec4"
    }
   },
