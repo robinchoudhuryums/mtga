@@ -75,6 +75,7 @@
    "y": "2026"
   }
  ],
+ "Arena of Glory": [],
  "Arni Brokenbrow": [
   {
    "a": "Dmitry Burmak",
@@ -133,6 +134,35 @@
   }
  ],
  "Blazing Firesinger": [],
+ "Blood Moon": [
+  {
+   "a": "William Phifer",
+   "art": "https://cards.scryfall.io/art_crop/front/b/0/b0dbdacf-59b5-46fc-9635-fd4fb1527189.jpg?1783914922",
+   "cn": "40",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/b/0/b0dbdacf-59b5-46fc-9635-fd4fb1527189.jpg?1783914922",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Esuthio",
+   "art": "https://cards.scryfall.io/art_crop/front/9/9/99a7018b-b1bc-4f22-978e-69fcc97915ce.jpg?1783914911",
+   "cn": "77",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/9/99a7018b-b1bc-4f22-978e-69fcc97915ce.jpg?1783914911",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  }
+ ],
  "Bonecrusher Giant // Stomp": [],
  "Brazen Bluff": [],
  "Brazen Collector": [],
@@ -221,6 +251,7 @@
  "D-7 Battle Cruiser": [],
  "Daredevil's Billy Club": [],
  "Demonic Ruckus": [],
+ "Desert Were-Worm": [],
  "Diamond Pick-Axe": [],
  "Doublecast": [],
  "Dragonkin Berserker": [],
@@ -512,6 +543,7 @@
   }
  ],
  "Magda, the Hoardmaster": [],
+ "Magus of the Moon": [],
  "Mjölnir, Hammer of Thor": [],
  "Monstrous Rage": [
   {
@@ -593,7 +625,9 @@
  "Redirect Lightning": [],
  "Rhuk, Hexgold Nabber": [],
  "Samurai's Katana": [],
+ "Sardian Cliffstomper": [],
  "Screaming Nemesis": [],
+ "Solstice Revelations": [],
  "Spider-Punk": [],
  "Storm-Kiln Artist": [],
  "Sunspine Lynx": [],
@@ -639,6 +673,7 @@
  "The Last Agni Kai": [],
  "The Lonely Mountain": [],
  "The Vision and Scarlet Witch": [],
+ "There and Back Again": [],
  "Thor, God of Thunder": [],
  "Thorin, Mountain-king": [],
  "Thundering Raiju": [

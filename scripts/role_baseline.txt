@@ -40,6 +40,7 @@ Archon of the Wild Rose
 Arcum Dagsson
 Armament Dragon
 Army of the Damned
+Arni Brokenbrow
 Arnim Zola, Bio-Fanatic
 Aron, Benalia's Ruin
 Arwen, Weaver of Hope
@@ -189,7 +190,6 @@ Fang, Roku's Companion
 Fated Firepower
 Fauna Shaman
 Fear of Isolation
-Fearless Skald
 Fearsome Goblin Pair
 Fearsome Whelp
 Felonious Rage
@@ -624,4 +624,5 @@ Xolatoyac, the Smiling Flood
 Y'shtola Rhul
 Yenna, Redtooth Regent
 Zagras, Thief of Heartbeats
+Zhao, the Moon Slayer
 Zurgo, Thunder's Decree
