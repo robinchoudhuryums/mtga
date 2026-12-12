@@ -1,6 +1,6 @@
 # Goro-Goro (mono-red) pile — analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS.** Delete once the deck is drafted and the findings are folded into its `#: notes:`. A scratchpad, not a source of truth — decks/ are.
+**Status: DRAFTED as deck 118 (2026-12-12).** The board is attached to deck 118; owner picks are still open. Once settled, fold the bench into deck 118's `#: notes:` and delete this doc.
 
 **Board:** https://claude.ai/artifact/FZSMohfwX8m3pQRJW2687c
 

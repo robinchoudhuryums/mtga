@@ -21,6 +21,7 @@ Ainok Wayfarer
 Airbending Lesson
 Ajani, Caller of the Pride
 All That Glitters
+All Will Be One
 Altar of Dementia
 Ambitious Augmenter
 Ancestral Mask
@@ -64,6 +65,7 @@ Biotech Specialist
 Black Widow, Double Agent
 Black Widow, Super Spy
 Blasphemous Edict
+Blazing Firesinger
 Blitzball Shot
 Bloodthirsty Conqueror
 Blooming Cactusfolk
@@ -75,6 +77,7 @@ Boneclub Berserker
 Boneyard Desecrator
 Bosco, Just a Bear
 Brass's Bounty
+Brazen Collector
 Breach the Multiverse
 Brightspear Zealot
 Broodguard Elite
@@ -186,6 +189,7 @@ Fang, Roku's Companion
 Fated Firepower
 Fauna Shaman
 Fear of Isolation
+Fearless Skald
 Fearsome Goblin Pair
 Fearsome Whelp
 Felonious Rage
@@ -228,6 +232,7 @@ Gilgamesh, Master-at-Arms
 Glarb, Calamity's Augur
 Glider Kids
 Goblin-town Flunkies
+Godo, Bandit Warlord
 Gogo, Master of Mimicry
 Gold Rush
 Goldvein Hydra
@@ -578,6 +583,7 @@ Unnatural Growth
 Unstable Experiment
 Unstoppable Plan
 Unstoppable Slasher
+Upriser Renegade
 Ureni of the Unwritten
 Valentina Allegra de Fontaine
 Venomized Cat

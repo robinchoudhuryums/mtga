@@ -1,8 +1,0 @@
-#: name: Goro-Goro mono-red pile (seed)
-#: status: placeholder — a Builder seed deck; `builder.py attach` replaces it with the real deck
-#: format: Historic Brawl
-#: colors: R
-#: commander: Goro-Goro, Disciple of Ryusei
-
-# Commander
-1 Goro-Goro, Disciple of Ryusei (NEO) 145

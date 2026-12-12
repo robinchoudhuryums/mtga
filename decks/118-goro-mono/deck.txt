@@ -1,0 +1,82 @@
+#: name: Goro-Goro — Dragon Spirit Forge
+#: format: Historic Brawl
+#: colors: R
+#: commander: Goro-Goro, Disciple of Ryusei
+#: plan: midrange
+#: tier: A — PROVISIONAL. The metrics floor is A on its own (interaction 17 against the scaled 12; the two summed to twenty-four against 19). Interaction is broad but creature-centred: 17 pieces, 9 of which can hit a noncreature, all to the graveyard. The one clear weakness is card advantage at 7 (Chandra, Laelia, Inti, Fable, Origin of Thor, Neheb's rummage), so the deck refuels from Dragon tokens and Treasures rather than from cards. Untested: the letter rests on the floor and the Dragon engine, not on games.
+#: archetype: Mono-red Equipment-and-counters midrange around Goro-Goro's combat-only Dragon ({3}{R}{R}: a 5/5 flying Dragon Spirit, only while an attacking creature is MODIFIED). The deck makes mana that exists DURING combat (Avatar Roku, firebending, Blazing Firesinger's prepared spell, Brazen Collector, Neheb, Sword of Feast and Famine untapping lands) and modifies attackers cheaply (Equipment that bring their own body, mentor/backup/Raiju counters, Raubahn's free attach, Monstrous Rage's Role), then takes extra combats (Godo, Great Train Heist, Genji Glove, Combat Celebrant) for a second Dragon window. Distinct from deck 116 (Goro-Goro and Satoru, UBR partners) and the equipment decks 38/39: the win condition is a stream of Dragon tokens paid for with combat mana, not one voltron threat.
+#: protect: Avatar Roku, Firebender; Raubahn, Bull of Ala Mhigo; Firion, Wild Rose Warrior; Sword of Feast and Famine; Blazing Firesinger // Seething Song; Brazen Collector
+#: notes: Drafted 2026-12-12 from the owner's 100-card pile (/pile-analysis, `.cycle/goro-mono-analysis.md`, board builds/goro-mono). Framework: grade a mana card by what it adds IN COMBAT, an attacker by how cheaply it becomes modified. Bench (first in if a slot opens): Fearless Liberator, Magda, Brazen Outlaw and Iroh, Firebending Instructor (the Dwarf sub-theme, about ten Dwarves, is in or out as a package); Buster Sword or Jack of Hearts if card advantage (7) needs help.
+
+# Commander
+1 Goro-Goro, Disciple of Ryusei (NEO) 145
+
+# Nonland
+1 Avatar Roku, Firebender (TLE) 112
+1 Iroh, Dragon of the West (TLE) 119
+1 Samurai's Katana (FIN) 154
+1 Hexgold Halberd (ONE) 136
+1 Embercleave (ELD) 120
+1 Mjölnir, Hammer of Thor (MSH) 146
+1 Godo, Bandit Warlord (FCA) 13
+1 Gilgamesh, Master-at-Arms (FIN) 139
+1 Raubahn, Bull of Ala Mhigo (FIN) 151
+1 Thorin, Mountain-king (HOB) 114
+1 Thundering Raiju (NEO) 166
+1 Great Train Heist (OTJ) 125
+1 Torbran, Thane of Red Fell (ELD) 147
+1 Dáin Ironfoot (HOB) 91
+1 Blazing Firesinger (SOS) 109
+1 Brazen Collector (BLB) 128
+1 Firebending Student (TLA) 139
+1 Neheb, Dreadhorde Champion (WAR) 140
+1 Hard-Won Jitte (TMT) 91
+1 Two-Handed Axe (HBG) 191
+1 Diamond Pick-Axe (LCI) 143
+1 Toralf, God of Fury (KHM) 154
+1 Chainsaw (DSK) 128
+1 Firion, Wild Rose Warrior (FIN) 137
+1 Rebel Salvo (ONE) 144
+1 Upriser Renegade (NEO) 170
+1 Casey Jones, Back Alley Brute (TMC) 22
+1 All Will Be One (ONE) 118
+1 Inti, Seneschal of the Sun (LCI) 156
+1 Laelia, the Blade Reforged (MH3) 281
+1 Voldaren Thrillseeker (MOM) 171
+1 Dragonkin Berserker (KHM) 131
+1 General Kreat, the Boltbringer (J25) 48
+1 Iroh's Demonstration (TLA) 141
+1 Giantfall (ECL) 141
+1 The Last Agni Kai (TLA) 144
+1 Screaming Nemesis (DSK) 157
+1 Monstrous Rage (SOA) 45
+1 Fated Firepower (TLA) 132
+1 Sword of Feast and Famine (AA1) 13
+1 Chandra, Torch of Defiance (FRA) 244
+1 Lizard Blades (NEO) 153
+1 Genji Glove (FIN) 258
+1 Swiftfoot Boots (BRR) 58
+1 Combat Celebrant (J25) 531
+1 Abrade (FDN) 188
+1 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki (NEO) 141
+1 Fury (SPG) 47
+1 Burst Lightning (FDN) 192
+1 Birgi, God of Storytelling // Harnfel, Horn of Bounty (KHM) 123
+1 Bearded Axe (KHM) 388
+1 Daredevil's Billy Club (MSC) 686
+1 Valduk, Keeper of the Flame (DOM) 148
+1 Judgment Bolt (FIN) 559
+1 Raphael, the Muscle (TMC) 4
+1 Heartfire Hero (BLB) 138
+1 Fearless Skald (MOM) 138
+1 The Vision and Scarlet Witch (MSC) 707
+1 Origin of Thor (MSC) 701
+1 Trial of Agony (DSK) 159
+1 Demonic Ruckus (OTJ) 120
+1 Thor, God of Thunder (MSH) 156
+
+# Lands
+1 Fire Nation Palace (TLA) 268
+1 The Lonely Mountain (HOB) 187
+1 Dwarven Mine (ELD) 243
+34 Mountain (TRK) 323
