@@ -598,6 +598,41 @@
    "name": "Bonecrusher Giant // Stomp",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Desert Were-Worm",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Blood Moon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sardian Cliffstomper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Magus of the Moon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "There and Back Again",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Solstice Revelations",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arena of Glory",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1405,6 +1440,55 @@
    "graded_at": {
     "builds/goro-mono/seed.txt": "82334f036bd1"
    }
+  },
+  "Desert Were-Worm": {
+   "group": "Owner suggestions",
+   "text": "+2/+0 per Mountain, and the deck runs 36 Mountain lands, so it is 12+ power on arrival. Attacking with it alone meets \"total power 12\", which untaps the attackers and adds an extra combat: a second Dragon window, from a card that is itself a Dragon (cheaper boasts for Dragonkin Berserker).",
+   "graded_at": {
+    "118": "8c0051c17933"
+   }
+  },
+  "Blood Moon": {
+   "group": "Owner suggestions",
+   "text": "Zhao's lock with no {7} activation: opponents' nonbasic lands tap only for {R}. It costs you Fire Nation Palace's firebending, the Lonely Mountain's Dwarves and Arena of Glory's exert, the cheapest price any deck you have could pay. Does nothing against basic-heavy opponents.",
+   "graded_at": {
+    "118": "8c0051c17933"
+   }
+  },
+  "Sardian Cliffstomper": {
+   "group": "Owner suggestions",
+   "text": "On your turn with four or more Mountains it gets +X/+0 for each Mountain you control: about an 8/4 two-drop by midgame, and a 0/4 blocker on theirs. It isn't modified on its own; it wants an Equipment.",
+   "graded_at": {
+    "118": "8c0051c17933"
+   }
+  },
+  "Magus of the Moon": {
+   "group": "Owner suggestions",
+   "text": "Blood Moon on a 2/2 that dies to any removal. A third moon effect next to Blood Moon and Zhao is more than this deck needs.",
+   "graded_at": {
+    "118": "8c0051c17933"
+   }
+  },
+  "There and Back Again": {
+   "group": "Owner suggestions",
+   "text": "Five mana: a creature can't block, then it fetches a Mountain, then makes Smaug, a 6/6 flying haste Dragon that leaves 14 Treasures when it dies. Strong value but slow; a bench card.",
+   "graded_at": {
+    "118": "8c0051c17933"
+   }
+  },
+  "Solstice Revelations": {
+   "group": "Owner suggestions",
+   "text": "Free-casts the next nonland card if its mana value is below your Mountain count (almost always by midgame), at instant speed, with flashback. The card-advantage piece this deck lacked; the classifier does not count it.",
+   "graded_at": {
+    "118": "8c0051c17933"
+   }
+  },
+  "Arena of Glory": {
+   "group": "Owner suggestions",
+   "text": "Untapped beside any Mountain; exerting it adds {R}{R} for {R}, usable during combat. Not a Mountain type, and Blood Moon or Zhao switch the exert off.",
+   "graded_at": {
+    "118": "8c0051c17933"
+   }
   }
  },
  "snapshots": {
@@ -1482,6 +1566,76 @@
     "Upriser Renegade",
     "Valduk, Keeper of the Flame",
     "Voldaren Thrillseeker"
+   ],
+   "8c0051c17933": [
+    "Abrade",
+    "All Will Be One",
+    "Arena of Glory",
+    "Arni Brokenbrow",
+    "Arni Metalbrow",
+    "Avatar Roku, Firebender",
+    "Blazing Firesinger",
+    "Brazen Bluff",
+    "Brazen Collector",
+    "Buster Sword",
+    "Casey Jones, Back Alley Brute",
+    "Chainsaw",
+    "Chandra, Torch of Defiance",
+    "Diamond Pick-Axe",
+    "Dragonkin Berserker",
+    "Dwarven Mine",
+    "Dáin Ironfoot",
+    "Embercleave",
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "Falkenrath Marauders",
+    "Fated Firepower",
+    "Fire Nation Palace",
+    "Firebender Ascension",
+    "Firebending Student",
+    "Firion, Wild Rose Warrior",
+    "Fury",
+    "General Kreat, the Boltbringer",
+    "Genji Glove",
+    "Giantfall",
+    "Gilgamesh, Master-at-Arms",
+    "Godo, Bandit Warlord",
+    "Goro-Goro, Disciple of Ryusei",
+    "Great Train Heist",
+    "Hard-Won Jitte",
+    "Hexgold Halberd",
+    "Inti, Seneschal of the Sun",
+    "Iroh's Demonstration",
+    "Iroh, Dragon of the West",
+    "Judgment Bolt",
+    "Laelia, the Blade Reforged",
+    "Lightning Bolt",
+    "Lizard Blades",
+    "Mjölnir, Hammer of Thor",
+    "Monstrous Rage",
+    "Mountain",
+    "Photon, Mighty Marvel",
+    "Raphael, the Muscle",
+    "Raubahn, Bull of Ala Mhigo",
+    "Rebel Salvo",
+    "Samurai's Katana",
+    "Screaming Nemesis",
+    "Solstice Revelations",
+    "Swiftfoot Boots",
+    "Sword of Feast and Famine",
+    "The Last Agni Kai",
+    "The Lonely Mountain",
+    "The Vision and Scarlet Witch",
+    "Thor, God of Thunder",
+    "Thorin, Mountain-king",
+    "Thundering Raiju",
+    "Toralf, God of Fury",
+    "Torbran, Thane of Red Fell",
+    "Trial of Agony",
+    "Two-Handed Axe",
+    "Upriser Renegade",
+    "Valduk, Keeper of the Flame",
+    "Voldaren Thrillseeker",
+    "Zhao, the Moon Slayer"
    ]
   }
  },
@@ -2174,6 +2328,48 @@
    "S": {
     "m": "◇",
     "graded_at": null
+   }
+  },
+  "Desert Were-Worm": {
+   "S": {
+    "m": "★★",
+    "graded_at": "8c0051c17933"
+   }
+  },
+  "Blood Moon": {
+   "S": {
+    "m": "★★",
+    "graded_at": "8c0051c17933"
+   }
+  },
+  "Sardian Cliffstomper": {
+   "S": {
+    "m": "★",
+    "graded_at": "8c0051c17933"
+   }
+  },
+  "Magus of the Moon": {
+   "S": {
+    "m": "◇",
+    "graded_at": "8c0051c17933"
+   }
+  },
+  "There and Back Again": {
+   "S": {
+    "m": "◇",
+    "graded_at": "8c0051c17933"
+   }
+  },
+  "Solstice Revelations": {
+   "S": {
+    "m": "★★",
+    "graded_at": "8c0051c17933"
+   }
+  },
+  "Arena of Glory": {
+   "S": {
+    "m": "★",
+    "graded_at": "8c0051c17933"
    }
   }
  }
