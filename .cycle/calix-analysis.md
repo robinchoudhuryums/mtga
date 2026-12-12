@@ -161,3 +161,7 @@ Owner: leave out Verdant Rejuvenation (add mark cleared on the board). Conclave 
 | Springheart Nantuko | Danitha Capashen — | Prayer of Binding (int −1, to the 12 bar) | Castle Ardenvale — (land 37→36) |
 | Brilliant Restoration | Danitha, New Benalia's Light — | Archon of Sun's Grace — | Restless Prairie — (land 37→36) |
 Owner-paired: +Glyph Elemental −All That Glitters; +Dimensional Exile −Secure Detention; +Fleecemane Lion −Siona. The 7-swap package: floor A, interaction 14, card advantage 11, protection 9, avg MV 3.48.
+
+### 2026-12-12 — owner marks round 5 (feedback, nothing applied)
+Adds (6): Brilliant Restoration, Colossification, Dimensional Exile, Fight Rigging, Fleecemane Lion, Glyph Elemental. Cuts (4): Conclave Mentor, Sage's Reverie, Secure Detention, Siona. Springheart Nantuko benched. Declined: Seismic Tutelage, Danitha NBL. The All That Glitters cut mark is gone.
+Feedback: cutting Sage's Reverie costs a draw piece (card advantage 11→10, the deck's thinnest axis); suggested Rancor as the Glyph Elemental cut instead. Two cuts still needed: Danitha Capashen (Fight Rigging) and Lion Umbra (Brilliant Restoration). With Rancor instead of Sage's Reverie: floor A, interaction 14, card advantage 11, protection 9, avg MV ~3.49; with Sage's Reverie cut as marked, card advantage 10.
