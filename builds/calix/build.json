@@ -1188,6 +1188,26 @@
    "name": "Prismatic Omen",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Fleecemane Lion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Glyph Elemental",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Burgeoning",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Undergrowth Recon",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1668,10 +1688,10 @@
    }
   },
   "Land Tax": {
-   "group": "Other",
-   "text": "Three basics to hand when behind on lands; in 1v1 that is mostly turns where you are on the draw.",
+   "group": "Ramp",
+   "text": "Three basics when the opponent has more lands. In 1v1 that is mostly early turns on the draw. Feeds Glyph Elemental's landfall if both are in, but rarely fires after turn 4.",
    "graded_at": {
-    "builds/calix/seed.txt": "260779295e78"
+    "117": "d77fcab87b36"
    }
   },
   "Airbender Ascension": {
@@ -1823,9 +1843,9 @@
   },
   "Dimensional Exile": {
    "group": "Repeatable removal",
-   "text": "Outside the pile. Ossification's creature-only twin.",
+   "text": "Two mana: exiles a creature, attached to your basic land. A Calix copy attaches to another basic and exiles again. With Stasis Snare gone it is the cheapest creature answer available; interaction 13→14.",
    "graded_at": {
-    "builds/calix/seed.txt": "260779295e78"
+    "117": "d77fcab87b36"
    }
   },
   "Cast Out": {
@@ -2821,6 +2841,34 @@
    "graded_at": {
     "117": "dd7aa80bdec4"
    }
+  },
+  "Fleecemane Lion": {
+   "group": "Protection and evasion",
+   "text": "Owned. A two-drop carrier that protects itself: one five-mana activation makes it hexproof and indestructible for good, so Auras on it are safe from targeted removal and destroy effects. Constellation counters on it don't make it monstrous; you still pay {3}{G}{W}.",
+   "graded_at": {
+    "117": "d77fcab87b36"
+   }
+  },
+  "Glyph Elemental": {
+   "group": "Auras",
+   "text": "Bestow for {1}{W}: an Aura that gains a +1/+1 counter on every landfall. Stable Wormhole's land each attack, Overlord's land tokens and Karametra's fetches all count, and Doubling Season doubles the counters. If the carrier dies it stays as a growing creature.",
+   "graded_at": {
+    "117": "d77fcab87b36"
+   }
+  },
+  "Burgeoning": {
+   "group": "Ramp",
+   "text": "Owned. One mana: a free land from hand each time the opponent plays one. Strong ramp in the first few turns, dead once your hand is out of lands.",
+   "graded_at": {
+    "117": "d77fcab87b36"
+   }
+  },
+  "Undergrowth Recon": {
+   "group": "Ramp",
+   "text": "Owned. A land back from the graveyard each upkeep; only Fabled Passage, Prismatic Vista and Boseiju put lands there in this deck.",
+   "graded_at": {
+    "117": "d77fcab87b36"
+   }
   }
  },
  "snapshots": {
@@ -3590,7 +3638,7 @@
   "Land Tax": {
    "S": {
     "m": "◇",
-    "graded_at": "bdf4ec2ad9a6"
+    "graded_at": "d77fcab87b36"
    }
   },
   "Airbender Ascension": {
@@ -3715,8 +3763,8 @@
   },
   "Dimensional Exile": {
    "S": {
-    "m": "★",
-    "graded_at": "bdf4ec2ad9a6"
+    "m": "★★",
+    "graded_at": "d77fcab87b36"
    }
   },
   "Cast Out": {
@@ -4569,6 +4617,30 @@
    "S": {
     "m": "◇",
     "graded_at": "bdf4ec2ad9a6"
+   }
+  },
+  "Fleecemane Lion": {
+   "S": {
+    "m": "★★",
+    "graded_at": "d77fcab87b36"
+   }
+  },
+  "Glyph Elemental": {
+   "S": {
+    "m": "★★",
+    "graded_at": "d77fcab87b36"
+   }
+  },
+  "Burgeoning": {
+   "S": {
+    "m": "★",
+    "graded_at": "d77fcab87b36"
+   }
+  },
+  "Undergrowth Recon": {
+   "S": {
+    "m": "◇",
+    "graded_at": "d77fcab87b36"
    }
   }
  }
