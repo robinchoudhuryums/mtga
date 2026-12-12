@@ -688,6 +688,9 @@ Exile three cards from your graveyard: This creature gains flying until end of t
 Shifting Woodland,Land,"This land enters tapped unless you control a Forest.
 {T}: Add {G}.
 Delirium — {2}{G}{G}: This land becomes a copy of target permanent card in your graveyard until end of turn. Activate only if there are four or more card types among cards in your graveyard.",G,graveyard; mana; delirium,MH3,228,Rare,117,,6.5,seed
+Glyph Elemental,Enchantment Creature — Elemental,"Bestow {1}{W} (If you cast this card for its bestow cost, it's an Aura spell with enchant creature. It becomes a creature again if it's not attached.)
+Landfall — Whenever a land you control enters, put a +1/+1 counter on this permanent.
+Enchanted creature gets +1/+1 for each +1/+1 counter on this Aura.",W,Elemental; counters; landfall; aura; pump; bestow; lands,MH3,27,Uncommon,117,,4.0,seed
 Golden-Tail Trainer,Creature — Fox Samurai,"Aura and Equipment spells you cast cost {X} less to cast, where X is this creature's power.
 Whenever this creature attacks, other modified creatures you control get +X/+X until end of turn, where X is this creature's power. (Equipment, Auras you control, and counters are modifications.)",W/G,Fox; Samurai; cost-reduction; pump,MH3,187,Uncommon,117,,5.0,seed
 Lion Umbra,Enchantment — Aura,"Enchant modified creature (Equipment, Auras its controller controls, and counters are modifications.)
@@ -1226,6 +1229,8 @@ Turtle Power!,Enchantment,"Flash
 Turtles you control get +2/+2.",G,pump; flash; tempo,TMT,135,Rare,concept: Turtle,"best 19a (Bird Brain — Bant Tokens); also 19b,17,9",3.0,hand
 Turtle Van,Artifact — Vehicle,"Whenever this Vehicle attacks, put a +1/+1 counter on target creature that crewed it this turn. Then if that creature is a Mutant, Ninja, or Turtle, double the number of +1/+1 counters on it.
 Crew 1 (Tap any number of creatures you control with total power 1 or more: This Vehicle becomes an artifact creature until end of turn.)",Colorless,Vehicle; counters; vehicle; crew; vehicles; double,TMT,181,Rare,concept,"TMNT payoff: crew -> counters, doubled for Mutant/Ninja/Turtle — a TMNT-tribal build-around",4.5,hand
+Dimensional Exile,Enchantment — Aura,"Enchant basic land you control
+When this Aura enters, exile target creature an opponent controls until this Aura leaves the battlefield.",W,aura; removal; etb; enchant,TMT,4,Uncommon,117,,3.5,seed
 Donatello's Technique,Sorcery,"Sneak {U} (You may cast this spell for {U} if you also return an unblocked attacker you control to hand during the declare blockers step.)
 Draw two cards.",U,card draw; sneak; tempo; cost-reduction,TMT,39,Uncommon,54b,,3.5,seed
 Foot Headquarters,Land,"This land enters tapped.

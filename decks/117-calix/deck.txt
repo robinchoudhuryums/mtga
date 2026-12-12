@@ -4,11 +4,11 @@
 #: commander: Calix, Guided by Fate
 #: plan: midrange
 #: archetype: Selesnya enchantments-voltron. Calix puts a +1/+1 counter on a creature whenever an enchantment enters, and when Calix or an enchanted creature connects it copies a NONLEGENDARY enchantment. The copy enters, so its entry effect repeats: the 16 removal pieces are exile-on-entry enchantments and Auras (Sheltered by Ghosts, Seal from Existence, Chains of Custody, Faith Unbroken, Banishing Light, Buried in the Garden), so every connection is another removal spell. Protection (Shalai, Sigarda, Jennifer Walters, Lion Umbra) keeps the carrier alive and Halvar gives every enchanted creature double strike; enchantress draw (Sythis, Setessan Champion, Enchantress's Presence, Pearl-Ear, Sage's Reverie) refuels; Doubling Season doubles both the copies and the counters. Ramp (Selvala, Stable Wormhole, Overlord of the Hauntwoods, Sanctum Weaver, Karametra) and cheats (In Search of Greatness, The World Spell, Omnipresence) carry the top end, Sandwurm Convergence among it. Distinct from deck 29 (Naya Enchantress around Yuna): this one wins by connecting with one big enchanted creature and turning each hit into removal.
-#: tier: A — PROVISIONAL (new build, grade after a play session). At the metrics floor: interaction 13 (fifteen removal pieces, Fall of the Impostor's exile chapter and Steelbane Hydra among them, twelve of them exile-on-entry enchantments or Auras that Calix's copy repeats; Secure Detention is a lock the classifier does not count) and card advantage 11 (Sythis, Setessan Champion, Enchantress's Presence, Pearl-Ear, Sage's Reverie, Mikey & Leo, Phlox, Selvala), sum 24 against the 100-card A bar of 12 and 19. The weaknesses: no sweeper, only 4 instant-speed answers (Dromoka's Command joined them), a heavier top end (avg MV 3.41; Sandwurm and Omnipresence at 8), and a low board (power 64) that leans on one enchanted carrier connecting; protection (Shalai, Sigarda, Jennifer Walters, Lion Umbra) and Halvar's double strike are what hold the letter.
+#: tier: A — PROVISIONAL (new build, grade after a play session). At the metrics floor: interaction 14 (fifteen removal pieces, Dimensional Exile the newest, Fall of the Impostor's exile chapter and Steelbane Hydra among them, twelve of them exile-on-entry enchantments or Auras that Calix's copy repeats) and card advantage 11 (Sythis, Setessan Champion, Enchantress's Presence, Pearl-Ear, Sage's Reverie, Mikey & Leo, Phlox, Selvala), sum 25 against the 100-card A bar of 12 and 19. The weaknesses: no sweeper, only 4 instant-speed answers (Dromoka's Command joined them), a heavier top end (avg MV 3.46; Sandwurm and Omnipresence at 8), and a low board (power 65) that leans on one enchanted carrier connecting; protection (Shalai, Sigarda, Jennifer Walters, Lion Umbra, Fleecemane Lion) and Halvar's double strike are what hold the letter.
 #: protect: Yenna, Redtooth Regent; Sheltered by Ghosts; Seal from Existence; Chains of Custody; Ethereal Armor; Seismic Tutelage; Doubling Season
 #: notes: 2026-12-11 drafted from the owner's Calix pile (.cycle/calix-analysis.md; board builds/calix). Outside the pile: Chains of Custody, Faith Unbroken, Banishing Light, Ossification, Cast Out, Stasis Snare, Prayer of Binding, Kenrith's Transformation, Elspeth Conquers Death, Cartouche of Strength, Lion Umbra, Alseid of Life's Bounty, Eidolon of Blossoms, Setessan Champion, Enchantress's Presence, Sram, Starfield of Nyx, Ajani, Mentor of Heroes, Rancor, Gryff's Boon, All That Glitters, Ancestral Mask, Kor Spiritdancer, Archon of Sun's Grace, Doubling Season, Hardened Scales, Utopia Sprawl, Sanctum Weaver, Arcane Signet, New Horizons, and the manabase. Land pass at draft: Temple of Plenty, Scattered Groves, Lush Portico and Stirring Wildwood swapped for Mana Confluence, Reflecting Pool and two Plains (tapped lands cost 4.4 → 2.0 points a card).
 #: notes: 2026-12-11 round 1 (owner): −Alseid of Life's Bounty +Katilda, Dawnhart Martyr; −Arcane Signet +Karametra; −Botanical Brawler +Weaver of Harmony; −Cartouche of Strength +Fall of the Impostor; −Kenrith's Transformation +Steelbane Hydra; −Pitiless Fists +Dromoka's Command; −Storm, Windrider +Psemilla; −Transcendent Envoy +Pearl-Ear.
-#: notes: 2026-12-11 round 2 (owner): −Ajani +Aragorn and Arwen, Wed; −Eidolon of Blossoms +Crystalline Armor; −Trostani +Halvar; −Sram +Hydra's Growth; −Hardened Scales +In Search of Greatness; −New Horizons +Omnipresence; −Satyr Enchanter +Sage's Reverie; −Sovereign Okinec Ahau +Sandwurm Convergence; −Utopia Sprawl +Selvala; −Privileged Position +Stable Wormhole. Then −Gryff's Boon +Overlord of the Hauntwoods; −Stasis Snare +The World Spell (read ahead to chapter III cheats Sandwurm or Omnipresence in from hand). Still being considered: Brilliant Restoration, Starfield Mystic, Verdant Rejuvenation.
+#: notes: 2026-12-11 round 2 (owner): −Ajani +Aragorn and Arwen, Wed; −Eidolon of Blossoms +Crystalline Armor; −Trostani +Halvar; −Sram +Hydra's Growth; −Hardened Scales +In Search of Greatness; −New Horizons +Omnipresence; −Satyr Enchanter +Sage's Reverie; −Sovereign Okinec Ahau +Sandwurm Convergence; −Utopia Sprawl +Selvala; −Privileged Position +Stable Wormhole. Then −Gryff's Boon +Overlord of the Hauntwoods; −Stasis Snare +The World Spell (read ahead to chapter III cheats Sandwurm or Omnipresence in from hand). Round 4 (owner): −Conclave Mentor +Colossification; −Secure Detention +Dimensional Exile; −Siona +Fleecemane Lion; −Rancor +Glyph Elemental. Benched: Brilliant Restoration, Springheart Nantuko, Verdant Rejuvenation. Fight Rigging still needs a cut.
 # Commander
 1 Calix, Guided by Fate (MAT) 26
 
@@ -21,7 +21,7 @@
 1 Faith Unbroken (SIR) 27
 1 Banishing Light (EOE) 6
 1 Ossification (ONE) 26
-1 Secure Detention (MSC) 608
+1 Dimensional Exile (TMT) 4
 1 Dromoka's Command (HA5) 22
 1 Cast Out (AKR) 9
 1 Prayer of Binding (FDN) 739
@@ -37,6 +37,7 @@
 1 Katilda, Dawnhart Martyr // Katilda's Rising Dawn (VOW) 21
 1 Psemilla, Meletian Poet (J25) 31
 1 Halvar, God of Battle // Sword of the Realms (KHM) 15
+1 Fleecemane Lion (PIO) 224
 
 # Card flow
 1 Sythis, Harvest's Hand (J21) 722
@@ -56,11 +57,12 @@
 1 Unflinching Courage (FDN) 722
 1 Strength of the Harvest // Haven of the Harvest (MH3) 258
 1 Seismic Tutelage (TLE) 254
-1 Rancor (MAR) 82
+1 Glyph Elemental (MH3) 27
 1 All That Glitters (ELD) 2
 1 Ancestral Mask (HA2) 13
 1 Crystalline Armor (TLE) 137
 1 Hydra's Growth (THB) 172
+1 Colossification (BLB) 392
 
 # Carriers and counters
 1 Danitha, New Benalia's Light (MAT) 29
@@ -69,8 +71,6 @@
 1 Jukai Naturalist (NEO) 225
 1 Pearl-Ear, Imperial Advisor (MH3) 39
 1 Golden-Tail Trainer (MH3) 187
-1 Siona, Captain of the Pyleas (THB) 226
-1 Conclave Mentor (M21) 216
 1 Weaver of Harmony (NEO) 213
 1 Sandwurm Convergence (AKR) 215
 1 Archon of Sun's Grace (J25) 167
