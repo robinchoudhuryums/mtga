@@ -756,10 +756,10 @@
    }
   },
   "Improvised Arsenal": {
-   "group": "Equipment",
-   "text": "+1/+0 per artifact, equip {R}, and a {4}{R} self-copy. With 18+ Equipment and Treasures it gets big, and equip {R} is the cheapest in the pile, but the copy cost competes with the Dragon.",
+   "group": "",
+   "text": "+1/+0 per artifact, and the list runs about 18 Equipment plus Treasures, Clue and Food. Equip {R} is the cheapest modification in the deck, and a modified attacker is what Goro's Dragon needs.",
    "graded_at": {
-    "builds/goro-mono/seed.txt": "82334f036bd1"
+    "118": "322940bdcf3a"
    }
   },
   "Experimental Armor": {
@@ -1029,10 +1029,10 @@
    }
   },
   "Arni Brokenbrow": {
-   "group": "Boast",
-   "text": "Haste, and boast makes its power 1 plus your biggest creature's. Fine next to a Dragon Spirit, but a 1-power body otherwise.",
+   "group": "",
+   "text": "Haste, and boast {1} makes his base power 1 plus your biggest other creature's: beside a 5/5 Dragon Spirit or a Katana-and-Sword bearer he becomes a second big attacker (the owner's read). He attacks as a 1/x and pumps mid-combat, once a turn, and is only modified if something is attached.",
    "graded_at": {
-    "builds/goro-mono/seed.txt": "82334f036bd1"
+    "118": "322940bdcf3a"
    }
   },
   "Frenzied Raider": {
@@ -1288,10 +1288,10 @@
    }
   },
   "Firebender Ascension": {
-   "group": "Other",
-   "text": "A 2/2 firebending token, then copies attack triggers after four. Copying Raiju, Gilgamesh or Casey is strong, but the quest is slow.",
+   "group": "",
+   "text": "The quest counts attack triggers of the attacking creature itself, and the deck holds about a dozen (firebending, mentor, Raiju, Casey, Laelia, Godo, Gilgamesh, Dáin, Raubahn, Kreat, Arni Metalbrow), so four counters come in two turns. After that it copies the trigger: a second Godo extra combat, a second Gilgamesh dig, a second Raiju burst. Graded ◇ first; that undersold it.",
    "graded_at": {
-    "builds/goro-mono/seed.txt": "82334f036bd1"
+    "118": "322940bdcf3a"
    }
   },
   "Dáin Ironfoot": {
@@ -1411,6 +1411,77 @@
   "builds/goro-mono/seed.txt": {
    "82334f036bd1": [
     "Goro-Goro, Disciple of Ryusei"
+   ]
+  },
+  "118": {
+   "322940bdcf3a": [
+    "Abrade",
+    "All Will Be One",
+    "Avatar Roku, Firebender",
+    "Bearded Axe",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Blazing Firesinger",
+    "Brazen Collector",
+    "Burst Lightning",
+    "Casey Jones, Back Alley Brute",
+    "Chainsaw",
+    "Chandra, Torch of Defiance",
+    "Combat Celebrant",
+    "Daredevil's Billy Club",
+    "Demonic Ruckus",
+    "Diamond Pick-Axe",
+    "Dragonkin Berserker",
+    "Dwarven Mine",
+    "Dáin Ironfoot",
+    "Embercleave",
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "Fated Firepower",
+    "Fearless Skald",
+    "Fire Nation Palace",
+    "Firebending Student",
+    "Firion, Wild Rose Warrior",
+    "Fury",
+    "General Kreat, the Boltbringer",
+    "Genji Glove",
+    "Giantfall",
+    "Gilgamesh, Master-at-Arms",
+    "Godo, Bandit Warlord",
+    "Goro-Goro, Disciple of Ryusei",
+    "Great Train Heist",
+    "Hard-Won Jitte",
+    "Heartfire Hero",
+    "Hexgold Halberd",
+    "Inti, Seneschal of the Sun",
+    "Iroh's Demonstration",
+    "Iroh, Dragon of the West",
+    "Judgment Bolt",
+    "Laelia, the Blade Reforged",
+    "Lizard Blades",
+    "Mjölnir, Hammer of Thor",
+    "Monstrous Rage",
+    "Mountain",
+    "Neheb, Dreadhorde Champion",
+    "Origin of Thor",
+    "Raphael, the Muscle",
+    "Raubahn, Bull of Ala Mhigo",
+    "Rebel Salvo",
+    "Samurai's Katana",
+    "Screaming Nemesis",
+    "Swiftfoot Boots",
+    "Sword of Feast and Famine",
+    "The Last Agni Kai",
+    "The Lonely Mountain",
+    "The Vision and Scarlet Witch",
+    "Thor, God of Thunder",
+    "Thorin, Mountain-king",
+    "Thundering Raiju",
+    "Toralf, God of Fury",
+    "Torbran, Thane of Red Fell",
+    "Trial of Agony",
+    "Two-Handed Axe",
+    "Upriser Renegade",
+    "Valduk, Keeper of the Flame",
+    "Voldaren Thrillseeker"
    ]
   }
  },
@@ -1549,8 +1620,8 @@
   },
   "Improvised Arsenal": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "322940bdcf3a"
    }
   },
   "Experimental Armor": {
@@ -1783,8 +1854,8 @@
   },
   "Arni Brokenbrow": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "322940bdcf3a"
    }
   },
   "Frenzied Raider": {
@@ -1819,8 +1890,8 @@
   },
   "Peerless Samurai": {
    "S": {
-    "m": "△",
-    "graded_at": null
+    "m": "◇",
+    "graded_at": "322940bdcf3a"
    }
   },
   "Iroh's Demonstration": {
@@ -1861,8 +1932,8 @@
   },
   "Brazen Bluff": {
    "S": {
-    "m": "△",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "322940bdcf3a"
    }
   },
   "Screaming Nemesis": {
@@ -2005,8 +2076,8 @@
   },
   "Firebender Ascension": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "322940bdcf3a"
    }
   },
   "Dáin Ironfoot": {
