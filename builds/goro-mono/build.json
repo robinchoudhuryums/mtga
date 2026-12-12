@@ -633,6 +633,96 @@
    "name": "Arena of Glory",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Sword of Fire and Ice",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goldspan Dragon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Professional Face-Breaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bonehoard Dracosaur",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chaos Warp",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Blacksmith's Talent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Unexpected Windfall",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Reckoner Bankbuster",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Aggravated Assault",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Savage Beating",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Legion Warboss",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hellrider",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Smaug the Magnificent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fiery Emancipation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Port Razer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Moraug, Fury of Akoum",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Akki Ember-Keeper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Brotherhood's End",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1489,6 +1579,132 @@
    "graded_at": {
     "118": "8c0051c17933"
    }
+  },
+  "Sword of Fire and Ice": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Owned. +2/+2 and protection from red and blue; each combat hit deals 2 to any target AND draws a card. It modifies an attacker, adds interaction and adds card advantage, the axis now sitting exactly on the A line (4).",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Goldspan Dragon": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Owned. A flying haste Dragon that makes a Treasure when it attacks, and every Treasure taps for TWO mana: combat mana by rule 1, so one attack plus one Treasure pays for most of a Dragon Spirit. It also makes Dragonkin Berserker's boast cheaper.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Professional Face-Breaker": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Owned. Menace; a Treasure whenever your creatures connect, and each Treasure can be sacrificed to impulse-draw. Treasures are Dragon mana in combat and card flow after it.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Bonehoard Dracosaur": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Two impulse draws every upkeep, plus a 3/1 or a Treasure for each. The strongest repeatable card advantage in red, on a flying first-strike Dragon.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Chaos Warp": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Owned. Instant answer to ANY permanent: the deck's interaction is almost all creature damage, and this handles an enchantment, artifact or planeswalker.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Blacksmith's Talent": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Owned. A one-mana Sword token, then level 2 attaches an Equipment free at every beginning of combat (a modified attacker without paying equip), and level 3 gives equipped creatures double strike and haste on your turn.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Unexpected Windfall": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Instant: discard one, draw two and make two Treasures. Cast it in combat and the Treasures pay for the Dragon Spirit on the spot.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Reckoner Bankbuster": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Colorless card draw, three cards over three activations, then a Treasure and a Pilot. Slow, but it fills the card-advantage gap.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Aggravated Assault": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "{3}{R}{R}: untap your creatures and take another combat plus main phase, repeatable as a sorcery. Every extra combat is another Dragon window; a strong late-game mana sink.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Savage Beating": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Combat-only instant: double strike, or untap plus an extra combat, or both entwined. Spice: a single-turn kill.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Legion Warboss": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Makes a hasty Goblin each combat that must attack, which fires General Kreat; mentor puts a counter on an attacker (modified). Cheap go-wide pressure.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Hellrider": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Owned. One damage per attacking creature. With Kreat's Goblins and Dragon Spirits it adds up, but it's a 4-drop that does nothing defensively.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Smaug the Magnificent": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Owned. A Treasure every upkeep and damage equal to your Treasures when he attacks; a Dragon. Treasure-light here, so the burn starts small.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Fiery Emancipation": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Triples all damage you deal. Six mana and does nothing alone, but with Torbran and a Dragon Spirit swing it ends games. Spice.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Port Razer": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "An extra combat when it connects. Five mana, and it needs to hit; Desert Were-Worm already fills this role more reliably.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Moraug, Fury of Akoum": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Landfall in a main phase gives extra combats. Strong in a land-heavy deck, but it needs a land drop each time and costs six.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Akki Ember-Keeper": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "A Spirit token when a nontoken modified creature dies. Small insurance; doesn't advance the plan.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
+  },
+  "Brotherhood's End": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "A 3-damage sweeper or artifact wipe. It kills your own Goblins, Rebels and Heroes and could destroy your own cheap Equipment.",
+   "graded_at": {
+    "118": "31907bcb434a"
+   }
   }
  },
  "snapshots": {
@@ -1631,6 +1847,76 @@
     "Toralf, God of Fury",
     "Torbran, Thane of Red Fell",
     "Trial of Agony",
+    "Two-Handed Axe",
+    "Upriser Renegade",
+    "Valduk, Keeper of the Flame",
+    "Voldaren Thrillseeker",
+    "Zhao, the Moon Slayer"
+   ],
+   "31907bcb434a": [
+    "Abrade",
+    "All Will Be One",
+    "Arena of Glory",
+    "Arni Brokenbrow",
+    "Arni Metalbrow",
+    "Avatar Roku, Firebender",
+    "Blazing Firesinger",
+    "Blood Moon",
+    "Brazen Bluff",
+    "Brazen Collector",
+    "Buster Sword",
+    "Casey Jones, Back Alley Brute",
+    "Chainsaw",
+    "Chandra, Torch of Defiance",
+    "Desert Were-Worm",
+    "Diamond Pick-Axe",
+    "Dragonkin Berserker",
+    "Dwarven Mine",
+    "Dáin Ironfoot",
+    "Embercleave",
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "Falkenrath Marauders",
+    "Fated Firepower",
+    "Fire Nation Palace",
+    "Firebender Ascension",
+    "Firebending Student",
+    "Firion, Wild Rose Warrior",
+    "Fury",
+    "General Kreat, the Boltbringer",
+    "Genji Glove",
+    "Giantfall",
+    "Gilgamesh, Master-at-Arms",
+    "Godo, Bandit Warlord",
+    "Goro-Goro, Disciple of Ryusei",
+    "Great Train Heist",
+    "Hard-Won Jitte",
+    "Hexgold Halberd",
+    "Iroh's Demonstration",
+    "Iroh, Dragon of the West",
+    "Judgment Bolt",
+    "Laelia, the Blade Reforged",
+    "Lightning Bolt",
+    "Lizard Blades",
+    "Mjölnir, Hammer of Thor",
+    "Monstrous Rage",
+    "Mountain",
+    "Photon, Mighty Marvel",
+    "Raphael, the Muscle",
+    "Raubahn, Bull of Ala Mhigo",
+    "Rebel Salvo",
+    "Samurai's Katana",
+    "Screaming Nemesis",
+    "Solstice Revelations",
+    "Swiftfoot Boots",
+    "Sword of Feast and Famine",
+    "The Last Agni Kai",
+    "The Lonely Mountain",
+    "The Vision and Scarlet Witch",
+    "Thor, God of Thunder",
+    "Thorin, Mountain-king",
+    "Thundering Raiju",
+    "Toralf, God of Fury",
+    "Torbran, Thane of Red Fell",
     "Two-Handed Axe",
     "Upriser Renegade",
     "Valduk, Keeper of the Flame",
@@ -2370,6 +2656,114 @@
    "S": {
     "m": "★",
     "graded_at": "8c0051c17933"
+   }
+  },
+  "Sword of Fire and Ice": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Goldspan Dragon": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Professional Face-Breaker": {
+   "S": {
+    "m": "★★",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Bonehoard Dracosaur": {
+   "S": {
+    "m": "★★",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Chaos Warp": {
+   "S": {
+    "m": "★★",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Blacksmith's Talent": {
+   "S": {
+    "m": "★★",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Unexpected Windfall": {
+   "S": {
+    "m": "★",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Reckoner Bankbuster": {
+   "S": {
+    "m": "◇",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Aggravated Assault": {
+   "S": {
+    "m": "★",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Savage Beating": {
+   "S": {
+    "m": "◇",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Legion Warboss": {
+   "S": {
+    "m": "★",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Hellrider": {
+   "S": {
+    "m": "◇",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Smaug the Magnificent": {
+   "S": {
+    "m": "◇",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Fiery Emancipation": {
+   "S": {
+    "m": "◇",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Port Razer": {
+   "S": {
+    "m": "◇",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Moraug, Fury of Akoum": {
+   "S": {
+    "m": "◇",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Akki Ember-Keeper": {
+   "S": {
+    "m": "△",
+    "graded_at": "31907bcb434a"
+   }
+  },
+  "Brotherhood's End": {
+   "S": {
+    "m": "△",
+    "graded_at": "31907bcb434a"
    }
   }
  }

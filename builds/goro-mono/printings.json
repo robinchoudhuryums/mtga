@@ -48,6 +48,36 @@
    "y": "2026"
   }
  ],
+ "Aggravated Assault": [
+  {
+   "a": "Maihope",
+   "art": "https://cards.scryfall.io/art_crop/front/0/1/01499449-5614-428f-8fc1-1fa74f7114ad.jpg?1783914923",
+   "cn": "39",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/1/01499449-5614-428f-8fc1-1fa74f7114ad.jpg?1783914923",
+   "r": "R",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "zizero",
+   "art": "https://cards.scryfall.io/art_crop/front/a/5/a5e5ec5c-c50d-4c26-a7ad-f28124c35f9b.jpg?1783914911",
+   "cn": "76",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/5/a5e5ec5c-c50d-4c26-a7ad-f28124c35f9b.jpg?1783914911",
+   "r": "R",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  }
+ ],
+ "Akki Ember-Keeper": [],
  "All Will Be One": [
   {
    "a": "Chris Rahn",
@@ -133,6 +163,7 @@
    "y": "2021"
   }
  ],
+ "Blacksmith's Talent": [],
  "Blazing Firesinger": [],
  "Blood Moon": [
   {
@@ -164,8 +195,36 @@
   }
  ],
  "Bonecrusher Giant // Stomp": [],
+ "Bonehoard Dracosaur": [],
  "Brazen Bluff": [],
  "Brazen Collector": [],
+ "Brotherhood's End": [
+  {
+   "a": "Bryan Sola",
+   "art": "https://cards.scryfall.io/art_crop/front/5/0/50f7666d-0d60-4fe5-b144-286d4e47b704.jpg?1783920075",
+   "cn": "128",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/0/50f7666d-0d60-4fe5-b144-286d4e47b704.jpg?1783920075",
+   "r": "R",
+   "set": "BRO",
+   "sn": "The Brothers' War",
+   "y": "2022"
+  },
+  {
+   "a": "Dominik Mayer",
+   "art": "https://cards.scryfall.io/art_crop/front/9/8/98a399fa-822d-4e8c-8be0-fa929c9bbd4d.jpg?1783903923",
+   "cn": "39",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/8/98a399fa-822d-4e8c-8be0-fa929c9bbd4d.jpg?1783903923",
+   "r": "R",
+   "set": "SOA",
+   "sn": "Secrets of Strixhaven Mystical Archive",
+   "y": "2026"
+  }
+ ],
  "Bulk Up": [
   {
    "a": "Warren Mahy",
@@ -247,6 +306,49 @@
    "y": "2026"
   }
  ],
+ "Chaos Warp": [
+  {
+   "a": "Anato Finnstark",
+   "art": "https://cards.scryfall.io/art_crop/front/6/d/6d0a3996-5a03-481b-9bda-15c6f6e5f9c4.jpg?1783927431",
+   "cn": "36",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/d/6d0a3996-5a03-481b-9bda-15c6f6e5f9c4.jpg?1783927431",
+   "r": "M",
+   "set": "STA",
+   "sn": "Strixhaven Mystical Archive",
+   "y": "2021"
+  },
+  {
+   "a": "Hisashi Momose",
+   "art": "https://cards.scryfall.io/art_crop/front/8/c/8cbb63b8-9c7f-411a-a1bf-6c9cccdc6307.jpg?1783927408",
+   "cn": "99",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/c/8cbb63b8-9c7f-411a-a1bf-6c9cccdc6307.jpg?1783927408",
+   "r": "M",
+   "set": "STA",
+   "sn": "Strixhaven Mystical Archive",
+   "y": "2021"
+  },
+  {
+   "a": "Joe Quesada & Danny Miki",
+   "art": "https://cards.scryfall.io/art_crop/front/2/a/2a6c3d3b-93ec-43df-a0cd-ea12ab047d51.jpg?1783903314",
+   "cn": "69",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/2/a/2a6c3d3b-93ec-43df-a0cd-ea12ab047d51.jpg?1783903314",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  }
+ ],
  "Combat Celebrant": [],
  "D-7 Battle Cruiser": [],
  "Daredevil's Billy Club": [],
@@ -317,6 +419,47 @@
  "Fearless Liberator": [],
  "Fearless Skald": [],
  "Fiendlash": [],
+ "Fiery Emancipation": [
+  {
+   "a": "Alexander Forssberg",
+   "art": "https://cards.scryfall.io/art_crop/front/0/b/0b12e4b7-2c45-4795-94d3-901f89b8f290.jpg?1783930692",
+   "cn": "143",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/b/0b12e4b7-2c45-4795-94d3-901f89b8f290.jpg?1783930692",
+   "r": "M",
+   "set": "M21",
+   "sn": "Core Set 2021",
+   "y": "2020"
+  },
+  {
+   "a": "Harry Conway",
+   "art": "https://cards.scryfall.io/art_crop/front/8/8/8801efe9-e141-4790-9d97-af8fc0222833.jpg?1783914923",
+   "cn": "42",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/8/8801efe9-e141-4790-9d97-af8fc0222833.jpg?1783914923",
+   "r": "R",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Alex Ross",
+   "art": "https://cards.scryfall.io/art_crop/front/3/1/318eb163-fd1d-47bc-976c-89ffd67ee8d4.jpg?1783903317",
+   "cn": "70",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/3/1/318eb163-fd1d-47bc-976c-89ffd67ee8d4.jpg?1783903317",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  }
+ ],
  "Fire Nation Palace": [],
  "Firebender Ascension": [],
  "Firebending Student": [],
@@ -329,10 +472,12 @@
  "Giantfall": [],
  "Gilgamesh, Master-at-Arms": [],
  "Godo, Bandit Warlord": [],
+ "Goldspan Dragon": [],
  "Great Train Heist": [],
  "Haphazard Bombardment": [],
  "Hard-Won Jitte": [],
  "Heartfire Hero": [],
+ "Hellrider": [],
  "Hexgold Halberd": [],
  "Improvised Arsenal": [],
  "Infuriate": [
@@ -398,6 +543,7 @@
  "Kumano Faces Kakkazan // Etching of Kumano": [],
  "Laelia, the Blade Reforged": [],
  "Last Light of Durin's Day": [],
+ "Legion Warboss": [],
  "Lightning Bolt": [
   {
    "a": "Anato Finnstark",
@@ -586,6 +732,32 @@
    "y": "2026"
   }
  ],
+ "Moraug, Fury of Akoum": [
+  {
+   "a": "Rudy Siswanto",
+   "art": "https://cards.scryfall.io/art_crop/front/c/c/cc5eacd7-aaa7-4720-9794-52e7b098c82c.jpg?1783929359",
+   "cn": "150",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/c/cc5eacd7-aaa7-4720-9794-52e7b098c82c.jpg?1783929359",
+   "r": "M",
+   "set": "ZNR",
+   "sn": "Zendikar Rising",
+   "y": "2020"
+  },
+  {
+   "a": "Dominik Mayer",
+   "art": "https://cards.scryfall.io/art_crop/front/a/e/aecfbd48-7da0-4b44-b9a2-d31412f65eb1.jpg?1783929288",
+   "cn": "300",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/e/aecfbd48-7da0-4b44-b9a2-d31412f65eb1.jpg?1783929288",
+   "r": "M",
+   "set": "ZNR",
+   "sn": "Zendikar Rising",
+   "y": "2020"
+  }
+ ],
  "Neheb, Dreadhorde Champion": [],
  "Origin of Thor": [],
  "Peerless Samurai": [
@@ -615,18 +787,74 @@
   }
  ],
  "Photon, Mighty Marvel": [],
+ "Port Razer": [],
+ "Professional Face-Breaker": [],
  "Pyretic Ritual": [],
  "Ramosian Greatsword": [],
  "Raphael, Ninja Destroyer": [],
  "Raphael, the Muscle": [],
  "Raubahn, Bull of Ala Mhigo": [],
  "Rebel Salvo": [],
+ "Reckoner Bankbuster": [
+  {
+   "a": "Steve Prescott",
+   "art": "https://cards.scryfall.io/art_crop/front/2/7/279acd17-6c17-427b-a69d-fc02442ff4a3.jpg?1783923822",
+   "cn": "255",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/7/279acd17-6c17-427b-a69d-fc02442ff4a3.jpg?1783923822",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Yoshiya",
+   "art": "https://cards.scryfall.io/art_crop/front/3/0/30bf5955-67fe-4bbf-acd5-164bf087e7a2.jpg?1783923764",
+   "cn": "404",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/3/0/30bf5955-67fe-4bbf-acd5-164bf087e7a2.jpg?1783923764",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  }
+ ],
  "Red Hulk": [],
  "Redirect Lightning": [],
  "Rhuk, Hexgold Nabber": [],
  "Samurai's Katana": [],
  "Sardian Cliffstomper": [],
+ "Savage Beating": [
+  {
+   "a": "Matt Thompson",
+   "art": "https://cards.scryfall.io/art_crop/front/1/b/1b035588-8b99-4d49-bbcd-4d83cc199ef1.jpg?1783905422",
+   "cn": "26",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/b/1b035588-8b99-4d49-bbcd-4d83cc199ef1.jpg?1783905422",
+   "r": "M",
+   "set": "OMB",
+   "sn": "Through the Omenpaths Bonus Sheet",
+   "y": "2025"
+  },
+  {
+   "a": "Todd McFarlane",
+   "art": "https://cards.scryfall.io/art_crop/front/2/9/291ffa45-f395-420f-8862-9a685b65ce69.jpg?1783905384",
+   "cn": "26",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/2/9/291ffa45-f395-420f-8862-9a685b65ce69.jpg?1783905384",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2025"
+  }
+ ],
  "Screaming Nemesis": [],
+ "Smaug the Magnificent": [],
  "Solstice Revelations": [],
  "Spider-Punk": [],
  "Storm-Kiln Artist": [],
@@ -670,6 +898,46 @@
   }
  ],
  "Sword of Feast and Famine": [],
+ "Sword of Fire and Ice": [
+  {
+   "a": "Mark Zug",
+   "art": "https://cards.scryfall.io/art_crop/front/0/8/080f7d1b-3e73-4766-8d0a-21d1a2f692a4.jpg?1783915766",
+   "cn": "20",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/8/080f7d1b-3e73-4766-8d0a-21d1a2f692a4.jpg?1783915766",
+   "r": "R",
+   "set": "HA7",
+   "sn": "Historic Anthology 7",
+   "y": "2023"
+  },
+  {
+   "a": "Volkan Baǵa",
+   "art": "https://cards.scryfall.io/art_crop/front/0/6/065cd3b9-b5aa-44d3-93f4-3a43694d7a1a.jpg?1783909908",
+   "cn": "62",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/6/065cd3b9-b5aa-44d3-93f4-3a43694d7a1a.jpg?1783909908",
+   "r": "M",
+   "set": "SPG",
+   "sn": "Special Guests",
+   "y": "2024"
+  },
+  {
+   "a": "Alex Ross",
+   "art": "https://cards.scryfall.io/art_crop/front/9/0/908770e0-5927-486a-b99b-64f165da4d90.jpg?1783903304",
+   "cn": "100",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/0/908770e0-5927-486a-b99b-64f165da4d90.jpg?1783903304",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  }
+ ],
  "The Last Agni Kai": [],
  "The Lonely Mountain": [],
  "The Vision and Scarlet Witch": [],
@@ -757,6 +1025,44 @@
  "Trial of Agony": [],
  "Two-Handed Axe": [],
  "Unexpected Request": [],
+ "Unexpected Windfall": [
+  {
+   "a": "Alayna Danner",
+   "art": "https://cards.scryfall.io/art_crop/front/b/a/bae6a5fb-39f5-4cf8-85f7-661cb4570507.jpg?1783926470",
+   "cn": "164",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/a/bae6a5fb-39f5-4cf8-85f7-661cb4570507.jpg?1783926470",
+   "r": "C",
+   "set": "AFR",
+   "sn": "Adventures in the Forgotten Realms",
+   "y": "2021"
+  },
+  {
+   "a": "Lorenzo Mastroianni",
+   "art": "https://cards.scryfall.io/art_crop/front/b/2/b272df7e-f94c-4a57-a3dd-27d53525e726.jpg?1783905420",
+   "cn": "29",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/2/b272df7e-f94c-4a57-a3dd-27d53525e726.jpg?1783905420",
+   "r": "C",
+   "set": "OMB",
+   "sn": "Through the Omenpaths Bonus Sheet",
+   "y": "2025"
+  },
+  {
+   "a": "John Romita Sr.",
+   "art": "https://cards.scryfall.io/art_crop/front/3/3/33ba9e5a-d078-4a47-b181-0ca7d1596919.jpg?1783905383",
+   "cn": "29",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/3/3/33ba9e5a-d078-4a47-b181-0ca7d1596919.jpg?1783905383",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2025"
+  }
+ ],
  "Upriser Renegade": [
   {
    "a": "David Auden Nash",
