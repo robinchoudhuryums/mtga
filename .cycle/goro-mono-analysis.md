@@ -2,6 +2,8 @@
 
 **Status: IN PROGRESS.** Delete once the deck is drafted and the findings are folded into its `#: notes:`. A scratchpad, not a source of truth — decks/ are.
 
+**Board:** https://claude.ai/artifact/FZSMohfwX8m3pQRJW2687c
+
 **Source list:** the owner's 100-card pile plus 37 Mountains (2026-12-12), commander Goro-Goro, Disciple of Ryusei (mono-red, Historic Brawl). Board: `builds/goro-mono` (seed S). Distinct from deck 116, which runs this card as a partner piece under Goro-Goro and Satoru.
 
 ## 1. The decision framework
