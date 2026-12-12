@@ -1,0 +1,2110 @@
+{
+ "schema": 1,
+ "title": "Goro-Goro mono-red pile",
+ "decks": [
+  {
+   "key": "S",
+   "id": "builds/goro-mono/seed.txt",
+   "label": "Goro-Goro",
+   "seed": true
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Goro-Goro's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Iroh, Firebending Instructor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Iroh's Demonstration",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "General Kreat, the Boltbringer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Upriser Renegade",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Samurai's Katana",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Peerless Samurai",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Godo, Bandit Warlord",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gilgamesh, Master-at-Arms",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arni Metalbrow",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arni Brokenbrow",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arni, Renowned Champion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fearless Liberator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Frenzied Raider",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dragonkin Berserker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Firebending Student",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Zuko, Firebending Master",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Iroh, Dragon of the West",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fire Nation Palace",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Avatar Roku, Firebender",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Firebender Ascension",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thundering Raiju",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Heartfire Hero",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Electrostatic Infantry",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Inti, Seneschal of the Sun",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Last Light of Durin's Day",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Spider-Punk",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Zhao, the Moon Slayer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jack of Hearts, Volatile Hero",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Laelia, the Blade Reforged",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Origin of Thor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Casey Jones, Back Alley Brute",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Vision and Scarlet Witch",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "All Will Be One",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Falkenrath Marauders",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jiang Yanggu, Alone",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Raphael, the Muscle",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wonder Man, Hollywood Hero",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Haphazard Bombardment",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Red Hulk",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fated Firepower",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Diamond Pick-Axe",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Beamtown Beatstick",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fiendlash",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Improvised Arsenal",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hexgold Halberd",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hard-Won Jitte",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Raubahn, Bull of Ala Mhigo",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Experimental Armor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Firion, Wild Rose Warrior",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rebel Salvo",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rhuk, Hexgold Nabber",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Two-Handed Axe",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Valduk, Keeper of the Flame",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Yuffie, Materia Hunter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Unexpected Request",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Judgment Bolt",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mjölnir, Hammer of Thor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thorin, Mountain-king",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Toralf, God of Fury",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ramosian Greatsword",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Embercleave",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thor, God of Thunder",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Lonely Mountain",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bearded Axe",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dáin Ironfoot",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Magda, the Hoardmaster",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Magda, Brazen Outlaw",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Blazing Firesinger",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Torbran, Thane of Red Fell",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Storm-Kiln Artist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fearless Skald",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dwarven Mine",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Voldaren Thrillseeker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Great Train Heist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Infuriate",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jet's Brainwashing",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Monstrous Rage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Redirect Lightning",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Trial of Agony",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Brazen Bluff",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bulk Up",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chainsaw",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "D-7 Battle Cruiser",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Daredevil's Billy Club",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Demonic Ruckus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Doublecast",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Giantfall",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lost in Memories",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pyretic Ritual",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Last Agni Kai",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Giant Cindermaw",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Screaming Nemesis",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sunspine Lynx",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Karlach, Raging Tiefling",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Electro, Assaulting Battery",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Photon, Mighty Marvel",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Raphael, Ninja Destroyer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Neheb, Dreadhorde Champion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Brazen Collector",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sword of Feast and Famine",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chandra, Torch of Defiance",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lizard Blades",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Genji Glove",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Combat Celebrant",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Abrade",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fury",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Burst Lightning",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lightning Bolt",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kumano Faces Kakkazan // Etching of Kumano",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lost Jitte",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Buster Sword",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bonecrusher Giant // Stomp",
+   "pile": "S",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Avatar Roku, Firebender": {
+   "group": "Combat mana",
+   "text": "Six {R} whenever a player attacks, kept until end of combat (rule 1): that pays for one Dragon Spirit plus a haste activation every turn you attack. On the opponent's turn the mana pays for the {R}{R}{R}: +3/+0 pump on a blocker. The single best engine piece in the pile.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Fire Nation Palace": {
+   "group": "Lands",
+   "text": "Untapped beside any Mountain; {1}{R},{T} gives firebending 4, which is the Dragon's {3}{R}{R} for one extra mana, paid in combat. A free slot in the land count.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Blazing Firesinger": {
+   "group": "Combat mana",
+   "text": "Enters prepared, so the Seething Song copy ({R}{R}{R}{R}{R} at instant speed) sits on the battlefield until combat and pays for exactly one Dragon (rule 1). It's also a Dwarf for Magda and Bearded Axe.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Brazen Collector": {
+   "group": "Combat mana",
+   "text": "A first-strike two-drop that adds {R} on attack, and the mana persists through combat (rule 1). Cheap, attacks every turn, and gets the Dragon one mana closer.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Firebending Student": {
+   "group": "Combat mana",
+   "text": "Firebending equal to its power, so every counter or Equipment on it is mana in combat. Wearing a Katana (+2) it attacks for {R}{R}{R} and is already modified (rules 1, 2).",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Iroh, Dragon of the West": {
+   "group": "Counters",
+   "text": "Mentor puts a counter on an attacker (rule 2: modified mid-combat), and every creature with a counter gets firebending 2 (rule 1). It turns the counter strand into Dragon mana and has haste itself.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Birgi, God of Storytelling // Harnfel, Horn of Bounty": {
+   "group": "Combat mana",
+   "text": "Adds {R} per spell and the mana persists, and boast twice doubles Fearless Liberator and Dragonkin Berserker. A light boast package keeps it at one star; the Harnfel back is card flow for spare Mountains.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Neheb, Dreadhorde Champion": {
+   "group": "Combat mana",
+   "text": "Combat damage lets it rummage and add that much {R}, kept through the turn. Creatures are still attacking in the damage step, so the mana pays for a Dragon there (rule 1), and the loot filters flood.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Photon, Mighty Marvel": {
+   "group": "Combat mana",
+   "text": "A 4-mana flier that adds mana equal to its combat damage, kept through the turn. Strong once equipped, but it needs to connect; Neheb does the same job with card filtering.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Raphael, Ninja Destroyer": {
+   "group": "Combat mana",
+   "text": "Must be blocked, then adds {R} equal to the damage it takes, kept through the turn. Mana in combat, but it depends on a blocker the opponent chooses and dies easily.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Zuko, Firebending Master": {
+   "group": "Combat mana",
+   "text": "Firebending only grows from spells cast during combat. Goro's Dragon is an activated ability, not a spell, so only the few combat instants count. Slow to switch on here.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Electro, Assaulting Battery": {
+   "group": "Combat mana",
+   "text": "Mana kept between phases plus {R} per instant or sorcery. The pile holds too few spells for it to add much; a body that does little until spells pile up.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Pyretic Ritual": {
+   "group": "Combat mana",
+   "text": "{R}{R}{R} at instant speed, for net +1 mana in combat. Seething Song does the same from a creature card that stays a Dwarf.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Samurai's Katana": {
+   "group": "Equipment",
+   "text": "Job select makes a 1/1 Hero and attaches: on turn three it is a 3/3 trample-haste attacker that is modified and a Samurai (rules 2, 4). Godo and Gilgamesh both read Samurai. Equip {5} is steep, but Raubahn, Thorin, Firion and Rhuk move it for free.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Hexgold Halberd": {
+   "group": "Equipment",
+   "text": "For Mirrodin! makes a 2/2 Rebel already equipped, so it's a modified attacker the turn after it lands, with first strike and trample on your turn. The cheapest way to switch on the Dragon.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Hard-Won Jitte": {
+   "group": "Equipment",
+   "text": "Double strike for equip {2}. On a Katana bearer or a Dragon Spirit it ends games, and it is a modification.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Embercleave": {
+   "group": "Equipment",
+   "text": "Flash, cheaper per attacker, attaches on entry: it modifies an attacker mid-combat (rule 2), then double strike and trample. The best single Equipment for a Goro turn.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Mjölnir, Hammer of Thor": {
+   "group": "Equipment",
+   "text": "The ETB deals 4 to a creature (interaction), and Goro is a legendary red non-Villain, so equip worthy costs {1}. Double damage on the equipped creature, and discard-for-a-sweeper as a fallback.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Two-Handed Axe": {
+   "group": "Equipment",
+   "text": "The Adventure half gives double strike at instant speed, then you cast the Axe, which doubles the equipped attacker's power. Two cards in one slot.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Diamond Pick-Axe": {
+   "group": "Equipment",
+   "text": "A one-mana indestructible Equipment that makes a Treasure on attack. Cheap modification that survives artifact removal, and the Treasure is Dragon mana next combat.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Beamtown Beatstick": {
+   "group": "Equipment",
+   "text": "One mana, menace, and a Treasure on combat damage. Fine, but Pick-Axe does it better: the Treasure comes on attack and it can't be destroyed.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Fiendlash": {
+   "group": "Equipment",
+   "text": "+2/+0, reach, and redirects damage when the equipped creature is hit. Equip {2}{R} is costly for little; it fits a blocking deck better than an attacking one.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Improvised Arsenal": {
+   "group": "Equipment",
+   "text": "+1/+0 per artifact, equip {R}, and a {4}{R} self-copy. With 18+ Equipment and Treasures it gets big, and equip {R} is the cheapest in the pile, but the copy cost competes with the Dragon.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Experimental Armor": {
+   "group": "Equipment",
+   "text": "Flying and haste for equip {2}. Goro already gives haste, so it is mostly evasion. A fine filler if the Equipment count needs a body.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Ramosian Greatsword": {
+   "group": "Equipment",
+   "text": "Convoke lets a wide board pay for it, then +3/+1 trample for equip {2}. Solid, but it costs more than the two-mana Equipment for similar impact.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Toralf, God of Fury": {
+   "group": "Equipment",
+   "text": "The Hammer is {1}{R} with +3/+0 on legendaries, which includes Goro, and an unattach-for-3-damage ability that returns it to hand: repeatable removal. Toralf's excess-damage redirect turns burn into more burn.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Bearded Axe": {
+   "group": "Equipment",
+   "text": "+1/+1 per Dwarf, Equipment and Vehicle you control. With about 18 Equipment and around 10 Dwarves it is often +6 or more for equip {2}.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Chainsaw": {
+   "group": "Equipment",
+   "text": "The ETB deals 3 to a creature (interaction) and it grows with every death after that. A removal spell that leaves a modification behind.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Daredevil's Billy Club": {
+   "group": "Equipment",
+   "text": "The ETB deals 2 to any target, then +1/+0 and menace for equip {2}. Small removal plus a modification.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Godo, Bandit Warlord": {
+   "group": "Equipment support",
+   "text": "The ETB tutors any Equipment onto the battlefield (Embercleave, Jitte, Mjölnir). On attack it untaps Godo and every Samurai, which includes Goro and any Katana bearer, and adds an extra combat: a second window to make a Dragon (rule 4).",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Gilgamesh, Master-at-Arms": {
+   "group": "Equipment support",
+   "text": "On entry and on every attack it looks at six cards and puts every Equipment found onto the battlefield, attaching one to a Samurai. A Samurai himself, so the attach can go on him.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Raubahn, Bull of Ala Mhigo": {
+   "group": "Equipment support",
+   "text": "On attack it attaches an Equipment to an attacking creature for free and at instant speed. That makes a fresh attacker modified mid-combat (rule 2) and gets around Katana's {5}.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Firion, Wild Rose Warrior": {
+   "group": "Equipment support",
+   "text": "Each nontoken Equipment that enters makes a token copy with equip {2} cheaper. That doubles the modification count, and equipped creatures get haste.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Thorin, Mountain-king": {
+   "group": "Equipment support",
+   "text": "On entry it attaches every Equipment you control to one creature, then that creature deals damage equal to its power to a target creature: a free re-equip plus removal.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Rhuk, Hexgold Nabber": {
+   "group": "Equipment support",
+   "text": "Takes every Equipment off an equipped attacker or one that dies. It saves your Equipment from removal, but moving everything onto a 2/2 is often worse than spreading it out.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Valduk, Keeper of the Flame": {
+   "group": "Equipment support",
+   "text": "Each combat it makes a 3/1 trample-haste token per Aura or Equipment on it. Equipped with two pieces it adds 6 power a turn.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Yuffie, Materia Hunter": {
+   "group": "Equipment support",
+   "text": "Ninjutsu, steals a noncreature artifact, then attaches an Equipment to herself. Answers an opposing artifact, but it depends on what the opponent runs.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Unexpected Request": {
+   "group": "Equipment support",
+   "text": "Threaten plus attach an Equipment for the turn. Without a sacrifice outlet the stolen creature goes back.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Rebel Salvo": {
+   "group": "Interaction",
+   "text": "5 damage to a creature or planeswalker at instant speed, with indestructible removed. Affinity for Equipment usually makes it 1–2 mana.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Judgment Bolt": {
+   "group": "Interaction",
+   "text": "5 damage to a creature plus X to its controller, where X is your Equipment count. Instant-speed removal at 4 mana.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "The Lonely Mountain": {
+   "group": "Lands",
+   "text": "A Mountain that enters untapped once you control an Equipment, and a late mana sink that makes Dwarves for less with each Equipment.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Dwarven Mine": {
+   "group": "Lands",
+   "text": "A Mountain that enters untapped with three other Mountains and then makes a 1/1 Dwarf. Free value in mono-red.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Upriser Renegade": {
+   "group": "Counters",
+   "text": "A Samurai that gets +2/+0 per other modified creature. With two equipped creatures it is a 6/2 for two mana, and it is a Godo/Gilgamesh target.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Thundering Raiju": {
+   "group": "Counters",
+   "text": "Haste. On attack it puts a counter on a creature (rule 2: modified mid-combat), then deals X to each opponent, where X is your other modified creatures. Both halves of the deck in one card.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Casey Jones, Back Alley Brute": {
+   "group": "Counters",
+   "text": "On attack it puts a counter on an attacker (modified), and each time you put counters it deals that much damage to an opponent. Mentor, backup and Raiju become burn.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "All Will Be One": {
+   "group": "Counters",
+   "text": "Every counter you put becomes damage to an opponent or their creature. Mentor, Raiju, Casey, backup, Inti and valiant feed it: repeatable removal.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Raphael, the Muscle": {
+   "group": "Counters",
+   "text": "Doubles all damage dealt by creatures with counters, and makes a Mutagen token on entry. Dragon Spirit tokens have no counters, so it doubles only half the board.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Inti, Seneschal of the Sun": {
+   "group": "Counters",
+   "text": "Whenever you attack, discard to put a counter on an attacker and give trample: a modified attacker on demand (rule 2), and the discard gives card flow.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Heartfire Hero": {
+   "group": "Counters",
+   "text": "Valiant: equipping it is a targeted ability, so it gets a counter. A modified one-drop that deals its power to each opponent when it dies.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Laelia, the Blade Reforged": {
+   "group": "Counters",
+   "text": "Haste, impulse-draws a card on each attack and grows with every exile. Card advantage that is modified from its first swing.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Voldaren Thrillseeker": {
+   "group": "Counters",
+   "text": "Backup 2 puts two counters on an attacker on entry (modified) and grants a fling ability. Removal or reach at the end.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Fearless Skald": {
+   "group": "Counters",
+   "text": "Backup 1 gives a counter and double strike to another creature. With haste from Goro, that creature attacks modified on the turn Skald lands.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Electrostatic Infantry": {
+   "group": "Counters",
+   "text": "Grows per instant or sorcery. The pile is light on spells, so it stays a 1/1 trampling Dwarf most games.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Falkenrath Marauders": {
+   "group": "Counters",
+   "text": "A 5-mana flying haste 2/2 that gets two counters when it connects. Real evasion and modified after its first hit.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Jiang Yanggu, Alone": {
+   "group": "Counters",
+   "text": "Rewards attacking alone with a loot and counters. Goro's game plan is several attackers, not one.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "The Vision and Scarlet Witch": {
+   "group": "Counters",
+   "text": "A flier that adds {R} and a counter per spell: modified, evasive, and the mana helps during combat.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Wonder Man, Hollywood Hero": {
+   "group": "Counters",
+   "text": "A 5-mana flier whose power-up costs 7. Too slow, and only Jack of Hearts shares power-up.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Red Hulk": {
+   "group": "Counters",
+   "text": "Enrage makes a counter, then pings for the counter count. A threat that punishes blocks and combat damage, but 6 mana.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Origin of Thor": {
+   "group": "Counters",
+   "text": "Chapter I loots two, II adds counters per spell, and III makes a creature deal its power to each opponent: card flow plus a finisher on a big Equipment bearer.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Fearless Liberator": {
+   "group": "Boast",
+   "text": "A Dwarf whose boast makes 2/1 Dwarves, twice a turn with Birgi. Cheap and feeds Bearded Axe.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Dragonkin Berserker": {
+   "group": "Boast",
+   "text": "Boast makes a 5/5 flying Dragon, and costs {1} less per Dragon you control, which includes Goro's Dragon Spirits (rule 5). A second Dragon engine that gets cheaper as the first one runs.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Arni Brokenbrow": {
+   "group": "Boast",
+   "text": "Haste, and boast makes its power 1 plus your biggest creature's. Fine next to a Dragon Spirit, but a 1-power body otherwise.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Frenzied Raider": {
+   "group": "Boast",
+   "text": "Grows per boast. Only three boast cards are worth running, so it rarely grows.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "General Kreat, the Boltbringer": {
+   "group": "Go-wide",
+   "text": "Goro is a Goblin: when he attacks, Kreat makes a 1/1 Goblin attacking, and every creature entering pings each opponent: Dragon Spirits, job-select Heroes, Halberd Rebels and Dwarves all count.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Iroh, Firebending Instructor": {
+   "group": "Go-wide",
+   "text": "When Iroh attacks, all attackers get +1/+1. A 3-mana anthem on attack that stacks with Equipment.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Arni, Renowned Champion": {
+   "group": "Go-wide",
+   "text": "Gets +X/+0 for each creature that enters. A Dragon Spirit made mid-combat gives +5, but it's a 4-mana body with trample and nothing else.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Arni Metalbrow": {
+   "group": "Go-wide",
+   "text": "Pays {1}{R} to put a cheaper creature from hand onto the battlefield attacking. Fine with a full hand, but it competes with the Dragon for combat mana.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Peerless Samurai": {
+   "group": "Go-wide",
+   "text": "A Samurai with menace and a discount when attacking alone. Body only; the alone clause fights a multi-attacker plan.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Iroh's Demonstration": {
+   "group": "Interaction",
+   "text": "4 to a creature or 1 to each opposing creature, for two mana. Flexible early removal.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Trial of Agony": {
+   "group": "Interaction",
+   "text": "5 damage to the creature the opponent picks out of two, and the other can't block. One mana; it clears a blocker either way.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Giantfall": {
+   "group": "Interaction",
+   "text": "A big modified attacker deals its power to a creature, at instant speed, or it destroys an artifact. Equipment makes the bite land (rule 6).",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "The Last Agni Kai": {
+   "group": "Interaction",
+   "text": "A fight where excess damage becomes {R} kept through the turn. On a 6-power attacker it removes a creature and partly pays for a Dragon (rules 1, 6).",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Haphazard Bombardment": {
+   "group": "Interaction",
+   "text": "Marks four opposing permanents and destroys one at random each end step. Slow at 6 mana, but it hits anything.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Redirect Lightning": {
+   "group": "Interaction",
+   "text": "Redirects a single-target spell or ability for 5 life or {2}. Protection for an equipped threat, but situational.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Brazen Bluff": {
+   "group": "Interaction",
+   "text": "A noncreature spell answer the opponent can decline by exiling it. Unreliable in mono-red.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Screaming Nemesis": {
+   "group": "Interaction",
+   "text": "Haste; damage dealt to it is dealt to another target. Opponents won't block or burn it freely, and it punishes them when they do.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Great Train Heist": {
+   "group": "Extra combat",
+   "text": "Untap and an extra combat for {R}+{2}{R}: a second attack with a modified creature is a second Dragon window, plus first strike or Treasures on the other modes.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Infuriate": {
+   "group": "Pump",
+   "text": "+3/+2 for one mana. A combat trick with no modification left behind.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Monstrous Rage": {
+   "group": "Pump",
+   "text": "One mana at instant speed, +2/+0 and a Monster Role, which is an Aura: an unequipped attacker becomes modified mid-combat (rule 2) and keeps +1/+1 trample.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Bulk Up": {
+   "group": "Pump",
+   "text": "Doubles power at instant speed, with flashback. Strong on a Jitte bearer, but it adds no modification.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Jet's Brainwashing": {
+   "group": "Pump",
+   "text": "Stops a blocker for one mana, or kicked it steals one for the turn; it always makes a Clue. Flexible but minor.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Lost in Memories": {
+   "group": "Pump",
+   "text": "A flash Aura (a modification at instant speed) that recasts an instant or sorcery on combat damage. Not enough spells to make the flashback matter.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Demonic Ruckus": {
+   "group": "Pump",
+   "text": "An Aura: +1/+1, menace, trample, and it draws a card when it leaves. Plot {R} lets you set it up early. A modification that replaces itself.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Doublecast": {
+   "group": "Pump",
+   "text": "Copies the next instant or sorcery. The pile has too few spells to copy.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Torbran, Thane of Red Fell": {
+   "group": "Damage amp",
+   "text": "Every red source deals +2 to opponents and their permanents. Goblins, Rebels, Dragon Spirits and burn all hit harder (rule 6).",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Fated Firepower": {
+   "group": "Damage amp",
+   "text": "A flash X damage amp, so it scales late. In a go-wide deck +X per source adds up fast.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Thor, God of Thunder": {
+   "group": "Damage amp",
+   "text": "Deals damage equal to each noncreature spell's mana value, Equipment included: Embercleave is 6. The ETB recasts an Equipment or spell from the graveyard.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Magda, Brazen Outlaw": {
+   "group": "Dwarves",
+   "text": "Dwarves get +1/+0 and a Treasure when tapped, so each attacking Dwarf makes Dragon mana next turn. About ten Dwarves in the pile.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Magda, the Hoardmaster": {
+   "group": "Dwarves",
+   "text": "A Treasure whenever you target an opponent's stuff (removal, Trial, Raiju), and three Treasures make a 4/4 flying haste Dragon. Slow, but it pays.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Storm-Kiln Artist": {
+   "group": "Dwarves",
+   "text": "Grows per artifact, Treasure per instant or sorcery. Light on spells; Bearded Axe covers the Dwarf-artifact angle better.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Last Light of Durin's Day": {
+   "group": "Other",
+   "text": "Searches for a Dragon CARD after six Mountains; the pile has no Dragon cards (the Dragons are tokens). Mountaincycling is the only live half.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Spider-Punk": {
+   "group": "Other",
+   "text": "Riot gives a counter (modified) or haste, and nothing can be countered. A 2-mana body with a useful static.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Zhao, the Moon Slayer": {
+   "group": "Other",
+   "text": "Nonbasic lands enter tapped, ours too. It taxes Brawl opponents, but the deck runs three nonbasics of its own.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Jack of Hearts, Volatile Hero": {
+   "group": "Other",
+   "text": "A flying haste 3-drop whose power-up refills the hand. The death trigger hits every creature, ours included.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Karlach, Raging Tiefling": {
+   "group": "Other",
+   "text": "A first-strike 2-drop; specialize at {6} is slow in mono-red with few discards.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Giant Cindermaw": {
+   "group": "Other",
+   "text": "A 4/3 trampler for 3 that stops lifegain. Filler.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Sunspine Lynx": {
+   "group": "Other",
+   "text": "Stops lifegain and deals damage per nonbasic land. Brawl opponents run many; we run three.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "D-7 Battle Cruiser": {
+   "group": "Other",
+   "text": "Station 3 makes a 2/1 haste Klingon each combat. A token engine, but stationing taps a creature that could attack.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Firebender Ascension": {
+   "group": "Other",
+   "text": "A 2/2 firebending token, then copies attack triggers after four. Copying Raiju, Gilgamesh or Casey is strong, but the quest is slow.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Dáin Ironfoot": {
+   "group": "Equipment support",
+   "text": "The ETB makes an Axe Equipment and attaches it, so the turn after he lands there is a modified attacker. On attack every equipped attacker gains double strike, which doubles a whole Equipment board.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Sword of Feast and Famine": {
+   "group": "Outside the pile",
+   "text": "On combat damage it untaps all your lands, and the creature is still attacking, so the untapped lands pay for a Dragon in the damage step (rule 1). +2/+2 and protection from two colours make it a modification too, and the discard wears the opponent down.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Chandra, Torch of Defiance": {
+   "group": "Outside the pile",
+   "text": "Owned. +1 for {R}{R} ramps, the other +1 is card flow or 2 damage, and −3 deals 4 to a creature. The best card-advantage piece available to a deck whose card advantage is thin (7).",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Lizard Blades": {
+   "group": "Outside the pile",
+   "text": "A 2-mana double-strike creature that reconfigures into double strike for {2}. Either half is a modification, and it doubles a Katana or Sword bearer.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Genji Glove": {
+   "group": "Outside the pile",
+   "text": "Owned. Double strike, and the first attack each turn untaps the creature and adds an extra combat: a second Dragon window every turn it's equipped (rule 1).",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Swiftfoot Boots": {
+   "group": "Outside the pile",
+   "text": "Owned. Hexproof and haste for equip {1}: protection for whichever creature carries the Equipment (protection is 5), and itself a modification.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Combat Celebrant": {
+   "group": "Outside the pile",
+   "text": "Exert to untap your team and add an extra combat: Goro's Dragon can be made again in the second combat. Already in deck 116.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Abrade": {
+   "group": "Outside the pile",
+   "text": "Owned. 3 to a creature or destroy an artifact at instant speed: cheap interaction that also answers opposing Equipment.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
+   "group": "Outside the pile",
+   "text": "The chapter I token is a Goblin, so General Kreat triggers off it, and it makes Treasure on attack (Dragon mana). Chapter II loots two, then Reflection copies a creature with haste. Card flow the deck lacks.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Fury": {
+   "group": "Outside the pile",
+   "text": "4 damage split among creatures on entry, then a double-strike body; evoke makes it free removal. Strong interaction at any point in the game.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Burst Lightning": {
+   "group": "Outside the pile",
+   "text": "Owned. 2 damage for {R}, or 4 kicked, at instant speed. Cheap removal that can finish a player.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Lightning Bolt": {
+   "group": "Outside the pile",
+   "text": "3 damage for {R}. Burst Lightning is already owned and does nearly the same job; take Bolt if a second one-mana answer is wanted.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Kumano Faces Kakkazan // Etching of Kumano": {
+   "group": "Outside the pile",
+   "text": "One mana: 1 damage to each opponent, a +1/+1 counter on the next creature (modified), then a haste 2/2. Fine early, but small.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Lost Jitte": {
+   "group": "Outside the pile",
+   "text": "Equip {1}; its charge counters untap a land (mana in combat), stop a blocker or grow the creature. Good but narrow next to Hard-Won Jitte.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Buster Sword": {
+   "group": "Outside the pile",
+   "text": "Owned. +3/+2, and combat damage draws a card and casts a free spell. Card advantage, but equip {2} on a 3-mana Sword competes with Feast and Famine.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  },
+  "Bonecrusher Giant // Stomp": {
+   "group": "Outside the pile",
+   "text": "Stomp is 2 damage at instant speed, then a 4/3. Two-for-one removal, but the pile already fills the 3-drop slots.",
+   "graded_at": {
+    "builds/goro-mono/seed.txt": "82334f036bd1"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/goro-mono/seed.txt": {
+   "82334f036bd1": [
+    "Goro-Goro, Disciple of Ryusei"
+   ]
+  }
+ },
+ "verdicts": {
+  "Avatar Roku, Firebender": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Fire Nation Palace": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Blazing Firesinger": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Brazen Collector": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Firebending Student": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Iroh, Dragon of the West": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Birgi, God of Storytelling // Harnfel, Horn of Bounty": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Neheb, Dreadhorde Champion": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Photon, Mighty Marvel": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Raphael, Ninja Destroyer": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Zuko, Firebending Master": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Electro, Assaulting Battery": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Pyretic Ritual": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Samurai's Katana": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Hexgold Halberd": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Hard-Won Jitte": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Embercleave": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Mjölnir, Hammer of Thor": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Two-Handed Axe": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Diamond Pick-Axe": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Beamtown Beatstick": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Fiendlash": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Improvised Arsenal": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Experimental Armor": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Ramosian Greatsword": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Toralf, God of Fury": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Bearded Axe": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Chainsaw": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Daredevil's Billy Club": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Godo, Bandit Warlord": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Gilgamesh, Master-at-Arms": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Raubahn, Bull of Ala Mhigo": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Firion, Wild Rose Warrior": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Thorin, Mountain-king": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Rhuk, Hexgold Nabber": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Valduk, Keeper of the Flame": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Yuffie, Materia Hunter": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Unexpected Request": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Rebel Salvo": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Judgment Bolt": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "The Lonely Mountain": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Dwarven Mine": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Upriser Renegade": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Thundering Raiju": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Casey Jones, Back Alley Brute": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "All Will Be One": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Raphael, the Muscle": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Inti, Seneschal of the Sun": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Heartfire Hero": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Laelia, the Blade Reforged": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Voldaren Thrillseeker": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Fearless Skald": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Electrostatic Infantry": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Falkenrath Marauders": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Jiang Yanggu, Alone": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "The Vision and Scarlet Witch": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Wonder Man, Hollywood Hero": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Red Hulk": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Origin of Thor": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Fearless Liberator": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Dragonkin Berserker": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Arni Brokenbrow": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Frenzied Raider": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "General Kreat, the Boltbringer": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Iroh, Firebending Instructor": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Arni, Renowned Champion": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Arni Metalbrow": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Peerless Samurai": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Iroh's Demonstration": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Trial of Agony": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Giantfall": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "The Last Agni Kai": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Haphazard Bombardment": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Redirect Lightning": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Brazen Bluff": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Screaming Nemesis": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Great Train Heist": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Infuriate": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Monstrous Rage": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Bulk Up": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Jet's Brainwashing": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Lost in Memories": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Demonic Ruckus": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Doublecast": {
+   "S": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Torbran, Thane of Red Fell": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Fated Firepower": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Thor, God of Thunder": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Magda, Brazen Outlaw": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Magda, the Hoardmaster": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Storm-Kiln Artist": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Last Light of Durin's Day": {
+   "S": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Spider-Punk": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Zhao, the Moon Slayer": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Jack of Hearts, Volatile Hero": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Karlach, Raging Tiefling": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Giant Cindermaw": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Sunspine Lynx": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "D-7 Battle Cruiser": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Firebender Ascension": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Dáin Ironfoot": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Sword of Feast and Famine": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Chandra, Torch of Defiance": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Lizard Blades": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Genji Glove": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Swiftfoot Boots": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Combat Celebrant": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Abrade": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Fury": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Burst Lightning": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Lightning Bolt": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Kumano Faces Kakkazan // Etching of Kumano": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Lost Jitte": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Buster Sword": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Bonecrusher Giant // Stomp": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  }
+ }
+}
