@@ -2424,9 +2424,9 @@
   },
   "Fight Rigging": {
    "group": "Counter payoffs",
-   "text": "A counter each combat, and a free card once a creature has 7 power (voltron gets there).",
+   "text": "IN the list (round 5, for Castle Ardenvale). A counter each combat, and a free card once a creature has 7 power (voltron gets there).",
    "graded_at": {
-    "117": "dd7aa80bdec4"
+    "117": "aa03027b3d1e"
    }
   },
   "Garruk's Uprising": {
@@ -3302,6 +3302,91 @@
     "Weaver of Harmony",
     "Yenna, Redtooth Regent",
     "Yuna, Hope of Spira"
+   ],
+   "aa03027b3d1e": [
+    "All That Glitters",
+    "Ancestral Mask",
+    "Angelic Destiny",
+    "Aragorn and Arwen, Wed",
+    "Archon of Sun's Grace",
+    "Banishing Light",
+    "Boseiju, Who Endures",
+    "Branchloft Pathway",
+    "Brushland",
+    "Buried in the Garden",
+    "Calix, Destiny's Hand",
+    "Calix, Guided by Fate",
+    "Canopy Vista",
+    "Cast Out",
+    "Chains of Custody",
+    "Colossification",
+    "Command Tower",
+    "Crystalline Armor",
+    "Danitha Capashen, Paragon",
+    "Danitha, New Benalia's Light",
+    "Dimensional Exile",
+    "Doubling Season",
+    "Dromoka's Command",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth Conquers Death",
+    "Enchantress's Presence",
+    "Ethereal Armor",
+    "Fabled Passage",
+    "Faith Unbroken",
+    "Fall of the Impostor",
+    "Fight Rigging",
+    "Fleecemane Lion",
+    "Forest",
+    "Glyph Elemental",
+    "Golden-Tail Trainer",
+    "Halvar, God of Battle // Sword of the Realms",
+    "Hushwood Verge",
+    "Hydra's Growth",
+    "In Search of Greatness",
+    "Jennifer Walters",
+    "Jukai Naturalist",
+    "Karametra, God of Harvests",
+    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+    "Kor Spiritdancer",
+    "Lion Umbra",
+    "Mana Confluence",
+    "Mikey & Leo, Chaos & Order",
+    "Omnipresence",
+    "Ossification",
+    "Overgrown Farmland",
+    "Overlord of the Hauntwoods",
+    "Pearl-Ear, Imperial Advisor",
+    "Phlox, Unorthodox Doctor",
+    "Plains",
+    "Prayer of Binding",
+    "Prismatic Vista",
+    "Psemilla, Meletian Poet",
+    "Razorverge Thicket",
+    "Reflecting Pool",
+    "Restless Prairie",
+    "Sage's Reverie",
+    "Sanctum Weaver",
+    "Sandwurm Convergence",
+    "Seal from Existence",
+    "Seismic Tutelage",
+    "Selvala, Heart of the Wilds",
+    "Setessan Champion",
+    "Shalai, Voice of Plenty",
+    "Sheltered by Ghosts",
+    "Shifting Woodland",
+    "Sigarda, Font of Blessings",
+    "Stable Wormhole",
+    "Starfield of Nyx",
+    "Steelbane Hydra",
+    "Strength of the Harvest // Haven of the Harvest",
+    "Sunpetal Grove",
+    "Sythis, Harvest's Hand",
+    "Temple Garden",
+    "The World Spell",
+    "Unflinching Courage",
+    "Weaver of Harmony",
+    "Yenna, Redtooth Regent",
+    "Yuna, Hope of Spira"
    ]
   }
  },
@@ -3309,1423 +3394,1423 @@
   "Appeal // Authority": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Overgrown Farmland": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Calix, Destiny's Hand": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Arwen, Mortal Queen": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Loxodon Smiter": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Jennifer Walters": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Shalai, Voice of Plenty": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Botanical Brawler": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Conclave Guildmage": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Conclave Mentor": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Dina, Flesh Sower": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Garnet, Princess of Alexandria": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Katilda, Dawnhart Prime": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Jukai Naturalist": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Mikey & Leo, Chaos & Order": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Oath of Ajani": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sythis, Harvest's Hand": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Aang, A Lot to Learn": {
    "S": {
     "m": "△",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Aragorn, Company Leader": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Danitha, New Benalia's Light": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Emmara, Voice of the Conclave": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Effie, Fast Learner": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Golden-Tail Trainer": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Serah Farron // Crystallized Serah": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Satyr Enchanter": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "She-Hulk, Attorney-at-Law": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Strength of the Harvest // Haven of the Harvest": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Trostani, Three Whispers": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Torens, Fist of the Angels": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Unflinching Courage": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Aerith, Last Ancient": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Buried in the Garden": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Caradora, Heart of Alacria": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Frondland Felidar": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Lathiel, the Bounteous Dawn": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Phlox, Unorthodox Doctor": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sigarda, Font of Blessings": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Storm, Windrider": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sigardian Paladin": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sovereign Okinec Ahau": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Yasharn, Implacable Earth": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Yenna, Redtooth Regent": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Arming Gala": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Privileged Position": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Syr Armont, the Redeemer": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "The Inner Light": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Yuna, Hope of Spira": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Aragorn and Arwen, Wed": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Kwia Vigorbloom": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Ethereal Armor": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sheltered by Ghosts": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Transcendent Envoy": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Danitha Capashen, Paragon": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Due Diligence": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Light of Promise": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Pariah": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Angelic Destiny": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Secure Detention": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "With Great Power . . .": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Ordeal of Nylea": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Creeping Crystal Coating": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Old-Growth Troll": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Crystalline Armor": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Pitiless Fists": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Seismic Tutelage": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Super Strength": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Colossification": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Siona, Captain of the Pyleas": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Thran Power Suit": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Land Tax": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Airbender Ascension": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Blind Obedience": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Dawn of a New Age": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Flowering of the White Tree": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Griffin Aerie": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Quantum Entanglement": {
    "S": {
     "m": "✗",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Radiant Destiny": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Psemilla, Meletian Poet": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Seal from Existence": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Concerted Effort": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sundering Growth": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Karametra, God of Harvests": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Chains of Custody": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Faith Unbroken": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Banishing Light": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Setessan Champion": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Eidolon of Blossoms": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Kor Spiritdancer": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Archon of Sun's Grace": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Ossification": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Dimensional Exile": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Cast Out": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Stasis Snare": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Prayer of Binding": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Leyline Binding": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Lion Umbra": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sage's Reverie": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Enchantress's Presence": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sigil of the Empty Throne": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Light-Paws, Emperor's Voice": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Shardmage's Rescue": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "A Tale for the Ages": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Hallowed Haunting": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Utopia Sprawl": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sanctum Weaver": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "New Horizons": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Wolfwillow Haven": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Generous Visitor": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Swiftfoot Boots": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Greater Auramancy": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Doubling Season": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Anointed Procession": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Hardened Scales": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Kenrith's Transformation": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Rancor": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Gryff's Boon": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Cartouche of Strength": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Cartouche of Solidarity": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "All That Glitters": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Ancestral Mask": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Elspeth Conquers Death": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "History of Benalia": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Starfield of Nyx": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sram, Senior Edificer": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "On Serra's Wings": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Alseid of Life's Bounty": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Gods Willing": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Destiny Spinner": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Boon Satyr": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Ajani, Mentor of Heroes": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Heliod, Sun-Crowned": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Brilliant Restoration": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Felidar Retreat": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sterling Grove": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Boseiju, Who Endures": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Eiganjo, Seat of the Empire": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Katilda, Dawnhart Martyr // Katilda's Rising Dawn": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sphere of Safety": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sky-Blessed Samurai": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Force of Vigor": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Shambling Suit": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Pearl-Ear, Imperial Advisor": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Daxos, Blessed by the Sun": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Godsend": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Reidane, God of the Worthy // Valkmira, Protector's Shield": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Halvar, God of Battle // Sword of the Realms": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Heliod, God of the Sun": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "God-Eternal Oketra": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Ojer Taq, Deepest Foundation // Temple of Civilization": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Crystal Fragments // Summon: Alexander": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Paladin Class": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Raffine's Guidance": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Radiant Grace // Radiant Restraints": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Valor of the Worthy": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Slumbering Keepguard": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Fang of Shigeki": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Hardened Bonds": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sixth Sense": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Stocking the Pantry": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Alpha Authority": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Claim the Kingdom": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Cryptolith Rite": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Innkeeper's Talent": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Kami of Transience": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Origin of Metalbending": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Season of Growth": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Song of Freyalise": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Springheart Nantuko": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Weaver of Harmony": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Blanchwood Armor": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Branching Evolution": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Case of the Trampled Garden": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Enduring Vitality": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Fight Rigging": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Garruk's Uprising": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Master's Guidance": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sprouting Renewal": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Tale of Katara and Toph": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Tribute to the World Tree": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Worldweave": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Crystal Carapace": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Defense of the Heart": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Dormant Grove // Gnarled Grovestrider": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Elven Chorus": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Inspire Awe": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Leyline Immersion": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Leyline of Abundance": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Nature's Will": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Path of Discovery": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Summoner's Grimoire": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Overlord of the Hauntwoods": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Part in Friendship": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Primal Vigor": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "World War Hulk": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Primeval Bounty": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Omnipresence": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sandwurm Convergence": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sapling Nursery": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Verdant Rejuvenation": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Web of Life and Destiny": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Nyxborn Hydra": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Steelbane Hydra": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Dromoka's Command": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Bronzehide Lion": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Satsuki, the Living Lore": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Fall of the Impostor": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Hydra's Growth": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Runaway Growth": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Kogla, the Titan Ape": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Nylea, Keen-Eyed": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Leatherhead, Swamp Stalker": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "The Legend of Kyoshi": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Clash of the Eikons": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "The World Spell": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Omniscience": {
    "S": {
     "m": "✗",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Starfield Mystic": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "In Search of Greatness": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Rishkar's Expertise": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Sram's Expertise": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Nyx Lotus": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Collector's Cage": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Rabble Rousing": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Descendants' Path": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Birds of Paradise": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Stable Wormhole": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Selvala, Heart of the Wilds": {
    "S": {
     "m": "★★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Faeburrow Elder": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Bloom Tender": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Ashaya, Soul of the Wild": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Nissa, Who Shakes the World": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Dryad of the Ilysian Grove": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Prismatic Omen": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Fleecemane Lion": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Glyph Elemental": {
    "S": {
     "m": "★★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Burgeoning": {
    "S": {
     "m": "★",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   },
   "Undergrowth Recon": {
    "S": {
     "m": "◇",
-    "graded_at": "181f0f41334f"
+    "graded_at": "aa03027b3d1e"
    }
   }
  }
