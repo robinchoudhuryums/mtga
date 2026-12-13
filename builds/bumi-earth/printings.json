@@ -134,6 +134,7 @@
   }
  ],
  "Bite Down": [],
+ "Blossoming Tortoise": [],
  "Branching Evolution": [
   {
    "a": "Tomasz Jedruszek",
@@ -278,11 +279,13 @@
  ],
  "Dr. Joseph M'Benga": [],
  "Druid Class": [],
+ "Dryad of the Ilysian Grove": [],
  "Earth Kingdom General": [],
  "Earth Rumble": [],
  "Earthbender Ascension": [],
  "Earthbending Student": [],
  "Evolution Sage": [],
+ "Exploration": [],
  "Famished Worldsire": [],
  "Fangorn, Tree Shepherd": [],
  "Ferrafor, Young Yew": [],
@@ -633,7 +636,34 @@
    "y": "2026"
   }
  ],
+ "Lotus Cobra": [
+  {
+   "a": "Sam Rowan",
+   "art": "https://cards.scryfall.io/art_crop/front/a/4/a4b759f0-901f-4be3-93fa-224609b08d48.jpg?1783929336",
+   "cn": "193",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/4/a4b759f0-901f-4be3-93fa-224609b08d48.jpg?1783929336",
+   "r": "R",
+   "set": "ZNR",
+   "sn": "Zendikar Rising",
+   "y": "2020"
+  },
+  {
+   "a": "Bastien Grivet",
+   "art": "https://cards.scryfall.io/art_crop/front/1/5/151bdf3a-4445-43b1-8cea-2737c13d9dee.jpg?1783929285",
+   "cn": "307",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/1/5/151bdf3a-4445-43b1-8cea-2737c13d9dee.jpg?1783929285",
+   "r": "R",
+   "set": "ZNR",
+   "sn": "Zendikar Rising",
+   "y": "2020"
+  }
+ ],
  "Lumra, Bellow of the Woods": [],
+ "Marwyn, the Preserver": [],
  "Michelangelo, Improviser": [],
  "Mightform Harmonizer": [],
  "Mole Man, Moloid Master": [],
@@ -709,8 +739,10 @@
   }
  ],
  "Omnath, Locus of the Void": [],
+ "Oracle of Mul Daya": [],
  "Ouroboroid": [],
  "Overlord of the Hauntwoods": [],
+ "Ozolith, the Shattered Spire": [],
  "Part in Friendship": [],
  "Path of Discovery": [
   {
@@ -766,6 +798,7 @@
  ],
  "Pillar Launch": [],
  "Planar Engineering": [],
+ "Primal Adversary": [],
  "Primal Might": [
   {
    "a": "Randy Vargas",
@@ -795,6 +828,7 @@
  ],
  "Primeval Bounty": [],
  "Ram Through": [],
+ "Rampaging Baloths": [],
  "Ramunap Excavator": [],
  "Replicator": [],
  "Return of the Wildspeaker": [
@@ -833,6 +867,32 @@
  "Sapling Nursery": [],
  "Saurian Explorer": [],
  "Sazh Katzroy": [],
+ "Scute Swarm": [
+  {
+   "a": "Alex Konstad",
+   "art": "https://cards.scryfall.io/art_crop/front/6/1/61f42823-8a48-4b81-a037-664ba1c69f29.jpg?1783929333",
+   "cn": "203",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/1/61f42823-8a48-4b81-a037-664ba1c69f29.jpg?1783929333",
+   "r": "R",
+   "set": "ZNR",
+   "sn": "Zendikar Rising",
+   "y": "2020"
+  },
+  {
+   "a": "Roman Kuteynikov",
+   "art": "https://cards.scryfall.io/art_crop/front/3/0/309b2cb5-b9a8-417d-b5ae-0a7d03ff93f0.jpg?1783929285",
+   "cn": "308",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/3/0/309b2cb5-b9a8-417d-b5ae-0a7d03ff93f0.jpg?1783929285",
+   "r": "R",
+   "set": "ZNR",
+   "sn": "Zendikar Rising",
+   "y": "2020"
+  }
+ ],
  "Season of Gathering": [],
  "Seedship Agrarian": [],
  "Seismic Tutelage": [],
@@ -867,16 +927,104 @@
  "Silver Surfer, Galactus's Herald": [],
  "Six": [],
  "Sledge-Class Seedship": [],
+ "Snakeskin Veil": [
+  {
+   "a": "Matt Stewart",
+   "art": "https://cards.scryfall.io/art_crop/front/e/6/e692c208-c171-4964-9207-43c2cbc62845.jpg?1783928203",
+   "cn": "194",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/6/e692c208-c171-4964-9207-43c2cbc62845.jpg?1783928203",
+   "r": "C",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Anato Finnstark",
+   "art": "https://cards.scryfall.io/art_crop/front/d/9/d9849b22-1fba-4f6a-bd94-df1bc1764e6b.jpg?1783927424",
+   "cn": "57",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/d/9/d9849b22-1fba-4f6a-bd94-df1bc1764e6b.jpg?1783927424",
+   "r": "U",
+   "set": "STA",
+   "sn": "Strixhaven Mystical Archive",
+   "y": "2021"
+  },
+  {
+   "a": "Yuhki Takeuchi",
+   "art": "https://cards.scryfall.io/art_crop/front/e/9/e909bd04-5394-4888-aa4a-4f90855663bb.jpg?1783927401",
+   "cn": "120",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/9/e909bd04-5394-4888-aa4a-4f90855663bb.jpg?1783927401",
+   "r": "U",
+   "set": "STA",
+   "sn": "Strixhaven Mystical Archive",
+   "y": "2021"
+  },
+  {
+   "a": "Dan Murayama Scott",
+   "art": "https://cards.scryfall.io/art_crop/front/1/3/133fbdec-0d00-433f-9015-5eb091126e3a.jpg?1783911802",
+   "cn": "181",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/3/133fbdec-0d00-433f-9015-5eb091126e3a.jpg?1783911802",
+   "r": "C",
+   "set": "OTJ",
+   "sn": "Outlaws of Thunder Junction",
+   "y": "2024"
+  },
+  {
+   "a": "Monztre",
+   "art": "https://cards.scryfall.io/art_crop/front/a/3/a3d2c692-7566-468e-9c86-47a9f768fde2.jpg?1783907335",
+   "cn": "159",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/3/a3d2c692-7566-468e-9c86-47a9f768fde2.jpg?1783907335",
+   "r": "C",
+   "set": "TDM",
+   "sn": "Tarkir: Dragonstorm",
+   "y": "2025"
+  }
+ ],
  "Solid Ground": [],
  "Species 8472": [],
+ "Splendid Reclamation": [
+  {
+   "a": "Uriah Voth",
+   "art": "https://cards.scryfall.io/art_crop/front/f/a/fad4ca85-4d2d-4d1e-86ca-aa25edfcda61.jpg?1783924801",
+   "cn": "221",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/a/fad4ca85-4d2d-4d1e-86ca-aa25edfcda61.jpg?1783924801",
+   "r": "R",
+   "set": "VOW",
+   "sn": "Innistrad: Crimson Vow",
+   "y": "2021"
+  },
+  {
+   "a": "Wesley Burt",
+   "art": "https://cards.scryfall.io/art_crop/front/2/d/2d2fcb67-c62f-43a1-b9ca-d2ee75adcb5a.jpg?1783917564",
+   "cn": "216",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/d/2d2fcb67-c62f-43a1-b9ca-d2ee75adcb5a.jpg?1783917564",
+   "r": "R",
+   "set": "SIR",
+   "sn": "Shadows over Innistrad Remastered",
+   "y": "2023"
+  }
+ ],
  "Springheart Nantuko": [],
  "Stable Wormhole": [],
  "Starship Enterprise": [],
  "Swampbenders": [],
+ "Sylvan Awakening": [],
  "Syndicate Liquidators": [],
  "Tail Swipe": [],
  "Tectonic Split": [],
  "Temporal Anomaly": [],
+ "Tendril of the Mycotyrant": [],
  "Territorial Scythecat": [
   {
    "a": "Wisnu Tan",
@@ -934,6 +1082,7 @@
   }
  ],
  "The Legend of Kyoshi": [],
+ "The Ozolith": [],
  "The Shire": [
   {
    "a": "Jonas De Ro",
@@ -1088,9 +1237,11 @@
    "y": "2021"
   }
  ],
+ "Waker of the Wilds": [],
  "Weather Maker": [],
  "Wildgrove Summoner": [],
  "World War Hulk": [],
+ "Wrenn and Realmbreaker": [],
  "Wrenn and Seven": [
   {
    "a": "Heonhwa",
@@ -1148,5 +1299,6 @@
   }
  ],
  "Yorvo, Lord of Garenbrig": [],
- "Zanarkand, Ancient Metropolis": []
+ "Zanarkand, Ancient Metropolis": [],
+ "Zendikar's Roil": []
 }

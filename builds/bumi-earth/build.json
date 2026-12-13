@@ -848,6 +848,96 @@
    "name": "Garruk's Uprising",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Waker of the Wilds",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Primal Adversary",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Blossoming Tortoise",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Ozolith",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wrenn and Realmbreaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sylvan Awakening",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lotus Cobra",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Exploration",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Scute Swarm",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rampaging Baloths",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Zendikar's Roil",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tendril of the Mycotyrant",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Snakeskin Veil",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ozolith, the Shattered Spire",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Splendid Reclamation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Oracle of Mul Daya",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dryad of the Ilysian Grove",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Marwyn, the Preserver",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2005,12 +2095,214 @@
    "graded_at": {
     "builds/bumi-earth/seed.txt": "862619f0577d"
    }
+  },
+  "Waker of the Wilds": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "{X}{G}{G}: put X counters on a land and make it a permanent 0/0 haste creature. A repeatable, mana-scaled earthbend with no card cost: every spare mana becomes another land creature for Bumi.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Primal Adversary": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "On entry, pay {1}{G} any number of times: that many counters on it AND that many lands become permanent 3/3 haste Wolf creatures. Several land creatures in one card late.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Blossoming Tortoise": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Land creatures get +1/+1; each entry and attack returns a land from the graveyard; land abilities cost {1} less (Ba Sing Se, Lair of the Hydra, Castle Garenbrig).",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "The Ozolith": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "When a creature with counters leaves, the counters go onto the Ozolith, then onto a creature of your choice next combat. Earthbent lands come back without their counters; the Ozolith keeps them. Insurance against wipes for one mana.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Wrenn and Realmbreaker": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Owned. +1 makes a land a 3/3 hexproof vigilance haste creature until your next turn, so it's a land creature during Bumi's attack and keeps the counters. −2 digs a permanent.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Sylvan Awakening": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Spice: every land you control becomes a 2/2 indestructible haste creature until your next turn. Attack with Bumi that turn and EVERY land gets two counters (doubled by your multipliers), and the counters stay for the next earthbend.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Lotus Cobra": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "A mana per land drop: with Azusa and Burgeoning, a burst of mana on the turn you play several lands.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Exploration": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "One mana: an extra land drop every turn. Azusa's effect on an enchantment that dodges creature removal.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Scute Swarm": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Insects on each land drop, then copies of itself once you have six lands. Exponential, but the tokens aren't land creatures.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Rampaging Baloths": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Owned. A 4/4 Beast every land drop; six mana. Greensleeves does this cheaper.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Zendikar's Roil": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "A 2/2 every land drop. A slower Greensleeves without the body.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Tendril of the Mycotyrant": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "{5}{G}{G}: seven counters on a land, which becomes a haste creature. A late mana sink; Waker of the Wilds does it scalably.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Snakeskin Veil": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Owned. One mana: a counter, hexproof. Protects one land creature from a removal spell.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Ozolith, the Shattered Spire": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "+1 on counters placed on creatures or artifacts, and taps to add a counter; cycles when you don't need it. A cheap Hardened Scales twin.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Splendid Reclamation": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Returns every land from your graveyard. A landfall burst once lands have died or been fetched; Lumra on a sorcery.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Oracle of Mul Daya": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "An extra land drop and play lands off the top of your library: card advantage and landfall at once.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Dryad of the Ilysian Grove": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Owned. An extra land drop; lands become every basic type, irrelevant in mono-green.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Marwyn, the Preserver": {
+   "group": "Sweep 2 (outside the pile)",
+   "text": "Your lands have hexproof, which protects land creatures from targeted removal, and returns lands from graveyard to hand.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
   }
  },
  "snapshots": {
   "builds/bumi-earth/seed.txt": {
    "862619f0577d": [
     "Bumi, Eclectic Earthbender"
+   ]
+  },
+  "119": {
+   "51e62c06f871": [
+    "Ancient Greenwarden",
+    "Argoth, Sanctum of Nature",
+    "Ashaya, Soul of the Wild",
+    "Awaken the Woods",
+    "Awakening of Vitu-Ghazi",
+    "Azusa, Lost but Seeking",
+    "Ba Sing Se",
+    "Badgermole",
+    "Badgermole Cub",
+    "Beast Within",
+    "Bite Down",
+    "Branching Evolution",
+    "Bristly Bill, Spine Sower",
+    "Bumi, Eclectic Earthbender",
+    "Burgeoning",
+    "Captain Kathryn Janeway",
+    "Castle Garenbrig",
+    "Colossal Majesty",
+    "Cracked Earth Technique",
+    "Craterhoof Behemoth",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Druid Class",
+    "Earth Kingdom General",
+    "Earth Rumble",
+    "Earthbender Ascension",
+    "Earthbending Student",
+    "Escape Tunnel",
+    "Evolution Sage",
+    "Fabled Passage",
+    "Forest",
+    "Garruk's Uprising",
+    "Germination Practicum",
+    "Greensleeves, Maro-Sorcerer",
+    "Hardened Scales",
+    "Heroic Intervention",
+    "Innkeeper's Talent",
+    "Inscription of Abundance",
+    "Kodama of the West Tree",
+    "Kogla, the Titan Ape",
+    "Lair of the Hydra",
+    "Loot, Exuberant Explorer",
+    "Mole Man, Moloid Master",
+    "Nissa, Who Shakes the World",
+    "Ouroboroid",
+    "Pick Your Poison",
+    "Primal Might",
+    "Ram Through",
+    "Return of the Wildspeaker",
+    "Rishkar's Expertise",
+    "Rockalanche",
+    "Roiling Canopy",
+    "Season of Gathering",
+    "Shamanic Revelation",
+    "Solid Ground",
+    "Tail Swipe",
+    "The Boulder, Ready to Rumble",
+    "The Earth Crystal",
+    "The Earth King",
+    "The Great Henge",
+    "The Legend of Kyoshi",
+    "Thrashing Brontodon",
+    "Tireless Tracker",
+    "Toph, Earthbending Master",
+    "Toph, the Blind Bandit",
+    "Tranquil Frillback",
+    "Traveling Chocobo",
+    "Undergrowth Recon",
+    "Vorinclex, Monstrous Raider",
+    "Wildgrove Summoner",
+    "Wrenn and Seven",
+    "Zanarkand, Ancient Metropolis"
    ]
   }
  },
@@ -3003,6 +3295,114 @@
    "S": {
     "m": "★",
     "graded_at": null
+   }
+  },
+  "Waker of the Wilds": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Primal Adversary": {
+   "S": {
+    "m": "★★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Blossoming Tortoise": {
+   "S": {
+    "m": "★★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "The Ozolith": {
+   "S": {
+    "m": "★★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Wrenn and Realmbreaker": {
+   "S": {
+    "m": "★★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Sylvan Awakening": {
+   "S": {
+    "m": "★★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Lotus Cobra": {
+   "S": {
+    "m": "★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Exploration": {
+   "S": {
+    "m": "★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Scute Swarm": {
+   "S": {
+    "m": "◇",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Rampaging Baloths": {
+   "S": {
+    "m": "◇",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Zendikar's Roil": {
+   "S": {
+    "m": "◇",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Tendril of the Mycotyrant": {
+   "S": {
+    "m": "◇",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Snakeskin Veil": {
+   "S": {
+    "m": "★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Ozolith, the Shattered Spire": {
+   "S": {
+    "m": "★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Splendid Reclamation": {
+   "S": {
+    "m": "◇",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Oracle of Mul Daya": {
+   "S": {
+    "m": "★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Dryad of the Ilysian Grove": {
+   "S": {
+    "m": "◇",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Marwyn, the Preserver": {
+   "S": {
+    "m": "◇",
+    "graded_at": "51e62c06f871"
    }
   }
  }
