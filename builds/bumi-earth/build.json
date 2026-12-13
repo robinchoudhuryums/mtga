@@ -993,6 +993,56 @@
    "name": "Radagast the Brown",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Boseiju, Who Endures",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bridgeworks Battle // Tanglespan Bridgeworks",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Khalni Ambush // Khalni Territory",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vivien, Arkbow Ranger",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fall of Gil-galad",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vivien Reid",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Voracious Hydra",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Colossal Collision",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Silverback Elder",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Polukranos, World Eater",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2353,6 +2403,76 @@
    "graded_at": {
     "119": "51e62c06f871"
    }
+  },
+  "Boseiju, Who Endures": {
+   "group": "Interaction with upside",
+   "text": "A Forest-producing land that, from hand, channels for {1}{G} (just {G} with Bumi out, since he's legendary) to destroy an artifact, enchantment or nonbasic land. Interaction that costs no spell slot: it takes a Forest's place.",
+   "graded_at": {
+    "119": "5eead44d56ae"
+   }
+  },
+  "Bridgeworks Battle // Tanglespan Bridgeworks": {
+   "group": "Interaction with upside",
+   "text": "Owned. Front: +2/+2 then fight, so a land creature kills something. Back: an untapped land for 3 life. Removal in a land slot.",
+   "graded_at": {
+    "119": "5eead44d56ae"
+   }
+  },
+  "Khalni Ambush // Khalni Territory": {
+   "group": "Interaction with upside",
+   "text": "Instant fight with a grown land creature, or a tapped land. Interaction that takes a Forest's place.",
+   "graded_at": {
+    "119": "5eead44d56ae"
+   }
+  },
+  "Vivien, Arkbow Ranger": {
+   "group": "Interaction with upside",
+   "text": "Owned. +1 puts two counters across two creatures with trample (land creatures, and your doublers multiply it); −3 makes a land creature bite something. Repeatable removal and counters on one card.",
+   "graded_at": {
+    "119": "5eead44d56ae"
+   }
+  },
+  "Fall of Gil-galad": {
+   "group": "Interaction with upside",
+   "text": "Owned. Scry 2, then two counters on a creature, then it fights with 'when this dies, draw two'. Counters, removal and card insurance.",
+   "graded_at": {
+    "119": "5eead44d56ae"
+   }
+  },
+  "Vivien Reid": {
+   "group": "Interaction with upside",
+   "text": "Owned. +1 digs a creature OR land from the top four (card advantage); −3 destroys an artifact, enchantment or flier. Five mana.",
+   "graded_at": {
+    "119": "5eead44d56ae"
+   }
+  },
+  "Voracious Hydra": {
+   "group": "Interaction with upside",
+   "text": "Owned. An X-sized trampler that fights on entry, or doubles its own counters. Scales with spare mana.",
+   "graded_at": {
+    "119": "5eead44d56ae"
+   }
+  },
+  "Colossal Collision": {
+   "group": "Interaction with upside",
+   "text": "A counter plus a one-sided bite, or basic landcycling for {2}. Never dead, but four mana for the bite.",
+   "graded_at": {
+    "119": "5eead44d56ae"
+   }
+  },
+  "Silverback Elder": {
+   "group": "Interaction with upside",
+   "text": "Owned. Each creature spell: destroy an artifact or enchantment, put a land from the top five onto the battlefield (landfall), or gain 4 life. Five mana; the deck casts ~25 creatures.",
+   "graded_at": {
+    "119": "5eead44d56ae"
+   }
+  },
+  "Polukranos, World Eater": {
+   "group": "Interaction with upside",
+   "text": "A late-game monstrosity that splits X damage among their creatures. A mana sink that doubles as a sweeper.",
+   "graded_at": {
+    "119": "5eead44d56ae"
+   }
   }
  },
  "snapshots": {
@@ -2434,6 +2554,80 @@
     "Vorinclex, Monstrous Raider",
     "Wildgrove Summoner",
     "Wrenn and Seven",
+    "Zanarkand, Ancient Metropolis"
+   ],
+   "5eead44d56ae": [
+    "Ancient Greenwarden",
+    "Archdruid's Charm",
+    "Argoth, Sanctum of Nature",
+    "Ashaya, Soul of the Wild",
+    "Avatar Kyoshi, Earthbender",
+    "Awaken the Woods",
+    "Azusa, Lost but Seeking",
+    "Ba Sing Se",
+    "Badgermole",
+    "Badgermole Cub",
+    "Beast Within",
+    "Blossoming Tortoise",
+    "Branching Evolution",
+    "Bristly Bill, Spine Sower",
+    "Bumi, Eclectic Earthbender",
+    "Bushwhack",
+    "Cankerbloom",
+    "Captain Kathryn Janeway",
+    "Castle Garenbrig",
+    "Craterhoof Behemoth",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Druid Class",
+    "Earth Kingdom General",
+    "Earth Rumble",
+    "Earthbending Student",
+    "Escape Tunnel",
+    "Evolution Sage",
+    "Fabled Passage",
+    "Forest",
+    "Garruk's Uprising",
+    "Germination Practicum",
+    "Greensleeves, Maro-Sorcerer",
+    "Hardened Scales",
+    "Heroic Intervention",
+    "Hunter's Talent",
+    "Innkeeper's Talent",
+    "Inscription of Abundance",
+    "Kenrith's Transformation",
+    "Kogla, the Titan Ape",
+    "Lair of the Hydra",
+    "Last March of the Ents",
+    "Loot, Exuberant Explorer",
+    "Mythweaver Poq",
+    "Nissa, Who Shakes the World",
+    "Ouroboroid",
+    "Overlord of the Hauntwoods",
+    "Primal Adversary",
+    "Ram Through",
+    "Return of the Wildspeaker",
+    "Rockalanche",
+    "Roiling Canopy",
+    "Shamanic Revelation",
+    "Shang-Chi, Martial Mentor",
+    "Solid Ground",
+    "Tail Swipe",
+    "The Boulder, Ready to Rumble",
+    "The Earth Crystal",
+    "The Earth King",
+    "The Great Henge",
+    "The Legend of Kyoshi",
+    "Tireless Tracker",
+    "Toph, Earthbending Master",
+    "Toph, the Blind Bandit",
+    "Tranquil Frillback",
+    "Traveling Chocobo",
+    "Tribute to the World Tree",
+    "Verdant Kraken",
+    "Vorinclex, Monstrous Raider",
+    "Waker of the Wilds",
+    "Wildgrove Summoner",
     "Zanarkand, Ancient Metropolis"
    ]
   }
@@ -3601,6 +3795,66 @@
    "S": {
     "m": "◇",
     "graded_at": "51e62c06f871"
+   }
+  },
+  "Boseiju, Who Endures": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5eead44d56ae"
+   }
+  },
+  "Bridgeworks Battle // Tanglespan Bridgeworks": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5eead44d56ae"
+   }
+  },
+  "Khalni Ambush // Khalni Territory": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5eead44d56ae"
+   }
+  },
+  "Vivien, Arkbow Ranger": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5eead44d56ae"
+   }
+  },
+  "Fall of Gil-galad": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5eead44d56ae"
+   }
+  },
+  "Vivien Reid": {
+   "S": {
+    "m": "★",
+    "graded_at": "5eead44d56ae"
+   }
+  },
+  "Voracious Hydra": {
+   "S": {
+    "m": "★",
+    "graded_at": "5eead44d56ae"
+   }
+  },
+  "Colossal Collision": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5eead44d56ae"
+   }
+  },
+  "Silverback Elder": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5eead44d56ae"
+   }
+  },
+  "Polukranos, World Eater": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5eead44d56ae"
    }
   }
  }

@@ -716,6 +716,8 @@ Enchanted creature gets +1/+1 for each creature and/or enchantment you control. 
 Sheltering Landscape,Land,"{T}: Add {C}.
 {T}, Sacrifice this land: Search your library for a basic Mountain, Forest, or Plains card, put it onto the battlefield tapped, then shuffle.
 Cycling {R}{G}{W} ({R}{G}{W}, Discard this card: Draw a card.)",W/R/G,card draw; sacrifice; ramp; mana; cycling,MH3,227,Common,88,,1.5,seed
+Primal Adversary,Creature — Wolf,"Trample
+When this creature enters, you may pay {1}{G} any number of times. When you pay this cost one or more times, put that many +1/+1 counters on this creature, then up to that many target lands you control become 3/3 Wolf creatures with haste that are still lands.",G,Wolf; counters; etb; trample; evasion,MID,194,Mythic,119,,4.5,seed
 Spectral Adversary,Creature — Spirit,"Flash
 Flying
 When this creature enters, you may pay {1}{U} any number of times. When you pay this cost one or more times, put that many +1/+1 counters on this creature, then up to that many other target artifacts, creatures, and/or enchantments phase out.",U,Spirit; counters; etb; flying; evasion; flash; tempo,MID,77,Mythic,115,,4.5,seed
@@ -1165,6 +1167,8 @@ Whenever Azula attacks, you lose 1 life and create a Clue token. (It's an artifa
 Noble creatures you control and Lesson spells you control have lifelink.",B,Human; Advisor; Noble; lifegain; lifelink,TLA,108,Uncommon,22,deck 22 tune 2026-10-08,2.5,seed
 Geyser Leaper,Creature — Human Warrior Ally,"Flying
 Waterbend {4}: Draw a card, then discard a card. (While paying a waterbend cost, you can tap your artifacts and creatures to help. Each one pays for {1}.)",U,Human; Warrior; Ally; card draw; flying; evasion; waterbend; bending,TLA,52,Common,16,waterbend {4} loot on a flier; the 2026-09-18 waterbend rebuild's one craft,1.0,seed
+"Avatar Kyoshi, Earthbender",Legendary Creature — Human Avatar,"During your turn, Avatar Kyoshi has hexproof.
+At the beginning of combat on your turn, earthbend 8, then untap that land. (Target land you control becomes a 0/0 creature with haste that's still a land. Put eight +1/+1 counters on it. When it dies or is exiled, return it to the battlefield tapped.)",G,Human; Avatar; counters; earthbend; bending; hexproof; protection,TLE,130,Mythic,119,,5.0,seed
 "Avatar Roku, Firebender",Legendary Creature — Human Avatar,"Whenever a player attacks, add six {R}. Until end of combat, you don't lose this mana as steps end.
 {R}{R}{R}: Target creature gets +3/+0 until end of turn.",R,Human; Avatar; pump,TLE,112,Mythic,92,,5.0,seed
 Fire Lord Ozai,Legendary Creature — Human Noble,"Whenever Fire Lord Ozai attacks, you may sacrifice another creature. If you do, add an amount of {R} equal to the sacrificed creature's power. Until end of combat, you don't lose this mana as steps end.
@@ -1288,7 +1292,7 @@ Vizier of the Scorpion,Creature — Zombie Wizard,"When this creature enters, am
 Zombie tokens you control have deathtouch.",B,Zombie; Wizard; counters; tokens; etb; amass; go-wide; deathtouch; combat; removal,WAR,111,Uncommon,91,,2.0,seed
 Blossoming Tortoise,Creature — Turtle,"Whenever this creature enters or attacks, mill three cards, then return a land card from your graveyard to the battlefield tapped.
 Activated abilities of lands you control cost {1} less to activate.
-Land creatures you control get +1/+1.",G,Turtle; reanimator; graveyard; mill; cost-reduction; pump,WOE,163,Mythic,83a,,9.5,seed
+Land creatures you control get +1/+1.",G,Turtle; reanimator; graveyard; mill; cost-reduction; pump,WOE,163,Mythic,83a; 119,,9.5,seed
 Realm-Scorcher Hellkite,Creature — Dragon,"Bargain (You may sacrifice an artifact, enchantment, or token as you cast this spell.)
 Flying, haste
 When this creature enters, if it was bargained, add four mana in any combination of colors.
