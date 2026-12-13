@@ -2,6 +2,8 @@
 
 **Status: IN PROGRESS.** Delete once the deck is drafted and the findings are folded into its `#: notes:`. A scratchpad, not a source of truth — decks/ are.
 
+**Board:** https://claude.ai/artifact/CrjPeYwUJMV84jpLhTcGMa
+
 **Source list:** the owner's 143-card pile (2026-12-13), commander Bumi, Eclectic Earthbender (mono-green, Historic Brawl). Board: `builds/bumi-earth` (seed S), 141 cards. **Two pile cards are missing from card-pool.csv** (Hexdrinker MH1, Baloth Prime EOC): both are on Arena and legal in Brawl per Scryfall, but the pool doesn't hold them, so the builder and `resolve` refuse them. They are graded here only. Getting them in needs a `make refresh REFETCH=1`.
 
 ## 1. The decision framework
