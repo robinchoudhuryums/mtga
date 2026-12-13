@@ -1193,6 +1193,16 @@
    "name": "Squirrel Wrangler",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Baloth Prime",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hexdrinker",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2833,6 +2843,20 @@
    "graded_at": {
     "119": "d94a65e40aa0"
    }
+  },
+  "Baloth Prime": {
+   "group": "Land-sacrifice payoffs",
+   "text": "Enters with six stun counters, but every land you sacrifice makes a tapped 4/4 Beast and untaps it (removing a stun counter). Seven fetches, Elvish Reclaimer, Genesis Device, Stable Wormhole tokens and Tectonic Split all count; {4}, sacrifice a land is its own outlet. The token stream also draws through Tribute to the World Tree and Garruk's Uprising.",
+   "graded_at": {
+    "119": "c7c5e8a21a4f"
+   }
+  },
+  "Hexdrinker": {
+   "group": "Land-sacrifice payoffs",
+   "text": "Level up {1}: a 4/4 with protection from instants at 3, a 6/6 with protection from everything at 8. A mana sink that Lotus Cobra and Castle Garenbrig fill, but it doesn't touch the land engine.",
+   "graded_at": {
+    "119": "c7c5e8a21a4f"
+   }
   }
  },
  "snapshots": {
@@ -3284,6 +3308,86 @@
     "Shamanic Revelation",
     "Shang-Chi, Martial Mentor",
     "Solid Ground",
+    "Tail Swipe",
+    "The Boulder, Ready to Rumble",
+    "The Earth Crystal",
+    "The Earth King",
+    "The Great Henge",
+    "The Legend of Kyoshi",
+    "Tireless Tracker",
+    "Toph, Earthbending Master",
+    "Toph, the Blind Bandit",
+    "Tranquil Frillback",
+    "Traveling Chocobo",
+    "Tribute to the World Tree",
+    "Undergrowth Recon",
+    "Verdant Catacombs",
+    "Verdant Kraken",
+    "Vorinclex, Monstrous Raider",
+    "Waker of the Wilds",
+    "Wildgrove Summoner",
+    "Windswept Heath",
+    "Wooded Foothills"
+   ],
+   "c7c5e8a21a4f": [
+    "Ancient Greenwarden",
+    "Archdruid's Charm",
+    "Argoth, Sanctum of Nature",
+    "Ashaya, Soul of the Wild",
+    "Avatar Kyoshi, Earthbender",
+    "Awaken the Woods",
+    "Azusa, Lost but Seeking",
+    "Ba Sing Se",
+    "Badgermole Cub",
+    "Baloth Prime",
+    "Beast Within",
+    "Boseiju, Who Endures",
+    "Branching Evolution",
+    "Bristly Bill, Spine Sower",
+    "Bumi, Eclectic Earthbender",
+    "Cankerbloom",
+    "Case of the Locked Hothouse",
+    "Castle Garenbrig",
+    "Craterhoof Behemoth",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Earth Rumble",
+    "Earthbending Student",
+    "Elvish Reclaimer",
+    "Escape Tunnel",
+    "Evolution Sage",
+    "Fabled Passage",
+    "Fall of Gil-galad",
+    "Famished Worldsire",
+    "Forest",
+    "Garruk's Uprising",
+    "Genesis Device",
+    "Germination Practicum",
+    "Greensleeves, Maro-Sorcerer",
+    "Heroic Intervention",
+    "Hexhaven Invigorator",
+    "Hunter's Talent",
+    "Innkeeper's Talent",
+    "Inscription of Abundance",
+    "Kenrith's Transformation",
+    "Kogla, the Titan Ape",
+    "Lair of the Hydra",
+    "Last March of the Ents",
+    "Loot, Exuberant Explorer",
+    "Lotus Cobra",
+    "Misty Rainforest",
+    "Mythweaver Poq",
+    "Nissa, Who Shakes the World",
+    "Ouroboroid",
+    "Overlord of the Hauntwoods",
+    "Primal Adversary",
+    "Prismatic Vista",
+    "Ram Through",
+    "Return of the Wildspeaker",
+    "Rockalanche",
+    "Shang-Chi, Martial Mentor",
+    "Solid Ground",
+    "Stable Wormhole",
     "Tail Swipe",
     "The Boulder, Ready to Rumble",
     "The Earth Crystal",
@@ -4710,6 +4814,18 @@
    "S": {
     "m": "◇",
     "graded_at": "d94a65e40aa0"
+   }
+  },
+  "Baloth Prime": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c7c5e8a21a4f"
+   }
+  },
+  "Hexdrinker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c7c5e8a21a4f"
    }
   }
  }

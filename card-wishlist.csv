@@ -289,6 +289,9 @@ Drown in the Loch,Instant,"Choose one —
 Kenrith's Transformation,Enchantment — Aura,"Enchant creature
 When this Aura enters, draw a card.
 Enchanted creature loses all abilities and is a green Elk creature with base power and toughness 3/3. (It loses all other card types and creature types.)",G,aura; card draw; etb; enchant,ELD,164,Uncommon,117; 119,,3.5,seed
+Baloth Prime,Creature — Beast,"This creature enters tapped with six stun counters on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)
+Whenever you sacrifice a land, create a tapped 4/4 green Beast creature token and untap this creature.
+{4}, Sacrifice a land: You gain 2 life.",G,Beast; counters; lifegain; sacrifice; tokens,EOC,13,Rare,119,,5.5,seed
 Archenemy's Charm,Instant,"Choose one —
 • Exile target creature or planeswalker.
 • Return one or two target creature and/or planeswalker cards from your graveyard to your hand.

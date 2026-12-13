@@ -899,7 +899,6 @@ Ominous Sphinx,Creature — Sphinx,"Flying
 Whenever you cycle or discard a card, target creature an opponent controls gets -2/-0 until end of turn.",U,Sphinx; flying; evasion,AKR,72,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-08-13,4,4
 Pact of Negation,Instant,"Counter target spell.
 At the beginning of your next upkeep, pay {3}{U}{U}. If you don't, you lose the game.",U,counterspell,AKR,73,Rare,modern;legacy;vintage;historic;timeless;brawl,2020-08-13,,
-Pull from Tomorrow,Instant,"Draw X cards, then discard a card.",U,card draw,AKR,74,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-08-13,,
 Seeker of Insight,Creature — Human Wizard,"{T}: Draw a card, then discard a card. Activate only if you've cast a noncreature spell this turn.",U,Human; Wizard; card draw,AKR,76,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2020-08-13,1,3
 Seer of the Last Tomorrow,Creature — Snake Cleric,"{U}, {T}, Discard a card: Target player mills three cards.",U,Snake; Cleric; mill; graveyard,AKR,77,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2020-08-13,1,4
 Shimmerscale Drake,Creature — Drake,"Flying
@@ -1961,6 +1960,8 @@ Enchanted creature gets +20/+20.",G,aura; etb; pump; enchant,BLB,392,Rare,standa
 Rabid Bite,Sorcery,Target creature you control deals damage equal to its power to target creature you don't control.,G,removal,BLB,394,Common,standard;pioneer;modern;legacy;vintage;pauper;historic;timeless;alchemy;brawl,2024-08-02,,
 Sword of Vengeance,Artifact — Equipment,"Equipped creature gets +2/+0 and has first strike, vigilance, trample, and haste.
 Equip {3}",Colorless,equipment; pump; equip; trample; evasion; vigilance; combat; first strike; haste; aggro,BLB,395,Rare,standard;pioneer;modern;legacy;vintage;historic;timeless;alchemy;brawl,2024-08-02,,
+Jacked Rabbit,Creature — Rabbit Warrior,"Ravenous (This creature enters with X +1/+1 counters on it. If X is 5 or more, draw a card when it enters.)
+Whenever this creature attacks, create a number of 1/1 white Rabbit creature tokens equal to this creature's power.",W,Rabbit; Warrior; counters; card draw; tokens; etb,BLC,9,Rare,legacy;vintage;historic;timeless;brawl,2024-08-02,1,2
 "Ink-Eyes, Servant of Oni",Legendary Creature — Rat Ninja,"Ninjutsu {3}{B}{B} ({3}{B}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)
 Whenever Ink-Eyes deals combat damage to a player, you may put target creature card from that player's graveyard onto the battlefield under your control.
 {1}{B}: Regenerate Ink-Eyes.",B,Rat; Ninja; graveyard; heist; regenerate; ninjutsu; evasion; tempo,BLC,77,Rare,modern;legacy;vintage;historic;timeless;brawl,2024-08-02,5,4
@@ -1973,8 +1974,6 @@ Birds of Paradise,Creature — Bird,"Flying
 If one or more tokens would be created under your control, those tokens plus that many 1/1 green Squirrel creature tokens are created instead.
 {B}, Sacrifice X Squirrels: Target creature gets +X/-X until end of turn.",B/G,Squirrel; Warrior; sacrifice; tokens; pump; removal; landwalk,BLC,82,Mythic,modern;legacy;vintage;historic;timeless;brawl,2024-08-02,3,3
 Squirrel Mob,Creature — Squirrel,This creature gets +1/+1 for each other Squirrel on the battlefield.,G,Squirrel; pump,BLC,85,Rare,modern;legacy;vintage;historic;timeless;brawl,2024-08-02,2,2
-Baleful Strix,Artifact Creature — Bird,"Flying, deathtouch
-When this creature enters, draw a card.",U/B,Bird; card draw; etb; deathtouch; combat; removal; flying; evasion,BLC,86,Rare,legacy;vintage;pauper;historic;timeless;brawl,2024-08-02,1,1
 "Derevi, Empyrial Tactician",Legendary Creature — Bird Wizard,"Flying
 When Derevi enters and whenever a creature you control deals combat damage to a player, you may tap or untap target permanent.
 {1}{G}{W}{U}: Put Derevi onto the battlefield from the command zone.",W/U/G,Bird; Wizard; etb; flying; evasion,BLC,87,Rare,legacy;vintage;historic;timeless;brawl,2024-08-02,2,3
@@ -2526,13 +2525,10 @@ Foundry Inspector,Artifact Creature — Construct,Artifact spells you cast cost 
 Goblin Charbelcher,Artifact,"{3}, {T}: Reveal cards from the top of your library until you reveal a land card. This artifact deals damage equal to the number of nonland cards revealed this way to any target. If the revealed land card was a Mountain, this artifact deals double that damage instead. Put the revealed cards on the bottom of your library in any order.",Colorless,double,BRR,18,Rare,modern;legacy;vintage;historic;timeless;brawl,2022-11-18,,
 Howling Mine,Artifact,"At the beginning of each player's draw step, if this artifact is untapped, that player draws an additional card.",Colorless,,BRR,20,Rare,modern;legacy;vintage;historic;timeless;brawl,2022-11-18,,
 Ichor Wellspring,Artifact,"When this artifact enters or is put into a graveyard from the battlefield, draw a card.",Colorless,graveyard; card draw; etb,BRR,21,Uncommon,modern;legacy;vintage;pauper;historic;timeless;brawl,2022-11-18,,
-Inspiring Statuary,Artifact,Nonartifact spells you cast have improvise. (Your artifacts can help cast those spells. Each artifact you tap after you're done activating mana abilities pays for {1}.),Colorless,artifacts,BRR,22,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2022-11-18,,
 Ivory Tower,Artifact,"At the beginning of your upkeep, you gain X life, where X is the number of cards in your hand minus 4.",Colorless,lifegain,BRR,23,Uncommon,legacy;vintage;historic;timeless;brawl,2022-11-18,,
 Jalum Tome,Artifact — Book,"{2}, {T}: Draw a card, then discard a card.",Colorless,Book; card draw,BRR,24,Uncommon,legacy;vintage;pauper;historic;timeless;brawl,2022-11-18,,
 Journeyer's Kite,Artifact,"{3}, {T}: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.",Colorless,ramp,BRR,25,Rare,modern;legacy;vintage;historic;timeless;brawl,2022-11-18,,
 Keening Stone,Artifact,"{5}, {T}: Target player mills X cards, where X is the number of cards in that player's graveyard.",Colorless,graveyard; mill,BRR,26,Rare,modern;legacy;vintage;historic;timeless;brawl,2022-11-18,,
-Key to the City,Artifact,"{T}, Discard a card: Up to one target creature can't be blocked this turn.
-Whenever this artifact becomes untapped, you may pay {2}. If you do, draw a card.",Colorless,card draw,BRR,27,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2022-11-18,,
 Liquimetal Coating,Artifact,{T}: Target permanent becomes an artifact in addition to its other types until end of turn.,Colorless,,BRR,28,Uncommon,modern;legacy;vintage;historic;timeless;brawl,2022-11-18,,
 Lodestone Golem,Artifact Creature — Golem,Nonartifact spells cost {1} more to cast.,Colorless,Golem,BRR,29,Rare,modern;legacy;vintage;historic;timeless;brawl,2022-11-18,5,3
 Mesmeric Orb,Artifact,"Whenever a permanent becomes untapped, that permanent's controller mills a card.",Colorless,mill; graveyard,BRR,31,Mythic,modern;legacy;vintage;historic;timeless;brawl,2022-11-18,,
@@ -2594,6 +2590,8 @@ Pest Infestation,Sorcery,"Destroy up to X target artifacts and/or enchantments. 
 {T}: Create a token that's a copy of target nonlegendary creature you control, except it has haste. Sacrifice it at the beginning of the next end step.",R,Goblin; Shaman; sacrifice; tokens; haste; aggro,CHK,175,Rare,modern;legacy;vintage;historic;timeless;brawl,2004-10-01,2,2
 Through the Breach,Instant — Arcane,"You may put a creature card from your hand onto the battlefield. That creature gains haste. Sacrifice that creature at the beginning of the next end step.
 Splice onto Arcane {2}{R}{R} (As you cast an Arcane spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)",R,Arcane; sacrifice; haste; aggro,CHK,193,Rare,modern;legacy;vintage;historic;timeless;brawl,2004-10-01,,
+"Boseiju, Who Shelters All",Legendary Land,"Boseiju enters tapped.
+{T}, Pay 2 life: Add {C}. If that mana is spent on an instant or sorcery spell, that spell can't be countered.",Colorless,pay life,CHK,273,Rare,modern;legacy;vintage;historic;timeless;brawl,2004-10-01,,
 Mystery Key,Artifact — Equipment,"When equipped creature deals combat damage to a player, sacrifice this Equipment. If you do, draw three cards.
 Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)",U,equipment; card draw; sacrifice; equip,CLB,85,Uncommon,legacy;vintage;historic;timeless;brawl,2022-06-10,,
 Carnage Interpreter,Creature — Devil Detective,"When this creature enters, discard your hand, then investigate four times. (To investigate, create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")
@@ -3204,6 +3202,9 @@ Wild Roads,Land,"This land enters tapped unless you control a Mount or Vehicle.
 Willowrush Verge,Land,"{T}: Add {U}.
 {T}: Add {G}. Activate only if you control a Forest or an Island.",U/G,mana,DFT,270,Rare,standard;pioneer;modern;legacy;vintage;historic;timeless;alchemy;brawl,2025-02-14,,
 Possibility Storm,Enchantment,"Whenever a player casts a spell from their hand, that player exiles it, then exiles cards from the top of their library until they exile a card that shares a card type with it. That player may cast that card without paying its mana cost. Then they put all cards exiled with this enchantment on the bottom of their library in a random order.",R,,DGM,34,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2013-05-03,,
+Breaking // Entering,Sorcery // Sorcery,"Target player mills eight cards.
+Fuse (You may cast one or both halves of this card from your hand.) // Put a creature card from a graveyard onto the battlefield under your control. It gains haste until end of turn.
+Fuse (You may cast one or both halves of this card from your hand.)",U/B/R,reanimator; graveyard; mill; fuse; haste; aggro,DGM,124,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2013-05-03,,
 Utopia Sprawl,Enchantment — Aura,"Enchant Forest
 As this Aura enters, choose a color.
 Whenever enchanted Forest is tapped for mana, its controller adds an additional one mana of the chosen color.",G,aura; enchant,DIS,99,Common,modern;legacy;vintage;pauper;historic;timeless;brawl,2006-05-05,,
@@ -4796,16 +4797,6 @@ At the beginning of your end step, you may exile Obzedat. If you do, return it t
 Whenever Omnath or another Elemental you control dies, Omnath deals 3 damage to any target.",R/G,Elemental; tokens; burn; landfall; noncombat damage; lands,EA3,17,Mythic,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-07-18,5,5
 Accorder's Shield,Artifact — Equipment,"Equipped creature gets +0/+3 and has vigilance. (Attacking doesn't cause it to tap.)
 Equip {3} ({3}: Attach to target creature you control. Equip only as a sorcery.)",Colorless,equipment; pump; equip; vigilance; combat,EA3,19,Uncommon,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2023-07-18,,
-Canopy Vista,Land — Forest Plains,"({T}: Add {G} or {W}.)
-This land enters tapped unless you control two or more basic lands.",W/G,Forest; Plains; mana,EA3,20,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-07-18,,
-Cinder Glade,Land — Mountain Forest,"({T}: Add {R} or {G}.)
-This land enters tapped unless you control two or more basic lands.",R/G,Mountain; Forest; mana,EA3,21,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-07-18,,
-Smoldering Marsh,Land — Swamp Mountain,"({T}: Add {B} or {R}.)
-This land enters tapped unless you control two or more basic lands.",B/R,Swamp; Mountain; mana,EA3,22,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-07-18,,
-Sunken Hollow,Land — Island Swamp,"({T}: Add {U} or {B}.)
-This land enters tapped unless you control two or more basic lands.",U/B,Island; Swamp; mana,EA3,23,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-07-18,,
-Prairie Stream,Land — Plains Island,"({T}: Add {W} or {U}.)
-This land enters tapped unless you control two or more basic lands.",W/U,Plains; Island; mana,EA3,24,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-07-18,,
 "Ashling, the Limitless",Legendary Creature — Elemental Sorcerer,"Elemental permanent spells you cast from your hand gain evoke {4} as you cast them. (If you cast a spell for its evoke cost, it's sacrificed when it enters.)
 Whenever you sacrifice a nontoken Elemental, create a token that's a copy of it. The token gains haste until end of turn. At the beginning of your next end step, sacrifice it unless you pay {W}{U}{B}{R}{G}.",W/U/B/R/G,Elemental; Sorcerer; sacrifice; tokens; etb; haste; aggro,ECC,1,Mythic,legacy;vintage;historic;timeless;brawl,2026-01-23,2,3
 "Auntie Ool, Cursewretch",Legendary Creature — Goblin Warlock,"Ward—Blight 2. (To blight 2, a player puts two -1/-1 counters on a creature they control.)
@@ -5826,6 +5817,9 @@ Whenever Kilo becomes tapped, proliferate. (Choose any number of permanents and/
 "Szarel, Genesis Shepherd",Legendary Creature — Insect Druid,"Flying
 You may play lands from your graveyard.
 Whenever you sacrifice another nontoken permanent during your turn, put a number of +1/+1 counters equal to Szarel's power on up to one other target creature.",B/R/G,Insect; Druid; counters; graveyard; sacrifice; flying; evasion,EOC,4,Mythic,legacy;vintage;historic;timeless;brawl,2025-08-01,2,5
+Baloth Prime,Creature — Beast,"This creature enters tapped with six stun counters on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)
+Whenever you sacrifice a land, create a tapped 4/4 green Beast creature token and untap this creature.
+{4}, Sacrifice a land: You gain 2 life.",G,Beast; counters; lifegain; sacrifice; tokens,EOC,13,Rare,legacy;vintage;historic;timeless;brawl,2025-08-01,10,10
 Anticausal Vestige,Creature — Eldrazi,"When this creature leaves the battlefield, draw a card, then you may put a permanent card with mana value less than or equal to the number of lands you control from your hand onto the battlefield tapped.
 Warp {4} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)",Colorless,Eldrazi; exile cast; card draw; warp; tempo; cost-reduction,EOE,1,Rare,standard;pioneer;modern;legacy;vintage;historic;timeless;alchemy;brawl,2025-08-01,7,5
 "Tezzeret, Cruel Captain",Legendary Planeswalker — Tezzeret,"Whenever an artifact you control enters, put a loyalty counter on Tezzeret.
@@ -6417,6 +6411,8 @@ Wandering Fumarole,Land,"This land enters tapped.
 {2}{U}{R}: Until end of turn, this land becomes a 1/4 blue and red Elemental creature with ""{0}: Switch this creature's power and toughness until end of turn."" It's still a land.",U/R,mana,EOS,45,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-08-01,,
 Flickerwisp,Creature — Elemental,"Flying
 When this creature enters, exile another target permanent. Return that card to the battlefield under its owner's control at the beginning of the next end step.",W,Elemental; etb; blink; flying; evasion,EVE,6,Uncommon,modern;legacy;vintage;historic;timeless;brawl,2008-07-25,3,1
+Spirit of the Hearth,Creature — Cat Spirit,"Flying
+You have hexproof. (You can't be the target of spells or abilities your opponents control.)",W,Cat; Spirit; flying; evasion; hexproof; protection,EVE,14,Rare,modern;legacy;vintage;historic;timeless;brawl,2008-07-25,4,5
 Dream Fracture,Instant,"Counter target spell. Its controller draws a card.
 Draw a card.",U,counterspell; card draw,EVE,19,Uncommon,modern;legacy;vintage;pauper;historic;timeless;brawl,2008-07-25,,
 Helix Pinnacle,Enchantment,"Shroud (This enchantment can't be the target of spells or abilities.)
@@ -7393,6 +7389,64 @@ Dance — At the beginning of your end step, each player may discard a card. Eac
 "Wakka, Devoted Guardian",Legendary Creature — Human Warrior,"Reach, trample
 Whenever Wakka deals combat damage to a player, destroy up to one target artifact that player controls and put a +1/+1 counter on Wakka.
 Blitzball Captain — At the beginning of your end step, if a counter was put on Wakka this turn, put a +1/+1 counter on each other creature you control.",W/G,Human; Warrior; counters; reach; defense; trample; evasion,FIC,97,Rare,legacy;vintage;historic;timeless;brawl,2025-06-13,4,4
+Collective Effort,Sorcery,"Escalate—Tap an untapped creature you control. (Pay this cost for each mode chosen beyond the first.)
+Choose one or more —
+• Destroy target creature with power 4 or greater.
+• Destroy target enchantment.
+• Put a +1/+1 counter on each creature target player controls.",W,counters; removal; escalate,FIC,237,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Lingering Souls,Sorcery,"Create two 1/1 white Spirit creature tokens with flying.
+Flashback {1}{B} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",W/B,graveyard; tokens; flashback; recursion; spellslinger,FIC,245,Uncommon,modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Sun Titan,Creature — Giant,"Vigilance
+Whenever this creature enters or attacks, you may return target permanent card with mana value 3 or less from your graveyard to the battlefield.",W,Giant; reanimator; graveyard; vigilance; combat,FIC,254,Mythic,modern;legacy;vintage;historic;timeless;brawl,2025-06-13,6,6
+Swords to Plowshares,Instant,Exile target creature. Its controller gains life equal to its power.,W,lifegain; removal,FIC,256,Uncommon,legacy;vintage;timeless;brawl,2025-06-13,,
+Tragic Arrogance,Sorcery,"For each player, you choose from among the permanents that player controls an artifact, a creature, an enchantment, and a planeswalker. Then each player sacrifices all other nonland permanents they control.",W,sacrifice,FIC,258,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Chasm Skulker,Creature — Squid Horror,"Whenever you draw a card, put a +1/+1 counter on this creature.
+When this creature dies, create X 1/1 blue Squid creature tokens with islandwalk, where X is the number of +1/+1 counters on this creature. (They can't be blocked as long as defending player controls an Island.)",U,Squid; Horror; counters; card draw; tokens,FIC,262,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,1,1
+Inexorable Tide,Enchantment,"Whenever you cast a spell, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",U,proliferate; counters,FIC,265,Rare,modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Pull from Tomorrow,Instant,"Draw X cards, then discard a card.",U,card draw,FIC,269,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Torrential Gearhulk,Artifact Creature — Construct,"Flash
+When this creature enters, you may cast target instant card from your graveyard without paying its mana cost. If that spell would be put into your graveyard, exile it instead.",U,Construct; graveyard; etb; flash; tempo,FIC,272,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,5,6
+Crux of Fate,Sorcery,"Choose one —
+• Destroy all Dragon creatures.
+• Destroy all non-Dragon creatures.",B,,FIC,275,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Combustible Gearhulk,Artifact Creature — Construct,"First strike
+When this creature enters, target opponent may have you draw three cards. If the player doesn't, you mill three cards, then this creature deals damage to that player equal to the total mana value of those cards.",R,Construct; mill; card draw; etb; noncombat damage; first strike; combat; graveyard,FIC,292,Mythic,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,6,6
+Harmonize,Sorcery,Draw three cards.,G,card draw,FIC,308,Uncommon,modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Altered Ego,Creature — Shapeshifter,"This spell can't be countered.
+You may have this creature enter as a copy of any creature on the battlefield, except it enters with X additional +1/+1 counters on it.",U/G,Shapeshifter; counters,FIC,317,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,0,0
+Baleful Strix,Artifact Creature — Bird,"Flying, deathtouch
+When this creature enters, draw a card.",U/B,Bird; card draw; etb; deathtouch; combat; removal; flying; evasion,FIC,318,Rare,legacy;vintage;pauper;historic;timeless;brawl,2025-06-13,1,1
+Bred for the Hunt,Enchantment,"Whenever a creature you control with a +1/+1 counter on it deals combat damage to a player, you may draw a card.",U/G,counters; card draw,FIC,321,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Decimate,Sorcery,"Destroy target artifact, target creature, target enchantment, and target land. (You can't cast this spell unless you have legal choices for all its targets.)",R/G,removal,FIC,323,Rare,legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Priest of Fell Rites,Creature — Human Warlock,"{T}, Pay 3 life, Sacrifice this creature: Return target creature card from your graveyard to the battlefield. Activate only as a sorcery.
+Unearth {3}{W}{B} ({3}{W}{B}: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Unearth only as a sorcery.)",W/B,Human; Warlock; reanimator; graveyard; pay life; sacrifice; unearth; recursion,FIC,328,Rare,modern;legacy;vintage;historic;timeless;brawl,2025-06-13,2,2
+Inspiring Statuary,Artifact,Nonartifact spells you cast have improvise. (Your artifacts can help cast those spells. Each artifact you tap after you're done activating mana abilities pays for {1}.),Colorless,artifacts,FIC,347,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Key to the City,Artifact,"{T}, Discard a card: Up to one target creature can't be blocked this turn.
+Whenever this artifact becomes untapped, you may pay {2}. If you do, draw a card.",Colorless,card draw,FIC,348,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Mind Stone,Artifact,"{T}: Add {C}.
+{1}, {T}, Sacrifice this artifact: Draw a card.",Colorless,card draw; sacrifice; mana,FIC,353,Uncommon,modern;legacy;vintage;pauper;historic;timeless;brawl,2025-06-13,,
+Canopy Vista,Land — Forest Plains,"({T}: Add {G} or {W}.)
+This land enters tapped unless you control two or more basic lands.",W/G,Forest; Plains; mana,FIC,378,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Choked Estuary,Land,"As this land enters, you may reveal an Island or Swamp card from your hand. If you don't, this land enters tapped.
+{T}: Add {U} or {B}.",U/B,mana,FIC,379,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Cinder Glade,Land — Mountain Forest,"({T}: Add {R} or {G}.)
+This land enters tapped unless you control two or more basic lands.",R/G,Mountain; Forest; mana,FIC,380,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Foreboding Ruins,Land,"As this land enters, you may reveal a Swamp or Mountain card from your hand. If you don't, this land enters tapped.
+{T}: Add {B} or {R}.",B/R,mana,FIC,394,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Fortified Village,Land,"As this land enters, you may reveal a Forest or Plains card from your hand. If you don't, this land enters tapped.
+{T}: Add {G} or {W}.",W/G,mana,FIC,396,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Game Trail,Land,"As this land enters, you may reveal a Mountain or Forest card from your hand. If you don't, this land enters tapped.
+{T}: Add {R} or {G}.",R/G,mana,FIC,398,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Port Town,Land,"As this land enters, you may reveal a Plains or Island card from your hand. If you don't, this land enters tapped.
+{T}: Add {W} or {U}.",W/U,mana,FIC,412,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Prairie Stream,Land — Plains Island,"({T}: Add {W} or {U}.)
+This land enters tapped unless you control two or more basic lands.",W/U,Plains; Island; mana,FIC,413,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Smoldering Marsh,Land — Swamp Mountain,"({T}: Add {B} or {R}.)
+This land enters tapped unless you control two or more basic lands.",B/R,Swamp; Mountain; mana,FIC,425,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Spire of Industry,Land,"{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color. Activate only if you control an artifact.",Colorless,pay life; mana; artifacts,FIC,426,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
+Sunken Hollow,Land — Island Swamp,"({T}: Add {U} or {B}.)
+This land enters tapped unless you control two or more basic lands.",U/B,Island; Swamp; mana,FIC,429,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2025-06-13,,
 "Ragnarok, Divine Deliverance",Legendary Creature — Beast Avatar,"Reach, vigilance, menace, trample, haste
 When Ragnarok dies, destroy target permanent and return target nonlegendary permanent card from your graveyard to the battlefield.",B/G,Beast; Avatar; reanimator; graveyard; removal; reach; defense; vigilance; combat; haste; aggro; trample; evasion; menace,FIN,99b,Uncommon,standard;pioneer;modern;legacy;vintage;historic;timeless;alchemy;brawl,2025-06-13,7,6
 Summon: Bahamut,Enchantment Creature — Saga Dragon,"(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
@@ -9113,8 +9167,6 @@ Whenever this creature deals damage to an opponent, that player discards a card 
 Tendrils of Corruption,Instant,"Tendrils of Corruption deals X damage to target creature and you gain X life, where X is the number of Swamps you control.",B,Swamp; lifegain; burn,HA1,9,Common,modern;legacy;vintage;pauper;historic;timeless;brawl,2019-11-21,,
 Goblin Matron,Creature — Goblin,"When this creature enters, you may search your library for a Goblin card, reveal that card, put it into your hand, then shuffle.",R,Goblin; etb,HA1,11,Uncommon,modern;legacy;vintage;pauper;historic;timeless;brawl,2019-11-21,1,1
 Burning-Tree Emissary,Creature — Human Shaman,"When this creature enters, add {R}{G}.",R/G,Human; Shaman; etb,HA1,16,Uncommon,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2019-11-21,2,2
-Mind Stone,Artifact,"{T}: Add {C}.
-{1}, {T}, Sacrifice this artifact: Draw a card.",Colorless,card draw; sacrifice; mana,HA1,19,Common,modern;legacy;vintage;pauper;historic;timeless;brawl,2019-11-21,,
 Darksteel Reactor,Artifact,"Indestructible (Effects that say ""destroy"" don't destroy this artifact.)
 At the beginning of your upkeep, you may put a charge counter on this artifact.
 When this artifact has twenty or more charge counters on it, you win the game.",Colorless,counters; indestructible; resilience,HA1,20,Rare,modern;legacy;vintage;historic;timeless;brawl,2019-11-21,,
@@ -9122,7 +9174,6 @@ Ranger of Eos,Creature — Human Soldier Ranger,"When this creature enters, you 
 Sigil of the Empty Throne,Enchantment,"Whenever you cast an enchantment spell, create a 4/4 white Angel creature token with flying.",W,tokens; enchantments,HA2,3,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-03-12,,
 Merrow Reejerey,Creature — Merfolk Soldier,"Other Merfolk creatures you control get +1/+1.
 Whenever you cast a Merfolk spell, you may tap or untap target permanent.",U,Merfolk; Soldier; pump,HA2,5,Uncommon,modern;legacy;vintage;historic;timeless;brawl,2020-03-12,2,2
-Inexorable Tide,Enchantment,"Whenever you cast a spell, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",U,proliferate; counters,HA2,6,Rare,modern;legacy;vintage;historic;timeless;brawl,2020-03-12,,
 Brain Maggot,Enchantment Creature — Insect,"When this creature enters, target opponent reveals their hand and you choose a nonland card from it. Exile that card until this creature leaves the battlefield.",B,Insect; etb,HA2,7,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-03-12,1,1
 Pack Rat,Creature — Rat,"Pack Rat's power and toughness are each equal to the number of Rats you control.
 {2}{B}, Discard a card: Create a token that's a copy of this creature.",B,Rat; tokens,HA2,8,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-03-12,*,*
@@ -9298,8 +9349,6 @@ Indestructible
 Thornglint Bridge,Artifact Land,"This land enters tapped.
 Indestructible
 {T}: Add {G} or {W}.",W/G,mana; indestructible; resilience,HA6,20,Common,modern;legacy;vintage;pauper;historic;timeless;brawl,2022-07-28,,
-Sun Titan,Creature — Giant,"Vigilance
-Whenever this creature enters or attacks, you may return target permanent card with mana value 3 or less from your graveyard to the battlefield.",W,Giant; reanimator; graveyard; vigilance; combat,HA7,1,Mythic,modern;legacy;vintage;historic;timeless;brawl,2023-07-18,6,6
 Giver of Runes,Creature — Kor Cleric,{T}: Another target creature you control gains protection from colorless or from the color of your choice until end of turn.,W,Kor; Cleric,HA7,2,Rare,modern;legacy;vintage;historic;timeless;brawl,2023-07-18,1,2
 Frost Titan,Creature — Giant,"Whenever this creature becomes the target of a spell or ability an opponent controls, counter that spell or ability unless its controller pays {2}.
 Whenever this creature enters or attacks, tap target permanent. It doesn't untap during its controller's next untap step.",U,Giant,HA7,3,Mythic,modern;legacy;vintage;historic;timeless;brawl,2023-07-18,6,6
@@ -11114,7 +11163,6 @@ Outlast {G/W} ({G/W}, {T}: Put a +1/+1 counter on this creature. Outlast only as
 Each other creature you control without a +1/+1 counter on it has outlast {G/W}.",W/G,Human; Cleric; Archer; counters; lifegain; lifelink; reach; defense; outlast,J21,678,Uncommon,modern;legacy;vintage;historic;timeless;brawl,2021-08-26,2,2
 Breathless Knight,Creature — Spirit Knight,"Flying, lifelink
 Whenever this creature or another creature you control enters, if that creature entered from a graveyard or you cast it from a graveyard, put a +1/+1 counter on this creature.",W/B,Spirit; Knight; counters; graveyard; lifegain; flying; evasion; lifelink,J21,680,Common,modern;legacy;vintage;pauper;historic;timeless;brawl,2021-08-26,2,2
-Bred for the Hunt,Enchantment,"Whenever a creature you control with a +1/+1 counter on it deals combat damage to a player, you may draw a card.",U/G,counters; card draw,J21,681,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2021-08-26,,
 Captured by Lagacs,Enchantment — Aura,"Enchant creature
 Enchanted creature can't attack or block.
 When this Aura enters, support 2. (Put a +1/+1 counter on each of up to two target creatures.)",W/G,aura; counters; etb; support; enchant,J21,682,Common,modern;legacy;vintage;pauper;historic;timeless;brawl,2021-08-26,,
@@ -11146,8 +11194,6 @@ Munitions Expert,Creature — Goblin,"Flash
 When this creature enters, you may have it deal damage to target creature or planeswalker equal to the number of Goblins you control.",B/R,Goblin; etb; flash; tempo,J21,705,Uncommon,modern;legacy;vintage;historic;timeless;brawl,2021-08-26,1,1
 Nimbus Swimmer,Creature — Leviathan,"Flying
 This creature enters with X +1/+1 counters on it.",U/G,Leviathan; counters; flying; evasion,J21,706,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2021-08-26,0,0
-Priest of Fell Rites,Creature — Human Warlock,"{T}, Pay 3 life, Sacrifice this creature: Return target creature card from your graveyard to the battlefield. Activate only as a sorcery.
-Unearth {3}{W}{B} ({3}{W}{B}: Return this card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step or if it would leave the battlefield. Unearth only as a sorcery.)",W/B,Human; Warlock; reanimator; graveyard; pay life; sacrifice; unearth; recursion,J21,707,Rare,modern;legacy;vintage;historic;timeless;brawl,2021-08-26,2,2
 Prophetic Titan,Creature — Giant Wizard,"Delirium — When this creature enters, choose one. If there are four or more card types among cards in your graveyard, choose both instead.
 • This creature deals 4 damage to any target.
 • Look at the top four cards of your library. Put one of them into your hand and the rest on the bottom of your library in a random order.",U/R,Giant; Wizard; graveyard; burn; etb; selection; noncombat damage; delirium,J21,708,Uncommon,modern;legacy;vintage;historic;timeless;brawl,2021-08-26,4,4
@@ -13619,8 +13665,6 @@ Whenever this creature deals combat damage to a player, for each kind of counter
 Tezzeret's Ambition,Sorcery,"Draw three cards. If you control no artifacts, discard a card.",U,card draw; artifacts,KLR,68,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2020-11-12,,
 Thriving Turtle,Creature — Turtle,"When this creature enters, you get {E}{E} (two energy counters).
 Whenever this creature attacks, you may pay {E}{E}. If you do, put a +1/+1 counter on it.",U,Turtle; counters; etb; energy,KLR,69,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2020-11-12,0,3
-Torrential Gearhulk,Artifact Creature — Construct,"Flash
-When this creature enters, you may cast target instant card from your graveyard without paying its mana cost. If that spell would be put into your graveyard, exile it instead.",U,Construct; graveyard; etb; flash; tempo,KLR,70,Mythic,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-11-12,5,6
 Trophy Mage,Creature — Human Wizard,"When this creature enters, you may search your library for an artifact card with mana value 3, reveal it, put it into your hand, then shuffle.",U,Human; Wizard; etb,KLR,71,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-11-12,2,2
 Weldfast Wingsmith,Creature — Human Artificer,"Whenever an artifact you control enters, this creature gains flying until end of turn.",U,Human; Artificer; artifacts; flying; evasion,KLR,72,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2020-11-12,3,3
 Wind-Kin Raiders,Creature — Human Artificer,"Improvise (Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)
@@ -13692,8 +13736,6 @@ Aethertorch Renegade,Creature — Human Rogue,"When this creature enters, you ge
 {T}, Pay eight {E}: This creature deals 6 damage to target player or planeswalker.",R,Human; Rogue; burn; etb; energy; noncombat damage,KLR,114,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-11-12,1,2
 Built to Smash,Instant,"Target attacking creature gets +3/+3 until end of turn. If it's an artifact creature, it gains trample until end of turn.",R,pump; trample; evasion,KLR,115,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2020-11-12,,
 Chandra's Revolution,Sorcery,Chandra's Revolution deals 4 damage to target creature. Tap target land. That land doesn't untap during its controller's next untap step.,R,burn,KLR,119,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2020-11-12,,
-Combustible Gearhulk,Artifact Creature — Construct,"First strike
-When this creature enters, target opponent may have you draw three cards. If the player doesn't, you mill three cards, then this creature deals damage to that player equal to the total mana value of those cards.",R,Construct; mill; card draw; etb; noncombat damage; first strike; combat; graveyard,KLR,120,Mythic,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-11-12,6,6
 Enraged Giant,Creature — Giant,"Improvise (Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)
 Trample, haste",R,Giant; improvise; artifacts; ramp; haste; aggro; trample; evasion,KLR,122,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-11-12,4,4
 Fateful Showdown,Instant,"Fateful Showdown deals damage to any target equal to the number of cards in your hand. Discard all the cards in your hand, then draw that many cards.",R,card draw,KLR,123,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-11-12,,
@@ -13923,8 +13965,6 @@ Workshop Assistant,Artifact Creature — Construct,"When this creature dies, ret
 Aether Hub,Land,"When this land enters, you get {E} (an energy counter).
 {T}: Add {C}.
 {T}, Pay {E}: Add one mana of any color.",Colorless,mana; etb; energy,KLR,279,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-11-12,,
-Spire of Industry,Land,"{T}: Add {C}.
-{T}, Pay 1 life: Add one mana of any color. Activate only if you control an artifact.",Colorless,pay life; mana; artifacts,KLR,285,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2020-11-12,,
 Crater's Claws,Sorcery,"Crater's Claws deals X damage to any target.
 Ferocious — Crater's Claws deals X plus 2 damage instead if you control a creature with power 4 or greater.",R,burn; ferocious,KTK,106y,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-12-12,,
 Mardu Blazebringer,Creature — Ogre Warrior,"When this creature attacks or blocks, sacrifice it at end of combat.",R,Ogre; Warrior; sacrifice,KTK,115y,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-12-12,4,4
@@ -16489,7 +16529,7 @@ Saw in Half,Instant,"Destroy target creature. If that creature dies this way, it
 "Skithiryx, the Blight Dragon",Legendary Creature — Phyrexian Dragon Skeleton,"Flying
 Infect (This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)
 {B}: Skithiryx gains haste until end of turn.
-{B}{B}: Regenerate Skithiryx.",B,Phyrexian; Dragon; Skeleton; counters; flying; evasion; regenerate; haste; aggro,MAR,22,Mythic,modern;legacy;vintage;historic;timeless;brawl,2025-09-26,4,4
+{B}{B}: Regenerate Skithiryx.",B,Phyrexian; Dragon; Skeleton; counters; flying; evasion; regenerate; infect; haste; aggro,MAR,22,Mythic,modern;legacy;vintage;historic;timeless;brawl,2025-09-26,4,4
 Goblin Bombardment,Enchantment,Sacrifice a creature: This enchantment deals 1 damage to any target.,R,sacrifice; burn; noncombat damage,MAR,23,Mythic,modern;legacy;vintage;historic;timeless;brawl,2025-09-26,,
 "Najeela, the Blade-Blossom",Legendary Creature — Human Warrior,"Whenever a Warrior attacks, you may have its controller create a 1/1 white Warrior creature token that's tapped and attacking.
 {W}{U}{B}{R}{G}: Untap all attacking creatures. They gain trample, lifelink, and haste until end of turn. After this phase, there is an additional combat phase. Activate only during combat.",W/U/B/R/G,Human; Warrior; lifegain; tokens; trample; evasion; lifelink; haste; aggro,MAR,24,Mythic,legacy;vintage;historic;timeless;brawl,2025-09-26,3,2
@@ -16681,6 +16721,8 @@ Drannith Ruins,Land,"{T}: Add {C}.
 Leonin Relic-Warder,Creature — Cat Cleric,"When this creature enters, you may exile target artifact or enchantment.
 When this creature leaves the battlefield, return the exiled card to the battlefield under its owner's control.",W,Cat; Cleric; removal; etb; blink,MBS,10,Uncommon,modern;legacy;vintage;historic;timeless;brawl,2011-02-04,2,2
 Green Sun's Zenith,Sorcery,"Search your library for a green creature card with mana value X or less, put it onto the battlefield, then shuffle. Shuffle Green Sun's Zenith into its owner's library.",G,,MBS,81,Rare,modern;legacy;vintage;historic;timeless;brawl,2011-02-04,,
+Blightsteel Colossus,Artifact Creature — Phyrexian Golem,"Trample, infect, indestructible
+If Blightsteel Colossus would be put into a graveyard from anywhere, reveal Blightsteel Colossus and shuffle it into its owner's library instead.",Colorless,Phyrexian; Golem; graveyard; indestructible; resilience; trample; evasion; infect,MBS,99,Mythic,modern;legacy;vintage;historic;timeless;brawl,2011-02-04,11,11
 Ranger-Captain of Eos,Creature — Human Soldier Ranger,"When this creature enters, you may search your library for a creature card with mana value 1 or less, reveal it, put it into your hand, then shuffle.
 Sacrifice this creature: Your opponents can't cast noncreature spells this turn.",W,Human; Soldier; Ranger; sacrifice; etb,MH1,21,Mythic,modern;legacy;vintage;historic;timeless;brawl,2019-06-14,3,3
 Force of Negation,Instant,"If it's not your turn, you may exile a blue card from your hand rather than pay this spell's mana cost.
@@ -16688,6 +16730,13 @@ Counter target noncreature spell. If that spell is countered this way, exile it 
 "Urza, Lord High Artificer",Legendary Creature — Human Artificer,"When Urza enters, create a 0/0 colorless Construct artifact creature token with ""This token gets +1/+1 for each artifact you control.""
 Tap an untapped artifact you control: Add {U}.
 {5}: Shuffle your library, then exile the top card. Until end of turn, you may play that card without paying its mana cost.",U,Human; Artificer; tokens; etb; artifacts; pump; impulse,MH1,75,Mythic,modern;legacy;vintage;historic;timeless;brawl,2019-06-14,1,4
+Hexdrinker,Creature — Snake,"Level up {1} ({1}: Put a level counter on this. Level up only as a sorcery.)
+LEVEL 3-7
+4/4
+Protection from instants
+LEVEL 8+
+6/6
+Protection from everything",G,Snake; counters; protection,MH1,168,Mythic,modern;legacy;vintage;historic;timeless;brawl,2019-06-14,2,1
 Timeless Dragon,Creature — Dragon,"Flying
 Plainscycling {2} ({2}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)
 Eternalize {2}{W}{W} ({2}{W}{W}, Exile this card from your graveyard: Create a token that's a copy of it, except it's a 4/4 black Zombie Dragon with no mana cost. Eternalize only as a sorcery.)",W,Dragon; reanimator; graveyard; tokens; flying; evasion; plainscycling; card draw; lands; landcycling; typecycling; cycling; eternalize,MH2,35,Rare,modern;legacy;vintage;historic;timeless;brawl,2021-06-18,5,5
@@ -16710,6 +16759,9 @@ Mine Collapse deals 5 damage to target creature or planeswalker.",R,sacrifice; b
 Combine Chrysalis,Artifact,"Creature tokens you control have flying.
 {2}{G}{U}, {T}, Sacrifice a token: Create a 4/4 green Beast creature token. Activate only as a sorcery.",U/G,sacrifice; tokens; flying; evasion,MH2,191,Uncommon,modern;legacy;vintage;historic;timeless;brawl,2021-06-18,,
 Academy Manufactor,Artifact Creature — Assembly-Worker,"If you would create a Clue, Food, or Treasure token, instead create one of each.",Colorless,Assembly-Worker; tokens; food; treasure; clue,MH2,219,Rare,modern;legacy;vintage;historic;timeless;brawl,2021-06-18,1,3
+Scion of Draco,Artifact Creature — Dragon,"Domain — This spell costs {2} less to cast for each basic land type among lands you control.
+Flying
+Each creature you control has vigilance if it's white, hexproof if it's blue, lifelink if it's black, first strike if it's red, and trample if it's green.",Colorless,Dragon; lifegain; cost-reduction; mana; flying; evasion; domain; lands; vigilance; combat; hexproof; protection,MH2,234,Mythic,modern;legacy;vintage;historic;timeless;brawl,2021-06-18,4,4
 Arid Mesa,Land,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Plains card, put it onto the battlefield, then shuffle.",Colorless,pay life; sacrifice; ramp,MH2,244,Rare,modern;legacy;vintage;timeless;brawl,2021-06-18,,
 Marsh Flats,Land,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle.",Colorless,pay life; sacrifice; ramp,MH2,248,Rare,modern;legacy;vintage;timeless;brawl,2021-06-18,,
 Misty Rainforest,Land,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Island card, put it onto the battlefield, then shuffle.",Colorless,pay life; sacrifice; ramp,MH2,250,Rare,modern;legacy;vintage;timeless;brawl,2021-06-18,,
@@ -19231,6 +19283,15 @@ Insatiable Hunger — Galactus attacks an opponent with the most life among your
 "Silver Surfer, Galactus's Herald",Legendary Creature — Alien Hero,"Flying
 When Silver Surfer enters, you may search your library for a card named Galactus, Devourer of Worlds, reveal it, put it into your hand, then shuffle.
 Whenever Silver Surfer deals combat damage to a player, until the end of your next turn, target creature attacks that player each combat if able.",Colorless,Alien; Hero; etb; flying; evasion,MSC,10,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,4,5
+King Solomon's Frogs,Legendary Artifact,"Flash
+When King Solomon's Frogs enters, if you cast it, for each opponent, exile up to one target permanent that player controls with mana value 3 or greater. For each permanent exiled this way, its controller draws a card.
+{3}, {T}, Exile King Solomon's Frogs: You become the monarch.",W,etb; flash; tempo,MSC,20,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,,
+Queen Mother Ramonda,Legendary Creature — Human Noble,"When Queen Mother Ramonda enters, you become the monarch.
+As long as you're the monarch, creatures with power 2 or less can't attack you.",W,Human; Noble; etb,MSC,23,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,3,5
+The Spear of Bashenga,Legendary Artifact — Equipment,"When The Spear of Bashenga enters, if there is no monarch, you become the monarch.
+Equipped creature gets +2/+2 and has vigilance.
+Whenever equipped creature attacks the monarch, destroy target tapped nonland permanent that player controls.
+Equip {2}",W,equipment; removal; etb; pump; equip; vigilance; combat,MSC,25,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,,
 Fantastic Elasticity,Sorcery,"Choose one —
 • Return target nonland permanent to its owner's hand.
 • Return target instant or sorcery card from your graveyard to your hand.
@@ -19239,6 +19300,12 @@ Living Laser,Legendary Creature — Elemental Villain,"Haste
 Whenever Living Laser attacks, for each card you've discarded this turn, create a token that's a copy of Living Laser, except the token isn't legendary. The tokens enter tapped and attacking. Exile the tokens at the beginning of the next end step.",R,Elemental; Villain; tokens; haste; aggro,MSC,55,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,4,4
 "Photon, Mighty Marvel",Legendary Creature — Human Hero,"Flying
 Whenever Photon deals combat damage to a player, add that much mana of any one color. Until end of turn, you don't lose this mana as steps and phases end.",R,Human; Hero; flying; evasion,MSC,58,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,2,4
+Fight for the Throne,Instant,"Put a +1/+1 counter on target creature you control. Then it fights target creature an opponent controls. When the creature an opponent controls dies this turn, if you control your commander, you become the monarch.",G,counters; fight; removal; combat,MSC,65,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,,
+"M'Baku, Jabari Chieftain",Legendary Creature — Human Noble Warrior,"At the beginning of your end step, if there is no monarch, target opponent becomes the monarch.
+Whenever a creature attacks one of your opponents, if that player is the monarch, that creature gets +1/+1 and gains trample until end of turn.",G,Human; Noble; Warrior; pump,MSC,67,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,4,3
+"Nakia, Wakandan Operative",Legendary Creature — Human Warrior Hero,"Reach
+Whenever your commander enters, you become the monarch.
+{2}, {T}: Put two +1/+1 counters on target creature or Vehicle. Activate only as a sorcery.",G,Human; Warrior; Hero; counters; reach; defense,MSC,69,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,3,3
 Archnemesis,Enchantment — Aura,"Enchant opponent
 Whenever you attack enchanted player, that player loses 2 life. You draw a card and gain 2 life.
 Whenever a player attacks you, you may attach this Aura to that player.",U/B,aura; lifegain; card draw; enchant,MSC,74,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,,
@@ -19251,8 +19318,14 @@ Whenever one or more Villains you control deal combat damage to a player, draw a
 "Namor, Atlantean King",Legendary Creature — Mutant Merfolk Noble,"Flying
 Whenever you cast a noncreature spell, create a 1/1 blue Merfolk creature token.
 Whenever Namor attacks a player who has more life than you, other creatures you control attacking that player get +2/+0 until end of turn.",W/U,Mutant; Merfolk; Noble; tokens; pump; spellslinger; flying; evasion,MSC,88,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,2,2
+"Okoye, Mighty and Adored",Legendary Creature — Human Warrior Hero,"When Okoye enters, you become the monarch.
+At the beginning of combat on your turn, put a +1/+1 counter on target creature. Whenever that creature attacks the monarch this turn, it gains double strike and trample until end of turn.",W/G,Human; Warrior; Hero; counters; etb; trample; evasion; double strike; combat; aggro,MSC,89,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,3,3
 "Shuri, the Black Panther",Legendary Creature — Human Noble Hero,"Lifelink
 Whenever Shuri attacks, draw a card if you control three or more artifacts. Then if you control six or more artifacts, creatures you control get +2/+2 until end of turn.",W/G,Human; Noble; Hero; lifegain; card draw; artifacts; pump; lifelink,MSC,95,Mythic,legacy;vintage;historic;timeless;brawl,2026-06-26,2,3
+"T'Chaka, Venerable King",Legendary Creature — Human Noble Hero,"When T'Chaka enters, mill three cards, then you may put an artifact or land card from among the milled cards into your hand.
+{3}, Exile this card from your graveyard: You become the monarch. Activate only if you control your commander.",W/G,Human; Noble; Hero; graveyard; mill; etb,MSC,98,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,2,2
+Heart-Shaped Herb,Artifact,"If a source an opponent controls would deal damage to you, prevent 1 of that damage.
+{2}, {T}, Sacrifice this artifact: You may sacrifice a creature. If you do, return that card to the battlefield under its owner's control with three +1/+1 counters on it and you become the monarch.",Colorless,counters; sacrifice,MSC,105,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,,
 "Iron Man, Futurist Paragon",Legendary Artifact Creature — Human Hero,"Flying
 At the beginning of combat on your turn, target artifact or creature becomes an artifact creature with base power and toughness 5/5 and gains flying.",U,Human; Hero; flying; evasion,MSC,501,Rare,legacy;vintage;historic;timeless;brawl,2026-06-26,5,5
 "Hulk, Always Angry",Legendary Creature — Gamma Berserker Hero,"Trample
@@ -22369,7 +22442,6 @@ Destroy target nonland permanent with mana value 3 or less.",B/G,removal,OTP,34,
 Anguished Unmaking,Instant,Exile target nonland permanent. You lose 3 life.,W/B,pay life; removal,OTP,35,Mythic,pioneer;modern;legacy;vintage;historic;timeless;brawl,2024-04-19,,
 Crime // Punishment,Sorcery // Sorcery,"Put target creature or enchantment card from an opponent's graveyard onto the battlefield under your control. // Destroy each artifact, creature, and enchantment with mana value X.",W/B/G,graveyard,OTP,39,Mythic,modern;legacy;vintage;historic;timeless;brawl,2024-04-19,,
 Cruel Ultimatum,Sorcery,"Target opponent sacrifices a creature of their choice, discards three cards, then loses 5 life. You return a creature card from your graveyard to your hand, draw three cards, then gain 5 life.",U/B/R,graveyard; lifegain; card draw; sacrifice; discard,OTP,40,Rare,modern;legacy;vintage;historic;timeless;brawl,2024-04-19,,
-Decimate,Sorcery,"Destroy target artifact, target creature, target enchantment, and target land. (You can't cast this spell unless you have legal choices for all its targets.)",R/G,removal,OTP,41,Rare,legacy;vintage;historic;timeless;brawl,2024-04-19,,
 Detention Sphere,Enchantment,"When this enchantment enters, you may exile target nonland permanent not named Detention Sphere and all other permanents with the same name as that permanent.
 When this enchantment leaves the battlefield, return the exiled cards to the battlefield under their owner's control.",W/U,removal; etb; blink,OTP,43,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2024-04-19,,
 Fractured Identity,Sorcery,Exile target nonland permanent. Each player other than its controller creates a token that's a copy of it.,W/U,tokens; removal,OTP,45,Mythic,legacy;vintage;historic;timeless;brawl,2024-04-19,,
@@ -22459,8 +22531,6 @@ Whenever enchanted creature attacks, scry 1. (Look at the top card of your libra
 Artisan of Forms,Creature — Human Wizard,"Heroic — Whenever you cast a spell that targets this creature, you may have this creature become a copy of target creature, except it has this ability.",U,Human; Wizard; heroic,PIO,46,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2024-12-10,1,1
 Bident of Thassa,Legendary Enchantment Artifact,"Whenever a creature you control deals combat damage to a player, you may draw a card.
 {1}{U}, {T}: Creatures your opponents control attack this turn if able.",U,card draw,PIO,47,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2024-12-10,,
-Chasm Skulker,Creature — Squid Horror,"Whenever you draw a card, put a +1/+1 counter on this creature.
-When this creature dies, create X 1/1 blue Squid creature tokens with islandwalk, where X is the number of +1/+1 counters on this creature. (They can't be blocked as long as defending player controls an Island.)",U,Squid; Horror; counters; card draw; tokens,PIO,49,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2024-12-10,1,1
 Cloudfin Raptor,Creature — Bird Mutant,"Flying
 Evolve (Whenever a creature you control enters, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)",U,Bird; Mutant; counters; flying; evasion; evolve,PIO,50,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2024-12-10,0,1
 Crush of Tentacles,Sorcery,"Surge {3}{U}{U} (You may cast this spell for its surge cost if you or a teammate has cast another spell this turn.)
@@ -22940,7 +23010,6 @@ Hallowed Moonlight,Instant,"Until end of turn, if a creature would enter and it 
 Draw a card.",W,card draw,PIO,359,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2024-12-10,,
 Open the Armory,Sorcery,"Search your library for an Aura or Equipment card, reveal it, put it into your hand, then shuffle.",W,equipment,PIO,360,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2024-12-10,,
 Reprisal,Instant,Destroy target creature with power 4 or greater. It can't be regenerated.,W,removal,PIO,361,Uncommon,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2024-12-10,,
-Tragic Arrogance,Sorcery,"For each player, you choose from among the permanents that player controls an artifact, a creature, an enchantment, and a planeswalker. Then each player sacrifices all other nonland permanents they control.",W,sacrifice,PIO,363,Mythic,pioneer;modern;legacy;vintage;historic;timeless;brawl,2024-12-10,,
 Enter the Infinite,Sorcery,"Draw cards equal to the number of cards in your library, then put a card from your hand on top of your library. You have no maximum hand size until your next turn.",U,card draw,PIO,365,Mythic,pioneer;modern;legacy;vintage;historic;timeless;brawl,2024-12-10,,
 Part the Waterveil,Sorcery,"Take an extra turn after this one. Exile Part the Waterveil.
 Awaken 6—{6}{U}{U}{U} (If you cast this spell for {6}{U}{U}{U}, also put six +1/+1 counters on target land you control and it becomes a 0/0 Elemental creature with haste. It's still a land.)",U,counters; awaken,PIO,366,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2024-12-10,,
@@ -23834,11 +23903,6 @@ Flying, vigilance
 (Melds with Gisela, the Broken Blade.)",W,Angel; Horror; reanimator; graveyard; flying; evasion; vigilance; combat,SIR,17,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,5,7
 Bygone Bishop,Creature — Spirit Cleric,"Flying
 Whenever you cast a creature spell with mana value 3 or less, investigate. (Create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")",W,Spirit; Cleric; card draw; tokens; clue; flying; evasion; investigate,SIR,18,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,2,3
-Collective Effort,Sorcery,"Escalate—Tap an untapped creature you control. (Pay this cost for each mode chosen beyond the first.)
-Choose one or more —
-• Destroy target creature with power 4 or greater.
-• Destroy target enchantment.
-• Put a +1/+1 counter on each creature target player controls.",W,counters; removal; escalate,SIR,19,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,,
 Courageous Outrider,Creature — Human Scout,"When this creature enters, look at the top four cards of your library. You may reveal a Human card from among them and put it into your hand. Put the rest on the bottom of your library in any order.",W,Human; Scout; etb; selection,SIR,20,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,3,4
 Dauntless Cathar,Creature — Human Soldier,"{1}{W}, Exile this card from your graveyard: Create a 1/1 white Spirit creature token with flying. Activate only as a sorcery.",W,Human; Soldier; graveyard; tokens,SIR,21,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2023-03-21,3,2
 Dawn Gryff,Creature — Hippogriff,Flying,W,Hippogriff; flying; evasion,SIR,22,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2023-03-21,2,2
@@ -24166,8 +24230,6 @@ Veteran Cathar,Creature — Human Soldier,{3}{W}: Target Human gains double stri
 Weirding Wood,Enchantment — Aura,"Enchant land
 When this Aura enters, investigate. (Create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")
 Enchanted land has ""{T}: Add two mana of any one color.""",G,aura; card draw; tokens; mana; etb; clue; investigate; enchant,SIR,226,Common,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,,
-Altered Ego,Creature — Shapeshifter,"This spell can't be countered.
-You may have this creature enter as a copy of any creature on the battlefield, except it enters with X additional +1/+1 counters on it.",U/G,Shapeshifter; counters,SIR,228,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,0,0
 "Arlinn Kord // Arlinn, Embraced by the Moon",Legendary Planeswalker — Arlinn // Legendary Planeswalker — Arlinn,"+1: Until end of turn, up to one target creature gets +2/+2 and gains vigilance and haste.
 0: Create a 2/2 green Wolf creature token. Transform Arlinn Kord. // +1: Creatures you control get +1/+1 and gain trample until end of turn.
 −1: Arlinn deals 3 damage to any target. Transform Arlinn.
@@ -24236,21 +24298,11 @@ As long as equipped creature is a Human, it gets an additional +1/+0.
 Equip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)",Colorless,equipment; pump; equip; vigilance; combat,SIR,262,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2023-03-21,,
 Wild-Field Scarecrow,Artifact Creature — Scarecrow,"Defender
 {2}, Sacrifice this creature: Search your library for up to two basic land cards, reveal them, put them into your hand, then shuffle.",Colorless,Scarecrow; sacrifice; defender; defense,SIR,263,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2023-03-21,1,4
-Choked Estuary,Land,"As this land enters, you may reveal an Island or Swamp card from your hand. If you don't, this land enters tapped.
-{T}: Add {U} or {B}.",U/B,mana,SIR,264,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,,
-Foreboding Ruins,Land,"As this land enters, you may reveal a Swamp or Mountain card from your hand. If you don't, this land enters tapped.
-{T}: Add {B} or {R}.",B/R,mana,SIR,265,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,,
-Fortified Village,Land,"As this land enters, you may reveal a Forest or Plains card from your hand. If you don't, this land enters tapped.
-{T}: Add {G} or {W}.",W/G,mana,SIR,267,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,,
-Game Trail,Land,"As this land enters, you may reveal a Mountain or Forest card from your hand. If you don't, this land enters tapped.
-{T}: Add {R} or {G}.",R/G,mana,SIR,269,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,,
 Geier Reach Sanitarium,Legendary Land,"{T}: Add {C}.
 {2}, {T}: Each player draws a card, then discards a card.",Colorless,mana; discard,SIR,270,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,,
 Hanweir Battlements,Land,"{T}: Add {C}.
 {R}, {T}: Target creature gains haste until end of turn.
 {3}{R}{R}, {T}: If you both own and control this land and a creature named Hanweir Garrison, exile them, then meld them into Hanweir, the Writhing Township.",R,mana; meld; haste; aggro,SIR,271,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,,
-Port Town,Land,"As this land enters, you may reveal a Plains or Island card from your hand. If you don't, this land enters tapped.
-{T}: Add {W} or {U}.",W/U,mana,SIR,273,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,,
 "Westvale Abbey // Ormendahl, Profane Prince",Land // Legendary Creature — Demon,"{T}: Add {C}.
 {5}, {T}, Pay 1 life: Create a 1/1 white and black Human Cleric creature token.
 {5}, {T}, Sacrifice five creatures: Transform this land, then untap it. // Flying, lifelink, indestructible, haste",B,Demon; lifegain; pay life; sacrifice; tokens; mana; flying; evasion; lifelink; indestructible; resilience; transform; haste; aggro,SIR,275,Rare,pioneer;modern;legacy;vintage;historic;timeless;brawl,2023-03-21,,
@@ -24266,8 +24318,6 @@ Doomed Traveler,Creature — Human Soldier,"When this creature dies, create a 1/
 Elder Cathar,Creature — Human Soldier,"When this creature dies, put a +1/+1 counter on target creature you control. If that creature is a Human, put two +1/+1 counters on it instead.",W,Human; Soldier; counters,SIS,6,Common,modern;legacy;vintage;pauper;historic;timeless;brawl,2023-03-21,2,2
 Feeling of Dread,Instant,"Tap up to two target creatures.
 Flashback {1}{U} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",W/U,graveyard; flashback; recursion; spellslinger,SIS,7,Common,modern;legacy;vintage;pauper;historic;timeless;brawl,2023-03-21,,
-Lingering Souls,Sorcery,"Create two 1/1 white Spirit creature tokens with flying.
-Flashback {1}{B} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",W/B,graveyard; tokens; flashback; recursion; spellslinger,SIS,9,Uncommon,modern;legacy;vintage;historic;timeless;brawl,2023-03-21,,
 Rally the Peasants,Instant,"Creatures you control get +2/+0 until end of turn.
 Flashback {2}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",W/R,graveyard; pump; flashback; recursion; spellslinger,SIS,10,Uncommon,modern;legacy;vintage;pauper;historic;timeless;brawl,2023-03-21,,
 Requiem Angel,Creature — Angel,"Flying
@@ -25449,7 +25499,6 @@ Endurance,Creature — Elemental Incarnation,"Flash
 Reach
 When this creature enters, up to one target player puts all the cards from their graveyard on the bottom of their library in a random order.
 Evoke—Exile a green card from your hand.",G,Elemental; Incarnation; graveyard; etb; reach; defense; evoke; value; sacrifice; flash; tempo,SPG,48,Mythic,modern;legacy;vintage;historic;timeless;brawl,2024-06-14,3,4
-Swords to Plowshares,Instant,Exile target creature. Its controller gains life equal to its power.,W,lifegain; removal,SPG,54,Mythic,legacy;vintage;timeless;brawl,2024-08-02,,
 Relentless Rats,Creature — Rat,"This creature gets +1/+1 for each other creature on the battlefield named Relentless Rats.
 A deck can have any number of cards named Relentless Rats.",B,Rat; pump,SPG,57,Mythic,modern;legacy;vintage;pauper;historic;timeless;brawl,2024-08-02,2,2
 Kindred Charge,Sorcery,"Choose a creature type. For each creature you control of the chosen type, create a token that's a copy of that creature. Those tokens gain haste. Exile them at the beginning of the next end step.",R,tokens; haste; aggro,SPG,58,Mythic,legacy;vintage;historic;timeless;brawl,2024-08-02,,
@@ -25840,9 +25889,6 @@ Mind's Desire,Sorcery,"Shuffle your library. Then exile the top card of your lib
 Storm (When you cast this spell, copy it for each spell cast before it this turn.)",U,impulse; storm; spellslinger,STA,17,Mythic,legacy;vintage;historic;timeless;brawl,2021-04-23,,
 Tezzeret's Gambit,Sorcery,"({U/P} can be paid with either {U} or 2 life.)
 Draw two cards, then proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",U,card draw; proliferate; counters,STA,21,Rare,modern;legacy;vintage;historic;timeless;brawl,2021-04-23,,
-Crux of Fate,Sorcery,"Choose one —
-• Destroy all Dragon creatures.
-• Destroy all non-Dragon creatures.",B,,STA,25,Mythic,pioneer;modern;legacy;vintage;historic;timeless;brawl,2021-04-23,,
 Demonic Tutor,Sorcery,"Search your library for a card, put that card into your hand, then shuffle.",B,,STA,27,Mythic,vintage;timeless,2021-04-23,,
 Inquisition of Kozilek,Sorcery,Target player reveals their hand. You choose a nonland card from it with mana value 3 or less. That player discards that card.,B,discard,STA,31,Rare,modern;legacy;vintage;historic;timeless;brawl,2021-04-23,,
 Sign in Blood,Sorcery,Target player draws two cards and loses 2 life.,B,,STA,32,Rare,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2021-04-23,,
@@ -25857,7 +25903,6 @@ This spell can't be countered.
 Urza's Rage deals 3 damage to any target. If this spell was kicked, instead it deals 10 damage to that permanent or player and the damage can't be prevented.",R,burn; kicker; value,STA,47,Rare,modern;legacy;vintage;historic;timeless;brawl,2021-04-23,,
 Abundant Harvest,Sorcery,Choose land or nonland. Reveal cards from the top of your library until you reveal a card of the chosen kind. Put that card into your hand and the rest on the bottom of your library in a random order.,G,,STA,48,Rare,modern;legacy;vintage;pauper;historic;timeless;brawl,2021-04-23,,
 Channel,Sorcery,"Until end of turn, any time you could activate a mana ability, you may pay 1 life. If you do, add {C}.",G,pay life,STA,50,Mythic,vintage;timeless,2021-04-23,,
-Harmonize,Sorcery,Draw three cards.,G,card draw,STA,52,Rare,modern;legacy;vintage;historic;timeless;brawl,2021-04-23,,
 Krosan Grip,Instant,"Split second (As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)
 Destroy target artifact or enchantment.",G,removal; split second,STA,53,Rare,modern;legacy;vintage;historic;timeless;brawl,2021-04-23,,
 Natural Order,Sorcery,"As an additional cost to cast this spell, sacrifice a green creature.
@@ -29630,6 +29675,7 @@ Library of Alexandria,Land,"{T}: Add {C}.
 {T}: Draw a card. Activate only if you have exactly seven cards in hand.",Colorless,card draw; mana,VMA,303,Mythic,vintage;timeless;brawl,2014-06-16,,
 Strip Mine,Land,"{T}: Add {C}.
 {T}, Sacrifice this land: Destroy target land.",Colorless,sacrifice; removal; mana,VMA,316,Rare,vintage;timeless,2014-06-16,,
+Occult Epiphany,Instant,"Draw X cards, then discard X cards. Create a 1/1 white Spirit creature token with flying for each card type among cards discarded this way.",U,card draw; tokens,VOC,14,Rare,legacy;vintage;historic;timeless;brawl,2021-11-19,,
 Angelic Quartermaster,Creature — Angel Soldier,"Flying
 When this creature enters, put a +1/+1 counter on each of up to two other target creatures.",W,Angel; Soldier; counters; etb; flying; evasion,VOW,2,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2021-11-19,3,3
 Arm the Cathars,Sorcery,"Until end of turn, target creature gets +3/+3, up to one other target creature gets +2/+2, and up to one other target creature gets +1/+1. Those creatures gain vigilance until end of turn.",W,pump; vigilance; combat,VOW,3,Uncommon,pioneer;modern;legacy;vintage;historic;timeless;brawl,2021-11-19,,
