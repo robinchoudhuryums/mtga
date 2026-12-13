@@ -23,3 +23,4 @@ Commander text: *ETB earthbend 1 (a land becomes a 0/0 haste creature land with 
 
 ## 4. Running verdicts
 **Batch 1 (cards 1–36), recorded on the board.** ★★★: Toph, Earthbending Master; Solid Ground; Ba Sing Se; Earthbending Student; Badgermole Cub; Ashaya; Nissa, Who Shakes the World; Hardened Scales; Azusa; Ancient Greenwarden; Evolution Sage. The pile is rich in earthbend enablers (rule 1) and counter multipliers (rule 2). Land-sacrifice cards (Tectonic Split, Planar Engineering, Genesis Device) are rated by rule 6: earthbent lands return when sacrificed, but without their counters.
+**Batch 2 (cards 37–72).** ★★★: Wildgrove Summoner (every Forest becomes a land creature, rule 1). ★★: Greensleeves, Kodama of the West Tree, Wrenn and Seven, The Great Henge, Lumra, Loot. One ✗: Gilt-Leaf Alchemist (Elf gate). Galactus / Silver Surfer are off-plan spice.

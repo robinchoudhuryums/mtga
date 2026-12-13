@@ -207,182 +207,182 @@
   },
   {
    "name": "Tireless Provisioner",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Undergrowth Champion",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mightform Harmonizer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Greensleeves, Maro-Sorcerer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Syndicate Liquidators",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Glacier Godmaw",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sapling Nursery",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Gilt-Leaf Alchemist",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Hardened Bonds",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Helix Pinnacle",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Pelt Collector",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Pillar Launch",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Famished Worldsire",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Silver Surfer, Galactus's Herald",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Galactus, Devourer of Worlds",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Seedship Agrarian",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Jake Sisko, War Correspondent",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Springheart Nantuko",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Xindi Surveyors",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Omnath, Locus of the Void",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Starship Enterprise",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Weather Maker",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Routeway Moose",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Jukai Liberator",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Roiling Canopy",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Kodama of the West Tree",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tribute to the World Tree",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Yedora, Grave Gardener",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Wildgrove Summoner",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Wrenn and Seven",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Fangorn, Tree Shepherd",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ferrafor, Young Yew",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Great Henge",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Lumra, Bellow of the Woods",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Aftermath Analyst",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Loot, Exuberant Explorer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
@@ -983,6 +983,258 @@
    "graded_at": {
     "builds/bumi-earth/seed.txt": "862619f0577d"
    }
+  },
+  "Tireless Provisioner": {
+   "group": "Ramp",
+   "text": "A Treasure or Food every land drop: ramp that scales with extra land drops (rule 3).",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Undergrowth Champion": {
+   "group": "Landfall",
+   "text": "Grows per land drop and shrugs off damage while it has counters. A solid body, but not a land creature.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Mightform Harmonizer": {
+   "group": "Pump",
+   "text": "Each land drop doubles a creature's power until end of turn: a finisher on a land creature already grown by Bumi. Warp lets you flash in the landfall burst for {2}{G}.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Greensleeves, Maro-Sorcerer": {
+   "group": "Landfall",
+   "text": "A 3/3 Badger every land drop on a body sized to your land count. Turns extra land drops (Azusa, Burgeoning) into an army.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Syndicate Liquidators": {
+   "group": "Counter multipliers",
+   "text": "Each land drop puts two counters on a target creature, land creatures included. Good on a trample body; five mana.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Glacier Godmaw": {
+   "group": "Pump",
+   "text": "Each land drop gives the team +1/+1, vigilance and haste; the Lander on entry fetches a land to trigger it. Seven mana.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Sapling Nursery": {
+   "group": "Landfall",
+   "text": "Costs {1} less per Forest, so often two or three mana; a 3/4 reach Treefolk every land drop. Its exile ability protects Forests, i.e. your land creatures, from a wipe.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Gilt-Leaf Alchemist": {
+   "group": "Other",
+   "text": "Needs two Elf cards in your graveyard to activate; this pile has almost no Elves.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Hardened Bonds": {
+   "group": "Counter multipliers",
+   "text": "Once a turn, a +1/+1 counter seeks a creature card that's perpetually +1/+1. Card flow that Bumi's attack switches on, but slow.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Helix Pinnacle": {
+   "group": "Spice",
+   "text": "A 100-counter win condition and a mana sink. Badgermole Cub and Nissa's doubled mana make it a real late-game plan. Spice.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Pelt Collector": {
+   "group": "Other",
+   "text": "A one-drop that grows as bigger creatures enter. Small for this deck.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Pillar Launch": {
+   "group": "Pump",
+   "text": "One mana: +2/+2, reach and untap. Untaps a land creature that attacked so it can tap for mana again.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Famished Worldsire": {
+   "group": "Land creatures",
+   "text": "Devour land 3: sacrifice EARTHBENT lands (they return tapped, rule 6) for three counters each, then dig lands onto the battlefield equal to its power. A big body with ward.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Silver Surfer, Galactus's Herald": {
+   "group": "Spice",
+   "text": "A colorless 5-drop flier that tutors Galactus. A two-card package that does nothing for the land plan.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Galactus, Devourer of Worlds": {
+   "group": "Spice",
+   "text": "Ten mana: an indestructible flier that exiles a permanent on entry. Badgermole and Nissa mana can reach it, but it is off-plan.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Seedship Agrarian": {
+   "group": "Ramp",
+   "text": "Each time it taps (attacking), it makes a Lander that fetches a land. Grows on land drops.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Jake Sisko, War Correspondent": {
+   "group": "Landfall",
+   "text": "Life per land drop, and a Clue on the second each turn. With Azusa it draws; otherwise minor.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Springheart Nantuko": {
+   "group": "Landfall",
+   "text": "Bestowed on a land creature, a land drop plus {1}{G} copies it. The copy is a plain land, since earthbend isn't copiable, so it triggers landfall again. Clever but mana-hungry.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Xindi Surveyors": {
+   "group": "Landfall",
+   "text": "A grower on land drops. Filler.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Omnath, Locus of the Void": {
+   "group": "Ramp",
+   "text": "Seven mana; each land drop adds {C}{C} that doesn't empty. Ramp late, when ramp matters less.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Starship Enterprise": {
+   "group": "Card advantage",
+   "text": "Each land drop adds four charge counters; at 16 it is a flying creature that draws cards equal to the damage it deals. Doubling Season and Vorinclex double the charge counters.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Weather Maker": {
+   "group": "Ramp",
+   "text": "A mana rock that charges on land drops and can deal 3 damage. Minor.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Routeway Moose": {
+   "group": "Ramp",
+   "text": "Saddled attacks seek a land onto the battlefield. Needs a second creature tapped to saddle.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Jukai Liberator": {
+   "group": "Card advantage",
+   "text": "Ninjutsu, and seeks a land or nonland card on a hit. Fine, off the main plan.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Roiling Canopy": {
+   "group": "Lands",
+   "text": "With five other Forests, each Forest drop gives +3/+3. Mono-green meets that by turn five.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Kodama of the West Tree": {
+   "group": "Land creatures",
+   "text": "Modified creatures have trample, and every land creature has counters. Each hit fetches a basic: more lands, more creatures.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Tribute to the World Tree": {
+   "group": "Card advantage",
+   "text": "A creature entering either draws a card (power 3+) or gets two counters. Earthbent lands don't enter, so it reads only creature casts. Card flow.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Yedora, Grave Gardener": {
+   "group": "Value",
+   "text": "Dead nontoken creatures return as face-down Forests: more lands, but they aren't creatures.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Wildgrove Summoner": {
+   "group": "Land creatures",
+   "text": "Every Forest in your hand and library perpetually becomes a 3/4 reach haste Treefolk creature. Each Forest you play is a land creature for Bumi to grow (rule 1). On death it seeks two Forests onto the battlefield.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Wrenn and Seven": {
+   "group": "Landfall",
+   "text": "+1 pulls lands to hand; 0 drops all of them at once, a landfall burst; −3 makes a Treefolk sized to your land count.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Fangorn, Tree Shepherd": {
+   "group": "Ramp",
+   "text": "Treefolk get vigilance and attacking Treefolk add {G}{G} each. With Wildgrove Summoner's Forest-Treefolk it's a mana engine, but seven mana.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Ferrafor, Young Yew": {
+   "group": "Counter multipliers",
+   "text": "{T}: double every counter on a creature. On a land creature Bumi has grown, that's a finisher. Seven mana.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "The Great Henge": {
+   "group": "Card advantage",
+   "text": "Costs X less for your biggest creature's power, which land creatures make large. Adds {G}{G}, and every nontoken creature entering gets a counter and draws a card.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Lumra, Bellow of the Woods": {
+   "group": "Land recursion",
+   "text": "Mills four, then returns EVERY land from your graveyard: a landfall burst on a body sized to your land count, with vigilance.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Aftermath Analyst": {
+   "group": "Land recursion",
+   "text": "Mills three; later, sacrifice it to return every land from the graveyard. Cheap recursion.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Loot, Exuberant Explorer": {
+   "group": "Extra lands",
+   "text": "An extra land drop each turn, and a six-mana dig that puts a creature onto the battlefield.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
   }
  },
  "snapshots": {
@@ -1204,6 +1456,222 @@
    }
   },
   "Tireless Tracker": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Tireless Provisioner": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Undergrowth Champion": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Mightform Harmonizer": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Greensleeves, Maro-Sorcerer": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Syndicate Liquidators": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Glacier Godmaw": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Sapling Nursery": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Gilt-Leaf Alchemist": {
+   "S": {
+    "m": "✗",
+    "graded_at": null
+   }
+  },
+  "Hardened Bonds": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Helix Pinnacle": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Pelt Collector": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Pillar Launch": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Famished Worldsire": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Silver Surfer, Galactus's Herald": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Galactus, Devourer of Worlds": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Seedship Agrarian": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Jake Sisko, War Correspondent": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Springheart Nantuko": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Xindi Surveyors": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Omnath, Locus of the Void": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Starship Enterprise": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Weather Maker": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Routeway Moose": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Jukai Liberator": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Roiling Canopy": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Kodama of the West Tree": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Tribute to the World Tree": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Yedora, Grave Gardener": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Wildgrove Summoner": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Wrenn and Seven": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Fangorn, Tree Shepherd": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Ferrafor, Young Yew": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "The Great Henge": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Lumra, Bellow of the Woods": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Aftermath Analyst": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Loot, Exuberant Explorer": {
    "S": {
     "m": "★★",
     "graded_at": null
