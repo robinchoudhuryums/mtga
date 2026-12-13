@@ -1108,6 +1108,66 @@
    "name": "Wildgrowth Walker",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Prismatic Vista",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wooded Foothills",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Windswept Heath",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Misty Rainforest",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Verdant Catacombs",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Evolving Wilds",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Terramorphic Expanse",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bountiful Landscape",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elvish Reclaimer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Zuran Orb",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Crucible of Worlds",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Springbloom Druid",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2626,6 +2686,90 @@
   "Wildgrowth Walker": {
    "group": "Keyword sweep",
    "text": "Grows and gains life when your creatures explore. Only with several explore cards.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Prismatic Vista": {
+   "group": "Fetch lands and land loops",
+   "text": "Owned. Pay 1 life, sacrifice: an UNTAPPED basic. Two landfall triggers (itself, then the basic) for one land drop, and it goes to the graveyard where Ancient Greenwarden and Blossoming Tortoise can replay it for two more.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Wooded Foothills": {
+   "group": "Fetch lands and land loops",
+   "text": "Owned. Finds a Forest untapped for 1 life. Same double-landfall as Vista; in mono-green every Forest is a target. If Wildgrove Summoner has resolved, the Forest you fetch is a 3/4 creature.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Windswept Heath": {
+   "group": "Fetch lands and land loops",
+   "text": "Finds a Forest untapped for 1 life. Double landfall and a graveyard land to replay.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Misty Rainforest": {
+   "group": "Fetch lands and land loops",
+   "text": "Finds a Forest untapped for 1 life. Double landfall and a graveyard land to replay.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Verdant Catacombs": {
+   "group": "Fetch lands and land loops",
+   "text": "Finds a Forest untapped for 1 life. Double landfall and a graveyard land to replay.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Evolving Wilds": {
+   "group": "Fetch lands and land loops",
+   "text": "Owned. Double landfall, but the basic arrives tapped. Take the five untapped fetches first.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Terramorphic Expanse": {
+   "group": "Fetch lands and land loops",
+   "text": "Owned. Evolving Wilds again: double landfall, basic arrives tapped.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Bountiful Landscape": {
+   "group": "Fetch lands and land loops",
+   "text": "Taps for {C} or sacrifices for a tapped basic Forest. The colourless mode is a cost in mono-green; the other fetches are better.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Elvish Reclaimer": {
+   "group": "Fetch lands and land loops",
+   "text": "{2},{T}, sacrifice a land: fetch ANY land, Boseiju or a fetch. A repeatable sac outlet that is itself a landfall engine, and a 3/4 for one once three lands are in the graveyard (fetches fill it fast).",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Zuran Orb": {
+   "group": "Fetch lands and land loops",
+   "text": "Owned. Free outlet: sacrifice a land for 2 life. Sacrificing an EARTHBENT land returns it, so every earthbent land is one free landfall trigger on demand (and its counters are lost). Also protects lands from being stolen or exiled.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Crucible of Worlds": {
+   "group": "Fetch lands and land loops",
+   "text": "Play lands from your graveyard: a third copy of Greenwarden's recursion, on an artifact that dodges creature removal.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Springbloom Druid": {
+   "group": "Fetch lands and land loops",
+   "text": "Sacrifice a land on entry for two basics: three landfall triggers on a 3-drop body, and a land in the graveyard to replay.",
    "graded_at": {
     "119": "fcd53948f318"
    }
@@ -4163,6 +4307,78 @@
   "Wildgrowth Walker": {
    "S": {
     "m": "◇",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Prismatic Vista": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Wooded Foothills": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Windswept Heath": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Misty Rainforest": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Verdant Catacombs": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Evolving Wilds": {
+   "S": {
+    "m": "★★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Terramorphic Expanse": {
+   "S": {
+    "m": "★★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Bountiful Landscape": {
+   "S": {
+    "m": "★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Elvish Reclaimer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Zuran Orb": {
+   "S": {
+    "m": "★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Crucible of Worlds": {
+   "S": {
+    "m": "★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Springbloom Druid": {
+   "S": {
+    "m": "★",
     "graded_at": "fcd53948f318"
    }
   }
