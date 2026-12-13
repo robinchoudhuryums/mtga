@@ -52,8 +52,11 @@ Augmenter Pugilist // Echoing Equation
 Aurelia, the Warleader
 Aurora Awakener
 Avenger of the Fallen
+Awaken the Woods
+Awakening of Vitu-Ghazi
 Azula, Cunning Usurper
 Badgermole
+Badgermole Cub
 Ball Lightning
 Battle of Wolf 359
 Baxter Stockman
@@ -166,6 +169,7 @@ Dwalin, Weaponmaster
 Earth Kingdom Soldier
 Earth's Mightiest Heroes
 Earthbending Lesson
+Earthbending Student
 Earthen Ally
 Echo, Perceptive Prodigy
 Eclipsed Merrow
@@ -613,6 +617,7 @@ Whirlwind, Killer Cyclone
 Whirlwing Stormbrood
 Whirlwing Stormbrood // Dynamic Soar
 White Tiger, Ava Ayala
+Wildgrove Summoner
 Wisecrack
 Witch-king, Bringer of Ruin
 Wolverine, Best There Is

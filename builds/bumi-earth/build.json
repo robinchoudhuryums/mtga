@@ -4,9 +4,8 @@
  "decks": [
   {
    "key": "S",
-   "id": "builds/bumi-earth/seed.txt",
-   "label": "Bumi",
-   "seed": true
+   "id": "119",
+   "label": "Bumi"
   }
  ],
  "piles": [
