@@ -48,7 +48,7 @@
 1 Ancient Greenwarden (J25) 627
 1 Traveling Chocobo (FIN) 210
 1 Overlord of the Hauntwoods (DSK) 194
-1 Blossoming Tortoise (WOE) 163
+1 Hexhaven Invigorator (FRA) 106
 1 Loot, Exuberant Explorer (FDN) 106
 1 Captain Kathryn Janeway (TRK) 187
 1 Waker of the Wilds (XLN) 215
@@ -70,7 +70,7 @@
 1 Greensleeves, Maro-Sorcerer (DMC) 27
 1 Return of the Wildspeaker (ELD) 172
 1 Last March of the Ents (LTR) 172
-1 Shamanic Revelation (SOA) 57
+1 Stable Wormhole (TRK) 215
 1 Tribute to the World Tree (MOM) 211
 1 Fall of Gil-galad (LTR) 165
 1 Garruk's Uprising (M21) 186
