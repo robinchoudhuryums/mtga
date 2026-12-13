@@ -1386,10 +1386,10 @@
    }
   },
   "Part in Friendship": {
-   "group": "Value",
-   "text": "Each turn, a nontoken creature death digs out a creature, put onto the battlefield if its mana value is at most your land count. Resilience, but the deck's land creatures mostly come back anyway.",
+   "group": "",
+   "text": "Replaces a dying nontoken creature with another from your library. Titania's and Baloth's tokens don't trigger it.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "d94a65e40aa0"
    }
   },
   "Ancient Greenwarden": {
@@ -1456,10 +1456,10 @@
    }
   },
   "Undergrowth Champion": {
-   "group": "Landfall",
-   "text": "Grows per land drop and shrugs off damage while it has counters. A solid body, but not a land creature.",
+   "group": "",
+   "text": "A counter per land entry (two per fetch, multiplied by your doublers), and it prevents damage by removing a counter. Grows fast, but it's one more body, not an engine.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "d94a65e40aa0"
    }
   },
   "Mightform Harmonizer": {
@@ -1568,10 +1568,10 @@
    }
   },
   "Springheart Nantuko": {
-   "group": "Landfall",
-   "text": "Bestowed on a land creature, a land drop plus {1}{G} copies it. The copy is a plain land, since earthbend isn't copiable, so it triggers landfall again. Clever but mana-hungry.",
+   "group": "",
+   "text": "Unbestowed, it makes a 1/1 Insect on every land entry (two per fetch). Bestowed on a land creature, {1}{G} per land entry copies it as a land token: more entries and sacrifice fodder.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "d94a65e40aa0"
    }
   },
   "Xindi Surveyors": {
@@ -1610,10 +1610,10 @@
    }
   },
   "Jukai Liberator": {
-   "group": "Card advantage",
-   "text": "Ninjutsu, and seeks a land or nonland card on a hit. Fine, off the main plan.",
+   "group": "",
+   "text": "Ninjutsu and a seek on combat damage. Fine card advantage, unrelated to lands.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "d94a65e40aa0"
    }
   },
   "Roiling Canopy": {
@@ -1639,9 +1639,9 @@
   },
   "Yedora, Grave Gardener": {
    "group": "",
-   "text": "A dead nontoken creature returns as a face-down Forest land: that's a LANDFALL trigger (Greenwarden and Chocobo double it), and the new land can be earthbent into a land creature. Recursion into threats, but five mana for an effect that waits on deaths.",
+   "text": "Each nontoken creature that dies returns as a face-down Forest land: a land entry, a Forest for Rockalanche, and sacrifice fodder for Titania and Baloth. Insurance against creature wipes.",
    "graded_at": {
-    "119": "51e62c06f871"
+    "119": "d94a65e40aa0"
    }
   },
   "Wildgrove Summoner": {
@@ -1716,9 +1716,9 @@
   },
   "Hexhaven Invigorator": {
    "group": "",
-   "text": "Fetches lands equal to the damage it takes. Your fight spells (Archdruid's Charm's bite doesn't hurt it; Fall of Gil-galad, Tail Swipe and Kogla do) turn into land fetches. GGGG is easy in mono-green.",
+   "text": "GGGG vigilance 4/4 that fetches lands equal to damage dealt to it. Your two-sided fights (Tail Swipe, Fall of Gil-galad, Inscription's fight mode) and blocks turn into land tutors. One-sided bites (Ram Through, Hunter's Talent, Archdruid's Charm) don't damage it.",
    "graded_at": {
-    "119": "fcd53948f318"
+    "119": "d94a65e40aa0"
    }
   },
   "Invasion of Zendikar // Awakened Skyclave": {
@@ -1764,10 +1764,10 @@
    }
   },
   "Ghalta, Stampede Tyrant": {
-   "group": "Value",
-   "text": "Puts creature cards from hand onto the battlefield. This deck's threats are lands, so its hand rarely holds many creatures.",
+   "group": "",
+   "text": "Puts creature cards from your hand onto the battlefield. Your threats are lands and tokens, so your hand rarely holds enough creatures for eight mana.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "d94a65e40aa0"
    }
   },
   "Druid Class": {
@@ -1806,10 +1806,10 @@
    }
   },
   "Stable Wormhole": {
-   "group": "Landfall",
-   "text": "Each attack makes a New Planet land token: a landfall trigger and an extra land every turn you attack, which Bumi wants anyway.",
+   "group": "",
+   "text": "Every attack (Bumi attacks every turn) makes a New Planet land token: a land entry, ramp, and the best SACRIFICE FODDER in the deck. Feed tokens to Elvish Reclaimer, Baloth Prime and Tectonic Split's 'sacrifice half your lands' instead of real lands; each one still triggers Titania (tokens go to the graveyard briefly).",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "d94a65e40aa0"
    }
   },
   "The Earth King": {
@@ -1863,9 +1863,9 @@
   },
   "Temporal Anomaly": {
    "group": "",
-   "text": "A sacrifice land: later it mills four, keeps a permanent and makes a New Planet land token (a land entry), and goes to the graveyard for replay. Colorless mana is the cost.",
+   "text": "A land that later sacrifices itself to mill four, keep a permanent and make a New Planet token: Titania and Baloth triggers plus a land back. It taps for {C}, a real cost with this many {G}{G} cards.",
    "graded_at": {
-    "119": "3fc6bfb2931b"
+    "119": "d94a65e40aa0"
    }
   },
   "Replicator": {
@@ -3473,7 +3473,7 @@
   "Part in Friendship": {
    "S": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "d94a65e40aa0"
    }
   },
   "Ancient Greenwarden": {
@@ -3532,8 +3532,8 @@
   },
   "Undergrowth Champion": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "d94a65e40aa0"
    }
   },
   "Mightform Harmonizer": {
@@ -3628,8 +3628,8 @@
   },
   "Springheart Nantuko": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "d94a65e40aa0"
    }
   },
   "Xindi Surveyors": {
@@ -3665,7 +3665,7 @@
   "Jukai Liberator": {
    "S": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "d94a65e40aa0"
    }
   },
   "Roiling Canopy": {
@@ -3689,7 +3689,7 @@
   "Yedora, Grave Gardener": {
    "S": {
     "m": "★",
-    "graded_at": "51e62c06f871"
+    "graded_at": "d94a65e40aa0"
    }
   },
   "Wildgrove Summoner": {
@@ -3755,7 +3755,7 @@
   "Hexhaven Invigorator": {
    "S": {
     "m": "★",
-    "graded_at": "fcd53948f318"
+    "graded_at": "d94a65e40aa0"
    }
   },
   "Invasion of Zendikar // Awakened Skyclave": {
@@ -3797,7 +3797,7 @@
   "Ghalta, Stampede Tyrant": {
    "S": {
     "m": "◇",
-    "graded_at": null
+    "graded_at": "d94a65e40aa0"
    }
   },
   "Druid Class": {
@@ -3832,8 +3832,8 @@
   },
   "Stable Wormhole": {
    "S": {
-    "m": "★",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "d94a65e40aa0"
    }
   },
   "The Earth King": {
@@ -3881,7 +3881,7 @@
   "Temporal Anomaly": {
    "S": {
     "m": "★",
-    "graded_at": "3fc6bfb2931b"
+    "graded_at": "d94a65e40aa0"
    }
   },
   "Replicator": {
