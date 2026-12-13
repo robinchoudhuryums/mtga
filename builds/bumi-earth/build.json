@@ -938,6 +938,41 @@
    "name": "Marwyn, the Preserver",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Archdruid's Charm",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hunter's Talent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cankerbloom",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bushwhack",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kenrith's Transformation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ent's Fury",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Outland Liberator // Frenzied Trapbreaker",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2221,6 +2256,55 @@
    "graded_at": {
     "119": "51e62c06f871"
    }
+  },
+  "Archdruid's Charm": {
+   "group": "Interaction upgrades",
+   "text": "Instant, three modes: a counter on your creature and it deals its power to theirs (one-sided), exile an artifact or enchantment, or fetch a land onto the battlefield (landfall). Covers what Bite Down and Season of Gathering's wipe each did, at instant speed.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Hunter's Talent": {
+   "group": "Interaction upgrades",
+   "text": "Owned. A one-sided bite on entry; level 2 gives an attacker +1/+0 and trample every attack; level 3 draws a card each end step you control a 4-power creature, which a grown land creature always is. Removal that turns into card advantage.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Cankerbloom": {
+   "group": "Interaction upgrades",
+   "text": "{1}, sacrifice: destroy an artifact, destroy an enchantment, or PROLIFERATE: one more counter on every land creature. Never a dead card here.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Bushwhack": {
+   "group": "Interaction upgrades",
+   "text": "Owned. One mana: fight, or fetch a basic to hand. A cheap answer that becomes a land drop when there's nothing to fight.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Kenrith's Transformation": {
+   "group": "Interaction upgrades",
+   "text": "Turns any creature, a commander included, into a vanilla 3/3 Elk and draws a card. Answers big threats fights can't kill.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Ent's Fury": {
+   "group": "Interaction upgrades",
+   "text": "A counter on a 4-power creature, then +1/+1 and a fight. Fine, but a two-sided fight.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Outland Liberator // Frenzied Trapbreaker": {
+   "group": "Interaction upgrades",
+   "text": "Sacrifices to destroy an artifact or enchantment; at night it does it on every attack. Cankerbloom is the more flexible version here.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
   }
  },
  "snapshots": {
@@ -3400,6 +3484,48 @@
    }
   },
   "Marwyn, the Preserver": {
+   "S": {
+    "m": "◇",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Archdruid's Charm": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Hunter's Talent": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Cankerbloom": {
+   "S": {
+    "m": "★★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Bushwhack": {
+   "S": {
+    "m": "★★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Kenrith's Transformation": {
+   "S": {
+    "m": "★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Ent's Fury": {
+   "S": {
+    "m": "◇",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Outland Liberator // Frenzied Trapbreaker": {
    "S": {
     "m": "◇",
     "graded_at": "51e62c06f871"
