@@ -84,5 +84,10 @@
 1 Argoth, Sanctum of Nature (BRO) 256
 1 Fabled Passage (BLB) 252
 1 Escape Tunnel (TMT) 184
-28 Forest (TRK) 325
+23 Forest (TRK) 325
+1 Verdant Catacombs (MH2) 260
+1 Misty Rainforest (MH2) 250
+1 Windswept Heath (MH3) 235
+1 Wooded Foothills (MH3) 236
+1 Prismatic Vista (SPG) 38
 1 Boseiju, Who Endures (NEO) 266
