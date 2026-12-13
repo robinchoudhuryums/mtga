@@ -288,7 +288,7 @@ Drown in the Loch,Instant,"Choose one —
 • Destroy target creature with mana value less than or equal to the number of cards in its controller's graveyard.",U/B,counterspell; graveyard; removal,ELD,188,Uncommon,96,,4.0,seed
 Kenrith's Transformation,Enchantment — Aura,"Enchant creature
 When this Aura enters, draw a card.
-Enchanted creature loses all abilities and is a green Elk creature with base power and toughness 3/3. (It loses all other card types and creature types.)",G,aura; card draw; etb; enchant,ELD,164,Uncommon,117,,3.5,seed
+Enchanted creature loses all abilities and is a green Elk creature with base power and toughness 3/3. (It loses all other card types and creature types.)",G,aura; card draw; etb; enchant,ELD,164,Uncommon,117; 119,,3.5,seed
 Archenemy's Charm,Instant,"Choose one —
 • Exile target creature or planeswalker.
 • Return one or two target creature and/or planeswalker cards from your graveyard to your hand.
@@ -611,6 +611,8 @@ Legolas's Quick Reflexes,Instant,"Split second (As long as this spell is on the 
 Untap target creature. Until end of turn, it gains reach, hexproof, and ""Whenever this creature becomes tapped, it deals damage equal to its power to up to one target creature.""",G,split second; hexproof; protection; reach; defense,LTC,493,Rare,114,,4.5,seed
 "Aragorn and Arwen, Wed",Legendary Creature — Human Elf Noble,"Vigilance
 Whenever Aragorn and Arwen enters or attacks, put a +1/+1 counter on each other creature you control. You gain 1 life for each other creature you control.",W/G,Human; Elf; Noble; counters; lifegain; vigilance; combat,LTR,287,Mythic,117,,7.0,seed
+Last March of the Ents,Sorcery,"This spell can't be countered.
+Draw cards equal to the greatest toughness among creatures you control, then put any number of creature cards from your hand onto the battlefield.",G,card draw,LTR,172,Mythic,119,,7.5,seed
 "Goldberry, River-Daughter",Legendary Creature — Nymph,"{T}: Move a counter of each kind not on Goldberry from another target permanent you control onto Goldberry.
 {U}, {T}: Move one or more counters from Goldberry onto another target permanent you control. If you do, draw a card.",U,Nymph; counters; card draw,LTR,52,Rare,115,,5.5,seed
 Ioreth of the Healing House,Legendary Creature — Human Cleric,"{T}: Untap another target permanent.
@@ -734,6 +736,10 @@ Whenever an opponent attacks with creatures, if two or more of those creatures a
 {2}{W}: Target creature gains double strike until end of turn.",W/G,Dryad; deathtouch; combat; removal; vigilance; double strike; aggro,MKM,238,Mythic,117,,5.0,seed
 "Voja, Jaws of the Conclave",Legendary Creature — Wolf,"Vigilance, trample, ward {3}
 Whenever Voja attacks, put X +1/+1 counters on each creature you control, where X is the number of Elves you control. Draw a card for each Wolf you control.",W/R/G,Wolf; Elf; counters; card draw; vigilance; combat; trample; evasion; ward; protection,MKM,432,Mythic,88,,8.5,seed
+Archdruid's Charm,Instant,"Choose one —
+• Search your library for a creature or land card and reveal it. Put it onto the battlefield tapped if it's a land card. Otherwise, put it into your hand. Then shuffle.
+• Put a +1/+1 counter on target creature you control. It deals damage equal to its power to target creature you don't control.
+• Exile target artifact or enchantment.",G,counters; removal; ramp,MKM,151,Rare,119,,5.5,seed
 Assassin's Trophy,Instant,"Destroy target permanent an opponent controls. Its controller may search their library for a basic land card, put it onto the battlefield, then shuffle.",B/G,removal,MKM,187,Rare,96,,5.0,seed
 Barbed Servitor,Artifact Creature — Construct,"Indestructible
 When this creature enters, suspect it. (It has menace and can't block.)
@@ -887,7 +893,7 @@ Other artifact creatures you control get +1/+1.
 Cankerbloom,Creature — Phyrexian Fungus,"{1}, Sacrifice this creature: Choose one —
 • Destroy target artifact.
 • Destroy target enchantment.
-• Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",G,Phyrexian; Fungus; sacrifice; removal; proliferate; counters,ONE,161,Uncommon,89,deck 89 tune 2026-10-23,3.5,seed
+• Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",G,Phyrexian; Fungus; sacrifice; removal; proliferate; counters,ONE,161,Uncommon,89; 119,deck 89 tune 2026-10-23,3.5,seed
 Drown in Ichor,Sorcery,"Target creature gets -4/-4 until end of turn. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,removal; proliferate; counters,ONE,91,Uncommon,89; 112,deck 89 tune 2026-10-23,3.0,seed
 Ossification,Enchantment — Aura,"Enchant basic land you control
 When this Aura enters, exile target creature or planeswalker an opponent controls until this Aura leaves the battlefield.",W,aura; removal; etb; enchant,ONE,26,Uncommon,117,,4.5,seed
@@ -1306,6 +1312,7 @@ Glacial Fortress,Land,"This land enters tapped unless you control a Plains or an
 Abilities your opponents activate that target a Merfolk you control cost {2} more to activate.",U,Merfolk; Wizard,XLN,61,Rare,115,,3.5,seed
 Sunpetal Grove,Land,"This land enters tapped unless you control a Forest or a Plains.
 {T}: Add {G} or {W}.",W/G,mana,XLN,257,Rare,95; 117,,4.0,seed
+Waker of the Wilds,Creature — Merfolk Shaman,{X}{G}{G}: Put X +1/+1 counters on target land you control. That land becomes a 0/0 Elemental creature with haste. It's still a land.,G,Merfolk; Shaman; counters,XLN,215,Rare,119,,3.0,seed
 "Kari Zev, Crew of Two",Legendary Creature — Human Pirate,"Menace, Haste
 Whenever Kari Zev attacks while you don't control a legendary Monkey, conjure a card named Ragavan, Nimble Pilferer onto the battlefield tapped and attacking. At the beginning of the next end step, if that card is on the battlefield, return it to its owner's hand.",R,Human; Pirate; bounce; haste; aggro; menace; evasion; conjure,YDFT,14,Mythic,116,,5.0,seed
 Highway Reaver,Creature — Scorpion Dragon,"Flying

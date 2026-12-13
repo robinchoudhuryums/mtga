@@ -3,10 +3,10 @@
 #: colors: G
 #: commander: Bumi, Eclectic Earthbender
 #: plan: midrange
-#: tier: A — PROVISIONAL. The metrics floor is A: interaction 12 against the scaled 12 (exactly on the line) and card advantage 10, a sum of 22 against 19. Interaction is fights and bites off grown land creatures plus artifact and enchantment hate, 7 of 12 able to hit a noncreature, none exiling. The engine is invisible to the floor: Bumi's per-attack counters on every land creature, multiplied by eight counter multipliers. The weak spot is a narrow interaction margin (one cut drops the floor to B) and no instant-speed protection beyond Heroic Intervention. Untested: the letter rests on the floor, not on games.
-#: archetype: Mono-green land-creature counters around Bumi, Eclectic Earthbender (whenever he attacks, two +1/+1 counters on EACH land creature you control). Lands become creatures through earthbend (Toph, Solid Ground, Earthbending Student, Badgermole Cub, Cracked Earth Technique, The Legend of Kyoshi), Nissa, Who Shakes the World, Wildgrove Summoner's Forest Treefolk, Ashaya (every nontoken creature is a Forest) and Awaken the Woods. Counter doublers stack on Bumi's trigger (Hardened Scales, Branching Evolution, Dr. Joseph M'Benga, The Earth Crystal, Doubling Season, Vorinclex, Innkeeper's Talent, Ouroboroid), and extra land drops plus landfall doublers (Azusa, Burgeoning, Ancient Greenwarden, Traveling Chocobo) keep adding bodies. Earthbent lands return when they die, so damage wipes cost little. Draw reads the biggest power (Return of the Wildspeaker, Rishkar's Expertise) and Craterhoof Behemoth ends it. Distinct from deck 13 (4c Standard earthbend ramp): mono-green Brawl, and the payoff is counter multiplication on lands.
+#: tier: A — PROVISIONAL. The metrics floor is A: interaction 12 against the scaled 12 (exactly on the line) and card advantage 10, a sum of 22 against 19. Interaction is bites and fights off grown land creatures plus flexible artifact and enchantment hate (Archdruid's Charm, Cankerbloom); 5 of 12 can hit a noncreature, one exiles, and Kenrith's Transformation answers anything that fights can't kill. The engine is invisible to the floor: Bumi's per-attack counters on every land creature, multiplied by eight counter multipliers. The weak spot is a narrow interaction margin (one cut drops the floor to B) and no instant-speed protection beyond Heroic Intervention. Untested: the letter rests on the floor, not on games.
+#: archetype: Mono-green land-creature counters around Bumi, Eclectic Earthbender (whenever he attacks, two +1/+1 counters on EACH land creature you control). Lands become creatures through earthbend (Toph, Solid Ground, Earthbending Student, Badgermole Cub, Waker of the Wilds, The Legend of Kyoshi), Nissa, Who Shakes the World, Wildgrove Summoner's Forest Treefolk, Ashaya (every nontoken creature is a Forest) and Awaken the Woods. Counter doublers stack on Bumi's trigger (Hardened Scales, Branching Evolution, Dr. Joseph M'Benga, The Earth Crystal, Doubling Season, Vorinclex, Innkeeper's Talent, Ouroboroid), and extra land drops plus landfall doublers (Azusa, Burgeoning, Ancient Greenwarden, Traveling Chocobo) keep adding bodies. Earthbent lands return when they die, so damage wipes cost little. Draw reads the biggest power (Return of the Wildspeaker, Last March of the Ents) and Craterhoof Behemoth ends it. Distinct from deck 13 (4c Standard earthbend ramp): mono-green Brawl, and the payoff is counter multiplication on lands.
 #: protect: Ashaya, Soul of the Wild; Earthbending Student; Badgermole Cub; Ancient Greenwarden; Traveling Chocobo; Doubling Season; Branching Evolution
-#: notes: Drafted 2026-12-13 from the owner's 143-card pile (/pile-analysis, `.cycle/bumi-earth-analysis.md`, board builds/bumi-earth). Framework: grade an enabler by how many land creatures it makes and whether they persist; counter multipliers are worth (land creatures x attacks). Interaction and card advantage came from outside the pile (the pile held one removal spell). Bench (first in): Avatar Kyoshi, Verdant Kraken, Lumra, Overlord of the Hauntwoods, Kami of Whispered Hopes, Roaring Earth, Loading Zone, Shang-Chi, Doc Samson, Avabruck Caretaker, Mythweaver Poq, Multani. Hexdrinker and Baloth Prime (in the pile, on Arena) are missing from card-pool.csv until a REFETCH refresh.
+#: notes: Drafted 2026-12-13 from the owner's 143-card pile (/pile-analysis, `.cycle/bumi-earth-analysis.md`, board builds/bumi-earth). Framework: grade an enabler by how many land creatures it makes and whether they persist; counter multipliers are worth (land creatures x attacks). Interaction and card advantage came from outside the pile (the pile held one removal spell). Bench (first in): Avatar Kyoshi, Verdant Kraken, Lumra, Overlord of the Hauntwoods, Kami of Whispered Hopes, Roaring Earth, Loading Zone, Shang-Chi, Doc Samson, Avabruck Caretaker, Mythweaver Poq, Multani. Round 1 (2026-12-13, owner's board marks): −Bite Down +Archdruid's Charm, −Primal Might +Hunter's Talent, −Pick Your Poison +Cankerbloom, −Season of Gathering +Bushwhack, −Thrashing Brontodon +Kenrith's Transformation (more flexible answers, interaction held at 12), −Cracked Earth Technique +Verdant Kraken, −Rishkar's Expertise +Last March of the Ents, −Colossal Majesty +Tribute to the World Tree, −Mole Man +Overlord of the Hauntwoods, −Wrenn and Seven +Waker of the Wilds, −Kodama of the West Tree +Mythweaver Poq. Under consideration: Avatar Kyoshi, Blossoming Tortoise, Shang-Chi, Primal Adversary. Benched by the owner: Stable Wormhole, Through the Forest Gate, Tifa Lockhart, Tireless Provisioner, Kyoshi Warrior Exemplars, Leatherhead, Nature's Will, Nissa, Vital Force, Starship Enterprise, Syndicate Liquidators. Hexdrinker and Baloth Prime (in the pile, on Arena) are missing from card-pool.csv until a REFETCH refresh.
 
 # Commander
 1 Bumi, Eclectic Earthbender (TLE) 248
@@ -14,7 +14,7 @@
 # Nonland
 1 Toph, Earthbending Master (TLE) 145
 1 Solid Ground (TLE) 142
-1 Cracked Earth Technique (TLE) 135
+1 Verdant Kraken (FRA) 118
 1 Earthbending Student (TLE) 249
 1 Rockalanche (TLA) 192
 1 Earthbender Ascension (TLA) 175
@@ -29,7 +29,7 @@
 1 Earth Kingdom General (TLA) 173
 1 The Boulder, Ready to Rumble (TLA) 168
 1 Badgermole (TLA) 166
-1 Kodama of the West Tree (J25) 78
+1 Mythweaver Poq (YLCI) 19
 1 Earth Rumble (TLA) 174
 1 Druid Class (AFR) 180
 1 Hardened Scales (KTK) 133
@@ -47,32 +47,32 @@
 1 Burgeoning (SPG) 126
 1 Ancient Greenwarden (J25) 627
 1 Traveling Chocobo (FIN) 210
-1 Mole Man, Moloid Master (MSH) 177
+1 Overlord of the Hauntwoods (DSK) 194
 1 Undergrowth Recon (MKM) 181
 1 Loot, Exuberant Explorer (FDN) 106
 1 Captain Kathryn Janeway (TRK) 187
-1 Wrenn and Seven (MID) 208
+1 Waker of the Wilds (XLN) 215
 1 The Earth King (TLA) 172
 1 Tireless Tracker (J25) 729
 1 The Great Henge (ELD) 161
 1 Beast Within (MAR) 75
 1 Ram Through (IKO) 170
 1 Tail Swipe (J25) 721
-1 Primal Might (FDN) 766
-1 Pick Your Poison (SOA) 55
+1 Hunter's Talent (BLB) 179
+1 Cankerbloom (ONE) 161
 1 Inscription of Abundance (ZNR) 186
-1 Thrashing Brontodon (FDN) 560
+1 Kenrith's Transformation (ELD) 164
 1 Kogla, the Titan Ape (IKO) 162
 1 Tranquil Frillback (MAT) 24
 1 Heroic Intervention (M21) 188
-1 Bite Down (FDN) 212
+1 Archdruid's Charm (MKM) 151
 1 Craterhoof Behemoth (TDM) 138
 1 Greensleeves, Maro-Sorcerer (DMC) 27
 1 Return of the Wildspeaker (ELD) 172
-1 Rishkar's Expertise (KLR) 180
+1 Last March of the Ents (LTR) 172
 1 Shamanic Revelation (SOA) 57
-1 Colossal Majesty (M19) 173
-1 Season of Gathering (BLB) 192
+1 Tribute to the World Tree (MOM) 211
+1 Bushwhack (BRO) 174
 1 Garruk's Uprising (M21) 186
 
 # Lands
