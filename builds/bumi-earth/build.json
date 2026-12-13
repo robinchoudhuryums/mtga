@@ -1172,10 +1172,10 @@
  ],
  "reasons": {
   "Toph, Earthbending Master": {
-   "group": "Earthbend engine",
-   "text": "Each land drop gives an experience counter, and every attack earthbends X for the count. A new and bigger land creature every turn (rule 1), and the attack trigger lines up with Bumi's own.",
+   "group": "",
+   "text": "An experience counter per land entry; fetches roughly double her earthbend size every attack.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Solid Ground": {
@@ -1214,17 +1214,17 @@
    }
   },
   "Rockalanche": {
-   "group": "Earthbend engine",
-   "text": "Earthbend X for your Forest count (about 30 in mono-green), then flashback for {5}{G}. Two large land creatures from one card.",
+   "group": "",
+   "text": "Earthbend X for your Forests, which dropped to 23 basics plus whatever the fetches find. Still decent, but it's the weakest earthbend card now that Waker and Avatar Kyoshi repeat the effect.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Earthbender Ascension": {
-   "group": "Earthbend engine",
-   "text": "Earthbends 2 and fetches a basic tapped (ramp), then after four landfalls each land drop puts a counter on a creature and gives trample.",
+   "group": "",
+   "text": "Earthbends 2 and fetches a basic; its quest fills fast with fetch double-entries, then every land entry puts a counter and trample on a creature.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Badgermole Cub": {
@@ -1284,10 +1284,10 @@
    }
   },
   "Hardened Scales": {
-   "group": "Counter multipliers",
-   "text": "+1 on every counter placement on a creature: Bumi's +2 becomes +3 on each land creature, and each earthbend gets one extra (rule 2).",
+   "group": "",
+   "text": "Still +1 on every creature counter placement, but it is now the weakest of nine counter multipliers (Branching Evolution, M'Benga, The Earth Crystal, Doubling Season, Vorinclex, Shang-Chi, Innkeeper's Talent level 3, Solid Ground). The first one to cut if a slot is needed.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Azusa, Lost but Seeking": {
@@ -1312,10 +1312,10 @@
    }
   },
   "Ramunap Excavator": {
-   "group": "Land recursion",
-   "text": "Play lands from your graveyard. Brings back fetched or sacrificed lands, and pairs with Genesis Device and Evolving Wilds-style lands.",
+   "group": "",
+   "text": "Plays lands from the graveyard on a 3-drop: every cracked fetch can be replayed with a spare land drop.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Sandman, Shifting Scoundrel": {
@@ -1326,10 +1326,10 @@
    }
   },
   "Toph, the Blind Bandit": {
-   "group": "Earthbend engine",
-   "text": "Earthbends 2, and her power equals the +1/+1 counters on your lands. After two Bumi attacks she's often 10+ power.",
+   "group": "",
+   "text": "Earthbends 2, and her power counts every +1/+1 counter on your lands; with Bumi and the doublers she's often the biggest attacker.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Nature's Will": {
@@ -1340,10 +1340,10 @@
    }
   },
   "Mythweaver Poq": {
-   "group": "Landfall",
-   "text": "Each turn's first land drop conjures a duplicate of that land: double land count and double landfall. Its body is lands-sized.",
+   "group": "",
+   "text": "Duplicates the first nontoken land each turn: a fetch drop becomes two fetches, i.e. four land entries.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Kyoshi Warrior Exemplars": {
@@ -1375,10 +1375,10 @@
    }
   },
   "Multani, Yavimaya's Avatar": {
-   "group": "Land creatures",
-   "text": "+1/+1 per land on the battlefield and in the graveyard: 40+ power late, with reach and trample, and it recurs. A finisher.",
+   "group": "",
+   "text": "+1/+1 per land on the battlefield AND in your graveyard; cracked fetches grow it further. Reach, trample, and it returns itself from the graveyard.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Tectonic Split": {
@@ -1396,17 +1396,17 @@
    }
   },
   "Tifa Lockhart": {
-   "group": "Landfall",
-   "text": "A 2-drop trampler whose power doubles on each land drop. With Azusa it hits hard, but it's a single creature, not a land.",
+   "group": "",
+   "text": "A 2-drop trampler whose power doubles on EACH land entry: a fetch quadruples it.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Evolution Sage": {
-   "group": "Counter multipliers",
-   "text": "Each land drop proliferates: +1 counter on EVERY land creature, and doubled with Greenwarden. The best counter engine in the pile (rules 2, 3).",
+   "group": "",
+   "text": "Each land entry proliferates every land creature and counter. Fetches double the entries, and Greenwarden or Chocobo double the triggers again.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Territorial Scythecat": {
@@ -1417,17 +1417,17 @@
    }
   },
   "Tireless Tracker": {
-   "group": "Card advantage",
-   "text": "A Clue every land drop, growing when you crack them. Card advantage that scales with rule 3.",
+   "group": "",
+   "text": "Two Clues per fetch (the fetch and the land it finds), and every cracked Clue grows it. The fetches made it better than when it was graded; its cost is still {2} per card.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Tireless Provisioner": {
-   "group": "Ramp",
-   "text": "A Treasure or Food every land drop: ramp that scales with extra land drops (rule 3).",
+   "group": "",
+   "text": "A Treasure (or Food) per land entry, two per fetch: steady ramp.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Undergrowth Champion": {
@@ -1438,38 +1438,38 @@
    }
   },
   "Mightform Harmonizer": {
-   "group": "Pump",
-   "text": "Each land drop doubles a creature's power until end of turn: a finisher on a land creature already grown by Bumi. Warp lets you flash in the landfall burst for {2}{G}.",
+   "group": "",
+   "text": "Each land entry doubles a creature's power until end of turn; a fetch doubles it twice. One land drop turns a 10-power land creature into 40.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Greensleeves, Maro-Sorcerer": {
-   "group": "Landfall",
-   "text": "A 3/3 Badger every land drop on a body sized to your land count. Turns extra land drops (Azusa, Burgeoning) into an army.",
+   "group": "",
+   "text": "With seven fetch lands, most land drops are now TWO land entries, so Greensleeves makes two 3/3 Badgers per fetch (four with Greenwarden or Chocobo out). One of the best landfall payoffs in the list now.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Syndicate Liquidators": {
-   "group": "Counter multipliers",
-   "text": "Each land drop puts two counters on a target creature, land creatures included. Good on a trample body; five mana.",
+   "group": "",
+   "text": "Two counters on a creature per land entry, four per fetch; five mana.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Glacier Godmaw": {
-   "group": "Pump",
-   "text": "Each land drop gives the team +1/+1, vigilance and haste; the Lander on entry fetches a land to trigger it. Seven mana.",
+   "group": "",
+   "text": "Each land entry gives the team +1/+1, vigilance and haste; fetches make it +2/+2 per drop. Seven mana.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Sapling Nursery": {
-   "group": "Landfall",
-   "text": "Costs {1} less per Forest, so often two or three mana; a 3/4 reach Treefolk every land drop. Its exile ability protects Forests, i.e. your land creatures, from a wipe.",
+   "group": "",
+   "text": "A 3/4 reach Treefolk per land entry, two per fetch; costs {1} less per Forest. Its exile ability makes your Forests and Treefolk indestructible for a turn.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Gilt-Leaf Alchemist": {
@@ -1536,10 +1536,10 @@
    }
   },
   "Jake Sisko, War Correspondent": {
-   "group": "Landfall",
-   "text": "Life per land drop, and a Clue on the second each turn. With Azusa it draws; otherwise minor.",
+   "group": "",
+   "text": "Life per land entry and a Clue on the second each turn, which every fetch delivers.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Springheart Nantuko": {
@@ -1557,17 +1557,17 @@
    }
   },
   "Omnath, Locus of the Void": {
-   "group": "Ramp",
-   "text": "Seven mana; each land drop adds {C}{C} that doesn't empty. Ramp late, when ramp matters less.",
+   "group": "",
+   "text": "{C}{C} per land entry, four per fetch, kept as colorless. A big late mana engine for Waker's X, but seven mana.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Starship Enterprise": {
-   "group": "Card advantage",
-   "text": "Each land drop adds four charge counters; at 16 it is a flying creature that draws cards equal to the damage it deals. Doubling Season and Vorinclex double the charge counters.",
+   "group": "",
+   "text": "Four charge counters per land entry, so a single fetch is eight, and Doubling Season, Vorinclex or Innkeeper's Talent double those. It reaches 16 (a flying creature that draws cards equal to its combat damage) in a turn or two.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Weather Maker": {
@@ -1592,10 +1592,10 @@
    }
   },
   "Roiling Canopy": {
-   "group": "Lands",
-   "text": "With five other Forests, each Forest drop gives +3/+3. Mono-green meets that by turn five.",
+   "group": "",
+   "text": "+3/+3 on each Forest entering with five other Forests; fetches now bring Forests in twice as often, but it enters tapped.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Kodama of the West Tree": {
@@ -1606,10 +1606,10 @@
    }
   },
   "Tribute to the World Tree": {
-   "group": "Card advantage",
-   "text": "A creature entering either draws a card (power 3+) or gets two counters. Earthbent lands don't enter, so it reads only creature casts. Card flow.",
+   "group": "",
+   "text": "Card draw on power-3+ creature casts, or counters on small ones. Land creatures never enter, so it reads only your ~25 creature casts.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Yedora, Grave Gardener": {
@@ -1627,10 +1627,10 @@
    }
   },
   "Wrenn and Seven": {
-   "group": "Landfall",
-   "text": "+1 pulls lands to hand; 0 drops all of them at once, a landfall burst; −3 makes a Treefolk sized to your land count.",
+   "group": "",
+   "text": "+1 pulls lands to hand; 0 drops all of them (a landfall burst); −3 makes a Treefolk sized to your land count.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Fangorn, Tree Shepherd": {
@@ -1655,17 +1655,17 @@
    }
   },
   "Lumra, Bellow of the Woods": {
-   "group": "Land recursion",
-   "text": "Mills four, then returns EVERY land from your graveyard: a landfall burst on a body sized to your land count, with vigilance.",
+   "group": "",
+   "text": "Mills four, then returns EVERY land from your graveyard. With fetches cracked all game that's often six-plus land entries at once (doubled by Greenwarden/Chocobo), on a body sized to your land count.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Aftermath Analyst": {
-   "group": "Land recursion",
-   "text": "Mills three; later, sacrifice it to return every land from the graveyard. Cheap recursion.",
+   "group": "",
+   "text": "Mills three, then sacrifices to return every land from your graveyard. A cheap Lumra for a fetch-heavy graveyard.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Loot, Exuberant Explorer": {
@@ -1683,10 +1683,10 @@
    }
   },
   "Undergrowth Recon": {
-   "group": "Land recursion",
-   "text": "Returns a land from the graveyard every upkeep: a free extra land drop and landfall trigger each turn.",
+   "group": "",
+   "text": "Returns a land from your graveyard every upkeep. With seven fetches that's a cracked fetch back each turn: two more land entries per turn for no card and no land drop (it arrives tapped, so crack it the following turn).",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Hexhaven Invigorator": {
@@ -1725,10 +1725,10 @@
    }
   },
   "Last March of the Ents": {
-   "group": "Card advantage",
-   "text": "Draw for your greatest toughness (a grown land creature), then put creatures from hand onto the battlefield. Eight mana, but a full refill.",
+   "group": "",
+   "text": "A big refill (draws for your greatest toughness) at eight mana. The Castle Garenbrig, Badgermole Cub and Nissa mana make it castable, but it's the slowest draw spell.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Through the Forest Gate": {
@@ -1746,10 +1746,10 @@
    }
   },
   "Druid Class": {
-   "group": "Extra lands",
-   "text": "Life on land drops, level 2 gives an extra land drop, and level 3 makes a land a haste creature with P/T equal to your land count: a permanent land creature (rule 1).",
+   "group": "",
+   "text": "Life per land entry, an extra land drop at level 2 (useful for fetch replays), and a lands-sized creature at level 3 after eight mana. Slow next to Azusa and Loot.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Braulios of Pheres Band": {
@@ -1837,10 +1837,10 @@
    }
   },
   "Temporal Anomaly": {
-   "group": "Lands",
-   "text": "Sacrifices itself late to mill four, keep a permanent and make a New Planet land. Colorless mana is a cost in mono-green.",
+   "group": "",
+   "text": "A sacrifice land: later it mills four, keeps a permanent and makes a New Planet land token (a land entry), and goes to the graveyard for replay. Colorless mana is the cost.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Replicator": {
@@ -1865,10 +1865,10 @@
    }
   },
   "Captain Kathryn Janeway": {
-   "group": "Extra lands",
-   "text": "An extra land drop, and every creature entering explores: lands to hand or counters.",
+   "group": "",
+   "text": "An extra land drop (more fetch replays), and creatures that enter explore. Land creatures don't enter, so the explore half is mostly idle.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Path of Discovery": {
@@ -1914,10 +1914,10 @@
    }
   },
   "Bristly Bill, Spine Sower": {
-   "group": "Counter multipliers",
-   "text": "A counter on any creature every land drop, and {3}{G}{G} DOUBLES the +1/+1 counters on every creature you control: one activation after a Bumi attack ends the game.",
+   "group": "",
+   "text": "A counter on any creature per land entry, twice per fetch. Its {3}{G}{G} doubling of every creature's counters is the finisher.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Innkeeper's Talent": {
@@ -1928,10 +1928,10 @@
    }
   },
   "Roaring Earth": {
-   "group": "Earthbend engine",
-   "text": "A counter on a creature or Vehicle every land drop; channelled from hand, it turns a land into a haste creature with X counters, an instant-speed earthbend.",
+   "group": "",
+   "text": "A counter on a creature per land entry (two per fetch), or channel it as an instant earthbend X.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Arwen, Weaver of Hope": {
@@ -1970,10 +1970,10 @@
    }
   },
   "Kami of Whispered Hopes": {
-   "group": "Counter multipliers",
-   "text": "+1 on every counter placement on ANY permanent, and it taps for mana equal to its power. A Hardened Scales that ramps.",
+   "group": "",
+   "text": "+1 per counter placement and mana equal to its power. The deck already runs nine counter multipliers.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Yorvo, Lord of Garenbrig": {
@@ -1998,10 +1998,10 @@
    }
   },
   "Earth Kingdom General": {
-   "group": "Earthbend engine",
-   "text": "Earthbends 2, and gains life equal to the counters placed once each turn. With Bumi's attack that's often 10+ life.",
+   "group": "",
+   "text": "Earthbends 2, plus life once a turn when you place counters. A filler earthbend now.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Forgotten Ancient": {
@@ -2012,10 +2012,10 @@
    }
   },
   "Loading Zone": {
-   "group": "Counter multipliers",
-   "text": "Doubles all counters on creatures, Spacecraft and Planets. Warp {G} lets you cast it for one mana for just the Bumi-attack turn.",
+   "group": "",
+   "text": "Doubles counters for one turn with warp {G}; the deck already runs nine multipliers.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Ouroboroid": {
@@ -2068,10 +2068,10 @@
    }
   },
   "Doc Samson, Super Psychiatrist": {
-   "group": "Counter multipliers",
-   "text": "+1 on every counter placement on any permanent, and taps for mana equal to its power.",
+   "group": "",
+   "text": "+1 counters and mana; redundant with nine multipliers in.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Shang-Chi, Martial Mentor": {
@@ -2145,10 +2145,10 @@
    }
   },
   "The Boulder, Ready to Rumble": {
-   "group": "Earthbend engine",
-   "text": "Each attack earthbends X for your creatures with power 4+, and after one Bumi attack every land creature qualifies.",
+   "group": "",
+   "text": "Its attack earthbend overlaps Toph, Waker and Avatar Kyoshi. A cut candidate.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Badgermole": {
@@ -2278,10 +2278,10 @@
    }
   },
   "Titania, Voice of Gaea": {
-   "group": "Spice (outside)",
-   "text": "Life when lands hit your graveyard, and melds with Argoth (in the pile) into a land-counting giant. A two-card spice package.",
+   "group": "",
+   "text": "2 life per land hitting the graveyard (every cracked fetch), and with four lands in the graveyard it melds with Argoth, Sanctum of Nature (already in the deck) into Titania, Gaea Incarnate. Fetches make the meld realistic.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Return of the Wildspeaker": {
@@ -2299,17 +2299,17 @@
    }
   },
   "Shamanic Revelation": {
-   "group": "Card advantage (outside)",
-   "text": "A card per creature you control, land creatures included, plus 4 life per creature with power 4+. A wide land board makes it draw five or more.",
+   "group": "",
+   "text": "A card per creature, land creatures included: five to ten cards late. Plus 4 life per power-4+ creature.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Colossal Majesty": {
-   "group": "Card advantage (outside)",
-   "text": "A card every upkeep while you control a creature with power 4+, which any grown land creature is. Repeatable card advantage for three mana.",
+   "group": "",
+   "text": "A card each upkeep with a 4-power creature; you preferred Garruk's Uprising, and the deck has enough draw.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Season of Gathering": {
@@ -2320,10 +2320,10 @@
    }
   },
   "Garruk's Uprising": {
-   "group": "Card advantage (outside)",
-   "text": "Owned. Every creature has trample, and each power-4+ creature entering draws a card. The trample half matters more: land creatures have no evasion.",
+   "group": "",
+   "text": "Trample for every creature (land creatures have no evasion of their own), and draws on power-4+ entries. Badgermole already gives trample to creatures with counters.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "3fc6bfb2931b"
    }
   },
   "Waker of the Wilds": {
@@ -2369,38 +2369,38 @@
    }
   },
   "Lotus Cobra": {
-   "group": "Sweep 2 (outside the pile)",
-   "text": "A mana per land drop: with Azusa and Burgeoning, a burst of mana on the turn you play several lands.",
+   "group": "",
+   "text": "A mana per land entry: two per fetch, more with Azusa. Explosive with Waker of the Wilds' X cost.",
    "graded_at": {
-    "119": "51e62c06f871"
+    "119": "3fc6bfb2931b"
    }
   },
   "Exploration": {
-   "group": "Sweep 2 (outside the pile)",
-   "text": "One mana: an extra land drop every turn. Azusa's effect on an enchantment that dodges creature removal.",
+   "group": "",
+   "text": "One mana for an extra land drop every turn: another fetch replay or land from hand.",
    "graded_at": {
-    "119": "51e62c06f871"
+    "119": "3fc6bfb2931b"
    }
   },
   "Scute Swarm": {
-   "group": "Sweep 2 (outside the pile)",
-   "text": "Insects on each land drop, then copies of itself once you have six lands. Exponential, but the tokens aren't land creatures.",
+   "group": "",
+   "text": "An Insect per land entry, then copies of itself at six lands: with fetches it grows exponentially. The tokens aren't land creatures, so Bumi doesn't grow them.",
    "graded_at": {
-    "119": "51e62c06f871"
+    "119": "3fc6bfb2931b"
    }
   },
   "Rampaging Baloths": {
-   "group": "Sweep 2 (outside the pile)",
-   "text": "Owned. A 4/4 Beast every land drop; six mana. Greensleeves does this cheaper.",
+   "group": "",
+   "text": "Owned. A 4/4 per land entry, two per fetch. Six mana.",
    "graded_at": {
-    "119": "51e62c06f871"
+    "119": "3fc6bfb2931b"
    }
   },
   "Zendikar's Roil": {
-   "group": "Sweep 2 (outside the pile)",
-   "text": "A 2/2 every land drop. A slower Greensleeves without the body.",
+   "group": "",
+   "text": "A 2/2 per land entry, two per fetch.",
    "graded_at": {
-    "119": "51e62c06f871"
+    "119": "3fc6bfb2931b"
    }
   },
   "Tendril of the Mycotyrant": {
@@ -2425,24 +2425,24 @@
    }
   },
   "Splendid Reclamation": {
-   "group": "Sweep 2 (outside the pile)",
-   "text": "Returns every land from your graveyard. A landfall burst once lands have died or been fetched; Lumra on a sorcery.",
+   "group": "",
+   "text": "Lumra's land return on a four-mana sorcery: every cracked fetch comes back as a landfall burst.",
    "graded_at": {
-    "119": "51e62c06f871"
+    "119": "3fc6bfb2931b"
    }
   },
   "Oracle of Mul Daya": {
-   "group": "Sweep 2 (outside the pile)",
-   "text": "An extra land drop and play lands off the top of your library: card advantage and landfall at once.",
+   "group": "",
+   "text": "An extra land drop and play lands off the top: card advantage and more fetch drops.",
    "graded_at": {
-    "119": "51e62c06f871"
+    "119": "3fc6bfb2931b"
    }
   },
   "Dryad of the Ilysian Grove": {
-   "group": "Sweep 2 (outside the pile)",
-   "text": "Owned. An extra land drop; lands become every basic type, irrelevant in mono-green.",
+   "group": "",
+   "text": "Owned. An extra land drop each turn; the basic-type clause does nothing in mono-green.",
    "graded_at": {
-    "119": "51e62c06f871"
+    "119": "3fc6bfb2931b"
    }
   },
   "Marwyn, the Preserver": {
@@ -2474,10 +2474,10 @@
    }
   },
   "Bushwhack": {
-   "group": "Interaction upgrades",
-   "text": "Owned. One mana: fight, or fetch a basic to hand. A cheap answer that becomes a land drop when there's nothing to fight.",
+   "group": "",
+   "text": "Owned. A one-mana fight or a basic to hand. Replaced by Fall of Gil-galad.",
    "graded_at": {
-    "119": "51e62c06f871"
+    "119": "3fc6bfb2931b"
    }
   },
   "Kenrith's Transformation": {
@@ -2607,10 +2607,10 @@
    }
   },
   "Case of the Locked Hothouse": {
-   "group": "Keyword sweep",
-   "text": "An extra land drop each turn; solved at seven lands (easy here), you can play lands and cast creatures and enchantments off the top of your library. Card advantage that keeps feeding landfall.",
+   "group": "",
+   "text": "An extra land drop every turn (another fetch replay); solved at seven lands, you play lands and cast creatures and enchantments off the top of the library. Extra land drops are now the limit on fetch loops.",
    "graded_at": {
-    "119": "fcd53948f318"
+    "119": "3fc6bfb2931b"
    }
   },
   "Worldweave": {
@@ -2726,17 +2726,17 @@
    }
   },
   "Evolving Wilds": {
-   "group": "Fetch lands and land loops",
-   "text": "Owned. Double landfall, but the basic arrives tapped. Take the five untapped fetches first.",
+   "group": "",
+   "text": "Owned. More double landfall, but the basic arrives tapped; with seven fetches in, this is the eighth.",
    "graded_at": {
-    "119": "fcd53948f318"
+    "119": "3fc6bfb2931b"
    }
   },
   "Terramorphic Expanse": {
-   "group": "Fetch lands and land loops",
-   "text": "Owned. Evolving Wilds again: double landfall, basic arrives tapped.",
+   "group": "",
+   "text": "Owned. Evolving Wilds again; the eighth or ninth fetch.",
    "graded_at": {
-    "119": "fcd53948f318"
+    "119": "3fc6bfb2931b"
    }
   },
   "Bountiful Landscape": {
@@ -2747,10 +2747,10 @@
    }
   },
   "Elvish Reclaimer": {
-   "group": "Fetch lands and land loops",
-   "text": "{2},{T}, sacrifice a land: fetch ANY land, Boseiju or a fetch. A repeatable sac outlet that is itself a landfall engine, and a 3/4 for one once three lands are in the graveyard (fetches fill it fast).",
+   "group": "",
+   "text": "{2},{T}, sacrifice a land: fetch ANY land, including a fetch land, which then cracks: three land entries per activation, repeatable every turn. A 3/4 for one once three lands are in the graveyard, which the fetches guarantee.",
    "graded_at": {
-    "119": "fcd53948f318"
+    "119": "3fc6bfb2931b"
    }
   },
   "Zuran Orb": {
@@ -2761,17 +2761,17 @@
    }
   },
   "Crucible of Worlds": {
-   "group": "Fetch lands and land loops",
-   "text": "Play lands from your graveyard: a third copy of Greenwarden's recursion, on an artifact that dodges creature removal.",
+   "group": "",
+   "text": "Play lands from your graveyard: with Greenwarden and Tortoise, a third way to replay cracked fetches, and an artifact that survives creature removal.",
    "graded_at": {
-    "119": "fcd53948f318"
+    "119": "3fc6bfb2931b"
    }
   },
   "Springbloom Druid": {
-   "group": "Fetch lands and land loops",
-   "text": "Sacrifice a land on entry for two basics: three landfall triggers on a 3-drop body, and a land in the graveyard to replay.",
+   "group": "",
+   "text": "Sacrifice a land for two basics on entry: three land entries, and the sacrificed land (a fetch, ideally uncracked) goes to the graveyard for replay.",
    "graded_at": {
-    "119": "fcd53948f318"
+    "119": "3fc6bfb2931b"
    }
   }
  },
@@ -3004,6 +3004,86 @@
     "Waker of the Wilds",
     "Wildgrove Summoner",
     "Zanarkand, Ancient Metropolis"
+   ],
+   "3fc6bfb2931b": [
+    "Ancient Greenwarden",
+    "Archdruid's Charm",
+    "Argoth, Sanctum of Nature",
+    "Ashaya, Soul of the Wild",
+    "Avatar Kyoshi, Earthbender",
+    "Awaken the Woods",
+    "Azusa, Lost but Seeking",
+    "Ba Sing Se",
+    "Badgermole",
+    "Badgermole Cub",
+    "Beast Within",
+    "Blossoming Tortoise",
+    "Boseiju, Who Endures",
+    "Branching Evolution",
+    "Bristly Bill, Spine Sower",
+    "Bumi, Eclectic Earthbender",
+    "Cankerbloom",
+    "Captain Kathryn Janeway",
+    "Castle Garenbrig",
+    "Craterhoof Behemoth",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Druid Class",
+    "Earth Kingdom General",
+    "Earth Rumble",
+    "Earthbending Student",
+    "Escape Tunnel",
+    "Evolution Sage",
+    "Fabled Passage",
+    "Fall of Gil-galad",
+    "Forest",
+    "Garruk's Uprising",
+    "Germination Practicum",
+    "Greensleeves, Maro-Sorcerer",
+    "Hardened Scales",
+    "Heroic Intervention",
+    "Hunter's Talent",
+    "Innkeeper's Talent",
+    "Inscription of Abundance",
+    "Kenrith's Transformation",
+    "Kogla, the Titan Ape",
+    "Lair of the Hydra",
+    "Last March of the Ents",
+    "Loot, Exuberant Explorer",
+    "Misty Rainforest",
+    "Mythweaver Poq",
+    "Nissa, Who Shakes the World",
+    "Ouroboroid",
+    "Overlord of the Hauntwoods",
+    "Primal Adversary",
+    "Prismatic Vista",
+    "Ram Through",
+    "Return of the Wildspeaker",
+    "Rockalanche",
+    "Roiling Canopy",
+    "Shamanic Revelation",
+    "Shang-Chi, Martial Mentor",
+    "Solid Ground",
+    "Tail Swipe",
+    "The Boulder, Ready to Rumble",
+    "The Earth Crystal",
+    "The Earth King",
+    "The Great Henge",
+    "The Legend of Kyoshi",
+    "Tireless Tracker",
+    "Toph, Earthbending Master",
+    "Toph, the Blind Bandit",
+    "Tranquil Frillback",
+    "Traveling Chocobo",
+    "Tribute to the World Tree",
+    "Verdant Catacombs",
+    "Verdant Kraken",
+    "Vorinclex, Monstrous Raider",
+    "Waker of the Wilds",
+    "Wildgrove Summoner",
+    "Windswept Heath",
+    "Wooded Foothills",
+    "Zanarkand, Ancient Metropolis"
    ]
   }
  },
@@ -3011,7 +3091,7 @@
   "Toph, Earthbending Master": {
    "S": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Solid Ground": {
@@ -3046,14 +3126,14 @@
   },
   "Rockalanche": {
    "S": {
-    "m": "★★",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Earthbender Ascension": {
    "S": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Badgermole Cub": {
@@ -3106,8 +3186,8 @@
   },
   "Hardened Scales": {
    "S": {
-    "m": "★★★",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Azusa, Lost but Seeking": {
@@ -3131,7 +3211,7 @@
   "Ramunap Excavator": {
    "S": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Sandman, Shifting Scoundrel": {
@@ -3143,7 +3223,7 @@
   "Toph, the Blind Bandit": {
    "S": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Nature's Will": {
@@ -3155,7 +3235,7 @@
   "Mythweaver Poq": {
    "S": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Kyoshi Warrior Exemplars": {
@@ -3185,7 +3265,7 @@
   "Multani, Yavimaya's Avatar": {
    "S": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Tectonic Split": {
@@ -3202,14 +3282,14 @@
   },
   "Tifa Lockhart": {
    "S": {
-    "m": "★",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Evolution Sage": {
    "S": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Territorial Scythecat": {
@@ -3221,13 +3301,13 @@
   "Tireless Tracker": {
    "S": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Tireless Provisioner": {
    "S": {
-    "m": "★",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Undergrowth Champion": {
@@ -3238,32 +3318,32 @@
   },
   "Mightform Harmonizer": {
    "S": {
-    "m": "★",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Greensleeves, Maro-Sorcerer": {
    "S": {
-    "m": "★★",
-    "graded_at": null
+    "m": "★★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Syndicate Liquidators": {
    "S": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Glacier Godmaw": {
    "S": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Sapling Nursery": {
    "S": {
-    "m": "★",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Gilt-Leaf Alchemist": {
@@ -3322,8 +3402,8 @@
   },
   "Jake Sisko, War Correspondent": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Springheart Nantuko": {
@@ -3340,14 +3420,14 @@
   },
   "Omnath, Locus of the Void": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Starship Enterprise": {
    "S": {
-    "m": "★",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Weather Maker": {
@@ -3371,7 +3451,7 @@
   "Roiling Canopy": {
    "S": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Kodama of the West Tree": {
@@ -3383,7 +3463,7 @@
   "Tribute to the World Tree": {
    "S": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Yedora, Grave Gardener": {
@@ -3401,7 +3481,7 @@
   "Wrenn and Seven": {
    "S": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Fangorn, Tree Shepherd": {
@@ -3424,14 +3504,14 @@
   },
   "Lumra, Bellow of the Woods": {
    "S": {
-    "m": "★★",
-    "graded_at": null
+    "m": "★★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Aftermath Analyst": {
    "S": {
-    "m": "★",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Loot, Exuberant Explorer": {
@@ -3448,8 +3528,8 @@
   },
   "Undergrowth Recon": {
    "S": {
-    "m": "★★",
-    "graded_at": null
+    "m": "★★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Hexhaven Invigorator": {
@@ -3485,7 +3565,7 @@
   "Last March of the Ents": {
    "S": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Through the Forest Gate": {
@@ -3502,8 +3582,8 @@
   },
   "Druid Class": {
    "S": {
-    "m": "★★",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Braulios of Pheres Band": {
@@ -3580,8 +3660,8 @@
   },
   "Temporal Anomaly": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Replicator": {
@@ -3604,8 +3684,8 @@
   },
   "Captain Kathryn Janeway": {
    "S": {
-    "m": "★★",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Path of Discovery": {
@@ -3647,7 +3727,7 @@
   "Bristly Bill, Spine Sower": {
    "S": {
     "m": "★★★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Innkeeper's Talent": {
@@ -3659,7 +3739,7 @@
   "Roaring Earth": {
    "S": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Arwen, Weaver of Hope": {
@@ -3694,8 +3774,8 @@
   },
   "Kami of Whispered Hopes": {
    "S": {
-    "m": "★★",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Yorvo, Lord of Garenbrig": {
@@ -3718,8 +3798,8 @@
   },
   "Earth Kingdom General": {
    "S": {
-    "m": "★★",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Forgotten Ancient": {
@@ -3730,8 +3810,8 @@
   },
   "Loading Zone": {
    "S": {
-    "m": "★★",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Ouroboroid": {
@@ -3778,8 +3858,8 @@
   },
   "Doc Samson, Super Psychiatrist": {
    "S": {
-    "m": "★★",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Shang-Chi, Martial Mentor": {
@@ -3844,8 +3924,8 @@
   },
   "The Boulder, Ready to Rumble": {
    "S": {
-    "m": "★★",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Badgermole": {
@@ -3958,8 +4038,8 @@
   },
   "Titania, Voice of Gaea": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Return of the Wildspeaker": {
@@ -3977,13 +4057,13 @@
   "Shamanic Revelation": {
    "S": {
     "m": "★★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Colossal Majesty": {
    "S": {
-    "m": "★★",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Season of Gathering": {
@@ -3995,7 +4075,7 @@
   "Garruk's Uprising": {
    "S": {
     "m": "★",
-    "graded_at": null
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Waker of the Wilds": {
@@ -4036,32 +4116,32 @@
   },
   "Lotus Cobra": {
    "S": {
-    "m": "★",
-    "graded_at": "51e62c06f871"
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Exploration": {
    "S": {
-    "m": "★",
-    "graded_at": "51e62c06f871"
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Scute Swarm": {
    "S": {
-    "m": "◇",
-    "graded_at": "51e62c06f871"
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Rampaging Baloths": {
    "S": {
-    "m": "◇",
-    "graded_at": "51e62c06f871"
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Zendikar's Roil": {
    "S": {
-    "m": "◇",
-    "graded_at": "51e62c06f871"
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Tendril of the Mycotyrant": {
@@ -4084,20 +4164,20 @@
   },
   "Splendid Reclamation": {
    "S": {
-    "m": "◇",
-    "graded_at": "51e62c06f871"
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Oracle of Mul Daya": {
    "S": {
-    "m": "★",
-    "graded_at": "51e62c06f871"
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Dryad of the Ilysian Grove": {
    "S": {
-    "m": "◇",
-    "graded_at": "51e62c06f871"
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Marwyn, the Preserver": {
@@ -4126,8 +4206,8 @@
   },
   "Bushwhack": {
    "S": {
-    "m": "★★",
-    "graded_at": "51e62c06f871"
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Kenrith's Transformation": {
@@ -4240,8 +4320,8 @@
   },
   "Case of the Locked Hothouse": {
    "S": {
-    "m": "★★",
-    "graded_at": "fcd53948f318"
+    "m": "★★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Worldweave": {
@@ -4342,14 +4422,14 @@
   },
   "Evolving Wilds": {
    "S": {
-    "m": "★★",
-    "graded_at": "fcd53948f318"
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Terramorphic Expanse": {
    "S": {
-    "m": "★★",
-    "graded_at": "fcd53948f318"
+    "m": "★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Bountiful Landscape": {
@@ -4360,8 +4440,8 @@
   },
   "Elvish Reclaimer": {
    "S": {
-    "m": "★★",
-    "graded_at": "fcd53948f318"
+    "m": "★★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Zuran Orb": {
@@ -4372,14 +4452,14 @@
   },
   "Crucible of Worlds": {
    "S": {
-    "m": "★",
-    "graded_at": "fcd53948f318"
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   },
   "Springbloom Druid": {
    "S": {
-    "m": "★",
-    "graded_at": "fcd53948f318"
+    "m": "★★",
+    "graded_at": "3fc6bfb2931b"
    }
   }
  }
