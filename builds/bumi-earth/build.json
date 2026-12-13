@@ -973,6 +973,26 @@
    "name": "Outland Liberator // Frenzied Trapbreaker",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Nissa, Voice of Zendikar",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Garruk, Curse Breaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Garruk, Caller of Beasts",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Radagast the Brown",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1418,10 +1438,10 @@
    }
   },
   "Yedora, Grave Gardener": {
-   "group": "Value",
-   "text": "Dead nontoken creatures return as face-down Forests: more lands, but they aren't creatures.",
+   "group": "",
+   "text": "A dead nontoken creature returns as a face-down Forest land: that's a LANDFALL trigger (Greenwarden and Chocobo double it), and the new land can be earthbent into a land creature. Recursion into threats, but five mana for an effect that waits on deaths.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "51e62c06f871"
    }
   },
   "Wildgrove Summoner": {
@@ -2305,6 +2325,34 @@
    "graded_at": {
     "119": "51e62c06f871"
    }
+  },
+  "Nissa, Voice of Zendikar": {
+   "group": "Owner suggestions",
+   "text": "Three mana. −2 puts a counter on EACH creature, land creatures included, and your doublers multiply it: a second, smaller Bumi trigger. +1 makes chump-blocking Plants; −7 draws a card per land you control.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Garruk, Curse Breaker": {
+   "group": "Owner suggestions",
+   "text": "Owned. Draws whenever a power-4+ creature enters; −3 makes a 4/4 trampling Beast, which draws through his own static. +2 untaps two lands, so two land creatures that attacked can tap for mana again. −4 gives attackers +2/+2 and trample.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Garruk, Caller of Beasts": {
+   "group": "Owner suggestions",
+   "text": "+1 puts every creature in the top five into your hand, about one to two here, so it's card advantage. −3 drops a green creature. Six mana; Garruk, Curse Breaker fits better.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
+  },
+  "Radagast the Brown": {
+   "group": "Owner suggestions",
+   "text": "Digs X cards (the entering creature's mana value) for a creature with a new type each time a nontoken creature enters. This deck's threats are lands, which don't enter as creatures, so it fires less than it looks.",
+   "graded_at": {
+    "119": "51e62c06f871"
+   }
   }
  },
  "snapshots": {
@@ -2771,8 +2819,8 @@
   },
   "Yedora, Grave Gardener": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "51e62c06f871"
    }
   },
   "Wildgrove Summoner": {
@@ -3526,6 +3574,30 @@
    }
   },
   "Outland Liberator // Frenzied Trapbreaker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Nissa, Voice of Zendikar": {
+   "S": {
+    "m": "★★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Garruk, Curse Breaker": {
+   "S": {
+    "m": "★★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Garruk, Caller of Beasts": {
+   "S": {
+    "m": "★",
+    "graded_at": "51e62c06f871"
+   }
+  },
+  "Radagast the Brown": {
    "S": {
     "m": "◇",
     "graded_at": "51e62c06f871"
