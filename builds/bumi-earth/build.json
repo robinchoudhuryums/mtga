@@ -1168,6 +1168,31 @@
    "name": "Springbloom Druid",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Titania, Protector of Argoth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Redrock Sentinel",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Crawling Sensation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sylvan Safekeeper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Squirrel Wrangler",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2773,6 +2798,41 @@
    "graded_at": {
     "119": "3fc6bfb2931b"
    }
+  },
+  "Titania, Protector of Argoth": {
+   "group": "Land-sacrifice payoffs",
+   "text": "Owned. A 5/3 Elemental every time a land you control goes to the graveyard from the battlefield: every fetch you crack, every Reclaimer or Genesis Device sacrifice, every earthbent land that dies (it still returns), half your lands to Tectonic Split. The entry returns a land from your graveyard. The best payoff for this deck's land loops.",
+   "graded_at": {
+    "119": "d94a65e40aa0"
+   }
+  },
+  "Redrock Sentinel": {
+   "group": "Land-sacrifice payoffs",
+   "text": "Defender; {2},{T}, sacrifice a land: draw a card and make a Treasure. Sacrifice an earthbent land (it returns) or a cracked-and-replayed fetch for repeatable card advantage.",
+   "graded_at": {
+    "119": "d94a65e40aa0"
+   }
+  },
+  "Crawling Sensation": {
+   "group": "Land-sacrifice payoffs",
+   "text": "Mills two each upkeep (land cards for Lumra, Undergrowth Recon and Greenwarden), and an Insect the first time lands hit your graveyard each turn: every fetch turn.",
+   "graded_at": {
+    "119": "d94a65e40aa0"
+   }
+  },
+  "Sylvan Safekeeper": {
+   "group": "Land-sacrifice payoffs",
+   "text": "Sacrifice a land: shroud for a creature until end of turn. Protects Bumi or a big land creature at instant speed, and the land goes to the graveyard for recursion or Titania.",
+   "graded_at": {
+    "119": "d94a65e40aa0"
+   }
+  },
+  "Squirrel Wrangler": {
+   "group": "Land-sacrifice payoffs",
+   "text": "{1}{G}, sacrifice a land: two 1/1 Squirrels, or pump Squirrels. A sacrifice outlet that makes tokens, but the Squirrels don't feed Bumi.",
+   "graded_at": {
+    "119": "d94a65e40aa0"
+   }
   }
  },
  "snapshots": {
@@ -3164,6 +3224,86 @@
     "Windswept Heath",
     "Wooded Foothills",
     "Zanarkand, Ancient Metropolis"
+   ],
+   "d94a65e40aa0": [
+    "Ancient Greenwarden",
+    "Archdruid's Charm",
+    "Argoth, Sanctum of Nature",
+    "Ashaya, Soul of the Wild",
+    "Avatar Kyoshi, Earthbender",
+    "Awaken the Woods",
+    "Azusa, Lost but Seeking",
+    "Ba Sing Se",
+    "Badgermole Cub",
+    "Beast Within",
+    "Blossoming Tortoise",
+    "Boseiju, Who Endures",
+    "Branching Evolution",
+    "Bristly Bill, Spine Sower",
+    "Bumi, Eclectic Earthbender",
+    "Cankerbloom",
+    "Captain Kathryn Janeway",
+    "Case of the Locked Hothouse",
+    "Castle Garenbrig",
+    "Craterhoof Behemoth",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Earth Rumble",
+    "Earthbending Student",
+    "Elvish Reclaimer",
+    "Escape Tunnel",
+    "Evolution Sage",
+    "Fabled Passage",
+    "Fall of Gil-galad",
+    "Famished Worldsire",
+    "Forest",
+    "Garruk's Uprising",
+    "Genesis Device",
+    "Germination Practicum",
+    "Greensleeves, Maro-Sorcerer",
+    "Heroic Intervention",
+    "Hunter's Talent",
+    "Innkeeper's Talent",
+    "Inscription of Abundance",
+    "Kenrith's Transformation",
+    "Kogla, the Titan Ape",
+    "Lair of the Hydra",
+    "Last March of the Ents",
+    "Loot, Exuberant Explorer",
+    "Lotus Cobra",
+    "Misty Rainforest",
+    "Mythweaver Poq",
+    "Nissa, Who Shakes the World",
+    "Ouroboroid",
+    "Overlord of the Hauntwoods",
+    "Primal Adversary",
+    "Prismatic Vista",
+    "Ram Through",
+    "Return of the Wildspeaker",
+    "Rockalanche",
+    "Shamanic Revelation",
+    "Shang-Chi, Martial Mentor",
+    "Solid Ground",
+    "Tail Swipe",
+    "The Boulder, Ready to Rumble",
+    "The Earth Crystal",
+    "The Earth King",
+    "The Great Henge",
+    "The Legend of Kyoshi",
+    "Tireless Tracker",
+    "Toph, Earthbending Master",
+    "Toph, the Blind Bandit",
+    "Tranquil Frillback",
+    "Traveling Chocobo",
+    "Tribute to the World Tree",
+    "Undergrowth Recon",
+    "Verdant Catacombs",
+    "Verdant Kraken",
+    "Vorinclex, Monstrous Raider",
+    "Waker of the Wilds",
+    "Wildgrove Summoner",
+    "Windswept Heath",
+    "Wooded Foothills"
    ]
   }
  },
@@ -4540,6 +4680,36 @@
    "S": {
     "m": "★★",
     "graded_at": "3fc6bfb2931b"
+   }
+  },
+  "Titania, Protector of Argoth": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "d94a65e40aa0"
+   }
+  },
+  "Redrock Sentinel": {
+   "S": {
+    "m": "★",
+    "graded_at": "d94a65e40aa0"
+   }
+  },
+  "Crawling Sensation": {
+   "S": {
+    "m": "★",
+    "graded_at": "d94a65e40aa0"
+   }
+  },
+  "Sylvan Safekeeper": {
+   "S": {
+    "m": "★",
+    "graded_at": "d94a65e40aa0"
+   }
+  },
+  "Squirrel Wrangler": {
+   "S": {
+    "m": "◇",
+    "graded_at": "d94a65e40aa0"
    }
   }
  }

@@ -633,6 +633,8 @@ Psychic Corrosion,Enchantment,"Whenever you draw a card, each opponent mills two
 Satyr Enchanter,Creature — Satyr Druid,"Whenever you cast an enchantment spell, draw a card.",W/G,Satyr; Druid; card draw; enchantments,M19,223,Uncommon,117,,5.5,seed
 "Yarok, the Desecrated",Legendary Creature — Elemental Horror,"Deathtouch, lifelink
 If a permanent entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",U/B/G,Elemental; Horror; lifegain; lifelink; deathtouch; combat; removal,M20,220,Mythic,75-historic-brawl,,7.0,seed
+Elvish Reclaimer,Creature — Elf Warrior,"This creature gets +2/+2 as long as there are three or more land cards in your graveyard.
+{2}, {T}, Sacrifice a land: Search your library for a land card, put it onto the battlefield tapped, then shuffle.",G,Elf; Warrior; graveyard; sacrifice; ramp; pump,M20,169,Rare,119,,4.0,seed
 Lightning Stormkin,Creature — Elemental Wizard,"Flying
 Haste (This creature can attack and {T} as soon as it comes under your control.)",U/R,Elemental; Wizard; flying; evasion; haste; aggro,M20,213,Uncommon,116,,2.0,seed
 Tomebound Lich,Creature — Zombie Wizard,"Deathtouch (Any amount of damage this deals to a creature is enough to destroy it.)
@@ -748,6 +750,9 @@ Barbed Servitor,Artifact Creature — Construct,"Indestructible
 When this creature enters, suspect it. (It has menace and can't block.)
 Whenever this creature deals combat damage to a player, you draw a card and you lose 1 life.
 Whenever this creature is dealt damage, target opponent loses that much life.",B,Construct; pay life; card draw; etb; indestructible; resilience; suspect; aristocrats,MKM,77,Rare,92,,7.0,seed
+Case of the Locked Hothouse,Enchantment — Case,"You may play an additional land on each of your turns.
+To solve — You control seven or more lands. (If unsolved, solve at the beginning of your end step.)
+Solved — You may look at the top card of your library any time, and you may play lands and cast creature and enchantment spells from the top of your library.",G,Case; card advantage; selection; solved,MKM,155,Rare,119,,4.0,seed
 Hedge Maze,Land — Forest Island,"({T}: Add {G} or {U}.)
 This land enters tapped.
 When this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",U/G,Forest; Island; graveyard; mana; etb; selection; surveil,MKM,262,Rare,75-historic-brawl; 96,,3.0,seed
