@@ -1238,10 +1238,10 @@
    }
   },
   "Genesis Device": {
-   "group": "Ramp",
-   "text": "Fetches a basic on entry. The sacrifice-lands ability is a G-42 cost here, unless you sacrifice EARTHBENT lands, which come back. Fine ramp, nothing more.",
+   "group": "",
+   "text": "Owned. Fetches a basic on entry; later, sacrifice EARTHBENT lands (they return, tapped, without counters) and fetch that many new lands. Net land count up by the number sacrificed, plus a landfall trigger for every land that enters. I undersold it: sacrificing earthbent lands costs only their counters.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "fcd53948f318"
    }
   },
   "Mole Man, Moloid Master": {
@@ -1322,10 +1322,10 @@
    }
   },
   "Tectonic Split": {
-   "group": "Ramp",
-   "text": "Sacrifices half your lands, i.e. half the threats (rule 6), for triple mana. Earthbent lands return, but as plain lands with no counters.",
+   "group": "",
+   "text": "Owned. Half your lands go as the cost, but earthbent lands come back, and Ancient Greenwarden and Blossoming Tortoise replay the rest from the graveyard as landfall. Then every land taps for THREE: Waker of the Wilds, Avatar Kyoshi and Bristly Bill's doubling all become huge. Hexproof, so it sticks. Best with Tortoise kept in.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "fcd53948f318"
    }
   },
   "Branching Timeline": {
@@ -1448,10 +1448,10 @@
    }
   },
   "Famished Worldsire": {
-   "group": "Land creatures",
-   "text": "Devour land 3: sacrifice EARTHBENT lands (they return tapped, rule 6) for three counters each, then dig lands onto the battlefield equal to its power. A big body with ward.",
+   "group": "",
+   "text": "Owned. Devour land 3: sacrifice earthbent lands, which return, for three counters each (doubled by your multipliers), then dig its power in cards and put every land onto the battlefield. A 20+ power body plus a landfall burst. I undersold it.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "fcd53948f318"
    }
   },
   "Silver Surfer, Galactus's Herald": {
@@ -1518,10 +1518,10 @@
    }
   },
   "Routeway Moose": {
-   "group": "Ramp",
-   "text": "Saddled attacks seek a land onto the battlefield. Needs a second creature tapped to saddle.",
+   "group": "",
+   "text": "Saddled attacks seek a land onto the battlefield. Your earthbent lands can saddle it, so it ramps from turn 3, though it needs a second creature, so it isn't turn-two ramp.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "fcd53948f318"
    }
   },
   "Jukai Liberator": {
@@ -1630,10 +1630,10 @@
    }
   },
   "Hexhaven Invigorator": {
-   "group": "Ramp",
-   "text": "{G}{G}{G}{G} vigilance body; when it's dealt damage it fetches that many lands. Rewards being blocked, which a big creature rarely is.",
+   "group": "",
+   "text": "Fetches lands equal to the damage it takes. Your fight spells (Archdruid's Charm's bite doesn't hurt it; Fall of Gil-galad, Tail Swipe and Kogla do) turn into land fetches. GGGG is easy in mono-green.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "fcd53948f318"
    }
   },
   "Invasion of Zendikar // Awakened Skyclave": {
@@ -1784,10 +1784,10 @@
    }
   },
   "Replicator": {
-   "group": "Other",
-   "text": "Copies a token: copy a Verdant Kraken tentacle or Awaken the Woods Dryad and you get another land creature. Narrow.",
+   "group": "",
+   "text": "Owned. Copies a token: a Verdant Kraken tentacle or an Overlord land token copy is a land entering (landfall), and the tentacle copy is a land creature. Two mana per copy.",
    "graded_at": {
-    "builds/bumi-earth/seed.txt": "862619f0577d"
+    "119": "fcd53948f318"
    }
   },
   "Glowcap Lantern": {
@@ -2974,8 +2974,8 @@
   },
   "Genesis Device": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "fcd53948f318"
    }
   },
   "Mole Man, Moloid Master": {
@@ -3046,8 +3046,8 @@
   },
   "Tectonic Split": {
    "S": {
-    "m": "△",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "fcd53948f318"
    }
   },
   "Branching Timeline": {
@@ -3154,8 +3154,8 @@
   },
   "Famished Worldsire": {
    "S": {
-    "m": "★",
-    "graded_at": null
+    "m": "★★",
+    "graded_at": "fcd53948f318"
    }
   },
   "Silver Surfer, Galactus's Herald": {
@@ -3214,8 +3214,8 @@
   },
   "Routeway Moose": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "fcd53948f318"
    }
   },
   "Jukai Liberator": {
@@ -3310,8 +3310,8 @@
   },
   "Hexhaven Invigorator": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "fcd53948f318"
    }
   },
   "Invasion of Zendikar // Awakened Skyclave": {
@@ -3442,8 +3442,8 @@
   },
   "Replicator": {
    "S": {
-    "m": "◇",
-    "graded_at": null
+    "m": "★",
+    "graded_at": "fcd53948f318"
    }
   },
   "Glowcap Lantern": {
