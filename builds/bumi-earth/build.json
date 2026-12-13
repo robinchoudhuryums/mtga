@@ -387,177 +387,177 @@
   },
   {
    "name": "Traveling Chocobo",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Undergrowth Recon",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hexhaven Invigorator",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Invasion of Zendikar // Awakened Skyclave",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Michelangelo, Improviser",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Vorinclex // The Grand Evolution",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Legend of Kyoshi",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Last March of the Ents",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Through the Forest Gate",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ghalta, Stampede Tyrant",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Druid Class",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Braulios of Pheres Band",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Species 8472",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Swampbenders",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Anticausal Vestige",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Stable Wormhole",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Earth King",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Overlord of the Hauntwoods",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Primeval Bounty",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Verdant Kraken",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Awaken the Woods",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Shire",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Zanarkand, Ancient Metropolis",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Temporal Anomaly",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Replicator",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Glowcap Lantern",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mutable Explorer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Captain Kathryn Janeway",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Path of Discovery",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Saurian Explorer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Monstrous Vortex",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "U.S.S. Discovery, at Black Alert",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hidden Nursery",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Chimil, the Inner Sun",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Bristly Bill, Spine Sower",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
@@ -1235,6 +1235,251 @@
    "graded_at": {
     "builds/bumi-earth/seed.txt": "862619f0577d"
    }
+  },
+  "Traveling Chocobo": {
+   "group": "Landfall",
+   "text": "Play lands from the top of your library, and every land-entering trigger fires TWICE (Ancient Greenwarden's effect on a 3-drop). Toph, Evolution Sage, Greensleeves and Tracker all double.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Undergrowth Recon": {
+   "group": "Land recursion",
+   "text": "Returns a land from the graveyard every upkeep: a free extra land drop and landfall trigger each turn.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Hexhaven Invigorator": {
+   "group": "Ramp",
+   "text": "{G}{G}{G}{G} vigilance body; when it's dealt damage it fetches that many lands. Rewards being blocked, which a big creature rarely is.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Invasion of Zendikar // Awakened Skyclave": {
+   "group": "Ramp",
+   "text": "Two basics on entry. Defeated, it flips into a haste creature that is also a land: a land creature for Bumi.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Michelangelo, Improviser": {
+   "group": "Value",
+   "text": "Sneak, and puts a creature and/or a land from hand onto the battlefield on combat damage. Fine, not core.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Vorinclex // The Grand Evolution": {
+   "group": "Counter multipliers",
+   "text": "Tutors two Forests on entry. At eight mana it transforms into a Saga that distributes seven counters and gives your team fights. Slow.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "The Legend of Kyoshi": {
+   "group": "Earthbend engine",
+   "text": "Chapter I draws cards equal to your biggest creature's power, which land creatures make large. II earthbends X for your hand size. III flips to Avatar Kyoshi: lands gain trample and hexproof, and she taps for X mana.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Last March of the Ents": {
+   "group": "Card advantage",
+   "text": "Draw for your greatest toughness (a grown land creature), then put creatures from hand onto the battlefield. Eight mana, but a full refill.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Through the Forest Gate": {
+   "group": "Ramp",
+   "text": "Eight mana: every land in the top twenty onto the battlefield, a huge landfall burst with Greensleeves or Evolution Sage out, plus 8 life.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Ghalta, Stampede Tyrant": {
+   "group": "Value",
+   "text": "Puts creature cards from hand onto the battlefield. This deck's threats are lands, so its hand rarely holds many creatures.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Druid Class": {
+   "group": "Extra lands",
+   "text": "Life on land drops, level 2 gives an extra land drop, and level 3 makes a land a haste creature with P/T equal to your land count: a permanent land creature (rule 1).",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Braulios of Pheres Band": {
+   "group": "Card advantage",
+   "text": "Big body (P/T = lands); each attack draws a card and drops a land from hand.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Species 8472": {
+   "group": "Other",
+   "text": "Lifegain per differently named land and evasion against artifact creatures. Off-plan.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Swampbenders": {
+   "group": "Other",
+   "text": "Makes your lands Swamps, and its P/T counts Swamps, so it's huge. A body only; no reason in mono-green.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Anticausal Vestige": {
+   "group": "Value",
+   "text": "Colorless 6-drop that draws and drops a permanent when it leaves. Warp makes it a cheap one-turn trick.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Stable Wormhole": {
+   "group": "Landfall",
+   "text": "Each attack makes a New Planet land token: a landfall trigger and an extra land every turn you attack, which Bumi wants anyway.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "The Earth King": {
+   "group": "Ramp",
+   "text": "A 4/4 Bear on entry; when power-4+ creatures attack, it fetches that many basics. Bumi-grown land creatures are all 4+, so every attack ramps and triggers landfall.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Overlord of the Hauntwoods": {
+   "group": "Landfall",
+   "text": "Each entry and attack makes an Everywhere land token. Impending for {1}{G}{G} gets the first one early.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Primeval Bounty": {
+   "group": "Value",
+   "text": "Beasts on creature casts, counters on noncreature casts, life on land drops. A slow value engine.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Verdant Kraken": {
+   "group": "Land creatures",
+   "text": "At EVERY player's upkeep it makes a 3/3 Forest land creature token: two land creatures per round for Bumi to grow (rule 1). Seven mana.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Awaken the Woods": {
+   "group": "Land creatures",
+   "text": "X Forest Dryad 1/1 land creature tokens. Each one gets +2 (or more) every Bumi attack. The widest single land-creature maker in the pile.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "The Shire": {
+   "group": "Lands",
+   "text": "Untapped with a legendary creature (Bumi); makes Food. A minor utility land.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Zanarkand, Ancient Metropolis": {
+   "group": "Lands",
+   "text": "The Adventure half makes a Hero with a counter per land you control, then the card is played as a land. A threat and a land in one slot.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Temporal Anomaly": {
+   "group": "Lands",
+   "text": "Sacrifices itself late to mill four, keep a permanent and make a New Planet land. Colorless mana is a cost in mono-green.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Replicator": {
+   "group": "Other",
+   "text": "Copies a token: copy a Verdant Kraken tentacle or Awaken the Woods Dryad and you get another land creature. Narrow.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Glowcap Lantern": {
+   "group": "Card advantage",
+   "text": "Equipped creature explores on attack. Small card flow.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Mutable Explorer": {
+   "group": "Lands",
+   "text": "A changeling body plus a Mutavault token, a land that becomes a creature, for three mana.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Captain Kathryn Janeway": {
+   "group": "Extra lands",
+   "text": "An extra land drop, and every creature entering explores: lands to hand or counters.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Path of Discovery": {
+   "group": "Card advantage",
+   "text": "Creatures entering explore. Most of this deck's threats are lands, which don't enter as creatures.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Saurian Explorer": {
+   "group": "Landfall",
+   "text": "+2/+2 per land drop and a six-mana land maker. Filler.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Monstrous Vortex": {
+   "group": "Value",
+   "text": "Discover X when casting a power-5+ creature. Lands-sized bodies count, but casting them is the cost.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "U.S.S. Discovery, at Black Alert": {
+   "group": "Value",
+   "text": "Discover 5 on entry and attack. Needs stationing to fly. Value, off-plan.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Hidden Nursery": {
+   "group": "Lands",
+   "text": "Enters tapped; late it sacrifices to discover 4. A utility land.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Chimil, the Inner Sun": {
+   "group": "Value",
+   "text": "Discover 5 every end step, and your spells can't be countered. Six colorless mana for card advantage.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Bristly Bill, Spine Sower": {
+   "group": "Counter multipliers",
+   "text": "A counter on any creature every land drop, and {3}{G}{G} DOUBLES the +1/+1 counters on every creature you control: one activation after a Bumi attack ends the game.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
   }
  },
  "snapshots": {
@@ -1674,6 +1919,216 @@
   "Loot, Exuberant Explorer": {
    "S": {
     "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Traveling Chocobo": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Undergrowth Recon": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Hexhaven Invigorator": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Invasion of Zendikar // Awakened Skyclave": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Michelangelo, Improviser": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Vorinclex // The Grand Evolution": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "The Legend of Kyoshi": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Last March of the Ents": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Through the Forest Gate": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Ghalta, Stampede Tyrant": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Druid Class": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Braulios of Pheres Band": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Species 8472": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Swampbenders": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Anticausal Vestige": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Stable Wormhole": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "The Earth King": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Overlord of the Hauntwoods": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Primeval Bounty": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Verdant Kraken": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Awaken the Woods": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "The Shire": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Zanarkand, Ancient Metropolis": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Temporal Anomaly": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Replicator": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Glowcap Lantern": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Mutable Explorer": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Captain Kathryn Janeway": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Path of Discovery": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Saurian Explorer": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Monstrous Vortex": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "U.S.S. Discovery, at Black Alert": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Hidden Nursery": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Chimil, the Inner Sun": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Bristly Bill, Spine Sower": {
+   "S": {
+    "m": "★★★",
     "graded_at": null
    }
   }
