@@ -500,6 +500,7 @@ Whenever this creature deals combat damage to a player, put two +1/+1 counters o
 Leaf-Crowned Visionary,Creature — Elf Druid,"Other Elves you control get +1/+1.
 Whenever you cast an Elf spell, you may pay {G}. If you do, draw a card.",G,Elf; Druid; card draw; pump,J25,683,Rare,75-historic-brawl,,7.0,seed
 Lord of the Unreal,Creature — Human Wizard,Illusion creatures you control get +1/+1 and have hexproof. (They can't be the targets of spells or abilities your opponents control.),U,Human; Wizard; Illusion; pump; hexproof; protection,J25,322,Rare,115,,4.0,seed
+Lotus Cobra,Creature — Snake,"Landfall — Whenever a land you control enters, add one mana of any color.",G,Snake; landfall; lands,J25,685,Rare,119,,6.0,seed
 Rodolf Duskbringer,Legendary Creature — Vampire Angel,"Flying, deathtouch, lifelink
 Whenever you gain life, Rodolf Duskbringer gains indestructible until end of turn.
 At the beginning of your end step, you may pay {1}{W/B}. When you do, return target creature card with mana value X or less from your graveyard to the battlefield, where X is the amount of life you gained this turn.",W/B,Vampire; Angel; reanimator; graveyard; lifegain; deathtouch; combat; removal; flying; evasion; lifelink; indestructible; resilience,J25,482,Rare,113,,8.5,seed
