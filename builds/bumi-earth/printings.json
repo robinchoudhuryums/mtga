@@ -135,6 +135,7 @@
   }
  ],
  "Bite Down": [],
+ "Bloom Hulk": [],
  "Blossoming Tortoise": [],
  "Boseiju, Who Endures": [
   {
@@ -219,6 +220,7 @@
  "Bushwhack": [],
  "Cankerbloom": [],
  "Captain Kathryn Janeway": [],
+ "Case of the Locked Hothouse": [],
  "Case of the Trampled Garden": [],
  "Castle Garenbrig": [],
  "Chimil, the Inner Sun": [],
@@ -317,6 +319,7 @@
  "Earthbending Student": [],
  "Ent's Fury": [],
  "Evolution Sage": [],
+ "Expand the Sphere": [],
  "Exploration": [],
  "Fall of Gil-galad": [],
  "Famished Worldsire": [],
@@ -547,9 +550,34 @@
  "Hidden Nursery": [],
  "Hunter's Talent": [],
  "Hydra's Growth": [],
+ "Incubation Druid": [
+  {
+   "a": "Daniel Ljunggren",
+   "art": "https://cards.scryfall.io/art_crop/front/0/7/075bbe5d-d0f3-4be3-a3a6-072d5d3d614c.jpg?1783933668",
+   "cn": "131",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/7/075bbe5d-d0f3-4be3-a3a6-072d5d3d614c.jpg?1783933668",
+   "r": "R",
+   "set": "RNA",
+   "sn": "Ravnica Allegiance",
+   "y": "2019"
+  },
+  {
+   "a": "IWAO",
+   "art": "https://cards.scryfall.io/art_crop/front/3/4/348d4546-3da5-4f78-82f3-9a79d2f9b0d1.jpg?1783906258",
+   "cn": "309",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/4/348d4546-3da5-4f78-82f3-9a79d2f9b0d1.jpg?1783906258",
+   "r": "R",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  }
+ ],
  "Innkeeper's Talent": [],
  "Inscription of Abundance": [],
  "Invasion of Zendikar // Awakened Skyclave": [],
+ "Jadelight Spelunker": [],
  "Jake Sisko, War Correspondent": [],
  "Jukai Liberator": [],
  "Kami of Whispered Hopes": [],
@@ -698,6 +726,30 @@
    "set": "ZNR",
    "sn": "Zendikar Rising",
    "y": "2020"
+  }
+ ],
+ "Lumbering Worldwagon": [
+  {
+   "a": "Raph Lomotan",
+   "art": "https://cards.scryfall.io/art_crop/front/9/f/9f989c59-7b2a-4036-9ea2-cd0c7e85c15b.jpg?1783907870",
+   "cn": "168",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/f/9f989c59-7b2a-4036-9ea2-cd0c7e85c15b.jpg?1783907870",
+   "r": "R",
+   "set": "DFT",
+   "sn": "Aetherdrift",
+   "y": "2025"
+  },
+  {
+   "a": "Adam Volker",
+   "art": "https://cards.scryfall.io/art_crop/front/0/6/06a85032-0c45-40f7-901a-3fd77ff212a4.jpg?1783907790",
+   "cn": "422",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/6/06a85032-0c45-40f7-901a-3fd77ff212a4.jpg?1783907790",
+   "r": "R",
+   "set": "DFT",
+   "sn": "Aetherdrift",
+   "y": "2025"
   }
  ],
  "Lumra, Bellow of the Woods": [],
@@ -926,6 +978,7 @@
   }
  ],
  "Rishkar's Expertise": [],
+ "Rites of Flourishing": [],
  "Roaring Earth": [],
  "Rockalanche": [],
  "Roiling Canopy": [],
@@ -962,7 +1015,9 @@
  ],
  "Season of Gathering": [],
  "Seedship Agrarian": [],
+ "Seismic Sense": [],
  "Seismic Tutelage": [],
+ "Sentinel of the Nameless City": [],
  "Shamanic Revelation": [
   {
    "a": "Cynthia Sheppard",
@@ -1087,6 +1142,7 @@
  "Stable Wormhole": [],
  "Starship Enterprise": [],
  "Swampbenders": [],
+ "Sword of Forge and Frontier": [],
  "Sylvan Awakening": [],
  "Syndicate Liquidators": [],
  "Tail Swipe": [],
@@ -1273,6 +1329,7 @@
  "Tribute to the World Tree": [],
  "Tyvar's Stand": [],
  "U.S.S. Discovery, at Black Alert": [],
+ "Ulvenwald Hydra": [],
  "Undergrowth Champion": [],
  "Undergrowth Recon": [],
  "Verdant Kraken": [],
@@ -1311,7 +1368,9 @@
  "Waker of the Wilds": [],
  "Weather Maker": [],
  "Wildgrove Summoner": [],
+ "Wildgrowth Walker": [],
  "World War Hulk": [],
+ "Worldweave": [],
  "Wrenn and Realmbreaker": [],
  "Wrenn and Seven": [
   {

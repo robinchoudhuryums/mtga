@@ -856,7 +856,7 @@ Kaito Shizuki,Legendary Planeswalker — Kaito,"At the beginning of your end ste
 −2: Create a 1/1 blue Ninja creature token with ""This token can't be blocked.""
 −7: You get an emblem with ""Whenever a creature you control deals combat damage to a player, search your library for a blue or black creature card, put it onto the battlefield, then shuffle.""",U/B,Kaito; planeswalker; card draw; tokens,NEO,226,Mythic,116,,8.5,seed
 "Boseiju, Who Endures",Legendary Land,"{T}: Add {G}.
-Channel — {1}{G}, Discard this card: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That player may search their library for a land card with a basic land type, put it onto the battlefield, then shuffle. This ability costs {1} less to activate for each legendary creature you control.",G,cost-reduction; removal; mana; channel; card advantage,NEO,266,Rare,117,,6.0,seed
+Channel — {1}{G}, Discard this card: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That player may search their library for a land card with a basic land type, put it onto the battlefield, then shuffle. This ability costs {1} less to activate for each legendary creature you control.",G,cost-reduction; removal; mana; channel; card advantage,NEO,266,Rare,117; 119,,6.0,seed
 "Eiganjo, Seat of the Empire",Legendary Land,"{T}: Add {W}.
 Channel — {2}{W}, Discard this card: It deals 4 damage to target attacking or blocking creature. This ability costs {1} less to activate for each legendary creature you control.",W,cost-reduction; burn; mana; channel; card advantage,NEO,268,Rare,117,,6.0,seed
 "Goro-Goro, Disciple of Ryusei",Legendary Creature — Goblin Samurai,"{R}: Creatures you control gain haste until end of turn.

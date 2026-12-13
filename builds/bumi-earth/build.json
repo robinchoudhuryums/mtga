@@ -1043,6 +1043,71 @@
    "name": "Polukranos, World Eater",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Expand the Sphere",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Case of the Locked Hothouse",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Worldweave",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Incubation Druid",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sentinel of the Nameless City",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jadelight Spelunker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bloom Hulk",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ulvenwald Hydra",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lumbering Worldwagon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Seismic Sense",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sword of Forge and Frontier",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rites of Flourishing",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wildgrowth Walker",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2473,6 +2538,97 @@
    "graded_at": {
     "119": "5eead44d56ae"
    }
+  },
+  "Expand the Sphere": {
+   "group": "Keyword sweep",
+   "text": "Puts up to two lands from the top six onto the battlefield (landfall twice), and proliferates once for each land you miss: either a land-creature engine or a counter boost on every land creature.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Case of the Locked Hothouse": {
+   "group": "Keyword sweep",
+   "text": "An extra land drop each turn; solved at seven lands (easy here), you can play lands and cast creatures and enchantments off the top of your library. Card advantage that keeps feeding landfall.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Worldweave": {
+   "group": "Keyword sweep",
+   "text": "Alchemy: every creature spell seeks a land onto the battlefield, tapped. Ramp and a landfall trigger stapled to each of ~25 creature casts.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Incubation Druid": {
+   "group": "Keyword sweep",
+   "text": "Owned. Taps for one mana, or THREE once it has a +1/+1 counter, which Innkeeper's Talent, Ouroboroid and Germination Practicum all give it.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Sentinel of the Nameless City": {
+   "group": "Keyword sweep",
+   "text": "Vigilance; Map tokens on entry and attack. A Map makes a land creature explore: a land to hand or a +1/+1 counter, doubled by your multipliers.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Jadelight Spelunker": {
+   "group": "Keyword sweep",
+   "text": "Owned. Explores X times on entry: lands to hand, or counters on its own body. Scales late.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Bloom Hulk": {
+   "group": "Keyword sweep",
+   "text": "Proliferate on entry: one more counter on every land creature, more with doublers.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Ulvenwald Hydra": {
+   "group": "Keyword sweep",
+   "text": "Fetches any land onto the battlefield (landfall), on a reach body sized to your land count.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Lumbering Worldwagon": {
+   "group": "Keyword sweep",
+   "text": "A Vehicle that fetches a basic each time it enters or attacks; crew 4 is easy with land creatures.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Seismic Sense": {
+   "group": "Keyword sweep",
+   "text": "Owned. One mana: look at X cards for your land count and take a creature or land. Card selection.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Sword of Forge and Frontier": {
+   "group": "Keyword sweep",
+   "text": "Extra land drop and two impulse draws on every connect. Colorless and strong, but its protection from green blocks your own green pump effects on it.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Rites of Flourishing": {
+   "group": "Keyword sweep",
+   "text": "An extra land and card for every player: symmetric, so it helps opponents as much.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
+  },
+  "Wildgrowth Walker": {
+   "group": "Keyword sweep",
+   "text": "Grows and gains life when your creatures explore. Only with several explore cards.",
+   "graded_at": {
+    "119": "fcd53948f318"
+   }
   }
  },
  "snapshots": {
@@ -2586,6 +2742,81 @@
     "Escape Tunnel",
     "Evolution Sage",
     "Fabled Passage",
+    "Forest",
+    "Garruk's Uprising",
+    "Germination Practicum",
+    "Greensleeves, Maro-Sorcerer",
+    "Hardened Scales",
+    "Heroic Intervention",
+    "Hunter's Talent",
+    "Innkeeper's Talent",
+    "Inscription of Abundance",
+    "Kenrith's Transformation",
+    "Kogla, the Titan Ape",
+    "Lair of the Hydra",
+    "Last March of the Ents",
+    "Loot, Exuberant Explorer",
+    "Mythweaver Poq",
+    "Nissa, Who Shakes the World",
+    "Ouroboroid",
+    "Overlord of the Hauntwoods",
+    "Primal Adversary",
+    "Ram Through",
+    "Return of the Wildspeaker",
+    "Rockalanche",
+    "Roiling Canopy",
+    "Shamanic Revelation",
+    "Shang-Chi, Martial Mentor",
+    "Solid Ground",
+    "Tail Swipe",
+    "The Boulder, Ready to Rumble",
+    "The Earth Crystal",
+    "The Earth King",
+    "The Great Henge",
+    "The Legend of Kyoshi",
+    "Tireless Tracker",
+    "Toph, Earthbending Master",
+    "Toph, the Blind Bandit",
+    "Tranquil Frillback",
+    "Traveling Chocobo",
+    "Tribute to the World Tree",
+    "Verdant Kraken",
+    "Vorinclex, Monstrous Raider",
+    "Waker of the Wilds",
+    "Wildgrove Summoner",
+    "Zanarkand, Ancient Metropolis"
+   ],
+   "fcd53948f318": [
+    "Ancient Greenwarden",
+    "Archdruid's Charm",
+    "Argoth, Sanctum of Nature",
+    "Ashaya, Soul of the Wild",
+    "Avatar Kyoshi, Earthbender",
+    "Awaken the Woods",
+    "Azusa, Lost but Seeking",
+    "Ba Sing Se",
+    "Badgermole",
+    "Badgermole Cub",
+    "Beast Within",
+    "Blossoming Tortoise",
+    "Boseiju, Who Endures",
+    "Branching Evolution",
+    "Bristly Bill, Spine Sower",
+    "Bumi, Eclectic Earthbender",
+    "Cankerbloom",
+    "Captain Kathryn Janeway",
+    "Castle Garenbrig",
+    "Craterhoof Behemoth",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Druid Class",
+    "Earth Kingdom General",
+    "Earth Rumble",
+    "Earthbending Student",
+    "Escape Tunnel",
+    "Evolution Sage",
+    "Fabled Passage",
+    "Fall of Gil-galad",
     "Forest",
     "Garruk's Uprising",
     "Germination Practicum",
@@ -3855,6 +4086,84 @@
    "S": {
     "m": "◇",
     "graded_at": "5eead44d56ae"
+   }
+  },
+  "Expand the Sphere": {
+   "S": {
+    "m": "★★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Case of the Locked Hothouse": {
+   "S": {
+    "m": "★★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Worldweave": {
+   "S": {
+    "m": "★★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Incubation Druid": {
+   "S": {
+    "m": "★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Sentinel of the Nameless City": {
+   "S": {
+    "m": "★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Jadelight Spelunker": {
+   "S": {
+    "m": "★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Bloom Hulk": {
+   "S": {
+    "m": "★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Ulvenwald Hydra": {
+   "S": {
+    "m": "★",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Lumbering Worldwagon": {
+   "S": {
+    "m": "◇",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Seismic Sense": {
+   "S": {
+    "m": "◇",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Sword of Forge and Frontier": {
+   "S": {
+    "m": "◇",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Rites of Flourishing": {
+   "S": {
+    "m": "◇",
+    "graded_at": "fcd53948f318"
+   }
+  },
+  "Wildgrowth Walker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "fcd53948f318"
    }
   }
  }
