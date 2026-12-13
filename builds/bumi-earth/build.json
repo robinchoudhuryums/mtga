@@ -562,172 +562,292 @@
   },
   {
    "name": "Innkeeper's Talent",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Roaring Earth",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Arwen, Weaver of Hope",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Case of the Trampled Garden",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Branching Evolution",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Dominion Supervisor",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hydra's Growth",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Kami of Whispered Hopes",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Yorvo, Lord of Garenbrig",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ambitious Dragonborn",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Dr. Joseph M'Benga",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Earth Kingdom General",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Forgotten Ancient",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Loading Zone",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ouroboroid",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sazh Katzroy",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Seismic Tutelage",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Earth Crystal",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Cloaked Cadet",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Doubling Season",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Germination Practicum",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Doc Samson, Super Psychiatrist",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Shang-Chi, Martial Mentor",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "World War Hulk",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Avabruck Caretaker // Hollowhenge Huntmaster",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Vorinclex, Monstrous Raider",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Leatherhead, Iron Gator",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Goldvein Hydra",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Andúril, Narsil Reforged",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sledge-Class Seedship",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Deep Space 9",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Earth Rumble",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Boulder, Ready to Rumble",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Badgermole",
-   "pile": null,
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Beast Within",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ram Through",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tail Swipe",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Primal Might",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pick Your Poison",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Inscription of Abundance",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thrashing Brontodon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kogla, the Titan Ape",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tranquil Frillback",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Heroic Intervention",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tyvar's Stand",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bite Down",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Craterhoof Behemoth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cultivator Colossus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lair of the Hydra",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Castle Garenbrig",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Six",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Titania, Voice of Gaea",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Return of the Wildspeaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rishkar's Expertise",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shamanic Revelation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Colossal Majesty",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Season of Gathering",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Garruk's Uprising",
+   "pile": "S",
    "src": "added"
   }
  ],
@@ -1480,6 +1600,412 @@
    "graded_at": {
     "builds/bumi-earth/seed.txt": "862619f0577d"
    }
+  },
+  "Innkeeper's Talent": {
+   "group": "Counter multipliers",
+   "text": "A counter on a creature every combat. Level 2 gives ward {1} to everything with counters (every land creature). Level 3 doubles EVERY kind of counter on every permanent: experience, quest and charge as well as +1/+1.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Roaring Earth": {
+   "group": "Earthbend engine",
+   "text": "A counter on a creature or Vehicle every land drop; channelled from hand, it turns a land into a haste creature with X counters, an instant-speed earthbend.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Arwen, Weaver of Hope": {
+   "group": "Counter multipliers",
+   "text": "Extra counters only on creatures that ENTER. Earthbent lands become creatures rather than entering, so most of the deck misses it.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Case of the Trampled Garden": {
+   "group": "Counter multipliers",
+   "text": "Two counters on entry; once your power totals 8 (easy), every attack puts a counter on an attacker and gives it trample.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Branching Evolution": {
+   "group": "Counter multipliers",
+   "text": "Doubles +1/+1 counters on creatures: Bumi's +2 becomes +4 on every land creature (rule 2). Stacks multiplicatively with the other doublers.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Dominion Supervisor": {
+   "group": "Trample",
+   "text": "A counter on entry, and creatures with counters have trample. Every land creature carries counters, so the whole board tramples.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Hydra's Growth": {
+   "group": "Counter multipliers",
+   "text": "Doubles the counters on one creature each upkeep. On an earthbent land the Aura falls off if the land dies, even though the land returns.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Kami of Whispered Hopes": {
+   "group": "Counter multipliers",
+   "text": "+1 on every counter placement on ANY permanent, and it taps for mana equal to its power. A Hardened Scales that ramps.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Yorvo, Lord of Garenbrig": {
+   "group": "Other",
+   "text": "A 4/4 for three that grows as green creatures enter. Earthbent lands don't enter, so it grows slowly.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Ambitious Dragonborn": {
+   "group": "Other",
+   "text": "Enters with counters equal to your biggest power, so a 15/15 late. A body, nothing more.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Dr. Joseph M'Benga": {
+   "group": "Counter multipliers",
+   "text": "Doubles counters placed on your creatures AND gives every other creature with counters hexproof. A doubler that protects every land creature.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Earth Kingdom General": {
+   "group": "Earthbend engine",
+   "text": "Earthbends 2, and gains life equal to the counters placed once each turn. With Bumi's attack that's often 10+ life.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Forgotten Ancient": {
+   "group": "Counter multipliers",
+   "text": "Grows on every spell cast and moves its counters each upkeep. Slow.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Loading Zone": {
+   "group": "Counter multipliers",
+   "text": "Doubles all counters on creatures, Spacecraft and Planets. Warp {G} lets you cast it for one mana for just the Bumi-attack turn.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Ouroboroid": {
+   "group": "Counter multipliers",
+   "text": "At each combat it puts X counters on EACH creature you control, where X is its power. Land creatures included, before Bumi adds his: it compounds with every doubler.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Sazh Katzroy": {
+   "group": "Counter multipliers",
+   "text": "Fetches a basic to hand, and each attack puts a counter on a creature and doubles its counters. A finisher on one land creature.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Seismic Tutelage": {
+   "group": "Counter multipliers",
+   "text": "An Aura that doubles the enchanted creature's counters on each attack. Strong on a big land creature, lost if it dies.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "The Earth Crystal": {
+   "group": "Counter multipliers",
+   "text": "Green spells cost {1} less, and +1/+1 counters on creatures are doubled. A doubler that ramps.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Cloaked Cadet": {
+   "group": "Card advantage",
+   "text": "Draws when Humans get counters. Few Humans here; the land creatures aren't Humans.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Doubling Season": {
+   "group": "Counter multipliers",
+   "text": "Doubles counters on ANY permanent and doubles tokens: Awaken the Woods' Dryads, Verdant Kraken's tentacles and Overlord's land tokens all double too.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Germination Practicum": {
+   "group": "Counter multipliers",
+   "text": "Two counters on each creature, then Paradigm recasts it free every first main phase. A second Bumi trigger every turn for five mana once.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Doc Samson, Super Psychiatrist": {
+   "group": "Counter multipliers",
+   "text": "+1 on every counter placement on any permanent, and taps for mana equal to its power.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Shang-Chi, Martial Mentor": {
+   "group": "Counter multipliers",
+   "text": "Doubles +1/+1 counters on creatures, on a body that powers up later.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "World War Hulk": {
+   "group": "Value",
+   "text": "A free creature cast, three counters, then double a creature's power. A one-off.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Avabruck Caretaker // Hollowhenge Huntmaster": {
+   "group": "Counter multipliers",
+   "text": "Hexproof; two counters on another creature every combat. At night it puts two on EACH creature and gives your other permanents hexproof.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Vorinclex, Monstrous Raider": {
+   "group": "Counter multipliers",
+   "text": "Haste, trample, and doubles every counter you place on any permanent, halving the opponent's. The strongest doubler body.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Leatherhead, Iron Gator": {
+   "group": "Counter multipliers",
+   "text": "Bumi's attack trigger on every creature, not just land creatures. Seven mana; redundant with Bumi unless the deck is creature-heavy.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Goldvein Hydra": {
+   "group": "Other",
+   "text": "An X-sized haste trampler; when it dies it makes Treasures equal to its power. A mana sink with doublers.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Andúril, Narsil Reforged": {
+   "group": "Counter multipliers",
+   "text": "When the equipped creature attacks, counters go on every creature (two with the city's blessing, easy with lands). A second Bumi trigger on any body.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Sledge-Class Seedship": {
+   "group": "Value",
+   "text": "Stationed by tapping creatures; puts creatures from hand onto the battlefield on attack. Off-plan.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Deep Space 9": {
+   "group": "Value",
+   "text": "Nine mana: four permanents off the top every upkeep, and +3/+3 to the team once stationed. A late value engine.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Earth Rumble": {
+   "group": "Interaction",
+   "text": "Earthbends 2, then a creature of yours fights one of theirs. Removal that also adds a land creature (rule 5).",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "The Boulder, Ready to Rumble": {
+   "group": "Earthbend engine",
+   "text": "Each attack earthbends X for your creatures with power 4+, and after one Bumi attack every land creature qualifies.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Badgermole": {
+   "group": "Earthbend engine",
+   "text": "Earthbends 2, and creatures with counters get trample: every land creature tramples.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Beast Within": {
+   "group": "Interaction (outside)",
+   "text": "Instant: destroy any permanent; they get a 3/3. The only unconditional answer to an enchantment, planeswalker or artifact threat in mono-green.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Ram Through": {
+   "group": "Interaction (outside)",
+   "text": "Instant one-sided bite: a grown land creature deals its power to their creature, and with trample (Badgermole, Kodama) the excess hits the player. Doesn't risk your creature.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Tail Swipe": {
+   "group": "Interaction (outside)",
+   "text": "A one-mana instant fight; at sorcery speed your creature gets +1/+1 first. Land creatures win every fight.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Primal Might": {
+   "group": "Interaction (outside)",
+   "text": "+X/+X then a fight: removal that scales with spare mana, often a pump on an already huge land creature.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Pick Your Poison": {
+   "group": "Interaction (outside)",
+   "text": "Owned. One mana: each opponent sacrifices an artifact, an enchantment or a flier. The flier mode answers what land creatures can't block (they lack reach).",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Inscription of Abundance": {
+   "group": "Interaction (outside)",
+   "text": "Owned. Instant fight, two counters, or life equal to your biggest power; kicked, all three. Flexible.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Thrashing Brontodon": {
+   "group": "Interaction (outside)",
+   "text": "Owned. A 3/4 that sacrifices to destroy an artifact or enchantment. A body until the answer is needed.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Kogla, the Titan Ape": {
+   "group": "Interaction (outside)",
+   "text": "Fights on entry and destroys an artifact or enchantment every attack. Removal on a 7/6.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Tranquil Frillback": {
+   "group": "Interaction (outside)",
+   "text": "Destroy an artifact or enchantment, exile a graveyard and/or gain 4 life, paid {G} per mode on entry. Flexible hate on a body.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Heroic Intervention": {
+   "group": "Protection (outside)",
+   "text": "Owned. Instant: everything you control gets hexproof and indestructible. Stops a wrath that would otherwise exile or destroy your land creatures.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Tyvar's Stand": {
+   "group": "Protection (outside)",
+   "text": "Owned. Hexproof, indestructible and +X/+X on one creature. Heroic Intervention covers the whole board.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Bite Down": {
+   "group": "Interaction (outside)",
+   "text": "Owned. Instant one-sided bite: two mana, no risk to your creature. Ram Through without the trample spill-over.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Craterhoof Behemoth": {
+   "group": "Finisher (outside)",
+   "text": "Owned. Haste, and the team gets trample and +X/+X where X is your creature count: with a dozen land creatures, a one-turn kill. The deck's best finisher.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Cultivator Colossus": {
+   "group": "Finisher (outside)",
+   "text": "Drops every land from hand, drawing a card per land, on a land-sized trampler. Strong, but seven mana and the deck rarely holds many lands.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Lair of the Hydra": {
+   "group": "Lands (outside)",
+   "text": "A manland that becomes an X/X Hydra; animated during Bumi's attack it keeps the counters.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Castle Garenbrig": {
+   "group": "Lands (outside)",
+   "text": "Untapped with a Forest; {2}{G}{G},{T} adds six {G} for creatures and creature abilities: Avatar Kyoshi, Craterhoof and Bristly Bill's doubling come early.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Six": {
+   "group": "Land recursion (outside)",
+   "text": "Mills three per attack and keeps a land; retraces permanents from the graveyard. Value, but off the main line.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Titania, Voice of Gaea": {
+   "group": "Spice (outside)",
+   "text": "Life when lands hit your graveyard, and melds with Argoth (in the pile) into a land-counting giant. A two-card spice package.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Return of the Wildspeaker": {
+   "group": "Card advantage (outside)",
+   "text": "Draws cards equal to your biggest non-Human creature's power. Earthbent lands are non-Human, so after a Bumi attack that's 8+ cards. The other mode, +3/+3 to the non-Human team, is a finisher.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Rishkar's Expertise": {
+   "group": "Card advantage (outside)",
+   "text": "Draws for your biggest power, then casts a spell of mana value 5 or less free. A refill plus a free threat.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Shamanic Revelation": {
+   "group": "Card advantage (outside)",
+   "text": "A card per creature you control, land creatures included, plus 4 life per creature with power 4+. A wide land board makes it draw five or more.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Colossal Majesty": {
+   "group": "Card advantage (outside)",
+   "text": "A card every upkeep while you control a creature with power 4+, which any grown land creature is. Repeatable card advantage for three mana.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Season of Gathering": {
+   "group": "Card advantage (outside)",
+   "text": "Owned. Five pips of modes: counters with trample, destroy ALL artifacts or enchantments, or draw for your biggest power. Card advantage and a sweeper in one.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Garruk's Uprising": {
+   "group": "Card advantage (outside)",
+   "text": "Owned. Every creature has trample, and each power-4+ creature entering draws a card. The trample half matters more: land creatures have no evasion.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
   }
  },
  "snapshots": {
@@ -2129,6 +2655,354 @@
   "Bristly Bill, Spine Sower": {
    "S": {
     "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Innkeeper's Talent": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Roaring Earth": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Arwen, Weaver of Hope": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Case of the Trampled Garden": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Branching Evolution": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Dominion Supervisor": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Hydra's Growth": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Kami of Whispered Hopes": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Yorvo, Lord of Garenbrig": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Ambitious Dragonborn": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Dr. Joseph M'Benga": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Earth Kingdom General": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Forgotten Ancient": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Loading Zone": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Ouroboroid": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Sazh Katzroy": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Seismic Tutelage": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "The Earth Crystal": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Cloaked Cadet": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Doubling Season": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Germination Practicum": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Doc Samson, Super Psychiatrist": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Shang-Chi, Martial Mentor": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "World War Hulk": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Avabruck Caretaker // Hollowhenge Huntmaster": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Vorinclex, Monstrous Raider": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Leatherhead, Iron Gator": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Goldvein Hydra": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Andúril, Narsil Reforged": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Sledge-Class Seedship": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Deep Space 9": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Earth Rumble": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "The Boulder, Ready to Rumble": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Badgermole": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Beast Within": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Ram Through": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Tail Swipe": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Primal Might": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Pick Your Poison": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Inscription of Abundance": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Thrashing Brontodon": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Kogla, the Titan Ape": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Tranquil Frillback": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Heroic Intervention": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Tyvar's Stand": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Bite Down": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Craterhoof Behemoth": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Cultivator Colossus": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Lair of the Hydra": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Castle Garenbrig": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Six": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Titania, Voice of Gaea": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Return of the Wildspeaker": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Rishkar's Expertise": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Shamanic Revelation": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Colossal Majesty": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Season of Gathering": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Garruk's Uprising": {
+   "S": {
+    "m": "★",
     "graded_at": null
    }
   }
