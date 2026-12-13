@@ -27,182 +27,182 @@
  "cards": [
   {
    "name": "Toph, Earthbending Master",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Solid Ground",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Cracked Earth Technique",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Avatar Kyoshi, Earthbender",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ba Sing Se",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Earthbending Student",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Rockalanche",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Earthbender Ascension",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Badgermole Cub",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ashaya, Soul of the Wild",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Awakening of Vitu-Ghazi",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Nissa, Vital Force",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Nissa, Who Shakes the World",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Argoth, Sanctum of Nature",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Treetop Village",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Burgeoning",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hardened Scales",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Azusa, Lost but Seeking",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Genesis Device",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mole Man, Moloid Master",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ramunap Excavator",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sandman, Shifting Scoundrel",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Toph, the Blind Bandit",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Nature's Will",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mythweaver Poq",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Kyoshi Warrior Exemplars",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Planar Engineering",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Part in Friendship",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ancient Greenwarden",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Multani, Yavimaya's Avatar",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tectonic Split",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Branching Timeline",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tifa Lockhart",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Evolution Sage",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Territorial Scythecat",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tireless Tracker",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
@@ -731,5 +731,483 @@
    "src": "added"
   }
  ],
- "reasons": {}
+ "reasons": {
+  "Toph, Earthbending Master": {
+   "group": "Earthbend engine",
+   "text": "Each land drop gives an experience counter, and every attack earthbends X for the count. A new and bigger land creature every turn (rule 1), and the attack trigger lines up with Bumi's own.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Solid Ground": {
+   "group": "Counter multipliers",
+   "text": "Earthbends 3 on entry, then every +1/+1 counter placement on ANY permanent you control gets one extra. That includes noncreature lands, which Hardened Scales misses. Bumi's +2 becomes +3 on every land creature (rule 2).",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Cracked Earth Technique": {
+   "group": "Earthbend engine",
+   "text": "Two land creatures with three counters each, plus 3 life, for five mana. Two bodies for Bumi to grow (rule 1).",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Avatar Kyoshi, Earthbender": {
+   "group": "Earthbend engine",
+   "text": "Earthbend 8 at the start of every combat, untapped, and hexproof on your turn. A new 8/8 land each turn for 8 mana: slow, but game-ending once it lands.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Ba Sing Se": {
+   "group": "Lands",
+   "text": "A Forest-producing land that earthbends 2 at sorcery speed for {2}{G}. A repeatable land-creature maker in a land slot.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Earthbending Student": {
+   "group": "Earthbend engine",
+   "text": "Earthbends 2, and land creatures get vigilance: they attack for Bumi's counters and still tap for mana. That removes the deck's main tension between attacking and casting.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Rockalanche": {
+   "group": "Earthbend engine",
+   "text": "Earthbend X for your Forest count (about 30 in mono-green), then flashback for {5}{G}. Two large land creatures from one card.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Earthbender Ascension": {
+   "group": "Earthbend engine",
+   "text": "Earthbends 2 and fetches a basic tapped (ramp), then after four landfalls each land drop puts a counter on a creature and gives trample.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Badgermole Cub": {
+   "group": "Earthbend engine",
+   "text": "Earthbends 1, and every CREATURE tapped for mana adds an extra {G}. Land creatures are creatures, so each one tapped for mana makes double. Ramp that scales with rule 1.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Ashaya, Soul of the Wild": {
+   "group": "Land creatures",
+   "text": "Nontoken creatures become Forest lands, so every creature you have is a land creature: Bumi's attack grows all of them, Badgermole Cub doubles their mana, and Rockalanche counts them as Forests. Also a big body (P/T = lands).",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Awakening of Vitu-Ghazi": {
+   "group": "Earthbend engine",
+   "text": "Instant: nine counters on a land, which becomes a haste creature. Cast it mid-combat or at end of turn; a 9/9 land for Bumi to grow.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Nissa, Vital Force": {
+   "group": "Land creatures",
+   "text": "+1 makes a land a 5/5 haste creature until your next turn, so it's a land creature during Bumi's attack and keeps the counters afterwards. −3 regrows any permanent. Weaker than earthbend, since the creature status expires.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Nissa, Who Shakes the World": {
+   "group": "Land creatures",
+   "text": "+1 puts three counters on a land and makes it a permanent 0/0 creature with vigilance and haste: earthbend every turn. Forests also tap for double mana.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Argoth, Sanctum of Nature": {
+   "group": "Lands",
+   "text": "Untapped once Bumi or another legendary green creature is out; late game it makes 2/2 Bears. A utility land that costs a basic slot.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Treetop Village": {
+   "group": "Lands",
+   "text": "A 3/3 trampler for {1}{G} until end of turn. Animated during Bumi's attack it keeps the counters, but it has to be activated every turn and enters tapped.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Burgeoning": {
+   "group": "Extra lands",
+   "text": "Puts an extra land from hand onto the battlefield on each opponent's land drop. In 1v1 Brawl that's one extra land a turn cycle: a landfall trigger and a future land creature (rule 3).",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Hardened Scales": {
+   "group": "Counter multipliers",
+   "text": "+1 on every counter placement on a creature: Bumi's +2 becomes +3 on each land creature, and each earthbend gets one extra (rule 2).",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Azusa, Lost but Seeking": {
+   "group": "Extra lands",
+   "text": "Two extra land drops every turn: three landfall triggers per turn and three times as many lands to earthbend (rule 3).",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Genesis Device": {
+   "group": "Ramp",
+   "text": "Fetches a basic on entry. The sacrifice-lands ability is a G-42 cost here, unless you sacrifice EARTHBENT lands, which come back. Fine ramp, nothing more.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Mole Man, Moloid Master": {
+   "group": "Land recursion",
+   "text": "Play lands from your graveyard, and every land drop makes a 1/1 Moloid. Recursion plus a landfall token engine.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Ramunap Excavator": {
+   "group": "Land recursion",
+   "text": "Play lands from your graveyard. Brings back fetched or sacrificed lands, and pairs with Genesis Device and Evolving Wilds-style lands.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Sandman, Shifting Scoundrel": {
+   "group": "Land creatures",
+   "text": "A big body (P/T = lands) that small creatures can't block, and it returns itself plus a land from the graveyard. A threat, not an engine piece.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Toph, the Blind Bandit": {
+   "group": "Earthbend engine",
+   "text": "Earthbends 2, and her power equals the +1/+1 counters on your lands. After two Bumi attacks she's often 10+ power.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Nature's Will": {
+   "group": "Ramp",
+   "text": "On combat damage, untaps your lands and taps theirs. Your attacking land creatures untap to make mana; the opponent loses their blockers' mana.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Mythweaver Poq": {
+   "group": "Landfall",
+   "text": "Each turn's first land drop conjures a duplicate of that land: double land count and double landfall. Its body is lands-sized.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Kyoshi Warrior Exemplars": {
+   "group": "Pump",
+   "text": "With eight or more lands, which is easy here, its attack gives the team +2/+2. A cheap anthem on attack.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Planar Engineering": {
+   "group": "Ramp",
+   "text": "Sacrifice two lands, fetch four basics: +2 lands. Sacrificing EARTHBENT lands costs nothing, since they return (rule 6). Ramp, not an engine.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Part in Friendship": {
+   "group": "Value",
+   "text": "Each turn, a nontoken creature death digs out a creature, put onto the battlefield if its mana value is at most your land count. Resilience, but the deck's land creatures mostly come back anyway.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Ancient Greenwarden": {
+   "group": "Landfall",
+   "text": "Lands from the graveyard, and every landfall trigger fires TWICE: Toph's experience, Evolution Sage's proliferate, Tireless Tracker's Clues, Mole Man's Moloids.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Multani, Yavimaya's Avatar": {
+   "group": "Land creatures",
+   "text": "+1/+1 per land on the battlefield and in the graveyard: 40+ power late, with reach and trample, and it recurs. A finisher.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Tectonic Split": {
+   "group": "Ramp",
+   "text": "Sacrifices half your lands, i.e. half the threats (rule 6), for triple mana. Earthbent lands return, but as plain lands with no counters.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Branching Timeline": {
+   "group": "Value",
+   "text": "Eight mana: reveal X cards for the differently named lands you control and put every permanent onto the battlefield. Mono-green runs maybe 10 nonbasic names. Swingy.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Tifa Lockhart": {
+   "group": "Landfall",
+   "text": "A 2-drop trampler whose power doubles on each land drop. With Azusa it hits hard, but it's a single creature, not a land.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Evolution Sage": {
+   "group": "Counter multipliers",
+   "text": "Each land drop proliferates: +1 counter on EVERY land creature, and doubled with Greenwarden. The best counter engine in the pile (rules 2, 3).",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Territorial Scythecat": {
+   "group": "Landfall",
+   "text": "A trampler that grows on each land drop. Filler.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  },
+  "Tireless Tracker": {
+   "group": "Card advantage",
+   "text": "A Clue every land drop, growing when you crack them. Card advantage that scales with rule 3.",
+   "graded_at": {
+    "builds/bumi-earth/seed.txt": "862619f0577d"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/bumi-earth/seed.txt": {
+   "862619f0577d": [
+    "Bumi, Eclectic Earthbender"
+   ]
+  }
+ },
+ "verdicts": {
+  "Toph, Earthbending Master": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Solid Ground": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Cracked Earth Technique": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Avatar Kyoshi, Earthbender": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Ba Sing Se": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Earthbending Student": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Rockalanche": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Earthbender Ascension": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Badgermole Cub": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Ashaya, Soul of the Wild": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Awakening of Vitu-Ghazi": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Nissa, Vital Force": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Nissa, Who Shakes the World": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Argoth, Sanctum of Nature": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Treetop Village": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Burgeoning": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Hardened Scales": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Azusa, Lost but Seeking": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Genesis Device": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Mole Man, Moloid Master": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Ramunap Excavator": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Sandman, Shifting Scoundrel": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Toph, the Blind Bandit": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Nature's Will": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Mythweaver Poq": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Kyoshi Warrior Exemplars": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Planar Engineering": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Part in Friendship": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Ancient Greenwarden": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Multani, Yavimaya's Avatar": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  },
+  "Tectonic Split": {
+   "S": {
+    "m": "△",
+    "graded_at": null
+   }
+  },
+  "Branching Timeline": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Tifa Lockhart": {
+   "S": {
+    "m": "★",
+    "graded_at": null
+   }
+  },
+  "Evolution Sage": {
+   "S": {
+    "m": "★★★",
+    "graded_at": null
+   }
+  },
+  "Territorial Scythecat": {
+   "S": {
+    "m": "◇",
+    "graded_at": null
+   }
+  },
+  "Tireless Tracker": {
+   "S": {
+    "m": "★★",
+    "graded_at": null
+   }
+  }
+ }
 }
