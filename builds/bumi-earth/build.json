@@ -1,0 +1,735 @@
+{
+ "schema": 1,
+ "title": "Bumi earthbend pile",
+ "decks": [
+  {
+   "key": "S",
+   "id": "builds/bumi-earth/seed.txt",
+   "label": "Bumi",
+   "seed": true
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Bumi's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Toph, Earthbending Master",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Solid Ground",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cracked Earth Technique",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Avatar Kyoshi, Earthbender",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ba Sing Se",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Earthbending Student",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rockalanche",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Earthbender Ascension",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Badgermole Cub",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ashaya, Soul of the Wild",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Awakening of Vitu-Ghazi",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nissa, Vital Force",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nissa, Who Shakes the World",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Argoth, Sanctum of Nature",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Treetop Village",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Burgeoning",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hardened Scales",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Azusa, Lost but Seeking",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Genesis Device",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mole Man, Moloid Master",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ramunap Excavator",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sandman, Shifting Scoundrel",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Toph, the Blind Bandit",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nature's Will",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mythweaver Poq",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kyoshi Warrior Exemplars",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Planar Engineering",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Part in Friendship",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ancient Greenwarden",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Multani, Yavimaya's Avatar",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tectonic Split",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Branching Timeline",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tifa Lockhart",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Evolution Sage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Territorial Scythecat",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tireless Tracker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tireless Provisioner",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Undergrowth Champion",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mightform Harmonizer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Greensleeves, Maro-Sorcerer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Syndicate Liquidators",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Glacier Godmaw",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sapling Nursery",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gilt-Leaf Alchemist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hardened Bonds",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Helix Pinnacle",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pelt Collector",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pillar Launch",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Famished Worldsire",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Silver Surfer, Galactus's Herald",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Galactus, Devourer of Worlds",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Seedship Agrarian",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jake Sisko, War Correspondent",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Springheart Nantuko",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Xindi Surveyors",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Omnath, Locus of the Void",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Starship Enterprise",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Weather Maker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Routeway Moose",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jukai Liberator",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Roiling Canopy",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kodama of the West Tree",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tribute to the World Tree",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Yedora, Grave Gardener",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wildgrove Summoner",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wrenn and Seven",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fangorn, Tree Shepherd",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ferrafor, Young Yew",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Great Henge",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lumra, Bellow of the Woods",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Aftermath Analyst",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Loot, Exuberant Explorer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Traveling Chocobo",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Undergrowth Recon",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hexhaven Invigorator",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Zendikar // Awakened Skyclave",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Michelangelo, Improviser",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vorinclex // The Grand Evolution",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Legend of Kyoshi",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Last March of the Ents",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Through the Forest Gate",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ghalta, Stampede Tyrant",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Druid Class",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Braulios of Pheres Band",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Species 8472",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Swampbenders",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Anticausal Vestige",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Stable Wormhole",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Earth King",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Overlord of the Hauntwoods",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Primeval Bounty",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Verdant Kraken",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Awaken the Woods",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Shire",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Zanarkand, Ancient Metropolis",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Temporal Anomaly",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Replicator",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Glowcap Lantern",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mutable Explorer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Captain Kathryn Janeway",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Path of Discovery",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Saurian Explorer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Monstrous Vortex",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "U.S.S. Discovery, at Black Alert",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hidden Nursery",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Chimil, the Inner Sun",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bristly Bill, Spine Sower",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Innkeeper's Talent",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Roaring Earth",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Arwen, Weaver of Hope",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Case of the Trampled Garden",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Branching Evolution",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dominion Supervisor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hydra's Growth",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kami of Whispered Hopes",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Yorvo, Lord of Garenbrig",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ambitious Dragonborn",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dr. Joseph M'Benga",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Earth Kingdom General",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Forgotten Ancient",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Loading Zone",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ouroboroid",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sazh Katzroy",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Seismic Tutelage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Earth Crystal",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cloaked Cadet",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Doubling Season",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Germination Practicum",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Doc Samson, Super Psychiatrist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Shang-Chi, Martial Mentor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "World War Hulk",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Avabruck Caretaker // Hollowhenge Huntmaster",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vorinclex, Monstrous Raider",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Leatherhead, Iron Gator",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Goldvein Hydra",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Andúril, Narsil Reforged",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sledge-Class Seedship",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Deep Space 9",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Earth Rumble",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Boulder, Ready to Rumble",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Badgermole",
+   "pile": null,
+   "src": "added"
+  }
+ ],
+ "reasons": {}
+}
