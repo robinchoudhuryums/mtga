@@ -355,6 +355,9 @@ def _pattern_groups():
                  "_COST_SCALE_PLAIN_EQUIP"):
         out.append((f"deck.{name}", getattr(deck, name), "raw"))
     out.append(("deck._REMINDER_RE", deck._REMINDER_RE, "raw"))
+    # 2026-12-14: the dead-library-search sweep's rider test reads the card's lines RAW
+    # (typecycling reminder text included). Dead, it re-admits Hobbit Hole et al.
+    out.append(("deck._RIDER_RE", deck._RIDER_RE, "raw"))
     # The CHOSEN-TYPE payoff family (`type_scale_payoff`). Runs on reminder-stripped
     # oracle text in its original case, so the raw corpus is the form it sees. All four
     # matter in the quiet direction: if the CHOOSE or PAYOFF half dies the whole family

@@ -5146,6 +5146,34 @@ class TestTargetCounts:
         cards.append((2, "Forest", "", ""))
         assert deck.dead_library_searches(cards, cd, mana) == []
 
+    def test_a_discard_rider_search_on_a_card_with_a_real_ability_is_skipped(self):
+        """2026-12-14: the sweep's five standing hits were all Hobbit Hole's
+        Halflingcycling and The Masters of Evil's Plan tutor — the shape this function's
+        own docstring called fine. Verbatim texts. A dead search that IS the card's job
+        (Dragonstorm, above) still reports."""
+        cd = {"hobbit hole": {"name": "Hobbit Hole", "type": "Land", "colors": "",
+                              "text": "{T}, Sacrifice this land: Search your library for a "
+                                      "basic land card, put it onto the battlefield tapped, "
+                                      "then shuffle.\nHalflingcycling {4} ({4}, Discard this "
+                                      "card: Search your library for a Halfling card, reveal "
+                                      "it, put it into your hand, then shuffle.)"},
+              "the masters of evil": {"name": "The Masters of Evil", "colors": "B",
+                                      "type": "Legendary Creature — Human Villain",
+                                      "text": "Other Villains you control get +2/+1.\n{1}{B}, "
+                                              "Discard this card: Search your library for a "
+                                              "Plan card, reveal it, put it into your hand, "
+                                              "then shuffle."},
+              "forest": {"name": "Forest", "type": "Basic Land — Forest", "text": "",
+                         "colors": ""}}
+        mana = {"hobbit hole": ("", "0"), "the masters of evil": ("{5}{B}", "6"),
+                "forest": ("", "")}
+        cards = [(1, "Hobbit Hole", "", ""), (1, "The Masters of Evil", "", ""),
+                 (10, "Forest", "", "")]
+        assert deck.dead_library_searches(cards, cd, mana) == []
+        # A card whose ONLY ability is the rider-shaped search still reports.
+        assert deck._is_discard_rider("{1}{B}, Discard this card: Search your library for "
+                                      "a Plan card.", "Plan cards in the deck") is False
+
     def test_an_unconditional_tutor_never_fires(self):
         """Saturation guard, the rule this table already states: "search your library for
         a card" (Lively Dirge, Servant of the Stinger, Hour of Victory) is ALWAYS

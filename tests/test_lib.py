@@ -439,6 +439,22 @@ class TestBackupSelection:
         assert lib.latest_backup([]) is None
         assert lib.latest_backup(None) is None
 
+    def test_prune_keeps_the_newest_by_stamp_and_ignores_unstamped(self, tmp_path):
+        """`prune_backups` (Builder project files only, 2026-12-14) reads the same stamp
+        `latest_backup` does, so the one it keeps last is the one a revert would pick."""
+        t = tmp_path / "build.json"
+        t.write_text("{}")
+        names = [f"build.json.20261214-0000{i:02d}-000000.bak" for i in range(5)]
+        for n in names:
+            (tmp_path / n).write_text("x")
+        (tmp_path / "build.json.legacy.bak").write_text("x")
+        assert lib.prune_backups(str(t), 2) == 3
+        left = sorted(p.name for p in tmp_path.glob("*.bak"))
+        assert left == ["build.json.20261214-000003-000000.bak",
+                        "build.json.20261214-000004-000000.bak", "build.json.legacy.bak"]
+        with pytest.raises(ValueError):
+            lib.prune_backups(str(t), 0)
+
     def test_revert_save_revert_restores_the_pre_save_state(self, tmp_path):
         """The end-to-end sequence that made mtime selection wrong. Under the old
         `max(..., key=getmtime)` the second revert restored the state the FIRST revert had

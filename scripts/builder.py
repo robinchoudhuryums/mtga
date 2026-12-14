@@ -57,7 +57,7 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from lib import REPO_ROOT, alias_front, atomic_write  # noqa: E402
+from lib import REPO_ROOT, alias_front, atomic_write, prune_backups  # noqa: E402
 
 BUILDS_DIR = os.path.join(REPO_ROOT, "builds")
 SCHEMA = 1
@@ -148,11 +148,18 @@ def load_build(slug):
         return json.load(fh)
 
 
+# A project file is rewritten once per `place` / `reason` / `verdict` call, so its backups
+# grew without bound (626 for one board by 2026-12-14). Keep the newest few; the project is
+# also in git, which is its real history.
+BUILD_BACKUPS_KEPT = 20
+
+
 def save_build(slug, build):
     p = build_path(slug)
     os.makedirs(os.path.dirname(p), exist_ok=True)
     text = json.dumps(build, indent=1, ensure_ascii=False, sort_keys=False) + "\n"
     atomic_write(p, lambda fh: fh.write(text), backup=os.path.exists(p))
+    prune_backups(p, BUILD_BACKUPS_KEPT)
 
 
 def _card_entry(build, name):
@@ -736,17 +743,78 @@ def check_build(build):
     return out
 
 
-def stale_summary(slug):
-    """One soft line for check_all, or None. Counts only what drifts on its own (stale and
-    unknown); reasonless/unplaced cards are work in progress, not decay."""
+def is_closed(build):
+    """A CLOSED board is finished: its deck has been tuned past it, so its reasons are history.
+    Closed boards still render and still answer `check`; the roster sweep skips them."""
+    return (build.get("status") or "open") == "closed"
+
+
+def set_status(build, closed):
+    if closed:
+        build["status"] = "closed"
+        build["closed_at"] = datetime.date.today().isoformat()
+    else:
+        build.pop("status", None)
+        build.pop("closed_at", None)
+
+
+def stale_counts(slug):
+    """(stale, unresolved) for an OPEN board, None for a closed or clean one, or an error
+    string when the project file cannot be read."""
     try:
-        issues = check_build(load_build(slug))
+        b = load_build(slug)
+        if is_closed(b):
+            return None
+        issues = check_build(b)
     except (BuildError, OSError, ValueError) as e:
-        return f"builder {slug}: could not be checked ({e})"
+        return f"could not be checked ({e})"
     st = sum(1 for s, _ in issues if s == "stale")
     un = sum(1 for s, _ in issues if s in ("unknown", "deck"))
-    if not st and not un:
+    return (st, un) if (st or un) else None
+
+
+def roster_stale_lines(slugs):
+    """The check_all soft lines for every board: ONE line for stale reasons across all open
+    boards (total, board count, the three largest), plus one per board with unresolved names
+    or an unreadable file. It printed one line PER board until 2026-12-14 — 17 lines, 690
+    stale reasons, 394 of them on one finished board — which is the G-07 saturation shape:
+    a warning that never shrinks is a warning nobody reads. `builder.py close <slug>`
+    retires a finished board from the count."""
+    stale, other = [], []
+    for slug in slugs:
+        c = stale_counts(slug)
+        if c is None:
+            continue
+        if isinstance(c, str):
+            other.append(f"builder {slug}: {c}")
+            continue
+        st, un = c
+        if st:
+            stale.append((st, slug))
+        if un:
+            other.append(f"builder {slug}: {un} unresolved name(s) or deck(s) — "
+                         f"python3 scripts/builder.py check {slug}")
+    out = []
+    if stale:
+        stale.sort(key=lambda t: (-t[0], t[1]))
+        top = ", ".join(f"{sl} {n}" for n, sl in stale[:3])
+        out.append(f"builder: {sum(n for n, _ in stale)} reason(s) on {len(stale)} open board(s) name "
+                   f"a card that entered or left a deck since (largest: {top}) — "
+                   "python3 scripts/builder.py check <slug>; close a finished board with "
+                   "python3 scripts/builder.py close <slug>")
+    return out + other
+
+
+def stale_summary(slug):
+    """One soft line for one board, or None. Counts only what drifts on its own (stale and
+    unknown); reasonless/unplaced cards are work in progress, not decay. A closed board
+    reports nothing."""
+    c = stale_counts(slug)
+    if c is None:
         return None
+    if isinstance(c, str):
+        return f"builder {slug}: {c}"
+    st, un = c
     parts = ([f"{st} reason(s) name a card that entered or left a deck since"] if st else []) + \
             ([f"{un} unresolved name(s) or deck(s)"] if un else [])
     return f"builder {slug}: {', '.join(parts)} — python3 scripts/builder.py check {slug}"
@@ -957,10 +1025,27 @@ def read_db_dump(path):
     return docs
 
 
+_VERSION_LINE = re.compile(r'"([^"]+)"\s+\d+\s+bytes\s+version\s+(\d+)')
+VERSIONS_FILE = "versions.txt"
+
+
 def db_versions(path):
-    """{doc id: version} for the wrapped records ({id, version, data}) in a database dump, so
-    a write can carry `if_version`. A bare record (no version) is simply absent."""
+    """{doc id: version} for a database dump, so a write can carry `if_version`.
+
+    Two sources. The wrapped records ({id, version, data}) a dump may hold; and
+    `versions.txt` beside the dump — the ArtifactData `list` RESULT pasted as text, whose
+    file listing ends each line `version N`. The second is the one that matters: `list` with
+    `out_dir` writes BARE records ({card, picks, …}) and puts the versions only in the tool
+    result, so before 2026-12-14 this function found none, `suggest` emitted updates without
+    `if_version`, and the board refused the batch (twice that week). A bare record with no
+    listing line is simply absent; `require_versions` turns that into a refusal."""
     out = {}
+    base = path if os.path.isdir(path) else os.path.dirname(path)
+    vfile = os.path.join(base, VERSIONS_FILE)
+    if os.path.isfile(vfile):
+        with open(vfile, encoding="utf-8") as fh:
+            for m in _VERSION_LINE.finditer(fh.read()):
+                out[m.group(1)] = int(m.group(2))
     folder = os.path.join(path, "picks") if os.path.isdir(os.path.join(path, "picks")) else path
     if not os.path.isdir(folder):
         return out
@@ -975,12 +1060,26 @@ def db_versions(path):
     return out
 
 
+def require_versions(ids, versions, dump):
+    """Raise BuildError, before anything is written, when a board record that EXISTS (its id
+    is in `ids`) has no known version. The board refuses an unpinned write to an existing
+    record, so emitting one only moves the failure to the write; here it comes with the fix."""
+    missing = sorted(i for i in ids if i not in versions)
+    if missing:
+        base = dump if os.path.isdir(dump) else os.path.dirname(dump)
+        raise BuildError(
+            f"{len(missing)} board record(s) exist but the dump carries no version for them "
+            f"({', '.join(missing[:5])}{' …' if len(missing) > 5 else ''}). Save the ArtifactData "
+            f"`list` result — its lines ending 'version N' — as {os.path.join(base, VERSIONS_FILE)} "
+            "and run this again.")
+
+
 # A suggestion is not a pick: the page draws it dashed and counts nothing until the owner
 # accepts it. A suggested SWAP is two halves — an add on the incoming card and a cut on the card
 # it replaces — and the page settles both when either is accepted or dismissed, finding the
 # partner from each half's `pair` (2026-11-29). Writing the halves by hand left `pair` to the
 # writer's memory; `suggest_ops` always writes it on both.
-def suggest_ops(build, docs, rows, key=None, versions=None):
+def suggest_ops(build, docs, rows, key=None, versions=None, dump=None):
     """ArtifactData batch operations for `rows` = [(add, cut, why_add, why_cut)]; an empty `add`
     or `cut` is a lone suggestion. A card with a board record gets an `update` of `sug` only
     (merged over its other suggestions, with `if_version` when the dump carried one); a card
@@ -1017,7 +1116,7 @@ def suggest_ops(build, docs, rows, key=None, versions=None):
             if other:
                 e["pair"] = other
             sugs.setdefault(image_slug(name), (name, {}))[1][v] = e
-    ops = []
+    ops, unversioned = [], []
     for did, (name, new) in sorted(sugs.items()):
         doc = by_id.get(did)
         if doc:
@@ -1025,10 +1124,14 @@ def suggest_ops(build, docs, rows, key=None, versions=None):
             op = {"op": "update", "collection": "picks", "doc_id": did, "data": {"sug": merged}}
             if did in versions:
                 op["if_version"] = versions[did]
+            else:
+                unversioned.append(did)
         else:
             op = {"op": "set", "collection": "picks", "doc_id": did,
                   "data": {"card": name, "picks": [], "note": "", "sug": list(new.values())}}
         ops.append(op)
+    if unversioned and dump is not None:
+        require_versions(unversioned, versions, dump)
     return ops
 
 
@@ -2466,6 +2569,9 @@ def main(argv=None):
     p.add_argument("--file", help="lines of card<TAB>deck<TAB>mark; - for stdin")
     p.add_argument("--pre", action="store_true",
                    help="graded before the deck existed in its current form (an import): shown as pre-draft")
+    p = sub.add_parser("close", help="mark a finished board closed (the roster sweep skips it); --reopen undoes")
+    p.add_argument("slug")
+    p.add_argument("--reopen", action="store_true")
     p = sub.add_parser("check", help="stale reasons, unresolved names, unplaced cards")
     p.add_argument("slug"); p.add_argument("--strict", action="store_true",
                                            help="exit 1 when anything is stale or unresolved")
@@ -2619,7 +2725,8 @@ def main(argv=None):
                 rows.append((args.add_only, "", args.why_add, ""))
             if not rows:
                 raise BuildError("nothing to suggest: give --swap, --cut, --add or --file")
-            ops = suggest_ops(b, read_db_dump(args.db), rows, args.key, db_versions(args.db))
+            ops = suggest_ops(b, read_db_dump(args.db), rows, args.key, db_versions(args.db),
+                              dump=args.db)
             dest = args.out or os.path.join(args.db if os.path.isdir(args.db) else os.path.dirname(args.db),
                                             "suggest.json")
             with open(dest, "w", encoding="utf-8") as fh:
@@ -2652,8 +2759,14 @@ def main(argv=None):
                 set_verdict(b, card, deck, mark, pre=args.pre, _idx=idx, _hashes=hashes)
             save_build(args.slug, b)
             print(f"Recorded {len(rows)} verdict(s)" + (" (pre-draft)" if args.pre else ""))
+        elif args.cmd == "close":
+            set_status(b, not args.reopen)
+            save_build(args.slug, b)
+            print(f"{args.slug}: {'reopened' if args.reopen else 'closed — the roster sweep skips it'}")
         elif args.cmd == "check":
             issues = check_build(b)
+            if is_closed(b):
+                print(f"{args.slug}: CLOSED {b.get('closed_at', '')} — reasons below are history")
             if not issues:
                 print(f"{args.slug}: clean ({len(b['cards'])} cards, {len(b['reasons'])} reasons)")
             for sev, msg in issues:
@@ -2687,12 +2800,20 @@ def main(argv=None):
                     print(f"\n{n} board record(s) would have their settled marks cleared after --apply.")
                 print("\n(dry run — pass --apply to write; each deck file gets a .bak)")
                 return 0
+            versions = {}
+            if docs is not None:
+                versions = db_versions(args.db)
+                would = cleanup_ops(docs, [c for pl in plans.values() for c in pl["consume"]])
+                require_versions([e["id"] for e in would], versions, args.db)
             print()
             log, consumed = execute_apply(b, plans, args.slug)
             for line in log:
                 print(line)
             if docs is not None:
                 ops = cleanup_ops(docs, consumed)
+                for e in ops:
+                    if e["id"] in versions:
+                        e["if_version"] = versions[e["id"]]
                 entry = apply_log_entry(plans, log)
                 dest = args.cleanup or os.path.join(args.db if os.path.isdir(args.db) else os.path.dirname(args.db),
                                                     "cleanup.json")

@@ -137,6 +137,43 @@ class TestSuggest:
         assert cut["data"]["sug"] == [{"v": "protG", "why": "keep"},
                                       {"v": "cutG", "why": "Weakest mill.", "pair": "Negate"}]
 
+    def _bare_dump(self, tmp, docs, listing=None):
+        """The dump ArtifactData `list` + out_dir REALLY writes: bare records, versions only
+        in the tool result (optionally saved as versions.txt)."""
+        d = tmp / "bare" / "picks"
+        d.mkdir(parents=True)
+        for did, data in docs:
+            (d / f"{did}.json").write_text(json.dumps(data))
+        if listing is not None:
+            (tmp / "bare" / "versions.txt").write_text(listing)
+        return str(tmp / "bare")
+
+    def test_a_bare_dump_without_versions_is_refused_before_writing(self, scratch):
+        """2026-12-14: two board batches failed because the dump carried no versions and
+        `suggest` emitted unpinned updates. It must refuse offline, naming the fix."""
+        deck_path, tmp = scratch
+        b = _new(deck_path)
+        B.add_cards(b, ["Negate"], pile="G")
+        db = self._bare_dump(tmp, [("fraying-sanity", {"card": "Fraying Sanity", "picks": []})])
+        with pytest.raises(B.BuildError, match="versions.txt"):
+            B.suggest_ops(b, B.read_db_dump(db), [("Negate", "Fraying Sanity", "", "")],
+                          versions=B.db_versions(db), dump=db)
+
+    def test_versions_come_from_the_pasted_list_result(self, scratch):
+        deck_path, tmp = scratch
+        b = _new(deck_path)
+        B.add_cards(b, ["Negate"], pile="G")
+        listing = ('2 documents from collection "picks" saved as JSON files under "/x/picks":\n'
+                   '- "fraying-sanity"  74 bytes  version 3  "/x/picks/fraying-sanity.json"\n'
+                   '- "opt"  66 bytes  version 1  "/x/picks/opt.json"\n')
+        db = self._bare_dump(tmp, [("fraying-sanity", {"card": "Fraying Sanity", "picks": []})],
+                             listing)
+        assert B.db_versions(db) == {"fraying-sanity": 3, "opt": 1}
+        ops = B.suggest_ops(b, B.read_db_dump(db), [("Negate", "Fraying Sanity", "", "")],
+                            versions=B.db_versions(db), dump=db)
+        cut = next(o for o in ops if o["doc_id"] == "fraying-sanity")
+        assert cut["if_version"] == 3
+
     def test_lone_cut_has_no_pair_and_bad_names_write_nothing(self, scratch):
         deck_path, tmp = scratch
         b = _new(deck_path)
@@ -216,6 +253,28 @@ class TestCheck:
             "\n".join(l for l in text.split("\n") if not l.startswith("1 Counterspell (")) + "\n")
         line = B.stale_summary("t")
         assert line and "builder.py check t" in line
+        # The roster sweep folds every open board's stale reasons into ONE line…
+        lines = B.roster_stale_lines(["t"])
+        assert len(lines) == 1 and lines[0].startswith("builder: 1 reason(s) on 1 open board(s)")
+        # …and a CLOSED board drops out of both (2026-12-14: 17 lines, 690 reasons).
+        b = B.load_build("t")
+        B.set_status(b, True)
+        B.save_build("t", b)
+        assert B.stale_summary("t") is None and B.roster_stale_lines(["t"]) == []
+        B.set_status(b, False)
+        assert "status" not in b and "closed_at" not in b
+
+    def test_save_build_keeps_a_bounded_number_of_backups(self, scratch, monkeypatch):
+        """Every `place` / `reason` call rewrites build.json; 626 backups piled up for one
+        board. `save_build` keeps the newest BUILD_BACKUPS_KEPT."""
+        deck_path, _ = scratch
+        monkeypatch.setattr(B, "BUILD_BACKUPS_KEPT", 3)
+        b = _new(deck_path)
+        for i in range(6):
+            b["title"] = f"t{i}"
+            B.save_build("t", b)
+        baks = [f for f in os.listdir(os.path.dirname(B.build_path("t"))) if f.endswith(".bak")]
+        assert len(baks) == 3
 
 
 class TestPicks:

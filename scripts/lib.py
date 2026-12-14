@@ -126,6 +126,29 @@ def latest_backup(paths):
     return max(paths, key=_mtime)
 
 
+def prune_backups(target, keep):
+    """Delete all but the newest `keep` stamped backups of `target`; return how many went.
+
+    For SCRATCH-LIKE targets only — a Builder project's build.json, which is rewritten once
+    per `place` / `reason` / `verdict` call and had piled up 2,179 backups under builds/
+    (626 for one board) by 2026-12-14. Never called for the canonical CSVs or deck files:
+    `app.py revert` and G-15's recovery path rely on keeping every one of those. Only
+    names `backup_path` made are touched (stamp-ordered, like `latest_backup`)."""
+    import glob as _glob
+    if keep < 1:
+        raise ValueError("keep must be at least 1")
+    paths = [p for p in _glob.glob(_glob.escape(target) + ".*.bak") if backup_stamp(p)]
+    paths.sort(key=backup_stamp)
+    gone = 0
+    for p in paths[:-keep]:
+        try:
+            os.remove(p)
+            gone += 1
+        except OSError:
+            pass
+    return gone
+
+
 # ── Forensic write log ───────────────────────────────────────────────────────────────
 #
 # WHO WROTE card-library.csv? On 2026-09-09 three writes stripped freshly-merged synergy

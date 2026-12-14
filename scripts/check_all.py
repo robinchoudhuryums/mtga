@@ -298,7 +298,8 @@ def collection_freshness_soft():
 
 
 def builder_soft():
-    """[] or one soft line per Builder project whose reasons have DRIFTED.
+    """[] or the soft lines for Builder projects whose reasons have DRIFTED — one line for
+    all open boards' stale reasons, one per board with an unresolved name (2026-12-14).
 
     A reason in `builds/<slug>/build.json` records the deck lists it was written against
     (`graded_at`). When a deck changes, the reasons for that project may no longer hold —
@@ -309,7 +310,7 @@ def builder_soft():
     """
     try:
         import builder
-        return [line for line in (builder.stale_summary(s) for s in builder.all_builds()) if line]
+        return builder.roster_stale_lines(builder.all_builds())
     except Exception as e:                       # a broken project file must never gate
         return [f"builder check skipped ({e})"]
 

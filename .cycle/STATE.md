@@ -30,7 +30,7 @@ Phase: implement — **Batches 1 (ingest), 2 (deck legality + parse gates) and 3
 Scope: broad
 Test Command: `python3 scripts/check_all.py`
 Subsystem cycles since last Seams audit: 3 (counter adopted 2026-09-08; no Seams audit has run)
-Updated: 2026-12-14 (tooling plan Dec batch A — block 11-tooling-plan-dec-A-broad-implement.md)
+Updated: 2026-12-14 (tooling plan Dec batch B — block 11-tooling-plan-dec-B-broad-implement.md)
 
 ## In progress (facts to carry forward — NOT judgments)
 - **Broad scan #10 is fully implemented — nothing outstanding from the scan.** Four
@@ -46,6 +46,7 @@ Updated: 2026-12-14 (tooling plan Dec batch A — block 11-tooling-plan-dec-A-br
 
 ## Completed this cycle
 
+- **2026-12-14 — tooling plan (Dec) batch B** (block `11-tooling-plan-dec-B-broad-implement.md`): board writes read versions from `<dump>/versions.txt` and refuse unpinned updates offline; `builder.py close`; the stale-reason sweep is one line (16 → 1); dead-search sweep skips discard riders (5 → 0); build.json backups pruned to 20. Plus the batch-A follow-on: three mass-removal holes (decks 100/106/53 int +1, 0 floors).
 - **2026-12-14 — tooling plan (Dec) batch A** (block `11-tooling-plan-dec-A-broad-implement.md`; plan `.cycle/tooling-plan-2026-12.md`): scaling anaphor removal pattern (Moonlight Hunt; deck 115 int 12→13, 0 floors), anaphor parity test, `tier --to` uncounted-cut guard, own-blink out of the audit net (32→21 under-reads), `check_roles.py --suspects` + postedit step 4. Suite and check_all green.
 - **2026-11-20 — suggest-homes matching fixes M1–M4** (block `11-homes-matching-broad-implement.md`): needs lane, artifact lanes, multiplier-feeder lane, generic top theme earns KEY through the overlay. KEY 218 → 158, known homes 4 → 11 of 16 on the 101-card ingest set; deck 30/86 rescue verdicts identical. Suite 2395 passed, check_all OK.
 - **2026-11-02 — Builder alternate printings** (block `builder-printings-broad-implement.md`): view-only Arena
@@ -449,6 +450,8 @@ Updated: 2026-12-14 (tooling plan Dec batch A — block 11-tooling-plan-dec-A-br
 - The full history of what was decided against lives in `.cycle/HISTORY.md`.
 
 ## Where I left off
+**2026-12-14 (latest) — tooling plan (Dec) batch B done** (block `11-tooling-plan-dec-B-broad-implement.md`). **Next:** owner names the finished boards to `close`; batches C (stale-pool "not found"), D (working-doc lifecycle), E (measure-first engine-conflict flag).
+
 **2026-12-14 (latest) — tooling plan (Dec) batch A done** (block `11-tooling-plan-dec-A-broad-implement.md`). Moonlight Hunt reads as removal; `tier --to` holds back a possibly-uncounted interaction cut; `check_roles.py --suspects` lists 9 (3 real mass-removal holes: Battle of Wolf 359, Blasphemous Edict, Crime // Punishment). **Next:** owner's call — the 3 holes (follow-on), or batches B–E.
 
 **2026-12-01 (latest) — follow-on done** (block `deck110-followon-interaction-traits-broad-implement.md`): the removal-upgrade lane reads `answer_types`, `_NONCREATURE_ANSWER_CUES` is retired; 74 of 1,379 candidates' visible upgrade rows changed. Suite and check_all green. **Open:** a return-from-exile repeater (Mechtitan Core) is unread by `removal_repeaters`.

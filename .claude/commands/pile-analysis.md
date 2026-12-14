@@ -292,7 +292,10 @@ the ranking cannot see it.
    with the ArtifactData tool (`action: "list"`, `collection: "picks"`, `out_dir:
    <scratchpad>/board-db`; doc id = card-name slug; `picks` ⊂ add<KEY> / cut<KEY> /
    prot<KEY> / unprot<KEY> / bench<KEY> / out<KEY>, plus `pair`, `note`, `own`, `hid`; a legacy
-   deck-less `bench` / `out` reads as every deck the card is not being added to). Then
+   deck-less `bench` / `out` reads as every deck the card is not being added to). **Save the
+   `list` RESULT's file listing — the lines ending `version N` — as
+   `<scratchpad>/board-db/versions.txt`**: the dumped files carry no versions, and `suggest` /
+   `apply --apply` refuse to write to an existing record without one. Then
    `python3 scripts/builder.py apply <slug> --db <scratchpad>/board-db` prints the checked
    plan: swaps, unpaired adds and cuts, protect changes and bench lines, with every pick the
    deck already shows skipped as applied. Show it to the owner; a pick is a REQUEST, and only

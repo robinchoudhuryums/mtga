@@ -19541,12 +19541,39 @@ def dead_library_searches(cards, carddata, mana):
     empty one is a dead line of text. Read it as a claim about the SEARCH, not the CARD:
     the first roster run turned up Hobbit Hole in decks 50a/69a, where its basic-land
     fetch works fine and only the Halflingcycling rider whiffs, and The Masters of Evil
-    in 20a/20b, which is still a Villain anthem with a dead tutor ability."""
+    in 20a/20b, which is still a Villain anthem with a dead tutor ability.
+
+    Those two are SKIPPED since 2026-12-14 (`_is_discard_rider`): a search that sits in a
+    discard-from-hand rider — typecycling, "Discard this card: Search …" — on a card with
+    another ability is the case this docstring already called fine. The sweep kept firing on
+    exactly them (5 standing hits, every one of them this accepted shape), which is how a
+    warning stops being read. A dead search on the card's ONLY ability still reports."""
     out = []
     for name, label, count, _need in target_counts(cards, carddata, mana):
         if count == 0 and "in the deck" in label:
+            cd = carddata.get(name.lower()) or {}
+            if _is_discard_rider(cd.get("text") or "", label):
+                continue
             out.append((name, label))
     return out
+
+
+_RIDER_RE = re.compile(r"cycling\b|discard this card", re.I)
+
+
+def _is_discard_rider(text, label):
+    """True when every line of `text` that searches for the label's type is a
+    discard-from-hand rider (typecycling, "Discard this card: Search …") AND the card has
+    another line that is not one — the search is a bonus, not the card's job."""
+    typ = label.split(" card")[0].strip().lower()
+    lines = [ln for ln in text.split("\n") if ln.strip()]
+    hits = [ln for ln in lines if typ and typ in ln.lower()
+            and ("search" in ln.lower() or f"{typ}cycling" in ln.lower())]
+    if not hits or len(lines) < 2:
+        return False
+    if not all(_RIDER_RE.search(ln) for ln in hits):
+        return False
+    return any(not _RIDER_RE.search(ln) for ln in lines)
 
 
 def cmd_targets(args):
