@@ -441,10 +441,14 @@ def main():
     # clobber a healthy existing pool with an empty/drastically-smaller result unless
     # --allow-shrink says the shrink is intended.
     existing = 0
+    old_names, old_newest = set(), ""
     if os.path.exists(args.out):
         try:
             with open(args.out, newline="", encoding="utf-8") as fh:
-                existing = sum(1 for _ in csv.DictReader(fh))
+                for r in csv.DictReader(fh):
+                    existing += 1
+                    old_names.add(r.get("Card Name") or "")
+                    old_newest = max(old_newest, r.get("Released") or "")
         except OSError:
             existing = 0
     if not args.allow_shrink:
@@ -502,8 +506,31 @@ def main():
                      lambda fh: fh.write(datetime.date.today().isoformat() + "\n"
                                          + query + "\n"
                                          + tagger_fingerprint() + "\n"))
-    print(f"Wrote {args.out}: {len(cards)} cards.")
+    new_names = {c.get("name") or "" for c in cards}
+    added, gone = len(new_names - old_names), len(old_names - new_names)
+    print(f"Wrote {args.out}: {len(cards)} cards"
+          + (f" ({added} new, {gone} gone since the previous pool)." if old_names else "."))
+    for line in refetch_staleness_warning(args.refetch, old_names, new_names, old_newest,
+                                          max((c.get("released_at") or "" for c in cards),
+                                              default="")):
+        eprint(line)
     return 0
+
+
+def refetch_staleness_warning(refetched, old_names, new_names, old_newest, new_newest):
+    """Warning lines when a REFETCH returned exactly the pool already on disk.
+
+    On a set's release day Scryfall's search sits behind a long CDN cache, so the canonical
+    query can serve a pre-release copy and the refresh silently rebuilds the OLD pool
+    (2026-10-02, Reality Fracture — G-79, "unfixed in the tooling"). A refetch is asked
+    for precisely when something new is expected, so an identical card set with the same
+    newest release date is the signature of that cache, and the one thing worth saying."""
+    if not refetched or not old_names or old_names != new_names or new_newest > old_newest:
+        return []
+    return [f"WARN:  the refetch returned exactly the previous pool ({len(new_names)} cards, "
+            f"newest release {old_newest or 'unknown'}). If you expected a new set or card, "
+            "Scryfall's search cache may be serving a stale copy (G-79): check for it with "
+            "card.py, and if missing rebuild with an equivalent, reordered --query."]
 
 
 if __name__ == "__main__":

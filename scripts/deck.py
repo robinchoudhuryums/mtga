@@ -6671,6 +6671,16 @@ def _deck_fingerprints(meta, exclude_id=None):
 POOL_BUILD_STAMP = os.path.join(REPO_ROOT, "card-pool.build")
 
 
+def _pool_miss_notes(names):
+    """[(name, why)] for names nothing here resolved — `lib.pool_miss_notes`, which asks
+    Scryfall whether each is on Arena (and so only missing from a stale pool). Offline or
+    unreachable it says so instead of guessing; never raises."""
+    try:
+        return lib.pool_miss_notes(list(names))
+    except Exception as e:                       # a probe must never break the command
+        return [(n, f"check spelling (Scryfall check failed: {e})") for n in names]
+
+
 def pool_staleness_days():
     """Days since card-pool.csv was built (from the card-pool.build sidecar), or
     None if unstamped. Standard rotates on a schedule, so an old pool can still
@@ -14908,8 +14918,9 @@ def cmd_screen(args):
         for q, cands in ambiguous:
             print(f"    {q!r} → {'; '.join(cands[:6])}")
     if unresolved:
-        print("\nNot found (fix the name, don't guess): "
-              + ", ".join(q for q, _ in unresolved))
+        print("\nNot found (fix the name, don't guess):")
+        for q, note in _pool_miss_notes([q for q, _ in unresolved]):
+            print(f"    {q!r} — {note}")
     print()
 
     order = {"KEY": 0, "role-player": 1, "tangential": 2}
@@ -15185,8 +15196,8 @@ def cmd_resolve(args):
             eprint(f"    {q!r} → {'; '.join(opts)}")
     if unresolved:
         eprint("\n⚠ not found:")
-        for q in unresolved:
-            eprint(f"    {q!r}")
+        for q, note in _pool_miss_notes(unresolved):
+            eprint(f"    {q!r} — {note}")
     # COUNT SUMMARY. Two consecutive from-scratch drafts (decks 60 and 60a) went to
     # validation at 59 cards because nothing on this path counts — the skill even
     # warns "the resolver won't catch an off-by-one", which was a description of a
@@ -15224,7 +15235,8 @@ def cmd_suggest_homes(args):
                    + (" …" if len(subs) > 8 else "") + "\nUse a more specific name.")
             return 1
     if not cd:
-        eprint(f"{card!r} not found in card-library.csv or card-pool.csv — check spelling.")
+        note = _pool_miss_notes([card])[0][1]
+        eprint(f"{card!r} not found in card-library.csv or card-pool.csv — {note}.")
         return 1
     # Format-legality: a card can only be a "home" for a deck it's LEGAL in that deck's
     # format (Triumph of the Hordes is not Standard-legal, so it isn't a Standard home).

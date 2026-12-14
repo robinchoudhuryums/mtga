@@ -1067,3 +1067,44 @@ class TestOrphanedPrintings:
         from lib import orphaned_printings
         assert orphaned_printings(self.POOL, [
             {"Card Name": "Opt", "Set Code": "m21", "Collector #": "999"}]) == []
+
+
+class TestPoolMissNotes:
+    """A name nothing resolved used to print one `not found`, so a card on Arena that a stale
+    pool lacked (Baloth Prime, 2026-12-14) read as a typo. The probe says which it is."""
+
+    def _stub(self, monkeypatch, resp=None, exc=None):
+        import scryfall
+        monkeypatch.delenv("MTGA_OFFLINE", raising=False)
+
+        def fake(names, **kw):
+            if exc:
+                raise exc
+            return resp
+        monkeypatch.setattr(scryfall, "post_collection", fake)
+
+    def test_each_case_gets_its_own_note(self, monkeypatch):
+        self._stub(monkeypatch, {"data": [
+            {"name": "Baloth Prime", "games": ["arena", "paper"], "released_at": "2026-11-01"},
+            {"name": "Black Lotus", "games": ["paper"], "released_at": "1993-08-05"},
+            {"name": "Future Card", "games": ["arena"], "released_at": "2999-01-01"},
+            {"name": "Front // Back", "games": ["arena"], "released_at": "2026-01-01"}]})
+        notes = dict(lib.pool_miss_notes(["Baloth Prime", "Black Lotus", "Future Card",
+                                          "Front", "Zzzz"]))
+        assert "REFETCH=1" in notes["Baloth Prime"]
+        assert "NOT on Arena" in notes["Black Lotus"]
+        assert "released 2999-01-01" in notes["Future Card"]
+        assert "REFETCH=1" in notes["Front"]                 # a DFC typed by its front face
+        assert "spelling" in notes["Zzzz"]
+
+    def test_an_outage_says_could_not_check(self, monkeypatch):
+        import scryfall
+        self._stub(monkeypatch, exc=scryfall.ScryfallUnavailable("timeout"))
+        assert "could not check Scryfall" in lib.pool_miss_notes(["X"])[0][1]
+
+    def test_offline_mode_never_calls_out(self, monkeypatch):
+        import scryfall
+        monkeypatch.setenv("MTGA_OFFLINE", "1")
+        monkeypatch.setattr(scryfall, "post_collection",
+                            lambda *a, **k: (_ for _ in ()).throw(AssertionError("network")))
+        assert "offline" in lib.pool_miss_notes(["X"])[0][1]
