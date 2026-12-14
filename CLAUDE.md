@@ -1766,7 +1766,7 @@ earned it: [C-01]
   scripts/build_dashboard.py, dashboard.html, .github/workflows/pages.yml,
   scripts/app.py, templates/, Makefile, scripts/builder.py + scripts/builder_template.html
   + builds/ (the Builder, G-89) [C-06]
-- Testing: tests/ (35 test files + conftest: the markup-contract, CLI-entry-point and
+- Testing: tests/ (36 test files + conftest: the markup-contract, CLI-entry-point and
   command-output, analysis-model, gate-pinning, shared-primitive and ingest layers, the
   2026-08 ingest-writer / sync-guard / resilience-layer / CLI-filter coverage of the
   formerly untested scripts, plus test_check_all.py, the gate runner's own mutation layer;
