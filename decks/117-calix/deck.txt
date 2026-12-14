@@ -91,7 +91,7 @@
 1 Command Tower (FRC) 22
 1 Temple Garden (ECL) 268
 1 Sunpetal Grove (XLN) 257
-1 Canopy Vista (EA3) 20
+1 Canopy Vista (FIC) 378
 1 Branchloft Pathway (ZNR) 258
 1 Brushland (BRO) 259
 1 Razorverge Thicket (ONE) 257

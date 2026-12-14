@@ -89,7 +89,7 @@
 1 Cragcrown Pathway // Timbercrown Pathway (ZNR) 261
 1 Thornspire Verge (DSK) 270
 1 Training Compound (MSH) 275
-1 Cinder Glade (EA3) 21
+1 Cinder Glade (FIC) 380
 1 Rootbound Crag (XLN) 256
 1 Copperline Gorge (ONE) 249
 1 Karplusan Forest (DMU) 250

@@ -249,16 +249,10 @@ Delirium — This creature gets +1/+2 and has vigilance as long as there are fou
 "Kalitas, Traitor of Ghet",Legendary Creature — Vampire Warrior,"Lifelink
 If a nontoken creature an opponent controls would die, instead exile that card and create a 2/2 black Zombie creature token.
 {2}{B}, Sacrifice another Vampire or Zombie: Put two +1/+1 counters on Kalitas.",B,Vampire; Warrior; counters; lifegain; sacrifice; tokens; lifelink,EA1,5,Mythic,91,,5.0,seed
-Canopy Vista,Land — Forest Plains,"({T}: Add {G} or {W}.)
-This land enters tapped unless you control two or more basic lands.",W/G,Forest; Plains; mana,EA3,20,Rare,117,,3.0,seed
 Deathrite Shaman,Creature — Elf Shaman,"{T}: Exile target land card from a graveyard. Add one mana of any color. (Activate only as an instant.)
 {B}, {T}: Exile target instant or sorcery card from a graveyard. Each opponent loses 2 life.
 {G}, {T}: Exile target creature card from a graveyard. You gain 2 life.",B/G,Elf; Shaman; graveyard; lifegain,EA3,15,Rare,75-historic-brawl,,5.0,seed
 Eidolon of Blossoms,Enchantment Creature — Spirit,"Constellation — Whenever this creature or another enchantment you control enters, draw a card.",G,Spirit; card draw; enchantments; constellation; payoff,EA3,5,Rare,117,,6.5,seed
-Smoldering Marsh,Land — Swamp Mountain,"({T}: Add {B} or {R}.)
-This land enters tapped unless you control two or more basic lands.",B/R,Swamp; Mountain; mana,EA3,22,Rare,116,,3.0,seed
-Sunken Hollow,Land — Island Swamp,"({T}: Add {U} or {B}.)
-This land enters tapped unless you control two or more basic lands.",U/B,Island; Swamp; mana,EA3,23,Rare,91; 96,,3.0,seed
 Bristlebane Battler,Creature — Kithkin Soldier,"Trample, ward {2}
 This creature enters with five -1/-1 counters on it.
 Whenever another creature you control enters while this creature has a -1/-1 counter on it, remove a -1/-1 counter from this creature.",G,Kithkin; Soldier; counters; trample; evasion; ward; protection,ECL,168,Rare,111,deck 111 (Eshki),5.5,seed
@@ -362,8 +356,17 @@ Crow of Dark Tidings,Creature — Zombie Bird,"Flying
 When this creature enters or dies, mill two cards. (Put the top two cards of your library into your graveyard.)",B,Zombie; Bird; graveyard; mill; etb; flying; evasion,FDN,519,Common,,,1.0,seed
 Tolarian Terror,Creature — Serpent,"This spell costs {1} less to cast for each instant and sorcery card in your graveyard.
 Ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)",U,Serpent; graveyard; cost-reduction; ward; protection,FDN,167,Common,51,,7.0,hand
+Swords to Plowshares,Instant,Exile target creature. Its controller gains life equal to its power.,W,lifegain; removal,FIC,256,Mythic,88,,6.0,seed
+Canopy Vista,Land — Forest Plains,"({T}: Add {G} or {W}.)
+This land enters tapped unless you control two or more basic lands.",W/G,Forest; Plains; mana,FIC,378,Rare,117,,3.0,seed
 "Rikku, Resourceful Guardian",Legendary Creature — Human Artificer,"Whenever you put one or more counters on a creature, until end of turn, that creature can't be blocked by creatures your opponents control.
 Steal — {1}, {T}: Move a counter from target creature an opponent controls onto target creature you control. Activate only as a sorcery.",U,Human; Artificer; counters,FIC,41,Rare,115,,3.5,seed
+Smoldering Marsh,Land — Swamp Mountain,"({T}: Add {B} or {R}.)
+This land enters tapped unless you control two or more basic lands.",B/R,Swamp; Mountain; mana,FIC,425,Rare,116,,3.0,seed
+Sunken Hollow,Land — Island Swamp,"({T}: Add {U} or {B}.)
+This land enters tapped unless you control two or more basic lands.",U/B,Island; Swamp; mana,FIC,429,Rare,91; 96,,3.0,seed
+Mind Stone,Artifact,"{T}: Add {C}.
+{1}, {T}, Sacrifice this artifact: Draw a card.",Colorless,card draw; sacrifice; mana,FIC,353,Common,96,,1.5,seed
 Esper Origins // Summon: Esper Maduin,Sorcery // Enchantment Creature — Saga Elemental,"Surveil 2. You gain 2 life. If this spell was cast from a graveyard, exile it, then put it onto the battlefield transformed under its owner's control with a finality counter on it. (If a creature with a finality counter on it would die, exile it instead.)
 Flashback {3}{G} (You may cast this card from your graveyard for its flashback cost. Then exile it.) // (As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I — Reveal the top card of your library. If it's a permanent card, put it into your hand.
@@ -427,8 +430,6 @@ Whenever you gain life, you may pay that much life. If you do, draw that many ca
 Price of Fame,Instant,"This spell costs {2} less to cast if it targets a legendary creature.
 Destroy target creature.
 Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",B,graveyard; cost-reduction; removal; selection; surveil,GRN,83,Uncommon,75-historic-brawl; 96,,3.0,seed
-Mind Stone,Artifact,"{T}: Add {C}.
-{1}, {T}, Sacrifice this artifact: Draw a card.",Colorless,card draw; sacrifice; mana,HA1,19,Common,96,,1.5,seed
 Ancestral Mask,Enchantment — Aura,"Enchant creature
 Enchanted creature gets +2/+2 for each other enchantment on the battlefield.",G,aura; enchantments; pump; enchant,HA2,13,Common,117,,1.0,seed
 "Ulamog, the Ceaseless Hunger",Legendary Creature — Eldrazi,"When you cast this spell, exile two target permanents.
@@ -1070,7 +1071,6 @@ Bone Miser,Creature — Zombie Wizard,"Whenever you discard a creature card, cre
 Whenever you discard a land card, add {B}{B}.
 Whenever you discard a noncreature, nonland card, draw a card.",B,Zombie; Wizard; card draw; tokens,SPG,87,Mythic,91,,8.0,seed
 Damnation,Sorcery,Destroy all creatures. They can't be regenerated.,B,,SPG,68,Mythic,96,,6.5,seed
-Swords to Plowshares,Instant,Exile target creature. Its controller gains life equal to its power.,W,lifegain; removal,SPG,54,Mythic,88,,6.0,seed
 "Hydro-Man, Fluid Felon",Legendary Creature — Elemental Villain,"Whenever you cast a blue spell, if Hydro-Man is a creature, he gets +1/+1 until end of turn.
 At the beginning of your end step, untap Hydro-Man. Until your next turn, he becomes a land and gains ""{T}: Add {U}."" (He's not a creature during that time.)",U,Elemental; Villain; mana; pump,SPM,33,Rare,16,deck 16 waterbend rebuild 2026-09-19,6.5,seed
 Multiversal Passage,Land,"As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
