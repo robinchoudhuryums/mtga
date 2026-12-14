@@ -5,7 +5,7 @@ Findings implemented: Batch B of `.cycle/tooling-plan-2026-12.md` (findings #4 a
 - B2b: the dead-library-search sweep skips discard-from-hand riders on cards with another ability
 - B2c: Builder project backups are pruned to the newest 20
 (Preceded in the same session by the follow-on to batch A: three mass-removal `_ROLE_PATTERNS` holes, commit fdce761.)
-Files modified: scripts/builder.py, scripts/check_all.py, scripts/deck.py, scripts/lib.py, scripts/check_patterns.py, tests/test_builder.py, tests/test_deck.py, tests/test_lib.py
+Files modified: .claude/commands/pile-analysis.md, .claude/commands/apply-changes.md, scripts/builder.py, scripts/check_all.py, scripts/deck.py, scripts/lib.py, scripts/check_patterns.py, tests/test_builder.py, tests/test_deck.py, tests/test_lib.py
 
 CHANGES:
 B1 | scripts/builder.py | Measured first: ArtifactData `list` + `out_dir` writes BARE records and prints each document's version only in the tool result ('- "<id>"  N bytes  version V'). `db_versions` now also parses `<dump>/versions.txt` (that result, pasted). New `require_versions(ids, versions, dump)` raises a BuildError naming the file to save. `suggest_ops(…, dump=)` refuses an `update` for an existing record with no version (library callers without `dump` keep the old behaviour). `apply --db --apply` checks the records its cleanup would touch BEFORE any deck write, and `cleanup.json` entries now carry `if_version`.
@@ -23,9 +23,8 @@ OPERATOR ACTIONS / DEPLOY:
 Deploy: Presentation — Pages republishes on merge to main (no page change in this batch).
 
 FOLLOW-ON ITEMS:
-- `/pile-analysis` Stage 6 and `/apply-changes` Stage 0 should tell the session to save the `list` result as `versions.txt` (skill text, a doc change).
+- None open from this batch. (The versions.txt step was added to `/pile-analysis` Stage 6.5 and `/apply-changes` Stage 0 in the same commit.)
 
 DOCUMENTATION UPDATES NEEDED:
 - CLAUDE.md G-89 (Builder): `close`, the one-line sweep, versions.txt; G-75: the rider skip.
-- `.claude/commands/pile-analysis.md` / `apply-changes.md`: the versions.txt step.
 ---END BROAD SCAN IMPLEMENTATION SUMMARY---
