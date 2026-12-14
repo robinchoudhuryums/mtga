@@ -17,6 +17,15 @@ commands disagree.
 
 ---
 
+## 0-plan. OPEN TOOLING PLAN (2026-12-14)
+
+`.cycle/tooling-plan-2026-12.md` — five batches (A classifier hole + cut-planner guard ·
+B Builder versions, board lifecycle, warning noise · C stale-pool "not found" · D working-doc
+lifecycle · E engine-conflict flag, measure first). Proposed, nothing started; the owner
+picks the order. Delete the file when every batch has landed.
+
+---
+
 ## 0-current. STATE STAMPS, 2026-08-24 → 2026-10-03 (READ THIS FIRST — supersedes §0-latest below)
 
 The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran to
