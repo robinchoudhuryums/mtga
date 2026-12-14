@@ -253,7 +253,7 @@ def _pattern_groups():
     # quietly matches nothing reads as "this deck has no gated cards" — indistinguishable
     # from a clean result, which is precisely how the digit-only descend gate hid.
     out += [(f"state-gate:{kind}", rx, "norm") for rx, _label, kind in deck._STATE_GATES]
-    for name in ("_INT_CUES", "_CA_CUES", "_LOOT_RE", "_PROTECTION_RE",
+    for name in ("_INT_CUES", "_CA_CUES", "_OPP_FACING_RE", "_LOOT_RE", "_PROTECTION_RE",
                  "_POWER_THRESHOLD_RE", "_MANA_PRODUCE_RE", "_RESTRICT_RE",
                  "_INT_COUNT_RE", "_INT_FIGHT_RE",
                  # F-09b: the non-removal sibling of _INT_COUNT_RE — a card whose

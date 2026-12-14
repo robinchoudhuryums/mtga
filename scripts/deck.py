@@ -2191,6 +2191,16 @@ _ROLE_PATTERNS = {
         # both, the pattern matches exactly 3 pool cards and all 3 are true positives.
         r"(?s)choose (?:up to )?(?:\w+ )?target creatures?"
         r".{0,300}?deals? \d+ damage to that creature(?!\'s)",
+        # ...and its SCALING twin (2026-12-14): the pattern above hard-codes a number, so
+        # Moonlight Hunt ("Choose target creature you don't control. Each creature you
+        # control that's a Wolf or a Werewolf deals damage equal to its power to that
+        # creature") scored ZERO roles — and `tier 115 --to A` then offered it as the CUT
+        # for an interaction add. The family-disagreement shape (G-67): every scaling
+        # `to target` pattern below has a fixed twin, and this was the one anaphor without
+        # one. Same two guards. Whole pool: 2 matches (Moonlight Hunt; Jaya, Fiery
+        # Negotiator's −2), both true positives. `test_role_anaphor_parity` pins the pair.
+        r"(?s)choose (?:up to )?(?:\w+ )?target creatures?"
+        r".{0,300}?deals? damage equal to [^.]{0,80}?to that creature(?!\'s)",
         # any "fight" is removal (Novel Nunchaku "fights up to one target", Longstalk
         # Brawl "fight each other") — the old pattern only caught "fights target".
         r"\bfights?\b|creatures? fight",
@@ -3853,8 +3863,17 @@ def cost_upside_flags(text, deck_themes):
 _INT_CUES = re.compile(
     r"(?:destroy|exile) (?:target |up to \w+ target |all |each |those |that |another )?"
     r"(?:creature|permanent|nonland permanent|artifact|enchantment|planeswalker|tapped|attacking)"
+    # ...but not YOUR OWN: "exile target creature you control, then return it" is blink,
+    # and it was 11 of the roster's 32 interaction under-reads (Ephemerate, Daydream,
+    # Personify, Y'shtola Rhul …) — noise the tune planner's cut guard now reads (2026-12-14).
+    r"(?!s? you control)"
     r"|counter (?:target|that spell|it unless)"
     r"|deals? \d+ damage to (?:any target|target creature|each (?:other )?creature|up to \w+ target)"
+    # The SCALING twin of the line above (2026-12-14): the net had no "damage equal to"
+    # cue at all, so a scaling-damage card the precise patterns missed (Moonlight Hunt)
+    # was invisible to this audit too. Player/opponent targets are reach, not answers.
+    r"|deals? damage equal to [^.]{0,80}?to (?:any target|(?:up to \w+ )?(?:another )?"
+    r"target (?!player|opponent)|that creature(?!'s))"
     r"|\bfights?\b"
     r"|gets? -\d+/-[0-9x]+|gets? \-[0-9x]+/\-[0-9x]+"
     r"|(?:each opponent|target opponent|target player|each player) sacrifices",
@@ -12386,7 +12405,41 @@ def _cut_feeds_axis(cut_row, axis):
     return "Card advantage" in (cut_row[3] or set())
 
 
-def pair_adds_with_cuts(adds, cut_pool):
+def uncounted_axis_suspects(cards, carddata):
+    """{axis: {lowercased card names}} for the cards whose text MAY feed that tier axis
+    while the classifier scores them nothing on it — `role_coverage_flags`' under-read
+    list for the axis, plus its zero-role noncreature spells for both axes.
+
+    The tune planner reads this so it does not offer such a card as the CUT for an add on
+    the same axis (2026-12-14): Moonlight Hunt scored zero roles, `stats` printed it as
+    "classifier found no role … read if grading", and `tier 115 --to A` in the same tool
+    proposed cutting it to make room for an interaction add. The classifier hole is fixed
+    separately; this guard is for the NEXT hole, which will look exactly the same. A
+    zero-role spell counts only on the interaction axis and only when its text faces the
+    opponent (`_OPP_FACING_RE`) — see the measurement below."""
+    unclassified, under_read, _no_data = role_coverage_flags(cards, carddata)
+    out = {"interaction": set(), "card advantage": set()}
+    for name, axis in under_read:
+        out.setdefault(axis, set()).add(name.lower())
+    # A zero-role noncreature spell is a suspect only when its text points at the
+    # OPPONENT's side. Taking every one was measured on the roster first: 10 of 49 decks
+    # short of A would have had a cut held back, and 13 of the 14 cards were blink,
+    # anthems, token makers and cost cheats (Omniscience, Daydream, Hop to It). With the
+    # cue, the one real case (Crime // Punishment's sweep) and Moonlight Hunt remain.
+    for name in unclassified:
+        cd = carddata.get(name.lower()) or {}
+        if _OPP_FACING_RE.search(_REMINDER_RE.sub(" ", _norm_role_text(cd.get("text") or ""))):
+            out["interaction"].add(name.lower())
+    return out
+
+
+_OPP_FACING_RE = re.compile(
+    r"you don't control|opponents? controls?|\bdestroy\b"
+    r"|damage[^.]{0,80}? to (?:any target|(?:up to \w+ )?target (?!player|opponent)"
+    r"|that creature(?!'s)|each (?:other )?creature)", re.I)
+
+
+def pair_adds_with_cuts(adds, cut_pool, suspects=None):
     """Pair each tune-plan filler with the weakest-fit cut that does NOT feed that
     filler's own axis. Returns [(add, cut)].
 
@@ -12406,15 +12459,25 @@ def pair_adds_with_cuts(adds, cut_pool):
 
     The RAMP warning is deliberately NOT filtered on. Losing a mana source is an
     editorial trade-off, not an arithmetic contradiction — the plan does not get more
-    correct by avoiding it, so it stays a warning."""
+    correct by avoiding it, so it stays a warning.
+
+    `suspects` ({axis: lowercased names}, from `uncounted_axis_suspects`) are cards that
+    MAY feed the axis without the classifier counting them. They are passed over the same
+    way a counted feeder is, and used only when nothing else that does not feed the axis
+    is left — before a counted feeder, since a suspect is a maybe and a feeder is not."""
+    suspects = suspects or {}
     remaining = list(cut_pool)
     out = []
     for a in adds:
         if not remaining:
             break
         axis = a[0]
+        sus = suspects.get(axis, set())
         idx = next((i for i, c in enumerate(remaining)
-                    if not _cut_feeds_axis(c, axis)), 0)
+                    if not _cut_feeds_axis(c, axis) and c[1].lower() not in sus), None)
+        if idx is None:
+            idx = next((i for i, c in enumerate(remaining)
+                        if not _cut_feeds_axis(c, axis)), 0)
         out.append((a, remaining.pop(idx)))
     return out
 
@@ -18363,7 +18426,9 @@ def cmd_tier(args):
         # would be surfaced as a cut otherwise).
         add_names = {a[3].lower() for a in adds}
         cut_pool = [r for r in cut_rows if r[1].lower() not in add_names]
-        pairs = pair_adds_with_cuts(adds, cut_pool)
+        _tm, _tcards = parse_deck_file(d["path"])
+        suspects = uncounted_axis_suspects(_tcards, load_card_data())
+        pairs = pair_adds_with_cuts(adds, cut_pool, suspects)
         if pairs:
             print(f"\n── Assembled tune plan → {gapinfo['target']} (starting point; grade & "
                   "protect signature/spice) ──")
@@ -18387,7 +18452,10 @@ def cmd_tier(args):
                 mvs = f"MV{mv:>2}" if isinstance(mv, int) else "MV ?"
                 cmvs = f"MV{cut_mv:>2}" if isinstance(cut_mv, int) else "MV ?"
                 warn = ""
-                if cut_is_int:
+                if cut_name.lower() in suspects.get(axis, set()):
+                    warn = (f"  ⚠ cut may be UNCOUNTED {axis} — read its text before "
+                            "cutting it")
+                elif cut_is_int:
                     warn = "  ⚠ cut feeds interaction — pick another cut"
                 elif cut_ca:
                     warn = "  ⚠ cut feeds card advantage — pick another cut"

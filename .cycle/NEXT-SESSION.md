@@ -21,7 +21,7 @@ commands disagree.
 
 `.cycle/tooling-plan-2026-12.md` — five batches (A classifier hole + cut-planner guard ·
 B Builder versions, board lifecycle, warning noise · C stale-pool "not found" · D working-doc
-lifecycle · E engine-conflict flag, measure first). Proposed, nothing started; the owner
+lifecycle · E engine-conflict flag, measure first). Batch A done 2026-12-14; B–E not started; the owner
 picks the order. Delete the file when every batch has landed.
 
 ---

@@ -173,13 +173,19 @@ dashboard:
 # refuses. Raise the cap deliberately for a real bulk acknowledge:
 # `make postedit MAXNEW=40`.
 MAXNEW ?= 8
+#
+# Step 4 is a COUNT, not a gate (2026-12-14): an acknowledged zero-role card was never
+# read again, and Moonlight Hunt sat in role_baseline.txt as an uncounted removal spell
+# until `tier --to` offered it as a cut. The line keeps the baselined holes in view.
 postedit:
-	@echo "==> 1/3 build_dashboard.py               (committed snapshot; ~45 s)"
+	@echo "==> 1/4 build_dashboard.py               (committed snapshot; ~45 s)"
 	python3 scripts/build_dashboard.py
-	@echo "==> 2/3 check_all.py                     (invariants + soft sweeps)"
+	@echo "==> 2/4 check_all.py                     (invariants + soft sweeps)"
 	python3 scripts/check_all.py --cached
-	@echo "==> 3/3 check_roles.py --update-baseline  (acknowledge what step 2 just reported)"
+	@echo "==> 3/4 check_roles.py --update-baseline  (acknowledge what step 2 just reported)"
 	python3 scripts/check_roles.py --update-baseline --max-new $(MAXNEW)
+	@echo "==> 4/4 check_roles.py --suspects --count (baselined cards that READ like a floor role)"
+	python3 scripts/check_roles.py --suspects --count
 
 clean-venv:
 	rm -rf $(VENV)

@@ -30,6 +30,23 @@ class TestCheckRoles:
         finally:
             check_roles.BASELINE = saved
 
+    def test_suspects_read_the_acknowledged_cards(self, monkeypatch):
+        """2026-12-14: Moonlight Hunt sat in the baseline as an uncounted removal spell.
+        `suspects` must list a baselined card whose text reads like a floor role, and
+        must NOT list a combat-damage creature (the bare-"damage" cue read 79 of them)."""
+        rows = [
+            ("Wolf Hunt", "Instant", "Choose target creature you don't control. Each "
+             "creature you control deals damage equal to its power to that creature."),
+            ("Hit Player", "Creature", "Whenever this creature deals combat damage to a "
+             "player, put a +1/+1 counter on it."),
+            ("Mass Shrink", "Sorcery", "All nonartifact creatures get -X/-X until end of "
+             "turn, where X is the number of artifacts you control."),
+        ]
+        monkeypatch.setattr(check_roles, "zero_role_cards", lambda: rows)
+        names = {n for n, _axes, _t in check_roles.suspects()}
+        assert "Wolf Hunt" in names and "Mass Shrink" in names
+        assert "Hit Player" not in names
+
     def test_zero_role_output_is_deterministic(self):
         # G-54: a set plus a tie-able sort key is a nondeterministic output, and this
         # feeds a file that gets diffed. The key must be a total order.

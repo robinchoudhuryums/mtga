@@ -1,6 +1,6 @@
 # Tooling plan — findings surfaced 2026-12-09 → 12-14 (TEMPORARY)
 
-**Status: PROPOSED 2026-12-14, nothing started.** Delete this file once every batch has
+**Status: Batch A DONE 2026-12-14** (block `.cycle/blocks/11-tooling-plan-dec-A-broad-implement.md`; follow-on: 3 mass-removal holes from the first `--suspects` triage). Batches B–E not started. Delete this file once every batch has
 landed. The record is then `.cycle/blocks/`, one block per batch, not this file (CLAUDE.md
 on `docs/tooling-improvement-plan.md`: a finished plan left in place reads as live).
 
