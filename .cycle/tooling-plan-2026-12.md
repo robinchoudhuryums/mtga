@@ -193,6 +193,19 @@ score (G-40: re-measure at each caller).
 only if precision on a hand-read sample is at least 50% AND it catches deck 115's Kira. If
 it fails either, record the numbers in G-42 as a third declined flag and stop.
 
+**Measurement (2026-12-14).** Side one (cards that block or punish targeting by their OWN
+controller) is tiny on Arena: across the 16,461-card pool only Kira, Great Glass-Spinner,
+Greater Auramancy (shroud on your enchantments and enchanted creatures) and Phantasmal Image /
+Shieldback (sacrificed when targeted) qualify; Treacherous Blessing and Helix Pinnacle are self-only,
+and Frost Titan, Diffusion Sliver, Reidane and Species 8472 read an OPPONENT's targeting only
+(each read by hand). Roster today: 0 decks run any of them; the one case ever is deck 115's Kira
+(cut 2026-12-14). Side two (own targeting: equipment, auras, pumps, "target creature you control")
+is near-universal: 154 of 156 decks, median 5, p90 14, deck 115 13. Against the bar: 1 of 1
+precise and it catches Kira, so it clears on paper, at n=1 over a two-card family; and since side
+two is near-universal a flag fires on essentially any deck adding one — it would restate the
+card's own text with a count. Owner's call: build the narrow add-time disclosure, or record it in
+G-42 as a third declined flag.
+
 ---
 
 ## Not in this plan
