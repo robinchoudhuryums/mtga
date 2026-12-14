@@ -54,6 +54,16 @@
 #: notes: Took and Tippy-Toe add a Food to it and Doubling Season / Mondrak double it; it copies Foods, Cats, Dogs
 #: notes: and Thopters. Card advantage 8 -> 7 (Kutzil's combat draw); the lock on opponents' spells during our
 #: notes: turn left with Kutzil.
+#: notes: Folded from the rocco pile analysis (2026-12-14): Rocco is a symmetric impulse draw that only WE are paid for — every play from exile by ANY player is our counter and our Food — so a card that adds a SECOND play from exile per turn is a multiplier (extra card AND extra Rocco trigger); grade those on plays-from-exile per turn. No model here prices that.
+#: notes: Food is the currency and a crack costs {2}: payoffs that need no crack (sacrifice a Food as a cost, "Foods you control" counts, Food-as-artifact counts) beat crack-per-use ones, and Sam, Loyal Attendant plus Mutagen Man, Living Ooze make a crack free.
+#: notes: Count FREE lifegain before grading a payoff that wants several gains a turn — artifact-entering payoffs (Haliya, Guided by Light; Teething Wurmlet) are what make each Food a lifegain event.
+#: notes: Foods are ARTIFACT TOKENS: metalcraft, affinity (Sami, Wildcat Captain) and "three or more artifacts" read them; cards that need NONTOKEN artifacts (Meria, Scholar of Antiquity; Weapons Manufacturing, Junkyard Scrapper) do not, and Ancient Cornucopia is not a Food card (Courier of Comestibles misses it).
+#: notes: Tribe viability is the PAYOFF count (G-59): in the Naya Historic Brawl pool Cats have 23 payoffs (a real subtheme), Dogs 9 (flavour). Dogs earn slots as COUNTER payoffs fed by Rocco (Generous Pup; Yoshimaru, Beloved Companion; Ainok Bond-Kin) or through Rin and Seri, Inseparable and Jinnie Fay, Jetmir's Second, never on tribe alone.
+#: notes: Excluded and why: Overcooked ("players can't gain life" switches off every Food); The Battle of Bywater, Lithobraking and Elspeth, Sun's Champion (kill our own countered creatures or tokens); Flickering Hound (blink resets Rocco's counters, G-42);
+#: notes: Also excluded: Karn, the Great Creator (no sideboard in Brawl); Elephant-Mandrill (feeds the opponent); Indomitable Creativity ({R}{R}{R}, eats our Foods); Thorin, King of Durin's Folk (no Dwarves); Case of the Pilfered Proof (Detectives).
+#: notes: Tool misreads: `engines`' Food PAYOFF side misses "sacrifice three Foods" (Peregrin Took, Samwise) and the sacrifice-an-artifact payoffs that eat Foods (Biotech Specialist), so it reads the Food payoffs low; pool-absent cards read "!!NOT-HISTORIC-BRAWL" in the pull, which is UNVERIFIED (no pool row), not illegal.
+#: notes: BENCH beyond the board: crafts worth it are Trail of Crumbs and Dawn of Hope (Anointed Procession only if fewer doublers land); owned upgrades previewed 2026-11-05 and not taken are Parallel Lives, Exalted Sunborn, Elspeth, Storm Slayer, Arahbo, Valakut Exploration and Bloombrute; Well of Lost Dreams, Vision of Love and Kwia Vigorbloom are the lifegain-to-cards bench.
+#: notes: Open: whether to deepen Dogs — the pool's Dog payoffs are thin, so more Dogs means trading Cats or engine pieces.
 
 # Commander
 1 Rocco, Street Chef (MAT) 44
