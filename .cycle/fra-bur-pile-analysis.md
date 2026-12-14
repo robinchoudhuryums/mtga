@@ -1,3 +1,4 @@
+<!-- status: OPEN deck=81 since=2026-10-03 -->
 # FRA BUR pile — analysis (TEMPORARY working doc)
 
 **Status: IN PROGRESS — the black-red build (deck 81 Detention Hall) was SUPERSEDED 2026-10-03: the owner reworked the pile into red-green, and deck 81 is now Heartwood Foundry (see fra-rgu-pile-analysis.md). The black-red list is in git history; the blue-black Theorist variant is still open.** Delete once the deck(s) land and the findings are folded into the

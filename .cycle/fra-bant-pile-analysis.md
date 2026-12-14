@@ -1,3 +1,4 @@
+<!-- status: OPEN deck=80 since=2026-10-05 -->
 # Reality Fracture Bant pile — analysis (TEMPORARY working doc)
 
 **Status: IN PROGRESS (2026-10-03). Deck 1 LANDED as `decks/80-bloom-council` (owner chose option 1: Vivien Reid cut, Garruk kept; Loyal Tutor → Germinate Recruits, Starfield Shepherd back, Astelli Reclaimer cut after the re-read). Deck 2 LANDED 2026-10-05 as `decks/82-fatehold-foresight` (UW, from the surveil pile).** Delete once the deck(s) are drafted and the findings are

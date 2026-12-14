@@ -1,3 +1,4 @@
+<!-- status: DONE deck=104 since=2026-12-14 -->
 # Dark Leo & Shredder pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED as deck 104 (Way of the Foot), 2026-11-21; board round 2 APPLIED (14 swaps, §6b) the same day. The bench is the Builder board `builds/dark-leo` ((claude.ai board deleted 2026-12-03 at the owner's request; re-render from builds/ to republish)); delete this doc once the owner's board picks land and the findings are folded into deck 104's `#: notes:`.** For a NEW Orzhov Historic Brawl deck. Delete once the

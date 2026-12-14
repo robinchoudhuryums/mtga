@@ -297,6 +297,18 @@ def collection_freshness_soft():
             + " \u2014 every craft cost this repo prints is built on those counts"]
 
 
+def cycle_docs_soft():
+    """Working docs due to be folded and deleted, docs with no readable status line, and an
+    over-long NEXT-SESSION.md (2026-12-14: 34 docs, fold-and-delete checked by nothing, and
+    a 1,238-line handoff). Soft: folding is editorial. A function, so it can be watched
+    failing."""
+    try:
+        import cycle_docs
+        return cycle_docs.sweep()
+    except Exception as e:                       # a malformed doc must never gate
+        return [f"working-doc check skipped ({e})"]
+
+
 def builder_soft():
     """[] or the soft lines for Builder projects whose reasons have DRIFTED — one line for
     all open boards' stale reasons, one per board with an unresolved name (2026-12-14).
@@ -617,6 +629,7 @@ def main():
     soft.extend(collection_freshness_soft())
     soft.extend(pool_legality_soft())
     soft.extend(builder_soft())
+    soft.extend(cycle_docs_soft())
 
     try:
         import wishlist as wl

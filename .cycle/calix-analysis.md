@@ -1,6 +1,7 @@
+<!-- status: DRAFTED deck=117 since=2026-12-12 -->
 # Calix pile — analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS.** Delete once the deck is drafted and the findings are folded into its `#: notes:`. A scratchpad, not a source of truth — decks/ are.
+**Status: DRAFTED as deck 117 (2026-12-12).** Delete once and the findings are folded into its `#: notes:`. A scratchpad, not a source of truth — decks/ are.
 
 **Board:** https://claude.ai/artifact/6NAgUKejZDCsnJFEj8KCxV
 

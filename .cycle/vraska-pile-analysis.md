@@ -1,3 +1,4 @@
+<!-- status: DRAFTED deck=110 since=2026-11-29 -->
 # Vraska pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED 2026-11-29 as deck 110 (Stone Fleet); board builds/vraska. Rounds 1-21 of the owner's picks applied by 2026-12-01 and the deck ingested as fully crafted the same day (each round is in the deck's `#: notes:`). Open: Proud Pack-Rhino (for Elsha) and Cloudsculpt Armorer (for Starship Enterprise) sit on the board as suggestions; the owner's older unpaired add marks and 76 bench marks remain.** New Historic Brawl deck (will be deck 110) around Vraska, Soul of Stone

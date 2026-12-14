@@ -1,3 +1,4 @@
+<!-- status: DONE deck=98 since=2026-12-14 -->
 # G'raha Tia pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED as deck 98 (Throw Wide the Gates), 2026-11-08; owner deciding the Aura lean.** Builder project `builds/graha`, board https://claude.ai/artifact/XakxYe3Et9JHgUZTao4QjJ. Delete once the deck is drafted and the findings are folded into its

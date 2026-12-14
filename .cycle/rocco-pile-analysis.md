@@ -1,3 +1,4 @@
+<!-- status: DONE deck=97 since=2026-12-14 -->
 # Rocco pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED as deck 97 (Street Feast), 2026-11-05; Builder board `builds/rocco` published. The Route E package (22 swaps from the board) was applied 2026-11-06; the board's bench is the open part.** A new Historic Brawl deck (proposed deck 97), commander **Rocco, Street

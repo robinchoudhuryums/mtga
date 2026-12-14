@@ -1,3 +1,4 @@
+<!-- status: DRAFTED deck=86 since=2026-10-19 -->
 # Fantastic Four Brawl pile (deck 86) — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED as decks/86-fantastic-four (2026-10-19); keep until the owner signs off on the list, then fold into its notes and delete.** Delete once deck 86 is drafted and these findings are folded into

@@ -30,7 +30,7 @@ Phase: implement — **Batches 1 (ingest), 2 (deck legality + parse gates) and 3
 Scope: broad
 Test Command: `python3 scripts/check_all.py`
 Subsystem cycles since last Seams audit: 3 (counter adopted 2026-09-08; no Seams audit has run)
-Updated: 2026-12-14 (tooling plan Dec batch C — block 11-tooling-plan-dec-C-broad-implement.md)
+Updated: 2026-12-14 (tooling plan Dec batch D — block 11-tooling-plan-dec-D-broad-implement.md)
 
 ## In progress (facts to carry forward — NOT judgments)
 - **Broad scan #10 is fully implemented — nothing outstanding from the scan.** Four
@@ -46,6 +46,7 @@ Updated: 2026-12-14 (tooling plan Dec batch C — block 11-tooling-plan-dec-C-br
 
 ## Completed this cycle
 
+- **2026-12-14 — tooling plan (Dec) batch D** (block `11-tooling-plan-dec-D-broad-implement.md`): working docs carry a machine-readable status line (34 migrated); `scripts/cycle_docs.py` + a soft check_all sweep (14 due); CLAUDE.md's hand list replaced; NEXT-SESSION.md split to ~70 lines (records moved verbatim to HISTORY.md).
 - **2026-12-14 — tooling plan (Dec) batch C** (block `11-tooling-plan-dec-C-broad-implement.md`): a name that resolves to nothing says why (on Arena but pool stale / not on Arena / typo / Scryfall unreachable) in resolve, screen, suggest-homes, card.py; wishlist --add names live-enriched cards; build_pool prints the new/gone delta and warns on an identical refetch (G-79). Also closed 13 finished Builder boards (owner).
 - **2026-12-14 — tooling plan (Dec) batch B** (block `11-tooling-plan-dec-B-broad-implement.md`): board writes read versions from `<dump>/versions.txt` and refuse unpinned updates offline; `builder.py close`; the stale-reason sweep is one line (16 → 1); dead-search sweep skips discard riders (5 → 0); build.json backups pruned to 20. Plus the batch-A follow-on: three mass-removal holes (decks 100/106/53 int +1, 0 floors).
 - **2026-12-14 — tooling plan (Dec) batch A** (block `11-tooling-plan-dec-A-broad-implement.md`; plan `.cycle/tooling-plan-2026-12.md`): scaling anaphor removal pattern (Moonlight Hunt; deck 115 int 12→13, 0 floors), anaphor parity test, `tier --to` uncounted-cut guard, own-blink out of the audit net (32→21 under-reads), `check_roles.py --suspects` + postedit step 4. Suite and check_all green.
@@ -451,6 +452,8 @@ Updated: 2026-12-14 (tooling plan Dec batch C — block 11-tooling-plan-dec-C-br
 - The full history of what was decided against lives in `.cycle/HISTORY.md`.
 
 ## Where I left off
+**2026-12-14 (latest) — tooling plan (Dec) batch D done** (block `11-tooling-plan-dec-D-broad-implement.md`). **Next:** fold the 14 due working docs (`python3 scripts/cycle_docs.py --due`), then batch E (measure first).
+
 **2026-12-14 (latest) — tooling plan (Dec) batch C done** (block `11-tooling-plan-dec-C-broad-implement.md`). **Next:** batch D (working-doc lifecycle), then E (measure first).
 
 **2026-12-14 (latest) — tooling plan (Dec) batch B done** (block `11-tooling-plan-dec-B-broad-implement.md`). **Next:** owner names the finished boards to `close`; batches C (stale-pool "not found"), D (working-doc lifecycle), E (measure-first engine-conflict flag).

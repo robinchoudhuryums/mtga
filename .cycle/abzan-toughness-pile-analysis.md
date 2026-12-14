@@ -1,3 +1,4 @@
+<!-- status: DONE deck=106 since=2026-12-14 -->
 # Abzan toughness (Hamza) — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED as deck 106 (Yathan Bulwark, 2026-11-24); its Builder board is

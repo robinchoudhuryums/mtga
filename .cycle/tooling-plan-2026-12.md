@@ -1,6 +1,6 @@
 # Tooling plan — findings surfaced 2026-12-09 → 12-14 (TEMPORARY)
 
-**Status: Batches A, B and C DONE 2026-12-14** (blocks `.cycle/blocks/11-tooling-plan-dec-A-broad-implement.md`, `-B-`, `-C-`; A's three mass-removal holes fixed the same day). Batches D–E not started. Delete this file once every batch has
+**Status: Batches A–D DONE 2026-12-14** (blocks `.cycle/blocks/11-tooling-plan-dec-A-broad-implement.md`, `-B-`, `-C-`, `-D-`; D's fold of the due docs is a separate pass; A's three mass-removal holes fixed the same day). Batch E not started. Delete this file once every batch has
 landed. The record is then `.cycle/blocks/`, one block per batch, not this file (CLAUDE.md
 on `docs/tooling-improvement-plan.md`: a finished plan left in place reads as live).
 

@@ -1,3 +1,4 @@
+<!-- status: DONE deck=93 since=2026-12-14 -->
 # Isshin pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED as deck 93 (Two Heavens) 2026-10-26, go-wide + extra combats (owner's pick); tier letter and the open notes below await the owner.** Delete once the deck is drafted and the findings are folded into

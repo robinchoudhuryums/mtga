@@ -1,3 +1,4 @@
+<!-- status: DRAFTED deck=94 since=2026-10-27 -->
 # Zimone pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED as deck 94 (Paradox Sculptor) 2026-10-27; owner is choosing add-backs and the fits sweep below.** Delete once the deck is drafted and the findings are folded into

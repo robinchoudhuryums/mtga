@@ -1,3 +1,4 @@
+<!-- status: AWAITING-OWNER deck=99,100,101 since=2026-12-03 -->
 # Star Trek pile (2026-11-12) — analysis (TEMPORARY working doc)
 
 **Status: IN PROGRESS — graded, awaiting the owner's pick of directions.** Delete once the decks it

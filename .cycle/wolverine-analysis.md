@@ -1,3 +1,4 @@
+<!-- status: DRAFTED deck=114 since=2026-12-08 -->
 # Wolverine, Best There Is — pile analysis (TEMPORARY working doc)
 
 **Status: DRAFTED into deck 114 (2026-12-08); awaiting owner picks for tuning** (board https://claude.ai/artifact/5G3gYxop8AX1ocJ4PU9uay — the recommended 64 are posted as dashed add suggestions). Delete once the deck is drafted and the findings are folded into its

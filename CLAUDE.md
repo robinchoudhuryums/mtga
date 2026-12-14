@@ -2211,32 +2211,16 @@ is invisible, and a handoff nobody is told to read is the same failure one layer
   consolidated swap plan; it is TEMPORARY and says so, and it is deleted once the
   swaps land. Named here because a fresh session loads nothing else, and the whole
   point of committing it per batch is that it outlives one context window.
-  **25 are live as of 2026-12-01** — read each one's `Status:` line, which is the only
-  authority on what is still open. Awaiting owner picks or sign-off: `78-brawl-` (Tier 2/3
-  waves open), `54-from-54b-`, `84-marvel-`, `86-fantastic-four-`, `fra-bant-`, `fra-bur-`,
-  `fra-rgu-`, `sultai-` (decks 75-historic-brawl and 96; board `builds/sultai`), `trek-`,
-  `zuko-`, `pack-ingest-analysis.md` (homes for the 2026-11-17 pack ingest) and
-  `brawl-crafts-analysis.md` (board `builds/brawl-crafts`). Partly applied, with open
-  picks: `bear-wolf-` (deck 105; 18 swaps applied, two adds held), `celes-` (9 swaps
-  applied), `feather-` (round 2 applied) and `vraska-` (deck 110; rounds 1-21 applied,
-  proposals on `builds/vraska`). Drafted into a deck, so candidates to fold into that
-  deck's `#: notes:` and delete: `isshin-` (93), `zimone-` (94), `rocco-` (97), `graha-`
-  (98), `jodah-` (102), `vivi-` (103), `dark-leo-` (104), `abzan-toughness-` (106) and
-  `kellan-` (107); each board holds that deck's bench. `91-hashaton-` and `ozai-` were drafted into decks 91 and 92 and deleted 2026-10-25
-  (its bench and sequencing rule are in that deck's `#: notes:`; `git log` holds the rest). `deck89-tooling-plan.md` (a four-batch tooling plan) was completed and
-  deleted 2026-10-23; its record is `.cycle/blocks/deck89-batch*.md`. `89-szarel-` was folded into deck 89 and deleted
-  2026-10-23. `60-redline-pile-analysis.md`
-  was deleted 2026-10-02 when its ten Reality Fracture swaps landed (findings folded into
-  deck 60's `#: notes:`). The
-  four before them (`prune-analysis.md`, `wylie-tap-analysis.md`,
-  `hob-followup-analysis.md`, `uw-equipment-analysis.md`, 1,407 lines) were cleared on
-  2026-09-23 at the owner's instruction with their proposals still unapplied. **That is a deliberate abandonment, not a completion, and the difference
-  matters**: a future session that wants those analyses must `git show` them
-  (`git log --diff-filter=D -- .cycle/`), because nothing was folded into decks/ first.
-  What they held, and the one thing salvaged, is in `.cycle/HISTORY.md` under
-  2026-09-23. Each is deleted when its work lands — the 54-family doc went on 2026-08-05 and
-  `56-tall-pile-analysis.md` on 2026-09-19, 13 days after its own header said the swaps
-  had landed. **A finished doc left in place reads as live to anything that greps** —
+  **Which docs are live, and which are due to be folded and deleted, is
+  `python3 scripts/cycle_docs.py` (`--due` for the second).** Every doc's FIRST line is
+  `<!-- status: OPEN|AWAITING-OWNER|DRAFTED|DONE deck=<id> since=<date> -->`, and `check_all`
+  soft-warns on a DONE doc, a DRAFTED one older than 14 days, or a doc with no readable
+  status. Until 2026-12-14 this paragraph carried a hand-kept list of 25 docs that no longer
+  matched the folder (34 were on disk; calix's said IN PROGRESS for a deck already drafted).
+  Folding moves a doc's durable findings into the deck's `#: notes:`. Every deleted doc is in
+  `git log --diff-filter=D -- .cycle/`, including the four cleared UNAPPLIED on 2026-09-23 at
+  the owner's instruction — a deliberate abandonment, not a completion (`.cycle/HISTORY.md`
+  under that date). **A finished doc left in place reads as live to anything that greps** —
   the `docs/tooling-improvement-plan.md` lesson, one directory over.
 - **The SessionStart hook** (`.claude/settings.json` → `scripts/session_check.sh`)
   prints `[card-library] … integrity: OK, N soft` and either a pytest result or

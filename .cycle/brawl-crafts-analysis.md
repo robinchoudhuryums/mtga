@@ -1,3 +1,4 @@
+<!-- status: AWAITING-OWNER since=2026-11-20 -->
 # Brawl craft triage — unowned mythics and rares (TEMPORARY working doc)
 
 **Status: ALL EIGHT DECKS DONE (2026-11-20). The roster-wide craft order is the Builder board `builds/brawl-crafts`. Awaiting owner picks.**

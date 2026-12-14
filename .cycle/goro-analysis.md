@@ -1,3 +1,4 @@
+<!-- status: DRAFTED deck=116 since=2026-12-11 -->
 # Goro-Goro and Satoru pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED into deck 116 (decks/116-goro-goro); board https://claude.ai/artifact/Kbra8caMe4zF74oha9Azsd attached to it. Awaiting owner tuning.** Delete once the deck is drafted and the findings are folded into its

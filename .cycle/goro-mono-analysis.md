@@ -1,3 +1,4 @@
+<!-- status: DRAFTED deck=118 since=2026-12-12 -->
 # Goro-Goro (mono-red) pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED as deck 118 (2026-12-12).** The board is attached to deck 118; owner picks are still open. Once settled, fold the bench into deck 118's `#: notes:` and delete this doc.

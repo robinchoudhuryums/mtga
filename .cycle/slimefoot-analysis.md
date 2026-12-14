@@ -1,3 +1,4 @@
+<!-- status: DRAFTED deck=112 since=2026-12-05 -->
 # Slimefoot and Squee pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED into deck 112 (2026-12-05); awaiting the owner's picks on the board.** Delete once the deck is drafted and the findings are folded into its

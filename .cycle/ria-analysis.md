@@ -1,3 +1,4 @@
+<!-- status: DRAFTED deck=113 since=2026-12-07 -->
 # Ria Ivor pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED into deck 113 (2026-12-07); awaiting the owner's picks on the board.** Delete once

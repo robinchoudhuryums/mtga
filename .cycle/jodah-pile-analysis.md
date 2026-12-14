@@ -1,3 +1,4 @@
+<!-- status: DONE deck=102 since=2026-12-14 -->
 # Jodah pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED as deck 102 (2026-11-14); board (claude.ai board deleted 2026-12-03 at the owner's request; re-render from builds/ to republish) (builds/jodah) holds the bench.** Delete once the owner's picks land and the findings are folded into deck 102's `#: notes:`.

@@ -1,3 +1,4 @@
+<!-- status: DONE deck=75-historic-brawl,96 since=2026-12-14 -->
 # Sultai legends pile (250 cards) — analysis (TEMPORARY working doc)
 
 **Status: REOPENED 2026-11-01 for the three-pile split (section 8).** Both decks are drafted (75-historic-brawl Thranduil, 96 Glarb). Phases 1–4 DONE (§8 split, §9.1–9.4 reasons). Next: the owner marks picks on the board; then apply them via /apply-changes. Delete once the picks land. **2026-11-03:** the owner's board picks landed as decided: Thranduil +15 / −3 (now 112 cards), Glarb +4 (104), and eight bench lines; the remaining cuts are still the owner's to choose. Claude's proposed cuts were NOT applied. **2026-11-03 (second pass):** Thranduil +3 / −6 (109 cards; floor B, interaction 11, A needs 12), Glarb +36 / −8 (132), five Glarb protects, and the bench rewritten to the board's current marks (6 + 24 lines; the first pass's 8 retired).

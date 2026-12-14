@@ -1,3 +1,4 @@
+<!-- status: OPEN deck=108,109 since=2026-11-30 -->
 # Zuko pile — analysis (TEMPORARY working doc)
 
 **Status: IN PROGRESS.** Delete once the swaps land and the findings are folded into deck

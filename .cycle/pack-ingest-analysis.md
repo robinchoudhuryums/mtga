@@ -1,3 +1,4 @@
+<!-- status: AWAITING-OWNER since=2026-11-17 -->
 # Pack ingest 2026-11-17 — where the new cards fit (TEMPORARY working doc)
 
 **Status: ALL BATCHES DONE (2026-11-17) — awaiting the owner's picks.** Batch 5 checked the weaker matches into the decks that still have unowned cards, keeping only removal-for-removal and ramp-for-ramp stand-ins. A running record of the swap suggestions that

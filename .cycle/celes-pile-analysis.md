@@ -1,3 +1,4 @@
+<!-- status: AWAITING-OWNER deck=109 since=2026-11-28 -->
 # Celes pile — analysis (TEMPORARY working doc)
 
 **APPLIED 2026-11-28 (round 3):** owner's 18 spells + Takenuma vs 21 cuts, plus Black Sun's Twilight, Eject the Warp Core, Liliana Dreadhorde General -> 100, floor A, interaction 13, card advantage 7, avg MV 3.69; then 3 Mountains -> Swamps (B pips 63, R 20). Alternatives: Kardur's Vicious Return for Liliana (int 13, CA 6); Midnight Reaper for Eject (int 12, CA 7).

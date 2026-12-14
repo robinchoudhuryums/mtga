@@ -1,3 +1,4 @@
+<!-- status: AWAITING-OWNER deck=105 since=2026-11-24 -->
 # Bear-Wolf pile (deck 105) — analysis (TEMPORARY working doc)
 
 **Status: 18 swaps APPLIED 2026-11-23 (§7); two adds held pending two cuts.** 100 new cards the owner added for deck 105 (Den of Bears and Wolves,

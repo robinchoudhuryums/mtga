@@ -1,3 +1,4 @@
+<!-- status: DONE deck=103 since=2026-12-14 -->
 # Vivi Ornitier pile — analysis (TEMPORARY working doc)
 
 **Status: ROUND 2 APPLIED (2026-11-18) — deck 103 holds the owner's 24-swap package; the bench is on the board. Delete this doc once the owner signs off.** Building a NEW Izzet (UR) Historic Brawl deck around Vivi

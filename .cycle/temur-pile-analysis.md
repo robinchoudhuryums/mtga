@@ -1,3 +1,4 @@
+<!-- status: DRAFTED deck=111 since=2026-12-03 -->
 # Temur Dragons pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED as deck 111 (Temur's Roar, 2026-12-03); board attached (key E -> 111).** Delete once the

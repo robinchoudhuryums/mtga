@@ -1,3 +1,4 @@
+<!-- status: DRAFTED deck=119 since=2026-12-13 -->
 # Bumi (mono-green earthbend) pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED as deck 119 (2026-12-13).** Board attached to deck 119; owner picks still open. Once settled, fold the bench into deck 119's `#: notes:` and delete this doc.

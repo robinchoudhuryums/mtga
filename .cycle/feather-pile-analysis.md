@@ -1,3 +1,4 @@
+<!-- status: DONE deck=56-historic-brawl since=2026-12-14 -->
 # Feather pile (2026-11-11) — analysis (TEMPORARY working doc)
 
 **Status: ROUND 2 APPLIED 2026-11-11** (15 swaps). Open: Raiyuu and Lightning await owner

@@ -1,3 +1,4 @@
+<!-- status: DONE deck=107 since=2026-12-14 -->
 # Kellan, the Kid pile — analysis (TEMPORARY working doc)
 
 **Status: DRAFTED as deck 107 (Kid from Anywhere, 2026-11-25); Builder board `builds/kellan`.** Delete once the deck is drafted and the
