@@ -859,8 +859,9 @@ is protecting.
   the cards' own text. Before adding blink, count what the blink would DISCARD.
   **A MANABASE SWAP IS THE SAME SHAPE AND LOOKS LIKE PURE UPSIDE**: deck 78's green rebuild traded two lands with enters triggers (gain 1 life; scry 1) for two with NO triggered ability at all, halving what Starfield Vocalist could double in a deck whose thesis IS trigger multiplication (2026-09-02).
   Every tool here scores a land on FIXING and none asks what trigger it was carrying, so **before a land swap in a doubler deck, diff the ETB text of both sides**. Nothing catches this: G-27 keeps `#: notes:` out of the staleness scan on purpose.
-  **TWO FLAGS WERE MEASURED AND DECLINED — do not restart either:** 2026-09-09, 44 hits, **23
-  BACKWARDS**, ≤14% precision; 2026-10-23, token-vs-NONTOKEN sacrifice, ~5% (1 of 20 KEY verdicts). **A sacrifice is a
+  **THREE FLAGS WERE MEASURED AND DECLINED — do not restart any:** 2026-09-09, 44 hits, **23
+  BACKWARDS**, ≤14% precision; 2026-10-23, token-vs-NONTOKEN sacrifice, ~5% (1 of 20 KEY verdicts);
+  2026-12-14, cards blocking your OWN targeting (Kira) — n=1, owner declined. **A sacrifice is a
   CHOICE, and the identical text is upside in one deck and a conflict in another — separated
   by the deck's PLAN, which no text model here holds.** [G-42]
 - **Grade a modal / split / adventure card by the FACE YOU CAST, not the half you want.**

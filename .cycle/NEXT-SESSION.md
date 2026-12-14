@@ -24,12 +24,14 @@ stamps below it where they disagree.
 
 > **STATE STAMP, 2026-12-14 (NEWEST — supersedes the stamps below where they disagree).**
 > Decks 115–119 drafted this month (Omo, Goro ×2, Calix, Bumi); 115 got the Kira → Rapid
-> Hybridization and Three Tree Mascot → Wan Shi Tong swaps. **Tooling plan
-> `.cycle/tooling-plan-2026-12.md`: batches A–D done** (classifier hole + tune-plan cut guard +
-> `check_roles --suspects`; board versions / `builder.py close` / quieter sweeps; a pool miss says
-> why; working-doc status lines + `scripts/cycle_docs.py`). E (engine-conflict flag) is measure-first.
-> 13 finished Builder boards were closed by the owner. **Open:** `python3 scripts/cycle_docs.py
-> --due` lists the working docs to fold into their decks' `#: notes:` and delete.
+> Hybridization and Three Tree Mascot → Wan Shi Tong swaps. **The 2026-12 tooling plan is COMPLETE
+> and its doc deleted** (blocks `.cycle/blocks/11-tooling-plan-dec-A/B/C/D-broad-implement.md`, E
+> declined in `-E-declined.md`): classifier holes + tune-plan cut guard + `check_roles --suspects`;
+> board versions / `builder.py close` / quieter sweeps; a pool miss says why; working-doc status
+> lines + `scripts/cycle_docs.py`. 13 finished Builder boards were closed and all 14 due working
+> docs were folded into their decks' `#: notes:` — the "Open:" notes there carry the owner
+> decisions they held (93 tier letter, 97 Dogs depth, 103 Thryx swap, 104 two measured upgrades,
+> 81 Dragon-forge/blue builds, 94 the 2026-10-27 fits sweep, 110 Cloudsculpt Armorer).
 >
 > **STATE STAMP, 2026-12-01.**
 > **The `interaction_traits` follow-on is DONE** (it reads its scope from `answer_types`; the old
