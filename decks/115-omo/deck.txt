@@ -4,7 +4,7 @@
 #: commander: Omo, Queen of Vesuva
 #: plan: midrange
 #: archetype: Simic all-types tribal. Omo puts an everything counter on a creature (and a land) each time she enters or attacks, Maskwood Nexus makes the whole team every type, Oko, Lorwyn Liege adds another all-types creature each turn, Roaming Throne makes Omo trigger twice, and changelings are every type already. Every lord of every tribe then pumps every all-types creature, so lords stack (Elf, Merfolk, Bear, Illusion, Ooze, Saproling, Wolf), and the tribes' engines (Elvish Archdruid, Kumena, Attuma, Svyelun, Dionus, Kindred Discovery) count the whole board. Summon: Leviathan and Moonlight Hunt are one-sided because of types. Distinct from deck 34 (Standard changelings): 100-card singleton, lord-stacking rather than Diligent Zookeeper, which skips all-types creatures (they are Humans).
-#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor B: interaction 11, card advantage 10. The A sits one band above the floor on interaction the classifier cannot see: Spectral Adversary's phasing, Sharktocrab's repeated tap-downs, Moonlight Hunt and Ayula's fights, and Rashmi's card a turn. Re-grade after games. Its clear weakness is that the type engine needs Omo or Maskwood Nexus in play: without them only the changelings are all types, and the lords shrink to ordinary anthems. Creature mana is now Clement (every Frog taps for creature spells), Elvish Archdruid, Torgal and Three Tree Mascot, with 36 lands.
+#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor A: interaction 12, card advantage 10 (Wan Shi Tong's tuck is the deck's one answer to a planeswalker). Beyond the floor, the classifier cannot see Spectral Adversary's phasing, Sharktocrab's repeated tap-downs, Moonlight Hunt and Ayula's fights, and Rashmi's card a turn. Re-grade after games. Its clear weakness is that the type engine needs Omo or Maskwood Nexus in play: without them only the changelings are all types, and the lords shrink to ordinary anthems. Creature mana is now Clement (every Frog taps for creature spells), Elvish Archdruid and Torgal (Three Tree Mascot was cut for Wan Shi Tong), with 36 lands.
 #: protect: Maskwood Nexus; Lord of the Unreal; Summon: Leviathan; Kumena, Tyrant of Orazca
 #: notes: 2026-12-09 drafted from the owner's pile (.cycle/omo-analysis.md; board builds/omo) plus owned cards from outside it: Realmwalker, Three Tree Mascot, Changeling Wayfinder, Yavimaya Coast, Thornwood Falls, Otawara, Eclipsed Realms, Evendo; crafts Maskwood Nexus, Masked Vandal, Mistwalker, Mutavault.
 #: notes: Owner benched Oko, Lorwyn Liege on the board; Arcane Adaptation (name Merfolk) holds the slot, which also keeps non-changeling creatures through Summon: Leviathan.
@@ -18,6 +18,7 @@
 #: notes: 2026-12-10 round 6 (owner): −Koma +Clement, the Worrywort; −Bartz and Boko +Sharktocrab; −Great Divide Guide +Spectral Adversary; −Reflections of Littjara +Adrix and Nev; −Stalactite Dagger +Devil Dinosaur; −Vizier of the Menagerie +Xolatoyac; −The Watcher in the Water +Hulk. Measured floor fell to B (Bartz and Boko was counted removal); the owner chose it over keeping Bartz.
 #: notes: 2026-12-10 lands: −Turtle Lair +Prismatic Vista; −Eclipsed Realms +Hinterland Harbor. Blue and green sources 20→22 each; cards under 90% on curve 52→40. Kept Mutavault, Three Tree City and Oakhollow Village for their abilities.
 #: notes: 2026-12-14: −Kira, Great Glass-Spinner +Rapid Hybridization. Kira counters the FIRST time each creature becomes the target of a spell or ability each turn — Omo's own enters/attack trigger included — so the everything counter never landed on a Kira-protected creature (found in play). Interaction 10→11; floor B, one short of A.
+#: notes: 2026-12-14: −Three Tree Mascot +Wan Shi Tong, All-Knowing. Filled the two empty answer types (planeswalker; gone-for-good): its enter trigger tucks any nonland permanent and that move makes two Spirits. A counterspell was declined — 4 of the 11 answers were already counters. Interaction 11→12, floor A.
 
 # Commander
 1 Omo, Queen of Vesuva (M3C) 2
@@ -28,7 +29,7 @@
 1 Chomping Changeling (ECL) 172
 1 Krovikan Mist (J25) 319
 1 Orvar, the All-Form (KHM) 70
-1 Three Tree Mascot (FDN) 682
+1 Wan Shi Tong, All-Knowing (TLE) 98
 1 Augmenter Pugilist // Echoing Equation (STX) 147
 1 Oko, Lorwyn Liege // Oko, Shadowmoor Scion (ECL) 61
 
