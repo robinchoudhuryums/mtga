@@ -970,6 +970,7 @@ Notion Thief,Creature — Human Rogue,"Flash
 If an opponent would draw a card except the first one they draw in each of their draw steps, instead that player skips that draw and you draw a card.",U/B,Human; Rogue; card draw; flash; tempo,PIO,235,Rare,96,,3.0,seed
 Starfield of Nyx,Enchantment,"At the beginning of your upkeep, you may return target enchantment card from your graveyard to the battlefield.
 As long as you control five or more enchantments, each other non-Aura enchantment you control is a creature in addition to its other types and has base power and base toughness each equal to its mana value.",W,reanimator; graveyard; enchantments,PIO,36,Rare,117,,6.0,seed
+Rapid Hybridization,Instant,Destroy target creature. It can't be regenerated. That creature's controller creates a 3/3 green Frog Lizard creature token.,U,tokens; removal,PIO,70,Uncommon,115,,3.0,seed
 Sage's Reverie,Enchantment — Aura,"Enchant creature
 When this Aura enters, draw a card for each Aura you control that's attached to a creature.
 Enchanted creature gets +1/+1 for each Aura you control that's attached to a creature.",W,aura; card draw; etb; pump; enchant,PIO,324,Uncommon,117,,4.0,seed

@@ -17,6 +17,7 @@
 #: notes: 2026-12-10 round 5 (owner): −Urza's Incubator +Thing Swing; −Kiora +Kellan; −Progenitor Mimic +Serpent of Yawning Depths; −Rofellos +Daughter of the Deep; −Glen Elendra's Answer +Greensleeves; −Thornwood Falls +Prosperous Thief (36 lands); −The Bears of Littjara +Krovikan Mist; −Priest of Titania +Quina, Qu Gourmet. Floor back to A (interaction 12).
 #: notes: 2026-12-10 round 6 (owner): −Koma +Clement, the Worrywort; −Bartz and Boko +Sharktocrab; −Great Divide Guide +Spectral Adversary; −Reflections of Littjara +Adrix and Nev; −Stalactite Dagger +Devil Dinosaur; −Vizier of the Menagerie +Xolatoyac; −The Watcher in the Water +Hulk. Measured floor fell to B (Bartz and Boko was counted removal); the owner chose it over keeping Bartz.
 #: notes: 2026-12-10 lands: −Turtle Lair +Prismatic Vista; −Eclipsed Realms +Hinterland Harbor. Blue and green sources 20→22 each; cards under 90% on curve 52→40. Kept Mutavault, Three Tree City and Oakhollow Village for their abilities.
+#: notes: 2026-12-14: −Kira, Great Glass-Spinner +Rapid Hybridization. Kira counters the FIRST time each creature becomes the target of a spell or ability each turn — Omo's own enters/attack trigger included — so the everything counter never landed on a Kira-protected creature (found in play). Interaction 10→11; floor B, one short of A.
 
 # Commander
 1 Omo, Queen of Vesuva (M3C) 2
