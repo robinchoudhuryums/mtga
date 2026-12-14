@@ -1168,6 +1168,24 @@ class TestClassifyRoles:
             "When this creature enters, if you cast it, each player sacrifices all other "
             "creatures they control.")
 
+    def test_suspects_triage_sweepers(self):
+        """The three real holes from the first `check_roles.py --suspects` run
+        (2026-12-14), verbatim: a `non-<type>` −X/−X, a sacrifice count above four, and a
+        comma list of types with creature in the middle."""
+        assert "Sweeper" in deck.classify_roles(
+            "All nonartifact creatures get -X/-X until end of turn, where X is the number "
+            "of artifact creatures you control.")
+        assert "Sweeper" in deck.classify_roles(
+            "You may pay {B} rather than pay this spell's mana cost if there are thirteen "
+            "or more creatures on the battlefield.\nEach player sacrifices thirteen "
+            "creatures.")
+        assert "Sweeper" in deck.classify_roles(
+            "Destroy each artifact, creature, and enchantment with mana value X.")
+        # The list form must still need a CREATURE in it.
+        assert "Sweeper" not in deck.classify_roles(
+            "Destroy each artifact, enchantment, and land an opponent controls with mana "
+            "value 1.")
+
     def test_mass_bounce_is_a_sweeper(self):
         """The family disagreed with ITSELF: `destroy all` and `exile all` scored Sweeper,
         single-target bounce scored Removal, and `return all ... to their owner's hand`

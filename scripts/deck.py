@@ -2372,6 +2372,10 @@ _ROLE_PATTERNS = {
     "Sweeper": [r"destroy all (?!(?:cards?|counters|tokens you control)\b)",
                 r"exile all (?!(?:the cards?|cards?|graveyards?|spells?|other spells|opponents'|tokens you control)\b)",
                 r"all (?:other )?creatures get -[0-9x]+/-[1-9x]",
+                # ...and the `non-<type>` form (2026-12-14, the first `check_roles
+                # --suspects` triage): "All NONARTIFACT creatures get -X/-X" (Battle of
+                # Wolf 359) is a one-sided wipe in an artifact deck. Pool: 1 new card.
+                r"all (?:other )?non-?[a-z]+ creatures get -[0-9x]+/-[1-9x]",
                 r"each (?:other )?creature (?:gets -[0-9x]+/-[1-9x]|deals|is dealt|you don't control)",
                 # one-sided / opponent-only wraths ("creatures your opponents control
                 # get -2/-2" — Massacre Wurm) the "all creatures" pattern misses.
@@ -2411,6 +2415,17 @@ _ROLE_PATTERNS = {
                 # the Last Gift) is a wrath by another name; so is "two"/"X"/"half".
                 r"each (?:player|opponent) sacrifices (?:all|two|three|four|x|half)"
                 r"(?: of)?(?: the)? (?:other )?(?:creatures|permanents)",
+                # The count list stopped at four, so "each player sacrifices THIRTEEN
+                # creatures" (Blasphemous Edict) scored nothing (2026-12-14 suspects
+                # triage). Five and up. Pool: 1 new card.
+                r"each (?:player|opponent) sacrifices (?:five|six|seven|eight|nine|ten|eleven"
+                r"|twelve|\w+teen|twenty)(?: of)?(?: the)? (?:other )?(?:creatures|permanents)",
+                # A comma LIST of types — "destroy each artifact, creature, and
+                # enchantment with mana value X" (Crime // Punishment, Wrath of the Skies)
+                # — escapes the `destroy each <type>` pattern above, which allows only
+                # space-separated words before the noun (2026-12-14). Pool: those 2 cards.
+                r"(?:destroy|exile) each (?=[a-z, ]{0,60}?\bcreatures?\b)(?:[a-z-]+, )+"
+                r"(?:and |or )?[a-z-]+\b(?! card)",
                 # MASS BOUNCE is a wrath by another name and scored NOTHING, while
                 # `destroy all` and `exile all` above scored Sweeper and SINGLE-target
                 # bounce ("return target creature an opponent controls…") scored Removal —

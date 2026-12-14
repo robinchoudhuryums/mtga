@@ -57,7 +57,6 @@ Azula, Cunning Usurper
 Badgermole
 Badgermole Cub
 Ball Lightning
-Battle of Wolf 359
 Baxter Stockman
 Bejeweled Warg
 Bilbo, Fellow Conspirator
@@ -67,7 +66,6 @@ Biogenic Upgrade
 Biotech Specialist
 Black Widow, Double Agent
 Black Widow, Super Spy
-Blasphemous Edict
 Blazing Firesinger
 Blitzball Shot
 Blood Moon
@@ -117,7 +115,6 @@ Corrupt Court Official
 Cosmic Sovereign
 Craterclaw Colossus
 Craterhoof Behemoth
-Crime // Punishment
 Crow of Dark Tidings
 Cruelclaw's Heist
 Crustacean Commando
