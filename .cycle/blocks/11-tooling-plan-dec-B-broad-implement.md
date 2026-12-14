@@ -13,10 +13,10 @@ B2a | scripts/builder.py, scripts/check_all.py | `builder.py close <slug> [--reo
 B2b | scripts/deck.py, scripts/check_patterns.py | `dead_library_searches` skips a search whose every line is a typecycling / "Discard this card: Search" rider on a card with another non-rider line (`_is_discard_rider`, `_RIDER_RE`, registered raw in check_patterns). Roster: 5 → 0 (Hobbit Hole ×4, The Masters of Evil — the shapes G-75 already called fine). A rider-shaped search that is the card's only ability still reports; the deck-76 regression test (Dragonstorm, Bloomvine) still passes.
 B2c | scripts/lib.py, scripts/builder.py | `lib.prune_backups(target, keep)` deletes all but the newest `keep` stamped backups (stamp-ordered like `latest_backup`; unstamped names untouched). Called only from `save_build` with `BUILD_BACKUPS_KEPT = 20`; canonical CSVs and deck files keep every backup.
 
-TEST RESULTS: see the commit for this block (suite run recorded there).
+TEST RESULTS: full pytest suite passed after the commit; check_all: all invariants hold, 3 soft (was 19 before batch B's sweep changes). check_patterns registered `_RIDER_RE`.
 REGRESSION RISKS: `suggest` / `apply --apply` now refuse where they used to emit unpinned writes — correct, but a session that forgets versions.txt hits a refusal (with the fix in the message). Pruning deletes old build.json backups on the first save of each board (2,179 → ≤20 per board); they were gitignored and the projects are in git.
 INVARIANTS AT RISK: None (no canonical data file touched; backups of canonical files are never pruned).
-NET SCORE: see commit.
+NET SCORE: 4 − 0 = 4 (B1 fired twice this week; B2a's 16-line sweep and B2b's 5 standing hits printed every session; B2c: 2,079 backups pruned on first run, 100 left).
 
 OPERATOR ACTIONS / DEPLOY:
 - Owner: say which boards are finished, then `python3 scripts/builder.py close <slug>` for each | BLOCKS DEPLOY: N
