@@ -81,6 +81,15 @@
 #: notes: 2026-11-19: Baxter, Fly in the Ointment in for Earth's Mightiest Heroes. Mana value 4 (triggers the
 #: notes: commander), a Mutant, grows on each draw, and gives every creature with a counter flying when it
 #: notes: enters or attacks: a team evasion finisher in a counters deck.
+#: notes: Folded from the 86-fantastic-four pile analysis (2026-12-14): THE NUMBER IS 4, read ON THE STACK: printed power OR toughness OR mana value. +1/+1 counters do not count; X does (Big Bertha at X=3, Mutagen Man at X=2 are fours). Up to four triggers a turn, each a different mode, so two or three fours a turn is the target. A NONCREATURE spell at mana value 4 counts
+#: notes: double: it triggers the commander AND the four members' "cast a noncreature spell this turn" combat checks. Keep that shape when swapping interaction; the original pile held almost no noncreature spells, so they all come from outside it.
+#: notes: Grade a counter card under the multipliers, never alone: Doc Samson and Michelangelo, Weirdness to 11 each add one and Shang-Chi, Martial Mentor doubles, so the commander's two counters become (2+1+1)x2 = 8. Power 4+ is itself counted (Goliath, Giant-Man) and the counters push bodies over that line. Ms. Marvel, Kamala Khan draws only off SPELLS that target your
+#: notes: creatures; the commander's and the Mutagen counters are abilities.
+#: notes: Misreads corrected in the pile pass, not to be repeated: Moon Girl and Devil Dinosaur draws whenever an artifact (every Mutagen token) enters, not only on its second-draw clause; Zanarkand replaces a basic, not a spell; Black Tom Cassidy and Giant-Man making only green is fine (green is the main colour); Venus and The Astonishing Ant-Man are graded under the
+#: notes: multipliers; The Thing, Ben Grimm is fed by every Hero (it is no duplicate of The Thing).
+#: notes: Kept out: Shuri, the Black Panther (needs three to six artifacts); T'Challa, the Black Panther (wants MV-4+ artifact spells); The Scarlet Witch (MV-4+ instants and sorceries are few); Namor the Sub-Mariner and Namor, Atlantean King (need blue noncreature spells); Mondo Gecko, Old Hob, Alleycat Blues, Darwin, Adaptive Mutant, Flatman, Wolverine, Best There Is,
+#: notes: Groundchuck & Dirtbag, Leatherhead, Iron Gator. Mutants are played only where they also hit a four or the counters.
+#: notes: Bench (strong in the pile, not in the list): Hulk, Strongest There Is and Hulk, Gamma Goliath (count Gamma first), Scarlet Spider, Ben Reilly, Ms. Marvel, Elastic Ally, Silk, Web Weaver, Web-Warriors, Mona Lisa, Science Geek, Irma, Part-Time Mutant, Biomancer's Familiar, Slash, Reptile Rampager, Ajani, Mentor of Heroes (a noncreature spell), Sigarda, Heron's Grace.
 
 # Commander (leads from the command zone; also one of the 100)
 1 The Fantastic Four (MSC) 741

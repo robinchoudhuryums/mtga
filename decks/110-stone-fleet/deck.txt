@@ -100,6 +100,14 @@
 #: notes: proliferates: walker loyalty, station charge, +1/+1 counters, Saga lore; it does most of Star-Captain's
 #: notes: station work); −Mu Yanling +Proud Pack-Rhino (a shield counter on any permanent or a proliferate, both with
 #: notes: Gandalf once Mycosynth makes it an artifact). Both cuts benched in #~. Star-Captain left #: protect:.
+#: notes: Folded from the vraska pile analysis (2026-12-14): DECISION FRAMEWORK. Every noncreature spell is worth a body, an artifact and a mana (Vraska's Sculpture Treasure), so COUNT noncreature spells; a creature spell does not double-dip. Vehicles, Spacecraft, artifacts, Equipment, enchantments and planeswalkers all count, and a crewed Vehicle is an artifact creature, so it
+#: notes: attacks with vigilance. Monk / prowess / "whenever you cast a noncreature spell" payoffs fire on the same trigger and stack with Vraska; artifact-count payoffs read the tokens too, and a Treasure-reading sacrifice payoff gets both.
+#: notes: The tokens are 1/1 creatures: they die to sweepers (hence sweepers that spare your own side) and an artifact-creature anthem multiplies them. Crew enablers, cast triggers and artifact counts are not scored well by the tools (G-67): grade those by hand.
+#: notes: Kept out: Quark, Humble Proprietor ("you can't sacrifice Treasure tokens" makes every Sculpture a vanilla 1/1); the instant/sorcery payoffs Gandalf the Grey, Prismari, the Inspiration, Storm-Kiln Artist, Kylox's Voltstrider and Galazeth Prismari (the deck's noncreature spells are mostly permanents). Draconic Visitor (cut in round 1) trades the tokens' mana for 5/5
+#: notes: fliers: a real choice, not a free upgrade.
+#: notes: Bench (graded strong in the pile, not in the list): Narset of the Ancient Way, Lita, Mechanical Engineer (untaps the artifact creatures each end step), Alacrian Armory, Jaya, Fiery Negotiator, Ojutai Exemplars, Malcator, Purity Overseer, Cid, Timeless Artificer, Cephalopod Sentry, Iron Man, Titan of Innovation, Windcrag Siege, Halo Fountain,
+#: notes: Dollmaker's Shop // Porcelain Gallery Unctus, Grand Metatect, Mm'menon, the Right Hand; earlier cuts Monk Class, Sami, Wildcat Captain, Iron Man, Master of Machines and Anim Pakal, Thousandth Moon stay eligible.
+#: notes: Open: Cloudsculpt Armorer for Starship Enterprise sits on the Builder board as a suggestion, beside the owner's older unpaired add marks and bench marks. (Proud Pack-Rhino, first suggested for Elsha, came in for Mu Yanling in round 23.)
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
