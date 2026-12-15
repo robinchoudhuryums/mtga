@@ -4,9 +4,8 @@
  "decks": [
   {
    "key": "S",
-   "id": "builds/katara/seed.txt",
-   "label": "Katara",
-   "seed": true
+   "id": "120",
+   "label": "Katara"
   }
  ],
  "piles": [
@@ -816,1106 +815,1173 @@
    "group": "Card flow",
    "text": "Sorcery-speed (F1), but Katara's draws make level 3 a real engine: every card drawn puts a +1/+1 counter on her, so she outgrows blockers (F2). No maximum hand size too.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Academy Loremaster": {
    "group": "Card flow",
    "text": "An extra draw each of our draw steps, and the {2} tax lands on OUR turn's spells — a deck that casts on the opponent's turn barely pays it (F1). The opponent may take it too, so it is symmetric value.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Eaten by Piranhas": {
    "group": "Interaction",
    "text": "Flash removal-by-aura for {1}{U}: the cleanest cheap answer in mono-blue, and an experience counter when cast on their turn (F3).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Dress Down": {
    "group": "Interaction",
    "text": "Flash cantrip that blanks every creature ability until end of turn — a one-turn trick, not removal. Experience + a card; cast on their turn it also switches off our own creatures' abilities.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Astrologian's Planisphere": {
    "group": "Off-plan",
    "text": "Sorcery-speed equipment whose counters come from noncreature spells on a 1/1 token. Katara is not helped and it adds no experience.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Baral, Chief of Compliance": {
    "group": "Engine",
    "text": "Every instant costs {1} less, which is more spells per opponent turn (F4), and each counterspell loots. Two-mana body that blocks well.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Kitsa, Otterball Elite": {
    "group": "Card flow",
    "text": "Lost the 2-mana looter slot to Malcolm, which has flash. Kitsa copies a spell only at power 3 (two noncreature spells cast that turn) plus {2}. First back if the deck wants a copy effect.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Thassa's Oracle": {
    "group": "Off-plan",
    "text": "An enter-trigger dig at devotion depth; the win needs a near-empty library, which a 100-card deck rarely reaches. Only worth it with Naban as a Wizard enter trigger.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Triskaidekaphile": {
    "group": "Threats",
    "text": "No maximum hand size plus a win at exactly thirteen cards — Katara's draw-N-discard-1 attacks build exactly that hand. Its {3}{U} draw is an end-of-turn mana sink.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Wizard's Staff": {
    "group": "Engine",
    "text": "On Katara (equip {3}; she is not a Wizard) both her triggers happen twice: each spell on their turn gives TWO experience, and each attack draws twice. The single best engine card in the pile.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Flux Channeler": {
    "group": "Engine",
    "text": "Every noncreature spell proliferates, and experience is a player counter — each instant adds one more experience on top of Katara's own. Doubles the engine's growth.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Glen Elendra Guardian": {
    "group": "Interaction",
    "text": "Flash 2/3 flyer (+1 experience) that later counters a noncreature spell by spending its counter. Flux Channeler's proliferate can reload it — choose carefully, the -1/-1 counter is the fuel.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Mana Sculpt": {
    "group": "Interaction",
    "text": "A hard counter for {1}{U}{U}; with a Wizard out it refunds the mana next main phase.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Lyra, Tolarian Archangel": {
    "group": "Card flow",
    "text": "Katara's attack plus the draw step is three cards in a turn, so Lyra makes a 3/3 flyer most of our end steps — and on theirs too if instants draw.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Pensive Professor": {
    "group": "Card flow",
    "text": "Grows only when a spell's mana spent exceeds its power or toughness; a cheap instant deck stops feeding it after a turn or two. Sorcery-speed 0/2.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Robe of the Archmagi": {
    "group": "Off-plan",
    "text": "Combat-damage draw on an equip {4} for Katara (not a Wizard); she draws on the attack already.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Variable Chaser // Arc of Fortune": {
    "group": "Off-plan",
    "text": "A 3-mana prowess flyer whose prepared half is a symmetric wheel at sorcery speed — it throws away the hand Katara builds.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Eluge, the Shoreless Sea": {
    "group": "Threats",
    "text": "With ~36 Islands it is a huge body, and each flooded land makes the first instant each turn cheaper (F4). A real threat in a deck short on them.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Naban, Dean of Iteration": {
    "group": "Wizards",
    "text": "Doubles enter triggers of Wizards entering. Katara is not a Wizard. Counted against the recommended 100: 6 of its 20 Wizards have an enter trigger (Venser, Naru Meha, Harbinger, Talion's Throneguard, Merfolk Trickster, Master of Waves), so it doubles one card in about eleven and does nothing alone.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Clinquant Skymage": {
    "group": "Card flow",
    "text": "A 4-mana 1/1 flyer that grows per card drawn; slow, and Wizard Class does the same job onto Katara.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Master of Waves": {
    "group": "Threats",
-   "text": "Mono-blue devotion makes it several tokens on entry; a sorcery-speed threat that builds a board of blockers protecting Katara.",
+   "text": "Mono-blue devotion makes it several tokens on entry; a sorcery-speed threat that builds a board of blockers protecting Katara. Out of deck 120: the spell-forward version spends the slot on instants and spell payoffs.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Mu Yanling, Wind Rider": {
    "group": "Threats",
    "text": "A flying vehicle and a draw on flying combat damage; decent, but sorcery-speed and the deck has better 4s.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Naru Meha, Master Wizard": {
    "group": "Interaction",
    "text": "Flash, copies an instant (a counterspell becomes two) and pumps Wizards. +1 experience at worst.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Storm Sculptor": {
    "group": "Off-plan",
    "text": "Unblockable 3/2 that must bounce one of our creatures on entry — a tempo loss in a flash deck.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Tanufel Rimespeaker": {
    "group": "Card flow",
    "text": "Draws on mana value 4+ spells; this deck's curve is cheap (F4), so it rarely fires.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Talrand, Sky Summoner": {
    "group": "Threats",
    "text": "Every instant makes a 2/2 flyer — a board that blocks for Katara and attacks. Sorcery-speed 4-drop, worth it.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Venser, Shaper Savant": {
    "group": "Interaction",
    "text": "Flash, bounces a spell or permanent: the most flexible instant-speed answer, and a Wizard enter trigger for Naban.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Archmage of Runes": {
    "group": "Engine",
    "text": "Instants cost {1} less and each one draws a card; slow at 5 but a long-game engine (F4, F5).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Docent of Perfection // Final Iteration": {
    "group": "Wizards",
    "text": "Makes a 1/1 Wizard per instant and flips into a Wizard anthem; good in a Wizard deck, slower than Talrand here.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Emeritus of Ideation": {
    "group": "Card flow",
    "text": "Out of the spell-forward version: a 5-mana body cast at sorcery speed. Its prepared draw-three is good; the slot went to cheaper opponent-turn casts.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Umara Wizard // Umara Skyfalls": {
    "group": "Lands",
    "text": "A modal land: an Island-equivalent that enters tapped when you need a land, a 5-mana Wizard late. Costs a land slot, not a spell slot.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Pol Jamaar, Illusionist": {
    "group": "Off-plan",
    "text": "6 mana for a draw per creature of one type; this pile's creatures share no type deeply enough (Wizards are the best case, and it is sorcery-speed).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Ruric Thar, Biomagus": {
    "group": "Threats",
    "text": "A 6-mana 4/6 flyer with double prowess; a real body, but sorcery-speed at 6 against F4. Bench if the top end is thin.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Cyclone Summoner": {
    "group": "Interaction",
    "text": "A 7-mana one-sided wipe for a Wizard deck; Katara is not a Wizard, so it bounces her too (and every flash creature this deck runs). Too expensive for F4.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Surtland Elementalist": {
    "group": "Off-plan",
    "text": "7 mana (9 without a Giant) for an 8/8 that casts a free instant on attack — sorcery-speed top end the deck cannot afford.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Chakra Meditation": {
    "group": "Card flow",
    "text": "Returns an instant on entry and draws on every instant (discarding unless three Lessons are in the graveyard). Sorcery-speed, but a steady draw engine (F5).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
    "group": "Engine",
    "text": "Every instant cast from hand gains rebound — each counterspell or bounce is cast twice. The rebound cast is in OUR upkeep, so only the first cast gives experience. Returns as a land when it dies.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Teferi, Mage of Zhalfir": {
    "group": "Engine",
    "text": "Every creature card gains flash — the whole creature suite becomes experience (F1) — and opponents can only cast at sorcery speed, so nothing kills Katara mid-combat or answers our end-step plays.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Fae Flight": {
    "group": "Engine",
    "text": "Flash aura that gives Katara flying (+1/+0) and hexproof that turn: her attacks become safe for the rest of the game (F2), cast on their turn for experience.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Faerie Mastermind": {
    "group": "Card flow",
    "text": "Flash 2/1 flyer; the opponent-second-draw trigger rarely fires 1v1, but {3}{U} is a symmetric draw at instant speed.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Faerie Vandal": {
    "group": "Draw payoff",
    "text": "Re-graded up for the draw plan: grows every turn you draw a second card, which is every Katara attack, and as a flash 2-drop it is an early experience counter.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Galathul Galecaller // Corvid Squall": {
    "group": "Off-plan",
    "text": "Flash 2-mana flyer whose prepared half conjures a Storm Crow at sorcery speed — low impact.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Harbinger of the Tides": {
    "group": "Interaction",
    "text": "With the flash cost it bounces an attacking (tapped) creature mid-combat; a Wizard enter trigger for Naban. Bounce is tempo, not floor interaction (F3).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Malcolm, Alluring Scoundrel": {
    "group": "Card flow",
    "text": "Back in over Kitsa. Both are 2-mana looters, but Malcolm has flash: a turn-2 opponent-turn cast gives the earliest experience counter, which is worth the most because it adds a card to every later Katara attack. It flies, so the loot lands, and each loot is a draw for the second-draw payoffs. Discards feed Lier and Haughty Djinn.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Merfolk Trickster": {
    "group": "Interaction",
    "text": "{U}{U} flash: taps a creature and blanks its abilities — stops an attacker on their turn or a blocker in front of Katara.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Noggle the Mind": {
    "group": "Interaction",
    "text": "Flash aura that turns a creature into a vanilla 1/1 — Eaten by Piranhas' twin, the cheapest real answer here.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "The Wondrous Wasp": {
    "group": "Interaction",
-   "text": "Flash 2/1 flyer that taps a creature and blanks its abilities while the Wasp lives — removal-shaped, at instant speed.",
+   "text": "Flash 2/1 flyer that taps a creature and blanks its abilities while the Wasp lives — removal-shaped, at instant speed. Out of deck 120: its slot went to an instant answer (Counterspell / Three Steps Ahead), which also feeds the spell payoffs.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Brazen Borrower // Petty Theft": {
    "group": "Interaction",
    "text": "Two instant-speed casts in one card: Petty Theft bounces any nonland permanent, then the 3/1 flash flyer — two experience counters.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Dragon Turtle": {
    "group": "Interaction",
    "text": "Flash 3/5 that freezes a creature for a turn cycle; a sturdy blocker, but tempo only.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Futurist Spellthief": {
    "group": "Card flow",
    "text": "Flash 3/2 that copies any spell on the stack into our hand — the opponent's bomb included.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Hydroelectric Specimen // Hydroelectric Laboratory": {
    "group": "Lands",
    "text": "A land that enters untapped for 3 life, or a flash creature that redirects a single-target spell (protects Katara). Costs a land slot.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Ty Lee, Chi Blocker": {
    "group": "Interaction",
-   "text": "Flash 2/1 that locks a creature tapped while she stays — removal-shaped and cheap.",
+   "text": "Flash 2/1 that locks a creature tapped while she stays — removal-shaped and cheap. Out of deck 120: its slot went to an instant answer, which also feeds the spell payoffs.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Valley Floodcaller": {
    "group": "Engine",
    "text": "Every noncreature spell gains flash, so sorceries and artifacts become experience too (F1); its own flash makes it castable at the end of their turn.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Enduring Curiosity": {
    "group": "Card flow",
    "text": "Flash 4/3 that draws whenever a creature connects, and comes back as an enchantment — Katara and the flyers feed it.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "High Fae Trickster": {
    "group": "Engine",
    "text": "Flash 4/2 flyer that gives EVERY spell flash — the single card that turns the whole deck into experience (F1).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Leyline of Anticipation": {
    "group": "Engine",
    "text": "Every spell gains flash; free from the opening hand. The Trickster's twin without a body to kill.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Nightclub Bouncer": {
    "group": "Interaction",
    "text": "Flash bounce with a perpetual {2} tax on the returned card — tempo, not floor interaction.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Stoic Sphinx": {
    "group": "Threats",
-   "text": "Flash 5/3 flyer, hexproof on turns we have not cast a spell — an instant-speed threat that dodges sorcery-speed removal.",
+   "text": "Flash 5/3 flyer, hexproof on turns we have not cast a spell — an instant-speed threat that dodges sorcery-speed removal. Out of deck 120: a beater; its hexproof also switches off on any turn you cast a spell, which this deck does constantly.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Saiba Syphoner": {
    "group": "Card flow",
    "text": "In the spell-forward version (18 instants and sorceries): flash regrowth of a counterspell or draw spell, so a replay and an experience counter in one card. It usually costs 4, since the deck rarely holds no instants.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Sphinx of Forgotten Lore": {
    "group": "Threats",
    "text": "Flash 3/3 flyer that gives an instant flashback each attack — a threat and card advantage in one.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Talion's Throneguard": {
    "group": "Interaction",
    "text": "Flash 4/2 flyer that bounces a spell or nonland permanent — a counterspell on a body (the spell goes back to hand), +1 experience.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "The Blue Spirit": {
    "group": "Engine",
    "text": "Re-graded up. The spell-forward list runs 15 creatures without flash, most of them the payoffs (Talrand, Baral, Archmage of Runes, Lier, Lyra, Reed Richards, Haughty Djinn, Homunculus Horde). The Blue Spirit makes the first of them each turn an opponent-turn cast, which gives experience and lets you hold counter mana up, then cast the creature at their end step if the mana went unused. A creature flashed in during combat also draws a card.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Wesley Crusher, Starfleet Cadet": {
    "group": "Interaction",
-   "text": "Flash, two modes: a soft counter, a cheap bounce, \"can't be blocked\" for Katara, or a loot — flexible at instant speed.",
+   "text": "Flash, two modes: a soft counter, a cheap bounce, \"can't be blocked\" for Katara, or a loot — flexible at instant speed. Out of deck 120: its slot went to an instant counterspell, which also feeds the spell payoffs.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Sentinel of the Pearl Trident": {
    "group": "Interaction",
    "text": "Flash blink of a historic permanent (Katara is legendary) to dodge removal; experience survives the blink. Narrow at 5 mana.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Thryx, the Sudden Storm": {
    "group": "Threats",
-   "text": "Flash 4/5 flyer; makes the 5+ spells cheaper and uncounterable. An instant-speed finisher.",
+   "text": "Flash 4/5 flyer; makes the 5+ spells cheaper and uncounterable. An instant-speed finisher. Out of deck 120: a 5-mana body; the slot went to cheaper opponent-turn casts.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "The Unagi of Kyoshi Island": {
    "group": "Threats",
-   "text": "Flash 5/5 with a 4-mana waterbend ward; draws two whenever the opponent draws a second card. A sticky instant-speed threat.",
+   "text": "Flash 5/5 with a 4-mana waterbend ward; draws two whenever the opponent draws a second card. A sticky instant-speed threat. Out of deck 120: its draw only triggers when the opponent draws a second card in a turn, which is rare 1v1.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Cunning Azurescale": {
    "group": "Card flow",
    "text": "Two instant-speed casts: the Omen seeks a card for {1}{U}, the 6-mana flash dragon seeks two. Late-game card advantage.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Horned Loch-Whale // Lagoon Breach": {
    "group": "Interaction",
    "text": "Re-graded up (spell-forward version). Lagoon Breach is a {1}{U} instant cast on their turn: experience, an instant for Talrand, Baral and Archmage of Runes, and an answer to an attacker (its owner chooses top or bottom, so on top it costs them their next draw). The whale is then a second opponent-turn cast from exile. Adventure cards go to exile, so it is not graveyard fuel for Lier or Haughty Djinn.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Silver Surfer, Cosmic Voyager": {
    "group": "Threats",
    "text": "6-mana flash 5/5 flyer that blinks our permanents (protection, re-uses enter triggers). Heavy for F4.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "The Lord of the Eagles": {
    "group": "Threats",
    "text": "A flash 8/8 flyer that gets cheaper with flying power on board — only with a wide flyer board.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Jin-Gitaxias, Core Augur": {
    "group": "Off-plan",
    "text": "10 mana. Even flashed in, it is a late-game luxury the curve cannot carry.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Serpent of the Pass": {
    "group": "Off-plan",
    "text": "Cheap only with a full graveyard of noncreature cards and flash only with three Lessons; the deck does not build either reliably.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Hullbreaker Horror": {
    "group": "Threats",
    "text": "7-mana flash, uncounterable; every later spell bounces a spell or permanent — the lock that ends games.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Eddymurk Crab": {
    "group": "Interaction",
    "text": "Usually 3–4 mana once instants fill the graveyard; flash, taps two creatures (a safe Katara attack next turn).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Wan Shi Tong, Librarian": {
    "group": "Card flow",
    "text": "Flash X flyer that draws half X — scales from a 2-drop to a late card engine, always at instant speed.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Lost in the Maze": {
    "group": "Engine",
    "text": "Flash X: taps and stuns X creatures, and our TAPPED creatures have hexproof — an attacking Katara cannot be targeted.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Sting, Bilbo's Sword": {
    "group": "Off-plan",
    "text": "Flash equipment that hones to the opponent's creature count; the attach is a one-shot.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Mithril Coat": {
    "group": "Engine",
    "text": "Flash, attaches to a legendary — Katara — and makes her indestructible: she survives every combat (F2).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "The Black Arrow": {
    "group": "Off-plan",
    "text": "1 damage at flash speed and a +1/+1 reach equip; small.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Timeline Inquiry": {
    "group": "Card flow",
    "text": "Instant draw three (no discard with teamwork) — card advantage and experience on their end step.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Precognition Field": {
    "group": "Card flow",
    "text": "Casts instants off the top; sorcery-speed 4-drop that competes with cheaper engines.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Teferi, Master of Time": {
    "group": "Interaction",
    "text": "Out of the spell-forward version: its loyalty abilities can be used on their turn but are not casts, so it never gives experience. The phase-out is the reason to bring it back.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Bilbo, Thief in the Night": {
    "group": "Card flow",
    "text": "Recasts an instant from the graveyard on attack; a second attacker the deck does not need.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Samut, Tyrant of Naktamun": {
    "group": "Interaction",
    "text": "Split second on our instants wins counter wars; narrow in practice.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Curious Homunculus // Voracious Reader": {
    "group": "Engine",
    "text": "A 2-drop that makes instant mana, then becomes a cost reducer (F4).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
    "group": "Off-plan",
    "text": "A cost reducer by equipped power plus a mill-for-instants Adventure; awkward here.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Ertai's Scorn": {
    "group": "Interaction",
    "text": "Hard counter for {1}{U}{U}, cheaper after they cast two spells.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Case of the Ransacked Lab": {
-   "group": "Card flow",
-   "text": "Instants cost {1} less; solving needs four instants in one turn, rare at instant speed.",
+   "group": "Engine",
+   "text": "In deck 120: instants and sorceries cost {1} less from the turn it lands. Solving needs four in one turn, which is rare, but the discount alone earns the slot with 18 instants and sorceries.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Haughty Djinn": {
    "group": "Threats",
    "text": "Cost reducer and a flyer whose power is the instants in our graveyard — a cheap threat that grows.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Scotty, Miracle Worker": {
    "group": "Card flow",
    "text": "Recasts graveyard instants in our main phase by bouncing a creature — sorcery-speed, no experience.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Glen Elendra's Answer": {
    "group": "Interaction",
    "text": "Uncounterable, counters every spell and ability the opponent has on the stack and leaves faerie flyers. Wins any counter war, and casts on their turn by definition.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Tempest Trapper": {
    "group": "Engine",
    "text": "Out of the spell-forward version: its mana only casts instants and sorceries, and four cost reducers (Baral, Archmage of Runes, Eluge, Case of the Ransacked Lab) already do that job.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Mocking Sprite": {
    "group": "Engine",
    "text": "A 3-mana 2/1 flyer instant cost reducer; fine, but Baral and Haughty Djinn do it better at the same rate.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Katara's Reversal": {
    "group": "Interaction",
    "text": "Counters up to four spells and/or abilities and untaps four of our permanents — her own signature card, and a blowout in a counter war.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Mindbreak Trap": {
    "group": "Interaction",
-   "text": "Exiles any number of spells, free if they cast three in a turn — 1v1 that condition is rare; four mana otherwise.",
+   "text": "In deck 120: a 4-mana instant that exiles any number of spells, so it answers a spell and its copies and the cards never reach the graveyard. The free cast (three spells from the opponent in one turn) is rare 1v1.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Mindsplice Apparatus": {
    "group": "Engine",
    "text": "Flash artifact whose discount grows each upkeep. Dropped from the spell-forward version for the draw payoffs: the four other discounts are enough.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Complete the Circuit": {
    "group": "Engine",
    "text": "6-mana convoke instant that copies the next instant twice; a combo piece without a combo here.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Pteramander": {
    "group": "Threats",
    "text": "1-mana flyer that adapts to a 5/5 late; fine filler, not on plan.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Archmage's Newt": {
    "group": "Card flow",
    "text": "Flashback for an instant on combat damage; needs to connect and to be saddled for the free cast.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Countersculpt": {
    "group": "Interaction",
    "text": "A hard counter for effectively {1}{U}{U} that leaves a Jace token to surveil or draw.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Geistchanneler": {
    "group": "Off-plan",
    "text": "Makes one instant in hand cost {2} less; a 1/3 body for a small discount.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Waterbender's Restoration": {
    "group": "Engine",
    "text": "Instant blink of our creatures — protects Katara (experience survives) and resets enter triggers. Narrow.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Ephara's Dispersal": {
    "group": "Interaction",
    "text": "Bounce with surveil, cheaper on an attacker; tempo only (G-25).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Geistlight Snare": {
    "group": "Interaction",
    "text": "Soft counter for 1–3 mana; cheaper with an enchantment (Leyline, auras) out.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Omnispell Adept": {
    "group": "Engine",
    "text": "Its tap ability casts an instant from hand for free — activate it on their turn and the free cast still counts for Katara (F1).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Lier, Disciple of the Drowned": {
    "group": "Engine",
    "text": "Every instant in the graveyard has flashback, so Katara's discard becomes value (F5); spells can't be countered (ours stay safe; our counterspells still work).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Stormwing Entity": {
    "group": "Threats",
    "text": "A 2-mana flyer after an instant, but it has no flash — cast on our turn it gives no experience. Needs a flash granter.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Victor Timely, Wily Tycoon": {
    "group": "Card flow",
    "text": "Recasts a ≤4 instant from the graveyard on entry; sorcery-speed 5-drop.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Discover the Formula": {
    "group": "Card flow",
    "text": "Instant seek three nonland cards and a perpetual discount on the hand — expensive, but card advantage on their end step.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Thranduil's Decree": {
    "group": "Interaction",
    "text": "Counterspell that steals a permanent spell; 6 mana is a lot for one counter (F4).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Torrential Gearhulk": {
    "group": "Threats",
    "text": "Flash 5/6 that recasts an instant from the graveyard for free — two experience in one cast on their turn.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Into the Story": {
    "group": "Card flow",
    "text": "Draw four at instant speed; 7 mana unless the opponent's graveyard is full.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Scholar of the Lost Trove": {
    "group": "Off-plan",
    "text": "7-mana sorcery-speed recursion; Gearhulk does it at flash speed for less.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "The Magic Mirror": {
    "group": "Card flow",
    "text": "A strong late draw engine, but 9 mana minus instants in the graveyard is still sorcery-speed and slow.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Glamdring": {
    "group": "Off-plan",
    "text": "First strike and power per instant in the graveyard, free casts on damage — equip {3} on Katara competes with Wizard's Staff and Mithril Coat.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "The Dawning Archaic": {
    "group": "Off-plan",
    "text": "A cheap 7/7 once the graveyard is full of instants; still a sorcery-speed top end.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "God-Eternal Kefnet": {
    "group": "Threats",
    "text": "4-mana 4/5 flyer that copies the first instant drawn each turn; good, but sorcery-speed and the copy is our turn.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Krang, the All-Powerful": {
    "group": "Card flow",
    "text": "Doubles draw-triggered abilities — Wizard Class, Faerie Vandal, The Unagi. Katara's own trigger is cast-based, so Krang only multiplies the side pieces.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Reed Richards, Smartest Man": {
    "group": "Card flow",
    "text": "The first extra draw each turn becomes four — Katara's attack draw included — and no maximum hand size. A huge card engine.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "H.M.S. Bounty, Unlikely Timeship": {
    "group": "Off-plan",
    "text": "Station spacecraft that tutors a Whale (Horned Loch-Whale is the only one) for an extra-turn line; too much setup.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Ultimecia, Temporal Threat": {
    "group": "Threats",
    "text": "6 mana, taps every opposing creature on entry (a free Katara attack that turn) and draws on combat damage; sorcery-speed top end.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Boomerang Basics": {
    "group": "Interaction",
    "text": "Sorcery bounce; no experience, and tempo only.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Curious Inquiry": {
    "group": "Off-plan",
    "text": "An investigate aura; low impact.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Daring Sleuth // Bearer of Overwhelming Truths": {
    "group": "Off-plan",
    "text": "Clue-sacrifice transform for a prowess investigator — needs a Clue deck.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Deduce": {
    "group": "Card flow",
    "text": "A 2-mana instant cantrip that leaves a Clue — the cheapest experience-plus-card in the pile (F4).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Forensic Gadgeteer": {
    "group": "Off-plan",
    "text": "An artifact-spell investigator; this is not an artifact deck.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Excogitator Sphinx": {
    "group": "Card flow",
    "text": "4-mana flyer that investigates on combat damage and seeks instants from Clues; sorcery-speed.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Confirm Suspicions": {
    "group": "Interaction",
    "text": "A hard counter that leaves three Clues — interaction and card advantage on their turn.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Magnifying Glass": {
    "group": "Off-plan",
    "text": "A mana rock that slowly investigates; too slow.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Tamiyo's Journal": {
    "group": "Off-plan",
    "text": "5-mana slow Clue engine.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Out Cold": {
    "group": "Interaction",
    "text": "Uncounterable instant: taps and stuns two creatures (two turns of safe Katara attacks, or two attackers stopped) and leaves a Clue.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Choice of Fortunes": {
    "group": "Card flow",
    "text": "Sorcery seek two and no maximum hand size; Reed Richards and Wizard Class do the hand-size part already.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Vnwxt, Verbose Host": {
    "group": "Card flow",
    "text": "Double draws at max speed, which needs the opponent to lose life on four of our turns — Katara's deck deals little early damage.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Ms. Marvel, Kamala Khan": {
    "group": "Card flow",
    "text": "Draws when a spell targets our creature (Fae Flight, Octopus Form); a 1/4 with no maximum hand size. Few triggers.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Jin-Gitaxias": {
    "group": "Card flow",
    "text": "Draws on 3+ mana noncreature spells and flips with seven cards in hand — Katara's attacks fill the hand — into a saga that refills, bounces the board and casts the hand free.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Sea Gate Restoration // Sea Gate, Reborn": {
    "group": "Lands",
    "text": "A land that enters untapped for 3 life, or a late refill. Costs a land slot.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "The Ten Rings": {
    "group": "Off-plan",
    "text": "8-mana refill to ten; slow.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Proft's Eidetic Memory": {
    "group": "Card flow",
    "text": "Draw, no maximum hand size, and counters on a creature at combat — but Katara's draws come AFTER combat begins, so only the draw step and Loremaster count.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Gran-Gran": {
    "group": "Card flow",
    "text": "A 1-drop looter on tap; the Lesson discount needs three Lessons in the graveyard.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Accumulate Wisdom": {
    "group": "Card flow",
    "text": "A 2-mana instant dig (all three with three Lessons) — cheap experience (F4).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Octopus Form": {
    "group": "Engine",
    "text": "One mana: hexproof, +1/+1 and untap for Katara — protects her in combat and untaps her to block (F2), at instant speed.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "It'll Quench Ya!": {
    "group": "Interaction",
    "text": "A 2-mana soft counter — the cheapest interaction in the pile (F4).",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Water Whip": {
    "group": "Interaction",
    "text": "Waterbend {5} sorcery that bounces two creatures and draws two; flavorful, sorcery-speed.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Teachings of the Archaics": {
    "group": "Card flow",
    "text": "Draws only when the opponent holds more cards — this deck usually holds more.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Secret of Bloodbending": {
    "group": "Threats",
    "text": "Control the opponent's combat (or a whole turn for waterbend {10}) — spicy, flavorful, sorcery-speed.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Waterbending Lesson": {
    "group": "Card flow",
    "text": "Sorcery draw three; instants do it at instant speed here.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Echocasting Symposium": {
    "group": "Off-plan",
    "text": "A Paradigm copy machine; copying Katara (legendary) breaks on the legend rule.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Whirlwind Technique": {
    "group": "Interaction",
    "text": "6-mana instant: draw two, discard one, and airbend two creatures (tempo). Expensive.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Counterspell": {
    "group": "Interaction",
    "text": "From the collection. {U}{U} hard counter: the cheapest unconditional answer, cast on their turn.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Three Steps Ahead": {
    "group": "Interaction",
    "text": "From the collection. Spree instant: counter a spell, copy a creature or artifact, or draw two and discard one, in any combination, so it is never dead.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Syncopate": {
    "group": "Interaction",
    "text": "From the collection. An X soft counter; the weakest counter of the spell-forward adds, cut for Lagoon Breach.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Think Twice": {
    "group": "Card flow",
    "text": "From the collection. An instant draw with flashback: two opponent-turn casts and a graveyard replay in one card.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Divergent Equation": {
    "group": "Card flow",
    "text": "From the collection. Returns X instants or sorceries from the graveyard to hand, the replay plan in one card. Late in the game it brings back two or three counterspells.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Ominous Seas": {
    "group": "Draw payoff",
    "text": "From the collection. A counter for every card drawn, and eight become an 8/8. Katara with four experience plus the draw step is five draws a turn, so a Kraken roughly every other turn. Cycles when drawn late.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Homunculus Horde": {
    "group": "Draw payoff",
    "text": "From the collection. Copies itself whenever you draw your second card in a turn, and every copy triggers too, so the count doubles each turn Katara attacks. A 4-drop cast at sorcery speed; The Blue Spirit can flash it.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Teferi, Temporal Pilgrim": {
    "group": "Draw payoff",
    "text": "From the collection, bench. Gains loyalty for every card drawn and makes Spirits that grow per draw. 5 mana, sorcery speed.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   },
   "Mischievous Mystic": {
    "group": "Draw payoff",
    "text": "From the collection, bench. A 2-mana flyer that makes a flying Faerie each turn you draw two cards. A Wizard.",
    "graded_at": {
-    "builds/katara/seed.txt": "cd1036a7f77b"
+    "120": "b4d8483f4904"
    }
   }
  },
  "snapshots": {
-  "builds/katara/seed.txt": {
-   "cd1036a7f77b": [
-    "Katara, Waterbending Master"
+  "builds/katara/seed.txt": {},
+  "120": {
+   "b4d8483f4904": [
+    "Accumulate Wisdom",
+    "Archmage of Runes",
+    "Baral, Chief of Compliance",
+    "Brazen Borrower // Petty Theft",
+    "Case of the Ransacked Lab",
+    "Confirm Suspicions",
+    "Countersculpt",
+    "Counterspell",
+    "Deduce",
+    "Divergent Equation",
+    "Eaten by Piranhas",
+    "Eddymurk Crab",
+    "Eluge, the Shoreless Sea",
+    "Enduring Curiosity",
+    "Ertai's Scorn",
+    "Fae Flight",
+    "Faerie Vandal",
+    "Flux Channeler",
+    "Glen Elendra Guardian",
+    "Glen Elendra's Answer",
+    "Harbinger of the Tides",
+    "Haughty Djinn",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Hullbreaker Horror",
+    "Hydroelectric Specimen // Hydroelectric Laboratory",
+    "Island",
+    "It'll Quench Ya!",
+    "Jin-Gitaxias",
+    "Katara's Reversal",
+    "Katara, Waterbending Master",
+    "Leyline of Anticipation",
+    "Lier, Disciple of the Drowned",
+    "Lost in the Maze",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Mana Sculpt",
+    "Merfolk Trickster",
+    "Mindbreak Trap",
+    "Mithril Coat",
+    "Naru Meha, Master Wizard",
+    "Noggle the Mind",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Omnispell Adept",
+    "Out Cold",
+    "Reed Richards, Smartest Man",
+    "Saiba Syphoner",
+    "Sea Gate Restoration // Sea Gate, Reborn",
+    "Sphinx of Forgotten Lore",
+    "Talion's Throneguard",
+    "Talrand, Sky Summoner",
+    "Teferi, Mage of Zhalfir",
+    "The Blue Spirit",
+    "Think Twice",
+    "Three Steps Ahead",
+    "Timeline Inquiry",
+    "Torrential Gearhulk",
+    "Triskaidekaphile",
+    "Umara Wizard // Umara Skyfalls",
+    "Valley Floodcaller",
+    "Venser, Shaper Savant",
+    "Wan Shi Tong, Librarian",
+    "Wizard Class",
+    "Wizard's Staff"
    ]
   }
  },
@@ -1923,943 +1989,943 @@
   "Wizard Class": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Academy Loremaster": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Eaten by Piranhas": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Dress Down": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Astrologian's Planisphere": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Baral, Chief of Compliance": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Kitsa, Otterball Elite": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Thassa's Oracle": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Triskaidekaphile": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Wizard's Staff": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Flux Channeler": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Glen Elendra Guardian": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Mana Sculpt": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Lyra, Tolarian Archangel": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Pensive Professor": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Robe of the Archmagi": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Variable Chaser // Arc of Fortune": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Eluge, the Shoreless Sea": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Naban, Dean of Iteration": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Clinquant Skymage": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Master of Waves": {
    "S": {
-    "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "m": "★",
+    "graded_at": "b4d8483f4904"
    }
   },
   "Mu Yanling, Wind Rider": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Naru Meha, Master Wizard": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Storm Sculptor": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Tanufel Rimespeaker": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Talrand, Sky Summoner": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Venser, Shaper Savant": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Archmage of Runes": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Docent of Perfection // Final Iteration": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Emeritus of Ideation": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Umara Wizard // Umara Skyfalls": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Pol Jamaar, Illusionist": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Ruric Thar, Biomagus": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Cyclone Summoner": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Surtland Elementalist": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Chakra Meditation": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Teferi, Mage of Zhalfir": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Fae Flight": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Faerie Mastermind": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Faerie Vandal": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Galathul Galecaller // Corvid Squall": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Harbinger of the Tides": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Malcolm, Alluring Scoundrel": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Merfolk Trickster": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Noggle the Mind": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "The Wondrous Wasp": {
    "S": {
-    "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "m": "★",
+    "graded_at": "b4d8483f4904"
    }
   },
   "Brazen Borrower // Petty Theft": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Dragon Turtle": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Futurist Spellthief": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Hydroelectric Specimen // Hydroelectric Laboratory": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Ty Lee, Chi Blocker": {
    "S": {
-    "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "m": "★",
+    "graded_at": "b4d8483f4904"
    }
   },
   "Valley Floodcaller": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Enduring Curiosity": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "High Fae Trickster": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Leyline of Anticipation": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Nightclub Bouncer": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Stoic Sphinx": {
    "S": {
-    "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "m": "★",
+    "graded_at": "b4d8483f4904"
    }
   },
   "Saiba Syphoner": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Sphinx of Forgotten Lore": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Talion's Throneguard": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "The Blue Spirit": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Wesley Crusher, Starfleet Cadet": {
    "S": {
-    "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "m": "★",
+    "graded_at": "b4d8483f4904"
    }
   },
   "Sentinel of the Pearl Trident": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Thryx, the Sudden Storm": {
    "S": {
-    "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "m": "★",
+    "graded_at": "b4d8483f4904"
    }
   },
   "The Unagi of Kyoshi Island": {
    "S": {
-    "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "m": "★",
+    "graded_at": "b4d8483f4904"
    }
   },
   "Cunning Azurescale": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Horned Loch-Whale // Lagoon Breach": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Silver Surfer, Cosmic Voyager": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "The Lord of the Eagles": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Jin-Gitaxias, Core Augur": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Serpent of the Pass": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Hullbreaker Horror": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Eddymurk Crab": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Wan Shi Tong, Librarian": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Lost in the Maze": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Sting, Bilbo's Sword": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Mithril Coat": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "The Black Arrow": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Timeline Inquiry": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Precognition Field": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Teferi, Master of Time": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Bilbo, Thief in the Night": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Samut, Tyrant of Naktamun": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Curious Homunculus // Voracious Reader": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Ertai's Scorn": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Case of the Ransacked Lab": {
    "S": {
-    "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
    }
   },
   "Haughty Djinn": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Scotty, Miracle Worker": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Glen Elendra's Answer": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Tempest Trapper": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Mocking Sprite": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Katara's Reversal": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Mindbreak Trap": {
    "S": {
-    "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "m": "★",
+    "graded_at": "b4d8483f4904"
    }
   },
   "Mindsplice Apparatus": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Complete the Circuit": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Pteramander": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Archmage's Newt": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Countersculpt": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Geistchanneler": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Waterbender's Restoration": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Ephara's Dispersal": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Geistlight Snare": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Omnispell Adept": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Lier, Disciple of the Drowned": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Stormwing Entity": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Victor Timely, Wily Tycoon": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Discover the Formula": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Thranduil's Decree": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Torrential Gearhulk": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Into the Story": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Scholar of the Lost Trove": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "The Magic Mirror": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Glamdring": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "The Dawning Archaic": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "God-Eternal Kefnet": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Krang, the All-Powerful": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Reed Richards, Smartest Man": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "H.M.S. Bounty, Unlikely Timeship": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Ultimecia, Temporal Threat": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Boomerang Basics": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Curious Inquiry": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Daring Sleuth // Bearer of Overwhelming Truths": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Deduce": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Forensic Gadgeteer": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Excogitator Sphinx": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Confirm Suspicions": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Magnifying Glass": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Tamiyo's Journal": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Out Cold": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Choice of Fortunes": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Vnwxt, Verbose Host": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Ms. Marvel, Kamala Khan": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Jin-Gitaxias": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Sea Gate Restoration // Sea Gate, Reborn": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "The Ten Rings": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Proft's Eidetic Memory": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Gran-Gran": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Accumulate Wisdom": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Octopus Form": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "It'll Quench Ya!": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Water Whip": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Teachings of the Archaics": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Secret of Bloodbending": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Waterbending Lesson": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Echocasting Symposium": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Whirlwind Technique": {
    "S": {
     "m": "◇",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Counterspell": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Three Steps Ahead": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Syncopate": {
    "S": {
     "m": "△",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Think Twice": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Divergent Equation": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Ominous Seas": {
    "S": {
     "m": "★★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Homunculus Horde": {
    "S": {
     "m": "★★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Teferi, Temporal Pilgrim": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   },
   "Mischievous Mystic": {
    "S": {
     "m": "★",
-    "graded_at": "cd1036a7f77b"
+    "graded_at": "b4d8483f4904"
    }
   }
  }

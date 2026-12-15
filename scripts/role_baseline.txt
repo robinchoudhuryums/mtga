@@ -348,6 +348,7 @@ Miasmic Mummy
 Michelangelo, the Heart
 Mikaeus, the Lunarch
 Mind Transfer Protocol
+Mindbreak Trap
 Miner's Guidewing
 Mirkwood Pathmaker
 Mistbreath Elder
@@ -526,6 +527,7 @@ Tangle Tumbler
 Tannuk, Steadfast Second
 Tapestry Warden
 Team Tactics
+Teferi, Mage of Zhalfir
 Teleportation Circle
 Temur Battle Rage
 Tenured Tethermage

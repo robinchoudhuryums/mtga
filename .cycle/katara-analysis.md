@@ -1,4 +1,4 @@
-<!-- status: AWAITING-OWNER since=2026-12-15 -->
+<!-- status: DRAFTED deck=120 since=2026-12-15 -->
 # Katara (mono-blue Historic Brawl) pile — analysis (TEMPORARY working doc)
 
 **Status: ALL BATCHES GRADED — recommended 100 in §5, awaiting the owner's picks.** Delete once the deck is drafted and the findings are folded into its
