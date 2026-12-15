@@ -352,3 +352,18 @@ Emrakul's Messenger. Measured: legal, floor A, interaction 14 (16 real), card ad
 instants+sorceries 18 → 16, Accumulate Wisdom keeps three Lessons. Krang then doubles seven
 cards. Rejected scopes: cutting It'll Quench Ya! (a Lesson — Accumulate Wisdom falls to two) and
 adding Nadir Kraken for Timeline Inquiry (instants 15, card advantage 13).
+
+## 8. Owner's board marks, round 2 (2026-12-15) — feedback, not applied
+
+Marked: 31 adds, 12 cuts (Countersculpt, Deduce, Divergent Equation, Eddymurk Crab, Ertai's
+Scorn, Harbinger of the Tides, Jin-Gitaxias, Katara's Reversal, Mana Sculpt, Merfolk Trickster,
+Mindbreak Trap, Saiba Syphoner), 8 benched. As marked (two Islands for Agna Qel'a and Otawara)
+the list is 117 cards: interaction 13, instants+sorceries 15, 54 creatures, and the share of
+nonland cards castable on the opponent's turn falls from 42/66 (64%) to 39/83 (47%).
+Proposed landing at 100: trim 17 of the new adds (Data, New Life; Kid Loki; Daughter of the
+Deep; Chasm Skulker; Baxter; Blue Marvel; Excogitator Sphinx; Archmage's Newt; Bilbo, Thief in
+the Night; Mocking Sprite; Mindsplice Apparatus; Teferi, Temporal Pilgrim; The Watcher in the
+Water; Data, Exploring Humanity; Thryx; Ultimecia; Nadir Kraken). Measured: legal, floor A,
+interaction 13 (one above the bar; Sudden Setback uncounted), card advantage 17,
+instants+sorceries 15, Accumulate Wisdom keeps three Lessons. Replied on the board to the
+Glamdring and Choice of Fortunes notes.
