@@ -62,6 +62,7 @@ them. Grade from text.
 - **Batch 2:** four FLASH GRANTERS (Teferi, Mage of Zhalfir; High Fae Trickster; Leyline of Anticipation; Valley Floodcaller) turn sorcery-speed cards into experience, so a card failing F1 is not dead — it is gated on a granter. Fae Flight is the attack-safety piece F2 asked for. Two MDFC lands (Umara Skyfalls, Hydroelectric Laboratory) fill land slots.
 - **Batch 3:** Katara's protection package is real: Mithril Coat (indestructible), Fae Flight (flying + hexproof), Lost in the Maze (hexproof while tapped), Wesley (unblockable). The top end is flash too (Hullbreaker, Unagi, Thryx) — the 5+ slots can be instant-speed.
 - **Batch 4:** the counterspell suite is deep (Glen Elendra's Answer, Katara's Reversal, Countersculpt, Mana Sculpt, Ertai's Scorn) — counters are the floor's interaction here. Graveyard recursion (Lier, Gearhulk) turns Katara's discard into value.
+- **Batch 5:** the pile holds 11 Lessons (mostly sorceries); the 3-Lessons-in-graveyard payoffs (Gran-Gran, Serpent of the Pass, Accumulate Wisdom's upgrade) are a side theme the deck would not reach reliably — not built.
 
 ## 4. Running verdicts
 Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ marginal · ✗ out
@@ -205,6 +206,39 @@ Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ ma
 | Krang, the All-Powerful | ◇ | Card flow |
 | Reed Richards, Smartest Man | ★★ | Card flow |
 | H.M.S. Bounty, Unlikely Timeship | ◇ | Off-plan |
+
+### Batch 5 (cards 121–148)
+
+| Card | Verdict | Group |
+|---|---|---|
+| Ultimecia, Temporal Threat | ◇ | Threats |
+| Boomerang Basics | △ | Interaction |
+| Curious Inquiry | △ | Off-plan |
+| Daring Sleuth // Bearer of Overwhelming Truths | △ | Off-plan |
+| Deduce | ★ | Card flow |
+| Forensic Gadgeteer | △ | Off-plan |
+| Excogitator Sphinx | ◇ | Card flow |
+| Confirm Suspicions | ★★ | Interaction |
+| Magnifying Glass | △ | Off-plan |
+| Tamiyo's Journal | △ | Off-plan |
+| Out Cold | ★★ | Interaction |
+| Choice of Fortunes | ◇ | Card flow |
+| Vnwxt, Verbose Host | ◇ | Card flow |
+| Ms. Marvel, Kamala Khan | ◇ | Card flow |
+| Jin-Gitaxias | ★ | Card flow |
+| Sea Gate Restoration // Sea Gate, Reborn | ★★ | Lands |
+| The Ten Rings | △ | Off-plan |
+| Proft's Eidetic Memory | ◇ | Card flow |
+| Gran-Gran | ◇ | Card flow |
+| Accumulate Wisdom | ★ | Card flow |
+| Octopus Form | ★★ | Engine |
+| It'll Quench Ya! | ★★ | Interaction |
+| Water Whip | ◇ | Interaction |
+| Teachings of the Archaics | △ | Card flow |
+| Secret of Bloodbending | ◇ | Threats |
+| Waterbending Lesson | ◇ | Card flow |
+| Echocasting Symposium | ◇ | Off-plan |
+| Whirlwind Technique | ◇ | Interaction |
 
 ## 5. Consolidated plan (live)
 (after the batches)

@@ -627,142 +627,142 @@
   },
   {
    "name": "Ultimecia, Temporal Threat",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Boomerang Basics",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Curious Inquiry",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Daring Sleuth // Bearer of Overwhelming Truths",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Deduce",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Forensic Gadgeteer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Excogitator Sphinx",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Confirm Suspicions",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Magnifying Glass",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Tamiyo's Journal",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Out Cold",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Choice of Fortunes",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Vnwxt, Verbose Host",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ms. Marvel, Kamala Khan",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Jin-Gitaxias",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sea Gate Restoration // Sea Gate, Reborn",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Ten Rings",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Proft's Eidetic Memory",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Gran-Gran",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Accumulate Wisdom",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Octopus Form",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "It'll Quench Ya!",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Water Whip",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Teachings of the Archaics",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Secret of Bloodbending",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Waterbending Lesson",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Echocasting Symposium",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Whirlwind Technique",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   }
  ],
@@ -1606,6 +1606,202 @@
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
+  },
+  "Ultimecia, Temporal Threat": {
+   "group": "Threats",
+   "text": "6 mana, taps every opposing creature on entry (a free Katara attack that turn) and draws on combat damage; sorcery-speed top end.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Boomerang Basics": {
+   "group": "Interaction",
+   "text": "Sorcery bounce; no experience, and tempo only.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Curious Inquiry": {
+   "group": "Off-plan",
+   "text": "An investigate aura; low impact.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Daring Sleuth // Bearer of Overwhelming Truths": {
+   "group": "Off-plan",
+   "text": "Clue-sacrifice transform for a prowess investigator — needs a Clue deck.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Deduce": {
+   "group": "Card flow",
+   "text": "A 2-mana instant cantrip that leaves a Clue — the cheapest experience-plus-card in the pile (F4).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Forensic Gadgeteer": {
+   "group": "Off-plan",
+   "text": "An artifact-spell investigator; this is not an artifact deck.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Excogitator Sphinx": {
+   "group": "Card flow",
+   "text": "4-mana flyer that investigates on combat damage and seeks instants from Clues; sorcery-speed.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Confirm Suspicions": {
+   "group": "Interaction",
+   "text": "A hard counter that leaves three Clues — interaction and card advantage on their turn.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Magnifying Glass": {
+   "group": "Off-plan",
+   "text": "A mana rock that slowly investigates; too slow.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Tamiyo's Journal": {
+   "group": "Off-plan",
+   "text": "5-mana slow Clue engine.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Out Cold": {
+   "group": "Interaction",
+   "text": "Uncounterable instant: taps and stuns two creatures (two turns of safe Katara attacks, or two attackers stopped) and leaves a Clue.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Choice of Fortunes": {
+   "group": "Card flow",
+   "text": "Sorcery seek two and no maximum hand size; Reed Richards and Wizard Class do the hand-size part already.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Vnwxt, Verbose Host": {
+   "group": "Card flow",
+   "text": "Double draws at max speed, which needs the opponent to lose life on four of our turns — Katara's deck deals little early damage.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Ms. Marvel, Kamala Khan": {
+   "group": "Card flow",
+   "text": "Draws when a spell targets our creature (Fae Flight, Octopus Form); a 1/4 with no maximum hand size. Few triggers.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Jin-Gitaxias": {
+   "group": "Card flow",
+   "text": "Draws on 3+ mana noncreature spells and flips with seven cards in hand — Katara's attacks fill the hand — into a saga that refills, bounces the board and casts the hand free.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Sea Gate Restoration // Sea Gate, Reborn": {
+   "group": "Lands",
+   "text": "A land that enters untapped for 3 life, or a late refill. Costs a land slot.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "The Ten Rings": {
+   "group": "Off-plan",
+   "text": "8-mana refill to ten; slow.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Proft's Eidetic Memory": {
+   "group": "Card flow",
+   "text": "Draw, no maximum hand size, and counters on a creature at combat — but Katara's draws come AFTER combat begins, so only the draw step and Loremaster count.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Gran-Gran": {
+   "group": "Card flow",
+   "text": "A 1-drop looter on tap; the Lesson discount needs three Lessons in the graveyard.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Accumulate Wisdom": {
+   "group": "Card flow",
+   "text": "A 2-mana instant dig (all three with three Lessons) — cheap experience (F4).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Octopus Form": {
+   "group": "Engine",
+   "text": "One mana: hexproof, +1/+1 and untap for Katara — protects her in combat and untaps her to block (F2), at instant speed.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "It'll Quench Ya!": {
+   "group": "Interaction",
+   "text": "A 2-mana soft counter — the cheapest interaction in the pile (F4).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Water Whip": {
+   "group": "Interaction",
+   "text": "Waterbend {5} sorcery that bounces two creatures and draws two; flavorful, sorcery-speed.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Teachings of the Archaics": {
+   "group": "Card flow",
+   "text": "Draws only when the opponent holds more cards — this deck usually holds more.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Secret of Bloodbending": {
+   "group": "Threats",
+   "text": "Control the opponent's combat (or a whole turn for waterbend {10}) — spicy, flavorful, sorcery-speed.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Waterbending Lesson": {
+   "group": "Card flow",
+   "text": "Sorcery draw three; instants do it at instant speed here.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Echocasting Symposium": {
+   "group": "Off-plan",
+   "text": "A Paradigm copy machine; copying Katara (legendary) breaks on the legend rule.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Whirlwind Technique": {
+   "group": "Interaction",
+   "text": "6-mana instant: draw two, discard one, and airbend two creatures (tempo). Expensive.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
   }
  },
  "snapshots": {
@@ -2331,6 +2527,174 @@
    }
   },
   "H.M.S. Bounty, Unlikely Timeship": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Ultimecia, Temporal Threat": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Boomerang Basics": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Curious Inquiry": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Daring Sleuth // Bearer of Overwhelming Truths": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Deduce": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Forensic Gadgeteer": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Excogitator Sphinx": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Confirm Suspicions": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Magnifying Glass": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Tamiyo's Journal": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Out Cold": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Choice of Fortunes": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Vnwxt, Verbose Host": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Ms. Marvel, Kamala Khan": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Jin-Gitaxias": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Sea Gate Restoration // Sea Gate, Reborn": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "The Ten Rings": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Proft's Eidetic Memory": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Gran-Gran": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Accumulate Wisdom": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Octopus Form": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "It'll Quench Ya!": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Water Whip": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Teachings of the Archaics": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Secret of Bloodbending": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Waterbending Lesson": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Echocasting Symposium": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Whirlwind Technique": {
    "S": {
     "m": "◇",
     "graded_at": "cd1036a7f77b"
