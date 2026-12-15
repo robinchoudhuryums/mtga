@@ -126,6 +126,94 @@ def latest_backup(paths):
     return max(paths, key=_mtime)
 
 
+def prune_backups(target, keep):
+    """Delete all but the newest `keep` stamped backups of `target`; return how many went.
+
+    For SCRATCH-LIKE targets only — a Builder project's build.json, which is rewritten once
+    per `place` / `reason` / `verdict` call and had piled up 2,179 backups under builds/
+    (626 for one board) by 2026-12-14. Never called for the canonical CSVs or deck files:
+    `app.py revert` and G-15's recovery path rely on keeping every one of those. Only
+    names `backup_path` made are touched (stamp-ordered, like `latest_backup`)."""
+    import glob as _glob
+    if keep < 1:
+        raise ValueError("keep must be at least 1")
+    paths = [p for p in _glob.glob(_glob.escape(target) + ".*.bak") if backup_stamp(p)]
+    paths.sort(key=backup_stamp)
+    gone = 0
+    for p in paths[:-keep]:
+        try:
+            os.remove(p)
+            gone += 1
+        except OSError:
+            pass
+    return gone
+
+
+POOL_BUILD_STAMP_PATH = os.path.join(REPO_ROOT, "card-pool.build")
+
+
+def pool_built_date():
+    """The pool's build date (YYYY-MM-DD) from its sidecar stamp, or None."""
+    try:
+        with open(POOL_BUILD_STAMP_PATH, encoding="utf-8") as fh:
+            return (fh.read().strip()[:10]) or None
+    except OSError:
+        return None
+
+
+def pool_miss_notes(names, max_names=40):
+    """[(name, note)] explaining names that resolved against NOTHING in the library or the
+    pool — one Scryfall /cards/collection call, through the shared client (G-14).
+
+    "Not in the pool" and "not on Arena" used to print the same `not found`, so Baloth
+    Prime — on Arena, missing only because the pool built 2026-12-01 was being reused
+    (G-18's one-week freshness) — read as a typo until a full refetch (2026-12-14). The
+    note now says which: ON ARENA but missing from the pool (refetch it), on Scryfall but
+    NOT on Arena, not on Scryfall at all (a spelling question), or Scryfall unreachable
+    (the honest "could not check"). Short timeouts and two tries: this runs on an
+    interactive miss, where a minute of backoff would be worse than "could not check"."""
+    names = [n for n in dict.fromkeys(n.strip() for n in names) if n][:max_names]
+    if not names:
+        return []
+    if os.environ.get("MTGA_OFFLINE"):
+        # Set by tests/conftest.py so the suite (and the CLIs it runs as subprocesses)
+        # never reaches the network from an ordinary "not found".
+        return [(n, "not in the pool (offline: Scryfall not checked)") for n in names]
+    import scryfall
+    built = pool_built_date()
+    refetch = (f"on Arena but not in card-pool.csv (built {built or 'unknown date'}) — "
+               "run `make refresh REFETCH=1`, then retry")
+    try:
+        resp = scryfall.post_collection(names, retries=2, timeout=10)
+    except scryfall.ScryfallUnavailable as e:
+        return [(n, f"not in the pool; could not check Scryfall ({e})") for n in names]
+    today = datetime.now().strftime("%Y-%m-%d")
+    found = {}
+    for c in resp.get("data") or []:
+        nm = (c.get("name") or "").lower()
+        rel = c.get("released_at") or ""
+        state = ("arena" if "arena" in (c.get("games") or []) else "elsewhere")
+        if state == "arena" and rel > today:
+            state = "future:" + rel           # G-79: the pool deliberately holds date<=now
+        for key in {nm, nm.split(" // ")[0]}:
+            if found.get(key) != "arena":
+                found[key] = state
+    out = []
+    for n in names:
+        k = normalize_card_name(n).lower()
+        hit = found.get(k, found.get(k.split(" // ")[0]))
+        if hit is None:
+            out.append((n, "not on Scryfall either — check the spelling"))
+        elif hit == "arena":
+            out.append((n, refetch))
+        elif hit.startswith("future:"):
+            out.append((n, f"previewed for Arena, released {hit[7:]} — the pool holds only "
+                           "released cards (G-79); refetch after that date"))
+        else:
+            out.append((n, "on Scryfall but NOT on Arena"))
+    return out
+
+
 # ── Forensic write log ───────────────────────────────────────────────────────────────
 #
 # WHO WROTE card-library.csv? On 2026-09-09 three writes stripped freshly-merged synergy

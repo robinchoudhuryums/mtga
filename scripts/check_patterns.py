@@ -253,7 +253,7 @@ def _pattern_groups():
     # quietly matches nothing reads as "this deck has no gated cards" — indistinguishable
     # from a clean result, which is precisely how the digit-only descend gate hid.
     out += [(f"state-gate:{kind}", rx, "norm") for rx, _label, kind in deck._STATE_GATES]
-    for name in ("_INT_CUES", "_CA_CUES", "_LOOT_RE", "_PROTECTION_RE",
+    for name in ("_INT_CUES", "_CA_CUES", "_OPP_FACING_RE", "_LOOT_RE", "_PROTECTION_RE",
                  "_POWER_THRESHOLD_RE", "_MANA_PRODUCE_RE", "_RESTRICT_RE",
                  "_INT_COUNT_RE", "_INT_FIGHT_RE",
                  # F-09b: the non-removal sibling of _INT_COUNT_RE — a card whose
@@ -355,6 +355,9 @@ def _pattern_groups():
                  "_COST_SCALE_PLAIN_EQUIP"):
         out.append((f"deck.{name}", getattr(deck, name), "raw"))
     out.append(("deck._REMINDER_RE", deck._REMINDER_RE, "raw"))
+    # 2026-12-14: the dead-library-search sweep's rider test reads the card's lines RAW
+    # (typecycling reminder text included). Dead, it re-admits Hobbit Hole et al.
+    out.append(("deck._RIDER_RE", deck._RIDER_RE, "raw"))
     # The CHOSEN-TYPE payoff family (`type_scale_payoff`). Runs on reminder-stripped
     # oracle text in its original case, so the raw corpus is the form it sees. All four
     # matter in the quiet direction: if the CHOOSE or PAYOFF half dies the whole family

@@ -1,0 +1,4817 @@
+{
+ "schema": 1,
+ "title": "Calix pile",
+ "decks": [
+  {
+   "key": "S",
+   "id": "117",
+   "label": "Calix"
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Calix's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Appeal // Authority",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Overgrown Farmland",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Calix, Destiny's Hand",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arwen, Mortal Queen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Loxodon Smiter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jennifer Walters",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shalai, Voice of Plenty",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Botanical Brawler",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Conclave Guildmage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Conclave Mentor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dina, Flesh Sower",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Garnet, Princess of Alexandria",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Katilda, Dawnhart Prime",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jukai Naturalist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mikey & Leo, Chaos & Order",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Oath of Ajani",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sythis, Harvest's Hand",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Aang, A Lot to Learn",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Aragorn, Company Leader",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Danitha, New Benalia's Light",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Emmara, Voice of the Conclave",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Effie, Fast Learner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Golden-Tail Trainer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Serah Farron // Crystallized Serah",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Satyr Enchanter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "She-Hulk, Attorney-at-Law",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Strength of the Harvest // Haven of the Harvest",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Trostani, Three Whispers",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Torens, Fist of the Angels",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Unflinching Courage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Aerith, Last Ancient",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Buried in the Garden",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Caradora, Heart of Alacria",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Frondland Felidar",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lathiel, the Bounteous Dawn",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Phlox, Unorthodox Doctor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sigarda, Font of Blessings",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Storm, Windrider",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sigardian Paladin",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sovereign Okinec Ahau",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Yasharn, Implacable Earth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Yenna, Redtooth Regent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arming Gala",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Privileged Position",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Syr Armont, the Redeemer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Inner Light",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Yuna, Hope of Spira",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Aragorn and Arwen, Wed",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kwia Vigorbloom",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ethereal Armor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sheltered by Ghosts",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Transcendent Envoy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Danitha Capashen, Paragon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Due Diligence",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Light of Promise",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pariah",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Angelic Destiny",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Secure Detention",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "With Great Power . . .",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ordeal of Nylea",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Creeping Crystal Coating",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Old-Growth Troll",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Crystalline Armor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pitiless Fists",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Seismic Tutelage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Super Strength",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Colossification",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Siona, Captain of the Pyleas",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thran Power Suit",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Land Tax",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Airbender Ascension",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Blind Obedience",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dawn of a New Age",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Flowering of the White Tree",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Griffin Aerie",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Quantum Entanglement",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Radiant Destiny",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Psemilla, Meletian Poet",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Seal from Existence",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Concerted Effort",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sundering Growth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Karametra, God of Harvests",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chains of Custody",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Faith Unbroken",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Banishing Light",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Setessan Champion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Eidolon of Blossoms",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kor Spiritdancer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Archon of Sun's Grace",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ossification",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dimensional Exile",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cast Out",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stasis Snare",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Prayer of Binding",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Leyline Binding",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lion Umbra",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sage's Reverie",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Enchantress's Presence",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sigil of the Empty Throne",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Light-Paws, Emperor's Voice",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shardmage's Rescue",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "A Tale for the Ages",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hallowed Haunting",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Utopia Sprawl",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sanctum Weaver",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "New Horizons",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wolfwillow Haven",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Generous Visitor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Greater Auramancy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Doubling Season",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Anointed Procession",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hardened Scales",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kenrith's Transformation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rancor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gryff's Boon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cartouche of Strength",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cartouche of Solidarity",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "All That Glitters",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ancestral Mask",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elspeth Conquers Death",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "History of Benalia",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Starfield of Nyx",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sram, Senior Edificer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "On Serra's Wings",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Alseid of Life's Bounty",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gods Willing",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Destiny Spinner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Boon Satyr",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ajani, Mentor of Heroes",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Heliod, Sun-Crowned",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Brilliant Restoration",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Felidar Retreat",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sterling Grove",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Boseiju, Who Endures",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Eiganjo, Seat of the Empire",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sphere of Safety",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sky-Blessed Samurai",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Force of Vigor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shambling Suit",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pearl-Ear, Imperial Advisor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Daxos, Blessed by the Sun",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Godsend",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Reidane, God of the Worthy // Valkmira, Protector's Shield",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Halvar, God of Battle // Sword of the Realms",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Heliod, God of the Sun",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "God-Eternal Oketra",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ojer Taq, Deepest Foundation // Temple of Civilization",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Crystal Fragments // Summon: Alexander",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Paladin Class",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Raffine's Guidance",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Radiant Grace // Radiant Restraints",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Valor of the Worthy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Slumbering Keepguard",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fang of Shigeki",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hardened Bonds",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sixth Sense",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stocking the Pantry",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Alpha Authority",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Claim the Kingdom",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cryptolith Rite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Innkeeper's Talent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kami of Transience",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Origin of Metalbending",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Season of Growth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Song of Freyalise",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Springheart Nantuko",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Weaver of Harmony",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Blanchwood Armor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Branching Evolution",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Case of the Trampled Garden",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Enduring Vitality",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fight Rigging",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Garruk's Uprising",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Master's Guidance",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sprouting Renewal",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tale of Katara and Toph",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tribute to the World Tree",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Worldweave",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Crystal Carapace",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Defense of the Heart",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dormant Grove // Gnarled Grovestrider",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elven Chorus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Inspire Awe",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Leyline Immersion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Leyline of Abundance",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nature's Will",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Path of Discovery",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Summoner's Grimoire",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Overlord of the Hauntwoods",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Part in Friendship",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Primal Vigor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "World War Hulk",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Primeval Bounty",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Omnipresence",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sandwurm Convergence",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sapling Nursery",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Verdant Rejuvenation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Web of Life and Destiny",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nyxborn Hydra",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Steelbane Hydra",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dromoka's Command",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bronzehide Lion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Satsuki, the Living Lore",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fall of the Impostor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hydra's Growth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Runaway Growth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kogla, the Titan Ape",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nylea, Keen-Eyed",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Leatherhead, Swamp Stalker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Legend of Kyoshi",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Clash of the Eikons",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The World Spell",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Omniscience",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Starfield Mystic",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "In Search of Greatness",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rishkar's Expertise",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sram's Expertise",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nyx Lotus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Collector's Cage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rabble Rousing",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Descendants' Path",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Birds of Paradise",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stable Wormhole",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Selvala, Heart of the Wilds",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Faeburrow Elder",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bloom Tender",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ashaya, Soul of the Wild",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nissa, Who Shakes the World",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dryad of the Ilysian Grove",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Prismatic Omen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fleecemane Lion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Glyph Elemental",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Burgeoning",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Undergrowth Recon",
+   "pile": "S",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Appeal // Authority": {
+   "group": "Other",
+   "text": "A one-turn trample pump (+X/+X for creatures you control); the Authority half taps two blockers from the graveyard. A finisher, not an engine piece.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Overgrown Farmland": {
+   "group": "Lands",
+   "text": "IN the list (draft). G/W dual, untapped from the third land on.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Calix, Destiny's Hand": {
+   "group": "Enchantress engines",
+   "text": "IN the list (draft). +1 digs four deep for an enchantment, and −3 exiles a creature or enchantment until one of your enchantments leaves: removal plus selection from the commander's namesake.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Arwen, Mortal Queen": {
+   "group": "Protection and evasion",
+   "text": "Once a game, makes another creature indestructible for a turn and adds +1/+1 and lifelink counters. Saves one voltron target from one wrath.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Loxodon Smiter": {
+   "group": "Creatures",
+   "text": "A 4/4 for three that can't be countered: above rate, with no enchantment text, so it competes with carriers that grow from Auras.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Shalai, Voice of Plenty": {
+   "group": "Protection and evasion",
+   "text": "IN the list (draft). Hexproof for you and your other creatures: the voltron target cannot be targeted. A flier, and a late mana sink for counters.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Botanical Brawler": {
+   "group": "Counter payoffs",
+   "text": "CUT in round 1 for Weaver of Harmony. Grows each time another permanent first gets counters in a turn, and constellation hands out counters on every enchantment.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Conclave Guildmage": {
+   "group": "Other",
+   "text": "Team trample for {G}, and late tokens. Trample helps a big enchanted creature connect, nothing more.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Conclave Mentor": {
+   "group": "Counter payoffs",
+   "text": "CUT in round 4 for Colossification. Every constellation counter becomes two. Gains life on death.",
+   "graded_at": {
+    "117": "181f0f41334f"
+   }
+  },
+  "Dina, Flesh Sower": {
+   "group": "Creatures",
+   "text": "A lifelink two-drop that grows on lifegain; nothing here for enchantments.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Garnet, Princess of Alexandria": {
+   "group": "Creatures",
+   "text": "Wants Sagas to strip lore from; the pile has one Saga.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Katilda, Dawnhart Prime": {
+   "group": "Counter payoffs",
+   "text": "Humans tap for mana and a six-mana team counter. Few Humans in this list.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Jukai Naturalist": {
+   "group": "Cost reducers",
+   "text": "IN the list (draft). An enchantment creature, so Calix can copy it into a second body, and every enchantment costs {1} less. Lifelink.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Mikey & Leo, Chaos & Order": {
+   "group": "Counter payoffs",
+   "text": "IN the list (draft). A card each turn you put a counter on your creature: constellation does that on every enchantment.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Oath of Ajani": {
+   "group": "Other",
+   "text": "Legendary, so never copied (rule 2); a one-time team counter and a walker discount for one planeswalker.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Sythis, Harvest's Hand": {
+   "group": "Enchantress engines",
+   "text": "IN the list (draft). A card and a life for every enchantment cast; an enchantment creature for constellation.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Aang, A Lot to Learn": {
+   "group": "Creatures",
+   "text": "Grows when your creatures die; no Lessons and no sacrifice here.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Aragorn, Company Leader": {
+   "group": "Counter payoffs",
+   "text": "Constellation counters on Aragorn spread a matching counter to another creature; the Ring half does nothing here.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Danitha, New Benalia's Light": {
+   "group": "Aura support",
+   "text": "IN the list (draft). Recast an Aura or Equipment from the graveyard once each turn: the answer to the two-for-one problem (rule 5). Vigilance, trample, lifelink.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Emmara, Voice of the Conclave": {
+   "group": "Creatures",
+   "text": "A 2/3 convoke body that drafts a card from a convoke-themed spellbook (per the MTG Wiki; the full list could not be fetched). A real two-for-one, but convoke is weak with about 28 creatures and few tokens, and tapping a carrier to convoke means it doesn't attack.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Effie, Fast Learner": {
+   "group": "Creatures",
+   "text": "Survivor seek and tapped-creature counters; off-plan.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Golden-Tail Trainer": {
+   "group": "Cost reducers",
+   "text": "Base 1/3, and both halves scale with its power. The discount half caps out quickly: deck 117's 18 Auras carry only 25 generic mana between them (most cost 0–3 generic), and Pearl-Ear now discounts the same Auras. So past power 3 the discount adds little. The attack half does not cap: every OTHER modified creature gets +X/+X, and constellation puts counters on most of your creatures. Point constellation counters at it and each counter becomes +1/+1 on the carrier and every other modified creature, every attack. Re-graded as a keep: a team pump that grows, not a discount.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Serah Farron // Crystallized Serah": {
+   "group": "Creatures",
+   "text": "Deck 117 runs 16 legendary creatures, so the {2} discount on the first one each turn is usually live; with two other legends at combat it flips into an artifact anthem (+2/+2 to legends) that keeps the discount.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Satyr Enchanter": {
+   "group": "Enchantress engines",
+   "text": "CUT in round 2 for Sage's Reverie. A card for every enchantment cast.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "She-Hulk, Attorney-at-Law": {
+   "group": "Counter payoffs",
+   "text": "A one-time seven-mana counter doubling across the team. Late but large with constellation.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Strength of the Harvest // Haven of the Harvest": {
+   "group": "Auras",
+   "text": "IN the list (draft). A land when you need one and a scaling Aura (+1/+1 per creature and enchantment) when you don't. Copies of it scale too.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Trostani, Three Whispers": {
+   "group": "Protection and evasion",
+   "text": "CUT in round 2 for Halvar. {2}{W} double strike on the enchanted creature doubles its damage; deathtouch and vigilance as needed.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Torens, Fist of the Angels": {
+   "group": "Creatures",
+   "text": "Tokens on creature spells; nothing for enchantments.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Unflinching Courage": {
+   "group": "Auras",
+   "text": "IN the list (draft). +2/+2, trample and lifelink: evasion for the carrier and a copy worth making.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Aerith, Last Ancient": {
+   "group": "Creatures",
+   "text": "Lifelink recursion of creature cards; this deck's recursion wants enchantments.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Buried in the Garden": {
+   "group": "Repeatable removal",
+   "text": "IN the list (draft). Exiles a nonland permanent on entry and ramps a land. Each Calix copy exiles another (rule 1).",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Caradora, Heart of Alacria": {
+   "group": "Counter payoffs",
+   "text": "Every counter placement gets +1. The Mount/Vehicle search mostly whiffs here.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Frondland Felidar": {
+   "group": "Other",
+   "text": "Tappers for vigilance creatures; a board-control piece the deck does not need.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Lathiel, the Bounteous Dawn": {
+   "group": "Counter payoffs",
+   "text": "Counters from lifegain each end step; real with lifelink Auras but slow.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Phlox, Unorthodox Doctor": {
+   "group": "Counter payoffs",
+   "text": "IN the list (draft). A card whenever a creature with a counter connects, and constellation puts counters everywhere. Trample.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Sigarda, Font of Blessings": {
+   "group": "Protection and evasion",
+   "text": "IN the list (draft). Hexproof for your other permanents (Auras included), plus casting Humans and Angels off the top. Calix is a Human; Angelic Destiny makes Angels.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Storm, Windrider": {
+   "group": "Protection and evasion",
+   "text": "CUT in round 1 for Psemilla. Auras targeting your creature give it flying that turn, and enemy fliers can't block your creatures: evasion for the whole voltron plan.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Sigardian Paladin": {
+   "group": "Counter payoffs",
+   "text": "Trample and lifelink on a turn counters went on; a 4-drop body.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Sovereign Okinec Ahau": {
+   "group": "Counter payoffs",
+   "text": "CUT in round 2 for Sandwurm Convergence. On attack, each creature gets counters equal to how far its power exceeds base. An Aura's bonus becomes permanent counters every attack. Ward 2.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Yasharn, Implacable Earth": {
+   "group": "Creatures",
+   "text": "Two basics to hand and a sacrifice lock; card advantage, not engine.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Yenna, Redtooth Regent": {
+   "group": "Enchantress engines",
+   "text": "IN the list (draft). Copies an enchantment for {2} (non-legendary), and an Aura copy untaps her to go again. A second Calix trigger every turn, at sorcery speed.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Arming Gala": {
+   "group": "Other",
+   "text": "Slow perpetual +1/+1 to every creature card; Alchemy value, not engine.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Privileged Position": {
+   "group": "Protection and evasion",
+   "text": "CUT in round 2 for Stable Wormhole. Hexproof for your other permanents on an enchantment, harder to kill than Shalai or Sigarda.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Syr Armont, the Redeemer": {
+   "group": "Aura support",
+   "text": "Enchanted creatures get +1/+1, and its Role token is an Aura entering (a constellation counter).",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "The Inner Light": {
+   "group": "Other",
+   "text": "A nonlegendary Saga: a copy restarts it at chapter I and reanimates a creature. Chapter II draws on damage.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Yuna, Hope of Spira": {
+   "group": "Enchantress engines",
+   "text": "IN the list (draft). Returns an enchantment from the graveyard each end step, re-running its entry (Sheltered by Ghosts exiles again). Trample, lifelink and ward for enchantment creatures on your turn.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Aragorn and Arwen, Wed": {
+   "group": "Counter payoffs",
+   "text": "IN the list (round 2, for Ajani). Six mana: counters on the team on entry and each attack.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Kwia Vigorbloom": {
+   "group": "Creatures",
+   "text": "A big lifelink flier with Lotus ramp; six mana with no enchantment text.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Ethereal Armor": {
+   "group": "Auras",
+   "text": "IN the list (draft). One mana, +1/+1 per enchantment and first strike. A Calix copy grows every other copy.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Sheltered by Ghosts": {
+   "group": "Repeatable removal",
+   "text": "IN the list (draft). Exiles a nonland permanent on entry; +1/+0, lifelink and ward {2} on the carrier. The best copy target in the pile (rule 1).",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Transcendent Envoy": {
+   "group": "Cost reducers",
+   "text": "CUT in round 1 for Pearl-Ear. A two-mana flying enchantment creature: an evasive Aura carrier, an Aura discount, and copyable by Calix.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Danitha Capashen, Paragon": {
+   "group": "Cost reducers",
+   "text": "IN the list (draft). First strike, vigilance, lifelink, and Auras cost {1} less: a good carrier that discounts its own Auras.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Due Diligence": {
+   "group": "Auras",
+   "text": "+2/+2 and vigilance, plus a one-turn pump on entry that repeats on each copy.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Light of Promise": {
+   "group": "Auras",
+   "text": "Counters equal to life gained; strong only with several lifelink sources on the same creature.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Pariah": {
+   "group": "Auras",
+   "text": "On an indestructible creature it stops nearly all damage to you. The deck has no permanently indestructible creature; Bronzehide Lion ({G}{W} indestructible) is the partner. Without one, your carrier soaks every hit.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Angelic Destiny": {
+   "group": "Auras",
+   "text": "IN the list (draft). +4/+4, flying and first strike, and it returns to hand when the creature dies. Evasion plus a copy worth making every turn.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Secure Detention": {
+   "group": "Repeatable removal",
+   "text": "CUT in round 4 for Dimensional Exile. Locks an artifact or creature (no attacks, blocks or abilities) and makes a 1/1. A Calix copy attaches to another of their creatures.",
+   "graded_at": {
+    "117": "181f0f41334f"
+   }
+  },
+  "With Great Power . . .": {
+   "group": "Auras",
+   "text": "+2/+2 for each Aura and Equipment on the creature; a voltron finisher. The damage redirect cuts both ways.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Ordeal of Nylea": {
+   "group": "Auras",
+   "text": "Two basics after three attacks; ramp on an Aura that grows the carrier.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Creeping Crystal Coating": {
+   "group": "Auras",
+   "text": "Flash +0/+3 and Food on attack; defensive.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Old-Growth Troll": {
+   "group": "Creatures",
+   "text": "{G}{G}{G} trample body that returns as a mana Aura. Awkward in two colours.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Crystalline Armor": {
+   "group": "Auras",
+   "text": "IN the list (round 2, for Eidolon of Blossoms). +1/+1 per land (about +8 by mid-game) and trample.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Pitiless Fists": {
+   "group": "Repeatable removal",
+   "text": "CUT in round 1 for Dromoka's Command. Fights on entry and +2/+2. Each copy fights again.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Seismic Tutelage": {
+   "group": "Counter payoffs",
+   "text": "IN the list (draft). Doubles the carrier's counters every attack; constellation keeps refilling them.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Super Strength": {
+   "group": "Auras",
+   "text": "+4/+4, trample and ward {1} for five.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Colossification": {
+   "group": "Auras",
+   "text": "IN the list (round 4, for Conclave Mentor). Seven mana for +20/+20; a Calix copy gives it for free. A finisher, not a curve card.",
+   "graded_at": {
+    "117": "181f0f41334f"
+   }
+  },
+  "Siona, Captain of the Pyleas": {
+   "group": "Aura support",
+   "text": "CUT in round 4 for Fleecemane Lion. Digs seven deep for an Aura on entry and makes a 1/1 every time an Aura attaches (copies included).",
+   "graded_at": {
+    "117": "181f0f41334f"
+   }
+  },
+  "Thran Power Suit": {
+   "group": "Aura support",
+   "text": "Ward {2} and +1/+1 per Aura and Equipment; protection for two mana.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Land Tax": {
+   "group": "Ramp",
+   "text": "Three basics when the opponent has more lands. In 1v1 that is mostly early turns on the draw. Feeds Glyph Elemental's landfall (now in the deck), but rarely fires after turn 4.",
+   "graded_at": {
+    "117": "181f0f41334f"
+   }
+  },
+  "Airbender Ascension": {
+   "group": "Other",
+   "text": "A late blink engine; blinking strips Auras.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Blind Obedience": {
+   "group": "Other",
+   "text": "Their creatures and artifacts enter tapped; a tempo piece.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Dawn of a New Age": {
+   "group": "Enchantress engines",
+   "text": "A card each end step for as many creatures as you had; an enchantment for constellation.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Flowering of the White Tree": {
+   "group": "Other",
+   "text": "Anthem for legends (+2/+1 and ward 1) and the rest (+1/+1); legendary, so never copied.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Griffin Aerie": {
+   "group": "Other",
+   "text": "2/2 fliers on 3+ life turns; lifelink Auras can turn it on.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Quantum Entanglement": {
+   "group": "Other",
+   "text": "Blinks your creature each end step, which drops every Aura on it (rule 5's opposite).",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Radiant Destiny": {
+   "group": "Other",
+   "text": "A tribal anthem with no tribe in this list.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Psemilla, Meletian Poet": {
+   "group": "Enchantress engines",
+   "text": "IN the list (round 1, for Storm, Windrider). A 2/2 enchantment creature token on the first enchantment each turn (a body and a constellation trigger), and +4/+4 lifelink at five enchantments.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Seal from Existence": {
+   "group": "Repeatable removal",
+   "text": "IN the list (draft). Exiles a nonland permanent on entry, ward {3}. Each copy exiles again.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Concerted Effort": {
+   "group": "Other",
+   "text": "Shares the voltron creature's keywords (flying, first strike, double strike, trample) with the team each upkeep.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Sundering Growth": {
+   "group": "Repeatable removal",
+   "text": "Instant artifact/enchantment removal; populate rarely matters.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Karametra, God of Harvests": {
+   "group": "Other",
+   "text": "IN the list (round 1, for Arcane Signet). A land per creature spell; legendary enchantment, indestructible, rarely a creature.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Jennifer Walters": {
+   "group": "Protection and evasion",
+   "text": "IN the list (draft). Opponents can't cast spells during your turn, so an instant can't answer an Aura in response or kill the enchanted creature before it connects. Transforms late into a trample threat.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Chains of Custody": {
+   "group": "Repeatable removal",
+   "text": "IN the list (draft). Three mana: exiles any nonland permanent on entry and gives the carrier ward {2}. Each Calix copy exiles another and stacks more ward.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Faith Unbroken": {
+   "group": "Repeatable removal",
+   "text": "IN the list (draft). Exiles a creature on entry and gives the carrier +2/+2; each copy does both again.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Banishing Light": {
+   "group": "Repeatable removal",
+   "text": "IN the list (draft). Owned. Three-mana exile of any nonland permanent; nonlegendary, so Calix copies it.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Setessan Champion": {
+   "group": "Counter payoffs",
+   "text": "IN the list (draft). Owned. A card and a +1/+1 counter for every enchantment that enters, copies included.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Eidolon of Blossoms": {
+   "group": "Enchantress engines",
+   "text": "CUT in round 2 for Crystalline Armor. A card for every enchantment entering, and it is a nonlegendary enchantment creature: a Calix copy is a second Eidolon, so every later enchantment draws two.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Kor Spiritdancer": {
+   "group": "Enchantress engines",
+   "text": "IN the list (draft). A card per Aura cast and +2/+2 per Aura on it; the classic voltron carrier.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Archon of Sun's Grace": {
+   "group": "Enchantress engines",
+   "text": "IN the list (draft). A 2/2 flying Pegasus for every enchantment entering, copies included; a lifelink flier itself.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Ossification": {
+   "group": "Repeatable removal",
+   "text": "IN the list (draft). Two mana: exiles a creature or planeswalker, attached to your basic land. Copies attach to another basic.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Dimensional Exile": {
+   "group": "Repeatable removal",
+   "text": "IN the list (round 4, for Secure Detention). Two mana: exiles a creature, attached to your basic land. A Calix copy attaches to another basic and exiles again. With Stasis Snare gone it is the cheapest creature answer available; interaction 13→14.",
+   "graded_at": {
+    "117": "181f0f41334f"
+   }
+  },
+  "Cast Out": {
+   "group": "Repeatable removal",
+   "text": "IN the list (draft). Flash exile of any nonland permanent, or cycle it for {W}.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Stasis Snare": {
+   "group": "Repeatable removal",
+   "text": "CUT in round 3 for The World Spell. Flash exile of a creature.",
+   "graded_at": {
+    "117": "d77fcab87b36"
+   }
+  },
+  "Prayer of Binding": {
+   "group": "Repeatable removal",
+   "text": "IN the list (draft). Owned. Flash exile of any nonland permanent and 2 life.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Leyline Binding": {
+   "group": "Repeatable removal",
+   "text": "Outside the pile, owned. Two basic types here (Forest, Plains), so it costs {3}{W} with flash.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Lion Umbra": {
+   "group": "Protection and evasion",
+   "text": "IN the list (draft). +3/+3, reach and vigilance on a modified creature, and umbra armor: the Aura dies instead of the creature.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Sage's Reverie": {
+   "group": "Auras",
+   "text": "IN the list (round 2, for Satyr Enchanter). Draws a card for each Aura attached to your creatures, and grows with them.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Enchantress's Presence": {
+   "group": "Enchantress engines",
+   "text": "IN the list (draft). A card for every enchantment cast; nonlegendary, so a copy doubles it.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Sigil of the Empty Throne": {
+   "group": "Enchantress engines",
+   "text": "Outside the pile. A 4/4 flying Angel for every enchantment cast. Five mana.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Light-Paws, Emperor's Voice": {
+   "group": "Aura support",
+   "text": "Outside the pile. Each Aura cast fetches a cheaper Aura onto Light-Paws itself. Strong in a pure Aura deck; it stacks everything on one 2/2.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Shardmage's Rescue": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile. Flash hexproof for a turn: counters one removal spell aimed at the carrier.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "A Tale for the Ages": {
+   "group": "Aura support",
+   "text": "Outside the pile. Enchanted creatures get +2/+2.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Hallowed Haunting": {
+   "group": "Enchantress engines",
+   "text": "Outside the pile. A growing Spirit per enchantment cast; team flying at seven enchantments.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Utopia Sprawl": {
+   "group": "Ramp",
+   "text": "CUT in round 2 for Selvala. One-mana ramp that is an Aura (a constellation counter), and a Calix copy enchants another Forest.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Sanctum Weaver": {
+   "group": "Ramp",
+   "text": "IN the list (draft). Taps for one mana per enchantment you control; an enchantment creature.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "New Horizons": {
+   "group": "Ramp",
+   "text": "CUT in round 2 for Omnipresence. Ramp plus a +1/+1 counter on entry.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Wolfwillow Haven": {
+   "group": "Ramp",
+   "text": "Outside the pile. Two-mana land-Aura ramp with a late Wolf.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Generous Visitor": {
+   "group": "Counter payoffs",
+   "text": "Outside the pile. A counter per enchantment cast for one mana.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Swiftfoot Boots": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile, owned. Hexproof and haste for an equip of {1}; an Equipment, so it neither triggers nor gets copied.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Greater Auramancy": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile. Shroud on your enchanted creatures also stops YOUR next Aura from targeting them; Calix copies still attach.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Doubling Season": {
+   "group": "Spice",
+   "text": "IN the list (draft). Owned. Calix's copy is a token, so it doubles: two copies of Sheltered by Ghosts exile two permanents. Every constellation counter doubles too. The best spice in the pool for this commander.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Anointed Procession": {
+   "group": "Spice",
+   "text": "Outside the pile. Doubles Calix's copy tokens (two removal copies a turn) and every Role or Nymph token, without Doubling Season's counter half.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Hardened Scales": {
+   "group": "Counter payoffs",
+   "text": "CUT in round 2 for In Search of Greatness. One mana: every constellation counter becomes two.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Kenrith's Transformation": {
+   "group": "Repeatable removal",
+   "text": "CUT in round 1 for Steelbane Hydra. Draws a card and turns a threat into a vanilla 3/3. A token copy can attach to another opposing creature, so each Calix copy neuters one more and draws again.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Rancor": {
+   "group": "Auras",
+   "text": "CUT in round 4 for Glyph Elemental. One mana: +2/+0 and trample, and it returns to hand when it leaves. The Aura that never costs a card.",
+   "graded_at": {
+    "117": "181f0f41334f"
+   }
+  },
+  "Gryff's Boon": {
+   "group": "Auras",
+   "text": "CUT in round 3 for Overlord of the Hauntwoods. One-mana flying, and it comes back from the graveyard attached for {3}{W}: evasion that survives removal.",
+   "graded_at": {
+    "117": "d77fcab87b36"
+   }
+  },
+  "Cartouche of Strength": {
+   "group": "Repeatable removal",
+   "text": "CUT in round 1 for Fall of the Impostor. A fight on entry plus +1/+1 and trample; each copy fights again.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Cartouche of Solidarity": {
+   "group": "Auras",
+   "text": "Outside the pile. One mana: first strike, +1/+1 and a 1/1 token, with a token per copy.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "All That Glitters": {
+   "group": "Auras",
+   "text": "IN the list (draft). +1/+1 per artifact and enchantment you control for two mana; it grows with every copy.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Ancestral Mask": {
+   "group": "Auras",
+   "text": "IN the list (draft). +2/+2 per other enchantment on the battlefield (both sides). Usually +12 or more by mid-game.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Elspeth Conquers Death": {
+   "group": "Repeatable removal",
+   "text": "IN the list (draft). Owned. Exiles a permanent with mana value 3+, taxes their noncreature spells, then reanimates. A nonlegendary Saga, so a Calix copy starts over at chapter I.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "History of Benalia": {
+   "group": "Spice",
+   "text": "Outside the pile. Two 2/2 vigilance Knights; a copy restarts it for two more.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Starfield of Nyx": {
+   "group": "Enchantress engines",
+   "text": "IN the list (draft). Returns an enchantment from the graveyard each upkeep (re-running its entry: removal again). At five enchantments your non-Aura enchantments become creatures, so Seal from Existence becomes a 3/3 body to enchant.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Sram, Senior Edificer": {
+   "group": "Enchantress engines",
+   "text": "CUT in round 2 for Hydra's Growth. A card for every Aura cast; a two-mana carrier.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "On Serra's Wings": {
+   "group": "Auras",
+   "text": "Outside the pile, owned. Flying, vigilance, lifelink and +1/+1 on one creature. Legendary, so never copied (rule 2), but it is the best evasion Aura.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Alseid of Life's Bounty": {
+   "group": "Protection and evasion",
+   "text": "CUT in round 1 for Katilda. A one-mana enchantment creature that sacrifices to give protection from a colour: answers one removal spell aimed at the carrier.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Gods Willing": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile. One-mana protection from a colour, and scry 1.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Destiny Spinner": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile. Your creature and enchantment spells can't be countered; late, it animates a land as an X/X (X = enchantments).",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Boon Satyr": {
+   "group": "Auras",
+   "text": "Outside the pile. Flash +4/+2 Aura (bestow), or a 4/2 body when nothing needs it.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Ajani, Mentor of Heroes": {
+   "group": "Enchantress engines",
+   "text": "CUT in round 2 for Aragorn and Arwen. +1 digs four for an Aura or creature; the other +1 hands out three counters.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Heliod, Sun-Crowned": {
+   "group": "Counter payoffs",
+   "text": "Outside the pile, owned. A counter whenever you gain life (lifelink Auras), and lifelink on demand.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Brilliant Restoration": {
+   "group": "Spice",
+   "text": "Outside the pile. Seven mana: every enchantment in your graveyard returns, each re-running its entry. A comeback card after a wrath.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Felidar Retreat": {
+   "group": "Counter payoffs",
+   "text": "Outside the pile, owned. A Cat or a team counter on every land drop.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Sterling Grove": {
+   "group": "Protection and evasion",
+   "text": "Outside the pile. Shroud protects your enchantments, but also stops Yenna and Calix's walker from targeting them (rule 5's opposite); the tutor half is fine.",
+   "graded_at": {
+    "builds/calix/seed.txt": "260779295e78"
+   }
+  },
+  "Boseiju, Who Endures": {
+   "group": "Lands",
+   "text": "IN the list (draft). A Forest that channels into artifact or enchantment removal; cheaper with legends out.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Eiganjo, Seat of the Empire": {
+   "group": "Lands",
+   "text": "IN the list (draft). A Plains that channels into 4 damage to an attacker or blocker.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Katilda, Dawnhart Martyr // Katilda's Rising Dawn": {
+   "group": "Protection and evasion",
+   "text": "IN the list (round 1, for Alseid of Life's Bounty). A flying lifelink body sized by your enchantments, and later a disturb Aura (flying, lifelink, +X/+X where X is your Spirits and enchantments). Evasion twice from one card.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Sphere of Safety": {
+   "group": "Protection and evasion",
+   "text": "Attackers cost {X} each, X = your enchantments (often 10+): a near-lock on the opponent's attacks. Five mana that does nothing for your own clock.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Sky-Blessed Samurai": {
+   "group": "Creatures",
+   "text": "Affinity for enchantments makes this 4/4 flier cost two or three mana here. A nonlegendary enchantment creature, so Calix can copy it.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Force of Vigor": {
+   "group": "Repeatable removal",
+   "text": "Two artifacts or enchantments at instant speed, free on their turn by pitching a green card. A sideboard-style answer.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Shambling Suit": {
+   "group": "Creatures",
+   "text": "Power equal to your artifacts and enchantments; a plain body.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Pearl-Ear, Imperial Advisor": {
+   "group": "Cost reducers",
+   "text": "IN the list (round 1, for Transcendent Envoy). Enchantments cost {1} less per Aura you control, and an Aura cast on a modified permanent draws a card. Constellation keeps everything modified.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Daxos, Blessed by the Sun": {
+   "group": "Creatures",
+   "text": "Life on creature enter/death; a blocker.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Godsend": {
+   "group": "Other",
+   "text": "A legendary Equipment: +3/+3 and exiles a blocker. No enchantment text.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Reidane, God of the Worthy // Valkmira, Protector's Shield": {
+   "group": "Protection and evasion",
+   "text": "A flier that taxes their big noncreature spells; the back face makes their targeting cost {1} more. Modest protection.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Halvar, God of Battle // Sword of the Realms": {
+   "group": "Protection and evasion",
+   "text": "IN the list (round 2, for Trostani). Every enchanted creature you control has double strike, and each combat it can move an Aura to another creature. Doubles every voltron hit. The back is an Equipment for {1}{W}.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Heliod, God of the Sun": {
+   "group": "Enchantress engines",
+   "text": "Team vigilance and a 2/1 enchantment creature token for four: each token is a constellation counter.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "God-Eternal Oketra": {
+   "group": "Creatures",
+   "text": "A double-strike 3/6 that makes a 4/4 per creature spell; strong on its own, light on enchantment synergy.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Ojer Taq, Deepest Foundation // Temple of Civilization": {
+   "group": "Other",
+   "text": "Triples creature tokens (Archon's Pegasi, Psemilla's Nymphs, both in the deck now); six mana for a side engine.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Crystal Fragments // Summon: Alexander": {
+   "group": "Other",
+   "text": "A one-mana Equipment that flips into a seven-mana Saga fog-and-tap. Not this plan.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Paladin Class": {
+   "group": "Aura support",
+   "text": "Opponents pay {1} more on your turn (protects Auras), then +1/+1 to the team, then a big double-strike attacker each combat.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Raffine's Guidance": {
+   "group": "Auras",
+   "text": "+1/+1 that recasts from the graveyard for {2}{W}: a constellation trigger you never run out of.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Radiant Grace // Radiant Restraints": {
+   "group": "Auras",
+   "text": "+1/+0 and vigilance; when the creature dies it returns as a curse that makes their creatures enter tapped.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Valor of the Worthy": {
+   "group": "Auras",
+   "text": "One mana +1/+1, and a 1/1 flier if the creature leaves.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Slumbering Keepguard": {
+   "group": "Creatures",
+   "text": "Scry on each enchantment entering and a pump that scales with them.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Fang of Shigeki": {
+   "group": "Creatures",
+   "text": "A one-mana deathtouch enchantment creature; copyable, but small.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Hardened Bonds": {
+   "group": "Counter payoffs",
+   "text": "Alchemy: seek a creature once a turn when counters land.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Sixth Sense": {
+   "group": "Auras",
+   "text": "One mana: the carrier draws a card when it connects. Each Calix copy adds another draw.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Stocking the Pantry": {
+   "group": "Counter payoffs",
+   "text": "A supply counter each time counters go on your creature (every enchantment, via constellation); {2} turns each into a card.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Alpha Authority": {
+   "group": "Protection and evasion",
+   "text": "Two mana: hexproof and can't be blocked by more than one creature. A copy gives another creature hexproof.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Claim the Kingdom": {
+   "group": "Counter payoffs",
+   "text": "Counters on land drops, then an indestructible counter after four lands.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Cryptolith Rite": {
+   "group": "Ramp",
+   "text": "Every creature taps for any colour; an enchantment ramp piece.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Innkeeper's Talent": {
+   "group": "Counter payoffs",
+   "text": "A counter each combat, ward {1} on everything with counters, and at level 3 doubles every counter you put down.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Kami of Transience": {
+   "group": "Creatures",
+   "text": "Grows on enchantment casts and returns when an enchantment of yours dies.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Origin of Metalbending": {
+   "group": "Protection and evasion",
+   "text": "Instant: save the carrier (indestructible + a counter) or kill an artifact or enchantment.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Season of Growth": {
+   "group": "Enchantress engines",
+   "text": "A card for every spell that targets your creature, so most Aura casts draw; scry on creatures entering.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Song of Freyalise": {
+   "group": "Ramp",
+   "text": "Mana from your creatures for two turns, then team counters and indestructible. A nonlegendary Saga a copy restarts.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Springheart Nantuko": {
+   "group": "Auras",
+   "text": "Bestow for {1}{G}; on landfall it copies the enchanted creature (a nonlegendary carrier) or makes an Insect.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Weaver of Harmony": {
+   "group": "Enchantress engines",
+   "text": "IN the list (round 1, for Botanical Brawler). {G}, tap: copy a triggered ability from an enchantment source. Sheltered by Ghosts' or Seal from Existence's entry exile happens twice; so does constellation. A ✱ multiplier for this deck.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Blanchwood Armor": {
+   "group": "Auras",
+   "text": "+1/+1 per Forest; about +6 to +10 here.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Branching Evolution": {
+   "group": "Counter payoffs",
+   "text": "Owned. Doubles every +1/+1 counter placement; constellation becomes two counters.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Case of the Trampled Garden": {
+   "group": "Counter payoffs",
+   "text": "Two counters on entry; once solved, a counter and trample each attack.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Enduring Vitality": {
+   "group": "Ramp",
+   "text": "Owned. Every creature taps for any colour, so Psemilla's Nymphs (Psemilla is now in the deck), Archon's Pegasi and Sandwurm's Wurms become mana. An enchantment creature (copyable), and it returns as an enchantment when it dies. The carrier still wants to attack, not tap.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Fight Rigging": {
+   "group": "Counter payoffs",
+   "text": "IN the list (round 5, for Castle Ardenvale). A counter each combat, and a free card once a creature has 7 power (voltron gets there).",
+   "graded_at": {
+    "117": "aa03027b3d1e"
+   }
+  },
+  "Garruk's Uprising": {
+   "group": "Enchantress engines",
+   "text": "Team trample, and a card for each 4-power creature entering.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Master's Guidance": {
+   "group": "Enchantress engines",
+   "text": "A card each end step with a 4-power creature: nearly every turn in voltron.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Sprouting Renewal": {
+   "group": "Repeatable removal",
+   "text": "Convoke: an artifact/enchantment answer or a 2/2.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Tale of Katara and Toph": {
+   "group": "Counter payoffs",
+   "text": "A counter the first time each creature taps on your turn; small.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Tribute to the World Tree": {
+   "group": "Enchantress engines",
+   "text": "Draws on 3-power creatures entering, counters on the rest.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Worldweave": {
+   "group": "Ramp",
+   "text": "Alchemy: a land per creature spell. This deck casts more enchantments than creatures.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Crystal Carapace": {
+   "group": "Auras",
+   "text": "+3/+3 and ward {2}, or cycle it.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Defense of the Heart": {
+   "group": "Other",
+   "text": "Needs the opponent to have three creatures.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Dormant Grove // Gnarled Grovestrider": {
+   "group": "Counter payoffs",
+   "text": "A counter each combat; flips into a vigilance anthem body.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Elven Chorus": {
+   "group": "Ramp",
+   "text": "Creatures from the top of your library and every creature taps for mana.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Inspire Awe": {
+   "group": "Protection and evasion",
+   "text": "A fog that lets only your enchanted creatures and enchantment creatures deal combat damage. A one-sided blowout trick.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Leyline Immersion": {
+   "group": "Ramp",
+   "text": "Enchants a legend (Calix): ward {2} and five mana for spells.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Leyline of Abundance": {
+   "group": "Ramp",
+   "text": "Wants mana creatures this list barely runs.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Nature's Will": {
+   "group": "Other",
+   "text": "Taps their lands on damage; tempo only.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Path of Discovery": {
+   "group": "Counter payoffs",
+   "text": "Every creature explores; land or counter.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Summoner's Grimoire": {
+   "group": "Other",
+   "text": "Equipment that cheats a creature in on attack; creature-light here.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Overlord of the Hauntwoods": {
+   "group": "Ramp",
+   "text": "IN the list (round 3, for Gryff's Boon). Owned. Impending for {1}{G}{G}: an enchantment (a constellation counter) that makes a tapped land of every basic type, so it is a land drop plus a spell. A nonlegendary enchantment, so each Calix copy makes another land; it becomes a 6/5 that makes more lands four turns later.",
+   "graded_at": {
+    "117": "d77fcab87b36"
+   }
+  },
+  "Part in Friendship": {
+   "group": "Other",
+   "text": "Creature replacement on death; slow.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Primal Vigor": {
+   "group": "Spice",
+   "text": "Doubles tokens and counters for BOTH players; in 1v1 the opponent's half is real.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "World War Hulk": {
+   "group": "Other",
+   "text": "A Saga: three counters, then double a creature's stats. Nonlegendary, so a copy restarts it.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Primeval Bounty": {
+   "group": "Counter payoffs",
+   "text": "Six mana: three counters on every noncreature spell (most of this deck).",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Omnipresence": {
+   "group": "Spice",
+   "text": "IN the list (round 2, for New Horizons). Free spells from hand up to your creature count. 40 of deck 117's 63 nonland cards cost 3 or less, and 57 cost 4 or less, so with four creatures out (Psemilla, Archon and Sandwurm make tokens) almost every card is free. The catch: eight mana with {G}{G}{G}, and by then most of your hand is spent. Starfield Mystic, Jukai and Pearl-Ear (now in the deck) take {3} or more off, and the enchantress draw refills your hand. A nonlegendary enchantment, so Calix can copy it, though one is enough.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Sandwurm Convergence": {
+   "group": "Enchantress engines",
+   "text": "IN the list (round 2, for Sovereign Okinec Ahau). A 5/5 Wurm every end step and no attacks from fliers. Nonlegendary, so each Calix copy is another Wurm a turn, and Doubling Season doubles both the copy and the Wurms. Pearl-Ear (now in the deck) (−1 per Aura you control) and Jukai Naturalist cut its cost, and Sanctum Weaver taps for one mana per enchantment. With one of those three it lands around turn 6; without, turn 7–8. Wurms are big carriers for Auras.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Sapling Nursery": {
+   "group": "Other",
+   "text": "Landfall Treefolk; Forest-count affinity.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Verdant Rejuvenation": {
+   "group": "Other",
+   "text": "Alchemy: puts several permanents in from the library; needs a big creature first.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Web of Life and Destiny": {
+   "group": "Other",
+   "text": "Eight-mana convoke creature cheat each combat.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Nyxborn Hydra": {
+   "group": "Auras",
+   "text": "X-sized bestow: an Aura with reach and trample, a creature when the carrier dies.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Steelbane Hydra": {
+   "group": "Repeatable removal",
+   "text": "IN the list (round 1, for Kenrith's Transformation). An X-sized body that spends counters to destroy artifacts or enchantments; constellation refills it.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Dromoka's Command": {
+   "group": "Repeatable removal",
+   "text": "IN the list (round 1, for Pitiless Fists). Two-mana instant: a fight plus a counter, or enchantment removal, at instant speed (the deck has only three instant answers).",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Bronzehide Lion": {
+   "group": "Protection and evasion",
+   "text": "Indestructible on demand, and when it dies it returns as an Aura granting the same (a constellation trigger).",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Satsuki, the Living Lore": {
+   "group": "Other",
+   "text": "Saga support; the deck runs a handful of Sagas.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Fall of the Impostor": {
+   "group": "Repeatable removal",
+   "text": "IN the list (round 1, for Cartouche of Strength). Two counters, then exiles their biggest creature. A nonlegendary Saga, so a Calix copy starts over.",
+   "graded_at": {
+    "117": "75b047806cde"
+   }
+  },
+  "Hydra's Growth": {
+   "group": "Counter payoffs",
+   "text": "IN the list (round 2, for Sram). Doubles the carrier's counters each upkeep; with constellation, a carrier gets enormous.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Runaway Growth": {
+   "group": "Ramp",
+   "text": "Alchemy land Aura; escalating mana.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Kogla, the Titan Ape": {
+   "group": "Repeatable removal",
+   "text": "Six mana: fight on entry, destroy an artifact or enchantment each attack.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Nylea, Keen-Eyed": {
+   "group": "Other",
+   "text": "Creature discount and dig; creature-light deck.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Leatherhead, Swamp Stalker": {
+   "group": "Repeatable removal",
+   "text": "Owned. Hexproof trample that destroys an artifact or enchantment when it connects.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "The Legend of Kyoshi": {
+   "group": "Enchantress engines",
+   "text": "Owned. Draws cards equal to your biggest creature's power (a voltron carrier is often 10+), then ramps.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Clash of the Eikons": {
+   "group": "Repeatable removal",
+   "text": "One-mana fight with a big carrier.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "The World Spell": {
+   "group": "Other",
+   "text": "IN the list (round 3, for Stasis Snare). Read ahead to chapter III puts Sandwurm Convergence or Omnipresence in from hand. Seven-mana Saga that digs and cheats permanents.",
+   "graded_at": {
+    "117": "d77fcab87b36"
+   }
+  },
+  "Omniscience": {
+   "group": "Other",
+   "text": "Blue ({7}{U}{U}{U}), so it is outside Calix's G/W colour identity: illegal in this Brawl deck whatever it costs.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Starfield Mystic": {
+   "group": "Cost reducers",
+   "text": "A second Jukai Naturalist: enchantment spells cost {1} less on a two-drop, and it grows whenever one of your enchantments dies.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "In Search of Greatness": {
+   "group": "Cost reducers",
+   "text": "IN the list (round 2, for Hardened Scales). Each upkeep, cast a permanent from hand for free if its mana value is 1 more than your biggest other permanent. A curve of 2-, 3- and 4-drops climbs into free 5s and 6s (Doubling Season, Elspeth Conquers Death, Aragorn and Arwen) and, past a 7, Sandwurm Convergence. Spice.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Rishkar's Expertise": {
+   "group": "Enchantress engines",
+   "text": "Draws cards equal to your biggest creature's power (a voltron carrier is often 8+), then casts a spell of mana value 5 or less for free (Doubling Season, Elspeth Conquers Death).",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Sram's Expertise": {
+   "group": "Other",
+   "text": "Three Servos plus a free spell of mana value 3 or less; a small tempo swing, nothing expensive.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Nyx Lotus": {
+   "group": "Ramp",
+   "text": "Taps for your devotion to green or white (often 8+ by midgame), enough to cast Sandwurm Convergence (now in the deck) the turn after. Legendary artifact, enters tapped.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Collector's Cage": {
+   "group": "Other",
+   "text": "Hideaway free card needs three creatures with different powers; a counter each turn meanwhile.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Rabble Rousing": {
+   "group": "Other",
+   "text": "Citizen tokens on attack; the free card needs ten creatures, which a voltron deck rarely has.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Descendants' Path": {
+   "group": "Other",
+   "text": "Free creatures off the top that share a type; this list has no tribe.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Birds of Paradise": {
+   "group": "Ramp",
+   "text": "Turn-one ramp and fixing, and a flier: the classic evasive Aura carrier (Birds with Angelic Destiny or Ethereal Armor connects for Calix's copy). Dies to everything, so it carries cheap Auras, not the big ones.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Stable Wormhole": {
+   "group": "Ramp",
+   "text": "IN the list (round 2, for Privileged Position). A tapped any-colour land token every turn you attack, which this deck does every turn. It is an enchantment (a constellation counter) and nonlegendary, so a Calix copy makes two lands per attack; it can't be killed by creature removal. Better than Birds here; the cost is three mana and lands that arrive tapped.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Selvala, Heart of the Wilds": {
+   "group": "Ramp",
+   "text": "IN the list (round 2, for Utopia Sprawl). {G}, tap: add mana equal to your biggest creature's power. A voltron carrier is often 8–15 power, so Selvala pays for Sandwurm Convergence, Omnipresence or Brilliant Restoration in one tap. The card draw on a big creature entering is symmetric, so it can help the opponent too.",
+   "graded_at": {
+    "117": "bdf4ec2ad9a6"
+   }
+  },
+  "Faeburrow Elder": {
+   "group": "Ramp",
+   "text": "Owned. A three-mana vigilance body that taps for {G}{W} (two mana) and grows to 4/5.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Bloom Tender": {
+   "group": "Ramp",
+   "text": "Owned. A two-drop that taps for {G}{W} once you control a green and a white permanent: two mana a turn from turn three.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Ashaya, Soul of the Wild": {
+   "group": "Ramp",
+   "text": "Turns your nontoken creatures into Forests (each taps for {G}); five mana, and it makes every creature vulnerable to land removal.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Nissa, Who Shakes the World": {
+   "group": "Ramp",
+   "text": "Forests tap for an extra {G} (9 basics plus the typed duals) and animates lands. Five mana and green-heavy.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun": {
+   "group": "Ramp",
+   "text": "Digs for a creature; the mana land needs four creatures, which voltron rarely holds.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Dryad of the Ilysian Grove": {
+   "group": "Ramp",
+   "text": "Owned. An extra land drop each turn on a copyable enchantment creature.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Prismatic Omen": {
+   "group": "Ramp",
+   "text": "Every land is every basic type; fixing a two-colour deck does not need.",
+   "graded_at": {
+    "117": "dd7aa80bdec4"
+   }
+  },
+  "Fleecemane Lion": {
+   "group": "Protection and evasion",
+   "text": "IN the list (round 4, for Siona). A two-drop carrier that protects itself: one five-mana activation makes it hexproof and indestructible for good, so Auras on it are safe from targeted removal and destroy effects. Constellation counters on it don't make it monstrous; you still pay {3}{G}{W}.",
+   "graded_at": {
+    "117": "181f0f41334f"
+   }
+  },
+  "Glyph Elemental": {
+   "group": "Auras",
+   "text": "IN the list (round 4, for Rancor). Bestow for {1}{W}: an Aura that gains a +1/+1 counter on every landfall. Stable Wormhole's land each attack, Overlord's land tokens and Karametra's fetches all count, and Doubling Season doubles the counters. If the carrier dies it stays as a growing creature.",
+   "graded_at": {
+    "117": "181f0f41334f"
+   }
+  },
+  "Burgeoning": {
+   "group": "Ramp",
+   "text": "Owned. One mana: a free land from hand each time the opponent plays one. Strong ramp in the first few turns, dead once your hand is out of lands.",
+   "graded_at": {
+    "117": "d77fcab87b36"
+   }
+  },
+  "Undergrowth Recon": {
+   "group": "Ramp",
+   "text": "Owned. A land back from the graveyard each upkeep; only Fabled Passage, Prismatic Vista and Boseiju put lands there in this deck.",
+   "graded_at": {
+    "117": "d77fcab87b36"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/calix/seed.txt": {
+   "260779295e78": [
+    "Calix, Guided by Fate"
+   ]
+  },
+  "117": {
+   "dd7aa80bdec4": [
+    "Ajani, Mentor of Heroes",
+    "All That Glitters",
+    "Alseid of Life's Bounty",
+    "Ancestral Mask",
+    "Angelic Destiny",
+    "Arcane Signet",
+    "Archon of Sun's Grace",
+    "Banishing Light",
+    "Boseiju, Who Endures",
+    "Botanical Brawler",
+    "Branchloft Pathway",
+    "Brushland",
+    "Buried in the Garden",
+    "Calix, Destiny's Hand",
+    "Calix, Guided by Fate",
+    "Canopy Vista",
+    "Cartouche of Strength",
+    "Cast Out",
+    "Castle Ardenvale",
+    "Chains of Custody",
+    "Command Tower",
+    "Conclave Mentor",
+    "Danitha Capashen, Paragon",
+    "Danitha, New Benalia's Light",
+    "Doubling Season",
+    "Eidolon of Blossoms",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth Conquers Death",
+    "Enchantress's Presence",
+    "Ethereal Armor",
+    "Fabled Passage",
+    "Faith Unbroken",
+    "Forest",
+    "Golden-Tail Trainer",
+    "Gryff's Boon",
+    "Hardened Scales",
+    "Hushwood Verge",
+    "Jennifer Walters",
+    "Jukai Naturalist",
+    "Kenrith's Transformation",
+    "Kor Spiritdancer",
+    "Lion Umbra",
+    "Mana Confluence",
+    "Mikey & Leo, Chaos & Order",
+    "New Horizons",
+    "Ossification",
+    "Overgrown Farmland",
+    "Phlox, Unorthodox Doctor",
+    "Pitiless Fists",
+    "Plains",
+    "Prayer of Binding",
+    "Prismatic Vista",
+    "Privileged Position",
+    "Rancor",
+    "Razorverge Thicket",
+    "Reflecting Pool",
+    "Restless Prairie",
+    "Sanctum Weaver",
+    "Satyr Enchanter",
+    "Seal from Existence",
+    "Secure Detention",
+    "Seismic Tutelage",
+    "Setessan Champion",
+    "Shalai, Voice of Plenty",
+    "Sheltered by Ghosts",
+    "Shifting Woodland",
+    "Sigarda, Font of Blessings",
+    "Siona, Captain of the Pyleas",
+    "Sovereign Okinec Ahau",
+    "Sram, Senior Edificer",
+    "Starfield of Nyx",
+    "Stasis Snare",
+    "Storm, Windrider",
+    "Strength of the Harvest // Haven of the Harvest",
+    "Sunpetal Grove",
+    "Sythis, Harvest's Hand",
+    "Temple Garden",
+    "Transcendent Envoy",
+    "Trostani, Three Whispers",
+    "Unflinching Courage",
+    "Utopia Sprawl",
+    "Yenna, Redtooth Regent",
+    "Yuna, Hope of Spira"
+   ],
+   "75b047806cde": [
+    "Ajani, Mentor of Heroes",
+    "All That Glitters",
+    "Ancestral Mask",
+    "Angelic Destiny",
+    "Archon of Sun's Grace",
+    "Banishing Light",
+    "Boseiju, Who Endures",
+    "Branchloft Pathway",
+    "Brushland",
+    "Buried in the Garden",
+    "Calix, Destiny's Hand",
+    "Calix, Guided by Fate",
+    "Canopy Vista",
+    "Cast Out",
+    "Castle Ardenvale",
+    "Chains of Custody",
+    "Command Tower",
+    "Conclave Mentor",
+    "Danitha Capashen, Paragon",
+    "Danitha, New Benalia's Light",
+    "Doubling Season",
+    "Dromoka's Command",
+    "Eidolon of Blossoms",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth Conquers Death",
+    "Enchantress's Presence",
+    "Ethereal Armor",
+    "Fabled Passage",
+    "Faith Unbroken",
+    "Fall of the Impostor",
+    "Forest",
+    "Golden-Tail Trainer",
+    "Gryff's Boon",
+    "Hardened Scales",
+    "Hushwood Verge",
+    "Jennifer Walters",
+    "Jukai Naturalist",
+    "Karametra, God of Harvests",
+    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+    "Kor Spiritdancer",
+    "Lion Umbra",
+    "Mana Confluence",
+    "Mikey & Leo, Chaos & Order",
+    "New Horizons",
+    "Ossification",
+    "Overgrown Farmland",
+    "Pearl-Ear, Imperial Advisor",
+    "Phlox, Unorthodox Doctor",
+    "Plains",
+    "Prayer of Binding",
+    "Prismatic Vista",
+    "Privileged Position",
+    "Psemilla, Meletian Poet",
+    "Rancor",
+    "Razorverge Thicket",
+    "Reflecting Pool",
+    "Restless Prairie",
+    "Sanctum Weaver",
+    "Satyr Enchanter",
+    "Seal from Existence",
+    "Secure Detention",
+    "Seismic Tutelage",
+    "Setessan Champion",
+    "Shalai, Voice of Plenty",
+    "Sheltered by Ghosts",
+    "Shifting Woodland",
+    "Sigarda, Font of Blessings",
+    "Siona, Captain of the Pyleas",
+    "Sovereign Okinec Ahau",
+    "Sram, Senior Edificer",
+    "Starfield of Nyx",
+    "Stasis Snare",
+    "Steelbane Hydra",
+    "Strength of the Harvest // Haven of the Harvest",
+    "Sunpetal Grove",
+    "Sythis, Harvest's Hand",
+    "Temple Garden",
+    "Trostani, Three Whispers",
+    "Unflinching Courage",
+    "Utopia Sprawl",
+    "Weaver of Harmony",
+    "Yenna, Redtooth Regent",
+    "Yuna, Hope of Spira"
+   ],
+   "bdf4ec2ad9a6": [
+    "All That Glitters",
+    "Ancestral Mask",
+    "Angelic Destiny",
+    "Aragorn and Arwen, Wed",
+    "Archon of Sun's Grace",
+    "Banishing Light",
+    "Boseiju, Who Endures",
+    "Branchloft Pathway",
+    "Brushland",
+    "Buried in the Garden",
+    "Calix, Destiny's Hand",
+    "Calix, Guided by Fate",
+    "Canopy Vista",
+    "Cast Out",
+    "Castle Ardenvale",
+    "Chains of Custody",
+    "Command Tower",
+    "Conclave Mentor",
+    "Crystalline Armor",
+    "Danitha Capashen, Paragon",
+    "Danitha, New Benalia's Light",
+    "Doubling Season",
+    "Dromoka's Command",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth Conquers Death",
+    "Enchantress's Presence",
+    "Ethereal Armor",
+    "Fabled Passage",
+    "Faith Unbroken",
+    "Fall of the Impostor",
+    "Forest",
+    "Golden-Tail Trainer",
+    "Gryff's Boon",
+    "Halvar, God of Battle // Sword of the Realms",
+    "Hushwood Verge",
+    "Hydra's Growth",
+    "In Search of Greatness",
+    "Jennifer Walters",
+    "Jukai Naturalist",
+    "Karametra, God of Harvests",
+    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+    "Kor Spiritdancer",
+    "Lion Umbra",
+    "Mana Confluence",
+    "Mikey & Leo, Chaos & Order",
+    "Omnipresence",
+    "Ossification",
+    "Overgrown Farmland",
+    "Pearl-Ear, Imperial Advisor",
+    "Phlox, Unorthodox Doctor",
+    "Plains",
+    "Prayer of Binding",
+    "Prismatic Vista",
+    "Psemilla, Meletian Poet",
+    "Rancor",
+    "Razorverge Thicket",
+    "Reflecting Pool",
+    "Restless Prairie",
+    "Sage's Reverie",
+    "Sanctum Weaver",
+    "Sandwurm Convergence",
+    "Seal from Existence",
+    "Secure Detention",
+    "Seismic Tutelage",
+    "Selvala, Heart of the Wilds",
+    "Setessan Champion",
+    "Shalai, Voice of Plenty",
+    "Sheltered by Ghosts",
+    "Shifting Woodland",
+    "Sigarda, Font of Blessings",
+    "Siona, Captain of the Pyleas",
+    "Stable Wormhole",
+    "Starfield of Nyx",
+    "Stasis Snare",
+    "Steelbane Hydra",
+    "Strength of the Harvest // Haven of the Harvest",
+    "Sunpetal Grove",
+    "Sythis, Harvest's Hand",
+    "Temple Garden",
+    "Unflinching Courage",
+    "Weaver of Harmony",
+    "Yenna, Redtooth Regent",
+    "Yuna, Hope of Spira"
+   ],
+   "d77fcab87b36": [
+    "All That Glitters",
+    "Ancestral Mask",
+    "Angelic Destiny",
+    "Aragorn and Arwen, Wed",
+    "Archon of Sun's Grace",
+    "Banishing Light",
+    "Boseiju, Who Endures",
+    "Branchloft Pathway",
+    "Brushland",
+    "Buried in the Garden",
+    "Calix, Destiny's Hand",
+    "Calix, Guided by Fate",
+    "Canopy Vista",
+    "Cast Out",
+    "Castle Ardenvale",
+    "Chains of Custody",
+    "Command Tower",
+    "Conclave Mentor",
+    "Crystalline Armor",
+    "Danitha Capashen, Paragon",
+    "Danitha, New Benalia's Light",
+    "Doubling Season",
+    "Dromoka's Command",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth Conquers Death",
+    "Enchantress's Presence",
+    "Ethereal Armor",
+    "Fabled Passage",
+    "Faith Unbroken",
+    "Fall of the Impostor",
+    "Forest",
+    "Golden-Tail Trainer",
+    "Halvar, God of Battle // Sword of the Realms",
+    "Hushwood Verge",
+    "Hydra's Growth",
+    "In Search of Greatness",
+    "Jennifer Walters",
+    "Jukai Naturalist",
+    "Karametra, God of Harvests",
+    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+    "Kor Spiritdancer",
+    "Lion Umbra",
+    "Mana Confluence",
+    "Mikey & Leo, Chaos & Order",
+    "Omnipresence",
+    "Ossification",
+    "Overgrown Farmland",
+    "Overlord of the Hauntwoods",
+    "Pearl-Ear, Imperial Advisor",
+    "Phlox, Unorthodox Doctor",
+    "Plains",
+    "Prayer of Binding",
+    "Prismatic Vista",
+    "Psemilla, Meletian Poet",
+    "Rancor",
+    "Razorverge Thicket",
+    "Reflecting Pool",
+    "Restless Prairie",
+    "Sage's Reverie",
+    "Sanctum Weaver",
+    "Sandwurm Convergence",
+    "Seal from Existence",
+    "Secure Detention",
+    "Seismic Tutelage",
+    "Selvala, Heart of the Wilds",
+    "Setessan Champion",
+    "Shalai, Voice of Plenty",
+    "Sheltered by Ghosts",
+    "Shifting Woodland",
+    "Sigarda, Font of Blessings",
+    "Siona, Captain of the Pyleas",
+    "Stable Wormhole",
+    "Starfield of Nyx",
+    "Steelbane Hydra",
+    "Strength of the Harvest // Haven of the Harvest",
+    "Sunpetal Grove",
+    "Sythis, Harvest's Hand",
+    "Temple Garden",
+    "The World Spell",
+    "Unflinching Courage",
+    "Weaver of Harmony",
+    "Yenna, Redtooth Regent",
+    "Yuna, Hope of Spira"
+   ],
+   "181f0f41334f": [
+    "All That Glitters",
+    "Ancestral Mask",
+    "Angelic Destiny",
+    "Aragorn and Arwen, Wed",
+    "Archon of Sun's Grace",
+    "Banishing Light",
+    "Boseiju, Who Endures",
+    "Branchloft Pathway",
+    "Brushland",
+    "Buried in the Garden",
+    "Calix, Destiny's Hand",
+    "Calix, Guided by Fate",
+    "Canopy Vista",
+    "Cast Out",
+    "Castle Ardenvale",
+    "Chains of Custody",
+    "Colossification",
+    "Command Tower",
+    "Crystalline Armor",
+    "Danitha Capashen, Paragon",
+    "Danitha, New Benalia's Light",
+    "Dimensional Exile",
+    "Doubling Season",
+    "Dromoka's Command",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth Conquers Death",
+    "Enchantress's Presence",
+    "Ethereal Armor",
+    "Fabled Passage",
+    "Faith Unbroken",
+    "Fall of the Impostor",
+    "Fleecemane Lion",
+    "Forest",
+    "Glyph Elemental",
+    "Golden-Tail Trainer",
+    "Halvar, God of Battle // Sword of the Realms",
+    "Hushwood Verge",
+    "Hydra's Growth",
+    "In Search of Greatness",
+    "Jennifer Walters",
+    "Jukai Naturalist",
+    "Karametra, God of Harvests",
+    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+    "Kor Spiritdancer",
+    "Lion Umbra",
+    "Mana Confluence",
+    "Mikey & Leo, Chaos & Order",
+    "Omnipresence",
+    "Ossification",
+    "Overgrown Farmland",
+    "Overlord of the Hauntwoods",
+    "Pearl-Ear, Imperial Advisor",
+    "Phlox, Unorthodox Doctor",
+    "Plains",
+    "Prayer of Binding",
+    "Prismatic Vista",
+    "Psemilla, Meletian Poet",
+    "Razorverge Thicket",
+    "Reflecting Pool",
+    "Restless Prairie",
+    "Sage's Reverie",
+    "Sanctum Weaver",
+    "Sandwurm Convergence",
+    "Seal from Existence",
+    "Seismic Tutelage",
+    "Selvala, Heart of the Wilds",
+    "Setessan Champion",
+    "Shalai, Voice of Plenty",
+    "Sheltered by Ghosts",
+    "Shifting Woodland",
+    "Sigarda, Font of Blessings",
+    "Stable Wormhole",
+    "Starfield of Nyx",
+    "Steelbane Hydra",
+    "Strength of the Harvest // Haven of the Harvest",
+    "Sunpetal Grove",
+    "Sythis, Harvest's Hand",
+    "Temple Garden",
+    "The World Spell",
+    "Unflinching Courage",
+    "Weaver of Harmony",
+    "Yenna, Redtooth Regent",
+    "Yuna, Hope of Spira"
+   ],
+   "aa03027b3d1e": [
+    "All That Glitters",
+    "Ancestral Mask",
+    "Angelic Destiny",
+    "Aragorn and Arwen, Wed",
+    "Archon of Sun's Grace",
+    "Banishing Light",
+    "Boseiju, Who Endures",
+    "Branchloft Pathway",
+    "Brushland",
+    "Buried in the Garden",
+    "Calix, Destiny's Hand",
+    "Calix, Guided by Fate",
+    "Canopy Vista",
+    "Cast Out",
+    "Chains of Custody",
+    "Colossification",
+    "Command Tower",
+    "Crystalline Armor",
+    "Danitha Capashen, Paragon",
+    "Danitha, New Benalia's Light",
+    "Dimensional Exile",
+    "Doubling Season",
+    "Dromoka's Command",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth Conquers Death",
+    "Enchantress's Presence",
+    "Ethereal Armor",
+    "Fabled Passage",
+    "Faith Unbroken",
+    "Fall of the Impostor",
+    "Fight Rigging",
+    "Fleecemane Lion",
+    "Forest",
+    "Glyph Elemental",
+    "Golden-Tail Trainer",
+    "Halvar, God of Battle // Sword of the Realms",
+    "Hushwood Verge",
+    "Hydra's Growth",
+    "In Search of Greatness",
+    "Jennifer Walters",
+    "Jukai Naturalist",
+    "Karametra, God of Harvests",
+    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+    "Kor Spiritdancer",
+    "Lion Umbra",
+    "Mana Confluence",
+    "Mikey & Leo, Chaos & Order",
+    "Omnipresence",
+    "Ossification",
+    "Overgrown Farmland",
+    "Overlord of the Hauntwoods",
+    "Pearl-Ear, Imperial Advisor",
+    "Phlox, Unorthodox Doctor",
+    "Plains",
+    "Prayer of Binding",
+    "Prismatic Vista",
+    "Psemilla, Meletian Poet",
+    "Razorverge Thicket",
+    "Reflecting Pool",
+    "Restless Prairie",
+    "Sage's Reverie",
+    "Sanctum Weaver",
+    "Sandwurm Convergence",
+    "Seal from Existence",
+    "Seismic Tutelage",
+    "Selvala, Heart of the Wilds",
+    "Setessan Champion",
+    "Shalai, Voice of Plenty",
+    "Sheltered by Ghosts",
+    "Shifting Woodland",
+    "Sigarda, Font of Blessings",
+    "Stable Wormhole",
+    "Starfield of Nyx",
+    "Steelbane Hydra",
+    "Strength of the Harvest // Haven of the Harvest",
+    "Sunpetal Grove",
+    "Sythis, Harvest's Hand",
+    "Temple Garden",
+    "The World Spell",
+    "Unflinching Courage",
+    "Weaver of Harmony",
+    "Yenna, Redtooth Regent",
+    "Yuna, Hope of Spira"
+   ]
+  }
+ },
+ "verdicts": {
+  "Appeal // Authority": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Overgrown Farmland": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Calix, Destiny's Hand": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Arwen, Mortal Queen": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Loxodon Smiter": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Jennifer Walters": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Shalai, Voice of Plenty": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Botanical Brawler": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Conclave Guildmage": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Conclave Mentor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Dina, Flesh Sower": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Garnet, Princess of Alexandria": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Katilda, Dawnhart Prime": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Jukai Naturalist": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Mikey & Leo, Chaos & Order": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Oath of Ajani": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sythis, Harvest's Hand": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Aang, A Lot to Learn": {
+   "S": {
+    "m": "△",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Aragorn, Company Leader": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Danitha, New Benalia's Light": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Emmara, Voice of the Conclave": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Effie, Fast Learner": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Golden-Tail Trainer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Serah Farron // Crystallized Serah": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Satyr Enchanter": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "She-Hulk, Attorney-at-Law": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Strength of the Harvest // Haven of the Harvest": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Trostani, Three Whispers": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Torens, Fist of the Angels": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Unflinching Courage": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Aerith, Last Ancient": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Buried in the Garden": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Caradora, Heart of Alacria": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Frondland Felidar": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Lathiel, the Bounteous Dawn": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Phlox, Unorthodox Doctor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sigarda, Font of Blessings": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Storm, Windrider": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sigardian Paladin": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sovereign Okinec Ahau": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Yasharn, Implacable Earth": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Yenna, Redtooth Regent": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Arming Gala": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Privileged Position": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Syr Armont, the Redeemer": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "The Inner Light": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Yuna, Hope of Spira": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Aragorn and Arwen, Wed": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Kwia Vigorbloom": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Ethereal Armor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sheltered by Ghosts": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Transcendent Envoy": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Danitha Capashen, Paragon": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Due Diligence": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Light of Promise": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Pariah": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Angelic Destiny": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Secure Detention": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "With Great Power . . .": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Ordeal of Nylea": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Creeping Crystal Coating": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Old-Growth Troll": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Crystalline Armor": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Pitiless Fists": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Seismic Tutelage": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Super Strength": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Colossification": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Siona, Captain of the Pyleas": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Thran Power Suit": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Land Tax": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Airbender Ascension": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Blind Obedience": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Dawn of a New Age": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Flowering of the White Tree": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Griffin Aerie": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Quantum Entanglement": {
+   "S": {
+    "m": "✗",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Radiant Destiny": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Psemilla, Meletian Poet": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Seal from Existence": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Concerted Effort": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sundering Growth": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Karametra, God of Harvests": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Chains of Custody": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Faith Unbroken": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Banishing Light": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Setessan Champion": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Eidolon of Blossoms": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Kor Spiritdancer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Archon of Sun's Grace": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Ossification": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Dimensional Exile": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Cast Out": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Stasis Snare": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Prayer of Binding": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Leyline Binding": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Lion Umbra": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sage's Reverie": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Enchantress's Presence": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sigil of the Empty Throne": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Light-Paws, Emperor's Voice": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Shardmage's Rescue": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "A Tale for the Ages": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Hallowed Haunting": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Utopia Sprawl": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sanctum Weaver": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "New Horizons": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Wolfwillow Haven": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Generous Visitor": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Swiftfoot Boots": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Greater Auramancy": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Doubling Season": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Anointed Procession": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Hardened Scales": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Kenrith's Transformation": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Rancor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Gryff's Boon": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Cartouche of Strength": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Cartouche of Solidarity": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "All That Glitters": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Ancestral Mask": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Elspeth Conquers Death": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "History of Benalia": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Starfield of Nyx": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sram, Senior Edificer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "On Serra's Wings": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Alseid of Life's Bounty": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Gods Willing": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Destiny Spinner": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Boon Satyr": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Ajani, Mentor of Heroes": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Heliod, Sun-Crowned": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Brilliant Restoration": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Felidar Retreat": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sterling Grove": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Boseiju, Who Endures": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Eiganjo, Seat of the Empire": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Katilda, Dawnhart Martyr // Katilda's Rising Dawn": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sphere of Safety": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sky-Blessed Samurai": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Force of Vigor": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Shambling Suit": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Pearl-Ear, Imperial Advisor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Daxos, Blessed by the Sun": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Godsend": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Reidane, God of the Worthy // Valkmira, Protector's Shield": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Halvar, God of Battle // Sword of the Realms": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Heliod, God of the Sun": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "God-Eternal Oketra": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Ojer Taq, Deepest Foundation // Temple of Civilization": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Crystal Fragments // Summon: Alexander": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Paladin Class": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Raffine's Guidance": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Radiant Grace // Radiant Restraints": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Valor of the Worthy": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Slumbering Keepguard": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Fang of Shigeki": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Hardened Bonds": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sixth Sense": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Stocking the Pantry": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Alpha Authority": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Claim the Kingdom": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Cryptolith Rite": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Innkeeper's Talent": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Kami of Transience": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Origin of Metalbending": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Season of Growth": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Song of Freyalise": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Springheart Nantuko": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Weaver of Harmony": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Blanchwood Armor": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Branching Evolution": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Case of the Trampled Garden": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Enduring Vitality": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Fight Rigging": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Garruk's Uprising": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Master's Guidance": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sprouting Renewal": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Tale of Katara and Toph": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Tribute to the World Tree": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Worldweave": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Crystal Carapace": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Defense of the Heart": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Dormant Grove // Gnarled Grovestrider": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Elven Chorus": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Inspire Awe": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Leyline Immersion": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Leyline of Abundance": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Nature's Will": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Path of Discovery": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Summoner's Grimoire": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Overlord of the Hauntwoods": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Part in Friendship": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Primal Vigor": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "World War Hulk": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Primeval Bounty": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Omnipresence": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sandwurm Convergence": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sapling Nursery": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Verdant Rejuvenation": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Web of Life and Destiny": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Nyxborn Hydra": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Steelbane Hydra": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Dromoka's Command": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Bronzehide Lion": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Satsuki, the Living Lore": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Fall of the Impostor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Hydra's Growth": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Runaway Growth": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Kogla, the Titan Ape": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Nylea, Keen-Eyed": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Leatherhead, Swamp Stalker": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "The Legend of Kyoshi": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Clash of the Eikons": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "The World Spell": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Omniscience": {
+   "S": {
+    "m": "✗",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Starfield Mystic": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "In Search of Greatness": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Rishkar's Expertise": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Sram's Expertise": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Nyx Lotus": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Collector's Cage": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Rabble Rousing": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Descendants' Path": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Birds of Paradise": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Stable Wormhole": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Selvala, Heart of the Wilds": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Faeburrow Elder": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Bloom Tender": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Ashaya, Soul of the Wild": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Nissa, Who Shakes the World": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Dryad of the Ilysian Grove": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Prismatic Omen": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Fleecemane Lion": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Glyph Elemental": {
+   "S": {
+    "m": "★★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Burgeoning": {
+   "S": {
+    "m": "★",
+    "graded_at": "aa03027b3d1e"
+   }
+  },
+  "Undergrowth Recon": {
+   "S": {
+    "m": "◇",
+    "graded_at": "aa03027b3d1e"
+   }
+  }
+ }
+}

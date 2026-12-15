@@ -190,6 +190,35 @@ def _coverage_line():
             f"(report-only; a trend, not a defect count).")
 
 
+def suspects():
+    """[(name, axes, text)] — zero-role roster cards whose text carries the SHAPE of a
+    floor role: an interaction or card-advantage cue from the coverage audit's net
+    (`deck._INT_CUE_PATS` / `_CA_CUE_PATS`), read against reminder-stripped text like the
+    audit. NOT `deck._OPP_FACING_RE`, which the tune planner applies to noncreature
+    spells only: on the whole roster its bare `damage` reads every "deals combat damage
+    to a player" creature (79 hits against 15 with the cue nets alone).
+
+    Why it exists (2026-12-14): `role_baseline.txt` ACKNOWLEDGES zero-role cards, and an
+    acknowledged card was never looked at again — Moonlight Hunt sat on line 363 as a
+    removal spell with no role until `tier --to` proposed cutting it to make room for
+    removal. The baseline header itself says some entries are "classifier holes nobody
+    has triaged yet"; this is the list of the ones that LOOK like holes. Report-only, and
+    deliberately NOT filtered by the baseline: the point is to re-read the acknowledged.
+    Sorted by name (G-54)."""
+    import deck as D
+    out = []
+    for name, _ctype, text in zero_role_cards():
+        t = D._REMINDER_RE.sub(" ", D._norm_role_text(text))
+        axes = []
+        if any(p.search(t) for p in D._INT_CUE_PATS):
+            axes.append("interaction")
+        if any(p.search(D._LOOT_RE.sub(" ", t)) for p in D._CA_CUE_PATS):
+            axes.append("card advantage")
+        if axes:
+            out.append((name, axes, text))
+    return out
+
+
 def check(include_baselined=False):
     """[(name, type, text)] of zero-role cards NOT in the baseline; empty == healthy."""
     base = set() if include_baselined else load_baseline()
@@ -386,7 +415,33 @@ def main():
                          "classify_roles gives them no interaction role (K-09)")
     ap.add_argument("--update-tag-baseline", action="store_true",
                     help="acknowledge the current disagreement set (--tags baseline)")
+    ap.add_argument("--suspects", action="store_true",
+                    help="list zero-role roster cards whose text LOOKS like interaction or "
+                         "card advantage — baselined ones included, since the baseline is "
+                         "where a hole goes unread (report-only)")
+    ap.add_argument("--count", action="store_true",
+                    help="with --suspects, print only the one-line count (make postedit)")
     args = ap.parse_args()
+    if args.suspects:
+        res = suspects()
+        if args.count:
+            print(f"Role suspects: {len(res)} zero-role roster card(s) read like "
+                  f"interaction or card advantage — `python3 scripts/check_roles.py "
+                  f"--suspects` lists them (report-only).")
+            return 0
+        if not res:
+            print("No zero-role roster card reads like interaction or card advantage.")
+            return 0
+        print(f"{len(res)} zero-role roster card(s) whose text reads like a floor role.\n"
+              f"Each is either a _ROLE_PATTERNS hole (fix and measure, G-67) or a card the\n"
+              f"cue misreads (blink, a tap, a combat trick). Baselined cards included.\n")
+        shown = res if args.limit == 0 else res[:args.limit]
+        for name, axes, text in shown:
+            print(f"  {name}   [{', '.join(axes)}]")
+            print(f"      {' / '.join(text.splitlines())[:150]}")
+        if len(res) > len(shown):
+            print(f"  … and {len(res) - len(shown)} more (--limit 0 for all)")
+        return 0
     if args.update_tag_baseline:
         # Same G-69 discipline as its sibling: name what is being acknowledged, and
         # refuse a jump big enough to be a pattern regression rather than new cards.

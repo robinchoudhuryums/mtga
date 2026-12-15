@@ -1,0 +1,117 @@
+#: name: Goro-Goro and Satoru — Dragon Rush
+#: format: Historic Brawl
+#: colors: UBR
+#: commander: Goro-Goro and Satoru
+#: plan: midrange
+#: archetype: Grixis haste-and-evasion. Goro-Goro and Satoru makes a 5/5 flying Dragon whenever a creature that entered this turn connects, and {1}{R} gives the team haste. The list is built around NEW creatures that connect the turn they arrive: two- and three-drop fliers with haste, unblockable makers (both Kaitos, Storm Fleet Sprinter, Hazoret), blocker removal on attack (Whirlwind, Spider-Man), tokens that arrive attacking or at combat (Maestros Diabolist, Kari Zev, L'Rell, D-7 Battle Cruiser, Rootha), hasty copies of an attacker (Orthion, Thousand-Faced Shadow) and an extra combat (Combat Celebrant), where every creature that entered this turn connects again. Flying haste Dragons (Goldspan, Glorybringer, Nova Hellkite, Smaug) are the top end, and Brudiclad turns every token into a Dragon Spirit copy. Distinct from deck 87 (Grixis villains): this one is a hasty evasion and Dragon-token deck.
+#: tier: A — PROVISIONAL (new build, grade after a play session). At the metrics floor: interaction 16 (Glorybringer, Nova Hellkite, Scourge of Valkas, Elektra, the walkers' removal modes and seven removal spells) and card advantage 7, sum 23 against the 100-card A bar of 12 and 19. The weakness is now interaction: round 3 traded Fatal Push, Infernal Grasp and Bonecrusher Giant for threats, so the removal suite is the place not to cut further. Refuel beyond the counted figure: Pick Up the Pace, Satoru Umezawa's dig, Professional Face-Breaker's Treasure impulse draws and Ragavan's steals.
+#: protect: Whirlwind, Killer Cyclone; Brudiclad, Telchor Engineer; Kaito, Cunning Infiltrator; Storm Fleet Sprinter
+#: notes: 2026-12-10 drafted from the owner's Goro-Goro pile (.cycle/goro-analysis.md; board builds/goro). Outside the pile: removal (Lightning Bolt, Fatal Push, Infernal Grasp, Heartless Act, Go for the Throat, Bedevil, Kolaghan's Command, Fiery Confluence, Bonecrusher Giant), rocks (Arcane Signet, two Talismans) and the manabase.
+#: notes: 2026-12-10 round 1 (owner): −Laelia +Satoru Umezawa; −Enduring Courage +Embercleave; −Ugin +Raphael, the Nightwatcher; −Talisman of Creativity +Scourge of Valkas; −Dragonlord Kolaghan +Elektra, Daughter of the Hand; −The Fire Crystal +Ragavan, Nimble Pilferer. Talisman of Indulgence kept for ramp. Thousand-Faced Shadow and Pick Up the Pace still need cuts.
+#: notes: 2026-12-11 round 2 (owner): −Saheeli, Jewel of Avishkar +Pick Up the Pace (each attacker that entered this turn exiles a card you may play).
+#: notes: 2026-12-11 round 3 (owner): −Fatal Push +Devilish Valet; −Infernal Grasp +Magda, the Hoardmaster; −Talisman of Indulgence +D-7 Battle Cruiser; −Tannuk +Thousand-Faced Shadow; −Chandra, Flameshaper +Rootha; −Lightning Stormkin +Spider-Punk; −Dragonwing Glider +Thundering Raiju; −Bonecrusher Giant +Combat Celebrant; −Iron Man +Highway Reaver; −Arcane Signet +Dragon's Hoard; −Cursed Mirror +Professional Face-Breaker. Benched: Iroh (no cut taken). Then −Sprite Dragon +Prosperous Thief; lands checked after (no change needed: a basic rebalance raised the summed cast-on-curve shortfall either way, and Xander's Lounge → Reflecting Pool measured +0.4 points, inside the noise). Then −Malcolm, the Eyes +Dragonkin Berserker (boast makes a 5/5 flying Dragon each turn it attacks, {1} cheaper per Dragon). Ramp is now Dragon's Hoard plus Treasure creatures (Goldspan, Magda, Ragavan, Face-Breaker).
+# Commander
+1 Goro-Goro and Satoru (MOC) 445
+
+# Evasive threats — connect the turn they arrive
+1 Kaza, Roil Chaser (ZNR) 225
+1 Spider-Punk (SPM) 92
+1 Prosperous Thief (J25) 346
+1 Dragonkin Berserker (KHM) 131
+1 Storm Fleet Sprinter (RIX) 172
+1 Ingris Stingerquill (FRA) 137
+1 Spider-Man, Web-Spinner (MSC) 832
+1 Rekindling Phoenix (RIX) 111
+1 Smaug the Magnificent (HOB) 110
+1 Nicol Bolas, the Ravager // Nicol Bolas, the Arisen (M19) 218
+1 Glorybringer (AKR) 157
+1 Goldspan Dragon (KHM) 139
+1 Nova Hellkite (EOE) 148
+1 Cosmic Sovereign (YEOE) 14
+1 Highway Reaver (YDFT) 22
+1 Elektra, Daughter of the Hand (MSH) 97
+1 Olivia, Crimson Bride (VOW) 245
+1 Zagras, Thief of Heartbeats (ZNR) 241
+1 Shivan Devastator (DMU) 143
+1 Screaming Nemesis (DSK) 157
+1 Satoru Umezawa (NEO) 234
+1 Scourge of Valkas (PIO) 155
+1 Devilish Valet (SNC) 105
+
+# Enablers — tokens, copies, blockers removed
+1 Whirlwind, Killer Cyclone (MSC) 709
+1 Hazoret, Godseeker (DFT) 133
+1 Goro-Goro, Disciple of Ryusei (NEO) 145
+1 L'Rell, Fierce Visionary (TRK) 247
+1 Maestros Diabolist (SNC) 200
+1 Kari Zev, Crew of Two (YDFT) 14
+1 Samurai's Katana (FIN) 154
+1 Thundering Raiju (NEO) 166
+1 Manaform Hellkite (VOW) 170
+1 Orthion, Hero of Lavabrink (MOM) 334
+1 Brudiclad, Telchor Engineer (MUL) 36
+1 The Locust God (AKR) 243
+1 Embercleave (ELD) 120
+1 Frostcliff Siege (TDM) 187
+1 Thousand-Faced Shadow (NEO) 86
+1 Ragavan, Nimble Pilferer (FCA) 43
+1 Raphael, the Nightwatcher (TMT) 103
+1 Magda, the Hoardmaster (OTJ) 133
+1 D-7 Battle Cruiser (TRK) 145
+1 Rootha, Mastering the Moment (SOC) 8
+1 Combat Celebrant (J25) 531
+
+# Planeswalkers
+1 Kaito Shizuki (NEO) 226
+1 Kaito, Cunning Infiltrator (FDN) 44
+1 The Theorist, Jace Beleren (FRA) 43
+1 Ashiok, Nightmare Muse (THB) 208
+1 Sarkhan, the Dragonspeaker (KTK) 119
+1 Ajani Unrelenting (FRA) 242
+
+# Card advantage
+1 Rogue Class (AFR) 230
+1 The Infamous Cruelclaw (BLB) 219
+1 Pick Up the Pace (MSC) 702
+
+# Interaction
+1 Lightning Bolt (MSC) 806
+1 Stingerquill Charm (FRA) 150
+1 Heartless Act (TLA) 103
+1 Go for the Throat (J25) 447
+1 Terminate (MAR) 40
+1 Kolaghan's Command (HA5) 20
+1 Fiery Confluence (TLE) 165
+
+# Ramp
+1 Dragon's Hoard (M19) 232
+1 Professional Face-Breaker (SNC) 116
+
+# Lands
+1 Command Tower (FRC) 22
+1 Xander's Lounge (SNC) 260
+1 Mana Confluence (EOS) 25
+1 Fabled Passage (BLB) 252
+1 Prismatic Vista (SPG) 38
+1 Steam Vents (ECL) 267
+1 Blood Crypt (ECL) 262
+1 Watery Grave (EOE) 261
+1 Shivan Reef (DMU) 255
+1 Sulfurous Springs (DMU) 256
+1 Underground River (BRO) 267
+1 Fiery Islet (HA7) 21
+1 Spirebluff Canal (OTJ) 270
+1 Blackcleave Cliffs (ONE) 248
+1 Darkslick Shores (ONE) 250
+1 Sulfur Falls (DOM) 247
+1 Dragonskull Summit (XLN) 252
+1 Drowned Catacomb (XLN) 253
+1 Stormcarved Coast (SOS) 263
+1 Haunted Ridge (FRA) 180
+1 Shipwreck Marsh (FRA) 189
+1 Riverglide Pathway // Lavaglide Pathway (ZNR) 264
+1 Blightstep Pathway (KHM) 252
+8 Mountain (TRK) 323
+3 Island (TRK) 319
+2 Swamp (TRK) 321
+1 Smoldering Marsh (FIC) 425

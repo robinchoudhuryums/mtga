@@ -72,6 +72,15 @@
 #: notes: Then -Jiang Yanggu +Vivien Arkbow Ranger (+1 two counters with trample, -3 bite that also
 #: notes: hits a planeswalker; loyalty grows off proliferate). Jiang's any-colour mana left with him.
 #: notes: Interaction 11 -> 12: metrics floor A.
+#: notes: Folded from the zimone pile analysis (2026-12-14): Zimone's doubling is a {T} ability, so she cannot double the turn she enters, and she is a 1/4 taxed {2} per recast: protection, haste and UNTAPS are engine pieces here, since each untap is another doubling (Xolatoyac, Kiora's Follower). Order replacement effects +1 first, then doublers (you choose, as the
+#: notes: controller). Biomancer's Familiar cuts only generic costs, so Zimone's {G}{U} activation gets nothing from it.
+#: notes: TRIBES BY PAYOFF (G-59): Elves are thin on payoffs (Imperious Perfect, Thranduil, Sindarin Liege, Dionus, Elvish Archdruid), so Elves are played for their TEXT (Selvala, Topiary Lecturer, Arwen, Ezuri), never their type; Merfolk earned the lean. Orvar, the All-Form does NOT copy off Germination Practicum (it targets nothing); the targeting spells here are
+#: notes: Applied Geometry, Felling Blow, Inscription of Abundance, Repulsive Mutation, Signature Slam and Three Steps Ahead's copy.
+#: notes: Kept out: clones of X-bodies (Irma, Part-Time Mutant, Undercover Operative, Mockingbird, Echocasting Symposium, Elvish Hydromancer; see the token-copy rule above); spells-matter cards in a permanent-heavy list (Orvar, Vesuvan Duplimancy, Serpentine Curve, Quandrix Pledgemage, Umara Wizard); walkers that only grow through proliferate (Chandra, Chill of Compliance,
+#: notes: The Theorist, Jace Beleren, Kiora of Salt and Sand, Nissa, Who Shakes the World, Nissa, Steward of Elements); One with the Multiverse at 8. Bench from the pile: Seismic Tutelage, Ichormoon Gauntlet, Elrond, Master of Healing, Exponential Growth, God-Eternal Rhonas, Stark's Ingenuity, Tui and La, Moon and Ocean; Michelangelo, Weirdness to 11 (left for
+#: notes: Kami of Whispered Hopes on other-deck usage, not merit) and Shang-Chi, Martial Mentor (left for an owner add) are real multipliers.
+#: notes: Open: the 2026-10-27 fits sweep was never picked from. Upgrades: Swiftfoot Boots (haste lets Zimone double the turn she lands), Doubling Season, Loading Zone, Doc Samson, Super Psychiatrist, Inspiring Call, Sazh Katzroy, Mossborn Hydra, Tezzeret, Cruel Captain (0 untaps a creature: a second doubling), Vorinclex, Unstoppable Plan (end-step untap, like Xolatoyac),
+#: notes: Hardened Scales, Katara's Reversal, Heroic Intervention, Simic Charm. Fits: Marketback Walker (an artifact Zimone doubles), Thunderous Velocipede, Biogenic Upgrade, Armorcraft Judge, Bred for the Hunt, Benthic Biomancer, Dramatic Reversal, The Ozolith, Solid Ground. Spice: Cytoplast Manipulator, Contagion Engine, Paradox Engine, Intruder Alarm.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Zimone, Paradox Sculptor (FDN) 126

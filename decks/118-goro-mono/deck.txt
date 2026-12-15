@@ -1,0 +1,92 @@
+#: name: Goro-Goro — Dragon Spirit Forge
+#: format: Historic Brawl
+#: colors: R
+#: commander: Goro-Goro, Disciple of Ryusei
+#: plan: midrange
+#: tier: A — PROVISIONAL. The metrics floor is A on its own (interaction 15 against the scaled 12; the two summed to twenty-two against 19). Interaction is broad but creature-centred: 15 pieces, 8 of which can hit a noncreature, all to the graveyard; only one card answers an enchantment and three an artifact, so Chaos Warp is the first add if that becomes the problem. Card advantage is 7 (Chandra, Laelia, Fable, Buster Sword, Sword of Fire and Ice, Bonehoard Dracosaur, Professional Face-Breaker), plus Solstice Revelations, which the classifier does not count; the deck also refuels from Dragon tokens and Treasures. Untested: the letter rests on the floor and the Dragon engine, not on games.
+#: archetype: Mono-red Equipment-and-counters midrange around Goro-Goro's combat-only Dragon ({3}{R}{R}: a 5/5 flying Dragon Spirit, only while an attacking creature is MODIFIED). The deck makes mana that exists DURING combat (Avatar Roku, firebending, Blazing Firesinger's prepared spell, Brazen Collector, Photon, Arena of Glory, Goldspan Dragon's two-mana Treasures) and modifies attackers cheaply (Equipment that bring their own body, mentor/backup/Raiju counters, Raubahn's free attach, Monstrous Rage's Role), then takes extra combats (Godo, Great Train Heist, Genji Glove, Firebender Ascension copying Godo's trigger) for a second Dragon window. Distinct from deck 116 (Goro-Goro and Satoru, UBR partners) and the equipment decks 38/39: the win condition is a stream of Dragon tokens paid for with combat mana, not one voltron threat.
+#: protect: Avatar Roku, Firebender; Raubahn, Bull of Ala Mhigo; Firion, Wild Rose Warrior; Blazing Firesinger // Seething Song; Brazen Collector
+#: notes: Drafted 2026-12-12 from the owner's 100-card pile (/pile-analysis, `.cycle/goro-mono-analysis.md`, board builds/goro-mono). Framework: grade a mana card by what it adds IN COMBAT, an attacker by how cheaply it becomes modified. Bench (first in if a slot opens): Fearless Liberator, Magda, Brazen Outlaw and Iroh, Firebending Instructor (the Dwarf sub-theme, about ten Dwarves, is in or out as a package) Round 1 (2026-12-12, owner's board marks): −Burst Lightning +Lightning Bolt, −Neheb +Buster Sword, −Demonic Ruckus +Firebender Ascension, −Daredevil's Billy Club +Zhao, the Moon Slayer (a Blood Moon lock on a body; Avatar Roku's combat mana pays its {7}), −Heartfire Hero +Arni Brokenbrow, −Combat Celebrant +Photon, −Birgi +Brazen Bluff, −Fearless Skald +Falkenrath Marauders, −Bearded Axe +Arni Metalbrow, −1 Mountain +Arena of Glory, −Origin of Thor +Solstice Revelations. Round 2: −Trial of Agony +Blood Moon (a second moon lock beside Zhao), −Inti +Desert Were-Worm (12+ power alone triggers its extra combat). Round 3: −Falkenrath Marauders +Goldspan Dragon, −Valduk +Professional Face-Breaker, −Sword of Feast and Famine +Sword of Fire and Ice (card draw over land untaps), −Judgment Bolt +Bonehoard Dracosaur. Under consideration: Sardian Cliffstomper; Chaos Warp if enchantments or artifacts become the problem. Board bench: Arni, Renowned Champion; Giant Cindermaw; Magda, the Hoardmaster; Raphael, Ninja Destroyer; Red Hulk; Improvised Arsenal; Peerless Samurai; Sunspine Lynx. Jack of Hearts if card advantage needs help.
+
+# Commander
+1 Goro-Goro, Disciple of Ryusei (NEO) 145
+
+# Nonland
+1 Avatar Roku, Firebender (TLE) 112
+1 Iroh, Dragon of the West (TLE) 119
+1 Samurai's Katana (FIN) 154
+1 Hexgold Halberd (ONE) 136
+1 Embercleave (ELD) 120
+1 Mjölnir, Hammer of Thor (MSH) 146
+1 Godo, Bandit Warlord (FCA) 13
+1 Gilgamesh, Master-at-Arms (FIN) 139
+1 Raubahn, Bull of Ala Mhigo (FIN) 151
+1 Thorin, Mountain-king (HOB) 114
+1 Thundering Raiju (NEO) 166
+1 Great Train Heist (OTJ) 125
+1 Torbran, Thane of Red Fell (ELD) 147
+1 Dáin Ironfoot (HOB) 91
+1 Blazing Firesinger (SOS) 109
+1 Brazen Collector (BLB) 128
+1 Firebending Student (TLA) 139
+1 Buster Sword (FIN) 255
+1 Hard-Won Jitte (TMT) 91
+1 Two-Handed Axe (HBG) 191
+1 Diamond Pick-Axe (LCI) 143
+1 Toralf, God of Fury (KHM) 154
+1 Chainsaw (DSK) 128
+1 Firion, Wild Rose Warrior (FIN) 137
+1 Rebel Salvo (ONE) 144
+1 Upriser Renegade (NEO) 170
+1 Casey Jones, Back Alley Brute (TMC) 22
+1 All Will Be One (ONE) 118
+1 Desert Were-Worm (HOB) 92
+1 Laelia, the Blade Reforged (MH3) 281
+1 Voldaren Thrillseeker (MOM) 171
+1 Dragonkin Berserker (KHM) 131
+1 General Kreat, the Boltbringer (J25) 48
+1 Iroh's Demonstration (TLA) 141
+1 Giantfall (ECL) 141
+1 The Last Agni Kai (TLA) 144
+1 Screaming Nemesis (DSK) 157
+1 Monstrous Rage (SOA) 45
+1 Fated Firepower (TLA) 132
+1 Sword of Fire and Ice (MAR) 100
+1 Chandra, Torch of Defiance (FRA) 244
+1 Lizard Blades (NEO) 153
+1 Genji Glove (FIN) 258
+1 Swiftfoot Boots (BRR) 58
+1 Photon, Mighty Marvel (MSC) 58
+1 Abrade (FDN) 188
+1 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki (NEO) 141
+1 Fury (SPG) 47
+1 Lightning Bolt (MSC) 806
+1 Brazen Bluff (TRK) 140
+1 Arni Metalbrow (MAT) 16
+1 Zhao, the Moon Slayer (TLA) 162
+1 Professional Face-Breaker (SNC) 116
+1 Bonehoard Dracosaur (LCI) 134
+1 Raphael, the Muscle (TMC) 4
+1 Arni Brokenbrow (KHM) 120
+1 Goldspan Dragon (KHM) 139
+1 The Vision and Scarlet Witch (MSC) 707
+1 Solstice Revelations (TLA) 153
+1 Blood Moon (WOT) 40
+1 Firebender Ascension (TLA) 137
+1 Thor, God of Thunder (MSH) 156
+
+# Lands
+1 Fire Nation Palace (TLA) 268
+1 The Lonely Mountain (HOB) 187
+1 Dwarven Mine (ELD) 243
+33 Mountain (TRK) 323
+1 Arena of Glory (MH3) 215
+
+#~ +Arni, Renowned Champion | BENCH (builder goro-mono): owner-benched 2026-12-12
+#~ +Giant Cindermaw | BENCH (builder goro-mono): owner-benched 2026-12-12
+#~ +Magda, the Hoardmaster | BENCH (builder goro-mono): owner-benched 2026-12-12
+#~ +Raphael, Ninja Destroyer | BENCH (builder goro-mono): owner-benched 2026-12-12
+#~ +Red Hulk | BENCH (builder goro-mono): owner-benched 2026-12-12
+#~ +Improvised Arsenal | BENCH (builder goro-mono): owner-benched 2026-12-12
+#~ +Peerless Samurai | BENCH (builder goro-mono): owner-benched 2026-12-12
+#~ +Sunspine Lynx | BENCH (builder goro-mono): owner-benched 2026-12-12

@@ -1,0 +1,205 @@
+#: name: Temur's Roar
+#: format: Historic Brawl
+#: colors: GUR
+#: commander: Eshki, Temur's Roar
+#: plan: midrange
+#: archetype: 100-card Historic Brawl, Temur DRAGONS AND BIG CREATURES around Eshki, Temur's Roar: every
+#: archetype: creature SPELL grows Eshki, a power-4+ spell draws a card and a power-6+ spell deals Eshki's
+#: archetype: power to each opponent (31 of the 43 creatures in the 99 have printed power 4+ and 20 have 6+;
+#: archetype: Mythweaver Poq's power is your land count, Kraven's the greatest mana value you control), so it casts big
+#: archetype: things as an engine with a burn clock at 25 life. Only a CAST counts: free casts (Dracogenesis,
+#: archetype: Breaching Dragonstorm, Eladamri's top-of-library casts, Quandrix's cascade, Monstrous Vortex's discover,
+#: archetype: Buster Sword's combat-damage cast, Fight Rigging's hidden card)
+#: archetype: feed Eshki, put-onto-battlefield cheats (Ureni's dig, Sarkhan's ultimate) do not. Dragon payoffs on top
+#: archetype: (Miirym, Lathliss, Scourge of Valkas, Terror of the Peaks), cost reducers (Sarkhan, Soul Aflame, Temur
+#: archetype: Battlecrier, Goreclaw), Inga and Esika turning every creature into mana, and Silverback Elder turning each
+#: archetype: creature cast into an artifact/enchantment answer or a land. DISTINCT from deck 49 (Scaleforge, the
+#: archetype: roster's other Dragon deck): the commander's cast-power engine and three colours.
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 14, card advantage 14)
+#: protect: Eshki, Temur's Roar; Temur Ascendancy; Temur Battlecrier; Sarkhan, Soul Aflame; Breaching Dragonstorm; Dracogenesis; Miirym, Sentinel Wyrm; Lathliss, Dragon Queen; Silverback Elder; Terror of the Peaks
+#: notes: DRAFTED 2026-12-03 from the owner's 86-card Temur pile (.cycle/temur-pile-analysis.md, board
+#: notes: builds/temur): the 52 nonland cards graded ★ or better, plus Terror of the Peaks, Silverback
+#: notes: Elder, Titan of Industry, Wistfulness, Vivien Reid, Chaos Warp, Seedship Impact and Pick Your
+#: notes: Poison (the core had no artifact or enchantment answer) and Herd Heirloom and Arcane Signet (ramp
+#: notes: for an average MV near 4.9). Ownership is information only; the list is the optimal one.
+#: notes: MANABASE: pips R 57 / G 39 / U 22, so sources R 24 / G 20 / U 16 across 37 lands (20 nonbasic,
+#: notes: 17 basics; one Island became a Mountain on `consistency`'s rebalance hint). Tapped lands cost 1.7
+#: notes: points of on-curve chance per card (roster median 2.7). Silverback Elder and Titan of Industry
+#: notes: ({G}{G}{G}) read 38% on turn 5 and Scourge of Valkas ({R}{R}{R}) 52%: expect them a turn late.
+#: notes: Left out on purpose at the draft: Stonehide Ancient (bounces Eshki), Draconic Visitor (since added,
+#: notes: 2026-12-04), Niv-Mizzet, Parun ({U}{U}{U}{R}{R}{R} on 16 blue sources), Genesis Ultimatum (added, then cut for Monstrous Vortex).
+#: notes: 2026-12-03: −Draconic Disciple +Goreclaw, Terror of Qal Sisma (power-4+ creature spells cost {2} less: 28 of the
+#: notes: 37 creatures; a better ramp piece than a mana dork for this deck).
+#: notes: 2026-12-04: −Arcane Signet +Arixmethes, Slumbering Isle (ramp for ramp: it enters as a land tapping
+#: notes: {G}{U}, and the spell is a 12-power creature cast, so Eshki draws and burns for 4 mana). Costs one
+#: notes: early drop (8 -> 7). Eshki reads the SPELL's printed power: only Temur Battlecrier is power 4+ at
+#: notes: MV 3 or less, so early Eshki turns add a counter and nothing else. The cheap fat creatures that fix
+#: notes: that (Slumbering Trudge at X=0, Bristlebane Battler, Loch Mare) are on the builds/temur board.
+#: notes: 2026-12-04 (owner's picks off the board): −Loot, the Pathfinder +Uro, Titan of Nature's Wrath (a
+#: notes: 3-mana power-6 cast; Escape casts it again); −Spinerock Tyrant +Niv-Mizzet, Visionary (each Eshki burn
+#: notes: draws that many cards); −Dragonclaw Strike +Sarkhan's Unsealing; −Wistfulness +Genesis Ultimatum.
+#: notes: Genesis was the owner's call against the measurement: {G}{G}{U}{U}{U}{R}{R} casts 14% on turn 5 on 16
+#: notes: blue sources, and it puts permanents onto the battlefield, which Eshki does not see. Wistfulness was one
+#: notes: of the artifact/enchantment answers (now 6) and one of two that exile (now 1). Interaction 20 -> 18.
+#: notes: 2026-12-04 (board round 3, cheap high-power casts): Eshki reads the creature SPELL's power, so
+#: notes: impending, warp, Gods, power-equals-lands creatures and perpetual hand boosts reach his draw and burn
+#: notes: for little mana (rules in .cycle/temur-pile-analysis.md section 6). In: Anticausal Vestige, Mine
+#: notes: Security, Sarkhan, Wanderer to Shiv, Tribute to the World Tree, Grow Old Together, Hardened Bonds,
+#: notes: Mythweaver Poq, Overlord of the Hauntwoods, The Great Henge, Summon: Bahamut, Slumbering Trudge.
+#: notes: Out: Roar of Endless Song, Whirlwing Stormbrood, Illuna, Eshki Dragonclaw, Ureni's Counsel, The Misty
+#: notes: Mountains Cold, The Legend of Roku, Tireless Provisioner, Dragonweave Tapestry, Cunning Azurescale,
+#: notes: Old Gnawbone.
+#: notes: 2026-12-04 (round 4): −Encroaching Dragonstorm +Draconic Visitor (every Treasure from Goldspan, Ancient
+#: notes: Copper and Sarkhan, Dragon Ascendant becomes a 5/5 flying Dragon; Terror of the Peaks and Scourge fire on
+#: notes: each, but the tokens are not cast, so Eshki ignores them); −Desolation of Smaug +Mephit's Enthusiasm
+#: notes: (Desolation dealt 3 to each non-Dragon, Eshki included); −Lozhan +Defend the Rider (hexproof and
+#: notes: indestructible on Eshki for {G}). The Island->Forest rebalance `consistency` offered with the full
+#: notes: package did not fire on that list, so the basics stayed 8/6/3 then.
+#: notes: 2026-12-04: −Sarkhan, Dragonsoul +Ghalta, Primal Hunger (usually {G}{G} for a power-12 cast; loses
+#: notes: the +2 one-damage sweep, interaction 19 -> 18). Then one Island -> Forest, the rebalance `consistency`
+#: notes: offered once green reached 49 pips against red's 51: sources U 15 / R 24 / G 21 (Tribute 26 -> 28% on T3,
+#: notes: Silverback and Titan 38 -> 42% on T5). Next land step, if green still lags: Botanical Sanctum for an
+#: notes: Island or Grove of the Burnwillows for a Mountain (each about +0.6 points of colour access a card).
+#: notes: Pending on the board: Chaos Warp marked to cut; Dreamtide Whale, Rishkar's Expertise and Bristlebane
+#: notes: Battler marked to add.
+#: notes: 2026-12-04 (whole-deck regrade): −Herd Heirloom +Garruk's Uprising (a card per power-4+ creature
+#: notes: entering, team trample); −Genesis Ultimatum +Monstrous Vortex (discover off each power-5+ creature cast);
+#: notes: −Mine Security +Tireless Provisioner (a Treasure or Food per land, a 5/5 Dragon with Draconic Visitor);
+#: notes: −Pick Your Poison +Ravenous Pursuit (owner's call: artifact/enchantment answers 7 -> 6).
+#: notes: 2026-12-04: −Slumbering Trudge +Bristlebane Battler (same 6-power cheap cast, plus trample and ward {2}).
+#: notes: 2026-12-05: −Surrak Dragonclaw +Railway Brawler (Garruk's Uprising already gives trample; Brawler puts
+#: notes: +1/+1 counters equal to its power on each creature that enters). Lost: Surrak's 'can't be countered'.
+#: notes: 2026-12-05: −Korlessa +Eladamri, Korvecdal (cast ANY creature from the top, not just Dragons); −Ravenous
+#: notes: Pursuit +Ram Through (the same bite at instant speed; excess tramples over); −Dragonstorm Globe +Inga and
+#: notes: Esika (every creature taps for any colour toward creature spells; draws on big casts). Globe left the protect list.
+#: notes: 2026-12-05: −Grow Old Together +Primal Empathy (a draw nearly every upkeep while you have the biggest
+#: notes: creature); −Mephit's Enthusiasm +Arni Slays the Troll (fight, then {R} and two counters, then life).
+#: notes: 2026-12-05: −Dragon-Kami Reborn +Buster Sword (a hit draws and casts a spell up to the damage free, which
+#: notes: Eshki counts); −Dragonback Assault +Pathbreaker Ibex (team +X/+X and trample; costs one of two sweepers);
+#: notes: −Chaos Warp +Fight Rigging (10 creatures of power 7+ turn on its free card); −Defend the Rider +Ghalta
+#: notes: the Unstoppable (usually {2}{G} for an 8/8 that gives the team trample). Interaction 18 -> 16, protection
+#: notes: 5 -> 4. Owner's call: Tifa's Limit Break for Seedship Impact was declined (Seedship is an instant-speed
+#: notes: artifact/enchantment answer).
+#: notes: 2026-12-05: −Dragonhawk, Fate's Tempest +Raph & Mikey, Troublemakers (a power-7 cast, haste and trample, and
+#: notes: each attack puts the next creature from the top onto the battlefield attacking; not a cast, so no Eshki trigger).
+#: notes: 2026-12-05: −Trap Essence +The Lord of the Eagles (flash 8/8 flier, {X} less for your fliers' total power; the
+#: notes: deck's only counterspell went, interaction 16 -> 15). Smaug was kept that round.
+#: notes: 2026-12-05: −Smaug the Magnificent +Cosmic Cube (owner's call; each attack casts a spell from the top six free up
+#: notes: to your biggest attacker's power, and a creature cast that way is a cast for Eshki; interaction 15 -> 14).
+#: notes: Manabase: −2 Mountain +Barkchannel Pathway +Waterlogged Grove for {U}{U} Lord of the Eagles (sources U15/R24/G21
+#: notes: -> U17/R22/G23; Eshki on curve 65% -> 68%, Lord of the Eagles 52% -> 59%, Scourge of Valkas 52% -> 45%).
+#: notes: 2026-12-05: −Seedship Impact +Smuggler's Surprise ({G} spree: dig two creatures/lands from a mill four, put two
+#: notes: creatures from hand onto the battlefield, or hexproof+indestructible for your power-4+ creatures); −Sarkhan Unbroken
+#: notes: +Dr. Joseph M'Benga (doubles every counter, so each Eshki trigger is two counters, and gives countered creatures
+#: notes: hexproof). Interaction 14 -> 13, card advantage 15 -> 14, protection 5 -> 7; artifact/enchantment answers lose Seedship.
+#: notes: 2026-12-05: −Mountain +Grove of the Burnwillows (untapped R/G; sources U17/R22/G23 -> U17/R22/G24, M'Benga
+#: notes: 72% -> 75% on curve; each opponent gains 1 life when it taps for colour).
+#: notes: 2026-12-05: owner swapped the seven unowned rare duals for owned lands: −Cinder Glade +Stump Stomp // Burnwillow
+#: notes: Clearing (a one-sided fight spell or a tapped R/G land; interaction 13 -> 14), −Copperline Gorge +Rockfall Vale,
+#: notes: −Karplusan Forest +Thornspire Verge, −Rootbound Crag +Training Compound, −Barkchannel Pathway +Willowrush Verge,
+#: notes: −Hinterland Harbor +Vineglimmer Snarl, −Waterlogged Grove +Dreamroot Cascade. Measured with Stump Stomp priced as a
+#: notes: tapped land: G 24 -> 23, mean on-curve 45.7% -> 44.6%, tapped-land cost 1.7 -> 2.2 points a card. `consistency` reads
+#: notes: the spell face and counts 36 lands, so its figures for this deck run slightly low.
+#: notes: 2026-12-04: −Ran and Shaw +Kraven, Proud Predator (power = greatest mana value you control: a 3-mana
+#: notes: power-6 cast once a 6-drop is out); −There and Back Again +Selvala, Heart of the Wilds ({G},{T}: X mana
+#: notes: of any colours, X = your greatest power; her draw is symmetric but your creatures are the biggest).
+
+# Commander
+1 Eshki, Temur's Roar (TDC) 3
+
+# Creatures
+1 Temur Battlecrier (TDM) 228
+1 Uro, Titan of Nature's Wrath (THB) 229
+1 Railway Brawler (OTJ) 175
+1 Miirym, Sentinel Wyrm (HBG) 242
+1 Ureni of the Unwritten (TDC) 9
+1 Ureni, the Song Unending (TDM) 233
+1 Sarkhan, Dragon Ascendant (TDM) 118
+1 Kraven, Proud Predator (SPM) 132
+1 Raph & Mikey, Troublemakers (TMT) 167
+1 Fang, Roku's Companion (TLE) 115
+1 Sarkhan, Soul Aflame (MAT) 46
+1 Eladamri, Korvecdal (MH3) 149
+1 Thrakkus the Butcher (HBG) 250
+1 Dragonlord Atarka (PIO) 216
+1 Goro-Goro, Disciple of Ryusei (NEO) 145
+1 Scourge of Valkas (PIO) 155
+1 Fearsome Whelp (YMID) 40
+1 Goldspan Dragon (KHM) 139
+1 Niv-Mizzet, Visionary (FDN) 123
+1 Ancient Bronze Dragon (HBG) 199
+1 Earthquake Dragon (HBG) 209
+1 Goreclaw, Terror of Qal Sisma (M19) 186
+1 Quandrix, the Proof (SOS) 218
+1 Overlord of the Hauntwoods (DSK) 194
+1 Tireless Provisioner (J25) 728
+1 Summon: Bahamut (FIN) 1
+1 Ancient Copper Dragon (FCA) 12
+1 Bristlebane Battler (ECL) 168
+1 Lathliss, Dragon Queen (FDN) 627
+1 Terror of the Peaks (OTJ) 149
+1 Silverback Elder (DMU) 177
+1 Titan of Industry (SNC) 159
+1 Arixmethes, Slumbering Isle (MUL) 32
+1 Anticausal Vestige (EOE) 1
+1 Mythweaver Poq (YLCI) 19
+1 Draconic Visitor (FRA) 80
+1 Ghalta, Primal Hunger (FDN) 222
+1 Selvala, Heart of the Wilds (JMP) 429
+1 Inga and Esika (MOM) 229
+1 Pathbreaker Ibex (SPG) 91
+1 Ghalta the Unstoppable (FRA) 260
+1 The Lord of the Eagles (HOB) 46
+1 Dr. Joseph M'Benga (TRK) 196
+
+# Noncreature spells
+1 Temur Ascendancy (KTK) 207
+1 Temur Charm (KTK) 208
+1 Sarkhan's Unsealing (JMP) 361
+1 Arni Slays the Troll (KHM) 201
+1 Hardened Bonds (YTDM) 16
+1 Breaching Dragonstorm (TDM) 101
+1 Dracogenesis (TDM) 105
+1 Primal Empathy (IKO) 200
+1 Buster Sword (FIN) 255
+1 The Great Henge (ELD) 161
+1 Vivien Reid (FDN) 234
+1 Garruk's Uprising (M21) 186
+1 Fight Rigging (SNC) 145
+1 Smuggler's Surprise (OTJ) 180
+1 Ram Through (IKO) 170
+1 Monstrous Vortex (MH3) 162
+1 Sarkhan, Wanderer to Shiv (J21) 22
+1 Tribute to the World Tree (MOM) 211
+1 Cosmic Cube (MSH) 245
+1 Stump Stomp // Burnwillow Clearing (MH3) 259
+
+# Lands
+1 Frontier Bivouac (TDM) 256
+1 Ketria Triome (IKO) 250
+1 Maelstrom of the Spirit Dragon (TDM) 260
+1 Command Tower (FRC) 22
+1 Breeding Pool (EOE) 251
+1 Vineglimmer Snarl (STX) 274
+1 Yavimaya Coast (DMU) 261
+1 Stomping Ground (EOE) 258
+1 Cragcrown Pathway // Timbercrown Pathway (ZNR) 261
+1 Training Compound (MSH) 275
+1 Rockfall Vale (FRA) 186
+1 Thornspire Verge (DSK) 270
+1 Steam Vents (ECL) 267
+1 Spirebluff Canal (OTJ) 270
+1 Shivan Reef (DMU) 255
+1 Sulfur Falls (DOM) 247
+1 Riverglide Pathway // Lavaglide Pathway (ZNR) 264
+1 Prismatic Vista (SPG) 38
+1 Fabled Passage (BLB) 252
+5 Mountain (TRK) 323
+1 Grove of the Burnwillows (EOS) 17
+1 Dreamroot Cascade (SOS) 254
+1 Willowrush Verge (DFT) 270
+7 Forest (TRK) 325
+2 Island (TRK) 319
+
+#~ +Stonehide Ancient // Warning Tremor | BENCH (builder temur): 6/6 flier that bounces every non-Dragon creature; a reset in a Dragon board, but it bounces Eshki too
+#~ +Wrenn and Realmbreaker | BENCH: every land taps for any colour; the fix if the triple pips misbehave

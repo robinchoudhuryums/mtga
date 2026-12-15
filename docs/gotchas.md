@@ -4004,6 +4004,26 @@ Read the cost's OBJECT, not the card's token output.
 Moved from the rule (word cap, 2026-10-23): the deck-78 land trade of 2026-09-02 was still the right
 call — the blindness to the lost ETB triggers was the problem, not the trade.
 
+**A THIRD flag was measured and declined on 2026-12-14: cards that block the owner's OWN targeting.**
+It was prompted by deck 115. Kira, Great Glass-Spinner counters the first targeting of each of your
+creatures each turn, Omo's own trigger included. The owner found the conflict in play, and no tool had
+flagged it.
+- **Side one** — cards that block or punish targeting by their OWN controller. In the 16,461-card
+  Arena pool only these qualify: Kira; Greater Auramancy (shroud on your enchantments and enchanted
+  creatures); and Phantasmal Image / Shieldback, which are sacrificed when targeted and so hurt only if
+  you target them. Treacherous Blessing and Helix Pinnacle are self-only.
+- **Look-alikes that do NOT conflict:** Frost Titan, Diffusion Sliver, Reidane and Species 8472 read
+  only an opponent's targeting. Each was read by hand.
+- **Roster:** 0 decks hold any of them; the only case ever was deck 115's Kira, cut the same day.
+- **Side two** — the deck targeting its own creatures (equipment, auras, pumps, "target creature you
+  control") — is near-universal: 154 of 156 decks, median 5, p90 14.
+
+It cleared the pre-registered bar only on paper: 1 of 1 precise, and it caught Kira. That is n=1 over a
+two-card family, and because side two is near-universal the flag would fire on essentially any deck
+adding one of these cards. It would restate the card's own text with a count attached. The owner
+declined it. **Read the card's text when adding Kira or Greater Auramancy.** That is the whole remedy.
+Record: `.cycle/blocks/11-tooling-plan-dec-E-declined.md`.
+
 ## [G-43] Grade a modal / split / adventure card by the FACE YOU CAST, not the half you want
 
 **Grade a modal / split / adventure card by the FACE YOU CAST, not the half you want.**

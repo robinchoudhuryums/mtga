@@ -82,6 +82,16 @@
 #: notes: trigger to resolve BEFORE Animosity's, or the pumped tokens leave its power-2 count).
 #: notes: Lands (white was short, 17 vs R 23 / B 21): -Razortrap Gorge +Mana Confluence, -Mountain +Dalkovan
 #: notes: Encampment (its {2}{W} attack Warriors feed Animosity and the death payoffs), -Mountain +Plains -> W 20 / B 21 / R 21.
+#: notes: Folded from the isshin pile analysis (2026-12-14): the number that decides a card here is ATTACK TRIGGERS — grade one at twice its printed trigger, and read the cadence: "whenever a creature you control attacks" fires per attacker (the highest ceiling on a wide board), "whenever ~ attacks" and "whenever you attack" once per combat.
+#: notes: Keyword attack triggers live in REMINDER text (firebending, exalted, battle cry, mobilize, melee, myriad, mentor, training), so a reminder-stripped `pool.py --regex` sweep misses them (it missed Loyal Fire Sage); sweep with `--regex-raw`. Exert, saddle and crew are costs, not triggers. A doubled grant that can pick a new subject does stack (Silver Sable can target two different modified creatures).
+#: notes: Every extra-combat card that is an attack trigger (Aurelia, Raph & Leo, Raiyuu, Genji Glove) is TWO extra combats under Isshin. Rules flag: Combat Celebrant's extra combat is a reflexive trigger off EXERT, and whether Isshin doubles it is unconfirmed — do not count on two.
+#: notes: The ATTACKS-ALONE line (Raiyuu, Imperial Blademaster, exalted) pulls against go-wide, and `targets` flags the conflict. Raiyuu earns it (a lone first combat buys two extra combats); Blademaster did not, and Dauntless Veteran (team +1/+1 per attack, doubled) is the go-wide replacement.
+#: notes: A Samurai Voltron variant (Raiyuu, Blademaster, Seifer, Team Avatar, Genji Glove, Gilgamesh, Spy Kit) was noted, not recommended.
+#: notes: Djeru and Hazoret's doubled attack casts up to two free LEGENDARY creatures from two looks at six, so its value is the legend count (~25 of 99 finds ~3 in twelve cards); recount after cutting legends.
+#: notes: Tool misreads here: at draft the classifier scored no card advantage for impulse from the opponent's library or free casts off the top (Locke, Cosmic Cube, Daredevil, Black Cat, Outrageous Robbery), so read the card-advantage count as low; `screen` returned 0 KEY verdicts on the whole pile because nothing models Isshin's doubling, so its silence is not a verdict.
+#: notes: BENCH from the fits sweep, for a slot that frees up: Fear of Missing Out (its doubled first-attack trigger is two extra combats at delirium), Dawnsire, Funeral Room, Tannuk, Full Throttle, Popular Egotist, Dalkovan Outrider, Pitiless Plunderer, Havoc Jester, Anim Pakal, The Meathook Massacre, Rabble Rousing; Mabel, Valley Hero and Marshal of the Lost were benched by the 2026-11-27 package.
+#: notes: If discard ever returns as a strand, the version Isshin pays for is ATTACK-triggered discard (Cool but Rude, Null Group Biological Assets, Adventurer's Airship, Green Goblin Revenant, Azula Ruthless Firebender, Burning-Tree Vandal, Reckless Detective, Contract Hero) — the other outlets got nothing from him, and the 2026-11-27 refocus cut them.
+#: notes: Open: the deck has no `#: tier:` letter yet — the owner's call.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Isshin, Two Heavens as One (NEO) 224

@@ -231,6 +231,7 @@ hole in the doc as you find it and keep reading.
 ## Stage 5 — The doc skeleton
 
 ```markdown
+<!-- status: OPEN deck=<id> since=<YYYY-MM-DD> -->
 # <pile> — analysis (TEMPORARY working doc)
 
 **Status: IN PROGRESS.** Delete once the swaps land and the findings are folded into the
@@ -265,7 +266,11 @@ the ranking cannot see it.
 
 1. Present the consolidated plan and get the user's picks. **Propose, do not apply.**
 2. Applying is `/apply-changes`; drafting a variant the pile surfaced is `/draft-deck`.
-3. Once the swaps land, fold the durable findings into the deck files' `#: notes:` and
+3. **Keep the first line current** — `<!-- status: STATE deck=<id> since=<date> -->`, STATE one
+   of OPEN / AWAITING-OWNER / DRAFTED / DONE (it is what `check_all` and
+   `python3 scripts/cycle_docs.py --due` read; the prose Status line is for people). Set
+   DRAFTED when a deck is written from the pile, DONE when the owner's picks have landed.
+   Once the swaps land, fold the durable findings into the deck files' `#: notes:` and
    **delete the working doc** — a temporary file left behind reads as live guidance.
 4. **Show the pile on a page.** Confirm the project first —
    `python3 scripts/builder.py check <slug>` (every card resolves, sits on a pile, and has a
@@ -292,7 +297,10 @@ the ranking cannot see it.
    with the ArtifactData tool (`action: "list"`, `collection: "picks"`, `out_dir:
    <scratchpad>/board-db`; doc id = card-name slug; `picks` ⊂ add<KEY> / cut<KEY> /
    prot<KEY> / unprot<KEY> / bench<KEY> / out<KEY>, plus `pair`, `note`, `own`, `hid`; a legacy
-   deck-less `bench` / `out` reads as every deck the card is not being added to). Then
+   deck-less `bench` / `out` reads as every deck the card is not being added to). **Save the
+   `list` RESULT's file listing — the lines ending `version N` — as
+   `<scratchpad>/board-db/versions.txt`**: the dumped files carry no versions, and `suggest` /
+   `apply --apply` refuse to write to an existing record without one. Then
    `python3 scripts/builder.py apply <slug> --db <scratchpad>/board-db` prints the checked
    plan: swaps, unpaired adds and cuts, protect changes and bench lines, with every pick the
    deck already shows skipped as applied. Show it to the owner; a pick is a REQUEST, and only

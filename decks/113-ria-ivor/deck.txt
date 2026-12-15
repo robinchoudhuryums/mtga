@@ -1,0 +1,137 @@
+#: name: Ria Ivor — Mite Legion
+#: format: Historic Brawl
+#: colors: WB
+#: commander: Ria Ivor, Bane of Bladehold
+#: plan: aggro
+#: archetype: Go-wide Phyrexian Mites. Ria Ivor turns one big evasive hit each combat into that many 1/1 Phyrexian Mite
+#: archetype: tokens with toxic (Skrelv, Rogue's Passage and the fliers make the hit connect), and token doublers multiply
+#: archetype: them: Mondrak, Elspeth Storm Slayer, Exalted Sunborn, and Ojer Taq tripling. Every Mite is a Phyrexian
+#: archetype: artifact creature that enters and dies, so Essence of Orthodoxy incubates per Mite, Elesh Norn Mother of
+#: archetype: Machines doubles the entering triggers (Kambal, Wispdrinker, Elas il-Kor), Cathars' Crusade and the
+#: archetype: anthems (Elesh Norn Grand Cenobite, Intangible Virtue, Grafted Butcher, Chronicle of Victory naming Phyrexian) grow the swarm,
+#: archetype: and the death payoffs (Liliana Dreadhorde General, Vraan, Teysa, Drivnod, Elenda, Vito) cash it in. Two
+#: archetype: clocks from one board: combat damage and poison. DISTINCT from the roster's other W/B decks: the Mite
+#: archetype: engine and the Phyrexian token payoffs are its own.
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 18, card advantage 8)
+#: protect: Skrelv, Defector Mite; Mondrak, Glory Dominus; Elesh Norn, Mother of Machines; Essence of Orthodoxy
+#: notes: 2026-12-07 drafted from the owner's Ria Ivor pile (.cycle/ria-analysis.md; board builds/ria) plus outside cards:
+#: notes: Liliana Dreadhorde General, Elspeth Storm Slayer, Exalted Sunborn, Infernal Grasp, Vanishing Verse, Intangible
+#: notes: Virtue, Talisman of Hierarchy, Rogue's Passage, Ojer Taq, Cathars' Crusade, Mirrex, Arcane Signet, Patchwork Banner.
+#: notes: 2026-12-07 round 1 (owner board marks): −Skithiryx +Kinzu of the Bleak Coven; −Phyrexian Awakening +Athreos,
+#: notes: God of Passage; −Talisman of Hierarchy +Black Market Connections; −Arcane Signet +Mox Amber; −Progenitor Exarch
+#: notes: +Ashnod's Altar; −Blade Splicer +Pitiless Plunderer. Ramp now converts Mites into mana (Altar, Plunderer) beside
+#: notes: Amber, Black Market Connections, Patchwork Banner and Phyrexian Tower. Pearl Collector passed (one-time Mox Pearl).
+#: notes: 2026-12-07/08 rounds 2-5 (owner board marks): −Sculpted Perfection +Concerted Effort; −Syr Vondam Sunstar
+#: notes: Exemplar +Drana and Linvala; −Hardened Tactician +Niv-Mizzet Ghost Counsel; −Syr Vondam the Lucent +Vraska
+#: notes: Betrayal's Sting; −Ashnod's Altar +Tomik; −Phyrexian Fleshgorger +Rodolf; −Seething Skitter-Priest +Phyrexian
+#: notes: Obliterator, then −Obliterator +Gul Dukat; −Basilica Shepherd +Skithiryx; −Charge of the Mites +Sunfall;
+#: notes: −Patchwork Banner +Chronicle of Victory (name Phyrexian; also the team's trample source for Concerted Effort).
+#: notes: Lifegain engine: Niv-Mizzet draws, Rodolf reanimates and Gul Dukat doubles life loss; order Dukat before Rodolf.
+#: notes: 2026-12-08: −Annex Sentry +Breach the Multiverse (with Chronicle naming Phyrexian, Breach makes the whole team Phyrexian).
+#: notes: 2026-12-08 manabase: −Ancient Den +Caves of Koilos; −Great Arashin City +Concealed Courtyard; −Plains +Isolated Chapel; −Swamp +Brightclimb Pathway (sources W 21→23, B 22→24). Optional next: −Rogue's Passage +Silent Clearing.
+
+# Commander
+1 Ria Ivor, Bane of Bladehold (ONE) 214
+
+# Creatures
+1 Skrelv, Defector Mite (ONE) 33
+1 Elesh Norn // The Argent Etchings (MOM) 12
+1 Mondrak, Glory Dominus (ONE) 23
+1 Elesh Norn, Mother of Machines (ONE) 10
+1 Essence of Orthodoxy (MOM) 323
+1 Elesh Norn, Grand Cenobite (MUL) 3
+1 Gul Dukat, Colonial Prefect (TRK) 113
+1 Aron, Benalia's Ruin (DMU) 193
+1 Elas il-Kor, Sadistic Pilgrim (DMU) 198
+1 Mite Overseer (ONE) 404
+1 Skithiryx, the Blight Dragon (MAR) 22
+1 Metastatic Evangel (MH3) 35
+1 Phyrexian Vindicator (ONE) 27
+1 Grafted Butcher (MOM) 109
+1 Vraan, Executioner Thane (ONE) 114
+1 Gix, Yawgmoth Praetor (BRO) 95
+1 Drivnod, Carnage Dominus (ONE) 90
+1 Massacre Wurm (FDN) 714
+1 Rodolf Duskbringer (J25) 482
+1 Niv-Mizzet, Ghost Counsel (FRC) 10
+1 Kambal, Profiteering Mayor (OTJ) 211
+1 Baron Bertram Graywater (OTJ) 195
+1 Elenda, the Dusk Rose (RIX) 157
+1 Teysa Karlov (RNA) 212
+1 Wispdrinker Vampire (MKM) 243
+1 Vito, Fanatic of Aclazotz (LCI) 243
+1 Drana and Linvala (MOM) 222
+1 Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight (ECL) 13
+1 Pitiless Plunderer (J25) 476
+1 Shaile, Dean of Radiance (STX) 158
+1 Arvad, Weatherlight Smuggler (YDMU) 20
+1 Ayli, Eternal Pilgrim (FDN) 652
+1 Kinzu of the Bleak Coven (ONE) 406
+1 Exalted Sunborn (EOE) 15
+1 Ojer Taq, Deepest Foundation // Temple of Civilization (LCI) 26
+1 Athreos, God of Passage (PIO) 303
+1 Tomik, Wielder of Law (MKM) 431
+
+# Noncreature spells
+1 Concerted Effort (MAR) 42
+1 Infested Fleshcutter (ONE) 17
+1 Skrelv's Hive (ONE) 34
+1 Sunfall (MOM) 40
+1 Despark (WAR) 190
+1 Dire Tactics (IKO) 183
+1 Invasion of New Capenna // Holy Frazzle-Cannon (MOM) 238
+1 Rite of Oblivion (MID) 237
+1 Anguished Unmaking (OTP) 35
+1 Kaya, Geist Hunter (VOW) 240
+1 Legions to Ashes (BRO) 215
+1 Kaya the Inexorable (KHM) 218
+1 Borg Cube (TRK) 227
+1 White Sun's Twilight (ONE) 38
+1 Mox Amber (DOM) 224
+1 Chronicle of Victory (ECL) 253
+1 Liliana, Dreadhorde General (FDN) 176
+1 Elspeth, Storm Slayer (TDM) 11
+1 Infernal Grasp (MID) 107
+1 Vanishing Verse (STX) 244
+1 Intangible Virtue (WOT) 6
+1 Black Market Connections (HBG) 145
+1 Cathars' Crusade (JMP) 95
+1 Vraska, Betrayal's Sting (ONE) 115
+1 Breach the Multiverse (MOM) 94
+
+# Lands
+1 Rogue's Passage (HOC) 212
+1 Phyrexian Tower (MH3) 303
+1 Bleachbone Verge (DFT) 250
+1 Godless Shrine (EOE) 254
+1 Prismatic Vista (SPG) 38
+1 Fabled Passage (BLB) 252
+1 Command Tower (FRC) 22
+1 Mana Confluence (EOS) 25
+1 Reflecting Pool (FRC) 23
+1 Concealed Courtyard (OTJ) 268
+1 Realm of Koh (TLA) 276
+1 Dalkovan Encampment (TDM) 253
+1 Abandoned Air Temple (TLA) 263
+1 Ifnir Deadlands (AKR) 302
+1 Caves of Koilos (DMU) 244
+1 Scoured Barrens (M21) 250
+9 Plains (TRK) 318
+1 Isolated Chapel (DOM) 241
+9 Swamp (TRK) 321
+1 Brightclimb Pathway // Grimclimb Pathway (ZNR) 259
+1 Mirrex (ONE) 254
+
+#~ +Bloated Processor | BENCH (builder ria): benched on the board
+#~ +Compleated Huntmaster | BENCH (builder ria): benched on the board
+#~ +Divine Visitation | BENCH (builder ria): benched on the board
+#~ +Gideon Blackblade | BENCH (builder ria): benched on the board
+#~ +Kambal, Consul of Allocation | BENCH (builder ria): benched on the board
+#~ +Norn's Fetchling | BENCH (builder ria): benched on the board
+#~ +Norn's Inquisitor | BENCH (builder ria): benched on the board
+#~ +Jawbone Duelist | BENCH (builder ria): benched on the board
+#~ +Phyrexian Awakening | BENCH (builder ria): benched on the board
+#~ +Progenitor Exarch | BENCH (builder ria): benched on the board
+#~ +Sinew Dancer | BENCH (builder ria): benched on the board
+#~ +Terror of Towashi | BENCH (builder ria): benched on the board
+#~ +The Meathook Massacre | BENCH (builder ria): benched on the board

@@ -1,0 +1,1453 @@
+{
+ "Advanced Floral Invocations": [],
+ "Aftermath Analyst": [],
+ "Akawalli, the Seething Tower": [],
+ "Alesha, Who Laughs at Fate": [],
+ "Ancient Brass Dragon": [],
+ "Arcane Signet": [
+  {
+   "a": "Dan Murayama Scott",
+   "art": "https://cards.scryfall.io/art_crop/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.jpg?1783932545",
+   "cn": "331",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.jpg?1783932545",
+   "r": "C",
+   "set": "ELD",
+   "sn": "Throne of Eldraine",
+   "y": "2019"
+  },
+  {
+   "a": "Randy Gallegos",
+   "art": "https://cards.scryfall.io/art_crop/front/4/e/4e92354d-c203-41e1-822d-8263fadd9eb3.jpg?1783915904",
+   "cn": "273",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/e/4e92354d-c203-41e1-822d-8263fadd9eb3.jpg?1783915904",
+   "r": "C",
+   "set": "LTC",
+   "sn": "Tales of Middle-earth Commander",
+   "y": "2023"
+  },
+  {
+   "a": "Shane Beresford",
+   "art": "https://cards.scryfall.io/art_crop/front/8/9/89ac0b50-8c64-46b0-b670-cd2321153502.jpg?1783904750",
+   "cn": "315",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/9/89ac0b50-8c64-46b0-b670-cd2321153502.jpg?1783904750",
+   "r": "R",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  },
+  {
+   "a": "Josu Solano",
+   "art": "https://cards.scryfall.io/art_crop/front/c/6/c6b6117c-faab-4bbb-b851-07bd8061ef03.jpg?1789644435",
+   "cn": "20",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/6/c6b6117c-faab-4bbb-b851-07bd8061ef03.jpg?1789644435",
+   "r": "U",
+   "set": "FRC",
+   "sn": "Reality Fracture Commander",
+   "y": "2026"
+  }
+ ],
+ "Archpriest of Shadows": [],
+ "Ashnod's Altar": [
+  {
+   "a": "Greg Staples",
+   "art": "https://cards.scryfall.io/art_crop/front/0/f/0f2d0ee5-3173-4a03-be45-2fe9ea49cdc3.jpg?1783919799",
+   "cn": "4",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/f/0f2d0ee5-3173-4a03-be45-2fe9ea49cdc3.jpg?1783919799",
+   "r": "R",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  },
+  {
+   "a": "Greg Staples",
+   "art": "https://cards.scryfall.io/art_crop/front/6/8/6851553c-641d-4015-9fab-a9b235a155fa.jpg?1783919773",
+   "cn": "67",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/8/6851553c-641d-4015-9fab-a9b235a155fa.jpg?1783919773",
+   "r": "R",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  }
+ ],
+ "Assassin's Trophy": [
+  {
+   "a": "Seb McKinnon",
+   "art": "https://cards.scryfall.io/art_crop/front/9/0/906b6e99-128f-4c11-8daf-16099d35b0d4.jpg?1783934143",
+   "cn": "152",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/0/906b6e99-128f-4c11-8daf-16099d35b0d4.jpg?1783934143",
+   "r": "R",
+   "set": "GRN",
+   "sn": "Guilds of Ravnica",
+   "y": "2018"
+  },
+  {
+   "a": "Dmitry Burmak",
+   "art": "https://cards.scryfall.io/art_crop/front/e/d/ed6c7d29-71b4-4134-b591-5598f479d592.jpg?1783912858",
+   "cn": "187",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/d/ed6c7d29-71b4-4134-b591-5598f479d592.jpg?1783912858",
+   "r": "R",
+   "set": "MKM",
+   "sn": "Murders at Karlov Manor",
+   "y": "2024"
+  }
+ ],
+ "Attuned Hunter": [],
+ "Avatar Destiny": [],
+ "Ayara, Widow of the Realm // Ayara, Furnace Queen": [],
+ "Back for More": [
+  {
+   "a": "Daarken",
+   "art": "https://cards.scryfall.io/art_crop/front/3/f/3fc7210c-da23-4cec-9195-4de75587f40f.jpg?1783931029",
+   "cn": "177",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/f/3fc7210c-da23-4cec-9195-4de75587f40f.jpg?1783931029",
+   "r": "U",
+   "set": "IKO",
+   "sn": "Ikoria: Lair of Behemoths",
+   "y": "2020"
+  },
+  {
+   "a": "Florey",
+   "art": "https://cards.scryfall.io/art_crop/front/f/5/f55e5aca-b6fe-4b2f-9943-568f4d1704ca.jpg?1783911718",
+   "cn": "36",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/5/f55e5aca-b6fe-4b2f-9943-568f4d1704ca.jpg?1783911718",
+   "r": "U",
+   "set": "OTP",
+   "sn": "Breaking News",
+   "y": "2024"
+  }
+ ],
+ "Badgermole Cub": [],
+ "Badlands Revival": [],
+ "Bayou Groff": [],
+ "Blastoneuron": [],
+ "Blighted Nightmare": [],
+ "Blightreaper Thallid // Blightsower Thallid": [],
+ "Blooming Cactusfolk": [],
+ "Body Launderer": [],
+ "Bringer of the Last Gift": [],
+ "Bristly Bill, Spine Sower": [
+  {
+   "a": "Daniel Zrom",
+   "art": "https://cards.scryfall.io/art_crop/front/5/2/52eef0d6-24b7-40b7-8403-e8e863d0cd55.jpg?1783911810",
+   "cn": "157",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/2/52eef0d6-24b7-40b7-8403-e8e863d0cd55.jpg?1783911810",
+   "r": "M",
+   "set": "OTJ",
+   "sn": "Outlaws of Thunder Junction",
+   "y": "2024"
+  },
+  {
+   "a": "Eddie Holly",
+   "art": "https://cards.scryfall.io/art_crop/front/9/8/9845bd74-326f-4506-87f9-ead7d2fa6cfa.jpg?1792507751",
+   "cn": "15",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/8/9845bd74-326f-4506-87f9-ead7d2fa6cfa.jpg?1792507751",
+   "r": "M",
+   "set": "SDS",
+   "sn": "Stardates",
+   "y": "2026"
+  }
+ ],
+ "Cactusfolk Sureshot": [],
+ "Cankerbloom": [],
+ "Carnage, Crimson Chaos": [],
+ "Carnivorous Canopy": [],
+ "Cauldron Familiar": [],
+ "Chalk Outline": [],
+ "Charforger": [],
+ "Churning Reservoir": [],
+ "Cinderslash Ravager": [],
+ "Contagion Engine": [],
+ "Coram, the Undertaker": [],
+ "Cryptolith Rite": [],
+ "Culling Ritual": [
+  {
+   "a": "Lorenzo Mastroianni",
+   "art": "https://cards.scryfall.io/art_crop/front/8/f/8f6f91d3-cc07-4a42-99a0-5fb83b29cc25.jpg?1783927321",
+   "cn": "172",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/f/8f6f91d3-cc07-4a42-99a0-5fb83b29cc25.jpg?1783927321",
+   "r": "R",
+   "set": "STX",
+   "sn": "Strixhaven: School of Mages",
+   "y": "2021"
+  },
+  {
+   "a": "Lenka Šimečková",
+   "art": "https://cards.scryfall.io/art_crop/front/2/b/2bcd7858-7ae6-4419-bc58-a5c133c97577.jpg?1783903915",
+   "cn": "62",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/2/b/2bcd7858-7ae6-4419-bc58-a5c133c97577.jpg?1783903915",
+   "r": "R",
+   "set": "SOA",
+   "sn": "Secrets of Strixhaven Mystical Archive",
+   "y": "2026"
+  }
+ ],
+ "Daemogoth Titan": [],
+ "Daemogoth Woe-Eater": [],
+ "Darigaaz Reincarnated": [],
+ "Darigaaz, Shivan Champion": [],
+ "Darklight Phoenix": [],
+ "Deadly Dispute": [
+  {
+   "a": "Irina Nordsol",
+   "art": "https://cards.scryfall.io/art_crop/front/7/3/7373fe95-ad1c-44b9-8c7f-464ce8cbffc6.jpg?1783926501",
+   "cn": "94",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/3/7373fe95-ad1c-44b9-8c7f-464ce8cbffc6.jpg?1783926501",
+   "r": "C",
+   "set": "AFR",
+   "sn": "Adventures in the Forgotten Realms",
+   "y": "2021"
+  },
+  {
+   "a": "Cristi Balanescu",
+   "art": "https://cards.scryfall.io/art_crop/front/a/7/a788df2d-75e7-4a3b-a046-7e264e40cbfa.jpg?1783908834",
+   "cn": "115",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/7/a788df2d-75e7-4a3b-a046-7e264e40cbfa.jpg?1783908834",
+   "r": "C",
+   "set": "J25",
+   "sn": "Foundations Jumpstart",
+   "y": "2024"
+  },
+  {
+   "a": "Airi Yoshioka",
+   "art": "https://cards.scryfall.io/art_crop/front/a/4/a4e0b297-6d33-4e2b-b497-aa952dcf2141.jpg?1783906385",
+   "cn": "33",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/4/a4e0b297-6d33-4e2b-b497-aa952dcf2141.jpg?1783906385",
+   "r": "U",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  },
+  {
+   "a": "Mark Brooks",
+   "art": "https://cards.scryfall.io/art_crop/front/e/0/e0f658ff-323e-4e32-beaa-1d5753b4f081.jpg?1783903315",
+   "cn": "64",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/0/e0f658ff-323e-4e32-beaa-1d5753b4f081.jpg?1783903315",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  },
+  {
+   "a": "John Thacker",
+   "art": "https://cards.scryfall.io/art_crop/front/d/8/d86fa72c-25c1-43ef-9cb0-fe76f7568ed3.jpg?1783903013",
+   "cn": "794",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/8/d86fa72c-25c1-43ef-9cb0-fe76f7568ed3.jpg?1783903013",
+   "r": "C",
+   "set": "MSC",
+   "sn": "Marvel Super Heroes Commander",
+   "y": "2026"
+  }
+ ],
+ "Deathbonnet Sprout // Deathbonnet Hulk": [],
+ "Defiled Crypt // Cadaver Lab": [],
+ "Desperate Plea": [],
+ "Dina, Essence Brewer": [],
+ "Dina, Soul Steeper": [
+  {
+   "a": "Chris Rahn",
+   "art": "https://cards.scryfall.io/art_crop/front/9/c/9cd2b567-0cf7-4441-b3ce-e31141dd91c8.jpg?1783927318",
+   "cn": "178",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/c/9cd2b567-0cf7-4441-b3ce-e31141dd91c8.jpg?1783927318",
+   "r": "U",
+   "set": "STX",
+   "sn": "Strixhaven: School of Mages",
+   "y": "2021"
+  },
+  {
+   "a": "Benjamin Ee",
+   "art": "https://cards.scryfall.io/art_crop/front/8/d/8d07b9f4-7a92-41ee-bdd8-2c8dbe247ac5.jpg?1783916865",
+   "cn": "37",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/d/8d07b9f4-7a92-41ee-bdd8-2c8dbe247ac5.jpg?1783916865",
+   "r": "U",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
+ "Diregraf Rebirth": [],
+ "Disa the Restless": [],
+ "Distracted Botanist": [],
+ "Doubling Season": [
+  {
+   "a": "Eva Eskelinen",
+   "art": "https://cards.scryfall.io/art_crop/front/c/7/c7d7db76-0a0c-444f-96f1-559838450549.jpg?1783914920",
+   "cn": "52",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/7/c7d7db76-0a0c-444f-96f1-559838450549.jpg?1783914920",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Kemonomichi",
+   "art": "https://cards.scryfall.io/art_crop/front/6/d/6d545e9d-3b8e-44f5-8b4e-d8573ecc5819.jpg?1783914909",
+   "cn": "81",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/d/6d545e9d-3b8e-44f5-8b4e-d8573ecc5819.jpg?1783914909",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Chuck Lukacs",
+   "art": "https://cards.scryfall.io/art_crop/front/f/2/f2c4f80e-84a0-463b-82c3-5c6503809351.jpg?1783909062",
+   "cn": "216",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/2/f2c4f80e-84a0-463b-82c3-5c6503809351.jpg?1783909062",
+   "r": "M",
+   "set": "FDN",
+   "sn": "Foundations",
+   "y": "2024"
+  },
+  {
+   "a": "Kevin Eastman",
+   "art": "https://cards.scryfall.io/art_crop/front/8/c/8c2d6fde-5c3b-48c3-828c-832f00570824.jpg?1783904178",
+   "cn": "11",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/c/8c2d6fde-5c3b-48c3-828c-832f00570824.jpg?1783904178",
+   "r": "M",
+   "set": "PZA",
+   "sn": "Teenage Mutant Ninja Turtles Source Material",
+   "y": "2026"
+  }
+ ],
+ "Dr. Leonard \"Bones\" McCoy": [],
+ "Drana, the Last Bloodchief": [],
+ "Dredger's Insight": [],
+ "Drown in Ichor": [],
+ "Ecological Appreciation": [],
+ "Eddie Brock": [],
+ "Elven Chorus": [
+  {
+   "a": "Anato Finnstark",
+   "art": "https://cards.scryfall.io/art_crop/front/6/1/616cfb94-3faf-44fe-bf04-e90643765e48.jpg?1783916271",
+   "cn": "160",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/1/616cfb94-3faf-44fe-bf04-e90643765e48.jpg?1783916271",
+   "r": "R",
+   "set": "LTR",
+   "sn": "The Lord of the Rings: Tales of Middle-earth",
+   "y": "2023"
+  },
+  {
+   "a": "Stephen L. Walsh",
+   "art": "https://cards.scryfall.io/art_crop/front/c/e/ceb93bf0-ed21-4963-b87b-1b5b76ca5b1a.jpg?1784894997",
+   "cn": "26",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/e/ceb93bf0-ed21-4963-b87b-1b5b76ca5b1a.jpg?1784894997",
+   "r": "M",
+   "set": "HOC",
+   "sn": "The Hobbit Eternal",
+   "y": "2026"
+  }
+ ],
+ "Elvish Elegy": [],
+ "Emperor of Bones": [],
+ "Enduring Vitality": [],
+ "Etali, Primal Conqueror // Etali, Primal Sickness": [],
+ "Evereth, Viceroy of Plunder": [],
+ "Evolution Sage": [],
+ "Evolving Adaptive": [],
+ "Expand the Sphere": [],
+ "Fanatic of Rhonas": [],
+ "Fang, Fearless l'Cie": [],
+ "Farseek": [
+  {
+   "a": "Yusuke Mogi",
+   "art": "https://cards.scryfall.io/art_crop/front/f/3/f36f237f-6b44-4513-ba5d-fe6b4936f78e.jpg?1783906380",
+   "cn": "45",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/3/f36f237f-6b44-4513-ba5d-fe6b4936f78e.jpg?1783906380",
+   "r": "U",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  },
+  {
+   "a": "Rimas Valeikis",
+   "art": "https://cards.scryfall.io/art_crop/front/5/9/598f6334-4baf-4f9a-a70c-0cc1e8af68c9.jpg?1783903006",
+   "cn": "815",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/9/598f6334-4baf-4f9a-a70c-0cc1e8af68c9.jpg?1783903006",
+   "r": "C",
+   "set": "MSC",
+   "sn": "Marvel Super Heroes Commander",
+   "y": "2026"
+  }
+ ],
+ "Ferrafor, Young Yew": [],
+ "Fiend Artisan": [
+  {
+   "a": "Yigit Koroglu",
+   "art": "https://cards.scryfall.io/art_crop/front/6/c/6cd9d800-6d31-42e2-87d2-772db0ff95ed.jpg?1783931012",
+   "cn": "220",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/c/6cd9d800-6d31-42e2-87d2-772db0ff95ed.jpg?1783931012",
+   "r": "M",
+   "set": "IKO",
+   "sn": "Ikoria: Lair of Behemoths",
+   "y": "2020"
+  },
+  {
+   "a": "Carl Critchlow",
+   "art": "https://cards.scryfall.io/art_crop/front/5/0/50a31dde-29b0-4c6f-b345-ae3c984cd1c7.jpg?1783908593",
+   "cn": "83",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/0/50a31dde-29b0-4c6f-b345-ae3c984cd1c7.jpg?1783908593",
+   "r": "M",
+   "set": "SPG",
+   "sn": "Special Guests",
+   "y": "2024"
+  }
+ ],
+ "Fire Nation Salvagers": [],
+ "Forgehammer Centurion": [],
+ "Fungal Rebirth": [],
+ "Ghost Vacuum": [],
+ "Gitrog, Horror of Zhava": [],
+ "Gix, Yawgmoth Praetor": [
+  {
+   "a": "Anna Podedworna",
+   "art": "https://cards.scryfall.io/art_crop/front/2/c/2c76f7e0-37e7-4e87-93a3-a25ba0674645.jpg?1783920090",
+   "cn": "95",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/c/2c76f7e0-37e7-4e87-93a3-a25ba0674645.jpg?1783920090",
+   "r": "M",
+   "set": "BRO",
+   "sn": "The Brothers' War",
+   "y": "2022"
+  },
+  {
+   "a": "SUEMI Jun",
+   "art": "https://cards.scryfall.io/art_crop/front/f/1/f1de9d89-4cbf-453b-ab6d-88090bd7a204.jpg?1783906384",
+   "cn": "35",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/1/f1de9d89-4cbf-453b-ab6d-88090bd7a204.jpg?1783906384",
+   "r": "M",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  }
+ ],
+ "Glissa Sunslayer": [],
+ "Glissa, Herald of Predation": [],
+ "Goblin Bombardment": [
+  {
+   "a": "Shafer Brown",
+   "art": "https://cards.scryfall.io/art_crop/front/e/9/e92af114-ad34-4106-a7fa-5676dbcd4960.jpg?1783914925",
+   "cn": "43",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/9/e92af114-ad34-4106-a7fa-5676dbcd4960.jpg?1783914925",
+   "r": "R",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Dave Kendall",
+   "art": "https://cards.scryfall.io/art_crop/front/9/7/975852c7-9759-4ab5-83d0-4655585aef52.jpg?1783905421",
+   "cn": "23",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/7/975852c7-9759-4ab5-83d0-4655585aef52.jpg?1783905421",
+   "r": "R",
+   "set": "OMB",
+   "sn": "Through the Omenpaths Bonus Sheet",
+   "y": "2025"
+  },
+  {
+   "a": "John Romita Sr.",
+   "art": "https://cards.scryfall.io/art_crop/front/7/e/7ebd1f51-2db6-4c3f-95cb-8035a410a8e8.jpg?1783905386",
+   "cn": "23",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/e/7ebd1f51-2db6-4c3f-95cb-8035a410a8e8.jpg?1783905386",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2025"
+  }
+ ],
+ "Gorma, the Gullet": [],
+ "Grafted Butcher": [],
+ "Grim Reaper's Scythe": [],
+ "Grist, Voracious Larva": [],
+ "Grist, Voracious Larva // Grist, the Plague Swarm": [],
+ "Grist, the Hunger Tide": [],
+ "Gulping Scraptrap": [],
+ "Gyox, Brutal Carnivora": [],
+ "Haunt of the Dead Marshes": [],
+ "Haunting Voyage": [
+  {
+   "a": "Ryan Yee",
+   "art": "https://cards.scryfall.io/art_crop/front/2/a/2ac5bca0-35fe-47be-a78c-d5eac68a3bfa.jpg?1783928246",
+   "cn": "98",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/a/2ac5bca0-35fe-47be-a78c-d5eac68a3bfa.jpg?1783928246",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Randy Vargas",
+   "art": "https://cards.scryfall.io/art_crop/front/7/e/7e0fb42a-9faf-4873-bf46-c80af7d34934.jpg?1783928157",
+   "cn": "296",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/e/7e0fb42a-9faf-4873-bf46-c80af7d34934.jpg?1783928157",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
+ "Hearthhull, the Worldseed": [],
+ "Herd Heirloom": [],
+ "Hollowmurk Siege": [],
+ "Hologram Stalker": [],
+ "Icetill Explorer": [],
+ "Ichor Shade": [],
+ "Ignoble Hierarch": [],
+ "Incubation Sac": [],
+ "Infernal Grasp": [
+  {
+   "a": "Naomi Baker",
+   "art": "https://cards.scryfall.io/art_crop/front/1/7/17824929-f131-4b8d-addb-66c25323155e.jpg?1783925615",
+   "cn": "107",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/7/17824929-f131-4b8d-addb-66c25323155e.jpg?1783925615",
+   "r": "U",
+   "set": "MID",
+   "sn": "Innistrad: Midnight Hunt",
+   "y": "2021"
+  },
+  {
+   "a": "Erik Larsen & Randy Emberlin",
+   "art": "https://cards.scryfall.io/art_crop/front/8/2/82d69044-8d8c-4ae3-853e-de180f4706ca.jpg?1783905388",
+   "cn": "18",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/2/82d69044-8d8c-4ae3-853e-de180f4706ca.jpg?1783905388",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2025"
+  }
+ ],
+ "Insidious Roots": [],
+ "Invasion of Ikoria // Zilortha, Apex of Ikoria": [],
+ "Invasion of Shandalar // Leyline Surge": [],
+ "Isareth the Awakener": [
+  {
+   "a": "Jason Rainville",
+   "art": "https://cards.scryfall.io/art_crop/front/7/4/74e49567-8ad6-4ce9-a55d-4db5e0fd9532.jpg?1783934568",
+   "cn": "104",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/4/74e49567-8ad6-4ce9-a55d-4db5e0fd9532.jpg?1783934568",
+   "r": "R",
+   "set": "M19",
+   "sn": "Core Set 2019",
+   "y": "2018"
+  },
+  {
+   "a": "Hisashi Momose",
+   "art": "https://cards.scryfall.io/art_crop/front/9/a/9a129db8-e2ba-4a40-b218-e43d3b9e59f3.jpg?1783908849",
+   "cn": "68",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/a/9a129db8-e2ba-4a40-b218-e43d3b9e59f3.jpg?1783908849",
+   "r": "R",
+   "set": "J25",
+   "sn": "Foundations Jumpstart",
+   "y": "2024"
+  }
+ ],
+ "Izoni, Thousand-Eyed": [],
+ "Jet Collector": [],
+ "Kagha, Shadow Archdruid": [],
+ "Kami of Mourning": [],
+ "Kardur's Vicious Return": [],
+ "Karn's Bastion": [],
+ "Korvold, Fae-Cursed King": [],
+ "Kuldotha Cackler": [],
+ "Liliana, Dreadhorde General": [
+  {
+   "a": "Chris Rallis",
+   "art": "https://cards.scryfall.io/art_crop/front/d/7/d75ebba8-34ca-47a0-bf13-8318ad73b343.jpg?1783933442",
+   "cn": "97",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/7/d75ebba8-34ca-47a0-bf13-8318ad73b343.jpg?1783933442",
+   "r": "M",
+   "set": "WAR",
+   "sn": "War of the Spark",
+   "y": "2019"
+  },
+  {
+   "a": "Yoshitaka Amano",
+   "art": "https://cards.scryfall.io/art_crop/front/1/9/199e3667-33be-415f-8f10-1c42a78d7637.jpg?1783933441",
+   "cn": "97★",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/9/199e3667-33be-415f-8f10-1c42a78d7637.jpg?1783933441",
+   "r": "M",
+   "set": "WAR",
+   "sn": "War of the Spark",
+   "y": "2019"
+  }
+ ],
+ "Liliana, Heretical Healer // Liliana, Defiant Necromancer": [],
+ "Living End": [],
+ "Long Feng, Grand Secretariat": [],
+ "Lumra, Bellow of the Woods": [],
+ "Maelstrom Pulse": [
+  {
+   "a": "Anthony Francisco",
+   "art": "https://cards.scryfall.io/art_crop/front/8/a/8a31fdec-babb-41e4-81ed-b99c0b942189.jpg?1783931295",
+   "cn": "16",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/a/8a31fdec-babb-41e4-81ed-b99c0b942189.jpg?1783931295",
+   "r": "R",
+   "set": "HA2",
+   "sn": "Historic Anthology 2",
+   "y": "2020"
+  },
+  {
+   "a": "John Avon",
+   "art": "https://cards.scryfall.io/art_crop/front/0/1/019e8d47-a086-4e9f-8130-8c3b2dc50179.jpg?1783908910",
+   "cn": "661",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/1/019e8d47-a086-4e9f-8130-8c3b2dc50179.jpg?1783908910",
+   "r": "R",
+   "set": "FDN",
+   "sn": "Foundations",
+   "y": "2024"
+  }
+ ],
+ "Mayhem Devil": [],
+ "Mephidross Slime": [],
+ "Migloz, Maze Crusher": [],
+ "Minsc & Boo, Timeless Heroes": [],
+ "Mister Immortal": [],
+ "Molderhulk": [],
+ "Moldervine Reclamation": [],
+ "Mole Man, Moloid Master": [],
+ "Molt Tender": [],
+ "Mortality Spear": [],
+ "Mr. Orfeo, the Boulder": [
+  {
+   "a": "Daarken",
+   "art": "https://cards.scryfall.io/art_crop/front/9/7/97caaa92-2a7d-4f79-8d42-86733c902072.jpg?1783923079",
+   "cn": "204",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/7/97caaa92-2a7d-4f79-8d42-86733c902072.jpg?1783923079",
+   "r": "U",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Justin Hernandez & Alexis Hernandez",
+   "art": "https://cards.scryfall.io/art_crop/front/0/5/0524fc64-f51c-4991-9e43-da56afd28c00.jpg?1783923026",
+   "cn": "320",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/5/0524fc64-f51c-4991-9e43-da56afd28c00.jpg?1783923026",
+   "r": "U",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  }
+ ],
+ "Mycoid Resurrection": [],
+ "Nature's Lore": [],
+ "Necrogen Rotpriest": [],
+ "Nemata, Primeval Warden": [
+  {
+   "a": "Andrew Mar",
+   "art": "https://cards.scryfall.io/art_crop/front/a/d/adcd556d-351f-4faf-9456-0e47def69a69.jpg?1783921281",
+   "cn": "209",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/d/adcd556d-351f-4faf-9456-0e47def69a69.jpg?1783921281",
+   "r": "R",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  },
+  {
+   "a": "Bastien Grivet",
+   "art": "https://cards.scryfall.io/art_crop/front/7/0/706bc2aa-bc63-42b0-8735-486f80aaee17.jpg?1783921230",
+   "cn": "308",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/0/706bc2aa-bc63-42b0-8735-486f80aaee17.jpg?1783921230",
+   "r": "R",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  }
+ ],
+ "Ninja Teen": [],
+ "Nissa of Shadowed Boughs": [
+  {
+   "a": "Yongjae Choi",
+   "art": "https://cards.scryfall.io/art_crop/front/6/d/6d69f943-d474-47c0-bc6b-1b247a5dd6f3.jpg?1783929321",
+   "cn": "231",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/d/6d69f943-d474-47c0-bc6b-1b247a5dd6f3.jpg?1783929321",
+   "r": "M",
+   "set": "ZNR",
+   "sn": "Zendikar Rising",
+   "y": "2020"
+  },
+  {
+   "a": "David Rapoza",
+   "art": "https://cards.scryfall.io/art_crop/front/d/a/dabac59d-8319-417e-9cd5-e4ee59b2e5f2.jpg?1783929295",
+   "cn": "283",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/d/a/dabac59d-8319-417e-9cd5-e4ee59b2e5f2.jpg?1783929295",
+   "r": "M",
+   "set": "ZNR",
+   "sn": "Zendikar Rising",
+   "y": "2020"
+  }
+ ],
+ "Nissa, Voice of Zendikar": [],
+ "Nog, Ambitious Cadet": [],
+ "Ognis, the Dragon's Lash": [
+  {
+   "a": "Andreas Zafiratos",
+   "art": "https://cards.scryfall.io/art_crop/front/6/3/636058c3-bacc-4a66-8988-832ab0cc9be6.jpg?1783923075",
+   "cn": "210",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/3/636058c3-bacc-4a66-8988-832ab0cc9be6.jpg?1783923075",
+   "r": "R",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Shawn Pagels",
+   "art": "https://cards.scryfall.io/art_crop/front/1/2/1279e32d-2921-41e1-9783-7cd4391a2eb7.jpg?1783923023",
+   "cn": "325",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/1/2/1279e32d-2921-41e1-9783-7cd4391a2eb7.jpg?1783923023",
+   "r": "R",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  }
+ ],
+ "Orcus, Prince of Undeath": [],
+ "Parallel Lives": [
+  {
+   "a": "Lander Strijbol",
+   "art": "https://cards.scryfall.io/art_crop/front/7/3/73558b8d-fb08-4df5-99e3-d4c11c9ccfa7.jpg?1783914916",
+   "cn": "58",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/3/73558b8d-fb08-4df5-99e3-d4c11c9ccfa7.jpg?1783914916",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "BODAX",
+   "art": "https://cards.scryfall.io/art_crop/front/9/3/93ee144f-3c76-444f-8a9a-318ee6407526.jpg?1783914908",
+   "cn": "83",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/3/93ee144f-3c76-444f-8a9a-318ee6407526.jpg?1783914908",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Steve Prescott",
+   "art": "https://cards.scryfall.io/art_crop/front/5/0/5047bf16-982d-44b4-ae8a-9c5a271cae0a.jpg?1783905419",
+   "cn": "36",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/0/5047bf16-982d-44b4-ae8a-9c5a271cae0a.jpg?1783905419",
+   "r": "M",
+   "set": "OMB",
+   "sn": "Through the Omenpaths Bonus Sheet",
+   "y": "2025"
+  },
+  {
+   "a": "Jim Cheung & Justin Ponsor",
+   "art": "https://cards.scryfall.io/art_crop/front/0/c/0c9c514f-f506-4b2c-af58-79922834cde7.jpg?1783905379",
+   "cn": "36",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/c/0c9c514f-f506-4b2c-af58-79922834cde7.jpg?1783905379",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2025"
+  }
+ ],
+ "Perennial Gravewarden": [],
+ "Phylath, World Sculptor": [
+  {
+   "a": "Victor Adame Minguez",
+   "art": "https://cards.scryfall.io/art_crop/front/e/7/e7af88c9-70ca-484c-bddf-b705e0ea7bc7.jpg?1783929320",
+   "cn": "234",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/7/e7af88c9-70ca-484c-bddf-b705e0ea7bc7.jpg?1783929320",
+   "r": "R",
+   "set": "ZNR",
+   "sn": "Zendikar Rising",
+   "y": "2020"
+  },
+  {
+   "a": "Pascal Blanché",
+   "art": "https://cards.scryfall.io/art_crop/front/c/3/c344a3cd-43e0-4333-83ec-081f0e39530a.jpg?1783929282",
+   "cn": "313",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/3/c344a3cd-43e0-4333-83ec-081f0e39530a.jpg?1783929282",
+   "r": "R",
+   "set": "ZNR",
+   "sn": "Zendikar Rising",
+   "y": "2020"
+  }
+ ],
+ "Pitiless Plunderer": [],
+ "Portal to Phyrexia": [],
+ "Priest of Forgotten Gods": [],
+ "Primal Witchstalker": [],
+ "Propagator Primordium": [],
+ "Quest for the Necropolis": [],
+ "Rakdos Joins Up": [],
+ "Ral Zarek, Guest Lecturer": [],
+ "Realmbreaker, the Invasion Tree": [],
+ "Reanimate": [
+  {
+   "a": "Svetlin Velinov",
+   "art": "https://cards.scryfall.io/art_crop/front/e/e/eee48ed0-3965-4bcc-8eee-bcd8f1607808.jpg?1783915940",
+   "cn": "206",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/e/eee48ed0-3965-4bcc-8eee-bcd8f1607808.jpg?1783915940",
+   "r": "R",
+   "set": "LTC",
+   "sn": "Tales of Middle-earth Commander",
+   "y": "2023"
+  },
+  {
+   "a": "Michal Ivan",
+   "art": "https://cards.scryfall.io/art_crop/front/6/0/609c34f9-9f53-4773-a02b-517209024fc2.jpg?1783911724",
+   "cn": "18",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/0/609c34f9-9f53-4773-a02b-517209024fc2.jpg?1783911724",
+   "r": "R",
+   "set": "OTP",
+   "sn": "Breaking News",
+   "y": "2024"
+  },
+  {
+   "a": "Johann Bodin",
+   "art": "https://cards.scryfall.io/art_crop/front/b/0/b0fdd412-8931-427a-94d2-94ebdd35eb0a.jpg?1783905428",
+   "cn": "20",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/0/b0fdd412-8931-427a-94d2-94ebdd35eb0a.jpg?1783905428",
+   "r": "R",
+   "set": "OMB",
+   "sn": "Through the Omenpaths Bonus Sheet",
+   "y": "2025"
+  },
+  {
+   "a": "Mike Zeck & Bob McLeod",
+   "art": "https://cards.scryfall.io/art_crop/front/3/e/3e560cb9-3036-46a2-a5c7-edb04d0095b7.jpg?1783905386",
+   "cn": "20",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/3/e/3e560cb9-3036-46a2-a5c7-edb04d0095b7.jpg?1783905386",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2025"
+  }
+ ],
+ "Rescue from the Underworld": [],
+ "Rhizome Lurcher": [],
+ "Rise of the Witch-king": [],
+ "Riveteers Ascendancy": [
+  {
+   "a": "Svetlin Velinov",
+   "art": "https://cards.scryfall.io/art_crop/front/2/1/21235916-2379-470c-b9ee-84246043d703.jpg?1783923073",
+   "cn": "216",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/1/21235916-2379-470c-b9ee-84246043d703.jpg?1783923073",
+   "r": "R",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Tom Roberts",
+   "art": "https://cards.scryfall.io/art_crop/front/6/8/68904481-c02f-469a-806a-4db9fd151414.jpg?1783923020",
+   "cn": "330",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/8/68904481-c02f-469a-806a-4db9fd151414.jpg?1783923020",
+   "r": "R",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  }
+ ],
+ "Ruthless Technomancer": [],
+ "Saurian Symbiote": [],
+ "Scheming Aspirant": [],
+ "Season of Gathering": [],
+ "Seedship Broodtender": [],
+ "Seer of Stolen Sight": [],
+ "Sela, Tal Shiar Paradox": [],
+ "Sheoldred // The True Scriptures": [],
+ "Sheoldred, Whispering One": [
+  {
+   "a": "Flavio Girón",
+   "art": "https://cards.scryfall.io/art_crop/front/d/c/dc2234cd-0a1c-4dca-b94b-0dd927bb32e2.jpg?1783916873",
+   "cn": "16",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/d/c/dc2234cd-0a1c-4dca-b94b-0dd927bb32e2.jpg?1783916873",
+   "r": "M",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  },
+  {
+   "a": "Jana Schirmer & Johannes Voss",
+   "art": "https://cards.scryfall.io/art_crop/front/6/1/613d6668-6086-4672-a665-1c5f22f5a01f.jpg?1783916847",
+   "cn": "81",
+   "fx": [
+    "etched"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/1/613d6668-6086-4672-a665-1c5f22f5a01f.jpg?1783916847",
+   "r": "M",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
+ "Sheoldred, the Apocalypse": [
+  {
+   "a": "Chris Rahn",
+   "art": "https://cards.scryfall.io/art_crop/front/d/6/d67be074-cdd4-41d9-ac89-0a0456c4e4b2.jpg?1783921327",
+   "cn": "107",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/6/d67be074-cdd4-41d9-ac89-0a0456c4e4b2.jpg?1783921327",
+   "r": "M",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  },
+  {
+   "a": "Joe Esposito",
+   "art": "https://cards.scryfall.io/art_crop/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241",
+   "cn": "290",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241",
+   "r": "M",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  },
+  {
+   "a": "Richard Whitters",
+   "art": "https://cards.scryfall.io/art_crop/front/8/d/8df6603a-38c1-4d18-8b84-6211e9a7cc09.jpg?1783918186",
+   "cn": "435",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/d/8df6603a-38c1-4d18-8b84-6211e9a7cc09.jpg?1783918186",
+   "r": "M",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2023"
+  },
+  {
+   "a": "Nicky Barkla",
+   "art": "https://cards.scryfall.io/art_crop/front/c/6/c68629ff-72b3-40a2-b578-cddb6ddb4ccf.jpg?1793238904",
+   "cn": "11",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/6/c68629ff-72b3-40a2-b578-cddb6ddb4ccf.jpg?1793238904",
+   "r": "M",
+   "set": "SDS",
+   "sn": "Stardates",
+   "y": "2026"
+  }
+ ],
+ "Shroofus Sproutsire": [],
+ "Six": [],
+ "Slimefoot, Thallid Transplant": [],
+ "Slimefoot, the Stowaway": [],
+ "Slimy Piper": [],
+ "Smell Fear": [],
+ "Sméagol, Helpful Guide": [],
+ "Song of Freyalise": [],
+ "Soul Enervation": [],
+ "Soul of Windgrace": [
+  {
+   "a": "Liiga Smilshkalne",
+   "art": "https://cards.scryfall.io/art_crop/front/e/7/e775a2e6-e701-4cb8-8c0b-718d3508f6b6.jpg?1783921275",
+   "cn": "220",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/7/e775a2e6-e701-4cb8-8c0b-718d3508f6b6.jpg?1783921275",
+   "r": "M",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  },
+  {
+   "a": "Ivan Shavrin",
+   "art": "https://cards.scryfall.io/art_crop/front/4/a/4a9ce534-4bd4-4ba1-b875-7f74dd5f712c.jpg?1783921209",
+   "cn": "360",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/4/a/4a9ce534-4bd4-4ba1-b875-7f74dd5f712c.jpg?1783921209",
+   "r": "M",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  }
+ ],
+ "Soulcoil Viper": [],
+ "Sporecrown Thallid": [],
+ "Staff of Compleation": [],
+ "Stitcher's Supplier": [],
+ "Syr Konrad, the Grim": [
+  {
+   "a": "Anna Steinbauer",
+   "art": "https://cards.scryfall.io/art_crop/front/a/8/a808868f-aea8-4651-9357-85a4d7b4f290.jpg?1783932632",
+   "cn": "107",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/8/a808868f-aea8-4651-9357-85a4d7b4f290.jpg?1783932632",
+   "r": "U",
+   "set": "ELD",
+   "sn": "Throne of Eldraine",
+   "y": "2019"
+  },
+  {
+   "a": "Yoshitaka Amano",
+   "art": "https://cards.scryfall.io/art_crop/front/5/b/5b40815d-0104-461e-b193-fcf5e1f35299.jpg?1783906394",
+   "cn": "10",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/b/5b40815d-0104-461e-b193-fcf5e1f35299.jpg?1783906394",
+   "r": "U",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  }
+ ],
+ "Szarel, Genesis Shepherd": [],
+ "Tendershoot Dryad": [],
+ "Tendril of the Mycotyrant": [],
+ "Tergrid, God of Fright // Tergrid's Lantern": [
+  {
+   "a": "Yongjae Choi",
+   "art": "https://cards.scryfall.io/art_crop/front/1/4/14dc88ee-bba9-4625-af0d-89f3762a0ead.jpg?1783928244",
+   "cn": "112",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/4/14dc88ee-bba9-4625-af0d-89f3762a0ead.jpg?1783928244",
+   "r": "R",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Richard Luong",
+   "art": "https://cards.scryfall.io/art_crop/front/9/f/9ff4efdf-c0bb-443a-a100-2f3850571e91.jpg?1783928156",
+   "cn": "307",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/f/9ff4efdf-c0bb-443a-a100-2f3850571e91.jpg?1783928156",
+   "r": "R",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
+ "Terror of Towashi": [],
+ "Thallid Soothsayer": [],
+ "The Long Reach of Night // Animus of Night's Reach": [],
+ "The Mycotyrant": [],
+ "The Ooze": [],
+ "The Reaper, King No More": [],
+ "The Rise of Sozin": [],
+ "The Rise of Sozin // Fire Lord Sozin": [],
+ "The Skullspore Nexus": [],
+ "The Soul Stone": [],
+ "Thran Vigil": [],
+ "Too Evil to Stay Dead": [],
+ "Tyvar, Jubilant Brawler": [],
+ "U.S.S. Reliant, From Hell's Heart": [],
+ "Ultron the Annihilator": [],
+ "Undead Hand Ninja": [],
+ "Unforgiving One": [],
+ "Unnatural Restoration": [],
+ "Urabrask // The Great Work": [],
+ "Urabrask the Hidden": [
+  {
+   "a": "Flavio Girón",
+   "art": "https://cards.scryfall.io/art_crop/front/0/5/0533d7e4-6b5b-4e2e-8407-279fe438c676.jpg?1783916870",
+   "cn": "23",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/5/0533d7e4-6b5b-4e2e-8407-279fe438c676.jpg?1783916870",
+   "r": "M",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  },
+  {
+   "a": "Brad Rigney",
+   "art": "https://cards.scryfall.io/art_crop/front/c/5/c5ee69c3-e9fb-4b7d-a3ba-08e7e4300081.jpg?1783916845",
+   "cn": "88",
+   "fx": [
+    "etched"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/5/c5ee69c3-e9fb-4b7d-a3ba-08e7e4300081.jpg?1783916845",
+   "r": "M",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
+ "Urabrask's Anointer": [],
+ "Urabrask's Forge": [],
+ "Urgent Necropsy": [],
+ "Valentin, Dean of the Vein // Lisette, Dean of the Root": [],
+ "Vash, Freelance Archaeologist": [],
+ "Vat Emergence": [],
+ "Vat of Rebirth": [],
+ "Verdant Embrace": [],
+ "Verdant Force": [],
+ "Verdant Kraken": [],
+ "Verdeloth the Ancient": [],
+ "Village Rites": [
+  {
+   "a": "Bud Cook",
+   "art": "https://cards.scryfall.io/art_crop/front/9/c/9c0f60a6-b5c8-4704-8b61-94e8fc463e5d.jpg?1783930699",
+   "cn": "126",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/c/9c0f60a6-b5c8-4704-8b61-94e8fc463e5d.jpg?1783930699",
+   "r": "C",
+   "set": "M21",
+   "sn": "Core Set 2021",
+   "y": "2020"
+  },
+  {
+   "a": "Igor Kieryluk",
+   "art": "https://cards.scryfall.io/art_crop/front/0/f/0fab9ee8-776a-48e5-b309-bcd381e67bf7.jpg?1783928238",
+   "cn": "117",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/f/0fab9ee8-776a-48e5-b309-bcd381e67bf7.jpg?1783928238",
+   "r": "C",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Matthew G. Lewis",
+   "art": "https://cards.scryfall.io/art_crop/front/d/a/da3de5c0-acda-4116-b0c5-eceb2c19cb2d.jpg?1783927432",
+   "cn": "35",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/d/a/da3de5c0-acda-4116-b0c5-eceb2c19cb2d.jpg?1783927432",
+   "r": "U",
+   "set": "STA",
+   "sn": "Strixhaven Mystical Archive",
+   "y": "2021"
+  },
+  {
+   "a": "Hagiya Kaoru",
+   "art": "https://cards.scryfall.io/art_crop/front/f/9/f9e6276c-0b80-4d11-b889-8a24b210c4f0.jpg?1783927409",
+   "cn": "98",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/9/f9e6276c-0b80-4d11-b889-8a24b210c4f0.jpg?1783927409",
+   "r": "U",
+   "set": "STA",
+   "sn": "Strixhaven Mystical Archive",
+   "y": "2021"
+  }
+ ],
+ "Virtue of Persistence // Locthwain Scorn": [],
+ "Volt Charge": [],
+ "Vorinclex // The Grand Evolution": [],
+ "Vorinclex, Monstrous Raider": [
+  {
+   "a": "Richard Luong",
+   "art": "https://cards.scryfall.io/art_crop/front/f/6/f6db03ef-db89-43c4-89b4-d48e0620e101.jpg?1783928146",
+   "cn": "320",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/6/f6db03ef-db89-43c4-89b4-d48e0620e101.jpg?1783928146",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Daarken",
+   "art": "https://cards.scryfall.io/art_crop/front/d/d/dd4b4019-b73d-4be3-991e-2deb811ee675.jpg?1783928140",
+   "cn": "333",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/d/d/dd4b4019-b73d-4be3-991e-2deb811ee675.jpg?1783928140",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
+ "Vorinclex, Voice of Hunger": [
+  {
+   "a": "JungShan",
+   "art": "https://cards.scryfall.io/art_crop/front/b/d/bdcd2ec9-a8e7-46b3-8d79-eb15d6e95a3c.jpg?1783916869",
+   "cn": "29",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/b/d/bdcd2ec9-a8e7-46b3-8d79-eb15d6e95a3c.jpg?1783916869",
+   "r": "M",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  },
+  {
+   "a": "Karl Kopinski",
+   "art": "https://cards.scryfall.io/art_crop/front/5/b/5bad83b2-3b03-441a-8cbd-5a5317bfa5ea.jpg?1783916843",
+   "cn": "94",
+   "fx": [
+    "etched"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/b/5bad83b2-3b03-441a-8cbd-5a5317bfa5ea.jpg?1783916843",
+   "r": "M",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
+ "Vraska, Betrayal's Sting": [],
+ "Vraska, Golgari Queen": [
+  {
+   "a": "Livia Prima",
+   "art": "https://cards.scryfall.io/art_crop/front/0/e/0e2de47c-828e-4e09-996d-b4c360af2d2f.jpg?1783934222",
+   "cn": "3",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/e/0e2de47c-828e-4e09-996d-b4c360af2d2f.jpg?1783934222",
+   "r": "M",
+   "set": "PANA",
+   "sn": "MTG Arena Promos",
+   "y": "2018"
+  },
+  {
+   "a": "Magali Villeneuve",
+   "art": "https://cards.scryfall.io/art_crop/front/a/3/a36d3ea7-0f18-4865-b47b-755673db065e.jpg?1783934118",
+   "cn": "213",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/3/a36d3ea7-0f18-4865-b47b-755673db065e.jpg?1783934118",
+   "r": "M",
+   "set": "GRN",
+   "sn": "Guilds of Ravnica",
+   "y": "2018"
+  }
+ ],
+ "Waking the Trolls": [],
+ "Wight of the Reliquary": [],
+ "Winding Constrictor": [],
+ "Winter, Misanthropic Guide": [],
+ "Witch's Oven": [],
+ "World Shaper": [],
+ "Wrenn and Realmbreaker": [],
+ "Xu-Ifit, Osteoharmonist": [],
+ "Yavimaya Sapherd": [],
+ "Yawgmoth, Thran Physician": [
+  {
+   "a": "Mark Winters",
+   "art": "https://cards.scryfall.io/art_crop/front/f/9/f902a1cd-d04f-4a8c-9aed-a618d0a2e2fa.jpg?1783925786",
+   "cn": "405",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/9/f902a1cd-d04f-4a8c-9aed-a618d0a2e2fa.jpg?1783925786",
+   "r": "M",
+   "set": "J21",
+   "sn": "Jumpstart: Historic Horizons",
+   "y": "2021"
+  },
+  {
+   "a": "Yoshitaka Amano",
+   "art": "https://cards.scryfall.io/art_crop/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.jpg?1783906392",
+   "cn": "11",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/e/6ed83401-0b7e-48c7-b1a4-8e97aec29960.jpg?1783906392",
+   "r": "M",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  }
+ ],
+ "Ygra, Eater of All": [],
+ "Ziatora's Envoy": [
+  {
+   "a": "Tuan Duong Chu",
+   "art": "https://cards.scryfall.io/art_crop/front/b/a/ba39154c-aace-4d55-a3ad-7c9eb717ed2b.jpg?1783923065",
+   "cn": "232",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/a/ba39154c-aace-4d55-a3ad-7c9eb717ed2b.jpg?1783923065",
+   "r": "R",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Olga Tereshenko",
+   "art": "https://cards.scryfall.io/art_crop/front/e/2/e21c4ac9-f256-47a9-9dec-a42df3695fcd.jpg?1783923023",
+   "cn": "340",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/2/e21c4ac9-f256-47a9-9dec-a42df3695fcd.jpg?1783923023",
+   "r": "R",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  }
+ ],
+ "Ziatora, the Incinerator": [
+  {
+   "a": "Chris Rahn",
+   "art": "https://cards.scryfall.io/art_crop/front/b/a/ba4fa4c8-f09f-4d97-a7d1-1b93caf7d4f9.jpg?1783923066",
+   "cn": "231",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/a/ba4fa4c8-f09f-4d97-a7d1-1b93caf7d4f9.jpg?1783923066",
+   "r": "M",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Scott M. Fischer",
+   "art": "https://cards.scryfall.io/art_crop/front/b/e/be56f915-0c52-4824-b684-b0612ea76643.jpg?1783923018",
+   "cn": "339",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/b/e/be56f915-0c52-4824-b684-b0612ea76643.jpg?1783923018",
+   "r": "M",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  }
+ ]
+}

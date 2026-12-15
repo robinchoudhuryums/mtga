@@ -1,0 +1,4921 @@
+{
+ "schema": 1,
+ "title": "Slimefoot and Squee pile",
+ "decks": [
+  {
+   "key": "S",
+   "id": "112",
+   "label": "Slimefoot"
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Slimefoot's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Coram, the Undertaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Riveteers Ascendancy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Eddie Brock",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mr. Orfeo, the Boulder",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Hearthhull, the Worldseed",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ognis, the Dragon's Lash",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Soul of Windgrace",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Winter, Misanthropic Guide",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Darigaaz, Shivan Champion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ziatora's Envoy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Korvold, Fae-Cursed King",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Disa the Restless",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Szarel, Genesis Shepherd",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "The Reaper, King No More",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ziatora, the Incinerator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Darigaaz Reincarnated",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Living End",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vat of Rebirth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Soulcoil Viper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Churning Reservoir",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Kuldotha Cackler",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Urabrask's Forge",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Urabrask's Anointer",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Evolving Adaptive",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Incubation Sac",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Gyox, Brutal Carnivora",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cinderslash Ravager",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Migloz, Maze Crusher",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Etali, Primal Conqueror // Etali, Primal Sickness",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Glissa Sunslayer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Glissa, Herald of Predation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Necrogen Rotpriest",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Evereth, Viceroy of Plunder",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ayara, Widow of the Realm // Ayara, Furnace Queen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sporecrown Thallid",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shroofus Sproutsire",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ferrafor, Young Yew",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Nemata, Primeval Warden",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Mycotyrant",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Verdeloth the Ancient",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tendershoot Dryad",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Saurian Symbiote",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Verdant Embrace",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Slimefoot, the Stowaway",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thallid Soothsayer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Deathbonnet Sprout // Deathbonnet Hulk",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Propagator Primordium",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Slimy Piper",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Tendril of the Mycotyrant",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "The Skullspore Nexus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Akawalli, the Seething Tower",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Slimefoot, Thallid Transplant",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rhizome Lurcher",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Molderhulk",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Badgermole Cub",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Mole Man, Moloid Master",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bristly Bill, Spine Sower",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Bayou Groff",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nissa, Voice of Zendikar",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Blooming Cactusfolk",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Verdant Kraken",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Insidious Roots",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cactusfolk Sureshot",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Phylath, World Sculptor",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Blighted Nightmare",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Grim Reaper's Scythe",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Seer of Stolen Sight",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ninja Teen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Darklight Phoenix",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Unforgiving One",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thran Vigil",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Undead Hand Ninja",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fang, Fearless l'Cie",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Isareth the Awakener",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Blastoneuron",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sela, Tal Shiar Paradox",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Soul Enervation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Defiled Crypt // Cadaver Lab",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Syr Konrad, the Grim",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Attuned Hunter",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Dredger's Insight",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chalk Outline",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hologram Stalker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vash, Freelance Archaeologist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Ooze",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sheoldred // The True Scriptures",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sheoldred, Whispering One",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gix, Yawgmoth Praetor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vorinclex // The Grand Evolution",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Realmbreaker, the Invasion Tree",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Vorinclex, Voice of Hunger",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vorinclex, Monstrous Raider",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Urabrask the Hidden",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Urabrask // The Great Work",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Haunt of the Dead Marshes",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Quest for the Necropolis",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Reanimate",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Desperate Plea",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Emperor of Bones",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Grafted Butcher",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Soul Stone",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ichor Shade",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Kami of Mourning",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Liliana, Heretical Healer // Liliana, Defiant Necromancer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ral Zarek, Guest Lecturer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Too Evil to Stay Dead",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Xu-Ifit, Osteoharmonist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Body Launderer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ruthless Technomancer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Terror of Towashi",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "U.S.S. Reliant, From Hell's Heart",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Long Reach of Night // Animus of Night's Reach",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Archpriest of Shadows",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Drana, the Last Bloodchief",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fire Nation Salvagers",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rescue from the Underworld",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tergrid, God of Fright // Tergrid's Lantern",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ultron the Annihilator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Haunting Voyage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Rise of Sozin",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ancient Brass Dragon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bringer of the Last Gift",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Virtue of Persistence // Locthwain Scorn",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Forgehammer Centurion",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Jet Collector",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mister Immortal",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dr. Leonard \"Bones\" McCoy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Avatar Destiny",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Shandalar // Leyline Surge",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ecological Appreciation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Alesha, Who Laughs at Fate",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Carnage, Crimson Chaos",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Charforger",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kardur's Vicious Return",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rakdos Joins Up",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Orcus, Prince of Undeath",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fiend Artisan",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Perennial Gravewarden",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Seedship Broodtender",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Grist, the Hunger Tide",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Long Feng, Grand Secretariat",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sméagol, Helpful Guide",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nissa of Shadowed Boughs",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tyvar, Jubilant Brawler",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rise of the Witch-king",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Diregraf Rebirth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Badlands Revival",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ygra, Eater of All",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Back for More",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mycoid Resurrection",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ghost Vacuum",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Waking the Trolls",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ignoble Hierarch",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pitiless Plunderer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goblin Bombardment",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Assassin's Trophy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fanatic of Rhonas",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Infernal Grasp",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Deadly Dispute",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Priest of Forgotten Gods",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Molt Tender",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Six",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Moldervine Reclamation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Doubling Season",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sheoldred, the Apocalypse",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Minsc & Boo, Timeless Heroes",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stitcher's Supplier",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Yavimaya Sapherd",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fungal Rebirth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Village Rites",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Izoni, Thousand-Eyed",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mayhem Devil",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ashnod's Altar",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Parallel Lives",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Season of Gathering",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cauldron Familiar",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Witch's Oven",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Portal to Phyrexia",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Culling Ritual",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Enduring Vitality",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cryptolith Rite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elven Chorus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nature's Lore",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Farseek",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Song of Freyalise",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Yawgmoth, Thran Physician",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Drown in Ichor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vat Emergence",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cankerbloom",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Expand the Sphere",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vraska, Betrayal's Sting",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Volt Charge",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Unnatural Restoration",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Staff of Compleation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Smell Fear",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Carnivorous Canopy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Contagion Engine",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Karn's Bastion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Evolution Sage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gulping Scraptrap",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Scheming Aspirant",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Herd Heirloom",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arcane Signet",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Verdant Force",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Blightreaper Thallid // Blightsower Thallid",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dina, Essence Brewer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Grist, Voracious Larva // Grist, the Plague Swarm",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mortality Spear",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Distracted Botanist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vraska, Golgari Queen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wight of the Reliquary",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Aftermath Analyst",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "World Shaper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lumra, Bellow of the Woods",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Icetill Explorer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Primal Witchstalker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Maelstrom Pulse",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elvish Elegy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Advanced Floral Invocations",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dina, Soul Steeper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Daemogoth Woe-Eater",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kagha, Shadow Archdruid",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gorma, the Gullet",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hollowmurk Siege",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mephidross Slime",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Urgent Necropsy",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Valentin, Dean of the Vein // Lisette, Dean of the Root",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Daemogoth Titan",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Nog, Ambitious Cadet",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Winding Constrictor",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Gitrog, Horror of Zhava",
+   "pile": "S",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Korvold, Fae-Cursed King": {
+   "group": "Strong",
+   "text": "OWNED. Its enter/attack sacrifice can be the commander itself (sending it to the graveyard to loop), and every Saproling or other sacrifice draws a card and grows it. The deck's best engine piece.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Etali, Primal Conqueror // Etali, Primal Sickness": {
+   "group": "Strong",
+   "text": "OWNED. The best reanimation target: returned free beside the commander, it casts every nonland card it exiles from each library. Hard-cast cost barely matters here (framework rule 3).",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Ziatora, the Incinerator": {
+   "group": "Strong",
+   "text": "OWNED. An end-step sacrifice outlet every turn (a Saproling, or the commander to set up the loop) that burns for the creature's power and makes three Treasures.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Soulcoil Viper": {
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Terror of Towashi (itself since cut for Vraska, Betrayal's Sting). One return from the graveyard with a finality counter.",
+   "graded_at": {
+    "112": "b140cac048d6"
+   }
+  },
+  "Vat of Rebirth": {
+   "group": "Real",
+   "text": "IN DECK (2026-12-06, owner's pick, for Deadly Dispute). Every Saproling or creature death adds oil; four oil reanimates any creature, and proliferate speeds it.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Glissa Sunslayer": {
+   "group": "Strong",
+   "text": "OWNED. First strike and deathtouch on a 3-drop; each hit draws, destroys an enchantment, or strips counters. Removal and card flow.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Eddie Brock": {
+   "group": "Situational",
+   "text": "Its enter trigger returns a creature of MV 1 or less, and the deck has one (Grist, Voracious Larva). Venom is strong but costs {3}{B}{R}{G} to transform.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Riveteers Ascendancy": {
+   "group": "Situational",
+   "text": "Tokens have mana value 0, so sacrificing a Saproling returns nothing; it needs a nontoken sacrifice. Reanimation is still the deck's most over-supplied effect (about 20).",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Urabrask's Forge": {
+   "group": "Real",
+   "text": "CUT 2026-12-07 for Ygra. A growing hasty token each combat; Mole Man, Chalk Outline and Haunt of the Dead Marshes now supply the fodder, and cutting red let one Mountain become a Forest.",
+   "graded_at": {
+    "112": "dfd4968f6dc5"
+   }
+  },
+  "Coram, the Undertaker": {
+   "group": "Real",
+   "text": "Mills every player each attack and lets you cast from what was milled; grows with the biggest creature in any graveyard. Fills the yard (rule 4).",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Darigaaz, Shivan Champion": {
+   "group": "Situational",
+   "text": "A 5-mana flier whose payoff is random permanents three turns later; neither fuel nor a strong reanimation target.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Migloz, Maze Crusher": {
+   "group": "Real",
+   "text": "4/4 for 3 that can destroy an artifact or enchantment ({3}, three oil counters). Cheap body plus an answer.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Darigaaz Reincarnated": {
+   "group": "Situational",
+   "text": "A 7/7 flying, hasty reanimation target, but it exiles itself instead of dying, which keeps it out of the graveyard.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Living End": {
+   "group": "Situational",
+   "text": "Mass reanimation for everyone after suspend 3, and it sacrifices our own board.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Winter, Misanthropic Guide": {
+   "group": "Situational",
+   "text": "Both players draw two every upkeep; symmetric card advantage with no engine tie-in.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "The Reaper, King No More": {
+   "group": "Situational",
+   "text": "Steals dying opposing creatures that carry its -1/-1 counters; once a turn and narrow.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Ziatora's Envoy": {
+   "group": "Situational",
+   "text": "Free spells off combat damage; the deck is not built to connect.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Gyox, Brutal Carnivora": {
+   "group": "Real",
+   "text": "IN DECK (2026-12-06, owner's pick, for Orcus). It puts an oil counter on a creature every end step itself, and proliferate grows them; when that creature dies, X perpetually pumped duplicates go into the library. (An earlier reason here wrongly said the deck could not make oil counters.)",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Cinderslash Ravager": {
+   "group": "Situational",
+   "text": "1 damage to each opposing creature; good against tokens, but the deck already has 3 sweepers.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Szarel, Genesis Shepherd": {
+   "group": "Situational",
+   "text": "Plays lands from the graveyard and grows on nontoken sacrifices; 5 mana for what Aftermath Analyst does at 2.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Hearthhull, the Worldseed": {
+   "group": "Marginal",
+   "text": "A land-sacrifice engine; this deck has no land-sacrifice payoffs.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Soul of Windgrace": {
+   "group": "Situational",
+   "text": "Puts a land from any graveyard onto the battlefield on entry and attack; World Shaper now covers that role more cheaply.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Mr. Orfeo, the Boulder": {
+   "group": "Marginal",
+   "text": "Doubles one attacker's power; the deck wins through sacrifice and recursion, not big attacks.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Ognis, the Dragon's Lash": {
+   "group": "Marginal",
+   "text": "Haste Treasures; nothing here has haste.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Disa the Restless": {
+   "group": "Marginal",
+   "text": "Lhurgoyf package; no Lhurgoyfs here.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Kuldotha Cackler": {
+   "group": "Out",
+   "text": "Oil cluster; the deck has no oil support.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Churning Reservoir": {
+   "group": "Out",
+   "text": "Oil cluster; the deck has no oil support.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Urabrask's Anointer": {
+   "group": "Out",
+   "text": "Oil cluster; the deck has no oil support.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Evolving Adaptive": {
+   "group": "Out",
+   "text": "Oil cluster; the deck has no oil support.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Incubation Sac": {
+   "group": "Out",
+   "text": "Oil cluster; the deck has no oil support.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Tendershoot Dryad": {
+   "group": "Strong",
+   "text": "A Saproling at the beginning of EACH upkeep (four a round in a 1v1 is two), and +2/+2 to them with ten permanents. The steadiest Saproling source for the commander's graveyard ability (rule 2).",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Slimefoot, the Stowaway": {
+   "group": "Strong",
+   "text": "Drains 1 whenever a Saproling dies and makes one for {4}: both a Saproling source (rule 2) and the sacrifice payoff (rule 6) on a 3-drop.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Evereth, Viceroy of Plunder": {
+   "group": "Strong",
+   "text": "A free sorcery-speed sacrifice outlet (creature or artifact), so it can kill the commander to set up the loop; grows, and drains on death.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Ayara, Widow of the Realm // Ayara, Furnace Queen": {
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Goblin Bombardment. A tap-and-sacrifice drain; the deck has about nine sacrifice outlets now.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Sporecrown Thallid": {
+   "group": "Situational",
+   "text": "CUT for Propagator Primordium. With ten Saproling makers it pumps more bodies than before, but an anthem is not fuel.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Nemata, Primeval Warden": {
+   "group": "Strong",
+   "text": "Opposing creatures are exiled instead of dying (stops their recursion) and each makes a Saproling; sacrificing Saprolings pumps it or draws.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "The Mycotyrant": {
+   "group": "Strong",
+   "text": "Sized by your Fungi and Saprolings; makes a Fungus token each end step per permanent card put into your graveyard that turn (mill and sacrificed nontoken creatures count).",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Verdeloth the Ancient": {
+   "group": "Strong",
+   "text": "Kicker X makes X Saprolings and pumps them. A late-game burst of fuel (reanimated, it makes none).",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Thallid Soothsayer": {
+   "group": "Situational",
+   "text": "CUT for Yawgmoth. A paid sacrifice outlet; outlets are saturated.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "The Skullspore Nexus": {
+   "group": "Strong",
+   "text": "OWNED. Each nontoken creature death makes a Fungus Dinosaur with its total power, and it costs {X} less for your biggest creature. Sacrificing a fatty leaves its body behind.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Shroofus Sproutsire": {
+   "group": "Real",
+   "text": "Saprolings that connect multiply; a trampling lord-ish Saproling source. Needs attacks to work.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Saurian Symbiote": {
+   "group": "Situational",
+   "text": "CUT for Doubling Season. A 4-mana single Saproling; the deck now has ten makers.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Verdant Embrace": {
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Haunt of the Dead Marshes. +3/+3 and a Saproling every upkeep, but an Aura dies with its creature.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Deathbonnet Sprout // Deathbonnet Hulk": {
+   "group": "Real",
+   "text": "Mills one every upkeep (rule 4), then flips into a growing Hulk. Its exile clause is optional, so it need not eat our own yard.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Propagator Primordium": {
+   "group": "Real",
+   "text": "IN DECK (2026-12-06, for Sporecrown Thallid). A 2-mana 3/3 Fungus that conjures two copies into the graveyard and returns Fungus creatures over time; proliferate speeds its spore counters.",
+   "graded_at": {
+    "112": "6d3475a170f2"
+   }
+  },
+  "Molderhulk": {
+   "group": "Real",
+   "text": "A Fungus (Propagator Primordium can return it), cheap with a full graveyard, and returns a land on entry.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Bayou Groff": {
+   "group": "Real",
+   "text": "A 5/4 for 2 whose cost is a Saproling; one of the deck's few early drops.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Slimefoot, Thallid Transplant": {
+   "group": "Real",
+   "text": "Drafts a card from its spellbook each time a Swamp or Forest enters; better once lands return from the graveyard.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Glissa, Herald of Predation": {
+   "group": "Situational",
+   "text": "Incubator tokens are sacrifice fodder; 5 mana for a modest engine.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Akawalli, the Seething Tower": {
+   "group": "Situational",
+   "text": "Grows with permanent cards in the graveyard; a body, not engine.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Rhizome Lurcher": {
+   "group": "Situational",
+   "text": "Enters big with an undergrowth count; a body.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Mole Man, Moloid Master": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Isareth). Plays lands from the graveyard, so fetchlands and Gitrog's sacrificed lands come back as land drops, and every landfall makes a Minion to sacrifice.",
+   "graded_at": {
+    "112": "3a7e0dfc28ab"
+   }
+  },
+  "Nissa, Voice of Zendikar": {
+   "group": "Situational",
+   "text": "Plant chumps and a counter spread; generic.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Blooming Cactusfolk": {
+   "group": "Situational",
+   "text": "A cost reducer for the hand; generic.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Ferrafor, Young Yew": {
+   "group": "Marginal",
+   "text": "7 mana for Saprolings equal to counters; too slow.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Slimy Piper": {
+   "group": "Marginal",
+   "text": "A Fungus beater; no engine role.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Tendril of the Mycotyrant": {
+   "group": "Marginal",
+   "text": "7 mana to animate a land; no fit.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Badgermole Cub": {
+   "group": "Marginal",
+   "text": "Doubles creature mana; only Cryptolith Rite and Insidious Roots make creatures tap for mana.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Bristly Bill, Spine Sower": {
+   "group": "Marginal",
+   "text": "Counter doubling; counters are a side theme here.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Necrogen Rotpriest": {
+   "group": "Out",
+   "text": "Toxic payoff; nothing here has toxic.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Sheoldred // The True Scriptures": {
+   "group": "Strong",
+   "text": "CUT 2026-12-06 for Isareth. An edict on entry, and the saga's chapter III takes every creature card from every graveyard.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Sheoldred, Whispering One": {
+   "group": "Strong",
+   "text": "Reanimates a creature every upkeep and edicts each opponent on theirs. The ideal target for the commander's graveyard ability (rule 3).",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Grim Reaper's Scythe": {
+   "group": "Strong",
+   "text": "{3}{B}, sacrifice two creatures (two Saprolings): return any creature from the graveyard. Each return also makes a 2/2 Zombie, more fodder.",
+   "graded_at": {
+    "112": "b140cac048d6"
+   }
+  },
+  "Insidious Roots": {
+   "group": "Strong",
+   "text": "OWNED. Every Saproling taps for any colour (ramp for the {1}{B}{R}{G} activation), and each reanimation makes a Plant and grows every Plant.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Blighted Nightmare": {
+   "group": "Situational",
+   "text": "CUT for Haunting Voyage. A slow reanimation loop.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Ninja Teen": {
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Gorma. A drain on every creature leaving; Gorma pays off the same deaths.",
+   "graded_at": {
+    "112": "3a7e0dfc28ab"
+   }
+  },
+  "Soul Enervation": {
+   "group": "Strong",
+   "text": "Flash -4/-4 removal; each reanimation drains 1 afterwards.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Syr Konrad, the Grim": {
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Vraska, Golgari Queen. Still pings on every death and graveyard return; Pitiless Plunderer, Gorma and Moldervine pay off deaths now.",
+   "graded_at": {
+    "112": "3a7e0dfc28ab"
+   }
+  },
+  "Vash, Freelance Archaeologist": {
+   "group": "Strong",
+   "text": "Surveils every upkeep (fills the yard, rule 4) and draws when a card leaves the graveyard.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Verdant Kraken": {
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Mortality Spear. Its tokens are lands, not Saprolings; Verdant Force does its job.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Vorinclex // The Grand Evolution": {
+   "group": "Strong",
+   "text": "6/6 reach trample that fetches two Forests; its Saga mills ten and puts two creatures from them onto the battlefield.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Seer of Stolen Sight": {
+   "group": "Situational",
+   "text": "Surveil per death fills the graveyard, but on a 3-mana body that does nothing else.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Darklight Phoenix": {
+   "group": "Real",
+   "text": "Returns itself free whenever two creatures died this turn, which the sacrifice outlets make routine; repeatable fodder.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Undead Hand Ninja": {
+   "group": "Real",
+   "text": "A 2-mana deathtouch body that drains each time creatures leave your graveyard, which the commander's ability does twice a turn. An early drop.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Fang, Fearless l'Cie": {
+   "group": "Real",
+   "text": "CUT for Moldervine Reclamation. Draws once a turn when cards leave the graveyard, which the commander does every turn; still a real draw engine.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Isareth the Awakener": {
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Mole Man. Attack-gated return of an exact mana value.",
+   "graded_at": {
+    "112": "3a7e0dfc28ab"
+   }
+  },
+  "Defiled Crypt // Cadaver Lab": {
+   "group": "Real",
+   "text": "A 2/2 each turn cards leave the graveyard (sacrifice fodder), and the other door returns a creature to hand.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Dredger's Insight": {
+   "group": "Situational",
+   "text": "CUT for Expand the Sphere (itself since cut). Mill four once and take a card.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Chalk Outline": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Reanimate). A Detective and a Clue each time creature cards leave the graveyard, exile included; the commander's ability alone triggers it every turn.",
+   "graded_at": {
+    "112": "b140cac048d6"
+   }
+  },
+  "Gix, Yawgmoth Praetor": {
+   "group": "Situational",
+   "text": "Draws off combat damage; the deck rarely connects.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Blastoneuron": {
+   "group": "Situational",
+   "text": "A temporary copy of a small creature plus a drain; minor.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Unforgiving One": {
+   "group": "Situational",
+   "text": "Attack-gated reanimation of small creatures; reanimation is over-supplied.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Hologram Stalker": {
+   "group": "Situational",
+   "text": "6 mana for a regrowth and Illusion tokens; slow.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Sela, Tal Shiar Paradox": {
+   "group": "Situational",
+   "text": "Romulan tokens when cards leave the graveyard; its attack trigger can exile our own cards.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "The Ooze": {
+   "group": "Situational",
+   "text": "Graveyard exile and Mutagens; it can eat our own graveyard.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Cactusfolk Sureshot": {
+   "group": "Situational",
+   "text": "Haste and trample for power 4+; little use here.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Thran Vigil": {
+   "group": "Situational",
+   "text": "A counter when cards leave the graveyard on your turn; small.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Attuned Hunter": {
+   "group": "Marginal",
+   "text": "Grows when cards leave the graveyard; a body only.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Phylath, World Sculptor": {
+   "group": "Marginal",
+   "text": "Plant landfall; no plants.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Realmbreaker, the Invasion Tree": {
+   "group": "Marginal",
+   "text": "Mills an opponent for their lands; Praetor tutor at 10 mana.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Reanimate": {
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Chalk Outline. One-mana reanimation of any creature for life equal to its MV; reanimation is the over-supplied effect.",
+   "graded_at": {
+    "112": "b140cac048d6"
+   }
+  },
+  "Vorinclex, Voice of Hunger": {
+   "group": "Situational",
+   "text": "CUT for Pitiless Plunderer. An 8-mana mana doubler.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Urabrask the Hidden": {
+   "group": "Situational",
+   "text": "CUT for Urabrask's Forge (itself since cut for Ygra). A {R}{R} haste lord that makes opposing creatures enter tapped; red is now the deck's thinnest colour.",
+   "graded_at": {
+    "112": "dfd4968f6dc5"
+   }
+  },
+  "Desperate Plea": {
+   "group": "Strong",
+   "text": "{1}{B} and a sacrifice (the commander, to set up the loop): destroy a creature, return one of no greater power, or both.",
+   "graded_at": {
+    "112": "b140cac048d6"
+   }
+  },
+  "The Soul Stone": {
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Distracted Botanist. A mana rock whose reanimation costs {6}{B} and exiling a creature.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Too Evil to Stay Dead": {
+   "group": "Situational",
+   "text": "CUT for Deadly Dispute (itself since cut). Reanimation, which the deck has plenty of.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Ruthless Technomancer": {
+   "group": "Strong",
+   "text": "On entering, sacrifice a creature for Treasures equal to its power (a returned 7-power creature is seven Treasures); Treasures then buy back a creature.",
+   "graded_at": {
+    "112": "b140cac048d6"
+   }
+  },
+  "Rescue from the Underworld": {
+   "group": "Situational",
+   "text": "CUT in round 1 for Vat Emergence. Five mana and a turn's delay.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Tergrid, God of Fright // Tergrid's Lantern": {
+   "group": "Situational",
+   "text": "Steals what opponents sacrifice, but the deck's edicts are down to Liliana and Rise of the Witch-king, and Nemata exiles dying opposing creatures.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "The Rise of Sozin": {
+   "group": "Strong",
+   "text": "CUT 2026-12-06 for World Shaper. \"Destroy all creatures\" was the deck's only clean wipe; Liliana's -4 is now the only mass answer.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Haunt of the Dead Marshes": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Verdant Embrace). A 1-drop that returns itself for {2}{B} while the commander is out: repeatable fodder for the outlets.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Quest for the Necropolis": {
+   "group": "Situational",
+   "text": "Landfall-discounted reanimation; reanimation is over-supplied.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Emperor of Bones": {
+   "group": "Situational",
+   "text": "Exiles a card from a graveyard each combat and reanimates it briefly; it can eat our own graveyard.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Liliana, Heretical Healer // Liliana, Defiant Necromancer": {
+   "group": "Real",
+   "text": "Flips when a nontoken creature dies, then reanimates by mana value; a planeswalker for proliferate.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Ral Zarek, Guest Lecturer": {
+   "group": "Real",
+   "text": "Surveil 2 fills the graveyard, −2 reanimates MV 3 or less, and it is a sixth planeswalker for proliferate and doublers.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Body Launderer": {
+   "group": "Real",
+   "text": "Connives on each nontoken death and reanimates on its own death; fits the sacrifice loop.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Terror of Towashi": {
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Vraska, Betrayal's Sting. Deathtouch, and each attack can pay {3}{B} to reanimate.",
+   "graded_at": {
+    "112": "b140cac048d6"
+   }
+  },
+  "U.S.S. Reliant, From Hell's Heart": {
+   "group": "Situational",
+   "text": "Station-gated reanimation with a finality counter; reanimation is over-supplied.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "The Long Reach of Night // Animus of Night's Reach": {
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Archpriest of Shadows. Two edicts then a menace attacker; one of the deck's mass-ish answers.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Archpriest of Shadows": {
+   "group": "Situational",
+   "text": "IN DECK (2026-12-06, owner's pick, for The Long Reach of Night). Deathtouch, and combat damage reanimates any creature; backup 1 can hand that to a bigger attacker. Reanimation was already the deck's largest effect.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Drana, the Last Bloodchief": {
+   "group": "Situational",
+   "text": "The opponent picks what returns; reanimation is over-supplied.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Haunting Voyage": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Blighted Nightmare). OWNED. Foretold ({2} now, {5}{B}{B} later) it returns EVERY creature card of one type: Phyrexian (both Sheoldreds, Vorinclex, Glissa) or Fungus (the commander, Mycotyrant, Slimefoot the Stowaway, Propagator and its conjured copies). The rebuild after a wipe.",
+   "graded_at": {
+    "112": "6d3475a170f2"
+   }
+  },
+  "Vorinclex, Monstrous Raider": {
+   "group": "Real",
+   "text": "Doubles counters on the deck's six planeswalkers, Vat of Rebirth's and Gyox's oil and every +1/+1 counter, and is a hasty trampler worth returning from the graveyard.",
+   "graded_at": {
+    "112": "b140cac048d6"
+   }
+  },
+  "Grafted Butcher": {
+   "group": "Situational",
+   "text": "Phyrexian lord that returns itself; the deck has 8 Phyrexians but plenty of recursion.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Kami of Mourning": {
+   "group": "Real",
+   "text": "Its perpetual ability can go on a cheap engine piece (Fiend Artisan, Plunderer, the commander), which then returns whenever a bigger creature dies.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Xu-Ifit, Osteoharmonist": {
+   "group": "Marginal",
+   "text": "Returns creatures with no abilities, which strips the engines this deck reanimates for.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Fire Nation Salvagers": {
+   "group": "Situational",
+   "text": "Steals from opponents' graveyards on combat damage; combat-gated.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Ultron the Annihilator": {
+   "group": "Situational",
+   "text": "Robot tokens and artifact drain; artifacts are not a theme here.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Ichor Shade": {
+   "group": "Marginal",
+   "text": "A body that grows on deaths.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Urabrask // The Great Work": {
+   "group": "Marginal",
+   "text": "Spell-slinger Praetor; wrong deck.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Fiend Artisan": {
+   "group": "Strong",
+   "text": "OWNED. Sacrifice a creature (a Saproling, or the commander to set up the loop) to tutor any creature onto the battlefield; grows with every creature card in the yard.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Grist, the Hunger Tide": {
+   "group": "Strong",
+   "text": "Makes an Insect and mills every turn (rule 4); -2 sacrifices a creature to destroy a creature or planeswalker; -5 drains per creature card in the yard.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Virtue of Persistence // Locthwain Scorn": {
+   "group": "Strong",
+   "text": "{1}{B} -3/-3 removal early, then a 7-mana enchantment that reanimates from ANY graveyard every upkeep.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Ancient Brass Dragon": {
+   "group": "Strong",
+   "text": "A 7/6 flying reanimation target; each hit returns creatures with total MV up to a d20 roll from any graveyard.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Jet Collector": {
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Blightreaper Thallid (itself since cut). A 2-drop repeatable reanimator; reanimation is over-supplied.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
+   "group": "Strong",
+   "text": "{X}{G}{G}: puts a non-Human creature of MV X or less onto the battlefield from library OR graveyard.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Alesha, Who Laughs at Fate": {
+   "group": "Strong",
+   "text": "OWNED. Grows each attack and returns a creature of MV up to its power every end step it attacked (the commander once it reaches 3).",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Rakdos Joins Up": {
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Grist, Voracious Larva. 5-mana reanimation.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Orcus, Prince of Undeath": {
+   "group": "Strong",
+   "text": "CUT 2026-12-06 for Gyox. X reanimates creatures with total MV up to X, or -X/-X to everything else: one of the deck's three mass answers.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Seedship Broodtender": {
+   "group": "Situational",
+   "text": "CUT for Perennial Gravewarden (itself since cut for Gitrog). Mill three and a 5-mana sacrifice return.",
+   "graded_at": {
+    "112": "3a7e0dfc28ab"
+   }
+  },
+  "Rise of the Witch-king": {
+   "group": "Strong",
+   "text": "An edict for both players (sacrifice a Saproling) that returns any permanent card from your yard.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Diregraf Rebirth": {
+   "group": "Strong",
+   "text": "Reanimates any creature, {1} cheaper per creature that died this turn (Saproling sacrifices), with flashback.",
+   "graded_at": {
+    "builds/slimefoot/seed.txt": "a317b3080c3b"
+   }
+  },
+  "Back for More": {
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Drown in Ichor. 6-mana instant reanimate-and-fight.",
+   "graded_at": {
+    "112": "b140cac048d6"
+   }
+  },
+  "Bringer of the Last Gift": {
+   "group": "Situational",
+   "text": "8-mana symmetric mass reanimation that sacrifices our board.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Ecological Appreciation": {
+   "group": "Real",
+   "text": "Fetches up to four creatures from library and graveyard; the opponent picks two to keep out.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Mister Immortal": {
+   "group": "Real",
+   "text": "Returns itself for {2}{G}: repeatable fodder for the outlets.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Perennial Gravewarden": {
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Gitrog. A 2-drop that only brings itself back.",
+   "graded_at": {
+    "112": "3a7e0dfc28ab"
+   }
+  },
+  "Carnage, Crimson Chaos": {
+   "group": "Situational",
+   "text": "Reanimates MV 3 or less with a forced-attack drawback; reanimation is over-supplied.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Kardur's Vicious Return": {
+   "group": "Situational",
+   "text": "A saga with a sacrifice burn, symmetric discard and a reanimation; reanimation is over-supplied.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Tyvar, Jubilant Brawler": {
+   "group": "Real",
+   "text": "Haste for activated abilities (Dina, Fiend Artisan, Yawgmoth), and its −2 mills three and returns a 2-drop.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Badlands Revival": {
+   "group": "Situational",
+   "text": "Reanimation plus regrowth; reanimation is over-supplied.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Mycoid Resurrection": {
+   "group": "Situational",
+   "text": "IN DECK (2026-12-06, owner's pick, for Expand the Sphere). Every creature card in the graveyard perpetually gets +X/+X for each permanent card there, then one returns.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Dr. Leonard \"Bones\" McCoy": {
+   "group": "Situational",
+   "text": "Flash regrowth or a protected death; small.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Avatar Destiny": {
+   "group": "Situational",
+   "text": "An aura that grows with the graveyard; auras are fragile here.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Invasion of Shandalar // Leyline Surge": {
+   "group": "Situational",
+   "text": "Regrows three permanents; slow.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Long Feng, Grand Secretariat": {
+   "group": "Situational",
+   "text": "+1/+1 counters on deaths; small.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Sméagol, Helpful Guide": {
+   "group": "Situational",
+   "text": "Ring tempting steals opposing lands; slow.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Nissa of Shadowed Boughs": {
+   "group": "Situational",
+   "text": "A planeswalker whose −5 reanimates; reanimation is over-supplied.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Ygra, Eater of All": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-07, for Urabrask's Forge). Every other creature is a Food artifact: each death puts two counters on Ygra (four with Doubling Season), Migloz and Grist's -2 destroy creatures, Ruthless Technomancer sacrifices creatures as its artifacts, and every creature can sacrifice itself for {2} and 3 life. Opposing creatures get that ability too.",
+   "graded_at": {
+    "112": "dfd4968f6dc5"
+   }
+  },
+  "Charforger": {
+   "group": "Situational",
+   "text": "A token and oil impulse draws; minor.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Ghost Vacuum": {
+   "group": "Marginal",
+   "text": "Graveyard hate that eats our own graveyard.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Forgehammer Centurion": {
+   "group": "Marginal",
+   "text": "Oil counters and evasion; no fit.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Waking the Trolls": {
+   "group": "Marginal",
+   "text": "Land destruction saga; off-plan.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Ignoble Hierarch": {
+   "group": "Real",
+   "text": "A 1-mana dork for all three colours; ramp is light (5) and early drops are few.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Pitiless Plunderer": {
+   "group": "Strong",
+   "text": "IN DECK. A Treasure whenever another creature you control dies: every Saproling sacrificed is a mana, and Treasures feed Evereth.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Goblin Bombardment": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Ayara). A free instant-speed sacrifice outlet: kill the commander in response to removal to set up the loop, and turn each Saproling into 1 damage.",
+   "graded_at": {
+    "112": "6d3475a170f2"
+   }
+  },
+  "Assassin's Trophy": {
+   "group": "Strong",
+   "text": "{B}{G} instant that destroys any opposing permanent. Only 2 of the deck's 19 answers are instant-speed. Suggested for Migloz.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Fanatic of Rhonas": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Arcane Signet). OWNED. A 1/4 dork that makes {G}{G}{G}{G} once you control a power-4 creature; eternalizes from the graveyard later.",
+   "graded_at": {
+    "112": "6d3475a170f2"
+   }
+  },
+  "Infernal Grasp": {
+   "group": "Strong",
+   "text": "{1}{B} instant creature removal; the deck's instant-speed answers are still thin (2).",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Deadly Dispute": {
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Vat of Rebirth. {1}{B} instant: sacrifice for two cards and a Treasure.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Priest of Forgotten Gods": {
+   "group": "Strong",
+   "text": "Turns two Saprolings into an edict, two life, {B}{B} and a card: interaction, ramp and draw on one 2-drop.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Molt Tender": {
+   "group": "Real",
+   "text": "Mills one a turn and makes any colour, but its mana exiles your own graveyard cards.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Six": {
+   "group": "Strong",
+   "text": "Mills three each attack, and gives nonland permanents in your graveyard retrace on your turn: every dead creature is castable again.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Moldervine Reclamation": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Fang, Fearless l'Cie). Draw a card and gain 1 whenever a creature you control dies: every Saproling sacrifice is a card.",
+   "graded_at": {
+    "112": "6d3475a170f2"
+   }
+  },
+  "Doubling Season": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Saurian Symbiote). OWNED. Doubles every Saproling, Fungus and Insect token and every counter (Grist's loyalty, Propagator's spores, proliferate).",
+   "graded_at": {
+    "112": "6d3475a170f2"
+   }
+  },
+  "Sheoldred, the Apocalypse": {
+   "group": "Strong",
+   "text": "A 4-mana deathtouch body that drains on draws; strong on its own and a Phyrexian.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Minsc & Boo, Timeless Heroes": {
+   "group": "Strong",
+   "text": "A hasty Boo every upkeep, and −2 sacrifices a big creature for damage (and cards if it is a Hamster).",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Stitcher's Supplier": {
+   "group": "Real",
+   "text": "A 1-drop that mills three on entry and again on death; fills the graveyard and is fodder.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Yavimaya Sapherd": {
+   "group": "Situational",
+   "text": "A 3-mana single Saproling; the deck now has ten makers.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Fungal Rebirth": {
+   "group": "Real",
+   "text": "An instant regrowth that also makes two Saprolings when a creature died this turn.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Village Rites": {
+   "group": "Situational",
+   "text": "Sacrifice for two cards at instant speed; with Deadly Dispute cut it is the closest replacement, but outlets are plentiful.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Izoni, Thousand-Eyed": {
+   "group": "Real",
+   "text": "Insects equal to creature cards in your graveyard, then sacrifices them to draw.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Mayhem Devil": {
+   "group": "Strong",
+   "text": "1 damage whenever any player sacrifices a permanent; with about nine outlets and Saproling fodder, it is repeatable removal and reach.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Ashnod's Altar": {
+   "group": "Real",
+   "text": "A free sacrifice outlet that makes two colourless mana; pays the generic part of the commander's activation.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Parallel Lives": {
+   "group": "Real",
+   "text": "Doubles tokens; Doubling Season is in the deck and does more, but this stacks.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Season of Gathering": {
+   "group": "Situational",
+   "text": "Draws by your biggest power or wipes artifacts or enchantments; 6 mana.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Cauldron Familiar": {
+   "group": "Marginal",
+   "text": "A Food recursion loop; no Food here.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Witch's Oven": {
+   "group": "Situational",
+   "text": "A sacrifice outlet that makes Food; outlets are saturated.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Portal to Phyrexia": {
+   "group": "Situational",
+   "text": "Nine mana; three edicts and reanimation every upkeep. Spice.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Culling Ritual": {
+   "group": "Out",
+   "text": "Destroys every nonland permanent of MV 2 or less, including our Saprolings and cheap engine pieces.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Enduring Vitality": {
+   "group": "Strong",
+   "text": "Every creature taps for any colour, and it returns when it dies; ramp is still light (5).",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Cryptolith Rite": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Herd Heirloom). {1}{G} enchantment: every creature, Saprolings included, taps for any colour, so the token stream pays the commander's {1}{B}{R}{G}. Off the creature-removal axis.",
+   "graded_at": {
+    "112": "6d3475a170f2"
+   }
+  },
+  "Elven Chorus": {
+   "group": "Strong",
+   "text": "Creatures tap for any colour and you can cast creatures off the top; ramp and card advantage.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Nature's Lore": {
+   "group": "Strong",
+   "text": "2-mana untapped Forest fetch (Overgrown Tomb, Stomping Ground); ramp is light.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Farseek": {
+   "group": "Real",
+   "text": "2-mana fetch for a typed land (Blood Crypt, Dragonskull pairs); ramp is light.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Song of Freyalise": {
+   "group": "Situational",
+   "text": "Two turns of creatures tapping for any colour, then a team pump.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Yawgmoth, Thran Physician": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Thallid Soothsayer). OWNED. Pay 1 life and sacrifice another creature: draw a card and put a -1/-1 counter on any creature. A free instant-speed outlet that turns every Saproling into a card and can send the commander to the graveyard; {B}{B} and a discard proliferates. The role classifier misses its draw.",
+   "graded_at": {
+    "112": "6d3475a170f2"
+   }
+  },
+  "Drown in Ichor": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Back for More). {1}{B} sorcery: -4/-4 removal plus proliferate (a Saga chapter, a walker's loyalty, Korvold's counters, Propagator's spores).",
+   "graded_at": {
+    "112": "0ce044ebaec3"
+   }
+  },
+  "Vat Emergence": {
+   "group": "Situational",
+   "text": "CUT 2026-12-06 for Verdant Force. 5-mana reanimation with proliferate.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Cankerbloom": {
+   "group": "Strong",
+   "text": "A Phyrexian Fungus (Propagator returns it) that sacrifices itself to kill an artifact or enchantment or to proliferate. Suggested for Deathbonnet Sprout.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Expand the Sphere": {
+   "group": "Real",
+   "text": "CUT 2026-12-06 for Mycoid Resurrection. Two lands from the top six, or proliferate for each it misses.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Vraska, Betrayal's Sting": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Terror of Towashi). 0: draw a card and proliferate (oil on Vat of Rebirth and Gyox, the other planeswalkers, itself); -2 turns a creature into a Treasure.",
+   "graded_at": {
+    "112": "b140cac048d6"
+   }
+  },
+  "Volt Charge": {
+   "group": "Real",
+   "text": "Instant 3 damage plus proliferate; one of the few instant-speed answers.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Unnatural Restoration": {
+   "group": "Situational",
+   "text": "A regrowth with proliferate; small.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Staff of Compleation": {
+   "group": "Real",
+   "text": "Destroy your own permanent (send the commander to the graveyard on demand), plus mana, proliferate and draw.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Smell Fear": {
+   "group": "Situational",
+   "text": "A fight with proliferate; sorcery-speed removal is plentiful.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Carnivorous Canopy": {
+   "group": "Situational",
+   "text": "Sorcery removal for fliers, artifacts or enchantments; interaction is 19.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Contagion Engine": {
+   "group": "Situational",
+   "text": "6-mana proliferate engine; slow.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Karn's Bastion": {
+   "group": "Situational",
+   "text": "A colourless land that proliferates; costs a coloured source.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Evolution Sage": {
+   "group": "Situational",
+   "text": "Proliferate on landfall; better with lands returning from the graveyard.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Gulping Scraptrap": {
+   "group": "Marginal",
+   "text": "Proliferate on enter and death; weak body.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Scheming Aspirant": {
+   "group": "Marginal",
+   "text": "A proliferate payoff; too few proliferate sources.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Herd Heirloom": {
+   "group": "Situational",
+   "text": "CUT for Cryptolith Rite. Creature-only mana cannot pay the commander's activation.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Arcane Signet": {
+   "group": "Real",
+   "text": "CUT for Fanatic of Rhonas. A 2-mana rock in the commander's colours; ramp is light (5), so it is worth a slot again.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Verdant Force": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Vat Emergence). Craft (rare). A Saproling at the start of EVERY upkeep, two per turn cycle, doubled by Doubling Season: the commander's fuel. 8 mana matters little when it is reanimated.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Blightreaper Thallid // Blightsower Thallid": {
+   "group": "Strong",
+   "text": "CUT 2026-12-06 for Wight of the Reliquary. A 2-drop Saproling maker (on transform and on death); makers are now 8.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Dina, Essence Brewer": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Vat of Rebirth, since re-added). {2},{T}, sacrifice another creature: an outlet that can send the commander to the graveyard, and it draws once a turn on any sacrifice.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Mortality Spear": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Verdant Kraken). Craft (uncommon). Instant, destroy any nonland permanent; costs 2 after you gained life (Botanist, Dina, Moldervine). The deck had one instant-speed answer.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Distracted Botanist": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for The Soul Stone). OWNED. When it dies, every permanent card in the graveyard perpetually gains \"enters: draw a card and gain 1 life\", so each later reanimation draws.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Vraska, Golgari Queen": {
+   "group": "Real",
+   "text": "IN DECK (2026-12-06, for Syr Konrad). OWNED. +2 sacrifices a Saproling to gain 1 and draw; −3 destroys a nonland permanent of MV 3 or less.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Wight of the Reliquary": {
+   "group": "Real",
+   "text": "IN DECK (2026-12-06, for Blightreaper Thallid). Tap, sacrifice another creature: fetch a land. A repeatable outlet that ramps and grows with creature cards in the graveyard.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Aftermath Analyst": {
+   "group": "Strong",
+   "text": "Mills three; {3}{G}, sacrifice it: every land in the graveyard returns. The sacrifice feeds Korvold, Dina and Plunderer, and the commander can return it. Suggested for Alesha.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "World Shaper": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for The Rise of Sozin). Mills three on attack; when it dies, every land in the graveyard returns. The deck's first lands-from-graveyard card.",
+   "graded_at": {
+    "112": "f22df7cb8575"
+   }
+  },
+  "Lumra, Bellow of the Woods": {
+   "group": "Strong",
+   "text": "Mills four and returns every land from the graveyard each time it enters; a reanimation target that ramps.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Icetill Explorer": {
+   "group": "Real",
+   "text": "Play lands from the graveyard, an extra land drop, and a mill per land.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Primal Witchstalker": {
+   "group": "Real",
+   "text": "Mills four and returns a land on every entry.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Maelstrom Pulse": {
+   "group": "Situational",
+   "text": "Sorcery removal for any nonland permanent; interaction is now 19, and Assassin's Trophy does it at instant speed for 2.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Elvish Elegy": {
+   "group": "Real",
+   "text": "1 mana: mill three, creature cards in your graveyard perpetually +1/+1, and a land to hand.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Advanced Floral Invocations": {
+   "group": "Marginal",
+   "text": "Landfall mills two, but creatures cast from the graveyard get a finality counter and are exiled when they die.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Dina, Soul Steeper": {
+   "group": "Situational",
+   "text": "A cheap sacrifice outlet and a drain; outlets are saturated.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Daemogoth Woe-Eater": {
+   "group": "Situational",
+   "text": "Sacrifices a creature every upkeep, competing with the commander for Saprolings.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Kagha, Shadow Archdruid": {
+   "group": "Situational",
+   "text": "Casts from milled cards, but only after attacking.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Gorma, the Gullet": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Ninja Teen). Grows on every death, and creatures the commander returns enter with extra counters (doubled by Doubling Season). Lifelink turns on Mortality Spear's discount.",
+   "graded_at": {
+    "112": "3a7e0dfc28ab"
+   }
+  },
+  "Hollowmurk Siege": {
+   "group": "Situational",
+   "text": "Draws when counters land on creatures; too few counter sources.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Mephidross Slime": {
+   "group": "Out",
+   "text": "When it dies it shuffles itself into the library, so it is never in the graveyard to bring back.",
+   "graded_at": {
+    "112": "b140cac048d6"
+   }
+  },
+  "Urgent Necropsy": {
+   "group": "Out",
+   "text": "Collect evidence exiles your own graveyard, which is the deck's fuel.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Valentin, Dean of the Vein // Lisette, Dean of the Root": {
+   "group": "Out",
+   "text": "Exiles opposing creatures as they die, which blanks Fire Lord Sozin and the other steal effects.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Daemogoth Titan": {
+   "group": "Marginal",
+   "text": "Eats a creature every attack or block, competing with the commander for Saprolings.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Nog, Ambitious Cadet": {
+   "group": "Marginal",
+   "text": "Lands from the graveyard only after {1} and {3} in activations; Aftermath Analyst does more.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Winding Constrictor": {
+   "group": "Marginal",
+   "text": "Too few counter sources for the extra counter to matter.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Grist, Voracious Larva // Grist, the Plague Swarm": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Rakdos Joins Up). OWNED. 1-mana deathtouch that flips when a creature enters from your graveyard, which the commander's ability does every turn. The walker makes an Insect and mills two; −2 hits an artifact or enchantment.",
+   "graded_at": {
+    "112": "5fa45213ce36"
+   }
+  },
+  "Gitrog, Horror of Zhava": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-06, for Perennial Gravewarden). Every land you play perpetually gains \"{B}{G}, {T}, sacrifice this land: draw a card\"; Mole Man and World Shaper replay those lands from the graveyard. A 6/6 menace for 4.",
+   "graded_at": {
+    "112": "3a7e0dfc28ab"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/slimefoot/seed.txt": {
+   "a317b3080c3b": [
+    "Slimefoot and Squee"
+   ]
+  },
+  "112": {
+   "28b0b4e9c099": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Arcane Signet",
+    "Ayara, Widow of the Realm // Ayara, Furnace Queen",
+    "Back for More",
+    "Blazemire Verge",
+    "Blighted Nightmare",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Diregraf Rebirth",
+    "Dragonskull Summit",
+    "Dredger's Insight",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Fabled Passage",
+    "Fang, Fearless l'Cie",
+    "Fiend Artisan",
+    "Forest",
+    "Glissa Sunslayer",
+    "Grim Reaper's Scythe",
+    "Grist, the Hunger Tide",
+    "Herd Heirloom",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Jet Collector",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Mountain",
+    "Nemata, Primeval Warden",
+    "Ninja Teen",
+    "Orcus, Prince of Undeath",
+    "Overgrown Tomb",
+    "Prismatic Vista",
+    "Rakdos Joins Up",
+    "Reanimate",
+    "Rescue from the Underworld",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Saurian Symbiote",
+    "Seedship Broodtender",
+    "Sheoldred // The True Scriptures",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Soulcoil Viper",
+    "Sporecrown Thallid",
+    "Stomping Ground",
+    "Swamp",
+    "Syr Konrad, the Grim",
+    "Tendershoot Dryad",
+    "Thallid Soothsayer",
+    "The Long Reach of Night // Animus of Night's Reach",
+    "The Mycotyrant",
+    "The Rise of Sozin // Fire Lord Sozin",
+    "The Skullspore Nexus",
+    "The Soul Stone",
+    "Too Evil to Stay Dead",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask the Hidden",
+    "Vash, Freelance Archaeologist",
+    "Vat of Rebirth",
+    "Verdant Embrace",
+    "Verdant Kraken",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Vorinclex, Voice of Hunger",
+    "Wastewood Verge",
+    "Woodland Cemetery",
+    "Wrenn and Realmbreaker",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
+   ],
+   "6d3475a170f2": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Back for More",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deadly Dispute",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Diregraf Rebirth",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Expand the Sphere",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Grim Reaper's Scythe",
+    "Grist, the Hunger Tide",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Jet Collector",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mountain",
+    "Nemata, Primeval Warden",
+    "Ninja Teen",
+    "Orcus, Prince of Undeath",
+    "Overgrown Tomb",
+    "Perennial Gravewarden",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Rakdos Joins Up",
+    "Reanimate",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred // The True Scriptures",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Soulcoil Viper",
+    "Stomping Ground",
+    "Swamp",
+    "Syr Konrad, the Grim",
+    "Tendershoot Dryad",
+    "The Long Reach of Night // Animus of Night's Reach",
+    "The Mycotyrant",
+    "The Rise of Sozin // Fire Lord Sozin",
+    "The Skullspore Nexus",
+    "The Soul Stone",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask's Forge",
+    "Vash, Freelance Archaeologist",
+    "Vat Emergence",
+    "Vat of Rebirth",
+    "Verdant Embrace",
+    "Verdant Kraken",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Wastewood Verge",
+    "Woodland Cemetery",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
+   ],
+   "0ce044ebaec3": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deadly Dispute",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Diregraf Rebirth",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Drown in Ichor",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Expand the Sphere",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Grim Reaper's Scythe",
+    "Grist, the Hunger Tide",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Jet Collector",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mountain",
+    "Nemata, Primeval Warden",
+    "Ninja Teen",
+    "Orcus, Prince of Undeath",
+    "Overgrown Tomb",
+    "Perennial Gravewarden",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Rakdos Joins Up",
+    "Reanimate",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred // The True Scriptures",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Stomping Ground",
+    "Swamp",
+    "Syr Konrad, the Grim",
+    "Tendershoot Dryad",
+    "Terror of Towashi",
+    "The Long Reach of Night // Animus of Night's Reach",
+    "The Mycotyrant",
+    "The Rise of Sozin // Fire Lord Sozin",
+    "The Skullspore Nexus",
+    "The Soul Stone",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask's Forge",
+    "Vash, Freelance Archaeologist",
+    "Vat Emergence",
+    "Vat of Rebirth",
+    "Verdant Embrace",
+    "Verdant Kraken",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Wastewood Verge",
+    "Woodland Cemetery",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
+   ],
+   "5fa45213ce36": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Blazemire Verge",
+    "Blightreaper Thallid // Blightsower Thallid",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deadly Dispute",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Dina, Essence Brewer",
+    "Diregraf Rebirth",
+    "Distracted Botanist",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Drown in Ichor",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Expand the Sphere",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Grim Reaper's Scythe",
+    "Grist, Voracious Larva // Grist, the Plague Swarm",
+    "Grist, the Hunger Tide",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mortality Spear",
+    "Mountain",
+    "Nemata, Primeval Warden",
+    "Ninja Teen",
+    "Orcus, Prince of Undeath",
+    "Overgrown Tomb",
+    "Perennial Gravewarden",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Reanimate",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred // The True Scriptures",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Stomping Ground",
+    "Swamp",
+    "Tendershoot Dryad",
+    "Terror of Towashi",
+    "The Long Reach of Night // Animus of Night's Reach",
+    "The Mycotyrant",
+    "The Rise of Sozin // Fire Lord Sozin",
+    "The Skullspore Nexus",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask's Forge",
+    "Vash, Freelance Archaeologist",
+    "Verdant Embrace",
+    "Verdant Force",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Vraska, Golgari Queen",
+    "Wastewood Verge",
+    "Woodland Cemetery",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
+   ],
+   "f22df7cb8575": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Archpriest of Shadows",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Dina, Essence Brewer",
+    "Diregraf Rebirth",
+    "Distracted Botanist",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Drown in Ichor",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Grim Reaper's Scythe",
+    "Grist, Voracious Larva // Grist, the Plague Swarm",
+    "Grist, the Hunger Tide",
+    "Gyox, Brutal Carnivora",
+    "Haunt of the Dead Marshes",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Isareth the Awakener",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mortality Spear",
+    "Mountain",
+    "Mycoid Resurrection",
+    "Nemata, Primeval Warden",
+    "Ninja Teen",
+    "Overgrown Tomb",
+    "Perennial Gravewarden",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Reanimate",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Stomping Ground",
+    "Swamp",
+    "Tendershoot Dryad",
+    "Terror of Towashi",
+    "The Mycotyrant",
+    "The Skullspore Nexus",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask's Forge",
+    "Vash, Freelance Archaeologist",
+    "Vat of Rebirth",
+    "Verdant Force",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Vraska, Golgari Queen",
+    "Wastewood Verge",
+    "Wight of the Reliquary",
+    "Woodland Cemetery",
+    "World Shaper",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
+   ],
+   "b140cac048d6": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Archpriest of Shadows",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Chalk Outline",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Dina, Essence Brewer",
+    "Diregraf Rebirth",
+    "Distracted Botanist",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Drown in Ichor",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Grim Reaper's Scythe",
+    "Grist, Voracious Larva // Grist, the Plague Swarm",
+    "Grist, the Hunger Tide",
+    "Gyox, Brutal Carnivora",
+    "Haunt of the Dead Marshes",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Isareth the Awakener",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mortality Spear",
+    "Mountain",
+    "Mycoid Resurrection",
+    "Nemata, Primeval Warden",
+    "Ninja Teen",
+    "Overgrown Tomb",
+    "Perennial Gravewarden",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Stomping Ground",
+    "Swamp",
+    "Tendershoot Dryad",
+    "The Mycotyrant",
+    "The Skullspore Nexus",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask's Forge",
+    "Vash, Freelance Archaeologist",
+    "Vat of Rebirth",
+    "Verdant Force",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Vraska, Betrayal's Sting",
+    "Vraska, Golgari Queen",
+    "Wastewood Verge",
+    "Wight of the Reliquary",
+    "Woodland Cemetery",
+    "World Shaper",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
+   ],
+   "3a7e0dfc28ab": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Archpriest of Shadows",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Chalk Outline",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Dina, Essence Brewer",
+    "Diregraf Rebirth",
+    "Distracted Botanist",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Drown in Ichor",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Gitrog, Horror of Zhava",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Gorma, the Gullet",
+    "Grim Reaper's Scythe",
+    "Grist, Voracious Larva // Grist, the Plague Swarm",
+    "Grist, the Hunger Tide",
+    "Gyox, Brutal Carnivora",
+    "Haunt of the Dead Marshes",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mole Man, Moloid Master",
+    "Mortality Spear",
+    "Mountain",
+    "Mycoid Resurrection",
+    "Nemata, Primeval Warden",
+    "Overgrown Tomb",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Stomping Ground",
+    "Swamp",
+    "Tendershoot Dryad",
+    "The Mycotyrant",
+    "The Skullspore Nexus",
+    "Training Compound",
+    "Twisted Landscape",
+    "Urabrask's Forge",
+    "Vash, Freelance Archaeologist",
+    "Vat of Rebirth",
+    "Verdant Force",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Vraska, Betrayal's Sting",
+    "Vraska, Golgari Queen",
+    "Wastewood Verge",
+    "Wight of the Reliquary",
+    "Woodland Cemetery",
+    "World Shaper",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
+   ],
+   "dfd4968f6dc5": [
+    "Alesha, Who Laughs at Fate",
+    "Ancient Brass Dragon",
+    "Archpriest of Shadows",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Chalk Outline",
+    "Command Tower",
+    "Commercial District",
+    "Coram, the Undertaker",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cryptolith Rite",
+    "Dark Fortress",
+    "Darkbore Pathway // Slitherbore Pathway",
+    "Deathbonnet Sprout // Deathbonnet Hulk",
+    "Desperate Plea",
+    "Dina, Essence Brewer",
+    "Diregraf Rebirth",
+    "Distracted Botanist",
+    "Doubling Season",
+    "Dragonskull Summit",
+    "Drown in Ichor",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Evereth, Viceroy of Plunder",
+    "Fabled Passage",
+    "Fanatic of Rhonas",
+    "Fiend Artisan",
+    "Forest",
+    "Gitrog, Horror of Zhava",
+    "Glissa Sunslayer",
+    "Goblin Bombardment",
+    "Gorma, the Gullet",
+    "Grim Reaper's Scythe",
+    "Grist, Voracious Larva // Grist, the Plague Swarm",
+    "Grist, the Hunger Tide",
+    "Gyox, Brutal Carnivora",
+    "Haunt of the Dead Marshes",
+    "Haunting Voyage",
+    "Insidious Roots",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Korvold, Fae-Cursed King",
+    "Liliana, Dreadhorde General",
+    "Mana Confluence",
+    "Migloz, Maze Crusher",
+    "Moldervine Reclamation",
+    "Mole Man, Moloid Master",
+    "Mortality Spear",
+    "Mountain",
+    "Mycoid Resurrection",
+    "Nemata, Primeval Warden",
+    "Overgrown Tomb",
+    "Pitiless Plunderer",
+    "Prismatic Vista",
+    "Propagator Primordium",
+    "Rise of the Witch-king",
+    "Riveteers Overlook",
+    "Ruthless Technomancer",
+    "Sheoldred, Whispering One",
+    "Shroofus Sproutsire",
+    "Slimefoot and Squee",
+    "Slimefoot, the Stowaway",
+    "Soul Enervation",
+    "Stomping Ground",
+    "Swamp",
+    "Tendershoot Dryad",
+    "The Mycotyrant",
+    "The Skullspore Nexus",
+    "Training Compound",
+    "Twisted Landscape",
+    "Vash, Freelance Archaeologist",
+    "Vat of Rebirth",
+    "Verdant Force",
+    "Verdeloth the Ancient",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vorinclex // The Grand Evolution",
+    "Vraska, Betrayal's Sting",
+    "Vraska, Golgari Queen",
+    "Wastewood Verge",
+    "Wight of the Reliquary",
+    "Woodland Cemetery",
+    "World Shaper",
+    "Wrenn and Realmbreaker",
+    "Yawgmoth, Thran Physician",
+    "Ygra, Eater of All",
+    "Ziatora's Proving Ground",
+    "Ziatora, the Incinerator"
+   ]
+  }
+ },
+ "verdicts": {
+  "Korvold, Fae-Cursed King": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Etali, Primal Conqueror // Etali, Primal Sickness": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Ziatora, the Incinerator": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Soulcoil Viper": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b140cac048d6"
+   }
+  },
+  "Vat of Rebirth": {
+   "S": {
+    "m": "★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Glissa Sunslayer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Eddie Brock": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Riveteers Ascendancy": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Urabrask's Forge": {
+   "S": {
+    "m": "★",
+    "graded_at": "dfd4968f6dc5"
+   }
+  },
+  "Coram, the Undertaker": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Darigaaz, Shivan Champion": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Migloz, Maze Crusher": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Darigaaz Reincarnated": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Living End": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Winter, Misanthropic Guide": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "The Reaper, King No More": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Ziatora's Envoy": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Gyox, Brutal Carnivora": {
+   "S": {
+    "m": "★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Cinderslash Ravager": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Szarel, Genesis Shepherd": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Hearthhull, the Worldseed": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Soul of Windgrace": {
+   "S": {
+    "m": "◇",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Mr. Orfeo, the Boulder": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Ognis, the Dragon's Lash": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Disa the Restless": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Kuldotha Cackler": {
+   "S": {
+    "m": "✗",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Churning Reservoir": {
+   "S": {
+    "m": "✗",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Urabrask's Anointer": {
+   "S": {
+    "m": "✗",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Evolving Adaptive": {
+   "S": {
+    "m": "✗",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Incubation Sac": {
+   "S": {
+    "m": "✗",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Tendershoot Dryad": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Slimefoot, the Stowaway": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Evereth, Viceroy of Plunder": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Ayara, Widow of the Realm // Ayara, Furnace Queen": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Sporecrown Thallid": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Nemata, Primeval Warden": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "The Mycotyrant": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Verdeloth the Ancient": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Thallid Soothsayer": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "The Skullspore Nexus": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Shroofus Sproutsire": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Saurian Symbiote": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Verdant Embrace": {
+   "S": {
+    "m": "★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Deathbonnet Sprout // Deathbonnet Hulk": {
+   "S": {
+    "m": "★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Propagator Primordium": {
+   "S": {
+    "m": "★",
+    "graded_at": "6d3475a170f2"
+   }
+  },
+  "Molderhulk": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Bayou Groff": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Slimefoot, Thallid Transplant": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Glissa, Herald of Predation": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Akawalli, the Seething Tower": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Rhizome Lurcher": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Mole Man, Moloid Master": {
+   "S": {
+    "m": "★★",
+    "graded_at": "3a7e0dfc28ab"
+   }
+  },
+  "Nissa, Voice of Zendikar": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Blooming Cactusfolk": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Ferrafor, Young Yew": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Slimy Piper": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Tendril of the Mycotyrant": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Badgermole Cub": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Bristly Bill, Spine Sower": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Necrogen Rotpriest": {
+   "S": {
+    "m": "✗",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Sheoldred // The True Scriptures": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Sheoldred, Whispering One": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Grim Reaper's Scythe": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "b140cac048d6"
+   }
+  },
+  "Insidious Roots": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Blighted Nightmare": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Ninja Teen": {
+   "S": {
+    "m": "★",
+    "graded_at": "3a7e0dfc28ab"
+   }
+  },
+  "Soul Enervation": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Syr Konrad, the Grim": {
+   "S": {
+    "m": "★",
+    "graded_at": "3a7e0dfc28ab"
+   }
+  },
+  "Vash, Freelance Archaeologist": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Verdant Kraken": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Vorinclex // The Grand Evolution": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Seer of Stolen Sight": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Darklight Phoenix": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Undead Hand Ninja": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Fang, Fearless l'Cie": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Isareth the Awakener": {
+   "S": {
+    "m": "◇",
+    "graded_at": "3a7e0dfc28ab"
+   }
+  },
+  "Defiled Crypt // Cadaver Lab": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Dredger's Insight": {
+   "S": {
+    "m": "◇",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Chalk Outline": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b140cac048d6"
+   }
+  },
+  "Gix, Yawgmoth Praetor": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Blastoneuron": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Unforgiving One": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Hologram Stalker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Sela, Tal Shiar Paradox": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "The Ooze": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Cactusfolk Sureshot": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Thran Vigil": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Attuned Hunter": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Phylath, World Sculptor": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Realmbreaker, the Invasion Tree": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Reanimate": {
+   "S": {
+    "m": "★",
+    "graded_at": "b140cac048d6"
+   }
+  },
+  "Vorinclex, Voice of Hunger": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Urabrask the Hidden": {
+   "S": {
+    "m": "◇",
+    "graded_at": "dfd4968f6dc5"
+   }
+  },
+  "Desperate Plea": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b140cac048d6"
+   }
+  },
+  "The Soul Stone": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Too Evil to Stay Dead": {
+   "S": {
+    "m": "◇",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Ruthless Technomancer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b140cac048d6"
+   }
+  },
+  "Rescue from the Underworld": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Tergrid, God of Fright // Tergrid's Lantern": {
+   "S": {
+    "m": "◇",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "The Rise of Sozin": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Haunt of the Dead Marshes": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Quest for the Necropolis": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Emperor of Bones": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Liliana, Heretical Healer // Liliana, Defiant Necromancer": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Ral Zarek, Guest Lecturer": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Body Launderer": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Terror of Towashi": {
+   "S": {
+    "m": "★",
+    "graded_at": "b140cac048d6"
+   }
+  },
+  "U.S.S. Reliant, From Hell's Heart": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "The Long Reach of Night // Animus of Night's Reach": {
+   "S": {
+    "m": "★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Archpriest of Shadows": {
+   "S": {
+    "m": "◇",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Drana, the Last Bloodchief": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Haunting Voyage": {
+   "S": {
+    "m": "★★",
+    "graded_at": "6d3475a170f2"
+   }
+  },
+  "Vorinclex, Monstrous Raider": {
+   "S": {
+    "m": "★",
+    "graded_at": "b140cac048d6"
+   }
+  },
+  "Grafted Butcher": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Kami of Mourning": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Xu-Ifit, Osteoharmonist": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Fire Nation Salvagers": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Ultron the Annihilator": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Ichor Shade": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Urabrask // The Great Work": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Fiend Artisan": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Grist, the Hunger Tide": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Virtue of Persistence // Locthwain Scorn": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Ancient Brass Dragon": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Jet Collector": {
+   "S": {
+    "m": "★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Alesha, Who Laughs at Fate": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Rakdos Joins Up": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Orcus, Prince of Undeath": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Seedship Broodtender": {
+   "S": {
+    "m": "◇",
+    "graded_at": "3a7e0dfc28ab"
+   }
+  },
+  "Rise of the Witch-king": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Diregraf Rebirth": {
+   "S": {
+    "m": "★★",
+    "graded_at": "28b0b4e9c099"
+   }
+  },
+  "Back for More": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b140cac048d6"
+   }
+  },
+  "Bringer of the Last Gift": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Ecological Appreciation": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Mister Immortal": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Perennial Gravewarden": {
+   "S": {
+    "m": "◇",
+    "graded_at": "3a7e0dfc28ab"
+   }
+  },
+  "Carnage, Crimson Chaos": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Kardur's Vicious Return": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Tyvar, Jubilant Brawler": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Badlands Revival": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Mycoid Resurrection": {
+   "S": {
+    "m": "◇",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Dr. Leonard \"Bones\" McCoy": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Avatar Destiny": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Invasion of Shandalar // Leyline Surge": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Long Feng, Grand Secretariat": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Sméagol, Helpful Guide": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Nissa of Shadowed Boughs": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Ygra, Eater of All": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dfd4968f6dc5"
+   }
+  },
+  "Charforger": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Ghost Vacuum": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Forgehammer Centurion": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Waking the Trolls": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Ignoble Hierarch": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Pitiless Plunderer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Goblin Bombardment": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "6d3475a170f2"
+   }
+  },
+  "Assassin's Trophy": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Fanatic of Rhonas": {
+   "S": {
+    "m": "★★",
+    "graded_at": "6d3475a170f2"
+   }
+  },
+  "Infernal Grasp": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Deadly Dispute": {
+   "S": {
+    "m": "★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Priest of Forgotten Gods": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Molt Tender": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Six": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Moldervine Reclamation": {
+   "S": {
+    "m": "★★",
+    "graded_at": "6d3475a170f2"
+   }
+  },
+  "Doubling Season": {
+   "S": {
+    "m": "★★",
+    "graded_at": "6d3475a170f2"
+   }
+  },
+  "Sheoldred, the Apocalypse": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Minsc & Boo, Timeless Heroes": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Stitcher's Supplier": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Yavimaya Sapherd": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Fungal Rebirth": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Village Rites": {
+   "S": {
+    "m": "◇",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Izoni, Thousand-Eyed": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Mayhem Devil": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Ashnod's Altar": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Parallel Lives": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Season of Gathering": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Cauldron Familiar": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Witch's Oven": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Portal to Phyrexia": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Culling Ritual": {
+   "S": {
+    "m": "✗",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Enduring Vitality": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Cryptolith Rite": {
+   "S": {
+    "m": "★★",
+    "graded_at": "6d3475a170f2"
+   }
+  },
+  "Elven Chorus": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Nature's Lore": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Farseek": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Song of Freyalise": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Yawgmoth, Thran Physician": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "6d3475a170f2"
+   }
+  },
+  "Drown in Ichor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "0ce044ebaec3"
+   }
+  },
+  "Vat Emergence": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Cankerbloom": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Expand the Sphere": {
+   "S": {
+    "m": "★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Vraska, Betrayal's Sting": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b140cac048d6"
+   }
+  },
+  "Volt Charge": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Unnatural Restoration": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Staff of Compleation": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Smell Fear": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Carnivorous Canopy": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Contagion Engine": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Karn's Bastion": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Evolution Sage": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Gulping Scraptrap": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Scheming Aspirant": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Herd Heirloom": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Arcane Signet": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Verdant Force": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Blightreaper Thallid // Blightsower Thallid": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Dina, Essence Brewer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Mortality Spear": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Distracted Botanist": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Vraska, Golgari Queen": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Wight of the Reliquary": {
+   "S": {
+    "m": "★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Aftermath Analyst": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "World Shaper": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f22df7cb8575"
+   }
+  },
+  "Lumra, Bellow of the Woods": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Icetill Explorer": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Primal Witchstalker": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Maelstrom Pulse": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Elvish Elegy": {
+   "S": {
+    "m": "★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Advanced Floral Invocations": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Dina, Soul Steeper": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Daemogoth Woe-Eater": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Kagha, Shadow Archdruid": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Gorma, the Gullet": {
+   "S": {
+    "m": "★★",
+    "graded_at": "3a7e0dfc28ab"
+   }
+  },
+  "Hollowmurk Siege": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Mephidross Slime": {
+   "S": {
+    "m": "✗",
+    "graded_at": "b140cac048d6"
+   }
+  },
+  "Urgent Necropsy": {
+   "S": {
+    "m": "✗",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Valentin, Dean of the Vein // Lisette, Dean of the Root": {
+   "S": {
+    "m": "✗",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Daemogoth Titan": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Nog, Ambitious Cadet": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Winding Constrictor": {
+   "S": {
+    "m": "△",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Grist, Voracious Larva // Grist, the Plague Swarm": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5fa45213ce36"
+   }
+  },
+  "Gitrog, Horror of Zhava": {
+   "S": {
+    "m": "★★",
+    "graded_at": "3a7e0dfc28ab"
+   }
+  }
+ }
+}

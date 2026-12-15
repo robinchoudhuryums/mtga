@@ -3319,7 +3319,7 @@ Prototype X-8,{8}{U}{B},10,Conjure
 Tyvar Kell,{2}{G}{G},4,
 Tyvar's Stand,{X}{G},1,
 Tyvar the Bellicose,{2}{B}{G},4,
-Captain Benjamin Sisko,{1}{W},2,
+Captain Benjamin Sisko,{1}{W},2,Face a dilemma
 "Jett Reno, Problem Solver",{1}{U},2,Surveil;Face a dilemma
 Seven of Nine,{2}{U}{B},4,Face a dilemma
 Melkotian Adjudicator,{2}{U},3,Flying;Vigilance;Face a dilemma
@@ -3450,7 +3450,7 @@ Cemetery Tampering,{2}{B},3,Mill;Hideaway
 Cetacean Ops,{3}{U},4,Ward
 Chaos Warp,{2}{R},3,
 "Chevill, Bane of Monsters",{B}{G},2,Deathtouch
-Chittering Skullspeaker,{1}{B},2,Intensity
+Chittering Skullspeaker,{1}{B},2,
 Chorale of the Void,{3}{B},4,Enchant;Void
 Chromatic Star,{1},1,
 Chthonian Nightmare,{1}{B},2,
@@ -4701,7 +4701,6 @@ New Perspectives,{5}{U},6,
 Nimble Obstructionist,{2}{U},3,Flying;Flash;Cycling
 Ominous Sphinx,{3}{U}{U},5,Flying
 Pact of Negation,{0},0,
-Pull from Tomorrow,{X}{U}{U},2,
 Seeker of Insight,{1}{U},2,
 Seer of the Last Tomorrow,{2}{U},3,Mill
 Shimmerscale Drake,{4}{U},5,Flying;Cycling
@@ -5026,12 +5025,12 @@ Charmed Sleep,{1}{U}{U},3,Enchant
 Thieving Otter,{2}{U},3,
 Flame Lash,{3}{R},4,
 Sword of Vengeance,{3},3,Equip
+Jacked Rabbit,{X}{1}{W},2,Ravenous
 "Ink-Eyes, Servant of Oni",{4}{B}{B},6,Regenerate;Ninjutsu
 Marrow-Gnawer,{3}{B}{B},5,
 Ant Queen,{3}{G}{G},5,
 Birds of Paradise,{G},1,Flying
 Squirrel Mob,{1}{G}{G},3,
-Baleful Strix,{U}{B},2,Deathtouch;Flying
 "Derevi, Empyrial Tactician",{G}{W}{U},3,Flying
 "Kwain, Itinerant Meddler",{W}{U},2,
 "Flubs, the Fool",{G}{U}{R},3,
@@ -5283,12 +5282,10 @@ Foundry Inspector,{3},3,
 Goblin Charbelcher,{4},4,Double
 Howling Mine,{2},2,
 Ichor Wellspring,{2},2,
-Inspiring Statuary,{3},3,
 Ivory Tower,{1},1,
 Jalum Tome,{3},3,
 Journeyer's Kite,{2},2,
 Keening Stone,{6},6,Mill
-Key to the City,{2},2,
 Liquimetal Coating,{2},2,
 Lodestone Golem,{4},4,
 Mind's Eye,{5},5,
@@ -5324,6 +5321,7 @@ Monologue Tax,{2}{W},3,Treasure
 Pest Infestation,{X}{X}{G},1,
 "Kiki-Jiki, Mirror Breaker",{2}{R}{R}{R},5,Haste
 Through the Breach,{4}{R},5,Splice
+"Boseiju, Who Shelters All",,0,
 Mystery Key,{1}{U},2,Equip
 Carnage Interpreter,{1}{B/R}{B/R},3,Investigate
 Fierce Guardianship,{2}{U},3,
@@ -5446,6 +5444,7 @@ Foul Roads,,0,
 Muraganda Raceway,,0,Max speed;Start your engines!
 Night Market,,0,Cycling
 Possibility Storm,{3}{R}{R},5,
+Breaking // Entering,{U}{B} // {4}{B}{R},8,Mill;Fuse
 Utopia Sprawl,{G},1,Enchant
 Ghost Quarter,,0,
 Burden of Guilt,{W},1,Enchant
@@ -6062,11 +6061,6 @@ Deathrite Shaman,{B/G},1,
 "Obzedat, Ghost Council",{1}{W}{W}{B}{B},5,
 "Omnath, Locus of Rage",{3}{R}{R}{G}{G},7,Landfall
 Accorder's Shield,{0},0,Equip
-Canopy Vista,,0,
-Cinder Glade,,0,
-Smoldering Marsh,,0,
-Sunken Hollow,,0,
-Prairie Stream,,0,
 "Ashling, the Limitless",{2}{R},3,
 "Auntie Ool, Cursewretch",{1}{B}{R}{G},4,Blight;Ward
 "The Reaper, King No More",{2/B}{2/R}{2/G},6,
@@ -6393,6 +6387,7 @@ Gluttonous Troll,{2}{B}{G},4,Food;Trample
 Knights' Charge,{1}{W}{B},3,
 "Syr Gwyn, Hero of Ashvale",{3}{R}{W}{B},6,Vigilance;Menace
 Tome of Legends,{2},2,
+Baloth Prime,{3}{G},4,
 Astelli Reclaimer,{3}{W}{W},5,Flying;Warp
 Auxiliary Boosters,{4}{W},5,Equip
 Beyond the Quiet,{3}{W}{W},5,
@@ -6512,6 +6507,7 @@ Terrain Generator,,0,
 Thespian's Stage,,0,
 Wandering Fumarole,,0,
 Flickerwisp,{1}{W}{W},3,Flying
+Spirit of the Hearth,{4}{W}{W},6,Flying
 Dream Fracture,{1}{U}{U},3,
 Helix Pinnacle,{G},1,Shroud
 Regal Force,{4}{G}{G}{G},7,
@@ -6751,6 +6747,35 @@ Emet-Selch of the Third Seat,{2}{U}{B},4,
 Estinien Varlineau,{2}{W}{B},4,
 "Locke, Treasure Hunter",{1}{B}{R},3,Treasure;Mill;Mug
 "Wakka, Devoted Guardian",{2}{G}{W},4,Reach;Trample;Blitzball Captain
+Lingering Souls,{2}{W},3,Flashback
+Sun Titan,{4}{W}{W},6,Vigilance
+Swords to Plowshares,{W},1,
+Tragic Arrogance,{3}{W}{W},5,
+Chasm Skulker,{2}{U},3,
+Pull from Tomorrow,{X}{U}{U},2,
+Torrential Gearhulk,{4}{U}{U},6,Flash
+Crux of Fate,{3}{B}{B},5,
+Combustible Gearhulk,{4}{R}{R},6,First strike;Mill
+Harmonize,{2}{G}{G},4,
+Altered Ego,{X}{2}{G}{U},4,
+Baleful Strix,{U}{B},2,Deathtouch;Flying
+Bred for the Hunt,{1}{G}{U},3,
+Decimate,{2}{R}{G},4,
+Priest of Fell Rites,{W}{B},2,Unearth
+Inspiring Statuary,{3},3,
+Key to the City,{2},2,
+Mind Stone,{2},2,
+Canopy Vista,,0,
+Choked Estuary,,0,
+Cinder Glade,,0,
+Foreboding Ruins,,0,
+Fortified Village,,0,
+Game Trail,,0,
+Port Town,,0,
+Prairie Stream,,0,
+Smoldering Marsh,,0,
+Spire of Industry,,0,
+Sunken Hollow,,0,
 "Ragnarok, Divine Deliverance",,7,Reach;Vigilance;Haste;Trample;Menace
 "Ultima, Origin of Oblivion",{5},5,Flying
 "Ashe, Princess of Dalmasca",{2}{W},3,
@@ -7264,7 +7289,6 @@ Hypnotic Specter,{1}{B}{B},3,Flying
 Tendrils of Corruption,{3}{B},4,
 Goblin Matron,{2}{R},3,
 Burning-Tree Emissary,{R/G}{R/G},2,
-Mind Stone,{2},2,
 Darksteel Reactor,{4},4,Indestructible
 Ranger of Eos,{3}{W},4,
 Sigil of the Empty Throne,{3}{W}{W},5,
@@ -7344,7 +7368,6 @@ Silverbluff Bridge,,0,Indestructible
 Slagwoods Bridge,,0,Indestructible
 Tanglepool Bridge,,0,Indestructible
 Thornglint Bridge,,0,Indestructible
-Sun Titan,{4}{W}{W},6,Vigilance
 Giver of Runes,{W},1,
 Frost Titan,{4}{U}{U},6,
 Repeal,{X}{U},1,
@@ -7429,7 +7452,7 @@ You Line Up the Shot,{G},1,Aim for the Cursed Amulet;Fire a Warning Shot;Aim for
 Yuan-Ti Scaleshield,{2}{G},3,Seek
 "Jon Irenicus, the Exile",{2}{U}{B},4,Mill
 Liara of the Flaming Fist,{R}{W},2,
-Minthara of the Absolute,{2}{W}{B},4,Intensity
+Minthara of the Absolute,{2}{W}{B},4,
 "Tasha, Unholy Archmage",{2}{U}{B},4,
 Gate of the Black Dragon,,0,Seek
 Gate to Manorborn,,0,Seek
@@ -8086,7 +8109,6 @@ Wren's Run Hydra,{X}{G},1,Reach;Reinforce
 Arcbound Shikari,{1}{R}{W},3,First strike;Modular
 Arcus Acolyte,{G}{W},2,Lifelink;Reach;Outlast
 Breathless Knight,{1}{W}{B},3,Flying;Lifelink
-Bred for the Hunt,{1}{G}{U},3,
 Captured by Lagacs,{1}{G}{W},3,Support;Enchant
 "Chainer, Nightmare Adept",{2}{B}{R},4,
 Chrome Courier,{1}{W}{U},3,Flying
@@ -8103,7 +8125,6 @@ Lazotep Chancellor,{U}{B},2,Amass
 "Lonis, Cryptozoologist",{G}{U},2,Investigate
 Munitions Expert,{B}{R},2,Flash
 Nimbus Swimmer,{X}{G}{U},2,Flying
-Priest of Fell Rites,{W}{B},2,Unearth
 Prophetic Titan,{4}{U}{R},6,Delirium
 Rakdos Headliner,{B}{R},2,Haste;Echo
 Reap the Past,{X}{R}{G},2,
@@ -9365,7 +9386,6 @@ Shrewd Negotiation,{4}{U},5,
 Skyship Plunderer,{1}{U},2,Flying
 Tezzeret's Ambition,{3}{U}{U},5,
 Thriving Turtle,{U},1,
-Torrential Gearhulk,{4}{U}{U},6,Flash
 Trophy Mage,{2}{U},3,
 Weldfast Wingsmith,{3}{U},4,
 Wind-Kin Raiders,{4}{U}{U},6,Flying;Improvise
@@ -9404,7 +9424,6 @@ Aether Chaser,{1}{R},2,First strike
 Aethertorch Renegade,{2}{R},3,
 Built to Smash,{R},1,
 Chandra's Revolution,{3}{R},4,
-Combustible Gearhulk,{4}{R}{R},6,First strike;Mill
 Enraged Giant,{5}{R},6,Improvise;Haste;Trample
 Fateful Showdown,{2}{R}{R},4,
 Freejam Regent,{4}{R}{R},6,Flying;Improvise
@@ -9532,7 +9551,6 @@ Weldfast Monitor,{3},3,
 Woodweaver's Puzzleknot,{2},2,
 Workshop Assistant,{3},3,
 Aether Hub,,0,
-Spire of Industry,,0,
 Crater's Claws,{X}{R},1,Ferocious
 Mardu Blazebringer,{2}{R},3,
 Mardu Hateblade,{W},1,
@@ -10880,8 +10898,10 @@ Rebuild the City,{3}{B}{R}{G},6,
 Drannith Ruins,,0,
 Leonin Relic-Warder,{W}{W},2,
 Green Sun's Zenith,{X}{G},1,
+Blightsteel Colossus,{12},12,Indestructible;Trample;Infect
 Ranger-Captain of Eos,{1}{W}{W},3,
 Force of Negation,{1}{U}{U},3,
+Hexdrinker,{G},1,Level Up;Protection
 Timeless Dragon,{3}{W}{W},5,Flying;Plainscycling;Landcycling;Typecycling;Cycling;Eternalize
 Dress Down,{1}{U},2,Flash
 Hard Evidence,{U},1,Investigate
@@ -10892,6 +10912,7 @@ Unmarked Grave,{1}{B},2,
 Mine Collapse,{3}{R},4,
 Combine Chrysalis,{G}{U},2,
 Academy Manufactor,{3},3,Treasure;Food
+Scion of Draco,{12},12,Flying;Domain
 Arid Mesa,,0,
 Marsh Flats,,0,
 Misty Rainforest,,0,
@@ -11851,10 +11872,19 @@ Lightning Greaves,{2},2,Equip
 "T'Challa, the Black Panther",{1}{G}{W},3,
 "Galactus, Devourer of Worlds",{10},10,Flying;Indestructible;Insatiable Hunger;Trample
 "Silver Surfer, Galactus's Herald",{5},5,Flying
+King Solomon's Frogs,{3}{W},4,Flash
+Queen Mother Ramonda,{3}{W}{W},5,
+The Spear of Bashenga,{4}{W},5,Equip
 Fantastic Elasticity,{2}{U},3,Rebound
+Fight for the Throne,{1}{G},2,Fight
+"M'Baku, Jabari Chieftain",{1}{G}{G},3,
+"Nakia, Wakandan Operative",{2}{G},3,Reach
 Archnemesis,{1}{U}{B},3,Enchant
 "Namor, Atlantean King",{1}{W}{U},3,Flying
+"Okoye, Mighty and Adored",{2}{G}{W},4,
 "Shuri, the Black Panther",{G}{W},2,Lifelink
+"T'Chaka, Venerable King",{G}{W},2,Mill
+Heart-Shaped Herb,{4},4,
 "Iron Man, Futurist Paragon",{4}{U}{U},6,Flying
 "Hulk, Always Angry",{5}{R}{R},7,Trample
 "Black Widow, Intel Expert",{2}{W},3,First strike
@@ -12677,7 +12707,6 @@ Indomitable Creativity,{X}{R}{R}{R},3,
 Skullcrack,{1}{R},2,
 Abrupt Decay,{B}{G},2,
 Crime // Punishment,{3}{W}{B} // {X}{B}{G},7,
-Decimate,{2}{R}{G},4,
 Terminal Agony,{2}{B}{R},4,Madness
 Villainous Wealth,{X}{B}{G}{U},3,
 Voidslime,{G}{U}{U},3,
@@ -12720,7 +12749,6 @@ Anchor to the Aether,{2}{U},3,Scry
 Aqueous Form,{U},1,Enchant;Scry
 Artisan of Forms,{1}{U},2,Heroic
 Bident of Thassa,{2}{U}{U},4,
-Chasm Skulker,{2}{U},3,
 Day's Undoing,{2}{U},3,
 Illusory Angel,{2}{U},3,Flying
 Ingenious Skaab,{2}{U},3,Prowess
@@ -12914,7 +12942,6 @@ The Chain Veil,{4},4,
 Hallowed Moonlight,{1}{W},2,
 Open the Armory,{1}{W},2,
 Reprisal,{1}{W},2,
-Tragic Arrogance,{3}{W}{W},5,
 Part the Waterveil,{4}{U}{U},6,Awaken
 Tome Scour,{U},1,Mill
 Void Shatter,{1}{U}{U},3,Devoid
@@ -13549,7 +13576,6 @@ Ulvenwald Captive // Ulvenwald Abomination,{1}{G},2,Transform;Defender
 Vessel of Nascency,{G},1,
 Veteran Cathar,{1}{G},2,
 Weirding Wood,{2}{G},3,Investigate;Enchant
-Altered Ego,{X}{2}{G}{U},4,
 "Arlinn Kord // Arlinn, Embraced by the Moon",{2}{R}{G},4,Transform
 Bloodhall Priest,{2}{B}{R},4,Madness
 Gisa and Geralf,{2}{U}{B},4,Mill
@@ -13576,13 +13602,8 @@ Stitcher's Graft,{1},1,Equip
 Tamiyo's Journal,{5},5,Investigate
 True-Faith Censer,{2},2,Equip
 Wild-Field Scarecrow,{3},3,Defender
-Choked Estuary,,0,
-Foreboding Ruins,,0,
-Fortified Village,,0,
-Game Trail,,0,
 Geier Reach Sanitarium,,0,
 Hanweir Battlements,,0,Meld
-Port Town,,0,
 "Westvale Abbey // Ormendahl, Profane Prince",,0,Flying;Lifelink;Indestructible;Transform;Haste
 Angel of Flight Alabaster,{4}{W},5,Flying
 "Avacyn, Angel of Hope",{5}{W}{W}{W},8,Flying;Indestructible;Vigilance
@@ -13591,7 +13612,6 @@ Divine Reckoning,{2}{W}{W},4,Flashback
 Doomed Traveler,{W},1,
 Elder Cathar,{2}{W},3,
 Feeling of Dread,{1}{W},2,Flashback
-Lingering Souls,{2}{W},3,Flashback
 Rally the Peasants,{2}{W},3,Flashback
 Requiem Angel,{5}{W},6,Flying
 Séance,{2}{W}{W},4,
@@ -13983,7 +14003,6 @@ Subtlety,{2}{U}{U},4,Flying;Evoke;Flash
 Grief,{2}{B}{B},4,Evoke;Menace
 Fury,{3}{R}{R},5,Evoke;Double strike
 Endurance,{1}{G}{G},3,Reach;Evoke;Flash
-Swords to Plowshares,{W},1,
 Relentless Rats,{1}{B}{B},3,
 Kindred Charge,{4}{R}{R},6,
 Sylvan Tutor,{G},1,
@@ -14066,7 +14085,6 @@ Compulsive Research,{2}{U},3,
 Memory Lapse,{1}{U},2,
 Mind's Desire,{4}{U}{U},6,Storm
 Tezzeret's Gambit,{3}{U/P},4,Proliferate
-Crux of Fate,{3}{B}{B},5,
 Demonic Tutor,{1}{B},2,
 Inquisition of Kozilek,{B},1,
 Sign in Blood,{B}{B},2,
@@ -14077,7 +14095,6 @@ Stone Rain,{2}{R},3,
 Urza's Rage,{2}{R},3,Kicker
 Abundant Harvest,{G},1,
 Channel,{G}{G},2,
-Harmonize,{2}{G}{G},4,
 Krosan Grip,{2}{G},3,Split second
 Natural Order,{2}{G}{G},4,
 Regrowth,{1}{G},2,
@@ -15087,6 +15104,7 @@ Fireblast,{4}{R}{R},6,
 Dack Fayden,{1}{U}{R},3,
 Library of Alexandria,,0,
 Strip Mine,,0,
+Occult Epiphany,{X}{U},1,
 Angelic Quartermaster,{3}{W}{W},5,Flying
 Arm the Cathars,{1}{W}{W},3,
 Bride's Gown,{1}{W},2,Equip
@@ -15961,7 +15979,7 @@ Jace's Sentinel,{1}{U},2,
 Huatli's Snubhorn,{1}{W},2,Vigilance
 Huatli's Spurring,{R},1,
 Sun-Blessed Mount,{3}{R}{W},5,
-Awestruck Cygnet,{W},1,Intensity
+Awestruck Cygnet,{W},1,
 Cottontail Caretaker,{1}{W},2,
 Three Tree Battalion,{3}{W},4,Conjure
 Archival Whorl,{3}{U}{U},5,Gift
@@ -16025,7 +16043,7 @@ Great Fang Chroniclers,{1}{G},2,Double team;Conjure
 Mitotic Ultimus,{7}{G}{G},9,Trample;Conjure
 Routeway Moose,{1}{G},2,Saddle;Seek
 Highway Reaver,{2}{B}{R},4,Flying;Max speed;Start your engines!
-Quickbeast Amulet,{G}{W},2,Intensity;Equip
+Quickbeast Amulet,{G}{W},2,Equip
 "Sala, Deck Boss",{1}{U}{R},3,
 "Tsagan, Raider Warlord",{R}{W}{B},3,Max speed;Double strike;Start your engines!
 Wish Good Luck,{R}{G},2,Treasure;Food
@@ -16115,7 +16133,7 @@ Ambassador of Evendo,{G}{U},2,Landfall
 "Axavar, Fate Thief",{2}{B}{R},4,Warp;Void;Heist
 Sliver Weftwinder,{W}{U}{B}{R}{G},5,Warp;Conjure
 "Vv'viza, Orbital Overseer",{1}{G}{W}{U},4,Flying;Vigilance;Conjure
-Drix Interlacer,{1},1,Intensity
+Drix Interlacer,{1},1,
 Spirited Simulacrum,{4},4,Seek;Warp
 "Oko, Lord of the Fae",{1}{W}{W},3,Conjure
 Asymmetry Sage,{U},1,Flying;Magecraft
@@ -16201,7 +16219,7 @@ Bloodrage Alpha,{3}{R},4,Fight
 Brittle Blast,{2}{R},3,
 Conductive Current,{R}{R}{R},3,
 Electrostatic Blast,{1}{R},2,
-Fearsome Whelp,{1}{R},2,Flying
+Fearsome Whelp,{1}{R},2,Flying;Haste
 "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw",{1}{R},2,Transform;Daybound;First strike;Double strike;Nightbound
 "Tibalt, Wicked Tormentor",{3}{R}{R},5,Draft from a spellbook
 Toralf's Disciple,{2}{R},3,Haste;Conjure
@@ -16216,7 +16234,7 @@ Hollowhenge Wrangler,{3}{G}{G},5,Seek;Conjure
 Lupine Harbingers,{3}{G},4,Haste;Trample;Foretell
 Ravenous Pursuit,{1}{G},2,
 Begin Anew,{G}{G}{W}{W},4,
-"Gitrog, Horror of Zhava",{2}{B}{G},4,Seek;Menace
+"Gitrog, Horror of Zhava",{2}{B}{G},4,Seek;Menace;Landfall
 Key to the Archive,{4},4,Draft from a spellbook
 Soulstealer Axe,{1},1,Seek;Equip
 Wickerwing Effigy,{3},3,Defender
@@ -16285,7 +16303,7 @@ Phyrexian Harvester,{R}{R}{R}{R},4,Seek;Menace
 "Rothga, Bonded Engulfer",{2}{G}{G},4,Trample
 Phyresis Roach,{G},1,Toxic
 Spawning Pod,{2}{G},3,Seek
-"Arek, False Goldwarden",{W}{B},2,Intensity
+"Arek, False Goldwarden",{W}{B},2,
 Bladehold Cleaver,{2}{R}{W},4,Draft from a spellbook;For Mirrodin!;Equip
 Darksteel Hydra,{X}{W}{B}{G},3,Indestructible;Conjure
 Glistening Extractor,{2}{U}{B},4,Seek
@@ -16310,7 +16328,7 @@ Jet Collector,{1}{G},2,Conjure
 Emperor Apatzec Intli IV,{R}{G}{W},3,Seek
 "Grenzo, Crooked Jailer",{4}{B}{R},6,Heist
 "Nashi, Illusion Gadgeteer",{1}{B}{G}{U},4,Menace;Ward;Conjure
-Teysa of the Ghost Council,{2}{W}{B},4,Intensity
+Teysa of the Ghost Council,{2}{W}{B},4,
 Weave the Nightmare,{1}{U}{B},3,Heist
 Runecarved Obelisk,{4},4,Seek
 Celestial Vault,{1}{W},2,Draft from a spellbook
@@ -16359,7 +16377,7 @@ Grave Studies,{B}{G},2,Conjure
 Head of the Class,{W}{B},2,Repartee
 Phoenix of Iteration,{U}{R},2,Flying;Opus
 "Soovril, Patient Antiquarian",{R}{W},2,Vigilance
-Summitfest Closing Ceremony,{3}{U}{R},5,Covercast;Intensity
+Summitfest Closing Ceremony,{4}{U}{R},6,Covercast;Intensity
 Sundering Sentinel,{2}{R}{R}{W}{W},6,Intensity
 The Mystical Archive,,0,Draft from a spellbook
 Cunning Azurescale // Divining Dive,{5}{U} // {1}{U},6,Flying;Seek;Flash

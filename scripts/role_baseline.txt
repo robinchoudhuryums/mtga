@@ -20,8 +20,12 @@ Agrus Kos, Spirit of Justice
 Ainok Wayfarer
 Airbending Lesson
 Ajani, Caller of the Pride
+All That Glitters
+All Will Be One
 Altar of Dementia
 Ambitious Augmenter
+Ancestral Mask
+Ancient Brass Dragon
 Angel of Vitality
 Angelic Destiny
 Another Round
@@ -36,19 +40,23 @@ Archon of the Wild Rose
 Arcum Dagsson
 Armament Dragon
 Army of the Damned
+Arni Brokenbrow
 Arnim Zola, Bio-Fanatic
+Aron, Benalia's Ruin
 Arwen, Weaver of Hope
 As Foretold
 Ashaya, Soul of the Wild
 Ashiok, Nightmare Weaver
 Ashroot Animist
+Augmenter Pugilist // Echoing Equation
 Aurelia, the Warleader
 Aurora Awakener
 Avenger of the Fallen
+Awaken the Woods
 Azula, Cunning Usurper
 Badgermole
+Badgermole Cub
 Ball Lightning
-Battle of Wolf 359
 Baxter Stockman
 Bejeweled Warg
 Bilbo, Fellow Conspirator
@@ -58,8 +66,9 @@ Biogenic Upgrade
 Biotech Specialist
 Black Widow, Double Agent
 Black Widow, Super Spy
-Blasphemous Edict
+Blazing Firesinger
 Blitzball Shot
+Blood Moon
 Bloodthirsty Conqueror
 Blooming Cactusfolk
 Body of Research
@@ -70,6 +79,8 @@ Boneclub Berserker
 Boneyard Desecrator
 Bosco, Just a Bear
 Brass's Bounty
+Brazen Collector
+Breach the Multiverse
 Brightspear Zealot
 Broodguard Elite
 Bulk Up
@@ -97,16 +108,19 @@ Collector's Vault
 Colossification
 Combat Celebrant
 Command Subadjunct
+Concerted Effort
 Conspiracy Unraveler
+Coram, the Undertaker
 Corrupt Court Official
+Cosmic Sovereign
 Craterclaw Colossus
 Craterhoof Behemoth
-Crime // Punishment
 Crow of Dark Tidings
 Cruelclaw's Heist
 Crustacean Commando
 Cryogen Relic
 Crypt Feaster
+Crystalline Armor
 Cuboid Colony
 Cut Your Losses
 Cyberdrive Awakener
@@ -119,6 +133,7 @@ Darkstar Augur
 Data, Exploring Humanity
 Daydream
 Deanna Troi, Psychic Counsel
+Deathbonnet Sprout // Deathbonnet Hulk
 Deepchannel Duelist
 Deepmuck Desperado
 Deepway Navigator
@@ -150,6 +165,7 @@ Dwalin, Weaponmaster
 Earth Kingdom Soldier
 Earth's Mightiest Heroes
 Earthbending Lesson
+Earthbending Student
 Earthen Ally
 Echo, Perceptive Prodigy
 Eclipsed Merrow
@@ -165,14 +181,18 @@ Entropic Battlecruiser
 Entrust the Spark
 Ephemerate
 Epic Experiment
+Essence of Orthodoxy
 Eternal Skylord
+Ethereal Armor
 Exuberant Wolfbear
+Fall of the Impostor
 Fallen Shinobi
 Fang, Roku's Companion
 Fated Firepower
 Fauna Shaman
 Fear of Isolation
 Fearsome Goblin Pair
+Fearsome Whelp
 Felonious Rage
 Felothar, Dawn of the Abzan
 Festerleech
@@ -213,10 +233,12 @@ Gilgamesh, Master-at-Arms
 Glarb, Calamity's Augur
 Glider Kids
 Goblin-town Flunkies
+Godo, Bandit Warlord
 Gogo, Master of Mimicry
 Gold Rush
 Goldvein Hydra
 Goro-Goro and Satoru
+Goro-Goro, Disciple of Ryusei
 Gravelgill Scoundrel
 Great Ugly-Looking Goblin
 Green Goblin, Back for More
@@ -226,6 +248,7 @@ Group Project
 Growth Curve
 Guidelight Matrix
 Guiding Hydra
+Gyox, Brutal Carnivora
 Hama, the Bloodbender
 Hammerhead, Maggia Boss
 Hauntwoods Shrieker
@@ -250,6 +273,7 @@ How to Start a Riot
 Hulk, Strongest There Is
 Human Torch
 HYDRA Troopers
+Hydra's Growth
 Hymn of the Faller
 Hyperion, Supreme Hero
 I Am Iron Man
@@ -258,6 +282,7 @@ Ingenious Leonin
 Insatiable Skittermaw
 Insurrection
 Interface Ace
+Invasion of Ikoria // Zilortha, Apex of Ikoria
 Ioreth of the Healing House
 Iroh, Dragon of the West
 Iron Hills Stalwart
@@ -273,10 +298,12 @@ Joo Dee, One of Many
 K'un-Lun Warrior
 Kamahl's Druidic Vow
 Kang the Conqueror
+Kari Zev, Crew of Two
 Karolina Dean, Runaway
 Katara, Water Tribe's Hope
 Kav Landseeker
 Kavaron Skywarden
+Khenra Charioteer
 Kiora's Follower
 Kirol, Attentive First-Year
 Kitsune's Technique
@@ -284,6 +311,7 @@ Klaw, Sonic Subjugator
 Koya, Death from Above
 Kraven, Proud Predator
 Krenko, Mob Boss
+Krovikan Mist
 Krumar Initiate
 Kumena, Tyrant of Orazca
 Kyoshi Warriors
@@ -298,6 +326,7 @@ Leyline of Transformation
 Lifecraft Engine
 Light-Paws, Emperor's Voice
 Lilysplash Mentor
+Lion Umbra
 Little Bear
 Living Brain, Mechanical Marvel
 Loki Laufeyson
@@ -311,6 +340,7 @@ Mai, Scornful Striker
 Malboro
 Mardu Devotee
 Masked Meower
+Maskwood Nexus
 Master Pakku
 Master's Councillors
 Mechanical Mobster
@@ -358,6 +388,7 @@ Okoye, Dora Milaje Leader
 Omnipresence
 Omniscience
 Omnivorous Flytrap
+Omo, Queen of Vesuva
 Oracle of the Alpha
 Ori, Keeper of Songs
 Origin of the Avengers
@@ -369,6 +400,7 @@ Ozai's Cruelty
 Pain 101
 Paradox Surveyor
 Paranormal Analyst
+Pathbreaker Ibex
 Peregrin Took
 Perigee Beckoner
 Personify
@@ -377,6 +409,7 @@ Peter Parker // Amazing Spider-Man
 Petrify
 Photon, Lady of Light
 Picard, Leading by Example
+Pick Up the Pace
 Picklock Prankster // Free the Fae
 Pond Prophet
 Pride of the Road
@@ -385,11 +418,14 @@ Primal Adversary
 Primary Unimatrix Adjunct
 Primo, the Unbounded
 Prophet of the Planeswalker
+Prosperous Thief
 Psychic Whorl
 Pym Particles
 Quaketusk Boar
+Questing Beast
 Quicksilver, Brash Blur
 Quina, Qu Gourmet
+Radha, Heart of Keld
 Radiant Lotus
 Radioactive Man
 Rage into the Valley
@@ -409,6 +445,8 @@ Restoration Angel
 Restorative Technique
 Retrieve the Esper
 Rhovanion Rampager
+Ria Ivor, Bane of Bladehold
+Rikku, Resourceful Guardian
 Rise of the Dark Realms
 Rise of the Varmints
 Riverchurn Monument
@@ -418,6 +456,7 @@ Salvation Swan
 Samut, Hazoret's Champion
 Sanar, Innovative First-Year
 Sandstorm Salvager
+Satoru Umezawa
 Savage Beating
 Savage Land Dinosaur
 Savage Ventmaw
@@ -428,12 +467,15 @@ Season of Weaving
 Secret of Bloodbending
 Seedglaive Mentor
 Seismic Sense
+Seismic Tutelage
 Seize the Day
 Sen Triplets
+Serpent of Yawning Depths
 Servant of the Stinger
 Shark Shredder, Killer Clone
 She-Hulk, Attorney-at-Law
 Sheriff of Safe Passage
+Shivan Devastator
 Shredder, Unrelenting
 Shrike Force
 Sif's Spearmaster
@@ -442,6 +484,7 @@ Silvergill Mentor
 Silverquill, the Disputant
 Simic Ascendancy
 Sinister Cryologist
+Skithiryx, the Blight Dragon
 Skyblade's Boon
 Skyskipper Duo
 Slick Imitator
@@ -452,6 +495,7 @@ Soul Diviner
 Souls of the Lost
 Sozin's Comet
 Spara's Bodyguard
+Spectral Adversary
 Spellchain Scatter
 Spider-Islanders
 Spider-Man, Web-Slinger
@@ -467,6 +511,7 @@ Stickytongue Sentinel
 Stingerback Terror
 Stingerquill Voxmancer // Vicious Verse
 Stony-Voiced Goblins
+Storm Fleet Sprinter
 Storm, Force of Nature
 Sultai Devotee
 Sun Warriors
@@ -506,6 +551,7 @@ Think Twice
 Thor Odinson
 Thor, Asgard's Avenger
 Thor, Guardian of Midgard
+Thrakkus the Butcher
 Three Tree Scribe
 Thunderous Velocipede
 Tidings of War
@@ -537,9 +583,13 @@ Unnatural Growth
 Unstable Experiment
 Unstoppable Plan
 Unstoppable Slasher
+Upriser Renegade
+Ureni of the Unwritten
 Valentina Allegra de Fontaine
 Venomized Cat
+Verdant Force
 Verdant Kraken
+Verdeloth the Ancient
 Veteran Ice Climber
 Virulent Silencer
 Virus Beetle
@@ -549,6 +599,7 @@ Vizier of the Scorpion
 Voice of the Woods
 Voyager Glidecar
 Vulture, Scheming Scavenger
+Waker of the Wilds
 War Balloon
 War Machine, Legacy of Iron
 Wargling
@@ -558,11 +609,14 @@ Weapons Vendor
 Web-Warriors
 Welcome to Sweettooth
 Whiplash Wordsmith // Vicious Verse
+Whirlwind, Killer Cyclone
 Whirlwing Stormbrood
 Whirlwing Stormbrood // Dynamic Soar
 White Tiger, Ava Ayala
+Wildgrove Summoner
 Wisecrack
 Witch-king, Bringer of Ruin
+Wolverine, Best There Is
 Wolverine, Claws Out
 Wonder Man, Hollywood Hero
 Woodwork Prodigy // Soul Tether
@@ -570,4 +624,7 @@ Worf, Honor-Bound Warrior
 Wraith, Vicious Vigilante
 Xolatoyac, the Smiling Flood
 Y'shtola Rhul
+Yenna, Redtooth Regent
+Zagras, Thief of Heartbeats
+Zhao, the Moon Slayer
 Zurgo, Thunder's Decree

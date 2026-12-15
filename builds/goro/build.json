@@ -1,0 +1,4463 @@
+{
+ "schema": 1,
+ "title": "Goro-Goro and Satoru pile",
+ "decks": [
+  {
+   "key": "S",
+   "id": "116",
+   "label": "Goro-Goro"
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Goro-Goro's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Kaito Shizuki",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ashiok, Nightmare Weaver",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tasha, Unholy Archmage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ashiok, Nightmare Muse",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ob Nixilis, the Adversary",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nicol Bolas, Dragon-God",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nicol Bolas, God-Pharaoh",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Angrath, the Flame-Chained",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kaito, Cunning Infiltrator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Theorist, Jace Beleren",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Teferi, Master of Time",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Teferi, Temporal Pilgrim",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jace, Arcane Strategist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ajani Unrelenting",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Karn, the Great Creator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ugin, Eye of the Storms",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sanctum Lurker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ayara, Widow of the Realm // Ayara, Furnace Queen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kaza, Roil Chaser",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "L'Rell, Fierce Visionary",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dragonlord Kolaghan",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Darklight Phoenix",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lightning Stormkin",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stormcatch Mentor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sprite Dragon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Malcolm, the Eyes",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Frostbite Pyromental",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Frostcliff Siege",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sala, Deck Boss",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gray and Adira, Forever Joined",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Storm Fleet Sprinter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rootha, Mastering the Moment",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Saheeli, Jewel of Avishkar",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Banescale Serpent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Iron Man, Titan of Innovation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Locust God",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Brudiclad, Telchor Engineer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Vision Quest",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dreadhorde Butcher",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gastal Thrillseeker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stingerquill Charm",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Duras Sisters",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ingris Stingerquill",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chainer, Nightmare Adept",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Olivia, Crimson Bride",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Zagras, Thief of Heartbeats",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Maestros Diabolist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cormela, Glamour Thief",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bloodlust Inciter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goblin Bushwhacker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hammerhand",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rabbit Battery",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Swiftspear's Teachings",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Alex Wilder, Runaway",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Big Spender",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Choreographed Sparks",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cunning Coyote",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "D-7 Battle Cruiser",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Draconautics Engineer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gallia, the Merrymaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goro-Goro, Disciple of Ryusei",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hazoret, Godseeker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Magda, the Hoardmaster",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Moku, Meandering Drummer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Resilient Roadrunner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Reverberating Summons",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Samut, Hazoret's Champion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Speed, Young Avenger",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tasha Yar, Out of Time",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tempestra, Dame of Games",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chandra's Emberling",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Captain Lannery Storm",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chandra, Acolyte of Flame",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cursed Mirror",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Devilish Valet",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gornog, the Red Reaper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Howlsquad Heavy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Laelia, the Blade Reforged",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Krenko, Baron of Tin Street",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Loki, God of Lies",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Relic Robber",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rhuk, Hexgold Nabber",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Screaming Nemesis",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Samurai's Katana",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Valduk, Keeper of the Flame",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Worf, Intelligence Contractor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Whirlwind, Killer Cyclone",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chandra, Spark Hunter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Enduring Courage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hellspur Posse Boss",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Iroh, Dragon of the West",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jaxis, the Troublemaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kari Zev, Crew of Two",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ogre Battledriver",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Manaform Hellkite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Orthion, Hero of Lavabrink",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rekindling Phoenix",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Red Tiger Mechan",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Smellerbee, Rebel Fighter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Spider-Man, Web-Spinner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Smaug the Magnificent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sneak Attack",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Splinter Twin",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stormsplitter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tannuk, Steadfast Second",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Fire Crystal",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Whizzer, Classic Speedster",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thundering Raiju",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Wartime Protestors",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Zariel, Archduke of Avernus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Éomer, Marshal of Rohan",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Broadcast Takeover",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cosmic Sovereign",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dragonwing Glider",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Glorybringer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goldspan Dragon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Living Laser",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nova Hellkite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Purphoros, Bronze-Blooded",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Razorkin Hordecaller",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rionya, Fire Dancer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan, the Dragonspeaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sethron, Hurloon General",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "There and Back Again",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Shattered States Era // Nameless Conqueror",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Urabrask the Hidden",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Calamity, Galloping Inferno",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dracosaur Auxiliary",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Grilka, Widowed Warrior",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kindred Charge",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Venser, Fervent Forger",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Chandra, Flameshaper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pah-Wraith",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cavern-Hoard Dragon",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shivan Devastator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dominion Infiltration",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cryptcaller Chariot",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Spider-Punk",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "How to Start a Riot",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arcbound Slasher",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thundering Chariot",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kels, Fight Fixer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Satoru, the Infiltrator",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rogue Class",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mirror Universe Intrusion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Gleaming Overseer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Xande, Dark Mage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Don & Raph, Hard Science",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Body Dropper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Azgol // Ashen Reaper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mauhúr, Uruk-hai Captain",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dazzling Flameweaver",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Infamous Cruelclaw",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Obeka, Splitter of Seconds",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Doctor Doom, King of Latveria",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Satoru Umezawa",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Combat Celebrant",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Aggravated Assault",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Relentless Assault",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Savage Beating",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Moraug, Fury of Akoum",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Embercleave",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Raphael, the Nightwatcher",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fury",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Spider-Man 2099",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thousand-Faced Shadow",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Moon-Circuit Hacker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Silver-Fur Master",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kaito, Bane of Nightmares",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Scourge of Valkas",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lathliss, Dragon Queen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goddric, Cloaked Reveler",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan, Soul Aflame",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rivaz of the Claw",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pick Up the Pace",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rankle, Pitiless Trickster",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Olivia, Mobilized for War",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Slickshot Show-Off",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stormchaser Mage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hanweir Garrison",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tilonalli's Summoner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elektra, Daughter of the Hand",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Splinter, Hamato Yoshi",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Oroku Saki, Shredder Rising",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shark Shredder, Killer Clone",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shredder, Unrelenting",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Donatello, Gadget Master",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ragavan, Nimble Pilferer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goblin Heelcutter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Death-Greeter's Champion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Zurgo Bellstriker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stadium Headliner",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Shock Brigade",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Zurgo's Vanguard",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dalkovan Outrider",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Avenger of the Fallen",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nightblade Brigade",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Venerated Stormsinger",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tenacious Underdog",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Riveteers Provocateur",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mayhem Patrol",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Highway Reaver",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Possibility Technician",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Weftstalker Ardent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Pinnacle Emissary",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Muddle, the Ever-Changing",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dragon's Hoard",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Professional Face-Breaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Prosperous Thief",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dragonstorm Globe",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Relic of Legends",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dragonkin Berserker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Malcolm, Alluring Scoundrel",
+   "pile": "S",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Kaito Shizuki": {
+   "group": "Planeswalkers",
+   "text": "IN the list (draft). −2 makes a 1/1 Ninja that can't be blocked; give it haste with {1}{R} and it connects the turn it is made, so a Dragon every other turn. +1 draws without a discard once you attacked.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Ashiok, Nightmare Weaver": {
+   "group": "Planeswalkers",
+   "text": "Mills the opponent and cheats one of their creatures out later; slow, and nothing it makes attacks the turn it arrives.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Tasha, Unholy Archmage": {
+   "group": "Planeswalkers",
+   "text": "Steals a creature from their graveyard; the creature enters this turn but has no haste unless you pay {1}{R}. Situational.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ashiok, Nightmare Muse": {
+   "group": "Planeswalkers",
+   "text": "IN the list (draft). +1 makes a 2/3 Nightmare every turn (enters this turn; ground), −3 bounces a nonland permanent. A token engine with interaction.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Ob Nixilis, the Adversary": {
+   "group": "Planeswalkers",
+   "text": "−2 makes a Devil token; casualty copies the walker off a sacrificed creature. Modest.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Nicol Bolas, Dragon-God": {
+   "group": "Planeswalkers",
+   "text": "+1 draws and taxes, −3 destroys a creature or walker. Strong, but {U}{B}{B}{B}{R} wants three black sources in a red-heavy pile.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Nicol Bolas, God-Pharaoh": {
+   "group": "Planeswalkers",
+   "text": "Seven mana: free spells off their library, 7 damage, hand attack. Powerful top end, slow here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Angrath, the Flame-Chained": {
+   "group": "Planeswalkers",
+   "text": "+1 discard and drain; −3 steals a creature (it did not enter, so no Dragon — error 2).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). A 4/4 flier for four that discards on entry; with {1}{R} it connects the turn it lands. Flips late into a removal walker.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Kaito, Cunning Infiltrator": {
+   "group": "Planeswalkers",
+   "text": "IN the list (draft). +1 makes a creature unblockable each turn: the new creature you just gave haste connects for a Dragon. −2 adds a 2/1 Ninja. Grows when creatures connect.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "The Theorist, Jace Beleren": {
+   "group": "Planeswalkers",
+   "text": "IN the list (draft). Draws every opponent turn, +1 Illusion token, −2 bounce. Card advantage that also blocks.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Teferi, Master of Time": {
+   "group": "Planeswalkers",
+   "text": "Loots on both turns, −3 phases out a blocker or threat at instant speed.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Teferi, Temporal Pilgrim": {
+   "group": "Planeswalkers",
+   "text": "Five mana of draw and a growing Spirit token; little for the commander.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Jace, Arcane Strategist": {
+   "group": "Planeswalkers",
+   "text": "Card draw, and −7 makes the team unblockable once.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ajani Unrelenting": {
+   "group": "Planeswalkers",
+   "text": "IN the list (draft). Every loyalty activation makes a 2/2 Cadet; +1 gives the team +1/+0 and haste, so the new Cadet attacks too. −3 sweeps everything but your tokens.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Karn, the Great Creator": {
+   "group": "Planeswalkers",
+   "text": "An artifact toolbox with no artifacts to fetch here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ugin, Eye of the Storms": {
+   "group": "Planeswalkers",
+   "text": "CUT in round 1 (owner) for Raphael; seven mana was the clumsiest slot.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Sanctum Lurker": {
+   "group": "Planeswalkers",
+   "text": "Keeps walkers alive at 0 loyalty: a superfriends card, not a Goro card.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ayara, Widow of the Realm // Ayara, Furnace Queen": {
+   "group": "Sacrifice",
+   "text": "The flipped side returns a creature each combat with haste (it entered, so it counts), but the flip costs {5}{R/P}.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Kaza, Roil Chaser": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). A two-drop with flying and haste: cast it and it connects that turn for a Dragon.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "L'Rell, Fierce Visionary": {
+   "group": "Token makers",
+   "text": "IN the list (draft). A 2/1 haste token every combat (it entered this turn); needs a lane to connect, and doubles as a sacrifice outlet.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Dragonlord Kolaghan": {
+   "group": "Evasive threats",
+   "text": "CUT in round 1 for Elektra; its −10 clause practically never triggers in singleton Brawl.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Darklight Phoenix": {
+   "group": "Evasive threats",
+   "text": "A 3/2 flying haste that returns at combat (entering again) after two creatures died.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Lightning Stormkin": {
+   "group": "Haste and speed",
+   "text": "CUT in round 3 for Spider-Punk: a 2/1 flying haste body with nothing else.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Stormcatch Mentor": {
+   "group": "Haste and speed",
+   "text": "A 1/1 haste that discounts instants and sorceries; few here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Sprite Dragon": {
+   "group": "Haste and speed",
+   "text": "CUT in round 3 for Prosperous Thief (owner). A two-drop flying haste body that grows on noncreature spells.",
+   "graded_at": {
+    "116": "0b28b467cc2a"
+   }
+  },
+  "Malcolm, the Eyes": {
+   "group": "Haste and speed",
+   "text": "CUT in round 3 for Dragonkin Berserker (owner). A flying haste two-drop that investigates on your second spell each turn.",
+   "graded_at": {
+    "116": "f3dbb83ce620"
+   }
+  },
+  "Frostbite Pyromental": {
+   "group": "Evasive threats",
+   "text": "4/4 trample haste that draws two when it connects, then dies; a one-shot.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Frostcliff Siege": {
+   "group": "Anthems and haste",
+   "text": "IN the list (draft). Temur mode: team +1/+0, trample and haste; Jeskai mode: a card when creatures connect. Either mode fits.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Sala, Deck Boss": {
+   "group": "Haste and speed",
+   "text": "Exhaust copier; the pile has one exhaust card.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Gray and Adira, Forever Joined": {
+   "group": "Copy effects",
+   "text": "After a noncreature spell (walkers count), copies a creature each combat with haste; a copy of a flier enters and connects for a Dragon.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Storm Fleet Sprinter": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). Haste and can't be blocked on a three-drop: the cleanest guaranteed Dragon the turn it is cast.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Rootha, Mastering the Moment": {
+   "group": "Token makers",
+   "text": "IN the list (round 3). After a precombat instant or sorcery, a flying haste Elemental enters at combat.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Saheeli, Jewel of Avishkar": {
+   "group": "Token makers",
+   "text": "CUT in round 2 for Pick Up the Pace. Her hasty Thopters trigger Goro only off a noncreature spell cast before combat.",
+   "graded_at": {
+    "116": "14c008528a70"
+   }
+  },
+  "Banescale Serpent": {
+   "group": "Evasive threats",
+   "text": "5/5 vigilance haste with protection from their most common type; often unblockable in practice, but five mana for no other text.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Iron Man, Titan of Innovation": {
+   "group": "Haste and speed",
+   "text": "CUT in round 3 for Highway Reaver, which does the same flying job for one mana less; the artifact chain rarely had targets.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "The Locust God": {
+   "group": "Token makers",
+   "text": "IN the list (draft). Every card drawn makes a 1/1 flying haste Insect: draw on your turn before combat and each one is a Dragon trigger. Returns when it dies.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Brudiclad, Telchor Engineer": {
+   "group": "Token makers",
+   "text": "IN the list (draft). Makes a Myr each combat, gives tokens haste, and can turn every token into a copy of one: make them all 5/5 flying Dragon Spirits, and the new Myr connects for another Dragon.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Vision Quest": {
+   "group": "Copy effects",
+   "text": "An artifact-creature tutor with few artifact creatures to find.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Dreadhorde Butcher": {
+   "group": "Haste and speed",
+   "text": "A two-drop with haste that grows; ground, so it needs help to connect.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Gastal Thrillseeker": {
+   "group": "Haste and speed",
+   "text": "Haste only at max speed.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Stingerquill Charm": {
+   "group": "Interaction",
+   "text": "IN the list (draft). 3 damage, a deathtouch trick, or a haste Cadet: removal that can also be a Dragon trigger.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "The Duras Sisters": {
+   "group": "Token makers",
+   "text": "A two-drop that leaves a 2/1 haste token when it dies.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Ingris Stingerquill": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). A flier that pings each opponent per attacker; {4} makes a Cadet and gives the team haste.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Chainer, Nightmare Adept": {
+   "group": "Recursion",
+   "text": "Recasts creatures from the graveyard with haste; a discard engine, not this plan.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Olivia, Crimson Bride": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). Flying haste; each attack returns a creature tapped and attacking (it entered this turn), so every swing is a Dragon chance.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Zagras, Thief of Heartbeats": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). Flying deathtouch haste that gives the team deathtouch, which makes blocking your new creatures costly.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Maestros Diabolist": {
+   "group": "Token makers",
+   "text": "IN the list (draft). Each attack makes a tapped-and-attacking Devil (entered this turn); with deathtouch and haste on a three-drop.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Cormela, Glamour Thief": {
+   "group": "Haste and speed",
+   "text": "Spell mana for instants and sorceries; few here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Bloodlust Inciter": {
+   "group": "Haste and speed",
+   "text": "A one-drop haste granter; the commander already does this.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Goblin Bushwhacker": {
+   "group": "Haste and speed",
+   "text": "Kicked, team +1/+0 and haste; redundant with the commander's ability (rule 4).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Hammerhand": {
+   "group": "Anthems and haste",
+   "text": "One creature can't block this turn and the enchanted one has haste.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Rabbit Battery": {
+   "group": "Haste and speed",
+   "text": "A haste one-drop that becomes haste equipment; counts as a modification for Goro-Goro, Disciple.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Swiftspear's Teachings": {
+   "group": "Haste and speed",
+   "text": "One creature gains haste and you draw; a cantrip.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Alex Wilder, Runaway": {
+   "group": "Haste and speed",
+   "text": "Pumps creatures not cast from hand; few here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Big Spender": {
+   "group": "Haste and speed",
+   "text": "A two-drop haste that makes Treasure when blocked.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Choreographed Sparks": {
+   "group": "Copy effects",
+   "text": "Copies a creature spell with haste: a copy of a flier enters and connects.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Cunning Coyote": {
+   "group": "Haste and speed",
+   "text": "A haste two-drop that gives another creature haste and +1/+1; plot lets it arrive free later.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "D-7 Battle Cruiser": {
+   "group": "Token makers",
+   "text": "IN the list (round 3). Stationed to 3, it makes a hasty 2/1 Klingon at every combat: a fresh creature each turn that can trigger Goro.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Draconautics Engineer": {
+   "group": "Token makers",
+   "text": "{R}: team haste; {3}{R}: a 4/4 flying Dragon token once.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Gallia, the Merrymaker": {
+   "group": "Haste and speed",
+   "text": "Puts a counter on a creature that entered this turn (a modification for Goro-Goro, Disciple); otherwise haste redundancy.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Goro-Goro, Disciple of Ryusei": {
+   "group": "Haste and speed",
+   "text": "IN the list (draft). Team haste for {R}, cheaper than the commander's {1}{R}, and a 5/5 flying Dragon Spirit for {3}{R}{R} with an attacking modified creature.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Hazoret, Godseeker": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). {1},{T}: a power-2-or-less creature can't be blocked: cast a two-drop, give it haste and make it unblockable for a Dragon. Hazoret itself rarely attacks.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Magda, the Hoardmaster": {
+   "group": "Token makers",
+   "text": "IN the list (round 3). A Treasure on each crime (removal aimed at their side), and three Treasures make a 4/4 flying haste Dragon before combat.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Moku, Meandering Drummer": {
+   "group": "Haste and speed",
+   "text": "Team haste on a noncreature spell for {1}; redundant.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Resilient Roadrunner": {
+   "group": "Evasive threats",
+   "text": "Haste, and {3} makes it unblockable except by haste creatures.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Reverberating Summons": {
+   "group": "Haste and speed",
+   "text": "A 3/3 haste after two spells in a turn.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Samut, Hazoret's Champion": {
+   "group": "Haste and speed",
+   "text": "Team haste on a two-drop, saving the commander's {1}{R} every turn.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Speed, Young Avenger": {
+   "group": "Evasive threats",
+   "text": "Makes a haste creature unblockable by non-haste creatures after a noncreature spell, for {1}.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Tasha Yar, Out of Time": {
+   "group": "Haste and speed",
+   "text": "A haste two-drop with a small death bonus.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Tempestra, Dame of Games": {
+   "group": "Copy effects",
+   "text": "{2}{R}, tap, sacrifice an artifact: a hasty non-legendary copy of another creature (it entered this turn, so a Dragon chance); copies legends too. Fuel: Treasures from Goldspan, Smaug and Ragavan, Malcolm's Clues, the rocks and equipment.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Chandra's Emberling": {
+   "group": "Haste and speed",
+   "text": "A haste three-drop that grows on noncreature spells.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Captain Lannery Storm": {
+   "group": "Mana and fixing",
+   "text": "Haste, so it triggers Goro the turn it lands, and a Treasure every attack. Passed over for Professional Face-Breaker in round 3; still the best spare Treasure creature.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Chandra, Acolyte of Flame": {
+   "group": "Planeswalkers",
+   "text": "Two 1/1 haste Elementals every turn (they entered this turn), but ground and short-lived.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Cursed Mirror": {
+   "group": "Mana and fixing",
+   "text": "CUT in round 3 for Professional Face-Breaker. Its hasty copy did fit the plan; the slot went to a Treasure maker.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Devilish Valet": {
+   "group": "Haste and speed",
+   "text": "IN the list (round 3). Trample and haste, and its power doubles for every creature that enters: the Klingons, Rootha's Elemental and Kari Zev's Ragavan all arrive at combat.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Gornog, the Red Reaper": {
+   "group": "Haste and speed",
+   "text": "Warrior evasion; few Warriors.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Howlsquad Heavy": {
+   "group": "Token makers",
+   "text": "A Goblin token each combat that must attack (it entered this turn); ground.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Laelia, the Blade Reforged": {
+   "group": "Haste and speed",
+   "text": "CUT in round 1 (owner) for Satoru Umezawa.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Krenko, Baron of Tin Street": {
+   "group": "Token makers",
+   "text": "Goblins from artifacts dying; few artifacts.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Loki, God of Lies": {
+   "group": "Copy effects",
+   "text": "Steals creatures your spells target; stolen creatures did not enter (error 2).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Relic Robber": {
+   "group": "Haste and speed",
+   "text": "Haste three-drop that gives them a bad token.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Rhuk, Hexgold Nabber": {
+   "group": "Haste and speed",
+   "text": "Equipment-mover with few Equipment.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Screaming Nemesis": {
+   "group": "Haste and speed",
+   "text": "IN the list (draft). A three-drop haste that punishes blocks and removal by redirecting damage.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Samurai's Katana": {
+   "group": "Token makers",
+   "text": "IN the list (draft). Makes a 1/1 Hero equipped to +2/+2, trample and haste: a token that enters, attacks and tramples over for a Dragon; also a modification for Goro-Goro, Disciple.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Valduk, Keeper of the Flame": {
+   "group": "Token makers",
+   "text": "Hasty Elementals only with Auras or Equipment attached.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Worf, Intelligence Contractor": {
+   "group": "Copy effects",
+   "text": "Steals small creatures; they did not enter (error 2).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Whirlwind, Killer Cyclone": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). When creatures that entered this turn attack, target creature can't block: written for this commander. A haste three-drop.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Chandra, Spark Hunter": {
+   "group": "Planeswalkers",
+   "text": "Vehicle tokens that need crewing.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Enduring Courage": {
+   "group": "Anthems and haste",
+   "text": "CUT in round 1 (owner) for Embercleave; its haste duplicated the commander.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Hellspur Posse Boss": {
+   "group": "Token makers",
+   "text": "Two Mercenary tokens and outlaw haste; ground tokens.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Iroh, Dragon of the West": {
+   "group": "Haste and speed",
+   "text": "A 4/4 haste with mentor and firebending mana on countered creatures.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Jaxis, the Troublemaker": {
+   "group": "Copy effects",
+   "text": "{R}, discard: a hasty copy of a creature that draws when it dies; copy a flier for a Dragon.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Kari Zev, Crew of Two": {
+   "group": "Token makers",
+   "text": "IN the list. Menace haste; each attack conjures Ragavan tapped and attacking, but only while you control no legendary Monkey, so it does nothing on turns the real Ragavan is out.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Ogre Battledriver": {
+   "group": "Anthems and haste",
+   "text": "Each entering creature gets +2/+0 and haste; Enduring Courage (now cut) did this, and the commander gives haste.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Manaform Hellkite": {
+   "group": "Token makers",
+   "text": "IN the list (draft). Every noncreature spell (each walker) makes an X/X flying haste Dragon token that enters and connects; a Dragon itself.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Orthion, Hero of Lavabrink": {
+   "group": "Copy effects",
+   "text": "IN the list (draft). {1}{R}: a hasty copy of another creature each turn; copy a flier and it connects for a Dragon.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Rekindling Phoenix": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). A 4/3 flier that comes back with haste the upkeep after it dies (entering again).",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Red Tiger Mechan": {
+   "group": "Haste and speed",
+   "text": "A warp haste 3/3; ground.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Smellerbee, Rebel Fighter": {
+   "group": "Anthems and haste",
+   "text": "Team haste and a hand refill when attacking with many creatures.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Spider-Man, Web-Spinner": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). Double strike and haste, and his attack stops one blocker: two combat-damage steps, so up to two Dragons the turn he lands (rule 2).",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Smaug the Magnificent": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). 4/3 flying haste Dragon; a Treasure each upkeep and damage on attack.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Sneak Attack": {
+   "group": "Copy effects",
+   "text": "{R}: put a creature from hand into play with haste (it entered this turn); sacrificed at end of turn.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Splinter Twin": {
+   "group": "Copy effects",
+   "text": "A hasty copy every turn from the enchanted creature; on a flier, a Dragon each turn, but an Aura is fragile.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Stormsplitter": {
+   "group": "Copy effects",
+   "text": "Copies off instants and sorceries; few here.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Tannuk, Steadfast Second": {
+   "group": "Haste and speed",
+   "text": "CUT in round 3 for Thousand-Faced Shadow.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "The Fire Crystal": {
+   "group": "Anthems and haste",
+   "text": "CUT in round 1 for Ragavan.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "The Whizzer, Classic Speedster": {
+   "group": "Haste and speed",
+   "text": "A vanilla first strike haste 3/3.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Thundering Raiju": {
+   "group": "Haste and speed",
+   "text": "IN the list (round 3). Haste; each attack puts a counter on a creature and drains for every modified creature.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Wartime Protestors": {
+   "group": "Haste and speed",
+   "text": "Ally payoff; few Allies.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Zariel, Archduke of Avernus": {
+   "group": "Planeswalkers",
+   "text": "+1 team haste, 0 a Devil token; −6 extra combats.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Éomer, Marshal of Rohan": {
+   "group": "Haste and speed",
+   "text": "Extra combat when attacking legends die.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Broadcast Takeover": {
+   "group": "Copy effects",
+   "text": "Steals their artifacts for a turn.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Cosmic Sovereign": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). Flying haste Dragon that conjures a random hasty creature each combat (it entered this turn).",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Dragonwing Glider": {
+   "group": "Token makers",
+   "text": "CUT in round 3 for Thundering Raiju: five mana, and a five-mana equip.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Glorybringer": {
+   "group": "Interaction",
+   "text": "IN the list (draft). Flying haste 4/4 that deals 4 to a creature when exerted: removal and a Dragon trigger the turn it lands.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Goldspan Dragon": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). Flying haste, Treasure on attack, double-mana Treasures: ramp and a Dragon trigger.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Living Laser": {
+   "group": "Copy effects",
+   "text": "Copies tapped and attacking per card discarded this turn; needs a discard engine.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Nova Hellkite": {
+   "group": "Interaction",
+   "text": "IN the list (draft). Flying haste, pings a creature on entry, and warp {2}{R} lets you cast it cheaply every other turn: it enters and connects again and again.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Purphoros, Bronze-Blooded": {
+   "group": "Copy effects",
+   "text": "Team haste and {2}{R}: put a red creature in for a turn (it entered).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Razorkin Hordecaller": {
+   "group": "Token makers",
+   "text": "A Gremlin token when you attack (it does not attack that turn).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Rionya, Fire Dancer": {
+   "group": "Copy effects",
+   "text": "Hasty copies scale with instants and sorceries; one copy otherwise.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Sarkhan, the Dragonspeaker": {
+   "group": "Planeswalkers",
+   "text": "IN the list (draft). −3 deals 4 to a creature; +1 becomes a 4/4 flying Dragon. Removal plus a threat.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Sethron, Hurloon General": {
+   "group": "Token makers",
+   "text": "Minotaur tokens; few Minotaurs.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "There and Back Again": {
+   "group": "Token makers",
+   "text": "Chapter III makes a 6/6 flying haste Smaug token (it entered); chapter I stops a blocker.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "The Shattered States Era // Nameless Conqueror": {
+   "group": "Copy effects",
+   "text": "Steals a creature (error 2), then a trample haste body.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Urabrask the Hidden": {
+   "group": "Anthems and haste",
+   "text": "Team haste and their creatures enter tapped (fewer blockers for your new creatures).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Calamity, Galloping Inferno": {
+   "group": "Copy effects",
+   "text": "Saddled, makes tapped-and-attacking copies; needs non-legendary saddlers.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Dracosaur Auxiliary": {
+   "group": "Evasive threats",
+   "text": "Flying haste Dragon; saddled, deals 2 to any target.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Grilka, Widowed Warrior": {
+   "group": "Copy effects",
+   "text": "Steals a creature for a turn (error 2).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Kindred Charge": {
+   "group": "Copy effects",
+   "text": "Hasty copies of one type; six mana.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Venser, Fervent Forger": {
+   "group": "Copy effects",
+   "text": "Copies their spells or permanents with haste; six mana.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Chandra, Flameshaper": {
+   "group": "Token makers",
+   "text": "CUT in round 3 for Rootha: seven mana for a hasty copy that Rootha and Orthion make for four.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Pah-Wraith": {
+   "group": "Haste and speed",
+   "text": "Seven mana first strike haste.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Cavern-Hoard Dragon": {
+   "group": "Evasive threats",
+   "text": "Nine mana unless they have artifacts.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Shivan Devastator": {
+   "group": "Evasive threats",
+   "text": "IN the list (draft). An X flying haste Dragon: any size, connects the turn it lands.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Dominion Infiltration": {
+   "group": "Copy effects",
+   "text": "Hasty changeling copies of their creatures; expensive.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Cryptcaller Chariot": {
+   "group": "Token makers",
+   "text": "Zombies from discards.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Spider-Punk": {
+   "group": "Haste and speed",
+   "text": "IN the list (round 3). Riot gives haste; stops counterspells and damage prevention.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "How to Start a Riot": {
+   "group": "Anthems and haste",
+   "text": "Menace and a team pump trick.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Arcbound Slasher": {
+   "group": "Haste and speed",
+   "text": "Riot artifact; ground.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Thundering Chariot": {
+   "group": "Haste and speed",
+   "text": "A crewable first strike haste vehicle.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Kels, Fight Fixer": {
+   "group": "Sacrifice",
+   "text": "Sacrifice payoff.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Satoru, the Infiltrator": {
+   "group": "Card advantage",
+   "text": "A menace two-drop that draws when creatures enter without being cast (tokens don't count; warp and Sneak Attack do).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Rogue Class": {
+   "group": "Card advantage",
+   "text": "IN the list (draft). Exiles their top card on every connection (you can play them at level 3), and level 2 gives the team menace.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Mirror Universe Intrusion": {
+   "group": "Copy effects",
+   "text": "Copies their creatures with menace; the tokens enter this turn but have no haste.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Gleaming Overseer": {
+   "group": "Token makers",
+   "text": "Zombie tokens get hexproof and menace; little to amass.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Xande, Dark Mage": {
+   "group": "Evasive threats",
+   "text": "Menace body that grows with noncreature cards in the graveyard.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Don & Raph, Hard Science": {
+   "group": "Evasive threats",
+   "text": "Menace three-drop with an artifact discount.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Body Dropper": {
+   "group": "Sacrifice",
+   "text": "Sacrifice payoff.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Invasion of Azgol // Ashen Reaper": {
+   "group": "Interaction",
+   "text": "Two-mana edict: removal that also leaves a body.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Mauhúr, Uruk-hai Captain": {
+   "group": "Haste and speed",
+   "text": "Counter booster for Goblins/Orcs/Armies.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Dazzling Flameweaver": {
+   "group": "Card advantage",
+   "text": "Menace and ward; conjures a card whenever creatures connect.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "The Infamous Cruelclaw": {
+   "group": "Card advantage",
+   "text": "IN the list (draft). Menace three-drop; each connection casts a free spell from the top.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Obeka, Splitter of Seconds": {
+   "group": "Card advantage",
+   "text": "Extra upkeeps on damage; doubles Smaug's Treasure and Phoenix returns.",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Doctor Doom, King of Latveria": {
+   "group": "Card advantage",
+   "text": "Connives on Villains; few Villains here (deck 87's theme).",
+   "graded_at": {
+    "builds/goro/seed.txt": "d0f82b903df8"
+   }
+  },
+  "Satoru Umezawa": {
+   "group": "Ninjutsu and extra combats",
+   "text": "IN the list (round 1). Ninjutsu {2}{U}{B} on every creature in hand: a guaranteed Dragon trigger, plus a three-card dig each turn.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Combat Celebrant": {
+   "group": "Ninjutsu and extra combats",
+   "text": "IN the list (round 3). Exert to untap everything and take an extra combat: creatures that entered this turn connect again for a second Dragon.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Aggravated Assault": {
+   "group": "Ninjutsu and extra combats",
+   "text": "{3}{R}{R}, repeatable: untap and take another combat every turn; a late-game Dragon engine.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Relentless Assault": {
+   "group": "Ninjutsu and extra combats",
+   "text": "A one-shot extra combat for four.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Savage Beating": {
+   "group": "Ninjutsu and extra combats",
+   "text": "During combat: double strike for the team, an extra combat, or both entwined. Each extra damage step is another Dragon.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Moraug, Fury of Akoum": {
+   "group": "Ninjutsu and extra combats",
+   "text": "A land played in a main phase adds a combat and untaps your team, and creatures that entered this turn trigger Goro again (so does the first Dragon Spirit, with {1}{R} haste). A fetch lands twice, so two extra combats. Cast it before your land drop. The catch is the land: at 37 lands, you have one to play on only about half your turns from turn 6 (54% on turn 6, 39% on turn 10). Six mana, and a 2/6 body with no evasion or haste.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Embercleave": {
+   "group": "Double strike",
+   "text": "IN the list (round 1). Flash double strike and trample on a new creature: two Dragons.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Raphael, the Nightwatcher": {
+   "group": "Double strike",
+   "text": "IN the list (round 1). Attackers have double strike: two Dragons per connecting combat.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Fury": {
+   "group": "Double strike",
+   "text": "4 damage divided on entry (removal) on a double striker; evoke for free removal.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Spider-Man 2099": {
+   "group": "Double strike",
+   "text": "Owned. A two-mana double striker with vigilance, but not castable in your first three turns.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Thousand-Faced Shadow": {
+   "group": "Ninjutsu and extra combats",
+   "text": "IN the list (round 3). Ninjutsu puts it in attacking and unblocked, and it copies another attacker, which enters attacking too.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Moon-Circuit Hacker": {
+   "group": "Ninjutsu and extra combats",
+   "text": "Ninjutsu for {U}; draws without a discard the turn it enters.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Silver-Fur Master": {
+   "group": "Ninjutsu and extra combats",
+   "text": "Cheaper ninjutsu and a Ninja/Rogue lord; few ninjas here.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Kaito, Bane of Nightmares": {
+   "group": "Ninjutsu and extra combats",
+   "text": "Owned. A ninjutsu walker that is a 3/4 hexproof creature on your turn and draws when opponents lost life.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Scourge of Valkas": {
+   "group": "Dragon payoffs",
+   "text": "IN the list (round 1). Every Dragon entering, Dragon Spirits included, deals damage equal to your Dragon count.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Lathliss, Dragon Queen": {
+   "group": "Dragon payoffs",
+   "text": "Owned. Each nontoken Dragon entering makes a 5/5 flying Dragon token, and {1}{R} pumps every Dragon.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Goddric, Cloaked Reveler": {
+   "group": "Dragon payoffs",
+   "text": "A haste three-drop that becomes a 4/4 flying Dragon once two permanents entered that turn.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Sarkhan, Soul Aflame": {
+   "group": "Dragon payoffs",
+   "text": "Dragon cost reduction and a copy; a 3-mana body with no evasion.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Rivaz of the Claw": {
+   "group": "Dragon payoffs",
+   "text": "Dragon mana and one Dragon recast from the graveyard each turn; menace.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Pick Up the Pace": {
+   "group": "Card advantage",
+   "text": "IN the list (round 2). Each creature that entered this turn exiles a card when it attacks, and you can play those cards that turn. Card flow from the commander's own plan; the tools do not count it.",
+   "graded_at": {
+    "116": "14c008528a70"
+   }
+  },
+  "Rankle, Pitiless Trickster": {
+   "group": "Evasive threats",
+   "text": "A three-mana flier whose entry makes each player discard and sacrifice; haste only if they have no creatures.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Olivia, Mobilized for War": {
+   "group": "Evasive threats",
+   "text": "A flier that gives each entering creature haste and a counter for a discard.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Slickshot Show-Off": {
+   "group": "Evasive threats",
+   "text": "A two-drop flying haste; plot to cast it free later.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Stormchaser Mage": {
+   "group": "Evasive threats",
+   "text": "Owned. A two-drop flying haste with prowess.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Hanweir Garrison": {
+   "group": "Token makers",
+   "text": "Two tapped-and-attacking tokens on every attack.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Tilonalli's Summoner": {
+   "group": "Token makers",
+   "text": "X tapped-and-attacking tokens per attack; mana-hungry.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Elektra, Daughter of the Hand": {
+   "group": "Sneak and dash",
+   "text": "IN the list (round 1). Sneak puts her in attacking and unblocked (a guaranteed Dragon), and her entry destroys a creature with power 3 or less.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Splinter, Hamato Yoshi": {
+   "group": "Sneak and dash",
+   "text": "Owned. Sneak for {B}: a one-mana guaranteed Dragon trigger off any unblocked attacker; menace and a Ninja lord.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Oroku Saki, Shredder Rising": {
+   "group": "Sneak and dash",
+   "text": "Owned. Sneak {1}{B}, enters attacking unblocked, and draws a card when it connects: a Dragon plus a card.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Shark Shredder, Killer Clone": {
+   "group": "Sneak and dash",
+   "text": "Owned. Sneak {3}{B}{B}; on a hit, steals a creature from their graveyard tapped and attacking.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Shredder, Unrelenting": {
+   "group": "Sneak and dash",
+   "text": "Owned. Sneak {3}{B}, deathtouch for itself and another creature.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Donatello, Gadget Master": {
+   "group": "Sneak and dash",
+   "text": "Owned. Sneak {1}{U}; copies an artifact on a hit (few here).",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Ragavan, Nimble Pilferer": {
+   "group": "Sneak and dash",
+   "text": "IN the list (round 1). Dash re-enters him every turn with haste: a fresh Dragon trigger, a Treasure and their top card. Switches off Kari Zev's Ragavan conjure while he is out.",
+   "graded_at": {
+    "116": "4294af9c0ef5"
+   }
+  },
+  "Goblin Heelcutter": {
+   "group": "Sneak and dash",
+   "text": "Dash {2}{R} each turn: re-enters with haste and stops a blocker every attack.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Death-Greeter's Champion": {
+   "group": "Sneak and dash",
+   "text": "Dash {3}{R}: a double striker that also gives another creature double strike (two damage steps, two Dragons).",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Zurgo Bellstriker": {
+   "group": "Sneak and dash",
+   "text": "A one-drop with dash; a 2/2 body only.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Stadium Headliner": {
+   "group": "Mobilize",
+   "text": "A one-drop whose attack adds a tapped-and-attacking Warrior, and {1}{R}, sacrifice: damage equal to your creature count to a creature. Removal on a one-drop.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Shock Brigade": {
+   "group": "Mobilize",
+   "text": "A two-drop with menace and a tapped-and-attacking Warrior each attack.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Zurgo's Vanguard": {
+   "group": "Mobilize",
+   "text": "Mobilize 1 on a body as big as your creature count.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Dalkovan Outrider": {
+   "group": "Mobilize",
+   "text": "Mobilize 2 on a three-drop: two attacking tokens every swing.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Avenger of the Fallen": {
+   "group": "Mobilize",
+   "text": "Mobilize X off creature cards in your graveyard; low here.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Nightblade Brigade": {
+   "group": "Mobilize",
+   "text": "Owned. Deathtouch, mobilize 1, surveil on entry.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Venerated Stormsinger": {
+   "group": "Mobilize",
+   "text": "Owned. Mobilize 1 and a drain on deaths.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Tenacious Underdog": {
+   "group": "Sneak and dash",
+   "text": "Blitz from the graveyard every turn: re-enters with haste and draws when it dies.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Riveteers Provocateur": {
+   "group": "Sneak and dash",
+   "text": "Gives a creature in hand blitz; haste the commander already provides.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Mayhem Patrol": {
+   "group": "Sneak and dash",
+   "text": "Owned. A blitz two-drop with menace.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Highway Reaver": {
+   "group": "Haste and speed",
+   "text": "IN the list (round 3). Flying; unearth brings a dead creature back with haste, and it counts as entering this turn.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Possibility Technician": {
+   "group": "Card advantage",
+   "text": "Warp {1}{R} recasts and exiles a card to play each time.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Weftstalker Ardent": {
+   "group": "Token makers",
+   "text": "Owned. Warp {R}; pings when creatures enter.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Pinnacle Emissary": {
+   "group": "Token makers",
+   "text": "Owned. Warp; flying Drones from artifact spells.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Muddle, the Ever-Changing": {
+   "group": "Copy effects",
+   "text": "Myriad copies need extra opponents; in 1v1 Brawl it is only a copy effect off instants.",
+   "graded_at": {
+    "116": "97d6efef1740"
+   }
+  },
+  "Dragon's Hoard": {
+   "group": "Mana and fixing",
+   "text": "IN the list (round 3). Any colour, and every Dragon entering (Goro's Dragon Spirits, Magda's Dragons, ten Dragon cards) becomes a card later. The deck's only rock now.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Professional Face-Breaker": {
+   "group": "Mana and fixing",
+   "text": "IN the list (round 3). A Treasure on the same event Goro triggers on, and Treasures turn into impulse draws.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Prosperous Thief": {
+   "group": "Mana and fixing",
+   "text": "IN the list (round 3, for Sprite Dragon). Ninjutsu {1}{U}, cheaper than Satoru's: a sure Goro trigger, plus a Treasure when a Ninja connects (Thousand-Faced Shadow, Satoru, Kaito's tokens).",
+   "graded_at": {
+    "116": "0b28b467cc2a"
+   }
+  },
+  "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
+   "group": "Mana and fixing",
+   "text": "The Goblin makes Treasure on attacks, chapter II loots, and the flipped Reflection copies a nonlegendary creature with haste every turn. A copy that entered this turn is a Goro trigger. Fixing is the smallest part of it.",
+   "graded_at": {
+    "116": "14c008528a70"
+   }
+  },
+  "Dragonstorm Globe": {
+   "group": "Mana and fixing",
+   "text": "Any colour, and Dragons enter with a counter, which makes them modified for Thundering Raiju. Owned. A counter instead of Dragon's Hoard's card.",
+   "graded_at": {
+    "116": "fab54fb493bd"
+   }
+  },
+  "Relic of Legends": {
+   "group": "Mana and fixing",
+   "text": "Any colour, plus extra mana from tapping a legendary creature. The legends here mostly want to attack, so the second ability is rarely free.",
+   "graded_at": {
+    "116": "14c008528a70"
+   }
+  },
+  "Dragonkin Berserker": {
+   "group": "Dragon payoffs",
+   "text": "IN the list (round 3, for Malcolm, the Eyes). Once it has attacked, boast makes a 5/5 flying Dragon, once a turn, and each Dragon you control takes {1} off the cost: with Goro's Dragon Spirits out it costs {R}. Each new Dragon feeds Scourge of Valkas and Dragon's Hoard.",
+   "graded_at": {
+    "116": "f3dbb83ce620"
+   }
+  },
+  "Malcolm, Alluring Scoundrel": {
+   "group": "Haste and speed",
+   "text": "Flash flier with no haste. Flashed in on their turn, it no longer counts as entering this turn by your combat, so it triggers Goro only if you cast it on your own turn and pay {1}{R}. Its loot is card selection, not card advantage, and the free cast needs four connections. It earns a slot as a cheap unblocked attacker to return for ninjutsu (Satoru, Thousand-Faced Shadow, Prosperous Thief). Malcolm, the Eyes had haste built in.",
+   "graded_at": {
+    "116": "f3dbb83ce620"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/goro/seed.txt": {
+   "d0f82b903df8": [
+    "Goro-Goro and Satoru"
+   ]
+  },
+  "116": {
+   "97d6efef1740": [
+    "Ajani Unrelenting",
+    "Arcane Signet",
+    "Ashiok, Nightmare Muse",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bonecrusher Giant // Stomp",
+    "Brudiclad, Telchor Engineer",
+    "Chandra, Flameshaper",
+    "Command Tower",
+    "Cosmic Sovereign",
+    "Cursed Mirror",
+    "Darkslick Shores",
+    "Dragonlord Kolaghan",
+    "Dragonskull Summit",
+    "Dragonwing Glider",
+    "Drowned Catacomb",
+    "Enduring Courage",
+    "Fabled Passage",
+    "Fatal Push",
+    "Fiery Confluence",
+    "Fiery Islet",
+    "Frostcliff Siege",
+    "Glorybringer",
+    "Go for the Throat",
+    "Goldspan Dragon",
+    "Goro-Goro and Satoru",
+    "Goro-Goro, Disciple of Ryusei",
+    "Haunted Ridge",
+    "Hazoret, Godseeker",
+    "Heartless Act",
+    "Infernal Grasp",
+    "Ingris Stingerquill",
+    "Iron Man, Titan of Innovation",
+    "Island",
+    "Kaito Shizuki",
+    "Kaito, Cunning Infiltrator",
+    "Kari Zev, Crew of Two",
+    "Kaza, Roil Chaser",
+    "Kolaghan's Command",
+    "L'Rell, Fierce Visionary",
+    "Laelia, the Blade Reforged",
+    "Lightning Bolt",
+    "Lightning Stormkin",
+    "Maestros Diabolist",
+    "Malcolm, the Eyes",
+    "Mana Confluence",
+    "Manaform Hellkite",
+    "Mountain",
+    "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+    "Nova Hellkite",
+    "Olivia, Crimson Bride",
+    "Orthion, Hero of Lavabrink",
+    "Prismatic Vista",
+    "Rekindling Phoenix",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rogue Class",
+    "Saheeli, Jewel of Avishkar",
+    "Samurai's Katana",
+    "Sarkhan, the Dragonspeaker",
+    "Screaming Nemesis",
+    "Shipwreck Marsh",
+    "Shivan Devastator",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Smoldering Marsh",
+    "Spider-Man, Web-Spinner",
+    "Spirebluff Canal",
+    "Sprite Dragon",
+    "Steam Vents",
+    "Stingerquill Charm",
+    "Storm Fleet Sprinter",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Talisman of Creativity",
+    "Talisman of Indulgence",
+    "Tannuk, Steadfast Second",
+    "Terminate",
+    "The Fire Crystal",
+    "The Infamous Cruelclaw",
+    "The Locust God",
+    "The Theorist, Jace Beleren",
+    "Ugin, Eye of the Storms",
+    "Underground River",
+    "Watery Grave",
+    "Whirlwind, Killer Cyclone",
+    "Xander's Lounge",
+    "Zagras, Thief of Heartbeats"
+   ],
+   "4294af9c0ef5": [
+    "Ajani Unrelenting",
+    "Arcane Signet",
+    "Ashiok, Nightmare Muse",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bonecrusher Giant // Stomp",
+    "Brudiclad, Telchor Engineer",
+    "Chandra, Flameshaper",
+    "Command Tower",
+    "Cosmic Sovereign",
+    "Cursed Mirror",
+    "Darkslick Shores",
+    "Dragonskull Summit",
+    "Dragonwing Glider",
+    "Drowned Catacomb",
+    "Elektra, Daughter of the Hand",
+    "Embercleave",
+    "Fabled Passage",
+    "Fatal Push",
+    "Fiery Confluence",
+    "Fiery Islet",
+    "Frostcliff Siege",
+    "Glorybringer",
+    "Go for the Throat",
+    "Goldspan Dragon",
+    "Goro-Goro and Satoru",
+    "Goro-Goro, Disciple of Ryusei",
+    "Haunted Ridge",
+    "Hazoret, Godseeker",
+    "Heartless Act",
+    "Infernal Grasp",
+    "Ingris Stingerquill",
+    "Iron Man, Titan of Innovation",
+    "Island",
+    "Kaito Shizuki",
+    "Kaito, Cunning Infiltrator",
+    "Kari Zev, Crew of Two",
+    "Kaza, Roil Chaser",
+    "Kolaghan's Command",
+    "L'Rell, Fierce Visionary",
+    "Lightning Bolt",
+    "Lightning Stormkin",
+    "Maestros Diabolist",
+    "Malcolm, the Eyes",
+    "Mana Confluence",
+    "Manaform Hellkite",
+    "Mountain",
+    "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+    "Nova Hellkite",
+    "Olivia, Crimson Bride",
+    "Orthion, Hero of Lavabrink",
+    "Prismatic Vista",
+    "Ragavan, Nimble Pilferer",
+    "Raphael, the Nightwatcher",
+    "Rekindling Phoenix",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rogue Class",
+    "Saheeli, Jewel of Avishkar",
+    "Samurai's Katana",
+    "Sarkhan, the Dragonspeaker",
+    "Satoru Umezawa",
+    "Scourge of Valkas",
+    "Screaming Nemesis",
+    "Shipwreck Marsh",
+    "Shivan Devastator",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Smoldering Marsh",
+    "Spider-Man, Web-Spinner",
+    "Spirebluff Canal",
+    "Sprite Dragon",
+    "Steam Vents",
+    "Stingerquill Charm",
+    "Storm Fleet Sprinter",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Talisman of Indulgence",
+    "Tannuk, Steadfast Second",
+    "Terminate",
+    "The Infamous Cruelclaw",
+    "The Locust God",
+    "The Theorist, Jace Beleren",
+    "Underground River",
+    "Watery Grave",
+    "Whirlwind, Killer Cyclone",
+    "Xander's Lounge",
+    "Zagras, Thief of Heartbeats"
+   ],
+   "14c008528a70": [
+    "Ajani Unrelenting",
+    "Arcane Signet",
+    "Ashiok, Nightmare Muse",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bonecrusher Giant // Stomp",
+    "Brudiclad, Telchor Engineer",
+    "Chandra, Flameshaper",
+    "Command Tower",
+    "Cosmic Sovereign",
+    "Cursed Mirror",
+    "Darkslick Shores",
+    "Dragonskull Summit",
+    "Dragonwing Glider",
+    "Drowned Catacomb",
+    "Elektra, Daughter of the Hand",
+    "Embercleave",
+    "Fabled Passage",
+    "Fatal Push",
+    "Fiery Confluence",
+    "Fiery Islet",
+    "Frostcliff Siege",
+    "Glorybringer",
+    "Go for the Throat",
+    "Goldspan Dragon",
+    "Goro-Goro and Satoru",
+    "Goro-Goro, Disciple of Ryusei",
+    "Haunted Ridge",
+    "Hazoret, Godseeker",
+    "Heartless Act",
+    "Infernal Grasp",
+    "Ingris Stingerquill",
+    "Iron Man, Titan of Innovation",
+    "Island",
+    "Kaito Shizuki",
+    "Kaito, Cunning Infiltrator",
+    "Kari Zev, Crew of Two",
+    "Kaza, Roil Chaser",
+    "Kolaghan's Command",
+    "L'Rell, Fierce Visionary",
+    "Lightning Bolt",
+    "Lightning Stormkin",
+    "Maestros Diabolist",
+    "Malcolm, the Eyes",
+    "Mana Confluence",
+    "Manaform Hellkite",
+    "Mountain",
+    "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+    "Nova Hellkite",
+    "Olivia, Crimson Bride",
+    "Orthion, Hero of Lavabrink",
+    "Pick Up the Pace",
+    "Prismatic Vista",
+    "Ragavan, Nimble Pilferer",
+    "Raphael, the Nightwatcher",
+    "Rekindling Phoenix",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rogue Class",
+    "Samurai's Katana",
+    "Sarkhan, the Dragonspeaker",
+    "Satoru Umezawa",
+    "Scourge of Valkas",
+    "Screaming Nemesis",
+    "Shipwreck Marsh",
+    "Shivan Devastator",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Smoldering Marsh",
+    "Spider-Man, Web-Spinner",
+    "Spirebluff Canal",
+    "Sprite Dragon",
+    "Steam Vents",
+    "Stingerquill Charm",
+    "Storm Fleet Sprinter",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Talisman of Indulgence",
+    "Tannuk, Steadfast Second",
+    "Terminate",
+    "The Infamous Cruelclaw",
+    "The Locust God",
+    "The Theorist, Jace Beleren",
+    "Underground River",
+    "Watery Grave",
+    "Whirlwind, Killer Cyclone",
+    "Xander's Lounge",
+    "Zagras, Thief of Heartbeats"
+   ],
+   "fab54fb493bd": [
+    "Ajani Unrelenting",
+    "Ashiok, Nightmare Muse",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Brudiclad, Telchor Engineer",
+    "Combat Celebrant",
+    "Command Tower",
+    "Cosmic Sovereign",
+    "D-7 Battle Cruiser",
+    "Darkslick Shores",
+    "Devilish Valet",
+    "Dragon's Hoard",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Elektra, Daughter of the Hand",
+    "Embercleave",
+    "Fabled Passage",
+    "Fiery Confluence",
+    "Fiery Islet",
+    "Frostcliff Siege",
+    "Glorybringer",
+    "Go for the Throat",
+    "Goldspan Dragon",
+    "Goro-Goro and Satoru",
+    "Goro-Goro, Disciple of Ryusei",
+    "Haunted Ridge",
+    "Hazoret, Godseeker",
+    "Heartless Act",
+    "Highway Reaver",
+    "Ingris Stingerquill",
+    "Island",
+    "Kaito Shizuki",
+    "Kaito, Cunning Infiltrator",
+    "Kari Zev, Crew of Two",
+    "Kaza, Roil Chaser",
+    "Kolaghan's Command",
+    "L'Rell, Fierce Visionary",
+    "Lightning Bolt",
+    "Maestros Diabolist",
+    "Magda, the Hoardmaster",
+    "Malcolm, the Eyes",
+    "Mana Confluence",
+    "Manaform Hellkite",
+    "Mountain",
+    "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+    "Nova Hellkite",
+    "Olivia, Crimson Bride",
+    "Orthion, Hero of Lavabrink",
+    "Pick Up the Pace",
+    "Prismatic Vista",
+    "Professional Face-Breaker",
+    "Ragavan, Nimble Pilferer",
+    "Raphael, the Nightwatcher",
+    "Rekindling Phoenix",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rogue Class",
+    "Rootha, Mastering the Moment",
+    "Samurai's Katana",
+    "Sarkhan, the Dragonspeaker",
+    "Satoru Umezawa",
+    "Scourge of Valkas",
+    "Screaming Nemesis",
+    "Shipwreck Marsh",
+    "Shivan Devastator",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Smoldering Marsh",
+    "Spider-Man, Web-Spinner",
+    "Spider-Punk",
+    "Spirebluff Canal",
+    "Sprite Dragon",
+    "Steam Vents",
+    "Stingerquill Charm",
+    "Storm Fleet Sprinter",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Terminate",
+    "The Infamous Cruelclaw",
+    "The Locust God",
+    "The Theorist, Jace Beleren",
+    "Thousand-Faced Shadow",
+    "Thundering Raiju",
+    "Underground River",
+    "Watery Grave",
+    "Whirlwind, Killer Cyclone",
+    "Xander's Lounge",
+    "Zagras, Thief of Heartbeats"
+   ],
+   "0b28b467cc2a": [
+    "Ajani Unrelenting",
+    "Ashiok, Nightmare Muse",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Brudiclad, Telchor Engineer",
+    "Combat Celebrant",
+    "Command Tower",
+    "Cosmic Sovereign",
+    "D-7 Battle Cruiser",
+    "Darkslick Shores",
+    "Devilish Valet",
+    "Dragon's Hoard",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Elektra, Daughter of the Hand",
+    "Embercleave",
+    "Fabled Passage",
+    "Fiery Confluence",
+    "Fiery Islet",
+    "Frostcliff Siege",
+    "Glorybringer",
+    "Go for the Throat",
+    "Goldspan Dragon",
+    "Goro-Goro and Satoru",
+    "Goro-Goro, Disciple of Ryusei",
+    "Haunted Ridge",
+    "Hazoret, Godseeker",
+    "Heartless Act",
+    "Highway Reaver",
+    "Ingris Stingerquill",
+    "Island",
+    "Kaito Shizuki",
+    "Kaito, Cunning Infiltrator",
+    "Kari Zev, Crew of Two",
+    "Kaza, Roil Chaser",
+    "Kolaghan's Command",
+    "L'Rell, Fierce Visionary",
+    "Lightning Bolt",
+    "Maestros Diabolist",
+    "Magda, the Hoardmaster",
+    "Malcolm, the Eyes",
+    "Mana Confluence",
+    "Manaform Hellkite",
+    "Mountain",
+    "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+    "Nova Hellkite",
+    "Olivia, Crimson Bride",
+    "Orthion, Hero of Lavabrink",
+    "Pick Up the Pace",
+    "Prismatic Vista",
+    "Professional Face-Breaker",
+    "Prosperous Thief",
+    "Ragavan, Nimble Pilferer",
+    "Raphael, the Nightwatcher",
+    "Rekindling Phoenix",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rogue Class",
+    "Rootha, Mastering the Moment",
+    "Samurai's Katana",
+    "Sarkhan, the Dragonspeaker",
+    "Satoru Umezawa",
+    "Scourge of Valkas",
+    "Screaming Nemesis",
+    "Shipwreck Marsh",
+    "Shivan Devastator",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Smoldering Marsh",
+    "Spider-Man, Web-Spinner",
+    "Spider-Punk",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stingerquill Charm",
+    "Storm Fleet Sprinter",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Terminate",
+    "The Infamous Cruelclaw",
+    "The Locust God",
+    "The Theorist, Jace Beleren",
+    "Thousand-Faced Shadow",
+    "Thundering Raiju",
+    "Underground River",
+    "Watery Grave",
+    "Whirlwind, Killer Cyclone",
+    "Xander's Lounge",
+    "Zagras, Thief of Heartbeats"
+   ],
+   "f3dbb83ce620": [
+    "Ajani Unrelenting",
+    "Ashiok, Nightmare Muse",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Brudiclad, Telchor Engineer",
+    "Combat Celebrant",
+    "Command Tower",
+    "Cosmic Sovereign",
+    "D-7 Battle Cruiser",
+    "Darkslick Shores",
+    "Devilish Valet",
+    "Dragon's Hoard",
+    "Dragonkin Berserker",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Elektra, Daughter of the Hand",
+    "Embercleave",
+    "Fabled Passage",
+    "Fiery Confluence",
+    "Fiery Islet",
+    "Frostcliff Siege",
+    "Glorybringer",
+    "Go for the Throat",
+    "Goldspan Dragon",
+    "Goro-Goro and Satoru",
+    "Goro-Goro, Disciple of Ryusei",
+    "Haunted Ridge",
+    "Hazoret, Godseeker",
+    "Heartless Act",
+    "Highway Reaver",
+    "Ingris Stingerquill",
+    "Island",
+    "Kaito Shizuki",
+    "Kaito, Cunning Infiltrator",
+    "Kari Zev, Crew of Two",
+    "Kaza, Roil Chaser",
+    "Kolaghan's Command",
+    "L'Rell, Fierce Visionary",
+    "Lightning Bolt",
+    "Maestros Diabolist",
+    "Magda, the Hoardmaster",
+    "Mana Confluence",
+    "Manaform Hellkite",
+    "Mountain",
+    "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",
+    "Nova Hellkite",
+    "Olivia, Crimson Bride",
+    "Orthion, Hero of Lavabrink",
+    "Pick Up the Pace",
+    "Prismatic Vista",
+    "Professional Face-Breaker",
+    "Prosperous Thief",
+    "Ragavan, Nimble Pilferer",
+    "Raphael, the Nightwatcher",
+    "Rekindling Phoenix",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rogue Class",
+    "Rootha, Mastering the Moment",
+    "Samurai's Katana",
+    "Sarkhan, the Dragonspeaker",
+    "Satoru Umezawa",
+    "Scourge of Valkas",
+    "Screaming Nemesis",
+    "Shipwreck Marsh",
+    "Shivan Devastator",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Smoldering Marsh",
+    "Spider-Man, Web-Spinner",
+    "Spider-Punk",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stingerquill Charm",
+    "Storm Fleet Sprinter",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Terminate",
+    "The Infamous Cruelclaw",
+    "The Locust God",
+    "The Theorist, Jace Beleren",
+    "Thousand-Faced Shadow",
+    "Thundering Raiju",
+    "Underground River",
+    "Watery Grave",
+    "Whirlwind, Killer Cyclone",
+    "Xander's Lounge",
+    "Zagras, Thief of Heartbeats"
+   ]
+  }
+ },
+ "verdicts": {
+  "Kaito Shizuki": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Ashiok, Nightmare Weaver": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Tasha, Unholy Archmage": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Ashiok, Nightmare Muse": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Ob Nixilis, the Adversary": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Nicol Bolas, Dragon-God": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Nicol Bolas, God-Pharaoh": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Angrath, the Flame-Chained": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Kaito, Cunning Infiltrator": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "The Theorist, Jace Beleren": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Teferi, Master of Time": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Teferi, Temporal Pilgrim": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Jace, Arcane Strategist": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Ajani Unrelenting": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Karn, the Great Creator": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Ugin, Eye of the Storms": {
+   "S": {
+    "m": "★★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Sanctum Lurker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Ayara, Widow of the Realm // Ayara, Furnace Queen": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Kaza, Roil Chaser": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "L'Rell, Fierce Visionary": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Dragonlord Kolaghan": {
+   "S": {
+    "m": "★★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Darklight Phoenix": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Lightning Stormkin": {
+   "S": {
+    "m": "◇",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Stormcatch Mentor": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Sprite Dragon": {
+   "S": {
+    "m": "◇",
+    "graded_at": "0b28b467cc2a"
+   }
+  },
+  "Malcolm, the Eyes": {
+   "S": {
+    "m": "★",
+    "graded_at": "f3dbb83ce620"
+   }
+  },
+  "Frostbite Pyromental": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Frostcliff Siege": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Sala, Deck Boss": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Gray and Adira, Forever Joined": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Storm Fleet Sprinter": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Rootha, Mastering the Moment": {
+   "S": {
+    "m": "★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Saheeli, Jewel of Avishkar": {
+   "S": {
+    "m": "◇",
+    "graded_at": "14c008528a70"
+   }
+  },
+  "Banescale Serpent": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Iron Man, Titan of Innovation": {
+   "S": {
+    "m": "★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "The Locust God": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Brudiclad, Telchor Engineer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Vision Quest": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Dreadhorde Butcher": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Gastal Thrillseeker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Stingerquill Charm": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "The Duras Sisters": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Ingris Stingerquill": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Chainer, Nightmare Adept": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Olivia, Crimson Bride": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Zagras, Thief of Heartbeats": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Maestros Diabolist": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Cormela, Glamour Thief": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Bloodlust Inciter": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Goblin Bushwhacker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Hammerhand": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Rabbit Battery": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Swiftspear's Teachings": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Alex Wilder, Runaway": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Big Spender": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Choreographed Sparks": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Cunning Coyote": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "D-7 Battle Cruiser": {
+   "S": {
+    "m": "★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Draconautics Engineer": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Gallia, the Merrymaker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Goro-Goro, Disciple of Ryusei": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Hazoret, Godseeker": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Magda, the Hoardmaster": {
+   "S": {
+    "m": "★★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Moku, Meandering Drummer": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Resilient Roadrunner": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Reverberating Summons": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Samut, Hazoret's Champion": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Speed, Young Avenger": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Tasha Yar, Out of Time": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Tempestra, Dame of Games": {
+   "S": {
+    "m": "★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Chandra's Emberling": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Captain Lannery Storm": {
+   "S": {
+    "m": "★★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Chandra, Acolyte of Flame": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Cursed Mirror": {
+   "S": {
+    "m": "★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Devilish Valet": {
+   "S": {
+    "m": "★★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Gornog, the Red Reaper": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Howlsquad Heavy": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Laelia, the Blade Reforged": {
+   "S": {
+    "m": "★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Krenko, Baron of Tin Street": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Loki, God of Lies": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Relic Robber": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Rhuk, Hexgold Nabber": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Screaming Nemesis": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Samurai's Katana": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Valduk, Keeper of the Flame": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Worf, Intelligence Contractor": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Whirlwind, Killer Cyclone": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Chandra, Spark Hunter": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Enduring Courage": {
+   "S": {
+    "m": "★★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Hellspur Posse Boss": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Iroh, Dragon of the West": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Jaxis, the Troublemaker": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Kari Zev, Crew of Two": {
+   "S": {
+    "m": "★★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Ogre Battledriver": {
+   "S": {
+    "m": "★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Manaform Hellkite": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Orthion, Hero of Lavabrink": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Rekindling Phoenix": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Red Tiger Mechan": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Smellerbee, Rebel Fighter": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Spider-Man, Web-Spinner": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Smaug the Magnificent": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Sneak Attack": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Splinter Twin": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Stormsplitter": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Tannuk, Steadfast Second": {
+   "S": {
+    "m": "◇",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "The Fire Crystal": {
+   "S": {
+    "m": "★★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "The Whizzer, Classic Speedster": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Thundering Raiju": {
+   "S": {
+    "m": "★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Wartime Protestors": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Zariel, Archduke of Avernus": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Éomer, Marshal of Rohan": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Broadcast Takeover": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Cosmic Sovereign": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Dragonwing Glider": {
+   "S": {
+    "m": "◇",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Glorybringer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Goldspan Dragon": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Living Laser": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Nova Hellkite": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Purphoros, Bronze-Blooded": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Razorkin Hordecaller": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Rionya, Fire Dancer": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Sarkhan, the Dragonspeaker": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Sethron, Hurloon General": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "There and Back Again": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "The Shattered States Era // Nameless Conqueror": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Urabrask the Hidden": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Calamity, Galloping Inferno": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Dracosaur Auxiliary": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Grilka, Widowed Warrior": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Kindred Charge": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Venser, Fervent Forger": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Chandra, Flameshaper": {
+   "S": {
+    "m": "◇",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Pah-Wraith": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Cavern-Hoard Dragon": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Shivan Devastator": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Dominion Infiltration": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Cryptcaller Chariot": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Spider-Punk": {
+   "S": {
+    "m": "★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "How to Start a Riot": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Arcbound Slasher": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Thundering Chariot": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Kels, Fight Fixer": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Satoru, the Infiltrator": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Rogue Class": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Mirror Universe Intrusion": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Gleaming Overseer": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Xande, Dark Mage": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Don & Raph, Hard Science": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Body Dropper": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Invasion of Azgol // Ashen Reaper": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Mauhúr, Uruk-hai Captain": {
+   "S": {
+    "m": "△",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Dazzling Flameweaver": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "The Infamous Cruelclaw": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Obeka, Splitter of Seconds": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Doctor Doom, King of Latveria": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Satoru Umezawa": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Combat Celebrant": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Aggravated Assault": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Relentless Assault": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Savage Beating": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Moraug, Fury of Akoum": {
+   "S": {
+    "m": "★★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Embercleave": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Raphael, the Nightwatcher": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Fury": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Spider-Man 2099": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Thousand-Faced Shadow": {
+   "S": {
+    "m": "★★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Moon-Circuit Hacker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Silver-Fur Master": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Kaito, Bane of Nightmares": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Scourge of Valkas": {
+   "S": {
+    "m": "★★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Lathliss, Dragon Queen": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Goddric, Cloaked Reveler": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Sarkhan, Soul Aflame": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Rivaz of the Claw": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Pick Up the Pace": {
+   "S": {
+    "m": "★★",
+    "graded_at": "14c008528a70"
+   }
+  },
+  "Rankle, Pitiless Trickster": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Olivia, Mobilized for War": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Slickshot Show-Off": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Stormchaser Mage": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Hanweir Garrison": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Tilonalli's Summoner": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Elektra, Daughter of the Hand": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Splinter, Hamato Yoshi": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Oroku Saki, Shredder Rising": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Shark Shredder, Killer Clone": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Shredder, Unrelenting": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Donatello, Gadget Master": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Ragavan, Nimble Pilferer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "4294af9c0ef5"
+   }
+  },
+  "Goblin Heelcutter": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Death-Greeter's Champion": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Zurgo Bellstriker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Stadium Headliner": {
+   "S": {
+    "m": "★★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Shock Brigade": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Zurgo's Vanguard": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Dalkovan Outrider": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Avenger of the Fallen": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Nightblade Brigade": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Venerated Stormsinger": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Tenacious Underdog": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Riveteers Provocateur": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Mayhem Patrol": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Highway Reaver": {
+   "S": {
+    "m": "★★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Possibility Technician": {
+   "S": {
+    "m": "★",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Weftstalker Ardent": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Pinnacle Emissary": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Muddle, the Ever-Changing": {
+   "S": {
+    "m": "◇",
+    "graded_at": "97d6efef1740"
+   }
+  },
+  "Dragon's Hoard": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Professional Face-Breaker": {
+   "S": {
+    "m": "★★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Prosperous Thief": {
+   "S": {
+    "m": "★★",
+    "graded_at": "0b28b467cc2a"
+   }
+  },
+  "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
+   "S": {
+    "m": "★★",
+    "graded_at": "14c008528a70"
+   }
+  },
+  "Dragonstorm Globe": {
+   "S": {
+    "m": "★",
+    "graded_at": "fab54fb493bd"
+   }
+  },
+  "Relic of Legends": {
+   "S": {
+    "m": "◇",
+    "graded_at": "14c008528a70"
+   }
+  },
+  "Dragonkin Berserker": {
+   "S": {
+    "m": "★★",
+    "graded_at": "f3dbb83ce620"
+   }
+  },
+  "Malcolm, Alluring Scoundrel": {
+   "S": {
+    "m": "★",
+    "graded_at": "f3dbb83ce620"
+   }
+  }
+ }
+}

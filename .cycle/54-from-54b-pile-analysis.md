@@ -1,3 +1,4 @@
+<!-- status: AWAITING-OWNER deck=54 since=2026-10-19 -->
 # 54b pile → deck 54 (Grand Lotus) — analysis (TEMPORARY working doc)
 
 **Status: ALL 11 BATCHES GRADED — plan in §5 awaiting the owner's picks.** Delete once the swaps land and the findings are folded into deck

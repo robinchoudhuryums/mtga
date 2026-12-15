@@ -400,3 +400,23 @@ class TestOrphanReport:
     def test_quiet_when_every_printing_is_held(self, tmp_path):
         assert build_pool.orphan_report(self.CARDS, self._lib(tmp_path, "YDMU"),
                                         self._decks(tmp_path, "1 Oracle of the Alpha (YDMU) 4")) == []
+
+
+class TestRefetchStalenessWarning:
+    """G-79: on a set's release day Scryfall's search cache served a pre-release copy and the
+    refetch silently rebuilt the OLD pool. The signature is a refetch whose card set and
+    newest release date are unchanged (2026-12-14)."""
+
+    def test_an_identical_refetch_warns(self):
+        lines = build_pool.refetch_staleness_warning(True, {"A", "B"}, {"A", "B"},
+                                                     "2026-12-01", "2026-12-01")
+        assert lines and "G-79" in lines[0]
+
+    def test_a_refetch_with_anything_new_is_quiet(self):
+        assert build_pool.refetch_staleness_warning(True, {"A"}, {"A", "B"}, "x", "x") == []
+        assert build_pool.refetch_staleness_warning(True, {"A"}, {"A"},
+                                                    "2026-12-01", "2026-12-14") == []
+
+    def test_an_ordinary_reuse_or_first_build_is_quiet(self):
+        assert build_pool.refetch_staleness_warning(False, {"A"}, {"A"}, "x", "x") == []
+        assert build_pool.refetch_staleness_warning(True, set(), {"A"}, "", "x") == []

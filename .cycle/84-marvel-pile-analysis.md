@@ -1,3 +1,4 @@
+<!-- status: OPEN deck=84 since=2026-10-19 -->
 # Marvel equipment pile → deck 84 — analysis (TEMPORARY working doc)
 
 **Status: IN PROGRESS.** Delete once the swaps land and the findings are folded into the

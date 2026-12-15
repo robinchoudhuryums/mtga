@@ -202,7 +202,13 @@ def main():
 
     best, matches, is_exact = _resolve(query, lib, pool)
     if best is None:
-        print(f"No card matching {query!r} in library or pool.")
+        # Say WHY (2026-12-14): a card on Arena that a stale pool lacks used to read exactly
+        # like a typo. One Scryfall call, degrading to "could not check" offline.
+        try:
+            note = _libmod.pool_miss_notes([query])[0][1]
+        except Exception as e:                   # the probe must never break the lookup
+            note = f"check spelling (Scryfall check failed: {e})"
+        print(f"No card matching {query!r} in library or pool — {note}.")
         return 1
     name = best.get("Card Name", "").strip()
 

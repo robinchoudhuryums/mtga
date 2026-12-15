@@ -1,3 +1,4 @@
+<!-- status: OPEN deck=78-historic-brawl since=2026-09-30 -->
 # 78-historic-brawl pile — analysis (TEMPORARY working doc)
 
 **Status: IN PROGRESS.** Delete once the swaps land and the findings are folded into the

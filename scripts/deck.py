@@ -2191,6 +2191,16 @@ _ROLE_PATTERNS = {
         # both, the pattern matches exactly 3 pool cards and all 3 are true positives.
         r"(?s)choose (?:up to )?(?:\w+ )?target creatures?"
         r".{0,300}?deals? \d+ damage to that creature(?!\'s)",
+        # ...and its SCALING twin (2026-12-14): the pattern above hard-codes a number, so
+        # Moonlight Hunt ("Choose target creature you don't control. Each creature you
+        # control that's a Wolf or a Werewolf deals damage equal to its power to that
+        # creature") scored ZERO roles — and `tier 115 --to A` then offered it as the CUT
+        # for an interaction add. The family-disagreement shape (G-67): every scaling
+        # `to target` pattern below has a fixed twin, and this was the one anaphor without
+        # one. Same two guards. Whole pool: 2 matches (Moonlight Hunt; Jaya, Fiery
+        # Negotiator's −2), both true positives. `test_role_anaphor_parity` pins the pair.
+        r"(?s)choose (?:up to )?(?:\w+ )?target creatures?"
+        r".{0,300}?deals? damage equal to [^.]{0,80}?to that creature(?!\'s)",
         # any "fight" is removal (Novel Nunchaku "fights up to one target", Longstalk
         # Brawl "fight each other") — the old pattern only caught "fights target".
         r"\bfights?\b|creatures? fight",
@@ -2362,6 +2372,10 @@ _ROLE_PATTERNS = {
     "Sweeper": [r"destroy all (?!(?:cards?|counters|tokens you control)\b)",
                 r"exile all (?!(?:the cards?|cards?|graveyards?|spells?|other spells|opponents'|tokens you control)\b)",
                 r"all (?:other )?creatures get -[0-9x]+/-[1-9x]",
+                # ...and the `non-<type>` form (2026-12-14, the first `check_roles
+                # --suspects` triage): "All NONARTIFACT creatures get -X/-X" (Battle of
+                # Wolf 359) is a one-sided wipe in an artifact deck. Pool: 1 new card.
+                r"all (?:other )?non-?[a-z]+ creatures get -[0-9x]+/-[1-9x]",
                 r"each (?:other )?creature (?:gets -[0-9x]+/-[1-9x]|deals|is dealt|you don't control)",
                 # one-sided / opponent-only wraths ("creatures your opponents control
                 # get -2/-2" — Massacre Wurm) the "all creatures" pattern misses.
@@ -2401,6 +2415,17 @@ _ROLE_PATTERNS = {
                 # the Last Gift) is a wrath by another name; so is "two"/"X"/"half".
                 r"each (?:player|opponent) sacrifices (?:all|two|three|four|x|half)"
                 r"(?: of)?(?: the)? (?:other )?(?:creatures|permanents)",
+                # The count list stopped at four, so "each player sacrifices THIRTEEN
+                # creatures" (Blasphemous Edict) scored nothing (2026-12-14 suspects
+                # triage). Five and up. Pool: 1 new card.
+                r"each (?:player|opponent) sacrifices (?:five|six|seven|eight|nine|ten|eleven"
+                r"|twelve|\w+teen|twenty)(?: of)?(?: the)? (?:other )?(?:creatures|permanents)",
+                # A comma LIST of types — "destroy each artifact, creature, and
+                # enchantment with mana value X" (Crime // Punishment, Wrath of the Skies)
+                # — escapes the `destroy each <type>` pattern above, which allows only
+                # space-separated words before the noun (2026-12-14). Pool: those 2 cards.
+                r"(?:destroy|exile) each (?=[a-z, ]{0,60}?\bcreatures?\b)(?:[a-z-]+, )+"
+                r"(?:and |or )?[a-z-]+\b(?! card)",
                 # MASS BOUNCE is a wrath by another name and scored NOTHING, while
                 # `destroy all` and `exile all` above scored Sweeper and SINGLE-target
                 # bounce ("return target creature an opponent controls…") scored Removal —
@@ -3853,8 +3878,17 @@ def cost_upside_flags(text, deck_themes):
 _INT_CUES = re.compile(
     r"(?:destroy|exile) (?:target |up to \w+ target |all |each |those |that |another )?"
     r"(?:creature|permanent|nonland permanent|artifact|enchantment|planeswalker|tapped|attacking)"
+    # ...but not YOUR OWN: "exile target creature you control, then return it" is blink,
+    # and it was 11 of the roster's 32 interaction under-reads (Ephemerate, Daydream,
+    # Personify, Y'shtola Rhul …) — noise the tune planner's cut guard now reads (2026-12-14).
+    r"(?!s? you control)"
     r"|counter (?:target|that spell|it unless)"
     r"|deals? \d+ damage to (?:any target|target creature|each (?:other )?creature|up to \w+ target)"
+    # The SCALING twin of the line above (2026-12-14): the net had no "damage equal to"
+    # cue at all, so a scaling-damage card the precise patterns missed (Moonlight Hunt)
+    # was invisible to this audit too. Player/opponent targets are reach, not answers.
+    r"|deals? damage equal to [^.]{0,80}?to (?:any target|(?:up to \w+ )?(?:another )?"
+    r"target (?!player|opponent)|that creature(?!'s))"
     r"|\bfights?\b"
     r"|gets? -\d+/-[0-9x]+|gets? \-[0-9x]+/\-[0-9x]+"
     r"|(?:each opponent|target opponent|target player|each player) sacrifices",
@@ -6635,6 +6669,16 @@ def _deck_fingerprints(meta, exclude_id=None):
 
 
 POOL_BUILD_STAMP = os.path.join(REPO_ROOT, "card-pool.build")
+
+
+def _pool_miss_notes(names):
+    """[(name, why)] for names nothing here resolved — `lib.pool_miss_notes`, which asks
+    Scryfall whether each is on Arena (and so only missing from a stale pool). Offline or
+    unreachable it says so instead of guessing; never raises."""
+    try:
+        return lib.pool_miss_notes(list(names))
+    except Exception as e:                       # a probe must never break the command
+        return [(n, f"check spelling (Scryfall check failed: {e})") for n in names]
 
 
 def pool_staleness_days():
@@ -12386,7 +12430,41 @@ def _cut_feeds_axis(cut_row, axis):
     return "Card advantage" in (cut_row[3] or set())
 
 
-def pair_adds_with_cuts(adds, cut_pool):
+def uncounted_axis_suspects(cards, carddata):
+    """{axis: {lowercased card names}} for the cards whose text MAY feed that tier axis
+    while the classifier scores them nothing on it — `role_coverage_flags`' under-read
+    list for the axis, plus its zero-role noncreature spells for both axes.
+
+    The tune planner reads this so it does not offer such a card as the CUT for an add on
+    the same axis (2026-12-14): Moonlight Hunt scored zero roles, `stats` printed it as
+    "classifier found no role … read if grading", and `tier 115 --to A` in the same tool
+    proposed cutting it to make room for an interaction add. The classifier hole is fixed
+    separately; this guard is for the NEXT hole, which will look exactly the same. A
+    zero-role spell counts only on the interaction axis and only when its text faces the
+    opponent (`_OPP_FACING_RE`) — see the measurement below."""
+    unclassified, under_read, _no_data = role_coverage_flags(cards, carddata)
+    out = {"interaction": set(), "card advantage": set()}
+    for name, axis in under_read:
+        out.setdefault(axis, set()).add(name.lower())
+    # A zero-role noncreature spell is a suspect only when its text points at the
+    # OPPONENT's side. Taking every one was measured on the roster first: 10 of 49 decks
+    # short of A would have had a cut held back, and 13 of the 14 cards were blink,
+    # anthems, token makers and cost cheats (Omniscience, Daydream, Hop to It). With the
+    # cue, the one real case (Crime // Punishment's sweep) and Moonlight Hunt remain.
+    for name in unclassified:
+        cd = carddata.get(name.lower()) or {}
+        if _OPP_FACING_RE.search(_REMINDER_RE.sub(" ", _norm_role_text(cd.get("text") or ""))):
+            out["interaction"].add(name.lower())
+    return out
+
+
+_OPP_FACING_RE = re.compile(
+    r"you don't control|opponents? controls?|\bdestroy\b"
+    r"|damage[^.]{0,80}? to (?:any target|(?:up to \w+ )?target (?!player|opponent)"
+    r"|that creature(?!'s)|each (?:other )?creature)", re.I)
+
+
+def pair_adds_with_cuts(adds, cut_pool, suspects=None):
     """Pair each tune-plan filler with the weakest-fit cut that does NOT feed that
     filler's own axis. Returns [(add, cut)].
 
@@ -12406,15 +12484,25 @@ def pair_adds_with_cuts(adds, cut_pool):
 
     The RAMP warning is deliberately NOT filtered on. Losing a mana source is an
     editorial trade-off, not an arithmetic contradiction — the plan does not get more
-    correct by avoiding it, so it stays a warning."""
+    correct by avoiding it, so it stays a warning.
+
+    `suspects` ({axis: lowercased names}, from `uncounted_axis_suspects`) are cards that
+    MAY feed the axis without the classifier counting them. They are passed over the same
+    way a counted feeder is, and used only when nothing else that does not feed the axis
+    is left — before a counted feeder, since a suspect is a maybe and a feeder is not."""
+    suspects = suspects or {}
     remaining = list(cut_pool)
     out = []
     for a in adds:
         if not remaining:
             break
         axis = a[0]
+        sus = suspects.get(axis, set())
         idx = next((i for i, c in enumerate(remaining)
-                    if not _cut_feeds_axis(c, axis)), 0)
+                    if not _cut_feeds_axis(c, axis) and c[1].lower() not in sus), None)
+        if idx is None:
+            idx = next((i for i, c in enumerate(remaining)
+                        if not _cut_feeds_axis(c, axis)), 0)
         out.append((a, remaining.pop(idx)))
     return out
 
@@ -14830,8 +14918,9 @@ def cmd_screen(args):
         for q, cands in ambiguous:
             print(f"    {q!r} → {'; '.join(cands[:6])}")
     if unresolved:
-        print("\nNot found (fix the name, don't guess): "
-              + ", ".join(q for q, _ in unresolved))
+        print("\nNot found (fix the name, don't guess):")
+        for q, note in _pool_miss_notes([q for q, _ in unresolved]):
+            print(f"    {q!r} — {note}")
     print()
 
     order = {"KEY": 0, "role-player": 1, "tangential": 2}
@@ -15107,8 +15196,8 @@ def cmd_resolve(args):
             eprint(f"    {q!r} → {'; '.join(opts)}")
     if unresolved:
         eprint("\n⚠ not found:")
-        for q in unresolved:
-            eprint(f"    {q!r}")
+        for q, note in _pool_miss_notes(unresolved):
+            eprint(f"    {q!r} — {note}")
     # COUNT SUMMARY. Two consecutive from-scratch drafts (decks 60 and 60a) went to
     # validation at 59 cards because nothing on this path counts — the skill even
     # warns "the resolver won't catch an off-by-one", which was a description of a
@@ -15146,7 +15235,8 @@ def cmd_suggest_homes(args):
                    + (" …" if len(subs) > 8 else "") + "\nUse a more specific name.")
             return 1
     if not cd:
-        eprint(f"{card!r} not found in card-library.csv or card-pool.csv — check spelling.")
+        note = _pool_miss_notes([card])[0][1]
+        eprint(f"{card!r} not found in card-library.csv or card-pool.csv — {note}.")
         return 1
     # Format-legality: a card can only be a "home" for a deck it's LEGAL in that deck's
     # format (Triumph of the Hordes is not Standard-legal, so it isn't a Standard home).
@@ -18363,7 +18453,9 @@ def cmd_tier(args):
         # would be surfaced as a cut otherwise).
         add_names = {a[3].lower() for a in adds}
         cut_pool = [r for r in cut_rows if r[1].lower() not in add_names]
-        pairs = pair_adds_with_cuts(adds, cut_pool)
+        _tm, _tcards = parse_deck_file(d["path"])
+        suspects = uncounted_axis_suspects(_tcards, load_card_data())
+        pairs = pair_adds_with_cuts(adds, cut_pool, suspects)
         if pairs:
             print(f"\n── Assembled tune plan → {gapinfo['target']} (starting point; grade & "
                   "protect signature/spice) ──")
@@ -18387,7 +18479,10 @@ def cmd_tier(args):
                 mvs = f"MV{mv:>2}" if isinstance(mv, int) else "MV ?"
                 cmvs = f"MV{cut_mv:>2}" if isinstance(cut_mv, int) else "MV ?"
                 warn = ""
-                if cut_is_int:
+                if cut_name.lower() in suspects.get(axis, set()):
+                    warn = (f"  ⚠ cut may be UNCOUNTED {axis} — read its text before "
+                            "cutting it")
+                elif cut_is_int:
                     warn = "  ⚠ cut feeds interaction — pick another cut"
                 elif cut_ca:
                     warn = "  ⚠ cut feeds card advantage — pick another cut"
@@ -19458,12 +19553,39 @@ def dead_library_searches(cards, carddata, mana):
     empty one is a dead line of text. Read it as a claim about the SEARCH, not the CARD:
     the first roster run turned up Hobbit Hole in decks 50a/69a, where its basic-land
     fetch works fine and only the Halflingcycling rider whiffs, and The Masters of Evil
-    in 20a/20b, which is still a Villain anthem with a dead tutor ability."""
+    in 20a/20b, which is still a Villain anthem with a dead tutor ability.
+
+    Those two are SKIPPED since 2026-12-14 (`_is_discard_rider`): a search that sits in a
+    discard-from-hand rider — typecycling, "Discard this card: Search …" — on a card with
+    another ability is the case this docstring already called fine. The sweep kept firing on
+    exactly them (5 standing hits, every one of them this accepted shape), which is how a
+    warning stops being read. A dead search on the card's ONLY ability still reports."""
     out = []
     for name, label, count, _need in target_counts(cards, carddata, mana):
         if count == 0 and "in the deck" in label:
+            cd = carddata.get(name.lower()) or {}
+            if _is_discard_rider(cd.get("text") or "", label):
+                continue
             out.append((name, label))
     return out
+
+
+_RIDER_RE = re.compile(r"cycling\b|discard this card", re.I)
+
+
+def _is_discard_rider(text, label):
+    """True when every line of `text` that searches for the label's type is a
+    discard-from-hand rider (typecycling, "Discard this card: Search …") AND the card has
+    another line that is not one — the search is a bonus, not the card's job."""
+    typ = label.split(" card")[0].strip().lower()
+    lines = [ln for ln in text.split("\n") if ln.strip()]
+    hits = [ln for ln in lines if typ and typ in ln.lower()
+            and ("search" in ln.lower() or f"{typ}cycling" in ln.lower())]
+    if not hits or len(lines) < 2:
+        return False
+    if not all(_RIDER_RE.search(ln) for ln in hits):
+        return False
+    return any(not _RIDER_RE.search(ln) for ln in lines)
 
 
 def cmd_targets(args):

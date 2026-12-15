@@ -61,6 +61,12 @@
 #: notes: 16% → 54%. Crafts to restore first: Drowned Catacomb and Darkslick Shores (blue is tightest).
 #: notes: 2026-10-28 -Temple of Malice +Dragonskull Summit (owned): same colours, untapped
 #: notes: with a Swamp or Mountain out; `consistency --tempo` mean on-curve 48.9% -> 49.1%.
+#: notes: 2026-12-03 tune (the owner's picks, aimed at the interaction MIX flag: 13 of 14 answers hit only
+#: notes: creatures, none an enchantment): −Heartless Act +Bitter Triumph (creature OR planeswalker; its discard cost
+#: notes: feeds Mysterio's Mirage, Norman Osborn's mayhem and Doctor Doom, King of Latveria), −Infernal Grasp +Chaos Warp
+#: notes: (any permanent, instant; Villainous Wrath kept for the Thunderbolts plan), −Evolving Wilds +Prismatic Vista,
+#: notes: −Boiling Rock Prison +Blightstep Pathway (owned untapped lands: tapped-land cost 3.1 -> 2.2 points a card).
+#: notes: Answers now reach artifact 2 / enchantment 1 / planeswalker 3; the MIX flag clears.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Loki, the Deceiver (MSC) 86
@@ -123,8 +129,8 @@
 # Noncreature — removal, Plans and engines
 1 Black Market Connections (HBG) 145
 1 Doom Reigns Supreme (MSH) 96
-1 Heartless Act (TLA) 103
-1 Infernal Grasp (MID) 107
+1 Bitter Triumph (SOA) 26
+1 Chaos Warp (MAR) 69
 1 Criminal Enterprise (MSC) 652
 1 Mysterio's Mirage (MSC) 630
 1 The Spot's Portal (MSC) 798
@@ -137,7 +143,7 @@
 # Lands (36)
 1 Dragonskull Summit (XLN) 252
 1 Blazemire Verge (DSK) 256
-1 Boiling Rock Prison (TLA) 267
+1 Blightstep Pathway // Searstep Pathway (KHM) 252
 1 Blood Crypt (ECL) 262
 1 Castle Doom (MSH) 263
 1 Undercity Sewers (PZA) 0
@@ -148,7 +154,7 @@
 1 Treno, Dark City (FIN) 290
 1 Gloomlake Verge (DSK) 260
 1 Hidden Lair (MSH) 269
-1 Evolving Wilds (ECL) 264
+1 Prismatic Vista (SPG) 38
 1 Riverpyre Verge (DFT) 260
 1 Steam Vents (ECL) 267
 1 Temple of Epiphany (FDN) 699

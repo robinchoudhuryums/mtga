@@ -14,6 +14,11 @@ import pytest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
 
+# A name that resolves to nothing now asks Scryfall why (lib.pool_miss_notes, 2026-12-14).
+# The suite must never reach the network for that: set at import so the CLIs the tests run
+# as SUBPROCESSES inherit it too. Tests of the probe itself delenv it and stub the client.
+os.environ.setdefault("MTGA_OFFLINE", "1")
+
 
 # ── PYTEST_NO_SKIPS: a skip is a failure in CI ───────────────────────────────────────
 #

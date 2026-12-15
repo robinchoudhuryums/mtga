@@ -1,0 +1,4927 @@
+{
+ "schema": 1,
+ "title": "Temur Dragons pile (Eshki, Temur's Roar)",
+ "decks": [
+  {
+   "key": "E",
+   "id": "111",
+   "label": "Eshki"
+  }
+ ],
+ "piles": [
+  {
+   "key": "E",
+   "label": "Eshki's pile",
+   "deck": "E",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Dathon, His Heart Open",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Averna, the Chaos Bloom",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Beluna Grandsquall // Seek Thrills",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Riku of Many Paths",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Temur Ascendancy",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Temur Battlecrier",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Temur Charm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Eshki Dragonclaw",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Omnath, Locus of the Roil",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Storm, Force of Nature",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Illuna, Apex of Wishes",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Loot, the Pathfinder",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Roar of Endless Song",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Surrak Dragonclaw",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan Unbroken",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonclaw Strike",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonback Assault",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Iroh, Grand Lotus",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Miirym, Sentinel Wyrm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Stonehide Ancient // Warning Tremor",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ureni of the Unwritten",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ureni, the Song Unending",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Genesis Ultimatum",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Frontier Bivouac",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ketria Triome",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan, Dragon Ascendant",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Magda, the Hoardmaster",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ran and Shaw",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "The Legend of Roku // Avatar Roku",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Smaug the Magnificent",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonhawk, Fate's Tempest",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Fang, Roku's Companion",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Kiora of Fire and Ashes",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Galazeth Prismari",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan, Soul Aflame",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Korlessa, Scale Singer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Thrakkus the Butcher",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonlord Atarka",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Goro-Goro, Disciple of Ryusei",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Iroh, Dragon of the West",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Scourge of Valkas",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Desolation of Smaug",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Fearsome Whelp",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "The Misty Mountains Cold",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Leyline Tyrant",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Breaching Dragonstorm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Cosmic Sovereign",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Draconic Visitor",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Goldspan Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mirrorwing Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Spinerock Tyrant",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Capricious Hellraiser",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Dracogenesis",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ancient Bronze Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Earthquake Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "North Wind Avatar",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Draconic Disciple",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Quandrix, the Proof",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Echocasting Symposium",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Germination Practicum",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Tireless Provisioner",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Goldvein Hydra",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Bilbo, Retired Burglar",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Whirlwing Stormbrood // Dynamic Soar",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Warp Speed",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "The Pride of Hull Clade",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Trap Essence",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Song of Creation",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ureni's Counsel",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Cunning Azurescale // Divining Dive",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Magda, Brazen Outlaw",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "There and Back Again",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan, Dragonsoul",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonstorm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Encroaching Dragonstorm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Maelstrom of the Spirit Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonweave Tapestry",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Lozhan, Dragons' Legacy",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ancient Copper Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragon-Cursed Halls",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Old Gnawbone",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Cavern-Hoard Dragon",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Lathliss, Dragon Queen",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonstorm Globe",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Niv-Mizzet, Visionary",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Twinflame Tyrant",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan's Unsealing",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Garruk's Uprising",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Monstrous Vortex",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Summon: Bahamut",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "City on Fire",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ancient Silver Dragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Uro, Titan of Nature's Wrath",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Slumbering Trudge",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Bristlebane Battler",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Loch Mare",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "The Great Henge",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Selvala, Heart of the Wilds",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Defend the Rider",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dreamtide Whale",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ball Lightning",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Stingerback Terror",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Rishkar's Expertise",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Wistfulness",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Overlord of the Hauntwoods",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Bygone Colossus",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Grow Old Together",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Anticausal Vestige",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Overlord of the Floodpits",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sandman, Shifting Scoundrel",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Kraven, Proud Predator",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mythweaver Poq",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ghalta, Primal Hunger",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Lumra, Bellow of the Woods",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Thassa, Deep-Dwelling",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Hardened Bonds",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Rothga, Bonded Engulfer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mitotic Ultimus",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Trumpeting Carnosaur",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Tribute to the World Tree",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Giant-Man, Gargantuan Genius",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Jolene, Plundering Pugilist",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mine Security",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sarkhan, Wanderer to Shiv",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Fountainport Charmer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Bramblearmor Brawler",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Garruk, Wrath of the Wilds",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Leaf-Leap Guide",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ravenous Pursuit",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mephit's Enthusiasm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Lukka, Coppercoat Outcast",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Bonders' Enclave",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Herd Heirloom",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Pick Your Poison",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Beast Within",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Abrade",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Decisive Denial",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Railway Brawler",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Overlord of the Boilerbilges",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sawtusk Demolisher",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "The Lord of the Eagles",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Starwinder",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ghalta the Unstoppable",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Battle Mammoth",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Majestic Myriarch",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Molten Monstrosity",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ancient Imperiosaur",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mechanozoa",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Quakebringer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Impervious Greatwurm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Wildvine Pummeler",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Germinating Wurm",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Radagast of Rhosgobel",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Inga and Esika",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Chandra, Torch of Defiance",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Kogla and Yidaro",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Prismari Command",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Voracious Greatshark",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Outcaster Trailblazer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Eladamri, Korvecdal",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ram Through",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Smuggler's Surprise",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Primal Empathy",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Rashmi, Eternities Crafter",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Cosmic Cube",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Buster Sword",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Fight Rigging",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Raph & Mikey, Troublemakers",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Xenagos, God of Revels",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Combustion Man",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Bootleggers' Stash",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Fuel Tank Feaster",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Arni Slays the Troll",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Unnatural Growth",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Pathbreaker Ibex",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Braulios of Pheres Band",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Neyith of the Dire Hunt",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Orcrist, Goblin-cleaver",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Chandra's Ignition",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Professional Face-Breaker",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Colossification",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Exponential Growth",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Renata, Called to the Hunt",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Descendants' Path",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sita Varma, Masked Racer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Brazen Bluff",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Tifa's Limit Break",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Wolverine, Best There Is",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Biomancer's Familiar",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Chaos Warp",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dr. Joseph M'Benga",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Seedship Impact",
+   "pile": "E",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Dathon, His Heart Open": {
+   "group": "Marginal",
+   "text": "OWNED. Draws on enchantment casts; the deck has about eight enchantments now.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Averna, the Chaos Bloom": {
+   "group": "Out",
+   "text": "Rare craft. Cascade land payoff; the deck has one cascade card (Quandrix).",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Beluna Grandsquall // Seek Thrills": {
+   "group": "Marginal",
+   "text": "Mythic craft. Adventure payoff; the deck has no Adventures.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Riku of Many Paths": {
+   "group": "Out",
+   "text": "OWNED. Modal-spell payoff; few modal spells here.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Temur Ascendancy": {
+   "group": "Strong",
+   "text": "Haste for every creature, and a draw whenever a power-4+ creature ENTERS, which also counts tokens and cheats Eshki cannot see (Rule 1). 35 creatures in the pile have power 4+.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Temur Battlecrier": {
+   "group": "Strong",
+   "text": "A 4/3 for 3 (Eshki draws) and, on your turn, spells cost {1} less per power-4+ creature you control. The pile's best cost reducer outside Dragons (Rule 2).",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Temur Charm": {
+   "group": "Real",
+   "text": "Instant: fight, soft counter, or a no-blocks turn for the small blockers. Cheap flexible interaction the pile is short on.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Eshki Dragonclaw": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Tribute. Draws only on turns you cast a creature AND a noncreature spell.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Omnath, Locus of the Roil": {
+   "group": "Marginal",
+   "text": "Mythic craft. Elemental-only damage and counters; landfall draws at eight lands.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Storm, Force of Nature": {
+   "group": "Out",
+   "text": "OWNED. Storm on the next instant or sorcery; few to copy.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Illuna, Apex of Wishes": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Sarkhan, Wanderer to Shiv. Mutate puts a permanent onto the battlefield (no Eshki trigger).",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Loot, the Pathfinder": {
+   "group": "Real",
+   "text": "OWNED. One-shot exhausts: three mana, three cards and 3 damage to any target, on a hasty double-striker. Strong value with no commander link; a 2-power cast for Eshki.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Roar of Endless Song": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Anticausal Vestige. Two 5/5 Elephants, then doubles your team's power for a turn.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Surrak Dragonclaw": {
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Railway Brawler. A 6/6 flash for 5 that makes your creature spells uncounterable and gives others trample (Garruk's Uprising now covers trample).",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Sarkhan Unbroken": {
+   "group": "Strong",
+   "text": "CUT 2026-12-05 for Dr. Joseph M'Benga. +1 draws a card AND adds a mana every turn; -2 makes a 4/4 Dragon; -8 puts every Dragon from the library onto the battlefield.",
+   "graded_at": {
+    "111": "4461d3be33d0"
+   }
+  },
+  "Dragonclaw Strike": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Sarkhan's Unsealing. A doubling fight for three.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Dragonback Assault": {
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Pathbreaker Ibex. 3 damage to each creature (Eshki dies unless he has grown) and a 4/4 flying Dragon per land drop after. One of the deck's two sweepers; the deck keeps one.",
+   "graded_at": {
+    "111": "6e4853d983bc"
+   }
+  },
+  "Iroh, Grand Lotus": {
+   "group": "Out",
+   "text": "OWNED. Flashback for instants and sorceries; the deck plays few.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Miirym, Sentinel Wyrm": {
+   "group": "Strong",
+   "text": "Copies every nontoken Dragon that enters (the copy's enters trigger fires again: Scourge, Atarka, Ureni). 6/6, so casting it draws and burns off Eshki. The commander alternative (see the doc).",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Stonehide Ancient // Warning Tremor": {
+   "group": "Situational",
+   "text": "Mythic craft. A 6/6 flier whose entry bounces every non-Dragon creature, Eshki and your Ghalta/Kraven/Selvala included. A reset button, not a staple.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Ureni of the Unwritten": {
+   "group": "Strong",
+   "text": "7/7 flier: casting it draws and burns off Eshki, and each enter or attack puts a Dragon from the top eight onto the battlefield.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Ureni, the Song Unending": {
+   "group": "Strong",
+   "text": "OWNED. 10/10 protection from white and black; on entry X damage divided among their creatures and planeswalkers, X = your lands. A sweeper and Eshki's biggest burn.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Genesis Ultimatum": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Monstrous Vortex. Rare craft. Five cards deep, permanents to the battlefield, the rest to hand: big card advantage, but the permanents are put, not cast, so Eshki gets nothing. {G}{G}{U}{U}{U}{R}{R} casts 14% on turn 5 on 16 blue sources; expect it late.",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
+   }
+  },
+  "Frontier Bivouac": {
+   "group": "Real",
+   "text": "OWNED. Tapped tri-land in exactly these colours.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Ketria Triome": {
+   "group": "Strong",
+   "text": "OWNED. Tapped tri-land with cycling {3}.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Sarkhan, Dragon Ascendant": {
+   "group": "Real",
+   "text": "OWNED. 2-drop: a Treasure if you behold a Dragon (about 30 in the list), and grows into a flying Dragon as Dragons enter.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Magda, the Hoardmaster": {
+   "group": "Situational",
+   "text": "OWNED. A Treasure on your first crime each turn (your removal and burn count), which Visitor makes a 5/5 Dragon. BENCH.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Ran and Shaw": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Kraven. A 5-mana 4/4 flier; the copy needs three Dragons or Lessons in the graveyard.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "The Legend of Roku // Avatar Roku": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Mythweaver Poq. Impulse three, a mana, then a firebending Avatar.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Smaug the Magnificent": {
+   "group": "Strong",
+   "text": "CUT 2026-12-05 for Cosmic Cube (owner's call). OWNED. A Treasure every upkeep (a 5/5 Dragon with Draconic Visitor) and attack damage equal to your Treasures. 4/3 haste flier: Eshki draws.",
+   "graded_at": {
+    "111": "2782b4352408"
+   }
+  },
+  "Dragonhawk, Fate's Tempest": {
+   "group": "Strong",
+   "text": "CUT 2026-12-05 for Raph & Mikey. OWNED. On enter and attack, impulse X cards where X counts your power-4+ creatures: card flow that scales with the deck's own number.",
+   "graded_at": {
+    "111": "062d030ac7e2"
+   }
+  },
+  "Fang, Roku's Companion": {
+   "group": "Real",
+   "text": "4/4 Dragon flier that returns once when it dies; pumps a legendary attacker (Eshki) by its power.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Kiora of Fire and Ashes": {
+   "group": "Situational",
+   "text": "Uncommon craft. Six mana for a 2/? and a 5/5 Dragon token; {8} more Dragons late. Slow.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Galazeth Prismari": {
+   "group": "Marginal",
+   "text": "Mythic craft. Spell mana from artifacts; few instants or sorceries to spend it on.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Sarkhan, Soul Aflame": {
+   "group": "Strong",
+   "text": "Dragon spells cost {1} less, and he becomes a copy of each Dragon that enters (a second enters trigger for Scourge or Atarka). Rule 2's best reducer.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Korlessa, Scale Singer": {
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Eladamri. OWNED. {G}{U} 1/4: look at the top card any time and cast Dragon spells from the top of your library.",
+   "graded_at": {
+    "111": "ded8b1db4ce8"
+   }
+  },
+  "Thrakkus the Butcher": {
+   "group": "Real",
+   "text": "Doubles every Dragon's power on attack: a finisher in a Dragon board. 3/4, no Eshki draw.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dragonlord Atarka": {
+   "group": "Strong",
+   "text": "8/8 flying trample; 5 damage divided among their creatures and planeswalkers on entry. Removal that also draws and burns off Eshki.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Goro-Goro, Disciple of Ryusei": {
+   "group": "Real",
+   "text": "{R}: haste for the team; {3}{R}{R}: a 5/5 flying Dragon while an attacking creature is modified, and Eshki carries +1/+1 counters.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Iroh, Dragon of the West": {
+   "group": "Real",
+   "text": "Rare craft. Haste 4/4 (Eshki draws) with mentor; each combat every creature with a counter gains firebending 2 (Eshki, Tribute's small creatures, Railway Brawler's buffed creatures, Fight Rigging's counter, Bristlebane's -1/-1 counters all count; M'Benga's doubling makes more of them). The red mana only lasts until end of combat, so it wants Radagast's flash (or Scourge and Lathliss pumps). Best as a pair with Radagast. Its earlier cut candidate, Sarkhan Unbroken, went out for M'Benga; it needs a new slot.",
+   "graded_at": {
+    "111": "4461d3be33d0"
+   }
+  },
+  "Scourge of Valkas": {
+   "group": "Strong",
+   "text": "OWNED. Whenever it or another Dragon enters, X damage to any target, X = your Dragons. Repeatable removal and reach (tokens count).",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Desolation of Smaug": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Mephit's. Three to each non-Dragon (Eshki included), then four Dragon-only mana.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Fearsome Whelp": {
+   "group": "Real",
+   "text": "2-drop hasty Dragon; each end step every Dragon in hand perpetually costs {1} less.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "The Misty Mountains Cold": {
+   "group": "Real",
+   "text": "OWNED. With Draconic Visitor, each chapter's Treasure becomes a 5/5 flying Dragon, so it is four Dragons over four turns for 3 mana; without Visitor, four Treasures of ramp. Rated on the Visitor case being occasional.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Leyline Tyrant": {
+   "group": "Situational",
+   "text": "OWNED. A 4/4 flier that stores red mana and turns it into damage when it dies.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Breaching Dragonstorm": {
+   "group": "Strong",
+   "text": "OWNED. Free-casts the next nonland card of MV 8 or less (a CAST, so a creature triggers Eshki), and returns to hand when a Dragon enters to do it again.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Cosmic Sovereign": {
+   "group": "Situational",
+   "text": "Mythic craft. Conjures a random creature of mana value equal to its power each combat (put, not cast, and exiled at end step).",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Draconic Visitor": {
+   "group": "Real",
+   "text": "IN DECK (2026-12-04, for Encroaching Dragonstorm). OWNED. Every artifact token becomes a 5/5 flying Dragon instead: Goldspan's, Ancient Copper's and Sarkhan, Dragon Ascendant's Treasures become bodies, and Terror of the Peaks and Scourge of Valkas fire on each. The tokens are not cast, so Eshki ignores them.",
+   "graded_at": {
+    "111": "465bb58328d0"
+   }
+  },
+  "Goldspan Dragon": {
+   "group": "Strong",
+   "text": "OWNED. Haste flier; Treasures on attack or when targeted, and every Treasure taps for two mana.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Mirrorwing Dragon": {
+   "group": "Situational",
+   "text": "Mythic craft. A 4/4 flier that punishes single-target spells on it; protects nothing else.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Spinerock Tyrant": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Niv-Mizzet. A 6/6 flier; the spell-copy half has few targets here.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Capricious Hellraiser": {
+   "group": "Marginal",
+   "text": "Mythic craft. Needs nine graveyard cards to be cheap; recasts a random noncreature spell.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Dracogenesis": {
+   "group": "Strong",
+   "text": "OWNED. 8 mana, then every Dragon is free, and each is still CAST, so Eshki draws and burns per Dragon.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Ancient Bronze Dragon": {
+   "group": "Real",
+   "text": "OWNED. 7/7 flier: casting it draws and burns off Eshki; a hit puts d20 counters on two creatures.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Earthquake Dragon": {
+   "group": "Strong",
+   "text": "10/10 flying trample that costs {X} less, X = total mana value of your Dragons: often 5 or less. Draws and burns off Eshki; returns from the graveyard.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "North Wind Avatar": {
+   "group": "Marginal",
+   "text": "OWNED. A 5-power flier for 5; 'a card from outside the game' finds nothing in Brawl.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Draconic Disciple": {
+   "group": "Situational",
+   "text": "Uncommon craft. A 3-mana any-colour dork (power 2) that becomes a 5/5 Dragon for {7}.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Quandrix, the Proof": {
+   "group": "Real",
+   "text": "OWNED. 6/6 flying trample with cascade: the cascaded creature is CAST, so Eshki triggers twice.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Echocasting Symposium": {
+   "group": "Real",
+   "text": "OWNED. A token copy of your best creature, then Paradigm repeats it free every turn: copies of Atarka, Ureni or Titan re-run their enter triggers (not casts, so no Eshki trigger). Six mana up front.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Germination Practicum": {
+   "group": "Strong",
+   "text": "OWNED. Two +1/+1 counters on each creature, then Paradigm recasts it free every first main phase: a growing team, and Eshki's burn rises by two each turn. Five mana for a permanent engine.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Tireless Provisioner": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Mine Security). OWNED. With Draconic Visitor out, every land drop (and every Mythweaver Poq duplicate) becomes a 5/5 flying Dragon that Terror of the Peaks and Scourge fire on; without it, a Treasure a turn for the triple pips. Strong, but the Dragon half needs Visitor.",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
+   }
+  },
+  "Goldvein Hydra": {
+   "group": "Marginal",
+   "text": "OWNED. An X creature is cast at power 0 (only a counter on Eshki); its death Treasures become Dragons with Visitor.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Bilbo, Retired Burglar": {
+   "group": "Out",
+   "text": "Uncommon craft. A 1-power Ring-tempter; off-plan.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Whirlwing Stormbrood // Dynamic Soar": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Mine Security. Flash for Dragons and sorceries; the Omen half is three counters.",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
+   }
+  },
+  "Warp Speed": {
+   "group": "Situational",
+   "text": "OWNED. Lands enter untapped (taplands cost the deck about 2 points of on-curve chance a card) and fetches a basic; a 3-mana enchantment that does nothing else.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "The Pride of Hull Clade": {
+   "group": "Marginal",
+   "text": "Mythic craft. Toughness-cost defender; off-plan.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Trap Essence": {
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for The Lord of the Eagles. {G}{U}{R} instant: counter a creature spell and put two counters on a creature. The deck's only counterspell, creature spells only.",
+   "graded_at": {
+    "111": "9deccc2cb078"
+   }
+  },
+  "Song of Creation": {
+   "group": "Marginal",
+   "text": "Rare craft. Draw two per spell, then discard your hand each end step; fights the big-spell plan.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Ureni's Counsel": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Grow Old Together. Seeks a Dragon; cost falls with Dragons in the library.",
+   "graded_at": {
+    "111": "d32d7062387f"
+   }
+  },
+  "Cunning Azurescale // Divining Dive": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Summon: Bahamut. A 5/5 flash flier that seeks two.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Magda, Brazen Outlaw": {
+   "group": "Out",
+   "text": "Rare craft. Dwarf payoff; no Dwarves.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "There and Back Again": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Selvala. A slow Saga: can't-block, a Mountain, then a 6/6 Smaug token (not a cast).",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Sarkhan, Dragonsoul": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Ghalta. +2 pings each opponent creature (a mini-sweeper), -3 four to a player or planeswalker, -9 puts Dragons onto the battlefield.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "The Dragon-Kami Reborn // Dragon-Kami's Egg": {
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Buster Sword. Two cards set aside, then free casts of them only when a Dragon dies; slow next to the Sword's free cast on every hit.",
+   "graded_at": {
+    "111": "6e4853d983bc"
+   }
+  },
+  "Dragonstorm": {
+   "group": "Situational",
+   "text": "Rare craft. Nine mana to put Dragons onto the battlefield (no Eshki trigger).",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Encroaching Dragonstorm": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Draconic Visitor. Two tapped basics; returns to hand when a Dragon enters.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Maelstrom of the Spirit Dragon": {
+   "group": "Strong",
+   "text": "OWNED. Any colour for Dragons, and a late Dragon tutor.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dragonweave Tapestry": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for The Great Henge. Draws on Dragon or Omen casts; a mana rock.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Lozhan, Dragons' Legacy": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Defend the Rider (itself cut 2026-12-05). Dragon casts ping for their mana value, never a commander.",
+   "graded_at": {
+    "111": "6e4853d983bc"
+   }
+  },
+  "Ancient Copper Dragon": {
+   "group": "Real",
+   "text": "6/5 flier: casting it draws and burns off Eshki; a hit makes d20 Treasures.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dragon-Cursed Halls": {
+   "group": "Marginal",
+   "text": "Rare craft. A colourless land that grants a Treasure on combat damage.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Old Gnawbone": {
+   "group": "Real",
+   "text": "Mythic craft. A 7/7 flier; every combat-damage hit makes that many Treasures, which Visitor turns into 5/5 Dragons. Seven mana.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Cavern-Hoard Dragon": {
+   "group": "Situational",
+   "text": "Mythic craft. Cheap only against artifact decks; Treasures on hits.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Lathliss, Dragon Queen": {
+   "group": "Strong",
+   "text": "OWNED. A 5/5 flying Dragon whenever another nontoken Dragon enters, and {1}{R} pumps the Dragons. 6/6: Eshki draws and burns.",
+   "graded_at": {
+    "builds/temur/seed.txt": "b1fe46791b4c"
+   }
+  },
+  "Dragonstorm Globe": {
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Inga and Esika. {3} rock: any-colour mana, and each Dragon enters with an extra +1/+1 counter.",
+   "graded_at": {
+    "111": "ded8b1db4ce8"
+   }
+  },
+  "Niv-Mizzet, Visionary": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Spinerock Tyrant). OWNED. 5/5 flying Dragon (Eshki draws). \"Whenever a source you control deals noncombat damage to an opponent, you draw that many cards\": each Eshki burn, and Terror of the Peaks / Scourge to the face, becomes that many cards.",
+   "graded_at": {
+    "111": "465bb58328d0"
+   }
+  },
+  "Twinflame Tyrant": {
+   "group": "Strong",
+   "text": "OWNED. Doubles all damage you deal to opponents and their permanents: Eshki's burn, Terror of the Peaks, Scourge, Atarka and Ureni's divided damage, Sarkhan's Unsealing. A 3-power flier itself, so only a counter on Eshki.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Sarkhan's Unsealing": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Dragonclaw Strike). Rare craft. A power 4-6 creature cast deals 4 to any target; power 7+ deals 4 to the opponent and each of their creatures and planeswalkers. Removal on the casts Eshki already rewards.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Garruk's Uprising": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Herd Heirloom). OWNED. Draws a card whenever a creature with power 4+ enters (30 of the 39 creatures qualify, plus Visitor's and Miirym's tokens), and gives the whole team trample, which turns every 6-12 power body into damage. Three mana, green, no commander needed; stacks with Tribute and Temur Ascendancy rather than replacing them.",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
+   }
+  },
+  "Monstrous Vortex": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Genesis Ultimatum). OWNED. Whenever you cast a creature spell with power 5+, discover X where X is its mana value: the deck has about 25 such creatures, so most big casts come with a free spell, and a free creature is another Eshki trigger. A 4-mana engine that pays off the deck's whole top end.",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
+   }
+  },
+  "Summon: Bahamut": {
+   "group": "Real",
+   "text": "IN DECK (2026-12-04, for Cunning Azurescale). OWNED. SPICE. 9/9 Dragon Saga: destroys two nonland permanents, draws two, then hits for the total mana value of your other permanents. The Dragon reducers and Dracogenesis pay for it.",
+   "graded_at": {
+    "111": "68a482729aeb"
+   }
+  },
+  "City on Fire": {
+   "group": "Real",
+   "text": "OWNED. Triples your damage (convoke from the board pays most of the {5}{R}{R}{R}); with Eshki's burn and Terror of the Peaks it ends a game. Does nothing alone.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Ancient Silver Dragon": {
+   "group": "Real",
+   "text": "Mythic craft. An 8/8 flier (Eshki draws and burns); a hit draws a d20 worth of cards. {6}{U}{U} on 15 blue sources is slow.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Uro, Titan of Nature's Wrath": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Loot, the Pathfinder). Mythic craft. A 3-mana cast at printed power 6, so Eshki draws and burns; Uro itself draws, gains 3 and puts a land down. It is sacrificed on entry, but Escape casts it again later for another full Eshki trigger. 71% on curve on turn 3.",
+   "graded_at": {
+    "111": "c92f7d6cd8bf"
+   }
+  },
+  "Slumbering Trudge": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Bristlebane Battler. Cast at X=0 for {G}: a 6/6 spell (Eshki draws and burns) that enters tapped with three stun counters.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Bristlebane Battler": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Slumbering Trudge). Rare craft. {1}{G} printed 6/6 (Eshki draws and burns), sheds a -1/-1 counter per creature entering, trample and ward {2}. A 2-drop that becomes a real body by turn 5.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Loch Mare": {
+   "group": "Strong",
+   "text": "OWNED. {1}{U} for a 4-power cast, then up to three cards ({1}{U} each) or a tap-and-stun on their best creature. Cheap card flow the early game lacks.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "The Great Henge": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Dragonweave Tapestry). OWNED mythic. Costs X less where X is the greatest power you control: about {1}{G}{G} beside a 6-power creature. Taps for {G}{G}; every nontoken creature that enters gets a counter and draws a card, not only Dragons.",
+   "graded_at": {
+    "111": "68a482729aeb"
+   }
+  },
+  "Selvala, Heart of the Wilds": {
+   "group": "Real",
+   "text": "IN DECK (2026-12-04, for There and Back Again). OWNED mythic. {G},{T}: add X mana where X is your greatest power, so 6+ mana from one tap in this deck. The draw half is symmetric but your creatures are usually the biggest.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Defend the Rider": {
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Ghalta the Unstoppable. {G} instant: hexproof and indestructible for a turn, or a 1/1 Pilot. Protection 5 -> 4 without it.",
+   "graded_at": {
+    "111": "6e4853d983bc"
+   }
+  },
+  "Dreamtide Whale": {
+   "group": "Situational",
+   "text": "Rare craft. A 7-power cast for {2}{U} (Eshki draws and burns); proliferate on each second spell grows Eshki. Vanishing 2: gone after two upkeeps.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Ball Lightning": {
+   "group": "Situational",
+   "text": "OWNED. A 6-power cast for {R}{R}{R} (Eshki draws and burns) and 6 hasty trample for one turn.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Stingerback Terror": {
+   "group": "Situational",
+   "text": "OWNED. Plot for {2}{R}, cast free later (a cast, power 7); shrinks per card in hand, which fights the deck's draw engines.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Rishkar's Expertise": {
+   "group": "Strong",
+   "text": "Rare craft. Draws cards equal to your greatest power (6-12 here), then casts a 5-or-less spell free. The deck's best one-shot refill.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Wistfulness": {
+   "group": "Strong",
+   "text": "OWNED. With {G}{G} spent it exiles an artifact or enchantment (Chaos Warp, the deck's any-permanent answer, was cut 2026-12-05); with {U}{U} it draws two. Evoke is a 2-mana power-6 cast. The best answer on the board.",
+   "graded_at": {
+    "111": "6e4853d983bc"
+   }
+  },
+  "Overlord of the Hauntwoods": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Tireless Provisioner). OWNED. Impending for {1}{G}{G}: the 'isn't a creature' clause applies only on the battlefield, so the spell is a power-6 creature spell for 3 mana (Eshki draws and burns). Creates a tapped land of every basic type when it enters and when it attacks.",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
+   }
+  },
+  "Bygone Colossus": {
+   "group": "Strong",
+   "text": "OWNED. Warp {3}: a power-9 cast (Eshki draws and burns) that also lowers Ghalta, Mitotic and Kraven while it sits there; it leaves at end of turn and can be recast later for {9}. A tempo card, not a threat.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Grow Old Together": {
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Primal Empathy. OWNED. Seeks two creature cards, then every creature card in hand perpetually gets +1/+1, which carries onto the stack: a 3-power card reaches Eshki's draw, a 5-power card reaches his burn.",
+   "graded_at": {
+    "111": "d32d7062387f"
+   }
+  },
+  "Anticausal Vestige": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Roar of Endless Song). OWNED. Warp {4}: a power-7 cast for 4 mana. When it leaves at the end step it draws a card and may put a permanent from hand onto the battlefield (MV up to your land count); cast it again later from exile.",
+   "graded_at": {
+    "111": "68a482729aeb"
+   }
+  },
+  "Overlord of the Floodpits": {
+   "group": "Strong",
+   "text": "OWNED. Impending {1}{U}{U}: draws two, discards one on entering and again each attack; becomes a 5/3 flier later. Card selection the deck otherwise gets only from Uro.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Sandman, Shifting Scoundrel": {
+   "group": "Strong",
+   "text": "OWNED. {1}{G}{G}, power = lands: a 4/4 on turn 4 that grows every land drop and can't be blocked by small creatures; {3}{G}{G} returns it and a land from the graveyard.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Kraven, Proud Predator": {
+   "group": "Real",
+   "text": "IN DECK (2026-12-04, for Ran and Shaw). OWNED. Power equals the greatest mana value among your permanents: with any 6-drop Dragon out it is a power-6 cast for {1}{R}{G}. Early it is small.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Mythweaver Poq": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for The Legend of Roku). OWNED. Power equals your lands: a {3}{G} power-4+ cast (Eshki draws). Once a turn, each nontoken land you play gets a conjured duplicate onto the battlefield, so it doubles your land drops.",
+   "graded_at": {
+    "111": "68a482729aeb"
+   }
+  },
+  "Ghalta, Primal Hunger": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Sarkhan, Dragonsoul). OWNED. Costs {X} less, where X is the total power of your creatures: beside Eshki and one big creature it costs {G}{G} for a power-12 cast, so Eshki draws and burns for his full power.",
+   "graded_at": {
+    "111": "7dac1cce5bfa"
+   }
+  },
+  "Lumra, Bellow of the Woods": {
+   "group": "Strong",
+   "text": "OWNED. Power = lands (6+ when cast); mills four and returns every land card from your graveyard tapped, so it ramps two or three lands. A big body that fixes green.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Thassa, Deep-Dwelling": {
+   "group": "Real",
+   "text": "OWNED. A power-6 cast for {3}{U}; each end step blinks a creature: Titan of Industry, Atarka, Ureni, Terror of the Peaks' ETB-driven damage, Overlords. Don't blink Uro (it is sacrificed unless escaped).",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Hardened Bonds": {
+   "group": "Real",
+   "text": "IN DECK (2026-12-04, for The Misty Mountains Cold). Rare craft. {G}: whenever a +1/+1 counter goes on your creature (Eshki gets one per creature cast), seek a creature card that perpetually gets +1/+1. Once a turn: a card and a power bump every turn you cast a creature.",
+   "graded_at": {
+    "111": "68a482729aeb"
+   }
+  },
+  "Rothga, Bonded Engulfer": {
+   "group": "Situational",
+   "text": "Mythic craft. A 4-power cast; the boon doubles the next creature spell's power for good (order it above Eshki's trigger).",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Mitotic Ultimus": {
+   "group": "Real",
+   "text": "Mythic craft. Costs X less where X is your greatest power: about {1}{G}{G} beside a 6-power creature for a power-8 trampler; dies into two conjured Mitotic Slimes.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Trumpeting Carnosaur": {
+   "group": "Strong",
+   "text": "Rare craft. A 7-power cast plus discover 5 (the free spell is cast, so a creature found triggers Eshki again); from hand, {2}{R} and discard deals 3 to a creature at instant speed. Threat and removal in one.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Tribute to the World Tree": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Eshki Dragonclaw). OWNED. Whenever a creature you control enters, draw if its power is 3 or greater, otherwise two +1/+1 counters: nearly every creature here draws a card, tokens included. {G}{G}{G} on 20 green sources arrives a turn late.",
+   "graded_at": {
+    "111": "68a482729aeb"
+   }
+  },
+  "Giant-Man, Gargantuan Genius": {
+   "group": "Strong",
+   "text": "OWNED. A 6/6 reach for 5 that adds {G} per power-4+ creature at each first main phase: two to four extra green a turn, the colour the deck is short on.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Jolene, Plundering Pugilist": {
+   "group": "Real",
+   "text": "OWNED. 4-power cast for 3 (Eshki draws); a Treasure each time you attack with a power-4+ creature, which Visitor turns into a 5/5 Dragon. Pings with spare Treasures.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Mine Security": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Tireless Provisioner. OWNED. A 2-mana power-3 cast (a counter only), but it conjures Flametongue Kavu into the top eight cards, castable for {0}: a free power-4 cast (Eshki draws) that deals 4 to a creature. Kavu's damage is mandatory and can hit your own creature if they have none.",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
+   }
+  },
+  "Sarkhan, Wanderer to Shiv": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-04, for Illuna, Apex of Wishes). Mythic craft. {3}{R} planeswalker. +1: conjure a Shivan Dragon (5/5 flier: a power-5 cast, Eshki draws). +1: Dragon cards in hand perpetually cost {1} less and can be cast for their mana value in generic. -2: 3 damage to a creature.",
+   "graded_at": {
+    "111": "68a482729aeb"
+   }
+  },
+  "Fountainport Charmer": {
+   "group": "Situational",
+   "text": "OWNED. Creature cards in hand cost {1} less for good, twice with Offspring. A 2-power cast.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Bramblearmor Brawler": {
+   "group": "Situational",
+   "text": "OWNED. A 5/5 trampler for 4 that can't be countered (Eshki draws); its library-growth needs the opponent to cast noncreature spells.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Garruk, Wrath of the Wilds": {
+   "group": "Real",
+   "text": "Mythic craft. +1 each turn makes a creature card in hand +1/+1 and {1} cheaper; -6 is a team +3/+3 trample finisher.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Leaf-Leap Guide": {
+   "group": "Strong",
+   "text": "Mythic craft. Every creature entering grows it and itself +1/+1 for good; {1},{T} returns a creature to hand to recast it bigger: another Eshki trigger and another enters trigger (Overlord, Titan of Industry, Atarka).",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Ravenous Pursuit": {
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Ram Through. Rare craft. {1}{G}: your creature deals its power to theirs; the excess grows a creature card in hand. Strong with a 6+ power board, dead without one; creatures only.",
+   "graded_at": {
+    "111": "ded8b1db4ce8"
+   }
+  },
+  "Mephit's Enthusiasm": {
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Arni Slays the Troll. Uncommon craft. {1}{R} sorcery: 4 damage to a creature or planeswalker; excess damage becomes a boon giving your next creature spell +X/+0 for good.",
+   "graded_at": {
+    "111": "d32d7062387f"
+   }
+  },
+  "Lukka, Coppercoat Outcast": {
+   "group": "Strong",
+   "text": "OWNED. +1 exiles three and lets you cast the creatures among them (casts feed Eshki); -7 has every creature deal its power to each opponent, an instant win with this board. The -2 polymorph puts a creature onto the battlefield (no Eshki trigger).",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Bonders' Enclave": {
+   "group": "Situational",
+   "text": "Rare craft. A colourless land that draws for {3} with a power-4+ creature out; costs a coloured source.",
+   "graded_at": {
+    "111": "231ae6b32b68"
+   }
+  },
+  "Herd Heirloom": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Garruk's Uprising. OWNED. {1}{G} rock: creature-only mana, and a power-4+ creature gains trample and draws on combat damage.",
+   "graded_at": {
+    "111": "4fda95f6e8ef"
+   }
+  },
+  "Pick Your Poison": {
+   "group": "Situational",
+   "text": "CUT 2026-12-04 for Ravenous Pursuit (owner's call). {G}: each opponent sacrifices an artifact, an enchantment or a flier; edicts get past hexproof and ward. The first card back if artifact or enchantment answers run thin.",
+   "graded_at": {
+    "111": "ded8b1db4ce8"
+   }
+  },
+  "Beast Within": {
+   "group": "Strong",
+   "text": "Mythic craft. {2}{G} instant: destroy any permanent (its controller gets a 3/3). Chaos Warp was cut 2026-12-05 for Fight Rigging; this is the closest any-permanent instant answer if one goes back in.",
+   "graded_at": {
+    "111": "6e4853d983bc"
+   }
+  },
+  "Abrade": {
+   "group": "Strong",
+   "text": "OWNED. {1}{R} instant: 3 damage to a creature, or destroy an artifact. Instant speed and an artifact answer in one card. Its earlier cut candidate, Trap Essence, went out for Lord of the Eagles; it needs a new slot.",
+   "graded_at": {
+    "111": "9deccc2cb078"
+   }
+  },
+  "Decisive Denial": {
+   "group": "Real",
+   "text": "OWNED. {G}{U} instant: your creature fights theirs, or counter a noncreature spell unless they pay {3}. Cheap and flexible; the counter catches planeswalkers, removal and wraths. Its earlier cut candidate, Trap Essence, went out for Lord of the Eagles, so the deck now has no counterspell; this would be the one back.",
+   "graded_at": {
+    "111": "9deccc2cb078"
+   }
+  },
+  "Railway Brawler": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Surrak Dragonclaw). OWNED. Plot {3}{G} now, cast free later (a cast, power 5: Eshki draws). Then \"whenever another creature you control enters, put X +1/+1 counters on it, where X is its power\": every 6-drop arrives as a 12/12, and with Terror of the Peaks (order Brawler's trigger first) the damage doubles too. The strongest whole-deck card in the sweep.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Overlord of the Boilerbilges": {
+   "group": "Strong",
+   "text": "OWNED. Impending {2}{R}{R}: a power-5 cast (Eshki draws) that 'deals 4 damage to any target' on entering and again on every attack. Repeatable removal or reach; becomes a 5/5 later.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Sawtusk Demolisher": {
+   "group": "Strong",
+   "text": "Rare craft. Mutate {3}{G} onto any non-Human creature (not Eshki): a power-6 cast (Eshki draws and burns) that destroys target NONCREATURE permanent, so artifacts, enchantments and planeswalkers. The answer type the deck is shortest on, on a body.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "The Lord of the Eagles": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Trap Essence). OWNED. Flash; costs X less where X is the total power of your fliers (18 in the deck). With one 6-power Dragon it is about {1}{U}{U} for an 8/8 flier (Eshki draws and burns), cast in the opponent's turn. Needs {U}{U}: 52% on turn 5 with 15 blue sources.",
+   "graded_at": {
+    "111": "9deccc2cb078"
+   }
+  },
+  "Starwinder": {
+   "group": "Strong",
+   "text": "OWNED. Warp {2}{U}{U}: a power-7 cast (Eshki draws and burns), and that turn 'whenever a creature you control deals combat damage to a player, you may draw that many cards'. Hard-cast at 7 it is a permanent card engine with 6-12 power attackers.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Ghalta the Unstoppable": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Defend the Rider). Uncommon craft. Costs X less where X is your greatest power: about {2}{G} beside a 6-power creature for an 8/8 (Eshki counters, draws and burns), and the rest of the team gets trample.",
+   "graded_at": {
+    "111": "6e4853d983bc"
+   }
+  },
+  "Battle Mammoth": {
+   "group": "Real",
+   "text": "Mythic craft. Foretell for {2}, then {2}{G}{G} later: a 6/5 trampler (Eshki draws and burns) that draws whenever an opponent targets one of your permanents, which turns their removal into cards.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Majestic Myriarch": {
+   "group": "Real",
+   "text": "OWNED. Power is twice your creature count, counted on the stack: with three creatures out it is a power-6 cast for {4}{G}. It copies your team's keywords (flying, trample, haste) each combat.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Molten Monstrosity": {
+   "group": "Real",
+   "text": "Common craft. Costs X less where X is your greatest power: about {1}{R} beside a 6-power creature for a 5/5 trampler (Eshki draws).",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Ancient Imperiosaur": {
+   "group": "Real",
+   "text": "Rare craft. Convoke: your creatures pay most of the {5}{G}{G}. A power-6 cast (Eshki draws and burns) that enters with two +1/+1 counters per convoker, trample and ward {2}.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Mechanozoa": {
+   "group": "Real",
+   "text": "OWNED. Warp {2}{U}: a power-5 cast (Eshki draws) that taps and stuns an opposing creature or artifact. Tempo, not removal; returns to be cast again later.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Quakebringer": {
+   "group": "Situational",
+   "text": "Mythic craft. Foretell, then {2}{R}{R}: a power-5 cast; 2 damage to each opponent every upkeep and no lifegain for them. A clock, little else.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Impervious Greatwurm": {
+   "group": "Situational",
+   "text": "Mythic craft. Convoke for a 16/16 indestructible (Eshki burns for his power), but the {G}{G}{G} still has to come from green creatures or mana.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Wildvine Pummeler": {
+   "group": "Situational",
+   "text": "OWNED. Vivid: costs 1 less per colour among your permanents, usually {3}{G} for a 6/5 reach trampler (Eshki draws and burns).",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Germinating Wurm": {
+   "group": "Situational",
+   "text": "OWNED. Warp {1}{G}: a 2-mana power-5 cast (Eshki draws), exiled at end of turn and castable again later for {4}{G}.",
+   "graded_at": {
+    "111": "0b727de98d3d"
+   }
+  },
+  "Radagast of Rhosgobel": {
+   "group": "Strong",
+   "text": "OWNED. {2}{G}{G}: 'The first creature spell you cast each turn costs {2} less to cast and can be cast as though it had flash.' Ramp every turn on its own, and the outlet for Iroh's firebending mana (red mana that lasts only until end of combat): attack, then flash in a big creature mid-combat and Eshki still triggers. Power 2, so a counter on Eshki. Its earlier cut candidate, Dragonhawk, went out for Raph & Mikey; it needs a new slot.",
+   "graded_at": {
+    "111": "062d030ac7e2"
+   }
+  },
+  "Inga and Esika": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Dragonstorm Globe). OWNED. {2}{G}{U} 4/4 (Eshki draws). 'Creatures you control have vigilance and \"{T}: Add one mana of any color. Spend this mana only to cast a creature spell.\"' and you draw whenever three or more mana from creatures pays for a creature spell. Ramp and fixing from every creature, plus card draw. Replaces Dragonstorm Globe's mana job far better (the Dragon counters are the loss).",
+   "graded_at": {
+    "111": "ded8b1db4ce8"
+   }
+  },
+  "Chandra, Torch of Defiance": {
+   "group": "Strong",
+   "text": "OWNED. {2}{R}{R} planeswalker: +1 exile the top card and cast it (or 2 damage to the opponent), +1 add {R}{R}, -3 4 damage to a creature, -7 emblem. Removal, ramp and card advantage in one card; sorcery speed and 4 mana where Mephit's is 2.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Kogla and Yidaro": {
+   "group": "Real",
+   "text": "Rare craft. A 7/7 for {2}{R}{R}{G}{G} (Eshki draws and burns) that enters with haste and trample or fights a creature; from hand, {2}{R}{G} and discard destroys an artifact or enchantment at instant speed and draws a card. Three jobs, but {R}{R}{G}{G} is 58% on turn 5.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Prismari Command": {
+   "group": "Real",
+   "text": "Rare craft. {1}{U}{R} instant, choose two: 2 damage to any target, loot two, a Treasure (a 5/5 Dragon with Draconic Visitor), destroy an artifact.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Voracious Greatshark": {
+   "group": "Real",
+   "text": "Rare craft. Flash 5/4 for {3}{U}{U} (Eshki draws) that counters an artifact or creature spell when it enters: a counterspell on a body.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Outcaster Trailblazer": {
+   "group": "Real",
+   "text": "OWNED. {2}{G} 4/2 (Eshki draws): adds one mana of any colour on entering, draws whenever another power-4+ creature enters; plot {2}{G}. Overlaps Garruk's Uprising and Tribute.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Eladamri, Korvecdal": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Korlessa). OWNED. {1}{G}{G}: look at the top card any time and 'cast creature spells from the top of your library'. With about 40 creatures that is a steady extra card, and every one is a cast, so Eshki triggers. Korlessa does the same for Dragons only; this is the upgrade.",
+   "graded_at": {
+    "111": "ded8b1db4ce8"
+   }
+  },
+  "Ram Through": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Ravenous Pursuit). Common craft. {1}{G} INSTANT: your creature deals its power to theirs; with trample (Garruk's Uprising gives it to everything) the excess hits the opponent. Instant-speed removal that scales with your 6-12 power creatures.",
+   "graded_at": {
+    "111": "ded8b1db4ce8"
+   }
+  },
+  "Smuggler's Surprise": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Seedship Impact). OWNED. {G} instant spree: +{1} gives your power-4+ creatures hexproof and indestructible (team protection against removal and wraths); +{2} mills four and returns two creatures or lands; +{4}{G} puts two creatures from hand onto the battlefield (not cast, so no Eshki trigger).",
+   "graded_at": {
+    "111": "4461d3be33d0"
+   }
+  },
+  "Primal Empathy": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Grow Old Together). Uncommon craft. {1}{G}{U}: each upkeep, draw a card if you control the biggest creature on the battlefield (almost always, here), otherwise a +1/+1 counter. A cheap card engine.",
+   "graded_at": {
+    "111": "d32d7062387f"
+   }
+  },
+  "Rashmi, Eternities Crafter": {
+   "group": "Strong",
+   "text": "Mythic craft. {2}{G}{U}: the first spell each turn reveals your top card; cast it free if it costs less, otherwise it goes to your hand. Card advantage every turn, and a big creature cast first often flips a free creature (another Eshki trigger).",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Cosmic Cube": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Smaug). OWNED. {5} artifact, ward {2}: whenever you attack, look at the top six and cast a spell with MV up to your biggest attacker's power free; a creature cast that way triggers Eshki. With 6-12 power attackers that is a free spell every attack.",
+   "graded_at": {
+    "111": "2782b4352408"
+   }
+  },
+  "Buster Sword": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Dragon-Kami Reborn). OWNED. {3} equipment, equip {2}: +3/+2; a combat-damage hit draws a card and casts a spell from hand with MV up to the damage free, and that free creature cast still triggers Eshki.",
+   "graded_at": {
+    "111": "6e4853d983bc"
+   }
+  },
+  "Fight Rigging": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Chaos Warp). Rare craft. {2}{G}: hideaway 5; each combat a +1/+1 counter (Hardened Bonds seeks off it), and with a power-7+ creature (10 in the deck) you play the hidden card free; a creature played that way is a cast for Eshki.",
+   "graded_at": {
+    "111": "6e4853d983bc"
+   }
+  },
+  "Raph & Mikey, Troublemakers": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Dragonhawk). OWNED. {5}{R/G}{R/G} 7/7 trample haste (Eshki draws and burns); each attack puts the next creature from your library onto the battlefield attacking (put, not cast).",
+   "graded_at": {
+    "111": "062d030ac7e2"
+   }
+  },
+  "Xenagos, God of Revels": {
+   "group": "Strong",
+   "text": "Mythic craft. {3}{R}{G}: a power-6 cast (Eshki draws and burns; Gods are creatures on the stack); each combat another creature gains haste and doubles its power. Indestructible.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Combustion Man": {
+   "group": "Real",
+   "text": "OWNED. {3}{R}{R} 4/6 (Eshki draws): each attack destroys a permanent unless its controller takes damage equal to his power. The opponent chooses, so it is pressure, not reliable removal.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Bootleggers' Stash": {
+   "group": "Real",
+   "text": "Mythic craft. {5}{G}: your lands tap for a Treasure. With Draconic Visitor out every land makes a 5/5 flying Dragon each turn; without it, huge ramp. Six mana.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Fuel Tank Feaster": {
+   "group": "Real",
+   "text": "OWNED. {1}{G} any-colour mana creature; each first main phase your biggest creature card in hand perpetually costs {1} less. Early ramp and fixing the 2-drop slot lacks (power 1).",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Arni Slays the Troll": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Mephit's Enthusiasm). OWNED. {R}{G} Saga: I fight (removal), II {R} and two +1/+1 counters, III gain life equal to your greatest power. Cheap removal plus value.",
+   "graded_at": {
+    "111": "d32d7062387f"
+   }
+  },
+  "Unnatural Growth": {
+   "group": "Real",
+   "text": "Rare craft. {1}{G}{G}{G}{G}: doubles your team's power and toughness at every combat, yours and theirs. A finisher, but {G}{G}{G}{G} is hard here.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Pathbreaker Ibex": {
+   "group": "Real",
+   "text": "IN DECK (2026-12-05, for Dragonback Assault). Mythic craft. {4}{G}{G} 3/3: each attack gives the team trample and +X/+X where X is your greatest power. Ends games; only a 3-power cast for Eshki (a counter, no draw).",
+   "graded_at": {
+    "111": "6e4853d983bc"
+   }
+  },
+  "Braulios of Pheres Band": {
+   "group": "Real",
+   "text": "Uncommon craft. {3}{G}{G}: power = lands (Eshki draws); each attack draws and lets you drop a land.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Neyith of the Dire Hunt": {
+   "group": "Situational",
+   "text": "Rare craft. {2}{G}{G} 3/3: draws when your creatures fight or get blocked; pay {2}{R/G} to double a creature's power.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Orcrist, Goblin-cleaver": {
+   "group": "Situational",
+   "text": "OWNED. {3} equipment: +2/+2 trample; a hit makes a Treasure per creature of a chosen type (Dragon), which Visitor turns into Dragons. Equip {3}.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Chandra's Ignition": {
+   "group": "Situational",
+   "text": "Mythic craft. {3}{R}{R}: one creature deals its power to each OTHER creature and each opponent: yours die too. A finisher or a reset, not one-sided.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Professional Face-Breaker": {
+   "group": "Situational",
+   "text": "OWNED. {2}{R} 2/3 menace: Treasures on combat damage, sacrifice one to impulse-draw (Visitor turns them into Dragons instead).",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Colossification": {
+   "group": "Situational",
+   "text": "OWNED. {5}{G}{G} aura: +20/+20 (and taps the creature). A one-shot finisher.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Exponential Growth": {
+   "group": "Situational",
+   "text": "Rare craft. {X}{X}{G}{G}: doubles a creature's power X times. A one-shot finisher.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Renata, Called to the Hunt": {
+   "group": "Situational",
+   "text": "Uncommon craft. {2}{G}{G}: other creatures enter with a +1/+1 counter; power = devotion to green.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Descendants' Path": {
+   "group": "Situational",
+   "text": "Rare craft. {2}{G}: each upkeep casts the top card free if it shares a creature type with yours; the deck's types are mixed (Dragons, Elementals, Humans), so it misses often.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Sita Varma, Masked Racer": {
+   "group": "Situational",
+   "text": "Rare craft. {G}{U} 2/3: a one-shot exhaust that sets every creature's base power to Sita's.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Brazen Bluff": {
+   "group": "Situational",
+   "text": "OWNED. {R}{R} instant: the opponent exiles their noncreature spell or lets you cast one free. They choose, so it is a soft counter.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Tifa's Limit Break": {
+   "group": "Real",
+   "text": "OWNED. {G} instant, tiered: +2/+2, double ({2} more) or triple ({6}{G} more) a creature's power and toughness. With Eshki: cast it in response to his burn trigger and the damage doubles or triples. Declined for Seedship Impact 2026-12-05; Seedship later went out for Smuggler's Surprise.",
+   "graded_at": {
+    "111": "4461d3be33d0"
+   }
+  },
+  "Wolverine, Best There Is": {
+   "group": "Marginal",
+   "text": "Mythic craft. {1}{R}{G} 2/2: doubles its own damage and regenerates. A 2-power cast.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Biomancer's Familiar": {
+   "group": "Out",
+   "text": "Rare craft. {G}{U}: cheaper creature activated abilities and adapt; the deck has few to use.",
+   "graded_at": {
+    "111": "9334d195e5ab"
+   }
+  },
+  "Chaos Warp": {
+   "group": "Situational",
+   "text": "CUT 2026-12-05 for Fight Rigging. {2}{R} instant: any permanent shuffled away (its owner may hit a permanent off the top). The deck's any-permanent instant answer; Beast Within is the like-for-like replacement if one is wanted back.",
+   "graded_at": {
+    "111": "6e4853d983bc"
+   }
+  },
+  "Dr. Joseph M'Benga": {
+   "group": "Strong",
+   "text": "IN DECK (2026-12-05, for Sarkhan Unbroken). Mythic craft. {2}{G}{G} 3/3: every counter you put on a creature is doubled (each Eshki trigger is two counters; Railway Brawler, Fight Rigging, Garruk's Uprising, Hardened Bonds' trigger all double) and other creatures with counters have hexproof, Eshki included.",
+   "graded_at": {
+    "111": "4461d3be33d0"
+   }
+  },
+  "Seedship Impact": {
+   "group": "Real",
+   "text": "CUT 2026-12-05 for Smuggler's Surprise. OWNED. {1}{G} instant: destroy an artifact or enchantment (a Lander token if it was MV 2 or less). One of the deck's few instant-speed artifact/enchantment answers.",
+   "graded_at": {
+    "111": "4461d3be33d0"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/temur/seed.txt": {
+   "b1fe46791b4c": [
+    "Eshki, Temur's Roar"
+   ]
+  },
+  "111": {
+   "8ae0cba3c128": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Arcane Signet",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cunning Azurescale // Divining Dive",
+    "Desolation of Smaug",
+    "Dracogenesis",
+    "Draconic Disciple",
+    "Dragonback Assault",
+    "Dragonclaw Strike",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Dragonweave Tapestry",
+    "Earthquake Dragon",
+    "Encroaching Dragonstorm",
+    "Eshki Dragonclaw",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Goldspan Dragon",
+    "Goro-Goro, Disciple of Ryusei",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Illuna, Apex of Wishes",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Lathliss, Dragon Queen",
+    "Loot, the Pathfinder",
+    "Lozhan, Dragons' Legacy",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Mountain",
+    "Old Gnawbone",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ran and Shaw",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Roar of Endless Song",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Dragonsoul",
+    "Sarkhan, Soul Aflame",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spinerock Tyrant",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Legend of Roku // Avatar Roku",
+    "The Misty Mountains Cold",
+    "There and Back Again",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Ureni of the Unwritten",
+    "Ureni's Counsel",
+    "Ureni, the Song Unending",
+    "Vivien Reid",
+    "Whirlwing Stormbrood // Dynamic Soar",
+    "Wistfulness",
+    "Yavimaya Coast"
+   ],
+   "c92f7d6cd8bf": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Cunning Azurescale // Divining Dive",
+    "Desolation of Smaug",
+    "Dracogenesis",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Dragonweave Tapestry",
+    "Earthquake Dragon",
+    "Encroaching Dragonstorm",
+    "Eshki Dragonclaw",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Genesis Ultimatum",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Illuna, Apex of Wishes",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Lathliss, Dragon Queen",
+    "Lozhan, Dragons' Legacy",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Mountain",
+    "Niv-Mizzet, Visionary",
+    "Old Gnawbone",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ran and Shaw",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Roar of Endless Song",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Dragonsoul",
+    "Sarkhan, Soul Aflame",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Legend of Roku // Avatar Roku",
+    "The Misty Mountains Cold",
+    "There and Back Again",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Ureni of the Unwritten",
+    "Ureni's Counsel",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Whirlwing Stormbrood // Dynamic Soar",
+    "Yavimaya Coast"
+   ],
+   "68a482729aeb": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Desolation of Smaug",
+    "Dracogenesis",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Encroaching Dragonstorm",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Genesis Ultimatum",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Lathliss, Dragon Queen",
+    "Lozhan, Dragons' Legacy",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Mine Security",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ran and Shaw",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Dragonsoul",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Slumbering Trudge",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "There and Back Again",
+    "Thrakkus the Butcher",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
+   ],
+   "465bb58328d0": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Genesis Ultimatum",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Mine Security",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ran and Shaw",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Dragonsoul",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Slumbering Trudge",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "There and Back Again",
+    "Thrakkus the Butcher",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
+   ],
+   "7dac1cce5bfa": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Genesis Ultimatum",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Mine Security",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ran and Shaw",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Slumbering Trudge",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "There and Back Again",
+    "Thrakkus the Butcher",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
+   ],
+   "231ae6b32b68": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Genesis Ultimatum",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Herd Heirloom",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Mine Security",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pick Your Poison",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Slumbering Trudge",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
+   ],
+   "4fda95f6e8ef": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ravenous Pursuit",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Slumbering Trudge",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
+   ],
+   "0b727de98d3d": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Ravenous Pursuit",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Surrak Dragonclaw",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
+   ],
+   "9334d195e5ab": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Dragonstorm Globe",
+    "Earthquake Dragon",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Korlessa, Scale Singer",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ravenous Pursuit",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
+   ],
+   "ded8b1db4ce8": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Grow Old Together",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Mephit's Enthusiasm",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
+   ],
+   "d32d7062387f": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Arni Slays the Troll",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Chaos Warp",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Defend the Rider",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonback Assault",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Primal Empathy",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Dragon-Kami Reborn // Dragon-Kami's Egg",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
+   ],
+   "6e4853d983bc": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Arni Slays the Troll",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Buster Sword",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonhawk, Fate's Tempest",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Fight Rigging",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pathbreaker Ibex",
+    "Primal Empathy",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
+   ],
+   "062d030ac7e2": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Arni Slays the Troll",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Buster Sword",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Fight Rigging",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pathbreaker Ibex",
+    "Primal Empathy",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Raph & Mikey, Troublemakers",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Great Henge",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Trap Essence",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
+   ],
+   "9deccc2cb078": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Arni Slays the Troll",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Buster Sword",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Fight Rigging",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pathbreaker Ibex",
+    "Primal Empathy",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Raph & Mikey, Troublemakers",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Great Henge",
+    "The Lord of the Eagles",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Yavimaya Coast"
+   ],
+   "2782b4352408": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Arni Slays the Troll",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Buster Sword",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cosmic Cube",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Fight Rigging",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pathbreaker Ibex",
+    "Primal Empathy",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Raph & Mikey, Troublemakers",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan Unbroken",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Seedship Impact",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Great Henge",
+    "The Lord of the Eagles",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Waterlogged Grove",
+    "Yavimaya Coast"
+   ],
+   "4461d3be33d0": [
+    "Ancient Bronze Dragon",
+    "Ancient Copper Dragon",
+    "Anticausal Vestige",
+    "Arixmethes, Slumbering Isle",
+    "Arni Slays the Troll",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Breaching Dragonstorm",
+    "Breeding Pool",
+    "Bristlebane Battler",
+    "Buster Sword",
+    "Cinder Glade",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cosmic Cube",
+    "Cragcrown Pathway // Timbercrown Pathway",
+    "Dr. Joseph M'Benga",
+    "Dracogenesis",
+    "Draconic Visitor",
+    "Dragonlord Atarka",
+    "Earthquake Dragon",
+    "Eladamri, Korvecdal",
+    "Eshki, Temur's Roar",
+    "Fabled Passage",
+    "Fang, Roku's Companion",
+    "Fearsome Whelp",
+    "Fight Rigging",
+    "Forest",
+    "Frontier Bivouac",
+    "Garruk's Uprising",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Goldspan Dragon",
+    "Goreclaw, Terror of Qal Sisma",
+    "Goro-Goro, Disciple of Ryusei",
+    "Hardened Bonds",
+    "Hinterland Harbor",
+    "Inga and Esika",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kraven, Proud Predator",
+    "Lathliss, Dragon Queen",
+    "Maelstrom of the Spirit Dragon",
+    "Miirym, Sentinel Wyrm",
+    "Monstrous Vortex",
+    "Mountain",
+    "Mythweaver Poq",
+    "Niv-Mizzet, Visionary",
+    "Overlord of the Hauntwoods",
+    "Pathbreaker Ibex",
+    "Primal Empathy",
+    "Prismatic Vista",
+    "Quandrix, the Proof",
+    "Railway Brawler",
+    "Ram Through",
+    "Raph & Mikey, Troublemakers",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Rootbound Crag",
+    "Sarkhan's Unsealing",
+    "Sarkhan, Dragon Ascendant",
+    "Sarkhan, Soul Aflame",
+    "Sarkhan, Wanderer to Shiv",
+    "Scourge of Valkas",
+    "Selvala, Heart of the Wilds",
+    "Shivan Reef",
+    "Silverback Elder",
+    "Smuggler's Surprise",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stomping Ground",
+    "Sulfur Falls",
+    "Summon: Bahamut",
+    "Temur Ascendancy",
+    "Temur Battlecrier",
+    "Temur Charm",
+    "Terror of the Peaks",
+    "The Great Henge",
+    "The Lord of the Eagles",
+    "Thrakkus the Butcher",
+    "Tireless Provisioner",
+    "Titan of Industry",
+    "Tribute to the World Tree",
+    "Ureni of the Unwritten",
+    "Ureni, the Song Unending",
+    "Uro, Titan of Nature's Wrath",
+    "Vivien Reid",
+    "Waterlogged Grove",
+    "Yavimaya Coast"
+   ]
+  }
+ },
+ "verdicts": {
+  "Dathon, His Heart Open": {
+   "E": {
+    "m": "△",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Averna, the Chaos Bloom": {
+   "E": {
+    "m": "✗",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Beluna Grandsquall // Seek Thrills": {
+   "E": {
+    "m": "△",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Riku of Many Paths": {
+   "E": {
+    "m": "✗",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Temur Ascendancy": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Temur Battlecrier": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Temur Charm": {
+   "E": {
+    "m": "★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Eshki Dragonclaw": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Omnath, Locus of the Roil": {
+   "E": {
+    "m": "△",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Storm, Force of Nature": {
+   "E": {
+    "m": "✗",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Illuna, Apex of Wishes": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Loot, the Pathfinder": {
+   "E": {
+    "m": "★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Roar of Endless Song": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Surrak Dragonclaw": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Sarkhan Unbroken": {
+   "E": {
+    "m": "★",
+    "graded_at": "4461d3be33d0"
+   }
+  },
+  "Dragonclaw Strike": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Dragonback Assault": {
+   "E": {
+    "m": "◇",
+    "graded_at": "6e4853d983bc"
+   }
+  },
+  "Iroh, Grand Lotus": {
+   "E": {
+    "m": "✗",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Miirym, Sentinel Wyrm": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Stonehide Ancient // Warning Tremor": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Ureni of the Unwritten": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Ureni, the Song Unending": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Genesis Ultimatum": {
+   "E": {
+    "m": "◇",
+    "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Frontier Bivouac": {
+   "E": {
+    "m": "★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Ketria Triome": {
+   "E": {
+    "m": "★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Sarkhan, Dragon Ascendant": {
+   "E": {
+    "m": "★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Magda, the Hoardmaster": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Ran and Shaw": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "The Legend of Roku // Avatar Roku": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Smaug the Magnificent": {
+   "E": {
+    "m": "★★",
+    "graded_at": "2782b4352408"
+   }
+  },
+  "Dragonhawk, Fate's Tempest": {
+   "E": {
+    "m": "★★",
+    "graded_at": "062d030ac7e2"
+   }
+  },
+  "Fang, Roku's Companion": {
+   "E": {
+    "m": "★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Kiora of Fire and Ashes": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Galazeth Prismari": {
+   "E": {
+    "m": "△",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Sarkhan, Soul Aflame": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Korlessa, Scale Singer": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ded8b1db4ce8"
+   }
+  },
+  "Thrakkus the Butcher": {
+   "E": {
+    "m": "★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Dragonlord Atarka": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Goro-Goro, Disciple of Ryusei": {
+   "E": {
+    "m": "★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Iroh, Dragon of the West": {
+   "E": {
+    "m": "★",
+    "graded_at": "4461d3be33d0"
+   }
+  },
+  "Scourge of Valkas": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Desolation of Smaug": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Fearsome Whelp": {
+   "E": {
+    "m": "★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "The Misty Mountains Cold": {
+   "E": {
+    "m": "★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Leyline Tyrant": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Breaching Dragonstorm": {
+   "E": {
+    "m": "★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Cosmic Sovereign": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Draconic Visitor": {
+   "E": {
+    "m": "★",
+    "graded_at": "465bb58328d0"
+   }
+  },
+  "Goldspan Dragon": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Mirrorwing Dragon": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Spinerock Tyrant": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Capricious Hellraiser": {
+   "E": {
+    "m": "△",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Dracogenesis": {
+   "E": {
+    "m": "★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Ancient Bronze Dragon": {
+   "E": {
+    "m": "★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Earthquake Dragon": {
+   "E": {
+    "m": "★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "North Wind Avatar": {
+   "E": {
+    "m": "△",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Draconic Disciple": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Quandrix, the Proof": {
+   "E": {
+    "m": "★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Echocasting Symposium": {
+   "E": {
+    "m": "★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Germination Practicum": {
+   "E": {
+    "m": "★★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Tireless Provisioner": {
+   "E": {
+    "m": "★★",
+    "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Goldvein Hydra": {
+   "E": {
+    "m": "△",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Bilbo, Retired Burglar": {
+   "E": {
+    "m": "✗",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Whirlwing Stormbrood // Dynamic Soar": {
+   "E": {
+    "m": "◇",
+    "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Warp Speed": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "The Pride of Hull Clade": {
+   "E": {
+    "m": "△",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Trap Essence": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9deccc2cb078"
+   }
+  },
+  "Song of Creation": {
+   "E": {
+    "m": "△",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Ureni's Counsel": {
+   "E": {
+    "m": "◇",
+    "graded_at": "d32d7062387f"
+   }
+  },
+  "Cunning Azurescale // Divining Dive": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Magda, Brazen Outlaw": {
+   "E": {
+    "m": "✗",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "There and Back Again": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Sarkhan, Dragonsoul": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "The Dragon-Kami Reborn // Dragon-Kami's Egg": {
+   "E": {
+    "m": "◇",
+    "graded_at": "6e4853d983bc"
+   }
+  },
+  "Dragonstorm": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Encroaching Dragonstorm": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Maelstrom of the Spirit Dragon": {
+   "E": {
+    "m": "★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Dragonweave Tapestry": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Lozhan, Dragons' Legacy": {
+   "E": {
+    "m": "◇",
+    "graded_at": "6e4853d983bc"
+   }
+  },
+  "Ancient Copper Dragon": {
+   "E": {
+    "m": "★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Dragon-Cursed Halls": {
+   "E": {
+    "m": "△",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Old Gnawbone": {
+   "E": {
+    "m": "★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Cavern-Hoard Dragon": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Lathliss, Dragon Queen": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "8ae0cba3c128"
+   }
+  },
+  "Dragonstorm Globe": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ded8b1db4ce8"
+   }
+  },
+  "Niv-Mizzet, Visionary": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Twinflame Tyrant": {
+   "E": {
+    "m": "★★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Sarkhan's Unsealing": {
+   "E": {
+    "m": "★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Garruk's Uprising": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Monstrous Vortex": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Summon: Bahamut": {
+   "E": {
+    "m": "★",
+    "graded_at": "68a482729aeb"
+   }
+  },
+  "City on Fire": {
+   "E": {
+    "m": "★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Ancient Silver Dragon": {
+   "E": {
+    "m": "★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Uro, Titan of Nature's Wrath": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "c92f7d6cd8bf"
+   }
+  },
+  "Slumbering Trudge": {
+   "E": {
+    "m": "◇",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Bristlebane Battler": {
+   "E": {
+    "m": "★★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Loch Mare": {
+   "E": {
+    "m": "★★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "The Great Henge": {
+   "E": {
+    "m": "★★",
+    "graded_at": "68a482729aeb"
+   }
+  },
+  "Selvala, Heart of the Wilds": {
+   "E": {
+    "m": "★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Defend the Rider": {
+   "E": {
+    "m": "◇",
+    "graded_at": "6e4853d983bc"
+   }
+  },
+  "Dreamtide Whale": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Ball Lightning": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Stingerback Terror": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Rishkar's Expertise": {
+   "E": {
+    "m": "★★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Wistfulness": {
+   "E": {
+    "m": "★★",
+    "graded_at": "6e4853d983bc"
+   }
+  },
+  "Overlord of the Hauntwoods": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Bygone Colossus": {
+   "E": {
+    "m": "★★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Grow Old Together": {
+   "E": {
+    "m": "◇",
+    "graded_at": "d32d7062387f"
+   }
+  },
+  "Anticausal Vestige": {
+   "E": {
+    "m": "★★",
+    "graded_at": "68a482729aeb"
+   }
+  },
+  "Overlord of the Floodpits": {
+   "E": {
+    "m": "★★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Sandman, Shifting Scoundrel": {
+   "E": {
+    "m": "★★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Kraven, Proud Predator": {
+   "E": {
+    "m": "★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Mythweaver Poq": {
+   "E": {
+    "m": "★★",
+    "graded_at": "68a482729aeb"
+   }
+  },
+  "Ghalta, Primal Hunger": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "7dac1cce5bfa"
+   }
+  },
+  "Lumra, Bellow of the Woods": {
+   "E": {
+    "m": "★★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Thassa, Deep-Dwelling": {
+   "E": {
+    "m": "★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Hardened Bonds": {
+   "E": {
+    "m": "★",
+    "graded_at": "68a482729aeb"
+   }
+  },
+  "Rothga, Bonded Engulfer": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Mitotic Ultimus": {
+   "E": {
+    "m": "★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Trumpeting Carnosaur": {
+   "E": {
+    "m": "★★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Tribute to the World Tree": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "68a482729aeb"
+   }
+  },
+  "Giant-Man, Gargantuan Genius": {
+   "E": {
+    "m": "★★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Jolene, Plundering Pugilist": {
+   "E": {
+    "m": "★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Mine Security": {
+   "E": {
+    "m": "◇",
+    "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Sarkhan, Wanderer to Shiv": {
+   "E": {
+    "m": "★★",
+    "graded_at": "68a482729aeb"
+   }
+  },
+  "Fountainport Charmer": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Bramblearmor Brawler": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Garruk, Wrath of the Wilds": {
+   "E": {
+    "m": "★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Leaf-Leap Guide": {
+   "E": {
+    "m": "★★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Ravenous Pursuit": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ded8b1db4ce8"
+   }
+  },
+  "Mephit's Enthusiasm": {
+   "E": {
+    "m": "◇",
+    "graded_at": "d32d7062387f"
+   }
+  },
+  "Lukka, Coppercoat Outcast": {
+   "E": {
+    "m": "★★",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Bonders' Enclave": {
+   "E": {
+    "m": "◇",
+    "graded_at": "231ae6b32b68"
+   }
+  },
+  "Herd Heirloom": {
+   "E": {
+    "m": "◇",
+    "graded_at": "4fda95f6e8ef"
+   }
+  },
+  "Pick Your Poison": {
+   "E": {
+    "m": "★",
+    "graded_at": "ded8b1db4ce8"
+   }
+  },
+  "Beast Within": {
+   "E": {
+    "m": "★★",
+    "graded_at": "6e4853d983bc"
+   }
+  },
+  "Abrade": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9deccc2cb078"
+   }
+  },
+  "Decisive Denial": {
+   "E": {
+    "m": "★",
+    "graded_at": "9deccc2cb078"
+   }
+  },
+  "Railway Brawler": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Overlord of the Boilerbilges": {
+   "E": {
+    "m": "★★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Sawtusk Demolisher": {
+   "E": {
+    "m": "★★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "The Lord of the Eagles": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9deccc2cb078"
+   }
+  },
+  "Starwinder": {
+   "E": {
+    "m": "★★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Ghalta the Unstoppable": {
+   "E": {
+    "m": "★★",
+    "graded_at": "6e4853d983bc"
+   }
+  },
+  "Battle Mammoth": {
+   "E": {
+    "m": "★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Majestic Myriarch": {
+   "E": {
+    "m": "★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Molten Monstrosity": {
+   "E": {
+    "m": "★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Ancient Imperiosaur": {
+   "E": {
+    "m": "★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Mechanozoa": {
+   "E": {
+    "m": "★",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Quakebringer": {
+   "E": {
+    "m": "◇",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Impervious Greatwurm": {
+   "E": {
+    "m": "◇",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Wildvine Pummeler": {
+   "E": {
+    "m": "◇",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Germinating Wurm": {
+   "E": {
+    "m": "◇",
+    "graded_at": "0b727de98d3d"
+   }
+  },
+  "Radagast of Rhosgobel": {
+   "E": {
+    "m": "★★",
+    "graded_at": "062d030ac7e2"
+   }
+  },
+  "Inga and Esika": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "ded8b1db4ce8"
+   }
+  },
+  "Chandra, Torch of Defiance": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Kogla and Yidaro": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Prismari Command": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Voracious Greatshark": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Outcaster Trailblazer": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Eladamri, Korvecdal": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "ded8b1db4ce8"
+   }
+  },
+  "Ram Through": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ded8b1db4ce8"
+   }
+  },
+  "Smuggler's Surprise": {
+   "E": {
+    "m": "★★",
+    "graded_at": "4461d3be33d0"
+   }
+  },
+  "Primal Empathy": {
+   "E": {
+    "m": "★★",
+    "graded_at": "d32d7062387f"
+   }
+  },
+  "Rashmi, Eternities Crafter": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Cosmic Cube": {
+   "E": {
+    "m": "★★",
+    "graded_at": "2782b4352408"
+   }
+  },
+  "Buster Sword": {
+   "E": {
+    "m": "★★",
+    "graded_at": "6e4853d983bc"
+   }
+  },
+  "Fight Rigging": {
+   "E": {
+    "m": "★★",
+    "graded_at": "6e4853d983bc"
+   }
+  },
+  "Raph & Mikey, Troublemakers": {
+   "E": {
+    "m": "★★",
+    "graded_at": "062d030ac7e2"
+   }
+  },
+  "Xenagos, God of Revels": {
+   "E": {
+    "m": "★★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Combustion Man": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Bootleggers' Stash": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Fuel Tank Feaster": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Arni Slays the Troll": {
+   "E": {
+    "m": "★★",
+    "graded_at": "d32d7062387f"
+   }
+  },
+  "Unnatural Growth": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Pathbreaker Ibex": {
+   "E": {
+    "m": "★",
+    "graded_at": "6e4853d983bc"
+   }
+  },
+  "Braulios of Pheres Band": {
+   "E": {
+    "m": "★",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Neyith of the Dire Hunt": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Orcrist, Goblin-cleaver": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Chandra's Ignition": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Professional Face-Breaker": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Colossification": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Exponential Growth": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Renata, Called to the Hunt": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Descendants' Path": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Sita Varma, Masked Racer": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Brazen Bluff": {
+   "E": {
+    "m": "◇",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Tifa's Limit Break": {
+   "E": {
+    "m": "★",
+    "graded_at": "4461d3be33d0"
+   }
+  },
+  "Wolverine, Best There Is": {
+   "E": {
+    "m": "△",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Biomancer's Familiar": {
+   "E": {
+    "m": "✗",
+    "graded_at": "9334d195e5ab"
+   }
+  },
+  "Chaos Warp": {
+   "E": {
+    "m": "◇",
+    "graded_at": "6e4853d983bc"
+   }
+  },
+  "Dr. Joseph M'Benga": {
+   "E": {
+    "m": "★★",
+    "graded_at": "4461d3be33d0"
+   }
+  },
+  "Seedship Impact": {
+   "E": {
+    "m": "◇",
+    "graded_at": "4461d3be33d0"
+   }
+  }
+ }
+}

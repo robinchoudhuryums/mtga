@@ -439,6 +439,22 @@ class TestBackupSelection:
         assert lib.latest_backup([]) is None
         assert lib.latest_backup(None) is None
 
+    def test_prune_keeps_the_newest_by_stamp_and_ignores_unstamped(self, tmp_path):
+        """`prune_backups` (Builder project files only, 2026-12-14) reads the same stamp
+        `latest_backup` does, so the one it keeps last is the one a revert would pick."""
+        t = tmp_path / "build.json"
+        t.write_text("{}")
+        names = [f"build.json.20261214-0000{i:02d}-000000.bak" for i in range(5)]
+        for n in names:
+            (tmp_path / n).write_text("x")
+        (tmp_path / "build.json.legacy.bak").write_text("x")
+        assert lib.prune_backups(str(t), 2) == 3
+        left = sorted(p.name for p in tmp_path.glob("*.bak"))
+        assert left == ["build.json.20261214-000003-000000.bak",
+                        "build.json.20261214-000004-000000.bak", "build.json.legacy.bak"]
+        with pytest.raises(ValueError):
+            lib.prune_backups(str(t), 0)
+
     def test_revert_save_revert_restores_the_pre_save_state(self, tmp_path):
         """The end-to-end sequence that made mtime selection wrong. Under the old
         `max(..., key=getmtime)` the second revert restored the state the FIRST revert had
@@ -1051,3 +1067,44 @@ class TestOrphanedPrintings:
         from lib import orphaned_printings
         assert orphaned_printings(self.POOL, [
             {"Card Name": "Opt", "Set Code": "m21", "Collector #": "999"}]) == []
+
+
+class TestPoolMissNotes:
+    """A name nothing resolved used to print one `not found`, so a card on Arena that a stale
+    pool lacked (Baloth Prime, 2026-12-14) read as a typo. The probe says which it is."""
+
+    def _stub(self, monkeypatch, resp=None, exc=None):
+        import scryfall
+        monkeypatch.delenv("MTGA_OFFLINE", raising=False)
+
+        def fake(names, **kw):
+            if exc:
+                raise exc
+            return resp
+        monkeypatch.setattr(scryfall, "post_collection", fake)
+
+    def test_each_case_gets_its_own_note(self, monkeypatch):
+        self._stub(monkeypatch, {"data": [
+            {"name": "Baloth Prime", "games": ["arena", "paper"], "released_at": "2026-11-01"},
+            {"name": "Black Lotus", "games": ["paper"], "released_at": "1993-08-05"},
+            {"name": "Future Card", "games": ["arena"], "released_at": "2999-01-01"},
+            {"name": "Front // Back", "games": ["arena"], "released_at": "2026-01-01"}]})
+        notes = dict(lib.pool_miss_notes(["Baloth Prime", "Black Lotus", "Future Card",
+                                          "Front", "Zzzz"]))
+        assert "REFETCH=1" in notes["Baloth Prime"]
+        assert "NOT on Arena" in notes["Black Lotus"]
+        assert "released 2999-01-01" in notes["Future Card"]
+        assert "REFETCH=1" in notes["Front"]                 # a DFC typed by its front face
+        assert "spelling" in notes["Zzzz"]
+
+    def test_an_outage_says_could_not_check(self, monkeypatch):
+        import scryfall
+        self._stub(monkeypatch, exc=scryfall.ScryfallUnavailable("timeout"))
+        assert "could not check Scryfall" in lib.pool_miss_notes(["X"])[0][1]
+
+    def test_offline_mode_never_calls_out(self, monkeypatch):
+        import scryfall
+        monkeypatch.setenv("MTGA_OFFLINE", "1")
+        monkeypatch.setattr(scryfall, "post_collection",
+                            lambda *a, **k: (_ for _ in ()).throw(AssertionError("network")))
+        assert "offline" in lib.pool_miss_notes(["X"])[0][1]

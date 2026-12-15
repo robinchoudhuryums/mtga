@@ -44,7 +44,7 @@ import sys
 
 from lib import (DEFAULT_CSV, REPO_ROOT, load_rows, eprint, atomic_write, owned_qty,
                  alias_front, card_colors, card_distinctiveness, color_matches,
-                 primary_type, land_production, tapland_kind, fetch_delivery, type_matches)
+                 primary_type, land_production, tapland_kind, fetch_delivery, type_matches, pool_built_date)
 from scryfall import ScryfallUnavailable
 
 WISHLIST_CSV = os.path.join(REPO_ROOT, "card-wishlist.csv")
@@ -440,7 +440,7 @@ def cmd_add(path, target=None, note=None):
 
     added, dupes, owned_hits, reenriched = 0, 0, [], 0
     retargeted = []
-    unenriched_miss, unenriched_err = [], []
+    unenriched_miss, unenriched_err, live_only = [], [], []
     new_rows = []
     corrections = []
     _printings = []          # lazy: deck.known_printings() reads pool + library once
@@ -495,6 +495,8 @@ def cmd_add(path, target=None, note=None):
             continue
         if _owned_of(owned, row["Card Name"]) > 0:
             owned_hits.append(row["Card Name"])
+        if status == "scryfall":
+            live_only.append(row["Card Name"])
         if status == "miss":
             unenriched_miss.append(row["Card Name"])
         elif status == "error":
@@ -567,6 +569,15 @@ def cmd_add(path, target=None, note=None):
               f"was unreachable — transient; re-add them (or run build_pool.py) to "
               f"enrich: {', '.join(unenriched_err[:8])}"
               + ("…" if len(unenriched_err) > 8 else ""))
+    if live_only:
+        # 2026-12-14 (Baloth Prime): a card Scryfall knows but the pool lacks is invisible to
+        # `resolve`, `screen`, `suggest` and every deck tool until the pool is refetched —
+        # the wishlist row being complete says nothing about that.
+        built = pool_built_date()
+        print(f"NOTE: {len(live_only)} card(s) are not in card-pool.csv (built "
+              f"{built or 'unknown date'}) and were enriched live from Scryfall: "
+              f"{', '.join(live_only[:8])}{'…' if len(live_only) > 8 else ''}. The deck "
+              "tools cannot see them until `make refresh REFETCH=1`.")
     if unenriched_miss:
         print(f"NOTE: {len(unenriched_miss)} card(s) had no Scryfall match and were "
               f"added name-only (check spelling): {', '.join(unenriched_miss[:8])}"

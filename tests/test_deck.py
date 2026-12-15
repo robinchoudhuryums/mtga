@@ -252,6 +252,44 @@ class TestClassifyRoles:
             "10\u201420 | This artifact deals 5 damage to that creature. Create a "
             "Treasure token.")
 
+    def test_back_referenced_SCALING_damage_is_removal(self):
+        # The scaling twin of the pattern above (2026-12-14). Moonlight Hunt scored ZERO
+        # roles in deck 115, and `tier 115 --to A` then offered it as the CUT for an
+        # interaction add. Verbatim text from both pool cards the pattern matches.
+        assert "Removal (spot)" in deck.classify_roles(
+            "Choose target creature you don't control. Each creature you control that's "
+            "a Wolf or a Werewolf deals damage equal to its power to that creature.")
+        assert "Removal (spot)" in deck.classify_roles(
+            "−2: Choose target creature an opponent controls. Whenever you attack "
+            "this turn, Jaya deals damage equal to the number of attacking creatures to "
+            "that creature.")
+
+    def test_scaling_back_reference_keeps_both_guards(self):
+        # The twin carries the fixed pattern's two guards; each negative mirrors one.
+        assert "Removal (spot)" not in deck.classify_roles(
+            "Choose target creature. This creature deals damage equal to its power to "
+            "that creature's controller.")
+        assert "Removal (spot)" not in deck.classify_roles(
+            "Whenever this creature blocks a creature, it deals damage equal to its "
+            "power to that creature.")
+
+    def test_role_anaphor_parity(self):
+        # G-67's family-disagreement shape, as a test: a damage clause that is removal
+        # with a FIXED amount must also be removal with a SCALING amount, for every way
+        # Magic names the target. Moonlight Hunt was the one form with no scaling twin.
+        frames = (
+            "{dmg} to target creature.",
+            "{dmg} to up to one target creature.",
+            "{dmg} to any target.",
+            "Choose target creature an opponent controls. This spell {dmg} to that creature.",
+        )
+        for frame in frames:
+            for dmg in ("deals 3 damage", "deals damage equal to the number of cards in your hand"):
+                text = frame.format(dmg=dmg)
+                if text[0].islower():
+                    text = "This spell " + text
+                assert "Removal (spot)" in deck.classify_roles(text), text
+
     def test_back_reference_to_a_controller_is_not_removal(self):
         # Blur of Blades points back at "that creature's CONTROLLER" — reach at a player,
         # not an answer. It was the false positive that forced the `(?!'s)` guard, the
@@ -1129,6 +1167,24 @@ class TestClassifyRoles:
         assert "Sweeper" in deck.classify_roles(
             "When this creature enters, if you cast it, each player sacrifices all other "
             "creatures they control.")
+
+    def test_suspects_triage_sweepers(self):
+        """The three real holes from the first `check_roles.py --suspects` run
+        (2026-12-14), verbatim: a `non-<type>` −X/−X, a sacrifice count above four, and a
+        comma list of types with creature in the middle."""
+        assert "Sweeper" in deck.classify_roles(
+            "All nonartifact creatures get -X/-X until end of turn, where X is the number "
+            "of artifact creatures you control.")
+        assert "Sweeper" in deck.classify_roles(
+            "You may pay {B} rather than pay this spell's mana cost if there are thirteen "
+            "or more creatures on the battlefield.\nEach player sacrifices thirteen "
+            "creatures.")
+        assert "Sweeper" in deck.classify_roles(
+            "Destroy each artifact, creature, and enchantment with mana value X.")
+        # The list form must still need a CREATURE in it.
+        assert "Sweeper" not in deck.classify_roles(
+            "Destroy each artifact, enchantment, and land an opponent controls with mana "
+            "value 1.")
 
     def test_mass_bounce_is_a_sweeper(self):
         """The family disagreed with ITSELF: `destroy all` and `exile all` scored Sweeper,
@@ -5090,6 +5146,34 @@ class TestTargetCounts:
         cards.append((2, "Forest", "", ""))
         assert deck.dead_library_searches(cards, cd, mana) == []
 
+    def test_a_discard_rider_search_on_a_card_with_a_real_ability_is_skipped(self):
+        """2026-12-14: the sweep's five standing hits were all Hobbit Hole's
+        Halflingcycling and The Masters of Evil's Plan tutor — the shape this function's
+        own docstring called fine. Verbatim texts. A dead search that IS the card's job
+        (Dragonstorm, above) still reports."""
+        cd = {"hobbit hole": {"name": "Hobbit Hole", "type": "Land", "colors": "",
+                              "text": "{T}, Sacrifice this land: Search your library for a "
+                                      "basic land card, put it onto the battlefield tapped, "
+                                      "then shuffle.\nHalflingcycling {4} ({4}, Discard this "
+                                      "card: Search your library for a Halfling card, reveal "
+                                      "it, put it into your hand, then shuffle.)"},
+              "the masters of evil": {"name": "The Masters of Evil", "colors": "B",
+                                      "type": "Legendary Creature — Human Villain",
+                                      "text": "Other Villains you control get +2/+1.\n{1}{B}, "
+                                              "Discard this card: Search your library for a "
+                                              "Plan card, reveal it, put it into your hand, "
+                                              "then shuffle."},
+              "forest": {"name": "Forest", "type": "Basic Land — Forest", "text": "",
+                         "colors": ""}}
+        mana = {"hobbit hole": ("", "0"), "the masters of evil": ("{5}{B}", "6"),
+                "forest": ("", "")}
+        cards = [(1, "Hobbit Hole", "", ""), (1, "The Masters of Evil", "", ""),
+                 (10, "Forest", "", "")]
+        assert deck.dead_library_searches(cards, cd, mana) == []
+        # A card whose ONLY ability is the rider-shaped search still reports.
+        assert deck._is_discard_rider("{1}{B}, Discard this card: Search your library for "
+                                      "a Plan card.", "Plan cards in the deck") is False
+
     def test_an_unconditional_tutor_never_fires(self):
         """Saturation guard, the rule this table already states: "search your library for
         a card" (Lively Dirge, Servant of the Stinger, Hour of Victory) is ALWAYS
@@ -6857,6 +6941,55 @@ class TestTunePlanCutSelection:
         pool = [self._cut("Draw Two", ca=True)]
         pairs = deck.pair_adds_with_cuts([self.ADD_INT], pool)
         assert pairs[0][1][1] == "Draw Two"
+
+    def test_a_possibly_UNCOUNTED_card_is_not_offered_as_the_cut(self):
+        """Deck 115, 2026-12-14: Moonlight Hunt scored zero roles while `stats` printed it
+        as "read if grading", and `tier --to A` offered it as the cut for an interaction
+        add. A suspect is passed over the way a counted feeder is."""
+        pool = [self._cut("Moonlight Hunt"), self._cut("Vanilla Bear")]
+        sus = {"interaction": {"moonlight hunt"}}
+        pairs = deck.pair_adds_with_cuts([self.ADD_INT], pool, sus)
+        assert pairs[0][1][1] == "Vanilla Bear", pairs
+
+    def test_a_suspect_is_preferred_to_a_COUNTED_feeder_when_nothing_clean_is_left(self):
+        pool = [self._cut("Removal Spell", is_int=True), self._cut("Moonlight Hunt")]
+        sus = {"interaction": {"moonlight hunt"}}
+        pairs = deck.pair_adds_with_cuts([self.ADD_INT], pool, sus)
+        assert pairs[0][1][1] == "Moonlight Hunt", pairs
+
+    def test_a_suspect_on_the_OTHER_axis_is_still_a_fair_cut(self):
+        pool = [self._cut("Maybe Draw")]
+        pairs = deck.pair_adds_with_cuts([self.ADD_INT], pool,
+                                         {"card advantage": {"maybe draw"}})
+        assert pairs[0][1][1] == "Maybe Draw"
+
+    def test_suspects_come_from_the_coverage_audit(self):
+        """A zero-role noncreature spell is an interaction suspect only when its text faces
+        the opponent; a classified card is never one. Moonlight Hunt is classified now, so
+        the zero-role stand-ins are invented texts no role pattern reads."""
+        cards = [(1, "Odd Hunt", "", ""), (1, "Odd Charm", "", ""), (1, "Shock", "", "")]
+        carddata = {
+            "odd hunt": {"type": "Sorcery", "text":
+                         "Pick a creature you don't control. It is hunted until end of turn."},
+            "odd charm": {"type": "Enchantment", "text": "You have no maximum hand size."},
+            "shock": {"type": "Instant", "text": "Shock deals 2 damage to any target."},
+        }
+        assert not deck.classify_roles(carddata["odd hunt"]["text"])
+        sus = deck.uncounted_axis_suspects(cards, carddata)
+        assert "odd hunt" in sus["interaction"]
+        assert "odd charm" not in sus["interaction"]       # faces nobody: not a suspect
+        assert "shock" not in sus["interaction"]           # counted: not a suspect
+
+    def test_own_blink_is_not_an_interaction_under_read(self):
+        """The audit net read "exile target creature you control" as removal, so every
+        blink spell was reported as a missed interaction piece — 11 of 32 roster flags —
+        and the cut guard would have protected them. Verbatim Ephemerate."""
+        cards = [(1, "Ephemerate", "", "")]
+        carddata = {"ephemerate": {"type": "Instant", "text":
+                    "Exile target creature you control, then return it to the battlefield "
+                    "under its owner's control.\nRebound"}}
+        _unc, under, _nd = deck.role_coverage_flags(cards, carddata)
+        assert ("Ephemerate", "interaction") not in under
 
 class TestCmdMove:
     """`move` is the standalone form of `swap --section` (G-77): verbatim relocation,

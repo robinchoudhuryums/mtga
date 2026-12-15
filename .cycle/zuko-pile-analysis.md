@@ -1,3 +1,4 @@
+<!-- status: OPEN deck=108,109 since=2026-11-30 -->
 # Zuko pile — analysis (TEMPORARY working doc)
 
 **Status: IN PROGRESS.** Delete once the swaps land and the findings are folded into deck
@@ -5,7 +6,7 @@
 
 **Source list:** the owner's 2026-11-27 paste (209 distinct cards); 68 are already in deck
 108 or on the `builds/zuko` board, so **141 to evaluate**. Board:
-https://claude.ai/artifact/LqgRVwYXwUiHyvSA5cGTCa (project `builds/zuko`, pile Z).
+(claude.ai board deleted 2026-12-03 at the owner's request; re-render from builds/ to republish) (project `builds/zuko`, pile Z).
 
 **Open question the owner raised:** Fire Lord Zuko vs Celes, Rune Knight as commander.
 Decide at the end of the pile, from counts (rule 8), not mid-batch.
