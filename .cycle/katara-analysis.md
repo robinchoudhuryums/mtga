@@ -1,7 +1,7 @@
-<!-- status: OPEN since=2026-12-15 -->
+<!-- status: AWAITING-OWNER since=2026-12-15 -->
 # Katara (mono-blue Historic Brawl) pile — analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS.** Delete once the deck is drafted and the findings are folded into its
+**Status: ALL BATCHES GRADED — recommended 100 in §5, awaiting the owner's picks.** Delete once the deck is drafted and the findings are folded into its
 `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
 **Source:** the owner's 2026-12-15 paste — commander Katara, Waterbending Master, 40 Islands and
@@ -241,4 +241,37 @@ Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ ma
 | Whirlwind Technique | ◇ | Interaction |
 
 ## 5. Consolidated plan (live)
-(after the batches)
+
+**Recommended 100 (measured on a scratch copy, `deck.py legal` clean for Historic Brawl):**
+Katara + 65 spells + 34 Islands. Three of the spells are modal lands (Umara Wizard // Umara
+Skyfalls, Hydroelectric Specimen // Laboratory, Sea Gate Restoration // Sea Gate, Reborn), so the
+deck has 37 land drops.
+- Floor **A**: interaction 16, card advantage 17 (the A bar at 100 cards is 12 and a sum of 19).
+- Protection 11, tempo 6, average mana value 3.59.
+- 15 of the 16 interaction pieces are instant-speed.
+- Answer reach: creatures 5, counters 11, one sweeper (Hullbreaker Horror's bounce engine).
+  Nothing removes an artifact, enchantment or planeswalker except by counterspell (counters
+  stop them on the stack) or bounce.
+- Mana: 94.6–95% keepable within Brawl's two free sevens. 34 Islands + 3 modal lands land the
+  4th land by turn 4 about 50% of the time.
+
+Adds by role (all ★★★ / ★★ unless noted):
+- **Engine:** Wizard's Staff, Flux Channeler, Teferi, Mage of Zhalfir, High Fae Trickster, Leyline of Anticipation, Valley Floodcaller, Fae Flight, Mithril Coat, Octopus Form, Lost in the Maze, The Blue Spirit, Ojer Pakpatiq, Baral, Tempest Trapper, Omnispell Adept, Lier, Archmage of Runes.
+- **Interaction:** Eaten by Piranhas, Noggle the Mind, Venser, Brazen Borrower, Mana Sculpt, Countersculpt, Ertai's Scorn, It'll Quench Ya!, Glen Elendra Guardian, Glen Elendra's Answer, Katara's Reversal, Confirm Suspicions, Naru Meha, Talion's Throneguard, Wesley Crusher, Harbinger of the Tides, Merfolk Trickster, The Wondrous Wasp, Ty Lee, Horned Loch-Whale, Eddymurk Crab, Out Cold.
+- **Card flow:** Reed Richards, Lyra, Enduring Curiosity, Emeritus of Ideation, Wan Shi Tong (Librarian), Timeline Inquiry, Teferi, Master of Time, Wizard Class (★), Jin-Gitaxias (★), Deduce (★), Accumulate Wisdom (★), Malcolm (★).
+- **Threats:** Triskaidekaphile (alt win), Eluge, Master of Waves, Talrand, Thryx, The Unagi, Stoic Sphinx, Sphinx of Forgotten Lore, Torrential Gearhulk, Hullbreaker Horror, Haughty Djinn.
+
+**Left out of the S pile (15), weakest first:** Dress Down (◇), Dragon Turtle (◇), Naban (◇ — Katara is
+not a Wizard, and only Venser, Naru Meha, Harbinger and Talion's Throneguard among the picks are
+Wizard enter triggers), Faerie Vandal (◇), Academy Loremaster, Kitsa, Faerie Mastermind, Saiba
+Syphoner, Cunning Azurescale, Nightclub Bouncer, Futurist Spellthief, Discover the Formula,
+Curious Homunculus, Geistlight Snare, Chakra Meditation (its draw is a loot without three Lessons).
+Each is a fine card; they lost the last slots to cheaper instant-speed pieces (F4).
+
+**Protect list — the ranking cannot see their value:** Wizard's Staff and Flux Channeler (they
+multiply experience, which no tool reads), Fae Flight, Mithril Coat, Octopus Form and Lost in the
+Maze (Katara's attack safety, F2), and the four flash granters (they turn sorcery-speed cards into
+experience). `cuts` will rank all of these low.
+
+**Craft cost (information only, ownership data is a lower bound):** 30 of the 66 nonbasic cards
+are not in the library (7 mythic, 17 rare, 5 uncommon, 1 common), Katara included.
