@@ -54,10 +54,12 @@ experience, and no attack safety; `cuts`/`screen` read themes, so flash-as-value
 them. Grade from text.
 
 ## 2. Standing error list
-(none yet)
+- Rebound casts (Ojer Pakpatiq) happen in OUR upkeep — they double the spell, not the experience.
+- Bounce, tap-down and freeze are TEMPO (G-25), not floor interaction, however good they are here.
 
 ## 3. Cross-batch observations
 - **Batch 1:** the engine core is not the commander alone — Wizard's Staff (both Katara triggers twice) and Flux Channeler (proliferates experience) multiply it. Katara is NOT a Wizard, so Staff's equip is {3}.
+- **Batch 2:** four FLASH GRANTERS (Teferi, Mage of Zhalfir; High Fae Trickster; Leyline of Anticipation; Valley Floodcaller) turn sorcery-speed cards into experience, so a card failing F1 is not dead — it is gated on a granter. Fae Flight is the attack-safety piece F2 asked for. Two MDFC lands (Umara Skyfalls, Hydroelectric Laboratory) fill land slots.
 
 ## 4. Running verdicts
 Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ marginal · ✗ out
@@ -96,6 +98,41 @@ Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ ma
 | Archmage of Runes | ★★ | Engine |
 | Docent of Perfection // Final Iteration | ◇ | Wizards |
 | Emeritus of Ideation | ★★ | Card flow |
+
+### Batch 2 (cards 31–60)
+
+| Card | Verdict | Group |
+|---|---|---|
+| Umara Wizard // Umara Skyfalls | ★ | Lands |
+| Pol Jamaar, Illusionist | △ | Off-plan |
+| Ruric Thar, Biomagus | ◇ | Threats |
+| Cyclone Summoner | ◇ | Interaction |
+| Surtland Elementalist | △ | Off-plan |
+| Chakra Meditation | ★ | Card flow |
+| Ojer Pakpatiq, Deepest Epoch | ★★ | Engine |
+| Teferi, Mage of Zhalfir | ★★★ | Engine |
+| Fae Flight | ★★★ | Engine |
+| Faerie Mastermind | ★ | Card flow |
+| Faerie Vandal | ◇ | Threats |
+| Galathul Galecaller // Corvid Squall | △ | Off-plan |
+| Harbinger of the Tides | ★★ | Interaction |
+| Malcolm, Alluring Scoundrel | ★ | Card flow |
+| Merfolk Trickster | ★★ | Interaction |
+| Noggle the Mind | ★★★ | Interaction |
+| The Wondrous Wasp | ★★ | Interaction |
+| Brazen Borrower // Petty Theft | ★★★ | Interaction |
+| Dragon Turtle | ◇ | Interaction |
+| Futurist Spellthief | ★ | Card flow |
+| Hydroelectric Specimen // Hydroelectric Laboratory | ★★ | Lands |
+| Ty Lee, Chi Blocker | ★★ | Interaction |
+| Valley Floodcaller | ★★★ | Engine |
+| Enduring Curiosity | ★★ | Card flow |
+| High Fae Trickster | ★★★ | Engine |
+| Leyline of Anticipation | ★★★ | Engine |
+| Nightclub Bouncer | ★ | Interaction |
+| Stoic Sphinx | ★★ | Threats |
+| Saiba Syphoner | ★ | Card flow |
+| Sphinx of Forgotten Lore | ★★ | Threats |
 
 ## 5. Consolidated plan (live)
 (after the batches)

@@ -177,152 +177,152 @@
   },
   {
    "name": "Umara Wizard // Umara Skyfalls",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Pol Jamaar, Illusionist",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ruric Thar, Biomagus",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Cyclone Summoner",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Surtland Elementalist",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Chakra Meditation",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Teferi, Mage of Zhalfir",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Fae Flight",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Faerie Mastermind",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Faerie Vandal",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Galathul Galecaller // Corvid Squall",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Harbinger of the Tides",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Malcolm, Alluring Scoundrel",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Merfolk Trickster",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Noggle the Mind",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Wondrous Wasp",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Brazen Borrower // Petty Theft",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Dragon Turtle",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Futurist Spellthief",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hydroelectric Specimen // Hydroelectric Laboratory",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ty Lee, Chi Blocker",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Valley Floodcaller",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Enduring Curiosity",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "High Fae Trickster",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Leyline of Anticipation",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Nightclub Bouncer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Stoic Sphinx",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Saiba Syphoner",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sphinx of Forgotten Lore",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
@@ -976,6 +976,216 @@
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
+  },
+  "Umara Wizard // Umara Skyfalls": {
+   "group": "Lands",
+   "text": "A modal land: an Island-equivalent that enters tapped when you need a land, a 5-mana Wizard late. Costs a land slot, not a spell slot.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Pol Jamaar, Illusionist": {
+   "group": "Off-plan",
+   "text": "6 mana for a draw per creature of one type; this pile's creatures share no type deeply enough (Wizards are the best case, and it is sorcery-speed).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Ruric Thar, Biomagus": {
+   "group": "Threats",
+   "text": "A 6-mana 4/6 flyer with double prowess; a real body, but sorcery-speed at 6 against F4. Bench if the top end is thin.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Cyclone Summoner": {
+   "group": "Interaction",
+   "text": "A 7-mana one-sided wipe for a Wizard deck; Katara is not a Wizard, so it bounces her too (and every flash creature this deck runs). Too expensive for F4.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Surtland Elementalist": {
+   "group": "Off-plan",
+   "text": "7 mana (9 without a Giant) for an 8/8 that casts a free instant on attack — sorcery-speed top end the deck cannot afford.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Chakra Meditation": {
+   "group": "Card flow",
+   "text": "Returns an instant on entry and draws on every instant (discarding unless three Lessons are in the graveyard). Sorcery-speed, but a steady draw engine (F5).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
+   "group": "Engine",
+   "text": "Every instant cast from hand gains rebound — each counterspell or bounce is cast twice. The rebound cast is in OUR upkeep, so only the first cast gives experience. Returns as a land when it dies.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Teferi, Mage of Zhalfir": {
+   "group": "Engine",
+   "text": "Every creature card gains flash — the whole creature suite becomes experience (F1) — and opponents can only cast at sorcery speed, so nothing kills Katara mid-combat or answers our end-step plays.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Fae Flight": {
+   "group": "Engine",
+   "text": "Flash aura that gives Katara flying (+1/+0) and hexproof that turn: her attacks become safe for the rest of the game (F2), cast on their turn for experience.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Faerie Mastermind": {
+   "group": "Card flow",
+   "text": "Flash 2/1 flyer; the opponent-second-draw trigger rarely fires 1v1, but {3}{U} is a symmetric draw at instant speed.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Faerie Vandal": {
+   "group": "Threats",
+   "text": "Flash 1/2 flyer that grows on our second draw each turn — Katara's attack draws feed it.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Galathul Galecaller // Corvid Squall": {
+   "group": "Off-plan",
+   "text": "Flash 2-mana flyer whose prepared half conjures a Storm Crow at sorcery speed — low impact.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Harbinger of the Tides": {
+   "group": "Interaction",
+   "text": "With the flash cost it bounces an attacking (tapped) creature mid-combat; a Wizard enter trigger for Naban. Bounce is tempo, not floor interaction (F3).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Malcolm, Alluring Scoundrel": {
+   "group": "Card flow",
+   "text": "Flash 2/1 flyer that loots on combat damage; cheap instant-speed play (F4).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Merfolk Trickster": {
+   "group": "Interaction",
+   "text": "{U}{U} flash: taps a creature and blanks its abilities — stops an attacker on their turn or a blocker in front of Katara.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Noggle the Mind": {
+   "group": "Interaction",
+   "text": "Flash aura that turns a creature into a vanilla 1/1 — Eaten by Piranhas' twin, the cheapest real answer here.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "The Wondrous Wasp": {
+   "group": "Interaction",
+   "text": "Flash 2/1 flyer that taps a creature and blanks its abilities while the Wasp lives — removal-shaped, at instant speed.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Brazen Borrower // Petty Theft": {
+   "group": "Interaction",
+   "text": "Two instant-speed casts in one card: Petty Theft bounces any nonland permanent, then the 3/1 flash flyer — two experience counters.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Dragon Turtle": {
+   "group": "Interaction",
+   "text": "Flash 3/5 that freezes a creature for a turn cycle; a sturdy blocker, but tempo only.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Futurist Spellthief": {
+   "group": "Card flow",
+   "text": "Flash 3/2 that copies any spell on the stack into our hand — the opponent's bomb included.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Hydroelectric Specimen // Hydroelectric Laboratory": {
+   "group": "Lands",
+   "text": "A land that enters untapped for 3 life, or a flash creature that redirects a single-target spell (protects Katara). Costs a land slot.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Ty Lee, Chi Blocker": {
+   "group": "Interaction",
+   "text": "Flash 2/1 that locks a creature tapped while she stays — removal-shaped and cheap.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Valley Floodcaller": {
+   "group": "Engine",
+   "text": "Every noncreature spell gains flash, so sorceries and artifacts become experience too (F1); its own flash makes it castable at the end of their turn.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Enduring Curiosity": {
+   "group": "Card flow",
+   "text": "Flash 4/3 that draws whenever a creature connects, and comes back as an enchantment — Katara and the flyers feed it.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "High Fae Trickster": {
+   "group": "Engine",
+   "text": "Flash 4/2 flyer that gives EVERY spell flash — the single card that turns the whole deck into experience (F1).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Leyline of Anticipation": {
+   "group": "Engine",
+   "text": "Every spell gains flash; free from the opening hand. The Trickster's twin without a body to kill.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Nightclub Bouncer": {
+   "group": "Interaction",
+   "text": "Flash bounce with a perpetual {2} tax on the returned card — tempo, not floor interaction.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Stoic Sphinx": {
+   "group": "Threats",
+   "text": "Flash 5/3 flyer, hexproof on turns we have not cast a spell — an instant-speed threat that dodges sorcery-speed removal.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Saiba Syphoner": {
+   "group": "Card flow",
+   "text": "Flash regrowth for an instant; cheaper with no instants in hand.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Sphinx of Forgotten Lore": {
+   "group": "Threats",
+   "text": "Flash 3/3 flyer that gives an instant flashback each attack — a threat and card advantage in one.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
   }
  },
  "snapshots": {
@@ -1161,6 +1371,186 @@
    }
   },
   "Emeritus of Ideation": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Umara Wizard // Umara Skyfalls": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Pol Jamaar, Illusionist": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Ruric Thar, Biomagus": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Cyclone Summoner": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Surtland Elementalist": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Chakra Meditation": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Teferi, Mage of Zhalfir": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Fae Flight": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Faerie Mastermind": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Faerie Vandal": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Galathul Galecaller // Corvid Squall": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Harbinger of the Tides": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Malcolm, Alluring Scoundrel": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Merfolk Trickster": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Noggle the Mind": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "The Wondrous Wasp": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Brazen Borrower // Petty Theft": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Dragon Turtle": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Futurist Spellthief": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Hydroelectric Specimen // Hydroelectric Laboratory": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Ty Lee, Chi Blocker": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Valley Floodcaller": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Enduring Curiosity": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "High Fae Trickster": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Leyline of Anticipation": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Nightclub Bouncer": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Stoic Sphinx": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Saiba Syphoner": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Sphinx of Forgotten Lore": {
    "S": {
     "m": "★★",
     "graded_at": "cd1036a7f77b"
