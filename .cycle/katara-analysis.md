@@ -305,3 +305,30 @@ copy, 10 swaps (all ten adds are owned or in the pile):
 
 **Craft cost (information only, ownership data is a lower bound):** 30 of the 66 nonbasic cards
 are not in the library (7 mythic, 17 rare, 5 uncommon, 1 common), Katara included.
+
+## 6. Tune proposals for deck 120 (2026-12-15, proposed — not applied)
+
+Measured on a scratch copy (`deck.py tier/stats/targets` on the package below). All eight
+swaps use owned cards. Result: legal, floor A, interaction 15 (16 real: Sudden Setback's
+"puts it on their choice of the top or bottom" is not counted, nor is Mindbreak Trap),
+card advantage 16, instants and sorceries 18 (unchanged), avg MV 3.39; answers now reach
+artifacts and enchantments, with one permanent exile.
+- Katara's Reversal → Sudden Setback (spell OR nonland permanent, instant).
+- Ertai's Scorn → Cryptic Command (counter + bounce a permanent / tap their team / draw).
+- Mana Sculpt → Zuko's Exile (colorless instant exile of an artifact, creature or
+  enchantment; a third Lesson, so Accumulate Wisdom's gate is met).
+- Omnispell Adept → Arcane Signet (ramp; the Adept is a 5-mana body that does nothing the
+  turn it lands).
+- Merfolk Trickster → Tishana's Tidebinder (counters an activated or triggered ability and
+  the source loses its abilities: planeswalkers, artifacts).
+- Wan Shi Tong, Librarian → Brineborn Cutthroat (grows on every spell cast on their turn —
+  Katara's own trigger on a 2-drop; Flux Channeler proliferates it).
+- Island → Otawara, Soaring City (channel bounces an artifact, creature, enchantment or
+  planeswalker); Island → Agna Qel'a (untapped with a basic; {2}{U} loot is a draw on
+  their turn for the second-draw payoffs).
+Measured and REJECTED: a version that also cut Deduce, Out Cold and It'll Quench Ya! for
+Bender's Waterskin and Shark Typhoon dropped instants+sorceries 18 → 14 and card advantage
+17 → 14. Shark Typhoon's cycling is not a cast, so it gives no experience.
+Craft and spice options are listed in the chat answer of the same date: Teferi's Ageless
+Insight, Spectral Adversary, Snapcaster Mage, Memory Deluge, Sink into Stupor, Mystic
+Sanctuary, Minamo, Psychic Corrosion, Alrund's Epiphany (owned), Laboratory Maniac (owned).
