@@ -60,6 +60,7 @@ them. Grade from text.
 ## 3. Cross-batch observations
 - **Batch 1:** the engine core is not the commander alone — Wizard's Staff (both Katara triggers twice) and Flux Channeler (proliferates experience) multiply it. Katara is NOT a Wizard, so Staff's equip is {3}.
 - **Batch 2:** four FLASH GRANTERS (Teferi, Mage of Zhalfir; High Fae Trickster; Leyline of Anticipation; Valley Floodcaller) turn sorcery-speed cards into experience, so a card failing F1 is not dead — it is gated on a granter. Fae Flight is the attack-safety piece F2 asked for. Two MDFC lands (Umara Skyfalls, Hydroelectric Laboratory) fill land slots.
+- **Batch 3:** Katara's protection package is real: Mithril Coat (indestructible), Fae Flight (flying + hexproof), Lost in the Maze (hexproof while tapped), Wesley (unblockable). The top end is flash too (Hullbreaker, Unagi, Thryx) — the 5+ slots can be instant-speed.
 
 ## 4. Running verdicts
 Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ marginal · ✗ out
@@ -133,6 +134,41 @@ Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ ma
 | Stoic Sphinx | ★★ | Threats |
 | Saiba Syphoner | ★ | Card flow |
 | Sphinx of Forgotten Lore | ★★ | Threats |
+
+### Batch 3 (cards 61–90)
+
+| Card | Verdict | Group |
+|---|---|---|
+| Talion's Throneguard | ★★ | Interaction |
+| The Blue Spirit | ★★ | Engine |
+| Wesley Crusher, Starfleet Cadet | ★★ | Interaction |
+| Sentinel of the Pearl Trident | ◇ | Interaction |
+| Thryx, the Sudden Storm | ★★ | Threats |
+| The Unagi of Kyoshi Island | ★★ | Threats |
+| Cunning Azurescale | ★ | Card flow |
+| Horned Loch-Whale // Lagoon Breach | ★★ | Interaction |
+| Silver Surfer, Cosmic Voyager | ◇ | Threats |
+| The Lord of the Eagles | ◇ | Threats |
+| Jin-Gitaxias, Core Augur | △ | Off-plan |
+| Serpent of the Pass | ◇ | Off-plan |
+| Hullbreaker Horror | ★★ | Threats |
+| Eddymurk Crab | ★★ | Interaction |
+| Wan Shi Tong, Librarian | ★★ | Card flow |
+| Lost in the Maze | ★★ | Engine |
+| Sting, Bilbo's Sword | ◇ | Off-plan |
+| Mithril Coat | ★★★ | Engine |
+| The Black Arrow | △ | Off-plan |
+| Timeline Inquiry | ★★ | Card flow |
+| Precognition Field | ◇ | Card flow |
+| Teferi, Master of Time | ★★ | Card flow |
+| Bilbo, Thief in the Night | ◇ | Card flow |
+| Samut, Tyrant of Naktamun | ◇ | Interaction |
+| Curious Homunculus // Voracious Reader | ★ | Engine |
+| Glamdring, Foe-hammer // Gleam of Death | ◇ | Off-plan |
+| Ertai's Scorn | ★★ | Interaction |
+| Case of the Ransacked Lab | ◇ | Card flow |
+| Haughty Djinn | ★★ | Threats |
+| Scotty, Miracle Worker | ◇ | Card flow |
 
 ## 5. Consolidated plan (live)
 (after the batches)

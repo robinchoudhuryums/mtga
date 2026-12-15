@@ -327,152 +327,152 @@
   },
   {
    "name": "Talion's Throneguard",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Blue Spirit",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Wesley Crusher, Starfleet Cadet",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sentinel of the Pearl Trident",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Thryx, the Sudden Storm",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Unagi of Kyoshi Island",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Cunning Azurescale",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Horned Loch-Whale // Lagoon Breach",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Silver Surfer, Cosmic Voyager",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "The Lord of the Eagles",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Jin-Gitaxias, Core Augur",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Serpent of the Pass",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Hullbreaker Horror",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Eddymurk Crab",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Wan Shi Tong, Librarian",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Lost in the Maze",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sting, Bilbo's Sword",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Mithril Coat",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Black Arrow",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Timeline Inquiry",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Precognition Field",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Teferi, Master of Time",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Bilbo, Thief in the Night",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Samut, Tyrant of Naktamun",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Curious Homunculus // Voracious Reader",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Glamdring, Foe-hammer // Gleam of Death",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ertai's Scorn",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Case of the Ransacked Lab",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Haughty Djinn",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Scotty, Miracle Worker",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
@@ -1186,6 +1186,216 @@
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
+  },
+  "Talion's Throneguard": {
+   "group": "Interaction",
+   "text": "Flash 4/2 flyer that bounces a spell or nonland permanent — a counterspell on a body (the spell goes back to hand), +1 experience.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "The Blue Spirit": {
+   "group": "Engine",
+   "text": "The first creature each turn has flash, and any nontoken creature entering during combat draws a card — flash blockers on their turn draw and give experience.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Wesley Crusher, Starfleet Cadet": {
+   "group": "Interaction",
+   "text": "Flash, two modes: a soft counter, a cheap bounce, \"can't be blocked\" for Katara, or a loot — flexible at instant speed.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Sentinel of the Pearl Trident": {
+   "group": "Interaction",
+   "text": "Flash blink of a historic permanent (Katara is legendary) to dodge removal; experience survives the blink. Narrow at 5 mana.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Thryx, the Sudden Storm": {
+   "group": "Threats",
+   "text": "Flash 4/5 flyer; makes the 5+ spells cheaper and uncounterable. An instant-speed finisher.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "The Unagi of Kyoshi Island": {
+   "group": "Threats",
+   "text": "Flash 5/5 with a 4-mana waterbend ward; draws two whenever the opponent draws a second card. A sticky instant-speed threat.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Cunning Azurescale": {
+   "group": "Card flow",
+   "text": "Two instant-speed casts: the Omen seeks a card for {1}{U}, the 6-mana flash dragon seeks two. Late-game card advantage.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Horned Loch-Whale // Lagoon Breach": {
+   "group": "Interaction",
+   "text": "Lagoon Breach tucks an attacking creature for {1}{U} — real removal on their turn — then a ward-2 flash body later.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Silver Surfer, Cosmic Voyager": {
+   "group": "Threats",
+   "text": "6-mana flash 5/5 flyer that blinks our permanents (protection, re-uses enter triggers). Heavy for F4.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "The Lord of the Eagles": {
+   "group": "Threats",
+   "text": "A flash 8/8 flyer that gets cheaper with flying power on board — only with a wide flyer board.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Jin-Gitaxias, Core Augur": {
+   "group": "Off-plan",
+   "text": "10 mana. Even flashed in, it is a late-game luxury the curve cannot carry.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Serpent of the Pass": {
+   "group": "Off-plan",
+   "text": "Cheap only with a full graveyard of noncreature cards and flash only with three Lessons; the deck does not build either reliably.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Hullbreaker Horror": {
+   "group": "Threats",
+   "text": "7-mana flash, uncounterable; every later spell bounces a spell or permanent — the lock that ends games.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Eddymurk Crab": {
+   "group": "Interaction",
+   "text": "Usually 3–4 mana once instants fill the graveyard; flash, taps two creatures (a safe Katara attack next turn).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Wan Shi Tong, Librarian": {
+   "group": "Card flow",
+   "text": "Flash X flyer that draws half X — scales from a 2-drop to a late card engine, always at instant speed.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Lost in the Maze": {
+   "group": "Engine",
+   "text": "Flash X: taps and stuns X creatures, and our TAPPED creatures have hexproof — an attacking Katara cannot be targeted.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Sting, Bilbo's Sword": {
+   "group": "Off-plan",
+   "text": "Flash equipment that hones to the opponent's creature count; the attach is a one-shot.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Mithril Coat": {
+   "group": "Engine",
+   "text": "Flash, attaches to a legendary — Katara — and makes her indestructible: she survives every combat (F2).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "The Black Arrow": {
+   "group": "Off-plan",
+   "text": "1 damage at flash speed and a +1/+1 reach equip; small.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Timeline Inquiry": {
+   "group": "Card flow",
+   "text": "Instant draw three (no discard with teamwork) — card advantage and experience on their end step.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Precognition Field": {
+   "group": "Card flow",
+   "text": "Casts instants off the top; sorcery-speed 4-drop that competes with cheaper engines.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Teferi, Master of Time": {
+   "group": "Card flow",
+   "text": "Loyalty abilities at instant speed on every turn: two loots a turn cycle and a phase-out. Activations are not casts, so no experience.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Bilbo, Thief in the Night": {
+   "group": "Card flow",
+   "text": "Recasts an instant from the graveyard on attack; a second attacker the deck does not need.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Samut, Tyrant of Naktamun": {
+   "group": "Interaction",
+   "text": "Split second on our instants wins counter wars; narrow in practice.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Curious Homunculus // Voracious Reader": {
+   "group": "Engine",
+   "text": "A 2-drop that makes instant mana, then becomes a cost reducer (F4).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "group": "Off-plan",
+   "text": "A cost reducer by equipped power plus a mill-for-instants Adventure; awkward here.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Ertai's Scorn": {
+   "group": "Interaction",
+   "text": "Hard counter for {1}{U}{U}, cheaper after they cast two spells.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Case of the Ransacked Lab": {
+   "group": "Card flow",
+   "text": "Instants cost {1} less; solving needs four instants in one turn, rare at instant speed.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Haughty Djinn": {
+   "group": "Threats",
+   "text": "Cost reducer and a flyer whose power is the instants in our graveyard — a cheap threat that grows.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Scotty, Miracle Worker": {
+   "group": "Card flow",
+   "text": "Recasts graveyard instants in our main phase by bouncing a creature — sorcery-speed, no experience.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
   }
  },
  "snapshots": {
@@ -1553,6 +1763,186 @@
   "Sphinx of Forgotten Lore": {
    "S": {
     "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Talion's Throneguard": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "The Blue Spirit": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Wesley Crusher, Starfleet Cadet": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Sentinel of the Pearl Trident": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Thryx, the Sudden Storm": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "The Unagi of Kyoshi Island": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Cunning Azurescale": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Horned Loch-Whale // Lagoon Breach": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Silver Surfer, Cosmic Voyager": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "The Lord of the Eagles": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Jin-Gitaxias, Core Augur": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Serpent of the Pass": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Hullbreaker Horror": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Eddymurk Crab": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Wan Shi Tong, Librarian": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Lost in the Maze": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Sting, Bilbo's Sword": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Mithril Coat": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "The Black Arrow": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Timeline Inquiry": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Precognition Field": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Teferi, Master of Time": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Bilbo, Thief in the Night": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Samut, Tyrant of Naktamun": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Curious Homunculus // Voracious Reader": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Ertai's Scorn": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Case of the Ransacked Lab": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Haughty Djinn": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Scotty, Miracle Worker": {
+   "S": {
+    "m": "◇",
     "graded_at": "cd1036a7f77b"
    }
   }
