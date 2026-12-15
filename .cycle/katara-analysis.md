@@ -332,3 +332,16 @@ Bender's Waterskin and Shark Typhoon dropped instants+sorceries 18 → 14 and ca
 Craft and spice options are listed in the chat answer of the same date: Teferi's Ageless
 Insight, Spectral Adversary, Snapcaster Mage, Memory Deluge, Sink into Stupor, Mystic
 Sanctuary, Minamo, Psychic Corrosion, Alrund's Epiphany (owned), Laboratory Maniac (owned).
+
+## 7. Krang question (2026-12-15)
+
+Krang doubles only triggered abilities caused by drawing. In deck 120 that is four cards (Wizard
+Class level 3, Faerie Vandal, Homunculus Horde, Ominous Seas) plus Krang's own counter. It does
+NOT double Katara (cast trigger), Lyra (end-step check), Reed Richards or Teferi's Ageless Insight
+(replacement effects), or the cast payoffs (Talrand, Archmage of Runes, Brineborn Cutthroat).
+`deck.py screen` reports "35 feeders" because `doubler_restriction` does not parse "If a player
+drawing a card causes a triggered ability…" — it counts every trigger in the deck. Tool gap, not
+fixed here. Owner marks at this point: adds Sudden Setback, Cryptic Command, Zuko's Exile,
+Tishana's Tidebinder, Brineborn Cutthroat (unpaired), Otawara, Agna Qel'a; cuts Katara's
+Reversal, Ertai's Scorn, Mana Sculpt, Merfolk Trickster. Arcane Signet ↔ Omnispell Adept and the
+Wan Shi Tong cut were dismissed.
