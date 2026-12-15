@@ -367,3 +367,24 @@ Water; Data, Exploring Humanity; Thryx; Ultimecia; Nadir Kraken). Measured: lega
 interaction 13 (one above the bar; Sudden Setback uncounted), card advantage 17,
 instants+sorceries 15, Accumulate Wisdom keeps three Lessons. Replied on the board to the
 Glamdring and Choice of Fortunes notes.
+
+## 9. Recommended swap package for deck 120 (2026-12-15, proposed — not applied)
+
+17 swaps, previewed with `deck.py swap 120 --package` (legal) and measured on a scratch copy:
+floor A, interaction 15 (16 real — Sudden Setback uncounted), card advantage 17,
+instants+sorceries 17 (Talrand and Lyra both "free"), avg MV 3.44, 92.0% keepable in two sevens,
+land drops unchanged at 37 (30 Islands + Agna Qel'a + Otawara + five modal lands), opponent-turn
+castable share 64% → 57% (the cost of the draw-payoff creatures; Teferi, Mage of Zhalfir and The
+Blue Spirit recover it).
+Answers: Katara's Reversal → Sudden Setback; Ertai's Scorn → Cryptic Command; Mana Sculpt →
+Zuko's Exile; Merfolk Trickster → Tishana's Tidebinder; Island → Sink into Stupor (craft);
+Island → Jwari Disruption. Krang package: Countersculpt → Krang; Eddymurk Crab → Psychosis
+Crawler; Jin-Gitaxias → Thopter Fabricator; Deduce → Emrakul's Messenger; Mindbreak Trap →
+Teferi's Ageless Insight. Engine/flash: Harbinger of the Tides → Brineborn Cutthroat; Haughty
+Djinn → Thryx. Ramp/hand: Saiba Syphoner → Tempest Trapper; Divergent Equation → Choice of
+Fortunes. Lands: Island → Otawara; Island → Agna Qel'a.
+Owner-marked adds left out: Nadir Kraken, Ultimecia, Data (both), The Watcher in the Water,
+Mindsplice Apparatus, Mocking Sprite, Teferi Temporal Pilgrim, Blue Marvel, Baxter, Kid Loki,
+Daughter of the Deep, Chasm Skulker, Archmage's Newt, Bilbo, Excogitator Sphinx. Their add
+marks must be cleared on the board when the package is applied, or `builder.py apply` reads
+them as unpaired adds.
