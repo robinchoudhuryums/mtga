@@ -287,6 +287,19 @@ copy, 10 swaps (all ten adds are owned or in the pile):
 - Result: legal; floor still A; interaction 16 (15 at instant speed), card advantage 17;
   instants+sorceries 13 → 19 (`targets` now reads every spell payoff as met); avg MV 3.59 → 3.36.
   Costs: protection 11 → 7, board power 117 → 88, keepable 93.9% within two sevens.
+- **Revision 2 (owner re-raised Malcolm, The Blue Spirit and Horned Loch-Whale, and asked for draw
+  payoffs).** All three come back. Lagoon Breach is a cheap instant answer plus a second opponent-turn
+  cast from exile, and The Blue Spirit flashes in the 15 creatures without flash, most of them the
+  payoffs; cutting both was an error. Malcolm (flash) replaces Kitsa (no flash). Draw payoffs were
+  under-weighted: Katara draws on every attack, so "second draw each turn" and "whenever you draw"
+  cards fire every turn. Six swaps on top of the version above:
+  Syncopate → Horned Loch-Whale; Kitsa → Malcolm; Teferi, Master of Time → The Blue Spirit;
+  Emeritus of Ideation → Ominous Seas; Tempest Trapper → Homunculus Horde;
+  Mindsplice Apparatus → Faerie Vandal. Measured: legal, floor A, interaction 15, card advantage 17,
+  18 instants and sorceries, avg MV 3.38, protection 6, board power 98, 93.9% keepable within two
+  sevens. Draw payoffs now: Lyra, Reed Richards, Wizard Class level 3, Triskaidekaphile,
+  Jin-Gitaxias, Ominous Seas, Homunculus Horde, Faerie Vandal. Bench: Teferi, Temporal Pilgrim and
+  Mischievous Mystic (owned), Kitsa.
 - Chakra Meditation and Curious Homunculus stay out even here: Chakra loots without three Lessons
   (the list runs one), and the Homunculus needs three instants/sorceries in the yard to flip.
 

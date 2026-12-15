@@ -502,7 +502,7 @@
   },
   {
    "name": "Mindsplice Apparatus",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -764,6 +764,51 @@
    "name": "Whirlwind Technique",
    "pile": "N",
    "src": "added"
+  },
+  {
+   "name": "Counterspell",
+   "pile": "S",
+   "src": "collection (added 2026-12-15)"
+  },
+  {
+   "name": "Three Steps Ahead",
+   "pile": "S",
+   "src": "collection (added 2026-12-15)"
+  },
+  {
+   "name": "Syncopate",
+   "pile": "S",
+   "src": "collection (added 2026-12-15)"
+  },
+  {
+   "name": "Think Twice",
+   "pile": "S",
+   "src": "collection (added 2026-12-15)"
+  },
+  {
+   "name": "Divergent Equation",
+   "pile": "S",
+   "src": "collection (added 2026-12-15)"
+  },
+  {
+   "name": "Ominous Seas",
+   "pile": "S",
+   "src": "collection (added 2026-12-15)"
+  },
+  {
+   "name": "Homunculus Horde",
+   "pile": "S",
+   "src": "collection (added 2026-12-15)"
+  },
+  {
+   "name": "Teferi, Temporal Pilgrim",
+   "pile": "S",
+   "src": "collection (added 2026-12-15)"
+  },
+  {
+   "name": "Mischievous Mystic",
+   "pile": "S",
+   "src": "collection (added 2026-12-15)"
   }
  ],
  "reasons": {
@@ -811,7 +856,7 @@
   },
   "Kitsa, Otterball Elite": {
    "group": "Card flow",
-   "text": "A 2-mana looter that copies an instant once its power is 3 (prowess on their turn). The copy is not cast, so no extra experience.",
+   "text": "Lost the 2-mana looter slot to Malcolm, which has flash. Kitsa copies a spell only at power 3 (two noncreature spells cast that turn) plus {2}. First back if the deck wants a copy effect.",
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
@@ -972,7 +1017,7 @@
   },
   "Emeritus of Ideation": {
    "group": "Card flow",
-   "text": "A 5-mana ward-2 flyer whose prepared instant half (target player draws three) can be cast on their turn — card advantage plus experience, then re-prepared by attacking.",
+   "text": "Out of the spell-forward version: a 5-mana body cast at sorcery speed. Its prepared draw-three is good; the slot went to cheaper opponent-turn casts.",
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
@@ -1048,8 +1093,8 @@
    }
   },
   "Faerie Vandal": {
-   "group": "Threats",
-   "text": "Flash 1/2 flyer that grows on our second draw each turn — Katara's attack draws feed it.",
+   "group": "Draw payoff",
+   "text": "Re-graded up for the draw plan: grows every turn you draw a second card, which is every Katara attack, and as a flash 2-drop it is an early experience counter.",
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
@@ -1070,7 +1115,7 @@
   },
   "Malcolm, Alluring Scoundrel": {
    "group": "Card flow",
-   "text": "Flash 2/1 flyer that loots on combat damage; cheap instant-speed play (F4).",
+   "text": "Back in over Kitsa. Both are 2-mana looters, but Malcolm has flash: a turn-2 opponent-turn cast gives the earliest experience counter, which is worth the most because it adds a card to every later Katara attack. It flies, so the loot lands, and each loot is a draw for the second-draw payoffs. Discards feed Lier and Haughty Djinn.",
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
@@ -1175,7 +1220,7 @@
   },
   "Saiba Syphoner": {
    "group": "Card flow",
-   "text": "Flash regrowth for an instant; cheaper with no instants in hand.",
+   "text": "In the spell-forward version (18 instants and sorceries): flash regrowth of a counterspell or draw spell, so a replay and an experience counter in one card. It usually costs 4, since the deck rarely holds no instants.",
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
@@ -1196,7 +1241,7 @@
   },
   "The Blue Spirit": {
    "group": "Engine",
-   "text": "The first creature each turn has flash, and any nontoken creature entering during combat draws a card — flash blockers on their turn draw and give experience.",
+   "text": "Re-graded up. The spell-forward list runs 15 creatures without flash, most of them the payoffs (Talrand, Baral, Archmage of Runes, Lier, Lyra, Reed Richards, Haughty Djinn, Homunculus Horde). The Blue Spirit makes the first of them each turn an opponent-turn cast, which gives experience and lets you hold counter mana up, then cast the creature at their end step if the mana went unused. A creature flashed in during combat also draws a card.",
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
@@ -1238,7 +1283,7 @@
   },
   "Horned Loch-Whale // Lagoon Breach": {
    "group": "Interaction",
-   "text": "Lagoon Breach tucks an attacking creature for {1}{U} — real removal on their turn — then a ward-2 flash body later.",
+   "text": "Re-graded up (spell-forward version). Lagoon Breach is a {1}{U} instant cast on their turn: experience, an instant for Talrand, Baral and Archmage of Runes, and an answer to an attacker (its owner chooses top or bottom, so on top it costs them their next draw). The whale is then a second opponent-turn cast from exile. Adventure cards go to exile, so it is not graveyard fuel for Lier or Haughty Djinn.",
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
@@ -1335,8 +1380,8 @@
    }
   },
   "Teferi, Master of Time": {
-   "group": "Card flow",
-   "text": "Loyalty abilities at instant speed on every turn: two loots a turn cycle and a phase-out. Activations are not casts, so no experience.",
+   "group": "Interaction",
+   "text": "Out of the spell-forward version: its loyalty abilities can be used on their turn but are not casts, so it never gives experience. The phase-out is the reason to bring it back.",
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
@@ -1406,7 +1451,7 @@
   },
   "Tempest Trapper": {
    "group": "Engine",
-   "text": "Taps for two mana for instants (F4: two spells on their turn), and a third spell in a turn hits a free card off the top.",
+   "text": "Out of the spell-forward version: its mana only casts instants and sorceries, and four cost reducers (Baral, Archmage of Runes, Eluge, Case of the Ransacked Lab) already do that job.",
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
@@ -1434,7 +1479,7 @@
   },
   "Mindsplice Apparatus": {
    "group": "Engine",
-   "text": "Flash artifact that grows a cost reduction each upkeep; slow to matter.",
+   "text": "Flash artifact whose discount grows each upkeep. Dropped from the spell-forward version for the draw payoffs: the four other discounts are enough.",
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
@@ -1802,6 +1847,69 @@
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
+  },
+  "Counterspell": {
+   "group": "Interaction",
+   "text": "From the collection. {U}{U} hard counter: the cheapest unconditional answer, cast on their turn.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Three Steps Ahead": {
+   "group": "Interaction",
+   "text": "From the collection. Spree instant: counter a spell, copy a creature or artifact, or draw two and discard one, in any combination, so it is never dead.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Syncopate": {
+   "group": "Interaction",
+   "text": "From the collection. An X soft counter; the weakest counter of the spell-forward adds, cut for Lagoon Breach.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Think Twice": {
+   "group": "Card flow",
+   "text": "From the collection. An instant draw with flashback: two opponent-turn casts and a graveyard replay in one card.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Divergent Equation": {
+   "group": "Card flow",
+   "text": "From the collection. Returns X instants or sorceries from the graveyard to hand, the replay plan in one card. Late in the game it brings back two or three counterspells.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Ominous Seas": {
+   "group": "Draw payoff",
+   "text": "From the collection. A counter for every card drawn, and eight become an 8/8. Katara with four experience plus the draw step is five draws a turn, so a Kraken roughly every other turn. Cycles when drawn late.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Homunculus Horde": {
+   "group": "Draw payoff",
+   "text": "From the collection. Copies itself whenever you draw your second card in a turn, and every copy triggers too, so the count doubles each turn Katara attacks. A 4-drop cast at sorcery speed; The Blue Spirit can flash it.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Teferi, Temporal Pilgrim": {
+   "group": "Draw payoff",
+   "text": "From the collection, bench. Gains loyalty for every card drawn and makes Spirits that grow per draw. 5 mana, sorcery speed.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Mischievous Mystic": {
+   "group": "Draw payoff",
+   "text": "From the collection, bench. A 2-mana flyer that makes a flying Faerie each turn you draw two cards. A Wizard.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
   }
  },
  "snapshots": {
@@ -1988,7 +2096,7 @@
   },
   "Emeritus of Ideation": {
    "S": {
-    "m": "★★",
+    "m": "◇",
     "graded_at": "cd1036a7f77b"
    }
   },
@@ -2054,7 +2162,7 @@
   },
   "Faerie Vandal": {
    "S": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "cd1036a7f77b"
    }
   },
@@ -2072,7 +2180,7 @@
   },
   "Malcolm, Alluring Scoundrel": {
    "S": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "cd1036a7f77b"
    }
   },
@@ -2162,7 +2270,7 @@
   },
   "Saiba Syphoner": {
    "S": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "cd1036a7f77b"
    }
   },
@@ -2180,7 +2288,7 @@
   },
   "The Blue Spirit": {
    "S": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "cd1036a7f77b"
    }
   },
@@ -2216,7 +2324,7 @@
   },
   "Horned Loch-Whale // Lagoon Breach": {
    "S": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "cd1036a7f77b"
    }
   },
@@ -2300,7 +2408,7 @@
   },
   "Teferi, Master of Time": {
    "S": {
-    "m": "★★",
+    "m": "◇",
     "graded_at": "cd1036a7f77b"
    }
   },
@@ -2360,7 +2468,7 @@
   },
   "Tempest Trapper": {
    "S": {
-    "m": "★★",
+    "m": "◇",
     "graded_at": "cd1036a7f77b"
    }
   },
@@ -2697,6 +2805,60 @@
   "Whirlwind Technique": {
    "S": {
     "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Counterspell": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Three Steps Ahead": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Syncopate": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Think Twice": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Divergent Equation": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Ominous Seas": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Homunculus Horde": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Teferi, Temporal Pilgrim": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Mischievous Mystic": {
+   "S": {
+    "m": "★",
     "graded_at": "cd1036a7f77b"
    }
   }

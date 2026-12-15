@@ -1,0 +1,73 @@
+#: name: Katara — Waterbending Master (draft)
+#: format: Historic Brawl
+#: colors: U
+#: commander: Katara, Waterbending Master
+#: plan: control
+#: archetype: Mono-blue flash/instant-speed control: every spell cast on the opponent's turn is an experience counter; Katara's attacks draw that many.
+1 Katara, Waterbending Master (TLE) 93
+1 Wizard Class (AFR) 81
+1 Eaten by Piranhas (FDN) 507
+1 Baral, Chief of Compliance (MUL) 8
+1 Triskaidekaphile (MID) 81
+1 Wizard's Staff (HOB) 59
+1 Flux Channeler (WAR) 52
+1 Glen Elendra Guardian (ECL) 51
+1 Mana Sculpt (SOS) 57
+1 Lyra, Tolarian Archangel (FRA) 217
+1 Eluge, the Shoreless Sea (BLB) 49
+1 Naru Meha, Master Wizard (DOM) 59
+1 Talrand, Sky Summoner (JMP) 181
+1 Venser, Shaper Savant (J25) 66
+1 Archmage of Runes (FDN) 30
+1 Umara Wizard // Umara Skyfalls (ZNR) 86
+1 Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time (LCI) 67
+1 Teferi, Mage of Zhalfir (FCA) 32
+1 Fae Flight (MKM) 56
+1 Harbinger of the Tides (FDN) 593
+1 Merfolk Trickster (DOM) 56
+1 Noggle the Mind (ECL) 60
+1 Brazen Borrower // Petty Theft (ELD) 39
+1 Hydroelectric Specimen // Hydroelectric Laboratory (MH3) 240
+1 Valley Floodcaller (BLB) 79
+1 Enduring Curiosity (DSK) 51
+1 High Fae Trickster (FDN) 40
+1 Leyline of Anticipation (M20) 64
+1 Sphinx of Forgotten Lore (FDN) 51
+1 Talion's Throneguard (YWOE) 5
+1 Hullbreaker Horror (VOW) 63
+1 Eddymurk Crab (BLB) 48
+1 Wan Shi Tong, Librarian (TLA) 78
+1 Lost in the Maze (MKM) 64
+1 Mithril Coat (LTR) 245
+1 Timeline Inquiry (MSC) 641
+1 Ertai's Scorn (DMU) 48
+1 Haughty Djinn (DMU) 52
+1 Glen Elendra's Answer (ECL) 52
+1 Katara's Reversal (TLE) 63
+1 Countersculpt (FRA) 25
+1 Omnispell Adept (GRN) 49
+1 Lier, Disciple of the Drowned (MID) 59
+1 Torrential Gearhulk (FIC) 272
+1 Reed Richards, Smartest Man (MSC) 636
+1 Deduce (SOA) 16
+1 Confirm Suspicions (SIR) 56
+1 Out Cold (MKM) 66
+1 Jin-Gitaxias (MOM) 65
+1 Sea Gate Restoration // Sea Gate, Reborn (ZNR) 76
+1 Accumulate Wisdom (TLA) 44
+1 Octopus Form (TLA) 66
+1 It'll Quench Ya! (TLA) 58
+34 Island (TRK) 319
+1 Counterspell (MAR) 52
+1 Three Steps Ahead (OTJ) 75
+1 Think Twice (FDN) 165
+1 Divergent Equation (SOS) 43
+1 Mindbreak Trap (MAR) 11
+1 Case of the Ransacked Lab (MKM) 45
+1 Saiba Syphoner (YNEO) 11
+1 Horned Loch-Whale // Lagoon Breach (WOE) 53
+1 Malcolm, Alluring Scoundrel (LCI) 63
+1 The Blue Spirit (TLE) 90
+1 Ominous Seas (IKO) 61
+1 Homunculus Horde (FDN) 41
+1 Faerie Vandal (J25) 311
