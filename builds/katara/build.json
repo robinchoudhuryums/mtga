@@ -1,0 +1,770 @@
+{
+ "schema": 1,
+ "title": "Katara (mono-blue) pile",
+ "decks": [
+  {
+   "key": "S",
+   "id": "builds/katara/seed.txt",
+   "label": "Katara",
+   "seed": true
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Katara's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Wizard Class",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Academy Loremaster",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Eaten by Piranhas",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dress Down",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Astrologian's Planisphere",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Baral, Chief of Compliance",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kitsa, Otterball Elite",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thassa's Oracle",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Triskaidekaphile",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wizard's Staff",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Flux Channeler",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Glen Elendra Guardian",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mana Sculpt",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lyra, Tolarian Archangel",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pensive Professor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Robe of the Archmagi",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Variable Chaser // Arc of Fortune",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Eluge, the Shoreless Sea",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Naban, Dean of Iteration",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Clinquant Skymage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Master of Waves",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mu Yanling, Wind Rider",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Naru Meha, Master Wizard",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Storm Sculptor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tanufel Rimespeaker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Talrand, Sky Summoner",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Venser, Shaper Savant",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Archmage of Runes",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Docent of Perfection // Final Iteration",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Emeritus of Ideation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Umara Wizard // Umara Skyfalls",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pol Jamaar, Illusionist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ruric Thar, Biomagus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cyclone Summoner",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Surtland Elementalist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Chakra Meditation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Teferi, Mage of Zhalfir",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fae Flight",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Faerie Mastermind",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Faerie Vandal",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Galathul Galecaller // Corvid Squall",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Harbinger of the Tides",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Malcolm, Alluring Scoundrel",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Merfolk Trickster",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Noggle the Mind",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Wondrous Wasp",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Brazen Borrower // Petty Theft",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dragon Turtle",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Futurist Spellthief",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hydroelectric Specimen // Hydroelectric Laboratory",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ty Lee, Chi Blocker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Valley Floodcaller",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Enduring Curiosity",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "High Fae Trickster",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Leyline of Anticipation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nightclub Bouncer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Stoic Sphinx",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Saiba Syphoner",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sphinx of Forgotten Lore",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Talion's Throneguard",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Blue Spirit",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wesley Crusher, Starfleet Cadet",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sentinel of the Pearl Trident",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thryx, the Sudden Storm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Unagi of Kyoshi Island",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cunning Azurescale",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Horned Loch-Whale // Lagoon Breach",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Silver Surfer, Cosmic Voyager",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Lord of the Eagles",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jin-Gitaxias, Core Augur",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Serpent of the Pass",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hullbreaker Horror",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Eddymurk Crab",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wan Shi Tong, Librarian",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lost in the Maze",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sting, Bilbo's Sword",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mithril Coat",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Black Arrow",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Timeline Inquiry",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Precognition Field",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Teferi, Master of Time",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bilbo, Thief in the Night",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Samut, Tyrant of Naktamun",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Curious Homunculus // Voracious Reader",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Glamdring, Foe-hammer // Gleam of Death",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ertai's Scorn",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Case of the Ransacked Lab",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Haughty Djinn",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Scotty, Miracle Worker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Glen Elendra's Answer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tempest Trapper",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mocking Sprite",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Katara's Reversal",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mindbreak Trap",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mindsplice Apparatus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Complete the Circuit",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pteramander",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Archmage's Newt",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Countersculpt",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Geistchanneler",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Waterbender's Restoration",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ephara's Dispersal",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Geistlight Snare",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Omnispell Adept",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lier, Disciple of the Drowned",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Stormwing Entity",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Victor Timely, Wily Tycoon",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Discover the Formula",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thranduil's Decree",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Torrential Gearhulk",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Into the Story",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Scholar of the Lost Trove",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Magic Mirror",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Glamdring",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Dawning Archaic",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "God-Eternal Kefnet",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Krang, the All-Powerful",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Reed Richards, Smartest Man",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "H.M.S. Bounty, Unlikely Timeship",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ultimecia, Temporal Threat",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Boomerang Basics",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Curious Inquiry",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Daring Sleuth // Bearer of Overwhelming Truths",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Deduce",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Forensic Gadgeteer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Excogitator Sphinx",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Confirm Suspicions",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Magnifying Glass",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tamiyo's Journal",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Out Cold",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Choice of Fortunes",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vnwxt, Verbose Host",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ms. Marvel, Kamala Khan",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jin-Gitaxias",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sea Gate Restoration // Sea Gate, Reborn",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Ten Rings",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Proft's Eidetic Memory",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gran-Gran",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Accumulate Wisdom",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Octopus Form",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "It'll Quench Ya!",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Water Whip",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Teachings of the Archaics",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Secret of Bloodbending",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Waterbending Lesson",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Echocasting Symposium",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Whirlwind Technique",
+   "pile": null,
+   "src": "added"
+  }
+ ],
+ "reasons": {}
+}

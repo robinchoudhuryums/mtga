@@ -1,0 +1,66 @@
+<!-- status: OPEN since=2026-12-15 -->
+# Katara (mono-blue Historic Brawl) pile — analysis (TEMPORARY working doc)
+
+**Status: IN PROGRESS.** Delete once the deck is drafted and the findings are folded into its
+`#: notes:` block. A scratchpad, not a source of truth — decks/ are.
+
+**Source:** the owner's 2026-12-15 paste — commander Katara, Waterbending Master, 40 Islands and
+148 other cards (`/tmp/.../katara/pile.txt`; names in the Builder project `builds/katara`, seed
+deck S). Every card resolves and is Historic Brawl legal. Decks share the collection, so cards
+already in other decks are still candidates here — nothing was deduplicated. A 100-card deck is
+the commander + 99: with ~36 lands that is ~63 spells chosen from 148.
+
+Pile shape (measured): 21 instants + 41 flash permanents = **62 cards castable on an opponent's
+turn**; 92 creatures; 40 Wizards.
+
+## 1. The decision framework
+
+**F1. Katara counts SPELLS CAST DURING AN OPPONENT'S TURN.** Each one is a permanent experience
+counter — it stays with you if Katara dies, so a recast loses nothing. An instant or a flash
+permanent is worth +1 experience every time it is cast; a sorcery-speed card is worth none
+unless something grants it flash (Leyline of Anticipation, Teferi, Mage of Zhalfir, The Blue
+Spirit). Grade every card first on "can I cast it on their turn".
+
+**F2. The payoff is an ATTACK trigger: draw one card per experience counter, then discard one.**
+It needs Katara (a 1/3) to attack every turn. The trigger resolves when attackers are declared,
+before blocks, so the cards arrive even if she dies in combat — but a dead Katara is a {2}-taxed
+recast. Cards that make her attacks safe (flying, unblockable, tapping or stunning blockers,
+protection) are engine pieces, not filler.
+
+**F3. Instant-speed interaction is worth double here** — the answer AND an experience counter.
+Counterspells are the deck's natural removal. Single-target bounce is TEMPO (G-25), not
+interaction, in the floor's count. The 100-card A floor needs interaction 12 and interaction +
+card advantage 19.
+
+**F4. Spells per opponent turn is the real rate, so CHEAP instant-speed cards beat expensive
+ones.** Holding up {1}–{3} lets you cast two spells on one opponent turn. A 5–6-mana sorcery-speed
+bomb taps you out on your own turn and gives no experience that cycle; it has to be worth that.
+
+**F5. The draw-N-discard-1 engine makes card-draw payoffs live** — "whenever you draw", "third
+card each turn", "three or more cards this turn" — and makes a discarded instant valuable only if
+something casts it from the graveyard (Lier, flashback granters). No-maximum-hand-size matters
+only once the hand overflows.
+
+**F6. The pile carries a WIZARD sub-theme (40 Wizards) and a SPELLSLINGER sub-theme** (Talrand,
+Archmage of Runes, Docent of Perfection). They are compatible with F1 only where the card is
+itself instant-speed or rewards instants. Naban in the 99 doubles Wizard enter triggers — count
+the Wizards with enter triggers before rating him.
+
+**F7. Manabase:** mono-blue, ~36 lands at 100 cards (Brawl norm 36–40; a cheap curve sits at the
+low end). The pile has only Islands; utility lands are a craft question for later.
+
+**What the tools cannot see here:** the floor counts no "cast on opponent's turn" axis, no
+experience, and no attack safety; `cuts`/`screen` read themes, so flash-as-value is invisible to
+them. Grade from text.
+
+## 2. Standing error list
+(none yet)
+
+## 3. Cross-batch observations
+(none yet)
+
+## 4. Running verdicts
+Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ marginal · ✗ out
+
+## 5. Consolidated plan (live)
+(after the batches)

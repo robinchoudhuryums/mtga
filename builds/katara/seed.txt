@@ -1,0 +1,8 @@
+#: name: Katara (mono-blue) pile (seed)
+#: status: placeholder — a Builder seed deck; `builder.py attach` replaces it with the real deck
+#: format: Historic Brawl
+#: colors: U
+#: commander: Katara, Waterbending Master
+
+# Commander
+1 Katara, Waterbending Master (TLE) 93
