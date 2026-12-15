@@ -273,5 +273,22 @@ multiply experience, which no tool reads), Fae Flight, Mithril Coat, Octopus For
 Maze (Katara's attack safety, F2), and the four flash granters (they turn sorcery-speed cards into
 experience). `cuts` will rank all of these low.
 
+**Spell-forward version (owner's intent, 2026-12-15): instants and sorceries matter, with cost
+discounts and graveyard replays.** The recommended 100 above conflicts with that intent: it holds
+about ten instant/sorcery payoffs (Baral, Archmage of Runes, Eluge, Talrand, Haughty Djinn, Eddymurk
+Crab, Tempest Trapper, Omnispell Adept, Lier, Ojer Pakpatiq, Naru Meha) on only 13 instants and
+sorceries, because most of its interaction is flash creatures. Katara is indifferent between the
+two (any spell cast on their turn gives experience), so the payoffs decide it. Measured on a scratch
+copy, 10 swaps (all ten adds are owned or in the pile):
+- Cut: Stoic Sphinx, The Unagi of Kyoshi Island, Master of Waves, Malcolm, Thryx, The Blue Spirit,
+  Wesley Crusher, Ty Lee, The Wondrous Wasp, Horned Loch-Whale.
+- Add: Counterspell, Three Steps Ahead, Syncopate, Mindbreak Trap, Think Twice, Divergent Equation,
+  Case of the Ransacked Lab, Mindsplice Apparatus, Saiba Syphoner, Kitsa.
+- Result: legal; floor still A; interaction 16 (15 at instant speed), card advantage 17;
+  instants+sorceries 13 → 19 (`targets` now reads every spell payoff as met); avg MV 3.59 → 3.36.
+  Costs: protection 11 → 7, board power 117 → 88, keepable 93.9% within two sevens.
+- Chakra Meditation and Curious Homunculus stay out even here: Chakra loots without three Lessons
+  (the list runs one), and the Homunculus needs three instants/sorceries in the yard to flip.
+
 **Craft cost (information only, ownership data is a lower bound):** 30 of the 66 nonbasic cards
 are not in the library (7 mythic, 17 rare, 5 uncommon, 1 common), Katara included.
