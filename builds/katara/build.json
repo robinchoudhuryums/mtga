@@ -477,152 +477,152 @@
   },
   {
    "name": "Glen Elendra's Answer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tempest Trapper",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mocking Sprite",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Katara's Reversal",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mindbreak Trap",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Mindsplice Apparatus",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Complete the Circuit",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Pteramander",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Archmage's Newt",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Countersculpt",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Geistchanneler",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Waterbender's Restoration",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ephara's Dispersal",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Geistlight Snare",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Omnispell Adept",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Lier, Disciple of the Drowned",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Stormwing Entity",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Victor Timely, Wily Tycoon",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Discover the Formula",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Thranduil's Decree",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Torrential Gearhulk",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Into the Story",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Scholar of the Lost Trove",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "The Magic Mirror",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Glamdring",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "The Dawning Archaic",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "God-Eternal Kefnet",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Krang, the All-Powerful",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Reed Richards, Smartest Man",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "H.M.S. Bounty, Unlikely Timeship",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
@@ -1396,6 +1396,216 @@
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
+  },
+  "Glen Elendra's Answer": {
+   "group": "Interaction",
+   "text": "Uncounterable, counters every spell and ability the opponent has on the stack and leaves faerie flyers. Wins any counter war, and casts on their turn by definition.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Tempest Trapper": {
+   "group": "Engine",
+   "text": "Taps for two mana for instants (F4: two spells on their turn), and a third spell in a turn hits a free card off the top.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Mocking Sprite": {
+   "group": "Engine",
+   "text": "A 3-mana 2/1 flyer instant cost reducer; fine, but Baral and Haughty Djinn do it better at the same rate.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Katara's Reversal": {
+   "group": "Interaction",
+   "text": "Counters up to four spells and/or abilities and untaps four of our permanents — her own signature card, and a blowout in a counter war.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Mindbreak Trap": {
+   "group": "Interaction",
+   "text": "Exiles any number of spells, free if they cast three in a turn — 1v1 that condition is rare; four mana otherwise.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Mindsplice Apparatus": {
+   "group": "Engine",
+   "text": "Flash artifact that grows a cost reduction each upkeep; slow to matter.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Complete the Circuit": {
+   "group": "Engine",
+   "text": "6-mana convoke instant that copies the next instant twice; a combo piece without a combo here.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Pteramander": {
+   "group": "Threats",
+   "text": "1-mana flyer that adapts to a 5/5 late; fine filler, not on plan.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Archmage's Newt": {
+   "group": "Card flow",
+   "text": "Flashback for an instant on combat damage; needs to connect and to be saddled for the free cast.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Countersculpt": {
+   "group": "Interaction",
+   "text": "A hard counter for effectively {1}{U}{U} that leaves a Jace token to surveil or draw.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Geistchanneler": {
+   "group": "Off-plan",
+   "text": "Makes one instant in hand cost {2} less; a 1/3 body for a small discount.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Waterbender's Restoration": {
+   "group": "Engine",
+   "text": "Instant blink of our creatures — protects Katara (experience survives) and resets enter triggers. Narrow.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Ephara's Dispersal": {
+   "group": "Interaction",
+   "text": "Bounce with surveil, cheaper on an attacker; tempo only (G-25).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Geistlight Snare": {
+   "group": "Interaction",
+   "text": "Soft counter for 1–3 mana; cheaper with an enchantment (Leyline, auras) out.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Omnispell Adept": {
+   "group": "Engine",
+   "text": "Its tap ability casts an instant from hand for free — activate it on their turn and the free cast still counts for Katara (F1).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Lier, Disciple of the Drowned": {
+   "group": "Engine",
+   "text": "Every instant in the graveyard has flashback, so Katara's discard becomes value (F5); spells can't be countered (ours stay safe; our counterspells still work).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Stormwing Entity": {
+   "group": "Threats",
+   "text": "A 2-mana flyer after an instant, but it has no flash — cast on our turn it gives no experience. Needs a flash granter.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Victor Timely, Wily Tycoon": {
+   "group": "Card flow",
+   "text": "Recasts a ≤4 instant from the graveyard on entry; sorcery-speed 5-drop.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Discover the Formula": {
+   "group": "Card flow",
+   "text": "Instant seek three nonland cards and a perpetual discount on the hand — expensive, but card advantage on their end step.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Thranduil's Decree": {
+   "group": "Interaction",
+   "text": "Counterspell that steals a permanent spell; 6 mana is a lot for one counter (F4).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Torrential Gearhulk": {
+   "group": "Threats",
+   "text": "Flash 5/6 that recasts an instant from the graveyard for free — two experience in one cast on their turn.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Into the Story": {
+   "group": "Card flow",
+   "text": "Draw four at instant speed; 7 mana unless the opponent's graveyard is full.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Scholar of the Lost Trove": {
+   "group": "Off-plan",
+   "text": "7-mana sorcery-speed recursion; Gearhulk does it at flash speed for less.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "The Magic Mirror": {
+   "group": "Card flow",
+   "text": "A strong late draw engine, but 9 mana minus instants in the graveyard is still sorcery-speed and slow.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Glamdring": {
+   "group": "Off-plan",
+   "text": "First strike and power per instant in the graveyard, free casts on damage — equip {3} on Katara competes with Wizard's Staff and Mithril Coat.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "The Dawning Archaic": {
+   "group": "Off-plan",
+   "text": "A cheap 7/7 once the graveyard is full of instants; still a sorcery-speed top end.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "God-Eternal Kefnet": {
+   "group": "Threats",
+   "text": "4-mana 4/5 flyer that copies the first instant drawn each turn; good, but sorcery-speed and the copy is our turn.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Krang, the All-Powerful": {
+   "group": "Card flow",
+   "text": "Doubles draw-triggered abilities — Wizard Class, Faerie Vandal, The Unagi. Katara's own trigger is cast-based, so Krang only multiplies the side pieces.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Reed Richards, Smartest Man": {
+   "group": "Card flow",
+   "text": "The first extra draw each turn becomes four — Katara's attack draw included — and no maximum hand size. A huge card engine.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "H.M.S. Bounty, Unlikely Timeship": {
+   "group": "Off-plan",
+   "text": "Station spacecraft that tutors a Whale (Horned Loch-Whale is the only one) for an extra-turn line; too much setup.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
   }
  },
  "snapshots": {
@@ -1941,6 +2151,186 @@
    }
   },
   "Scotty, Miracle Worker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Glen Elendra's Answer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Tempest Trapper": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Mocking Sprite": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Katara's Reversal": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Mindbreak Trap": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Mindsplice Apparatus": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Complete the Circuit": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Pteramander": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Archmage's Newt": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Countersculpt": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Geistchanneler": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Waterbender's Restoration": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Ephara's Dispersal": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Geistlight Snare": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Omnispell Adept": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Lier, Disciple of the Drowned": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Stormwing Entity": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Victor Timely, Wily Tycoon": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Discover the Formula": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Thranduil's Decree": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Torrential Gearhulk": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Into the Story": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Scholar of the Lost Trove": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "The Magic Mirror": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Glamdring": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "The Dawning Archaic": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "God-Eternal Kefnet": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Krang, the All-Powerful": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Reed Richards, Smartest Man": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "H.M.S. Bounty, Unlikely Timeship": {
    "S": {
     "m": "◇",
     "graded_at": "cd1036a7f77b"
