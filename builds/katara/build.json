@@ -808,6 +808,126 @@
    "name": "Mischievous Mystic",
    "pile": "S",
    "src": "collection (added 2026-12-15)"
+  },
+  {
+   "name": "Sudden Setback",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Cryptic Command",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Zuko's Exile",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Arcane Signet",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Tishana's Tidebinder",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Brineborn Cutthroat",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Otawara, Soaring City",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Agna Qel'a",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Bender's Waterskin",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Tolarian Terror",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Spectral Sailor",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Trip Up",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Jwari Disruption",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Shark Typhoon",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Alrund's Epiphany",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Laboratory Maniac",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Teferi's Ageless Insight",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Spectral Adversary",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Snapcaster Mage",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Memory Deluge",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Sink into Stupor // Soporific Springs",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Mystic Sanctuary",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Minamo, School at Water's Edge",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "Psychic Corrosion",
+   "pile": "S",
+   "src": "tune proposals 2026-12-15"
   }
  ],
  "reasons": {
@@ -1909,6 +2029,174 @@
    "graded_at": {
     "120": "b4d8483f4904"
    }
+  },
+  "Sudden Setback": {
+   "group": "Interaction",
+   "text": "Proposed swap for Katara's Reversal. Same cost, but it answers a spell OR a nonland permanent already in play (planeswalker, artifact, enchantment), which the deck had no way to touch except by bounce. Its owner chooses top or bottom, so on top it costs them a draw. The role counter misses this card, so interaction is really one higher than the tools say.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Cryptic Command": {
+   "group": "Interaction",
+   "text": "Proposed swap for Ertai's Scorn. Choose two: counter, bounce any permanent, tap their whole team (a safe Katara attack or a stopped alpha strike), draw. An instant, so the spell count holds.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Zuko's Exile": {
+   "group": "Interaction",
+   "text": "Proposed swap for Mana Sculpt. A colorless 5-mana instant that exiles an artifact, creature or enchantment: the deck's only answer that removes something for good. It is a Lesson, the third in the list, so Accumulate Wisdom takes all three cards.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Arcane Signet": {
+   "group": "Engine",
+   "text": "Proposed swap for Omnispell Adept. Ramp: the fourth land by turn 4 is about 46%, and the Adept is a 5-drop that does nothing the turn it lands.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Tishana's Tidebinder": {
+   "group": "Interaction",
+   "text": "Proposed swap for Merfolk Trickster. Flash 3-drop that counters an activated or triggered ability; if it came from an artifact, creature or planeswalker, that permanent loses its abilities for as long as the Tidebinder stays. An answer to planeswalkers and engines.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Brineborn Cutthroat": {
+   "group": "Engine",
+   "text": "Proposed swap for Wan Shi Tong, Librarian. Flash 2-drop that gets a +1/+1 counter every time you cast a spell on the opponent's turn — Katara's own trigger on a body. Flux Channeler proliferates it.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Otawara, Soaring City": {
+   "group": "Interaction",
+   "text": "Proposed swap for an Island. A land that can be discarded to bounce an artifact, creature, enchantment or planeswalker; cheaper per legendary creature you control (Katara counts).",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Agna Qel'a": {
+   "group": "Card flow",
+   "text": "Proposed swap for an Island. Enters untapped (you always control a basic); {2}{U}: loot. A loot at their end step is a draw on their turn for Faerie Vandal and Homunculus Horde, and the discard feeds Lier.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Bender's Waterskin": {
+   "group": "Engine",
+   "text": "Owned option. A mana rock that also untaps on the opponent's turn, so it makes mana on both turns. A second rock if Arcane Signet is not enough.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Tolarian Terror": {
+   "group": "Threats",
+   "text": "Owned option. A 5/5 with ward 2 that costs {1} less per instant or sorcery in your graveyard — usually 2–4 mana by midgame. Sorcery speed.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Spectral Sailor": {
+   "group": "Card flow",
+   "text": "Owned option. A 1-mana flash flyer (the earliest experience counter there is) with {3}{U}: draw as a mana sink.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Trip Up": {
+   "group": "Interaction",
+   "text": "Owned option. Instant: any nonland permanent goes to the top or bottom of its owner's library; cycles for {2} when there is nothing to hit.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Jwari Disruption": {
+   "group": "Interaction",
+   "text": "Owned option. A 2-mana soft counter that can be played as a tapped land instead.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Shark Typhoon": {
+   "group": "Threats",
+   "text": "Owned, measured and not recommended: its cycling makes an instant-speed flyer, but cycling is not casting, so it gives no experience and triggers no spell payoff.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Alrund's Epiphany": {
+   "group": "Threats",
+   "text": "Owned spice. An extra turn is an extra Katara attack (and two flying Birds). A sorcery, so it gives no experience.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Laboratory Maniac": {
+   "group": "Threats",
+   "text": "Owned spice. A deck that draws this much can run out of library; this turns that into a win.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Teferi's Ageless Insight": {
+   "group": "Draw payoff",
+   "text": "Craft (rare). Every draw outside your draw step becomes two, so a Katara attack for five draws ten. The best draw payoff on the list for this commander.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Spectral Adversary": {
+   "group": "Interaction",
+   "text": "Craft (mythic). A 2-mana flash flyer; pay {1}{U} any number of times to phase out that many artifacts, creatures, enchantments or planeswalkers. An answer on their turn that scales.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Snapcaster Mage": {
+   "group": "Card flow",
+   "text": "Craft (mythic). Flash 2-drop that gives an instant in the graveyard flashback: two opponent-turn casts in one card, and the replay plan.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Memory Deluge": {
+   "group": "Card flow",
+   "text": "Craft (rare). Instant card selection (take two), with flashback for {5}{U}{U}: a replay built in.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Sink into Stupor // Soporific Springs": {
+   "group": "Interaction",
+   "text": "Craft (uncommon). An instant that bounces a spell or a nonland permanent, or a land (untapped for 3 life). A land drop that is also interaction.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Mystic Sanctuary": {
+   "group": "Card flow",
+   "text": "Craft (common). An Island that enters untapped with three other Islands and puts an instant from the graveyard back on top of the library.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Minamo, School at Water's Edge": {
+   "group": "Engine",
+   "text": "Craft (mythic), spice. {U}, tap: untap Katara after she attacks, so a 1/3 commander can still block. Also untaps Teferi or Jin-Gitaxias.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Psychic Corrosion": {
+   "group": "Threats",
+   "text": "Craft (uncommon), spice. Each card you draw mills the opponent two, so a five-card Katara attack mills ten. A second way to win — a clock, not interaction.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
   }
  },
  "snapshots": {
@@ -2925,6 +3213,150 @@
   "Mischievous Mystic": {
    "S": {
     "m": "★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Sudden Setback": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Cryptic Command": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Zuko's Exile": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Arcane Signet": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Tishana's Tidebinder": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Brineborn Cutthroat": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Otawara, Soaring City": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Agna Qel'a": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Bender's Waterskin": {
+   "S": {
+    "m": "★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Tolarian Terror": {
+   "S": {
+    "m": "★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Spectral Sailor": {
+   "S": {
+    "m": "★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Trip Up": {
+   "S": {
+    "m": "★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Jwari Disruption": {
+   "S": {
+    "m": "★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Shark Typhoon": {
+   "S": {
+    "m": "△",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Alrund's Epiphany": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Laboratory Maniac": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Teferi's Ageless Insight": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Spectral Adversary": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Snapcaster Mage": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Memory Deluge": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Sink into Stupor // Soporific Springs": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Mystic Sanctuary": {
+   "S": {
+    "m": "★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Minamo, School at Water's Edge": {
+   "S": {
+    "m": "★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Psychic Corrosion": {
+   "S": {
+    "m": "◇",
     "graded_at": "b4d8483f4904"
    }
   }

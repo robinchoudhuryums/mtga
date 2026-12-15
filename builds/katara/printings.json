@@ -1,6 +1,126 @@
 {
  "Academy Loremaster": [],
  "Accumulate Wisdom": [],
+ "Agna Qel'a": [],
+ "Alrund's Epiphany": [
+  {
+   "a": "Kieran Yanner",
+   "art": "https://cards.scryfall.io/art_crop/front/c/9/c94fcb53-a7bd-4a80-a536-9fb0eb24261a.jpg?1783928270",
+   "cn": "41",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/9/c94fcb53-a7bd-4a80-a536-9fb0eb24261a.jpg?1783928270",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Volkan Baǵa",
+   "art": "https://cards.scryfall.io/art_crop/front/6/d/6dd24105-4202-4690-bb62-16d0b9c291c9.jpg?1783928157",
+   "cn": "295",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/d/6dd24105-4202-4690-bb62-16d0b9c291c9.jpg?1783928157",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
+ "Arcane Signet": [
+  {
+   "a": "Dan Murayama Scott",
+   "art": "https://cards.scryfall.io/art_crop/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.jpg?1783932545",
+   "cn": "331",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/4/84128e98-87d6-4c2f-909b-9435a7833e63.jpg?1783932545",
+   "r": "C",
+   "set": "ELD",
+   "sn": "Throne of Eldraine",
+   "y": "2019"
+  },
+  {
+   "a": "Randy Gallegos",
+   "art": "https://cards.scryfall.io/art_crop/front/4/e/4e92354d-c203-41e1-822d-8263fadd9eb3.jpg?1783915904",
+   "cn": "273",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/e/4e92354d-c203-41e1-822d-8263fadd9eb3.jpg?1783915904",
+   "r": "C",
+   "set": "LTC",
+   "sn": "Tales of Middle-earth Commander",
+   "y": "2023"
+  },
+  {
+   "a": "Grace Zhu",
+   "art": "https://cards.scryfall.io/art_crop/front/9/c/9ce66ebc-b39f-4b40-9d95-981629a5dd06.jpg?1797089314",
+   "cn": "332",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/c/9ce66ebc-b39f-4b40-9d95-981629a5dd06.jpg?1797089314",
+   "r": "C",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  },
+  {
+   "a": "Randy Gallegos",
+   "art": "https://cards.scryfall.io/art_crop/front/f/4/f4f7cc5b-a52a-470b-8970-260b61c91ad5.jpg?1797089319",
+   "cn": "333",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/4/f4f7cc5b-a52a-470b-8970-260b61c91ad5.jpg?1797089319",
+   "r": "C",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  },
+  {
+   "a": "Russell Dongjun Lu",
+   "art": "https://cards.scryfall.io/art_crop/front/9/d/9df4b5a2-95bf-4268-9d75-6065176651d1.jpg?1797089329",
+   "cn": "334",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/d/9df4b5a2-95bf-4268-9d75-6065176651d1.jpg?1797089329",
+   "r": "C",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  },
+  {
+   "a": "Madeline Boni",
+   "art": "https://cards.scryfall.io/art_crop/front/4/c/4c861c4c-0520-46d9-b281-63a1188417dc.jpg?1797089333",
+   "cn": "335",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/c/4c861c4c-0520-46d9-b281-63a1188417dc.jpg?1797089333",
+   "r": "C",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  },
+  {
+   "a": "Shane Beresford",
+   "art": "https://cards.scryfall.io/art_crop/front/8/9/89ac0b50-8c64-46b0-b670-cd2321153502.jpg?1783904750",
+   "cn": "315",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/9/89ac0b50-8c64-46b0-b670-cd2321153502.jpg?1783904750",
+   "r": "R",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  },
+  {
+   "a": "Josu Solano",
+   "art": "https://cards.scryfall.io/art_crop/front/c/6/c6b6117c-faab-4bbb-b851-07bd8061ef03.jpg?1789644435",
+   "cn": "20",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/6/c6b6117c-faab-4bbb-b851-07bd8061ef03.jpg?1789644435",
+   "r": "U",
+   "set": "FRC",
+   "sn": "Reality Fracture Commander",
+   "y": "2026"
+  }
+ ],
  "Archmage of Runes": [],
  "Archmage's Newt": [],
  "Astrologian's Planisphere": [],
@@ -32,6 +152,7 @@
    "y": "2023"
   }
  ],
+ "Bender's Waterskin": [],
  "Bilbo, Thief in the Night": [],
  "Boomerang Basics": [],
  "Brazen Borrower // Petty Theft": [
@@ -61,6 +182,7 @@
    "y": "2024"
   }
  ],
+ "Brineborn Cutthroat": [],
  "Case of the Ransacked Lab": [],
  "Chakra Meditation": [],
  "Choice of Fortunes": [],
@@ -148,6 +270,44 @@
    "set": "MAR",
    "sn": "Marvel Universe",
    "y": "2026"
+  }
+ ],
+ "Cryptic Command": [
+  {
+   "a": "Wayne England",
+   "art": "https://cards.scryfall.io/art_crop/front/8/2/829e3d6e-5d7c-4cc4-a7a6-7cbf5a7442ba.jpg?1783942904",
+   "cn": "56",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/2/829e3d6e-5d7c-4cc4-a7a6-7cbf5a7442ba.jpg?1783942904",
+   "r": "R",
+   "set": "LRW",
+   "sn": "Lorwyn",
+   "y": "2007"
+  },
+  {
+   "a": "Jason Rainville",
+   "art": "https://cards.scryfall.io/art_crop/front/3/0/30f6fca9-003b-4f6b-9d6e-1e88adda4155.jpg?1783935549",
+   "cn": "48",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/0/30f6fca9-003b-4f6b-9d6e-1e88adda4155.jpg?1783935549",
+   "r": "R",
+   "set": "IMA",
+   "sn": "Iconic Masters",
+   "y": "2017"
+  },
+  {
+   "a": "Kazuya Takahashi",
+   "art": "https://cards.scryfall.io/art_crop/front/7/b/7b182d1f-be0f-4b97-bca3-083483f7713c.jpg?1783906387",
+   "cn": "29",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/b/7b182d1f-be0f-4b97-bca3-083483f7713c.jpg?1783906387",
+   "r": "R",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
   }
  ],
  "Cunning Azurescale": [],
@@ -347,9 +507,11 @@
    "y": "2023"
   }
  ],
+ "Jwari Disruption": [],
  "Katara's Reversal": [],
  "Kitsa, Otterball Elite": [],
  "Krang, the All-Powerful": [],
+ "Laboratory Maniac": [],
  "Leyline of Anticipation": [
   {
    "a": "Noah Bradley",
@@ -432,7 +594,9 @@
  "Malcolm, Alluring Scoundrel": [],
  "Mana Sculpt": [],
  "Master of Waves": [],
+ "Memory Deluge": [],
  "Merfolk Trickster": [],
+ "Minamo, School at Water's Edge": [],
  "Mindbreak Trap": [
   {
    "a": "Arik Roper",
@@ -505,6 +669,7 @@
  "Mocking Sprite": [],
  "Ms. Marvel, Kamala Khan": [],
  "Mu Yanling, Wind Rider": [],
+ "Mystic Sanctuary": [],
  "Naban, Dean of Iteration": [
   {
    "a": "Ryan Alexander Lee",
@@ -536,11 +701,38 @@
  "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": [],
  "Ominous Seas": [],
  "Omnispell Adept": [],
+ "Otawara, Soaring City": [
+  {
+   "a": "Alayna Danner",
+   "art": "https://cards.scryfall.io/art_crop/front/4/8/486d7edc-d983-41f0-8b78-c99aecd72996.jpg?1783923816",
+   "cn": "271",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/8/486d7edc-d983-41f0-8b78-c99aecd72996.jpg?1783923816",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Yuta Shimpo",
+   "art": "https://cards.scryfall.io/art_crop/front/9/e/9e99599e-c594-42c6-b9e3-4dbb8e982f88.jpg?1783923760",
+   "cn": "414",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/e/9e99599e-c594-42c6-b9e3-4dbb8e982f88.jpg?1783923760",
+   "r": "R",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  }
+ ],
  "Out Cold": [],
  "Pensive Professor": [],
  "Pol Jamaar, Illusionist": [],
  "Precognition Field": [],
  "Proft's Eidetic Memory": [],
+ "Psychic Corrosion": [],
  "Pteramander": [],
  "Reed Richards, Smartest Man": [],
  "Robe of the Archmagi": [],
@@ -553,12 +745,18 @@
  "Secret of Bloodbending": [],
  "Sentinel of the Pearl Trident": [],
  "Serpent of the Pass": [],
+ "Shark Typhoon": [],
  "Silver Surfer, Cosmic Voyager": [],
+ "Sink into Stupor // Soporific Springs": [],
+ "Snapcaster Mage": [],
+ "Spectral Adversary": [],
+ "Spectral Sailor": [],
  "Sphinx of Forgotten Lore": [],
  "Sting, Bilbo's Sword": [],
  "Stoic Sphinx": [],
  "Storm Sculptor": [],
  "Stormwing Entity": [],
+ "Sudden Setback": [],
  "Surtland Elementalist": [],
  "Syncopate": [
   {
@@ -600,6 +798,7 @@
  "Tamiyo's Journal": [],
  "Tanufel Rimespeaker": [],
  "Teachings of the Archaics": [],
+ "Teferi's Ageless Insight": [],
  "Teferi, Mage of Zhalfir": [],
  "Teferi, Master of Time": [
   {
@@ -775,6 +974,8 @@
   }
  ],
  "Timeline Inquiry": [],
+ "Tishana's Tidebinder": [],
+ "Tolarian Terror": [],
  "Torrential Gearhulk": [
   {
    "a": "Svetlin Velinov",
@@ -799,6 +1000,7 @@
    "y": "2025"
   }
  ],
+ "Trip Up": [],
  "Triskaidekaphile": [
   {
    "a": "Slawomir Maniak",
@@ -864,5 +1066,6 @@
  "Wesley Crusher, Starfleet Cadet": [],
  "Whirlwind Technique": [],
  "Wizard Class": [],
- "Wizard's Staff": []
+ "Wizard's Staff": [],
+ "Zuko's Exile": []
 }
