@@ -262,8 +262,8 @@ Adds by role (all ★★★ / ★★ unless noted):
 - **Threats:** Triskaidekaphile (alt win), Eluge, Master of Waves, Talrand, Thryx, The Unagi, Stoic Sphinx, Sphinx of Forgotten Lore, Torrential Gearhulk, Hullbreaker Horror, Haughty Djinn.
 
 **Left out of the S pile (15), weakest first:** Dress Down (◇), Dragon Turtle (◇), Naban (◇ — Katara is
-not a Wizard, and only Venser, Naru Meha, Harbinger and Talion's Throneguard among the picks are
-Wizard enter triggers), Faerie Vandal (◇), Academy Loremaster, Kitsa, Faerie Mastermind, Saiba
+not a Wizard, and only 6 of the 20 Wizards among the picks have enter triggers it doubles (Venser,
+Naru Meha, Harbinger, Talion's Throneguard, Merfolk Trickster, Master of Waves)), Faerie Vandal (◇), Academy Loremaster, Kitsa, Faerie Mastermind, Saiba
 Syphoner, Cunning Azurescale, Nightclub Bouncer, Futurist Spellthief, Discover the Formula,
 Curious Homunculus, Geistlight Snare, Chakra Meditation (its draw is a loot without three Lessons).
 Each is a fine card; they lost the last slots to cheaper instant-speed pieces (F4).

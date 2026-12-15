@@ -895,7 +895,7 @@
   },
   "Naban, Dean of Iteration": {
    "group": "Wizards",
-   "text": "Doubles enter triggers of Wizards entering. Katara is not a Wizard; worth a slot only if the 99 holds enough Wizards with enter triggers (Venser, Naru Meha, Harbinger …) — count at the end.",
+   "text": "Doubles enter triggers of Wizards entering. Katara is not a Wizard. Counted against the recommended 100: 6 of its 20 Wizards have an enter trigger (Venser, Naru Meha, Harbinger, Talion's Throneguard, Merfolk Trickster, Master of Waves), so it doubles one card in about eleven and does nothing alone.",
    "graded_at": {
     "builds/katara/seed.txt": "cd1036a7f77b"
    }
