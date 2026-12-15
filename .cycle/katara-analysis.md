@@ -345,3 +345,10 @@ fixed here. Owner marks at this point: adds Sudden Setback, Cryptic Command, Zuk
 Tishana's Tidebinder, Brineborn Cutthroat (unpaired), Otawara, Agna Qel'a; cuts Katara's
 Reversal, Ertai's Scorn, Mana Sculpt, Merfolk Trickster. Arcane Signet ↔ Omnispell Adept and the
 Wan Shi Tong cut were dismissed.
+Krang package scoped 2026-12-15 (suggested on the board, not applied). On top of the owner's
+marks (Islands as the cuts for Otawara and Agna Qel'a): Out Cold → Brineborn Cutthroat; Haughty
+Djinn → Krang; Eddymurk Crab → Psychosis Crawler; Jin-Gitaxias → Thopter Fabricator; Deduce →
+Emrakul's Messenger. Measured: legal, floor A, interaction 14 (16 real), card advantage 14,
+instants+sorceries 18 → 16, Accumulate Wisdom keeps three Lessons. Krang then doubles seven
+cards. Rejected scopes: cutting It'll Quench Ya! (a Lesson — Accumulate Wisdom falls to two) and
+adding Nadir Kraken for Timeline Inquiry (instants 15, card advantage 13).

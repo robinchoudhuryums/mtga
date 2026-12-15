@@ -152,8 +152,10 @@
    "y": "2023"
   }
  ],
+ "Baxter, Fly in the Ointment": [],
  "Bender's Waterskin": [],
  "Bilbo, Thief in the Night": [],
+ "Blue Marvel, Adam Brashear": [],
  "Boomerang Basics": [],
  "Brazen Borrower // Petty Theft": [
   {
@@ -185,6 +187,30 @@
  "Brineborn Cutthroat": [],
  "Case of the Ransacked Lab": [],
  "Chakra Meditation": [],
+ "Chasm Skulker": [
+  {
+   "a": "Jack Wang",
+   "art": "https://cards.scryfall.io/art_crop/front/d/d/dd7619c0-bb4e-41ed-929b-7d6e0cc9fca0.jpg?1783908419",
+   "cn": "49",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/d/dd7619c0-bb4e-41ed-929b-7d6e0cc9fca0.jpg?1783908419",
+   "r": "R",
+   "set": "PIO",
+   "sn": "Pioneer Masters",
+   "y": "2024"
+  },
+  {
+   "a": "Nottsuo",
+   "art": "https://cards.scryfall.io/art_crop/front/8/8/886ce333-44d7-458e-a3bb-a58d1d7fc69b.jpg?1783906278",
+   "cn": "262",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/8/886ce333-44d7-458e-a3bb-a58d1d7fc69b.jpg?1783906278",
+   "r": "R",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  }
+ ],
  "Choice of Fortunes": [],
  "Clinquant Skymage": [],
  "Complete the Circuit": [],
@@ -315,6 +341,9 @@
  "Curious Inquiry": [],
  "Cyclone Summoner": [],
  "Daring Sleuth // Bearer of Overwhelming Truths": [],
+ "Data, Exploring Humanity": [],
+ "Data, New Life": [],
+ "Daughter of the Deep": [],
  "Deduce": [
   {
    "a": "Quintin Gleim",
@@ -377,6 +406,7 @@
  "Eddymurk Crab": [],
  "Eluge, the Shoreless Sea": [],
  "Emeritus of Ideation": [],
+ "Emrakul's Messenger": [],
  "Enduring Curiosity": [],
  "Ephara's Dispersal": [],
  "Ertai's Scorn": [],
@@ -509,6 +539,7 @@
  ],
  "Jwari Disruption": [],
  "Katara's Reversal": [],
+ "Kid Loki": [],
  "Kitsa, Otterball Elite": [],
  "Krang, the All-Powerful": [],
  "Laboratory Maniac": [],
@@ -694,6 +725,7 @@
    "y": "2024"
   }
  ],
+ "Nadir Kraken": [],
  "Naru Meha, Master Wizard": [],
  "Nightclub Bouncer": [],
  "Noggle the Mind": [],
@@ -733,6 +765,30 @@
  "Precognition Field": [],
  "Proft's Eidetic Memory": [],
  "Psychic Corrosion": [],
+ "Psychosis Crawler": [
+  {
+   "a": "Stephan Martiniere",
+   "art": "https://cards.scryfall.io/art_crop/front/5/f/5f3f6838-9a93-4d92-b782-c28b66fc3441.jpg?1783919784",
+   "cn": "44",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/f/5f3f6838-9a93-4d92-b782-c28b66fc3441.jpg?1783919784",
+   "r": "R",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  },
+  {
+   "a": "Isis",
+   "art": "https://cards.scryfall.io/art_crop/front/8/e/8eef2dd7-adbd-4ebc-b0d8-ae91980f31a6.jpg?1783919740",
+   "cn": "107",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/e/8eef2dd7-adbd-4ebc-b0d8-ae91980f31a6.jpg?1783919740",
+   "r": "R",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  }
+ ],
  "Pteramander": [],
  "Reed Richards, Smartest Man": [],
  "Robe of the Archmagi": [],
@@ -752,6 +808,32 @@
  "Spectral Adversary": [],
  "Spectral Sailor": [],
  "Sphinx of Forgotten Lore": [],
+ "Sphinx's Tutelage": [
+  {
+   "a": "Jason A. Engle",
+   "art": "https://cards.scryfall.io/art_crop/front/9/4/94a3673b-6003-4612-a8f6-02829aa9de7d.jpg?1783908596",
+   "cn": "75",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/4/94a3673b-6003-4612-a8f6-02829aa9de7d.jpg?1783908596",
+   "r": "M",
+   "set": "SPG",
+   "sn": "Special Guests",
+   "y": "2024"
+  },
+  {
+   "a": "Slawomir Maniak",
+   "art": "https://cards.scryfall.io/art_crop/front/7/5/754c5a9a-38d7-4388-aa2a-53d10b962155.jpg?1783908271",
+   "cn": "287",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/5/754c5a9a-38d7-4388-aa2a-53d10b962155.jpg?1783908271",
+   "r": "U",
+   "set": "PIO",
+   "sn": "Pioneer Masters",
+   "y": "2024"
+  }
+ ],
  "Sting, Bilbo's Sword": [],
  "Stoic Sphinx": [],
  "Storm Sculptor": [],
@@ -799,6 +881,7 @@
  "Tanufel Rimespeaker": [],
  "Teachings of the Archaics": [],
  "Teferi's Ageless Insight": [],
+ "Teferi's Tutelage": [],
  "Teferi, Mage of Zhalfir": [],
  "Teferi, Master of Time": [
   {
@@ -896,6 +979,7 @@
  "The Magic Mirror": [],
  "The Ten Rings": [],
  "The Unagi of Kyoshi Island": [],
+ "The Watcher in the Water": [],
  "The Wondrous Wasp": [],
  "Think Twice": [
   {
@@ -921,6 +1005,7 @@
    "y": "2026"
   }
  ],
+ "Thopter Fabricator": [],
  "Thranduil's Decree": [],
  "Three Steps Ahead": [
   {

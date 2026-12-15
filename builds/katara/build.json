@@ -121,7 +121,7 @@
   },
   {
    "name": "Clinquant Skymage",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -611,7 +611,7 @@
   },
   {
    "name": "Krang, the All-Powerful",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -928,6 +928,76 @@
    "name": "Psychic Corrosion",
    "pile": "S",
    "src": "tune proposals 2026-12-15"
+  },
+  {
+   "name": "The Watcher in the Water",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Nadir Kraken",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Thopter Fabricator",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Daughter of the Deep",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Data, New Life",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Baxter, Fly in the Ointment",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Blue Marvel, Adam Brashear",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Kid Loki",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Psychosis Crawler",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Data, Exploring Humanity",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Emrakul's Messenger",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Chasm Skulker",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Teferi's Tutelage",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
+  },
+  {
+   "name": "Sphinx's Tutelage",
+   "pile": "S",
+   "src": "Krang package 2026-12-15"
   }
  ],
  "reasons": {
@@ -1065,8 +1135,8 @@
    }
   },
   "Clinquant Skymage": {
-   "group": "Card flow",
-   "text": "A 4-mana 1/1 flyer that grows per card drawn; slow, and Wizard Class does the same job onto Katara.",
+   "group": "Draw payoff",
+   "text": "A 4-mana 1/1 flyer that grows per draw (two counters with Krang); slow, and Wizard Class does the same job onto Katara.",
    "graded_at": {
     "120": "b4d8483f4904"
    }
@@ -1751,8 +1821,8 @@
    }
   },
   "Krang, the All-Powerful": {
-   "group": "Card flow",
-   "text": "Doubles draw-triggered abilities — Wizard Class, Faerie Vandal, The Unagi. Katara's own trigger is cast-based, so Krang only multiplies the side pieces.",
+   "group": "Draw payoff",
+   "text": "Re-graded up for the draw plan. It doubles only abilities triggered by drawing: in deck 120 that is Wizard Class level 3 (two counters per draw, onto Katara), Faerie Vandal, Homunculus Horde (copies triple each turn instead of double) and Ominous Seas (a Kraken nearly every turn), plus its own counter. It does not double Katara's cast trigger, Lyra, Reed Richards or Teferi's Ageless Insight. With the suggested Krang package it doubles seven cards. A 5-mana 3/3 cast at sorcery speed unless The Blue Spirit or Teferi, Mage of Zhalfir gives it flash.",
    "graded_at": {
     "120": "b4d8483f4904"
    }
@@ -2018,14 +2088,14 @@
   },
   "Teferi, Temporal Pilgrim": {
    "group": "Draw payoff",
-   "text": "From the collection, bench. Gains loyalty for every card drawn and makes Spirits that grow per draw. 5 mana, sorcery speed.",
+   "text": "Owned, bench. Gains loyalty for every card drawn (twice with Krang) and makes Spirits that grow per draw. 5 mana, sorcery speed.",
    "graded_at": {
     "120": "b4d8483f4904"
    }
   },
   "Mischievous Mystic": {
    "group": "Draw payoff",
-   "text": "From the collection, bench. A 2-mana flyer that makes a flying Faerie each turn you draw two cards. A Wizard.",
+   "text": "Owned, bench. A 2-mana flyer that makes a flying Faerie each turn you draw two (two with Krang). A Wizard.",
    "graded_at": {
     "120": "b4d8483f4904"
    }
@@ -2193,7 +2263,105 @@
   },
   "Psychic Corrosion": {
    "group": "Threats",
-   "text": "Craft (uncommon), spice. Each card you draw mills the opponent two, so a five-card Katara attack mills ten. A second way to win — a clock, not interaction.",
+   "text": "Craft (uncommon), spice. Each card you draw mills the opponent two, four with Krang. A second way to win — a clock, not interaction.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Psychosis Crawler": {
+   "group": "Draw payoff",
+   "text": "Craft (rare). Each card you draw costs the opponent 1 life, two with Krang, so a five-card Katara attack is 10 damage; it is as big as your hand. A win condition the draw plan already feeds. Colorless 5-drop.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Emrakul's Messenger": {
+   "group": "Draw payoff",
+   "text": "Craft (uncommon). A 2-mana flyer that makes an Eldrazi Spawn (sacrifice for {C}) each turn you draw a second card, two with Krang: ramp that grows with the draw plan, for a deck with none.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Thopter Fabricator": {
+   "group": "Draw payoff",
+   "text": "Owned. A 1/1 flying Thopter each turn you draw a second card, two with Krang; crews itself into a 4/4 flyer with two Thopters.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Nadir Kraken": {
+   "group": "Draw payoff",
+   "text": "Owned. Pay {1} per draw for a counter and a Tentacle; with Krang each draw triggers twice. Strong late, but it competes with holding counter mana during Katara's attack.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Data, Exploring Humanity": {
+   "group": "Draw payoff",
+   "text": "Craft (rare). Discover 4 on your second draw each turn, two with Krang: free spells, mostly on your own turn. A 5-drop.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "The Watcher in the Water": {
+   "group": "Draw payoff",
+   "text": "Owned. A Tentacle for each card drawn on the opponent's turn (two with Krang): Think Twice, Timeline Inquiry, Agna Qel'a and Clues draw then. A 9/9 that enters with nine stun counters, so it wakes slowly.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Daughter of the Deep": {
+   "group": "Draw payoff",
+   "text": "Owned. A 2-drop that makes a 1/1 Merfolk on your second draw each turn (two with Krang).",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Data, New Life": {
+   "group": "Draw payoff",
+   "text": "Owned. A 2-mana 0/1 that grows with every draw (two counters with Krang).",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Baxter, Fly in the Ointment": {
+   "group": "Draw payoff",
+   "text": "Owned. Grows per draw, and gives your creatures with counters flying when it enters or attacks — Katara with Wizard Class counters flies over.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Blue Marvel, Adam Brashear": {
+   "group": "Draw payoff",
+   "text": "Owned. A 5-mana 3/5 flyer with ward 2 that gets a counter on your second draw each turn.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Kid Loki": {
+   "group": "Draw payoff",
+   "text": "Owned. A 1-drop that grows on your second draw, and creatures you put +1/+1 counters on this turn gain hexproof — protection for Katara on a Wizard Class turn.",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Chasm Skulker": {
+   "group": "Draw payoff",
+   "text": "Craft (rare). Grows per draw and leaves that many islandwalking Squids when it dies (opponents rarely control Islands outside blue).",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Teferi's Tutelage": {
+   "group": "Draw payoff",
+   "text": "Craft (uncommon). Each draw mills the opponent two, four with Krang: a mill clock, not interaction (G-62).",
+   "graded_at": {
+    "120": "b4d8483f4904"
+   }
+  },
+  "Sphinx's Tutelage": {
+   "group": "Draw payoff",
+   "text": "Craft (uncommon). Like Teferi's Tutelage, and repeats when two milled nonland cards share a colour.",
    "graded_at": {
     "120": "b4d8483f4904"
    }
@@ -2978,7 +3146,7 @@
   },
   "Krang, the All-Powerful": {
    "S": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "b4d8483f4904"
    }
   },
@@ -3355,6 +3523,90 @@
    }
   },
   "Psychic Corrosion": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Psychosis Crawler": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Emrakul's Messenger": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Thopter Fabricator": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Nadir Kraken": {
+   "S": {
+    "m": "★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Data, Exploring Humanity": {
+   "S": {
+    "m": "★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "The Watcher in the Water": {
+   "S": {
+    "m": "★",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Daughter of the Deep": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Data, New Life": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Baxter, Fly in the Ointment": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Blue Marvel, Adam Brashear": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Kid Loki": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Chasm Skulker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Teferi's Tutelage": {
+   "S": {
+    "m": "◇",
+    "graded_at": "b4d8483f4904"
+   }
+  },
+  "Sphinx's Tutelage": {
    "S": {
     "m": "◇",
     "graded_at": "b4d8483f4904"
