@@ -27,152 +27,152 @@
  "cards": [
   {
    "name": "Wizard Class",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Academy Loremaster",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Eaten by Piranhas",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Dress Down",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Astrologian's Planisphere",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Baral, Chief of Compliance",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Kitsa, Otterball Elite",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Thassa's Oracle",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Triskaidekaphile",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Wizard's Staff",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Flux Channeler",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Glen Elendra Guardian",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mana Sculpt",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Lyra, Tolarian Archangel",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Pensive Professor",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Robe of the Archmagi",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Variable Chaser // Arc of Fortune",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Eluge, the Shoreless Sea",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Naban, Dean of Iteration",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Clinquant Skymage",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Master of Waves",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mu Yanling, Wind Rider",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Naru Meha, Master Wizard",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Storm Sculptor",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Tanufel Rimespeaker",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Talrand, Sky Summoner",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Venser, Shaper Savant",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Archmage of Runes",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Docent of Perfection // Final Iteration",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Emeritus of Ideation",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
@@ -766,5 +766,405 @@
    "src": "added"
   }
  ],
- "reasons": {}
+ "reasons": {
+  "Wizard Class": {
+   "group": "Card flow",
+   "text": "Sorcery-speed (F1), but Katara's draws make level 3 a real engine: every card drawn puts a +1/+1 counter on her, so she outgrows blockers (F2). No maximum hand size too.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Academy Loremaster": {
+   "group": "Card flow",
+   "text": "An extra draw each of our draw steps, and the {2} tax lands on OUR turn's spells — a deck that casts on the opponent's turn barely pays it (F1). The opponent may take it too, so it is symmetric value.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Eaten by Piranhas": {
+   "group": "Interaction",
+   "text": "Flash removal-by-aura for {1}{U}: the cleanest cheap answer in mono-blue, and an experience counter when cast on their turn (F3).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Dress Down": {
+   "group": "Interaction",
+   "text": "Flash cantrip that blanks every creature ability until end of turn — a one-turn trick, not removal. Experience + a card; cast on their turn it also switches off our own creatures' abilities.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Astrologian's Planisphere": {
+   "group": "Off-plan",
+   "text": "Sorcery-speed equipment whose counters come from noncreature spells on a 1/1 token. Katara is not helped and it adds no experience.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Baral, Chief of Compliance": {
+   "group": "Engine",
+   "text": "Every instant costs {1} less, which is more spells per opponent turn (F4), and each counterspell loots. Two-mana body that blocks well.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Kitsa, Otterball Elite": {
+   "group": "Card flow",
+   "text": "A 2-mana looter that copies an instant once its power is 3 (prowess on their turn). The copy is not cast, so no extra experience.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Thassa's Oracle": {
+   "group": "Off-plan",
+   "text": "An enter-trigger dig at devotion depth; the win needs a near-empty library, which a 100-card deck rarely reaches. Only worth it with Naban as a Wizard enter trigger.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Triskaidekaphile": {
+   "group": "Threats",
+   "text": "No maximum hand size plus a win at exactly thirteen cards — Katara's draw-N-discard-1 attacks build exactly that hand. Its {3}{U} draw is an end-of-turn mana sink.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Wizard's Staff": {
+   "group": "Engine",
+   "text": "On Katara (equip {3}; she is not a Wizard) both her triggers happen twice: each spell on their turn gives TWO experience, and each attack draws twice. The single best engine card in the pile.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Flux Channeler": {
+   "group": "Engine",
+   "text": "Every noncreature spell proliferates, and experience is a player counter — each instant adds one more experience on top of Katara's own. Doubles the engine's growth.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Glen Elendra Guardian": {
+   "group": "Interaction",
+   "text": "Flash 2/3 flyer (+1 experience) that later counters a noncreature spell by spending its counter. Flux Channeler's proliferate can reload it — choose carefully, the -1/-1 counter is the fuel.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Mana Sculpt": {
+   "group": "Interaction",
+   "text": "A hard counter for {1}{U}{U}; with a Wizard out it refunds the mana next main phase.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Lyra, Tolarian Archangel": {
+   "group": "Card flow",
+   "text": "Katara's attack plus the draw step is three cards in a turn, so Lyra makes a 3/3 flyer most of our end steps — and on theirs too if instants draw.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Pensive Professor": {
+   "group": "Card flow",
+   "text": "Grows only when a spell's mana spent exceeds its power or toughness; a cheap instant deck stops feeding it after a turn or two. Sorcery-speed 0/2.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Robe of the Archmagi": {
+   "group": "Off-plan",
+   "text": "Combat-damage draw on an equip {4} for Katara (not a Wizard); she draws on the attack already.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Variable Chaser // Arc of Fortune": {
+   "group": "Off-plan",
+   "text": "A 3-mana prowess flyer whose prepared half is a symmetric wheel at sorcery speed — it throws away the hand Katara builds.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Eluge, the Shoreless Sea": {
+   "group": "Threats",
+   "text": "With ~36 Islands it is a huge body, and each flooded land makes the first instant each turn cheaper (F4). A real threat in a deck short on them.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Naban, Dean of Iteration": {
+   "group": "Wizards",
+   "text": "Doubles enter triggers of Wizards entering. Katara is not a Wizard; worth a slot only if the 99 holds enough Wizards with enter triggers (Venser, Naru Meha, Harbinger …) — count at the end.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Clinquant Skymage": {
+   "group": "Card flow",
+   "text": "A 4-mana 1/1 flyer that grows per card drawn; slow, and Wizard Class does the same job onto Katara.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Master of Waves": {
+   "group": "Threats",
+   "text": "Mono-blue devotion makes it several tokens on entry; a sorcery-speed threat that builds a board of blockers protecting Katara.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Mu Yanling, Wind Rider": {
+   "group": "Threats",
+   "text": "A flying vehicle and a draw on flying combat damage; decent, but sorcery-speed and the deck has better 4s.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Naru Meha, Master Wizard": {
+   "group": "Interaction",
+   "text": "Flash, copies an instant (a counterspell becomes two) and pumps Wizards. +1 experience at worst.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Storm Sculptor": {
+   "group": "Off-plan",
+   "text": "Unblockable 3/2 that must bounce one of our creatures on entry — a tempo loss in a flash deck.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Tanufel Rimespeaker": {
+   "group": "Card flow",
+   "text": "Draws on mana value 4+ spells; this deck's curve is cheap (F4), so it rarely fires.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Talrand, Sky Summoner": {
+   "group": "Threats",
+   "text": "Every instant makes a 2/2 flyer — a board that blocks for Katara and attacks. Sorcery-speed 4-drop, worth it.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Venser, Shaper Savant": {
+   "group": "Interaction",
+   "text": "Flash, bounces a spell or permanent: the most flexible instant-speed answer, and a Wizard enter trigger for Naban.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Archmage of Runes": {
+   "group": "Engine",
+   "text": "Instants cost {1} less and each one draws a card; slow at 5 but a long-game engine (F4, F5).",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Docent of Perfection // Final Iteration": {
+   "group": "Wizards",
+   "text": "Makes a 1/1 Wizard per instant and flips into a Wizard anthem; good in a Wizard deck, slower than Talrand here.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  },
+  "Emeritus of Ideation": {
+   "group": "Card flow",
+   "text": "A 5-mana ward-2 flyer whose prepared instant half (target player draws three) can be cast on their turn — card advantage plus experience, then re-prepared by attacking.",
+   "graded_at": {
+    "builds/katara/seed.txt": "cd1036a7f77b"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/katara/seed.txt": {
+   "cd1036a7f77b": [
+    "Katara, Waterbending Master"
+   ]
+  }
+ },
+ "verdicts": {
+  "Wizard Class": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Academy Loremaster": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Eaten by Piranhas": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Dress Down": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Astrologian's Planisphere": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Baral, Chief of Compliance": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Kitsa, Otterball Elite": {
+   "S": {
+    "m": "★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Thassa's Oracle": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Triskaidekaphile": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Wizard's Staff": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Flux Channeler": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Glen Elendra Guardian": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Mana Sculpt": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Lyra, Tolarian Archangel": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Pensive Professor": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Robe of the Archmagi": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Variable Chaser // Arc of Fortune": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Eluge, the Shoreless Sea": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Naban, Dean of Iteration": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Clinquant Skymage": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Master of Waves": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Mu Yanling, Wind Rider": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Naru Meha, Master Wizard": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Storm Sculptor": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Tanufel Rimespeaker": {
+   "S": {
+    "m": "△",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Talrand, Sky Summoner": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Venser, Shaper Savant": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Archmage of Runes": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Docent of Perfection // Final Iteration": {
+   "S": {
+    "m": "◇",
+    "graded_at": "cd1036a7f77b"
+   }
+  },
+  "Emeritus of Ideation": {
+   "S": {
+    "m": "★★",
+    "graded_at": "cd1036a7f77b"
+   }
+  }
+ }
 }

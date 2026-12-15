@@ -57,10 +57,45 @@ them. Grade from text.
 (none yet)
 
 ## 3. Cross-batch observations
-(none yet)
+- **Batch 1:** the engine core is not the commander alone — Wizard's Staff (both Katara triggers twice) and Flux Channeler (proliferates experience) multiply it. Katara is NOT a Wizard, so Staff's equip is {3}.
 
 ## 4. Running verdicts
 Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ marginal · ✗ out
+
+### Batch 1 (cards 1–30)
+
+| Card | Verdict | Group |
+|---|---|---|
+| Wizard Class | ★ | Card flow |
+| Academy Loremaster | ★ | Card flow |
+| Eaten by Piranhas | ★★★ | Interaction |
+| Dress Down | ◇ | Interaction |
+| Astrologian's Planisphere | △ | Off-plan |
+| Baral, Chief of Compliance | ★★ | Engine |
+| Kitsa, Otterball Elite | ★ | Card flow |
+| Thassa's Oracle | △ | Off-plan |
+| Triskaidekaphile | ★★ | Threats |
+| Wizard's Staff | ★★★ | Engine |
+| Flux Channeler | ★★★ | Engine |
+| Glen Elendra Guardian | ★★ | Interaction |
+| Mana Sculpt | ★★ | Interaction |
+| Lyra, Tolarian Archangel | ★★ | Card flow |
+| Pensive Professor | △ | Card flow |
+| Robe of the Archmagi | △ | Off-plan |
+| Variable Chaser // Arc of Fortune | △ | Off-plan |
+| Eluge, the Shoreless Sea | ★★ | Threats |
+| Naban, Dean of Iteration | ◇ | Wizards |
+| Clinquant Skymage | △ | Card flow |
+| Master of Waves | ★★ | Threats |
+| Mu Yanling, Wind Rider | ◇ | Threats |
+| Naru Meha, Master Wizard | ★★ | Interaction |
+| Storm Sculptor | △ | Off-plan |
+| Tanufel Rimespeaker | △ | Card flow |
+| Talrand, Sky Summoner | ★★ | Threats |
+| Venser, Shaper Savant | ★★★ | Interaction |
+| Archmage of Runes | ★★ | Engine |
+| Docent of Perfection // Final Iteration | ◇ | Wizards |
+| Emeritus of Ideation | ★★ | Card flow |
 
 ## 5. Consolidated plan (live)
 (after the batches)
