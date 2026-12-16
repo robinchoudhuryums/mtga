@@ -4,7 +4,7 @@
 #: commander: Katara, Waterbending Master
 #: plan: control
 #: tier: A — PROVISIONAL, untested. Metrics floor A at 100 cards (interaction 15 and card advantage 15 against a scaled bar of 12 and 19), every answer at instant speed, and the true interaction is higher: Sudden Setback is not counted, and Cyclonic Rift's overload is a one-sided board wipe the tools read as tempo. Card advantage is low on paper because the draw is Katara's attack and the payoffs turn draws into board, not more cards. Held at A, not higher: spot removal is mostly counters, tucks and bounce, with one permanent exile (Zuko's Exile); ramp is only Tempest Trapper and Emrakul's Messenger; and Katara is a 1/3 whose attack is the card engine.
-#: archetype: Mono-blue instant-speed spells and draw payoffs. Every spell cast on the opponent's turn is an experience counter, and Katara's attacks draw that many cards. Counterspells, instant answers and flash creatures are the casts; instant/sorcery payoffs (Talrand, Baral, Archmage of Runes, Haughty Djinn, Eluge, Brineborn Cutthroat) reward them; graveyard replays (Lier, Think Twice, Torrential Gearhulk) recast them; Rhystic Study draws on the opponent's turn; and draw payoffs (Wizard Class, Faerie Vandal, Homunculus Horde, Ominous Seas, Thopter Fabricator, Emrakul's Messenger, Psychosis Crawler), doubled by Krang and fed by Teferi's Ageless Insight, turn Katara's big draws into a board and a clock. Proliferate (Flux Channeler, Inexorable Tide, Reject Imperfection, Karn's Bastion, doubled by Tekuthal) adds experience counters directly — they sit on the player — and grows every other counter in the deck. Distinct from the roster's other blue decks in that the commander's resource is TIMING, not a card type.
+#: archetype: Mono-blue instant-speed spells and draw payoffs. Every spell cast on the opponent's turn is an experience counter, and Katara's attacks draw that many cards. Counterspells, instant answers and flash creatures are the casts; instant/sorcery payoffs (Talrand, Baral, Archmage of Runes, Haughty Djinn, Eluge, Brineborn Cutthroat) reward them; graveyard replays (Lier, Torrential Gearhulk) recast them; Rhystic Study draws on the opponent's turn, which The Watcher in the Water turns into Tentacles; and draw payoffs (Wizard Class, Faerie Vandal, Homunculus Horde, Ominous Seas, Thopter Fabricator, Emrakul's Messenger, Psychosis Crawler), doubled by Krang and fed by Teferi's Ageless Insight, turn Katara's big draws into a board and a clock. Proliferate (Flux Channeler, Inexorable Tide, Reject Imperfection, Karn's Bastion, doubled by Tekuthal) adds experience counters directly — they sit on the player — and grows every other counter in the deck. Distinct from the roster's other blue decks in that the commander's resource is TIMING, not a card type.
 #: protect: Wizard's Staff; Flux Channeler; Fae Flight; Mithril Coat; Octopus Form; Lost in the Maze; Teferi, Mage of Zhalfir; High Fae Trickster; Leyline of Anticipation; Valley Floodcaller; The Blue Spirit; Lier, Disciple of the Drowned
 #: notes: Drafted 2026-12-15 from the Katara pile (Builder project `katara`, analysis in .cycle/katara-analysis.md). Protect-list reasons: Wizard's Staff and Flux Channeler multiply experience, which no tool reads; Fae Flight, Mithril Coat, Octopus Form and Lost in the Maze keep a 1/3 Katara alive when she attacks; the flash granters and The Blue Spirit turn sorcery-speed cards into opponent-turn casts. Katara is not a Wizard, so Wizard's Staff equips for {3}. Horned Loch-Whale, The Blue Spirit and Malcolm were cut in the first plan and restored on re-reading (owner raised them).
 
@@ -59,7 +59,6 @@
 1 Lyra, Tolarian Archangel (FRA) 217
 1 Malcolm, Alluring Scoundrel (LCI) 63
 1 Reed Richards, Smartest Man (MSC) 636
-1 Think Twice (FDN) 165
 1 Wan Shi Tong, Librarian (TLA) 78
 1 Wizard Class (AFR) 81
 1 Rhystic Study (FCA) 31
@@ -75,6 +74,7 @@
 1 Thopter Fabricator (DFT) 68
 1 Data, Exploring Humanity (TRC) 40
 1 Teferi, Temporal Pilgrim (BRO) 66
+1 The Watcher in the Water (LTR) 75
 
 # Threats
 1 Eluge, the Shoreless Sea (BLB) 49
