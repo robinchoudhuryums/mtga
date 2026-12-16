@@ -517,3 +517,11 @@ flyer), Thryx (craft; every 5+ spell, uncounterable). Show and Tell / Quicksilve
 creatures in without casting (no experience) and Show and Tell is symmetric — not recommended.
 Measured with the full package plus Tempest Trapper → Sapphire Medallion: legal, floor A,
 interaction 16, avg MV 3.37.
+Eight-swap package with all three reducers (owner asked 2026-12-16; proposed, not applied): the six
+above with Tempest Trapper → Sapphire Medallion, plus Choice of Fortunes → Jhoira's Familiar and
+Psychosis Crawler → Thryx. Measured: legal, floor A, interaction 16, card advantage 13, protection
+8, board power 98 → 93 (87 without the two creatures), avg MV 3.55 → 3.39, cards costing 5+ 18 → 16,
+historic spells 27 (Jhoira's), blue spells 61 (Medallion). Jhoira's alternates measured (Thryx for
+Crawler fixed): Ominous Seas keeps card advantage 14, as do Homunculus Horde and Brineborn
+Cutthroat; Triskaidekaphile drops it to 13. Alternate cuts per row are in the chat table; the
+interaction alternates (Rewind, Sudden Setback, Zuko's Exile) each cost 1 interaction.
