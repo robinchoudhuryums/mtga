@@ -443,3 +443,11 @@ Noggle the Mind → Rapid Hybridization; Think Twice → Memory Deluge. Measured
 interaction 15 (Cyclonic Rift's overload not counted as a sweeper — a role-counter gap),
 card advantage 15, instants+sorceries 16. Unpaired options on the board: Rewind, Mystic
 Confluence, Disallow, Commandeer, Blue Sun's Zenith.
+Owner marks after the power-spell round: accepted Rhystic Study (for Sphinx of Forgotten Lore)
+and Rapid Hybridization (for Noggle the Mind); marked Disallow and Rewind as adds with no cut;
+Cyclonic Rift, Force of Negation and Memory Deluge left as suggestions. Owner asked about The
+Watcher in the Water for Think Twice. Measured (accepted pairs + Watcher for Think Twice + Rewind
+for It'll Quench Ya! + Disallow for Glen Elendra Guardian): legal, floor A, interaction 16, card
+advantage 15, instants+sorceries 15. With Rhystic Study in, the Watcher has a real opponent-turn
+draw engine (Rhystic, doubled by Ageless Insight; Agna Qel'a; Clues; Cryptic / Three Steps
+Ahead draw modes), and Krang doubles its Tentacle trigger.
