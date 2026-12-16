@@ -482,6 +482,30 @@
  "Horned Loch-Whale // Lagoon Breach": [],
  "Hullbreaker Horror": [],
  "Hydroelectric Specimen // Hydroelectric Laboratory": [],
+ "Inexorable Tide": [
+  {
+   "a": "Dave Kendall",
+   "art": "https://cards.scryfall.io/art_crop/front/0/6/06a6a6c9-6ade-4095-bbe9-995806d946ed.jpg?1783931300",
+   "cn": "6",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/6/06a6a6c9-6ade-4095-bbe9-995806d946ed.jpg?1783931300",
+   "r": "R",
+   "set": "HA2",
+   "sn": "Historic Anthology 2",
+   "y": "2020"
+  },
+  {
+   "a": "Takashi Kojo",
+   "art": "https://cards.scryfall.io/art_crop/front/a/9/a992fad9-1dd1-47fe-b315-a62f7875f3be.jpg?1783906279",
+   "cn": "265",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/9/a992fad9-1dd1-47fe-b315-a62f7875f3be.jpg?1783906279",
+   "r": "R",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  }
+ ],
  "Into the Story": [
   {
    "a": "Jason Rainville",
@@ -538,6 +562,8 @@
   }
  ],
  "Jwari Disruption": [],
+ "Jwari Disruption // Jwari Ruins": [],
+ "Karn's Bastion": [],
  "Katara's Reversal": [],
  "Kid Loki": [],
  "Kitsa, Otterball Elite": [],
@@ -791,6 +817,7 @@
  ],
  "Pteramander": [],
  "Reed Richards, Smartest Man": [],
+ "Reject Imperfection": [],
  "Robe of the Archmagi": [],
  "Ruric Thar, Biomagus": [],
  "Saiba Syphoner": [],
@@ -970,6 +997,7 @@
    "y": "2022"
   }
  ],
+ "Tekuthal, Inquiry Dominus": [],
  "Tempest Trapper": [],
  "Thassa's Oracle": [],
  "The Black Arrow": [],
