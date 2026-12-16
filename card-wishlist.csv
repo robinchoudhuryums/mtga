@@ -902,6 +902,9 @@ Darkslick Shores,Land,"This land enters tapped unless you control two or fewer o
 Dragonwing Glider,Artifact — Equipment,"For Mirrodin! (When this Equipment enters, create a 2/2 red Rebel creature token, then attach this to it.)
 Equipped creature gets +2/+2 and has flying and haste.
 Equip {3}{R}{R}",R,equipment; tokens; etb; pump; for mirrodin!; equip; flying; evasion; haste; aggro,ONE,128,Rare,116,,3.0,seed
+Mindsplice Apparatus,Artifact,"Flash
+At the beginning of your upkeep, put an oil counter on this artifact.
+Instant and sorcery spells you cast cost {1} less to cast for each oil counter on this artifact.",U,counters; cost-reduction; spellslinger; flash; tempo,ONE,63,Rare,120,,5.5,seed
 Razorverge Thicket,Land,"This land enters tapped unless you control two or fewer other lands.
 {T}: Add {G} or {W}.",W/G,mana,ONE,257,Rare,95; 117,,4.0,seed
 Seachrome Coast,Land,"This land enters tapped unless you control two or fewer other lands.
@@ -1269,6 +1272,7 @@ Draw two cards.",U,card draw; sneak; tempo; cost-reduction,TMT,39,Uncommon,54b,,
 Foot Headquarters,Land,"This land enters tapped.
 When this land enters, you gain 1 life.
 {T}: Add {W} or {B}.",W/B,lifegain; mana; etb,TMT,185,Common,41,"manabase: WB dual for a basic — +1 source to the off-colour, gain 1 life",2.0,seed
+"Data, Exploring Humanity",Legendary Artifact Creature — Android Scientist,"Seek out — Whenever you draw your second card each turn, discover 4. (Exile cards from the top of your library until you exile a nonland card with mana value 4 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)",U,Android; Scientist; card advantage; seek; card draw; seek out; discover; value; spellslinger,TRC,40,Rare,120,,3.5,seed
 Dr. Joseph M'Benga,Legendary Creature — Human Doctor,"Other creatures you control with counters on them have hexproof.
 If you would put one or more counters on a creature you control, put twice that many of each of those kinds of counters on that creature instead.",G,Human; Doctor; counters; hexproof; protection,TRK,196,Mythic,114,,7.5,seed
 "Gul Dukat, Colonial Prefect",Legendary Creature — Cardassian Rogue,"Menace
