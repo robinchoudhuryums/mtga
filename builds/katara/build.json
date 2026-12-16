@@ -1082,9 +1082,9 @@
   },
   "Eaten by Piranhas": {
    "group": "Interaction",
-   "text": "Flash removal-by-aura for {1}{U}: the cleanest cheap answer in mono-blue, and an experience counter when cast on their turn (F3).",
+   "text": "Cut from deck 120 on 2026-12-16 for Cyclonic Rift. A flash aura that turns a creature into a vanilla 1/1.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "9912d3f7634f"
    }
   },
   "Dress Down": {
@@ -1145,9 +1145,9 @@
   },
   "Glen Elendra Guardian": {
    "group": "Interaction",
-   "text": "Flash 2/3 flyer (+1 experience) that later counters a noncreature spell by spending its counter. Flux Channeler's proliferate can reload it — choose carefully, the -1/-1 counter is the fuel.",
+   "text": "Cut from deck 120 on 2026-12-16 for Disallow. A 3-mana flash body that counters noncreature spells while it has counters to remove.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "9912d3f7634f"
    }
   },
   "Mana Sculpt": {
@@ -1383,9 +1383,9 @@
   },
   "Noggle the Mind": {
    "group": "Interaction",
-   "text": "Flash aura that turns a creature into a vanilla 1/1 — Eaten by Piranhas' twin, the cheapest real answer here.",
+   "text": "In deck 120: a flash aura that turns a creature into a vanilla 1/1 — the deck's last aura answer now that Eaten by Piranhas is out. Marked as the cut for Rapid Hybridization.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "9912d3f7634f"
    }
   },
   "The Wondrous Wasp": {
@@ -2055,9 +2055,9 @@
   },
   "It'll Quench Ya!": {
    "group": "Interaction",
-   "text": "A 2-mana soft counter — the cheapest interaction in the pile (F4).",
+   "text": "Cut from deck 120 on 2026-12-16 for Rewind. A soft counter they can pay {2} through.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "9912d3f7634f"
    }
   },
   "Water Whip": {
@@ -2461,9 +2461,9 @@
   },
   "Cyclonic Rift": {
    "group": "Interaction",
-   "text": "Craft (mythic). Suggested for It'll Quench Ya!. {1}{U}: bounce a nonland permanent you don't control; overloaded for {6}{U} at their end step it bounces EVERYTHING they control — the one-sided board wipe the deck has never had, and it reaches planeswalkers, artifacts and enchantments. The role counter does not see the overload as a sweeper, so interaction reads one low.",
+   "text": "In deck 120 (replaced Eaten by Piranhas), craft (mythic). {1}{U}: bounce a nonland permanent you don't control; overloaded for {6}{U} at their end step it bounces everything they control — the deck's one board wipe. The role counter reads it as tempo, so interaction reads one low.",
    "graded_at": {
-    "120": "759c547edf64"
+    "120": "9912d3f7634f"
    }
   },
   "Rhystic Study": {
@@ -2475,23 +2475,23 @@
   },
   "Force of Negation": {
    "group": "Interaction",
-   "text": "Craft (rare). Suggested for Glen Elendra Guardian. On the opponent's turn it can cost nothing — exile a blue card from hand — so it is a free counter for a noncreature spell AND an experience counter while tapped out. Exiles the spell it counters.",
+   "text": "Craft (rare), not taken: with Rewind and Disallow in, the deck has plenty of counters. A free counter on their turn if you exile a blue card.",
    "graded_at": {
-    "120": "759c547edf64"
+    "120": "9912d3f7634f"
    }
   },
   "Rapid Hybridization": {
    "group": "Interaction",
-   "text": "Craft (uncommon). Suggested for Noggle the Mind. {U} instant: destroy a creature (they get a 3/3). Real removal where the deck's creature answers are auras, bounce and taps; one aura stays (Eaten by Piranhas).",
+   "text": "Craft (uncommon). Marked for Noggle the Mind. {U} instant: destroy a creature (they get a 3/3) — creature removal for good where the deck's other creature answers are bounce, tucks and one aura.",
    "graded_at": {
-    "120": "759c547edf64"
+    "120": "9912d3f7634f"
    }
   },
   "Rewind": {
    "group": "Interaction",
-   "text": "Craft (uncommon). Option, no cut chosen. A hard counter that untaps four lands, so it costs nothing on balance and leaves the mana up for the next cast.",
+   "text": "In deck 120 (replaced It'll Quench Ya!), craft (uncommon). A hard counter that untaps four lands, so it costs nothing on balance and leaves the mana up for the next cast.",
    "graded_at": {
-    "120": "759c547edf64"
+    "120": "9912d3f7634f"
    }
   },
   "Mystic Confluence": {
@@ -2503,9 +2503,9 @@
   },
   "Disallow": {
    "group": "Interaction",
-   "text": "Craft (rare). Option, no cut chosen. Counters a spell, an activated ability or a triggered ability: a planeswalker's loyalty ability or an engine's trigger.",
+   "text": "In deck 120 (replaced Glen Elendra Guardian), craft (rare). Counters a spell, an activated ability or a triggered ability: a planeswalker's loyalty ability or an engine's trigger.",
    "graded_at": {
-    "120": "759c547edf64"
+    "120": "9912d3f7634f"
    }
   },
   "Commandeer": {
@@ -2741,6 +2741,80 @@
     "Wizard Class",
     "Wizard's Staff",
     "Zuko's Exile"
+   ],
+   "9912d3f7634f": [
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Baral, Chief of Compliance",
+    "Brazen Borrower // Petty Theft",
+    "Brineborn Cutthroat",
+    "Case of the Ransacked Lab",
+    "Choice of Fortunes",
+    "Confirm Suspicions",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Emrakul's Messenger",
+    "Fae Flight",
+    "Faerie Vandal",
+    "Flux Channeler",
+    "Glen Elendra's Answer",
+    "Haughty Djinn",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Hullbreaker Horror",
+    "Hydroelectric Specimen // Hydroelectric Laboratory",
+    "Inexorable Tide",
+    "Island",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kid Loki",
+    "Krang, the All-Powerful",
+    "Leyline of Anticipation",
+    "Lier, Disciple of the Drowned",
+    "Lost in the Maze",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Mindsplice Apparatus",
+    "Mithril Coat",
+    "Noggle the Mind",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Omnispell Adept",
+    "Otawara, Soaring City",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rewind",
+    "Sink into Stupor // Soporific Springs",
+    "Sphinx of Forgotten Lore",
+    "Sudden Setback",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Temporal Pilgrim",
+    "Tekuthal, Inquiry Dominus",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "Think Twice",
+    "Thopter Fabricator",
+    "Three Steps Ahead",
+    "Tishana's Tidebinder",
+    "Torrential Gearhulk",
+    "Triskaidekaphile",
+    "Umara Wizard // Umara Skyfalls",
+    "Valley Floodcaller",
+    "Venser, Shaper Savant",
+    "Wan Shi Tong, Librarian",
+    "Wizard Class",
+    "Wizard's Staff",
+    "Zuko's Exile"
    ]
   }
  },
@@ -2759,8 +2833,8 @@
   },
   "Eaten by Piranhas": {
    "S": {
-    "m": "★★★",
-    "graded_at": "b4d8483f4904"
+    "m": "★",
+    "graded_at": "9912d3f7634f"
    }
   },
   "Dress Down": {
@@ -2813,8 +2887,8 @@
   },
   "Glen Elendra Guardian": {
    "S": {
-    "m": "★★",
-    "graded_at": "b4d8483f4904"
+    "m": "★",
+    "graded_at": "9912d3f7634f"
    }
   },
   "Mana Sculpt": {
@@ -3017,8 +3091,8 @@
   },
   "Noggle the Mind": {
    "S": {
-    "m": "★★★",
-    "graded_at": "b4d8483f4904"
+    "m": "★",
+    "graded_at": "9912d3f7634f"
    }
   },
   "The Wondrous Wasp": {
@@ -3593,8 +3667,8 @@
   },
   "It'll Quench Ya!": {
    "S": {
-    "m": "★★",
-    "graded_at": "b4d8483f4904"
+    "m": "★",
+    "graded_at": "9912d3f7634f"
    }
   },
   "Water Whip": {
@@ -3942,7 +4016,7 @@
   "Cyclonic Rift": {
    "S": {
     "m": "★★★",
-    "graded_at": "759c547edf64"
+    "graded_at": "9912d3f7634f"
    }
   },
   "Rhystic Study": {
@@ -3953,20 +4027,20 @@
   },
   "Force of Negation": {
    "S": {
-    "m": "★★★",
-    "graded_at": "759c547edf64"
+    "m": "★★",
+    "graded_at": "9912d3f7634f"
    }
   },
   "Rapid Hybridization": {
    "S": {
     "m": "★★",
-    "graded_at": "759c547edf64"
+    "graded_at": "9912d3f7634f"
    }
   },
   "Rewind": {
    "S": {
     "m": "★★",
-    "graded_at": "759c547edf64"
+    "graded_at": "9912d3f7634f"
    }
   },
   "Mystic Confluence": {
@@ -3978,7 +4052,7 @@
   "Disallow": {
    "S": {
     "m": "★★",
-    "graded_at": "759c547edf64"
+    "graded_at": "9912d3f7634f"
    }
   },
   "Commandeer": {
