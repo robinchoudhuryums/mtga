@@ -548,3 +548,12 @@ Sovereign (craft rare; oil per noncreature spell, {U}: draw + scry 2 at instant 
 Planetarium) and Dream Eater (craft mythic; flash, surveil 4 + bounce). Measured for Thopter
 Fabricator: Serum Sovereign card advantage 16, Dream Eater tempo 5; both board power 103, floor A.
 Board (2026-12-16): suggested Mindsplice → Pensive Professor and Thopter Fabricator → Serum Sovereign; Dream Eater added to the board as the alternative Sphinx. Island for Umara cannot be a board suggestion (Island is already in the deck) — apply time.
+Per-draw payoffs (every card drawn, not "second card each turn"; owner asked 2026-12-16). In the deck
+already: Psychosis Crawler (proposed cut for Thryx — reconsider if per-draw payoffs are the goal),
+Ominous Seas, Teferi Temporal Pilgrim, Wizard Class level 3. Krang doubles every one. Owned, not in
+deck: Nadir Kraken ★★ (board), Data New Life ★ (benched), Baxter ★, Clinquant Skymage ◇, Ravenhill
+Flock (new; same 4-mana grower as Skymage, 1/2), Scrawling Crawler (symmetric draw; ◇). Crafts:
+Chasm Skulker ★ (board), Oneirophage (new; 4-mana 1/2 flyer grower), Stark's Ingenuity (new; X-draw
+Aura that grows Katara per draw), Immortus (new mythic; taps for {U} per card drawn this turn,
+noncreature only), Tolarian Kraken (new; 6 mana, {1} per draw taps a blocker), Psychic Corrosion /
+Sphinx's / Teferi's Tutelage (mill per draw — a clock, not interaction).
