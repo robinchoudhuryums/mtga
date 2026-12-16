@@ -1198,6 +1198,16 @@
    "name": "Tolarian Kraken",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Mission Briefing",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Daring Waverider",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1973,9 +1983,9 @@
   },
   "Torrential Gearhulk": {
    "group": "Threats",
-   "text": "Flash 5/6 that recasts an instant from the graveyard for free — two experience in one cast on their turn.",
+   "text": "In deck 120, craft (rare). Flash 5/6 that recasts an instant from the graveyard for free — two experience in one cast — but at 6 mana. Mission Briefing does the replay for {U}{U}; suggested cut.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Into the Story": {
@@ -2428,9 +2438,9 @@
   },
   "Snapcaster Mage": {
    "group": "Card flow",
-   "text": "Craft (mythic). Flash 2-drop that gives an instant in the graveyard flashback: two opponent-turn casts in one card, and the replay plan.",
+   "text": "Craft (mythic), not in deck 120. A 2-mana flash body that gives one instant or sorcery in your graveyard flashback at its own cost — a recast at instant speed, on their turn. Cheaper than Gearhulk, but you pay for the spell again.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Memory Deluge": {
@@ -2448,10 +2458,10 @@
    }
   },
   "Mystic Sanctuary": {
-   "group": "Card flow",
-   "text": "Craft (common). An Island that enters untapped with three other Islands and puts an instant from the graveyard back on top of the library.",
+   "group": "Lands",
+   "text": "Craft (common), not in deck 120. An Island that enters untapped with three other Islands (almost always, with 30) and then puts an instant or sorcery from your graveyard on top of your library. A replay that costs a basic, not a spell slot. Suggested for an Island.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Minamo, School at Water's Edge": {
@@ -2844,6 +2854,20 @@
    "text": "Craft (uncommon), not in deck 120. 6-mana 4/6: pay {1} per draw to tap or untap a creature — clears blockers before Katara attacks, doubled by Krang. Too heavy beside 16 other 5+ cards.",
    "graded_at": {
     "120": "dd9983571805"
+   }
+  },
+  "Mission Briefing": {
+   "group": "Card flow",
+   "text": "Craft (rare), not in deck 120. A {U}{U} instant: surveil 2 (Planetarium's free cast triggers), then cast any instant or sorcery from your graveyard this turn. On their turn it is two spells — two experience — for 2 mana plus the recast. The cheapest replay the deck can run. Suggested for Torrential Gearhulk.",
+   "graded_at": {
+    "120": "f5c3885a5437"
+   }
+  },
+  "Daring Waverider": {
+   "group": "Card flow",
+   "text": "Owned, not in deck 120. 6 mana: free-casts an instant or sorcery of mana value 4 or less from your graveyard. No flash of its own (Teferi or The Blue Spirit gives it), so behind Mission Briefing and Snapcaster.",
+   "graded_at": {
+    "120": "f5c3885a5437"
    }
   }
  },
@@ -3884,7 +3908,7 @@
   "Torrential Gearhulk": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Into the Story": {
@@ -4274,7 +4298,7 @@
   "Snapcaster Mage": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Memory Deluge": {
@@ -4291,8 +4315,8 @@
   },
   "Mystic Sanctuary": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "f5c3885a5437"
    }
   },
   "Minamo, School at Water's Edge": {
@@ -4629,6 +4653,18 @@
    "S": {
     "m": "◇",
     "graded_at": "dd9983571805"
+   }
+  },
+  "Mission Briefing": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "f5c3885a5437"
+   }
+  },
+  "Daring Waverider": {
+   "S": {
+    "m": "◇",
+    "graded_at": "f5c3885a5437"
    }
   }
  }

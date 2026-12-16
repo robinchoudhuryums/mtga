@@ -590,3 +590,4 @@ Demilich. Not recommended: Lier (symmetric), Scholar of the Lost Trove (7 mana).
 a role change: mana after big draws, no replay. Measured on the owner's marks with Hullbreaker cut for
 Floodpits: + Gearhulk → Immortus: interaction 16, card advantage 17, board power 101, avg MV 3.49;
 + Gearhulk → Mission Briefing and Island → Mystic Sanctuary: 16 / 16, board power 99, avg MV 3.46.
+Board (2026-12-16): suggested Torrential Gearhulk → Mission Briefing, Island → Mystic Sanctuary, Hullbreaker Horror → Floodpits Drowner; Snapcaster Mage (★★) and Daring Waverider (◇) graded, unpaired.
