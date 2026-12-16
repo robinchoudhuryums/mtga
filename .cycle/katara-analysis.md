@@ -547,3 +547,4 @@ and each counter event draws. Measured for Mindsplice Apparatus: card advantage 
 Sovereign (craft rare; oil per noncreature spell, {U}: draw + scry 2 at instant speed — scry feeds
 Planetarium) and Dream Eater (craft mythic; flash, surveil 4 + bounce). Measured for Thopter
 Fabricator: Serum Sovereign card advantage 16, Dream Eater tempo 5; both board power 103, floor A.
+Board (2026-12-16): suggested Mindsplice → Pensive Professor and Thopter Fabricator → Serum Sovereign; Dream Eater added to the board as the alternative Sphinx. Island for Umara cannot be a board suggestion (Island is already in the deck) — apply time.

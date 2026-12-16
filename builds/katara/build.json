@@ -1158,6 +1158,16 @@
    "name": "Jhoira's Familiar",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Serum Sovereign",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dream Eater",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2746,6 +2756,20 @@
   "Jhoira's Familiar": {
    "group": "Engine",
    "text": "Owned, not in deck 120. A 4-mana 2/2 flyer that makes historic spells cost {1} less — 27 in the list (Krang, Data, both Wan Shi Tongs, Planetarium, the Teferis, Signet, Medallion). A body and a discount in one card; weaker than the Medallion because it costs 4 and misses instants. Suggested for Choice of Fortunes.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Serum Sovereign": {
+   "group": "Card flow",
+   "text": "Craft (rare), not in deck 120. 5-mana 4/4 flyer: an oil counter per noncreature spell, and {U} plus a counter draws a card and scries 2 at instant speed. The scry triggers Planetarium's free cast; the draws on their turn feed the second-draw payoffs; proliferate adds oil. Suggested for Thopter Fabricator (card advantage 14 → 16 with Pensive Professor).",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Dream Eater": {
+   "group": "Interaction",
+   "text": "Craft (mythic), not in deck 120. 6-mana flash 4/3 flyer: surveil 4 (triggers Planetarium) and bounce an opponent's nonland permanent. Instant-speed removal on a body; heavier and one-shot, so behind Serum Sovereign for the Sphinx slot.",
    "graded_at": {
     "120": "dd9983571805"
    }
@@ -4409,6 +4433,18 @@
    }
   },
   "Jhoira's Familiar": {
+   "S": {
+    "m": "★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Serum Sovereign": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Dream Eater": {
    "S": {
     "m": "★",
     "graded_at": "dd9983571805"
