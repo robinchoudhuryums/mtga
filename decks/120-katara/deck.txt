@@ -24,10 +24,10 @@
 1 Sudden Setback (MKM) 72
 1 Zuko's Exile (TLA) 3
 1 Tishana's Tidebinder (LCI) 81
-1 Noggle the Mind (ECL) 60
+1 Kitnap (BLB) 53
 1 Reject Imperfection (ONE) 67
 1 Three Steps Ahead (OTJ) 75
-1 Venser, Shaper Savant (J25) 66
+1 Wan Shi Tong, All-Knowing (TLE) 98
 
 # Engine — experience, flash enablers, spell payoffs
 1 Archmage of Runes (FDN) 30
