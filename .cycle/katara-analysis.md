@@ -579,3 +579,14 @@ Immortus, Data New Life (benched) swaps. As marked: legal, floor A, interaction 
 protection 7 → 6, board power 106, avg MV 3.54. Gearhulk is the deck's only instant recast from the
 graveyard (the owner's original replay goal); with Hullbreaker Horror cut for Floodpits instead:
 interaction 16, card advantage 16, board power 104, avg MV 3.52.
+Graveyard-recast survey (2026-12-16). Torrential Gearhulk (craft rare) is the only recast in the deck.
+Better or cheaper: Mission Briefing (craft rare; {U}{U} instant — surveil 2, then cast an instant or
+sorcery from the graveyard this turn; surveil triggers Planetarium, two spells on their turn); Snapcaster
+Mage (craft mythic; 2-mana flash, flashback one spell at its cost); Mystic Sanctuary (craft common; an
+Island that, untapped with three other Islands, puts an instant/sorcery from the graveyard on top — a
+free swap for a basic); Daring Waverider (owned; 6 mana, free-casts an instant or sorcery of MV 4 or less,
+needs a flash grant). Attack-gated and own-turn: Sphinx of Forgotten Lore, Bilbo, Archmage's Newt,
+Demilich. Not recommended: Lier (symmetric), Scholar of the Lost Trove (7 mana). Immortus for Gearhulk is
+a role change: mana after big draws, no replay. Measured on the owner's marks with Hullbreaker cut for
+Floodpits: + Gearhulk → Immortus: interaction 16, card advantage 17, board power 101, avg MV 3.49;
++ Gearhulk → Mission Briefing and Island → Mystic Sanctuary: 16 / 16, board power 99, avg MV 3.46.
