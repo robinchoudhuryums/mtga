@@ -437,3 +437,9 @@ Power instants/sorceries worth considering (owned first): Rhystic Study is owned
 enchantment, not a spell, but its draws on their turn double with Teferi's Ageless Insight).
 Crafts: Cyclonic Rift, Force of Negation, Mystic Confluence, Rewind, Memory Deluge, Disallow,
 Commandeer, Rapid Hybridization / Pongify, Flusterstorm, Blue Sun's Zenith / Pull from Tomorrow.
+Power-spell round on the board (2026-12-16), suggested not applied: It'll Quench Ya! → Cyclonic
+Rift; Sphinx of Forgotten Lore → Rhystic Study (owned); Glen Elendra Guardian → Force of Negation;
+Noggle the Mind → Rapid Hybridization; Think Twice → Memory Deluge. Measured: legal, floor A,
+interaction 15 (Cyclonic Rift's overload not counted as a sweeper — a role-counter gap),
+card advantage 15, instants+sorceries 16. Unpaired options on the board: Rewind, Mystic
+Confluence, Disallow, Commandeer, Blue Sun's Zenith.

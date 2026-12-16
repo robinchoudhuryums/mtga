@@ -1018,6 +1018,51 @@
    "name": "Tekuthal, Inquiry Dominus",
    "pile": "S",
    "src": "package B 2026-12-16"
+  },
+  {
+   "name": "Cyclonic Rift",
+   "pile": "S",
+   "src": "power spells 2026-12-16"
+  },
+  {
+   "name": "Rhystic Study",
+   "pile": "S",
+   "src": "power spells 2026-12-16"
+  },
+  {
+   "name": "Force of Negation",
+   "pile": "S",
+   "src": "power spells 2026-12-16"
+  },
+  {
+   "name": "Rapid Hybridization",
+   "pile": "S",
+   "src": "power spells 2026-12-16"
+  },
+  {
+   "name": "Rewind",
+   "pile": "S",
+   "src": "power spells 2026-12-16"
+  },
+  {
+   "name": "Mystic Confluence",
+   "pile": "S",
+   "src": "power spells 2026-12-16"
+  },
+  {
+   "name": "Disallow",
+   "pile": "S",
+   "src": "power spells 2026-12-16"
+  },
+  {
+   "name": "Commandeer",
+   "pile": "S",
+   "src": "power spells 2026-12-16"
+  },
+  {
+   "name": "Blue Sun's Zenith",
+   "pile": "S",
+   "src": "power spells 2026-12-16"
   }
  ],
  "reasons": {
@@ -2255,9 +2300,9 @@
   },
   "Memory Deluge": {
    "group": "Card flow",
-   "text": "Craft (rare). Instant card selection (take two), with flashback for {5}{U}{U}: a replay built in.",
+   "text": "Craft (rare). Suggested for Think Twice. A 4-mana instant: look at four, keep two; flashback for {5}{U}{U} looks at seven. Both halves cast on their turn are experience.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "759c547edf64"
    }
   },
   "Sink into Stupor // Soporific Springs": {
@@ -2410,6 +2455,69 @@
   "Tekuthal, Inquiry Dominus": {
    "group": "Engine",
    "text": "In deck 120 (replaced Talion's Throneguard). Every proliferate happens twice, so one instant on their turn with Inexorable Tide and Flux Channeler out is 5 experience. Its ability puts an indestructible counter on Tekuthal itself.",
+   "graded_at": {
+    "120": "759c547edf64"
+   }
+  },
+  "Cyclonic Rift": {
+   "group": "Interaction",
+   "text": "Craft (mythic). Suggested for It'll Quench Ya!. {1}{U}: bounce a nonland permanent you don't control; overloaded for {6}{U} at their end step it bounces EVERYTHING they control — the one-sided board wipe the deck has never had, and it reaches planeswalkers, artifacts and enchantments. The role counter does not see the overload as a sweeper, so interaction reads one low.",
+   "graded_at": {
+    "120": "759c547edf64"
+   }
+  },
+  "Rhystic Study": {
+   "group": "Card flow",
+   "text": "Owned. Suggested for Sphinx of Forgotten Lore. Each spell the opponent casts draws you a card unless they pay {1}. Those draws happen on their turn, so Teferi's Ageless Insight makes each one two, and the draw payoffs (Faerie Vandal, Homunculus Horde, Ominous Seas, Psychosis Crawler) trigger on their turn too. An enchantment, cast on your turn.",
+   "graded_at": {
+    "120": "759c547edf64"
+   }
+  },
+  "Force of Negation": {
+   "group": "Interaction",
+   "text": "Craft (rare). Suggested for Glen Elendra Guardian. On the opponent's turn it can cost nothing — exile a blue card from hand — so it is a free counter for a noncreature spell AND an experience counter while tapped out. Exiles the spell it counters.",
+   "graded_at": {
+    "120": "759c547edf64"
+   }
+  },
+  "Rapid Hybridization": {
+   "group": "Interaction",
+   "text": "Craft (uncommon). Suggested for Noggle the Mind. {U} instant: destroy a creature (they get a 3/3). Real removal where the deck's creature answers are auras, bounce and taps; one aura stays (Eaten by Piranhas).",
+   "graded_at": {
+    "120": "759c547edf64"
+   }
+  },
+  "Rewind": {
+   "group": "Interaction",
+   "text": "Craft (uncommon). Option, no cut chosen. A hard counter that untaps four lands, so it costs nothing on balance and leaves the mana up for the next cast.",
+   "graded_at": {
+    "120": "759c547edf64"
+   }
+  },
+  "Mystic Confluence": {
+   "group": "Interaction",
+   "text": "Craft (mythic). Option, no cut chosen. Choose three, repeats allowed: counter unless they pay {3}, bounce a creature, draw a card. Three draws at their end step is a lot of fuel for the draw payoffs.",
+   "graded_at": {
+    "120": "759c547edf64"
+   }
+  },
+  "Disallow": {
+   "group": "Interaction",
+   "text": "Craft (rare). Option, no cut chosen. Counters a spell, an activated ability or a triggered ability: a planeswalker's loyalty ability or an engine's trigger.",
+   "graded_at": {
+    "120": "759c547edf64"
+   }
+  },
+  "Commandeer": {
+   "group": "Interaction",
+   "text": "Craft (rare). Option, no cut chosen. Exile two blue cards from hand to take their noncreature spell for free — card disadvantage, but free on their turn and a swing.",
+   "graded_at": {
+    "120": "759c547edf64"
+   }
+  },
+  "Blue Sun's Zenith": {
+   "group": "Card flow",
+   "text": "Craft (mythic). Option, no cut chosen. Instant draw-X that shuffles itself back; with Teferi's Ageless Insight X cards becomes 2X, and every card triggers the draw payoffs.",
    "graded_at": {
     "120": "759c547edf64"
    }
@@ -3696,7 +3804,7 @@
   "Memory Deluge": {
    "S": {
     "m": "★★",
-    "graded_at": "b4d8483f4904"
+    "graded_at": "759c547edf64"
    }
   },
   "Sink into Stupor // Soporific Springs": {
@@ -3828,6 +3936,60 @@
   "Tekuthal, Inquiry Dominus": {
    "S": {
     "m": "★★",
+    "graded_at": "759c547edf64"
+   }
+  },
+  "Cyclonic Rift": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "759c547edf64"
+   }
+  },
+  "Rhystic Study": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "759c547edf64"
+   }
+  },
+  "Force of Negation": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "759c547edf64"
+   }
+  },
+  "Rapid Hybridization": {
+   "S": {
+    "m": "★★",
+    "graded_at": "759c547edf64"
+   }
+  },
+  "Rewind": {
+   "S": {
+    "m": "★★",
+    "graded_at": "759c547edf64"
+   }
+  },
+  "Mystic Confluence": {
+   "S": {
+    "m": "★★",
+    "graded_at": "759c547edf64"
+   }
+  },
+  "Disallow": {
+   "S": {
+    "m": "★★",
+    "graded_at": "759c547edf64"
+   }
+  },
+  "Commandeer": {
+   "S": {
+    "m": "★",
+    "graded_at": "759c547edf64"
+   }
+  },
+  "Blue Sun's Zenith": {
+   "S": {
+    "m": "★",
     "graded_at": "759c547edf64"
    }
   }

@@ -156,6 +156,35 @@
  "Bender's Waterskin": [],
  "Bilbo, Thief in the Night": [],
  "Blue Marvel, Adam Brashear": [],
+ "Blue Sun's Zenith": [
+  {
+   "a": "Dominik Mayer",
+   "art": "https://cards.scryfall.io/art_crop/front/3/c/3cad77b5-94eb-4715-9fc1-75c45c28e83a.jpg?1783927440",
+   "cn": "12",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/3/c/3cad77b5-94eb-4715-9fc1-75c45c28e83a.jpg?1783927440",
+   "r": "M",
+   "set": "STA",
+   "sn": "Strixhaven Mystical Archive",
+   "y": "2021"
+  },
+  {
+   "a": "Ezoi",
+   "art": "https://cards.scryfall.io/art_crop/front/0/4/04ca1405-fb1d-467b-ab00-f28fc0fe6c03.jpg?1783927417",
+   "cn": "75",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/4/04ca1405-fb1d-467b-ab00-f28fc0fe6c03.jpg?1783927417",
+   "r": "M",
+   "set": "STA",
+   "sn": "Strixhaven Mystical Archive",
+   "y": "2021"
+  }
+ ],
  "Boomerang Basics": [],
  "Brazen Borrower // Petty Theft": [
   {
@@ -213,6 +242,7 @@
  ],
  "Choice of Fortunes": [],
  "Clinquant Skymage": [],
+ "Commandeer": [],
  "Complete the Circuit": [],
  "Confirm Suspicions": [],
  "Countersculpt": [],
@@ -340,6 +370,33 @@
  "Curious Homunculus // Voracious Reader": [],
  "Curious Inquiry": [],
  "Cyclone Summoner": [],
+ "Cyclonic Rift": [
+  {
+   "a": "Chris Rahn",
+   "art": "https://cards.scryfall.io/art_crop/front/6/a/6a6c1a21-5fe1-4329-9df8-cbb854464b2a.jpg?1783915793",
+   "cn": "1",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/a/6a6c1a21-5fe1-4329-9df8-cbb854464b2a.jpg?1783915793",
+   "r": "R",
+   "set": "EA3",
+   "sn": "Explorer Anthology 3",
+   "y": "2023"
+  },
+  {
+   "a": "Matthew G. Lewis",
+   "art": "https://cards.scryfall.io/art_crop/front/7/0/7037f57a-ca89-41bd-bf7f-2f54593c0f48.jpg?1783903929",
+   "cn": "14",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/0/7037f57a-ca89-41bd-bf7f-2f54593c0f48.jpg?1783903929",
+   "r": "M",
+   "set": "SOA",
+   "sn": "Secrets of Strixhaven Mystical Archive",
+   "y": "2026"
+  }
+ ],
  "Daring Sleuth // Bearer of Overwhelming Truths": [],
  "Data, Exploring Humanity": [],
  "Data, New Life": [],
@@ -371,6 +428,7 @@
    "y": "2026"
   }
  ],
+ "Disallow": [],
  "Discover the Formula": [],
  "Divergent Equation": [],
  "Docent of Perfection // Final Iteration": [],
@@ -438,6 +496,33 @@
   }
  ],
  "Flux Channeler": [],
+ "Force of Negation": [
+  {
+   "a": "Paul Scott Canavan",
+   "art": "https://cards.scryfall.io/art_crop/front/e/9/e9be371c-c688-44ad-ab71-bd4c9f242d58.jpg?1783933144",
+   "cn": "52",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/9/e9be371c-c688-44ad-ab71-bd4c9f242d58.jpg?1783933144",
+   "r": "R",
+   "set": "MH1",
+   "sn": "Modern Horizons",
+   "y": "2019"
+  },
+  {
+   "a": "Viacom",
+   "art": "https://cards.scryfall.io/art_crop/front/c/b/cb795f86-3721-4ae5-9893-49d7d9973f86.jpg?1783904858",
+   "cn": "13",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/b/cb795f86-3721-4ae5-9893-49d7d9973f86.jpg?1783904858",
+   "r": "M",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  }
+ ],
  "Forensic Gadgeteer": [],
  "Futurist Spellthief": [],
  "Galathul Galecaller // Corvid Squall": [],
@@ -726,6 +811,33 @@
  "Mocking Sprite": [],
  "Ms. Marvel, Kamala Khan": [],
  "Mu Yanling, Wind Rider": [],
+ "Mystic Confluence": [
+  {
+   "a": "Kieran Yanner",
+   "art": "https://cards.scryfall.io/art_crop/front/5/7/5769aa96-d657-46cf-a7d1-328d57611d77.jpg?1783905431",
+   "cn": "12",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/7/5769aa96-d657-46cf-a7d1-328d57611d77.jpg?1783905431",
+   "r": "R",
+   "set": "OMB",
+   "sn": "Through the Omenpaths Bonus Sheet",
+   "y": "2025"
+  },
+  {
+   "a": "Mike Zeck",
+   "art": "https://cards.scryfall.io/art_crop/front/5/d/5df07a06-e585-412d-a6db-cb5a78a68b6e.jpg?1783905388",
+   "cn": "12",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/d/5df07a06-e585-412d-a6db-cb5a78a68b6e.jpg?1783905388",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2025"
+  }
+ ],
  "Mystic Sanctuary": [],
  "Naban, Dean of Iteration": [
   {
@@ -816,8 +928,53 @@
   }
  ],
  "Pteramander": [],
+ "Rapid Hybridization": [],
  "Reed Richards, Smartest Man": [],
  "Reject Imperfection": [],
+ "Rewind": [],
+ "Rhystic Study": [
+  {
+   "a": "Serena Malyon",
+   "art": "https://cards.scryfall.io/art_crop/front/0/4/043b2d30-a40f-4d47-933b-80544512f9c2.jpg?1783914927",
+   "cn": "25",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/4/043b2d30-a40f-4d47-933b-80544512f9c2.jpg?1783914927",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Fuzichoco",
+   "art": "https://cards.scryfall.io/art_crop/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913",
+   "cn": "71",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/6/e6a06aad-6073-465b-89d0-8c4ae4307aff.jpg?1783914913",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Square Enix",
+   "art": "https://cards.scryfall.io/art_crop/front/c/d/cd212de7-25f6-4b3b-a35b-df7d87fe205b.jpg?1783906385",
+   "cn": "31",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/d/cd212de7-25f6-4b3b-a35b-df7d87fe205b.jpg?1783906385",
+   "r": "M",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  }
+ ],
  "Robe of the Archmagi": [],
  "Ruric Thar, Biomagus": [],
  "Saiba Syphoner": [],
