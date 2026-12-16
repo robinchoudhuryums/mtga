@@ -96,7 +96,7 @@
   },
   {
    "name": "Pensive Professor",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -656,7 +656,7 @@
   },
   {
    "name": "Excogitator Sphinx",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -1261,9 +1261,9 @@
   },
   "Pensive Professor": {
    "group": "Card flow",
-   "text": "Grows only when a spell's mana spent exceeds its power or toughness; a cheap instant deck stops feeding it after a turn or two. Sorcery-speed 0/2.",
+   "text": "Owned, not in deck 120. Draws a card each time +1/+1 counters go on it. Increment alone stalls as it grows, but proliferate puts a counter on it every time: Inexorable Tide on every spell, Flux Channeler on every noncreature spell, Karn's Bastion, and Tekuthal makes each proliferate two draws. Those draws on their turn also feed the second-draw payoffs. A 3-mana Wizard. Earlier △ grade missed the proliferate engine. Best cut: Mindsplice Apparatus.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Robe of the Archmagi": {
@@ -2045,9 +2045,9 @@
   },
   "Excogitator Sphinx": {
    "group": "Card flow",
-   "text": "4-mana flyer that investigates on combat damage and seeks instants from Clues; sorcery-speed.",
+   "text": "4-mana 4/4 flyer: investigates when your creatures hit a player, and turns Clues into instant/sorcery seeks. Seeking is not drawing, so no draw payoffs fire, and it needs combat damage first. Behind Serum Sovereign and Dream Eater as the Sphinx slot.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Confirm Suspicions": {
@@ -3138,8 +3138,8 @@
   },
   "Pensive Professor": {
    "S": {
-    "m": "△",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "dd9983571805"
    }
   },
   "Robe of the Archmagi": {
@@ -3811,7 +3811,7 @@
   "Excogitator Sphinx": {
    "S": {
     "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "dd9983571805"
    }
   },
   "Confirm Suspicions": {

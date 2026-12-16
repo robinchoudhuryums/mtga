@@ -536,3 +536,14 @@ land by turn 4 43.1% → 46.0%; but noncreature cards needing a flash grant 12 �
 gone (only High Fae Trickster and Leyline left). Recommended: keep Valley Floodcaller, cut Psychosis
 Crawler for Thryx (board power 99, avg MV 3.50); optionally keep Sudden Setback (an uncounted answer)
 and cut Ominous Seas instead.
+Follow-up (2026-12-16): owner drops Floodpits Drowner (Mindsplice suggestion cleared) and keeps
+Ominous Seas. Flash grants not in the deck: no other card gives all noncreature spells flash; the
+pool has only partial or one-turn versions (Gandalf, Friend of the Shire — sorceries only; Liberator
+— artifacts/colorless only; Borne Upon a Wind and Emergence Zone — one turn), so Valley Floodcaller
+has no real replacement. Pensive Professor (owned) re-graded △ → ★★: proliferate (Inexorable Tide,
+Flux Channeler, Reject Imperfection, Karn's Bastion; Tekuthal doubles) puts a counter on it each time,
+and each counter event draws. Measured for Mindsplice Apparatus: card advantage 14 → 15. Sphinxes:
+"Cogitator Sphinx" read as Excogitator Sphinx (◇: seeks, needs combat damage). Best Sphinxes: Serum
+Sovereign (craft rare; oil per noncreature spell, {U}: draw + scry 2 at instant speed — scry feeds
+Planetarium) and Dream Eater (craft mythic; flash, surveil 4 + bounce). Measured for Thopter
+Fabricator: Serum Sovereign card advantage 16, Dream Eater tempo 5; both board power 103, floor A.
