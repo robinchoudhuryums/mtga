@@ -408,3 +408,18 @@ it does not shed them); Blue Marvel (a body, below Teferi, Temporal Pilgrim); Ba
 needs Baxter to enter or attack that turn); Daughter of the Deep (unblockable only for Merfolk;
 Katara is not one); Chasm Skulker (first alternative to Kid Loki); Excogitator Sphinx (seek is
 not a draw, so no draw triggers; needs combat damage).
+
+## 11. Owner's package B marks (2026-12-16) — feedback, not applied
+
+Accepted pairs: Out Cold → Reject Imperfection; Enduring Curiosity → Mindsplice Apparatus;
+Accumulate Wisdom → Kid Loki; Naru Meha → Data, Exploring Humanity; Timeline Inquiry →
+Teferi, Temporal Pilgrim; Karn's Bastion (its Island cut still a suggestion). Kept Omnispell
+Adept and Triskaidekaphile, so Inexorable Tide and Tekuthal lost their cuts; marked Sea Gate
+Restoration as a new cut. Suggested on the board: Sea Gate → Inexorable Tide; Talion's
+Throneguard → Tekuthal (measured better than It'll Quench Ya!: interaction 16 vs 15, 14
+instants+sorceries vs 13). Measured with those: legal, floor A, interaction 16, card advantage
+14, protection 7, instants+sorceries 14 (Talrand/Haughty Djinn fuel 17 → 14), land drops 37 → 36.
+13 older add marks still stand (Archmage's Newt, Baxter, Bilbo, Blue Marvel, Chasm Skulker,
+Data New Life, Daughter of the Deep, Excogitator Sphinx, Mocking Sprite, Nadir Kraken, The
+Watcher in the Water, Thryx, Ultimecia) with no cuts: treated as the considering list, not
+applied unless the owner pairs them.
