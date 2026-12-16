@@ -478,3 +478,14 @@ Force of Negation, Chakra Meditation, Arcane Signet.
 Lier replacements, measured 2026-12-16 (each a single swap for Lier; all keep floor A,
 interaction 15, card advantage 15): Snapcaster Mage (craft) · Planetarium of Wan Shi Tong
 (owned) · Mischievous Mystic (owned) · Arcane Signet (owned) · Nadir Kraken (owned).
+
+## 14. Owner reports losing from behind (2026-12-16) — diagnosis and proposed fix (not applied)
+
+No deck-120 games in matches.csv (likely phone games). Measured causes: 32 lands (+5 modal) so the
+4th land by turn 4 is 40% counting lands; UU on turn 2 77%, UUU on turn 4 65%; 18 nonland cards
+cost 5+; only 3 answers at 2 mana or less (Counterspell, Three Steps Ahead, Jwari), plus bounce;
+early bodies are 1/x engine pieces, so Katara cannot attack into a board and the engine stalls.
+Proposed: Omnispell Adept → Island; Teferi, Temporal Pilgrim → Island; Reed Richards → Arcane
+Signet; Case of the Ransacked Lab → Aetherize; Data, Exploring Humanity → Tolarian Terror (all
+adds owned). Measured: legal, floor A, interaction 16, card advantage 12, avg MV 3.44, 4th land by
+turn 4 40% → 46% (Signet not counted), keepable 93.9%.
