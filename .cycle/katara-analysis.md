@@ -557,3 +557,11 @@ Chasm Skulker ★ (board), Oneirophage (new; 4-mana 1/2 flyer grower), Stark's I
 Aura that grows Katara per draw), Immortus (new mythic; taps for {U} per card drawn this turn,
 noncreature only), Tolarian Kraken (new; 6 mana, {1} per draw taps a blocker), Psychic Corrosion /
 Sphinx's / Teferi's Tutelage (mill per draw — a clock, not interaction).
+Per-draw additions to the package (owner asked 2026-12-16; on the board as suggestions): Triskaidekaphile
+→ Nadir Kraken; Faerie Vandal → Chasm Skulker; Emrakul's Messenger → Data, New Life; Ojer Pakpatiq →
+Stark's Ingenuity; Eluge → Immortus. Alternates: Malcolm, Ojer (Nadir); Emrakul's Messenger, Malcolm
+(Skulker); Malcolm, Wizard Class (Data); Hullbreaker Horror, Haughty Djinn (Stark's); Tempest Trapper,
+Homunculus Horde (Immortus). Fifteen-swap package measured: legal, floor A, interaction 16, card
+advantage 17, protection 7, board power 100 (the growers print small), avg MV 3.53, 4th land by turn 4
+46.0%, keepable 93.9%. New on the board, ungraded higher than ◇: Ravenhill Flock, Oneirophage,
+Scrawling Crawler, Tolarian Kraken.

@@ -1168,6 +1168,36 @@
    "name": "Dream Eater",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Ravenhill Flock",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Scrawling Crawler",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Oneirophage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stark's Ingenuity",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Immortus, Master of Eternity",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tolarian Kraken",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2460,10 +2490,10 @@
    }
   },
   "Nadir Kraken": {
-   "group": "Draw payoff",
-   "text": "Owned, not in deck 120. Pay {1} per draw for a +1/+1 counter and a Tentacle; with Krang each draw triggers twice. Now that The Watcher in the Water is in, every Tentacle that dies untaps a Kraken and stuns one of their permanents — and Nadir is a Kraken too. It competes with holding counter mana.",
+   "group": "Draw payoffs",
+   "text": "Owned, not in deck 120. Pay {1} per draw for a +1/+1 counter and a 1/1 Tentacle; with Krang each draw triggers twice. A board on both turns now that Rhystic Study and Ageless Insight draw on theirs. Suggested for Triskaidekaphile.",
    "graded_at": {
-    "120": "80fdcaf9a50e"
+    "120": "dd9983571805"
    }
   },
   "Data, Exploring Humanity": {
@@ -2488,10 +2518,10 @@
    }
   },
   "Data, New Life": {
-   "group": "Draw payoff",
-   "text": "Owned, not in deck 120. A 2-mana 0/1 that grows with every draw — two counters per draw with Krang, plus proliferate — so it is large by the midgame.",
+   "group": "Draw payoffs",
+   "text": "Owned, not in deck 120. A 2-mana 0/1 artifact that grows with every draw (two with Krang, plus proliferate) — an early body that is large by the midgame; Jhoira's Familiar discounts it. Suggested for Emrakul's Messenger.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Baxter, Fly in the Ointment": {
@@ -2516,10 +2546,10 @@
    }
   },
   "Chasm Skulker": {
-   "group": "Draw payoff",
-   "text": "Not in deck 120, craft (rare). Grows per draw — two counters per draw with Krang, more with proliferate — and leaves that many islandwalking Squids when it dies.",
+   "group": "Draw payoffs",
+   "text": "Craft (rare), not in deck 120. Grows per draw (two with Krang, plus proliferate) and leaves that many islandwalking Squids when it dies, so removal does not waste it. Suggested for Faerie Vandal.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Teferi's Tutelage": {
@@ -2770,6 +2800,48 @@
   "Dream Eater": {
    "group": "Interaction",
    "text": "Craft (mythic), not in deck 120. 6-mana flash 4/3 flyer: surveil 4 (triggers Planetarium) and bounce an opponent's nonland permanent. Instant-speed removal on a body; heavier and one-shot, so behind Serum Sovereign for the Sphinx slot.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Stark's Ingenuity": {
+   "group": "Draw payoffs",
+   "text": "Craft (rare), not in deck 120. An Aura that draws X when it enters, then puts a +1/+1 counter on the enchanted creature for every card you draw (two with Krang). On Katara, each attack's draw grows her; it is lost if she is removed. Suggested for Ojer Pakpatiq.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Immortus, Master of Eternity": {
+   "group": "Engine",
+   "text": "Craft (mythic), not in deck 120. Taps for {U} per card drawn this turn, noncreature spells only: after a five-card Katara attack, five mana for the instants just drawn — and it taps on their turn too. Its power-up wheel is a late-game refill. Suggested for Eluge.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Ravenhill Flock": {
+   "group": "Draw payoffs",
+   "text": "Owned, not in deck 120. A 4-mana 1/2 flyer that grows per draw (two with Krang, plus proliferate). The same job as Clinquant Skymage; slow to start, behind Nadir Kraken, Chasm Skulker and Data, New Life.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Oneirophage": {
+   "group": "Draw payoffs",
+   "text": "Craft (uncommon), not in deck 120. A 4-mana 1/2 flyer that grows per draw — the craft copy of Ravenhill Flock, which you already own.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Scrawling Crawler": {
+   "group": "Draw payoffs",
+   "text": "Owned, not in deck 120. Every player draws in your upkeep and opponents lose 1 life per draw. The extra draw is symmetric, so it refills the opponent's hand for a 1-life drain.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Tolarian Kraken": {
+   "group": "Draw payoffs",
+   "text": "Craft (uncommon), not in deck 120. 6-mana 4/6: pay {1} per draw to tap or untap a creature — clears blockers before Katara attacks, doubled by Krang. Too heavy beside 16 other 5+ cards.",
    "graded_at": {
     "120": "dd9983571805"
    }
@@ -4183,7 +4255,7 @@
   "Nadir Kraken": {
    "S": {
     "m": "★★",
-    "graded_at": "80fdcaf9a50e"
+    "graded_at": "dd9983571805"
    }
   },
   "Data, Exploring Humanity": {
@@ -4207,7 +4279,7 @@
   "Data, New Life": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "dd9983571805"
    }
   },
   "Baxter, Fly in the Ointment": {
@@ -4231,7 +4303,7 @@
   "Chasm Skulker": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "dd9983571805"
    }
   },
   "Teferi's Tutelage": {
@@ -4447,6 +4519,42 @@
   "Dream Eater": {
    "S": {
     "m": "★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Stark's Ingenuity": {
+   "S": {
+    "m": "★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Immortus, Master of Eternity": {
+   "S": {
+    "m": "★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Ravenhill Flock": {
+   "S": {
+    "m": "◇",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Oneirophage": {
+   "S": {
+    "m": "◇",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Scrawling Crawler": {
+   "S": {
+    "m": "◇",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Tolarian Kraken": {
+   "S": {
+    "m": "◇",
     "graded_at": "dd9983571805"
    }
   }
