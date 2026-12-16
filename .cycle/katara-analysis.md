@@ -489,3 +489,10 @@ Proposed: Omnispell Adept → Island; Teferi, Temporal Pilgrim → Island; Reed 
 Signet; Case of the Ransacked Lab → Aetherize; Data, Exploring Humanity → Tolarian Terror (all
 adds owned). Measured: legal, floor A, interaction 16, card advantage 12, avg MV 3.44, 4th land by
 turn 4 40% → 46% (Signet not counted), keepable 93.9%.
+Revised (owner keeps Teferi Temporal Pilgrim, Reed Richards, Data): Omnispell Adept → Island;
+Mindsplice Apparatus → Island; Torrential Gearhulk → Arcane Signet; Case of the Ransacked Lab →
+Aetherize; Kid Loki → Tolarian Terror; Choice of Fortunes → Mischievous Mystic. Measured: legal,
+floor A, interaction 16, card advantage 13, protection 7, 4th land by turn 4 46%, keepable 93.9%.
+A variant cutting Confirm Suspicions and Glen Elendra's Answer instead dropped interaction to 13.
+Ramp: Arcane Signet stays the best 2-mana option owned; Solemn Simulacrum (owned) is the best
+land-fetch with a body; Bender's Waterskin (owned) gives mana on both turns; Mind Stone is a craft.
