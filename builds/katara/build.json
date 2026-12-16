@@ -1405,9 +1405,9 @@
   },
   "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
    "group": "Engine",
-   "text": "Every instant cast from hand gains rebound — each counterspell or bounce is cast twice. The rebound cast is in OUR upkeep, so only the first cast gives experience. Returns as a land when it dies.",
+   "text": "In deck 120; suggested cut for Arcane Signet. Rebound recasts happen in your upkeep, so they give no experience; its land side is a tapped land.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Teferi, Mage of Zhalfir": {
@@ -1657,9 +1657,9 @@
   },
   "Hullbreaker Horror": {
    "group": "Threats",
-   "text": "7-mana flash, uncounterable; every later spell bounces a spell or permanent — the lock that ends games.",
+   "text": "In deck 120; suggested cut for The Theorist. A 7-mana flash lock that matters only once the game is long — the deck's problem is falling behind early.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Eddymurk Crab": {
@@ -2665,7 +2665,7 @@
   },
   "The Theorist, Jace Beleren": {
    "group": "Draw payoff",
-   "text": "Owned. Suggested for Torrential Gearhulk. Draws at each opponent's draw step — a draw on their turn that Ageless Insight makes two, feeding the Watcher and the second-draw payoffs — makes a 1/1 Illusion each turn (+1), bounces their creature (−2), and its loyalty grows with proliferate. Cast on your turn.",
+   "text": "Owned. Suggested for Hullbreaker Horror (Torrential Gearhulk stays). Draws at each opponent's draw step — a draw on their turn that Ageless Insight makes two, feeding the Watcher and the second-draw payoffs — makes a 1/1 Illusion each turn (+1), bounces their creature (−2), and its loyalty grows with proliferate. Cast on your turn.",
    "graded_at": {
     "120": "dd9983571805"
    }
@@ -3246,8 +3246,8 @@
   },
   "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "dd9983571805"
    }
   },
   "Teferi, Mage of Zhalfir": {
@@ -3462,8 +3462,8 @@
   },
   "Hullbreaker Horror": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "dd9983571805"
    }
   },
   "Eddymurk Crab": {

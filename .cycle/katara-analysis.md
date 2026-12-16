@@ -503,3 +503,9 @@ Drowner; Confirm Suspicions → Saruman's Trickery; Torrential Gearhulk → The 
 Beleren; Glen Elendra's Answer → Lazotep Plating. Measured: legal, floor A, interaction 17,
 creature answers 4 → 5, protection 7 → 8, avg MV 3.55 → 3.43. Owned alternatives on the board:
 Ooze Spill, Subcommander T'Pol, Strix Serenade, Essence Capture, Desculpting Blast, Solemn Simulacrum.
+Full package proposed 2026-12-16 (on the board as suggestions, not applied): Mindsplice Apparatus →
+Floodpits Drowner; Confirm Suspicions → Saruman's Trickery; Glen Elendra's Answer → Lazotep
+Plating; Hullbreaker Horror → The Theorist, Jace Beleren (Gearhulk kept); Ojer Pakpatiq → Arcane
+Signet; optional Tempest Trapper → Mischievous Mystic. Measured: legal, floor A, interaction 16,
+card advantage 14, protection 8, avg MV 3.55 → 3.37, creature answers 4 → 5, cards costing 5+
+18 → 16. Other Theorist cuts considered: Ojer Pakpatiq, Eluge, Tekuthal.
