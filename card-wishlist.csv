@@ -511,6 +511,9 @@ Rodolf Duskbringer,Legendary Creature — Vampire Angel,"Flying, deathtouch, lif
 Whenever you gain life, Rodolf Duskbringer gains indestructible until end of turn.
 At the beginning of your end step, you may pay {1}{W/B}. When you do, return target creature card with mana value X or less from your graveyard to the battlefield, where X is the amount of life you gained this turn.",W/B,Vampire; Angel; reanimator; graveyard; lifegain; deathtouch; combat; removal; flying; evasion; lifelink; indestructible; resilience,J25,482,Rare,113,,8.5,seed
 Teferi's Ageless Insight,Legendary Enchantment,"If you would draw a card except the first one you draw in each of your draw steps, draw two cards instead.",U,card draw,J25,371,Rare,96; 120,,5.5,seed
+"Thryx, the Sudden Storm",Legendary Creature — Elemental Giant,"Flash (You may cast this spell any time you could cast an instant.)
+Flying
+Spells you cast with mana value 5 or greater cost {1} less to cast and can't be countered.",U,Elemental; Giant; cost-reduction; flying; evasion; flash; tempo,J25,65,Rare,120,,5.5,seed
 Voice of the Woods,Creature — Elf,Tap five untapped Elves you control: Create a 7/7 green Elemental creature token with trample. (It can deal excess combat damage to the player or planeswalker it's attacking.),G,Elf; tokens,J25,738,Rare,75-historic-brawl,,3.0,seed
 "Danitha Capashen, Paragon",Legendary Creature — Human Knight,"First strike, vigilance, lifelink
 Aura and Equipment spells you cast cost {1} less to cast.",W,Human; Knight; lifegain; cost-reduction; lifelink; vigilance; combat; first strike,J25,59,Uncommon,117,,5.0,seed
@@ -625,6 +628,8 @@ Draw cards equal to the greatest toughness among creatures you control, then put
 {U}, {T}: Move one or more counters from Goldberry onto another target permanent you control. If you do, draw a card.",U,Nymph; counters; card draw,LTR,52,Rare,115,,5.5,seed
 Ioreth of the Healing House,Legendary Creature — Human Cleric,"{T}: Untap another target permanent.
 {T}: Untap two other target legendary creatures.",U,Human; Cleric,LTR,56,Uncommon,75-historic-brawl,,2.5,seed
+Saruman's Trickery,Instant,"Counter target spell.
+Amass Orcs 1. (Put a +1/+1 counter on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature token first.)",U,counters; counterspell; tokens; amass; go-wide,LTR,68,Uncommon,120,,3.0,seed
 "Nicol Bolas, the Ravager // Nicol Bolas, the Arisen",Legendary Creature — Elder Dragon // Legendary Planeswalker — Bolas,"Flying
 When Nicol Bolas enters, each opponent discards a card.
 {4}{U}{B}{R}: Exile Nicol Bolas, then return him to the battlefield transformed under his owner's control. Activate only as a sorcery. // +2: Draw two cards.
@@ -704,6 +709,7 @@ Whenever you cast an Aura spell that targets a modified permanent you control, d
 Psychic Frog,Creature — Frog,"Whenever this creature deals combat damage to a player or planeswalker, draw a card.
 Discard a card: Put a +1/+1 counter on this creature.
 Exile three cards from your graveyard: This creature gains flying until end of turn.",U/B,Frog; counters; graveyard; card draw; flying; evasion,MH3,199,Rare,91,,7.5,seed
+Sapphire Medallion,Artifact,Blue spells you cast cost {1} less to cast.,Colorless,cost-reduction,MH3,296,Rare,120,,5.5,seed
 Shifting Woodland,Land,"This land enters tapped unless you control a Forest.
 {T}: Add {G}.
 Delirium — {2}{G}{G}: This land becomes a copy of target permanent card in your graveyard until end of turn. Activate only if there are four or more card types among cards in your graveyard.",G,graveyard; mana; delirium,MH3,228,Rare,117,,6.5,seed
@@ -1311,6 +1317,8 @@ Eternal Skylord,Creature — Zombie Wizard,"When this creature enters, amass Zom
 Zombie tokens you control have flying.",U,Zombie; Wizard; counters; tokens; etb; amass; go-wide; flying; evasion,WAR,49,Uncommon,91,,2.0,seed
 Gleaming Overseer,Creature — Zombie Wizard,"When this creature enters, amass Zombies 1. (Put a +1/+1 counter on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)
 Zombie tokens you control have hexproof and menace.",U/B,Zombie; Wizard; counters; tokens; etb; amass; go-wide; menace; evasion; hexproof; protection,WAR,198,Uncommon,91,,2.5,seed
+Lazotep Plating,Instant,"Amass Zombies 1. (Put a +1/+1 counter on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)
+You and permanents you control gain hexproof until end of turn. (You and they can't be the targets of spells or abilities your opponents control.)",U,counters; tokens; amass; go-wide; hexproof; protection,WAR,59,Uncommon,120,,2.5,seed
 Vizier of the Scorpion,Creature — Zombie Wizard,"When this creature enters, amass Zombies 1. (Put a +1/+1 counter on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)
 Zombie tokens you control have deathtouch.",B,Zombie; Wizard; counters; tokens; etb; amass; go-wide; deathtouch; combat; removal,WAR,111,Uncommon,91,,2.0,seed
 Blossoming Tortoise,Creature — Turtle,"Whenever this creature enters or attacks, mill three cards, then return a land card from your graveyard to the battlefield tapped.
