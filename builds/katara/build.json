@@ -1474,16 +1474,16 @@
   },
   "Saiba Syphoner": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Tempest Trapper (the owner's mark). Flash regrowth of an instant; the replay plan now rests on Lier, Think Twice, Sphinx of Forgotten Lore and Torrential Gearhulk.",
+   "text": "Cut from deck 120 on 2026-12-16 for Tempest Trapper (the owner's mark). Flash regrowth of an instant; the replay plan now rests on Lier, Think Twice and Torrential Gearhulk.",
    "graded_at": {
-    "120": "b8704f6390e7"
+    "120": "280dfa0de3f4"
    }
   },
   "Sphinx of Forgotten Lore": {
-   "group": "Threats",
-   "text": "Flash 3/3 flyer that gives an instant flashback each attack — a threat and card advantage in one.",
+   "group": "Card flow",
+   "text": "Cut from deck 120 on 2026-12-16 for Rhystic Study. Its flashback needs it to attack; Lier and Torrential Gearhulk carry the replay plan.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "280dfa0de3f4"
    }
   },
   "Talion's Throneguard": {
@@ -2468,9 +2468,9 @@
   },
   "Rhystic Study": {
    "group": "Card flow",
-   "text": "Owned. Suggested for Sphinx of Forgotten Lore. Each spell the opponent casts draws you a card unless they pay {1}. Those draws happen on their turn, so Teferi's Ageless Insight makes each one two, and the draw payoffs (Faerie Vandal, Homunculus Horde, Ominous Seas, Psychosis Crawler) trigger on their turn too. An enchantment, cast on your turn.",
+   "text": "In deck 120 (replaced Sphinx of Forgotten Lore). Each spell the opponent casts draws you a card unless they pay {1}. Those draws happen on their turn, so Teferi's Ageless Insight makes each one two, and the draw payoffs trigger on their turn too.",
    "graded_at": {
-    "120": "759c547edf64"
+    "120": "280dfa0de3f4"
    }
   },
   "Force of Negation": {
@@ -2794,6 +2794,80 @@
     "Rewind",
     "Sink into Stupor // Soporific Springs",
     "Sphinx of Forgotten Lore",
+    "Sudden Setback",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Temporal Pilgrim",
+    "Tekuthal, Inquiry Dominus",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "Think Twice",
+    "Thopter Fabricator",
+    "Three Steps Ahead",
+    "Tishana's Tidebinder",
+    "Torrential Gearhulk",
+    "Triskaidekaphile",
+    "Umara Wizard // Umara Skyfalls",
+    "Valley Floodcaller",
+    "Venser, Shaper Savant",
+    "Wan Shi Tong, Librarian",
+    "Wizard Class",
+    "Wizard's Staff",
+    "Zuko's Exile"
+   ],
+   "280dfa0de3f4": [
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Baral, Chief of Compliance",
+    "Brazen Borrower // Petty Theft",
+    "Brineborn Cutthroat",
+    "Case of the Ransacked Lab",
+    "Choice of Fortunes",
+    "Confirm Suspicions",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Emrakul's Messenger",
+    "Fae Flight",
+    "Faerie Vandal",
+    "Flux Channeler",
+    "Glen Elendra's Answer",
+    "Haughty Djinn",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Hullbreaker Horror",
+    "Hydroelectric Specimen // Hydroelectric Laboratory",
+    "Inexorable Tide",
+    "Island",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kid Loki",
+    "Krang, the All-Powerful",
+    "Leyline of Anticipation",
+    "Lier, Disciple of the Drowned",
+    "Lost in the Maze",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Mindsplice Apparatus",
+    "Mithril Coat",
+    "Noggle the Mind",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Omnispell Adept",
+    "Otawara, Soaring City",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rewind",
+    "Rhystic Study",
+    "Sink into Stupor // Soporific Springs",
     "Sudden Setback",
     "Talrand, Sky Summoner",
     "Teferi's Ageless Insight",
@@ -3170,13 +3244,13 @@
   "Saiba Syphoner": {
    "S": {
     "m": "★",
-    "graded_at": "b8704f6390e7"
+    "graded_at": "280dfa0de3f4"
    }
   },
   "Sphinx of Forgotten Lore": {
    "S": {
-    "m": "★★",
-    "graded_at": "b4d8483f4904"
+    "m": "★",
+    "graded_at": "280dfa0de3f4"
    }
   },
   "Talion's Throneguard": {
@@ -4022,7 +4096,7 @@
   "Rhystic Study": {
    "S": {
     "m": "★★★",
-    "graded_at": "759c547edf64"
+    "graded_at": "280dfa0de3f4"
    }
   },
   "Force of Negation": {
