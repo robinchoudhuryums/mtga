@@ -475,3 +475,6 @@ All 213 board cards re-recorded against the current list; 35 got new text. Findi
 Out-of-deck ★★: The Watcher in the Water, Spectral Adversary, Snapcaster Mage, Rapid
 Hybridization, Planetarium of Wan Shi Tong, Mystic Confluence, Mischievous Mystic, Memory Deluge,
 Force of Negation, Chakra Meditation, Arcane Signet.
+Lier replacements, measured 2026-12-16 (each a single swap for Lier; all keep floor A,
+interaction 15, card advantage 15): Snapcaster Mage (craft) · Planetarium of Wan Shi Tong
+(owned) · Mischievous Mystic (owned) · Arcane Signet (owned) · Nadir Kraken (owned).
