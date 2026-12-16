@@ -581,6 +581,7 @@ Mistwalker,Creature — Shapeshifter,"Changeling (This card is every creature ty
 Flying
 {1}{U}: This creature gets +1/-1 until end of turn.",U,Shapeshifter; pump; removal; changeling; tribal; flying; evasion,KHM,68,Common,115,,1.0,seed
 "Rashmi, Eternities Crafter",Legendary Creature — Elf Druid,"Whenever you cast your first spell each turn, reveal the top card of your library. You may cast it without paying its mana cost if it's a spell with lesser mana value. If you don't cast it, put it into your hand.",U/G,Elf; Druid,KLR,202,Mythic,115,,8.5,seed
+Disallow,Instant,"Counter target spell, activated ability, or triggered ability. (Mana abilities can't be targeted.)",U,counterspell,KLR,46,Rare,120,,4.0,seed
 "Sarkhan, the Dragonspeaker",Legendary Planeswalker — Sarkhan,"+1: Until end of turn, Sarkhan becomes a legendary 4/4 red Dragon creature with flying, indestructible, and haste. (He doesn't lose loyalty while he's not a planeswalker.)
 −3: Sarkhan deals 4 damage to target creature.
 −6: You get an emblem with ""At the beginning of your draw step, draw two additional cards"" and ""At the beginning of your end step, discard your hand.""",R,Sarkhan; planeswalker; burn,KTK,119,Mythic,92; 116,,9.0,seed
@@ -657,6 +658,7 @@ You may look at the top card of your library any time, and you may play lands fr
 {4}{R}{G}: Radha gets +X/+X until end of turn, where X is the number of lands you control.",R/G,Elf; Warrior; card advantage; pump; selection; first strike; combat,M21,224,Rare,114,,3.5,seed
 Conclave Mentor,Creature — Centaur Cleric,"If one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters are put on that creature instead.
 When this creature dies, you gain life equal to its power.",W/G,Centaur; Cleric; counters; lifegain,M21,216,Uncommon,117,,4.5,seed
+Rewind,Instant,Counter target spell. Untap up to four lands.,U,counterspell,M21,63,Uncommon,120,,3.0,seed
 Teferi's Tutelage,Enchantment,"When this enchantment enters, draw a card, then discard a card.
 Whenever you draw a card, target opponent mills two cards. (They put the top two cards of their library into their graveyard.)",U,graveyard; mill; card draw; etb,M21,78,Uncommon,96,,4.0,seed
 "Omo, Queen of Vesuva",Legendary Creature — Shapeshifter Noble,"Whenever Omo enters or attacks, put an everything counter on each of up to one target land and up to one target creature.
@@ -1051,7 +1053,7 @@ Cycling {3} ({3}, Discard this card: Draw a card.)",W/U/B,Plains; Island; Swamp;
 Void Rend,Instant,"This spell can't be countered.
 Destroy target nonland permanent.",W/U/B,removal,SNC,230,Rare,100,deck 100 round 9: any-permanent instant removal for Sheoldred's Edict,5.0,seed
 Cyclonic Rift,Instant,"Return target nonland permanent you don't control to its owner's hand.
-Overload {6}{U} (You may cast this spell for its overload cost. If you do, change ""target"" in its text to ""each."")",U,bounce; overload; spellslinger,SOA,14,Mythic,96,,4.5,seed
+Overload {6}{U} (You may cast this spell for its overload cost. If you do, change ""target"" in its text to ""each."")",U,bounce; overload; spellslinger,SOA,14,Mythic,96; 120,,4.5,seed
 Decorum Dissertation,Sorcery — Lesson,"Target player draws two cards and loses 2 life.
 Paradigm (Then exile this spell. After you first resolve a spell with this name, you may cast a copy of it from exile without paying its mana cost at the beginning of each of your first main phases.)",B,Lesson; paradigm; exile cast; card advantage,SOS,78,Mythic,41; 22,Paradigm: a free draw-2 each main phase once resolved; the life is refunded by the Negative swap,6.0,seed
 Comforting Counsel,Enchantment,"Whenever you gain life, put a growth counter on this enchantment.
