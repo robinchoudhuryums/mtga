@@ -1499,9 +1499,9 @@
   },
   "Saiba Syphoner": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Tempest Trapper (the owner's mark). Flash regrowth of an instant; the replay plan now rests on Lier, Think Twice and Torrential Gearhulk.",
+   "text": "Cut from deck 120 on 2026-12-16 for Tempest Trapper (the owner's mark). Flash regrowth of an instant; the replay plan now rests on Lier and Torrential Gearhulk.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "80fdcaf9a50e"
    }
   },
   "Sphinx of Forgotten Lore": {
@@ -2150,9 +2150,9 @@
   },
   "Think Twice": {
    "group": "Card flow",
-   "text": "From the collection. An instant draw with flashback: two opponent-turn casts and a graveyard replay in one card.",
+   "text": "Cut from deck 120 on 2026-12-16 for The Watcher in the Water. A 2-mana instant draw with flashback: two cheap opponent-turn casts.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "80fdcaf9a50e"
    }
   },
   "Divergent Equation": {
@@ -2325,9 +2325,9 @@
   },
   "Memory Deluge": {
    "group": "Card flow",
-   "text": "Craft (rare). Suggested for Think Twice. A 4-mana instant: look at four, keep two; flashback for {5}{U}{U} looks at seven. Both halves cast on their turn are experience.",
+   "text": "Craft (rare), not in deck 120. A 4-mana instant: look at four, keep two; flashback for {5}{U}{U} looks at seven. Its suggested cut, Think Twice, went to The Watcher in the Water, so it needs a new slot if wanted.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "80fdcaf9a50e"
    }
   },
   "Sink into Stupor // Soporific Springs": {
@@ -2381,9 +2381,9 @@
   },
   "Nadir Kraken": {
    "group": "Draw payoff",
-   "text": "Owned, not in deck 120. Pay {1} per draw for a +1/+1 counter and a Tentacle; with Krang each draw triggers twice, and proliferate grows it. Strong late, but it competes with holding counter mana. A Kraken, so it pairs with The Watcher in the Water.",
+   "text": "Owned, not in deck 120. Pay {1} per draw for a +1/+1 counter and a Tentacle; with Krang each draw triggers twice. Now that The Watcher in the Water is in, every Tentacle that dies untaps a Kraken and stuns one of their permanents — and Nadir is a Kraken too. It competes with holding counter mana.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "80fdcaf9a50e"
    }
   },
   "Data, Exploring Humanity": {
@@ -2395,9 +2395,9 @@
   },
   "The Watcher in the Water": {
    "group": "Draw payoff",
-   "text": "Owned, not in deck 120. A Tentacle for each card drawn on the opponent's turn — Rhystic Study (two cards per trigger with Ageless Insight), Agna Qel'a, Clues — two per draw with Krang. Each Tentacle that dies untaps a Kraken (removing a stun counter from the Watcher) and stuns one of their nonland permanents. Enters with nine stun counters; blinking brings it back with nine.",
+   "text": "In deck 120 (replaced Think Twice). A Tentacle for each card drawn on the opponent's turn — Rhystic Study (two cards per trigger with Ageless Insight), Agna Qel'a, Clues — two per draw with Krang. Each Tentacle that dies untaps a Kraken (removing a stun counter from the Watcher) and stuns one of their nonland permanents. Enters with nine stun counters; blinking brings it back with nine.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "80fdcaf9a50e"
    }
   },
   "Daughter of the Deep": {
@@ -2647,6 +2647,80 @@
     "Tempest Trapper",
     "The Blue Spirit",
     "Think Twice",
+    "Thopter Fabricator",
+    "Three Steps Ahead",
+    "Tishana's Tidebinder",
+    "Torrential Gearhulk",
+    "Triskaidekaphile",
+    "Umara Wizard // Umara Skyfalls",
+    "Valley Floodcaller",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Wizard Class",
+    "Wizard's Staff",
+    "Zuko's Exile"
+   ],
+   "80fdcaf9a50e": [
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Baral, Chief of Compliance",
+    "Brazen Borrower // Petty Theft",
+    "Brineborn Cutthroat",
+    "Case of the Ransacked Lab",
+    "Choice of Fortunes",
+    "Confirm Suspicions",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Emrakul's Messenger",
+    "Fae Flight",
+    "Faerie Vandal",
+    "Flux Channeler",
+    "Glen Elendra's Answer",
+    "Haughty Djinn",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Hullbreaker Horror",
+    "Hydroelectric Specimen // Hydroelectric Laboratory",
+    "Inexorable Tide",
+    "Island",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kid Loki",
+    "Kitnap",
+    "Krang, the All-Powerful",
+    "Leyline of Anticipation",
+    "Lier, Disciple of the Drowned",
+    "Lost in the Maze",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Mindsplice Apparatus",
+    "Mithril Coat",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Omnispell Adept",
+    "Otawara, Soaring City",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rewind",
+    "Rhystic Study",
+    "Sink into Stupor // Soporific Springs",
+    "Sudden Setback",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Temporal Pilgrim",
+    "Tekuthal, Inquiry Dominus",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "The Watcher in the Water",
     "Thopter Fabricator",
     "Three Steps Ahead",
     "Tishana's Tidebinder",
@@ -3014,7 +3088,7 @@
   "Saiba Syphoner": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "80fdcaf9a50e"
    }
   },
   "Sphinx of Forgotten Lore": {
@@ -3571,8 +3645,8 @@
   },
   "Think Twice": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "80fdcaf9a50e"
    }
   },
   "Divergent Equation": {
@@ -3722,7 +3796,7 @@
   "Memory Deluge": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "80fdcaf9a50e"
    }
   },
   "Sink into Stupor // Soporific Springs": {
@@ -3769,8 +3843,8 @@
   },
   "Nadir Kraken": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "80fdcaf9a50e"
    }
   },
   "Data, Exploring Humanity": {
@@ -3782,7 +3856,7 @@
   "The Watcher in the Water": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "80fdcaf9a50e"
    }
   },
   "Daughter of the Deep": {
