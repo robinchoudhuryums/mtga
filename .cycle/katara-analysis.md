@@ -571,3 +571,11 @@ Familiar (dropped from #: protect:); Sudden Setback → The Theorist; Haughty Dj
 Crawler kept). Live: legal, floor A, interaction 16, card advantage 14, avg MV 3.55, board power 103.
 Board marks settled to `done`, log written, 25 reasons re-read. Still on the board as suggestions:
 Pensive Professor, Serum Sovereign and the five per-draw swaps.
+Owner marks after the seven-swap apply (2026-12-16; feedback, not applied). Adds: Pensive Professor,
+Serum Sovereign, Chasm Skulker, Nadir Kraken, Floodpits Drowner (re-marked after dropping it). Cuts:
+Mindsplice Apparatus, Thopter Fabricator, Faerie Vandal, Fae Flight (on #: protect:), Torrential
+Gearhulk; Umara Wizard and Valley Floodcaller cut marks still standing. Dismissed: Stark's Ingenuity,
+Immortus, Data New Life (benched) swaps. As marked: legal, floor A, interaction 17, card advantage 16,
+protection 7 → 6, board power 106, avg MV 3.54. Gearhulk is the deck's only instant recast from the
+graveyard (the owner's original replay goal); with Hullbreaker Horror cut for Floodpits instead:
+interaction 16, card advantage 16, board power 104, avg MV 3.52.
