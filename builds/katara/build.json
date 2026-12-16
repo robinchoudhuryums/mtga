@@ -1148,6 +1148,16 @@
    "name": "Solemn Simulacrum",
    "pile": "S",
    "src": "multi-purpose 2026-12-16"
+  },
+  {
+   "name": "Sapphire Medallion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jhoira's Familiar",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1601,9 +1611,9 @@
   },
   "Thryx, the Sudden Storm": {
    "group": "Threats",
-   "text": "Flash 4/5 flyer; makes the 5+ spells cheaper and uncounterable. An instant-speed finisher. Out of deck 120: a 5-mana body; the slot went to cheaper opponent-turn casts.",
+   "text": "Craft (rare), not in deck 120. Flash 4/5 flyer, so casting it on their turn is experience; spells with mana value 5+ (16 in the list) cost {1} less and can't be countered. Fixes the late board and the heavy top end at once. Suggested for Psychosis Crawler.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "The Unagi of Kyoshi Island": {
@@ -2725,6 +2735,20 @@
    "graded_at": {
     "120": "dd9983571805"
    }
+  },
+  "Sapphire Medallion": {
+   "group": "Engine",
+   "text": "Craft (rare), not in deck 120. Every blue spell costs {1} less — 61 of the deck's nonland cards, the 5+ creatures included, which Baral, Archmage and Eluge never discount. In mono-blue it is a rock that never misses. Suggested for Tempest Trapper, whose mana only casts instants and sorceries.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Jhoira's Familiar": {
+   "group": "Engine",
+   "text": "Owned, not in deck 120. A 4-mana 2/2 flyer that makes historic spells cost {1} less — 27 in the list (Krang, Data, both Wan Shi Tongs, Planetarium, the Teferis, Signet, Medallion). A body and a discount in one card; weaker than the Medallion because it costs 4 and misses instants. Suggested for Choice of Fortunes.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
   }
  },
  "snapshots": {
@@ -3414,8 +3438,8 @@
   },
   "Thryx, the Sudden Storm": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "dd9983571805"
    }
   },
   "The Unagi of Kyoshi Island": {
@@ -4375,6 +4399,18 @@
   "Solemn Simulacrum": {
    "S": {
     "m": "★★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Sapphire Medallion": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Jhoira's Familiar": {
+   "S": {
+    "m": "★",
     "graded_at": "dd9983571805"
    }
   }
