@@ -461,7 +461,7 @@
   },
   {
    "name": "Case of the Ransacked Lab",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -1088,14 +1088,74 @@
    "name": "Mesmerizing Dose",
    "pile": "S",
    "src": "owner screenshot 2026-12-16"
+  },
+  {
+   "name": "Aetherize",
+   "pile": "S",
+   "src": "multi-purpose 2026-12-16"
+  },
+  {
+   "name": "Phantom Interference",
+   "pile": "S",
+   "src": "multi-purpose 2026-12-16"
+  },
+  {
+   "name": "Floodpits Drowner",
+   "pile": "S",
+   "src": "multi-purpose 2026-12-16"
+  },
+  {
+   "name": "The Theorist, Jace Beleren",
+   "pile": "S",
+   "src": "multi-purpose 2026-12-16"
+  },
+  {
+   "name": "Lazotep Plating",
+   "pile": "S",
+   "src": "multi-purpose 2026-12-16"
+  },
+  {
+   "name": "Saruman's Trickery",
+   "pile": "S",
+   "src": "multi-purpose 2026-12-16"
+  },
+  {
+   "name": "Ooze Spill",
+   "pile": "S",
+   "src": "multi-purpose 2026-12-16"
+  },
+  {
+   "name": "Subcommander T'Pol",
+   "pile": "S",
+   "src": "multi-purpose 2026-12-16"
+  },
+  {
+   "name": "Strix Serenade",
+   "pile": "S",
+   "src": "multi-purpose 2026-12-16"
+  },
+  {
+   "name": "Essence Capture",
+   "pile": "S",
+   "src": "multi-purpose 2026-12-16"
+  },
+  {
+   "name": "Desculpting Blast",
+   "pile": "S",
+   "src": "multi-purpose 2026-12-16"
+  },
+  {
+   "name": "Solemn Simulacrum",
+   "pile": "S",
+   "src": "multi-purpose 2026-12-16"
   }
  ],
  "reasons": {
   "Wizard Class": {
    "group": "Card flow",
-   "text": "In deck 120. Level 3 puts a +1/+1 counter on a creature per card drawn (two per draw with Krang): Katara outgrows blockers, and with a counter on her, proliferate and Kid Loki can make her hexproof. Level 2 draws two; no maximum hand size. The levels are sorcery-speed.",
+   "text": "In deck 120. Level 3 puts a +1/+1 counter on a creature per card drawn (two per draw with Krang): Katara outgrows blockers, and proliferate keeps growing her. Level 2 draws two; no maximum hand size. The levels are sorcery-speed.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Academy Loremaster": {
@@ -1443,9 +1503,9 @@
   },
   "Hydroelectric Specimen // Hydroelectric Laboratory": {
    "group": "Lands",
-   "text": "A land that enters untapped for 3 life, or a flash creature that redirects a single-target spell (protects Katara). Costs a land slot.",
+   "text": "Cut from deck 120 on 2026-12-16 for Phantom Interference (an Island was added the same day, so land drops hold).",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Ty Lee, Chi Blocker": {
@@ -1702,9 +1762,9 @@
   },
   "Case of the Ransacked Lab": {
    "group": "Engine",
-   "text": "In deck 120: instants and sorceries cost {1} less from the turn it lands. Solving needs four in one turn, which is rare with 16 instants and sorceries, but the discount alone earns the slot.",
+   "text": "Cut from deck 120 on 2026-12-16 for Aetherize. A discount on instants and sorceries with no effect on the board.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Haughty Djinn": {
@@ -1821,9 +1881,9 @@
   },
   "Omnispell Adept": {
    "group": "Engine",
-   "text": "Its tap ability casts an instant from hand for free — activate it on their turn and the free cast still counts for Katara (F1).",
+   "text": "Cut from deck 120 on 2026-12-16 for an Island. A 5-drop that does nothing the turn it lands.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Lier, Disciple of the Drowned": {
@@ -2066,9 +2126,9 @@
   },
   "Accumulate Wisdom": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Kid Loki. A 2-mana dig that needs three Lessons for its full draw.",
+   "text": "Cut from deck 120 on 2026-12-16. A 2-mana dig whose full draw needs three Lessons in the graveyard; the deck runs two (Zuko's Exile, Octopus Form).",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Octopus Form": {
@@ -2213,9 +2273,9 @@
   },
   "Arcane Signet": {
    "group": "Engine",
-   "text": "Owned, not in deck 120 (passed on for Omnispell Adept). Ramp is still only Tempest Trapper and Emrakul's Messenger, and the fourth land by turn 4 is about 40% counting lands alone. The cleanest rock you own.",
+   "text": "Owned, not in deck 120. The best 2-mana ramp you own: ramp is still only Tempest Trapper and Emrakul's Messenger. Solemn Simulacrum and Bender's Waterskin are the owned alternatives.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Tishana's Tidebinder": {
@@ -2255,9 +2315,9 @@
   },
   "Tolarian Terror": {
    "group": "Threats",
-   "text": "Owned option. A 5/5 with ward 2 that costs {1} less per instant or sorcery in your graveyard — usually 2–4 mana by midgame. Sorcery speed.",
+   "text": "In deck 120 (replaced Kid Loki). A 5/5 with ward 2 that costs {1} less per instant or sorcery in your graveyard — usually 2–4 mana by the midgame. The early threat the deck lacked.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Spectral Sailor": {
@@ -2430,9 +2490,9 @@
   },
   "Kid Loki": {
    "group": "Engine",
-   "text": "In deck 120 (replaced Accumulate Wisdom). Creatures you put a +1/+1 counter on this turn have hexproof. On their turn: if Katara already has a +1/+1 counter, an instant in response to removal triggers Inexorable Tide or Flux Channeler and the proliferate makes her hexproof.",
+   "text": "Cut from deck 120 on 2026-12-16 for Tolarian Terror. Hexproof for creatures you put a +1/+1 counter on this turn; a 1/1 body.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "dd9983571805"
    }
   },
   "Chasm Skulker": {
@@ -2580,6 +2640,90 @@
    "text": "Craft (common), not recommended. Keeps a creature tapped and proliferates once; cast on your turn, and Kitnap or Rapid Hybridization handle the creature better.",
    "graded_at": {
     "120": "8e63cc3af7dc"
+   }
+  },
+  "Aetherize": {
+   "group": "Interaction",
+   "text": "In deck 120 (replaced Case of the Ransacked Lab). A 4-mana instant that returns ALL attacking creatures to hand — the catch-up card for a turn you are behind on board.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Phantom Interference": {
+   "group": "Interaction",
+   "text": "In deck 120 (replaced Hydroelectric Specimen). Spree instant for {U} plus modes: a 2/2 flying Spirit (+{3}) and/or counter a spell unless they pay {2} (+{1}) — a body or an answer on their turn, or both.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Floodpits Drowner": {
+   "group": "Interaction",
+   "text": "Owned. Suggested for Mindsplice Apparatus. A 2-mana flash body that taps an opposing creature and stuns it on entry; later {1}{U}, tap shuffles itself and that stunned creature into their libraries — permanent removal, and two Spirits with Wan Shi Tong, All-Knowing. Proliferate can add stun counters.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "The Theorist, Jace Beleren": {
+   "group": "Draw payoff",
+   "text": "Owned. Suggested for Torrential Gearhulk. Draws at each opponent's draw step — a draw on their turn that Ageless Insight makes two, feeding the Watcher and the second-draw payoffs — makes a 1/1 Illusion each turn (+1), bounces their creature (−2), and its loyalty grows with proliferate. Cast on your turn.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Lazotep Plating": {
+   "group": "Engine",
+   "text": "Craft (uncommon). Suggested for Glen Elendra's Answer. A 2-mana instant: you and your permanents gain hexproof until end of turn — Katara survives targeted removal on their turn — plus a Zombie Army body that proliferate grows.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Saruman's Trickery": {
+   "group": "Interaction",
+   "text": "Craft (uncommon). Suggested for Confirm Suspicions. A 3-mana hard counter that also makes an Orc Army body; proliferate grows it.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Ooze Spill": {
+   "group": "Interaction",
+   "text": "Owned. A 3-mana hard counter that leaves a Mutagen ({1}: a +1/+1 counter at sorcery speed) — the owned alternative to Saruman's Trickery.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Subcommander T'Pol": {
+   "group": "Interaction",
+   "text": "Owned. A 3-mana flash 3/1: counters an activated or triggered ability, or taps and stuns an artifact or creature.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Strix Serenade": {
+   "group": "Interaction",
+   "text": "Owned. {U}: counter an artifact, creature or planeswalker spell (they get a 2/2 flying Bird). The cheapest answer to a threat spell.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Essence Capture": {
+   "group": "Interaction",
+   "text": "Owned. {U}{U}: counter a creature spell and put a +1/+1 counter on a creature you control — Katara, then proliferate grows it.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Desculpting Blast": {
+   "group": "Interaction",
+   "text": "Owned. A 2-mana instant bounce for a nonland permanent; if it was attacking, you also get a 1/1 flying Drone.",
+   "graded_at": {
+    "120": "dd9983571805"
+   }
+  },
+  "Solemn Simulacrum": {
+   "group": "Engine",
+   "text": "Owned. A 4-mana 2/2 that puts a basic onto the battlefield and draws a card when it dies — ramp, land-fetch and a body in one.",
+   "graded_at": {
+    "120": "dd9983571805"
    }
   }
  },
@@ -2807,6 +2951,79 @@
     "Wizard Class",
     "Wizard's Staff",
     "Zuko's Exile"
+   ],
+   "dd9983571805": [
+    "Aetherize",
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Baral, Chief of Compliance",
+    "Brazen Borrower // Petty Theft",
+    "Brineborn Cutthroat",
+    "Choice of Fortunes",
+    "Confirm Suspicions",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Emrakul's Messenger",
+    "Fae Flight",
+    "Faerie Vandal",
+    "Flux Channeler",
+    "Glen Elendra's Answer",
+    "Haughty Djinn",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Hullbreaker Horror",
+    "Inexorable Tide",
+    "Island",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kitnap",
+    "Krang, the All-Powerful",
+    "Leyline of Anticipation",
+    "Lost in the Maze",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Mindsplice Apparatus",
+    "Mithril Coat",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Otawara, Soaring City",
+    "Phantom Interference",
+    "Planetarium of Wan Shi Tong",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rewind",
+    "Rhystic Study",
+    "Sink into Stupor // Soporific Springs",
+    "Sudden Setback",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Temporal Pilgrim",
+    "Tekuthal, Inquiry Dominus",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "The Watcher in the Water",
+    "Thopter Fabricator",
+    "Three Steps Ahead",
+    "Tishana's Tidebinder",
+    "Tolarian Terror",
+    "Torrential Gearhulk",
+    "Triskaidekaphile",
+    "Umara Wizard // Umara Skyfalls",
+    "Valley Floodcaller",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Wizard Class",
+    "Wizard's Staff",
+    "Zuko's Exile"
    ]
   }
  },
@@ -2814,7 +3031,7 @@
   "Wizard Class": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "dd9983571805"
    }
   },
   "Academy Loremaster": {
@@ -3113,8 +3330,8 @@
   },
   "Hydroelectric Specimen // Hydroelectric Laboratory": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "dd9983571805"
    }
   },
   "Ty Lee, Chi Blocker": {
@@ -3335,8 +3552,8 @@
   },
   "Case of the Ransacked Lab": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "dd9983571805"
    }
   },
   "Haughty Djinn": {
@@ -3437,8 +3654,8 @@
   },
   "Omnispell Adept": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "dd9983571805"
    }
   },
   "Lier, Disciple of the Drowned": {
@@ -3648,7 +3865,7 @@
   "Accumulate Wisdom": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "dd9983571805"
    }
   },
   "Octopus Form": {
@@ -3774,7 +3991,7 @@
   "Arcane Signet": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "dd9983571805"
    }
   },
   "Tishana's Tidebinder": {
@@ -3809,8 +4026,8 @@
   },
   "Tolarian Terror": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "dd9983571805"
    }
   },
   "Spectral Sailor": {
@@ -3959,8 +4176,8 @@
   },
   "Kid Loki": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "dd9983571805"
    }
   },
   "Chasm Skulker": {
@@ -4087,6 +4304,78 @@
    "S": {
     "m": "△",
     "graded_at": "8e63cc3af7dc"
+   }
+  },
+  "Aetherize": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Phantom Interference": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Floodpits Drowner": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "The Theorist, Jace Beleren": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Lazotep Plating": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Saruman's Trickery": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Ooze Spill": {
+   "S": {
+    "m": "★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Subcommander T'Pol": {
+   "S": {
+    "m": "★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Strix Serenade": {
+   "S": {
+    "m": "★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Essence Capture": {
+   "S": {
+    "m": "★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Desculpting Blast": {
+   "S": {
+    "m": "★",
+    "graded_at": "dd9983571805"
+   }
+  },
+  "Solemn Simulacrum": {
+   "S": {
+    "m": "★★",
+    "graded_at": "dd9983571805"
    }
   }
  }

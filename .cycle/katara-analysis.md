@@ -496,3 +496,10 @@ floor A, interaction 16, card advantage 13, protection 7, 4th land by turn 4 46%
 A variant cutting Confirm Suspicions and Glen Elendra's Answer instead dropped interaction to 13.
 Ramp: Arcane Signet stays the best 2-mana option owned; Solemn Simulacrum (owned) is the best
 land-fetch with a body; Bender's Waterskin (owned) gives mana on both turns; Mind Stone is a craft.
+Applied 2026-12-16: Omnispell Adept → Island; Case of the Ransacked Lab → Aetherize; Kid Loki →
+Tolarian Terror; Hydroelectric Specimen → Phantom Interference (interaction 17, card advantage 14).
+Multi-purpose package suggested on the board (not applied): Mindsplice Apparatus → Floodpits
+Drowner; Confirm Suspicions → Saruman's Trickery; Torrential Gearhulk → The Theorist, Jace
+Beleren; Glen Elendra's Answer → Lazotep Plating. Measured: legal, floor A, interaction 17,
+creature answers 4 → 5, protection 7 → 8, avg MV 3.55 → 3.43. Owned alternatives on the board:
+Ooze Spill, Subcommander T'Pol, Strix Serenade, Essence Capture, Desculpting Blast, Solemn Simulacrum.

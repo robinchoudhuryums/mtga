@@ -1,6 +1,7 @@
 {
  "Academy Loremaster": [],
  "Accumulate Wisdom": [],
+ "Aetherize": [],
  "Agna Qel'a": [],
  "Alrund's Epiphany": [
   {
@@ -428,6 +429,7 @@
    "y": "2026"
   }
  ],
+ "Desculpting Blast": [],
  "Disallow": [],
  "Discover the Formula": [],
  "Divergent Equation": [],
@@ -468,6 +470,44 @@
  "Enduring Curiosity": [],
  "Ephara's Dispersal": [],
  "Ertai's Scorn": [],
+ "Essence Capture": [
+  {
+   "a": "Mathias Kollros",
+   "art": "https://cards.scryfall.io/art_crop/front/c/e/ce137910-0f0e-4f94-9b95-6e0eeeba164e.jpg?1783933710",
+   "cn": "37",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/e/ce137910-0f0e-4f94-9b95-6e0eeeba164e.jpg?1783933710",
+   "r": "U",
+   "set": "RNA",
+   "sn": "Ravnica Allegiance",
+   "y": "2019"
+  },
+  {
+   "a": "Campbell White",
+   "art": "https://cards.scryfall.io/art_crop/front/f/3/f39bf1fa-b530-4353-a683-843466227109.jpg?1783923906",
+   "cn": "52",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/3/f39bf1fa-b530-4353-a683-843466227109.jpg?1783923906",
+   "r": "U",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Adam Volker",
+   "art": "https://cards.scryfall.io/art_crop/front/d/2/d2bcfba6-fbd8-487c-8a89-2327c3d07870.jpg?1783911725",
+   "cn": "10",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/d/2/d2bcfba6-fbd8-487c-8a89-2327c3d07870.jpg?1783911725",
+   "r": "U",
+   "set": "OTP",
+   "sn": "Breaking News",
+   "y": "2024"
+  }
+ ],
  "Excogitator Sphinx": [],
  "Fae Flight": [],
  "Faerie Mastermind": [],
@@ -495,6 +535,7 @@
    "y": "2022"
   }
  ],
+ "Floodpits Drowner": [],
  "Flux Channeler": [],
  "Force of Negation": [
   {
@@ -685,6 +726,7 @@
  "Kitsa, Otterball Elite": [],
  "Krang, the All-Powerful": [],
  "Laboratory Maniac": [],
+ "Lazotep Plating": [],
  "Leyline of Anticipation": [
   {
    "a": "Noah Bradley",
@@ -903,6 +945,7 @@
  "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": [],
  "Ominous Seas": [],
  "Omnispell Adept": [],
+ "Ooze Spill": [],
  "Otawara, Soaring City": [
   {
    "a": "Alayna Danner",
@@ -931,6 +974,7 @@
  ],
  "Out Cold": [],
  "Pensive Professor": [],
+ "Phantom Interference": [],
  "Planetarium of Wan Shi Tong": [],
  "Pol Jamaar, Illusionist": [],
  "Precognition Field": [],
@@ -1012,6 +1056,7 @@
  "Ruric Thar, Biomagus": [],
  "Saiba Syphoner": [],
  "Samut, Tyrant of Naktamun": [],
+ "Saruman's Trickery": [],
  "Scholar of the Lost Trove": [],
  "Scotty, Miracle Worker": [],
  "Sea Gate Restoration // Sea Gate, Reborn": [],
@@ -1022,6 +1067,54 @@
  "Silver Surfer, Cosmic Voyager": [],
  "Sink into Stupor // Soporific Springs": [],
  "Snapcaster Mage": [],
+ "Solemn Simulacrum": [
+  {
+   "a": "Donato Giancola",
+   "art": "https://cards.scryfall.io/art_crop/front/7/b/7bbd2cab-538e-4932-a828-150e3e9d52ad.jpg?1783930654",
+   "cn": "239",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/b/7bbd2cab-538e-4932-a828-150e3e9d52ad.jpg?1783930654",
+   "r": "R",
+   "set": "M21",
+   "sn": "Core Set 2021",
+   "y": "2020"
+  },
+  {
+   "a": "Joseph Meehan",
+   "art": "https://cards.scryfall.io/art_crop/front/2/5/25eab51a-8dad-4a37-9551-c6bf0dc6ecf5.jpg?1783930623",
+   "cn": "319",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/2/5/25eab51a-8dad-4a37-9551-c6bf0dc6ecf5.jpg?1783930623",
+   "r": "R",
+   "set": "M21",
+   "sn": "Core Set 2021",
+   "y": "2020"
+  },
+  {
+   "a": "Dan Murayama Scott",
+   "art": "https://cards.scryfall.io/art_crop/front/5/3/5383f45e-3da2-40fb-beee-801448bbb60f.jpg?1783909048",
+   "cn": "257",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/3/5383f45e-3da2-40fb-beee-801448bbb60f.jpg?1783909048",
+   "r": "R",
+   "set": "FDN",
+   "sn": "Foundations",
+   "y": "2024"
+  },
+  {
+   "a": "Kevin Glint",
+   "art": "https://cards.scryfall.io/art_crop/front/6/4/64d2d473-9157-408a-b088-1489306c1912.jpg?1797089388",
+   "cn": "360",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/4/64d2d473-9157-408a-b088-1489306c1912.jpg?1797089388",
+   "r": "R",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  }
+ ],
  "Spectral Adversary": [],
  "Spectral Sailor": [],
  "Sphinx of Forgotten Lore": [],
@@ -1055,6 +1148,8 @@
  "Stoic Sphinx": [],
  "Storm Sculptor": [],
  "Stormwing Entity": [],
+ "Strix Serenade": [],
+ "Subcommander T'Pol": [],
  "Sudden Setback": [],
  "Surtland Elementalist": [],
  "Syncopate": [
@@ -1196,6 +1291,7 @@
  "The Lord of the Eagles": [],
  "The Magic Mirror": [],
  "The Ten Rings": [],
+ "The Theorist, Jace Beleren": [],
  "The Unagi of Kyoshi Island": [],
  "The Watcher in the Water": [],
  "The Wondrous Wasp": [],
