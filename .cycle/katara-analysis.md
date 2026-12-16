@@ -423,3 +423,17 @@ instants+sorceries vs 13). Measured with those: legal, floor A, interaction 16, 
 Data New Life, Daughter of the Deep, Excogitator Sphinx, Mocking Sprite, Nadir Kraken, The
 Watcher in the Water, Thryx, Ultimecia) with no cuts: treated as the considering list, not
 applied unless the owner pairs them.
+
+## 12. Package B applied (2026-12-16); Omniscience and power-spell question
+
+Applied the six accepted pairs plus Sea Gate → Inexorable Tide and Talion's Throneguard →
+Tekuthal. Board marks settled to `done`, log written, reasons re-read. Mindsplice Apparatus and
+Data, Exploring Humanity wishlisted (both unowned — Mindsplice had been called owned in chat by
+mistake).
+Omniscience: not recommended. 10 mana with one land drop a turn is turn 10 at best; nothing in
+the deck cheats an enchantment; it is cast on your own turn (no experience); by then the deck
+is already casting most of its hand on the opponent's turn.
+Power instants/sorceries worth considering (owned first): Rhystic Study is owned (an
+enchantment, not a spell, but its draws on their turn double with Teferi's Ageless Insight).
+Crafts: Cyclonic Rift, Force of Negation, Mystic Confluence, Rewind, Memory Deluge, Disallow,
+Commandeer, Rapid Hybridization / Pongify, Flusterstorm, Blue Sun's Zenith / Pull from Tomorrow.

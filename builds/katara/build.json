@@ -1149,9 +1149,9 @@
   },
   "Naban, Dean of Iteration": {
    "group": "Wizards",
-   "text": "Doubles enter triggers of Wizards entering. Katara is not a Wizard. In deck 120 as it stands, the Wizards with an enter trigger are Venser, Talion's Throneguard, Tishana's Tidebinder and Naru Meha — too few for a card that does nothing alone.",
+   "text": "Doubles enter triggers of Wizards entering. Katara is not a Wizard. In deck 120 now, the Wizards with an enter trigger are Venser and Tishana's Tidebinder — too few for a card that does nothing alone.",
    "graded_at": {
-    "120": "b8704f6390e7"
+    "120": "759c547edf64"
    }
   },
   "Clinquant Skymage": {
@@ -1176,10 +1176,10 @@
    }
   },
   "Naru Meha, Master Wizard": {
-   "group": "Interaction",
-   "text": "Flash, copies an instant (a counterspell becomes two) and pumps Wizards. +1 experience at worst.",
+   "group": "Engine",
+   "text": "Cut from deck 120 on 2026-12-16 for Data, Exploring Humanity. Copies an instant on entry; a copy is not a cast, so it gives no experience.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "759c547edf64"
    }
   },
   "Storm Sculptor": {
@@ -1394,9 +1394,9 @@
   },
   "Enduring Curiosity": {
    "group": "Card flow",
-   "text": "Flash 4/3 that draws whenever a creature connects, and comes back as an enchantment — Katara and the flyers feed it.",
+   "text": "Cut from deck 120 on 2026-12-16 for Mindsplice Apparatus. Its draw needs a creature to deal combat damage.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "759c547edf64"
    }
   },
   "High Fae Trickster": {
@@ -1443,9 +1443,9 @@
   },
   "Talion's Throneguard": {
    "group": "Interaction",
-   "text": "Flash 4/2 flyer that bounces a spell or nonland permanent — a counterspell on a body (the spell goes back to hand), +1 experience.",
+   "text": "Cut from deck 120 on 2026-12-16 for Tekuthal. A 4-mana flash bounce for a spell or permanent; the tools count it as tempo.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "759c547edf64"
    }
   },
   "The Blue Spirit": {
@@ -1576,9 +1576,9 @@
   },
   "Timeline Inquiry": {
    "group": "Card flow",
-   "text": "Instant draw three (no discard with teamwork) — card advantage and experience on their end step.",
+   "text": "Cut from deck 120 on 2026-12-16 for Teferi, Temporal Pilgrim. Instant draw three.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "759c547edf64"
    }
   },
   "Precognition Field": {
@@ -1688,9 +1688,9 @@
   },
   "Mindsplice Apparatus": {
    "group": "Engine",
-   "text": "Package B (for Enduring Curiosity). Flash artifact: an opponent-turn cast. Its oil counters grow each upkeep AND with every proliferate, so instants soon cost little or nothing.",
+   "text": "In deck 120 (replaced Enduring Curiosity), craft (rare). Flash: an opponent-turn cast. Its oil counters grow each upkeep and with every proliferate, so instants and sorceries soon cost little or nothing.",
    "graded_at": {
-    "120": "b8704f6390e7"
+    "120": "759c547edf64"
    }
   },
   "Complete the Circuit": {
@@ -1933,9 +1933,9 @@
   },
   "Out Cold": {
    "group": "Interaction",
-   "text": "Uncounterable instant: taps and stuns two creatures (two turns of safe Katara attacks, or two attackers stopped) and leaves a Clue.",
+   "text": "Cut from deck 120 on 2026-12-16 for Reject Imperfection. A 4-mana uncounterable tap-and-stun of two creatures.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "759c547edf64"
    }
   },
   "Choice of Fortunes": {
@@ -1967,10 +1967,10 @@
    }
   },
   "Sea Gate Restoration // Sea Gate, Reborn": {
-   "group": "Lands",
-   "text": "A land that enters untapped for 3 life, or a late refill. Costs a land slot.",
+   "group": "Card flow",
+   "text": "Cut from deck 120 on 2026-12-16 for Inexorable Tide (the owner's mark). A 7-mana sorcery that was mostly a land drop; land drops 37 → 36.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "759c547edf64"
    }
   },
   "The Ten Rings": {
@@ -1996,9 +1996,9 @@
   },
   "Accumulate Wisdom": {
    "group": "Card flow",
-   "text": "A 2-mana instant dig (all three with three Lessons) — cheap experience (F4).",
+   "text": "Cut from deck 120 on 2026-12-16 for Kid Loki. A 2-mana dig that needs three Lessons for its full draw.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "759c547edf64"
    }
   },
   "Octopus Form": {
@@ -2108,9 +2108,9 @@
   },
   "Teferi, Temporal Pilgrim": {
    "group": "Draw payoff",
-   "text": "Package B (for Timeline Inquiry). Gains loyalty for every card drawn (twice with Krang) and with every proliferate, so the −12 is reachable; its Spirits grow per draw. 5 mana, sorcery speed.",
+   "text": "In deck 120 (replaced Timeline Inquiry). Gains loyalty for every card drawn (twice with Krang) and with every proliferate, so the −12 is reachable; its Spirits grow per draw. 5 mana, sorcery speed.",
    "graded_at": {
-    "120": "b8704f6390e7"
+    "120": "759c547edf64"
    }
   },
   "Mischievous Mystic": {
@@ -2318,9 +2318,9 @@
   },
   "Data, Exploring Humanity": {
    "group": "Draw payoff",
-   "text": "Package B (for Naru Meha), craft (rare). Discover 4 on your second draw each turn, twice with Krang: two free spells or two cards in hand a turn. A 5-drop at sorcery speed.",
+   "text": "In deck 120 (replaced Naru Meha), craft (rare). Discover 4 on your second draw each turn, twice with Krang.",
    "graded_at": {
-    "120": "b8704f6390e7"
+    "120": "759c547edf64"
    }
   },
   "The Watcher in the Water": {
@@ -2359,10 +2359,10 @@
    }
   },
   "Kid Loki": {
-   "group": "Draw payoff",
-   "text": "Package B (for Accumulate Wisdom). Creatures you put a +1/+1 counter on this turn have hexproof. On the opponent's turn: if Katara already has a +1/+1 counter (Wizard Class), an instant cast in response to removal triggers Inexorable Tide or Flux Channeler, the proliferate adds a counter, and she is hexproof. Proliferate only grows counters already there, so she needs the first one.",
+   "group": "Engine",
+   "text": "In deck 120 (replaced Accumulate Wisdom). Creatures you put a +1/+1 counter on this turn have hexproof. On their turn: if Katara already has a +1/+1 counter, an instant in response to removal triggers Inexorable Tide or Flux Channeler and the proliferate makes her hexproof.",
    "graded_at": {
-    "120": "b8704f6390e7"
+    "120": "759c547edf64"
    }
   },
   "Chasm Skulker": {
@@ -2388,30 +2388,30 @@
   },
   "Reject Imperfection": {
    "group": "Interaction",
-   "text": "Package B (for Out Cold). An instant hard counter that also proliferates when the spell it counters costs 3 or less: on their turn that is Katara's experience counter plus another from the proliferate, and every +1/+1, oil, flood and loyalty counter you have grows too.",
+   "text": "In deck 120 (replaced Out Cold). A hard counter that proliferates when the countered spell costs 3 or less.",
    "graded_at": {
-    "120": "b8704f6390e7"
+    "120": "759c547edf64"
    }
   },
   "Inexorable Tide": {
    "group": "Engine",
-   "text": "Package B (for Omnispell Adept). Proliferate on EVERY spell you cast, creatures included. Experience counters sit on you, so each spell is one more card on every Katara attack; it also grows Krang, Faerie Vandal, Brineborn Cutthroat, Ominous Seas, Mindsplice Apparatus and Malcolm's chorus counters. A 5-mana enchantment cast on your turn.",
+   "text": "In deck 120 (replaced Sea Gate Restoration). Proliferate on every spell you cast: each spell is one more experience counter and grows every other counter in the deck.",
    "graded_at": {
-    "120": "b8704f6390e7"
+    "120": "759c547edf64"
    }
   },
   "Karn's Bastion": {
    "group": "Engine",
-   "text": "Package B (for an Island). A colorless land that proliferates for {4}: a mana sink that grows experience on a turn you hold mana up and do not need it.",
+   "text": "In deck 120 (replaced an Island). Proliferate for {4}: a sink for mana held up and not needed.",
    "graded_at": {
-    "120": "b8704f6390e7"
+    "120": "759c547edf64"
    }
   },
   "Tekuthal, Inquiry Dominus": {
    "group": "Engine",
-   "text": "Package B, optional (for Triskaidekaphile). Every proliferate happens twice, so one instant on their turn with Inexorable Tide and Flux Channeler out is 5 experience (1 from Katara, 2 from each). Its activated ability removes three counters from your other permanents to put an indestructible counter on Tekuthal itself — it protects itself, not Katara. A 4-mana flyer cast at sorcery speed.",
+   "text": "In deck 120 (replaced Talion's Throneguard). Every proliferate happens twice, so one instant on their turn with Inexorable Tide and Flux Channeler out is 5 experience. Its ability puts an indestructible counter on Tekuthal itself.",
    "graded_at": {
-    "120": "b8704f6390e7"
+    "120": "759c547edf64"
    }
   }
  },
@@ -2559,6 +2559,80 @@
     "Wizard Class",
     "Wizard's Staff",
     "Zuko's Exile"
+   ],
+   "759c547edf64": [
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Baral, Chief of Compliance",
+    "Brazen Borrower // Petty Theft",
+    "Brineborn Cutthroat",
+    "Case of the Ransacked Lab",
+    "Choice of Fortunes",
+    "Confirm Suspicions",
+    "Counterspell",
+    "Cryptic Command",
+    "Data, Exploring Humanity",
+    "Eaten by Piranhas",
+    "Eluge, the Shoreless Sea",
+    "Emrakul's Messenger",
+    "Fae Flight",
+    "Faerie Vandal",
+    "Flux Channeler",
+    "Glen Elendra Guardian",
+    "Glen Elendra's Answer",
+    "Haughty Djinn",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Hullbreaker Horror",
+    "Hydroelectric Specimen // Hydroelectric Laboratory",
+    "Inexorable Tide",
+    "Island",
+    "It'll Quench Ya!",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kid Loki",
+    "Krang, the All-Powerful",
+    "Leyline of Anticipation",
+    "Lier, Disciple of the Drowned",
+    "Lost in the Maze",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Mindsplice Apparatus",
+    "Mithril Coat",
+    "Noggle the Mind",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Omnispell Adept",
+    "Otawara, Soaring City",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Sink into Stupor // Soporific Springs",
+    "Sphinx of Forgotten Lore",
+    "Sudden Setback",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Temporal Pilgrim",
+    "Tekuthal, Inquiry Dominus",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "Think Twice",
+    "Thopter Fabricator",
+    "Three Steps Ahead",
+    "Tishana's Tidebinder",
+    "Torrential Gearhulk",
+    "Triskaidekaphile",
+    "Umara Wizard // Umara Skyfalls",
+    "Valley Floodcaller",
+    "Venser, Shaper Savant",
+    "Wan Shi Tong, Librarian",
+    "Wizard Class",
+    "Wizard's Staff",
+    "Zuko's Exile"
    ]
   }
  },
@@ -2674,7 +2748,7 @@
   "Naban, Dean of Iteration": {
    "S": {
     "m": "◇",
-    "graded_at": "b8704f6390e7"
+    "graded_at": "759c547edf64"
    }
   },
   "Clinquant Skymage": {
@@ -2697,8 +2771,8 @@
   },
   "Naru Meha, Master Wizard": {
    "S": {
-    "m": "★★",
-    "graded_at": "b4d8483f4904"
+    "m": "★",
+    "graded_at": "759c547edf64"
    }
   },
   "Storm Sculptor": {
@@ -2883,8 +2957,8 @@
   },
   "Enduring Curiosity": {
    "S": {
-    "m": "★★",
-    "graded_at": "b4d8483f4904"
+    "m": "★",
+    "graded_at": "759c547edf64"
    }
   },
   "High Fae Trickster": {
@@ -2925,8 +2999,8 @@
   },
   "Talion's Throneguard": {
    "S": {
-    "m": "★★",
-    "graded_at": "b4d8483f4904"
+    "m": "★",
+    "graded_at": "759c547edf64"
    }
   },
   "The Blue Spirit": {
@@ -3039,8 +3113,8 @@
   },
   "Timeline Inquiry": {
    "S": {
-    "m": "★★",
-    "graded_at": "b4d8483f4904"
+    "m": "★",
+    "graded_at": "759c547edf64"
    }
   },
   "Precognition Field": {
@@ -3136,7 +3210,7 @@
   "Mindsplice Apparatus": {
    "S": {
     "m": "★★",
-    "graded_at": "b8704f6390e7"
+    "graded_at": "759c547edf64"
    }
   },
   "Complete the Circuit": {
@@ -3345,8 +3419,8 @@
   },
   "Out Cold": {
    "S": {
-    "m": "★★",
-    "graded_at": "b4d8483f4904"
+    "m": "★",
+    "graded_at": "759c547edf64"
    }
   },
   "Choice of Fortunes": {
@@ -3375,8 +3449,8 @@
   },
   "Sea Gate Restoration // Sea Gate, Reborn": {
    "S": {
-    "m": "★★",
-    "graded_at": "b4d8483f4904"
+    "m": "★",
+    "graded_at": "759c547edf64"
    }
   },
   "The Ten Rings": {
@@ -3400,7 +3474,7 @@
   "Accumulate Wisdom": {
    "S": {
     "m": "★",
-    "graded_at": "b4d8483f4904"
+    "graded_at": "759c547edf64"
    }
   },
   "Octopus Form": {
@@ -3496,7 +3570,7 @@
   "Teferi, Temporal Pilgrim": {
    "S": {
     "m": "★★",
-    "graded_at": "b8704f6390e7"
+    "graded_at": "759c547edf64"
    }
   },
   "Mischievous Mystic": {
@@ -3676,7 +3750,7 @@
   "Data, Exploring Humanity": {
    "S": {
     "m": "★★",
-    "graded_at": "b8704f6390e7"
+    "graded_at": "759c547edf64"
    }
   },
   "The Watcher in the Water": {
@@ -3712,7 +3786,7 @@
   "Kid Loki": {
    "S": {
     "m": "★★",
-    "graded_at": "b8704f6390e7"
+    "graded_at": "759c547edf64"
    }
   },
   "Chasm Skulker": {
@@ -3736,25 +3810,25 @@
   "Reject Imperfection": {
    "S": {
     "m": "★★★",
-    "graded_at": "b8704f6390e7"
+    "graded_at": "759c547edf64"
    }
   },
   "Inexorable Tide": {
    "S": {
     "m": "★★★",
-    "graded_at": "b8704f6390e7"
+    "graded_at": "759c547edf64"
    }
   },
   "Karn's Bastion": {
    "S": {
     "m": "★★",
-    "graded_at": "b8704f6390e7"
+    "graded_at": "759c547edf64"
    }
   },
   "Tekuthal, Inquiry Dominus": {
    "S": {
     "m": "★★",
-    "graded_at": "b8704f6390e7"
+    "graded_at": "759c547edf64"
    }
   }
  }
