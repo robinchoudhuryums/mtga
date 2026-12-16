@@ -1238,9 +1238,9 @@
   },
   "Baral, Chief of Compliance": {
    "group": "Engine",
-   "text": "Every instant costs {1} less, which is more spells per opponent turn (F4), and each counterspell loots. Two-mana body that blocks well.",
+   "text": "Cut from deck 120 on 2026-12-16 for Sapphire Medallion, which discounts the heavy creatures too. Baral's instant discount and loot-on-counter were real; a 2-mana body that blocks well.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Kitsa, Otterball Elite": {
@@ -1497,16 +1497,16 @@
   },
   "Harbinger of the Tides": {
    "group": "Interaction",
-   "text": "Cut from deck 120 on 2026-12-16 for Brineborn Cutthroat. It bounces a tapped creature, with flash only for {2} more; bounce is tempo, not floor interaction (F3).",
+   "text": "Cut from deck 120 on 2026-12-16 for Brineborn Cutthroat (since cut for Mischievous Mystic). It bounces a tapped creature, with flash only for {2} more; bounce is tempo, not floor interaction (F3).",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Malcolm, Alluring Scoundrel": {
    "group": "Card flow",
-   "text": "In deck 120. A 2-mana flash flyer: a turn-2 opponent-turn cast gives the earliest experience counter, which adds a card to every later Katara attack. Its loot on combat damage is a draw for the second-draw payoffs, the discards feed Haughty Djinn, and proliferate grows its chorus counters toward the free cast at four.",
+   "text": "In deck 120. A 2-mana flash flyer: a turn-2 opponent-turn cast gives the earliest experience counter, which adds a card to every later Katara attack. Its loot on combat damage is a draw for the second-draw payoffs, and proliferate grows its chorus counters toward the free cast at four.",
    "graded_at": {
-    "120": "7c3e8326fad7"
+    "120": "f5c3885a5437"
    }
   },
   "Merfolk Trickster": {
@@ -1630,9 +1630,9 @@
   },
   "The Blue Spirit": {
    "group": "Engine",
-   "text": "In deck 120. The deck runs over a dozen creatures without flash, most of them payoffs (Talrand, Baral, Archmage of Runes, Lyra, Reed Richards, Haughty Djinn, Homunculus Horde, Krang, Psychosis Crawler). The Blue Spirit makes the first of them each turn an opponent-turn cast — experience, and counter mana held up until their end step. A creature flashed in during combat also draws a card.",
+   "text": "In deck 120. The deck runs over a dozen creatures without flash (Talrand, Archmage of Runes, Lyra, Reed Richards, Homunculus Horde, Krang, Psychosis Crawler, Jhoira's Familiar, Mischievous Mystic). The Blue Spirit makes the first of them each turn an opponent-turn cast — experience, and counter mana held up until their end step. A creature flashed in during combat also draws a card.",
    "graded_at": {
-    "120": "7c3e8326fad7"
+    "120": "f5c3885a5437"
    }
   },
   "Wesley Crusher, Starfleet Cadet": {
@@ -1651,9 +1651,9 @@
   },
   "Thryx, the Sudden Storm": {
    "group": "Threats",
-   "text": "Craft (rare), not in deck 120. Flash 4/5 flyer, so casting it on their turn is experience; spells with mana value 5+ (16 in the list) cost {1} less and can't be countered. Fixes the late board and the heavy top end at once. Suggested for Psychosis Crawler.",
+   "text": "In deck 120 (replaced Haughty Djinn, 2026-12-16), craft (rare). Flash 4/5 flyer, so casting it on their turn is experience; spells with mana value 5+ cost {1} less and can't be countered. A late body and a discount on the heavy top end.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "f5c3885a5437"
    }
   },
   "The Unagi of Kyoshi Island": {
@@ -1707,9 +1707,9 @@
   },
   "Hullbreaker Horror": {
    "group": "Threats",
-   "text": "In deck 120; suggested cut for The Theorist. A 7-mana flash lock that matters only once the game is long — the deck's problem is falling behind early.",
+   "text": "In deck 120. A 7-mana flash lock that matters only once the game is long — the deck's problem is falling behind early. Its Theorist pairing was dismissed; The Theorist went in for Sudden Setback instead.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "f5c3885a5437"
    }
   },
   "Eddymurk Crab": {
@@ -1728,9 +1728,9 @@
   },
   "Lost in the Maze": {
    "group": "Engine",
-   "text": "Flash X: taps and stuns X creatures, and our TAPPED creatures have hexproof — an attacking Katara cannot be targeted.",
+   "text": "Cut from deck 120 on 2026-12-16 for Jhoira's Familiar (and dropped from #: protect:). Flash X: taps and stuns X creatures, and our TAPPED creatures have hexproof — Lazotep Plating now covers the protection.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Sting, Bilbo's Sword": {
@@ -1819,9 +1819,9 @@
   },
   "Haughty Djinn": {
    "group": "Threats",
-   "text": "Cost reducer and a flyer whose power is the instants in our graveyard — a cheap threat that grows.",
+   "text": "Cut from deck 120 on 2026-12-16 for Thryx. A cheap flyer whose power is the instants in our graveyard, and an instant/sorcery discount.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Scotty, Miracle Worker": {
@@ -1833,9 +1833,9 @@
   },
   "Glen Elendra's Answer": {
    "group": "Interaction",
-   "text": "Uncounterable, counters every spell and ability the opponent has on the stack and leaves faerie flyers. Wins any counter war, and casts on their turn by definition.",
+   "text": "Cut from deck 120 on 2026-12-16 for Lazotep Plating. Uncounterable, counters every spell and ability the opponent has on the stack and leaves faerie flyers — the deck keeps Saruman's Trickery, Counterspell, Rewind, Disallow, Cryptic Command and Three Steps Ahead.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Tempest Trapper": {
@@ -1847,16 +1847,16 @@
   },
   "Mocking Sprite": {
    "group": "Engine",
-   "text": "A 3-mana 2/1 flyer instant cost reducer; fine, but Baral and Haughty Djinn do it better at the same rate.",
+   "text": "A 3-mana 2/1 flyer instant cost reducer; Sapphire Medallion now discounts every spell, the creatures included.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Katara's Reversal": {
    "group": "Interaction",
-   "text": "Cut from deck 120 on 2026-12-16 for Sudden Setback. Counters up to four spells or abilities — a blowout in a counter war, rarely needed one-on-one.",
+   "text": "Cut from deck 120 on 2026-12-16 for Sudden Setback (since cut too). Counters up to four spells or abilities — a blowout in a counter war, rarely needed one-on-one.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Mindbreak Trap": {
@@ -2092,9 +2092,9 @@
   },
   "Confirm Suspicions": {
    "group": "Interaction",
-   "text": "A hard counter that leaves three Clues — interaction and card advantage on their turn.",
+   "text": "Cut from deck 120 on 2026-12-16 for Saruman's Trickery. A hard counter that leaves three Clues, but at 5 mana.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Magnifying Glass": {
@@ -2295,16 +2295,16 @@
   },
   "Mischievous Mystic": {
    "group": "Draw payoff",
-   "text": "Owned, not in deck 120. A 2-mana flyer that makes a 1/1 flying Faerie on your second draw each turn — on their turn too now (Rhystic Study + Ageless Insight), two with Krang. A Wizard.",
+   "text": "In deck 120 (replaced Brineborn Cutthroat, 2026-12-16). A 2-mana flyer that makes a 1/1 flying Faerie on your second draw each turn — on their turn too (Rhystic Study + Ageless Insight), two with Krang. A Wizard.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Sudden Setback": {
    "group": "Interaction",
-   "text": "In deck 120 (replaced Katara's Reversal). Answers a spell OR a nonland permanent already in play; its owner chooses top or bottom, so on top it costs them a draw, and either way Wan Shi Tong, All-Knowing makes two Spirits. The role counter misses it.",
+   "text": "Cut from deck 120 on 2026-12-16 for The Theorist. Answered a spell or a nonland permanent and fed Wan Shi Tong's Spirits; the role counter never counted it.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Cryptic Command": {
@@ -2337,9 +2337,9 @@
   },
   "Brineborn Cutthroat": {
    "group": "Engine",
-   "text": "In deck 120 (replaced Harbinger of the Tides). Flash 2-drop that gets a +1/+1 counter every time you cast a spell on the opponent's turn — Katara's own trigger on a body. Flux Channeler proliferates it.",
+   "text": "Cut from deck 120 on 2026-12-16 for Mischievous Mystic. Flash 2-drop that grows each time you cast on the opponent's turn.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Otawara, Soaring City": {
@@ -2351,9 +2351,9 @@
   },
   "Agna Qel'a": {
    "group": "Card flow",
-   "text": "In deck 120 (replaced an Island). Enters untapped with a basic; {2}{U}: loot. A loot at their end step is a draw on their turn — two cards with Ageless Insight, Tentacles with The Watcher in the Water — and the discard feeds Haughty Djinn.",
+   "text": "In deck 120 (replaced an Island). Enters untapped with a basic; {2}{U}: loot. A loot at their end step is a draw on their turn — two cards with Ageless Insight, Tentacles with The Watcher in the Water.",
    "graded_at": {
-    "120": "7c3e8326fad7"
+    "120": "f5c3885a5437"
    }
   },
   "Bender's Waterskin": {
@@ -2512,16 +2512,16 @@
   },
   "Daughter of the Deep": {
    "group": "Draw payoff",
-   "text": "Owned, not in deck 120. A 1/1 Merfolk on your second draw each turn — on their turn too now (Rhystic Study + Ageless Insight), two with Krang. Its unblockable ability works only on Merfolk: Brineborn Cutthroat, Talrand and Tishana are, Katara is not.",
+   "text": "Owned, not in deck 120 (benched). A 1/1 Merfolk on your second draw each turn — on their turn too (Rhystic Study + Ageless Insight), two with Krang. Its unblockable ability works only on Merfolk: Talrand and Tishana are, Katara is not.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Data, New Life": {
    "group": "Draw payoffs",
-   "text": "Owned, not in deck 120. A 2-mana 0/1 artifact that grows with every draw (two with Krang, plus proliferate) — an early body that is large by the midgame; Jhoira's Familiar discounts it. Suggested for Emrakul's Messenger.",
+   "text": "Owned, not in deck 120. A 2-mana 0/1 artifact that grows with every draw (two with Krang, plus proliferate) — an early body that is large by the midgame; Jhoira's Familiar (now in the deck) discounts it. Suggested for Emrakul's Messenger.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "f5c3885a5437"
    }
   },
   "Baxter, Fly in the Ointment": {
@@ -2666,9 +2666,9 @@
   },
   "Wan Shi Tong, All-Knowing": {
    "group": "Interaction",
-   "text": "In deck 120 (replaced Venser, Shaper Savant). Its enter trigger puts any nonland permanent into its owner's library — planeswalkers included — and whenever cards are put into a library it makes two 1/1 Spirits: its own trigger, Sudden Setback, Lagoon Breach, Choice of Fortunes and every Data discover. A 5-drop on your turn unless Teferi or The Blue Spirit gives it flash.",
+   "text": "In deck 120 (replaced Venser, Shaper Savant). Its enter trigger puts any nonland permanent into its owner's library — planeswalkers included — and whenever cards are put into a library it makes two 1/1 Spirits: its own trigger, Lagoon Breach, Choice of Fortunes and every Data discover. A 5-drop on your turn unless Teferi or The Blue Spirit gives it flash; Jhoira's Familiar and Sapphire Medallion discount it.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "f5c3885a5437"
    }
   },
   "Planetarium of Wan Shi Tong": {
@@ -2715,30 +2715,30 @@
   },
   "The Theorist, Jace Beleren": {
    "group": "Draw payoff",
-   "text": "Owned. Suggested for Hullbreaker Horror (Torrential Gearhulk stays). Draws at each opponent's draw step — a draw on their turn that Ageless Insight makes two, feeding the Watcher and the second-draw payoffs — makes a 1/1 Illusion each turn (+1), bounces their creature (−2), and its loyalty grows with proliferate. Cast on your turn.",
+   "text": "In deck 120 (replaced Sudden Setback, 2026-12-16). Draws at each opponent's draw step — a draw on their turn that Ageless Insight makes two, feeding the Watcher and the second-draw payoffs — makes a 1/1 Illusion each turn (+1), bounces their creature (−2), and its loyalty grows with proliferate.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "f5c3885a5437"
    }
   },
   "Lazotep Plating": {
    "group": "Engine",
-   "text": "Craft (uncommon). Suggested for Glen Elendra's Answer. A 2-mana instant: you and your permanents gain hexproof until end of turn — Katara survives targeted removal on their turn — plus a Zombie Army body that proliferate grows.",
+   "text": "In deck 120 (replaced Glen Elendra's Answer, 2026-12-16), craft (uncommon). A 2-mana instant: you and your permanents gain hexproof until end of turn — Katara survives targeted removal on their turn — plus a Zombie Army body that proliferate grows.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "f5c3885a5437"
    }
   },
   "Saruman's Trickery": {
    "group": "Interaction",
-   "text": "Craft (uncommon). Suggested for Confirm Suspicions. A 3-mana hard counter that also makes an Orc Army body; proliferate grows it.",
+   "text": "In deck 120 (replaced Confirm Suspicions, 2026-12-16), craft (uncommon). A 3-mana hard counter that also makes an Orc Army body; proliferate grows it.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "f5c3885a5437"
    }
   },
   "Ooze Spill": {
    "group": "Interaction",
-   "text": "Owned. A 3-mana hard counter that leaves a Mutagen ({1}: a +1/+1 counter at sorcery speed) — the owned alternative to Saruman's Trickery.",
+   "text": "Owned. A 3-mana hard counter that leaves a Mutagen ({1}: a +1/+1 counter at sorcery speed) — the owned twin of Saruman's Trickery, now in the deck.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "f5c3885a5437"
    }
   },
   "Subcommander T'Pol": {
@@ -2778,16 +2778,16 @@
   },
   "Sapphire Medallion": {
    "group": "Engine",
-   "text": "Craft (rare), not in deck 120. Every blue spell costs {1} less — 61 of the deck's nonland cards, the 5+ creatures included, which Baral, Archmage and Eluge never discount. In mono-blue it is a rock that never misses. Suggested for Tempest Trapper, whose mana only casts instants and sorceries.",
+   "text": "In deck 120 (replaced Baral, 2026-12-16), craft (rare). Every blue spell costs {1} less — the heavy creatures included, which Archmage and Eluge never discount. In mono-blue it is a rock that never misses.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "f5c3885a5437"
    }
   },
   "Jhoira's Familiar": {
    "group": "Engine",
-   "text": "Owned, not in deck 120. A 4-mana 2/2 flyer that makes historic spells cost {1} less — 27 in the list (Krang, Data, both Wan Shi Tongs, Planetarium, the Teferis, Signet, Medallion). A body and a discount in one card; weaker than the Medallion because it costs 4 and misses instants. Suggested for Choice of Fortunes.",
+   "text": "In deck 120 (replaced Lost in the Maze, 2026-12-16). A 4-mana 2/2 flyer that makes historic spells cost {1} less (Krang, Data, both Wan Shi Tongs, Planetarium, the Teferis, Medallion) — a body and a discount in one card.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "f5c3885a5437"
    }
   },
   "Serum Sovereign": {
@@ -3144,6 +3144,79 @@
     "Wizard Class",
     "Wizard's Staff",
     "Zuko's Exile"
+   ],
+   "f5c3885a5437": [
+    "Aetherize",
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Brazen Borrower // Petty Theft",
+    "Choice of Fortunes",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Emrakul's Messenger",
+    "Fae Flight",
+    "Faerie Vandal",
+    "Flux Channeler",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Hullbreaker Horror",
+    "Inexorable Tide",
+    "Island",
+    "Jhoira's Familiar",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kitnap",
+    "Krang, the All-Powerful",
+    "Lazotep Plating",
+    "Leyline of Anticipation",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Mindsplice Apparatus",
+    "Mischievous Mystic",
+    "Mithril Coat",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Otawara, Soaring City",
+    "Phantom Interference",
+    "Planetarium of Wan Shi Tong",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rewind",
+    "Rhystic Study",
+    "Sapphire Medallion",
+    "Saruman's Trickery",
+    "Sink into Stupor // Soporific Springs",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Temporal Pilgrim",
+    "Tekuthal, Inquiry Dominus",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "The Theorist, Jace Beleren",
+    "The Watcher in the Water",
+    "Thopter Fabricator",
+    "Three Steps Ahead",
+    "Thryx, the Sudden Storm",
+    "Tishana's Tidebinder",
+    "Tolarian Terror",
+    "Torrential Gearhulk",
+    "Triskaidekaphile",
+    "Umara Wizard // Umara Skyfalls",
+    "Valley Floodcaller",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Wizard Class",
+    "Wizard's Staff",
+    "Zuko's Exile"
    ]
   }
  },
@@ -3180,8 +3253,8 @@
   },
   "Baral, Chief of Compliance": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "f5c3885a5437"
    }
   },
   "Kitsa, Otterball Elite": {
@@ -3403,13 +3476,13 @@
   "Harbinger of the Tides": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Malcolm, Alluring Scoundrel": {
    "S": {
     "m": "★★",
-    "graded_at": "7c3e8326fad7"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Merfolk Trickster": {
@@ -3517,7 +3590,7 @@
   "The Blue Spirit": {
    "S": {
     "m": "★★★",
-    "graded_at": "7c3e8326fad7"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Wesley Crusher, Starfleet Cadet": {
@@ -3535,7 +3608,7 @@
   "Thryx, the Sudden Storm": {
    "S": {
     "m": "★★",
-    "graded_at": "dd9983571805"
+    "graded_at": "f5c3885a5437"
    }
   },
   "The Unagi of Kyoshi Island": {
@@ -3583,7 +3656,7 @@
   "Hullbreaker Horror": {
    "S": {
     "m": "★",
-    "graded_at": "dd9983571805"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Eddymurk Crab": {
@@ -3601,7 +3674,7 @@
   "Lost in the Maze": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Sting, Bilbo's Sword": {
@@ -3679,7 +3752,7 @@
   "Haughty Djinn": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Scotty, Miracle Worker": {
@@ -3691,7 +3764,7 @@
   "Glen Elendra's Answer": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Tempest Trapper": {
@@ -3703,13 +3776,13 @@
   "Mocking Sprite": {
    "S": {
     "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Katara's Reversal": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Mindbreak Trap": {
@@ -3913,7 +3986,7 @@
   "Confirm Suspicions": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Magnifying Glass": {
@@ -4087,13 +4160,13 @@
   "Mischievous Mystic": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Sudden Setback": {
    "S": {
-    "m": "★★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "f5c3885a5437"
    }
   },
   "Cryptic Command": {
@@ -4122,8 +4195,8 @@
   },
   "Brineborn Cutthroat": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "f5c3885a5437"
    }
   },
   "Otawara, Soaring City": {
@@ -4135,7 +4208,7 @@
   "Agna Qel'a": {
    "S": {
     "m": "★★",
-    "graded_at": "7c3e8326fad7"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Bender's Waterskin": {
@@ -4273,13 +4346,13 @@
   "Daughter of the Deep": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Data, New Life": {
    "S": {
     "m": "★",
-    "graded_at": "dd9983571805"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Baxter, Fly in the Ointment": {
@@ -4405,7 +4478,7 @@
   "Wan Shi Tong, All-Knowing": {
    "S": {
     "m": "★★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Planetarium of Wan Shi Tong": {
@@ -4447,25 +4520,25 @@
   "The Theorist, Jace Beleren": {
    "S": {
     "m": "★★★",
-    "graded_at": "dd9983571805"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Lazotep Plating": {
    "S": {
     "m": "★★",
-    "graded_at": "dd9983571805"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Saruman's Trickery": {
    "S": {
     "m": "★★",
-    "graded_at": "dd9983571805"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Ooze Spill": {
    "S": {
     "m": "★",
-    "graded_at": "dd9983571805"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Subcommander T'Pol": {
@@ -4501,13 +4574,13 @@
   "Sapphire Medallion": {
    "S": {
     "m": "★★",
-    "graded_at": "dd9983571805"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Jhoira's Familiar": {
    "S": {
     "m": "★",
-    "graded_at": "dd9983571805"
+    "graded_at": "f5c3885a5437"
    }
   },
   "Serum Sovereign": {

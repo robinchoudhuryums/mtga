@@ -565,3 +565,9 @@ Homunculus Horde (Immortus). Fifteen-swap package measured: legal, floor A, inte
 advantage 17, protection 7, board power 100 (the growers print small), avg MV 3.53, 4th land by turn 4
 46.0%, keepable 93.9%. New on the board, ungraded higher than ◇: Ravenhill Flock, Oneirophage,
 Scrawling Crawler, Tolarian Kraken.
+Applied 2026-12-16: Confirm Suspicions → Saruman's Trickery; Glen Elendra's Answer → Lazotep Plating;
+Baral → Sapphire Medallion; Brineborn Cutthroat → Mischievous Mystic; Lost in the Maze → Jhoira's
+Familiar (dropped from #: protect:); Sudden Setback → The Theorist; Haughty Djinn → Thryx (Psychosis
+Crawler kept). Live: legal, floor A, interaction 16, card advantage 14, avg MV 3.55, board power 103.
+Board marks settled to `done`, log written, 25 reasons re-read. Still on the board as suggestions:
+Pensive Professor, Serum Sovereign and the five per-draw swaps.
