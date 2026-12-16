@@ -509,3 +509,11 @@ Plating; Hullbreaker Horror → The Theorist, Jace Beleren (Gearhulk kept); Ojer
 Signet; optional Tempest Trapper → Mischievous Mystic. Measured: legal, floor A, interaction 16,
 card advantage 14, protection 8, avg MV 3.55 → 3.37, creature answers 4 → 5, cards costing 5+
 18 → 16. Other Theorist cuts considered: Ojer Pakpatiq, Eluge, Tekuthal.
+Cheat/discount question (2026-12-16): 18 cards cost 5+, 13 of them creatures, so the deck's
+instant/sorcery discounts (Baral, Archmage, Eluge) do not touch them. Generic reducers do:
+Sapphire Medallion (craft rare; 61 blue nonland spells), Mox Amber (craft mythic; 17 legendary
+creatures/planeswalkers, Katara included), Jhoira's Familiar (owned; 26 historic spells, a 2/2
+flyer), Thryx (craft; every 5+ spell, uncounterable). Show and Tell / Quicksilver Amulet put
+creatures in without casting (no experience) and Show and Tell is symmetric — not recommended.
+Measured with the full package plus Tempest Trapper → Sapphire Medallion: legal, floor A,
+interaction 16, avg MV 3.37.
