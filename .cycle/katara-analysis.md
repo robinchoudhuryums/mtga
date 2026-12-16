@@ -460,3 +460,18 @@ Choice of Fortunes and Data's discover (rest goes to the bottom). Planetarium (o
 once-per-turn free cast that also works on the opponent's turn — an option for Omnispell Adept's
 role. Intruder Alarm (a symmetric untap lock in a 38-creature deck) and Mesmerizing Dose
 (behind Kitnap and Rapid Hybridization) not recommended.
+
+## 13. Full board re-grade against deck 120 (2026-12-16)
+
+All 213 board cards re-recorded against the current list; 35 got new text. Findings:
+- Lier, Disciple of the Drowned (in deck, on #: protect:) graded ◇: "Spells can't be countered"
+  is symmetric, so it turns off the deck's counterspells. The old reason said ours still work —
+  wrong. Cut candidate; the protect header should drop it (owner's call).
+- Rhystic Study + Teferi's Ageless Insight make second-draw payoffs fire on the opponent's turn
+  too: Homunculus Horde and Krang to ★★★; Mischievous Mystic and The Watcher in the Water to ★★;
+  Daughter of the Deep, Blue Marvel, Baxter, Data New Life, Chasm Skulker up a step.
+- Chakra Meditation to ★★ (each instant's draw is two with Ageless Insight, so the loot nets a card).
+- Down: Stoic Sphinx and The Unagi to ◇ (hexproof and trigger almost never live here).
+Out-of-deck ★★: The Watcher in the Water, Spectral Adversary, Snapcaster Mage, Rapid
+Hybridization, Planetarium of Wan Shi Tong, Mystic Confluence, Mischievous Mystic, Memory Deluge,
+Force of Negation, Chakra Meditation, Arcane Signet.
