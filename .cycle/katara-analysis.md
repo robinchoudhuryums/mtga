@@ -525,3 +525,14 @@ historic spells 27 (Jhoira's), blue spells 61 (Medallion). Jhoira's alternates m
 Crawler fixed): Ominous Seas keeps card advantage 14, as do Homunculus Horde and Brineborn
 Cutthroat; Triskaidekaphile drops it to 13. Alternate cuts per row are in the chat table; the
 interaction alternates (Rewind, Sudden Setback, Zuko's Exile) each cost 1 interaction.
+Owner marks on the eight-swap board (2026-12-16; feedback, not applied). Adds: Sapphire Medallion,
+Jhoira's Familiar, Saruman's Trickery, Lazotep Plating, The Theorist, Mischievous Mystic, Thryx.
+Cuts: Confirm Suspicions, Glen Elendra's Answer, Baral, Brineborn Cutthroat, Lost in the Maze,
+Sudden Setback, Umara Wizard, Valley Floodcaller. Dismissed: Ojer → Arcane Signet, Tempest Trapper
+→ Medallion, Choice of Fortunes → Jhoira's, Hullbreaker → Theorist pairings. Pending: Mindsplice →
+Floodpits, Crawler → Thryx. Benched: Blue Marvel, Data New Life, Daughter of the Deep.
+As marked (+ Island for Umara): legal, floor A, interaction 16, card advantage 14, protection 7, 4th
+land by turn 4 43.1% → 46.0%; but noncreature cards needing a flash grant 12 → 14 with Floodcaller
+gone (only High Fae Trickster and Leyline left). Recommended: keep Valley Floodcaller, cut Psychosis
+Crawler for Thryx (board power 99, avg MV 3.50); optionally keep Sudden Setback (an uncounted answer)
+and cut Ominous Seas instead.
