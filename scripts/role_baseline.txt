@@ -348,7 +348,6 @@ Miasmic Mummy
 Michelangelo, the Heart
 Mikaeus, the Lunarch
 Mind Transfer Protocol
-Mindbreak Trap
 Miner's Guidewing
 Mirkwood Pathmaker
 Mistbreath Elder
@@ -514,6 +513,7 @@ Stingerquill Voxmancer // Vicious Verse
 Stony-Voiced Goblins
 Storm Fleet Sprinter
 Storm, Force of Nature
+Sudden Setback
 Sultai Devotee
 Sun Warriors
 Sun-Spider, Nimble Webber
