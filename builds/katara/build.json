@@ -1394,9 +1394,9 @@
   },
   "Malcolm, Alluring Scoundrel": {
    "group": "Card flow",
-   "text": "Back in over Kitsa. Both are 2-mana looters, but Malcolm has flash: a turn-2 opponent-turn cast gives the earliest experience counter, which is worth the most because it adds a card to every later Katara attack. It flies, so the loot lands, and each loot is a draw for the second-draw payoffs. Discards feed Lier and Haughty Djinn.",
+   "text": "In deck 120. A 2-mana flash flyer: a turn-2 opponent-turn cast gives the earliest experience counter, which adds a card to every later Katara attack. Its loot on combat damage is a draw for the second-draw payoffs, the discards feed Haughty Djinn, and proliferate grows its chorus counters toward the free cast at four.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "7c3e8326fad7"
    }
   },
   "Merfolk Trickster": {
@@ -1499,16 +1499,16 @@
   },
   "Saiba Syphoner": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Tempest Trapper (the owner's mark). Flash regrowth of an instant; the replay plan now rests on Lier and Torrential Gearhulk.",
+   "text": "Cut from deck 120 on 2026-12-16 for Tempest Trapper (the owner's mark). Flash regrowth of an instant; Torrential Gearhulk is now the deck's graveyard replay.",
    "graded_at": {
-    "120": "80fdcaf9a50e"
+    "120": "7c3e8326fad7"
    }
   },
   "Sphinx of Forgotten Lore": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Rhystic Study. Its flashback needs it to attack; Lier and Torrential Gearhulk carry the replay plan.",
+   "text": "Cut from deck 120 on 2026-12-16 for Rhystic Study. Its flashback needs it to attack; Torrential Gearhulk is now the deck's graveyard replay.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "7c3e8326fad7"
    }
   },
   "Talion's Throneguard": {
@@ -1520,9 +1520,9 @@
   },
   "The Blue Spirit": {
    "group": "Engine",
-   "text": "Re-graded up. The spell-forward list runs 15 creatures without flash, most of them the payoffs (Talrand, Baral, Archmage of Runes, Lier, Lyra, Reed Richards, Haughty Djinn, Homunculus Horde). The Blue Spirit makes the first of them each turn an opponent-turn cast, which gives experience and lets you hold counter mana up, then cast the creature at their end step if the mana went unused. A creature flashed in during combat also draws a card.",
+   "text": "In deck 120. The deck runs over a dozen creatures without flash, most of them payoffs (Talrand, Baral, Archmage of Runes, Lyra, Reed Richards, Haughty Djinn, Homunculus Horde, Krang, Psychosis Crawler). The Blue Spirit makes the first of them each turn an opponent-turn cast — experience, and counter mana held up until their end step. A creature flashed in during combat also draws a card.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "7c3e8326fad7"
    }
   },
   "Wesley Crusher, Starfleet Cadet": {
@@ -1828,9 +1828,9 @@
   },
   "Lier, Disciple of the Drowned": {
    "group": "Engine",
-   "text": "In deck 120, but it fights the deck. 'Spells can't be countered' covers YOUR spells too: while Lier is out, the deck's counterspells do nothing to a spell (Disallow and Tishana's Tidebinder still counter abilities; Sink into Stupor, Sudden Setback and Cyclonic Rift still work). Flashback for every instant is real value, but in a deck this counter-heavy it is a cut candidate — and it sits on the #: protect: list, which should drop it.",
+   "text": "Cut from deck 120 on 2026-12-16 for Planetarium of Wan Shi Tong. Its 'spells can't be countered' covers your spells too, so it switched off the deck's counterspells while it was out.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "7c3e8326fad7"
    }
   },
   "Stormwing Entity": {
@@ -2241,9 +2241,9 @@
   },
   "Agna Qel'a": {
    "group": "Card flow",
-   "text": "In deck 120 (replaced an Island). Enters untapped with a basic; {2}{U}: loot. A loot at their end step is a draw on their turn for the draw payoffs, and the discard feeds Lier.",
+   "text": "In deck 120 (replaced an Island). Enters untapped with a basic; {2}{U}: loot. A loot at their end step is a draw on their turn — two cards with Ageless Insight, Tentacles with The Watcher in the Water — and the discard feeds Haughty Djinn.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "7c3e8326fad7"
    }
   },
   "Bender's Waterskin": {
@@ -2346,9 +2346,9 @@
   },
   "Minamo, School at Water's Edge": {
    "group": "Engine",
-   "text": "Craft (mythic), spice. {U}, tap: untap Katara after she attacks, so a 1/3 commander can still block. Also untaps Teferi, Lier or another legendary.",
+   "text": "Craft (mythic), spice. {U}, tap: untap Katara after she attacks, so a 1/3 commander can still block. Also untaps Planetarium of Wan Shi Tong (a second free cast) or another legendary.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "7c3e8326fad7"
    }
   },
   "Psychic Corrosion": {
@@ -2563,9 +2563,9 @@
   },
   "Planetarium of Wan Shi Tong": {
    "group": "Engine",
-   "text": "Owned option. {1}, tap: scry 2, then once each turn you may cast the top card free — on the opponent's turn too, any card type, for an experience counter. 6 mana; an option for Omnispell Adept's role.",
+   "text": "In deck 120 (replaced Lier). {1}, tap: scry 2, then once each turn you may cast the top card free — on the opponent's turn too, any card type, for an experience counter. 6 mana, cast on your turn.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "7c3e8326fad7"
    }
   },
   "Intruder Alarm": {
@@ -2706,6 +2706,80 @@
     "Ominous Seas",
     "Omnispell Adept",
     "Otawara, Soaring City",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rewind",
+    "Rhystic Study",
+    "Sink into Stupor // Soporific Springs",
+    "Sudden Setback",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Temporal Pilgrim",
+    "Tekuthal, Inquiry Dominus",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "The Watcher in the Water",
+    "Thopter Fabricator",
+    "Three Steps Ahead",
+    "Tishana's Tidebinder",
+    "Torrential Gearhulk",
+    "Triskaidekaphile",
+    "Umara Wizard // Umara Skyfalls",
+    "Valley Floodcaller",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Wizard Class",
+    "Wizard's Staff",
+    "Zuko's Exile"
+   ],
+   "7c3e8326fad7": [
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Baral, Chief of Compliance",
+    "Brazen Borrower // Petty Theft",
+    "Brineborn Cutthroat",
+    "Case of the Ransacked Lab",
+    "Choice of Fortunes",
+    "Confirm Suspicions",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Emrakul's Messenger",
+    "Fae Flight",
+    "Faerie Vandal",
+    "Flux Channeler",
+    "Glen Elendra's Answer",
+    "Haughty Djinn",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Hullbreaker Horror",
+    "Hydroelectric Specimen // Hydroelectric Laboratory",
+    "Inexorable Tide",
+    "Island",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kid Loki",
+    "Kitnap",
+    "Krang, the All-Powerful",
+    "Leyline of Anticipation",
+    "Lost in the Maze",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Mindsplice Apparatus",
+    "Mithril Coat",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Omnispell Adept",
+    "Otawara, Soaring City",
+    "Planetarium of Wan Shi Tong",
     "Psychosis Crawler",
     "Reed Richards, Smartest Man",
     "Reject Imperfection",
@@ -2998,7 +3072,7 @@
   "Malcolm, Alluring Scoundrel": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "7c3e8326fad7"
    }
   },
   "Merfolk Trickster": {
@@ -3088,13 +3162,13 @@
   "Saiba Syphoner": {
    "S": {
     "m": "★",
-    "graded_at": "80fdcaf9a50e"
+    "graded_at": "7c3e8326fad7"
    }
   },
   "Sphinx of Forgotten Lore": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "7c3e8326fad7"
    }
   },
   "Talion's Throneguard": {
@@ -3106,7 +3180,7 @@
   "The Blue Spirit": {
    "S": {
     "m": "★★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "7c3e8326fad7"
    }
   },
   "Wesley Crusher, Starfleet Cadet": {
@@ -3370,7 +3444,7 @@
   "Lier, Disciple of the Drowned": {
    "S": {
     "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "7c3e8326fad7"
    }
   },
   "Stormwing Entity": {
@@ -3724,7 +3798,7 @@
   "Agna Qel'a": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "7c3e8326fad7"
    }
   },
   "Bender's Waterskin": {
@@ -3814,7 +3888,7 @@
   "Minamo, School at Water's Edge": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "7c3e8326fad7"
    }
   },
   "Psychic Corrosion": {
@@ -4000,7 +4074,7 @@
   "Planetarium of Wan Shi Tong": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "7c3e8326fad7"
    }
   },
   "Intruder Alarm": {
