@@ -451,3 +451,12 @@ for It'll Quench Ya! + Disallow for Glen Elendra Guardian): legal, floor A, inte
 advantage 15, instants+sorceries 15. With Rhystic Study in, the Watcher has a real opponent-turn
 draw engine (Rhystic, doubled by Ageless Insight; Agna Qel'a; Clues; Cryptic / Three Steps
 Ahead draw modes), and Krang doubles its Tentacle trigger.
+Owner screenshot 2026-12-16 (Intruder Alarm, Mesmerizing Dose, Kitnap, Wan Shi Tong All-Knowing,
+Planetarium of Wan Shi Tong): Wan Shi Tong, All-Knowing (owned) and Kitnap (owned) fit; measured
+Eluge → Wan Shi Tong and Noggle the Mind → Kitnap: legal, floor A, interaction 15 → 16, answers
+reach a planeswalker for the first time (creature 3 · artifact 2 · enchantment 2 · planeswalker 1).
+Wan Shi Tong's token trigger fires off its own enter trigger, Sudden Setback, Lagoon Breach,
+Choice of Fortunes and Data's discover (rest goes to the bottom). Planetarium (owned, 6) is a
+once-per-turn free cast that also works on the opponent's turn — an option for Omnispell Adept's
+role. Intruder Alarm (a symmetric untap lock in a 38-creature deck) and Mesmerizing Dose
+(behind Kitnap and Rapid Hybridization) not recommended.
