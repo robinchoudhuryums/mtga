@@ -1063,6 +1063,31 @@
    "name": "Blue Sun's Zenith",
    "pile": "S",
    "src": "power spells 2026-12-16"
+  },
+  {
+   "name": "Kitnap",
+   "pile": "S",
+   "src": "owner screenshot 2026-12-16"
+  },
+  {
+   "name": "Wan Shi Tong, All-Knowing",
+   "pile": "S",
+   "src": "owner screenshot 2026-12-16"
+  },
+  {
+   "name": "Planetarium of Wan Shi Tong",
+   "pile": "S",
+   "src": "owner screenshot 2026-12-16"
+  },
+  {
+   "name": "Intruder Alarm",
+   "pile": "S",
+   "src": "owner screenshot 2026-12-16"
+  },
+  {
+   "name": "Mesmerizing Dose",
+   "pile": "S",
+   "src": "owner screenshot 2026-12-16"
   }
  ],
  "reasons": {
@@ -1194,9 +1219,9 @@
   },
   "Naban, Dean of Iteration": {
    "group": "Wizards",
-   "text": "Doubles enter triggers of Wizards entering. Katara is not a Wizard. In deck 120 now, the Wizards with an enter trigger are Venser and Tishana's Tidebinder — too few for a card that does nothing alone.",
+   "text": "Doubles enter triggers of Wizards entering. Katara is not a Wizard, and in deck 120 now only Tishana's Tidebinder is a Wizard with an enter trigger — nothing for it to double.",
    "graded_at": {
-    "120": "759c547edf64"
+    "120": "8e63cc3af7dc"
    }
   },
   "Clinquant Skymage": {
@@ -1250,9 +1275,9 @@
   },
   "Venser, Shaper Savant": {
    "group": "Interaction",
-   "text": "Flash, bounces a spell or permanent: the most flexible instant-speed answer, and a Wizard enter trigger for Naban.",
+   "text": "Cut from deck 120 on 2026-12-16 for Wan Shi Tong, All-Knowing. A flash bounce for a spell or permanent; Wan Shi Tong's tuck is the more lasting answer.",
    "graded_at": {
-    "120": "b4d8483f4904"
+    "120": "8e63cc3af7dc"
    }
   },
   "Archmage of Runes": {
@@ -1383,9 +1408,9 @@
   },
   "Noggle the Mind": {
    "group": "Interaction",
-   "text": "In deck 120: a flash aura that turns a creature into a vanilla 1/1 — the deck's last aura answer now that Eaten by Piranhas is out. Marked as the cut for Rapid Hybridization.",
+   "text": "Cut from deck 120 on 2026-12-16 for Kitnap. A flash aura that turns a creature into a vanilla 1/1.",
    "graded_at": {
-    "120": "9912d3f7634f"
+    "120": "8e63cc3af7dc"
    }
   },
   "The Wondrous Wasp": {
@@ -2482,9 +2507,9 @@
   },
   "Rapid Hybridization": {
    "group": "Interaction",
-   "text": "Craft (uncommon). Marked for Noggle the Mind. {U} instant: destroy a creature (they get a 3/3) — creature removal for good where the deck's other creature answers are bounce, tucks and one aura.",
+   "text": "Craft (uncommon). Its marked cut, Noggle the Mind, went to Kitnap instead, so it needs a new cut if wanted. {U} instant: destroy a creature (they get a 3/3).",
    "graded_at": {
-    "120": "9912d3f7634f"
+    "120": "8e63cc3af7dc"
    }
   },
   "Rewind": {
@@ -2520,6 +2545,41 @@
    "text": "Craft (mythic). Option, no cut chosen. Instant draw-X that shuffles itself back; with Teferi's Ageless Insight X cards becomes 2X, and every card triggers the draw payoffs.",
    "graded_at": {
     "120": "759c547edf64"
+   }
+  },
+  "Kitnap": {
+   "group": "Interaction",
+   "text": "In deck 120 (replaced Noggle the Mind). Steals a creature, tapped with three stun counters (skip the gift): removal that leaves you the creature. An aura cast on your turn unless Leyline of Anticipation gives it flash.",
+   "graded_at": {
+    "120": "8e63cc3af7dc"
+   }
+  },
+  "Wan Shi Tong, All-Knowing": {
+   "group": "Interaction",
+   "text": "In deck 120 (replaced Venser, Shaper Savant). Its enter trigger puts any nonland permanent into its owner's library — planeswalkers included — and whenever cards are put into a library it makes two 1/1 Spirits: its own trigger, Sudden Setback, Lagoon Breach, Choice of Fortunes and every Data discover. A 5-drop on your turn unless Teferi or The Blue Spirit gives it flash.",
+   "graded_at": {
+    "120": "8e63cc3af7dc"
+   }
+  },
+  "Planetarium of Wan Shi Tong": {
+   "group": "Engine",
+   "text": "Owned option. {1}, tap: scry 2, then once each turn you may cast the top card free — on the opponent's turn too, any card type, for an experience counter. 6 mana; an option for Omnispell Adept's role.",
+   "graded_at": {
+    "120": "8e63cc3af7dc"
+   }
+  },
+  "Intruder Alarm": {
+   "group": "Engine",
+   "text": "Owned, not recommended. Creatures don't untap, and any creature entering untaps all of them — theirs too. A lock for decks with almost no creatures; this one runs about 38, plus tokens.",
+   "graded_at": {
+    "120": "8e63cc3af7dc"
+   }
+  },
+  "Mesmerizing Dose": {
+   "group": "Interaction",
+   "text": "Craft (common), not recommended. Keeps a creature tapped and proliferates once; cast on your turn, and Kitnap or Rapid Hybridization handle the creature better.",
+   "graded_at": {
+    "120": "8e63cc3af7dc"
    }
   }
  },
@@ -2889,6 +2949,80 @@
     "Wizard Class",
     "Wizard's Staff",
     "Zuko's Exile"
+   ],
+   "8e63cc3af7dc": [
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Baral, Chief of Compliance",
+    "Brazen Borrower // Petty Theft",
+    "Brineborn Cutthroat",
+    "Case of the Ransacked Lab",
+    "Choice of Fortunes",
+    "Confirm Suspicions",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Emrakul's Messenger",
+    "Fae Flight",
+    "Faerie Vandal",
+    "Flux Channeler",
+    "Glen Elendra's Answer",
+    "Haughty Djinn",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Hullbreaker Horror",
+    "Hydroelectric Specimen // Hydroelectric Laboratory",
+    "Inexorable Tide",
+    "Island",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kid Loki",
+    "Kitnap",
+    "Krang, the All-Powerful",
+    "Leyline of Anticipation",
+    "Lier, Disciple of the Drowned",
+    "Lost in the Maze",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Mindsplice Apparatus",
+    "Mithril Coat",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Omnispell Adept",
+    "Otawara, Soaring City",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rewind",
+    "Rhystic Study",
+    "Sink into Stupor // Soporific Springs",
+    "Sudden Setback",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Temporal Pilgrim",
+    "Tekuthal, Inquiry Dominus",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "Think Twice",
+    "Thopter Fabricator",
+    "Three Steps Ahead",
+    "Tishana's Tidebinder",
+    "Torrential Gearhulk",
+    "Triskaidekaphile",
+    "Umara Wizard // Umara Skyfalls",
+    "Valley Floodcaller",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Wizard Class",
+    "Wizard's Staff",
+    "Zuko's Exile"
    ]
   }
  },
@@ -3004,7 +3138,7 @@
   "Naban, Dean of Iteration": {
    "S": {
     "m": "◇",
-    "graded_at": "759c547edf64"
+    "graded_at": "8e63cc3af7dc"
    }
   },
   "Clinquant Skymage": {
@@ -3051,8 +3185,8 @@
   },
   "Venser, Shaper Savant": {
    "S": {
-    "m": "★★★",
-    "graded_at": "b4d8483f4904"
+    "m": "★",
+    "graded_at": "8e63cc3af7dc"
    }
   },
   "Archmage of Runes": {
@@ -3166,7 +3300,7 @@
   "Noggle the Mind": {
    "S": {
     "m": "★",
-    "graded_at": "9912d3f7634f"
+    "graded_at": "8e63cc3af7dc"
    }
   },
   "The Wondrous Wasp": {
@@ -4108,7 +4242,7 @@
   "Rapid Hybridization": {
    "S": {
     "m": "★★",
-    "graded_at": "9912d3f7634f"
+    "graded_at": "8e63cc3af7dc"
    }
   },
   "Rewind": {
@@ -4139,6 +4273,36 @@
    "S": {
     "m": "★",
     "graded_at": "759c547edf64"
+   }
+  },
+  "Kitnap": {
+   "S": {
+    "m": "★★",
+    "graded_at": "8e63cc3af7dc"
+   }
+  },
+  "Wan Shi Tong, All-Knowing": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "8e63cc3af7dc"
+   }
+  },
+  "Planetarium of Wan Shi Tong": {
+   "S": {
+    "m": "★★",
+    "graded_at": "8e63cc3af7dc"
+   }
+  },
+  "Intruder Alarm": {
+   "S": {
+    "m": "✗",
+    "graded_at": "8e63cc3af7dc"
+   }
+  },
+  "Mesmerizing Dose": {
+   "S": {
+    "m": "△",
+    "graded_at": "8e63cc3af7dc"
    }
   }
  }

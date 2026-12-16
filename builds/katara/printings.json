@@ -615,6 +615,36 @@
    "y": "2025"
   }
  ],
+ "Intruder Alarm": [
+  {
+   "a": "Francoyovich",
+   "art": "https://cards.scryfall.io/art_crop/front/0/c/0c7eafcf-49aa-4134-b2d8-d9804160bcca.jpg?1783914929",
+   "cn": "21",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/c/0c7eafcf-49aa-4134-b2d8-d9804160bcca.jpg?1783914929",
+   "r": "R",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Viacom",
+   "art": "https://cards.scryfall.io/art_crop/front/0/e/0ef9c823-3810-4e1f-8bb4-aba59e29c111.jpg?1783904857",
+   "cn": "15",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/e/0ef9c823-3810-4e1f-8bb4-aba59e29c111.jpg?1783904857",
+   "r": "M",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  }
+ ],
  "It'll Quench Ya!": [],
  "Jin-Gitaxias": [],
  "Jin-Gitaxias, Core Augur": [
@@ -651,6 +681,7 @@
  "Karn's Bastion": [],
  "Katara's Reversal": [],
  "Kid Loki": [],
+ "Kitnap": [],
  "Kitsa, Otterball Elite": [],
  "Krang, the All-Powerful": [],
  "Laboratory Maniac": [],
@@ -738,6 +769,7 @@
  "Master of Waves": [],
  "Memory Deluge": [],
  "Merfolk Trickster": [],
+ "Mesmerizing Dose": [],
  "Minamo, School at Water's Edge": [],
  "Mindbreak Trap": [
   {
@@ -899,6 +931,7 @@
  ],
  "Out Cold": [],
  "Pensive Professor": [],
+ "Planetarium of Wan Shi Tong": [],
  "Pol Jamaar, Illusionist": [],
  "Precognition Field": [],
  "Proft's Eidetic Memory": [],
@@ -1329,6 +1362,7 @@
  ],
  "Victor Timely, Wily Tycoon": [],
  "Vnwxt, Verbose Host": [],
+ "Wan Shi Tong, All-Knowing": [],
  "Wan Shi Tong, Librarian": [],
  "Water Whip": [],
  "Waterbender's Restoration": [],

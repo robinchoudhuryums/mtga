@@ -86,6 +86,7 @@
 "img/lg/hydroelectric-specimen-hydroelectric-laboratory.jpg",
 "img/lg/inexorable-tide.jpg",
 "img/lg/into-the-story.jpg",
+"img/lg/intruder-alarm.jpg",
 "img/lg/it-ll-quench-ya.jpg",
 "img/lg/jin-gitaxias--back.jpg",
 "img/lg/jin-gitaxias-core-augur.jpg",
@@ -98,6 +99,7 @@
 "img/lg/katara-s-reversal.jpg",
 "img/lg/katara-waterbending-master.jpg",
 "img/lg/kid-loki.jpg",
+"img/lg/kitnap.jpg",
 "img/lg/kitsa-otterball-elite.jpg",
 "img/lg/krang-the-all-powerful.jpg",
 "img/lg/laboratory-maniac.jpg",
@@ -111,6 +113,7 @@
 "img/lg/master-of-waves.jpg",
 "img/lg/memory-deluge.jpg",
 "img/lg/merfolk-trickster.jpg",
+"img/lg/mesmerizing-dose.jpg",
 "img/lg/minamo-school-at-water-s-edge.jpg",
 "img/lg/mindbreak-trap.jpg",
 "img/lg/mindsplice-apparatus.jpg",
@@ -134,6 +137,7 @@
 "img/lg/otawara-soaring-city.jpg",
 "img/lg/out-cold.jpg",
 "img/lg/pensive-professor.jpg",
+"img/lg/planetarium-of-wan-shi-tong.jpg",
 "img/lg/pol-jamaar-illusionist.jpg",
 "img/lg/precognition-field.jpg",
 "img/lg/proft-s-eidetic-memory.jpg",
@@ -214,6 +218,7 @@
 "img/lg/venser-shaper-savant.jpg",
 "img/lg/victor-timely-wily-tycoon.jpg",
 "img/lg/vnwxt-verbose-host.jpg",
+"img/lg/wan-shi-tong-all-knowing.jpg",
 "img/lg/wan-shi-tong-librarian.jpg",
 "img/lg/water-whip.jpg",
 "img/lg/waterbender-s-restoration.jpg",
@@ -226,5 +231,7 @@
 "img/thumbs.jpg",
 "index.html"
 ],
-"prunable": []
+"prunable": [
+"Intruder Alarm"
+]
 }
