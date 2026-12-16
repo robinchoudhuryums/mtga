@@ -388,3 +388,23 @@ Mindsplice Apparatus, Mocking Sprite, Teferi Temporal Pilgrim, Blue Marvel, Baxt
 Daughter of the Deep, Chasm Skulker, Archmage's Newt, Bilbo, Excogitator Sphinx. Their add
 marks must be cleared on the board when the package is applied, or `builder.py apply` reads
 them as unpaired adds.
+
+## 10. Applied 2026-12-16, and the next package (proposed)
+
+Applied: the §9 package minus Haughty Djinn → Thryx (owner kept the Djinn). Board marks for the
+applied cards moved to `done`; a `log` entry records the round.
+Thryx alternate cuts, ranked: Out Cold (if package B below is not taken), Omnispell Adept,
+Triskaidekaphile.
+Package B — proliferate (experience counters are player counters, so each proliferate is one
+more card per Katara attack) plus the owner's shortlist. Measured on deck 120 as applied:
+Out Cold → Reject Imperfection; Omnispell Adept → Inexorable Tide; Enduring Curiosity →
+Mindsplice Apparatus; Island → Karn's Bastion; Accumulate Wisdom → Kid Loki; Naru Meha → Data,
+Exploring Humanity (craft); Timeline Inquiry → Teferi, Temporal Pilgrim. Optional: Triskaidekaphile
+→ Tekuthal (proliferate twice). With Tekuthal: legal, floor A, interaction 16, card advantage 14,
+instants+sorceries 15, protection 7, 92.0% keepable. All owned except Data.
+Shortlist cards left out of B and why: Nadir Kraken and The Watcher in the Water (a Kraken pair;
+Nadir's {1} per draw competes with counter mana; blink resets the Watcher to nine stun counters,
+it does not shed them); Blue Marvel (a body, below Teferi, Temporal Pilgrim); Baxter (flying
+needs Baxter to enter or attack that turn); Daughter of the Deep (unblockable only for Merfolk;
+Katara is not one); Chasm Skulker (first alternative to Kid Loki); Excogitator Sphinx (seek is
+not a draw, so no draw triggers; needs combat damage).
