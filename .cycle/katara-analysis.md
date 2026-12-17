@@ -591,3 +591,11 @@ a role change: mana after big draws, no replay. Measured on the owner's marks wi
 Floodpits: + Gearhulk → Immortus: interaction 16, card advantage 17, board power 101, avg MV 3.49;
 + Gearhulk → Mission Briefing and Island → Mystic Sanctuary: 16 / 16, board power 99, avg MV 3.46.
 Board (2026-12-16): suggested Torrential Gearhulk → Mission Briefing, Island → Mystic Sanctuary, Hullbreaker Horror → Floodpits Drowner; Snapcaster Mage (★★) and Daring Waverider (◇) graded, unpaired.
+Applied 2026-12-17: Mindsplice Apparatus → Pensive Professor; Thopter Fabricator → Serum Sovereign;
+Faerie Vandal → Chasm Skulker; Fae Flight → Nadir Kraken (dropped from #: protect:). Live: legal, floor
+A, interaction 16, card advantage 16, protection 6, board power 109, avg MV 3.60. Board marks settled,
+log written, 17 reasons re-read; Ultimecia re-graded ◇ → ★ (flashed in at their end step, their
+creatures stay tapped through your turn). Cut candidates asked for: Archmage's Newt — Emrakul's
+Messenger, Triskaidekaphile, Torrential Gearhulk; Mystic Confluence — Ojer Pakpatiq, Rewind,
+Hullbreaker Horror; Ultimecia — Eluge, Tolarian Terror, Hullbreaker Horror. First picks measured
+together: interaction 17, card advantage 17, avg MV 3.64, floor A.

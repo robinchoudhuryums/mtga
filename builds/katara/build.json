@@ -626,7 +626,7 @@
   },
   {
    "name": "Ultimecia, Temporal Threat",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -1311,9 +1311,9 @@
   },
   "Pensive Professor": {
    "group": "Card flow",
-   "text": "Owned, not in deck 120. Draws a card each time +1/+1 counters go on it. Increment alone stalls as it grows, but proliferate puts a counter on it every time: Inexorable Tide on every spell, Flux Channeler on every noncreature spell, Karn's Bastion, and Tekuthal makes each proliferate two draws. Those draws on their turn also feed the second-draw payoffs. A 3-mana Wizard. Earlier △ grade missed the proliferate engine. Best cut: Mindsplice Apparatus.",
+   "text": "In deck 120 (replaced Mindsplice Apparatus, 2026-12-17). Draws a card each time +1/+1 counters go on it. Increment alone stalls as it grows, but proliferate puts a counter on it every time: Inexorable Tide on every spell, Flux Channeler on every noncreature spell, Reject Imperfection, Karn's Bastion, and Tekuthal makes each proliferate two draws.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "2d53e460c52d"
    }
   },
   "Robe of the Archmagi": {
@@ -1479,9 +1479,9 @@
   },
   "Fae Flight": {
    "group": "Engine",
-   "text": "Flash aura that gives Katara flying (+1/+0) and hexproof that turn: her attacks become safe for the rest of the game (F2), cast on their turn for experience.",
+   "text": "Cut from deck 120 on 2026-12-17 for Nadir Kraken (dropped from #: protect:). Flash aura: Katara gains flying and hexproof that turn. Lazotep Plating now covers the hexproof; Katara draws on attack, not on damage.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "2d53e460c52d"
    }
   },
   "Faerie Mastermind": {
@@ -1493,9 +1493,9 @@
   },
   "Faerie Vandal": {
    "group": "Draw payoff",
-   "text": "In deck 120. A counter on your second draw each turn — on their turn too now (Rhystic Study + Ageless Insight), two with Krang, and proliferate adds more. A flash 2-drop, so an early experience counter.",
+   "text": "Cut from deck 120 on 2026-12-17 for Chasm Skulker, which grows on every draw rather than only the second each turn.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "2d53e460c52d"
    }
   },
   "Galathul Galecaller // Corvid Squall": {
@@ -1584,9 +1584,9 @@
   },
   "Enduring Curiosity": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Mindsplice Apparatus. Its draw needs a creature to deal combat damage.",
+   "text": "Cut from deck 120 on 2026-12-16 for Mindsplice Apparatus (since cut too). Its draw needs a creature to deal combat damage.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "2d53e460c52d"
    }
   },
   "High Fae Trickster": {
@@ -1878,9 +1878,9 @@
   },
   "Mindsplice Apparatus": {
    "group": "Engine",
-   "text": "In deck 120 (replaced Enduring Curiosity), craft (rare). Flash: an opponent-turn cast. Its oil counters grow each upkeep and with every proliferate, so instants and sorceries soon cost little or nothing.",
+   "text": "Cut from deck 120 on 2026-12-17 for Pensive Professor. Its instant/sorcery discount overlapped Sapphire Medallion; an unowned craft.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "2d53e460c52d"
    }
   },
   "Complete the Circuit": {
@@ -2032,9 +2032,9 @@
   },
   "Krang, the All-Powerful": {
    "group": "Draw payoff",
-   "text": "In deck 120 (replaced Countersculpt). Doubles every ability triggered by drawing: Wizard Class level 3, Faerie Vandal, Homunculus Horde, Ominous Seas, Thopter Fabricator, Emrakul's Messenger, Psychosis Crawler, Data's discover and Teferi, Temporal Pilgrim's loyalty, plus its own counter. It does not double cast triggers (Katara, Talrand, Archmage) or Reed Richards and Ageless Insight, which change the draw itself.",
+   "text": "In deck 120 (replaced Countersculpt). Doubles every ability triggered by drawing: Wizard Class level 3, Nadir Kraken, Chasm Skulker, Homunculus Horde, Ominous Seas, Emrakul's Messenger, Psychosis Crawler, Data's discover and Teferi, Temporal Pilgrim's loyalty, plus its own counter. It does not double cast triggers (Katara, Talrand, Archmage), Pensive Professor's counter trigger, or Reed Richards and Ageless Insight, which change the draw itself.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "2d53e460c52d"
    }
   },
   "Reed Richards, Smartest Man": {
@@ -2053,9 +2053,9 @@
   },
   "Ultimecia, Temporal Threat": {
    "group": "Threats",
-   "text": "6 mana, taps every opposing creature on entry (a free Katara attack that turn) and draws on combat damage; sorcery-speed top end.",
+   "text": "Craft (rare), not in deck 120. 6-mana legendary 4/4: taps every opposing creature when it enters, and draws a card whenever one of your creatures deals combat damage. Flashed in at their end step (Teferi, The Blue Spirit, Trickster, Leyline), their creatures stay tapped through your turn — an alpha strike with Nadir's Tentacles, Skulker and the flyers, drawing per hit. Jhoira's Familiar and Thryx discount it.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "2d53e460c52d"
    }
   },
   "Boomerang Basics": {
@@ -2095,9 +2095,9 @@
   },
   "Excogitator Sphinx": {
    "group": "Card flow",
-   "text": "4-mana 4/4 flyer: investigates when your creatures hit a player, and turns Clues into instant/sorcery seeks. Seeking is not drawing, so no draw payoffs fire, and it needs combat damage first. Behind Serum Sovereign and Dream Eater as the Sphinx slot.",
+   "text": "4-mana 4/4 flyer: investigates when your creatures hit a player, and turns Clues into instant/sorcery seeks. Seeking is not drawing, so no draw payoffs fire, and it needs combat damage first. Serum Sovereign took the Sphinx slot.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "2d53e460c52d"
    }
   },
   "Confirm Suspicions": {
@@ -2144,16 +2144,16 @@
   },
   "Ms. Marvel, Kamala Khan": {
    "group": "Card flow",
-   "text": "Draws when a spell targets our creature (Fae Flight, Octopus Form); a 1/4 with no maximum hand size. Few triggers.",
+   "text": "Draws when a spell targets our creature (Octopus Form, Lazotep Plating does not target); a 1/4 with no maximum hand size. Few triggers now that Fae Flight is out.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "2d53e460c52d"
    }
   },
   "Jin-Gitaxias": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Thopter Fabricator. Its draws are cast triggers, so Krang does not double them.",
+   "text": "Cut from deck 120 on 2026-12-16 for Thopter Fabricator (since cut too). Its draws are cast triggers, so Krang does not double them.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "2d53e460c52d"
    }
   },
   "Sea Gate Restoration // Sea Gate, Reborn": {
@@ -2494,16 +2494,16 @@
   },
   "Thopter Fabricator": {
    "group": "Draw payoff",
-   "text": "In deck 120 (replaced Jin-Gitaxias). A 1/1 flying Thopter each time you draw a second card in a turn — on their turn too now — two with Krang; two Thopters crew it into a 4/4 flyer.",
+   "text": "Cut from deck 120 on 2026-12-17 for Serum Sovereign. Its Thopters needed a second draw each turn; crew 2 for a 4/4 flyer.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "2d53e460c52d"
    }
   },
   "Nadir Kraken": {
    "group": "Draw payoffs",
-   "text": "Owned, not in deck 120. Pay {1} per draw for a +1/+1 counter and a 1/1 Tentacle; with Krang each draw triggers twice. A board on both turns now that Rhystic Study and Ageless Insight draw on theirs. Suggested for Triskaidekaphile.",
+   "text": "In deck 120 (replaced Fae Flight, 2026-12-17). Pay {1} per draw for a +1/+1 counter and a 1/1 Tentacle; with Krang each draw triggers twice. A board on both turns now that Rhystic Study and Ageless Insight draw on theirs.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "2d53e460c52d"
    }
   },
   "Data, Exploring Humanity": {
@@ -2557,9 +2557,9 @@
   },
   "Chasm Skulker": {
    "group": "Draw payoffs",
-   "text": "Craft (rare), not in deck 120. Grows per draw (two with Krang, plus proliferate) and leaves that many islandwalking Squids when it dies, so removal does not waste it. Suggested for Faerie Vandal.",
+   "text": "In deck 120 (replaced Faerie Vandal, 2026-12-17), craft (rare). Grows per draw (two with Krang, plus proliferate) and leaves that many islandwalking Squids when it dies, so removal does not waste it.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "2d53e460c52d"
    }
   },
   "Teferi's Tutelage": {
@@ -2718,9 +2718,9 @@
   },
   "Floodpits Drowner": {
    "group": "Interaction",
-   "text": "Owned. Suggested for Mindsplice Apparatus. A 2-mana flash body that taps an opposing creature and stuns it on entry; later {1}{U}, tap shuffles itself and that stunned creature into their libraries — permanent removal, and two Spirits with Wan Shi Tong, All-Knowing. Proliferate can add stun counters.",
+   "text": "Owned, marked to add. A 2-mana flash body that taps an opposing creature and stuns it on entry; later {1}{U}, tap shuffles itself and that stunned creature into their libraries — permanent removal, and two Spirits with Wan Shi Tong, All-Knowing. Its cut is still open (Gearhulk or another).",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "2d53e460c52d"
    }
   },
   "The Theorist, Jace Beleren": {
@@ -2802,16 +2802,16 @@
   },
   "Serum Sovereign": {
    "group": "Card flow",
-   "text": "Craft (rare), not in deck 120. 5-mana 4/4 flyer: an oil counter per noncreature spell, and {U} plus a counter draws a card and scries 2 at instant speed. The scry triggers Planetarium's free cast; the draws on their turn feed the second-draw payoffs; proliferate adds oil. Suggested for Thopter Fabricator (card advantage 14 → 16 with Pensive Professor).",
+   "text": "In deck 120 (replaced Thopter Fabricator, 2026-12-17), craft (rare). 5-mana 4/4 flyer: an oil counter per noncreature spell, and {U} plus a counter draws a card and scries 2 at instant speed. The scry triggers Planetarium's free cast; proliferate adds oil.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "2d53e460c52d"
    }
   },
   "Dream Eater": {
    "group": "Interaction",
-   "text": "Craft (mythic), not in deck 120. 6-mana flash 4/3 flyer: surveil 4 (triggers Planetarium) and bounce an opponent's nonland permanent. Instant-speed removal on a body; heavier and one-shot, so behind Serum Sovereign for the Sphinx slot.",
+   "text": "Craft (mythic), not in deck 120. 6-mana flash 4/3 flyer: surveil 4 (triggers Planetarium) and bounce an opponent's nonland permanent. Instant-speed removal on a body; Serum Sovereign took the Sphinx slot.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "2d53e460c52d"
    }
   },
   "Stark's Ingenuity": {
@@ -2830,9 +2830,9 @@
   },
   "Ravenhill Flock": {
    "group": "Draw payoffs",
-   "text": "Owned, not in deck 120. A 4-mana 1/2 flyer that grows per draw (two with Krang, plus proliferate). The same job as Clinquant Skymage; slow to start, behind Nadir Kraken, Chasm Skulker and Data, New Life.",
+   "text": "Owned, not in deck 120. A 4-mana 1/2 flyer that grows per draw (two with Krang, plus proliferate). Same job as Clinquant Skymage; behind Nadir Kraken and Chasm Skulker, both now in.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "2d53e460c52d"
    }
   },
   "Oneirophage": {
@@ -3241,6 +3241,79 @@
     "Wizard Class",
     "Wizard's Staff",
     "Zuko's Exile"
+   ],
+   "2d53e460c52d": [
+    "Aetherize",
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Brazen Borrower // Petty Theft",
+    "Chasm Skulker",
+    "Choice of Fortunes",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Emrakul's Messenger",
+    "Flux Channeler",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Hullbreaker Horror",
+    "Inexorable Tide",
+    "Island",
+    "Jhoira's Familiar",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kitnap",
+    "Krang, the All-Powerful",
+    "Lazotep Plating",
+    "Leyline of Anticipation",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Mischievous Mystic",
+    "Mithril Coat",
+    "Nadir Kraken",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Otawara, Soaring City",
+    "Pensive Professor",
+    "Phantom Interference",
+    "Planetarium of Wan Shi Tong",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rewind",
+    "Rhystic Study",
+    "Sapphire Medallion",
+    "Saruman's Trickery",
+    "Serum Sovereign",
+    "Sink into Stupor // Soporific Springs",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Temporal Pilgrim",
+    "Tekuthal, Inquiry Dominus",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "The Theorist, Jace Beleren",
+    "The Watcher in the Water",
+    "Three Steps Ahead",
+    "Thryx, the Sudden Storm",
+    "Tishana's Tidebinder",
+    "Tolarian Terror",
+    "Torrential Gearhulk",
+    "Triskaidekaphile",
+    "Umara Wizard // Umara Skyfalls",
+    "Valley Floodcaller",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Wizard Class",
+    "Wizard's Staff",
+    "Zuko's Exile"
    ]
   }
  },
@@ -3332,7 +3405,7 @@
   "Pensive Professor": {
    "S": {
     "m": "★★",
-    "graded_at": "dd9983571805"
+    "graded_at": "2d53e460c52d"
    }
   },
   "Robe of the Archmagi": {
@@ -3475,8 +3548,8 @@
   },
   "Fae Flight": {
    "S": {
-    "m": "★★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "2d53e460c52d"
    }
   },
   "Faerie Mastermind": {
@@ -3487,8 +3560,8 @@
   },
   "Faerie Vandal": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "2d53e460c52d"
    }
   },
   "Galathul Galecaller // Corvid Squall": {
@@ -3566,7 +3639,7 @@
   "Enduring Curiosity": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "2d53e460c52d"
    }
   },
   "High Fae Trickster": {
@@ -3817,8 +3890,8 @@
   },
   "Mindsplice Apparatus": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "2d53e460c52d"
    }
   },
   "Complete the Circuit": {
@@ -3950,7 +4023,7 @@
   "Krang, the All-Powerful": {
    "S": {
     "m": "★★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "2d53e460c52d"
    }
   },
   "Reed Richards, Smartest Man": {
@@ -3967,8 +4040,8 @@
   },
   "Ultimecia, Temporal Threat": {
    "S": {
-    "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "2d53e460c52d"
    }
   },
   "Boomerang Basics": {
@@ -4004,7 +4077,7 @@
   "Excogitator Sphinx": {
    "S": {
     "m": "◇",
-    "graded_at": "dd9983571805"
+    "graded_at": "2d53e460c52d"
    }
   },
   "Confirm Suspicions": {
@@ -4046,13 +4119,13 @@
   "Ms. Marvel, Kamala Khan": {
    "S": {
     "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "2d53e460c52d"
    }
   },
   "Jin-Gitaxias": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "2d53e460c52d"
    }
   },
   "Sea Gate Restoration // Sea Gate, Reborn": {
@@ -4345,14 +4418,14 @@
   },
   "Thopter Fabricator": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "2d53e460c52d"
    }
   },
   "Nadir Kraken": {
    "S": {
     "m": "★★",
-    "graded_at": "dd9983571805"
+    "graded_at": "2d53e460c52d"
    }
   },
   "Data, Exploring Humanity": {
@@ -4399,8 +4472,8 @@
   },
   "Chasm Skulker": {
    "S": {
-    "m": "★",
-    "graded_at": "dd9983571805"
+    "m": "★★",
+    "graded_at": "2d53e460c52d"
    }
   },
   "Teferi's Tutelage": {
@@ -4538,7 +4611,7 @@
   "Floodpits Drowner": {
    "S": {
     "m": "★★★",
-    "graded_at": "dd9983571805"
+    "graded_at": "2d53e460c52d"
    }
   },
   "The Theorist, Jace Beleren": {
@@ -4610,13 +4683,13 @@
   "Serum Sovereign": {
    "S": {
     "m": "★★",
-    "graded_at": "dd9983571805"
+    "graded_at": "2d53e460c52d"
    }
   },
   "Dream Eater": {
    "S": {
     "m": "★",
-    "graded_at": "dd9983571805"
+    "graded_at": "2d53e460c52d"
    }
   },
   "Stark's Ingenuity": {
@@ -4634,7 +4707,7 @@
   "Ravenhill Flock": {
    "S": {
     "m": "◇",
-    "graded_at": "dd9983571805"
+    "graded_at": "2d53e460c52d"
    }
   },
   "Oneirophage": {
