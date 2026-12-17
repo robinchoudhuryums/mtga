@@ -285,6 +285,9 @@ Drown in the Loch,Instant,"Choose one —
 Kenrith's Transformation,Enchantment — Aura,"Enchant creature
 When this Aura enters, draw a card.
 Enchanted creature loses all abilities and is a green Elk creature with base power and toughness 3/3. (It loses all other card types and creature types.)",G,aura; card draw; etb; enchant,ELD,164,Uncommon,117; 119,,3.5,seed
+Mystic Sanctuary,Land — Island,"({T}: Add {U}.)
+This land enters tapped unless you control three or more other Islands.
+When this land enters untapped, you may put target instant or sorcery card from your graveyard on top of your library.",U,Island; graveyard; mana; etb,ELD,247,Common,120,,1.5,seed
 Baloth Prime,Creature — Beast,"This creature enters tapped with six stun counters on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)
 Whenever you sacrifice a land, create a tapped 4/4 green Beast creature token and untap this creature.
 {4}, Sacrifice a land: You gain 2 life.",G,Beast; counters; lifegain; sacrifice; tokens,EOC,13,Rare,119,,5.5,seed
@@ -530,6 +533,7 @@ Whenever one or more Ninja or Rogue creatures you control deal combat damage to 
 At the beginning of each combat, if you control five or more enchantments, Psemilla gets +4/+4 and gains lifelink until end of turn. (Damage dealt by this creature also causes you to gain that much life.)",W,Human; Bard; mill; lifegain; tokens; enchantments; pump; lifelink,J25,31,Uncommon,117,,4.5,seed
 Savage Stomp,Sorcery,"This spell costs {2} less to cast if it targets a Dinosaur you control.
 Put a +1/+1 counter on target creature you control. Then that creature fights target creature you don't control. (Each deals damage equal to its power to the other.)",G,counters; cost-reduction; fight; removal; combat,J25,710,Uncommon,115,,3.0,seed
+Stinging Lionfish,Enchantment Creature — Fish,"Whenever you cast your first spell during each opponent's turn, you may tap or untap target nonland permanent.",U,Fish,J25,367,Uncommon,120,,4.0,seed
 Chains of Custody,Enchantment — Aura,"Enchant creature you control
 When this Aura enters, exile target nonland permanent an opponent controls until this Aura leaves the battlefield.
 Enchanted creature has ward {2}. (Whenever it becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)",W,aura; removal; etb; enchant,J25,180,Common,117,,4.0,seed
@@ -1022,6 +1026,8 @@ Sunder Shaman,Creature — Giant Shaman,"This creature can't be blocked by more 
 Whenever this creature deals combat damage to a player, destroy target artifact or enchantment that player controls.",R/G,Giant; Shaman; removal,RNA,210,Uncommon,114,,4.5,seed
 Skewer the Critics,Sorcery,"Spectacle {R} (You may cast this spell for its spectacle cost rather than its mana cost if an opponent lost life this turn.)
 Skewer the Critics deals 3 damage to any target.",R,burn; spectacle,RNA,115,Common,93,,2.0,seed
+"Minamo, School at Water's Edge",Legendary Land,"{T}: Add {U}.
+{U}, {T}: Untap target legendary permanent.",U,mana,SDS,27,Mythic,120,,5.5,seed
 Sen Triplets,Legendary Artifact Creature — Human Wizard,"At the beginning of your upkeep, choose target opponent. This turn, that player can't cast spells or activate abilities and plays with their hand revealed. You may play lands and cast spells from that player's hand this turn.",W/U/B,Human; Wizard; heist,SDS,16,Mythic,100,"deck 100 round 6: upkeep lockout (Arena: Borg Queen, Hateful Legacy)",5.0,seed
 "Arlinn Kord // Arlinn, Embraced by the Moon",Legendary Planeswalker — Arlinn // Legendary Planeswalker — Arlinn,"+1: Until end of turn, up to one target creature gets +2/+2 and gains vigilance and haste.
 0: Create a 2/2 green Wolf creature token. Transform Arlinn Kord. // +1: Creatures you control get +1/+1 and gain trample until end of turn.

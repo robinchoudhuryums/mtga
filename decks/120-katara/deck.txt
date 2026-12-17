@@ -3,8 +3,8 @@
 #: colors: U
 #: commander: Katara, Waterbending Master
 #: plan: control
-#: tier: A — PROVISIONAL, untested. Metrics floor A at 100 cards (interaction 16 and card advantage 16 against a scaled bar of 12 and 19), every answer at instant speed, and the true interaction is higher: Cyclonic Rift's overload is a one-sided board wipe the tools read as tempo. Card advantage is low on paper because the draw is Katara's attack and the payoffs turn draws into board, not more cards. Held at A, not higher: spot removal is mostly counters, tucks and bounce, with one permanent exile (Zuko's Exile); ramp is only Tempest Trapper and Emrakul's Messenger; and Katara is a 1/3 whose attack is the card engine.
-#: archetype: Mono-blue instant-speed spells and draw payoffs. Every spell cast on the opponent's turn is an experience counter, and Katara's attacks draw that many cards. Counterspells, instant answers and flash creatures are the casts; instant/sorcery payoffs (Talrand, Archmage of Runes, Eluge) reward them, and Sapphire Medallion, Jhoira's Familiar and Thryx discount the heavy creatures they cannot; Torrential Gearhulk recasts one from the graveyard and Planetarium of Wan Shi Tong casts the top card free on either player's turn; Rhystic Study draws on the opponent's turn, which The Watcher in the Water turns into Tentacles; and draw payoffs (Wizard Class, Homunculus Horde, Ominous Seas, Emrakul's Messenger, Psychosis Crawler, Nadir Kraken, Chasm Skulker, Serum Sovereign, Pensive Professor), doubled by Krang and fed by Teferi's Ageless Insight, turn Katara's big draws into a board and a clock. Proliferate (Flux Channeler, Inexorable Tide, Reject Imperfection, Karn's Bastion, doubled by Tekuthal) adds experience counters directly — they sit on the player — and grows every other counter in the deck. Distinct from the roster's other blue decks in that the commander's resource is TIMING, not a card type.
+#: tier: A — PROVISIONAL, untested. Metrics floor A at 100 cards (interaction 19 and card advantage 15 against a scaled bar of 12 and 19), every answer at instant speed, and the true interaction is higher: Cyclonic Rift's overload is a one-sided board wipe the tools read as tempo. Card advantage is low on paper because the draw is Katara's attack and the payoffs turn draws into board, not more cards. Held at A, not higher: spot removal is mostly counters, tucks and bounce, with one permanent exile (Zuko's Exile); ramp is only Tempest Trapper and Emrakul's Messenger; and Katara is a 1/3 whose attack is the card engine.
+#: archetype: Mono-blue instant-speed spells and draw payoffs. Every spell cast on the opponent's turn is an experience counter, and Katara's attacks draw that many cards. Counterspells, instant answers and flash creatures are the casts; instant/sorcery payoffs (Talrand, Archmage of Runes, Eluge) reward them, and Sapphire Medallion, Jhoira's Familiar and Thryx discount the heavy creatures they cannot; Jin-Gitaxias, Progress Tyrant copies the first one each turn, Mystic Sanctuary puts one back on top of the library and Planetarium of Wan Shi Tong casts the top card free on either player's turn; Rhystic Study draws on the opponent's turn, which The Watcher in the Water turns into Tentacles; and draw payoffs (Wizard Class, Homunculus Horde, Ominous Seas, Emrakul's Messenger, Psychosis Crawler, Nadir Kraken, Chasm Skulker, Serum Sovereign, Pensive Professor), doubled by Krang and fed by Teferi's Ageless Insight, turn Katara's big draws into a board and a clock. Proliferate (Flux Channeler, Inexorable Tide, Reject Imperfection, Karn's Bastion) adds experience counters directly — they sit on the player — and grows every other counter in the deck. Distinct from the roster's other blue decks in that the commander's resource is TIMING, not a card type.
 #: protect: Wizard's Staff; Flux Channeler; Mithril Coat; Octopus Form; Teferi, Mage of Zhalfir; High Fae Trickster; Leyline of Anticipation; Valley Floodcaller; The Blue Spirit
 #: notes: Drafted 2026-12-15 from the Katara pile (Builder project `katara`, analysis in .cycle/katara-analysis.md). Protect-list reasons: Wizard's Staff and Flux Channeler multiply experience, which no tool reads; Fae Flight, Mithril Coat, Octopus Form and Lost in the Maze keep a 1/3 Katara alive when she attacks; the flash granters and The Blue Spirit turn sorcery-speed cards into opponent-turn casts. Katara is not a Wizard, so Wizard's Staff equips for {3}. Horned Loch-Whale, The Blue Spirit and Malcolm were cut in the first plan and restored on re-reading (owner raised them).
 
@@ -28,6 +28,8 @@
 1 Wan Shi Tong, All-Knowing (TLE) 98
 1 Phantom Interference (OTJ) 61
 1 Aetherize (FDN) 151
+1 The Wondrous Wasp (MSH) 84
+1 Floodpits Drowner (DSK) 59
 
 # Engine — experience, flash enablers, spell payoffs
 1 Archmage of Runes (FDN) 30
@@ -46,11 +48,10 @@
 1 Wizard's Staff (HOB) 59
 1 Tempest Trapper (YBLB) 8
 1 Inexorable Tide (HA2) 6
-1 Tekuthal, Inquiry Dominus (ONE) 71
 1 Lazotep Plating (WAR) 59
+1 Stinging Lionfish (J25) 367
 
 # Card flow and graveyard replay
-1 Choice of Fortunes (YSNC) 5
 1 Lyra, Tolarian Archangel (FRA) 217
 1 Malcolm, Alluring Scoundrel (LCI) 63
 1 Reed Richards, Smartest Man (MSC) 636
@@ -80,13 +81,13 @@
 1 Thryx, the Sudden Storm (J25) 65
 1 Hullbreaker Horror (VOW) 63
 1 Talrand, Sky Summoner (JMP) 181
-1 Torrential Gearhulk (FIC) 272
+1 Jin-Gitaxias, Progress Tyrant (NEO) 59
 1 Triskaidekaphile (MID) 81
-1 Tolarian Terror (FDN) 167
 
 # Lands (modal double-faced cards count as land drops)
-1 Umara Wizard // Umara Skyfalls (ZNR) 86
-30 Island (TRK) 319
+1 Mystic Sanctuary (ELD) 247
+29 Island (TRK) 319
+1 Minamo, School at Water's Edge (SDS) 27
 1 Karn's Bastion (WAR) 248
 1 Jwari Disruption // Jwari Ruins (ZNR) 64
 1 Sink into Stupor // Soporific Springs (MH3) 241
