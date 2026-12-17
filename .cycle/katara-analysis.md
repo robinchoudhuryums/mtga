@@ -668,3 +668,14 @@ Into the Story, Academy Loremaster, Scrawling Crawler, the three mill enchantmen
 Sentinel, Clinquant Skymage, Ravenhill Flock, Oneirophage, Rikku to ★. Packages noted: mill (Psychic
 Corrosion + The Water Crystal), protection (Kid Loki + Proft's), upkeep draws (Super Intelligence /
 Academy Loremaster + Proft's + Lyra).
+New-card search (2026-12-17), against the deck's engines. Top: Mr. Spock, Science Officer (owned
+mythic; every draw becomes two, draw step included — with Ageless Insight an extra draw is four; decking
+risk, Laboratory Maniac is the owned insurance); Arcanis the Omnipotent (owned; tap: draw three, six with
+Ageless; Minamo untaps it); Matoya, Archon Elder (owned; draw on every scry/surveil — Planetarium, Serum
+Sovereign, Omen of the Sea, Mystic Sanctuary's own surveil-free line); Omen of the Sea (common; flash
+scry 2 + draw, sac for another scry); Eye of Vecna (rare; upkeep draw, doubled). Measured with Ojer, Eluge,
+Emrakul's Messenger, Triskaidekaphile, Tempest Trapper out: legal, floor A, interaction 17, card advantage
+19, board power 100, avg MV 3.59. Fits: Spellgyre, Dismiss, Experimental Augury, Serum Snare (proliferate),
+Commit // Memory and Isolation at Orthanc (library tucks for Wan Shi Tong), Cavalier of Gales, Jace the
+Mind Sculptor, Kumena's Awakening, Lulu, Quicksilver Servitor, Tezzeret's Gambit. Spice: Laboratory
+Maniac, Psychic Corrosion + The Water Crystal, Echo of Eons, Ichormoon Gauntlet (owned).
