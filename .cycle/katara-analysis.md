@@ -649,3 +649,9 @@ maximum hand size now that Choice of Fortunes is out, counters at combat after t
 Emrakul's Messenger, Malcolm, Triskaidekaphile. Six-swap version (Aetherize, Ojer, Eluge, Tempest
 Trapper, Triskaidekaphile, Emrakul's Messenger out): legal, floor A, interaction 19, card advantage 16,
 protection 4, board power 91, avg MV 3.48.
+Owner's current cut marks (2026-12-17): Lazotep Plating and Phantom Interference (Emrakul's Messenger
+and Teferi marks cleared). Proposed: Phantom Interference → Proft's Eidetic Memory, Lazotep Plating →
+Nezahal. Measured: legal, floor A, interaction 18 → 17, card advantage 16 → 17, protection 4 → 3,
+board power 96 → 103, avg MV 3.47 → 3.56; 7-drops become three (Mind's Dilation, Jin-Gitaxias,
+Nezahal). The Water Crystal graded ◇ and added to the board (a slower second Medallion; its mill has
+nothing to amplify).

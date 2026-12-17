@@ -1323,6 +1323,11 @@
    "name": "Dark Depths",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "The Water Crystal",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -3144,6 +3149,13 @@
    "text": "Craft, not in deck 120 (The Boy in the Iceberg). Needs its ice counters removed; the deck's proliferate adds them, and nothing removes them cheaply.",
    "graded_at": {
     "120": "2d53e460c52d"
+   }
+  },
+  "The Water Crystal": {
+   "group": "Engine",
+   "text": "Craft (rare), not in deck 120. A 4-mana legendary artifact: blue spells cost {1} less (a second, slower Sapphire Medallion), opponents mill four extra whenever they mill, and {4}{U}{U}, tap mills them for your hand size. The deck has no other mill, so the extra four never fires, and mill is a clock rather than an answer. Only the discount is real here, and the Medallion already does that for 2.",
+   "graded_at": {
+    "120": "8adf9cdba306"
    }
   }
  },
@@ -5300,6 +5312,12 @@
    "S": {
     "m": "✗",
     "graded_at": "2d53e460c52d"
+   }
+  },
+  "The Water Crystal": {
+   "S": {
+    "m": "◇",
+    "graded_at": "8adf9cdba306"
    }
   }
  }
