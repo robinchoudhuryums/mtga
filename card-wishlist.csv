@@ -366,6 +366,8 @@ Canopy Vista,Land — Forest Plains,"({T}: Add {G} or {W}.)
 This land enters tapped unless you control two or more basic lands.",W/G,Forest; Plains; mana,FIC,378,Rare,117,,3.0,seed
 Chasm Skulker,Creature — Squid Horror,"Whenever you draw a card, put a +1/+1 counter on this creature.
 When this creature dies, create X 1/1 blue Squid creature tokens with islandwalk, where X is the number of +1/+1 counters on this creature. (They can't be blocked as long as defending player controls an Island.)",U,Squid; Horror; counters; card draw; tokens,FIC,262,Rare,120,,5.5,seed
+"Lulu, Stern Guardian",Legendary Creature — Human Wizard,"Whenever an opponent attacks you, choose target creature attacking you. Put a stun counter on that creature.
+{3}{U}: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",U,Human; Wizard; counters; proliferate,FIC,38,Rare,120,,5.5,seed
 "Rikku, Resourceful Guardian",Legendary Creature — Human Artificer,"Whenever you put one or more counters on a creature, until end of turn, that creature can't be blocked by creatures your opponents control.
 Steal — {1}, {T}: Move a counter from target creature an opponent controls onto target creature you control. Activate only as a sorcery.",U,Human; Artificer; counters,FIC,41,Rare,115,,3.5,seed
 Smoldering Marsh,Land — Swamp Mountain,"({T}: Add {B} or {R}.)
@@ -495,6 +497,9 @@ Sanctum Weaver,Enchantment Creature — Dryad,"{T}: Add X mana of any one color,
 Lazotep Chancellor,Creature — Zombie Wizard,"Whenever you discard a card, you may pay {1}. If you do, amass Zombies 2. (Put two +1/+1 counters on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)",U/B,Zombie; Wizard; counters; tokens; amass; go-wide,J21,702,Uncommon,91,,2.0,seed
 Army of the Damned,Sorcery,"Create thirteen tapped 2/2 black Zombie creature tokens.
 Flashback {7}{B}{B}{B} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",B,graveyard; tokens; flashback; recursion; spellslinger,J25,399,Mythic,91,,4.5,seed
+Cavalier of Gales,Creature — Elemental Knight,"Flying
+When this creature enters, draw three cards, then put two cards from your hand on top of your library in any order.
+When this creature dies, shuffle it into its owner's library, then scry 2. (Look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)",U,Elemental; Knight; card draw; etb; scry; selection; flying; evasion,J25,296,Mythic,120,,6.5,seed
 Combat Celebrant,Creature — Human Warrior,"If this creature hasn't been exerted this turn, you may exert it as it attacks. When you do, untap all other creatures you control and after this phase, there is an additional combat phase. (An exerted creature won't untap during your next untap step.)",R,Human; Warrior; exert,J25,531,Mythic,116,,4.5,seed
 "Liliana, Death's Majesty",Legendary Planeswalker — Liliana,"+1: Create a 2/2 black Zombie creature token. Mill two cards.
 −3: Return target creature card from your graveyard to the battlefield. That creature is a black Zombie in addition to its other colors and types.
@@ -648,7 +653,7 @@ Dragon's Hoard,Artifact,"Whenever a Dragon you control enters, put a gold counte
 {T}: Add one mana of any color.",Colorless,counters; card draw; mana,M19,232,Rare,116,,7.0,seed
 "Goreclaw, Terror of Qal Sisma",Legendary Creature — Bear,"Creature spells you cast with power 4 or greater cost {2} less to cast.
 Whenever Goreclaw attacks, each creature you control with power 4 or greater gets +1/+1 and gains trample until end of turn.",G,Bear; cost-reduction; pump; trample; evasion,M19,186,Rare,111,deck 111: power-4+ creature spells cost {2} less,5.5,seed
-Psychic Corrosion,Enchantment,"Whenever you draw a card, each opponent mills two cards.",U,mill; card draw; graveyard,M19,68,Uncommon,96,,4.0,seed
+Psychic Corrosion,Enchantment,"Whenever you draw a card, each opponent mills two cards.",U,mill; card draw; graveyard,M19,68,Uncommon,96; 120,,4.0,seed
 Satyr Enchanter,Creature — Satyr Druid,"Whenever you cast an enchantment spell, draw a card.",W/G,Satyr; Druid; card draw; enchantments,M19,223,Uncommon,117,,5.5,seed
 "Yarok, the Desecrated",Legendary Creature — Elemental Horror,"Deathtouch, lifelink
 If a permanent entering causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.",U/B/G,Elemental; Horror; lifegain; lifelink; deathtouch; combat; removal,M20,220,Mythic,75-historic-brawl,,7.0,seed
@@ -665,6 +670,10 @@ Whenever this creature enters or deals combat damage to a player, draw a card, t
 "Liliana, Waker of the Dead",Legendary Planeswalker — Liliana,"+1: Each player discards a card. Each opponent who can't loses 3 life.
 −3: Target creature gets -X/-X until end of turn, where X is the number of cards in your graveyard.
 −7: You get an emblem with ""At the beginning of combat on your turn, put target creature card from a graveyard onto the battlefield under your control. It gains haste.""",B,Liliana; planeswalker; reanimator; graveyard; removal; discard; haste; aggro,M21,108,Mythic,91,,10.0,seed
+"Teferi, Master of Time",Legendary Planeswalker — Teferi,"You may activate loyalty abilities of Teferi on any player's turn any time you could cast an instant.
++1: Draw a card, then discard a card.
+−3: Target creature you don't control phases out. (Treat it and anything attached to it as though they don't exist until its controller's next turn.)
+−10: Take two extra turns after this one.",U,Teferi; planeswalker; card draw,M21,75,Mythic,120,,7.0,seed
 "Radha, Heart of Keld",Legendary Creature — Elf Warrior,"During your turn, Radha has first strike.
 You may look at the top card of your library any time, and you may play lands from the top of your library.
 {4}{R}{G}: Radha gets +X/+X until end of turn, where X is the number of lands you control.",R/G,Elf; Warrior; card advantage; pump; selection; first strike; combat,M21,224,Rare,114,,3.5,seed
