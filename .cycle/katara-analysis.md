@@ -655,3 +655,16 @@ Nezahal. Measured: legal, floor A, interaction 18 → 17, card advantage 16 → 
 board power 96 → 103, avg MV 3.47 → 3.56; 7-drops become three (Mind's Dilation, Jin-Gitaxias,
 Nezahal). The Water Crystal graded ◇ and added to the board (a slower second Medallion; its mill has
 nothing to amplify).
+Applied 2026-12-17: Phantom Interference → Proft's Eidetic Memory; Lazotep Plating → Nezahal. Live: legal,
+floor A, interaction 17, card advantage 17, protection 3.
+Full board re-grade (2026-12-17), judged on the deck's other engines, not Katara alone: Ageless Insight
+doubles every draw outside the draw step (so draw spells and upkeep draws double, and per-draw payoffs fire
+twice, four times with Krang); proliferate on every spell (counters, stun counters, loyalty, oil);
+Wan Shi Tong, All-Knowing's library-put Spirits; Planetarium's scry/surveil; 20+ historic cards for
+Jhoira's and Minamo. 44 reasons rewritten. Up: Trip Up, Out Cold, Subcommander T'Pol, Delightful
+Discovery, Think Twice, Timeline Inquiry, Blue Sun's Zenith, Teferi Master of Time, Super Intelligence,
+Kid Loki, Nightclub Bouncer, Immortus, Baxter, Data New Life, Stark's Ingenuity, Jhoira's Familiar to ★★;
+Into the Story, Academy Loremaster, Scrawling Crawler, the three mill enchantments, Lord of the Eagles,
+Sentinel, Clinquant Skymage, Ravenhill Flock, Oneirophage, Rikku to ★. Packages noted: mill (Psychic
+Corrosion + The Water Crystal), protection (Kid Loki + Proft's), upkeep draws (Super Intelligence /
+Academy Loremaster + Proft's + Lyra).

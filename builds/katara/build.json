@@ -341,7 +341,7 @@
   },
   {
    "name": "Sentinel of the Pearl Trident",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -371,7 +371,7 @@
   },
   {
    "name": "The Lord of the Eagles",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -581,7 +581,7 @@
   },
   {
    "name": "Into the Story",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -1340,9 +1340,9 @@
   },
   "Academy Loremaster": {
    "group": "Card flow",
-   "text": "Not in deck 120. Both players may draw an extra card each draw step; you dodge the {2} tax by casting on their turn and Ageless Insight makes your extra draw two, but it still hands the opponent a card every turn.",
+   "text": "Not in deck 120. Each draw step either player may draw an extra card (then pays {2} more per spell that turn). Your extra card is not the first draw of the step, so Ageless Insight makes it two; you dodge the tax by casting on their turn. That turns on Proft's counters and Lyra's Angel on your own turn. The opponent gets the same offer.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Eaten by Piranhas": {
@@ -1465,10 +1465,10 @@
    }
   },
   "Clinquant Skymage": {
-   "group": "Draw payoff",
-   "text": "Owned, not in deck 120. A 4-mana 1/1 flyer that grows per draw (two counters with Krang, plus proliferate): slow to start, big later.",
+   "group": "Draw payoffs",
+   "text": "Owned, not in deck 120. A flyer that gets a counter per card drawn; with Ageless Insight and Krang that is four counters per extra draw, so it is huge within a turn cycle. Behind Nadir and Skulker, which are in.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Master of Waves": {
@@ -1508,9 +1508,9 @@
   },
   "Talrand, Sky Summoner": {
    "group": "Threats",
-   "text": "Every instant makes a 2/2 flyer — a board that blocks for Katara and attacks. Sorcery-speed 4-drop, worth it.",
+   "text": "In deck 120. Every instant makes a 2/2 flying Drake — a board that blocks for Katara and attacks. Teferi gives it flash; its Drakes also cut The Lord of the Eagles' cost if that joins.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Venser, Shaper Savant": {
@@ -1585,9 +1585,9 @@
   },
   "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
    "group": "Engine",
-   "text": "In deck 120; suggested cut for Arcane Signet. Rebound recasts happen in your upkeep, so they give no experience; its land side is a tapped land.",
+   "text": "In deck 120. Rebound recasts happen in your upkeep, so they give no experience; its land side only arrives when it dies. The weakest-graded card left in the list.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "1a0e8aa28be9"
    }
   },
   "Teferi, Mage of Zhalfir": {
@@ -1599,9 +1599,9 @@
   },
   "Fae Flight": {
    "group": "Engine",
-   "text": "Cut from deck 120 on 2026-12-17 for Nadir Kraken (dropped from #: protect:). Flash aura: Katara gains flying and hexproof that turn. Lazotep Plating now covers the hexproof; Katara draws on attack, not on damage.",
+   "text": "Cut from deck 120 on 2026-12-17 for Nadir Kraken. Flash aura: Katara gains flying and hexproof that turn. With Lazotep Plating also out, protection is 3 — a cheap return option alongside Kid Loki.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "1a0e8aa28be9"
    }
   },
   "Faerie Mastermind": {
@@ -1682,10 +1682,10 @@
    }
   },
   "Hydroelectric Specimen // Hydroelectric Laboratory": {
-   "group": "Lands",
-   "text": "Cut from deck 120 on 2026-12-16 for Phantom Interference (an Island was added the same day, so land drops hold).",
+   "group": "Interaction",
+   "text": "Cut from deck 120 on 2026-12-16 (Phantom Interference took the slot, since cut too). Flash body that redirects a single-target spell to itself, or a land that enters untapped for 3 life.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "1a0e8aa28be9"
    }
   },
   "Ty Lee, Chi Blocker": {
@@ -1725,9 +1725,9 @@
   },
   "Nightclub Bouncer": {
    "group": "Interaction",
-   "text": "Flash bounce with a perpetual {2} tax on the returned card — tempo, not floor interaction.",
+   "text": "Craft (uncommon), not in deck 120. 4-mana flash body that bounces a nonland permanent and makes it cost {2} more to recast — a lasting tempo swing, and Teferi is not needed for its flash.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Stoic Sphinx": {
@@ -1774,9 +1774,9 @@
   },
   "Sentinel of the Pearl Trident": {
    "group": "Interaction",
-   "text": "Not in deck 120. A 5-mana flash creature that blinks a historic permanent: it can re-trigger Wan Shi Tong, All-Knowing's tuck or save Katara (experience is on you, so it survives).",
+   "text": "Not in deck 120. 5-mana flash: blinks a historic permanent — re-triggers Wan Shi Tong, All-Knowing's tuck, saves a legend from removal, or re-attaches Mithril Coat. Most of the deck's key permanents are now historic.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Thryx, the Sudden Storm": {
@@ -1816,9 +1816,9 @@
   },
   "The Lord of the Eagles": {
    "group": "Threats",
-   "text": "A flash 8/8 flyer that gets cheaper with flying power on board — only with a wide flyer board.",
+   "text": "Owned, not in deck 120. A flash 8/8 flyer that costs {X} less, X being your flyers' total power: Thryx 4, Serum Sovereign 4, Brazen Borrower 3, Talrand's Drakes, Mystic's Faeries, Lyra's Angels. Often 3–5 mana late, at instant speed.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Jin-Gitaxias, Core Augur": {
@@ -1858,9 +1858,9 @@
   },
   "Lost in the Maze": {
    "group": "Engine",
-   "text": "Cut from deck 120 on 2026-12-16 for Jhoira's Familiar (and dropped from #: protect:). Flash X: taps and stuns X creatures, and our TAPPED creatures have hexproof — Lazotep Plating now covers the protection.",
+   "text": "Cut from deck 120 on 2026-12-16 for Jhoira's Familiar. Flash X: taps and stuns X creatures (proliferate keeps them stunned), and your TAPPED creatures have hexproof — an attacking Katara cannot be targeted. Protection is now 3, so this is a strong return option.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "1a0e8aa28be9"
    }
   },
   "Sting, Bilbo's Sword": {
@@ -1886,9 +1886,9 @@
   },
   "Timeline Inquiry": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Teferi, Temporal Pilgrim. Instant draw three.",
+   "text": "Cut from deck 120 on 2026-12-16. Instant draw three — six with Ageless Insight, every one a per-draw trigger that Krang doubles — and teamwork (tap creatures with power 2) skips the discard. The deck's biggest instant refuel.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Precognition Field": {
@@ -1899,10 +1899,10 @@
    }
   },
   "Teferi, Master of Time": {
-   "group": "Interaction",
-   "text": "Not in deck 120, craft (mythic). Its +1 loot works on the opponent's turn — a draw there that Ageless Insight doubles and that triggers the Watcher-style and second-draw payoffs — and the −3 phases out a creature. Activations are not casts, so no experience; proliferate grows its loyalty.",
+   "group": "Card flow",
+   "text": "Craft (mythic). Its loyalty abilities work on the opponent's turn: +1 loots there (two cards with Ageless Insight, fuelling the on-their-turn payoffs), −3 phases out a threat, and proliferate grows its loyalty.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Bilbo, Thief in the Night": {
@@ -1963,9 +1963,9 @@
   },
   "Glen Elendra's Answer": {
    "group": "Interaction",
-   "text": "Cut from deck 120 on 2026-12-16 for Lazotep Plating. Uncounterable, counters every spell and ability the opponent has on the stack and leaves faerie flyers — the deck keeps Saruman's Trickery, Counterspell, Rewind, Disallow, Cryptic Command and Three Steps Ahead.",
+   "text": "Cut from deck 120 on 2026-12-16 for Lazotep Plating (since cut too). Uncounterable, counters every spell and ability the opponent has on the stack and leaves faerie flyers.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "1a0e8aa28be9"
    }
   },
   "Tempest Trapper": {
@@ -2110,9 +2110,9 @@
   },
   "Into the Story": {
    "group": "Card flow",
-   "text": "Draw four at instant speed; 7 mana unless the opponent's graveyard is full.",
+   "text": "Craft (uncommon). Instant draw four — eight with Ageless Insight — and {3} cheaper once the opponent has seven cards in their graveyard. Heavy, but a huge opponent-turn refill.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Scholar of the Lost Trove": {
@@ -2243,9 +2243,9 @@
   },
   "Out Cold": {
    "group": "Interaction",
-   "text": "Cut from deck 120 on 2026-12-16 for Reject Imperfection. A 4-mana uncounterable tap-and-stun of two creatures.",
+   "text": "Cut from deck 120 on 2026-12-16. Uncounterable: taps two creatures with a stun counter each and investigates. Proliferate (Inexorable Tide, Flux Channeler) adds stun counters, so the two stay locked for several turns; the Clue is an instant-speed draw that Ageless Insight doubles.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Choice of Fortunes": {
@@ -2264,9 +2264,9 @@
   },
   "Ms. Marvel, Kamala Khan": {
    "group": "Card flow",
-   "text": "Draws when a spell targets our creature (Octopus Form, Lazotep Plating does not target); a 1/4 with no maximum hand size. Few triggers now that Fae Flight is out.",
+   "text": "Draws when a spell targets a creature you control (Octopus Form, Stark's Ingenuity, Kitnap does not); a 1/4 with no maximum hand size. Few triggers in this list.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "1a0e8aa28be9"
    }
   },
   "Jin-Gitaxias": {
@@ -2292,9 +2292,9 @@
   },
   "Proft's Eidetic Memory": {
    "group": "Card flow",
-   "text": "Craft (rare), not in deck 120; marked to add. {1}{U} legendary enchantment: draws a card on entry, no maximum hand size (Choice of Fortunes' job, now that it is out), and at combat on your turn, if you drew two or more cards, puts that many minus one +1/+1 counters on a creature — Katara grows before she attacks, or Pensive Professor draws off the counters. Turn-of draws (draw step, Serum Sovereign, Agna Qel'a, Three Steps Ahead) are what feed it; Katara's own draw comes after combat starts. Jhoira's discounts it.",
+   "text": "In deck 120 (replaced Phantom Interference, 2026-12-17), craft (rare). Cantrip, no maximum hand size, and at combat on your turn X +1/+1 counters where X is cards drawn minus one. Two upkeep/draw-step draws (Super Intelligence, Academy Loremaster) make it fire every turn; a counter on Katara then lets every proliferate grow her, and Kid Loki would give her hexproof each time.",
    "graded_at": {
-    "120": "8adf9cdba306"
+    "120": "1a0e8aa28be9"
    }
   },
   "Gran-Gran": {
@@ -2390,9 +2390,9 @@
   },
   "Think Twice": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for The Watcher in the Water. A 2-mana instant draw with flashback: two cheap opponent-turn casts.",
+   "text": "Cut from deck 120 on 2026-12-16 for The Watcher in the Water. Two cheap opponent-turn casts (cast, then flashback); with Ageless Insight each one draws two, and Wavebreak Hippocamp adds a third.",
    "graded_at": {
-    "120": "80fdcaf9a50e"
+    "120": "1a0e8aa28be9"
    }
   },
   "Divergent Equation": {
@@ -2453,9 +2453,9 @@
   },
   "Arcane Signet": {
    "group": "Engine",
-   "text": "Owned, not in deck 120. The best 2-mana ramp you own: ramp is still only Tempest Trapper and Emrakul's Messenger. Solemn Simulacrum and Bender's Waterskin are the owned alternatives.",
+   "text": "Owned, not in deck 120. The best 2-mana rock you own; the deck's mana help is Sapphire Medallion, Tempest Trapper, Stinging Lionfish's untap and Emrakul's Messenger.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "1a0e8aa28be9"
    }
   },
   "Tishana's Tidebinder": {
@@ -2509,9 +2509,9 @@
   },
   "Trip Up": {
    "group": "Interaction",
-   "text": "Owned option. Instant: any nonland permanent goes to the top or bottom of its owner's library; cycles for {2} when there is nothing to hit.",
+   "text": "Owned, not in deck 120. Instant: any nonland permanent goes to the top or bottom of its owner's library — and every card put into a library makes two Spirits with Wan Shi Tong, All-Knowing. Cycling {2} when there is no target. The answer that replaced Sudden Setback's role; a real return option now that interaction is 17.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Jwari Disruption": {
@@ -2593,9 +2593,9 @@
   },
   "Psychic Corrosion": {
    "group": "Threats",
-   "text": "Craft (uncommon), spice. Each card you draw mills the opponent two, four with Krang. A second way to win — a clock, not interaction.",
+   "text": "Craft (uncommon). Each card you draw mills two — four with Krang — and Ageless Insight doubles the draws, so one Katara attack can mill 30+. A real second win condition in this deck; a clock, not an answer. With The Water Crystal each mill is +4.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Psychosis Crawler": {
@@ -2649,16 +2649,16 @@
   },
   "Data, New Life": {
    "group": "Draw payoffs",
-   "text": "Owned, not in deck 120. A 2-mana 0/1 artifact that grows with every draw (two with Krang, plus proliferate) — an early body that is large by the midgame; Jhoira's Familiar (now in the deck) discounts it. Suggested for Emrakul's Messenger.",
+   "text": "Owned, not in deck 120. A 2-mana legendary artifact that grows per draw (four counters per extra draw with Ageless and Krang) — the cheapest early body that becomes a threat; Jhoira's and Minamo work on it.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "1a0e8aa28be9"
    }
   },
   "Baxter, Fly in the Ointment": {
-   "group": "Draw payoff",
-   "text": "Owned, not in deck 120. Grows per draw (two counters per draw with Krang, plus proliferate), and when it enters or attacks your creatures with counters fly — Katara with Wizard Class counters attacks over blockers.",
+   "group": "Draw payoffs",
+   "text": "Owned, not in deck 120. Grows per draw (four counters per extra draw with Ageless and Krang), and when it enters or attacks every creature you control with a counter flies — Nadir, Skulker, Pensive, the Army tokens, Katara after Proft's.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Blue Marvel, Adam Brashear": {
@@ -2670,9 +2670,9 @@
   },
   "Kid Loki": {
    "group": "Engine",
-   "text": "Cut from deck 120 on 2026-12-16 for Tolarian Terror (since cut too). Hexproof for creatures you put a +1/+1 counter on this turn; a 1/1 body.",
+   "text": "Cut from deck 120 on 2026-12-16. Creatures that got a +1/+1 counter this turn have hexproof. Once Katara has one counter (Proft's, Wizard Class), every spell's proliferate (Inexorable Tide, Flux Channeler) adds another — so casting any instant in response to removal gives her hexproof. A 1-mana answer to protection falling to 3.",
    "graded_at": {
-    "120": "90bc9dfc6c26"
+    "120": "1a0e8aa28be9"
    }
   },
   "Chasm Skulker": {
@@ -2683,17 +2683,17 @@
    }
   },
   "Teferi's Tutelage": {
-   "group": "Draw payoff",
-   "text": "Craft (uncommon). Each draw mills the opponent two, four with Krang: a mill clock, not interaction (G-62).",
+   "group": "Draw payoffs",
+   "text": "Craft (uncommon). Each draw mills two (four with Krang), plus a loot on entry. A mill package card with Psychic Corrosion and The Water Crystal; a clock, not interaction (G-62).",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Sphinx's Tutelage": {
-   "group": "Draw payoff",
-   "text": "Craft (uncommon). Like Teferi's Tutelage, and repeats when two milled nonland cards share a colour.",
+   "group": "Draw payoffs",
+   "text": "Craft (uncommon). Like Psychic Corrosion, targeting one opponent, and it repeats when two milled nonland cards share a colour. A mill package card; pairs with The Water Crystal.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Reject Imperfection": {
@@ -2747,9 +2747,9 @@
   },
   "Rapid Hybridization": {
    "group": "Interaction",
-   "text": "Craft (uncommon). Its marked cut, Noggle the Mind, went to Kitnap instead, so it needs a new cut if wanted. {U} instant: destroy a creature (they get a 3/3).",
+   "text": "Craft (uncommon). {U} instant: destroy a creature (they get a 3/3). The cheapest hard creature answer; most of the deck's creature answers are tempo (tap, stun, bounce).",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Rewind": {
@@ -2761,9 +2761,9 @@
   },
   "Mystic Confluence": {
    "group": "Interaction",
-   "text": "Craft (mythic), not in deck 120. Instant, choose three (repeats allowed): counter unless they pay {3}, bounce a creature, draw a card — three draws at their end step. Its Hullbreaker slot went to Mind's Dilation; best remaining cut is Emrakul's Messenger.",
+   "text": "Craft (mythic), not in deck 120. Instant, choose three: counter unless they pay {3}, bounce a creature, or draw — three draws become six with Ageless Insight. Best cuts: Aetherize, Rewind.",
    "graded_at": {
-    "120": "8adf9cdba306"
+    "120": "1a0e8aa28be9"
    }
   },
   "Disallow": {
@@ -2782,9 +2782,9 @@
   },
   "Blue Sun's Zenith": {
    "group": "Card flow",
-   "text": "Craft (mythic). Option, no cut chosen. Instant draw-X that shuffles itself back; with Teferi's Ageless Insight X cards becomes 2X, and every card triggers the draw payoffs.",
+   "text": "Craft (mythic). Instant draw X that shuffles itself back; Ageless Insight makes it 2X, and every card fires the per-draw payoffs. A finisher with Psychosis Crawler out.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Kitnap": {
@@ -2831,9 +2831,9 @@
   },
   "Phantom Interference": {
    "group": "Interaction",
-   "text": "In deck 120 (replaced Hydroelectric Specimen). Spree instant for {U} plus modes: a 2/2 flying Spirit (+{3}) and/or counter a spell unless they pay {2} (+{1}) — a body or an answer on their turn, or both.",
+   "text": "Cut from deck 120 on 2026-12-17 for Proft's Eidetic Memory. A soft counter (they pay {2}) or a 2/2 flyer for {U} plus modes.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "1a0e8aa28be9"
    }
   },
   "Floodpits Drowner": {
@@ -2852,9 +2852,9 @@
   },
   "Lazotep Plating": {
    "group": "Engine",
-   "text": "In deck 120 (replaced Glen Elendra's Answer, 2026-12-16), craft (uncommon). A 2-mana instant: you and your permanents gain hexproof until end of turn — Katara survives targeted removal on their turn — plus a Zombie Army body that proliferate grows.",
+   "text": "Cut from deck 120 on 2026-12-17 for Nezahal. A 2-mana instant: you and your permanents gain hexproof until end of turn, plus an Army. First back if protection (now 3) proves too thin.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "1a0e8aa28be9"
    }
   },
   "Saruman's Trickery": {
@@ -2873,9 +2873,9 @@
   },
   "Subcommander T'Pol": {
    "group": "Interaction",
-   "text": "Owned. A 3-mana flash 3/1: counters an activated or triggered ability, or taps and stuns an artifact or creature.",
+   "text": "Owned. A 3-mana flash 3/1: counters an activated or triggered ability, or taps and stuns an artifact or creature — and proliferate keeps adding stun counters, turning the stun into a lasting lock.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "1a0e8aa28be9"
    }
   },
   "Strix Serenade": {
@@ -2915,9 +2915,9 @@
   },
   "Jhoira's Familiar": {
    "group": "Engine",
-   "text": "In deck 120 (replaced Lost in the Maze, 2026-12-16). A 4-mana 2/2 flyer that makes historic spells cost {1} less (Krang, Data, both Wan Shi Tongs, Planetarium, the Teferis, Medallion) — a body and a discount in one card.",
+   "text": "In deck 120 (replaced Lost in the Maze, 2026-12-16). A 4-mana 2/2 flyer; historic spells cost {1} less — over twenty legends and artifacts now (Krang, Data, Nezahal, Jin-Gitaxias, both Wan Shi Tongs, Wasp, Proft's, Planetarium, Medallion, the Teferis). Stacks with Sapphire Medallion.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "1a0e8aa28be9"
    }
   },
   "Serum Sovereign": {
@@ -2936,37 +2936,37 @@
   },
   "Stark's Ingenuity": {
    "group": "Draw payoffs",
-   "text": "Craft (rare), not in deck 120. An Aura that draws X when it enters, then puts a +1/+1 counter on the enchanted creature for every card you draw (two with Krang). On Katara, each attack's draw grows her; it is lost if she is removed. Suggested for Ojer Pakpatiq.",
+   "text": "Craft (rare), not in deck 120. Draw X on entry — 2X with Ageless Insight — then the enchanted creature (Katara) gets a counter per draw, doubled by Krang. Card advantage plus a growing commander.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "1a0e8aa28be9"
    }
   },
   "Immortus, Master of Eternity": {
    "group": "Engine",
-   "text": "Craft (mythic), not in deck 120. Taps for {U} per card drawn this turn, noncreature spells only: after a five-card Katara attack, five mana for the instants just drawn — and it taps on their turn too. Its power-up wheel is a late-game refill. Suggested for Eluge.",
+   "text": "Craft (mythic), not in deck 120. Taps for {U} per card drawn this turn (noncreature spells only), and Ageless Insight doubles those draws — a Katara attack can give eight-plus mana for the instants just drawn, on either turn. Minamo untaps it for a second activation.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "1a0e8aa28be9"
    }
   },
   "Ravenhill Flock": {
    "group": "Draw payoffs",
-   "text": "Owned, not in deck 120. A 4-mana 1/2 flyer that grows per draw (two with Krang, plus proliferate). Same job as Clinquant Skymage; behind Nadir Kraken and Chasm Skulker, both now in.",
+   "text": "Owned, not in deck 120. Same as Clinquant Skymage (1/2): four counters per extra draw with Ageless Insight and Krang.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "1a0e8aa28be9"
    }
   },
   "Oneirophage": {
    "group": "Draw payoffs",
-   "text": "Craft (uncommon), not in deck 120. A 4-mana 1/2 flyer that grows per draw — the craft copy of Ravenhill Flock, which you already own.",
+   "text": "Craft (uncommon), not in deck 120. The craft copy of Ravenhill Flock, which you own.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "1a0e8aa28be9"
    }
   },
   "Scrawling Crawler": {
    "group": "Draw payoffs",
-   "text": "Owned, not in deck 120. Every player draws in your upkeep and opponents lose 1 life per draw. The extra draw is symmetric, so it refills the opponent's hand for a 1-life drain.",
+   "text": "Owned, not in deck 120. Every player draws in your upkeep; yours is two with Ageless Insight and theirs costs them 1 life. Symmetric, but it tilts your way with the payoffs.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "1a0e8aa28be9"
    }
   },
   "Tolarian Kraken": {
@@ -2978,9 +2978,9 @@
   },
   "Mission Briefing": {
    "group": "Card flow",
-   "text": "Craft (rare), not in deck 120. A {U}{U} instant: surveil 2 (Planetarium's free cast), then cast an instant or sorcery from your graveyard this turn — two spells on their turn. Its Gearhulk slot went to Jin-Gitaxias; still the cheapest replay if a slot opens.",
+   "text": "Craft (rare), not in deck 120. {U}{U} instant: surveil 2 (Planetarium's free cast), then recast an instant or sorcery from your graveyard. Mystic Sanctuary and Jin-Gitaxias are the replay now; this is the cheapest addition if a slot opens.",
    "graded_at": {
-    "120": "90bc9dfc6c26"
+    "120": "1a0e8aa28be9"
    }
   },
   "Daring Waverider": {
@@ -3027,23 +3027,23 @@
   },
   "Nezahal, Primal Tide": {
    "group": "Draw payoffs",
-   "text": "Craft (rare), not in deck 120. 7-mana 7/7, uncounterable, no maximum hand size; draws whenever an opponent casts a noncreature spell (on their turn — second-draw payoffs), and discarding three cards blinks it away from removal.",
+   "text": "In deck 120 (replaced Lazotep Plating, 2026-12-17), craft (rare). Uncounterable 7/7 with no maximum hand size; every noncreature spell the opponent casts draws a card on their turn — two with Ageless Insight, and each of those triggers Nadir, Skulker, Crawler and the Watcher (doubled by Krang). Discarding three blinks it away from removal. Medallion, Thryx and Jhoira's take {3} off.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "1a0e8aa28be9"
    }
   },
   "Delightful Discovery": {
    "group": "Card flow",
-   "text": "Craft (uncommon), not in deck 120. Instant: scry 2 (Planetarium), draw two; {1} less per spell the opponents cast this turn, so cheap at their end step after they have cast.",
+   "text": "Craft (uncommon), not in deck 120. Instant: scry 2 (Planetarium) and draw two — four with Ageless Insight, each triggering the per-draw payoffs — for {1} less per spell the opponent cast that turn, so cheap at their end step.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "1a0e8aa28be9"
    }
   },
   "Super Intelligence": {
    "group": "Card flow",
-   "text": "Owned, not in deck 120. A {U} Aura: the enchanted creature's controller draws an extra card each upkeep — your second draw on your own turn, every turn. Lost if the creature dies.",
+   "text": "Owned, not in deck 120. {U} Aura: the enchanted creature's controller draws in their upkeep — not the draw step, so Ageless Insight makes it two. Three cards before combat every turn: Proft's counters, Lyra's Angel, Homunculus Horde and every per-draw payoff. Put it on a sturdy creature (Eluge, Nezahal).",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "1a0e8aa28be9"
    }
   },
   "Jill, Shiva's Dominant // Shiva, Warden of Ice": {
@@ -3097,9 +3097,9 @@
   },
   "Rikku, Resourceful Guardian": {
    "group": "Threats",
-   "text": "Craft (rare), not in deck 120. Unblockable for countered creatures and counter theft at sorcery speed; few hooks here.",
+   "text": "Craft (rare), not in deck 120. A creature that gets counters can't be blocked that turn — and every spell's proliferate puts counters on Nadir, Skulker, Pensive or Katara, so the attack goes unblocked. Its steal ability is sorcery-speed.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "1a0e8aa28be9"
    }
   },
   "Imoen, Trickster Friend": {
@@ -3153,9 +3153,9 @@
   },
   "The Water Crystal": {
    "group": "Engine",
-   "text": "Craft (rare), not in deck 120. A 4-mana legendary artifact: blue spells cost {1} less (a second, slower Sapphire Medallion), opponents mill four extra whenever they mill, and {4}{U}{U}, tap mills them for your hand size. The deck has no other mill, so the extra four never fires, and mill is a clock rather than an answer. Only the discount is real here, and the Medallion already does that for 2.",
+   "text": "Craft (rare), not in deck 120. Alone, a slower second Sapphire Medallion. With a mill engine (Psychic Corrosion or a Tutelage) every mill trigger is +4 — each card drawn mills 6, or 12 with Krang — so it is a package piece, not a standalone add.",
    "graded_at": {
-    "120": "8adf9cdba306"
+    "120": "1a0e8aa28be9"
    }
   }
  },
@@ -3750,6 +3750,80 @@
     "Wizard Class",
     "Wizard's Staff",
     "Zuko's Exile"
+   ],
+   "1a0e8aa28be9": [
+    "Aetherize",
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Brazen Borrower // Petty Theft",
+    "Chasm Skulker",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Emrakul's Messenger",
+    "Floodpits Drowner",
+    "Flux Channeler",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Inexorable Tide",
+    "Island",
+    "Jhoira's Familiar",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kitnap",
+    "Krang, the All-Powerful",
+    "Leyline of Anticipation",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Minamo, School at Water's Edge",
+    "Mind's Dilation",
+    "Mischievous Mystic",
+    "Mithril Coat",
+    "Mystic Sanctuary",
+    "Nadir Kraken",
+    "Nezahal, Primal Tide",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Otawara, Soaring City",
+    "Pensive Professor",
+    "Planetarium of Wan Shi Tong",
+    "Proft's Eidetic Memory",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rewind",
+    "Rhystic Study",
+    "Sapphire Medallion",
+    "Saruman's Trickery",
+    "Serum Sovereign",
+    "Sink into Stupor // Soporific Springs",
+    "Stinging Lionfish",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Temporal Pilgrim",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "The Theorist, Jace Beleren",
+    "The Watcher in the Water",
+    "The Wondrous Wasp",
+    "Three Steps Ahead",
+    "Thryx, the Sudden Storm",
+    "Tishana's Tidebinder",
+    "Triskaidekaphile",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Wavebreak Hippocamp",
+    "Wizard Class",
+    "Wizard's Staff",
+    "Zuko's Exile"
    ]
   }
  },
@@ -3762,8 +3836,8 @@
   },
   "Academy Loremaster": {
    "S": {
-    "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Eaten by Piranhas": {
@@ -3870,8 +3944,8 @@
   },
   "Clinquant Skymage": {
    "S": {
-    "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Master of Waves": {
@@ -3907,7 +3981,7 @@
   "Talrand, Sky Summoner": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Venser, Shaper Savant": {
@@ -3973,7 +4047,7 @@
   "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
    "S": {
     "m": "★",
-    "graded_at": "dd9983571805"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Teferi, Mage of Zhalfir": {
@@ -3985,7 +4059,7 @@
   "Fae Flight": {
    "S": {
     "m": "★★",
-    "graded_at": "2d53e460c52d"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Faerie Mastermind": {
@@ -4057,7 +4131,7 @@
   "Hydroelectric Specimen // Hydroelectric Laboratory": {
    "S": {
     "m": "★",
-    "graded_at": "dd9983571805"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Ty Lee, Chi Blocker": {
@@ -4092,8 +4166,8 @@
   },
   "Nightclub Bouncer": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Stoic Sphinx": {
@@ -4134,8 +4208,8 @@
   },
   "Sentinel of the Pearl Trident": {
    "S": {
-    "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Thryx, the Sudden Storm": {
@@ -4170,8 +4244,8 @@
   },
   "The Lord of the Eagles": {
    "S": {
-    "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Jin-Gitaxias, Core Augur": {
@@ -4207,7 +4281,7 @@
   "Lost in the Maze": {
    "S": {
     "m": "★★",
-    "graded_at": "f5c3885a5437"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Sting, Bilbo's Sword": {
@@ -4230,8 +4304,8 @@
   },
   "Timeline Inquiry": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Precognition Field": {
@@ -4242,8 +4316,8 @@
   },
   "Teferi, Master of Time": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Bilbo, Thief in the Night": {
@@ -4297,7 +4371,7 @@
   "Glen Elendra's Answer": {
    "S": {
     "m": "★★",
-    "graded_at": "f5c3885a5437"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Tempest Trapper": {
@@ -4422,8 +4496,8 @@
   },
   "Into the Story": {
    "S": {
-    "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Scholar of the Lost Trove": {
@@ -4536,8 +4610,8 @@
   },
   "Out Cold": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Choice of Fortunes": {
@@ -4555,7 +4629,7 @@
   "Ms. Marvel, Kamala Khan": {
    "S": {
     "m": "◇",
-    "graded_at": "2d53e460c52d"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Jin-Gitaxias": {
@@ -4579,7 +4653,7 @@
   "Proft's Eidetic Memory": {
    "S": {
     "m": "★",
-    "graded_at": "8adf9cdba306"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Gran-Gran": {
@@ -4662,8 +4736,8 @@
   },
   "Think Twice": {
    "S": {
-    "m": "★",
-    "graded_at": "80fdcaf9a50e"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Divergent Equation": {
@@ -4717,7 +4791,7 @@
   "Arcane Signet": {
    "S": {
     "m": "★★",
-    "graded_at": "dd9983571805"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Tishana's Tidebinder": {
@@ -4764,8 +4838,8 @@
   },
   "Trip Up": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Jwari Disruption": {
@@ -4836,8 +4910,8 @@
   },
   "Psychic Corrosion": {
    "S": {
-    "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Psychosis Crawler": {
@@ -4884,14 +4958,14 @@
   },
   "Data, New Life": {
    "S": {
-    "m": "★",
-    "graded_at": "f5c3885a5437"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Baxter, Fly in the Ointment": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Blue Marvel, Adam Brashear": {
@@ -4902,8 +4976,8 @@
   },
   "Kid Loki": {
    "S": {
-    "m": "★",
-    "graded_at": "90bc9dfc6c26"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Chasm Skulker": {
@@ -4914,14 +4988,14 @@
   },
   "Teferi's Tutelage": {
    "S": {
-    "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Sphinx's Tutelage": {
    "S": {
-    "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Reject Imperfection": {
@@ -4969,7 +5043,7 @@
   "Rapid Hybridization": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Rewind": {
@@ -4981,7 +5055,7 @@
   "Mystic Confluence": {
    "S": {
     "m": "★★",
-    "graded_at": "8adf9cdba306"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Disallow": {
@@ -4998,8 +5072,8 @@
   },
   "Blue Sun's Zenith": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Kitnap": {
@@ -5040,8 +5114,8 @@
   },
   "Phantom Interference": {
    "S": {
-    "m": "★★",
-    "graded_at": "dd9983571805"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Floodpits Drowner": {
@@ -5059,7 +5133,7 @@
   "Lazotep Plating": {
    "S": {
     "m": "★★",
-    "graded_at": "f5c3885a5437"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Saruman's Trickery": {
@@ -5076,8 +5150,8 @@
   },
   "Subcommander T'Pol": {
    "S": {
-    "m": "★",
-    "graded_at": "dd9983571805"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Strix Serenade": {
@@ -5112,8 +5186,8 @@
   },
   "Jhoira's Familiar": {
    "S": {
-    "m": "★",
-    "graded_at": "f5c3885a5437"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Serum Sovereign": {
@@ -5130,32 +5204,32 @@
   },
   "Stark's Ingenuity": {
    "S": {
-    "m": "★",
-    "graded_at": "dd9983571805"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Immortus, Master of Eternity": {
    "S": {
-    "m": "★",
-    "graded_at": "dd9983571805"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Ravenhill Flock": {
    "S": {
-    "m": "◇",
-    "graded_at": "2d53e460c52d"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Oneirophage": {
    "S": {
-    "m": "◇",
-    "graded_at": "dd9983571805"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Scrawling Crawler": {
    "S": {
-    "m": "◇",
-    "graded_at": "dd9983571805"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Tolarian Kraken": {
@@ -5167,7 +5241,7 @@
   "Mission Briefing": {
    "S": {
     "m": "★★",
-    "graded_at": "90bc9dfc6c26"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Daring Waverider": {
@@ -5209,19 +5283,19 @@
   "Nezahal, Primal Tide": {
    "S": {
     "m": "★★",
-    "graded_at": "2d53e460c52d"
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Delightful Discovery": {
    "S": {
-    "m": "★",
-    "graded_at": "2d53e460c52d"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Super Intelligence": {
    "S": {
-    "m": "★",
-    "graded_at": "2d53e460c52d"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Jill, Shiva's Dominant // Shiva, Warden of Ice": {
@@ -5268,8 +5342,8 @@
   },
   "Rikku, Resourceful Guardian": {
    "S": {
-    "m": "◇",
-    "graded_at": "2d53e460c52d"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Imoen, Trickster Friend": {
@@ -5317,7 +5391,7 @@
   "The Water Crystal": {
    "S": {
     "m": "◇",
-    "graded_at": "8adf9cdba306"
+    "graded_at": "1a0e8aa28be9"
    }
   }
  }
