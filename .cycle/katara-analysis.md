@@ -609,3 +609,11 @@ spells), Nightclub Bouncer, Merfolk Trickster (owned). ★ Faerie Mastermind, De
 Intelligence (owned), Jill, Jace Unraveler, Mind's Dilation, The Caretaker (owned; few modal spells).
 ◇ Thoughtsteal Sprites, Icewrought Sentry, Charix, Rikku, Imoen, Fblthp, Ponder, Preordain. ✗ Slither
 Blade, Preponderant Pearl (Merfolk), Dark Depths reskin (proliferate adds ice counters).
+Board (2026-12-17): the 23 screenshot cards added with grades (Dark Depths for The Boy in the Iceberg).
+Pending package now on the board as suggestions: Torrential Gearhulk → Mission Briefing; Island →
+Mystic Sanctuary; Emrakul's Messenger → Wavebreak Hippocamp; Triskaidekaphile → Unwelcome Sprite;
+Ojer Pakpatiq → Stinging Lionfish; Eluge → Floodpits Drowner; Hullbreaker Horror → Mystic Confluence
+(alternatives for that slot: All-Seeing Arbiter, Jin-Gitaxias, Progress Tyrant). Measured all seven:
+legal, floor A, interaction 17, card advantage 16, protection 6, board power 109 → 98, avg MV 3.60 →
+3.46. Dropped from the plan: Archmage's Newt (own-turn recast, superseded by Mission Briefing) and
+Ultimecia (a 6-drop beside a lighter curve; still ★ on the board).

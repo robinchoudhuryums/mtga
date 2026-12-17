@@ -3,6 +3,32 @@
  "Accumulate Wisdom": [],
  "Aetherize": [],
  "Agna Qel'a": [],
+ "All-Seeing Arbiter": [
+  {
+   "a": "Robin Olausson",
+   "art": "https://cards.scryfall.io/art_crop/front/c/8/c832c0b8-aefa-459c-8de8-aa32400612cd.jpg?1783923151",
+   "cn": "34",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/8/c832c0b8-aefa-459c-8de8-aa32400612cd.jpg?1783923151",
+   "r": "M",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Anato Finnstark",
+   "art": "https://cards.scryfall.io/art_crop/front/0/a/0ac7e199-c32e-4479-a92f-df52f1182c9a.jpg?1783923040",
+   "cn": "286",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/a/0ac7e199-c32e-4479-a92f-df52f1182c9a.jpg?1783923040",
+   "r": "M",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  }
+ ],
  "Alrund's Epiphany": [
   {
    "a": "Kieran Yanner",
@@ -217,6 +243,7 @@
  "Brineborn Cutthroat": [],
  "Case of the Ransacked Lab": [],
  "Chakra Meditation": [],
+ "Charix, the Raging Isle": [],
  "Chasm Skulker": [
   {
    "a": "Jack Wang",
@@ -400,6 +427,33 @@
  ],
  "Daring Sleuth // Bearer of Overwhelming Truths": [],
  "Daring Waverider": [],
+ "Dark Depths": [
+  {
+   "a": "Mathias Kollros",
+   "art": "https://cards.scryfall.io/art_crop/front/e/0/e00d16f9-ea27-4aa3-a134-4e04f934d020.jpg?1783933756",
+   "cn": "241",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/0/e00d16f9-ea27-4aa3-a134-4e04f934d020.jpg?1783933756",
+   "r": "M",
+   "set": "UMA",
+   "sn": "Ultimate Masters",
+   "y": "2018"
+  },
+  {
+   "a": "Viacom",
+   "art": "https://cards.scryfall.io/art_crop/front/0/9/09c224c7-418d-4b64-9d56-a87e4ff631ab.jpg?1783904844",
+   "cn": "56",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/9/09c224c7-418d-4b64-9d56-a87e4ff631ab.jpg?1783904844",
+   "r": "M",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  }
+ ],
  "Data, Exploring Humanity": [],
  "Data, New Life": [],
  "Daughter of the Deep": [],
@@ -430,6 +484,7 @@
    "y": "2026"
   }
  ],
+ "Delightful Discovery": [],
  "Desculpting Blast": [],
  "Disallow": [],
  "Discover the Formula": [],
@@ -537,6 +592,7 @@
    "y": "2022"
   }
  ],
+ "Fblthp, Impossibly Lost": [],
  "Floodpits Drowner": [],
  "Flux Channeler": [],
  "Force of Negation": [
@@ -610,7 +666,9 @@
  "Horned Loch-Whale // Lagoon Breach": [],
  "Hullbreaker Horror": [],
  "Hydroelectric Specimen // Hydroelectric Laboratory": [],
+ "Icewrought Sentry": [],
  "Immortus, Master of Eternity": [],
+ "Imoen, Trickster Friend": [],
  "Inexorable Tide": [
   {
    "a": "Dave Kendall",
@@ -690,7 +748,32 @@
   }
  ],
  "It'll Quench Ya!": [],
+ "Jace, Unraveler of Secrets": [
+  {
+   "a": "Kieran Yanner",
+   "art": "https://cards.scryfall.io/art_crop/front/7/d/7dfcc215-dfd6-4c7b-8a9f-911276114725.jpg?1783930020",
+   "cn": "65",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/d/7dfcc215-dfd6-4c7b-8a9f-911276114725.jpg?1783930020",
+   "r": "M",
+   "set": "AKR",
+   "sn": "Amonkhet Remastered",
+   "y": "2020"
+  },
+  {
+   "a": "Tyler Jacobson",
+   "art": "https://cards.scryfall.io/art_crop/front/f/5/f57e6b78-8139-4c44-b1fc-19b36269f64f.jpg?1783917671",
+   "cn": "77",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/5/f57e6b78-8139-4c44-b1fc-19b36269f64f.jpg?1783917671",
+   "r": "M",
+   "set": "SIR",
+   "sn": "Shadows over Innistrad Remastered",
+   "y": "2023"
+  }
+ ],
  "Jhoira's Familiar": [],
+ "Jill, Shiva's Dominant // Shiva, Warden of Ice": [],
  "Jin-Gitaxias": [],
  "Jin-Gitaxias, Core Augur": [
   {
@@ -718,6 +801,47 @@
    "r": "M",
    "set": "MUL",
    "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
+ "Jin-Gitaxias, Progress Tyrant": [
+  {
+   "a": "Chase Stone",
+   "art": "https://cards.scryfall.io/art_crop/front/8/8/8855ca31-842e-4962-a5f0-163a3f833784.jpg?1783923804",
+   "cn": "307",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/8/8855ca31-842e-4962-a5f0-163a3f833784.jpg?1783923804",
+   "r": "M",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Ai Nanahira",
+   "art": "https://cards.scryfall.io/art_crop/front/0/1/01985566-275b-4bf0-8667-c81eb95ad70c.jpg?1783923775",
+   "cn": "371",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/1/01985566-275b-4bf0-8667-c81eb95ad70c.jpg?1783923775",
+   "r": "M",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
+   "y": "2022"
+  },
+  {
+   "a": "Richard Whitters",
+   "art": "https://cards.scryfall.io/art_crop/front/8/c/8c395a69-b60d-4510-b04b-86b59ed2b158.jpg?1783918180",
+   "cn": "513",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/c/8c395a69-b60d-4510-b04b-86b59ed2b158.jpg?1783918180",
+   "r": "M",
+   "set": "NEO",
+   "sn": "Kamigawa: Neon Dynasty",
    "y": "2023"
   }
  ],
@@ -817,6 +941,7 @@
  "Merfolk Trickster": [],
  "Mesmerizing Dose": [],
  "Minamo, School at Water's Edge": [],
+ "Mind's Dilation": [],
  "Mindbreak Trap": [
   {
    "a": "Arik Roper",
@@ -944,6 +1069,7 @@
  ],
  "Nadir Kraken": [],
  "Naru Meha, Master Wizard": [],
+ "Nezahal, Primal Tide": [],
  "Nightclub Bouncer": [],
  "Noggle the Mind": [],
  "Octopus Form": [],
@@ -983,7 +1109,84 @@
  "Phantom Interference": [],
  "Planetarium of Wan Shi Tong": [],
  "Pol Jamaar, Illusionist": [],
+ "Ponder": [
+  {
+   "a": "Mark Tedin",
+   "art": "https://cards.scryfall.io/art_crop/front/b/a/ba6b6fc5-5077-4812-b8e9-906783dbaf67.jpg?1783942899",
+   "cn": "79",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/a/ba6b6fc5-5077-4812-b8e9-906783dbaf67.jpg?1783942899",
+   "r": "C",
+   "set": "LRW",
+   "sn": "Lorwyn",
+   "y": "2007"
+  },
+  {
+   "a": "Dan Murayama Scott",
+   "art": "https://cards.scryfall.io/art_crop/front/f/b/fb1724cc-8432-4ff8-ac51-b8c4f4914494.jpg?1783925680",
+   "cn": "782",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/b/fb1724cc-8432-4ff8-ac51-b8c4f4914494.jpg?1783925680",
+   "r": "C",
+   "set": "J21",
+   "sn": "Jumpstart: Historic Horizons",
+   "y": "2021"
+  },
+  {
+   "a": "Ernanda Souza",
+   "art": "https://cards.scryfall.io/art_crop/front/3/0/30693fc5-b350-42ef-968f-e0efda1365c1.jpg?1783905430",
+   "cn": "13",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/0/30693fc5-b350-42ef-968f-e0efda1365c1.jpg?1783905430",
+   "r": "C",
+   "set": "OMB",
+   "sn": "Through the Omenpaths Bonus Sheet",
+   "y": "2025"
+  },
+  {
+   "a": "Moebius",
+   "art": "https://cards.scryfall.io/art_crop/front/a/c/ac1042e0-af4d-42b0-9d43-34b3fa5daf92.jpg?1783905390",
+   "cn": "13",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/c/ac1042e0-af4d-42b0-9d43-34b3fa5daf92.jpg?1783905390",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2025"
+  }
+ ],
  "Precognition Field": [],
+ "Preordain": [
+  {
+   "a": "Svetlin Velinov",
+   "art": "https://cards.scryfall.io/art_crop/front/e/3/e3868c3d-4fcd-444b-866f-0f8e50ce7b67.jpg?1783941822",
+   "cn": "70",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/3/e3868c3d-4fcd-444b-866f-0f8e50ce7b67.jpg?1783941822",
+   "r": "C",
+   "set": "M11",
+   "sn": "Magic 2011",
+   "y": "2010"
+  },
+  {
+   "a": "Aitor Sebastián",
+   "art": "https://cards.scryfall.io/art_crop/front/8/2/8221b564-acf0-4d82-94f5-2ba1337ff5e1.jpg?1783903929",
+   "cn": "21",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/2/8221b564-acf0-4d82-94f5-2ba1337ff5e1.jpg?1783903929",
+   "r": "R",
+   "set": "SOA",
+   "sn": "Secrets of Strixhaven Mystical Archive",
+   "y": "2026"
+  }
+ ],
+ "Preponderant Pearl": [],
  "Proft's Eidetic Memory": [],
  "Psychic Corrosion": [],
  "Psychosis Crawler": [
@@ -1059,6 +1262,7 @@
    "y": "2025"
   }
  ],
+ "Rikku, Resourceful Guardian": [],
  "Robe of the Archmagi": [],
  "Ruric Thar, Biomagus": [],
  "Saiba Syphoner": [],
@@ -1076,6 +1280,7 @@
  "Shark Typhoon": [],
  "Silver Surfer, Cosmic Voyager": [],
  "Sink into Stupor // Soporific Springs": [],
+ "Slither Blade": [],
  "Snapcaster Mage": [],
  "Solemn Simulacrum": [
   {
@@ -1156,12 +1361,14 @@
  ],
  "Stark's Ingenuity": [],
  "Sting, Bilbo's Sword": [],
+ "Stinging Lionfish": [],
  "Stoic Sphinx": [],
  "Storm Sculptor": [],
  "Stormwing Entity": [],
  "Strix Serenade": [],
  "Subcommander T'Pol": [],
  "Sudden Setback": [],
+ "Super Intelligence": [],
  "Surtland Elementalist": [],
  "Syncopate": [
   {
@@ -1298,6 +1505,7 @@
  "Thassa's Oracle": [],
  "The Black Arrow": [],
  "The Blue Spirit": [],
+ "The Caretaker": [],
  "The Dawning Archaic": [],
  "The Lord of the Eagles": [],
  "The Magic Mirror": [],
@@ -1331,6 +1539,7 @@
   }
  ],
  "Thopter Fabricator": [],
+ "Thoughtsteal Sprites": [],
  "Thranduil's Decree": [],
  "Three Steps Ahead": [
   {
@@ -1439,6 +1648,7 @@
  "Ty Lee, Chi Blocker": [],
  "Ultimecia, Temporal Threat": [],
  "Umara Wizard // Umara Skyfalls": [],
+ "Unwelcome Sprite": [],
  "Valley Floodcaller": [],
  "Variable Chaser // Arc of Fortune": [],
  "Venser, Shaper Savant": [
@@ -1475,6 +1685,7 @@
  "Water Whip": [],
  "Waterbender's Restoration": [],
  "Waterbending Lesson": [],
+ "Wavebreak Hippocamp": [],
  "Wesley Crusher, Starfleet Cadet": [],
  "Whirlwind Technique": [],
  "Wizard Class": [],

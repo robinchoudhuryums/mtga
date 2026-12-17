@@ -1208,6 +1208,121 @@
    "name": "Daring Waverider",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Wavebreak Hippocamp",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Unwelcome Sprite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stinging Lionfish",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "All-Seeing Arbiter",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jin-Gitaxias, Progress Tyrant",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Nezahal, Primal Tide",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Delightful Discovery",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Super Intelligence",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jill, Shiva's Dominant // Shiva, Warden of Ice",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jace, Unraveler of Secrets",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mind's Dilation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Caretaker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thoughtsteal Sprites",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Icewrought Sentry",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Charix, the Raging Isle",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rikku, Resourceful Guardian",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Imoen, Trickster Friend",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Fblthp, Impossibly Lost",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ponder",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Preordain",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Slither Blade",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Preponderant Pearl",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dark Depths",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2641,9 +2756,9 @@
   },
   "Mystic Confluence": {
    "group": "Interaction",
-   "text": "Craft (mythic). Option, no cut chosen. Choose three, repeats allowed: counter unless they pay {3}, bounce a creature, draw a card. Three draws at their end step is a lot of fuel for the draw payoffs.",
+   "text": "Craft (mythic), not in deck 120. Instant, choose three (repeats allowed): counter unless they pay {3}, bounce a creature, draw a card — three draws at their end step. Suggested for Hullbreaker Horror.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "2d53e460c52d"
    }
   },
   "Disallow": {
@@ -2718,7 +2833,7 @@
   },
   "Floodpits Drowner": {
    "group": "Interaction",
-   "text": "Owned, marked to add. A 2-mana flash body that taps an opposing creature and stuns it on entry; later {1}{U}, tap shuffles itself and that stunned creature into their libraries — permanent removal, and two Spirits with Wan Shi Tong, All-Knowing. Its cut is still open (Gearhulk or another).",
+   "text": "Owned, marked to add. A 2-mana flash body that taps an opposing creature and stuns it on entry; later {1}{U}, tap shuffles itself and that stunned creature into their libraries. Suggested for Eluge.",
    "graded_at": {
     "120": "2d53e460c52d"
    }
@@ -2868,6 +2983,167 @@
    "text": "Owned, not in deck 120. 6 mana: free-casts an instant or sorcery of mana value 4 or less from your graveyard. No flash of its own (Teferi or The Blue Spirit gives it), so behind Mission Briefing and Snapcaster.",
    "graded_at": {
     "120": "f5c3885a5437"
+   }
+  },
+  "Wavebreak Hippocamp": {
+   "group": "Draw payoffs",
+   "text": "Craft (rare), not in deck 120. The first spell you cast on each opponent's turn draws a card — the deck's whole plan — and Ageless Insight makes it two, which Krang-doubled draw payoffs then read. A 3-mana 2/2. Suggested for Emrakul's Messenger.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Unwelcome Sprite": {
+   "group": "Engine",
+   "text": "Owned, not in deck 120. A 2-mana 2/1 flyer: every spell you cast on their turn surveils 2, which triggers Planetarium's free cast and fills the graveyard for Tolarian Terror and Mission Briefing. Suggested for Triskaidekaphile.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Stinging Lionfish": {
+   "group": "Engine",
+   "text": "Craft (uncommon), not in deck 120. Your first spell on each opponent's turn taps or untaps a nonland permanent: untap a land to hold up a second spell, or tap their best attacker before combat. A 2-mana 2/1. Suggested for Ojer Pakpatiq.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "All-Seeing Arbiter": {
+   "group": "Card flow",
+   "text": "Craft (mythic), not in deck 120. 6-mana 5/4 flyer: draws 2 and discards 1 on entering and on attacking, and every discard — Katara's after her attack too — gives an opposing creature −X/−0 (X = distinct mana values in your graveyard). Flash with Teferi. An alternative for the Hullbreaker slot.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Jin-Gitaxias, Progress Tyrant": {
+   "group": "Threats",
+   "text": "Owned, not in deck 120. 7 mana: copies your first instant, sorcery or artifact spell each turn (a counterspell twice on their turn) and counters the opponent's first one. Medallion, Thryx and Jhoira's take {3} off. An alternative for the Hullbreaker slot.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Nezahal, Primal Tide": {
+   "group": "Draw payoffs",
+   "text": "Craft (rare), not in deck 120. 7-mana 7/7, uncounterable, no maximum hand size; draws whenever an opponent casts a noncreature spell (on their turn — second-draw payoffs), and discarding three cards blinks it away from removal.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Delightful Discovery": {
+   "group": "Card flow",
+   "text": "Craft (uncommon), not in deck 120. Instant: scry 2 (Planetarium), draw two; {1} less per spell the opponents cast this turn, so cheap at their end step after they have cast.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Super Intelligence": {
+   "group": "Card flow",
+   "text": "Owned, not in deck 120. A {U} Aura: the enchanted creature's controller draws an extra card each upkeep — your second draw on your own turn, every turn. Lost if the creature dies.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Jill, Shiva's Dominant // Shiva, Warden of Ice": {
+   "group": "Interaction",
+   "text": "Craft (rare), not in deck 120. A 3-mana 2/2 that bounces another nonland permanent — theirs, or your own Floodpits or Wan Shi Tong to reuse it; transforms into a Saga later at sorcery speed.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Jace, Unraveler of Secrets": {
+   "group": "Card flow",
+   "text": "Craft (mythic), not in deck 120. 5-mana planeswalker: +1 scry 1 and draw (Planetarium), −2 bounces a creature. Cast on your own turn unless Leyline or Trickster is out.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Mind's Dilation": {
+   "group": "Engine",
+   "text": "Craft (mythic), not in deck 120. Their first spell each turn exiles their top card, which you may cast free — on their turn, so experience. 7 mana.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "The Caretaker": {
+   "group": "Threats",
+   "text": "Owned, not in deck 120. Casts a free card from their library at end step only if you chose modes that turn; the deck has few modal spells (Cryptic Command, Three Steps Ahead).",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Thoughtsteal Sprites": {
+   "group": "Card flow",
+   "text": "Craft (rare), not in deck 120. Once a turn, an opponent-turn cast drafts a card, then discards one — filtering, not card advantage.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Icewrought Sentry": {
+   "group": "Threats",
+   "text": "Craft (uncommon), not in deck 120. Taps a creature when it attacks; a combat card in a deck that wins by drawing.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Charix, the Raging Isle": {
+   "group": "Threats",
+   "text": "Craft (rare), not in deck 120. A 0/17 wall that taxes spells targeting it; no flash, and its pump trades toughness for power.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Rikku, Resourceful Guardian": {
+   "group": "Threats",
+   "text": "Craft (rare), not in deck 120. Unblockable for countered creatures and counter theft at sorcery speed; few hooks here.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Imoen, Trickster Friend": {
+   "group": "Threats",
+   "text": "Craft (rare), not in deck 120. A 2-drop that specializes into an instant/sorcery recast on combat damage — an own-turn recast, so no experience.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Fblthp, Impossibly Lost": {
+   "group": "Card flow",
+   "text": "Craft (uncommon), not in deck 120. Draws two when you deal combat damage on your turn; combat-gated.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Ponder": {
+   "group": "Card flow",
+   "text": "Owned, not in deck 120. A sorcery cantrip — cast on your own turn, so no experience.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Preordain": {
+   "group": "Card flow",
+   "text": "Craft (common), not in deck 120. Scry 2 (Planetarium) and draw, but a sorcery — no experience.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Slither Blade": {
+   "group": "Threats",
+   "text": "Craft (common), not in deck 120. A 1/2 unblockable with nothing else.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Preponderant Pearl": {
+   "group": "Card flow",
+   "text": "Owned, not in deck 120. A Merfolk payoff; the deck is not Merfolk.",
+   "graded_at": {
+    "120": "2d53e460c52d"
+   }
+  },
+  "Dark Depths": {
+   "group": "Lands",
+   "text": "Craft, not in deck 120 (The Boy in the Iceberg). Needs its ice counters removed; the deck's proliferate adds them, and nothing removes them cheaply.",
+   "graded_at": {
+    "120": "2d53e460c52d"
    }
   }
  },
@@ -4545,7 +4821,7 @@
   "Mystic Confluence": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "2d53e460c52d"
    }
   },
   "Disallow": {
@@ -4738,6 +5014,144 @@
    "S": {
     "m": "◇",
     "graded_at": "f5c3885a5437"
+   }
+  },
+  "Wavebreak Hippocamp": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Unwelcome Sprite": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Stinging Lionfish": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "All-Seeing Arbiter": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Jin-Gitaxias, Progress Tyrant": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Nezahal, Primal Tide": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Delightful Discovery": {
+   "S": {
+    "m": "★",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Super Intelligence": {
+   "S": {
+    "m": "★",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Jill, Shiva's Dominant // Shiva, Warden of Ice": {
+   "S": {
+    "m": "★",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Jace, Unraveler of Secrets": {
+   "S": {
+    "m": "★",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Mind's Dilation": {
+   "S": {
+    "m": "★",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "The Caretaker": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Thoughtsteal Sprites": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Icewrought Sentry": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Charix, the Raging Isle": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Rikku, Resourceful Guardian": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Imoen, Trickster Friend": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Fblthp, Impossibly Lost": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Ponder": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Preordain": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Slither Blade": {
+   "S": {
+    "m": "✗",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Preponderant Pearl": {
+   "S": {
+    "m": "✗",
+    "graded_at": "2d53e460c52d"
+   }
+  },
+  "Dark Depths": {
+   "S": {
+    "m": "✗",
+    "graded_at": "2d53e460c52d"
    }
   }
  }
