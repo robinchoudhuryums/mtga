@@ -689,3 +689,15 @@ Matoya; Triskaidekaphile → Laboratory Maniac; Tempest Trapper → Eye of Vecna
 Eluge → The Water Crystal; Wizard Class → Psychic Corrosion; optional Rewind → Drowned Secrets. Measured
 (first seven): legal, floor A, interaction 17, card advantage 17 (Spock and Matoya not counted), board
 power 97, avg MV 3.61; with Drowned Secrets interaction 16.
+Owner marks (2026-12-17; feedback, not applied). Accepted: Ojer → Spock, Wizard Class → Psychic
+Corrosion. Added without cuts: Matoya, The Water Crystal, Super Intelligence, Cavalier of Gales, Teferi
+Master of Time, Lulu, Tezzeret's Gambit, Futurist Spellthief, Ichormoon Gauntlet, Scrawling Crawler (plus
+older Fblthp, Glamdring, Immortus, Mystic Confluence, Ultimecia, Archmage's Newt, Excogitator, Mocking
+Sprite). New cuts: Floodpits Drowner, Saruman's Trickery, Teferi Mage of Zhalfir (again). Laboratory
+Maniac / Triskaidekaphile and Malcolm / Omen dismissed; Omen, Drowned Secrets, Experimental Augury,
+Delightful Discovery, Jace Wielder benched. Replied to the Mindsplice and Rikku notes. Reconciled package
+measured (Ojer → Spock, Wizard Class → Psychic Corrosion, Saruman's → Teferi MoT, Floodpits → Lulu,
+Emrakul's Messenger → Matoya, Eluge → Water Crystal, Triskaidekaphile → Super Intelligence, Malcolm →
+Cavalier): legal, floor A, interaction 15, card advantage 19, protection 4, board power 102, avg MV 3.67.
+Flagged: Spock without a draw-from-empty-library win (Fblthp is combat-gated); Teferi MoZ is the only
+blanket creature flash (27 creatures lack flash).
