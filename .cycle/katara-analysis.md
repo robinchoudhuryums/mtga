@@ -730,3 +730,9 @@ Scrawling Crawler; skip Tezzeret's Gambit, Fblthp (with Lab Maniac in), Glamdrin
 Newt, Excogitator, Mocking Sprite. Package measured (Triskaidekaphile → Lab Maniac, Mind's Dilation →
 Super Intelligence, Aetherize → Confluence, Eluge → Kid Loki, Lulu → Ichormoon Gauntlet): interaction 15,
 card advantage 20, protection 5, avg MV 3.59; + Talrand → Futurist Spellthief avg MV 3.58.
+Revised package (2026-12-17; Kid Loki dropped). 1 Triskaidekaphile → Laboratory Maniac; 2 Mind's Dilation →
+Super Intelligence; 3 Aetherize → Mystic Confluence; 4 Lulu → Ichormoon Gauntlet; 5 Eluge → Immortus (alts
+Jhoira's Familiar, Talrand); 6 Mischievous Mystic → Scrawling Crawler (alts Homunculus Horde, Jhoira's
+Familiar); 7 Jhoira's Familiar → Fblthp (alts Lyra, Talrand); optional 8 Talrand → Futurist Spellthief.
+Measured 1–7: legal, floor A, interaction 15, card advantage 20 → 23, protection 4, board power 102, avg MV
+3.70 → 3.62; with 8, 3.61.
