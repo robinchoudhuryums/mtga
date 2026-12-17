@@ -599,3 +599,13 @@ creatures stay tapped through your turn). Cut candidates asked for: Archmage's N
 Messenger, Triskaidekaphile, Torrential Gearhulk; Mystic Confluence — Ojer Pakpatiq, Rewind,
 Hullbreaker Horror; Ultimecia — Eluge, Tolarian Terror, Hullbreaker Horror. First picks measured
 together: interaction 17, card advantage 17, avg MV 3.64, floor A.
+Owner screenshot batch (2026-12-17), graded against deck 120. ★★★ Wavebreak Hippocamp (craft rare; draw on
+your first spell each opponent turn — two with Ageless Insight). ★★ Unwelcome Sprite (owned; surveil 2 per
+opponent-turn spell, triggers Planetarium), Stinging Lionfish (craft uncommon; tap/untap a nonland
+permanent on that first spell — untap a land or tap an attacker), All-Seeing Arbiter (craft mythic; loot 2
+on enter/attack, every discard incl. Katara's shrinks a creature), Jin-Gitaxias, Progress Tyrant (owned;
+copies your first instant each turn, counters theirs), Nezahal (craft rare; draws on their noncreature
+spells), Nightclub Bouncer, Merfolk Trickster (owned). ★ Faerie Mastermind, Delightful Discovery, Super
+Intelligence (owned), Jill, Jace Unraveler, Mind's Dilation, The Caretaker (owned; few modal spells).
+◇ Thoughtsteal Sprites, Icewrought Sentry, Charix, Rikku, Imoen, Fblthp, Ponder, Preordain. ✗ Slither
+Blade, Preponderant Pearl (Merfolk), Dark Depths reskin (proliferate adds ice counters).
