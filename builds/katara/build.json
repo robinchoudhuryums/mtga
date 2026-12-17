@@ -1328,6 +1328,151 @@
    "name": "The Water Crystal",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Mr. Spock, Science Officer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arcanis the Omnipotent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Matoya, Archon Elder",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Omen of the Sea",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Eye of Vecna",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Spellgyre",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dismiss",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Experimental Augury",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Serum Snare",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Commit // Memory",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Isolation at Orthanc",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cavalier of Gales",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jace, the Mind Sculptor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kumena's Awakening",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Quicksilver Servitor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Tezzeret's Gambit",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lulu, Stern Guardian",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Echo of Eons",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ichormoon Gauntlet",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Exhibition Tidecaller",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Drowned Secrets",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bruvac the Grandiloquent",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jace, Wielder of Mysteries",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jace, Memory Adept",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Maddening Cacophony",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Thought Scour",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Master's Councillors",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Ruin Crab",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Traumatize",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2537,9 +2682,9 @@
   },
   "Laboratory Maniac": {
    "group": "Threats",
-   "text": "Owned spice. A deck that draws this much can run out of library; this turns that into a win.",
+   "text": "Owned, not in deck 120. Drawing from an empty library wins instead — any draw, on either turn. With Spock and Ageless Insight the deck empties its own library fast, so this is both the insurance and a real win. Better than Fblthp as the win piece (works on any draw, stays on the battlefield). Suggested for Triskaidekaphile's alternate-win slot.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "1a0e8aa28be9"
    }
   },
   "Teferi's Ageless Insight": {
@@ -2593,7 +2738,7 @@
   },
   "Psychic Corrosion": {
    "group": "Threats",
-   "text": "Craft (uncommon). Each card you draw mills two — four with Krang — and Ageless Insight doubles the draws, so one Katara attack can mill 30+. A real second win condition in this deck; a clock, not an answer. With The Water Crystal each mill is +4.",
+   "text": "Craft (uncommon). Each card you draw mills each opponent two, four with Krang; Spock and Ageless multiply the draws. With The Water Crystal each trigger mills six. The mill package's main engine against the opponent.",
    "graded_at": {
     "120": "1a0e8aa28be9"
    }
@@ -3111,9 +3256,9 @@
   },
   "Fblthp, Impossibly Lost": {
    "group": "Card flow",
-   "text": "Craft (uncommon), not in deck 120. Draws two when you deal combat damage on your turn; combat-gated.",
+   "text": "Craft (uncommon), not in deck 120. Only triggers when an opponent takes combat damage on your turn: draw two (eight with Spock and Ageless), win if your library is then empty, and Fblthp shuffles itself into your library (Wan Shi Tong Spirits, one card back). A one-shot, combat-gated second win piece; Laboratory Maniac is the reliable one.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "1a0e8aa28be9"
    }
   },
   "Ponder": {
@@ -3153,7 +3298,210 @@
   },
   "The Water Crystal": {
    "group": "Engine",
-   "text": "Craft (rare), not in deck 120. Alone, a slower second Sapphire Medallion. With a mill engine (Psychic Corrosion or a Tutelage) every mill trigger is +4 — each card drawn mills 6, or 12 with Krang — so it is a package piece, not a standalone add.",
+   "text": "Craft (rare). A second Sapphire Medallion (blue spells {1} less) that adds four to every mill against an opponent — Psychic Corrosion and Drowned Secrets each become 6 per trigger. Good once the mill package is in.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Mr. Spock, Science Officer": {
+   "group": "Draw payoffs",
+   "text": "Owned, not in deck 120. Every draw becomes two, the draw step included; with Ageless Insight each extra draw becomes four, and every card triggers the per-draw payoffs (Krang doubles those). The biggest card-flow upgrade available. Risk: a Katara attack can now draw twenty, so the library runs out — Laboratory Maniac turns that into a win. Suggested for Ojer Pakpatiq.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Arcanis the Omnipotent": {
+   "group": "Card flow",
+   "text": "Owned, not in deck 120. 6 mana: tap to draw three (six with Ageless, twelve with Spock too); {2}{U}{U} returns it to hand to dodge removal. Minamo untaps it for a second activation. Teferi gives it flash.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Matoya, Archon Elder": {
+   "group": "Card flow",
+   "text": "Owned, not in deck 120. Draws whenever you scry or surveil — Planetarium (its scry, then a free cast), Serum Sovereign, Omen of the Sea, Unwelcome Sprite — two cards with Ageless. Legendary, 3 mana. Suggested for Emrakul's Messenger.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Omen of the Sea": {
+   "group": "Card flow",
+   "text": "Craft (common), not in deck 120. A 2-mana flash enchantment: scry 2 and draw (two with Ageless), then {2}{U}, sacrifice: scry 2 again — two Planetarium triggers and two Matoya draws. Suggested for Triskaidekaphile.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Eye of Vecna": {
+   "group": "Card flow",
+   "text": "Craft (rare), not in deck 120. Pay {2} each upkeep: draw (two with Ageless) and lose 2 life. An upkeep draw before combat turns on Proft's counters and Lyra's Angel on your own turn. Legendary artifact (Jhoira's discount). Suggested for Tempest Trapper.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Spellgyre": {
+   "group": "Interaction",
+   "text": "Craft (uncommon). 4-mana instant: counter a spell, or surveil 2 (Planetarium, Matoya) and draw two (four with Ageless). Never dead. An upgrade on Rewind.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Dismiss": {
+   "group": "Interaction",
+   "text": "Craft (uncommon). 4-mana counter that draws a card (two with Ageless). A Rewind alternative.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Experimental Augury": {
+   "group": "Card flow",
+   "text": "Craft (common). 2-mana instant: look at three, keep one, then proliferate — experience, Pensive Professor, Nadir/Skulker counters, loyalty, stun counters. A cheap opponent-turn cast.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Serum Snare": {
+   "group": "Interaction",
+   "text": "Craft (uncommon). 2-mana instant bounce of a nonland permanent; if it cost 3 or less, proliferate too. Cheap tempo that feeds the counters.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Commit // Memory": {
+   "group": "Interaction",
+   "text": "Craft (rare). Commit is a 4-mana instant that puts a spell or nonland permanent into its owner's library second from the top — two Spirits with Wan Shi Tong, All-Knowing. Memory (aftermath) is a symmetric wheel; seven new cards are fourteen with Ageless.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Isolation at Orthanc": {
+   "group": "Interaction",
+   "text": "Craft (common). 4-mana instant: a creature goes into its owner's library second from the top (Wan Shi Tong Spirits). Commit // Memory does more.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Cavalier of Gales": {
+   "group": "Card flow",
+   "text": "Craft (mythic). 5-mana 5/4 flyer: draw three (six with Ageless), put two back on top (Wan Shi Tong Spirits, and slows self-decking); dies into a scry 2. Flash with Teferi.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Jace, the Mind Sculptor": {
+   "group": "Card flow",
+   "text": "Craft (mythic). 0: draw three (six with Ageless), put two back — Wan Shi Tong Spirits each time; −1 bounces a creature; +2 fateseals. Cast on your own turn unless Leyline/Trickster.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Kumena's Awakening": {
+   "group": "Card flow",
+   "text": "Craft (rare). Each upkeep every player draws — only you once you control ten permanents (easy here). An upkeep draw that Ageless doubles.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Quicksilver Servitor": {
+   "group": "Engine",
+   "text": "Craft (rare). Ward 2; whenever you cast a spell from among cards put into your hand this turn, proliferate. After a Katara attack most casts qualify.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Tezzeret's Gambit": {
+   "group": "Card flow",
+   "text": "Craft (rare). Draw two (four with Ageless) and proliferate; a sorcery, so own turn only.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Lulu, Stern Guardian": {
+   "group": "Interaction",
+   "text": "Craft (rare). Stuns a creature attacking you each time they attack (proliferate keeps it stunned); {3}{U}: proliferate as a mana sink.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Echo of Eons": {
+   "group": "Card flow",
+   "text": "Craft (rare). Symmetric wheel (flashback {2}{U}); your seven become fourteen with Ageless, but it refills the opponent too. Spice.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Ichormoon Gauntlet": {
+   "group": "Engine",
+   "text": "Owned. Your planeswalkers (The Theorist, Teferi, Temporal Pilgrim) gain 0: proliferate and −12: extra turn; each noncreature spell adds a counter of a kind already on a permanent. Spice.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Exhibition Tidecaller": {
+   "group": "Threats",
+   "text": "Owned, not in deck 120. {U}: every instant or sorcery makes TARGET PLAYER mill three (ten if five or more mana was spent) — mill the opponent out, or yourself toward a Laboratory Maniac win. Flash with Teferi. The cheapest flexible mill piece.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Drowned Secrets": {
+   "group": "Threats",
+   "text": "Craft (rare). 2-mana enchantment: every blue spell (nearly all) makes target player mill two — six with The Water Crystal against an opponent, or toward your own empty library for Laboratory Maniac. The mill package's engine.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Bruvac the Grandiloquent": {
+   "group": "Threats",
+   "text": "Craft (mythic). Opponents mill twice as much. Only with a mill package (Psychic Corrosion, Drowned Secrets, Water Crystal).",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Jace, Wielder of Mysteries": {
+   "group": "Threats",
+   "text": "Craft (rare). Laboratory Maniac's win on a planeswalker, plus +1: target player mills two and you draw (two with Ageless). 4 mana, legendary. A second self-mill win piece.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Jace, Memory Adept": {
+   "group": "Threats",
+   "text": "Craft (mythic). +1 draw and mill one; 0: target player mills ten. A mill finisher either way; sorcery-speed.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Maddening Cacophony": {
+   "group": "Threats",
+   "text": "Craft (rare). Sorcery: opponents mill eight, or half their library kicked. A one-shot finisher for the mill plan.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Thought Scour": {
+   "group": "Card flow",
+   "text": "Craft (common). {U} instant: target player mills two, you draw (two with Ageless). Cheap opponent-turn cast that serves either mill direction.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Master's Councillors": {
+   "group": "Threats",
+   "text": "Craft (uncommon). Your second draw each turn makes target player mill three — twice with Krang, on both turns.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Ruin Crab": {
+   "group": "Threats",
+   "text": "Craft (uncommon). Each land drop mills opponents three; only one land a turn here.",
+   "graded_at": {
+    "120": "1a0e8aa28be9"
+   }
+  },
+  "Traumatize": {
+   "group": "Threats",
+   "text": "Craft (mythic). Target player mills half their library; sorcery, 5 mana.",
    "graded_at": {
     "120": "1a0e8aa28be9"
    }
@@ -4862,8 +5210,8 @@
   },
   "Laboratory Maniac": {
    "S": {
-    "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Teferi's Ageless Insight": {
@@ -4910,7 +5258,7 @@
   },
   "Psychic Corrosion": {
    "S": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "1a0e8aa28be9"
    }
   },
@@ -5354,8 +5702,8 @@
   },
   "Fblthp, Impossibly Lost": {
    "S": {
-    "m": "◇",
-    "graded_at": "2d53e460c52d"
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
    }
   },
   "Ponder": {
@@ -5389,6 +5737,180 @@
    }
   },
   "The Water Crystal": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Mr. Spock, Science Officer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Arcanis the Omnipotent": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Matoya, Archon Elder": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Omen of the Sea": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Eye of Vecna": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Spellgyre": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Dismiss": {
+   "S": {
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Experimental Augury": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Serum Snare": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Commit // Memory": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Isolation at Orthanc": {
+   "S": {
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Cavalier of Gales": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Jace, the Mind Sculptor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Kumena's Awakening": {
+   "S": {
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Quicksilver Servitor": {
+   "S": {
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Tezzeret's Gambit": {
+   "S": {
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Lulu, Stern Guardian": {
+   "S": {
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Echo of Eons": {
+   "S": {
+    "m": "◇",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Ichormoon Gauntlet": {
+   "S": {
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Exhibition Tidecaller": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Drowned Secrets": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Bruvac the Grandiloquent": {
+   "S": {
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Jace, Wielder of Mysteries": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Jace, Memory Adept": {
+   "S": {
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Maddening Cacophony": {
+   "S": {
+    "m": "◇",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Thought Scour": {
+   "S": {
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Master's Councillors": {
+   "S": {
+    "m": "★",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Ruin Crab": {
+   "S": {
+    "m": "◇",
+    "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Traumatize": {
    "S": {
     "m": "◇",
     "graded_at": "1a0e8aa28be9"

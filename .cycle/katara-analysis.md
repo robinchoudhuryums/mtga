@@ -679,3 +679,13 @@ Emrakul's Messenger, Triskaidekaphile, Tempest Trapper out: legal, floor A, inte
 Commit // Memory and Isolation at Orthanc (library tucks for Wan Shi Tong), Cavalier of Gales, Jace the
 Mind Sculptor, Kumena's Awakening, Lulu, Quicksilver Servitor, Tezzeret's Gambit. Spice: Laboratory
 Maniac, Psychic Corrosion + The Water Crystal, Echo of Eons, Ichormoon Gauntlet (owned).
+Board (2026-12-17): 29 new finds added with grades (Spock, Arcanis, Matoya, Omen of the Sea, Eye of Vecna,
+counters-that-draw, proliferate instants, library tucks, Jace TMS, Cavalier, and a mill/alt-win set:
+Exhibition Tidecaller (owned), Drowned Secrets, Bruvac, Jace Wielder of Mysteries, Jace Memory Adept,
+Maddening Cacophony, Thought Scour, Master's Councillors, Ruin Crab, Traumatize). Laboratory Maniac
+graded over Fblthp, Impossibly Lost as the win piece (any draw, either turn, stays in play; Fblthp is
+combat-gated and shuffles itself away). Suggested on the board: Ojer → Spock; Emrakul's Messenger →
+Matoya; Triskaidekaphile → Laboratory Maniac; Tempest Trapper → Eye of Vecna; Malcolm → Omen of the Sea;
+Eluge → The Water Crystal; Wizard Class → Psychic Corrosion; optional Rewind → Drowned Secrets. Measured
+(first seven): legal, floor A, interaction 17, card advantage 17 (Spock and Matoya not counted), board
+power 97, avg MV 3.61; with Drowned Secrets interaction 16.

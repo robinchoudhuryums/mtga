@@ -148,6 +148,7 @@
    "y": "2026"
   }
  ],
+ "Arcanis the Omnipotent": [],
  "Archmage of Runes": [],
  "Archmage's Newt": [],
  "Astrologian's Planisphere": [],
@@ -241,7 +242,34 @@
   }
  ],
  "Brineborn Cutthroat": [],
+ "Bruvac the Grandiloquent": [
+  {
+   "a": "Ekaterina Burmak",
+   "art": "https://cards.scryfall.io/art_crop/front/5/b/5b43bdc7-e49e-4848-9101-6cad2ecab4dc.jpg?1783930509",
+   "cn": "10",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/b/5b43bdc7-e49e-4848-9101-6cad2ecab4dc.jpg?1783930509",
+   "r": "M",
+   "set": "JMP",
+   "sn": "Jumpstart",
+   "y": "2020"
+  },
+  {
+   "a": "Oliver Barrett",
+   "art": "https://cards.scryfall.io/art_crop/front/4/2/426bd73c-67d2-4f9a-8fd9-214ccacb1d7d.jpg?1793187341",
+   "cn": "8",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/4/2/426bd73c-67d2-4f9a-8fd9-214ccacb1d7d.jpg?1793187341",
+   "r": "M",
+   "set": "SDS",
+   "sn": "Stardates",
+   "y": "2026"
+  }
+ ],
  "Case of the Ransacked Lab": [],
+ "Cavalier of Gales": [],
  "Chakra Meditation": [],
  "Charix, the Raging Isle": [],
  "Chasm Skulker": [
@@ -271,6 +299,7 @@
  "Choice of Fortunes": [],
  "Clinquant Skymage": [],
  "Commandeer": [],
+ "Commit // Memory": [],
  "Complete the Circuit": [],
  "Confirm Suspicions": [],
  "Countersculpt": [],
@@ -488,6 +517,7 @@
  "Desculpting Blast": [],
  "Disallow": [],
  "Discover the Formula": [],
+ "Dismiss": [],
  "Divergent Equation": [],
  "Docent of Perfection // Final Iteration": [],
  "Dragon Turtle": [
@@ -518,7 +548,9 @@
  ],
  "Dream Eater": [],
  "Dress Down": [],
+ "Drowned Secrets": [],
  "Eaten by Piranhas": [],
+ "Echo of Eons": [],
  "Echocasting Symposium": [],
  "Eddymurk Crab": [],
  "Eluge, the Shoreless Sea": [],
@@ -566,6 +598,9 @@
   }
  ],
  "Excogitator Sphinx": [],
+ "Exhibition Tidecaller": [],
+ "Experimental Augury": [],
+ "Eye of Vecna": [],
  "Fae Flight": [],
  "Faerie Mastermind": [],
  "Faerie Vandal": [
@@ -667,6 +702,7 @@
  "Hullbreaker Horror": [],
  "Hydroelectric Specimen // Hydroelectric Laboratory": [],
  "Icewrought Sentry": [],
+ "Ichormoon Gauntlet": [],
  "Immortus, Master of Eternity": [],
  "Imoen, Trickster Friend": [],
  "Inexorable Tide": [
@@ -747,7 +783,9 @@
    "y": "2025"
   }
  ],
+ "Isolation at Orthanc": [],
  "It'll Quench Ya!": [],
+ "Jace, Memory Adept": [],
  "Jace, Unraveler of Secrets": [
   {
    "a": "Kieran Yanner",
@@ -770,6 +808,56 @@
    "set": "SIR",
    "sn": "Shadows over Innistrad Remastered",
    "y": "2023"
+  }
+ ],
+ "Jace, Wielder of Mysteries": [
+  {
+   "a": "Anna Steinbauer",
+   "art": "https://cards.scryfall.io/art_crop/front/6/a/6adb7d73-4482-4930-8497-cffd169b57e2.jpg?1783933463",
+   "cn": "54",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/a/6adb7d73-4482-4930-8497-cffd169b57e2.jpg?1783933463",
+   "r": "R",
+   "set": "WAR",
+   "sn": "War of the Spark",
+   "y": "2019"
+  },
+  {
+   "a": "Takayama Toshiaki",
+   "art": "https://cards.scryfall.io/art_crop/front/d/5/d50eb8cf-dc8d-4c7e-bff7-db9254ff8a90.jpg?1783933461",
+   "cn": "54★",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/5/d50eb8cf-dc8d-4c7e-bff7-db9254ff8a90.jpg?1783933461",
+   "r": "R",
+   "set": "WAR",
+   "sn": "War of the Spark",
+   "y": "2019"
+  }
+ ],
+ "Jace, the Mind Sculptor": [
+  {
+   "a": "Jason Chan",
+   "art": "https://cards.scryfall.io/art_crop/front/0/e/0e606072-a3aa-4300-ba90-ec92a721fa76.jpg?1792506267",
+   "cn": "31",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/e/0e606072-a3aa-4300-ba90-ec92a721fa76.jpg?1792506267",
+   "r": "M",
+   "set": "WWK",
+   "sn": "Worldwake",
+   "y": "2010"
+  },
+  {
+   "a": "Justin Gerard",
+   "art": "https://cards.scryfall.io/art_crop/front/c/b/cbe639bb-5797-4bec-b55b-aed296337e92.jpg?1783910714",
+   "cn": "75",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/b/cbe639bb-5797-4bec-b55b-aed296337e92.jpg?1783910714",
+   "r": "M",
+   "set": "BLC",
+   "sn": "Bloomburrow Commander",
+   "y": "2024"
   }
  ],
  "Jhoira's Familiar": [],
@@ -853,6 +941,7 @@
  "Kitnap": [],
  "Kitsa, Otterball Elite": [],
  "Krang, the All-Powerful": [],
+ "Kumena's Awakening": [],
  "Laboratory Maniac": [],
  "Lazotep Plating": [],
  "Leyline of Anticipation": [
@@ -909,7 +998,9 @@
   }
  ],
  "Lost in the Maze": [],
+ "Lulu, Stern Guardian": [],
  "Lyra, Tolarian Archangel": [],
+ "Maddening Cacophony": [],
  "Magnifying Glass": [
   {
    "a": "Dan Murayama Scott",
@@ -937,6 +1028,8 @@
  "Malcolm, Alluring Scoundrel": [],
  "Mana Sculpt": [],
  "Master of Waves": [],
+ "Master's Councillors": [],
+ "Matoya, Archon Elder": [],
  "Memory Deluge": [],
  "Merfolk Trickster": [],
  "Mesmerizing Dose": [],
@@ -1013,6 +1106,7 @@
   }
  ],
  "Mocking Sprite": [],
+ "Mr. Spock, Science Officer": [],
  "Ms. Marvel, Kamala Khan": [],
  "Mu Yanling, Wind Rider": [],
  "Mystic Confluence": [
@@ -1074,6 +1168,7 @@
  "Noggle the Mind": [],
  "Octopus Form": [],
  "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": [],
+ "Omen of the Sea": [],
  "Ominous Seas": [],
  "Omnispell Adept": [],
  "Oneirophage": [],
@@ -1214,6 +1309,7 @@
   }
  ],
  "Pteramander": [],
+ "Quicksilver Servitor": [],
  "Rapid Hybridization": [],
  "Ravenhill Flock": [],
  "Reed Richards, Smartest Man": [],
@@ -1264,6 +1360,32 @@
  ],
  "Rikku, Resourceful Guardian": [],
  "Robe of the Archmagi": [],
+ "Ruin Crab": [
+  {
+   "a": "Simon Dominic",
+   "art": "https://cards.scryfall.io/art_crop/front/7/3/738ce273-c938-42d2-83b2-c4f5f4000b0b.jpg?1783929390",
+   "cn": "75",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/3/738ce273-c938-42d2-83b2-c4f5f4000b0b.jpg?1783929390",
+   "r": "U",
+   "set": "ZNR",
+   "sn": "Zendikar Rising",
+   "y": "2020"
+  },
+  {
+   "a": "Matteo Bassini",
+   "art": "https://cards.scryfall.io/art_crop/front/e/f/efc72e9f-2cda-47b9-84fd-4eed88312404.jpg?1783929290",
+   "cn": "295",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/f/efc72e9f-2cda-47b9-84fd-4eed88312404.jpg?1783929290",
+   "r": "U",
+   "set": "ZNR",
+   "sn": "Zendikar Rising",
+   "y": "2020"
+  }
+ ],
  "Ruric Thar, Biomagus": [],
  "Saiba Syphoner": [],
  "Samut, Tyrant of Naktamun": [],
@@ -1276,6 +1398,7 @@
  "Secret of Bloodbending": [],
  "Sentinel of the Pearl Trident": [],
  "Serpent of the Pass": [],
+ "Serum Snare": [],
  "Serum Sovereign": [],
  "Shark Typhoon": [],
  "Silver Surfer, Cosmic Voyager": [],
@@ -1332,6 +1455,7 @@
  ],
  "Spectral Adversary": [],
  "Spectral Sailor": [],
+ "Spellgyre": [],
  "Sphinx of Forgotten Lore": [],
  "Sphinx's Tutelage": [
   {
@@ -1502,6 +1626,35 @@
  ],
  "Tekuthal, Inquiry Dominus": [],
  "Tempest Trapper": [],
+ "Tezzeret's Gambit": [
+  {
+   "a": "Jason Felix",
+   "art": "https://cards.scryfall.io/art_crop/front/0/5/05e5dbfd-84cf-4fe1-850f-3d2965ed3120.jpg?1783927437",
+   "cn": "21",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/5/05e5dbfd-84cf-4fe1-850f-3d2965ed3120.jpg?1783927437",
+   "r": "R",
+   "set": "STA",
+   "sn": "Strixhaven Mystical Archive",
+   "y": "2021"
+  },
+  {
+   "a": "Tomohito",
+   "art": "https://cards.scryfall.io/art_crop/front/6/d/6de53b7d-f2de-47aa-b5d4-9427c12484b0.jpg?1783927412",
+   "cn": "84",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/d/6de53b7d-f2de-47aa-b5d4-9427c12484b0.jpg?1783927412",
+   "r": "R",
+   "set": "STA",
+   "sn": "Strixhaven Mystical Archive",
+   "y": "2021"
+  }
+ ],
  "Thassa's Oracle": [],
  "The Black Arrow": [],
  "The Blue Spirit": [],
@@ -1540,6 +1693,7 @@
   }
  ],
  "Thopter Fabricator": [],
+ "Thought Scour": [],
  "Thoughtsteal Sprites": [],
  "Thranduil's Decree": [],
  "Three Steps Ahead": [
@@ -1618,6 +1772,33 @@
    "r": "R",
    "set": "FIC",
    "sn": "Final Fantasy Commander",
+   "y": "2025"
+  }
+ ],
+ "Traumatize": [
+  {
+   "a": "Greg Staples",
+   "art": "https://cards.scryfall.io/art_crop/front/c/4/c409ccd0-eb22-4dfb-aa00-921d06e033e2.jpg?1783905429",
+   "cn": "15",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/4/c409ccd0-eb22-4dfb-aa00-921d06e033e2.jpg?1783905429",
+   "r": "R",
+   "set": "OMB",
+   "sn": "Through the Omenpaths Bonus Sheet",
+   "y": "2025"
+  },
+  {
+   "a": "John Romita Sr. & Gil Kane",
+   "art": "https://cards.scryfall.io/art_crop/front/d/7/d7706745-60fd-4fdb-9083-931b05a3e2b1.jpg?1783905388",
+   "cn": "15",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/d/7/d7706745-60fd-4fdb-9083-931b05a3e2b1.jpg?1783905388",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
    "y": "2025"
   }
  ],
