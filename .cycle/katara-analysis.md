@@ -711,3 +711,9 @@ Triskaidekaphile, Eluge, Talrand. First picks together (Trapper, Aetherize, Tris
 Crawler (owned), Faerie Mastermind, Mind's Eye; enablers Dictate of Kruphix (flash), Howling Mine,
 Kumena's Awakening, Folio of Fancies, Sphinx of Enlightenment; spice finisher Forced Fruition.
 Board (2026-12-17): opponent-draw cards added — Dictate of Kruphix ★★, Scrawling Crawler ★★ (re-graded), Faerie Mastermind ★, Mind's Eye ★, Howling Mine ★, Folio of Fancies ★, Sphinx of Enlightenment ★, Forced Fruition ◇.
+Updated package (proposed 2026-12-17). Core: Triskaidekaphile → Laboratory Maniac; Tempest Trapper → The
+Water Crystal; Mind's Dilation → Super Intelligence; Rewind → Spellgyre; Aetherize → Mystic Confluence;
+Eluge → Kid Loki. Measured: legal, floor A, interaction 15, card advantage 19 → 20, protection 4 → 5,
+board power 103, avg MV 3.68 → 3.59. Optional opponent-draw pair: Talrand → Dictate of Kruphix,
+Mischievous Mystic → Scrawling Crawler (card advantage 22). Owned adds: Lab Maniac, Super Intelligence,
+Kid Loki, Scrawling Crawler; crafts: Water Crystal, Spellgyre, Mystic Confluence, Dictate.
