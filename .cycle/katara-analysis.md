@@ -717,3 +717,8 @@ Eluge → Kid Loki. Measured: legal, floor A, interaction 15, card advantage 19 
 board power 103, avg MV 3.68 → 3.59. Optional opponent-draw pair: Talrand → Dictate of Kruphix,
 Mischievous Mystic → Scrawling Crawler (card advantage 22). Owned adds: Lab Maniac, Super Intelligence,
 Kid Loki, Scrawling Crawler; crafts: Water Crystal, Spellgyre, Mystic Confluence, Dictate.
+Applied 2026-12-17: Tempest Trapper → The Water Crystal; Rewind → Spellgyre (quality guard: net
+improvement; interaction 15, card advantage 20). Board settled; Eye of Vecna and Drowned Secrets
+suggestions withdrawn; 14 reasons re-read. Alternates for the rest: Laboratory Maniac — Talrand, Jhoira's
+Familiar, Homunculus Horde; Super Intelligence — Lulu, Aetherize, Jhoira's Familiar; Mystic Confluence —
+Lulu, Tishana's Tidebinder, Disallow; Kid Loki — Mischievous Mystic, Homunculus Horde, Talrand.

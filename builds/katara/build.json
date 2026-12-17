@@ -1914,9 +1914,9 @@
   },
   "Saiba Syphoner": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Tempest Trapper (the owner's mark). Flash regrowth of an instant; Mystic Sanctuary and Jin-Gitaxias now carry the replay role.",
+   "text": "Cut from deck 120 on 2026-12-16. Flash regrowth of an instant; Mystic Sanctuary and Jin-Gitaxias carry the replay role.",
    "graded_at": {
-    "120": "90bc9dfc6c26"
+    "120": "e7d029d2be3e"
    }
   },
   "Sphinx of Forgotten Lore": {
@@ -2145,9 +2145,9 @@
   },
   "Tempest Trapper": {
    "group": "Engine",
-   "text": "In deck 120 (replaced Saiba Syphoner). Ramp: taps for two mana that casts instants and sorceries, from a 3-drop.",
+   "text": "Cut from deck 120 on 2026-12-17 for The Water Crystal. Taps for two mana that only casts instants and sorceries.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "e7d029d2be3e"
    }
   },
   "Mocking Sprite": {
@@ -2495,9 +2495,9 @@
   },
   "It'll Quench Ya!": {
    "group": "Interaction",
-   "text": "Cut from deck 120 on 2026-12-16 for Rewind. A soft counter they can pay {2} through.",
+   "text": "Cut from deck 120 on 2026-12-16. A soft counter they can pay {2} through.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "e7d029d2be3e"
    }
   },
   "Water Whip": {
@@ -2628,9 +2628,9 @@
   },
   "Arcane Signet": {
    "group": "Engine",
-   "text": "Owned, not in deck 120. The best 2-mana rock you own; the deck's mana help is Sapphire Medallion, Tempest Trapper and Stinging Lionfish's untap.",
+   "text": "Owned, not in deck 120. The best 2-mana rock you own; the deck's mana help is Sapphire Medallion, The Water Crystal and Stinging Lionfish's untap.",
    "graded_at": {
-    "120": "80aac881d71d"
+    "120": "e7d029d2be3e"
    }
   },
   "Tishana's Tidebinder": {
@@ -2768,9 +2768,9 @@
   },
   "Psychic Corrosion": {
    "group": "Threats",
-   "text": "In deck 120 (replaced Wizard Class, 2026-12-17), craft (uncommon). Each card you draw mills each opponent two, four with Krang; Spock and Ageless multiply the draws, so one Katara attack mills most of a library. With The Water Crystal each trigger mills six.",
+   "text": "In deck 120 (replaced Wizard Class, 2026-12-17), craft (uncommon). Each card you draw mills each opponent two, four with Krang — six per trigger with The Water Crystal (in). Spock and Ageless multiply the draws, so one Katara attack mills most of a library.",
    "graded_at": {
-    "120": "80aac881d71d"
+    "120": "e7d029d2be3e"
    }
   },
   "Psychosis Crawler": {
@@ -2915,9 +2915,9 @@
   },
   "Force of Negation": {
    "group": "Interaction",
-   "text": "Craft (rare), not taken: with Rewind and Disallow in, the deck has plenty of counters. A free counter on their turn if you exile a blue card.",
+   "text": "Craft (rare). A free counter on their turn if you exile a blue card from hand — with this many cards drawn, the exile is cheap. Counters noncreature spells only.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "e7d029d2be3e"
    }
   },
   "Rapid Hybridization": {
@@ -2929,16 +2929,16 @@
   },
   "Rewind": {
    "group": "Interaction",
-   "text": "In deck 120 (replaced It'll Quench Ya!), craft (uncommon). A hard counter that untaps four lands, so it costs nothing on balance and leaves the mana up for the next cast.",
+   "text": "Cut from deck 120 on 2026-12-17 for Spellgyre. A hard counter that untaps four lands.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "e7d029d2be3e"
    }
   },
   "Mystic Confluence": {
    "group": "Interaction",
-   "text": "Craft (mythic), not in deck 120. Instant, choose three: counter unless they pay {3}, bounce a creature, or draw — three draws become six with Ageless Insight. Best cuts: Aetherize, Rewind.",
+   "text": "Craft (mythic), not in deck 120. Instant, choose three: counter unless they pay {3}, bounce a creature, or draw — three draws become twelve with Spock and Ageless. Best cuts: Aetherize, Lulu.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "e7d029d2be3e"
    }
   },
   "Disallow": {
@@ -3328,9 +3328,9 @@
   },
   "The Water Crystal": {
    "group": "Engine",
-   "text": "Craft (rare), marked to add. A second Sapphire Medallion that adds four to every mill against an opponent — with Psychic Corrosion now in, each card drawn mills six (twelve with Krang). Cuts: Tempest Trapper, Eluge, Jhoira's Familiar.",
+   "text": "In deck 120 (replaced Tempest Trapper, 2026-12-17), craft (rare). A second Sapphire Medallion that adds four to every mill against an opponent: with Psychic Corrosion, each card drawn mills six (twelve with Krang).",
    "graded_at": {
-    "120": "80aac881d71d"
+    "120": "e7d029d2be3e"
    }
   },
   "Mr. Spock, Science Officer": {
@@ -3363,23 +3363,23 @@
   },
   "Eye of Vecna": {
    "group": "Card flow",
-   "text": "Craft (rare), not in deck 120. Pay {2} each upkeep: draw (two with Ageless) and lose 2 life. An upkeep draw before combat turns on Proft's counters and Lyra's Angel on your own turn. Legendary artifact (Jhoira's discount). Suggested for Tempest Trapper.",
+   "text": "Craft (rare), not in deck 120. Pay {2} each upkeep: draw (four with Spock and Ageless) and lose 2 life. Super Intelligence does the same for {U} without the life.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "e7d029d2be3e"
    }
   },
   "Spellgyre": {
    "group": "Interaction",
-   "text": "Craft (uncommon). 4-mana instant: counter a spell, or surveil 2 (Planetarium, Matoya) and draw two (eight with Spock and Ageless). Never dead; an upgrade on Rewind.",
+   "text": "In deck 120 (replaced Rewind, 2026-12-17), craft (uncommon). 4-mana instant: counter a spell, or surveil 2 (Planetarium, Matoya) and draw two (eight with Spock and Ageless). Never dead.",
    "graded_at": {
-    "120": "80aac881d71d"
+    "120": "e7d029d2be3e"
    }
   },
   "Dismiss": {
    "group": "Interaction",
-   "text": "Craft (uncommon). 4-mana counter that draws a card (two with Ageless). A Rewind alternative.",
+   "text": "Craft (uncommon). 4-mana counter that draws a card; Spellgyre (in) does this job.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "e7d029d2be3e"
    }
   },
   "Experimental Augury": {
@@ -3475,16 +3475,16 @@
   },
   "Drowned Secrets": {
    "group": "Threats",
-   "text": "Craft (rare). 2-mana enchantment: every blue spell (nearly all) makes target player mill two — six with The Water Crystal against an opponent, or toward your own empty library for Laboratory Maniac. The mill package's engine.",
+   "text": "Craft (rare), benched. 2-mana enchantment: every blue spell makes target player mill two — six against an opponent with The Water Crystal (in), or toward your own empty library for Laboratory Maniac.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "e7d029d2be3e"
    }
   },
   "Bruvac the Grandiloquent": {
    "group": "Threats",
-   "text": "Craft (mythic). Opponents mill twice as much. Only with the mill package (Psychic Corrosion is in; The Water Crystal, Drowned Secrets).",
+   "text": "Craft (mythic). Opponents mill twice as much. Psychic Corrosion and The Water Crystal are in, so this would double every mill trigger.",
    "graded_at": {
-    "120": "80aac881d71d"
+    "120": "e7d029d2be3e"
    }
   },
   "Jace, Wielder of Mysteries": {
@@ -4318,6 +4318,80 @@
     "Wavebreak Hippocamp",
     "Wizard's Staff",
     "Zuko's Exile"
+   ],
+   "e7d029d2be3e": [
+    "Aetherize",
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Brazen Borrower // Petty Theft",
+    "Cavalier of Gales",
+    "Chasm Skulker",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Flux Channeler",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Inexorable Tide",
+    "Island",
+    "Jhoira's Familiar",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kitnap",
+    "Krang, the All-Powerful",
+    "Leyline of Anticipation",
+    "Lulu, Stern Guardian",
+    "Lyra, Tolarian Archangel",
+    "Matoya, Archon Elder",
+    "Minamo, School at Water's Edge",
+    "Mind's Dilation",
+    "Mischievous Mystic",
+    "Mithril Coat",
+    "Mr. Spock, Science Officer",
+    "Mystic Sanctuary",
+    "Nadir Kraken",
+    "Nezahal, Primal Tide",
+    "Octopus Form",
+    "Ominous Seas",
+    "Otawara, Soaring City",
+    "Pensive Professor",
+    "Planetarium of Wan Shi Tong",
+    "Proft's Eidetic Memory",
+    "Psychic Corrosion",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rhystic Study",
+    "Sapphire Medallion",
+    "Serum Sovereign",
+    "Sink into Stupor // Soporific Springs",
+    "Spellgyre",
+    "Stinging Lionfish",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Master of Time",
+    "Teferi, Temporal Pilgrim",
+    "The Blue Spirit",
+    "The Theorist, Jace Beleren",
+    "The Watcher in the Water",
+    "The Water Crystal",
+    "The Wondrous Wasp",
+    "Three Steps Ahead",
+    "Thryx, the Sudden Storm",
+    "Tishana's Tidebinder",
+    "Triskaidekaphile",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Wavebreak Hippocamp",
+    "Wizard's Staff",
+    "Zuko's Exile"
    ]
   }
  },
@@ -4673,7 +4747,7 @@
   "Saiba Syphoner": {
    "S": {
     "m": "★",
-    "graded_at": "90bc9dfc6c26"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Sphinx of Forgotten Lore": {
@@ -4870,8 +4944,8 @@
   },
   "Tempest Trapper": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Mocking Sprite": {
@@ -5171,7 +5245,7 @@
   "It'll Quench Ya!": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Water Whip": {
@@ -5285,7 +5359,7 @@
   "Arcane Signet": {
    "S": {
     "m": "★★",
-    "graded_at": "80aac881d71d"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Tishana's Tidebinder": {
@@ -5405,7 +5479,7 @@
   "Psychic Corrosion": {
    "S": {
     "m": "★★",
-    "graded_at": "80aac881d71d"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Psychosis Crawler": {
@@ -5531,7 +5605,7 @@
   "Force of Negation": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Rapid Hybridization": {
@@ -5543,13 +5617,13 @@
   "Rewind": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Mystic Confluence": {
    "S": {
     "m": "★★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Disallow": {
@@ -5885,7 +5959,7 @@
   "The Water Crystal": {
    "S": {
     "m": "★★",
-    "graded_at": "80aac881d71d"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Mr. Spock, Science Officer": {
@@ -5914,20 +5988,20 @@
   },
   "Eye of Vecna": {
    "S": {
-    "m": "★★",
-    "graded_at": "1a0e8aa28be9"
+    "m": "★",
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Spellgyre": {
    "S": {
     "m": "★★",
-    "graded_at": "80aac881d71d"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Dismiss": {
    "S": {
     "m": "★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Experimental Augury": {
@@ -6011,13 +6085,13 @@
   "Drowned Secrets": {
    "S": {
     "m": "★★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Bruvac the Grandiloquent": {
    "S": {
     "m": "★",
-    "graded_at": "80aac881d71d"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Jace, Wielder of Mysteries": {
