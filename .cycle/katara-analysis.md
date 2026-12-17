@@ -632,3 +632,11 @@ Sanctuary; Choice of Fortunes → Stinging Lionfish; Tolarian Terror → Floodpi
 Wondrous Wasp; Island → Minamo. Teferi, Mage of Zhalfir and Valley Floodcaller kept. Board marks settled,
 Mission Briefing / Island suggestions withdrawn, 20 reasons re-read. Not applied: Emrakul's Messenger →
 Wavebreak Hippocamp and Hullbreaker → Mystic Confluence (swaps 1–2; marks still on the board).
+Applied 2026-12-17: Hullbreaker Horror → Mind's Dilation; Valley Floodcaller → Wavebreak Hippocamp
+(Floodcaller dropped from #: protect:). Live: legal, floor A, interaction 18, card advantage 16,
+protection 4, board power 96, avg MV 3.47. Ranked package for the remaining adds (proposed): 1 Emrakul's
+Messenger → Mystic Confluence; 2 Ojer Pakpatiq → Nightclub Bouncer; 3 Eluge → Immortus; 4 Tempest
+Trapper → Ooze Spill; 5 Triskaidekaphile → Glamdring. All five: interaction 20, card advantage 16,
+board power 91, avg MV 3.52, floor A. Not recommended: Nezahal and Ultimecia (a third 7-drop / another
+6-drop), Baxter, Archmage's Newt, Excogitator Sphinx, Fblthp, Mocking Sprite, Proft's Eidetic Memory.
+Teferi, Mage of Zhalfir's cut mark: keep it — with Floodcaller gone it is the only flash grant for creatures.

@@ -1692,9 +1692,9 @@
   },
   "Valley Floodcaller": {
    "group": "Engine",
-   "text": "Every noncreature spell gains flash, so sorceries and artifacts become experience too (F1); its own flash makes it castable at the end of their turn.",
+   "text": "Cut from deck 120 on 2026-12-17 for Wavebreak Hippocamp (dropped from #: protect:). It let noncreature spells be cast at instant speed; High Fae Trickster and Leyline of Anticipation now carry that alone.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "8adf9cdba306"
    }
   },
   "Enduring Curiosity": {
@@ -1832,9 +1832,9 @@
   },
   "Hullbreaker Horror": {
    "group": "Threats",
-   "text": "In deck 120. A 7-mana flash lock that matters only once the game is long — the deck's problem is falling behind early. Its Theorist pairing was dismissed; The Theorist went in for Sudden Setback instead.",
+   "text": "Cut from deck 120 on 2026-12-17 for Mind's Dilation. A 7-mana flash lock for long games.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "8adf9cdba306"
    }
   },
   "Eddymurk Crab": {
@@ -2756,9 +2756,9 @@
   },
   "Mystic Confluence": {
    "group": "Interaction",
-   "text": "Craft (mythic), not in deck 120. Instant, choose three (repeats allowed): counter unless they pay {3}, bounce a creature, draw a card — three draws at their end step. Suggested for Hullbreaker Horror.",
+   "text": "Craft (mythic), not in deck 120. Instant, choose three (repeats allowed): counter unless they pay {3}, bounce a creature, draw a card — three draws at their end step. Its Hullbreaker slot went to Mind's Dilation; best remaining cut is Emrakul's Messenger.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "8adf9cdba306"
    }
   },
   "Disallow": {
@@ -2987,9 +2987,9 @@
   },
   "Wavebreak Hippocamp": {
    "group": "Draw payoffs",
-   "text": "Craft (rare), not in deck 120. The first spell you cast on each opponent's turn draws a card — the deck's whole plan — and Ageless Insight makes it two, which Krang-doubled draw payoffs then read. A 3-mana 2/2. Suggested for Emrakul's Messenger.",
+   "text": "In deck 120 (replaced Valley Floodcaller, 2026-12-17), craft (rare). The first spell you cast on each opponent's turn draws a card — two with Ageless Insight, which the Krang-doubled draw payoffs then read. A creature, so Teferi gives it flash.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "8adf9cdba306"
    }
   },
   "Unwelcome Sprite": {
@@ -3056,10 +3056,10 @@
    }
   },
   "Mind's Dilation": {
-   "group": "Engine",
-   "text": "Craft (mythic), not in deck 120. Their first spell each turn exiles their top card, which you may cast free — on their turn, so experience. 7 mana.",
+   "group": "Threats",
+   "text": "In deck 120 (replaced Hullbreaker Horror, 2026-12-17), craft (mythic). Their first spell each turn exiles their top card, which you may cast free — on their turn, so experience and a card. 7 mana; Sapphire Medallion takes one off.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "8adf9cdba306"
    }
   },
   "The Caretaker": {
@@ -3664,6 +3664,80 @@
     "Wizard Class",
     "Wizard's Staff",
     "Zuko's Exile"
+   ],
+   "8adf9cdba306": [
+    "Aetherize",
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Brazen Borrower // Petty Theft",
+    "Chasm Skulker",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Emrakul's Messenger",
+    "Floodpits Drowner",
+    "Flux Channeler",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Inexorable Tide",
+    "Island",
+    "Jhoira's Familiar",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kitnap",
+    "Krang, the All-Powerful",
+    "Lazotep Plating",
+    "Leyline of Anticipation",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Minamo, School at Water's Edge",
+    "Mind's Dilation",
+    "Mischievous Mystic",
+    "Mithril Coat",
+    "Mystic Sanctuary",
+    "Nadir Kraken",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Otawara, Soaring City",
+    "Pensive Professor",
+    "Phantom Interference",
+    "Planetarium of Wan Shi Tong",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rewind",
+    "Rhystic Study",
+    "Sapphire Medallion",
+    "Saruman's Trickery",
+    "Serum Sovereign",
+    "Sink into Stupor // Soporific Springs",
+    "Stinging Lionfish",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Temporal Pilgrim",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "The Theorist, Jace Beleren",
+    "The Watcher in the Water",
+    "The Wondrous Wasp",
+    "Three Steps Ahead",
+    "Thryx, the Sudden Storm",
+    "Tishana's Tidebinder",
+    "Triskaidekaphile",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Wavebreak Hippocamp",
+    "Wizard Class",
+    "Wizard's Staff",
+    "Zuko's Exile"
    ]
   }
  },
@@ -3982,8 +4056,8 @@
   },
   "Valley Floodcaller": {
    "S": {
-    "m": "★★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "8adf9cdba306"
    }
   },
   "Enduring Curiosity": {
@@ -4103,7 +4177,7 @@
   "Hullbreaker Horror": {
    "S": {
     "m": "★",
-    "graded_at": "f5c3885a5437"
+    "graded_at": "8adf9cdba306"
    }
   },
   "Eddymurk Crab": {
@@ -4895,7 +4969,7 @@
   "Mystic Confluence": {
    "S": {
     "m": "★★",
-    "graded_at": "2d53e460c52d"
+    "graded_at": "8adf9cdba306"
    }
   },
   "Disallow": {
@@ -5093,7 +5167,7 @@
   "Wavebreak Hippocamp": {
    "S": {
     "m": "★★★",
-    "graded_at": "2d53e460c52d"
+    "graded_at": "8adf9cdba306"
    }
   },
   "Unwelcome Sprite": {
@@ -5153,7 +5227,7 @@
   "Mind's Dilation": {
    "S": {
     "m": "★",
-    "graded_at": "2d53e460c52d"
+    "graded_at": "8adf9cdba306"
    }
   },
   "The Caretaker": {
