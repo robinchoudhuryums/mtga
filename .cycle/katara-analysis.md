@@ -617,3 +617,13 @@ Ojer Pakpatiq → Stinging Lionfish; Eluge → Floodpits Drowner; Hullbreaker Ho
 legal, floor A, interaction 17, card advantage 16, protection 6, board power 109 → 98, avg MV 3.60 →
 3.46. Dropped from the plan: Archmage's Newt (own-turn recast, superseded by Mission Briefing) and
 Ultimecia (a 6-drop beside a lighter curve; still ★ on the board).
+Owner marks (2026-12-17; feedback, not applied). 21 adds against 9 cuts. Accepted pairs: Emrakul's
+Messenger → Wavebreak Hippocamp; Hullbreaker → Mystic Confluence. Dismissed: Unwelcome Sprite /
+Triskaidekaphile, Lionfish's Ojer cut, Floodpits' Eluge cut. New cuts: Choice of Fortunes, Teferi Mage
+of Zhalfir (protected), Tekuthal, Tolarian Terror. Thoughtsteal Sprites re-graded ◇ → ★ after reading
+its spellbook (15 faerie cards, mostly flash; reply on the board). Reconciled package measured (Messenger
+→ Hippocamp, Hullbreaker → Confluence, Gearhulk → Jin-Gitaxias Progress Tyrant, Umara → Mystic Sanctuary,
+Choice → Lionfish, Tolarian Terror → Floodpits, Tekuthal → The Wondrous Wasp, Island → Minamo): legal,
+floor A, interaction 19, card advantage 16, protection 4, board power 96, avg MV 3.45. Recommended
+keeping Teferi (25 creatures lack flash without it) and Valley Floodcaller; cutting both too (for Ooze
+Spill and Nightclub Bouncer) measured interaction 20, protection 4.

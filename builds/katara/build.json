@@ -3071,7 +3071,7 @@
   },
   "Thoughtsteal Sprites": {
    "group": "Card flow",
-   "text": "Craft (rare), not in deck 120. Once a turn, an opponent-turn cast drafts a card, then discards one — filtering, not card advantage.",
+   "text": "Craft (rare), not in deck 120. Once a turn, a spell cast on their turn drafts one of 15 spellbook cards, then you discard: Brazen Borrower, Vendilion Clique, Pestermite, Spell Stutter, Faerie Mastermind, Glen Elendra Guardian and others — mostly flash, so the drafted card is another opponent-turn cast. Card-neutral (a draft is not a draw, so no draw payoffs), but it trades a spare land for a flash threat. Bitterblossom is in the book and is black.",
    "graded_at": {
     "120": "2d53e460c52d"
    }
@@ -5090,7 +5090,7 @@
   },
   "Thoughtsteal Sprites": {
    "S": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "2d53e460c52d"
    }
   },
