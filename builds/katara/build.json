@@ -1478,9 +1478,9 @@
  "reasons": {
   "Wizard Class": {
    "group": "Card flow",
-   "text": "In deck 120. Level 3 puts a +1/+1 counter on a creature per card drawn (two per draw with Krang): Katara outgrows blockers, and proliferate keeps growing her. Level 2 draws two; no maximum hand size. The levels are sorcery-speed.",
+   "text": "Cut from deck 120 on 2026-12-17 for Psychic Corrosion. Level 3 put a +1/+1 counter on a creature per card drawn; no maximum hand size is now covered by Proft's, Reed and Nezahal.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "80aac881d71d"
    }
   },
   "Academy Loremaster": {
@@ -1520,9 +1520,9 @@
   },
   "Kitsa, Otterball Elite": {
    "group": "Card flow",
-   "text": "Lost the 2-mana looter slot to Malcolm, which has flash. Kitsa copies a spell only at power 3 (two noncreature spells cast that turn) plus {2}. First back if the deck wants a copy effect.",
+   "text": "A 2-mana looter that copies a spell only at power 3 (two noncreature spells that turn) plus {2}. First back if the deck wants a copy effect.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "80aac881d71d"
    }
   },
   "Thassa's Oracle": {
@@ -1730,9 +1730,9 @@
   },
   "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
    "group": "Engine",
-   "text": "In deck 120. Rebound recasts happen in your upkeep, so they give no experience; its land side only arrives when it dies. The weakest-graded card left in the list.",
+   "text": "Cut from deck 120 on 2026-12-17 for Mr. Spock. Rebound recasts happen in your upkeep, so they gave no experience.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Teferi, Mage of Zhalfir": {
@@ -1779,9 +1779,9 @@
   },
   "Malcolm, Alluring Scoundrel": {
    "group": "Card flow",
-   "text": "In deck 120. A 2-mana flash flyer: a turn-2 opponent-turn cast gives the earliest experience counter, which adds a card to every later Katara attack. Its loot on combat damage is a draw for the second-draw payoffs, and proliferate grows its chorus counters toward the free cast at four.",
+   "text": "Cut from deck 120 on 2026-12-17 for Cavalier of Gales. A 2-mana flash flyer whose loot needed combat damage.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "80aac881d71d"
    }
   },
   "Merfolk Trickster": {
@@ -2044,10 +2044,10 @@
    }
   },
   "Teferi, Master of Time": {
-   "group": "Card flow",
-   "text": "Craft (mythic). Its loyalty abilities work on the opponent's turn: +1 loots there (two cards with Ageless Insight, fuelling the on-their-turn payoffs), −3 phases out a threat, and proliferate grows its loyalty.",
+   "group": "Interaction",
+   "text": "In deck 120 (replaced Saruman's Trickery, 2026-12-17), craft (mythic). Loyalty abilities on the opponent's turn: +1 loots there (four cards with Spock and Ageless, each a per-draw trigger), −3 phases out a threat; proliferate grows its loyalty, and Ichormoon Gauntlet would add an extra-turn ultimate.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Bilbo, Thief in the Night": {
@@ -2297,9 +2297,9 @@
   },
   "Krang, the All-Powerful": {
    "group": "Draw payoff",
-   "text": "In deck 120 (replaced Countersculpt). Doubles every ability triggered by drawing: Wizard Class level 3, Nadir Kraken, Chasm Skulker, Homunculus Horde, Ominous Seas, Emrakul's Messenger, Psychosis Crawler, Data's discover and Teferi, Temporal Pilgrim's loyalty, plus its own counter. It does not double cast triggers (Katara, Talrand, Archmage), Pensive Professor's counter trigger, or Reed Richards and Ageless Insight, which change the draw itself.",
+   "text": "In deck 120. Doubles every ability triggered by drawing: Nadir Kraken, Chasm Skulker, Homunculus Horde, Ominous Seas, Psychic Corrosion, Psychosis Crawler, The Watcher, Data's discover and Teferi, Temporal Pilgrim's loyalty, plus its own counter. Not cast triggers, Pensive Professor's counter trigger, or Spock / Reed / Ageless Insight, which change the draw itself.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "80aac881d71d"
    }
   },
   "Reed Richards, Smartest Man": {
@@ -2346,9 +2346,9 @@
   },
   "Deduce": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Emrakul's Messenger. A 2-mana instant cantrip that leaves a Clue.",
+   "text": "Cut from deck 120 on 2026-12-16. A 2-mana instant cantrip that leaves a Clue; both draws double with Spock and Ageless.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "80aac881d71d"
    }
   },
   "Forensic Gadgeteer": {
@@ -2367,9 +2367,9 @@
   },
   "Confirm Suspicions": {
    "group": "Interaction",
-   "text": "Cut from deck 120 on 2026-12-16 for Saruman's Trickery. A hard counter that leaves three Clues, but at 5 mana.",
+   "text": "Cut from deck 120 on 2026-12-16. A 5-mana hard counter that leaves three Clues — instant-speed draws that Spock and Ageless multiply. A return option now that interaction is 15.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "80aac881d71d"
    }
   },
   "Magnifying Glass": {
@@ -2395,9 +2395,9 @@
   },
   "Choice of Fortunes": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-17 for Stinging Lionfish. Seek two and no maximum hand size for the game; a sorcery, so no experience. Wizard Class and Reed Richards still lift the hand limit.",
+   "text": "Cut from deck 120 on 2026-12-17 for Stinging Lionfish. Seek two and no maximum hand size; a sorcery, so no experience.",
    "graded_at": {
-    "120": "90bc9dfc6c26"
+    "120": "80aac881d71d"
    }
   },
   "Vnwxt, Verbose Host": {
@@ -2598,9 +2598,9 @@
   },
   "Arcane Signet": {
    "group": "Engine",
-   "text": "Owned, not in deck 120. The best 2-mana rock you own; the deck's mana help is Sapphire Medallion, Tempest Trapper, Stinging Lionfish's untap and Emrakul's Messenger.",
+   "text": "Owned, not in deck 120. The best 2-mana rock you own; the deck's mana help is Sapphire Medallion, Tempest Trapper and Stinging Lionfish's untap.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Tishana's Tidebinder": {
@@ -2640,9 +2640,9 @@
   },
   "Tolarian Terror": {
    "group": "Threats",
-   "text": "Cut from deck 120 on 2026-12-17 for Floodpits Drowner. A ward-2 5/5 that cost {1} less per instant or sorcery in the graveyard — the deck's cheapest big body.",
+   "text": "Cut from deck 120 on 2026-12-17 for Floodpits Drowner (since cut too). A ward-2 5/5 that cost {1} less per instant or sorcery in the graveyard.",
    "graded_at": {
-    "120": "90bc9dfc6c26"
+    "120": "80aac881d71d"
    }
   },
   "Spectral Sailor": {
@@ -2738,9 +2738,9 @@
   },
   "Psychic Corrosion": {
    "group": "Threats",
-   "text": "Craft (uncommon). Each card you draw mills each opponent two, four with Krang; Spock and Ageless multiply the draws. With The Water Crystal each trigger mills six. The mill package's main engine against the opponent.",
+   "text": "In deck 120 (replaced Wizard Class, 2026-12-17), craft (uncommon). Each card you draw mills each opponent two, four with Krang; Spock and Ageless multiply the draws, so one Katara attack mills most of a library. With The Water Crystal each trigger mills six.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Psychosis Crawler": {
@@ -2752,9 +2752,9 @@
   },
   "Emrakul's Messenger": {
    "group": "Draw payoff",
-   "text": "In deck 120 (replaced Deduce), craft (uncommon). A 2-mana flyer that makes an Eldrazi Spawn (sacrifice for {C}) whenever you draw a second card in a turn — on their turn too now — two with Krang: ramp that grows with the draw plan.",
+   "text": "Cut from deck 120 on 2026-12-17 for Matoya. A 2-mana flyer that made an Eldrazi Spawn on your second draw each turn.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "80aac881d71d"
    }
   },
   "Thopter Fabricator": {
@@ -2815,9 +2815,9 @@
   },
   "Kid Loki": {
    "group": "Engine",
-   "text": "Cut from deck 120 on 2026-12-16. Creatures that got a +1/+1 counter this turn have hexproof. Once Katara has one counter (Proft's, Wizard Class), every spell's proliferate (Inexorable Tide, Flux Channeler) adds another — so casting any instant in response to removal gives her hexproof. A 1-mana answer to protection falling to 3.",
+   "text": "Cut from deck 120 on 2026-12-16. Creatures that got a +1/+1 counter this turn have hexproof. Once Katara has one counter (Proft's), every spell's proliferate adds another — so any instant in response to removal gives her hexproof. A 1-mana protection piece.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Chasm Skulker": {
@@ -2829,16 +2829,16 @@
   },
   "Teferi's Tutelage": {
    "group": "Draw payoffs",
-   "text": "Craft (uncommon). Each draw mills two (four with Krang), plus a loot on entry. A mill package card with Psychic Corrosion and The Water Crystal; a clock, not interaction (G-62).",
+   "text": "Craft (uncommon). Each draw mills one opponent two (four with Krang), plus a loot on entry. A second mill engine beside Psychic Corrosion.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Sphinx's Tutelage": {
    "group": "Draw payoffs",
-   "text": "Craft (uncommon). Like Psychic Corrosion, targeting one opponent, and it repeats when two milled nonland cards share a colour. A mill package card; pairs with The Water Crystal.",
+   "text": "Craft (uncommon). Like Psychic Corrosion against one opponent, and it repeats when two milled nonland cards share a colour — in a mono-colour opponent's deck that repeats a lot.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Reject Imperfection": {
@@ -2941,9 +2941,9 @@
   },
   "Wan Shi Tong, All-Knowing": {
    "group": "Interaction",
-   "text": "In deck 120 (replaced Venser, Shaper Savant). Its enter trigger puts any nonland permanent into its owner's library — planeswalkers included — and whenever cards are put into a library it makes two 1/1 Spirits: its own trigger, Lagoon Breach, Floodpits Drowner's shuffle and every Data discover. A 5-drop on your turn unless Teferi or The Blue Spirit gives it flash; Jhoira's Familiar and Sapphire Medallion discount it.",
+   "text": "In deck 120 (replaced Venser, Shaper Savant). Its enter trigger puts any nonland permanent into its owner's library, and whenever cards are put into a library it makes two 1/1 Spirits: its own trigger, Lagoon Breach, Cavalier of Gales' put-back and every Data discover. Teferi or The Blue Spirit gives it flash; Jhoira's and Medallion discount it.",
    "graded_at": {
-    "120": "90bc9dfc6c26"
+    "120": "80aac881d71d"
    }
   },
   "Planetarium of Wan Shi Tong": {
@@ -2983,9 +2983,9 @@
   },
   "Floodpits Drowner": {
    "group": "Interaction",
-   "text": "In deck 120 (replaced Tolarian Terror, 2026-12-17). A 2-mana flash body that taps an opposing creature and stuns it on entry; later {1}{U}, tap shuffles itself and that stunned creature into their libraries — and two Spirits with Wan Shi Tong, All-Knowing.",
+   "text": "Cut from deck 120 on 2026-12-17 for Lulu. A 2-mana flash body that stuns a creature and can later shuffle it away (Wan Shi Tong Spirits).",
    "graded_at": {
-    "120": "90bc9dfc6c26"
+    "120": "80aac881d71d"
    }
   },
   "The Theorist, Jace Beleren": {
@@ -3004,16 +3004,16 @@
   },
   "Saruman's Trickery": {
    "group": "Interaction",
-   "text": "In deck 120 (replaced Confirm Suspicions, 2026-12-16), craft (uncommon). A 3-mana hard counter that also makes an Orc Army body; proliferate grows it.",
+   "text": "Cut from deck 120 on 2026-12-17 for Teferi, Master of Time. A 3-mana hard counter that makes an Orc Army; a return option if interaction (now 15) feels thin.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "80aac881d71d"
    }
   },
   "Ooze Spill": {
    "group": "Interaction",
-   "text": "Owned. A 3-mana hard counter that leaves a Mutagen ({1}: a +1/+1 counter at sorcery speed) — the owned twin of Saruman's Trickery, now in the deck.",
+   "text": "Owned. A 3-mana hard counter that leaves a Mutagen — the owned twin of Saruman's Trickery, if a counter comes back.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "80aac881d71d"
    }
   },
   "Subcommander T'Pol": {
@@ -3298,16 +3298,16 @@
   },
   "The Water Crystal": {
    "group": "Engine",
-   "text": "Craft (rare). A second Sapphire Medallion (blue spells {1} less) that adds four to every mill against an opponent — Psychic Corrosion and Drowned Secrets each become 6 per trigger. Good once the mill package is in.",
+   "text": "Craft (rare), marked to add. A second Sapphire Medallion that adds four to every mill against an opponent — with Psychic Corrosion now in, each card drawn mills six (twelve with Krang). Cuts: Tempest Trapper, Eluge, Jhoira's Familiar.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Mr. Spock, Science Officer": {
    "group": "Draw payoffs",
-   "text": "Owned, not in deck 120. Every draw becomes two, the draw step included; with Ageless Insight each extra draw becomes four, and every card triggers the per-draw payoffs (Krang doubles those). The biggest card-flow upgrade available. Risk: a Katara attack can now draw twenty, so the library runs out — Laboratory Maniac turns that into a win. Suggested for Ojer Pakpatiq.",
+   "text": "In deck 120 (replaced Ojer Pakpatiq, 2026-12-17). Every draw becomes two, the draw step included; with Ageless Insight each extra draw is four, and every card triggers the per-draw payoffs. Risk: the library runs out fast — Laboratory Maniac (or Jace, Wielder of Mysteries) turns that into a win.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Arcanis the Omnipotent": {
@@ -3319,16 +3319,16 @@
   },
   "Matoya, Archon Elder": {
    "group": "Card flow",
-   "text": "Owned, not in deck 120. Draws whenever you scry or surveil — Planetarium (its scry, then a free cast), Serum Sovereign, Omen of the Sea, Unwelcome Sprite — two cards with Ageless. Legendary, 3 mana. Suggested for Emrakul's Messenger.",
+   "text": "In deck 120 (replaced Emrakul's Messenger, 2026-12-17). Draws whenever you scry or surveil — Planetarium, Serum Sovereign, Cavalier's death trigger — four cards with Spock and Ageless.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Omen of the Sea": {
    "group": "Card flow",
-   "text": "Craft (common), not in deck 120. A 2-mana flash enchantment: scry 2 and draw (two with Ageless), then {2}{U}, sacrifice: scry 2 again — two Planetarium triggers and two Matoya draws. Suggested for Triskaidekaphile.",
+   "text": "Craft (common), benched. A 2-mana flash enchantment: scry 2 and draw, then sacrifice to scry 2 again — two Planetarium and two Matoya triggers.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Eye of Vecna": {
@@ -3340,9 +3340,9 @@
   },
   "Spellgyre": {
    "group": "Interaction",
-   "text": "Craft (uncommon). 4-mana instant: counter a spell, or surveil 2 (Planetarium, Matoya) and draw two (four with Ageless). Never dead. An upgrade on Rewind.",
+   "text": "Craft (uncommon). 4-mana instant: counter a spell, or surveil 2 (Planetarium, Matoya) and draw two (eight with Spock and Ageless). Never dead; an upgrade on Rewind.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Dismiss": {
@@ -3382,9 +3382,9 @@
   },
   "Cavalier of Gales": {
    "group": "Card flow",
-   "text": "Craft (mythic). 5-mana 5/4 flyer: draw three (six with Ageless), put two back on top (Wan Shi Tong Spirits, and slows self-decking); dies into a scry 2. Flash with Teferi.",
+   "text": "In deck 120 (replaced Malcolm, 2026-12-17), craft (mythic). 5/4 flyer: draw three (twelve with Spock and Ageless), put two back on top — Wan Shi Tong Spirits, and it slows self-decking; dies into a scry 2 (Matoya, Planetarium). Flash with Teferi.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Jace, the Mind Sculptor": {
@@ -3417,9 +3417,9 @@
   },
   "Lulu, Stern Guardian": {
    "group": "Interaction",
-   "text": "Craft (rare). Stuns a creature attacking you each time they attack (proliferate keeps it stunned); {3}{U}: proliferate as a mana sink.",
+   "text": "In deck 120 (replaced Floodpits Drowner, 2026-12-17), craft (rare). Stuns a creature attacking you each time they attack (proliferate keeps it stunned); {3}{U}: proliferate as a mana sink.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Echo of Eons": {
@@ -3452,9 +3452,9 @@
   },
   "Bruvac the Grandiloquent": {
    "group": "Threats",
-   "text": "Craft (mythic). Opponents mill twice as much. Only with a mill package (Psychic Corrosion, Drowned Secrets, Water Crystal).",
+   "text": "Craft (mythic). Opponents mill twice as much. Only with the mill package (Psychic Corrosion is in; The Water Crystal, Drowned Secrets).",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Jace, Wielder of Mysteries": {
@@ -4172,6 +4172,80 @@
     "Wizard Class",
     "Wizard's Staff",
     "Zuko's Exile"
+   ],
+   "80aac881d71d": [
+    "Aetherize",
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Brazen Borrower // Petty Theft",
+    "Cavalier of Gales",
+    "Chasm Skulker",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Flux Channeler",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Inexorable Tide",
+    "Island",
+    "Jhoira's Familiar",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kitnap",
+    "Krang, the All-Powerful",
+    "Leyline of Anticipation",
+    "Lulu, Stern Guardian",
+    "Lyra, Tolarian Archangel",
+    "Matoya, Archon Elder",
+    "Minamo, School at Water's Edge",
+    "Mind's Dilation",
+    "Mischievous Mystic",
+    "Mithril Coat",
+    "Mr. Spock, Science Officer",
+    "Mystic Sanctuary",
+    "Nadir Kraken",
+    "Nezahal, Primal Tide",
+    "Octopus Form",
+    "Ominous Seas",
+    "Otawara, Soaring City",
+    "Pensive Professor",
+    "Planetarium of Wan Shi Tong",
+    "Proft's Eidetic Memory",
+    "Psychic Corrosion",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rewind",
+    "Rhystic Study",
+    "Sapphire Medallion",
+    "Serum Sovereign",
+    "Sink into Stupor // Soporific Springs",
+    "Stinging Lionfish",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Master of Time",
+    "Teferi, Temporal Pilgrim",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "The Theorist, Jace Beleren",
+    "The Watcher in the Water",
+    "The Wondrous Wasp",
+    "Three Steps Ahead",
+    "Thryx, the Sudden Storm",
+    "Tishana's Tidebinder",
+    "Triskaidekaphile",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Wavebreak Hippocamp",
+    "Wizard's Staff",
+    "Zuko's Exile"
    ]
   }
  },
@@ -4179,7 +4253,7 @@
   "Wizard Class": {
    "S": {
     "m": "★★",
-    "graded_at": "dd9983571805"
+    "graded_at": "80aac881d71d"
    }
   },
   "Academy Loremaster": {
@@ -4215,7 +4289,7 @@
   "Kitsa, Otterball Elite": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "80aac881d71d"
    }
   },
   "Thassa's Oracle": {
@@ -4395,7 +4469,7 @@
   "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
    "S": {
     "m": "★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Teferi, Mage of Zhalfir": {
@@ -4436,8 +4510,8 @@
   },
   "Malcolm, Alluring Scoundrel": {
    "S": {
-    "m": "★★",
-    "graded_at": "f5c3885a5437"
+    "m": "★",
+    "graded_at": "80aac881d71d"
    }
   },
   "Merfolk Trickster": {
@@ -4665,7 +4739,7 @@
   "Teferi, Master of Time": {
    "S": {
     "m": "★★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Bilbo, Thief in the Night": {
@@ -4881,7 +4955,7 @@
   "Krang, the All-Powerful": {
    "S": {
     "m": "★★★",
-    "graded_at": "2d53e460c52d"
+    "graded_at": "80aac881d71d"
    }
   },
   "Reed Richards, Smartest Man": {
@@ -4923,7 +4997,7 @@
   "Deduce": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "80aac881d71d"
    }
   },
   "Forensic Gadgeteer": {
@@ -4941,7 +5015,7 @@
   "Confirm Suspicions": {
    "S": {
     "m": "★★",
-    "graded_at": "f5c3885a5437"
+    "graded_at": "80aac881d71d"
    }
   },
   "Magnifying Glass": {
@@ -4965,7 +5039,7 @@
   "Choice of Fortunes": {
    "S": {
     "m": "★",
-    "graded_at": "90bc9dfc6c26"
+    "graded_at": "80aac881d71d"
    }
   },
   "Vnwxt, Verbose Host": {
@@ -5139,7 +5213,7 @@
   "Arcane Signet": {
    "S": {
     "m": "★★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Tishana's Tidebinder": {
@@ -5175,7 +5249,7 @@
   "Tolarian Terror": {
    "S": {
     "m": "★★",
-    "graded_at": "90bc9dfc6c26"
+    "graded_at": "80aac881d71d"
    }
   },
   "Spectral Sailor": {
@@ -5259,7 +5333,7 @@
   "Psychic Corrosion": {
    "S": {
     "m": "★★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Psychosis Crawler": {
@@ -5270,8 +5344,8 @@
   },
   "Emrakul's Messenger": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "80aac881d71d"
    }
   },
   "Thopter Fabricator": {
@@ -5325,7 +5399,7 @@
   "Kid Loki": {
    "S": {
     "m": "★★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Chasm Skulker": {
@@ -5337,13 +5411,13 @@
   "Teferi's Tutelage": {
    "S": {
     "m": "★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Sphinx's Tutelage": {
    "S": {
     "m": "★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Reject Imperfection": {
@@ -5433,7 +5507,7 @@
   "Wan Shi Tong, All-Knowing": {
    "S": {
     "m": "★★★",
-    "graded_at": "90bc9dfc6c26"
+    "graded_at": "80aac881d71d"
    }
   },
   "Planetarium of Wan Shi Tong": {
@@ -5468,8 +5542,8 @@
   },
   "Floodpits Drowner": {
    "S": {
-    "m": "★★★",
-    "graded_at": "90bc9dfc6c26"
+    "m": "★★",
+    "graded_at": "80aac881d71d"
    }
   },
   "The Theorist, Jace Beleren": {
@@ -5487,13 +5561,13 @@
   "Saruman's Trickery": {
    "S": {
     "m": "★★",
-    "graded_at": "f5c3885a5437"
+    "graded_at": "80aac881d71d"
    }
   },
   "Ooze Spill": {
    "S": {
     "m": "★",
-    "graded_at": "f5c3885a5437"
+    "graded_at": "80aac881d71d"
    }
   },
   "Subcommander T'Pol": {
@@ -5739,13 +5813,13 @@
   "The Water Crystal": {
    "S": {
     "m": "★★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Mr. Spock, Science Officer": {
    "S": {
     "m": "★★★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Arcanis the Omnipotent": {
@@ -5757,13 +5831,13 @@
   "Matoya, Archon Elder": {
    "S": {
     "m": "★★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Omen of the Sea": {
    "S": {
     "m": "★★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Eye of Vecna": {
@@ -5775,7 +5849,7 @@
   "Spellgyre": {
    "S": {
     "m": "★★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Dismiss": {
@@ -5811,7 +5885,7 @@
   "Cavalier of Gales": {
    "S": {
     "m": "★★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Jace, the Mind Sculptor": {
@@ -5841,7 +5915,7 @@
   "Lulu, Stern Guardian": {
    "S": {
     "m": "★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Echo of Eons": {
@@ -5871,7 +5945,7 @@
   "Bruvac the Grandiloquent": {
    "S": {
     "m": "★",
-    "graded_at": "1a0e8aa28be9"
+    "graded_at": "80aac881d71d"
    }
   },
   "Jace, Wielder of Mysteries": {

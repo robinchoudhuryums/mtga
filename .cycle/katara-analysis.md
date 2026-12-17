@@ -701,3 +701,12 @@ Emrakul's Messenger → Matoya, Eluge → Water Crystal, Triskaidekaphile → Su
 Cavalier): legal, floor A, interaction 15, card advantage 19, protection 4, board power 102, avg MV 3.67.
 Flagged: Spock without a draw-from-empty-library win (Fblthp is combat-gated); Teferi MoZ is the only
 blanket creature flash (27 creatures lack flash).
+Applied 2026-12-17: Ojer → Mr. Spock; Wizard Class → Psychic Corrosion; Saruman's Trickery → Teferi,
+Master of Time; Floodpits Drowner → Lulu; Emrakul's Messenger → Matoya; Malcolm → Cavalier of Gales.
+Live: legal, floor A, interaction 15, card advantage 19, protection 4, board power 103, avg MV 3.68.
+Board settled, logged, 29 reasons re-read. Remaining cut candidates: The Water Crystal — Tempest Trapper,
+Jhoira's Familiar, Talrand; Super Intelligence — Mind's Dilation, Aetherize, Rewind; Laboratory Maniac —
+Triskaidekaphile, Eluge, Talrand. First picks together (Trapper, Aetherize, Triskaidekaphile): interaction
+14, card advantage 19, floor A. Opponent-draw sub-theme (mono-blue/colorless is thin): payoffs Scrawling
+Crawler (owned), Faerie Mastermind, Mind's Eye; enablers Dictate of Kruphix (flash), Howling Mine,
+Kumena's Awakening, Folio of Fancies, Sphinx of Enlightenment; spice finisher Forced Fruition.
