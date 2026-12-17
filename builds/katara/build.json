@@ -1426,9 +1426,9 @@
   },
   "Pensive Professor": {
    "group": "Card flow",
-   "text": "In deck 120 (replaced Mindsplice Apparatus, 2026-12-17). Draws a card each time +1/+1 counters go on it. Increment alone stalls as it grows, but proliferate puts a counter on it every time: Inexorable Tide on every spell, Flux Channeler on every noncreature spell, Reject Imperfection, Karn's Bastion, and Tekuthal makes each proliferate two draws.",
+   "text": "In deck 120 (replaced Mindsplice Apparatus, 2026-12-17). Draws a card each time +1/+1 counters go on it. Increment alone stalls as it grows, but proliferate puts a counter on it every time: Inexorable Tide on every spell, Flux Channeler on every noncreature spell, Reject Imperfection and Karn's Bastion.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "90bc9dfc6c26"
    }
   },
   "Robe of the Archmagi": {
@@ -1538,9 +1538,9 @@
   },
   "Umara Wizard // Umara Skyfalls": {
    "group": "Lands",
-   "text": "A modal land: an Island-equivalent that enters tapped when you need a land, a 5-mana Wizard late. Costs a land slot, not a spell slot.",
+   "text": "Cut from deck 120 on 2026-12-17 for Mystic Sanctuary. A modal land whose land side enters tapped; Mystic Sanctuary keeps the land count and adds a replay.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "90bc9dfc6c26"
    }
   },
   "Pol Jamaar, Illusionist": {
@@ -1650,9 +1650,9 @@
   },
   "The Wondrous Wasp": {
    "group": "Interaction",
-   "text": "Flash 2/1 flyer that taps a creature and blanks its abilities while the Wasp lives — removal-shaped, at instant speed. Out of deck 120: its slot went to an instant answer (Counterspell / Three Steps Ahead), which also feeds the spell payoffs.",
+   "text": "In deck 120 (replaced Tekuthal, 2026-12-17). Flash 2/1 flyer that taps a creature and blanks its abilities while the Wasp lives — removal-shaped, at instant speed, and legendary (Jhoira's discounts it).",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "90bc9dfc6c26"
    }
   },
   "Brazen Borrower // Petty Theft": {
@@ -1734,23 +1734,23 @@
   },
   "Saiba Syphoner": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Tempest Trapper (the owner's mark). Flash regrowth of an instant; Torrential Gearhulk is now the deck's graveyard replay.",
+   "text": "Cut from deck 120 on 2026-12-16 for Tempest Trapper (the owner's mark). Flash regrowth of an instant; Mystic Sanctuary and Jin-Gitaxias now carry the replay role.",
    "graded_at": {
-    "120": "7c3e8326fad7"
+    "120": "90bc9dfc6c26"
    }
   },
   "Sphinx of Forgotten Lore": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Rhystic Study. Its flashback needs it to attack; Torrential Gearhulk is now the deck's graveyard replay.",
+   "text": "Cut from deck 120 on 2026-12-16 for Rhystic Study. Its flashback needs it to attack, on your own turn.",
    "graded_at": {
-    "120": "7c3e8326fad7"
+    "120": "90bc9dfc6c26"
    }
   },
   "Talion's Throneguard": {
    "group": "Interaction",
-   "text": "Cut from deck 120 on 2026-12-16 for Tekuthal. A 4-mana flash bounce for a spell or permanent; the tools count it as tempo.",
+   "text": "Cut from deck 120 on 2026-12-16 for Tekuthal (since cut too). A 4-mana flash bounce for a spell or permanent; the tools count it as tempo.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "90bc9dfc6c26"
    }
   },
   "The Blue Spirit": {
@@ -2098,9 +2098,9 @@
   },
   "Torrential Gearhulk": {
    "group": "Threats",
-   "text": "In deck 120, craft (rare). Flash 5/6 that recasts an instant from the graveyard for free — two experience in one cast — but at 6 mana. Mission Briefing does the replay for {U}{U}; suggested cut.",
+   "text": "Cut from deck 120 on 2026-12-17 for Jin-Gitaxias, Progress Tyrant. Flash 5/6 that recast an instant from the graveyard for free, at 6 mana.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "90bc9dfc6c26"
    }
   },
   "Into the Story": {
@@ -2245,9 +2245,9 @@
   },
   "Choice of Fortunes": {
    "group": "Card flow",
-   "text": "In deck 120 (replaced Divergent Equation). Seek two (or shuffle them back for two others) and no maximum hand size for the rest of the game — the one source of it that cannot be removed. Shuffling the first two back makes two Spirits with Wan Shi Tong, All-Knowing. A sorcery, so no experience.",
+   "text": "Cut from deck 120 on 2026-12-17 for Stinging Lionfish. Seek two and no maximum hand size for the game; a sorcery, so no experience. Wizard Class and Reed Richards still lift the hand limit.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "90bc9dfc6c26"
    }
   },
   "Vnwxt, Verbose Host": {
@@ -2392,9 +2392,9 @@
   },
   "Divergent Equation": {
    "group": "Card flow",
-   "text": "Cut from deck 120 on 2026-12-16 for Choice of Fortunes (the owner's mark). Returns X instants or sorceries to hand.",
+   "text": "Cut from deck 120 on 2026-12-16 for Choice of Fortunes (since cut too). Returns X instants or sorceries to hand.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "90bc9dfc6c26"
    }
   },
   "Ominous Seas": {
@@ -2490,9 +2490,9 @@
   },
   "Tolarian Terror": {
    "group": "Threats",
-   "text": "In deck 120 (replaced Kid Loki). A 5/5 with ward 2 that costs {1} less per instant or sorcery in your graveyard — usually 2–4 mana by the midgame. The early threat the deck lacked.",
+   "text": "Cut from deck 120 on 2026-12-17 for Floodpits Drowner. A ward-2 5/5 that cost {1} less per instant or sorcery in the graveyard — the deck's cheapest big body.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "90bc9dfc6c26"
    }
   },
   "Spectral Sailor": {
@@ -2574,16 +2574,16 @@
   },
   "Mystic Sanctuary": {
    "group": "Lands",
-   "text": "Craft (common), not in deck 120. An Island that enters untapped with three other Islands (almost always, with 30) and then puts an instant or sorcery from your graveyard on top of your library. A replay that costs a basic, not a spell slot. Suggested for an Island.",
+   "text": "In deck 120 (replaced Umara Wizard, 2026-12-17), craft (common). An Island that enters untapped with three other Islands and puts an instant or sorcery from your graveyard on top of your library.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "90bc9dfc6c26"
    }
   },
   "Minamo, School at Water's Edge": {
-   "group": "Engine",
-   "text": "Craft (mythic), spice. {U}, tap: untap Katara after she attacks, so a 1/3 commander can still block. Also untaps Planetarium of Wan Shi Tong (a second free cast) or another legendary.",
+   "group": "Lands",
+   "text": "In deck 120 (replaced an Island, 2026-12-17), craft (mythic). A land: {U}, tap untaps a legendary permanent — Katara after she attacks (still a blocker), Planetarium for a second free cast, or Jin-Gitaxias, Krang and the other legends.",
    "graded_at": {
-    "120": "7c3e8326fad7"
+    "120": "90bc9dfc6c26"
    }
   },
   "Psychic Corrosion": {
@@ -2665,9 +2665,9 @@
   },
   "Kid Loki": {
    "group": "Engine",
-   "text": "Cut from deck 120 on 2026-12-16 for Tolarian Terror. Hexproof for creatures you put a +1/+1 counter on this turn; a 1/1 body.",
+   "text": "Cut from deck 120 on 2026-12-16 for Tolarian Terror (since cut too). Hexproof for creatures you put a +1/+1 counter on this turn; a 1/1 body.",
    "graded_at": {
-    "120": "dd9983571805"
+    "120": "90bc9dfc6c26"
    }
   },
   "Chasm Skulker": {
@@ -2714,9 +2714,9 @@
   },
   "Tekuthal, Inquiry Dominus": {
    "group": "Engine",
-   "text": "In deck 120 (replaced Talion's Throneguard). Every proliferate happens twice, so one instant on their turn with Inexorable Tide and Flux Channeler out is 5 experience. Its ability puts an indestructible counter on Tekuthal itself.",
+   "text": "Cut from deck 120 on 2026-12-17 for The Wondrous Wasp. It made every proliferate happen twice (two Pensive Professor draws) and could make itself indestructible.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "90bc9dfc6c26"
    }
   },
   "Cyclonic Rift": {
@@ -2791,9 +2791,9 @@
   },
   "Wan Shi Tong, All-Knowing": {
    "group": "Interaction",
-   "text": "In deck 120 (replaced Venser, Shaper Savant). Its enter trigger puts any nonland permanent into its owner's library — planeswalkers included — and whenever cards are put into a library it makes two 1/1 Spirits: its own trigger, Lagoon Breach, Choice of Fortunes and every Data discover. A 5-drop on your turn unless Teferi or The Blue Spirit gives it flash; Jhoira's Familiar and Sapphire Medallion discount it.",
+   "text": "In deck 120 (replaced Venser, Shaper Savant). Its enter trigger puts any nonland permanent into its owner's library — planeswalkers included — and whenever cards are put into a library it makes two 1/1 Spirits: its own trigger, Lagoon Breach, Floodpits Drowner's shuffle and every Data discover. A 5-drop on your turn unless Teferi or The Blue Spirit gives it flash; Jhoira's Familiar and Sapphire Medallion discount it.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "90bc9dfc6c26"
    }
   },
   "Planetarium of Wan Shi Tong": {
@@ -2833,9 +2833,9 @@
   },
   "Floodpits Drowner": {
    "group": "Interaction",
-   "text": "Owned, marked to add. A 2-mana flash body that taps an opposing creature and stuns it on entry; later {1}{U}, tap shuffles itself and that stunned creature into their libraries. Suggested for Eluge.",
+   "text": "In deck 120 (replaced Tolarian Terror, 2026-12-17). A 2-mana flash body that taps an opposing creature and stuns it on entry; later {1}{U}, tap shuffles itself and that stunned creature into their libraries — and two Spirits with Wan Shi Tong, All-Knowing.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "90bc9dfc6c26"
    }
   },
   "The Theorist, Jace Beleren": {
@@ -2973,9 +2973,9 @@
   },
   "Mission Briefing": {
    "group": "Card flow",
-   "text": "Craft (rare), not in deck 120. A {U}{U} instant: surveil 2 (Planetarium's free cast triggers), then cast any instant or sorcery from your graveyard this turn. On their turn it is two spells — two experience — for 2 mana plus the recast. The cheapest replay the deck can run. Suggested for Torrential Gearhulk.",
+   "text": "Craft (rare), not in deck 120. A {U}{U} instant: surveil 2 (Planetarium's free cast), then cast an instant or sorcery from your graveyard this turn — two spells on their turn. Its Gearhulk slot went to Jin-Gitaxias; still the cheapest replay if a slot opens.",
    "graded_at": {
-    "120": "f5c3885a5437"
+    "120": "90bc9dfc6c26"
    }
   },
   "Daring Waverider": {
@@ -2994,16 +2994,16 @@
   },
   "Unwelcome Sprite": {
    "group": "Engine",
-   "text": "Owned, not in deck 120. A 2-mana 2/1 flyer: every spell you cast on their turn surveils 2, which triggers Planetarium's free cast and fills the graveyard for Tolarian Terror and Mission Briefing. Suggested for Triskaidekaphile.",
+   "text": "Owned, not in deck 120. A 2-mana 2/1 flyer: every spell you cast on their turn surveils 2, which triggers Planetarium's free cast and fills the graveyard. Its Triskaidekaphile pairing was dismissed.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "90bc9dfc6c26"
    }
   },
   "Stinging Lionfish": {
    "group": "Engine",
-   "text": "Craft (uncommon), not in deck 120. Your first spell on each opponent's turn taps or untaps a nonland permanent: untap a land to hold up a second spell, or tap their best attacker before combat. A 2-mana 2/1. Suggested for Ojer Pakpatiq.",
+   "text": "In deck 120 (replaced Choice of Fortunes, 2026-12-17), craft (uncommon). Your first spell on each opponent's turn taps or untaps a nonland permanent: untap a land to hold up a second spell, or tap their best attacker before combat.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "90bc9dfc6c26"
    }
   },
   "All-Seeing Arbiter": {
@@ -3015,9 +3015,9 @@
   },
   "Jin-Gitaxias, Progress Tyrant": {
    "group": "Threats",
-   "text": "Owned, not in deck 120. 7 mana: copies your first instant, sorcery or artifact spell each turn (a counterspell twice on their turn) and counters the opponent's first one. Medallion, Thryx and Jhoira's take {3} off. An alternative for the Hullbreaker slot.",
+   "text": "In deck 120 (replaced Torrential Gearhulk, 2026-12-17). 7 mana: copies your first instant, sorcery or artifact spell each turn (a counterspell twice on their turn) and counters the opponent's first one. Medallion, Thryx and Jhoira's take {3} off; Minamo untaps it.",
    "graded_at": {
-    "120": "2d53e460c52d"
+    "120": "90bc9dfc6c26"
    }
   },
   "Nezahal, Primal Tide": {
@@ -3590,6 +3590,80 @@
     "Wizard Class",
     "Wizard's Staff",
     "Zuko's Exile"
+   ],
+   "90bc9dfc6c26": [
+    "Aetherize",
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Brazen Borrower // Petty Theft",
+    "Chasm Skulker",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Emrakul's Messenger",
+    "Floodpits Drowner",
+    "Flux Channeler",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Hullbreaker Horror",
+    "Inexorable Tide",
+    "Island",
+    "Jhoira's Familiar",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kitnap",
+    "Krang, the All-Powerful",
+    "Lazotep Plating",
+    "Leyline of Anticipation",
+    "Lyra, Tolarian Archangel",
+    "Malcolm, Alluring Scoundrel",
+    "Minamo, School at Water's Edge",
+    "Mischievous Mystic",
+    "Mithril Coat",
+    "Mystic Sanctuary",
+    "Nadir Kraken",
+    "Octopus Form",
+    "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+    "Ominous Seas",
+    "Otawara, Soaring City",
+    "Pensive Professor",
+    "Phantom Interference",
+    "Planetarium of Wan Shi Tong",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rewind",
+    "Rhystic Study",
+    "Sapphire Medallion",
+    "Saruman's Trickery",
+    "Serum Sovereign",
+    "Sink into Stupor // Soporific Springs",
+    "Stinging Lionfish",
+    "Talrand, Sky Summoner",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Temporal Pilgrim",
+    "Tempest Trapper",
+    "The Blue Spirit",
+    "The Theorist, Jace Beleren",
+    "The Watcher in the Water",
+    "The Wondrous Wasp",
+    "Three Steps Ahead",
+    "Thryx, the Sudden Storm",
+    "Tishana's Tidebinder",
+    "Triskaidekaphile",
+    "Valley Floodcaller",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Wizard Class",
+    "Wizard's Staff",
+    "Zuko's Exile"
    ]
   }
  },
@@ -3681,7 +3755,7 @@
   "Pensive Professor": {
    "S": {
     "m": "★★",
-    "graded_at": "2d53e460c52d"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Robe of the Archmagi": {
@@ -3777,7 +3851,7 @@
   "Umara Wizard // Umara Skyfalls": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Pol Jamaar, Illusionist": {
@@ -3872,8 +3946,8 @@
   },
   "The Wondrous Wasp": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Brazen Borrower // Petty Theft": {
@@ -3945,19 +4019,19 @@
   "Saiba Syphoner": {
    "S": {
     "m": "★",
-    "graded_at": "7c3e8326fad7"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Sphinx of Forgotten Lore": {
    "S": {
     "m": "★",
-    "graded_at": "7c3e8326fad7"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Talion's Throneguard": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "The Blue Spirit": {
@@ -4257,7 +4331,7 @@
   "Torrential Gearhulk": {
    "S": {
     "m": "★★",
-    "graded_at": "f5c3885a5437"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Into the Story": {
@@ -4382,8 +4456,8 @@
   },
   "Choice of Fortunes": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Vnwxt, Verbose Host": {
@@ -4509,7 +4583,7 @@
   "Divergent Equation": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Ominous Seas": {
@@ -4593,7 +4667,7 @@
   "Tolarian Terror": {
    "S": {
     "m": "★★",
-    "graded_at": "dd9983571805"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Spectral Sailor": {
@@ -4665,13 +4739,13 @@
   "Mystic Sanctuary": {
    "S": {
     "m": "★★",
-    "graded_at": "f5c3885a5437"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Minamo, School at Water's Edge": {
    "S": {
-    "m": "★",
-    "graded_at": "7c3e8326fad7"
+    "m": "★★",
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Psychic Corrosion": {
@@ -4743,7 +4817,7 @@
   "Kid Loki": {
    "S": {
     "m": "★",
-    "graded_at": "dd9983571805"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Chasm Skulker": {
@@ -4784,8 +4858,8 @@
   },
   "Tekuthal, Inquiry Dominus": {
    "S": {
-    "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Cyclonic Rift": {
@@ -4851,7 +4925,7 @@
   "Wan Shi Tong, All-Knowing": {
    "S": {
     "m": "★★★",
-    "graded_at": "f5c3885a5437"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Planetarium of Wan Shi Tong": {
@@ -4887,7 +4961,7 @@
   "Floodpits Drowner": {
    "S": {
     "m": "★★★",
-    "graded_at": "2d53e460c52d"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "The Theorist, Jace Beleren": {
@@ -5006,8 +5080,8 @@
   },
   "Mission Briefing": {
    "S": {
-    "m": "★★★",
-    "graded_at": "f5c3885a5437"
+    "m": "★★",
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Daring Waverider": {
@@ -5025,13 +5099,13 @@
   "Unwelcome Sprite": {
    "S": {
     "m": "★★",
-    "graded_at": "2d53e460c52d"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Stinging Lionfish": {
    "S": {
     "m": "★★",
-    "graded_at": "2d53e460c52d"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "All-Seeing Arbiter": {
@@ -5043,7 +5117,7 @@
   "Jin-Gitaxias, Progress Tyrant": {
    "S": {
     "m": "★★",
-    "graded_at": "2d53e460c52d"
+    "graded_at": "90bc9dfc6c26"
    }
   },
   "Nezahal, Primal Tide": {

@@ -627,3 +627,8 @@ Choice → Lionfish, Tolarian Terror → Floodpits, Tekuthal → The Wondrous Wa
 floor A, interaction 19, card advantage 16, protection 4, board power 96, avg MV 3.45. Recommended
 keeping Teferi (25 creatures lack flash without it) and Valley Floodcaller; cutting both too (for Ooze
 Spill and Nightclub Bouncer) measured interaction 20, protection 4.
+Applied 2026-12-17: Torrential Gearhulk → Jin-Gitaxias, Progress Tyrant; Umara Wizard → Mystic
+Sanctuary; Choice of Fortunes → Stinging Lionfish; Tolarian Terror → Floodpits Drowner; Tekuthal → The
+Wondrous Wasp; Island → Minamo. Teferi, Mage of Zhalfir and Valley Floodcaller kept. Board marks settled,
+Mission Briefing / Island suggestions withdrawn, 20 reasons re-read. Not applied: Emrakul's Messenger →
+Wavebreak Hippocamp and Hullbreaker → Mystic Confluence (swaps 1–2; marks still on the board).
