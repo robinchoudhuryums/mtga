@@ -711,7 +711,7 @@
   },
   {
    "name": "Proft's Eidetic Memory",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -2287,9 +2287,9 @@
   },
   "Proft's Eidetic Memory": {
    "group": "Card flow",
-   "text": "Draw, no maximum hand size, and counters on a creature at combat — but Katara's draws come AFTER combat begins, so only the draw step and Loremaster count.",
+   "text": "Craft (rare), not in deck 120; marked to add. {1}{U} legendary enchantment: draws a card on entry, no maximum hand size (Choice of Fortunes' job, now that it is out), and at combat on your turn, if you drew two or more cards, puts that many minus one +1/+1 counters on a creature — Katara grows before she attacks, or Pensive Professor draws off the counters. Turn-of draws (draw step, Serum Sovereign, Agna Qel'a, Three Steps Ahead) are what feed it; Katara's own draw comes after combat starts. Jhoira's discounts it.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "8adf9cdba306"
    }
   },
   "Gran-Gran": {
@@ -4566,8 +4566,8 @@
   },
   "Proft's Eidetic Memory": {
    "S": {
-    "m": "◇",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★",
+    "graded_at": "8adf9cdba306"
    }
   },
   "Gran-Gran": {

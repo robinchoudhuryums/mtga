@@ -640,3 +640,12 @@ Trapper → Ooze Spill; 5 Triskaidekaphile → Glamdring. All five: interaction 
 board power 91, avg MV 3.52, floor A. Not recommended: Nezahal and Ultimecia (a third 7-drop / another
 6-drop), Baxter, Archmage's Newt, Excogitator Sphinx, Fblthp, Mocking Sprite, Proft's Eidetic Memory.
 Teferi, Mage of Zhalfir's cut mark: keep it — with Floodcaller gone it is the only flash grant for creatures.
+Revised ranked package (owner asked 2026-12-17; proposed). Mystic Confluence takes an interaction slot:
+Aetherize (first), Rewind, Phantom Interference — each measured interaction 18 → 18 (Confluence
+replaces one counted piece). Alternate cuts: Nightclub Bouncer — Jhoira's Familiar, Talrand; Immortus
+— Psychosis Crawler, Jhoira's Familiar; Ooze Spill — Phantom Interference, Malcolm; Glamdring —
+Emrakul's Messenger, Malcolm. Proft's Eidetic Memory (craft rare) added, re-graded ◇ → ★ (cantrip, no
+maximum hand size now that Choice of Fortunes is out, counters at combat after turn draws); cuts:
+Emrakul's Messenger, Malcolm, Triskaidekaphile. Six-swap version (Aetherize, Ojer, Eluge, Tempest
+Trapper, Triskaidekaphile, Emrakul's Messenger out): legal, floor A, interaction 19, card advantage 16,
+protection 4, board power 91, avg MV 3.48.
