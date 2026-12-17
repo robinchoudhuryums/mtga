@@ -710,3 +710,4 @@ Triskaidekaphile, Eluge, Talrand. First picks together (Trapper, Aetherize, Tris
 14, card advantage 19, floor A. Opponent-draw sub-theme (mono-blue/colorless is thin): payoffs Scrawling
 Crawler (owned), Faerie Mastermind, Mind's Eye; enablers Dictate of Kruphix (flash), Howling Mine,
 Kumena's Awakening, Folio of Fancies, Sphinx of Enlightenment; spice finisher Forced Fruition.
+Board (2026-12-17): opponent-draw cards added — Dictate of Kruphix ★★, Scrawling Crawler ★★ (re-graded), Faerie Mastermind ★, Mind's Eye ★, Howling Mine ★, Folio of Fancies ★, Sphinx of Enlightenment ★, Forced Fruition ◇.

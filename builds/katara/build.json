@@ -1473,6 +1473,36 @@
    "name": "Traumatize",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Mind's Eye",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dictate of Kruphix",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Howling Mine",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Folio of Fancies",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sphinx of Enlightenment",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Forced Fruition",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1751,9 +1781,9 @@
   },
   "Faerie Mastermind": {
    "group": "Card flow",
-   "text": "Not in deck 120, craft (rare). A flash 2/1 flyer; its {3}{U} 'each player draws' gives you two cards to their one with Ageless Insight, at instant speed. The opponent-second-draw trigger rarely fires one-on-one.",
+   "text": "Craft (rare). A flash 2/1 flyer: you draw when an opponent draws their second card in a turn (Dictate of Kruphix, Scrawling Crawler make that every turn), and {3}{U}: each player draws — four for you with Spock and Ageless.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "80aac881d71d"
    }
   },
   "Faerie Vandal": {
@@ -3109,9 +3139,9 @@
   },
   "Scrawling Crawler": {
    "group": "Draw payoffs",
-   "text": "Owned, not in deck 120. Every player draws in your upkeep; yours is two with Ageless Insight and theirs costs them 1 life. Symmetric, but it tilts your way with the payoffs.",
+   "text": "Owned, not in deck 120. Every player draws in your upkeep — yours is four with Spock and Ageless — and each card an opponent draws costs them 1 life. The opponent-draw payoff to build around; with Dictate of Kruphix or Forced Fruition it becomes a clock.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "80aac881d71d"
    }
   },
   "Tolarian Kraken": {
@@ -3504,6 +3534,48 @@
    "text": "Craft (mythic). Target player mills half their library; sorcery, 5 mana.",
    "graded_at": {
     "120": "1a0e8aa28be9"
+   }
+  },
+  "Dictate of Kruphix": {
+   "group": "Card flow",
+   "text": "Craft (rare). Flash: every player draws an extra card in each draw step. Your extra card is not the step's first draw, so Ageless Insight makes it two and Spock four; theirs feeds Scrawling Crawler, Faerie Mastermind and Mind's Eye, and speeds them toward an empty library. The best opponent-draw enabler; cast on their end step.",
+   "graded_at": {
+    "120": "80aac881d71d"
+   }
+  },
+  "Howling Mine": {
+   "group": "Card flow",
+   "text": "Craft (rare). Dictate of Kruphix without flash: every player draws an extra card each draw step (yours doubled by Ageless and Spock). An artifact, so Jhoira's discounts it.",
+   "graded_at": {
+    "120": "80aac881d71d"
+   }
+  },
+  "Mind's Eye": {
+   "group": "Card flow",
+   "text": "Craft (mythic). Pay {1} whenever an opponent draws to draw a card yourself (doubled by Spock and Ageless). Mana-hungry at 5, but a real engine with Dictate of Kruphix.",
+   "graded_at": {
+    "120": "80aac881d71d"
+   }
+  },
+  "Folio of Fancies": {
+   "group": "Threats",
+   "text": "Craft (rare). {X}{X}: every player draws X (yours multiplied); {2}{U}: each opponent mills cards equal to their hand size. Make them draw, then mill — a mill finisher; no maximum hand size for anyone.",
+   "graded_at": {
+    "120": "80aac881d71d"
+   }
+  },
+  "Sphinx of Enlightenment": {
+   "group": "Card flow",
+   "text": "Craft (mythic). 6-mana 5/5 flyer: the opponent draws one, you draw three — twelve with Spock and Ageless. Flash with Teferi.",
+   "graded_at": {
+    "120": "80aac881d71d"
+   }
+  },
+  "Forced Fruition": {
+   "group": "Threats",
+   "text": "Craft (rare). Each spell an opponent casts makes them draw seven: with Scrawling Crawler that is 7 life per spell, and it empties a 100-card library in a few turns. It also hands them cards, so it is a finisher, not an early play. Spice.",
+   "graded_at": {
+    "120": "80aac881d71d"
    }
   }
  },
@@ -4487,7 +4559,7 @@
   "Faerie Mastermind": {
    "S": {
     "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "80aac881d71d"
    }
   },
   "Faerie Vandal": {
@@ -5650,8 +5722,8 @@
   },
   "Scrawling Crawler": {
    "S": {
-    "m": "★",
-    "graded_at": "1a0e8aa28be9"
+    "m": "★★",
+    "graded_at": "80aac881d71d"
    }
   },
   "Tolarian Kraken": {
@@ -5988,6 +6060,42 @@
    "S": {
     "m": "◇",
     "graded_at": "1a0e8aa28be9"
+   }
+  },
+  "Dictate of Kruphix": {
+   "S": {
+    "m": "★★",
+    "graded_at": "80aac881d71d"
+   }
+  },
+  "Howling Mine": {
+   "S": {
+    "m": "★",
+    "graded_at": "80aac881d71d"
+   }
+  },
+  "Mind's Eye": {
+   "S": {
+    "m": "★",
+    "graded_at": "80aac881d71d"
+   }
+  },
+  "Folio of Fancies": {
+   "S": {
+    "m": "★",
+    "graded_at": "80aac881d71d"
+   }
+  },
+  "Sphinx of Enlightenment": {
+   "S": {
+    "m": "★",
+    "graded_at": "80aac881d71d"
+   }
+  },
+  "Forced Fruition": {
+   "S": {
+    "m": "◇",
+    "graded_at": "80aac881d71d"
    }
   }
  }

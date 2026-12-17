@@ -515,6 +515,7 @@
  ],
  "Delightful Discovery": [],
  "Desculpting Blast": [],
+ "Dictate of Kruphix": [],
  "Disallow": [],
  "Discover the Formula": [],
  "Dismiss": [],
@@ -630,6 +631,7 @@
  "Fblthp, Impossibly Lost": [],
  "Floodpits Drowner": [],
  "Flux Channeler": [],
+ "Folio of Fancies": [],
  "Force of Negation": [
   {
    "a": "Paul Scott Canavan",
@@ -655,6 +657,33 @@
    "set": "TLE",
    "sn": "Avatar: The Last Airbender Eternal",
    "y": "2025"
+  }
+ ],
+ "Forced Fruition": [
+  {
+   "a": "William O'Connor",
+   "art": "https://cards.scryfall.io/art_crop/front/f/7/f7ea1c6e-c0af-40b0-b492-8d71f496903e.jpg?1783942903",
+   "cn": "66",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/7/f7ea1c6e-c0af-40b0-b492-8d71f496903e.jpg?1783942903",
+   "r": "R",
+   "set": "LRW",
+   "sn": "Lorwyn",
+   "y": "2007"
+  },
+  {
+   "a": "Shafer Brown",
+   "art": "https://cards.scryfall.io/art_crop/front/b/8/b8281681-a243-4995-8657-c3730aa67c57.jpg?1783914929",
+   "cn": "18",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/b/8/b8281681-a243-4995-8657-c3730aa67c57.jpg?1783914929",
+   "r": "R",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
   }
  ],
  "Forensic Gadgeteer": [],
@@ -699,6 +728,30 @@
  "High Fae Trickster": [],
  "Homunculus Horde": [],
  "Horned Loch-Whale // Lagoon Breach": [],
+ "Howling Mine": [
+  {
+   "a": "Mark Poole",
+   "art": "https://cards.scryfall.io/art_crop/front/f/e/feab8356-58dc-4e01-8c5f-4699e6feef52.jpg?1783919793",
+   "cn": "20",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/e/feab8356-58dc-4e01-8c5f-4699e6feef52.jpg?1783919793",
+   "r": "R",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  },
+  {
+   "a": "Mark Poole",
+   "art": "https://cards.scryfall.io/art_crop/front/1/a/1a4dd6f8-1baa-4ad2-a377-5beeead6c319.jpg?1783919760",
+   "cn": "83",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/a/1a4dd6f8-1baa-4ad2-a377-5beeead6c319.jpg?1783919760",
+   "r": "R",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  }
+ ],
  "Hullbreaker Horror": [],
  "Hydroelectric Specimen // Hydroelectric Laboratory": [],
  "Icewrought Sentry": [],
@@ -1035,6 +1088,30 @@
  "Mesmerizing Dose": [],
  "Minamo, School at Water's Edge": [],
  "Mind's Dilation": [],
+ "Mind's Eye": [
+  {
+   "a": "Karl Kopinski",
+   "art": "https://cards.scryfall.io/art_crop/front/1/a/1a563a5d-2619-445c-b72e-d588e82e0900.jpg?1783919788",
+   "cn": "33",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/a/1a563a5d-2619-445c-b72e-d588e82e0900.jpg?1783919788",
+   "r": "M",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  },
+  {
+   "a": "Warren Mahy",
+   "art": "https://cards.scryfall.io/art_crop/front/c/3/c3dc15a2-076d-4772-8d0c-99f5e713c00d.jpg?1783919750",
+   "cn": "96",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/3/c3dc15a2-076d-4772-8d0c-99f5e713c00d.jpg?1783919750",
+   "r": "M",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  }
+ ],
  "Mindbreak Trap": [
   {
    "a": "Arik Roper",
@@ -1456,6 +1533,7 @@
  "Spectral Adversary": [],
  "Spectral Sailor": [],
  "Spellgyre": [],
+ "Sphinx of Enlightenment": [],
  "Sphinx of Forgotten Lore": [],
  "Sphinx's Tutelage": [
   {
