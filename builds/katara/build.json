@@ -1850,10 +1850,10 @@
    }
   },
   "Futurist Spellthief": {
-   "group": "Card flow",
-   "text": "Flash 3/2 that copies any spell on the stack into our hand — the opponent's bomb included.",
+   "group": "Interaction",
+   "text": "Not in deck 120. 3-mana flash 3/2: conjures a duplicate of any spell on the stack into your hand — copy their bomb, or your own Spock / Confluence. The duplicate is another opponent-turn cast later.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "e7d029d2be3e"
    }
   },
   "Hydroelectric Specimen // Hydroelectric Laboratory": {
@@ -3237,9 +3237,9 @@
   },
   "Mind's Dilation": {
    "group": "Threats",
-   "text": "In deck 120 (replaced Hullbreaker Horror, 2026-12-17), craft (mythic). Their first spell each turn exiles their top card, which you may cast free — on their turn, so experience and a card. 7 mana; Sapphire Medallion takes one off.",
+   "text": "In deck 120 (replaced Hullbreaker Horror, 2026-12-17), craft (mythic). Their first spell each turn exiles their top card, which you may cast free. That is a cast, so on their turn it gives Katara experience and triggers Hippocamp, Lionfish, Inexorable Tide and Flux Channeler; with Teferi, Mage of Zhalfir out they can only cast on their own turn, so it always is. Not on your turn if they cast an instant then. 7 mana for usually one free spell per turn cycle.",
    "graded_at": {
-    "120": "8adf9cdba306"
+    "120": "e7d029d2be3e"
    }
   },
   "The Caretaker": {
@@ -3461,9 +3461,9 @@
   },
   "Ichormoon Gauntlet": {
    "group": "Engine",
-   "text": "Owned. Your planeswalkers (The Theorist, Teferi, Temporal Pilgrim) gain 0: proliferate and −12: extra turn; each noncreature spell adds a counter of a kind already on a permanent. Spice.",
+   "text": "Owned, not in deck 120. Gives The Theorist, Teferi, Temporal Pilgrim and Teferi, Master of Time a 0: proliferate — Master of Time activates on the opponent's turn too, so that is two proliferates a round (experience, Pensive, Nadir, Skulker, loyalty) — and a −12 extra turn Teferi, Temporal Pilgrim reaches fast with Spock. Each noncreature spell also adds a counter of a kind already on a permanent.",
    "graded_at": {
-    "120": "1a0e8aa28be9"
+    "120": "e7d029d2be3e"
    }
   },
   "Exhibition Tidecaller": {
@@ -4692,8 +4692,8 @@
   },
   "Futurist Spellthief": {
    "S": {
-    "m": "★",
-    "graded_at": "8e63cc3af7dc"
+    "m": "★★",
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Hydroelectric Specimen // Hydroelectric Laboratory": {
@@ -5881,7 +5881,7 @@
   "Mind's Dilation": {
    "S": {
     "m": "★",
-    "graded_at": "8adf9cdba306"
+    "graded_at": "e7d029d2be3e"
    }
   },
   "The Caretaker": {
@@ -6072,8 +6072,8 @@
   },
   "Ichormoon Gauntlet": {
    "S": {
-    "m": "★",
-    "graded_at": "1a0e8aa28be9"
+    "m": "★★",
+    "graded_at": "e7d029d2be3e"
    }
   },
   "Exhibition Tidecaller": {

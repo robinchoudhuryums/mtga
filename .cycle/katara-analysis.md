@@ -722,3 +722,11 @@ improvement; interaction 15, card advantage 20). Board settled; Eye of Vecna and
 suggestions withdrawn; 14 reasons re-read. Alternates for the rest: Laboratory Maniac — Talrand, Jhoira's
 Familiar, Homunculus Horde; Super Intelligence — Lulu, Aetherize, Jhoira's Familiar; Mystic Confluence —
 Lulu, Tishana's Tidebinder, Disallow; Kid Loki — Mischievous Mystic, Homunculus Horde, Talrand.
+Mind's Dilation ruling (2026-12-17): its free spell is cast, so on the opponent's turn it gives Katara
+experience and triggers the first-spell-on-their-turn cards; Teferi, Mage of Zhalfir makes that every
+time. Marked adds reviewed: take Super Intelligence, Mystic Confluence, Ichormoon Gauntlet (owned; three
+planeswalkers, Master of Time proliferates on both turns) and optionally Futurist Spellthief, Immortus,
+Scrawling Crawler; skip Tezzeret's Gambit, Fblthp (with Lab Maniac in), Glamdring, Ultimecia, Archmage's
+Newt, Excogitator, Mocking Sprite. Package measured (Triskaidekaphile → Lab Maniac, Mind's Dilation →
+Super Intelligence, Aetherize → Confluence, Eluge → Kid Loki, Lulu → Ichormoon Gauntlet): interaction 15,
+card advantage 20, protection 5, avg MV 3.59; + Talrand → Futurist Spellthief avg MV 3.58.
