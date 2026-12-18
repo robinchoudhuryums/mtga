@@ -418,6 +418,7 @@ Shipwreck Marsh,Land,"This land enters tapped unless you control two or more oth
 Vraska's Final Mercy,Sorcery,"Choose one —
 • You lose 2 life. Destroy target creature or planeswalker.
 • You lose 2 life. Empower Jace 6. (Put six loyalty counters on a Jace token you control. If you don't control one, first create a blue Jace planeswalker token with ""[−1]: Surveil 1"" and ""[−3]: Draw a card."")",B,pay life; card draw; tokens; removal; surveil; graveyard; empower jace,FRA,71,Rare,70,,5.0,seed
+"Fblthp, Impossibly Lost",Legendary Creature — Homunculus,"When one or more of your opponents are dealt combat damage during your turn, draw two cards. If your library has no cards in it, you win the game. Fblthp's owner shuffles him into their library. (If you draw from an empty library this way, you still win the game.)",U,Homunculus; card draw,FRA,213,Uncommon,120,,4.0,seed
 "Fblthp, Knows the Way",Legendary Creature — Homunculus Scout,"Domain — Fblthp's power is equal to the number of basic land types among lands you control.
 When Fblthp enters, search your library for up to X basic land cards with different names, reveal them, put them into your hand, then shuffle.",G,Homunculus; Scout; etb; domain; lands,FRA,258,Uncommon,40,deck 40 tune 2026-10-08,3.0,seed
 Ghalta the Unstoppable,Legendary Creature — Elder Dinosaur,"This spell costs {X} less to cast, where X is the greatest power among creatures you control.
@@ -686,6 +687,10 @@ Whenever you draw a card, target opponent mills two cards. (They put the top two
 Each land with an everything counter on it is every land type in addition to its other types.
 Each nonland creature with an everything counter on it is every creature type.",U/G,Shapeshifter; Noble; counters,M3C,2,Mythic,115,,5.0,seed
 Concerted Effort,Enchantment,"At the beginning of each upkeep, creatures you control gain flying until end of turn if a creature you control has flying. The same is true for fear, first strike, double strike, landwalk, protection, trample, and vigilance.",W,flying; evasion,MAR,42,Mythic,113,,4.5,seed
+Mystic Confluence,Instant,"Choose three. You may choose the same mode more than once.
+• Counter target spell unless its controller pays {3}.
+• Return target creature to its owner's hand.
+• Draw a card.",U,counterspell; card draw; bounce,MAR,12,Mythic,120,,5.5,seed
 Privileged Position,Enchantment,"({G/W} can be paid with either {G} or {W}.)
 Other permanents you control have hexproof. (They can't be the targets of spells or abilities your opponents control.)",W/G,hexproof; protection,MAR,92,Mythic,117,,5.0,seed
 Rancor,Enchantment — Aura,"Enchant creature
@@ -850,6 +855,8 @@ This creature enters with two +1/+1 counters on it.
 Whenever one or more +1/+1 counters are put on another permanent you control, if it's the first time +1/+1 counters have been put on that permanent this turn, put a +1/+1 counter on this creature.",W/G,Elemental; Warrior; counters; trample; evasion,MOM,220,Uncommon,117,,2.0,seed
 Invasion of Amonkhet // Lazotep Convert,Battle — Siege // Creature — Zombie,"(As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)
 When this Siege enters, each player mills three cards, then each opponent discards a card and you draw a card. (To mill three cards, a player puts the top three cards of their library into their graveyard.) // You may have this creature enter as a copy of any creature card in a graveyard, except it's a 4/4 black Zombie in addition to its other colors and types.",U/B,Siege; Zombie; Battle; graveyard; mill; card draw; etb; discard; transform,MOM,231,Uncommon,91,,4.0,seed
+"Immortus, Master of Eternity",Legendary Creature — Human Hero Villain,"{T}: Add {U} for each card you've drawn this turn. Spend this mana only to cast noncreature spells.
+Power-up — {5}{U}{U}: Each player shuffles their hand and graveyard into their library, then draws seven cards. Put a +1/+1 counter on Immortus. (Activate each power-up ability only once. Reduce the cost by his mana cost if he entered this turn.)",U,Human; Hero; Villain; counters; graveyard; mana; power-up; payoff,MSC,623,Mythic,120,,7.5,seed
 Devil Dinosaur,Legendary Creature — Dinosaur,"Trample
 Other Dinosaurs you control get +1/+1 and have hexproof. (They can't be the targets of spells or abilities your opponents control.)",G,Dinosaur; pump; trample; evasion; hexproof; protection,MSC,719,Rare,115,,4.5,seed
 Grim Reaper's Scythe,Legendary Artifact,"Whenever one or more creature cards leave your graveyard, create a 2/2 black Zombie creature token.
@@ -1394,6 +1401,8 @@ When this artifact enters, exile target creature until this artifact leaves the 
 Whenever a creature card is put into your graveyard from your library or hand, it perpetually gains ""When this card leaves your graveyard, create a tapped 2/2 black Zombie creature token.""",U,Homunculus; graveyard; tokens; selection,YMID,20,Mythic,91,,5.0,seed
 Assemble from Parts,Instant,"Target creature card in your graveyard perpetually gains ""{1}{B}{B}, Exile this card from your graveyard: Shuffle it into its owner's library. Create a token that's a copy of it, except it's a 4/4 black Zombie in addition to its other types. Activate only as a sorcery.""",B,graveyard; tokens,YMID,25,Rare,91,,4.0,seed
 Ravenous Pursuit,Sorcery,"Target creature you control deals damage equal to its power to target creature you don't control. Choose a creature card in your hand. It perpetually gets +X/+X, where X is the amount of excess damage dealt this way.",G,pump; removal,YMID,54,Rare,111,deck 111 (Eshki),4.5,seed
+Futurist Spellthief,Creature — Moonfolk Wizard,"Flash
+When this creature enters, conjure a duplicate of target spell into your hand. That card perpetually gains prismatic.",U,Moonfolk; Wizard; etb; flash; tempo; conjure,YNEO,8,Rare,120,,3.0,seed
 Blooming Cactusfolk,Creature — Plant Druid,"Trample
 At the beginning of your end step, nonland cards in your hand perpetually gain ""This spell costs {1} less to cast.""",G,Plant; Druid; cost-reduction; trample; evasion,YOTJ,16,Rare,75-historic-brawl,Thranduil package 2026-11-05,3.0,seed
 Cabaretti Revels,Enchantment,"Whenever you cast a creature spell, seek a creature card with lesser mana value, then put it onto the battlefield.",R/G,seek; card draw,YSNC,21,Rare,114,,5.5,seed
