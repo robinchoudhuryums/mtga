@@ -736,3 +736,13 @@ Jhoira's Familiar, Talrand); 6 Mischievous Mystic → Scrawling Crawler (alts Ho
 Familiar); 7 Jhoira's Familiar → Fblthp (alts Lyra, Talrand); optional 8 Talrand → Futurist Spellthief.
 Measured 1–7: legal, floor A, interaction 15, card advantage 20 → 23, protection 4, board power 102, avg MV
 3.70 → 3.62; with 8, 3.61.
+Owner marks (2026-12-18; feedback, not applied). New cuts: Inexorable Tide, Nezahal, Sapphire Medallion.
+Benched: Excogitator, Emrakul's Messenger, Echo of Eons, Emeritus of Ideation, Mind's Eye, Sphinx of
+Enlightenment, Vnwxt. Laboratory Maniac not marked; Fblthp marked. Recommended: keep Inexorable Tide (the
+only every-spell player proliferate; Ichormoon Gauntlet's cast trigger cannot add experience, which sits on
+the player) and Sapphire Medallion (the 2-mana discount; The Water Crystal is the 4-mana copy). Nezahal →
+Laboratory Maniac. Recommended package (Triskaidekaphile → Fblthp, Mind's Dilation → Super Intelligence,
+Aetherize → Mystic Confluence, Lulu → Ichormoon Gauntlet, Eluge → Immortus, Mischievous Mystic → Scrawling
+Crawler, Talrand → Futurist Spellthief, Nezahal → Laboratory Maniac): legal, floor A, interaction 15, card
+advantage 22, protection 4, board power 98, avg MV 3.56. With Tide → Glamdring and Medallion → Ultimecia as
+well: card advantage 23, board power 102, avg MV 3.58.
