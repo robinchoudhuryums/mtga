@@ -93,6 +93,31 @@
    "y": "2026"
   }
  ],
+ "Archpriest of Shadows": [],
+ "Ashnod's Altar": [
+  {
+   "a": "Greg Staples",
+   "art": "https://cards.scryfall.io/art_crop/front/0/f/0f2d0ee5-3173-4a03-be45-2fe9ea49cdc3.jpg?1783919799",
+   "cn": "4",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/f/0f2d0ee5-3173-4a03-be45-2fe9ea49cdc3.jpg?1783919799",
+   "r": "R",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  },
+  {
+   "a": "Greg Staples",
+   "art": "https://cards.scryfall.io/art_crop/front/6/8/6851553c-641d-4015-9fab-a9b235a155fa.jpg?1783919773",
+   "cn": "67",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/8/6851553c-641d-4015-9fab-a9b235a155fa.jpg?1783919773",
+   "r": "R",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  }
+ ],
  "Azula Always Lies": [],
  "Barbed Servitor": [],
  "Bastion of Remembrance": [
@@ -318,6 +343,69 @@
    "y": "2025"
   }
  ],
+ "Deadly Dispute": [
+  {
+   "a": "Irina Nordsol",
+   "art": "https://cards.scryfall.io/art_crop/front/7/3/7373fe95-ad1c-44b9-8c7f-464ce8cbffc6.jpg?1783926501",
+   "cn": "94",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/3/7373fe95-ad1c-44b9-8c7f-464ce8cbffc6.jpg?1783926501",
+   "r": "C",
+   "set": "AFR",
+   "sn": "Adventures in the Forgotten Realms",
+   "y": "2021"
+  },
+  {
+   "a": "Cristi Balanescu",
+   "art": "https://cards.scryfall.io/art_crop/front/a/7/a788df2d-75e7-4a3b-a046-7e264e40cbfa.jpg?1783908834",
+   "cn": "115",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/7/a788df2d-75e7-4a3b-a046-7e264e40cbfa.jpg?1783908834",
+   "r": "C",
+   "set": "J25",
+   "sn": "Foundations Jumpstart",
+   "y": "2024"
+  },
+  {
+   "a": "Airi Yoshioka",
+   "art": "https://cards.scryfall.io/art_crop/front/a/4/a4e0b297-6d33-4e2b-b497-aa952dcf2141.jpg?1783906385",
+   "cn": "33",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/4/a4e0b297-6d33-4e2b-b497-aa952dcf2141.jpg?1783906385",
+   "r": "U",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  },
+  {
+   "a": "Mark Brooks",
+   "art": "https://cards.scryfall.io/art_crop/front/e/0/e0f658ff-323e-4e32-beaa-1d5753b4f081.jpg?1783903315",
+   "cn": "64",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/0/e0f658ff-323e-4e32-beaa-1d5753b4f081.jpg?1783903315",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  },
+  {
+   "a": "John Thacker",
+   "art": "https://cards.scryfall.io/art_crop/front/d/8/d86fa72c-25c1-43ef-9cb0-fe76f7568ed3.jpg?1783903013",
+   "cn": "794",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/8/d86fa72c-25c1-43ef-9cb0-fe76f7568ed3.jpg?1783903013",
+   "r": "C",
+   "set": "MSC",
+   "sn": "Marvel Super Heroes Commander",
+   "y": "2026"
+  }
+ ],
  "Death Is Irrelevant": [],
  "Diabolic Intent": [
   {
@@ -348,6 +436,7 @@
  ],
  "Dictate of Erebos": [],
  "Dissection Practice": [],
+ "Dragon-Cursed Halls": [],
  "Dream Spoilers": [],
  "Edifice of Authority": [],
  "Ent-Draught Basin": [],
@@ -481,6 +570,8 @@
   }
  ],
  "Fleshbag Marauder": [],
+ "Forum Necroscribe": [],
+ "Garruk, Veiled Butcher": [],
  "Gix, Yawgmoth Praetor": [
   {
    "a": "Anna Podedworna",
@@ -541,7 +632,34 @@
   }
  ],
  "Gray Merchant of Asphodel": [],
+ "Grim Haruspex": [
+  {
+   "a": "Josiah \"Jo\" Cameron",
+   "art": "https://cards.scryfall.io/art_crop/front/0/1/01890d3e-3af3-42b6-834f-efcccc93d921.jpg?1783913386",
+   "cn": "73y",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/1/01890d3e-3af3-42b6-834f-efcccc93d921.jpg?1783913386",
+   "r": "R",
+   "set": "KTK",
+   "sn": "Khans of Tarkir",
+   "y": "2023"
+  },
+  {
+   "a": "Jason Rainville",
+   "art": "https://cards.scryfall.io/art_crop/front/2/c/2c12928e-ec68-40d4-8126-af5af4b49033.jpg?1783903579",
+   "cn": "152",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/2/c/2c12928e-ec68-40d4-8126-af5af4b49033.jpg?1783903579",
+   "r": "M",
+   "set": "SPG",
+   "sn": "Special Guests",
+   "y": "2026"
+  }
+ ],
  "Hagra Mauling // Hagra Broodpit": [],
+ "Harvester of Souls": [],
  "Hero's Downfall": [],
  "Hylda's Crown of Winter": [],
  "Infernal Grasp": [
@@ -611,6 +729,30 @@
   }
  ],
  "Key to the Side-Door": [],
+ "Lightning Greaves": [
+  {
+   "a": "Jeremy Jarvis",
+   "art": "https://cards.scryfall.io/art_crop/front/6/1/61a28870-cf78-4323-9d82-cee764067764.jpg?1783944514",
+   "cn": "199",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/1/61a28870-cf78-4323-9d82-cee764067764.jpg?1783944514",
+   "r": "U",
+   "set": "MRD",
+   "sn": "Mirrodin",
+   "y": "2003"
+  },
+  {
+   "a": "Ignis Bruno",
+   "art": "https://cards.scryfall.io/art_crop/front/3/0/3008696b-f89c-40e3-a437-22c95ef337fb.jpg?1783915895",
+   "cn": "281",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/0/3008696b-f89c-40e3-a437-22c95ef337fb.jpg?1783915895",
+   "r": "U",
+   "set": "LTC",
+   "sn": "Tales of Middle-earth Commander",
+   "y": "2023"
+  }
+ ],
  "Liliana of the Veil": [
   {
    "a": "Martina Fačková",
@@ -662,6 +804,7 @@
    "y": "2019"
   }
  ],
+ "Liliana, the Last Hope": [],
  "Locust Spray": [
   {
    "a": "Caio Monteiro",
@@ -836,6 +979,7 @@
    "y": "2025"
   }
  ],
+ "Myriad Construct": [],
  "Night's Whisper": [
   {
    "a": "Miranda Meeks",
@@ -860,6 +1004,8 @@
    "y": "2024"
   }
  ],
+ "Nightmare Sower": [],
+ "Ob Nixilis Reignited": [],
  "Oblivion's Hunger": [],
  "Ophiomancer": [
   {
@@ -883,6 +1029,32 @@
    "set": "MH3",
    "sn": "Modern Horizons 3",
    "y": "2024"
+  }
+ ],
+ "Orcish Bowmasters": [
+  {
+   "a": "Maxim Kostin",
+   "art": "https://cards.scryfall.io/art_crop/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299",
+   "cn": "103",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/c/7c024bae-5631-4e20-ac69-df392ac9e109.jpg?1783916299",
+   "r": "R",
+   "set": "LTR",
+   "sn": "The Lord of the Rings: Tales of Middle-earth",
+   "y": "2023"
+  },
+  {
+   "a": "Ron Spencer",
+   "art": "https://cards.scryfall.io/art_crop/front/8/8/881b6202-6d02-489b-b79c-62142c42ed1f.jpg?1784377273",
+   "cn": "19",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/8/881b6202-6d02-489b-b79c-62142c42ed1f.jpg?1784377273",
+   "r": "M",
+   "set": "HOC",
+   "sn": "The Hobbit Eternal",
+   "y": "2026"
   }
  ],
  "Phylactery Lich": [],
@@ -993,6 +1165,7 @@
   }
  ],
  "Scuttlemutt": [],
+ "Secluded Starforge": [],
  "Shadowspear": [
   {
    "a": "Yeong-Hao Han",
@@ -1152,7 +1325,59 @@
    "y": "2024"
   }
  ],
+ "Skullport Merchant": [
+  {
+   "a": "Aaron Miller",
+   "art": "https://cards.scryfall.io/art_crop/front/2/b/2bbb8865-dc37-4d56-9a2d-a92f7462c338.jpg?1783926487",
+   "cn": "120",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/b/2bbb8865-dc37-4d56-9a2d-a92f7462c338.jpg?1783926487",
+   "r": "U",
+   "set": "AFR",
+   "sn": "Adventures in the Forgotten Realms",
+   "y": "2021"
+  },
+  {
+   "a": "Tomek Larek",
+   "art": "https://cards.scryfall.io/art_crop/front/8/6/868030a6-60a8-424b-999b-ee6bd49b29e4.jpg?1783922039",
+   "cn": "169",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/6/868030a6-60a8-424b-999b-ee6bd49b29e4.jpg?1783922039",
+   "r": "U",
+   "set": "HBG",
+   "sn": "Alchemy Horizons: Baldur's Gate",
+   "y": "2022"
+  }
+ ],
+ "Skycoach Waypoint": [],
+ "Skysovereign, Consul Flagship": [
+  {
+   "a": "Jung Park",
+   "art": "https://cards.scryfall.io/art_crop/front/8/a/8acca1e6-739e-4155-93f5-3684bf77d496.jpg?1783928915",
+   "cn": "272",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/a/8acca1e6-739e-4155-93f5-3684bf77d496.jpg?1783928915",
+   "r": "M",
+   "set": "KLR",
+   "sn": "Kaladesh Remastered",
+   "y": "2020"
+  },
+  {
+   "a": "Imiri Sakabashira",
+   "art": "https://cards.scryfall.io/art_crop/front/2/6/2624efae-9d40-4123-9c10-00f566545fe0.jpg?1783907684",
+   "cn": "93",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/2/6/2624efae-9d40-4123-9c10-00f566545fe0.jpg?1783907684",
+   "r": "M",
+   "set": "SPG",
+   "sn": "Special Guests",
+   "y": "2025"
+  }
+ ],
  "Slimy Dualleech": [],
+ "Sorin, Vampire Lord": [],
  "Spinning Wheel": [],
  "Sugar Rush": [],
  "Sunset Saboteur": [],
@@ -1223,6 +1448,7 @@
  "The Meathook Massacre": [],
  "The Soul Stone": [],
  "The Walls of Ba Sing Se": [],
+ "Torment of Hailfire": [],
  "Toxic Deluge": [
   {
    "a": "Anato Finnstark",
@@ -1248,6 +1474,7 @@
   }
  ],
  "Ugin, Eye of the Storms": [],
+ "Ultima Weapon": [],
  "Urborg, Tomb of Yawgmoth": [],
  "Vein Ripper": [],
  "Vengeance Mission": [],
@@ -1302,6 +1529,7 @@
    "y": "2021"
   }
  ],
+ "Warren Soultrader": [],
  "Wayfarer's Bauble": [
   {
    "a": "Darrell Riche",

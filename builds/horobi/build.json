@@ -283,6 +283,116 @@
    "name": "Karfell Kennel-Master",
    "pile": "N",
    "src": "added"
+  },
+  {
+   "name": "Liliana, the Last Hope",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ob Nixilis Reignited",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Deadly Dispute",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Orcish Bowmasters",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Warren Soultrader",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Skycoach Waypoint",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dragon-Cursed Halls",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Harvester of Souls",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Nightmare Sower",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sorin, Vampire Lord",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Skysovereign, Consul Flagship",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Myriad Construct",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Forum Necroscribe",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Torment of Hailfire",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Skullport Merchant",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ashnod's Altar",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Secluded Starforge",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Grim Haruspex",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Archpriest of Shadows",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Garruk, Veiled Butcher",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Lightning Greaves",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ultima Weapon",
+   "pile": "N",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -646,6 +756,160 @@
   "Karfell Kennel-Master": {
    "group": "Traps",
    "text": "Targets up to two creatures to make them indestructible; they die first. Only useful aimed at the opponent's.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Liliana, the Last Hope": {
+   "group": "Engines",
+   "text": "+1: up to one target creature gets -2/-1 — with Horobi out that is a kill every turn on a planeswalker that goes UP in loyalty while doing it. Without Horobi it still kills X/1s and the −2 rebuys fodder. Three mana.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Ob Nixilis Reignited": {
+   "group": "Card advantage",
+   "text": "+1 draws a card every turn, −3 destroys target creature. Card advantage and removal in one slot, neither needs Horobi.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Deadly Dispute": {
+   "group": "Card advantage",
+   "text": "Owned. {1}{B} instant: sacrifice an artifact or creature, draw two, make a Treasure. The sacrifice is a death for Grave Pact / Dictate / Blood Artist, so it beats Night's Whisper here.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Orcish Bowmasters": {
+   "group": "Engines",
+   "text": "Flash; on entering, and on each opponent's extra draw, 1 damage to ANY target — so a kill on any creature while Horobi is out, an X/1 without it. Leaves an Orc Army body that is fodder.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Warren Soultrader": {
+   "group": "Fodder",
+   "text": "Owned. Pay 1 life, sacrifice another creature: a Treasure. A free instant-speed sac outlet (no mana), so a creature targeted by an opponent's removal can be cashed in first, and Grave Pact fires on your terms.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Skycoach Waypoint": {
+   "group": "Lands",
+   "text": "Owned. {3},{T}: target creature becomes prepared — ANY creature, so a kill each turn from a land. Strict upgrade on Access Tunnel, which only targets power 3 or less.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Dragon-Cursed Halls": {
+   "group": "Lands",
+   "text": "{1},{T}: target creature gains a Treasure trigger — at instant speed for one mana, the cheapest repeatable kill on a land. Upgrade on Sandstorm Verge ({3}, sorcery only).",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Harvester of Souls": {
+   "group": "Card advantage",
+   "text": "Draw a card whenever ANOTHER nontoken creature dies — either side. Every Horobi kill on an opposing creature draws. Deathtouch 5/5.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Nightmare Sower": {
+   "group": "Engines",
+   "text": "Same trigger as Dream Spoilers (a spell on an opponent's turn) but a -1/-1 COUNTER on any creature, plus flying lifelink. Kills X/1s for good without Horobi; Dream Spoilers' -1/-1 wears off.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Sorin, Vampire Lord": {
+   "group": "Engines",
+   "text": "+1: up to one target creature gets +2/+0 — a kill each turn with Horobi out; −2 deals 4 to any target without it. Six mana.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Skysovereign, Consul Flagship": {
+   "group": "Interaction",
+   "text": "3 damage to target creature or planeswalker on entering and on each attack — removal that does not need Horobi. Crew 3 taps, never targets, so it is safe.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Myriad Construct": {
+   "group": "Spice",
+   "text": "SPICE. When it becomes the target of a SPELL, sacrifice it for a 1/1 per point of power. With Horobi both trigger and you order them: let the Construct's resolve first. Kicked it is +1 power per nonbasic land your opponents control. Target it with Dissection Practice's +1/+1 half or Azula's counter: a board of tokens, and every one is Grave Pact fodder.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Forum Necroscribe": {
+   "group": "Spice",
+   "text": "Owned. Each instant or sorcery you cast that targets a creature returns a creature card from your graveyard to the battlefield. Every Horobi spell and removal spell becomes a reanimation too. Six mana.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Torment of Hailfire": {
+   "group": "Finishers",
+   "text": "X-cost finisher: each opponent loses 3 per repetition unless they sacrifice or discard. Black Market and Treasures fund a big X.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Skullport Merchant": {
+   "group": "Fodder",
+   "text": "A Treasure on entering, and {1}{B}: sacrifice another creature or a Treasure, draw a card. Sac outlet with card flow.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Ashnod's Altar": {
+   "group": "Fodder",
+   "text": "Free sacrifice outlet that makes {C}{C}. Ramp off your fodder; does not target.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Secluded Starforge": {
+   "group": "Lands",
+   "text": "{2},{T}, tap X artifacts (X can be 0): target creature gets +X/+0. A kill each turn, but sorcery speed — Dragon-Cursed Halls and Skycoach Waypoint are better.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Grim Haruspex": {
+   "group": "Card advantage",
+   "text": "Draws on your own nontoken creatures dying only. Harvester of Souls draws on both sides.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Archpriest of Shadows": {
+   "group": "Engines",
+   "text": "Backup 1 targets a creature on entering — one kill — and grants deathtouch plus a reanimation on combat damage. Five mana for one kill.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Garruk, Veiled Butcher": {
+   "group": "Traps",
+   "text": "Owned, and its +2 kills a creature every turn with Horobi — but its static EXILES opposing creatures instead of letting them die, which switches off Revel in Riches, Harvester of Souls, Vein Ripper and Massacre Wurm on every opposing death.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Lightning Greaves": {
+   "group": "Traps",
+   "text": "Equip {0} targets: the creature dies before it gets shroud. Doubly bad on Horobi itself.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Ultima Weapon": {
+   "group": "Traps",
+   "text": "Its attack trigger would be a kill, but equip {7} targets your own creature, which dies first.",
    "graded_at": {
     "121": "467636750b7a"
    }
@@ -1038,6 +1302,138 @@
    }
   },
   "Karfell Kennel-Master": {
+   "H": {
+    "m": "✗",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Liliana, the Last Hope": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Ob Nixilis Reignited": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Deadly Dispute": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Orcish Bowmasters": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Warren Soultrader": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Skycoach Waypoint": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Dragon-Cursed Halls": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Harvester of Souls": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Nightmare Sower": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Sorin, Vampire Lord": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Skysovereign, Consul Flagship": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Myriad Construct": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Forum Necroscribe": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Torment of Hailfire": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Skullport Merchant": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Ashnod's Altar": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Secluded Starforge": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Grim Haruspex": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Archpriest of Shadows": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Garruk, Veiled Butcher": {
+   "H": {
+    "m": "✗",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Lightning Greaves": {
+   "H": {
+    "m": "✗",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Ultima Weapon": {
    "H": {
     "m": "✗",
     "graded_at": "467636750b7a"
