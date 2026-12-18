@@ -746,3 +746,12 @@ Aetherize → Mystic Confluence, Lulu → Ichormoon Gauntlet, Eluge → Immortus
 Crawler, Talrand → Futurist Spellthief, Nezahal → Laboratory Maniac): legal, floor A, interaction 15, card
 advantage 22, protection 4, board power 98, avg MV 3.56. With Tide → Glamdring and Medallion → Ultimecia as
 well: card advantage 23, board power 102, avg MV 3.58.
+Owner keeps Triskaidekaphile, Mind's Dilation, Aetherize, Lulu, Eluge and Mischievous Mystic; cuts Inexorable
+Tide (to control experience, avoiding self-decking), Sapphire Medallion, Nezahal, Talrand (2026-12-18).
+Note given: proliferate is "any number", so Tide never forces an experience counter, and Katara's attack
+draw is a "may". Pairing: Nezahal → Laboratory Maniac, Talrand → Futurist Spellthief, Inexorable Tide →
+Ichormoon Gauntlet, Sapphire Medallion → Super Intelligence. Other cuts: Mystic Confluence — Tishana's
+Tidebinder, Kitnap, Disallow; Immortus — Pensive Professor (weaker without Tide), Jhoira's Familiar, Data,
+Exploring Humanity; Scrawling Crawler — Reed Richards (redundant with Spock, adds decking risk), Homunculus
+Horde, Lyra; Fblthp — Jhoira's Familiar, Lyra, Pensive Professor. Measured with first picks: legal, floor A,
+interaction 15, card advantage 21, protection 4, board power 96, avg MV 3.55.
