@@ -1205,6 +1205,7 @@ Escape—{G}{G}{U}{U}, Exile five other cards from your graveyard. (You may cast
 Serpent of Yawning Depths,Enchantment Creature — Serpent,"Krakens, Leviathans, Octopuses, and Serpents you control can't be blocked except by Krakens, Leviathans, Octopuses, and Serpents.",U,Serpent,THB,291,Rare,115,,3.0,seed
 Sphinx Mindbreaker,Creature — Sphinx,"Flying
 When this creature enters, each opponent mills ten cards.",U,Sphinx; mill; etb; flying; evasion; graveyard,THB,290,Rare,96,,3.0,seed
+Thassa's Oracle,Creature — Merfolk Wizard,"When this creature enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)",U,Merfolk; Wizard; etb; selection,THB,73,Rare,120,,3.0,seed
 Alseid of Life's Bounty,Enchantment Creature — Nymph,"Lifelink
 {1}, Sacrifice this creature: Target creature or enchantment you control gains protection from the color of your choice until end of turn.",W,Nymph; lifegain; sacrifice; lifelink,THB,1,Uncommon,117,,2.5,seed
 "Siona, Captain of the Pyleas",Legendary Creature — Human Soldier,"When Siona enters, look at the top seven cards of your library. You may reveal an Aura card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
