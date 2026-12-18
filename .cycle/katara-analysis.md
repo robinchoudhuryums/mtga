@@ -763,3 +763,4 @@ search; artifact tutors reach the other win piece, Psychosis Crawler — Transit
 Krang, Data, Water Crystal), Whir of Invention (instant, onto the battlefield), Scour for Scrap; Mystical Tutor
 for instants. Thassa's Oracle re-graded ★★ (wins on entry with devotion ≥ library). Board settled, 42
 reasons re-read, tutors added.
+Applied 2026-12-18: Sink into Stupor → Thassa's Oracle (owner: card advantage covers land drops). Live: legal, floor A, interaction 14, card advantage 22, land drops 35 with Jwari.

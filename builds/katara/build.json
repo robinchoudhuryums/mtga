@@ -1587,9 +1587,9 @@
   },
   "Thassa's Oracle": {
    "group": "Threats",
-   "text": "Craft (rare), not in deck 120. {U}{U}: look at the top X cards (X = devotion to blue) and win if X is at least your library's size. A third self-mill win piece that needs no draw — with a dozen blue permanents out, a near-empty library wins on entry, and Teferi gives it flash.",
+   "text": "In deck 120 (replaced Sink into Stupor, 2026-12-18), craft (rare). {U}{U}: look at the top X cards (X = your devotion to blue) and win if X is at least your library's size — a self-mill win that needs no draw, beside Fblthp. Teferi gives it flash.",
    "graded_at": {
-    "120": "8320e9e55033"
+    "120": "a2ec97ee1b8f"
    }
   },
   "Triskaidekaphile": {
@@ -2777,9 +2777,9 @@
   },
   "Sink into Stupor // Soporific Springs": {
    "group": "Interaction",
-   "text": "In deck 120 (replaced an Island), craft (uncommon). An instant that bounces a spell or a nonland permanent, or a land (untapped for 3 life).",
+   "text": "Cut from deck 120 on 2026-12-18 for Thassa's Oracle. An instant bounce of a spell or nonland permanent, or an untapped land for 3 life — one answer and one land drop.",
    "graded_at": {
-    "120": "8e63cc3af7dc"
+    "120": "a2ec97ee1b8f"
    }
   },
   "Mystic Sanctuary": {
@@ -4538,6 +4538,80 @@
     "Wavebreak Hippocamp",
     "Wizard's Staff",
     "Zuko's Exile"
+   ],
+   "a2ec97ee1b8f": [
+    "Aetherize",
+    "Agna Qel'a",
+    "Archmage of Runes",
+    "Brazen Borrower // Petty Theft",
+    "Cavalier of Gales",
+    "Chasm Skulker",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Data, Exploring Humanity",
+    "Disallow",
+    "Eluge, the Shoreless Sea",
+    "Fblthp, Impossibly Lost",
+    "Flux Channeler",
+    "Futurist Spellthief",
+    "High Fae Trickster",
+    "Homunculus Horde",
+    "Horned Loch-Whale // Lagoon Breach",
+    "Ichormoon Gauntlet",
+    "Immortus, Master of Eternity",
+    "Island",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Jwari Disruption // Jwari Ruins",
+    "Karn's Bastion",
+    "Katara, Waterbending Master",
+    "Kitnap",
+    "Krang, the All-Powerful",
+    "Leyline of Anticipation",
+    "Lulu, Stern Guardian",
+    "Lyra, Tolarian Archangel",
+    "Matoya, Archon Elder",
+    "Minamo, School at Water's Edge",
+    "Mind's Dilation",
+    "Mischievous Mystic",
+    "Mithril Coat",
+    "Mr. Spock, Science Officer",
+    "Mystic Confluence",
+    "Mystic Sanctuary",
+    "Nadir Kraken",
+    "Octopus Form",
+    "Ominous Seas",
+    "Otawara, Soaring City",
+    "Pensive Professor",
+    "Planetarium of Wan Shi Tong",
+    "Proft's Eidetic Memory",
+    "Psychic Corrosion",
+    "Psychosis Crawler",
+    "Reed Richards, Smartest Man",
+    "Reject Imperfection",
+    "Rhystic Study",
+    "Serum Sovereign",
+    "Spellgyre",
+    "Stinging Lionfish",
+    "Super Intelligence",
+    "Teferi's Ageless Insight",
+    "Teferi, Mage of Zhalfir",
+    "Teferi, Master of Time",
+    "Teferi, Temporal Pilgrim",
+    "Thassa's Oracle",
+    "The Blue Spirit",
+    "The Theorist, Jace Beleren",
+    "The Watcher in the Water",
+    "The Water Crystal",
+    "The Wondrous Wasp",
+    "Three Steps Ahead",
+    "Thryx, the Sudden Storm",
+    "Triskaidekaphile",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Wavebreak Hippocamp",
+    "Wizard's Staff",
+    "Zuko's Exile"
    ]
   }
  },
@@ -4587,7 +4661,7 @@
   "Thassa's Oracle": {
    "S": {
     "m": "★★",
-    "graded_at": "8320e9e55033"
+    "graded_at": "a2ec97ee1b8f"
    }
   },
   "Triskaidekaphile": {
@@ -5607,7 +5681,7 @@
   "Sink into Stupor // Soporific Springs": {
    "S": {
     "m": "★★",
-    "graded_at": "8e63cc3af7dc"
+    "graded_at": "a2ec97ee1b8f"
    }
   },
   "Mystic Sanctuary": {
