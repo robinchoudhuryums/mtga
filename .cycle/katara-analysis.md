@@ -755,3 +755,11 @@ Tidebinder, Kitnap, Disallow; Immortus — Pensive Professor (weaker without Tid
 Exploring Humanity; Scrawling Crawler — Reed Richards (redundant with Spock, adds decking risk), Homunculus
 Horde, Lyra; Fblthp — Jhoira's Familiar, Lyra, Pensive Professor. Measured with first picks: legal, floor A,
 interaction 15, card advantage 21, protection 4, board power 96, avg MV 3.55.
+Applied 2026-12-18: Talrand → Futurist Spellthief; Inexorable Tide → Ichormoon Gauntlet; Sapphire Medallion →
+Super Intelligence; Tishana's Tidebinder → Mystic Confluence; Jhoira's Familiar → Immortus; Nezahal → Fblthp.
+Laboratory Maniac still out (re-graded ★★★, strongly recommended). Tutor survey: blue has no creature or
+enchantment tutor, so the win pieces (Lab Maniac, Fblthp, Thassa's Oracle) need redundancy rather than a
+search; artifact tutors reach the other win piece, Psychosis Crawler — Transit Mage (owned, MV 4–5: Crawler,
+Krang, Data, Water Crystal), Whir of Invention (instant, onto the battlefield), Scour for Scrap; Mystical Tutor
+for instants. Thassa's Oracle re-graded ★★ (wins on entry with devotion ≥ library). Board settled, 42
+reasons re-read, tutors added.
