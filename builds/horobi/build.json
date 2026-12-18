@@ -1,0 +1,1047 @@
+{
+ "schema": 1,
+ "title": "Horobi — Death's Wail",
+ "decks": [
+  {
+   "key": "H",
+   "id": "121",
+   "label": "Horobi"
+  }
+ ],
+ "piles": [
+  {
+   "key": "H",
+   "label": "Horobi's pile",
+   "deck": "H",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Sugar Rush",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Moment of Defiance",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Skulduggery",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Rabid Attack",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Miasma Demon",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ent-Draught Basin",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Tangle Tumbler",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Suspicious Bookcase",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Gnarlbark Elm",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Lurking Chupacabra",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sangromancer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Yahenni, Undying Partisan",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Malakir Cullblade",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Zulaport Cutthroat",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bastion of Remembrance",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Mirkwood Bats",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Eradicator Valkyrie",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Priest of Forgotten Gods",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Woe Strider",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Plaguecrafter",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Fleshbag Marauder",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Read the Bones",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sign in Blood",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Village Rites",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Gix, Yawgmoth Praetor",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Walls of Ba Sing Se",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Phylactery Lich",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Barbed Servitor",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Zodiark, Umbral God",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Death Is Irrelevant",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Kaldra Compleat",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Go for the Throat",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Liliana's Triumph",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Blood on the Snow",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Massacre Girl",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Thaumaton Torpedo",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ugin, Eye of the Storms",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Coldsteel Heart",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Mutavault",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Urborg, Tomb of Yawgmoth",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bojuka Bog",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Agadeem's Awakening",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Phyrexian Reclamation",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bloodghast",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Diabolic Intent",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Liliana of the Veil",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Darksteel Plate",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Captain America's Shield",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Oblivion's Hunger",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Rampart Hunter",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Slimy Dualleech",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Karfell Kennel-Master",
+   "pile": "N",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Sugar Rush": {
+   "group": "Horobi spells",
+   "text": "Was in the first draft; swapped for Withering Torment. With Horobi out it is {1}{B}: destroy target creature, draw a card — but without Horobi it is a pump, where Bladebrand at least leaves deathtouch.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Moment of Defiance": {
+   "group": "Horobi spells",
+   "text": "Same shape as Bladebrand (target creature, draw a card) at one more mana. Only a kill while Horobi is out.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Skulduggery": {
+   "group": "Horobi spells",
+   "text": "Two targets for {B} — but one must be a creature YOU control, so with Horobi it is \"destroy theirs, sacrifice yours\". Strong with Grave Pact or Dictate of Erebos, dead with no creature of your own.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Rabid Attack": {
+   "group": "Horobi spells",
+   "text": "Targets any number of your own creatures: with Horobi a mass instant-speed sacrifice (the draw rider never lands, because they die first). Without Horobi a combat trick that draws on deaths.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Miasma Demon": {
+   "group": "Engines",
+   "text": "Discard N cards: up to N targets. With Horobi a one-sided sweeper at six mana; without it, -2/-2 to each. Costs the hand.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Ent-Draught Basin": {
+   "group": "Engines",
+   "text": "{X},{T} where X must equal the target's power, sorcery speed. Repeatable, but pricier than Hylda's Crown or Edifice for big creatures.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Tangle Tumbler": {
+   "group": "Engines",
+   "text": "{3},{T}: +1/+1 counter on target creature — a kill each turn at three mana. Below Edifice ({1}) and Manifold Key on cost.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Suspicious Bookcase": {
+   "group": "Engines",
+   "text": "{3},{T}: target creature can't be blocked. A 0/4 wall that kills one creature a turn; Key to the Side-Door does it for {2} without the body.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Gnarlbark Elm": {
+   "group": "Engines",
+   "text": "Two activations of -2/-2 and then it is spent. The engine slots want something repeatable forever.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Lurking Chupacabra": {
+   "group": "Engines",
+   "text": "Triggers on explore, which this deck does not do.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Sangromancer": {
+   "group": "Death payoffs",
+   "text": "3 life per opposing creature death, a 3/3 flier body. Lifegain only; Revel in Riches and Vein Ripper convert the same deaths into mana and a drain.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Yahenni, Undying Partisan": {
+   "group": "Death payoffs",
+   "text": "Grows on every opposing death and sacrifices another creature to become indestructible — a sac outlet that saves itself from Horobi's own trigger.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Malakir Cullblade": {
+   "group": "Death payoffs",
+   "text": "Two-drop that grows on opposing deaths. Was in the first draft; cut for room. A good early body if the curve needs one.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Zulaport Cutthroat": {
+   "group": "Death payoffs",
+   "text": "Drains on your OWN creature deaths only. Blood Artist does it for every creature.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Bastion of Remembrance": {
+   "group": "Death payoffs",
+   "text": "Token plus a drain on your own deaths. Enchantment, so it survives sweepers.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Mirkwood Bats": {
+   "group": "Death payoffs",
+   "text": "Drains when you create or sacrifice a token — Horobi's destroy is not a sacrifice, so only half the engine counts.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Eradicator Valkyrie": {
+   "group": "Interaction",
+   "text": "Lifelink flier with a sacrifice-for-edict boast. Owned. Strong; left out on slots only.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Priest of Forgotten Gods": {
+   "group": "Death payoffs",
+   "text": "Sacrifice two: each opponent sacrifices and loses 2, you draw and ramp. Needs a wide board of fodder.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Woe Strider": {
+   "group": "Fodder",
+   "text": "Goat token plus a free scry sacrifice outlet, and it escapes from the graveyard.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Plaguecrafter": {
+   "group": "Interaction",
+   "text": "Symmetric edict on a body. Answers hexproof; also costs you a creature (fine with Grave Pact).",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Fleshbag Marauder": {
+   "group": "Interaction",
+   "text": "Same as Plaguecrafter, one creature only.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Read the Bones": {
+   "group": "Card advantage",
+   "text": "Scry 2, draw 2. Was in the first draft; trimmed for fodder.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Sign in Blood": {
+   "group": "Card advantage",
+   "text": "Night's Whisper at {B}{B}. The double pip is the cost.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Village Rites": {
+   "group": "Card advantage",
+   "text": "Sacrifice a creature: draw two, for {B}. With Horobi out, targeting your own creature does the same sacrifice for free — so this is redundant while the commander lives.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Gix, Yawgmoth Praetor": {
+   "group": "Card advantage",
+   "text": "Draws on combat damage. This deck kills blockers rather than attacking wide.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "The Walls of Ba Sing Se": {
+   "group": "Protection",
+   "text": "Other permanents you control have indestructible — the only static protection for Horobi itself, and it lets your engines target your own creatures with no loss. Eight mana; owned.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Phylactery Lich": {
+   "group": "Protection",
+   "text": "Indestructible 5/5 for {B}{B}{B}, needs a phylactery counter on one of your many artifacts. Immune to Horobi.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Barbed Servitor": {
+   "group": "Protection",
+   "text": "Indestructible artifact creature. Immune to Horobi, but the body is the whole card.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Zodiark, Umbral God": {
+   "group": "Interaction",
+   "text": "Indestructible, and each player sacrifices half their non-God creatures — including yours. Owned.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Death Is Irrelevant": {
+   "group": "Protection",
+   "text": "Artifact creatures you control have indestructible (only Scuttlemutt here) and assimilates a creature card each end step. Eight mana.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Kaldra Compleat": {
+   "group": "Protection",
+   "text": "Living weapon: the Germ arrives already equipped, so no targeting — the one equipment that survives Horobi. Re-equipping later kills the target.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Go for the Throat": {
+   "group": "Interaction",
+   "text": "Destroy target nonartifact creature. Plain good removal, left out on slots.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Liliana's Triumph": {
+   "group": "Interaction",
+   "text": "{1}{B} edict — answers hexproof, which the engine cannot target.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Blood on the Snow": {
+   "group": "Interaction",
+   "text": "Sweeper that returns a creature after. Six mana; Toxic Deluge and Meathook cover the role.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Massacre Girl": {
+   "group": "Interaction",
+   "text": "Chain-reaction sweeper that kills your own board too.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Thaumaton Torpedo": {
+   "group": "Interaction",
+   "text": "Owned. {1} to deploy, {6} to destroy target nonland permanent — the deck has no artifact answer, and this is one.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Ugin, Eye of the Storms": {
+   "group": "Interaction",
+   "text": "Exiles a coloured permanent on cast and on every colourless spell — this list holds about a dozen colourless artifacts. Owned. Seven mana.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Coldsteel Heart": {
+   "group": "Ramp",
+   "text": "Swapped for The Soul Stone, which taps for {B} untapped and is indestructible.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Mutavault": {
+   "group": "Lands",
+   "text": "Creature land with all creature types. Another colourless source in a {B}{B}{B} deck.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Urborg, Tomb of Yawgmoth": {
+   "group": "Lands",
+   "text": "Mono-black: every land is already a Swamp source.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Bojuka Bog": {
+   "group": "Lands",
+   "text": "Graveyard hate on a land. Enters tapped.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Agadeem's Awakening": {
+   "group": "Recursion",
+   "text": "Owned. Mass reanimation, or a land. Recursion is safe under Horobi: a creature CARD is not a creature.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Phyrexian Reclamation": {
+   "group": "Recursion",
+   "text": "Repeatable creature recursion for {1}{B} and 2 life — rebuys the fodder Horobi eats.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Bloodghast": {
+   "group": "Fodder",
+   "text": "Returns on every landfall — permanent sacrifice fodder.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Diabolic Intent": {
+   "group": "Card advantage",
+   "text": "Sacrifice a creature: tutor. Fetches Grave Pact or Hylda's Crown.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Liliana of the Veil": {
+   "group": "Interaction",
+   "text": "Edict on a planeswalker; the +1 discard is symmetric.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Darksteel Plate": {
+   "group": "Traps",
+   "text": "Equip targets your creature, so Horobi destroys it BEFORE the Plate attaches. The indestructible never lands.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Captain America's Shield": {
+   "group": "Traps",
+   "text": "Owned, and its attack trigger would be a kill — but equipping it kills your own creature first.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Oblivion's Hunger": {
+   "group": "Traps",
+   "text": "Targets your creature to make it indestructible; Horobi destroys it before the spell resolves.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Rampart Hunter": {
+   "group": "Traps",
+   "text": "Its ETB must target a creature: it kills one of yours if the opponent has none.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Slimy Dualleech": {
+   "group": "Traps",
+   "text": "Its combat trigger targets a creature YOU control every turn — a forced self-kill.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Karfell Kennel-Master": {
+   "group": "Traps",
+   "text": "Targets up to two creatures to make them indestructible; they die first. Only useful aimed at the opponent's.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  }
+ },
+ "snapshots": {
+  "121": {
+   "467636750b7a": [
+    "Access Tunnel",
+    "Arcane Signet",
+    "Azula Always Lies",
+    "Bitter Triumph",
+    "Bitterblossom",
+    "Black Market",
+    "Black Market Connections",
+    "Bladebrand",
+    "Blood Artist",
+    "Bolas's Citadel",
+    "Castle Locthwain",
+    "Chittering Witch",
+    "Cut Down",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dream Spoilers",
+    "Edifice of Authority",
+    "Entrancing Lyre",
+    "Erebos, Bleak-Hearted",
+    "Fatal Push",
+    "Feed the Swarm",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Gray Merchant of Asphodel",
+    "Hagra Mauling // Hagra Broodpit",
+    "Hero's Downfall",
+    "Hive of the Eye Tyrant",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Infernal Grasp",
+    "Jet Medallion",
+    "Kefnet's Monument",
+    "Key to the City",
+    "Key to the Side-Door",
+    "Liliana, Dreadhorde General",
+    "Locust Spray",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midnight Reaper",
+    "Mind Stone",
+    "Morbid Opportunist",
+    "Night's Whisper",
+    "Ophiomancer",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Rat Out",
+    "Realm of Koh",
+    "Reassembling Skeleton",
+    "Requiem Monolith",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Rogue's Passage",
+    "Sandstorm Verge",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Spinning Wheel",
+    "Sunset Saboteur",
+    "Swamp",
+    "Syr Konrad, the Grim",
+    "Takenuma, Abandoned Mire",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Vengeance Mission",
+    "Wayfarer's Bauble",
+    "Withering Torment",
+    "Yawgmoth, Thran Physician"
+   ]
+  }
+ },
+ "verdicts": {
+  "Sugar Rush": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Moment of Defiance": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Skulduggery": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Rabid Attack": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Miasma Demon": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Ent-Draught Basin": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Tangle Tumbler": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Suspicious Bookcase": {
+   "H": {
+    "m": "△",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Gnarlbark Elm": {
+   "H": {
+    "m": "△",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Lurking Chupacabra": {
+   "H": {
+    "m": "✗",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Sangromancer": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Yahenni, Undying Partisan": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Malakir Cullblade": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Zulaport Cutthroat": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Bastion of Remembrance": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Mirkwood Bats": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Eradicator Valkyrie": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Priest of Forgotten Gods": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Woe Strider": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Plaguecrafter": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Fleshbag Marauder": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Read the Bones": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Sign in Blood": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Village Rites": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Gix, Yawgmoth Praetor": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "The Walls of Ba Sing Se": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Phylactery Lich": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Barbed Servitor": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Zodiark, Umbral God": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Death Is Irrelevant": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Kaldra Compleat": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Go for the Throat": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Liliana's Triumph": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Blood on the Snow": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Massacre Girl": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Thaumaton Torpedo": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Ugin, Eye of the Storms": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Coldsteel Heart": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Mutavault": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Urborg, Tomb of Yawgmoth": {
+   "H": {
+    "m": "△",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Bojuka Bog": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Agadeem's Awakening": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Phyrexian Reclamation": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Bloodghast": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Diabolic Intent": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Liliana of the Veil": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Darksteel Plate": {
+   "H": {
+    "m": "✗",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Captain America's Shield": {
+   "H": {
+    "m": "✗",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Oblivion's Hunger": {
+   "H": {
+    "m": "✗",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Rampart Hunter": {
+   "H": {
+    "m": "✗",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Slimy Dualleech": {
+   "H": {
+    "m": "✗",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Karfell Kennel-Master": {
+   "H": {
+    "m": "✗",
+    "graded_at": "467636750b7a"
+   }
+  }
+ }
+}

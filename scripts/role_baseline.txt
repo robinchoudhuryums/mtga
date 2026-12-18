@@ -66,6 +66,7 @@ Biogenic Upgrade
 Biotech Specialist
 Black Widow, Double Agent
 Black Widow, Super Spy
+Bladebrand
 Blazing Firesinger
 Blitzball Shot
 Blood Moon
@@ -169,6 +170,7 @@ Earthbending Student
 Earthen Ally
 Echo, Perceptive Prodigy
 Eclipsed Merrow
+Edifice of Authority
 Eerie Gravestone
 Effortless Master
 Emeritus of Woe
@@ -269,6 +271,7 @@ Honored Knight-Captain
 Hooded Hydra
 Hop to It
 Hope Against Hope
+Horobi, Death's Wail
 Hour of Victory
 How to Start a Riot
 Hulk, Strongest There Is
@@ -339,6 +342,7 @@ Magitek Armor
 Mai, Jaded Edge
 Mai, Scornful Striker
 Malboro
+Manifold Key
 Mardu Devotee
 Masked Meower
 Maskwood Nexus
@@ -390,6 +394,7 @@ Omnipresence
 Omniscience
 Omnivorous Flytrap
 Omo, Queen of Vesuva
+Ophiomancer
 Oracle of the Alpha
 Ori, Keeper of Songs
 Origin of the Avengers
