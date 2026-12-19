@@ -5,8 +5,8 @@
 #: plan: midrange
 #: tier: A — PROVISIONAL, untested. Metrics floor A at 100 cards (interaction 22 and card advantage 11 against a scaled bar of 12 and a sum of 19), and that count is real removal, edicts and sweepers alone — it does not include the fourteen targeting engines, which are a kill each activation while Horobi is on the table. The one clear weakness is the commander dependence: Horobi is a 4-mana creature that dies to any targeted spell, and without it the engine slots are near-blank artifacts, so the letter rests on the 22 answers that do not need it. Interaction mix is creature-heavy: one enchantment answer and no artifact answer.
 #: archetype: Mono-black targeting-as-removal. Horobi destroys any creature that becomes the target of a spell or ability, and the destroy resolves BEFORE the targeting effect, so the effect itself never matters: a {0} tap, a colour change, "can't be blocked" or -1/-1 is a kill. The deck runs cheap REPEATABLE targeting (artifacts, utility lands, attack and cast triggers) so Horobi becomes a removal engine, plus sacrifice outlets that target (two deaths per use) and one-mana spells with two targets. Targeting your OWN creatures is a free instant-speed sacrifice, so tokens and recursive bodies feed death payoffs (Grave Pact / Dictate of Erebos turn each one into an edict, Revel in Riches / Grand Nagus Zek / Deadly Dispute turn deaths into mana, and Ogre Slumlord / Minotaur / Fumulus / Rat King turn them into more fodder, and Piper of the Swarm and Fountainport make a token every turn). Real removal, edicts and sweepers carry the games Horobi is off the table, and answer hexproof creatures (Shadowspear strips hexproof so the engine can target them). Never equip, enchant or pump your own creatures: they die before the effect lands. Graveyard recursion is safe — a creature CARD is not a creature.
-#: protect: Hylda's Crown of Winter; Scuttlemutt; Manifold Key; Kefnet's Monument; Shadowspear; Dissection Practice; Azula Always Lies; Dictate of Erebos; Grave Pact
-#: notes: Drafted 2026-12-18 from a pool survey (Builder project `horobi`). Protect-list reasons: the targeting artifacts and the two-target one-mana spells are near-blank WITHOUT Horobi, so every cut ranking will read them as filler — their value is the commander's text, which no model here scores. Grave Pact and Dictate of Erebos turn each own-creature targeting into an edict. Manifold Key untaps Hylda's Crown / Scuttlemutt / Ring of the Lucii for a second kill in a turn. 2026-12-19: 20 swaps from the board's first round (Builder `horobi`) — more planeswalker and death-trigger engines, token-on-death fodder, Grave Titan and Zodiark; eight further marked adds (Archpriest, Barbed Servitor, Forum Necroscribe, Sangromancer, Sorin, The Walls of Ba Sing Se, Torment of Hailfire, Piper of the Swarm) are parked on the board pending cuts. RULES UNDER HOROBI (audited 2026-12-19): Horobi's destroy resolves before the targeting spell or ability, so a single-target one fizzles and loses its riders (Yawgmoth: target OR draw; Withering Torment / Feed the Swarm: no life loss), while a multi-target one still resolves for its other targets (Dissection Practice still drains). Never target your own creature with Manifold Key's untap or an equip unless it is indestructible (Zodiark, Erebos as a creature, Yahenni after its sacrifice). Rev's attack target is mandatory. Day of Black Sun at X 4 or more also kills Horobi.
+#: protect: Hylda's Crown of Winter; Scuttlemutt; Manifold Key; Shadowspear; Dissection Practice; Azula Always Lies; Dictate of Erebos; Grave Pact
+#: notes: Drafted 2026-12-18 from a pool survey (Builder project `horobi`). Protect-list reasons: the targeting artifacts and the two-target one-mana spells are near-blank WITHOUT Horobi, so every cut ranking will read them as filler — their value is the commander's text, which no model here scores. Grave Pact and Dictate of Erebos turn each own-creature targeting into an edict. Manifold Key untaps Hylda's Crown / Scuttlemutt / Ring of the Lucii for a second kill in a turn. 2026-12-19: 20 swaps from the board's first round (Builder `horobi`) — more planeswalker and death-trigger engines, token-on-death fodder, Grave Titan and Zodiark; eight further marked adds (Archpriest, Barbed Servitor, Forum Necroscribe, Sangromancer, Sorin, The Walls of Ba Sing Se, Torment of Hailfire, Piper of the Swarm) are parked on the board pending cuts. RULES UNDER HOROBI (audited 2026-12-19): Horobi's destroy resolves before the targeting spell or ability, so a single-target one fizzles and loses its riders (Yawgmoth: target OR draw; Withering Torment / Feed the Swarm: no life loss), while a multi-target one still resolves for its other targets (Dissection Practice still drains). Never target your own creature with Manifold Key's untap or an equip unless it is indestructible (Zodiark, Erebos as a creature, Yahenni after its sacrifice). Rev's attack target is mandatory. Day of Black Sun at X 4 or more also kills Horobi. 2026-12-19: Drivnod, Carnage Dominus makes every death-caused trigger on your permanents fire twice (Grave Pact, Dictate, Revel, Harvester, Vein Ripper, Ogre Slumlord, Minotaur, Funeral Room, Zek); it and Erebos, God of the Dead are indestructible, so they are safe to target. Whip of Erebos's reanimated creature is exiled instead of dying, so sacrificing it triggers no death payoff.
 
 # Commander
 1 Horobi, Death's Wail (MUL) 14
@@ -16,7 +16,6 @@
 1 Scuttlemutt (JMP) 484
 1 Edifice of Authority (AKR) 270
 1 Manifold Key (M20) 230
-1 Kefnet's Monument (AKR) 275
 1 Skysovereign, Consul Flagship (SPG) 93
 1 Shadowspear (THB) 236
 1 Rev, Tithe Extractor (J25) 45
@@ -54,24 +53,24 @@
 1 Massacre Wurm (FDN) 714
 1 Harvester of Souls (J25) 453
 1 Grand Nagus Zek (TRK) 112
-1 Vengeance Mission (TRK) 136
+1 Drivnod, Carnage Dominus (ONE) 90
 1 Dictate of Erebos (PIO) 91
 1 Grave Pact (WOT) 29
 1 Pitiless Plunderer (J25) 476
 1 Yahenni, Undying Partisan (KLR) 111
-1 Malakir Cullblade (ANB) 51
-1 Al Bhed Salvagers (FIN) 88
 1 Funeral Room // Awakening Hall (DSK) 100
+1 Whip of Erebos (PIO) 119
 
 # Card advantage
 1 Phyrexian Arena (FDN) 180
 1 Deadly Dispute (FCA) 33
 1 Bolas's Citadel (WAR) 79
 1 Morbid Opportunist (J25) 464
-1 Midnight Reaper (FDN) 609
+1 Erebos, God of the Dead (PIO) 291
 1 Liliana, Dreadhorde General (FDN) 176
 1 Sheoldred, the Apocalypse (DMU) 107
 1 Diabolic Intent (BRO) 89
+1 Lion Vulture (TLE) 232
 
 # Fodder and finishers
 1 Rat King, Pale Piper (TMC) 19
@@ -82,6 +81,7 @@
 1 Fumulus, the Infestation (J25) 42
 1 Bloodghast (DFT) 77
 1 Bitterbloom Bearer (ECL) 88
+1 Endling (J21) 322
 
 # Ramp
 1 Wayfarer's Bauble (HOC) 211

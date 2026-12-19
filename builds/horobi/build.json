@@ -803,6 +803,21 @@
    "name": "Whip of Erebos",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Vengeance Mission",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Midnight Reaper",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Kefnet's Monument",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -892,9 +907,9 @@
   },
   "Malakir Cullblade": {
    "group": "Death payoffs",
-   "text": "In deck since 2026-12-19 (for Reassembling Skeleton). Two-drop that grows on opposing deaths. Was in the first draft; cut for room. A good early body if the curve needs one.",
+   "text": "Cut 2026-12-19 for Endling, your call. A two-drop that grows on opposing deaths.",
    "graded_at": {
-    "121": "443586461c70"
+    "121": "1242375df941"
    }
   },
   "Zulaport Cutthroat": {
@@ -1564,9 +1579,9 @@
   },
   "Reassembling Skeleton": {
    "group": "Fodder",
-   "text": "Cut from deck 121 on 2026-12-19 for Malakir Cullblade, your call. {1}{B}: returns from the graveyard — recursive fodder; Bloodghast and the Rat makers now cover the role.",
+   "text": "Cut 2026-12-19 (Malakir Cullblade took its slot, since replaced by Endling). {1}{B}: returns from the graveyard — recursive fodder; Bloodghast and Endling now cover the role.",
    "graded_at": {
-    "121": "443586461c70"
+    "121": "1242375df941"
    }
   },
   "Nowhere to Run": {
@@ -1620,9 +1635,9 @@
   },
   "Al Bhed Salvagers": {
    "group": "Death payoffs",
-   "text": "In deck (Arena build, for Blood Artist). Drains on YOUR creatures and artifacts dying — sacrificed Treasures count — but not on the opposing creatures Horobi kills, which Blood Artist did.",
+   "text": "Cut 2026-12-19 for Lion Vulture, your call. Drains on your own creatures and artifacts dying (Treasures count), not on the opposing creatures Horobi kills.",
    "graded_at": {
-    "121": "fcd94e150087"
+    "121": "1242375df941"
    }
   },
   "The Darkness Crystal": {
@@ -1641,9 +1656,9 @@
   },
   "Blood Artist": {
    "group": "Death payoffs",
-   "text": "Cut in the Arena build for Al Bhed Salvagers. Triggers on ANY creature dying, opposing ones included — every Horobi kill drains.",
+   "text": "Cut in the Arena build (Al Bhed Salvagers took its slot, since replaced by Lion Vulture). Triggers on ANY creature dying, opposing ones included — every Horobi kill drains, and Drivnod would double it.",
    "graded_at": {
-    "121": "fcd94e150087"
+    "121": "1242375df941"
    }
   },
   "Bitterblossom": {
@@ -1802,23 +1817,23 @@
   },
   "Drivnod, Carnage Dominus": {
    "group": "Death payoffs",
-   "text": "Owned. Every triggered ability a creature's DEATH causes on your permanents triggers twice — Grave Pact, Dictate of Erebos, Revel in Riches, Harvester of Souls, Vein Ripper, Ogre Slumlord, Minotaur, Funeral Room, Zek. And it makes ITSELF indestructible ({B/P}{B/P}, exile three creature cards from your graveyard) without targeting, so Horobi never touches it.",
+   "text": "In deck since 2026-12-19 (for Vengeance Mission). Every death-caused trigger on your permanents fires twice — Grave Pact, Dictate, Revel, Harvester, Vein Ripper, Ogre Slumlord, Minotaur, Funeral Room, Zek. Makes itself indestructible without targeting, so it is safe under Horobi.",
    "graded_at": {
-    "121": "1ad4a72ada57"
+    "121": "1242375df941"
    }
   },
   "Erebos, God of the Dead": {
    "group": "Card advantage",
-   "text": "Indestructible, a creature only at devotion 5 (safe to target, like Zodiark). Your opponents can't gain life; {1}{B}, pay 2 life: draw a card — a repeatable draw engine that cannot be destroyed.",
+   "text": "In deck since 2026-12-19 (for Midnight Reaper). Indestructible, a creature only at devotion 5 (safe to target). Opponents can't gain life; {1}{B}, pay 2 life: draw a card.",
    "graded_at": {
-    "121": "1ad4a72ada57"
+    "121": "1242375df941"
    }
   },
   "Endling": {
    "group": "Fodder",
-   "text": "Its own abilities target nothing: {B}: gains undying until end of turn — so sacrifice it, or let Horobi kill it, and it comes back with a +1/+1 counter. Deathtouch and menace on demand. Resilient fodder.",
+   "text": "In deck since 2026-12-19 (for Malakir Cullblade). Its abilities target nothing: {B} gives it undying until end of turn, so a sacrifice or a Horobi kill brings it back with a +1/+1 counter.",
    "graded_at": {
-    "121": "1ad4a72ada57"
+    "121": "1242375df941"
    }
   },
   "Endless Cockroaches": {
@@ -1886,16 +1901,37 @@
   },
   "Lion Vulture": {
    "group": "Card advantage",
-   "text": "At your end step, if an opponent lost life this turn, a +1/+1 counter and a card. This deck drains every turn (Vein Ripper, Funeral Room, Al Bhed Salvagers, Vengeance Mission, Massacre Wurm, Meathook, Priest, Sheoldred, Fumulus), so it is a near-guaranteed draw each turn on a 4-mana flier. Targets nothing.",
+   "text": "In deck since 2026-12-19 (for Al Bhed Salvagers). At your end step, if an opponent lost life this turn, a +1/+1 counter and a card — this deck drains nearly every turn.",
    "graded_at": {
-    "121": "1ad4a72ada57"
+    "121": "1242375df941"
    }
   },
   "Whip of Erebos": {
    "group": "Recursion",
-   "text": "Your creatures have lifelink (static), and {2}{B}{B},{T} reanimates a creature CARD for a turn — safe under Horobi, and good for an entry trigger (Grave Titan, Massacre Wurm). But the returned creature is EXILED instead of dying when it leaves, so sacrificing it triggers none of your death payoffs. Not indestructible.",
+   "text": "In deck since 2026-12-19 (for Kefnet's Monument). Team lifelink (static) pays for the life costs; {2}{B}{B},{T} reanimates a creature CARD for a turn — safe under Horobi, but the creature is exiled instead of dying when it leaves, so sacrificing it triggers no death payoff. Best on entry triggers (Grave Titan, Massacre Wurm).",
    "graded_at": {
-    "121": "1ad4a72ada57"
+    "121": "1242375df941"
+   }
+  },
+  "Vengeance Mission": {
+   "group": "Death payoffs",
+   "text": "Cut 2026-12-19 for Drivnod, your call. A 1-life ping per death (2 at seven quest counters).",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Midnight Reaper": {
+   "group": "Card advantage",
+   "text": "Cut 2026-12-19 for Erebos, God of the Dead, your call. Draws on your own nontoken creatures dying, 1 damage each.",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Kefnet's Monument": {
+   "group": "Engines",
+   "text": "Cut 2026-12-19 for Whip of Erebos, your call. Every creature spell you cast targeted an opposing creature — a kill per creature cast under Horobi.",
+   "graded_at": {
+    "121": "1242375df941"
    }
   }
  },
@@ -2282,6 +2318,84 @@
     "Yahenni, Undying Partisan",
     "Yawgmoth, Thran Physician",
     "Zodiark, Umbral God"
+   ],
+   "1242375df941": [
+    "Azula Always Lies",
+    "Barad-dûr",
+    "Bitter Triumph",
+    "Bitterbloom Bearer",
+    "Black Market Connections",
+    "Bloodghast",
+    "Bolas's Citadel",
+    "Day of Black Sun",
+    "Deadly Dispute",
+    "Diabolic Intent",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dragon-Cursed Halls",
+    "Drivnod, Carnage Dominus",
+    "Edifice of Authority",
+    "Endling",
+    "Eradicator Valkyrie",
+    "Erebos, Bleak-Hearted",
+    "Erebos, God of the Dead",
+    "Feed the Swarm",
+    "Fountainport",
+    "Fumulus, the Infestation",
+    "Funeral Room // Awakening Hall",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Grave Titan",
+    "Harvester of Souls",
+    "Hero's Downfall",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Liliana, Dreadhorde General",
+    "Liliana, the Last Hope",
+    "Lion Vulture",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midgar, City of Mako // Reactor Raid",
+    "Minotaur, Roxxon CEO",
+    "Morbid Opportunist",
+    "Myriad Construct",
+    "Nightmare Sower",
+    "Nowhere to Run",
+    "Ogre Slumlord",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Piper of the Swarm",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Priest of Forgotten Gods",
+    "Rat King, Pale Piper",
+    "Realm of Koh",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Ring of the Lucii",
+    "Rogue's Passage",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Skycoach Waypoint",
+    "Skysovereign, Consul Flagship",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "The Fire Nation Drill",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "The Unicomplex",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Wayfarer's Bauble",
+    "Westvale Abbey // Ormendahl, Profane Prince",
+    "Whip of Erebos",
+    "Withering Torment",
+    "Yahenni, Undying Partisan",
+    "Yawgmoth, Thran Physician",
+    "Zodiark, Umbral God"
    ]
   }
  },
@@ -2361,7 +2475,7 @@
   "Malakir Cullblade": {
    "H": {
     "m": "★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1242375df941"
    }
   },
   "Zulaport Cutthroat": {
@@ -2937,7 +3051,7 @@
   "Reassembling Skeleton": {
    "H": {
     "m": "★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1242375df941"
    }
   },
   "Nowhere to Run": {
@@ -2985,7 +3099,7 @@
   "Al Bhed Salvagers": {
    "H": {
     "m": "★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1242375df941"
    }
   },
   "The Darkness Crystal": {
@@ -3003,7 +3117,7 @@
   "Blood Artist": {
    "H": {
     "m": "★★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1242375df941"
    }
   },
   "Bitterblossom": {
@@ -3141,19 +3255,19 @@
   "Drivnod, Carnage Dominus": {
    "H": {
     "m": "★★★",
-    "graded_at": "1ad4a72ada57"
+    "graded_at": "1242375df941"
    }
   },
   "Erebos, God of the Dead": {
    "H": {
     "m": "★★",
-    "graded_at": "1ad4a72ada57"
+    "graded_at": "1242375df941"
    }
   },
   "Endling": {
    "H": {
     "m": "★★",
-    "graded_at": "1ad4a72ada57"
+    "graded_at": "1242375df941"
    }
   },
   "Endless Cockroaches": {
@@ -3213,13 +3327,31 @@
   "Lion Vulture": {
    "H": {
     "m": "★★",
-    "graded_at": "1ad4a72ada57"
+    "graded_at": "1242375df941"
    }
   },
   "Whip of Erebos": {
    "H": {
     "m": "★",
-    "graded_at": "1ad4a72ada57"
+    "graded_at": "1242375df941"
+   }
+  },
+  "Vengeance Mission": {
+   "H": {
+    "m": "△",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Midnight Reaper": {
+   "H": {
+    "m": "★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Kefnet's Monument": {
+   "H": {
+    "m": "★",
+    "graded_at": "1242375df941"
    }
   }
  }

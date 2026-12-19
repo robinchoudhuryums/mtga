@@ -510,6 +510,10 @@ Ram Through,Instant,"Target creature you control deals damage equal to its power
 "Ayula, Queen Among Bears",Legendary Creature — Bear,"Whenever another Bear you control enters, choose one —
 • Put two +1/+1 counters on target Bear.
 • Target Bear you control fights target creature you don't control.",G,Bear; counters; fight; removal; combat,J21,543,Rare,88,,6.5,seed
+Endling,Creature — Zombie Shapeshifter,"{B}: This creature gains menace until end of turn.
+{B}: This creature gains deathtouch until end of turn.
+{B}: This creature gains undying until end of turn. (When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)
+{1}: This creature gets +1/-1 or -1/+1 until end of turn.",B,Zombie; Shapeshifter; counters; pump; removal; deathtouch; combat; menace; evasion,J21,322,Rare,121,,5.5,seed
 Master of the Pearl Trident,Creature — Merfolk,Other Merfolk creatures you control get +1/+1 and have islandwalk. (They can't be blocked as long as defending player controls an Island.),U,Merfolk; pump,J21,214,Rare,115,,4.0,seed
 Sanctum Weaver,Enchantment Creature — Dryad,"{T}: Add X mana of any one color, where X is the number of enchantments you control.",G,Dryad; mana; enchantments,J21,627,Rare,117,,4.0,seed
 Lazotep Chancellor,Creature — Zombie Wizard,"Whenever you discard a card, you may pay {1}. If you do, amass Zombies 2. (Put two +1/+1 counters on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)",U/B,Zombie; Wizard; counters; tokens; amass; go-wide,J21,702,Uncommon,91,,2.0,seed
@@ -1035,6 +1039,10 @@ Other creatures you control have haste.
 Whenever an opponent casts a creature or planeswalker spell with the same name as a card in their graveyard, that player loses 10 life.",B/R,Elder; Dragon; graveyard; flying; evasion; haste; aggro,PIO,218,Mythic,116,,6.0,seed
 Dragonlord Silumgar,Legendary Creature — Elder Dragon,"Flying, deathtouch
 When Dragonlord Silumgar enters, gain control of target creature or planeswalker for as long as you control Dragonlord Silumgar.",U/B,Elder; Dragon; etb; theft; deathtouch; combat; removal; flying; evasion,PIO,220,Mythic,75-historic-brawl; 96,,6.5,seed
+"Erebos, God of the Dead",Legendary Enchantment Creature — God,"Indestructible
+As long as your devotion to black is less than five, Erebos isn't a creature. (Each {B} in the mana costs of permanents you control counts toward your devotion to black.)
+Your opponents can't gain life.
+{1}{B}, Pay 2 life: Draw a card.",B,God; pay life; card draw; indestructible; resilience,PIO,291,Mythic,121,,7.0,seed
 "Jace, Memory Adept",Legendary Planeswalker — Jace,"+1: Draw a card. Target player mills a card.
 0: Target player mills ten cards.
 −7: Any number of target players each draw twenty cards.",U,Jace; planeswalker; mill; card draw; graveyard,PIO,330,Mythic,96,,8.5,seed
@@ -1053,6 +1061,8 @@ Notion Thief,Creature — Human Rogue,"Flash
 If an opponent would draw a card except the first one they draw in each of their draw steps, instead that player skips that draw and you draw a card.",U/B,Human; Rogue; card draw; flash; tempo,PIO,235,Rare,96,,3.0,seed
 Starfield of Nyx,Enchantment,"At the beginning of your upkeep, you may return target enchantment card from your graveyard to the battlefield.
 As long as you control five or more enchantments, each other non-Aura enchantment you control is a creature in addition to its other types and has base power and base toughness each equal to its mana value.",W,reanimator; graveyard; enchantments,PIO,36,Rare,117,,6.0,seed
+Whip of Erebos,Legendary Enchantment Artifact,"Creatures you control have lifelink.
+{2}{B}{B}, {T}: Return target creature card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step. If it would leave the battlefield, exile it instead of putting it anywhere else. Activate only as a sorcery.",B,reanimator; graveyard; lifegain; lifelink; haste; aggro,PIO,119,Rare,121,,6.5,seed
 Rapid Hybridization,Instant,Destroy target creature. It can't be regenerated. That creature's controller creates a 3/3 green Frog Lizard creature token.,U,tokens; removal,PIO,70,Uncommon,115,,3.0,seed
 Sage's Reverie,Enchantment — Aura,"Enchant creature
 When this Aura enters, draw a card for each Aura you control that's attached to a creature.
