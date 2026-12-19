@@ -463,6 +463,106 @@
    "name": "Hangarback Walker",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Arcane Signet",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Night's Whisper",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Rat Out",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ophiomancer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Chittering Witch",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dream Spoilers",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Syr Konrad, the Grim",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Entrancing Lyre",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Spinning Wheel",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Infernal Grasp",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Hagra Mauling // Hagra Broodpit",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Key to the City",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Access Tunnel",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sandstorm Verge",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sunset Saboteur",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Gray Merchant of Asphodel",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Black Market",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Locust Spray",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Mind Stone",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Key to the Side-Door",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -517,9 +617,9 @@
   },
   "Suspicious Bookcase": {
    "group": "Engines",
-   "text": "{3},{T}: target creature can't be blocked. A 0/4 wall that kills one creature a turn; Key to the Side-Door does it for {2} without the body.",
+   "text": "{3},{T}: target creature can't be blocked. A 0/4 wall that kills one creature a turn. Key to the Side-Door was cut on 2026-12-19, so this is no longer competing with it — but Skycoach Waypoint does the same from a land.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Gnarlbark Elm": {
@@ -545,9 +645,9 @@
   },
   "Yahenni, Undying Partisan": {
    "group": "Death payoffs",
-   "text": "Grows on every opposing death and sacrifices another creature to become indestructible — a sac outlet that saves itself from Horobi's own trigger.",
+   "text": "In deck since 2026-12-19 (for Sunset Saboteur). Grows on every opposing death and sacrifices another creature to become indestructible — a sac outlet that saves itself from Horobi's own trigger.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Malakir Cullblade": {
@@ -580,16 +680,16 @@
   },
   "Eradicator Valkyrie": {
    "group": "Interaction",
-   "text": "Lifelink flier with a sacrifice-for-edict boast. Owned. Strong; left out on slots only.",
+   "text": "In deck since 2026-12-19 (for Infernal Grasp). Lifelink flier with a sacrifice-for-edict boast. Owned. Strong; left out on slots only.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Priest of Forgotten Gods": {
    "group": "Death payoffs",
-   "text": "Sacrifice two: each opponent sacrifices and loses 2, you draw and ramp. Needs a wide board of fodder.",
+   "text": "In deck since 2026-12-19 (for Chittering Witch). Sacrifice two: each opponent sacrifices and loses 2, you draw and ramp. Needs a wide board of fodder.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Woe Strider": {
@@ -622,9 +722,9 @@
   },
   "Sign in Blood": {
    "group": "Card advantage",
-   "text": "Night's Whisper at {B}{B}. The double pip is the cost.",
+   "text": "Two cards for {B}{B}. Night's Whisper was cut for Deadly Dispute, whose sacrifice is worth more here than the cheaper cost.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Village Rites": {
@@ -664,9 +764,9 @@
   },
   "Zodiark, Umbral God": {
    "group": "Interaction",
-   "text": "Indestructible, and each player sacrifices half their non-God creatures — including yours. Owned.",
+   "text": "In deck since 2026-12-19 (for Hagra Mauling // Hagra Broodpit). Indestructible, and each player sacrifices half their non-God creatures — including yours. Owned.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Death Is Irrelevant": {
@@ -769,16 +869,16 @@
   },
   "Bloodghast": {
    "group": "Fodder",
-   "text": "Returns on every landfall — permanent sacrifice fodder.",
+   "text": "In deck since 2026-12-19 (for Black Market). Returns on every landfall — permanent sacrifice fodder.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Diabolic Intent": {
    "group": "Card advantage",
-   "text": "Sacrifice a creature: tutor. Fetches Grave Pact or Hylda's Crown.",
+   "text": "In deck since 2026-12-19 (for Locust Spray). Sacrifice a creature: tutor. Fetches Grave Pact or Hylda's Crown.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Liliana of the Veil": {
@@ -832,9 +932,9 @@
   },
   "Liliana, the Last Hope": {
    "group": "Engines",
-   "text": "+1: up to one target creature gets -2/-1 — with Horobi out that is a kill every turn on a planeswalker that goes UP in loyalty while doing it. Without Horobi it still kills X/1s and the −2 rebuys fodder. Three mana.",
+   "text": "In deck since 2026-12-19 (for Arcane Signet). +1: up to one target creature gets -2/-1 — with Horobi out that is a kill every turn on a planeswalker that goes UP in loyalty while doing it. Without Horobi it still kills X/1s and the −2 rebuys fodder. Three mana.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Ob Nixilis Reignited": {
@@ -846,16 +946,16 @@
   },
   "Deadly Dispute": {
    "group": "Card advantage",
-   "text": "Owned. {1}{B} instant: sacrifice an artifact or creature, draw two, make a Treasure. The sacrifice is a death for Grave Pact / Dictate / Blood Artist, so it beats Night's Whisper here.",
+   "text": "In deck since 2026-12-19 (for Night's Whisper). Owned. {1}{B} instant: sacrifice an artifact or creature, draw two, make a Treasure. The sacrifice is a death for Grave Pact / Dictate / Blood Artist, so it beats Night's Whisper here.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Orcish Bowmasters": {
    "group": "Engines",
-   "text": "Flash; on entering, and on each opponent's extra draw, 1 damage to ANY target — so a kill on any creature while Horobi is out, an X/1 without it. Leaves an Orc Army body that is fodder.",
+   "text": "In deck since 2026-12-19 (for Rat Out). Flash; on entering, and on each opponent's extra draw, 1 damage to ANY target — so a kill on any creature while Horobi is out, an X/1 without it. Leaves an Orc Army body that is fodder.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Warren Soultrader": {
@@ -867,30 +967,30 @@
   },
   "Skycoach Waypoint": {
    "group": "Lands",
-   "text": "Owned. {3},{T}: target creature becomes prepared — ANY creature, so a kill each turn from a land. Strict upgrade on Access Tunnel, which only targets power 3 or less.",
+   "text": "In deck since 2026-12-19 (for Access Tunnel). Owned. {3},{T}: target creature becomes prepared — ANY creature, so a kill each turn from a land. Strict upgrade on Access Tunnel, which only targets power 3 or less.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Dragon-Cursed Halls": {
    "group": "Lands",
-   "text": "{1},{T}: target creature gains a Treasure trigger — at instant speed for one mana, the cheapest repeatable kill on a land. Upgrade on Sandstorm Verge ({3}, sorcery only).",
+   "text": "In deck since 2026-12-19 (for Sandstorm Verge). {1},{T}: target creature gains a Treasure trigger — at instant speed for one mana, the cheapest repeatable kill on a land. Upgrade on Sandstorm Verge ({3}, sorcery only).",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Harvester of Souls": {
    "group": "Card advantage",
-   "text": "Draw a card whenever ANOTHER nontoken creature dies — either side. Every Horobi kill on an opposing creature draws. Deathtouch 5/5.",
+   "text": "In deck since 2026-12-19 (for Syr Konrad, the Grim). Draw a card whenever ANOTHER nontoken creature dies — either side. Every Horobi kill on an opposing creature draws. Deathtouch 5/5.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Nightmare Sower": {
    "group": "Engines",
-   "text": "Same trigger as Dream Spoilers (a spell on an opponent's turn) but a -1/-1 COUNTER on any creature, plus flying lifelink. Kills X/1s for good without Horobi; Dream Spoilers' -1/-1 wears off.",
+   "text": "In deck since 2026-12-19 (for Dream Spoilers). Same trigger as Dream Spoilers (a spell on an opponent's turn) but a -1/-1 COUNTER on any creature, plus flying lifelink. Kills X/1s for good without Horobi; Dream Spoilers' -1/-1 wears off.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Sorin, Vampire Lord": {
@@ -902,16 +1002,16 @@
   },
   "Skysovereign, Consul Flagship": {
    "group": "Interaction",
-   "text": "3 damage to target creature or planeswalker on entering and on each attack — removal that does not need Horobi. Crew 3 taps, never targets, so it is safe.",
+   "text": "In deck since 2026-12-19 (for Entrancing Lyre). 3 damage to target creature or planeswalker on entering and on each attack — removal that does not need Horobi. Crew 3 taps, never targets, so it is safe.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Myriad Construct": {
    "group": "Spice",
-   "text": "SPICE. When it becomes the target of a SPELL, sacrifice it for a 1/1 per point of power. With Horobi both trigger and you order them: let the Construct's resolve first. Kicked it is +1 power per nonbasic land your opponents control. Target it with Dissection Practice's +1/+1 half or Azula's counter: a board of tokens, and every one is Grave Pact fodder.",
+   "text": "In deck since 2026-12-19 (for Gray Merchant of Asphodel). SPICE. When it becomes the target of a SPELL, sacrifice it for a 1/1 per point of power. With Horobi both trigger and you order them: let the Construct's resolve first. Kicked it is +1 power per nonbasic land your opponents control. Target it with Dissection Practice's +1/+1 half or Azula's counter: a board of tokens, and every one is Grave Pact fodder.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Forum Necroscribe": {
@@ -923,9 +1023,9 @@
   },
   "Torment of Hailfire": {
    "group": "Finishers",
-   "text": "X-cost finisher: each opponent loses 3 per repetition unless they sacrifice or discard. Black Market and Treasures fund a big X.",
+   "text": "X-cost finisher: each opponent loses 3 per repetition unless they sacrifice or discard. Black Market was cut; Treasures from Revel in Riches, Zek and Deadly Dispute still fund the X. Parked on the board pending a cut.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Skullport Merchant": {
@@ -944,16 +1044,16 @@
   },
   "Secluded Starforge": {
    "group": "Lands",
-   "text": "{2},{T}, tap X artifacts (X can be 0): target creature gets +X/+0. A kill each turn, but sorcery speed — Dragon-Cursed Halls and Skycoach Waypoint are better.",
+   "text": "{2},{T}, tap X artifacts (X can be 0): target creature gets +X/+0. A kill each turn at sorcery speed — Dragon-Cursed Halls and Skycoach Waypoint, now in the deck, are better.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Grim Haruspex": {
    "group": "Card advantage",
-   "text": "Draws on your own nontoken creatures dying only. Harvester of Souls draws on both sides.",
+   "text": "Draws on your own nontoken creatures dying only. Harvester of Souls, now in the deck, draws on both sides.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Archpriest of Shadows": {
@@ -965,9 +1065,9 @@
   },
   "Garruk, Veiled Butcher": {
    "group": "Traps",
-   "text": "Owned, and its +2 kills a creature every turn with Horobi — but its static EXILES opposing creatures instead of letting them die, which switches off Revel in Riches, Harvester of Souls, Vein Ripper and Massacre Wurm on every opposing death.",
+   "text": "Owned, and its +2 kills a creature every turn with Horobi — but its static EXILES opposing creatures instead of letting them die, which switches off Revel in Riches, Harvester of Souls, Vein Ripper, Massacre Wurm, Ogre Slumlord and Minotaur on every opposing death.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Lightning Greaves": {
@@ -993,9 +1093,9 @@
   },
   "Jadar, Ghoulcaller of Nephalia": {
    "group": "Fodder",
-   "text": "{1}{B}: a fresh 2/2 decayed Zombie every end step you have none — guaranteed fodder every turn for Grave Pact, Priest, Yahenni and Horobi targeting, from a two-drop.",
+   "text": "In deck since 2026-12-19 (for Ophiomancer). {1}{B}: a fresh 2/2 decayed Zombie every end step you have none — guaranteed fodder every turn for Grave Pact, Priest, Yahenni and Horobi targeting, from a two-drop.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Bitterbloom Bearer": {
@@ -1007,23 +1107,23 @@
   },
   "Ogre Slumlord": {
    "group": "Fodder",
-   "text": "Another nontoken creature dies, either side: a 1/1 Rat, and Rats have deathtouch. Horobi's kills refill your fodder. Five mana.",
+   "text": "In deck since 2026-12-19 (for Key to the Side-Door). Another nontoken creature dies, either side: a 1/1 Rat, and Rats have deathtouch. Horobi's kills refill your fodder. Five mana.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Fumulus, the Infestation": {
    "group": "Fodder",
-   "text": "Whenever ANY player sacrifices a nontoken creature, a 1/1 flier. Grave Pact, Dictate, Zodiark and every edict make opponents sacrifice, so this fires on both sides. Flying deathtouch body.",
+   "text": "In deck since 2026-12-19 (for Mind Stone). Whenever ANY player sacrifices a nontoken creature, a 1/1 flier. Grave Pact, Dictate, Zodiark and every edict make opponents sacrifice, so this fires on both sides. Flying deathtouch body.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Minotaur, Roxxon CEO": {
    "group": "Fodder",
-   "text": "It or another nontoken creature dies, either side: a 2/1 menace token. Ogre Slumlord's effect with bigger tokens at six mana.",
+   "text": "In deck since 2026-12-19 (for Key to the City). It or another nontoken creature dies, either side: a 2/1 menace token. Ogre Slumlord's effect with bigger tokens at six mana.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Piper of the Swarm": {
@@ -1056,9 +1156,9 @@
   },
   "Grave Titan": {
    "group": "Fodder",
-   "text": "Two 2/2 Zombies on entering and every attack, deathtouch 6/6. Six mana — the curve is already heavy.",
+   "text": "In deck since 2026-12-19 (for Spinning Wheel). Two 2/2 Zombies on entering and every attack, deathtouch 6/6. Six mana — the curve is already heavy.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "bf5bf9e2d4ba"
    }
   },
   "Rat King, Pale Piper": {
@@ -1080,6 +1180,146 @@
    "text": "Dies into a Thopter per counter. Target it yourself with Horobi out to cash it in. Slow to grow.",
    "graded_at": {
     "121": "467636750b7a"
+   }
+  },
+  "Arcane Signet": {
+   "group": "Ramp",
+   "text": "Cut from deck 121 on 2026-12-19: plain ramp; the slot went to Liliana, the Last Hope's repeatable kill. Ramp is now four rocks plus Scuttlemutt and the Treasure makers.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Night's Whisper": {
+   "group": "Card advantage",
+   "text": "Cut from deck 121 on 2026-12-19: Deadly Dispute draws the same two and its sacrifice feeds the death payoffs.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Rat Out": {
+   "group": "Horobi spells",
+   "text": "Cut from deck 121 on 2026-12-19: Orcish Bowmasters keeps the body-plus-kill shape and also kills without Horobi.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Ophiomancer": {
+   "group": "Fodder",
+   "text": "Cut from deck 121 on 2026-12-19: Jadar makes a bigger token every end step for the same two mana.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Chittering Witch": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: Priest of Forgotten Gods took the sac-outlet slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Dream Spoilers": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: Nightmare Sower has the same trigger with a lasting counter and lifelink.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Syr Konrad, the Grim": {
+   "group": "Death payoffs",
+   "text": "Cut from deck 121 on 2026-12-19: Harvester of Souls draws a card per death where Konrad pinged for 1.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Entrancing Lyre": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: needed X equal to the target's power; Skysovereign kills without Horobi.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Spinning Wheel": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: {5} per kill was the slowest engine; Grave Titan took the slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Infernal Grasp": {
+   "group": "Interaction",
+   "text": "Cut from deck 121 on 2026-12-19: you marked it; Eradicator Valkyrie keeps an answer in the slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Hagra Mauling // Hagra Broodpit": {
+   "group": "Interaction",
+   "text": "Cut from deck 121 on 2026-12-19: you marked it; Zodiark took the slot as the bigger answer.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Key to the City": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: cost a discard per kill; Minotaur took the slot. Removed from #: protect.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Access Tunnel": {
+   "group": "Lands",
+   "text": "Cut from deck 121 on 2026-12-19: only targeted power 3 or less; Skycoach Waypoint does the same with no cap.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Sandstorm Verge": {
+   "group": "Lands",
+   "text": "Cut from deck 121 on 2026-12-19: {3} sorcery-speed; Dragon-Cursed Halls does it for {1} at instant speed.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Sunset Saboteur": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: needed to attack and survive to kill; Yahenni took the slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Gray Merchant of Asphodel": {
+   "group": "Finishers",
+   "text": "Cut from deck 121 on 2026-12-19: devotion was low with this many colourless artifacts; Myriad Construct took the slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Black Market": {
+   "group": "Death payoffs",
+   "text": "Cut from deck 121 on 2026-12-19: slow five-mana ramp; Bloodghast took the slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Locust Spray": {
+   "group": "Horobi spells",
+   "text": "Cut from deck 121 on 2026-12-19: the weakest Horobi spell; Diabolic Intent took the slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Mind Stone": {
+   "group": "Ramp",
+   "text": "Cut from deck 121 on 2026-12-19: your call; Fumulus took the slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Key to the Side-Door": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: the weakest targeting artifact at {2} per kill; Ogre Slumlord took the slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
    }
   }
  },
@@ -1159,6 +1399,81 @@
     "Wayfarer's Bauble",
     "Withering Torment",
     "Yawgmoth, Thran Physician"
+   ],
+   "bf5bf9e2d4ba": [
+    "Azula Always Lies",
+    "Bitter Triumph",
+    "Bitterblossom",
+    "Black Market Connections",
+    "Bladebrand",
+    "Blood Artist",
+    "Bloodghast",
+    "Bolas's Citadel",
+    "Castle Locthwain",
+    "Cut Down",
+    "Deadly Dispute",
+    "Diabolic Intent",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dragon-Cursed Halls",
+    "Edifice of Authority",
+    "Eradicator Valkyrie",
+    "Erebos, Bleak-Hearted",
+    "Fatal Push",
+    "Feed the Swarm",
+    "Fumulus, the Infestation",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Grave Titan",
+    "Harvester of Souls",
+    "Hero's Downfall",
+    "Hive of the Eye Tyrant",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Jadar, Ghoulcaller of Nephalia",
+    "Jet Medallion",
+    "Kefnet's Monument",
+    "Liliana, Dreadhorde General",
+    "Liliana, the Last Hope",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midnight Reaper",
+    "Minotaur, Roxxon CEO",
+    "Morbid Opportunist",
+    "Myriad Construct",
+    "Nightmare Sower",
+    "Ogre Slumlord",
+    "Orcish Bowmasters",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Priest of Forgotten Gods",
+    "Realm of Koh",
+    "Reassembling Skeleton",
+    "Requiem Monolith",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Rogue's Passage",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Skycoach Waypoint",
+    "Skysovereign, Consul Flagship",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Vengeance Mission",
+    "Wayfarer's Bauble",
+    "Withering Torment",
+    "Yahenni, Undying Partisan",
+    "Yawgmoth, Thran Physician",
+    "Zodiark, Umbral God"
    ]
   }
  },
@@ -1208,7 +1523,7 @@
   "Suspicious Bookcase": {
    "H": {
     "m": "△",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Gnarlbark Elm": {
@@ -1232,7 +1547,7 @@
   "Yahenni, Undying Partisan": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Malakir Cullblade": {
@@ -1262,13 +1577,13 @@
   "Eradicator Valkyrie": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Priest of Forgotten Gods": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Woe Strider": {
@@ -1298,7 +1613,7 @@
   "Sign in Blood": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Village Rites": {
@@ -1334,7 +1649,7 @@
   "Zodiark, Umbral God": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Death Is Irrelevant": {
@@ -1424,13 +1739,13 @@
   "Bloodghast": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Diabolic Intent": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Liliana of the Veil": {
@@ -1478,7 +1793,7 @@
   "Liliana, the Last Hope": {
    "H": {
     "m": "★★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Ob Nixilis Reignited": {
@@ -1490,13 +1805,13 @@
   "Deadly Dispute": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Orcish Bowmasters": {
    "H": {
     "m": "★★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Warren Soultrader": {
@@ -1508,25 +1823,25 @@
   "Skycoach Waypoint": {
    "H": {
     "m": "★★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Dragon-Cursed Halls": {
    "H": {
     "m": "★★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Harvester of Souls": {
    "H": {
     "m": "★★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Nightmare Sower": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Sorin, Vampire Lord": {
@@ -1538,13 +1853,13 @@
   "Skysovereign, Consul Flagship": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Myriad Construct": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Forum Necroscribe": {
@@ -1556,7 +1871,7 @@
   "Torment of Hailfire": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Skullport Merchant": {
@@ -1574,13 +1889,13 @@
   "Secluded Starforge": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Grim Haruspex": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Archpriest of Shadows": {
@@ -1592,7 +1907,7 @@
   "Garruk, Veiled Butcher": {
    "H": {
     "m": "✗",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Lightning Greaves": {
@@ -1616,7 +1931,7 @@
   "Jadar, Ghoulcaller of Nephalia": {
    "H": {
     "m": "★★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Bitterbloom Bearer": {
@@ -1628,19 +1943,19 @@
   "Ogre Slumlord": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Fumulus, the Infestation": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Minotaur, Roxxon CEO": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Piper of the Swarm": {
@@ -1670,7 +1985,7 @@
   "Grave Titan": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "bf5bf9e2d4ba"
    }
   },
   "Rat King, Pale Piper": {
@@ -1689,6 +2004,126 @@
    "H": {
     "m": "◇",
     "graded_at": "467636750b7a"
+   }
+  },
+  "Arcane Signet": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Night's Whisper": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Rat Out": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Ophiomancer": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Chittering Witch": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Dream Spoilers": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Syr Konrad, the Grim": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Entrancing Lyre": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Spinning Wheel": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Infernal Grasp": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Hagra Mauling // Hagra Broodpit": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Key to the City": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Access Tunnel": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Sandstorm Verge": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Sunset Saboteur": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Gray Merchant of Asphodel": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Black Market": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Locust Spray": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Mind Stone": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Key to the Side-Door": {
+   "H": {
+    "m": "△",
+    "graded_at": "bf5bf9e2d4ba"
    }
   }
  }

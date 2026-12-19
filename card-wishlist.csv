@@ -134,6 +134,8 @@ Battlefield Forge,Land,"{T}: Add {C}.
 Brushland,Land,"{T}: Add {C}.
 {T}: Add {G} or {W}. This land deals 1 damage to you.",W/G,mana,BRO,259,Rare,95; 117,,4.0,seed
 Deathbloom Ritualist,Creature — Elf Warlock,"{T}: Add X mana of any one color, where X is the number of creature cards in your graveyard.",B/G,Elf; Warlock; graveyard; mana,BRO,208,Rare,75-historic-brawl,,4.0,seed
+Diabolic Intent,Sorcery,"As an additional cost to cast this spell, sacrifice a creature.
+Search your library for a card, put that card into your hand, then shuffle.",B,sacrifice,BRO,89,Rare,121,,3.0,seed
 Fauna Shaman,Creature — Elf Shaman,"{G}, {T}, Discard a creature card: Search your library for a creature card, reveal it, put it into your hand, then shuffle.",G,Elf; Shaman,BRO,179,Rare,75-historic-brawl,,3.0,seed
 Llanowar Wastes,Land,"{T}: Add {C}.
 {T}: Add {B} or {G}. This land deals 1 damage to you.",B/G,mana,BRO,264,Rare,75-historic-brawl; 96,,4.0,seed
@@ -144,6 +146,9 @@ When this creature enters, you may sacrifice another creature. When you do, dest
 When this creature dies, you may gain 1 life for each creature card in your graveyard. If you do, exile this card from your graveyard.",B/G,Spider; graveyard; lifegain; sacrifice; removal; etb; reach; defense,BRO,221,Uncommon,75-historic-brawl,Thranduil package 2026-11-05,5.5,seed
 Psychosis Crawler,Artifact Creature — Phyrexian Horror,"Psychosis Crawler's power and toughness are each equal to the number of cards in your hand.
 Whenever you draw a card, each opponent loses 1 life.",Colorless,Phyrexian; Horror; card draw,BRR,44,Rare,120,,6.5,seed
+Bloodghast,Creature — Vampire Spirit,"This creature can't block.
+This creature has haste as long as an opponent has 10 or less life.
+Landfall — Whenever a land you control enters, you may return this card from your graveyard to the battlefield.",B,Vampire; Spirit; reanimator; graveyard; landfall; lands,DFT,77,Rare,121,,7.5,seed
 Cryptcaller Chariot,Artifact — Vehicle,"Menace
 Whenever you discard one or more cards, create that many tapped 2/2 black Zombie creature tokens.
 Crew 2",B,vehicle; tokens; crew; vehicles; menace; evasion,DFT,80,Rare,91,,5.5,seed
@@ -262,6 +267,8 @@ End-Blaze Epiphany,Instant,"End-Blaze Epiphany deals X damage to target creature
 Twilight Diviner,Creature — Elf Cleric,"When this creature enters, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)
 Whenever one or more other creatures you control enter, if they entered or were cast from a graveyard, create a token that's a copy of one of them. This ability triggers only once each turn.",B,Elf; Cleric; graveyard; tokens; etb; selection; surveil,ECL,122,Rare,75-historic-brawl,Thranduil package 2026-11-05,3.0,seed
 Iron-Shield Elf,Creature — Elf Warrior,"Discard a card: This creature gains indestructible until end of turn. Tap it. (Damage and effects that say ""destroy"" don't destroy it. If its toughness is 0 or less, it still dies.)",B,Elf; Warrior,ECL,108,Uncommon,52a,,2.5,seed
+Nightmare Sower,Creature — Faerie Assassin,"Flying, lifelink
+Whenever you cast a spell during an opponent's turn, put a -1/-1 counter on up to one target creature.",B,Faerie; Assassin; counters; lifegain; flying; evasion; lifelink,ECL,114,Uncommon,121,,4.5,seed
 Pitiless Fists,Enchantment — Aura,"Enchant creature you control
 When this Aura enters, enchanted creature fights up to one target creature an opponent controls. (Each deals damage equal to its power to the other.)
 Enchanted creature gets +2/+2.",G,aura; etb; pump; fight; removal; combat; enchant,ECL,187,Uncommon,117,,3.5,seed
@@ -454,6 +461,8 @@ Kolaghan's Command,Instant,"Choose two —
 • Destroy target artifact.
 • Kolaghan's Command deals 2 damage to any target.",B/R,graveyard; removal; burn; discard,HA5,20,Rare,116,,5.0,seed
 Glimpse the Unthinkable,Sorcery,Target player mills ten cards.,U/B,mill; graveyard,HA6,8,Rare,96,,3.0,seed
+Grave Titan,Creature — Giant,"Deathtouch
+Whenever this creature enters or attacks, create two 2/2 black Zombie creature tokens.",B,Giant; tokens; deathtouch; combat; removal,HA7,6,Mythic,121,,6.5,seed
 Nurturing Peatland,Land,"{T}, Pay 1 life: Add {B} or {G}.
 {1}, {T}, Sacrifice this land: Draw a card.",B/G,pay life; card draw; sacrifice,HA7,23,Rare,89,,3.0,seed
 Silent Clearing,Land,"{T}, Pay 1 life: Add {W} or {B}.
@@ -467,6 +476,8 @@ Inside Information,Sorcery,"Exile the top X cards of target opponent's library. 
 Master's Councillors,Creature — Human Advisor,"Vigilance
 This creature gets +2/+0 for each graveyard with seven or more cards in it.
 Whenever you draw your second card each turn, target player mills three cards. (They put the top three cards of their library into their graveyard.)",U,Human; Advisor; graveyard; mill; pump; vigilance; combat,HOB,47,Uncommon,22; 51; 51a,deck 22 tune 2026-10-08,2.0,seed
+Dragon-Cursed Halls,Land,"{T}: Add {C}.
+{1}, {T}: Until end of turn, target creature gains ""Whenever this creature deals combat damage to a player, create a Treasure token.""",Colorless,tokens; mana; treasure,HOC,8,Rare,121,,6.0,seed
 Minas Tirith Garrison,Creature — Human Soldier,"Minas Tirith Garrison's power is equal to the number of cards in your hand.
 Whenever this creature attacks, you may tap any number of untapped Humans you control. Draw a card for each Human tapped this way.",U,Human; Soldier; card draw,HOC,180,Rare,115,,6.5,seed
 Smaug the Impenetrable,Legendary Creature — Dragon,"Flying, indestructible, haste
@@ -514,10 +525,16 @@ Constellation — Whenever an enchantment you control enters, create a 2/2 white
 Falkenrath Marauders,Creature — Vampire Warrior,"Flying
 Haste (This creature can attack and {T} as soon as it comes under your control.)
 Whenever this creature deals combat damage to a player, put two +1/+1 counters on it.",R,Vampire; Warrior; counters; flying; evasion; haste; aggro,J25,543,Rare,118,,5.5,seed
+"Fumulus, the Infestation",Legendary Creature — Vampire Insect,"Flying, deathtouch
+Whenever a player sacrifices a nontoken creature, create a 1/1 black Insect creature token with flying.
+Whenever an Insect, Leech, Slug, or Worm you control attacks, defending player loses 1 life and you gain 1 life.",B,Vampire; Insect; lifegain; sacrifice; tokens; deathtouch; combat; removal; flying; evasion,J25,42,Rare,121,,6.0,seed
+Harvester of Souls,Creature — Demon,"Deathtouch (Any amount of damage this deals to a creature is enough to destroy it.)
+Whenever another nontoken creature dies, you may draw a card.",B,Demon; card draw; deathtouch; combat; removal,J25,453,Rare,121,,6.5,seed
 Leaf-Crowned Visionary,Creature — Elf Druid,"Other Elves you control get +1/+1.
 Whenever you cast an Elf spell, you may pay {G}. If you do, draw a card.",G,Elf; Druid; card draw; pump,J25,683,Rare,75-historic-brawl,,7.0,seed
 Lord of the Unreal,Creature — Human Wizard,Illusion creatures you control get +1/+1 and have hexproof. (They can't be the targets of spells or abilities your opponents control.),U,Human; Wizard; Illusion; pump; hexproof; protection,J25,322,Rare,115,,4.0,seed
 Lotus Cobra,Creature — Snake,"Landfall — Whenever a land you control enters, add one mana of any color.",G,Snake; landfall; lands,J25,685,Rare,119,,6.0,seed
+Priest of Forgotten Gods,Creature — Human Cleric,"{T}, Sacrifice two other creatures: Any number of target players each lose 2 life and sacrifice a creature of their choice. You add {B}{B} and draw a card. (Activate only as an instant.)",B,Human; Cleric; card draw; sacrifice,J25,478,Rare,121,,3.0,seed
 Rodolf Duskbringer,Legendary Creature — Vampire Angel,"Flying, deathtouch, lifelink
 Whenever you gain life, Rodolf Duskbringer gains indestructible until end of turn.
 At the beginning of your end step, you may pay {1}{W/B}. When you do, return target creature card with mana value X or less from your graveyard to the battlefield, where X is the amount of life you gained this turn.",W/B,Vampire; Angel; reanimator; graveyard; lifegain; deathtouch; combat; removal; flying; evasion; lifelink; indestructible; resilience,J25,482,Rare,113,,8.5,seed
@@ -554,6 +571,8 @@ Ghoulcaller Gisa,Legendary Creature — Human Wizard,"{B}, {T}, Sacrifice anothe
 Creatures you control have ""Whenever this creature becomes the target of a spell or ability for the first time each turn, counter that spell or ability.""",U,Spirit; flying; evasion,JMP,154,Rare,115,,4.5,seed
 Kor Spiritdancer,Creature — Kor Wizard,"This creature gets +2/+2 for each Aura attached to it.
 Whenever you cast an Aura spell, you may draw a card.",W,Kor; Wizard; card draw; pump,JMP,116,Rare,117,,6.5,seed
+Ogre Slumlord,Creature — Ogre Rogue,"Whenever another nontoken creature dies, you may create a 1/1 black Rat creature token.
+Rats you control have deathtouch.",B,Ogre; Rogue; Rat; tokens; deathtouch; combat; removal,JMP,260,Rare,121,,5.5,seed
 Sarkhan's Unsealing,Enchantment,"Whenever you cast a creature spell with power 4, 5, or 6, this enchantment deals 4 damage to any target.
 Whenever you cast a creature spell with power 7 or greater, this enchantment deals 4 damage to each opponent and each creature and planeswalker they control.",R,burn; noncombat damage,JMP,361,Rare,111,deck 111 (Eshki),9.5,seed
 Miasmic Mummy,Creature — Zombie Jackal,"When this creature enters, each player discards a card.",B,Zombie; Jackal; etb; discard,JMP,256,Common,91,,1.0,seed
@@ -598,6 +617,9 @@ Flying
 {1}{U}: This creature gets +1/-1 until end of turn.",U,Shapeshifter; pump; removal; changeling; tribal; flying; evasion,KHM,68,Common,115,,1.0,seed
 "Rashmi, Eternities Crafter",Legendary Creature — Elf Druid,"Whenever you cast your first spell each turn, reveal the top card of your library. You may cast it without paying its mana cost if it's a spell with lesser mana value. If you don't cast it, put it into your hand.",U/G,Elf; Druid,KLR,202,Mythic,115,,8.5,seed
 Disallow,Instant,"Counter target spell, activated ability, or triggered ability. (Mana abilities can't be targeted.)",U,counterspell,KLR,46,Rare,120,,4.0,seed
+"Yahenni, Undying Partisan",Legendary Creature — Aetherborn Vampire,"Haste
+Whenever a creature an opponent controls dies, put a +1/+1 counter on Yahenni.
+Sacrifice another creature: Yahenni gains indestructible until end of turn.",B,Aetherborn; Vampire; counters; sacrifice; haste; aggro; indestructible; resilience,KLR,111,Rare,121,,6.0,seed
 "Sarkhan, the Dragonspeaker",Legendary Planeswalker — Sarkhan,"+1: Until end of turn, Sarkhan becomes a legendary 4/4 red Dragon creature with flying, indestructible, and haste. (He doesn't lose loyalty while he's not a planeswalker.)
 −3: Sarkhan deals 4 damage to target creature.
 −6: You get an emblem with ""At the beginning of your draw step, draw two additional cards"" and ""At the beginning of your end step, discard your hand.""",R,Sarkhan; planeswalker; burn,KTK,119,Mythic,92; 116,,9.0,seed
@@ -639,6 +661,8 @@ Last March of the Ents,Sorcery,"This spell can't be countered.
 Draw cards equal to the greatest toughness among creatures you control, then put any number of creature cards from your hand onto the battlefield.",G,card draw,LTR,172,Mythic,119,,7.5,seed
 "Goldberry, River-Daughter",Legendary Creature — Nymph,"{T}: Move a counter of each kind not on Goldberry from another target permanent you control onto Goldberry.
 {U}, {T}: Move one or more counters from Goldberry onto another target permanent you control. If you do, draw a card.",U,Nymph; counters; card draw,LTR,52,Rare,115,,5.5,seed
+Orcish Bowmasters,Creature — Orc Archer,"Flash
+When this creature enters and whenever an opponent draws a card except the first one they draw in each of their draw steps, this creature deals 1 damage to any target. Then amass Orcs 1.",B,Orc; Archer; burn; etb; noncombat damage; amass; tokens; go-wide; flash; tempo,LTR,103,Rare,121,,5.0,seed
 Ioreth of the Healing House,Legendary Creature — Human Cleric,"{T}: Untap another target permanent.
 {T}: Untap two other target legendary creatures.",U,Human; Cleric,LTR,56,Uncommon,75-historic-brawl,,2.5,seed
 Saruman's Trickery,Instant,"Counter target spell.
@@ -768,6 +792,7 @@ Wrenn and Seven,Legendary Planeswalker — Wrenn,"+1: Reveal the top four cards 
 0: Put any number of land cards from your hand onto the battlefield tapped.
 −3: Create a green Treefolk creature token with reach and ""This token's power and toughness are each equal to the number of lands you control.""
 −8: Return all permanent cards from your graveyard to your hand. You get an emblem with ""You have no maximum hand size.""",G,Wrenn; planeswalker; graveyard; tokens,MID,208,Mythic,75-historic-brawl,,8.0,seed
+"Jadar, Ghoulcaller of Nephalia",Legendary Creature — Human Wizard,"At the beginning of your end step, if you control no creatures with decayed, create a 2/2 black Zombie creature token with decayed. (It can't block. When it attacks, sacrifice it at end of combat.)",B,Human; Wizard; tokens,MID,108,Rare,121,,5.5,seed
 "Etrata, Deadly Fugitive",Legendary Creature — Vampire Assassin,"Deathtouch
 Face-down creatures you control have ""{2}{U}{B}: Turn this creature face up. If you can't, exile it, then you may cast the exiled card without paying its mana cost.""
 Whenever an Assassin you control deals combat damage to an opponent, cloak the top card of that player's library.",U/B,Vampire; Assassin; heist; cloak; deathtouch; combat; removal,MKM,200,Mythic,83,,7.0,seed
@@ -864,6 +889,7 @@ Grim Reaper's Scythe,Legendary Artifact,"Whenever one or more creature cards lea
 "Hulk, Strongest There Is",Legendary Creature — Gamma Berserker Hero,"Trample
 Hulk enters with a +1/+1 counter on him.
 At the beginning of your upkeep, double the number of +1/+1 counters on each Gamma creature you control.",G,Gamma; Berserker; Hero; counters; trample; evasion; double,MSC,724,Rare,115,,3.5,seed
+"Minotaur, Roxxon CEO",Legendary Creature — Minotaur Villain,"Whenever Minotaur, Roxxon CEO or another nontoken creature dies, you create a 2/1 black Villain creature token with menace. (It can't be blocked except by two or more creatures.)",B,Minotaur; Villain; tokens,MSC,539,Rare,121,,5.5,seed
 Pick Up the Pace,Enchantment,"Whenever a creature you control that entered this turn attacks, exile the top card of your library.
 You may play cards exiled with this enchantment as long as you attacked this turn.",R,impulse,MSC,702,Rare,116,,3.0,seed
 "Darwin, Adaptive Mutant",Legendary Creature — Mutant Hero,"Evolve (Whenever a creature you control enters, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)
@@ -1125,6 +1151,9 @@ Bone Miser,Creature — Zombie Wizard,"Whenever you discard a creature card, cre
 Whenever you discard a land card, add {B}{B}.
 Whenever you discard a noncreature, nonland card, draw a card.",B,Zombie; Wizard; card draw; tokens,SPG,87,Mythic,91,,8.0,seed
 Damnation,Sorcery,Destroy all creatures. They can't be regenerated.,B,,SPG,68,Mythic,96,,6.5,seed
+"Skysovereign, Consul Flagship",Legendary Artifact — Vehicle,"Flying
+Whenever Skysovereign enters or attacks, it deals 3 damage to target creature or planeswalker an opponent controls.
+Crew 3 (Tap any number of creatures you control with total power 3 or more: This Vehicle becomes an artifact creature until end of turn.)",Colorless,vehicle; burn; flying; evasion; crew; vehicles,SPG,93,Mythic,121,,6.5,seed
 "Hydro-Man, Fluid Felon",Legendary Creature — Elemental Villain,"Whenever you cast a blue spell, if Hydro-Man is a creature, he gets +1/+1 until end of turn.
 At the beginning of your end step, untap Hydro-Man. Until your next turn, he becomes a land and gains ""{T}: Add {U}."" (He's not a creature during that time.)",U,Elemental; Villain; mana; pump,SPM,33,Rare,16,deck 16 waterbend rebuild 2026-09-19,6.5,seed
 Multiversal Passage,Land,"As this land enters, choose a basic land type. Then you may pay 2 life. If you don't, it enters tapped.
@@ -1425,4 +1454,7 @@ Clearwater Pathway // Murkwater Pathway,Land // Land,{T}: Add {U}. // {T}: Add {
 {T}: The next instant or sorcery spell you cast this turn costs {X} less to cast, where X is the number of Wizards you control as this ability resolves.",U/R,Human; Wizard; cost-reduction; flying; evasion; haste; aggro,ZNR,225,Rare,116,,5.5,seed
 Maddening Cacophony,Sorcery,"Kicker {3}{U}
 Each opponent mills eight cards. If this spell was kicked, instead each opponent mills half their library, rounded up.",U,mill; graveyard; kicker; value,ZNR,67,Rare,96,,3.0,seed
+Myriad Construct,Artifact Creature — Construct,"Kicker {3}
+If this creature was kicked, it enters with a +1/+1 counter on it for each nonbasic land your opponents control.
+When this creature becomes the target of a spell, sacrifice it and create a number of 1/1 colorless Construct artifact creature tokens equal to its power.",Colorless,Construct; counters; sacrifice; tokens; kicker; value,ZNR,246,Rare,121,,3.0,seed
 Ruin Crab,Creature — Crab,"Landfall — Whenever a land you control enters, each opponent mills three cards. (To mill a card, a player puts the top card of their library into their graveyard.)",U,Crab; graveyard; mill; landfall; lands,ZNR,75,Uncommon,96,,4.0,seed

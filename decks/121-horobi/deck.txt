@@ -3,10 +3,10 @@
 #: colors: B
 #: commander: Horobi, Death's Wail
 #: plan: midrange
-#: tier: A — PROVISIONAL, untested. Metrics floor A at 100 cards (interaction 23 and card advantage 12 against a scaled bar of 12 and a sum of 19), and that count is real removal, edicts and sweepers alone — it does not include the fourteen targeting engines, which are a kill each activation while Horobi is on the table. The one clear weakness is the commander dependence: Horobi is a 4-mana creature that dies to any targeted spell, and without it the engine slots are near-blank artifacts, so the letter rests on the 23 answers that do not need it. Interaction mix is creature-heavy: one enchantment answer and no artifact answer.
-#: archetype: Mono-black targeting-as-removal. Horobi destroys any creature that becomes the target of a spell or ability, and the destroy resolves BEFORE the targeting effect, so the effect itself never matters: a {0} tap, a colour change, "can't be blocked" or -1/-1 is a kill. The deck runs cheap REPEATABLE targeting (artifacts, utility lands, attack and cast triggers) so Horobi becomes a removal engine, plus sacrifice outlets that target (two deaths per use) and one-mana spells with two targets. Targeting your OWN creatures is a free instant-speed sacrifice, so tokens and recursive bodies feed death payoffs (Grave Pact / Dictate of Erebos turn each one into an edict, Revel in Riches / Black Market / Grand Nagus Zek turn deaths into mana). Real removal, edicts and sweepers carry the games Horobi is off the table, and answer hexproof creatures (Shadowspear strips hexproof so the engine can target them). Never equip, enchant or pump your own creatures: they die before the effect lands. Graveyard recursion is safe — a creature CARD is not a creature.
-#: protect: Hylda's Crown of Winter; Scuttlemutt; Requiem Monolith; Manifold Key; Kefnet's Monument; Key to the City; Shadowspear; Dissection Practice; Azula Always Lies; Dictate of Erebos; Grave Pact
-#: notes: Drafted 2026-12-18 from a pool survey (Builder project `horobi`). Protect-list reasons: the targeting artifacts and the two-target one-mana spells are near-blank WITHOUT Horobi, so every cut ranking will read them as filler — their value is the commander's text, which no model here scores. Grave Pact and Dictate of Erebos turn each own-creature targeting into an edict. Manifold Key untaps Hylda's Crown / Scuttlemutt / Requiem Monolith for a second kill in a turn.
+#: tier: A — PROVISIONAL, untested. Metrics floor A at 100 cards (interaction 21 and card advantage 11 against a scaled bar of 12 and a sum of 19), and that count is real removal, edicts and sweepers alone — it does not include the fourteen targeting engines, which are a kill each activation while Horobi is on the table. The one clear weakness is the commander dependence: Horobi is a 4-mana creature that dies to any targeted spell, and without it the engine slots are near-blank artifacts, so the letter rests on the 21 answers that do not need it. Interaction mix is creature-heavy: one enchantment answer and no artifact answer.
+#: archetype: Mono-black targeting-as-removal. Horobi destroys any creature that becomes the target of a spell or ability, and the destroy resolves BEFORE the targeting effect, so the effect itself never matters: a {0} tap, a colour change, "can't be blocked" or -1/-1 is a kill. The deck runs cheap REPEATABLE targeting (artifacts, utility lands, attack and cast triggers) so Horobi becomes a removal engine, plus sacrifice outlets that target (two deaths per use) and one-mana spells with two targets. Targeting your OWN creatures is a free instant-speed sacrifice, so tokens and recursive bodies feed death payoffs (Grave Pact / Dictate of Erebos turn each one into an edict, Revel in Riches / Grand Nagus Zek / Deadly Dispute turn deaths into mana, and Ogre Slumlord / Minotaur / Fumulus / Jadar turn them into more fodder). Real removal, edicts and sweepers carry the games Horobi is off the table, and answer hexproof creatures (Shadowspear strips hexproof so the engine can target them). Never equip, enchant or pump your own creatures: they die before the effect lands. Graveyard recursion is safe — a creature CARD is not a creature.
+#: protect: Hylda's Crown of Winter; Scuttlemutt; Requiem Monolith; Manifold Key; Kefnet's Monument; Shadowspear; Dissection Practice; Azula Always Lies; Dictate of Erebos; Grave Pact
+#: notes: Drafted 2026-12-18 from a pool survey (Builder project `horobi`). Protect-list reasons: the targeting artifacts and the two-target one-mana spells are near-blank WITHOUT Horobi, so every cut ranking will read them as filler — their value is the commander's text, which no model here scores. Grave Pact and Dictate of Erebos turn each own-creature targeting into an edict. Manifold Key untaps Hylda's Crown / Scuttlemutt / Requiem Monolith for a second kill in a turn. 2026-12-19: 20 swaps from the board's first round (Builder `horobi`) — more planeswalker and death-trigger engines, token-on-death fodder, Grave Titan and Zodiark; eight further marked adds (Archpriest, Barbed Servitor, Forum Necroscribe, Sangromancer, Sorin, The Walls of Ba Sing Se, Torment of Hailfire, Piper of the Swarm) are parked on the board pending cuts.
 
 # Commander
 1 Horobi, Death's Wail (MUL) 14
@@ -14,76 +14,76 @@
 # Targeting engines — every activation is a kill while Horobi is out
 1 Hylda's Crown of Winter (WOE) 247
 1 Scuttlemutt (JMP) 484
-1 Spinning Wheel (ELD) 234
 1 Requiem Monolith (EOE) 113
 1 Edifice of Authority (AKR) 270
-1 Key to the Side-Door (HOB) 175
 1 Manifold Key (M20) 230
 1 Kefnet's Monument (AKR) 275
-1 Key to the City (FIC) 348
-1 Entrancing Lyre (THB) 233
+1 Skysovereign, Consul Flagship (SPG) 93
 1 Shadowspear (THB) 236
-1 Sunset Saboteur (EOE) 116
 1 Rev, Tithe Extractor (J25) 45
-1 Dream Spoilers (WOE) 85
+1 Nightmare Sower (ECL) 114
+1 Liliana, the Last Hope (SIR) 119
+1 Orcish Bowmasters (LTR) 103
 
 # Sacrifice outlets that target — each use kills two
 1 Yawgmoth, Thran Physician (FCA) 11
 1 Plagued Rusalka (JMP) 268
 1 Erebos, Bleak-Hearted (THB) 93
-1 Chittering Witch (ELD) 319
+1 Priest of Forgotten Gods (J25) 478
 
 # Horobi spells — one or two mana, a kill per target
 1 Dissection Practice (SOS) 79
 1 Azula Always Lies (TLA) 84
 1 Bladebrand (MID) 87
-1 Rat Out (WOE) 103
-1 Locust Spray (SOA) 31
 1 Withering Torment (DSK) 124
 
 # Interaction — works without Horobi
-1 Infernal Grasp (MID) 107
+1 Eradicator Valkyrie (KHM) 94
 1 Cut Down (DMU) 89
 1 Fatal Push (FCA) 9
 1 Hero's Downfall (FDN) 175
 1 Bitter Triumph (SOA) 26
 1 Feed the Swarm (SOA) 29
-1 Hagra Mauling // Hagra Broodpit (ZNR) 106
+1 Zodiark, Umbral God (FIN) 128
 1 Sheoldred's Edict (ONE) 108
 1 Toxic Deluge (MH3) 277
 1 The Meathook Massacre (MID) 112
 
 # Death payoffs
 1 Revel in Riches (XLN) 117
-1 Black Market (JMP) 204
 1 Vein Ripper (MKM) 110
 1 Massacre Wurm (FDN) 714
-1 Syr Konrad, the Grim (ELD) 107
+1 Harvester of Souls (J25) 453
 1 Grand Nagus Zek (TRK) 112
 1 Blood Artist (JMP) 206
 1 Vengeance Mission (TRK) 136
 1 Dictate of Erebos (PIO) 91
 1 Grave Pact (WOT) 29
 1 Pitiless Plunderer (J25) 476
+1 Yahenni, Undying Partisan (KLR) 111
 
 # Card advantage
 1 Phyrexian Arena (FDN) 180
-1 Night's Whisper (HOC) 189
+1 Deadly Dispute (FCA) 33
 1 Bolas's Citadel (WAR) 79
 1 Morbid Opportunist (J25) 464
 1 Midnight Reaper (FDN) 609
 1 Liliana, Dreadhorde General (FDN) 176
 1 Sheoldred, the Apocalypse (DMU) 107
+1 Diabolic Intent (BRO) 89
 
 # Fodder and finishers
 1 Bitterblossom (MOR) 58
-1 Ophiomancer (MH3) 276
+1 Jadar, Ghoulcaller of Nephalia (MID) 108
 1 Reassembling Skeleton (FDN) 182
-1 Gray Merchant of Asphodel (THB) 99
+1 Myriad Construct (ZNR) 246
+1 Grave Titan (HA7) 6
+1 Ogre Slumlord (JMP) 260
+1 Minotaur, Roxxon CEO (MSC) 539
+1 Fumulus, the Infestation (J25) 42
+1 Bloodghast (DFT) 77
 
 # Ramp
-1 Arcane Signet (FRC) 20
-1 Mind Stone (FIC) 353
 1 Wayfarer's Bauble (HOC) 211
 1 Jet Medallion (MH3) 292
 1 The Soul Stone (SPM) 66
@@ -91,8 +91,8 @@
 
 # Lands
 1 Rogue's Passage (HOC) 212
-1 Sandstorm Verge (OTJ) 263
-1 Access Tunnel (STX) 262
+1 Dragon-Cursed Halls (HOC) 8
+1 Skycoach Waypoint (SOS) 261
 1 Ifnir Deadlands (AKR) 302
 1 Castle Locthwain (ELD) 241
 1 Takenuma, Abandoned Mire (NEO) 278

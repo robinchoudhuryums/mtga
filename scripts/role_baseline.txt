@@ -142,6 +142,7 @@ Defiant Survivor
 Demonic Ruckus
 Desert Were-Worm
 Destined Confrontation
+Diabolic Intent
 Diligent Zookeeper
 Dominion Supervisor
 Don & Leo, Problem Solvers
@@ -370,6 +371,7 @@ Most Decrepit Old Bird
 Most Decrepit Old Bird // Speak Secrets
 Multiply by Zero
 Mutable Explorer
+Myriad Construct
 Mysterio, Master of Illusion
 Nahiri's Binding
 Namazu Trader
@@ -394,7 +396,6 @@ Omnipresence
 Omniscience
 Omnivorous Flytrap
 Omo, Queen of Vesuva
-Ophiomancer
 Oracle of the Alpha
 Ori, Keeper of Songs
 Origin of the Avengers
@@ -420,6 +421,7 @@ Picklock Prankster // Free the Fae
 Pond Prophet
 Pride of the Road
 Prideful Parent
+Priest of Forgotten Gods
 Primal Adversary
 Primary Unimatrix Adjunct
 Primo, the Unbounded
