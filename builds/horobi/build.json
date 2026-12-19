@@ -261,7 +261,7 @@
   },
   {
    "name": "Captain America's Shield",
-   "pile": "N",
+   "pile": "H",
    "src": "added"
   },
   {
@@ -271,17 +271,17 @@
   },
   {
    "name": "Rampart Hunter",
-   "pile": "N",
+   "pile": "H",
    "src": "added"
   },
   {
    "name": "Slimy Dualleech",
-   "pile": "N",
+   "pile": "H",
    "src": "added"
   },
   {
    "name": "Karfell Kennel-Master",
-   "pile": "N",
+   "pile": "H",
    "src": "added"
   },
   {
@@ -391,7 +391,7 @@
   },
   {
    "name": "Ultima Weapon",
-   "pile": "N",
+   "pile": "H",
    "src": "added"
   },
   {
@@ -688,6 +688,51 @@
    "name": "Requiem Monolith",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Yawgmoth, Thran Physician",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Manifold Key",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Shadowspear",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Withering Torment",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Feed the Swarm",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Rev, Tithe Extractor",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Edifice of Authority",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Hylda's Crown of Winter",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dissection Practice",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -695,7 +740,7 @@
    "group": "Horobi spells",
    "text": "Cut 2026-12-18 for Withering Torment. RULES NOTE: with Horobi out a ONE-target spell is countered on resolution (its target is already dead), so the draw never happens — only the kill. Without Horobi it is a pump cantrip.",
    "graded_at": {
-    "121": "fcd94e150087"
+    "121": "1ad4a72ada57"
    }
   },
   "Moment of Defiance": {
@@ -721,9 +766,9 @@
   },
   "Miasma Demon": {
    "group": "Engines",
-   "text": "Discard N cards: up to N targets. With Horobi a one-sided sweeper at six mana; without it, -2/-2 to each. Costs the hand.",
+   "text": "Discard N cards: up to N target creatures get -2/-2 — with Horobi a one-sided sweeper (a multi-target ability still resolves for any targets left). Six mana in a curve already at 3.3, and it costs the hand.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Ent-Draught Basin": {
@@ -742,9 +787,9 @@
   },
   "Suspicious Bookcase": {
    "group": "Engines",
-   "text": "{3},{T}: target creature can't be blocked. A 0/4 wall that kills one creature a turn. Key to the Side-Door was cut on 2026-12-19, so this is no longer competing with it — but Skycoach Waypoint does the same from a land.",
+   "text": "{3},{T}: target creature can't be blocked — a kill each turn under Horobi from a 0/4 wall. Skycoach Waypoint does the same from a land.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "1ad4a72ada57"
    }
   },
   "Gnarlbark Elm": {
@@ -763,9 +808,9 @@
   },
   "Sangromancer": {
    "group": "Death payoffs",
-   "text": "3 life per opposing creature death, a 3/3 flier body. Lifegain only; Revel in Riches and Vein Ripper convert the same deaths into mana and a drain.",
+   "text": "3 life per opposing creature death on a 3/3 flier — every Horobi kill, edict and sweeper feeds it. Lifegain pays for Bolas's Citadel, Toxic Deluge, Phyrexian Arena and the pay-life engines.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Yahenni, Undying Partisan": {
@@ -854,9 +899,9 @@
   },
   "Village Rites": {
    "group": "Card advantage",
-   "text": "Sacrifice a creature: draw two, for {B}. With Horobi out, targeting your own creature does the same sacrifice for free — so this is redundant while the commander lives.",
+   "text": "Sacrifice a creature: draw two, for {B}. Horobi's destroy is not a sacrifice, so this still matters for Fumulus and Zodiark; redundant otherwise with Deadly Dispute and Midgar's Reactor Raid.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Gix, Yawgmoth Praetor": {
@@ -868,9 +913,9 @@
   },
   "The Walls of Ba Sing Se": {
    "group": "Protection",
-   "text": "Other permanents you control have indestructible — the only static protection for Horobi itself, and it lets your engines target your own creatures with no loss. Eight mana; owned.",
+   "text": "Other permanents you control have indestructible — protects Horobi from destroy, but ALSO stops Horobi killing your own creatures, which switches off the free-sacrifice half of the deck while it is out. Eight mana.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Phylactery Lich": {
@@ -889,9 +934,9 @@
   },
   "Zodiark, Umbral God": {
    "group": "Interaction",
-   "text": "In deck since 2026-12-19 (for Hagra Mauling // Hagra Broodpit). Indestructible, and each player sacrifices half their non-God creatures — including yours. Owned.",
+   "text": "Indestructible: Horobi cannot destroy it, so it is the one creature you can safely target yourself (equip Shadowspear onto it). Its entry makes every player sacrifice half their non-God creatures.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "1ad4a72ada57"
    }
   },
   "Death Is Irrelevant": {
@@ -938,9 +983,9 @@
   },
   "Thaumaton Torpedo": {
    "group": "Interaction",
-   "text": "Owned. {1} to deploy, {6} to destroy target nonland permanent — the deck has no artifact answer, and this is one.",
+   "text": "Owned. {1} to deploy, {6} to destroy target nonland permanent — still the deck's only answer to an ARTIFACT.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Ugin, Eye of the Storms": {
@@ -1022,51 +1067,51 @@
   },
   "Captain America's Shield": {
    "group": "Traps",
-   "text": "Owned, and its attack trigger would be a kill — but equipping it kills your own creature first.",
+   "text": "Equipping kills a normal creature, but it is safe on an INDESTRUCTIBLE one (Zodiark, Erebos as a creature, Yahenni after its sacrifice): then each attack taps target creature defending player controls — a kill per attack.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Oblivion's Hunger": {
    "group": "Traps",
-   "text": "Targets your creature to make it indestructible; Horobi destroys it before the spell resolves.",
+   "text": "Only targets your own creature, so under Horobi it is a {1}{B} instant sacrifice with no draw (the spell fizzles). Without Horobi, a protection trick. Weak either way.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Rampart Hunter": {
    "group": "Traps",
-   "text": "Its ETB must target a creature: it kills one of yours if the opponent has none.",
+   "text": "Its entering trigger must target a creature: aim it at an opposing creature and Horobi kills it. Only forced onto your own creature when they have none — and that still feeds Grave Pact. A 4-mana 2/2 deathtouch with a kill attached.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Slimy Dualleech": {
    "group": "Traps",
-   "text": "Its combat trigger targets a creature YOU control every turn — a forced self-kill.",
+   "text": "Each of your combats it must target a creature you control with power 2 or less — under Horobi a free sacrifice every turn, which is an edict every turn with Grave Pact or Dictate of Erebos out. Bad without them.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Karfell Kennel-Master": {
    "group": "Traps",
-   "text": "Targets up to two creatures to make them indestructible; they die first. Only useful aimed at the opponent's.",
+   "text": "Up to two target creatures on entering — aim both at opposing creatures and Horobi kills both before the indestructible lands. A 5-mana double kill.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Liliana, the Last Hope": {
    "group": "Engines",
-   "text": "In deck since 2026-12-19 (for Arcane Signet). +1: up to one target creature gets -2/-1 — with Horobi out that is a kill every turn on a planeswalker that goes UP in loyalty while doing it. Without Horobi it still kills X/1s and the −2 rebuys fodder. Three mana.",
+   "text": "+1: up to one target creature — a kill every turn; never point it at Horobi. −2 returns a creature CARD, which is safe.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "1ad4a72ada57"
    }
   },
   "Ob Nixilis Reignited": {
    "group": "Card advantage",
    "text": "+1 draws a card every turn, −3 destroys target creature. Card advantage and removal in one slot, neither needs Horobi.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Deadly Dispute": {
@@ -1127,30 +1172,30 @@
   },
   "Skysovereign, Consul Flagship": {
    "group": "Interaction",
-   "text": "In deck since 2026-12-19 (for Entrancing Lyre). 3 damage to target creature or planeswalker on entering and on each attack — removal that does not need Horobi. Crew 3 taps, never targets, so it is safe.",
+   "text": "RULES: its 3 damage targets, so under Horobi the creature is destroyed before damage — it kills ANY creature, not just 3 toughness. Crewing does not target. Crewed, it is a creature: do not untap it with Manifold Key.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "1ad4a72ada57"
    }
   },
   "Myriad Construct": {
    "group": "Spice",
-   "text": "In deck since 2026-12-19 (for Gray Merchant of Asphodel). SPICE. When it becomes the target of a SPELL, sacrifice it for a 1/1 per point of power. With Horobi both trigger and you order them: let the Construct's resolve first. Kicked it is +1 power per nonbasic land your opponents control. Target it with Dissection Practice's +1/+1 half or Azula's counter: a board of tokens, and every one is Grave Pact fodder.",
+   "text": "RULES: when a SPELL targets it, both its trigger and Horobi's trigger are yours, so you choose the order — put Horobi's on the stack first so the Construct's sacrifice resolves first and you get the tokens. Abilities (Hylda's Crown etc.) do not trigger it and just destroy it.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "1ad4a72ada57"
    }
   },
   "Forum Necroscribe": {
    "group": "Spice",
-   "text": "Owned. Each instant or sorcery you cast that targets a creature returns a creature card from your graveyard to the battlefield. Every Horobi spell and removal spell becomes a reanimation too. Six mana.",
+   "text": "Owned. Repartee triggers when you CAST an instant or sorcery that targets a creature, so it still fires when Horobi kills the target and the spell fizzles — every Horobi spell and removal spell also reanimates. Six mana.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Torment of Hailfire": {
    "group": "Finishers",
-   "text": "X-cost finisher: each opponent loses 3 per repetition unless they sacrifice or discard. Black Market was cut; Treasures from Revel in Riches, Zek and Deadly Dispute still fund the X. Parked on the board pending a cut.",
+   "text": "X-cost finisher: each opponent loses 3 per repetition unless they sacrifice a nonland permanent or discard. Treasures from Revel in Riches, Zek, Dispute and Fountainport fund a big X, and every sacrifice it forces feeds Fumulus. Targets nothing.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "1ad4a72ada57"
    }
   },
   "Skullport Merchant": {
@@ -1204,16 +1249,16 @@
   },
   "Ultima Weapon": {
    "group": "Traps",
-   "text": "Its attack trigger would be a kill, but equip {7} targets your own creature, which dies first.",
+   "text": "Equip {7} kills a normal creature, but on an indestructible one (Zodiark, Erebos, an activated Yahenni) each attack destroys target creature — redundant under Horobi. Expensive.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Ghoulish Procession": {
    "group": "Fodder",
    "text": "{1}{B} enchantment: once each turn, when ANY nontoken creature dies — yours or theirs — a 2/2 Zombie. Every Horobi kill on an opposing creature makes your next sacrifice. Decayed can't block, which does not matter for fodder.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "1ad4a72ada57"
    }
   },
   "Jadar, Ghoulcaller of Nephalia": {
@@ -1309,9 +1354,9 @@
   },
   "Arcane Signet": {
    "group": "Ramp",
-   "text": "Cut from deck 121 on 2026-12-19: plain ramp; the slot went to Liliana, the Last Hope's repeatable kill. Ramp is now four rocks plus Scuttlemutt and the Treasure makers.",
+   "text": "Cut 2026-12-19 for Liliana, the Last Hope. With Mind Stone also gone, ramp is now thin against a 3.3 curve — the ramp check rates the need HIGH — so a plain two-mana rock is worth a slot again.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "1ad4a72ada57"
    }
   },
   "Night's Whisper": {
@@ -1323,9 +1368,9 @@
   },
   "Rat Out": {
    "group": "Horobi spells",
-   "text": "Cut from deck 121 on 2026-12-19: Orcish Bowmasters took its slot first, and Piper of the Swarm then replaced Bowmasters. {B}: a kill with Horobi plus a 1/1 Rat that can't block.",
+   "text": "Cut 2026-12-19. RULES NOTE: its only target is 'up to one target creature', so if you pick one, Horobi kills it and the whole spell fizzles — no Rat. Pick no target and you get the Rat; you cannot have both.",
    "graded_at": {
-    "121": "443586461c70"
+    "121": "1ad4a72ada57"
    }
   },
   "Ophiomancer": {
@@ -1372,16 +1417,16 @@
   },
   "Infernal Grasp": {
    "group": "Interaction",
-   "text": "Cut from deck 121 on 2026-12-19: you marked it; Eradicator Valkyrie keeps an answer in the slot.",
+   "text": "Cut 2026-12-19 for Eradicator Valkyrie. The cleanest instant answer in black; under Horobi the spell fizzles once Horobi's destroy resolves, so you don't lose the 2 life.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "1ad4a72ada57"
    }
   },
   "Hagra Mauling // Hagra Broodpit": {
    "group": "Interaction",
-   "text": "Cut from deck 121 on 2026-12-19: you marked it; Zodiark took the slot as the bigger answer.",
+   "text": "Cut 2026-12-19 for Zodiark. Removal that is also a land when you need one.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "1ad4a72ada57"
    }
   },
   "Key to the City": {
@@ -1407,9 +1452,9 @@
   },
   "Sunset Saboteur": {
    "group": "Engines",
-   "text": "Cut from deck 121 on 2026-12-19: needed to attack and survive to kill; Yahenni took the slot.",
+   "text": "Cut 2026-12-19 for Yahenni. Each attack puts a +1/+1 counter on target creature an opponent controls — a kill per attack under Horobi, on a 2-drop with ward.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "1ad4a72ada57"
    }
   },
   "Gray Merchant of Asphodel": {
@@ -1428,16 +1473,16 @@
   },
   "Locust Spray": {
    "group": "Horobi spells",
-   "text": "Cut from deck 121 on 2026-12-19: the weakest Horobi spell; Diabolic Intent took the slot.",
+   "text": "Cut 2026-12-19 for Diabolic Intent. Under Horobi a one-mana kill (the spell itself fizzles); cycles when there is nothing to target.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "1ad4a72ada57"
    }
   },
   "Mind Stone": {
    "group": "Ramp",
-   "text": "Cut from deck 121 on 2026-12-19: your call; Fumulus took the slot.",
+   "text": "Cut 2026-12-19 for Fumulus, your call. Two-mana rock that cycles itself late; ramp is thin against a 3.3 curve.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "1ad4a72ada57"
    }
   },
   "Key to the Side-Door": {
@@ -1477,9 +1522,9 @@
   },
   "Day of Black Sun": {
    "group": "Interaction",
-   "text": "In deck since 2026-12-19 (for A Good Day to Die). Creatures with MV X or less lose all abilities, then are destroyed — so indestructible and death-protection don't save them. Pick X to spare your big payoffs; every one of your own small creatures that dies still feeds Grave Pact and Dictate of Erebos, which are enchantments and keep their abilities.",
+   "text": "Creatures with MV X or less lose all abilities, then are destroyed — indestructible and death-protection don't save them. CAREFUL: at X 4 or more it also strips and kills Horobi (MV 4). Your small creatures that die still feed Grave Pact, Dictate of Erebos and Funeral Room, which are not creatures and keep their abilities.",
    "graded_at": {
-    "121": "fcd94e150087"
+    "121": "1ad4a72ada57"
    }
   },
   "The Unicomplex": {
@@ -1563,7 +1608,7 @@
    "group": "Horobi spells",
    "text": "Cut in the Arena build. RULES NOTE: with Horobi out a ONE-target spell is countered on resolution (its target is already dead), so the draw does not happen — it is a kill and nothing more.",
    "graded_at": {
-    "121": "fcd94e150087"
+    "121": "1ad4a72ada57"
    }
   },
   "Terrors of the Track": {
@@ -1617,7 +1662,70 @@
   },
   "Requiem Monolith": {
    "group": "Engines",
-   "text": "Cut 2026-12-19 for Funeral Room. With Horobi out its activation is only a sorcery-speed kill: Horobi's destroy resolves first, so the granted draw ability never lands (destroy is not damage either). Without Horobi, a slow self-damage draw engine.",
+   "text": "Cut 2026-12-19 for Funeral Room, your call. Its activation costs only {T}, so under Horobi it is a FREE sorcery-speed kill every turn — the cheapest engine in the pool. The granted draw never lands (Horobi's destroy resolves first, and destroy is not damage).",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Yawgmoth, Thran Physician": {
+   "group": "Engines",
+   "text": "RULES: under Horobi, choose a kill OR a draw. Its only target is 'up to one target creature'; if you pick one, Horobi kills it and the ability fizzles, so the draw is lost. Pick no target to draw. The sacrifice (a cost) always happens and always feeds the death payoffs.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Manifold Key": {
+   "group": "Engines",
+   "text": "RULES: never aim its untap at an artifact CREATURE (Scuttlemutt, Myriad Construct, a crewed Skysovereign or Fire Nation Drill) while Horobi is out — that targets a creature and Horobi destroys it. Untap Hylda's Crown or Ring of the Lucii for a second kill; {3},{T} is a kill itself.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Shadowspear": {
+   "group": "Engines",
+   "text": "RULES: equipping kills a normal creature (equip targets). Only equip an indestructible creature — Zodiark, Erebos once it is a creature, or Yahenni after its sacrifice. The {1} hexproof/indestructible strip is now redundant with Nowhere to Run and The Fire Nation Drill.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Withering Torment": {
+   "group": "Interaction",
+   "text": "RULES: under Horobi the creature dies to Horobi's trigger first and the spell fizzles — so you don't lose the 2 life. Still answers an enchantment.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Feed the Swarm": {
+   "group": "Interaction",
+   "text": "RULES: under Horobi the creature dies to Horobi first and the spell fizzles — no life loss. Still answers an enchantment.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Rev, Tithe Extractor": {
+   "group": "Engines",
+   "text": "RULES: the attack trigger's target is MANDATORY. With an opposing creature out it is a kill; with none, you must pick one of yours (Rev itself counts) — pick a token, which feeds Grave Pact.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Edifice of Authority": {
+   "group": "Engines",
+   "text": "RULES: {1} at instant speed is a kill each turn, but the brick counter is part of the ability that fizzles, so its 3-brick lock mode never comes online under Horobi.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Hylda's Crown of Winter": {
+   "group": "Engines",
+   "text": "A kill each turn for {0} on your turn, {1} on theirs. Its sacrifice-to-draw counts TAPPED opposing creatures, which this deck kills instead — treat that mode as a minor bonus.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Dissection Practice": {
+   "group": "Horobi spells",
+   "text": "RULES: one {B} spell, two kills — and it still drains 1, because its player target stays legal, so the spell resolves even after Horobi kills both creatures.",
    "graded_at": {
     "121": "1ad4a72ada57"
    }
@@ -2012,8 +2120,8 @@
  "verdicts": {
   "Sugar Rush": {
    "H": {
-    "m": "★",
-    "graded_at": "fcd94e150087"
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Moment of Defiance": {
@@ -2036,8 +2144,8 @@
   },
   "Miasma Demon": {
    "H": {
-    "m": "★★",
-    "graded_at": "fcd94e150087"
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Ent-Draught Basin": {
@@ -2055,7 +2163,7 @@
   "Suspicious Bookcase": {
    "H": {
     "m": "△",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Gnarlbark Elm": {
@@ -2072,8 +2180,8 @@
   },
   "Sangromancer": {
    "H": {
-    "m": "★",
-    "graded_at": "fcd94e150087"
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Yahenni, Undying Partisan": {
@@ -2151,7 +2259,7 @@
   "Village Rites": {
    "H": {
     "m": "★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Gix, Yawgmoth Praetor": {
@@ -2162,8 +2270,8 @@
   },
   "The Walls of Ba Sing Se": {
    "H": {
-    "m": "★★",
-    "graded_at": "fcd94e150087"
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Phylactery Lich": {
@@ -2181,7 +2289,7 @@
   "Zodiark, Umbral God": {
    "H": {
     "m": "◇",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Death Is Irrelevant": {
@@ -2223,7 +2331,7 @@
   "Thaumaton Torpedo": {
    "H": {
     "m": "★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Ugin, Eye of the Storms": {
@@ -2294,44 +2402,44 @@
   },
   "Captain America's Shield": {
    "H": {
-    "m": "✗",
-    "graded_at": "fcd94e150087"
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Oblivion's Hunger": {
    "H": {
-    "m": "✗",
-    "graded_at": "fcd94e150087"
+    "m": "△",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Rampart Hunter": {
    "H": {
-    "m": "✗",
-    "graded_at": "fcd94e150087"
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Slimy Dualleech": {
    "H": {
-    "m": "✗",
-    "graded_at": "fcd94e150087"
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Karfell Kennel-Master": {
    "H": {
-    "m": "✗",
-    "graded_at": "fcd94e150087"
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Liliana, the Last Hope": {
    "H": {
     "m": "★★★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Ob Nixilis Reignited": {
    "H": {
     "m": "★★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Deadly Dispute": {
@@ -2385,25 +2493,25 @@
   "Skysovereign, Consul Flagship": {
    "H": {
     "m": "★★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Myriad Construct": {
    "H": {
     "m": "★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Forum Necroscribe": {
    "H": {
     "m": "★★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Torment of Hailfire": {
    "H": {
-    "m": "★",
-    "graded_at": "fcd94e150087"
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Skullport Merchant": {
@@ -2450,14 +2558,14 @@
   },
   "Ultima Weapon": {
    "H": {
-    "m": "✗",
-    "graded_at": "fcd94e150087"
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Ghoulish Procession": {
    "H": {
     "m": "★★★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Jadar, Ghoulcaller of Nephalia": {
@@ -2540,8 +2648,8 @@
   },
   "Arcane Signet": {
    "H": {
-    "m": "△",
-    "graded_at": "fcd94e150087"
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Night's Whisper": {
@@ -2553,7 +2661,7 @@
   "Rat Out": {
    "H": {
     "m": "△",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Ophiomancer": {
@@ -2594,14 +2702,14 @@
   },
   "Infernal Grasp": {
    "H": {
-    "m": "△",
-    "graded_at": "fcd94e150087"
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Hagra Mauling // Hagra Broodpit": {
    "H": {
-    "m": "△",
-    "graded_at": "fcd94e150087"
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Key to the City": {
@@ -2624,8 +2732,8 @@
   },
   "Sunset Saboteur": {
    "H": {
-    "m": "△",
-    "graded_at": "fcd94e150087"
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Gray Merchant of Asphodel": {
@@ -2643,13 +2751,13 @@
   "Locust Spray": {
    "H": {
     "m": "△",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Mind Stone": {
    "H": {
-    "m": "△",
-    "graded_at": "fcd94e150087"
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Key to the Side-Door": {
@@ -2685,7 +2793,7 @@
   "Day of Black Sun": {
    "H": {
     "m": "★★★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "The Unicomplex": {
@@ -2757,7 +2865,7 @@
   "Bladebrand": {
    "H": {
     "m": "◇",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Terrors of the Track": {
@@ -2804,7 +2912,61 @@
   },
   "Requiem Monolith": {
    "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Yawgmoth, Thran Physician": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Manifold Key": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Shadowspear": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Withering Torment": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Feed the Swarm": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Rev, Tithe Extractor": {
+   "H": {
     "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Edifice of Authority": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Hylda's Crown of Winter": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Dissection Practice": {
+   "H": {
+    "m": "★★★",
     "graded_at": "1ad4a72ada57"
    }
   }
