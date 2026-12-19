@@ -1,8 +1,10 @@
 <!-- status: OPEN deck=new since=2026-12-19 -->
 # Obeka (Grixis Historic Brawl) pile — analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS.** Delete once the deck is drafted and the findings are folded into its
+**Status: ALL 170 GRADED — recommended 100 in §5, awaiting the owner's picks.** Delete once the deck is drafted and the findings are folded into its
 `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
+
+**Board:** https://claude.ai/artifact/25rc1jXrc6uZQutoBHTyeU (the recommended 63 spells are dashed add suggestions).
 
 **Source:** the owner's 2026-12-19 paste — commander Obeka, Splitter of Seconds (OTJ) and 170
 other cards (`/tmp/.../obeka/pile.txt`; names in the Builder project `builds/obeka`, seed deck O).
@@ -71,10 +73,81 @@ damage; `cuts`/`screen` read themes, so an upkeep payoff looks like generic valu
 
 ## 2. Standing error list
 - Opponent-upkeep cards do not scale (F1). Check whose upkeep a granted trigger reads.
+- Wizard's Staff doubles triggered abilities OF THE EQUIPPED CREATURE: Obeka's own trigger, and
+  the abilities Thief's Knife / Ninja's Blades GRANT her. Robe of the Archmagi's draw is the
+  Equipment's own trigger, so Staff does not double it.
+- Quark forbids sacrificing ANY Treasure you control, so Smaug's and Revel's Treasures stop being
+  mana too. The deck's ramp is rocks; the Treasures are a win-condition count.
 
 ## 3. Cross-batch observations
+- **The pile is two decks.** Cards 1–60 are upkeep payoffs; most of 61–170 is a Grixis artifact
+  engine (Urza, both Tezzerets, Emry, Krang, Encroaching Mycosynth, Arcum, Shuri, Lady Octopus,
+  Daretti, Radiant Lotus, Metalwork Colossus…). 56 cards are filed "Artifact build" or "Off-plan".
+  The artifact cluster is coherent and keeps failing for the same reason (no upkeep hook), so it
+  is a VARIANT signal (skill rule 7) — a second Grixis artifact deck, not filler here.
+- **Obeka's connect problem has a real answer set:** Thassa (unblockable), Dalakos (flying + haste
+  for an equipped Obeka), Chandra and Invasion of Kamigawa (stun a blocker), cheap instant removal.
+  Protection is thin: Spaceshift, Saw It Coming, Counterspell.
+- **Four win lines (F6) all present**, and two share fuel: Quark's Treasures feed both Mechanized
+  Production (8 of a name) and Revel in Riches (10). Tamiyo's Journal's Clues are the backup name.
+- **Impulse-from-exile density is high** (Visions, Charred Foyer, Theater, Nassari, Xanathar,
+  Jasper, Grenzo, Bolas +2), which makes Bilbo's {1} discount and Triumphant Getaway's drain real.
+- **Scry/surveil density** (Azcanta, Thassa, Sphinx, Temporal Anchor, Chandra, surveil lands) makes
+  Planetarium of Wan Shi Tong fire every turn.
 
 ## 4. Running verdicts
 Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ marginal · ✗ out
 
+Per-card verdicts and reasons live on the Builder project (`builds/obeka`, deck key O) — one
+home each, per the skill. Tally over the 170 pile cards: ★★★ 13 · ★★ 22 · ★ 35 · ◇ 75 · △ 25.
+In-plan (pile O): 73. Filed "Doesn't fit" (pile N): 97, of which 41 are tagged "Artifact build".
+Twelve outside cards (four rocks, eight answers) were added to the board for the recommended 100.
+
 ## 5. Consolidated plan (live)
+
+**Recommended 100** (scratch copy measured: `deck.py legal` clean for Historic Brawl):
+Obeka + 63 spells + 36 lands.
+- Floor **A**: interaction 19, card advantage 13 (A at 100 cards needs 12 and a sum of 19).
+  Card advantage under-reads: the impulse-from-exile engines count once per card, not per upkeep.
+- Interaction profile: 9 instant-speed, 14 can answer a noncreature permanent; one sweeper.
+  Protection 2 (thin), hand attack 4. Average mana value 3.42.
+- Mana: 95.3% keepable within Brawl's two sevens; U 24 / B 21 / R 22 sources plus 7 rocks.
+  Colour-hungry rows: Temporal Anchor (UUU) 52% on turn 5, Counterspell 62% on turn 2.
+
+Spells by role:
+- **Engine core (17):** Paradox Haze, Thassa, Wizard's Staff, Dalakos, Robe of the Archmagi,
+  Mechanized Production, Quark, Smaug the Magnificent, Visions of Phyrexia, Charred Foyer, Theater
+  of Horrors, Quakebringer, Honden of Infinite Rage, Virtue of Persistence, Dragonmaster Outcast,
+  As Foretold, Bilbo.
+- **Upkeep card flow (16):** Search for Azcanta, Tamiyo's Journal, Uvilda // Nassari, Kumena's
+  Awakening, Extravagant Replication, The Temporal Anchor, Twilight Prophet, Seymour Flux,
+  Xanathar, Laughing Jasper Flint, Grenzo, Planetarium of Wan Shi Tong, Arms Scavenger, Kefka,
+  Sphinx of Foresight, Marchesa.
+- **Wins and recursion (3):** Revel in Riches, Sheoldred, Whispering One, Triumphant Getaway.
+- **Pile interaction (11):** Nicol Bolas, God-Pharaoh, Chandra, Chill of Compliance, Tithing
+  Blade, Honden of Night's Reach, Torment of Scarabs, Inevitable End, Vengeful Strangler,
+  Galvanic Blast, Spaceshift, Wan Shi Tong, All-Knowing, Invasion of Kamigawa.
+- **Outside interaction (8):** Infernal Grasp, Go for the Throat, Terminate, Feed the Swarm,
+  Lightning Bolt, Kolaghan's Command, Counterspell, Saw It Coming.
+- **Ramp (6):** Midnight Clock, The Soul Stone, Arcane Signet, Talisman of Dominance / Creativity
+  / Indulgence.
+- **Obeka's power (2):** Gwyndala, Ninja's Blades.
+
+Lands (36): Command Tower, Xander's Lounge, Oscorp Industries, Fabled Passage, Prismatic Vista,
+Steam Vents, Watery Grave, Blood Crypt, Sulfurous Springs, Shivan Reef, Underground River,
+Spirebluff Canal, Darkslick Shores, Blackcleave Cliffs, Sulfur Falls, Drowned Catacomb,
+Dragonskull Summit, Riverglide Pathway, Clearwater Pathway, Blightstep Pathway, Gloomlake Verge,
+Riverpyre Verge, Fiery Islet, Undercity Sewers, Thundering Falls, Raucous Theater (the three
+surveil lands feed Planetarium), Seat of the Synod, 3 Island, 3 Swamp, 3 Mountain.
+
+**In-plan but left out (21), strongest first:** Estrid's Invocation, Golbez, Saruman, Generous
+Plunderer, Storm the Vault, The Scarab God, Forgefire Automaton, Unctus, Thief's Knife, The Key to
+the Vault, Origin of Iron Man, Inventive Iteration, Grave Researcher, Cemetery Tampering, The
+Everflowing Well, Ingenious Prodigy, The Legend of Kuruk, Wan Shi Tong, Librarian, The Magic
+Mirror (◇), Sphere of Annihilation (◇), Pia (◇). Each is a real card; they lost the last slots
+to removal (F8) and the higher-rate upkeep payoffs.
+
+**Protect list — the ranking cannot see their value:** Paradox Haze, Wizard's Staff, Thassa,
+Dalakos, Robe of the Archmagi (they multiply or enable Obeka's extra upkeeps, which no tool reads),
+Mechanized Production and Revel in Riches (win conditions), Quark (fuel for both), Bilbo (pays for
+the exile engine). `cuts` will read most of these as low-fit.

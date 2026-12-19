@@ -27,854 +27,3290 @@
  "cards": [
   {
    "name": "Search for Azcanta // Azcanta, the Sunken Ruin",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Tamiyo's Journal",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Ivory Tower",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Eye of Jace",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "As Foretold",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Cosima, God of the Voyage // The Omenkeel",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Estrid's Invocation",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Midnight Clock",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Paradox Haze",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Thassa, God of the Sea",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "The Everflowing Well",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Uvilda, Dean of Perfection",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Forgotten Creation",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Kumena's Awakening",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Mechanized Production",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Mindsplice Apparatus",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Padeem, Consul of Innovation",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Sphinx of Foresight",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Extravagant Replication",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "The Temporal Anchor",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "The Magic Mirror",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Ingenious Prodigy",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "The Soul Stone",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Spectacle of Destruction",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Tithing Blade // Consuming Sepulcher",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Withercrown",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Morgul-Knife Wound",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Vengeful Strangler // Strangling Grasp",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Cemetery Tampering",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Inevitable End",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Grave Researcher",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Stab Wound",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Accursed Witch // Infectious Curse",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Honden of Night's Reach",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Invasion of Eldraine // Prickle Faeries",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Torment of Scarabs",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Twilight Prophet",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Revel in Riches",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Seymour Flux",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Cruel Reality",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Sheoldred, Whispering One",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Forgefire Automaton",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Virtue of Persistence // Locthwain Scorn",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Sphere of Annihilation",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Dragonmaster Outcast",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Arms Scavenger",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Generous Plunderer",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Charged Conjuration",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Honden of Infinite Rage",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Quark, Humble Proprietor",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Smaug the Magnificent",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Visions of Phyrexia",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Quakebringer",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Charred Foyer // Warped Space",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Runo Stromkirk // Krothuss, Lord of the Deep",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "The Scarab God",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Xanathar, Guild Kingpin",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Laughing Jasper Flint",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Theater of Horrors",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Grenzo, Crooked Jailer",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Emry, Lurker of the Loch",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Valkyrie Aerial Unit",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Tezzeret, Master of the Bridge",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Don & Raph, Hard Science",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Imskir Iron-Eater",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Planetarium of Wan Shi Tong",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Wan Shi Tong, Librarian",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Wan Shi Tong, All-Knowing",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "The Legend of Kuruk",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Deep Space 9",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Portal to Phyrexia",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Inventors' Fair",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Lady Octopus, Inspired Inventor",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "The Blackstaff of Waterdeep",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Bilbo, Thief in the Night",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Does Machines",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Glamdring, Foe-hammer // Gleam of Death",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Gwyndala, the Progeny",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Romulan Bird-of-Prey",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Shuri, Wakandan Inventor",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Spaceshift",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "The Key to the Vault",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Surge Engine",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Thieving Skydiver",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Tony Stark",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Wizard's Staff",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Chandra, Chill of Compliance",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Donatello, Gadget Master",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Donatello, Way with Machines",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Fabricate",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Forensic Gadgeteer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ichormoon Gauntlet",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Lieutenant Commander Data",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Moonlit Meditation",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Mysterious Tome // Chilling Chronicle",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Network Marauder",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Robe of the Archmagi",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Skystrike Officer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Tamiyo's Logbook",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Thief's Knife",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Trove Mage",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Unctus, Grand Metatect",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Zefram Cochrane, Warp Pioneer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Arcum Dagsson",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Cloudsculpt Armorer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Invasion of Kamigawa // Rooftop Saboteurs",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Iron Man, Modern Marvel",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Inventive Iteration",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Mu Yanling, Wind Rider",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Tezzeret, Betrayer of Flesh",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Urza, Lord High Artificer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Vedalken Archmage",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Data, Exploring Humanity",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Fateful Discovery",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ironheart, Clever Champion",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Mechan Assembler",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Origin of Iron Man",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Replication Specialist",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Seat of the Synod",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Uthros, Titanic Godcore",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ashnod, Flesh Mechanist",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Mukotai Soulripper",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Reezug, the Bonecobbler",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "The Sackville-Bagginses",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Thran Vigil",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Al Bhed Salvagers",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Grim Reaper's Scythe",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ninja's Blades",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Overflow Submatrix",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Cryptcaller Chariot",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Landlore Navigator",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Encroaching Mycosynth",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Shimmer Dragon",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Krang, Master Mind",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Seer of Stolen Sight",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ruthless Technomancer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Monoist Circuit-Feeder",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Big Spender",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Galvanic Blast",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Yotia Declares War",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Pia, Determined Rebuilder",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Daretti, Rocketeer Engineer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Indomitable Creativity",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Golbez, Crystal Collector",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Invasion of Kaladesh",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Armor Wars",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Dalakos, Crafter of Wonders",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Storm the Vault",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Smaug, Wicked Worm",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Galazeth Prismari",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Iron Spider, Stark Upgrade",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Karn, the Great Creator",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Radiant Lotus",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Metalwork Colossus",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Norman Osborn",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Maestros Ascendancy",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Maestros Diabolist",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Marchesa, Dealer of Death",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Spelldrain Assassin",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Fire Lord Azula",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Doctor Doom, King of Latveria",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Cormela, Glamour Thief",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Mai and Zuko",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Saruman, the White Hand",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Triumphant Getaway",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Kefka, Court Mage",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Glamorous Outlaw",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Nicol Bolas, God-Pharaoh",
-   "pile": null,
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Sauron, Lord of the Rings",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Sauron, the Dark Lord",
-   "pile": null,
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Arcane Signet",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Talisman of Dominance",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Talisman of Creativity",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Talisman of Indulgence",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Infernal Grasp",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Go for the Throat",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Terminate",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Feed the Swarm",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Lightning Bolt",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Kolaghan's Command",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Counterspell",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Saw It Coming",
+   "pile": "O",
    "src": "added"
   }
  ],
- "reasons": {}
+ "reasons": {
+  "Search for Azcanta // Azcanta, the Sunken Ruin": {
+   "group": "Card flow",
+   "text": "Surveil every upkeep, so three surveils on an Obeka turn, which fills the yard to seven fast and flips it into a blue land that digs four deep for a noncreature spell. Each surveil also feeds Planetarium of Wan Shi Tong's free cast. Good at 1× (F5), better at 3×.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Tamiyo's Journal": {
+   "group": "Engine",
+   "text": "A Clue every upkeep: three Clues on an Obeka turn is a tutor (sacrifice three) on the same turn. Clues share a name, so Journal is also fuel for Mechanized Production's eight-of-a-name win (F6a). Five mana for a slow card at 1×; the multiplier is what makes it.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Ivory Tower": {
+   "group": "Off-plan",
+   "text": "Life equal to hand size minus four each upkeep. The deck draws, but it spends its hand; this rarely gains more than a point or two even at 3×. No board, no cards.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Eye of Jace": {
+   "group": "Card flow",
+   "text": "One-mana surveil each upkeep (feeds Planetarium), then a one-shot 2-damage burst once the yard reaches seven. Obeka gets it there fast, but after that it is gone. Filler unless the yard plan is real.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "As Foretold": {
+   "group": "Engine",
+   "text": "A time counter every upkeep, so one Obeka hit (three upkeeps) jumps it from 1 to 4 and every turn after that one spell of that value is free. The best mana card in the pile for this commander: it turns extra upkeeps into tempo.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Cosima, God of the Voyage // The Omenkeel": {
+   "group": "Off-plan",
+   "text": "Exiles herself at the first upkeep and comes back on land drops; while she is away the extra upkeeps do nothing for her. The Omenkeel's Vehicle-damage clause does not apply to Obeka. Poor fit.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Estrid's Invocation": {
+   "group": "Engine",
+   "text": "Enters as a copy of your best non-legendary enchantment: a second Paradox Haze (two first-upkeep triggers, two more steps every turn), a second Visions of Phyrexia, a second Kumena's Awakening. Copying a legendary Honden dies to the legend rule. The upkeep blink is optional; do not blink As Foretold, which resets its counters.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Midnight Clock": {
+   "group": "Card flow",
+   "text": "A blue mana rock whose hour counter goes on EACH upkeep, so Obeka turns run it to twelve and a fresh seven-card hand far sooner than printed. Note it shuffles the graveyard back too, which undoes yard-count cards (Azcanta, Cemetery Tampering).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Paradox Haze": {
+   "group": "Engine",
+   "text": "One extra upkeep every turn, Obeka or not. It does not stack with Obeka's steps (only the first upkeep triggers it, F4) but it doubles the normal upkeep, so every upkeep card here is worth twice its printed rate from the turn Haze lands. Enchant yourself.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Thassa, God of the Sea": {
+   "group": "Evasion",
+   "text": "{1}{U}: target creature can't be blocked. That is the answer to F3: Obeka's menace loses to two chump blockers, and Thassa makes the hit certain. Indestructible, scry every upkeep (Planetarium fuel). Core.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "The Everflowing Well": {
+   "group": "Card flow",
+   "text": "Draw two for three, then flips (descend 8) into a blue land that copies a permanent spell onto another permanent. The extra upkeeps check the flip more often, but eight permanent cards in the yard is slow. Solid cantrip-plus.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Uvilda, Dean of Perfection": {
+   "group": "Card flow",
+   "text": "Cast the Nassari face ({3}{R}{R}): every upkeep it exiles the top of each opponent's library and lets you cast those cards this turn with any mana, so an Obeka turn hands you three of their cards with main phase 2 to cast them (F4). The Uvilda face's refine counters also tick faster, but the deck runs few instants.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Forgotten Creation": {
+   "group": "Off-plan",
+   "text": "Discard the hand, draw that many, every upkeep. Card quality, not card advantage, and repeated three times it throws away the cards the earlier steps just gave you. A 3/3 skulk body is the main value.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Kumena's Awakening": {
+   "group": "Card flow",
+   "text": "Each upkeep every player draws; once you control ten permanents (treasures count) only you draw. The extra upkeeps are yours alone, so even before the blessing an Obeka turn is symmetric only on the normal upkeep. Watch decking with Magic Mirror.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Mechanized Production": {
+   "group": "Win",
+   "text": "Copies an artifact every upkeep and wins at eight of one name. On a Treasure or a Clue it already has company: Quark, Smaug and Tamiyo's Journal make the same name, so two Obeka turns can end the game. The pile's best win condition (F6a).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Mindsplice Apparatus": {
+   "group": "Off-plan",
+   "text": "An oil counter each upkeep makes instants and sorceries cheaper. The pile has few instants or sorceries worth reducing, so the multiplier has nothing to work on.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Padeem, Consul of Innovation": {
+   "group": "Off-plan",
+   "text": "Artifact hexproof and a draw each upkeep if you control the biggest artifact. Good in the artifact build (F7); here the draw clause is conditional and Obeka is not an artifact unless Unctus or Encroaching Mycosynth makes her one.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Sphinx of Foresight": {
+   "group": "Card flow",
+   "text": "A 4/4 flier that scries every upkeep (three times on an Obeka turn, each one feeding Planetarium). A fine body and selection; the opening-hand scry 3 is a bonus.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Extravagant Replication": {
+   "group": "Engine",
+   "text": "A token copy of another nonland permanent every upkeep: three copies on an Obeka turn. Copy non-legendary payoffs (Dragonmaster Outcast, Visions of Phyrexia, Kumena's Awakening, Paradox Haze, a Treasure for Production). Six mana; legends die to the legend rule.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "The Temporal Anchor": {
+   "group": "Card flow",
+   "text": "Scry 2 each upkeep, and every card you bottom is exiled and playable on your turn: an Obeka turn can bank six cards. Triple blue at six mana is the cost.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "The Magic Mirror": {
+   "group": "Card flow",
+   "text": "Draws 1, then 2, then 3… one more per upkeep, so one Obeka turn draws six and the next fifteen. That is a deck-out risk at 100 cards, and with few instants in the yard it costs close to nine. A finisher for a long game, not a curve card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Ingenious Prodigy": {
+   "group": "Card flow",
+   "text": "Flexible X body that trades a +1/+1 counter for a card each upkeep; the extra upkeeps cash it in three at a time. Skulk makes it a passable attacker early.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "The Soul Stone": {
+   "group": "Ramp",
+   "text": "A two-mana black rock now, and late game the harness ({6}{B}, exile a creature) turns on reanimation every upkeep — three a turn with Obeka. Indestructible.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Spectacle of Destruction": {
+   "group": "Off-plan",
+   "text": "Needs creatures dying to bank wreck counters; this deck is not a sacrifice deck, so the upkeep seek rarely has a counter to spend.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Tithing Blade // Consuming Sepulcher": {
+   "group": "Interaction",
+   "text": "A two-mana edict on entry, then crafts into Consuming Sepulcher: drain 1 every upkeep, three a turn with Obeka (F6c). Removal plus a late drain engine.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Withercrown": {
+   "group": "Interaction",
+   "text": "Base power 0 and a self-upkeep tax for the enchanted creature's controller — the opponent's upkeep, so it does not scale (F1). A weak removal Aura.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Morgul-Knife Wound": {
+   "group": "Interaction",
+   "text": "-3/-0 and an upkeep pay-2-life-or-exile on the creature's controller's upkeep (theirs, F1). They usually pay; a soft answer.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Vengeful Strangler // Strangling Grasp": {
+   "group": "Interaction",
+   "text": "When it dies it becomes Strangling Grasp on an opponent's creature, and Grasp's upkeep is YOURS (F1): each upkeep they sacrifice a nonland permanent and lose 1. Three edicts on an Obeka turn. It needs to die first — a two-drop that cannot block.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Cemetery Tampering": {
+   "group": "Card flow",
+   "text": "Mill three each upkeep (nine on an Obeka turn) toward twenty, then the hideaway card is free. Feeds Everflowing Well's descend and Azcanta's flip. Self-mill sits badly beside Magic Mirror and Midnight Clock — pick one plan.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Inevitable End": {
+   "group": "Interaction",
+   "text": "Repeating removal at three: the enchanted creature's controller sacrifices a creature every one of THEIR upkeeps. Does not scale (F1), but it is a real answer that keeps answering.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Grave Researcher": {
+   "group": "Card flow",
+   "text": "A three-drop that surveils every upkeep (Planetarium fuel) and, with three creature cards in the yard, prepares a copy of Reanimate. The extra upkeeps fill the yard and re-check the prepare.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Stab Wound": {
+   "group": "Interaction",
+   "text": "-2/-2 kills a small creature; otherwise its controller loses 2 on THEIR upkeep (F1, no scaling). A narrow removal Aura.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Accursed Witch // Infectious Curse": {
+   "group": "Off-plan",
+   "text": "Must die first, then drains 1 on the enchanted player's upkeep — their upkeep, no scaling (F1). Too slow.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Honden of Night's Reach": {
+   "group": "Interaction",
+   "text": "The opponent discards one card per Shrine every upkeep: three discards on an Obeka turn empties a hand. With Honden of Infinite Rage it is two per step. Hand attack is report-only in the floor (G-25), but in play it is real.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Invasion of Eldraine // Prickle Faeries": {
+   "group": "Interaction",
+   "text": "Two discards on entry; the back face's ping is on the opponent's upkeep (F1). Battles are slow to flip here.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Torment of Scarabs": {
+   "group": "Interaction",
+   "text": "Every one of their upkeeps: three life, a permanent or a card. Does not scale (F1), but it is relentless 1v1 pressure for four mana.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Twilight Prophet": {
+   "group": "Card flow",
+   "text": "With the city's blessing (ten permanents; treasures count), every upkeep reveals and draws a card and drains its mana value — three times on an Obeka turn. A 2/4 flier before that.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Revel in Riches": {
+   "group": "Win",
+   "text": "Wins at an upkeep with ten Treasures — and Obeka gives it three checks a turn. Quark (Treasure every upkeep, and Treasures can't be sacrificed) and Smaug feed it (F6b). Its own Treasure clause needs opposing creatures dying.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Seymour Flux": {
+   "group": "Card flow",
+   "text": "Pay 1 life: draw and grow, every upkeep. Three cards and +3/+3 on an Obeka turn. Five mana for a body that card-advantages at 1× too.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Cruel Reality": {
+   "group": "Interaction",
+   "text": "A creature or five life on every one of THEIR upkeeps — no scaling (F1), and seven mana. Strong but slow; Torment of Scarabs does the job for four.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Sheoldred, Whispering One": {
+   "group": "Engine",
+   "text": "Reanimates on YOUR upkeep (three times on an Obeka turn) and edicts on THEIRS. Swampwalk rarely matters in Brawl. Seven mana, worth it.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Forgefire Automaton": {
+   "group": "Engine",
+   "text": "Prototype {2}{B} 3/2 that reanimates a creature with less power each upkeep — two-power creatures only at that size. Full seven-mana cast raises the bar. Reanimation ×3 per Obeka turn.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Virtue of Persistence // Locthwain Scorn": {
+   "group": "Engine",
+   "text": "Two cards: Locthwain Scorn is two-mana removal early, and the enchantment steals a creature from ANY graveyard every upkeep — three a turn with Obeka. One of the best cards in the pile.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Sphere of Annihilation": {
+   "group": "Interaction",
+   "text": "An X sweeper that fires at your next upkeep — after combat if Obeka connects. It exiles creatures and planeswalkers at or under X on both sides, Obeka (MV 4) included at X ≥ 4. A reset button, not a staple.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Dragonmaster Outcast": {
+   "group": "Engine",
+   "text": "With six lands, a 5/5 flying Dragon every upkeep — three on an Obeka turn, for one mana. Cheap to rebuy and a top Extravagant Replication target.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Arms Scavenger": {
+   "group": "Card flow",
+   "text": "Drafts a playable card every upkeep (three on an Obeka turn) and discounts equip costs — Obeka's equipment (Wizard's Staff, Robe, Key to the Vault) wants that.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Generous Plunderer": {
+   "group": "Engine",
+   "text": "A Treasure every upkeep (the opponent gets a tapped one too). Treasures feed Production and Revel (F6); menace makes it a second attacker.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Charged Conjuration": {
+   "group": "Off-plan",
+   "text": "Discounts instants and sorceries in hand each upkeep; the pile is light on them, so the multiplier has little to work on.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Honden of Infinite Rage": {
+   "group": "Interaction",
+   "text": "Damage equal to Shrines to any target, every upkeep: a repeating removal spell or reach, three shots on an Obeka turn. Core.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Quark, Humble Proprietor": {
+   "group": "Win",
+   "text": "A Treasure on EACH upkeep (yours, theirs, and every Obeka step), and Treasures can't be sacrificed — so they pile up. That turns Mechanized Production and Revel in Riches into real clocks (F6a/b). It also stops you spending Treasures for mana; plan around that.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Smaug the Magnificent": {
+   "group": "Engine",
+   "text": "Flying haste, a Treasure every upkeep, and an attack trigger dealing damage equal to your Treasures. With Quark holding them, Smaug becomes the finisher.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Visions of Phyrexia": {
+   "group": "Card flow",
+   "text": "Exile the top card each upkeep and play it this turn: three extra cards on an Obeka turn, all castable in main phase 2 (F4). A Powerstone if you miss.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Quakebringer": {
+   "group": "Win",
+   "text": "Two damage to each opponent every upkeep — six on an Obeka turn — and opponents can't gain life. Foretell smooths the cast. Drain-stack core (F6c).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Charred Foyer // Warped Space": {
+   "group": "Card flow",
+   "text": "Charred Foyer is Visions of Phyrexia for four; unlocking Warped Space later makes one exiled spell a turn free. Grade the Foyer face first (G-43).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Runo Stromkirk // Krothuss, Lord of the Deep": {
+   "group": "Off-plan",
+   "text": "Flips only on revealing a creature of mana value 6+ at upkeep; the pile has few. The extra looks help, but the deck would need a big-creature count it does not have.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "The Scarab God": {
+   "group": "Engine",
+   "text": "The upkeep drain scales with Zombies, and the deck has few, so the value is the activated ability: exile a creature card from any graveyard for a 4/4 Zombie copy. Recursive. Good, not core.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Xanathar, Guild Kingpin": {
+   "group": "Card flow",
+   "text": "At each upkeep the opponent can't cast spells this turn and you play the top of their library — three re-targets on an Obeka turn, and the lock covers your whole turn. Six mana.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Laughing Jasper Flint": {
+   "group": "Card flow",
+   "text": "Exiles X of the opponent's cards each upkeep to cast this turn, X = outlaws. Obeka is a Warlock (an outlaw) and Jasper a Rogue, so X starts at 2 — six cards on an Obeka turn.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Theater of Horrors": {
+   "group": "Card flow",
+   "text": "Exiles a card every upkeep, playable on any turn an opponent lost life — and Obeka's hit guarantees that on her turn (F4). Three cards per hit, and the exiled pile persists.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Grenzo, Crooked Jailer": {
+   "group": "Card flow",
+   "text": "Heist on entry and every upkeep — three stolen cards on an Obeka turn — and one of value 3 or less is free each turn. Six mana.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Emry, Lurker of the Loch": {
+   "group": "Artifact build",
+   "text": "Recasts an artifact from the graveyard each turn. In the artifact build (F7) it is an engine; here it would rebuy an equipment at best.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Valkyrie Aerial Unit": {
+   "group": "Artifact build",
+   "text": "An affinity flier with surveil 2. Needs an artifact count this deck will not have; an expensive body otherwise.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Tezzeret, Master of the Bridge": {
+   "group": "Artifact build",
+   "text": "Every ability counts artifacts. Strong in the artifact build (F7); here its +2 drains for a few at most.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Don & Raph, Hard Science": {
+   "group": "Artifact build",
+   "text": "Menace three-drop whose attack trigger gives one noncreature spell affinity. An artifact-build card; no upkeep or Obeka hook.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Imskir Iron-Eater": {
+   "group": "Artifact build",
+   "text": "Affinity draw and artifact-sacrifice burn — wants a dense artifact count (F7).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Planetarium of Wan Shi Tong": {
+   "group": "Card flow",
+   "text": "Every scry or surveil looks at the top card and casts it free, once each turn. The pile carries a dozen upkeep scry/surveil cards (Azcanta, Thassa, Sphinx, Temporal Anchor, Grave Researcher, Chandra), so it fires every turn; its own {1},{T} scry 2 fires it on the opponent's turn too. Six mana.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Wan Shi Tong, Librarian": {
+   "group": "Card flow",
+   "text": "Flash X flier that draws half X; a flexible late-game draw spell with a body. Its opponent-search clause rarely matters.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Wan Shi Tong, All-Knowing": {
+   "group": "Interaction",
+   "text": "Five-mana flier whose entry tucks any nonland permanent — real removal. Its Spirit clause fires on Midnight Clock's shuffle and similar; a bonus.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "The Legend of Kuruk": {
+   "group": "Card flow",
+   "text": "Scry 2 and draw twice, then a creature that makes a Spirit per spell. Saga chapters come after the draw step, not upkeep, so no Obeka scaling — just good card flow.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Deep Space 9": {
+   "group": "Off-plan",
+   "text": "At each upkeep exile four and put the permanents onto the battlefield — twelve cards on an Obeka turn. Nine mana, and Quark's Treasures can't be spent to help cast it. A dream finisher, not a reliable one.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Portal to Phyrexia": {
+   "group": "Off-plan",
+   "text": "A three-creature edict and then a reanimation every upkeep (three on an Obeka turn). Nine mana; Virtue of Persistence does the upkeep half for seven with removal attached.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Inventors' Fair": {
+   "group": "Artifact build",
+   "text": "A colourless utility land that tutors an artifact with three out. It can find Wizard's Staff, but a colourless land costs colour in a three-colour deck.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Lady Octopus, Inspired Inventor": {
+   "group": "Artifact build",
+   "text": "Free artifact casts off draws; an artifact-build engine (F7).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "The Blackstaff of Waterdeep": {
+   "group": "Artifact build",
+   "text": "Turns an artifact into a 4/4; needs artifacts worth animating.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Bilbo, Thief in the Night": {
+   "group": "Engine",
+   "text": "Spells cast from anywhere but your hand cost {1} less — and this deck casts from EXILE constantly (Visions, Charred Foyer, Theater, Nassari, Xanathar, Jasper, Grenzo). His attack also recasts an artifact, instant or sorcery from the yard. A two-drop that quietly pays for the impulse engine.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Does Machines": {
+   "group": "Artifact build",
+   "text": "Card filtering then artifact recursion and animation. Artifact-build card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "group": "Artifact build",
+   "text": "Discounts instants and sorceries by the equipped creature's power; the pile runs few. The adventure mill 6 is self-mill without a payoff here.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Gwyndala, the Progeny": {
+   "group": "Engine",
+   "text": "Comes with a +1/+1 Equipment token — +1 power on Obeka is +1 upkeep per hit (F2). Its {2} turns Equipment tokens into copies of a real Equipment: a token Wizard's Staff stacks with the real one for a third trigger.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Romulan Bird-of-Prey": {
+   "group": "Artifact build",
+   "text": "A Spacecraft that stations off noncreature spells; no upkeep or Obeka hook.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Shuri, Wakandan Inventor": {
+   "group": "Artifact build",
+   "text": "Artifact cost reduction and copying — an artifact-build card (F7).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Spaceshift": {
+   "group": "Interaction",
+   "text": "Two-mana instant blink for a creature or artifact: it saves Obeka from removal (she returns with a +1/+1 counter — +1 upkeep per hit, F2). Also resets an opponent's token or counters. Cheap protection the pile otherwise lacks.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "The Key to the Vault": {
+   "group": "Engine",
+   "text": "On Obeka, combat damage looks at that many cards and casts one free. Equip {2}{U} is steep; Arms Scavenger discounts it.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Surge Engine": {
+   "group": "Artifact build",
+   "text": "A self-contained artifact creature that can become unblockable and draw three. No Obeka hook.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Thieving Skydiver": {
+   "group": "Interaction",
+   "text": "Kicked, it steals an artifact. Only as good as the opponent's artifacts.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Tony Stark": {
+   "group": "Artifact build",
+   "text": "Digs for artifacts and transforms into an artifact-cheater; an artifact-build card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Wizard's Staff": {
+   "group": "Engine",
+   "text": "\"If a triggered ability of equipped creature triggers, that ability triggers an additional time.\" On Obeka it doubles the extra upkeeps — four from a 2-power hit (F2). Equip {3}. Core.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Chandra, Chill of Compliance": {
+   "group": "Interaction",
+   "text": "Three-mana walker: +1 surveil (Planetarium fuel) that keeps a spell, +1 mana, and −X stuns a blocker so Obeka connects (F3). An emblem that draws per spell at −6.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Donatello, Gadget Master": {
+   "group": "Artifact build",
+   "text": "Copies an artifact on combat damage — wants an artifact worth copying (F7).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Donatello, Way with Machines": {
+   "group": "Artifact build",
+   "text": "A flier that grows with artifact entries.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Fabricate": {
+   "group": "Artifact build",
+   "text": "An artifact tutor. Here it finds Wizard's Staff or Tamiyo's Journal, which is a real use, but a sorcery tutor for one piece is a slot the engine can spend on another payoff.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Forensic Gadgeteer": {
+   "group": "Artifact build",
+   "text": "Clues off artifact casts and cheaper artifact activations. The Clues could feed Mechanized Production, but it needs an artifact cast count this deck will not have.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Ichormoon Gauntlet": {
+   "group": "Off-plan",
+   "text": "Adds a counter per noncreature spell (As Foretold's time counters, Ingenious Prodigy) and grants walkers proliferate. Cute with As Foretold; not enough here.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Lieutenant Commander Data": {
+   "group": "Artifact build",
+   "text": "Grows off noncreature spells and turns counters into cards. No upkeep hook.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Moonlit Meditation": {
+   "group": "Off-plan",
+   "text": "The first token each turn becomes a copy of the enchanted permanent. On a Treasure maker it does nothing new; it would want a token engine this deck does not centre.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Mysterious Tome // Chilling Chronicle": {
+   "group": "Artifact build",
+   "text": "A slow rummage rock; the back face taps a permanent once.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Network Marauder": {
+   "group": "Artifact build",
+   "text": "Perpetual buffs to your artifact creature cards; an artifact-build card (F7).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Robe of the Archmagi": {
+   "group": "Engine",
+   "text": "Equip Warlock {1} — Obeka is a Warlock. She draws a card per point of combat damage, on top of the upkeeps. With Wizard's Staff it does not double (the Robe's trigger is the equipment's, not Obeka's), but two cards per hit for {1} is excellent.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Skystrike Officer": {
+   "group": "Off-plan",
+   "text": "A flier that makes Soldier tokens and draws off three Soldiers. Self-contained; no Obeka hook.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Tamiyo's Logbook": {
+   "group": "Artifact build",
+   "text": "A draw rock priced by your artifact count.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Thief's Knife": {
+   "group": "Engine",
+   "text": "Job select gives a Hero token now; later on Obeka it is +1/+1 (+1 upkeep, F2) and a card per hit. Equip {4} is the drawback.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Trove Mage": {
+   "group": "Artifact build",
+   "text": "Seeks an artifact on entry. Only as good as the artifact count.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Unctus, Grand Metatect": {
+   "group": "Engine",
+   "text": "{U/P}: Obeka becomes a blue artifact for the turn, so Iron Man and Unctus's own +1/+1 apply (+1 upkeep each, F2) and Padeem would give her hexproof. Blue creatures loot when they tap — Obeka attacking loots. Good in the artifact build too.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Zefram Cochrane, Warp Pioneer": {
+   "group": "Artifact build",
+   "text": "Look at the top card and cast artifacts from it; an artifact-build card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Arcum Dagsson": {
+   "group": "Artifact build",
+   "text": "Sacrifices an artifact creature to tutor a noncreature artifact onto the battlefield. A combo engine for the artifact build; it can also kill an opposing artifact creature.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Cloudsculpt Armorer": {
+   "group": "Off-plan",
+   "text": "A shield counter on entry and a seek whenever counters leave your permanents. Light protection; not an Obeka card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Invasion of Kamigawa // Rooftop Saboteurs": {
+   "group": "Interaction",
+   "text": "Taps and stuns a blocker on entry (F3), then flips into a ninja that draws on damage. Tempo, not floor interaction (G-25), but the stun is exactly what Obeka needs.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Iron Man, Modern Marvel": {
+   "group": "Artifact build",
+   "text": "An artifact-creature lord that draws on attacks. With Unctus or Mycosynth Obeka gets the +1/+1, but that is two cards for one upkeep.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Inventive Iteration": {
+   "group": "Interaction",
+   "text": "Bounces a creature (a blocker or a threat), then returns an artifact or draws, then becomes a flier that locks a mana value. Tempo plus card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Mu Yanling, Wind Rider": {
+   "group": "Off-plan",
+   "text": "Vehicles get flying and fliers draw. Obeka is not a Vehicle or a flier; self-contained.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Tezzeret, Betrayer of Flesh": {
+   "group": "Artifact build",
+   "text": "Artifact walker: +1 draw two (discard unless artifact), −2 animate. Artifact-build card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Urza, Lord High Artificer": {
+   "group": "Artifact build",
+   "text": "Taps artifacts for blue and casts free cards. Mana from Treasures without sacrificing them — but Quark's Treasures cannot be sacrificed anyway, and Urza taps them. That is a real combo with Quark (untapped Treasures for blue), still an artifact card first.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Vedalken Archmage": {
+   "group": "Artifact build",
+   "text": "Draws per artifact spell; artifact-build card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Data, Exploring Humanity": {
+   "group": "Off-plan",
+   "text": "Discover 4 on the second draw each turn. This deck draws at upkeep a lot (Kumena's, Seymour, Prophet), so it can fire; five mana for a conditional engine.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Fateful Discovery": {
+   "group": "Artifact build",
+   "text": "Draws per artifact entering. Treasures count — with Quark, Smaug and Plunderer making a Treasure every upkeep, this draws two or three a turn. Interesting, but five mana for a card that only matters if the Treasure count is high.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Ironheart, Clever Champion": {
+   "group": "Artifact build",
+   "text": "Improvise for noncreature spells — Treasures held by Quark can tap for improvise without being sacrificed. Niche.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Mechan Assembler": {
+   "group": "Artifact build",
+   "text": "A Robot token once a turn per artifact entering. Treasures count, so it fires every upkeep turn. Five mana for 2/2s.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Origin of Iron Man": {
+   "group": "Interaction",
+   "text": "Locks down a creature for the Saga's duration, draws two, then cheats an artifact. A soft removal spell plus cards.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Replication Specialist": {
+   "group": "Artifact build",
+   "text": "Pay {1}{U} to copy nontoken artifacts entering. Treasures are tokens; this wants real artifacts.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Seat of the Synod": {
+   "group": "Lands",
+   "text": "An untapped blue source that is also an artifact (Mechanized Production can enchant it, though copies of a land are lands). Fine filler.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Uthros, Titanic Godcore": {
+   "group": "Lands",
+   "text": "A tapped blue land whose payoff needs station 12 and an artifact count. Not here.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Ashnod, Flesh Mechanist": {
+   "group": "Artifact build",
+   "text": "A one-mana deathtouch body with sacrifice and graveyard-exile token clauses. An aristocrats piece, not an Obeka card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Mukotai Soulripper": {
+   "group": "Artifact build",
+   "text": "A Vehicle that eats a creature or artifact per attack. Off-plan.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Reezug, the Bonecobbler": {
+   "group": "Artifact build",
+   "text": "Recasts creature cards from the yard as artifacts. Graveyard value for an artifact deck.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "The Sackville-Bagginses": {
+   "group": "Off-plan",
+   "text": "Sacrifice for a card and a Treasure; token sacrifices drain. Quark forbids sacrificing Treasures, which cuts across it.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Thran Vigil": {
+   "group": "Off-plan",
+   "text": "Counters whenever cards leave the yard. The reanimation upkeeps trigger it, but a +1/+1 counter is a weak payoff.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Al Bhed Salvagers": {
+   "group": "Off-plan",
+   "text": "Drains on creature or artifact deaths; this deck does not sacrifice much (Quark's Treasures can't be).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Grim Reaper's Scythe": {
+   "group": "Off-plan",
+   "text": "A 2/2 Zombie whenever creature cards leave your yard — the upkeep reanimators (Virtue, Sheoldred, Soul Stone, Forgefire) each make one, and Zombies feed The Scarab God. A cute link, one step removed.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Ninja's Blades": {
+   "group": "Engine",
+   "text": "Job select gives a body now; on Obeka it is +1/+1 (+1 upkeep, F2), and its granted damage trigger loots and drains the discard's mana value — a creature's own trigger, so Wizard's Staff doubles it. Equip {2}.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Overflow Submatrix": {
+   "group": "Artifact build",
+   "text": "Recasts artifact creatures from the yard once a turn. Artifact-build card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Cryptcaller Chariot": {
+   "group": "Off-plan",
+   "text": "Zombies off discards; the deck discards rarely.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Landlore Navigator": {
+   "group": "Artifact build",
+   "text": "Map tokens and a conjured Magpie off two artifacts a turn. Treasures could turn it on; weak.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Encroaching Mycosynth": {
+   "group": "Artifact build",
+   "text": "Makes everything an artifact — Obeka included, which turns on Unctus/Iron Man and Padeem's hexproof. The artifact build's glue (F7); here, a four-mana do-nothing alone.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Shimmer Dragon": {
+   "group": "Artifact build",
+   "text": "Tap two artifacts: draw. Quark's Treasures can be TAPPED (only sacrificing is banned), so with a Treasure pile it draws freely. Six mana, and only if the Treasure count is real.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Krang, Master Mind": {
+   "group": "Artifact build",
+   "text": "An affinity refill body; wants a dense artifact count.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Seer of Stolen Sight": {
+   "group": "Off-plan",
+   "text": "Surveils when your creatures or artifacts die. Thin.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Ruthless Technomancer": {
+   "group": "Off-plan",
+   "text": "Sacrifice a creature for Treasures; reanimate by sacrificing artifacts — which Quark forbids for Treasures.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Monoist Circuit-Feeder": {
+   "group": "Artifact build",
+   "text": "An artifact-count pump/kill on entry. Its +X/+0 could pump Obeka before combat, but not at instant speed.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Big Spender": {
+   "group": "Off-plan",
+   "text": "A haste two-drop that makes a Treasure when blocked.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Galvanic Blast": {
+   "group": "Interaction",
+   "text": "One-mana instant for 2, or 4 with three artifacts — and Quark's Treasures stay on the battlefield, so metalcraft is usually on. Cheap removal.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Yotia Declares War": {
+   "group": "Artifact build",
+   "text": "An artifact Saga: a thopter, an artifact-count fight, a 4/4. Needs artifacts.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Pia, Determined Rebuilder": {
+   "group": "Engine",
+   "text": "{5}{R}: a creature gets +X/+0, X = artifacts. Before damage on Obeka, every Treasure Quark kept is +1 upkeep (F2). Six mana a use; a big-turn outlet, not a curve card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Daretti, Rocketeer Engineer": {
+   "group": "Artifact build",
+   "text": "Artifact recursion on entry and attack. Artifact-build card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Indomitable Creativity": {
+   "group": "Interaction",
+   "text": "X-target destroy, but each victim's controller flips into an artifact or creature from their library. Removal that hands the opponent a replacement; better aimed at your own Treasures to cheat.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Golbez, Crystal Collector": {
+   "group": "Engine",
+   "text": "Surveil whenever an artifact enters — every Treasure from Quark, Smaug and Plunderer, i.e. every upkeep, and each surveil fires Planetarium. At four artifacts it regrows a creature each end step; at eight it drains. A two-drop that loves the Treasure pile.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Invasion of Kaladesh": {
+   "group": "Artifact build",
+   "text": "A thopter now; the back face is a Vehicle sized by your artifacts.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Armor Wars": {
+   "group": "Artifact build",
+   "text": "Artifact-count draw, discount and burn.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Dalakos, Crafter of Wonders": {
+   "group": "Evasion",
+   "text": "Equipped creatures have flying and haste: Obeka with any Equipment flies over blockers (F3) and can attack the turn she lands. Its {C}{C} pays equip costs. Core.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Storm the Vault": {
+   "group": "Engine",
+   "text": "A Treasure whenever your creatures connect (Obeka's hit), and at five artifacts it flips into a land tapping for U per artifact — Quark's Treasures count and can be tapped. Feeds F6.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Smaug, Wicked Worm": {
+   "group": "Off-plan",
+   "text": "Treasures equal to the opponent's artifacts; draws when you spend Treasure mana. Quark forbids that, and opponents' artifact counts vary.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Galazeth Prismari": {
+   "group": "Off-plan",
+   "text": "Artifacts tap for any colour for instants and sorceries — Quark's Treasures could tap without being sacrificed. The deck runs too few instants and sorceries.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Iron Spider, Stark Upgrade": {
+   "group": "Artifact build",
+   "text": "Counters on every artifact creature and Vehicle, then counters into cards. Artifact-build card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Karn, the Great Creator": {
+   "group": "Artifact build",
+   "text": "Shuts off opposing artifact abilities and animates or recovers an artifact. Historic Brawl has no sideboard, so the −2 only reaches face-up exiled artifacts.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Radiant Lotus": {
+   "group": "Artifact build",
+   "text": "Sacrifices artifacts for three mana each. Quark forbids sacrificing Treasures, the deck's main artifacts.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Metalwork Colossus": {
+   "group": "Artifact build",
+   "text": "Free with enough noncreature artifact mana value. Needs real artifacts, not Treasures (mana value 0).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Norman Osborn": {
+   "group": "Off-plan",
+   "text": "An unblockable two-drop that connives on hits, and a Green Goblin back face ({1}{U}{B}{R}) that discounts graveyard casts. A good card with no upkeep or Obeka hook.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Maestros Ascendancy": {
+   "group": "Off-plan",
+   "text": "Recasts instants and sorceries from the yard by sacrificing a creature. The pile runs few instants and sorceries.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Maestros Diabolist": {
+   "group": "Off-plan",
+   "text": "A deathtouch haste three-drop that brings a Devil each attack. Aggressive filler; no engine hook.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Marchesa, Dealer of Death": {
+   "group": "Card flow",
+   "text": "Every crime lets you pay {1} to keep one of the top two. Honden of Infinite Rage, Honden of Night's Reach, Xanathar and Laughing Jasper all target an opponent at upkeep — a crime every step, so an Obeka turn digs three times if you have the mana.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Spelldrain Assassin": {
+   "group": "Off-plan",
+   "text": "Gives an instant or sorcery in hand casualty 2. Too few spells to target.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Fire Lord Azula": {
+   "group": "Off-plan",
+   "text": "Copies spells cast while she attacks. Obeka's extra upkeeps come after combat, when Azula is no longer attacking, so the two do not combine.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Doctor Doom, King of Latveria": {
+   "group": "Off-plan",
+   "text": "Gives a Villain menace and connive each combat. Obeka is not a Villain; Doom only buffs himself or Norman.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Cormela, Glamour Thief": {
+   "group": "Off-plan",
+   "text": "Instant/sorcery-only mana and a regrowth on death. Too few spells.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Mai and Zuko": {
+   "group": "Off-plan",
+   "text": "Flash for artifact and Ally spells. Flash Wizard's Staff is cute; not worth a slot.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Saruman, the White Hand": {
+   "group": "Engine",
+   "text": "Every noncreature spell amasses Orcs equal to its mana value — and this deck is mostly noncreature permanents (Hondens, Visions, Haze, Production, equipment). A growing Army is a second threat that splits the opponent's blockers away from Obeka. Ward {2} for the Army.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Triumphant Getaway": {
+   "group": "Win",
+   "text": "Flash heist twice, then 2 drain whenever you cast a spell you don't own — and Grenzo, Xanathar, Laughing Jasper, Nassari and Bolas all cast the opponent's cards, several a turn on Obeka turns (F6c).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Kefka, Court Mage": {
+   "group": "Card flow",
+   "text": "Symmetric discard with draw on entry and attack, then {8} edicts and flips into a flier that draws one card per life an opponent loses on your turn. Quakebringer's 6 on an Obeka turn is six cards. Late-game engine.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Glamorous Outlaw": {
+   "group": "Off-plan",
+   "text": "Two damage and scry 2 on entry for six; from hand it can fix a land. A Rogue (outlaw) for Laughing Jasper, but six mana for that is a lot.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Nicol Bolas, God-Pharaoh": {
+   "group": "Interaction",
+   "text": "+2 casts an opponent's card free, +1 strips two cards from their hand, −4 deals 7 to a creature or player. Removal and card advantage on one card; it also turns on Triumphant Getaway.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Sauron, Lord of the Rings": {
+   "group": "Off-plan",
+   "text": "On cast: Orcs 5, mill five, reanimate. Eight mana for a strong but plan-neutral finisher.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Sauron, the Dark Lord": {
+   "group": "Off-plan",
+   "text": "Amasses when opponents cast and wheels the hand off Ring temptations. A good card with no Obeka hook.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Arcane Signet": {
+   "group": "Ramp",
+   "text": "Added from outside the pile. A two-mana rock for all three colours: Obeka comes down on turn three, and the deck's six- and seven-drop upkeep engines (Sheoldred, Virtue, Xanathar, Grenzo) arrive a turn early. Quark stops Treasures being spent, so the deck's ramp has to be rocks.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Talisman of Dominance": {
+   "group": "Ramp",
+   "text": "Added from outside the pile. A two-mana U/B rock; see Arcane Signet. One damage per coloured tap is negligible here.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Talisman of Creativity": {
+   "group": "Ramp",
+   "text": "Added from outside the pile. A two-mana U/R rock; see Arcane Signet.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Talisman of Indulgence": {
+   "group": "Ramp",
+   "text": "Added from outside the pile. A two-mana B/R rock; see Arcane Signet.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Infernal Grasp": {
+   "group": "Interaction",
+   "text": "Added from outside the pile — the pile's removal is thin (F8). Two-mana instant, any creature; the 2 life is the cheapest price for a clean answer.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Go for the Throat": {
+   "group": "Interaction",
+   "text": "Added from outside the pile. Two-mana instant for any non-artifact creature — clears a blocker before Obeka attacks (F3) or answers a threat.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Terminate": {
+   "group": "Interaction",
+   "text": "Added from outside the pile. Two-mana instant, any creature, no regeneration.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Feed the Swarm": {
+   "group": "Interaction",
+   "text": "Added from outside the pile. Two-mana answer to a creature OR an enchantment — the deck's only cheap enchantment answer. The life cost is the enchantment's mana value.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Lightning Bolt": {
+   "group": "Interaction",
+   "text": "Added from outside the pile. One-mana instant, 3 to any target: a blocker, a planeswalker, or reach.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Kolaghan's Command": {
+   "group": "Interaction",
+   "text": "Added from outside the pile. Instant two-for-one: kill an X/2 or an artifact, plus a discard or regrowing a creature (Quark, Dragonmaster Outcast, Obeka's best support).",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Counterspell": {
+   "group": "Interaction",
+   "text": "Added from outside the pile. Answers anything on the stack, including the wrath aimed at your engine. {U}{U} on turn two is about 60% in three colours, so it is a mid-game card.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  },
+  "Saw It Coming": {
+   "group": "Interaction",
+   "text": "Added from outside the pile. A counterspell you can foretell for {2} and later cast for {1}{U} — the cheapest way to hold up protection for Obeka or a key enchantment on the turn you tap out.",
+   "graded_at": {
+    "builds/obeka/seed.txt": "651dcc39bcf5"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/obeka/seed.txt": {
+   "651dcc39bcf5": [
+    "Obeka, Splitter of Seconds"
+   ]
+  }
+ },
+ "verdicts": {
+  "Search for Azcanta // Azcanta, the Sunken Ruin": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Tamiyo's Journal": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Ivory Tower": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Eye of Jace": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "As Foretold": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Cosima, God of the Voyage // The Omenkeel": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Estrid's Invocation": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Midnight Clock": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Paradox Haze": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Thassa, God of the Sea": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "The Everflowing Well": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Uvilda, Dean of Perfection": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Forgotten Creation": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Kumena's Awakening": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Mechanized Production": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Mindsplice Apparatus": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Padeem, Consul of Innovation": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Sphinx of Foresight": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Extravagant Replication": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "The Temporal Anchor": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "The Magic Mirror": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Ingenious Prodigy": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "The Soul Stone": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Spectacle of Destruction": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Tithing Blade // Consuming Sepulcher": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Withercrown": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Morgul-Knife Wound": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Vengeful Strangler // Strangling Grasp": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Cemetery Tampering": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Inevitable End": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Grave Researcher": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Stab Wound": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Accursed Witch // Infectious Curse": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Honden of Night's Reach": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Invasion of Eldraine // Prickle Faeries": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Torment of Scarabs": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Twilight Prophet": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Revel in Riches": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Seymour Flux": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Cruel Reality": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Sheoldred, Whispering One": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Forgefire Automaton": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Virtue of Persistence // Locthwain Scorn": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Sphere of Annihilation": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Dragonmaster Outcast": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Arms Scavenger": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Generous Plunderer": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Charged Conjuration": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Honden of Infinite Rage": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Quark, Humble Proprietor": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Smaug the Magnificent": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Visions of Phyrexia": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Quakebringer": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Charred Foyer // Warped Space": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Runo Stromkirk // Krothuss, Lord of the Deep": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "The Scarab God": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Xanathar, Guild Kingpin": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Laughing Jasper Flint": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Theater of Horrors": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Grenzo, Crooked Jailer": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Emry, Lurker of the Loch": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Valkyrie Aerial Unit": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Tezzeret, Master of the Bridge": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Don & Raph, Hard Science": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Imskir Iron-Eater": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Planetarium of Wan Shi Tong": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Wan Shi Tong, Librarian": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Wan Shi Tong, All-Knowing": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "The Legend of Kuruk": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Deep Space 9": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Portal to Phyrexia": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Inventors' Fair": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Lady Octopus, Inspired Inventor": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "The Blackstaff of Waterdeep": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Bilbo, Thief in the Night": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Does Machines": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Glamdring, Foe-hammer // Gleam of Death": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Gwyndala, the Progeny": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Romulan Bird-of-Prey": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Shuri, Wakandan Inventor": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Spaceshift": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "The Key to the Vault": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Surge Engine": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Thieving Skydiver": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Tony Stark": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Wizard's Staff": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Chandra, Chill of Compliance": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Donatello, Gadget Master": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Donatello, Way with Machines": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Fabricate": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Forensic Gadgeteer": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Ichormoon Gauntlet": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Lieutenant Commander Data": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Moonlit Meditation": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Mysterious Tome // Chilling Chronicle": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Network Marauder": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Robe of the Archmagi": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Skystrike Officer": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Tamiyo's Logbook": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Thief's Knife": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Trove Mage": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Unctus, Grand Metatect": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Zefram Cochrane, Warp Pioneer": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Arcum Dagsson": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Cloudsculpt Armorer": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Invasion of Kamigawa // Rooftop Saboteurs": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Iron Man, Modern Marvel": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Inventive Iteration": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Mu Yanling, Wind Rider": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Tezzeret, Betrayer of Flesh": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Urza, Lord High Artificer": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Vedalken Archmage": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Data, Exploring Humanity": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Fateful Discovery": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Ironheart, Clever Champion": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Mechan Assembler": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Origin of Iron Man": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Replication Specialist": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Seat of the Synod": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Uthros, Titanic Godcore": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Ashnod, Flesh Mechanist": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Mukotai Soulripper": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Reezug, the Bonecobbler": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "The Sackville-Bagginses": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Thran Vigil": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Al Bhed Salvagers": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Grim Reaper's Scythe": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Ninja's Blades": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Overflow Submatrix": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Cryptcaller Chariot": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Landlore Navigator": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Encroaching Mycosynth": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Shimmer Dragon": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Krang, Master Mind": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Seer of Stolen Sight": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Ruthless Technomancer": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Monoist Circuit-Feeder": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Big Spender": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Galvanic Blast": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Yotia Declares War": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Pia, Determined Rebuilder": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Daretti, Rocketeer Engineer": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Indomitable Creativity": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Golbez, Crystal Collector": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Invasion of Kaladesh": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Armor Wars": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Dalakos, Crafter of Wonders": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Storm the Vault": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Smaug, Wicked Worm": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Galazeth Prismari": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Iron Spider, Stark Upgrade": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Karn, the Great Creator": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Radiant Lotus": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Metalwork Colossus": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Norman Osborn": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Maestros Ascendancy": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Maestros Diabolist": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Marchesa, Dealer of Death": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Spelldrain Assassin": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Fire Lord Azula": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Doctor Doom, King of Latveria": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Cormela, Glamour Thief": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Mai and Zuko": {
+   "O": {
+    "m": "△",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Saruman, the White Hand": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Triumphant Getaway": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Kefka, Court Mage": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Glamorous Outlaw": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Nicol Bolas, God-Pharaoh": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Sauron, Lord of the Rings": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Sauron, the Dark Lord": {
+   "O": {
+    "m": "◇",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Arcane Signet": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Talisman of Dominance": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Talisman of Creativity": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Talisman of Indulgence": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Infernal Grasp": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Go for the Throat": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Terminate": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Feed the Swarm": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Lightning Bolt": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Kolaghan's Command": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Counterspell": {
+   "O": {
+    "m": "★",
+    "graded_at": "651dcc39bcf5"
+   }
+  },
+  "Saw It Coming": {
+   "O": {
+    "m": "★★",
+    "graded_at": "651dcc39bcf5"
+   }
+  }
+ }
 }
