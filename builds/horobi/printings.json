@@ -182,6 +182,7 @@
    "y": "2026"
   }
  ],
+ "Bitterbloom Bearer": [],
  "Bitterblossom": [
   {
    "a": "Rebecca Guay",
@@ -287,6 +288,7 @@
    "y": "2025"
   }
  ],
+ "Bloodline Keeper // Lord of Lineage": [],
  "Bojuka Bog": [],
  "Bolas's Citadel": [
   {
@@ -571,7 +573,10 @@
  ],
  "Fleshbag Marauder": [],
  "Forum Necroscribe": [],
+ "Fountainport": [],
+ "Fumulus, the Infestation": [],
  "Garruk, Veiled Butcher": [],
+ "Ghoulish Procession": [],
  "Gix, Yawgmoth Praetor": [
   {
    "a": "Anna Podedworna",
@@ -631,6 +636,7 @@
    "y": "2023"
   }
  ],
+ "Grave Titan": [],
  "Gray Merchant of Asphodel": [],
  "Grim Haruspex": [
   {
@@ -659,6 +665,7 @@
   }
  ],
  "Hagra Mauling // Hagra Broodpit": [],
+ "Hangarback Walker": [],
  "Harvester of Souls": [],
  "Hero's Downfall": [],
  "Hylda's Crown of Winter": [],
@@ -687,6 +694,32 @@
    "set": "MAR",
    "sn": "Marvel Universe",
    "y": "2025"
+  }
+ ],
+ "Jadar, Ghoulcaller of Nephalia": [
+  {
+   "a": "Yongjae Choi",
+   "art": "https://cards.scryfall.io/art_crop/front/f/f/ff971ba7-68b8-482a-9cb1-741f6893550c.jpg?1783925615",
+   "cn": "108",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/f/ff971ba7-68b8-482a-9cb1-741f6893550c.jpg?1783925615",
+   "r": "R",
+   "set": "MID",
+   "sn": "Innistrad: Midnight Hunt",
+   "y": "2021"
+  },
+  {
+   "a": "DZO",
+   "art": "https://cards.scryfall.io/art_crop/front/f/2/f29ec5be-501c-4a5d-8b2a-f974c6cf06c6.jpg?1783925513",
+   "cn": "315",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/2/f29ec5be-501c-4a5d-8b2a-f974c6cf06c6.jpg?1783925513",
+   "r": "R",
+   "set": "MID",
+   "sn": "Innistrad: Midnight Hunt",
+   "y": "2021"
   }
  ],
  "Jet Medallion": [],
@@ -914,6 +947,7 @@
    "y": "2025"
   }
  ],
+ "Minotaur, Roxxon CEO": [],
  "Mirkwood Bats": [],
  "Moment of Defiance": [],
  "Morbid Opportunist": [
@@ -1007,6 +1041,7 @@
  "Nightmare Sower": [],
  "Ob Nixilis Reignited": [],
  "Oblivion's Hunger": [],
+ "Ogre Slumlord": [],
  "Ophiomancer": [
   {
    "a": "Caroline Gariba",
@@ -1105,6 +1140,7 @@
   }
  ],
  "Phyrexian Reclamation": [],
+ "Piper of the Swarm": [],
  "Pitiless Plunderer": [
   {
    "a": "David Palumbo",
@@ -1134,10 +1170,12 @@
  "Priest of Forgotten Gods": [],
  "Rabid Attack": [],
  "Rampart Hunter": [],
+ "Rat King, Pale Piper": [],
  "Rat Out": [],
  "Read the Bones": [],
  "Reassembling Skeleton": [],
  "Requiem Monolith": [],
+ "Retrofitter Foundry": [],
  "Rev, Tithe Extractor": [],
  "Revel in Riches": [],
  "Sangromancer": [
@@ -1554,6 +1592,7 @@
    "y": "2026"
   }
  ],
+ "Westvale Abbey // Ormendahl, Profane Prince": [],
  "Withering Torment": [],
  "Woe Strider": [],
  "Yahenni, Undying Partisan": [],

@@ -393,6 +393,76 @@
    "name": "Ultima Weapon",
    "pile": "N",
    "src": "added"
+  },
+  {
+   "name": "Ghoulish Procession",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Jadar, Ghoulcaller of Nephalia",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bitterbloom Bearer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ogre Slumlord",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Fumulus, the Infestation",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Minotaur, Roxxon CEO",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Piper of the Swarm",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bloodline Keeper // Lord of Lineage",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Fountainport",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Retrofitter Foundry",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Grave Titan",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Rat King, Pale Piper",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Westvale Abbey // Ormendahl, Profane Prince",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Hangarback Walker",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -910,6 +980,104 @@
   "Ultima Weapon": {
    "group": "Traps",
    "text": "Its attack trigger would be a kill, but equip {7} targets your own creature, which dies first.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Ghoulish Procession": {
+   "group": "Fodder",
+   "text": "{1}{B} enchantment: once each turn, when ANY nontoken creature dies — yours or theirs — a 2/2 Zombie. Every Horobi kill on an opposing creature makes your next sacrifice. Decayed can't block, which does not matter for fodder.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Jadar, Ghoulcaller of Nephalia": {
+   "group": "Fodder",
+   "text": "{1}{B}: a fresh 2/2 decayed Zombie every end step you have none — guaranteed fodder every turn for Grave Pact, Priest, Yahenni and Horobi targeting, from a two-drop.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Bitterbloom Bearer": {
+   "group": "Fodder",
+   "text": "Owned. Bitterblossom on a flash flier: a 1/1 flying Faerie each upkeep for 1 life. A second copy of the engine for the same two mana.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Ogre Slumlord": {
+   "group": "Fodder",
+   "text": "Another nontoken creature dies, either side: a 1/1 Rat, and Rats have deathtouch. Horobi's kills refill your fodder. Five mana.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Fumulus, the Infestation": {
+   "group": "Fodder",
+   "text": "Whenever ANY player sacrifices a nontoken creature, a 1/1 flier. Grave Pact, Dictate, Zodiark and every edict make opponents sacrifice, so this fires on both sides. Flying deathtouch body.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Minotaur, Roxxon CEO": {
+   "group": "Fodder",
+   "text": "It or another nontoken creature dies, either side: a 2/1 menace token. Ogre Slumlord's effect with bigger tokens at six mana.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Piper of the Swarm": {
+   "group": "Fodder",
+   "text": "{1}{B},{T}: a Rat every turn. Its steal ability (sacrifice three Rats: gain control of target creature) targets — with Horobi out it is a kill instead.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Bloodline Keeper // Lord of Lineage": {
+   "group": "Fodder",
+   "text": "{T}: a 2/2 flying Vampire every turn from a four-drop flier. Fodder that also flies over for damage.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Fountainport": {
+   "group": "Lands",
+   "text": "Owned land. {3},{T}, pay 1: a 1/1 Fish; {2},{T}, sacrifice a token: draw; {4},{T}: a Treasure. A token maker and a token outlet that costs no spell slot.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Retrofitter Foundry": {
+   "group": "Fodder",
+   "text": "{1} artifact: {2},{T} a Servo every turn, and it climbs Servo → Thopter → 4/4. A mana sink that never runs out of fodder.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Grave Titan": {
+   "group": "Fodder",
+   "text": "Two 2/2 Zombies on entering and every attack, deathtouch 6/6. Six mana — the curve is already heavy.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Rat King, Pale Piper": {
+   "group": "Fodder",
+   "text": "Your nontoken creatures leaving make a Rat; {2}, sacrifice a token: draw a card. Own side only.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Westvale Abbey // Ormendahl, Profane Prince": {
+   "group": "Lands",
+   "text": "Land: {5},{T}, pay 1 life for a 1/1; sacrifice five creatures to flip into a 9/7 flier. Slow.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Hangarback Walker": {
+   "group": "Fodder",
+   "text": "Dies into a Thopter per counter. Target it yourself with Horobi out to cash it in. Slow to grow.",
    "graded_at": {
     "121": "467636750b7a"
    }
@@ -1436,6 +1604,90 @@
   "Ultima Weapon": {
    "H": {
     "m": "✗",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Ghoulish Procession": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Jadar, Ghoulcaller of Nephalia": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Bitterbloom Bearer": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Ogre Slumlord": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Fumulus, the Infestation": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Minotaur, Roxxon CEO": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Piper of the Swarm": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Bloodline Keeper // Lord of Lineage": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Fountainport": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Retrofitter Foundry": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Grave Titan": {
+   "H": {
+    "m": "★★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Rat King, Pale Piper": {
+   "H": {
+    "m": "★",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Westvale Abbey // Ormendahl, Profane Prince": {
+   "H": {
+    "m": "◇",
+    "graded_at": "467636750b7a"
+   }
+  },
+  "Hangarback Walker": {
+   "H": {
+    "m": "◇",
     "graded_at": "467636750b7a"
    }
   }
