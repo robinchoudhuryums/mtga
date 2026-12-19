@@ -121,6 +121,7 @@
   }
  ],
  "Azula Always Lies": [],
+ "Bail Out": [],
  "Barad-dûr": [],
  "Barbed Servitor": [],
  "Bastion of Remembrance": [
@@ -445,7 +446,35 @@
  "Dissection Practice": [],
  "Dragon-Cursed Halls": [],
  "Dream Spoilers": [],
+ "Drivnod, Carnage Dominus": [
+  {
+   "a": "Bogdan Rezunenko",
+   "art": "https://cards.scryfall.io/art_crop/front/6/b/6bc26bca-c4d8-4e8b-a96a-9529fc2daed7.jpg?1783918048",
+   "cn": "90",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/b/6bc26bca-c4d8-4e8b-a96a-9529fc2daed7.jpg?1783918048",
+   "r": "M",
+   "set": "ONE",
+   "sn": "Phyrexia: All Will Be One",
+   "y": "2023"
+  },
+  {
+   "a": "Jason Pastrana",
+   "art": "https://cards.scryfall.io/art_crop/front/4/0/40a91407-3463-4a72-9a5d-497a877e7125.jpg?1793187385",
+   "cn": "10",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/4/0/40a91407-3463-4a72-9a5d-497a877e7125.jpg?1793187385",
+   "r": "M",
+   "set": "SDS",
+   "sn": "Stardates",
+   "y": "2026"
+  }
+ ],
  "Edifice of Authority": [],
+ "Endless Cockroaches": [],
+ "Endling": [],
  "Ent-Draught Basin": [],
  "Entrancing Lyre": [],
  "Eradicator Valkyrie": [],
@@ -473,6 +502,31 @@
    "set": "THB",
    "sn": "Theros Beyond Death",
    "y": "2020"
+  }
+ ],
+ "Erebos, God of the Dead": [],
+ "Fake Your Own Death": [
+  {
+   "a": "Kari Christensen",
+   "art": "https://cards.scryfall.io/art_crop/front/b/4/b4e117a8-3291-4f9a-ab00-c820c8e2aa00.jpg?1783923130",
+   "cn": "79",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/4/b4e117a8-3291-4f9a-ab00-c820c8e2aa00.jpg?1783923130",
+   "r": "C",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Monztre",
+   "art": "https://cards.scryfall.io/art_crop/front/7/9/79a17ab9-13c9-41d4-a143-82d8caacfd8b.jpg?1783911832",
+   "cn": "87",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/9/79a17ab9-13c9-41d4-a143-82d8caacfd8b.jpg?1783911832",
+   "r": "C",
+   "set": "OTJ",
+   "sn": "Outlaws of Thunder Junction",
+   "y": "2024"
   }
  ],
  "Falkenrath Noble": [],
@@ -795,6 +849,7 @@
   }
  ],
  "Key to the Side-Door": [],
+ "Krang, Utrom Warlord": [],
  "Lightning Greaves": [
   {
    "a": "Jeremy Jarvis",
@@ -954,6 +1009,7 @@
    "y": "2026"
   }
  ],
+ "Memnarch, the Warden": [],
  "Miasma Demon": [],
  "Midgar, City of Mako // Reactor Raid": [],
  "Midnight Reaper": [],
@@ -1227,6 +1283,7 @@
  "Plaguecrafter": [],
  "Plagued Rusalka": [],
  "Priest of Forgotten Gods": [],
+ "Putrid Goblin": [],
  "Rabid Attack": [],
  "Rampart Hunter": [],
  "Rat King, Pale Piper": [],
@@ -1263,6 +1320,7 @@
  "Rev, Tithe Extractor": [],
  "Revel in Riches": [],
  "Ring of the Lucii": [],
+ "Runeblade Raiser": [],
  "Sandstorm Verge": [],
  "Sangromancer": [
   {
@@ -1601,8 +1659,10 @@
    "y": "2024"
   }
  ],
+ "Tyrite Sanctum": [],
  "Ugin, Eye of the Storms": [],
  "Ultima Weapon": [],
+ "Undying Malice": [],
  "Urborg, Tomb of Yawgmoth": [],
  "Vein Ripper": [],
  "Vengeance Mission": [],

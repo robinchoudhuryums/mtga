@@ -733,6 +733,66 @@
    "name": "Dissection Practice",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Drivnod, Carnage Dominus",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Erebos, God of the Dead",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Endling",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Endless Cockroaches",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Putrid Goblin",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Runeblade Raiser",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Krang, Utrom Warlord",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Memnarch, the Warden",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Tyrite Sanctum",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Undying Malice",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Fake Your Own Death",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Bail Out",
+   "pile": "N",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1683,7 +1743,7 @@
   },
   "Shadowspear": {
    "group": "Engines",
-   "text": "RULES: equipping kills a normal creature (equip targets). Only equip an indestructible creature — Zodiark, Erebos once it is a creature, or Yahenni after its sacrifice. The {1} hexproof/indestructible strip is now redundant with Nowhere to Run and The Fire Nation Drill.",
+   "text": "Its {1} ability is on the Equipment itself, so it works UNEQUIPPED: for {1}, opponents' permanents lose hexproof and indestructible. That overlaps Nowhere to Run (hexproof, static) and The Fire Nation Drill ({1}, both) — a cheap redundant copy of the strip. Equipping kills a normal creature, so only equip an indestructible one (Zodiark, Erebos as a creature, Yahenni after its sacrifice).",
    "graded_at": {
     "121": "1ad4a72ada57"
    }
@@ -1726,6 +1786,90 @@
   "Dissection Practice": {
    "group": "Horobi spells",
    "text": "RULES: one {B} spell, two kills — and it still drains 1, because its player target stays legal, so the spell resolves even after Horobi kills both creatures.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Drivnod, Carnage Dominus": {
+   "group": "Death payoffs",
+   "text": "Owned. Every triggered ability a creature's DEATH causes on your permanents triggers twice — Grave Pact, Dictate of Erebos, Revel in Riches, Harvester of Souls, Vein Ripper, Ogre Slumlord, Minotaur, Funeral Room, Zek. And it makes ITSELF indestructible ({B/P}{B/P}, exile three creature cards from your graveyard) without targeting, so Horobi never touches it.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Erebos, God of the Dead": {
+   "group": "Card advantage",
+   "text": "Indestructible, a creature only at devotion 5 (safe to target, like Zodiark). Your opponents can't gain life; {1}{B}, pay 2 life: draw a card — a repeatable draw engine that cannot be destroyed.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Endling": {
+   "group": "Fodder",
+   "text": "Its own abilities target nothing: {B}: gains undying until end of turn — so sacrifice it, or let Horobi kill it, and it comes back with a +1/+1 counter. Deathtouch and menace on demand. Resilient fodder.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Endless Cockroaches": {
+   "group": "Fodder",
+   "text": "Dies, returns to your hand — fodder you can recast every turn. No targeting anywhere.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Putrid Goblin": {
+   "group": "Fodder",
+   "text": "Persist: dies once and comes back with a -1/-1 counter. Two deaths for {1}{B}.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Runeblade Raiser": {
+   "group": "Fodder",
+   "text": "Owned. Dies once, comes back once. One-mana double fodder.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Krang, Utrom Warlord": {
+   "group": "Protection",
+   "text": "Owned. Other artifact creatures you control have indestructible (Scuttlemutt, Myriad Construct, crewed vehicles, Construct tokens) — static, so it works under Horobi. Nine mana.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Memnarch, the Warden": {
+   "group": "Protection",
+   "text": "Indestructible, two Myr tokens on entering, draws per artifact when it attacks. Ten mana.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Tyrite Sanctum": {
+   "group": "Traps",
+   "text": "Owned. Both abilities TARGET your legendary creature — Horobi destroys it before it becomes a God or gets the indestructible counter.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Undying Malice": {
+   "group": "Traps",
+   "text": "\"Target creature gains 'when this dies, return it'\" — the targeting kills it first, so the return ability never lands. The whole death-return trick family is a trap under Horobi.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Fake Your Own Death": {
+   "group": "Traps",
+   "text": "Owned. Same trap: the target is destroyed before it gains the return ability.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Bail Out": {
+   "group": "Traps",
+   "text": "Owned. Same trap: the target is destroyed before it gains the return ability.",
    "graded_at": {
     "121": "1ad4a72ada57"
    }
@@ -2930,7 +3074,7 @@
   },
   "Shadowspear": {
    "H": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "1ad4a72ada57"
    }
   },
@@ -2967,6 +3111,78 @@
   "Dissection Practice": {
    "H": {
     "m": "★★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Drivnod, Carnage Dominus": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Erebos, God of the Dead": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Endling": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Endless Cockroaches": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Putrid Goblin": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Runeblade Raiser": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Krang, Utrom Warlord": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Memnarch, the Warden": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Tyrite Sanctum": {
+   "H": {
+    "m": "✗",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Undying Malice": {
+   "H": {
+    "m": "✗",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Fake Your Own Death": {
+   "H": {
+    "m": "✗",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Bail Out": {
+   "H": {
+    "m": "✗",
     "graded_at": "1ad4a72ada57"
    }
   }
