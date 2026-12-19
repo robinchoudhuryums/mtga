@@ -793,6 +793,16 @@
    "name": "Bail Out",
    "pile": "N",
    "src": "added"
+  },
+  {
+   "name": "Lion Vulture",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Whip of Erebos",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1870,6 +1880,20 @@
   "Bail Out": {
    "group": "Traps",
    "text": "Owned. Same trap: the target is destroyed before it gains the return ability.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Lion Vulture": {
+   "group": "Card advantage",
+   "text": "At your end step, if an opponent lost life this turn, a +1/+1 counter and a card. This deck drains every turn (Vein Ripper, Funeral Room, Al Bhed Salvagers, Vengeance Mission, Massacre Wurm, Meathook, Priest, Sheoldred, Fumulus), so it is a near-guaranteed draw each turn on a 4-mana flier. Targets nothing.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Whip of Erebos": {
+   "group": "Recursion",
+   "text": "Your creatures have lifelink (static), and {2}{B}{B},{T} reanimates a creature CARD for a turn — safe under Horobi, and good for an entry trigger (Grave Titan, Massacre Wurm). But the returned creature is EXILED instead of dying when it leaves, so sacrificing it triggers none of your death payoffs. Not indestructible.",
    "graded_at": {
     "121": "1ad4a72ada57"
    }
@@ -3183,6 +3207,18 @@
   "Bail Out": {
    "H": {
     "m": "✗",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Lion Vulture": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Whip of Erebos": {
+   "H": {
+    "m": "★",
     "graded_at": "1ad4a72ada57"
    }
   }
