@@ -1136,9 +1136,9 @@
   },
   "Diabolic Intent": {
    "group": "Card advantage",
-   "text": "In deck since 2026-12-19 (for Locust Spray). Sacrifice a creature: tutor. Fetches Grave Pact or Hylda's Crown.",
+   "text": "BENCHED 2026-12-19 for Ayara, First of Locthwain (deck flex line). Sacrifice a creature: tutor any card — Grave Pact, Drivnod or Hylda's Crown.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "ab76596aa18d"
    }
   },
   "Liliana of the Veil": {
@@ -1941,9 +1941,9 @@
   },
   "Ayara, First of Locthwain": {
    "group": "Death payoffs",
-   "text": "Drains 1 whenever she or another BLACK creature enters — 29 of the deck's 31 creatures are black, and so are nearly all its tokens (Rats, Zombies, Faeries, Insects, Villains, Orc Armies, Westvale's Clerics). {T}, sacrifice another black creature: draw a card — a free sacrifice outlet that targets nothing, so it is safe under Horobi. {B}{B}{B} at three mana helps the curve. Feeds Lion Vulture's gate every turn.",
+   "text": "In deck since 2026-12-19 (for Diabolic Intent). Drains 1 whenever she or another BLACK creature enters — nearly every creature and token here is black. {T}, sacrifice another black creature: draw — a free sacrifice outlet that targets nothing, safe under Horobi.",
    "graded_at": {
-    "121": "1242375df941"
+    "121": "ab76596aa18d"
    }
   }
  },
@@ -2408,6 +2408,84 @@
     "Yahenni, Undying Partisan",
     "Yawgmoth, Thran Physician",
     "Zodiark, Umbral God"
+   ],
+   "ab76596aa18d": [
+    "Ayara, First of Locthwain",
+    "Azula Always Lies",
+    "Barad-dûr",
+    "Bitter Triumph",
+    "Bitterbloom Bearer",
+    "Black Market Connections",
+    "Bloodghast",
+    "Bolas's Citadel",
+    "Day of Black Sun",
+    "Deadly Dispute",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dragon-Cursed Halls",
+    "Drivnod, Carnage Dominus",
+    "Edifice of Authority",
+    "Endling",
+    "Eradicator Valkyrie",
+    "Erebos, Bleak-Hearted",
+    "Erebos, God of the Dead",
+    "Feed the Swarm",
+    "Fountainport",
+    "Fumulus, the Infestation",
+    "Funeral Room // Awakening Hall",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Grave Titan",
+    "Harvester of Souls",
+    "Hero's Downfall",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Liliana, Dreadhorde General",
+    "Liliana, the Last Hope",
+    "Lion Vulture",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midgar, City of Mako // Reactor Raid",
+    "Minotaur, Roxxon CEO",
+    "Morbid Opportunist",
+    "Myriad Construct",
+    "Nightmare Sower",
+    "Nowhere to Run",
+    "Ogre Slumlord",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Piper of the Swarm",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Priest of Forgotten Gods",
+    "Rat King, Pale Piper",
+    "Realm of Koh",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Ring of the Lucii",
+    "Rogue's Passage",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Skycoach Waypoint",
+    "Skysovereign, Consul Flagship",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "The Fire Nation Drill",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "The Unicomplex",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Wayfarer's Bauble",
+    "Westvale Abbey // Ormendahl, Profane Prince",
+    "Whip of Erebos",
+    "Withering Torment",
+    "Yahenni, Undying Partisan",
+    "Yawgmoth, Thran Physician",
+    "Zodiark, Umbral God"
    ]
   }
  },
@@ -2678,8 +2756,8 @@
   },
   "Diabolic Intent": {
    "H": {
-    "m": "◇",
-    "graded_at": "fcd94e150087"
+    "m": "★",
+    "graded_at": "ab76596aa18d"
    }
   },
   "Liliana of the Veil": {
@@ -3369,7 +3447,7 @@
   "Ayara, First of Locthwain": {
    "H": {
     "m": "★★★",
-    "graded_at": "1242375df941"
+    "graded_at": "ab76596aa18d"
    }
   }
  }
