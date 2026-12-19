@@ -611,7 +611,7 @@
   },
   {
    "name": "The Darkness Crystal",
-   "pile": "H",
+   "pile": "N",
    "src": "added"
   },
   {
@@ -676,6 +676,16 @@
   },
   {
    "name": "Relic of Legends",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Fatal Push",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Requiem Monolith",
    "pile": "H",
    "src": "added"
   }
@@ -1446,9 +1456,9 @@
   },
   "Nowhere to Run": {
    "group": "Engines",
-   "text": "Owned. Opponents' creatures can be targeted as though they had no hexproof, and their ward doesn't trigger — every Horobi engine reaches every creature, permanently and for no mana. Flash, and its entry -3/-3 is a kill by itself. Makes Shadowspear's {1} hexproof strip redundant.",
+   "text": "In deck since 2026-12-19 (for Fatal Push). Opponents' creatures can be targeted as though they had no hexproof, and their ward doesn't trigger — every Horobi engine reaches every creature. Flash, and its entry -3/-3 is a kill by itself.",
    "graded_at": {
-    "121": "fcd94e150087"
+    "121": "1ad4a72ada57"
    }
   },
   "Rat King, Verminister": {
@@ -1502,9 +1512,9 @@
   },
   "The Darkness Crystal": {
    "group": "Traps",
-   "text": "In deck (Arena build, for Jet Medallion) — a TRAP here: \"if a nontoken creature an opponent controls would die, instead exile it\" means their creatures never die, which switches off Revel in Riches, Harvester of Souls, Vein Ripper, Massacre Wurm, Ogre Slumlord, Minotaur, Malakir Cullblade, Yahenni, Morbid Opportunist and Zek. Replace with a rock.",
+   "text": "Cut 2026-12-19 for Ring of the Lucii. A TRAP here: it exiles opposing nontoken creatures instead of letting them die, which switches off every opposing-death payoff in the deck.",
    "graded_at": {
-    "121": "fcd94e150087"
+    "121": "1ad4a72ada57"
    }
   },
   "Castle Locthwain": {
@@ -1572,16 +1582,16 @@
   },
   "Funeral Room // Awakening Hall": {
    "group": "Death payoffs",
-   "text": "Owned. Drains on your own creatures dying, from an ENCHANTMENT that survives Day of Black Sun and Toxic Deluge; unlocking Awakening Hall ({6}{B}{B}) returns every creature card from your graveyard.",
+   "text": "In deck since 2026-12-19 (for Requiem Monolith). Drains on your own creatures dying, from an ENCHANTMENT that survives Day of Black Sun and Toxic Deluge; unlocking Awakening Hall ({6}{B}{B}) returns every creature card from your graveyard.",
    "graded_at": {
-    "121": "fcd94e150087"
+    "121": "1ad4a72ada57"
    }
   },
   "Ring of the Lucii": {
    "group": "Ramp",
-   "text": "{T}: {C}{C}; {2},{T}, pay 1 life: tap target nonland permanent — ramp AND a kill each turn with Horobi out.",
+   "text": "In deck since 2026-12-19 (for The Darkness Crystal). {T}: {C}{C}; {2},{T}, pay 1 life: tap target nonland permanent — ramp AND a kill each turn with Horobi out.",
    "graded_at": {
-    "121": "fcd94e150087"
+    "121": "1ad4a72ada57"
    }
   },
   "Mox Amber": {
@@ -1596,6 +1606,20 @@
    "text": "Any colour, plus tap a legendary creature for mana. Three mana for one mana.",
    "graded_at": {
     "121": "fcd94e150087"
+   }
+  },
+  "Fatal Push": {
+   "group": "Interaction",
+   "text": "Cut 2026-12-19 for Nowhere to Run, your call. Destroy a creature MV 2 or less, or 4 or less with revolt (easy here — a token or Treasure leaving counts).",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Requiem Monolith": {
+   "group": "Engines",
+   "text": "Cut 2026-12-19 for Funeral Room. With Horobi out its activation is only a sorcery-speed kill: Horobi's destroy resolves first, so the granted draw ability never lands (destroy is not damage either). Without Horobi, a slow self-damage draw engine.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
    }
   }
  },
@@ -1891,6 +1915,84 @@
     "Swamp",
     "Takenuma, Abandoned Mire",
     "The Darkness Crystal",
+    "The Fire Nation Drill",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "The Unicomplex",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Vengeance Mission",
+    "Wayfarer's Bauble",
+    "Westvale Abbey // Ormendahl, Profane Prince",
+    "Withering Torment",
+    "Yahenni, Undying Partisan",
+    "Yawgmoth, Thran Physician",
+    "Zodiark, Umbral God"
+   ],
+   "1ad4a72ada57": [
+    "Al Bhed Salvagers",
+    "Azula Always Lies",
+    "Barad-dûr",
+    "Bitter Triumph",
+    "Bitterbloom Bearer",
+    "Black Market Connections",
+    "Bloodghast",
+    "Bolas's Citadel",
+    "Day of Black Sun",
+    "Deadly Dispute",
+    "Diabolic Intent",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dragon-Cursed Halls",
+    "Edifice of Authority",
+    "Eradicator Valkyrie",
+    "Erebos, Bleak-Hearted",
+    "Feed the Swarm",
+    "Fountainport",
+    "Fumulus, the Infestation",
+    "Funeral Room // Awakening Hall",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Grave Titan",
+    "Harvester of Souls",
+    "Hero's Downfall",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Kefnet's Monument",
+    "Liliana, Dreadhorde General",
+    "Liliana, the Last Hope",
+    "Malakir Cullblade",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midgar, City of Mako // Reactor Raid",
+    "Midnight Reaper",
+    "Minotaur, Roxxon CEO",
+    "Morbid Opportunist",
+    "Myriad Construct",
+    "Nightmare Sower",
+    "Nowhere to Run",
+    "Ogre Slumlord",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Piper of the Swarm",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Priest of Forgotten Gods",
+    "Rat King, Pale Piper",
+    "Realm of Koh",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Ring of the Lucii",
+    "Rogue's Passage",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Skycoach Waypoint",
+    "Skysovereign, Consul Flagship",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
     "The Fire Nation Drill",
     "The Meathook Massacre",
     "The Soul Stone",
@@ -2565,7 +2667,7 @@
   "Nowhere to Run": {
    "H": {
     "m": "★★★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Rat King, Verminister": {
@@ -2613,7 +2715,7 @@
   "The Darkness Crystal": {
    "H": {
     "m": "✗",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Castle Locthwain": {
@@ -2673,13 +2775,13 @@
   "Funeral Room // Awakening Hall": {
    "H": {
     "m": "★★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Ring of the Lucii": {
    "H": {
     "m": "★★★",
-    "graded_at": "fcd94e150087"
+    "graded_at": "1ad4a72ada57"
    }
   },
   "Mox Amber": {
@@ -2692,6 +2794,18 @@
    "H": {
     "m": "◇",
     "graded_at": "fcd94e150087"
+   }
+  },
+  "Fatal Push": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Requiem Monolith": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
    }
   }
  }
