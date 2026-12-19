@@ -568,21 +568,131 @@
    "name": "Reassembling Skeleton",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Nowhere to Run",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Rat King, Verminister",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Fire Nation Drill",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Day of Black Sun",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Unicomplex",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Midgar, City of Mako // Reactor Raid",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Barad-dûr",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Al Bhed Salvagers",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Darkness Crystal",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Castle Locthwain",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Blood Artist",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bitterblossom",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Jet Medallion",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Hive of the Eye Tyrant",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Cut Down",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bladebrand",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Terrors of the Track",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Falkenrath Noble",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Funeral Room // Awakening Hall",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ring of the Lucii",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Mox Amber",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Relic of Legends",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
   "Sugar Rush": {
    "group": "Horobi spells",
-   "text": "Was in the first draft; swapped for Withering Torment. With Horobi out it is {1}{B}: destroy target creature, draw a card — but without Horobi it is a pump, where Bladebrand at least leaves deathtouch.",
+   "text": "Cut 2026-12-18 for Withering Torment. RULES NOTE: with Horobi out a ONE-target spell is countered on resolution (its target is already dead), so the draw never happens — only the kill. Without Horobi it is a pump cantrip.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "fcd94e150087"
    }
   },
   "Moment of Defiance": {
    "group": "Horobi spells",
-   "text": "Same shape as Bladebrand (target creature, draw a card) at one more mana. Only a kill while Horobi is out.",
+   "text": "Target creature, then draw — but with Horobi out a ONE-target spell is countered on resolution, so it is a kill with no draw. Without Horobi, a pump-and-lifelink cantrip.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "fcd94e150087"
    }
   },
   "Skulduggery": {
@@ -664,9 +774,9 @@
   },
   "Zulaport Cutthroat": {
    "group": "Death payoffs",
-   "text": "Drains on your OWN creature deaths only. Blood Artist does it for every creature.",
+   "text": "Drains on your OWN creatures dying only. Blood Artist (cut in the Arena build) and Falkenrath Noble count every creature, either side.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "fcd94e150087"
    }
   },
   "Bastion of Remembrance": {
@@ -951,9 +1061,9 @@
   },
   "Deadly Dispute": {
    "group": "Card advantage",
-   "text": "In deck since 2026-12-19 (for Night's Whisper). Owned. {1}{B} instant: sacrifice an artifact or creature, draw two, make a Treasure. The sacrifice is a death for Grave Pact / Dictate / Blood Artist, so it beats Night's Whisper here.",
+   "text": "In deck since 2026-12-19 (for Night's Whisper). {1}{B} instant: sacrifice an artifact or creature, draw two, make a Treasure — the sacrifice is a death for Grave Pact, Dictate and the other death payoffs.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "fcd94e150087"
    }
   },
   "Orcish Bowmasters": {
@@ -1105,9 +1215,9 @@
   },
   "Bitterbloom Bearer": {
    "group": "Fodder",
-   "text": "Owned. Bitterblossom on a flash flier: a 1/1 flying Faerie each upkeep for 1 life. A second copy of the engine for the same two mana.",
+   "text": "In deck (Arena build, for Bitterblossom). A 1/1 flying Faerie each upkeep for 1 life, on a flash flying body that is itself fodder.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "fcd94e150087"
    }
   },
   "Ogre Slumlord": {
@@ -1175,9 +1285,9 @@
   },
   "Westvale Abbey // Ormendahl, Profane Prince": {
    "group": "Lands",
-   "text": "Land: {5},{T}, pay 1 life for a 1/1; sacrifice five creatures to flip into a 9/7 flier. Slow.",
+   "text": "In deck (Arena build, for Hive of the Eye Tyrant). {5},{T}, pay 1 life: a 1/1; sacrifice five creatures to flip into a 9/7 flier. Colourless, so black sources are 32.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "fcd94e150087"
    }
   },
   "Hangarback Walker": {
@@ -1332,6 +1442,160 @@
    "text": "Cut from deck 121 on 2026-12-19 for Malakir Cullblade, your call. {1}{B}: returns from the graveyard — recursive fodder; Bloodghast and the Rat makers now cover the role.",
    "graded_at": {
     "121": "443586461c70"
+   }
+  },
+  "Nowhere to Run": {
+   "group": "Engines",
+   "text": "Owned. Opponents' creatures can be targeted as though they had no hexproof, and their ward doesn't trigger — every Horobi engine reaches every creature, permanently and for no mana. Flash, and its entry -3/-3 is a kill by itself. Makes Shadowspear's {1} hexproof strip redundant.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Rat King, Verminister": {
+   "group": "Fodder",
+   "text": "Owned. A Rat plus a +1/+1 counter each end step a permanent left your battlefield — almost every turn here. Sacrifice three Rats: return a creature card (and every card of that name) from your graveyard. Works with Piper of the Swarm and Rat King, Pale Piper.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "The Fire Nation Drill": {
+   "group": "Interaction",
+   "text": "In deck since 2026-12-19 (for Cut Down). Destroys a creature with power 4 or less on entering, no Horobi needed; {1}: opponents' permanents lose hexproof AND indestructible — the one thing Horobi's destroy cannot beat. Crewing never targets.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Day of Black Sun": {
+   "group": "Interaction",
+   "text": "In deck since 2026-12-19 (for A Good Day to Die). Creatures with MV X or less lose all abilities, then are destroyed — so indestructible and death-protection don't save them. Pick X to spare your big payoffs; every one of your own small creatures that dies still feeds Grave Pact and Dictate of Erebos, which are enchantments and keep their abilities.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "The Unicomplex": {
+   "group": "Lands",
+   "text": "Owned. In deck since 2026-12-19 (for a Swamp). A black source, untapped from your third land on; entering untapped surveils 1 or puts a creature card from your graveyard on top.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Midgar, City of Mako // Reactor Raid": {
+   "group": "Lands",
+   "text": "Owned. In deck since 2026-12-19 (for a Swamp). Cast Reactor Raid first ({2}{B}: sacrifice a creature or artifact, draw two), then play it as a land from exile. Enters tapped.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Barad-dûr": {
+   "group": "Lands",
+   "text": "In deck (Arena build, for Castle Locthwain). Untapped with Horobi or any legendary creature out; amasses Orcs on any turn a creature died — fodder from a land.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Al Bhed Salvagers": {
+   "group": "Death payoffs",
+   "text": "In deck (Arena build, for Blood Artist). Drains on YOUR creatures and artifacts dying — sacrificed Treasures count — but not on the opposing creatures Horobi kills, which Blood Artist did.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "The Darkness Crystal": {
+   "group": "Traps",
+   "text": "In deck (Arena build, for Jet Medallion) — a TRAP here: \"if a nontoken creature an opponent controls would die, instead exile it\" means their creatures never die, which switches off Revel in Riches, Harvester of Souls, Vein Ripper, Massacre Wurm, Ogre Slumlord, Minotaur, Malakir Cullblade, Yahenni, Morbid Opportunist and Zek. Replace with a rock.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Castle Locthwain": {
+   "group": "Lands",
+   "text": "BENCHED by the owner 2026-12-19 until crafted (deck flex line). Repeatable draw land, untapped with a Swamp out; takes a Swamp's slot.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Blood Artist": {
+   "group": "Death payoffs",
+   "text": "Cut in the Arena build for Al Bhed Salvagers. Triggers on ANY creature dying, opposing ones included — every Horobi kill drains.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Bitterblossom": {
+   "group": "Fodder",
+   "text": "Cut in the Arena build for Bitterbloom Bearer, which is the same engine on a flash flying body.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Jet Medallion": {
+   "group": "Ramp",
+   "text": "Cut in the Arena build. Black spells cost {1} less — nearly every spell here.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Hive of the Eye Tyrant": {
+   "group": "Lands",
+   "text": "Cut in the Arena build for Westvale Abbey. A black-producing creature land; Westvale is colourless.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Cut Down": {
+   "group": "Interaction",
+   "text": "Cut 2026-12-19 for The Fire Nation Drill: total power and toughness 5 or less is narrow in Brawl.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Bladebrand": {
+   "group": "Horobi spells",
+   "text": "Cut in the Arena build. RULES NOTE: with Horobi out a ONE-target spell is countered on resolution (its target is already dead), so the draw does not happen — it is a kill and nothing more.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Terrors of the Track": {
+   "group": "Death payoffs",
+   "text": "Blood Artist on a 2-mana flier, but it triggers only ONCE each turn — worse than Blood Artist in a deck where several creatures die per turn.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Falkenrath Noble": {
+   "group": "Death payoffs",
+   "text": "Blood Artist's exact trigger (every creature, either side) on a 2/2 flier, for four mana.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Funeral Room // Awakening Hall": {
+   "group": "Death payoffs",
+   "text": "Owned. Drains on your own creatures dying, from an ENCHANTMENT that survives Day of Black Sun and Toxic Deluge; unlocking Awakening Hall ({6}{B}{B}) returns every creature card from your graveyard.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Ring of the Lucii": {
+   "group": "Ramp",
+   "text": "{T}: {C}{C}; {2},{T}, pay 1 life: tap target nonland permanent — ramp AND a kill each turn with Horobi out.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Mox Amber": {
+   "group": "Ramp",
+   "text": "{0}: taps for black once a legendary creature or planeswalker is out — Horobi, Yawgmoth, Zek, Yahenni, Sheoldred, the Rat Kings, Fumulus, Minotaur and both Lilianas.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Relic of Legends": {
+   "group": "Ramp",
+   "text": "Any colour, plus tap a legendary creature for mana. Three mana for one mana.",
+   "graded_at": {
+    "121": "fcd94e150087"
    }
   }
  },
@@ -1562,6 +1826,84 @@
     "Yahenni, Undying Partisan",
     "Yawgmoth, Thran Physician",
     "Zodiark, Umbral God"
+   ],
+   "fcd94e150087": [
+    "Al Bhed Salvagers",
+    "Azula Always Lies",
+    "Barad-dûr",
+    "Bitter Triumph",
+    "Bitterbloom Bearer",
+    "Black Market Connections",
+    "Bloodghast",
+    "Bolas's Citadel",
+    "Day of Black Sun",
+    "Deadly Dispute",
+    "Diabolic Intent",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dragon-Cursed Halls",
+    "Edifice of Authority",
+    "Eradicator Valkyrie",
+    "Erebos, Bleak-Hearted",
+    "Fatal Push",
+    "Feed the Swarm",
+    "Fountainport",
+    "Fumulus, the Infestation",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Grave Titan",
+    "Harvester of Souls",
+    "Hero's Downfall",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Kefnet's Monument",
+    "Liliana, Dreadhorde General",
+    "Liliana, the Last Hope",
+    "Malakir Cullblade",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midgar, City of Mako // Reactor Raid",
+    "Midnight Reaper",
+    "Minotaur, Roxxon CEO",
+    "Morbid Opportunist",
+    "Myriad Construct",
+    "Nightmare Sower",
+    "Ogre Slumlord",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Piper of the Swarm",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Priest of Forgotten Gods",
+    "Rat King, Pale Piper",
+    "Realm of Koh",
+    "Requiem Monolith",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Rogue's Passage",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Skycoach Waypoint",
+    "Skysovereign, Consul Flagship",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "The Darkness Crystal",
+    "The Fire Nation Drill",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "The Unicomplex",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Vengeance Mission",
+    "Wayfarer's Bauble",
+    "Westvale Abbey // Ormendahl, Profane Prince",
+    "Withering Torment",
+    "Yahenni, Undying Partisan",
+    "Yawgmoth, Thran Physician",
+    "Zodiark, Umbral God"
    ]
   }
  },
@@ -1569,655 +1911,787 @@
   "Sugar Rush": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Moment of Defiance": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Skulduggery": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Rabid Attack": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Miasma Demon": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Ent-Draught Basin": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Tangle Tumbler": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Suspicious Bookcase": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Gnarlbark Elm": {
    "H": {
     "m": "△",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Lurking Chupacabra": {
    "H": {
     "m": "✗",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Sangromancer": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Yahenni, Undying Partisan": {
    "H": {
     "m": "★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Malakir Cullblade": {
    "H": {
     "m": "★",
-    "graded_at": "443586461c70"
+    "graded_at": "fcd94e150087"
    }
   },
   "Zulaport Cutthroat": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Bastion of Remembrance": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Mirkwood Bats": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Eradicator Valkyrie": {
    "H": {
     "m": "★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Priest of Forgotten Gods": {
    "H": {
     "m": "★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Woe Strider": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Plaguecrafter": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Fleshbag Marauder": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Read the Bones": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Sign in Blood": {
    "H": {
     "m": "◇",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Village Rites": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Gix, Yawgmoth Praetor": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "The Walls of Ba Sing Se": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Phylactery Lich": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Barbed Servitor": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Zodiark, Umbral God": {
    "H": {
     "m": "◇",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Death Is Irrelevant": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Kaldra Compleat": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Go for the Throat": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Liliana's Triumph": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Blood on the Snow": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Massacre Girl": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Thaumaton Torpedo": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Ugin, Eye of the Storms": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Coldsteel Heart": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Mutavault": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Urborg, Tomb of Yawgmoth": {
    "H": {
     "m": "△",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Bojuka Bog": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Agadeem's Awakening": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Phyrexian Reclamation": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Bloodghast": {
    "H": {
     "m": "★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Diabolic Intent": {
    "H": {
     "m": "◇",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Liliana of the Veil": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Darksteel Plate": {
    "H": {
     "m": "✗",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Captain America's Shield": {
    "H": {
     "m": "✗",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Oblivion's Hunger": {
    "H": {
     "m": "✗",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Rampart Hunter": {
    "H": {
     "m": "✗",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Slimy Dualleech": {
    "H": {
     "m": "✗",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Karfell Kennel-Master": {
    "H": {
     "m": "✗",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Liliana, the Last Hope": {
    "H": {
     "m": "★★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Ob Nixilis Reignited": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Deadly Dispute": {
    "H": {
     "m": "★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Orcish Bowmasters": {
    "H": {
     "m": "★",
-    "graded_at": "443586461c70"
+    "graded_at": "fcd94e150087"
    }
   },
   "Warren Soultrader": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Skycoach Waypoint": {
    "H": {
     "m": "★★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Dragon-Cursed Halls": {
    "H": {
     "m": "★★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Harvester of Souls": {
    "H": {
     "m": "★★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Nightmare Sower": {
    "H": {
     "m": "★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Sorin, Vampire Lord": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Skysovereign, Consul Flagship": {
    "H": {
     "m": "★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Myriad Construct": {
    "H": {
     "m": "★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Forum Necroscribe": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Torment of Hailfire": {
    "H": {
     "m": "★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Skullport Merchant": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Ashnod's Altar": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Secluded Starforge": {
    "H": {
     "m": "◇",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Grim Haruspex": {
    "H": {
     "m": "◇",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Archpriest of Shadows": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Garruk, Veiled Butcher": {
    "H": {
     "m": "✗",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Lightning Greaves": {
    "H": {
     "m": "✗",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Ultima Weapon": {
    "H": {
     "m": "✗",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Ghoulish Procession": {
    "H": {
     "m": "★★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Jadar, Ghoulcaller of Nephalia": {
    "H": {
     "m": "★",
-    "graded_at": "443586461c70"
+    "graded_at": "fcd94e150087"
    }
   },
   "Bitterbloom Bearer": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Ogre Slumlord": {
    "H": {
     "m": "★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Fumulus, the Infestation": {
    "H": {
     "m": "★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Minotaur, Roxxon CEO": {
    "H": {
     "m": "★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Piper of the Swarm": {
    "H": {
     "m": "★★",
-    "graded_at": "443586461c70"
+    "graded_at": "fcd94e150087"
    }
   },
   "Bloodline Keeper // Lord of Lineage": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Fountainport": {
    "H": {
     "m": "★★",
-    "graded_at": "443586461c70"
+    "graded_at": "fcd94e150087"
    }
   },
   "Retrofitter Foundry": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Grave Titan": {
    "H": {
     "m": "★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Rat King, Pale Piper": {
    "H": {
     "m": "★",
-    "graded_at": "443586461c70"
+    "graded_at": "fcd94e150087"
    }
   },
   "Westvale Abbey // Ormendahl, Profane Prince": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Hangarback Walker": {
    "H": {
     "m": "◇",
-    "graded_at": "467636750b7a"
+    "graded_at": "fcd94e150087"
    }
   },
   "Arcane Signet": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Night's Whisper": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Rat Out": {
    "H": {
     "m": "△",
-    "graded_at": "443586461c70"
+    "graded_at": "fcd94e150087"
    }
   },
   "Ophiomancer": {
    "H": {
     "m": "△",
-    "graded_at": "443586461c70"
+    "graded_at": "fcd94e150087"
    }
   },
   "Chittering Witch": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Dream Spoilers": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Syr Konrad, the Grim": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Entrancing Lyre": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Spinning Wheel": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Infernal Grasp": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Hagra Mauling // Hagra Broodpit": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Key to the City": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Access Tunnel": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Sandstorm Verge": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Sunset Saboteur": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Gray Merchant of Asphodel": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Black Market": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Locust Spray": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Mind Stone": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Key to the Side-Door": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "fcd94e150087"
    }
   },
   "Reassembling Skeleton": {
    "H": {
     "m": "★",
-    "graded_at": "443586461c70"
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Nowhere to Run": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Rat King, Verminister": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "The Fire Nation Drill": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Day of Black Sun": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "The Unicomplex": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Midgar, City of Mako // Reactor Raid": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Barad-dûr": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Al Bhed Salvagers": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "The Darkness Crystal": {
+   "H": {
+    "m": "✗",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Castle Locthwain": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Blood Artist": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Bitterblossom": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Jet Medallion": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Hive of the Eye Tyrant": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Cut Down": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Bladebrand": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Terrors of the Track": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Falkenrath Noble": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Funeral Room // Awakening Hall": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Ring of the Lucii": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Mox Amber": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Relic of Legends": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
    }
   }
  }

@@ -398,6 +398,8 @@ At the beginning of your end step, if you control four or more artifacts, return
 {3}{U}{U}, {T}: Exile Jill, then return it to the battlefield transformed under its owner's control. Activate only as a sorcery. // (As this Saga enters and after your draw step, add a lore counter.)
 I, II — Mesmerize — Target creature can't be blocked this turn.
 III — Cold Snap — Tap all lands your opponents control. Exile Shiva, then return it to the battlefield (front face up).",U,Human; Noble; Warrior; saga; Elemental; etb; bounce; blink; transform,FIN,58,Rare,51; 51a,,3.5,seed
+"Midgar, City of Mako // Reactor Raid",Land — Town // Sorcery — Adventure,"This land enters tapped.
+{T}: Add {B}. // You may sacrifice an artifact or creature. If you do, draw two cards. (Then exile this card. You may play the land later from exile.)",B,Town; Adventure; exile cast; card draw; sacrifice; mana,FIN,286,Rare,121,,5.5,seed
 The Water Crystal,Legendary Artifact,"Blue spells you cast cost {1} less to cast.
 If an opponent would mill one or more cards, they mill that many cards plus four instead.
 {4}{U}{U}, {T}: Each opponent mills cards equal to the number of cards in your hand.",U,mill; cost-reduction; graveyard,FIN,85,Rare,51; 22; 96; 120,,5.5,seed
@@ -663,6 +665,9 @@ Untap target creature. Until end of turn, it gains reach, hexproof, and ""Whenev
 Whenever Aragorn and Arwen enters or attacks, put a +1/+1 counter on each other creature you control. You gain 1 life for each other creature you control.",W/G,Human; Elf; Noble; counters; lifegain; vigilance; combat,LTR,287,Mythic,117,,7.0,seed
 Last March of the Ents,Sorcery,"This spell can't be countered.
 Draw cards equal to the greatest toughness among creatures you control, then put any number of creature cards from your hand onto the battlefield.",G,card draw,LTR,172,Mythic,119,,7.5,seed
+Barad-dûr,Legendary Land,"Barad-dûr enters tapped unless you control a legendary creature.
+{T}: Add {B}.
+{X}{X}{B}, {T}: Amass Orcs X. Activate only if a creature died this turn.",B,mana; amass; tokens; go-wide,LTR,253,Rare,121,,4.0,seed
 "Goldberry, River-Daughter",Legendary Creature — Nymph,"{T}: Move a counter of each kind not on Goldberry from another target permanent you control onto Goldberry.
 {U}, {T}: Move one or more counters from Goldberry onto another target permanent you control. If you do, draw a card.",U,Nymph; counters; card draw,LTR,52,Rare,115,,5.5,seed
 Orcish Bowmasters,Creature — Orc Archer,"Flash
@@ -1100,6 +1105,9 @@ Docent of Perfection // Final Iteration,Creature — Insect Horror // Creature �
 Whenever you cast an instant or sorcery spell, create a 1/1 blue Human Wizard creature token. Then if you control three or more Wizards, transform this creature. // Flying
 Wizards you control get +2/+1 and have flying.
 Whenever you cast an instant or sorcery spell, create a 1/1 blue Human Wizard creature token.",U,Insect; Horror; Eldrazi; Wizard; tokens; pump; spellslinger; flying; evasion; transform,SIR,61,Rare,115,,6.0,seed
+"Westvale Abbey // Ormendahl, Profane Prince",Land // Legendary Creature — Demon,"{T}: Add {C}.
+{5}, {T}, Pay 1 life: Create a 1/1 white and black Human Cleric creature token.
+{5}, {T}, Sacrifice five creatures: Transform this land, then untap it. // Flying, lifelink, indestructible, haste",B,Demon; lifegain; pay life; sacrifice; tokens; mana; flying; evasion; lifelink; indestructible; resilience; transform; haste; aggro,SIR,275,Rare,121,,4.5,seed
 Faith Unbroken,Enchantment — Aura,"Enchant creature you control
 When this Aura enters, exile target creature an opponent controls until this Aura leaves the battlefield.
 Enchanted creature gets +2/+2.",W,aura; removal; etb; pump; enchant,SIR,27,Uncommon,117,,3.5,seed
