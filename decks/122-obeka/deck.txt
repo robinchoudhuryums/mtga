@@ -1,0 +1,109 @@
+#: name: Obeka — Splitter of Seconds
+#: format: Historic Brawl
+#: colors: UBR
+#: commander: Obeka, Splitter of Seconds
+#: plan: midrange
+#: tier: A — PROVISIONAL, untested. Metrics floor A at 100 cards (interaction 19 and card advantage 13 against a scaled bar of 12 and a sum of 19); card advantage under-reads, because each upkeep impulse engine counts once rather than once per upkeep. The one clear weakness is protection for Obeka (Spaceshift, Saw It Coming, Counterspell): the engine needs her alive and connecting, and without her it runs at one upkeep a turn (two with Paradox Haze). Three colours with several double pips make some cards late (The Temporal Anchor, Counterspell).
+#: archetype: Grixis extra-upkeep engine. Obeka (2/5 menace) turns combat damage into that many additional upkeep steps after combat, so every "at the beginning of YOUR upkeep" trigger fires 1 + Obeka's power times on her turn, with main phase 2 still to come. The deck is built from upkeep payoffs that are good at 1x and great at 3x: impulse draws from your own library and the opponent's (Visions of Phyrexia, Charred Foyer, Theater of Horrors, Nassari, Xanathar, Laughing Jasper Flint, Grenzo), upkeep reanimation (Virtue of Persistence, Sheoldred), repeating removal and damage (Honden of Infinite Rage, Quakebringer, Strangling Grasp), and token engines (Dragonmaster Outcast, Extravagant Replication, Tamiyo's Journal). Paradox Haze adds one upkeep every turn without Obeka. Wizard's Staff doubles her trigger; Robe of the Archmagi equips her (a Warlock) for {1}; Thassa, Dalakos, stuns and cheap removal get her through. Two alternate wins share Quark's Treasures: Mechanized Production (eight of one name) and Revel in Riches (ten). Distinct from every other Grixis deck by scaling upkeep triggers rather than spells or artifacts.
+#: protect: Paradox Haze; Wizard's Staff; Thassa, God of the Sea; Dalakos, Crafter of Wonders; Robe of the Archmagi; Mechanized Production; Revel in Riches; Quark, Humble Proprietor; Bilbo, Thief in the Night
+#: notes: Drafted 2026-12-19 from the owner's Obeka pile (Builder project `obeka`, analysis `.cycle/obeka-analysis.md`). Protect-list reasons: Paradox Haze, Wizard's Staff, Thassa, Dalakos and Robe multiply or enable Obeka's extra upkeeps, which no model scores; Production and Revel are the win conditions and Quark fuels both; Bilbo discounts every spell cast from exile, which is most of the card flow. RULES: only YOUR upkeep scales — cards that trigger on an opponent's upkeep (Torment of Scarabs, Inevitable End on their creature) do not; Strangling Grasp's upkeep is yours. The extra steps come after combat: nothing untaps and there is no draw step. Paradox Haze triggers on the first upkeep each turn only. Wizard's Staff doubles triggered abilities OF the equipped creature, including ones Ninja's Blades grants, but not Robe of the Archmagi's own trigger. Quark forbids sacrificing ANY Treasure you control, so Treasures are a win count, not mana — the ramp is rocks.
+
+# Commander
+1 Obeka, Splitter of Seconds (OTJ) 222
+
+# Nonland
+1 Paradox Haze (SPG) 123
+1 Thassa, God of the Sea (PIO) 288
+1 Wizard's Staff (HOB) 59
+1 Dalakos, Crafter of Wonders (THB) 212
+1 Robe of the Archmagi (HBG) 131
+1 Mechanized Production (MAR) 57
+1 Quark, Humble Proprietor (TRK) 166
+1 Smaug the Magnificent (HOB) 110
+1 Visions of Phyrexia (BRO) 156
+1 Charred Foyer // Warped Space (DSK) 129
+1 Theater of Horrors (RNA) 213
+1 Quakebringer (KHM) 145
+1 Honden of Infinite Rage (HA3) 17
+1 Virtue of Persistence // Locthwain Scorn (WOE) 115
+1 Dragonmaster Outcast (FDN) 622
+1 As Foretold (WOT) 14
+1 Bilbo, Thief in the Night (HOB) 33
+1 Search for Azcanta // Azcanta, the Sunken Ruin (XLN) 74
+1 Tamiyo's Journal (SIR) 260
+1 Uvilda, Dean of Perfection (STX) 160
+1 Kumena's Awakening (RIX) 42
+1 Extravagant Replication (FDN) 154
+1 The Temporal Anchor (BRO) 82
+1 Twilight Prophet (RIX) 88
+1 Seymour Flux (FIN) 558
+1 Xanathar, Guild Kingpin (AFR) 239
+1 Laughing Jasper Flint (OTJ) 215
+1 Grenzo, Crooked Jailer (YOTJ) 22
+1 Planetarium of Wan Shi Tong (TLA) 259
+1 Arms Scavenger (YMID) 35
+1 Kefka, Court Mage (FIN) 231
+1 Sphinx of Foresight (RNA) 55
+1 Marchesa, Dealer of Death (OTJ) 220
+1 Revel in Riches (XLN) 117
+1 Sheoldred, Whispering One (MUL) 16
+1 Triumphant Getaway (YOTJ) 27
+1 Nicol Bolas, God-Pharaoh (AKR) 247
+1 Chandra, Chill of Compliance (FRA) 212
+1 Tithing Blade // Consuming Sepulcher (LCI) 128
+1 Honden of Night's Reach (HA3) 12
+1 Torment of Scarabs (J25) 495
+1 Inevitable End (THB) 102
+1 Vengeful Strangler // Strangling Grasp (MID) 126
+1 Galvanic Blast (SOM) 91
+1 Spaceshift (MSC) 640
+1 Wan Shi Tong, All-Knowing (TLE) 98
+1 Invasion of Kamigawa // Rooftop Saboteurs (MOM) 62
+1 Midnight Clock (ELD) 54
+1 The Soul Stone (SPM) 66
+1 Arcane Signet (FRC) 20
+1 Talisman of Dominance (AA1) 20
+1 Talisman of Creativity (AA1) 18
+1 Talisman of Indulgence (AA1) 23
+1 Gwyndala, the Progeny (TRK) 61
+1 Ninja's Blades (FIN) 108
+1 Infernal Grasp (MID) 107
+1 Go for the Throat (J25) 447
+1 Terminate (MAR) 40
+1 Feed the Swarm (SOA) 29
+1 Lightning Bolt (MSC) 806
+1 Kolaghan's Command (HA5) 20
+1 Counterspell (MAR) 52
+1 Saw It Coming (KHM) 76
+
+# Lands
+1 Command Tower (FRC) 22
+1 Xander's Lounge (SNC) 260
+1 Oscorp Industries (SPM) 182
+1 Fabled Passage (BLB) 252
+1 Prismatic Vista (SPG) 38
+1 Steam Vents (ECL) 267
+1 Watery Grave (EOE) 261
+1 Blood Crypt (ECL) 262
+1 Sulfurous Springs (DMU) 256
+1 Shivan Reef (DMU) 255
+1 Underground River (BRO) 267
+1 Spirebluff Canal (OTJ) 270
+1 Darkslick Shores (ONE) 250
+1 Blackcleave Cliffs (ONE) 248
+1 Sulfur Falls (DOM) 247
+1 Drowned Catacomb (XLN) 253
+1 Dragonskull Summit (XLN) 252
+1 Riverglide Pathway // Lavaglide Pathway (ZNR) 264
+1 Clearwater Pathway // Murkwater Pathway (ZNR) 260
+1 Blightstep Pathway (KHM) 252
+1 Gloomlake Verge (DSK) 260
+1 Riverpyre Verge (DFT) 260
+1 Fiery Islet (HA7) 21
+1 Undercity Sewers (PZA) 0
+1 Thundering Falls (MKM) 269
+1 Raucous Theater (MKM) 266
+1 Seat of the Synod (J25) 773
+3 Island (TRK) 319
+3 Swamp (TRK) 321
+3 Mountain (TRK) 323

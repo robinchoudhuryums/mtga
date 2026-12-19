@@ -281,6 +281,7 @@ Hymn of the Faller
 Hyperion, Supreme Hero
 I Am Iron Man
 Identity Echo
+Inevitable End
 Ingenious Leonin
 Insatiable Skittermaw
 Insurrection
@@ -342,6 +343,7 @@ Mai, Jaded Edge
 Mai, Scornful Striker
 Malboro
 Manifold Key
+Marchesa, Dealer of Death
 Mardu Devotee
 Masked Meower
 Maskwood Nexus
@@ -388,6 +390,7 @@ Niko, Light of Hope
 Ninja of the Hand
 Nyxbloom Ancient
 Oath of Teferi
+Obeka, Splitter of Seconds
 Oglor, Devoted Assistant
 Okoye, Dora Milaje Leader
 Omnipresence
@@ -403,6 +406,7 @@ Outlaw Stitcher
 Outrageous Robbery
 Ozai's Cruelty
 Pain 101
+Paradox Haze
 Paradox Surveyor
 Paranormal Analyst
 Pathbreaker Ibex
@@ -428,6 +432,7 @@ Prosperous Thief
 Psychic Whorl
 Pym Particles
 Quaketusk Boar
+Quark, Humble Proprietor
 Questing Beast
 Quicksilver, Brash Blur
 Quina, Qu Gourmet
@@ -478,6 +483,7 @@ Seize the Day
 Sen Triplets
 Serpent of Yawning Depths
 Servant of the Stinger
+Seymour Flux
 Shark Shredder, Killer Clone
 She-Hulk, Attorney-at-Law
 Sheriff of Safe Passage
@@ -503,6 +509,7 @@ Sozin's Comet
 Spara's Bodyguard
 Spectral Adversary
 Spellchain Scatter
+Sphinx of Foresight
 Spider-Islanders
 Spider-Man, Web-Slinger
 Spider-Punk
@@ -555,6 +562,7 @@ The Mindskinner
 The Misty Mountains Cold
 The Queen of Dale
 The Regalia
+The Temporal Anchor
 The Thing
 Think Twice
 Thor Odinson

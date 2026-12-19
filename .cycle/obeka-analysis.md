@@ -1,7 +1,7 @@
-<!-- status: OPEN deck=new since=2026-12-19 -->
+<!-- status: DRAFTED deck=122 since=2026-12-19 -->
 # Obeka (Grixis Historic Brawl) pile — analysis (TEMPORARY working doc)
 
-**Status: ALL 170 GRADED — recommended 100 in §5, awaiting the owner's picks.** Delete once the deck is drafted and the findings are folded into its
+**Status: DRAFTED as deck 122 (the §5 list). Fold into its `#: notes:` and delete once the owner's picks land.** Delete once the deck is drafted and the findings are folded into its
 `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
 **Board:** https://claude.ai/artifact/25rc1jXrc6uZQutoBHTyeU (the recommended 63 spells are dashed add suggestions).
