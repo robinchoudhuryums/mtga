@@ -818,6 +818,11 @@
    "name": "Kefnet's Monument",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Ayara, First of Locthwain",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1930,6 +1935,13 @@
   "Kefnet's Monument": {
    "group": "Engines",
    "text": "Cut 2026-12-19 for Whip of Erebos, your call. Every creature spell you cast targeted an opposing creature — a kill per creature cast under Horobi.",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Ayara, First of Locthwain": {
+   "group": "Death payoffs",
+   "text": "Drains 1 whenever she or another BLACK creature enters — 29 of the deck's 31 creatures are black, and so are nearly all its tokens (Rats, Zombies, Faeries, Insects, Villains, Orc Armies, Westvale's Clerics). {T}, sacrifice another black creature: draw a card — a free sacrifice outlet that targets nothing, so it is safe under Horobi. {B}{B}{B} at three mana helps the curve. Feeds Lion Vulture's gate every turn.",
    "graded_at": {
     "121": "1242375df941"
    }
@@ -3351,6 +3363,12 @@
   "Kefnet's Monument": {
    "H": {
     "m": "★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Ayara, First of Locthwain": {
+   "H": {
+    "m": "★★★",
     "graded_at": "1242375df941"
    }
   }

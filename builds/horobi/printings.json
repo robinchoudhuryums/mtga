@@ -120,6 +120,32 @@
    "y": "2022"
   }
  ],
+ "Ayara, First of Locthwain": [
+  {
+   "a": "Ryan Pancoast",
+   "art": "https://cards.scryfall.io/art_crop/front/e/d/ed0ace28-9a33-4f0d-b8c8-f5517f20ccf1.jpg?1783932644",
+   "cn": "75",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/d/ed0ace28-9a33-4f0d-b8c8-f5517f20ccf1.jpg?1783932644",
+   "r": "R",
+   "set": "ELD",
+   "sn": "Throne of Eldraine",
+   "y": "2019"
+  },
+  {
+   "a": "Omar Rayyan",
+   "art": "https://cards.scryfall.io/art_crop/front/e/9/e915b51b-761c-432e-9565-f3aca2ca33f7.jpg?1783916875",
+   "cn": "13",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/9/e915b51b-761c-432e-9565-f3aca2ca33f7.jpg?1783916875",
+   "r": "R",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
  "Azula Always Lies": [],
  "Bail Out": [],
  "Barad-dûr": [],
