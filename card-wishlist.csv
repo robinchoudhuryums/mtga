@@ -101,6 +101,7 @@ Whenever you cast a creature spell, target creature you control gets +2/+2 and g
 Cartouche of Strength,Enchantment — Aura Cartouche,"Enchant creature you control
 When this Aura enters, you may have enchanted creature fight target creature an opponent controls. (Each deals damage equal to its power to the other.)
 Enchanted creature gets +1/+1 and has trample.",G,aura; Cartouche; etb; pump; fight; removal; combat; enchant,AKR,184,Common,117,,2.5,seed
+Malakir Cullblade,Creature — Vampire Warrior,"Whenever a creature an opponent controls dies, put a +1/+1 counter on this creature.",B,Vampire; Warrior; counters,ANB,51,Uncommon,121,,4.0,seed
 Essence Channeler,Creature — Bat Cleric,"As long as you've lost life this turn, this creature has flying and vigilance.
 Whenever you gain life, put a +1/+1 counter on this creature.
 When this creature dies, put its counters on target creature you control.",W,Bat; Cleric; counters,BLB,12,Rare,20,"W lifegain payoff: gain life -> counters, life-loss -> flying — fits Orzhov lifegain (20)",5.0,hand
@@ -282,6 +283,9 @@ Bonecrusher Giant // Stomp,Creature — Giant // Instant — Adventure,"Whenever
 Castle Ardenvale,Land,"This land enters tapped unless you control a Plains.
 {T}: Add {W}.
 {2}{W}{W}, {T}: Create a 1/1 white Human creature token.",W,tokens; mana,ELD,238,Rare,117,,4.0,seed
+Piper of the Swarm,Creature — Human Warlock,"Rats you control have menace.
+{1}{B}, {T}: Create a 1/1 black Rat creature token.
+{2}{B}{B}, {T}, Sacrifice three Rats: Gain control of target creature.",B,Human; Warlock; Rat; sacrifice; tokens; theft; menace; evasion,ELD,100,Rare,121,,5.0,seed
 Steelbane Hydra,Creature — Turtle Hydra,"This creature enters with X +1/+1 counters on it.
 {2}{G}, Remove a +1/+1 counter from this creature: Destroy target artifact or enchantment.",G,Turtle; Hydra; counters; removal,ELD,322,Rare,117,,5.5,seed
 All That Glitters,Enchantment — Aura,"Enchant creature
@@ -1326,6 +1330,9 @@ Waste Not,Enchantment,"Whenever an opponent discards a creature card, create a 2
 Whenever an opponent discards a land card, add {B}{B}.
 Whenever an opponent discards a noncreature, nonland card, draw a card.",B,card draw; tokens; discard,TMC,132,Mythic,91,,8.0,seed
 "Irma, Part-Time Mutant",Legendary Creature — Human Mutant Shapeshifter,"At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her.",U,Human; Mutant; Shapeshifter; counters,TMC,12,Rare,115,,5.5,seed
+"Rat King, Pale Piper",Legendary Creature — Rat Avatar,"Menace
+Whenever Rat King or another nontoken creature you control leaves the battlefield, create a 1/1 black Rat creature token.
+{2}, Sacrifice a token: Draw a card.",B,Rat; Avatar; card draw; sacrifice; tokens; menace; evasion,TMC,19,Rare,121,,7.0,seed
 Bebop & Rocksteady,Legendary Creature — Boar Rhino Mutant,"Whenever Bebop & Rocksteady attack or block, sacrifice a permanent unless you discard a card.",B/G,Boar; Rhino; Mutant; sacrifice,TMT,140,Rare,8,"best 8 (Sacrifices); also 21,21a,5",3.5,hand
 "Madame Null, Power Broker",Legendary Creature — Demon Advisor,"Deathtouch
 Whenever another creature you control enters, you may pay life equal to its power. If you do, put that many +1/+1 counters on it.",B,Demon; Advisor; counters; deathtouch; combat; removal,TMT,66,Rare,31,"retargeted 2026-09-11 (20b retired): best 31 Pox — `suggest-homes` rates it KEY at 57, a clear lead over 42 at 32; also 11,8,21",5.5,hand

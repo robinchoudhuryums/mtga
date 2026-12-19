@@ -3,8 +3,8 @@
 #: colors: B
 #: commander: Horobi, Death's Wail
 #: plan: midrange
-#: tier: A — PROVISIONAL, untested. Metrics floor A at 100 cards (interaction 21 and card advantage 11 against a scaled bar of 12 and a sum of 19), and that count is real removal, edicts and sweepers alone — it does not include the fourteen targeting engines, which are a kill each activation while Horobi is on the table. The one clear weakness is the commander dependence: Horobi is a 4-mana creature that dies to any targeted spell, and without it the engine slots are near-blank artifacts, so the letter rests on the 21 answers that do not need it. Interaction mix is creature-heavy: one enchantment answer and no artifact answer.
-#: archetype: Mono-black targeting-as-removal. Horobi destroys any creature that becomes the target of a spell or ability, and the destroy resolves BEFORE the targeting effect, so the effect itself never matters: a {0} tap, a colour change, "can't be blocked" or -1/-1 is a kill. The deck runs cheap REPEATABLE targeting (artifacts, utility lands, attack and cast triggers) so Horobi becomes a removal engine, plus sacrifice outlets that target (two deaths per use) and one-mana spells with two targets. Targeting your OWN creatures is a free instant-speed sacrifice, so tokens and recursive bodies feed death payoffs (Grave Pact / Dictate of Erebos turn each one into an edict, Revel in Riches / Grand Nagus Zek / Deadly Dispute turn deaths into mana, and Ogre Slumlord / Minotaur / Fumulus / Jadar turn them into more fodder). Real removal, edicts and sweepers carry the games Horobi is off the table, and answer hexproof creatures (Shadowspear strips hexproof so the engine can target them). Never equip, enchant or pump your own creatures: they die before the effect lands. Graveyard recursion is safe — a creature CARD is not a creature.
+#: tier: A — PROVISIONAL, untested. Metrics floor A at 100 cards (interaction 21 and card advantage 12 against a scaled bar of 12 and a sum of 19), and that count is real removal, edicts and sweepers alone — it does not include the fourteen targeting engines, which are a kill each activation while Horobi is on the table. The one clear weakness is the commander dependence: Horobi is a 4-mana creature that dies to any targeted spell, and without it the engine slots are near-blank artifacts, so the letter rests on the 21 answers that do not need it. Interaction mix is creature-heavy: one enchantment answer and no artifact answer.
+#: archetype: Mono-black targeting-as-removal. Horobi destroys any creature that becomes the target of a spell or ability, and the destroy resolves BEFORE the targeting effect, so the effect itself never matters: a {0} tap, a colour change, "can't be blocked" or -1/-1 is a kill. The deck runs cheap REPEATABLE targeting (artifacts, utility lands, attack and cast triggers) so Horobi becomes a removal engine, plus sacrifice outlets that target (two deaths per use) and one-mana spells with two targets. Targeting your OWN creatures is a free instant-speed sacrifice, so tokens and recursive bodies feed death payoffs (Grave Pact / Dictate of Erebos turn each one into an edict, Revel in Riches / Grand Nagus Zek / Deadly Dispute turn deaths into mana, and Ogre Slumlord / Minotaur / Fumulus / Rat King turn them into more fodder, and Piper of the Swarm and Fountainport make a token every turn). Real removal, edicts and sweepers carry the games Horobi is off the table, and answer hexproof creatures (Shadowspear strips hexproof so the engine can target them). Never equip, enchant or pump your own creatures: they die before the effect lands. Graveyard recursion is safe — a creature CARD is not a creature.
 #: protect: Hylda's Crown of Winter; Scuttlemutt; Requiem Monolith; Manifold Key; Kefnet's Monument; Shadowspear; Dissection Practice; Azula Always Lies; Dictate of Erebos; Grave Pact
 #: notes: Drafted 2026-12-18 from a pool survey (Builder project `horobi`). Protect-list reasons: the targeting artifacts and the two-target one-mana spells are near-blank WITHOUT Horobi, so every cut ranking will read them as filler — their value is the commander's text, which no model here scores. Grave Pact and Dictate of Erebos turn each own-creature targeting into an edict. Manifold Key untaps Hylda's Crown / Scuttlemutt / Requiem Monolith for a second kill in a turn. 2026-12-19: 20 swaps from the board's first round (Builder `horobi`) — more planeswalker and death-trigger engines, token-on-death fodder, Grave Titan and Zodiark; eight further marked adds (Archpriest, Barbed Servitor, Forum Necroscribe, Sangromancer, Sorin, The Walls of Ba Sing Se, Torment of Hailfire, Piper of the Swarm) are parked on the board pending cuts.
 
@@ -23,7 +23,7 @@
 1 Rev, Tithe Extractor (J25) 45
 1 Nightmare Sower (ECL) 114
 1 Liliana, the Last Hope (SIR) 119
-1 Orcish Bowmasters (LTR) 103
+1 Piper of the Swarm (ELD) 100
 
 # Sacrifice outlets that target — each use kills two
 1 Yawgmoth, Thran Physician (FCA) 11
@@ -61,6 +61,7 @@
 1 Grave Pact (WOT) 29
 1 Pitiless Plunderer (J25) 476
 1 Yahenni, Undying Partisan (KLR) 111
+1 Malakir Cullblade (ANB) 51
 
 # Card advantage
 1 Phyrexian Arena (FDN) 180
@@ -74,8 +75,7 @@
 
 # Fodder and finishers
 1 Bitterblossom (MOR) 58
-1 Jadar, Ghoulcaller of Nephalia (MID) 108
-1 Reassembling Skeleton (FDN) 182
+1 Rat King, Pale Piper (TMC) 19
 1 Myriad Construct (ZNR) 246
 1 Grave Titan (HA7) 6
 1 Ogre Slumlord (JMP) 260
@@ -98,5 +98,6 @@
 1 Takenuma, Abandoned Mire (NEO) 278
 1 Hive of the Eye Tyrant (AFR) 258
 1 Phyrexian Tower (MH3) 303
-28 Swamp (TRK) 321
+27 Swamp (TRK) 321
+1 Fountainport (BLB) 253
 1 Realm of Koh (TLA) 276

@@ -563,6 +563,11 @@
    "name": "Key to the Side-Door",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Reassembling Skeleton",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -652,9 +657,9 @@
   },
   "Malakir Cullblade": {
    "group": "Death payoffs",
-   "text": "Two-drop that grows on opposing deaths. Was in the first draft; cut for room. A good early body if the curve needs one.",
+   "text": "In deck since 2026-12-19 (for Reassembling Skeleton). Two-drop that grows on opposing deaths. Was in the first draft; cut for room. A good early body if the curve needs one.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "443586461c70"
    }
   },
   "Zulaport Cutthroat": {
@@ -953,9 +958,9 @@
   },
   "Orcish Bowmasters": {
    "group": "Engines",
-   "text": "In deck since 2026-12-19 (for Rat Out). Flash; on entering, and on each opponent's extra draw, 1 damage to ANY target — so a kill on any creature while Horobi is out, an X/1 without it. Leaves an Orc Army body that is fodder.",
+   "text": "Cut from deck 121 on 2026-12-19 for Piper of the Swarm, your call: Piper makes a Rat every turn where Bowmasters made one body. Flash, 1 damage to any target — a kill with Horobi, an X/1 without — plus an Orc Army body.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "443586461c70"
    }
   },
   "Warren Soultrader": {
@@ -1093,9 +1098,9 @@
   },
   "Jadar, Ghoulcaller of Nephalia": {
    "group": "Fodder",
-   "text": "In deck since 2026-12-19 (for Ophiomancer). {1}{B}: a fresh 2/2 decayed Zombie every end step you have none — guaranteed fodder every turn for Grave Pact, Priest, Yahenni and Horobi targeting, from a two-drop.",
+   "text": "Cut from deck 121 on 2026-12-19 for Rat King, Pale Piper, your call. {1}{B}: a 2/2 decayed Zombie every end step you have none — fodder every turn from a two-drop.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "443586461c70"
    }
   },
   "Bitterbloom Bearer": {
@@ -1128,9 +1133,9 @@
   },
   "Piper of the Swarm": {
    "group": "Fodder",
-   "text": "{1}{B},{T}: a Rat every turn. Its steal ability (sacrifice three Rats: gain control of target creature) targets — with Horobi out it is a kill instead.",
+   "text": "In deck since 2026-12-19 (for Orcish Bowmasters). {1}{B},{T}: a Rat every turn. Its steal ability (sacrifice three Rats: gain control of target creature) targets — with Horobi out it is a kill instead.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "443586461c70"
    }
   },
   "Bloodline Keeper // Lord of Lineage": {
@@ -1142,9 +1147,9 @@
   },
   "Fountainport": {
    "group": "Lands",
-   "text": "Owned land. {3},{T}, pay 1: a 1/1 Fish; {2},{T}, sacrifice a token: draw; {4},{T}: a Treasure. A token maker and a token outlet that costs no spell slot.",
+   "text": "In deck since 2026-12-19 (for a Swamp). Owned land. {3},{T}, pay 1: a 1/1 Fish; {2},{T}, sacrifice a token: draw; {4},{T}: a Treasure. A token maker and a token outlet that costs no spell slot.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "443586461c70"
    }
   },
   "Retrofitter Foundry": {
@@ -1163,9 +1168,9 @@
   },
   "Rat King, Pale Piper": {
    "group": "Fodder",
-   "text": "Your nontoken creatures leaving make a Rat; {2}, sacrifice a token: draw a card. Own side only.",
+   "text": "In deck since 2026-12-19 (for Jadar, Ghoulcaller of Nephalia). Your nontoken creatures leaving make a Rat; {2}, sacrifice a token: draw a card. Own side only.",
    "graded_at": {
-    "121": "467636750b7a"
+    "121": "443586461c70"
    }
   },
   "Westvale Abbey // Ormendahl, Profane Prince": {
@@ -1198,16 +1203,16 @@
   },
   "Rat Out": {
    "group": "Horobi spells",
-   "text": "Cut from deck 121 on 2026-12-19: Orcish Bowmasters keeps the body-plus-kill shape and also kills without Horobi.",
+   "text": "Cut from deck 121 on 2026-12-19: Orcish Bowmasters took its slot first, and Piper of the Swarm then replaced Bowmasters. {B}: a kill with Horobi plus a 1/1 Rat that can't block.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "443586461c70"
    }
   },
   "Ophiomancer": {
    "group": "Fodder",
-   "text": "Cut from deck 121 on 2026-12-19: Jadar makes a bigger token every end step for the same two mana.",
+   "text": "Cut from deck 121 on 2026-12-19: Jadar took its slot first, and Rat King, Pale Piper then replaced Jadar. A deathtouch Snake each upkeep while you have none.",
    "graded_at": {
-    "121": "bf5bf9e2d4ba"
+    "121": "443586461c70"
    }
   },
   "Chittering Witch": {
@@ -1320,6 +1325,13 @@
    "text": "Cut from deck 121 on 2026-12-19: the weakest targeting artifact at {2} per kill; Ogre Slumlord took the slot.",
    "graded_at": {
     "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Reassembling Skeleton": {
+   "group": "Fodder",
+   "text": "Cut from deck 121 on 2026-12-19 for Malakir Cullblade, your call. {1}{B}: returns from the graveyard — recursive fodder; Bloodghast and the Rat makers now cover the role.",
+   "graded_at": {
+    "121": "443586461c70"
    }
   }
  },
@@ -1474,6 +1486,82 @@
     "Yahenni, Undying Partisan",
     "Yawgmoth, Thran Physician",
     "Zodiark, Umbral God"
+   ],
+   "443586461c70": [
+    "Azula Always Lies",
+    "Bitter Triumph",
+    "Bitterblossom",
+    "Black Market Connections",
+    "Bladebrand",
+    "Blood Artist",
+    "Bloodghast",
+    "Bolas's Citadel",
+    "Castle Locthwain",
+    "Cut Down",
+    "Deadly Dispute",
+    "Diabolic Intent",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dragon-Cursed Halls",
+    "Edifice of Authority",
+    "Eradicator Valkyrie",
+    "Erebos, Bleak-Hearted",
+    "Fatal Push",
+    "Feed the Swarm",
+    "Fountainport",
+    "Fumulus, the Infestation",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Grave Titan",
+    "Harvester of Souls",
+    "Hero's Downfall",
+    "Hive of the Eye Tyrant",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Jet Medallion",
+    "Kefnet's Monument",
+    "Liliana, Dreadhorde General",
+    "Liliana, the Last Hope",
+    "Malakir Cullblade",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midnight Reaper",
+    "Minotaur, Roxxon CEO",
+    "Morbid Opportunist",
+    "Myriad Construct",
+    "Nightmare Sower",
+    "Ogre Slumlord",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Piper of the Swarm",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Priest of Forgotten Gods",
+    "Rat King, Pale Piper",
+    "Realm of Koh",
+    "Requiem Monolith",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Rogue's Passage",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Skycoach Waypoint",
+    "Skysovereign, Consul Flagship",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Vengeance Mission",
+    "Wayfarer's Bauble",
+    "Withering Torment",
+    "Yahenni, Undying Partisan",
+    "Yawgmoth, Thran Physician",
+    "Zodiark, Umbral God"
    ]
   }
  },
@@ -1553,7 +1641,7 @@
   "Malakir Cullblade": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "443586461c70"
    }
   },
   "Zulaport Cutthroat": {
@@ -1810,8 +1898,8 @@
   },
   "Orcish Bowmasters": {
    "H": {
-    "m": "★★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "m": "★",
+    "graded_at": "443586461c70"
    }
   },
   "Warren Soultrader": {
@@ -1930,8 +2018,8 @@
   },
   "Jadar, Ghoulcaller of Nephalia": {
    "H": {
-    "m": "★★★",
-    "graded_at": "bf5bf9e2d4ba"
+    "m": "★",
+    "graded_at": "443586461c70"
    }
   },
   "Bitterbloom Bearer": {
@@ -1961,7 +2049,7 @@
   "Piper of the Swarm": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "443586461c70"
    }
   },
   "Bloodline Keeper // Lord of Lineage": {
@@ -1973,7 +2061,7 @@
   "Fountainport": {
    "H": {
     "m": "★★",
-    "graded_at": "467636750b7a"
+    "graded_at": "443586461c70"
    }
   },
   "Retrofitter Foundry": {
@@ -1991,7 +2079,7 @@
   "Rat King, Pale Piper": {
    "H": {
     "m": "★",
-    "graded_at": "467636750b7a"
+    "graded_at": "443586461c70"
    }
   },
   "Westvale Abbey // Ormendahl, Profane Prince": {
@@ -2021,13 +2109,13 @@
   "Rat Out": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "443586461c70"
    }
   },
   "Ophiomancer": {
    "H": {
     "m": "△",
-    "graded_at": "bf5bf9e2d4ba"
+    "graded_at": "443586461c70"
    }
   },
   "Chittering Witch": {
@@ -2124,6 +2212,12 @@
    "H": {
     "m": "△",
     "graded_at": "bf5bf9e2d4ba"
+   }
+  },
+  "Reassembling Skeleton": {
+   "H": {
+    "m": "★",
+    "graded_at": "443586461c70"
    }
   }
  }
