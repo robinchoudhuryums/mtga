@@ -1,0 +1,880 @@
+{
+ "schema": 1,
+ "title": "Obeka pile",
+ "decks": [
+  {
+   "key": "O",
+   "id": "builds/obeka/seed.txt",
+   "label": "Obeka",
+   "seed": true
+  }
+ ],
+ "piles": [
+  {
+   "key": "O",
+   "label": "Obeka's pile",
+   "deck": "O",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Search for Azcanta // Azcanta, the Sunken Ruin",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tamiyo's Journal",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ivory Tower",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Eye of Jace",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "As Foretold",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cosima, God of the Voyage // The Omenkeel",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Estrid's Invocation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Midnight Clock",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Paradox Haze",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thassa, God of the Sea",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Everflowing Well",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Uvilda, Dean of Perfection",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Forgotten Creation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kumena's Awakening",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mechanized Production",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mindsplice Apparatus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Padeem, Consul of Innovation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sphinx of Foresight",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Extravagant Replication",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Temporal Anchor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Magic Mirror",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ingenious Prodigy",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Soul Stone",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Spectacle of Destruction",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tithing Blade // Consuming Sepulcher",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Withercrown",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Morgul-Knife Wound",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vengeful Strangler // Strangling Grasp",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cemetery Tampering",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Inevitable End",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Grave Researcher",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Stab Wound",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Accursed Witch // Infectious Curse",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Honden of Night's Reach",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Eldraine // Prickle Faeries",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Torment of Scarabs",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Twilight Prophet",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Revel in Riches",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Seymour Flux",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cruel Reality",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sheoldred, Whispering One",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Forgefire Automaton",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Virtue of Persistence // Locthwain Scorn",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sphere of Annihilation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dragonmaster Outcast",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Arms Scavenger",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Generous Plunderer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Charged Conjuration",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Honden of Infinite Rage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Quark, Humble Proprietor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Smaug the Magnificent",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Visions of Phyrexia",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Quakebringer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Charred Foyer // Warped Space",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Runo Stromkirk // Krothuss, Lord of the Deep",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Scarab God",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Xanathar, Guild Kingpin",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Laughing Jasper Flint",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Theater of Horrors",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Grenzo, Crooked Jailer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Emry, Lurker of the Loch",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Valkyrie Aerial Unit",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tezzeret, Master of the Bridge",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Don & Raph, Hard Science",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Imskir Iron-Eater",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Planetarium of Wan Shi Tong",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wan Shi Tong, Librarian",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wan Shi Tong, All-Knowing",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Legend of Kuruk",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Deep Space 9",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Portal to Phyrexia",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Inventors' Fair",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lady Octopus, Inspired Inventor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Blackstaff of Waterdeep",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bilbo, Thief in the Night",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Does Machines",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Glamdring, Foe-hammer // Gleam of Death",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gwyndala, the Progeny",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Romulan Bird-of-Prey",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Shuri, Wakandan Inventor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Spaceshift",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Key to the Vault",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Surge Engine",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thieving Skydiver",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tony Stark",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wizard's Staff",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Chandra, Chill of Compliance",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Donatello, Gadget Master",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Donatello, Way with Machines",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fabricate",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Forensic Gadgeteer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ichormoon Gauntlet",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lieutenant Commander Data",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Moonlit Meditation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mysterious Tome // Chilling Chronicle",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Network Marauder",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Robe of the Archmagi",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Skystrike Officer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tamiyo's Logbook",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thief's Knife",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Trove Mage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Unctus, Grand Metatect",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Zefram Cochrane, Warp Pioneer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Arcum Dagsson",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cloudsculpt Armorer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Kamigawa // Rooftop Saboteurs",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Iron Man, Modern Marvel",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Inventive Iteration",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mu Yanling, Wind Rider",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tezzeret, Betrayer of Flesh",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Urza, Lord High Artificer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vedalken Archmage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Data, Exploring Humanity",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fateful Discovery",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ironheart, Clever Champion",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mechan Assembler",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Origin of Iron Man",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Replication Specialist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Seat of the Synod",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Uthros, Titanic Godcore",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ashnod, Flesh Mechanist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mukotai Soulripper",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Reezug, the Bonecobbler",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Sackville-Bagginses",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thran Vigil",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Al Bhed Salvagers",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Grim Reaper's Scythe",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ninja's Blades",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Overflow Submatrix",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cryptcaller Chariot",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Landlore Navigator",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Encroaching Mycosynth",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Shimmer Dragon",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Krang, Master Mind",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Seer of Stolen Sight",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ruthless Technomancer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Monoist Circuit-Feeder",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Big Spender",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Galvanic Blast",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Yotia Declares War",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pia, Determined Rebuilder",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Daretti, Rocketeer Engineer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Indomitable Creativity",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Golbez, Crystal Collector",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Kaladesh",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Armor Wars",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dalakos, Crafter of Wonders",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Storm the Vault",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Smaug, Wicked Worm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Galazeth Prismari",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Iron Spider, Stark Upgrade",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Karn, the Great Creator",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Radiant Lotus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Metalwork Colossus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Norman Osborn",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Maestros Ascendancy",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Maestros Diabolist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Marchesa, Dealer of Death",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Spelldrain Assassin",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fire Lord Azula",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Doctor Doom, King of Latveria",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cormela, Glamour Thief",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mai and Zuko",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Saruman, the White Hand",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Triumphant Getaway",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kefka, Court Mage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Glamorous Outlaw",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nicol Bolas, God-Pharaoh",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sauron, Lord of the Rings",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sauron, the Dark Lord",
+   "pile": null,
+   "src": "added"
+  }
+ ],
+ "reasons": {}
+}
