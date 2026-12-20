@@ -87,6 +87,27 @@ Stated because a roadmap that never records its own outcomes is a wishlist.
    the dashboard's deck-tab colour bars and the gallery palette (which no person has ever
    rendered), and Scenario 7's keyboard walk across all three card-preview surfaces. Both
    guard fixes that shipped un-eyeballed. — **S, ~30m, operator-only**
+6. **Role-classifier holes surfaced by deck 122 (Obeka, 2026-12-19/20).** `make postedit`
+   acknowledged ten zero-role cards into `scripts/role_baseline.txt`, and at least five read
+   like floor roles: **Seymour Flux** ("pay 1 life. If you do, draw a card" each upkeep —
+   repeatable card advantage), **The Temporal Anchor** (cards exiled by its scry are playable
+   — card advantage), **Marchesa, Dealer of Death** (pay {1}: keep one of the top two per
+   crime), **Inevitable End** (a granted "sacrifice a creature" each upkeep on an opponent's
+   creature — repeating edict) and **Whirler Rogue** (an unblockable grant; evasion is not a
+   counted role, so this one may be taxonomy, not pattern). Sphinx of Foresight, Paradox
+   Haze, Quark, Obeka and Shadow of the Second Sun are correctly roleless. Fix as one batch
+   with the K-12 roster before/after diff; deck 122's card-advantage figure under-reads
+   until then. — **S/M, 2–3h**
+7. **Builder board pair handling (found applying deck 122's picks).** Three gaps, one shape:
+   (a) a suggestion ACCEPTED on the page leaves the add's `pair` empty, so `builder.py apply`
+   reads an accepted swap as an unpaired add plus an unpaired cut (the count still balances,
+   but the ledger loses the pairing); (b) the page wrote a STALE `pair` back over a
+   Claude-side `update` that had cleared it (four records, Does Machines / Fateful Discovery /
+   Krang / Metalwork Colossus), so a later apply would have cut cards the owner had kept —
+   the page should send `pair` only when the owner changed it, as it already does for
+   `reply`; (c) `apply` has no way to hold back named picks, so a partial apply meant
+   editing the local dump by hand. Dismissing a suggestion also deletes the card's whole
+   record, which drops its `done` history. — **M, ~half a day**
 
 ## Tier 2 — Medium-term (weeks–months)
 
