@@ -1043,9 +1043,9 @@
  "reasons": {
   "Search for Azcanta // Azcanta, the Sunken Ruin": {
    "group": "Card flow",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Surveil each upkeep feeds Planetarium; the flipped land digs for an artifact or enchantment as well as spells.",
+   "text": "CUT 2026-12-20 for Forensic Gadgeteer (owner's call). Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Surveil each upkeep feeds Planetarium; the flipped land digs for an artifact or enchantment as well as spells.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Tamiyo's Journal": {
@@ -1176,9 +1176,9 @@
   },
   "The Temporal Anchor": {
    "group": "Card flow",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Scry 2 each upkeep and play the bottomed cards, but {3}{U}{U}{U} is the deck's hardest cast (about half the time on turn six). Suggested cut for Fateful Discovery, which draws more with no colour strain.",
+   "text": "CUT 2026-12-20 for Fateful Discovery (owner's call). Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Scry 2 each upkeep and play the bottomed cards, but {3}{U}{U}{U} is the deck's hardest cast (about half the time on turn six). Suggested cut for Fateful Discovery, which draws more with no colour strain.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "The Magic Mirror": {
@@ -1311,7 +1311,7 @@
    "group": "Card flow",
    "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck (the owner kept it). Pay 1 life to draw and grow each upkeep. Fine, but each extra upkeep costs life; Fateful Discovery draws without the life cost.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Cruel Reality": {
@@ -1358,9 +1358,9 @@
   },
   "Arms Scavenger": {
    "group": "Card flow",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Equip costs {1} less with seven equipment in the list (Wizard's Staff, Robe, Jitte, Genji Glove, My Precious, Swiftfoot Boots, Ninja's Blades), plus a drafted card every upkeep.",
+   "text": "In the deck. Equip costs {1} less with six equipment in the list (Wizard's Staff, Robe of the Archmagi, Hard-Won Jitte, Genji Glove, My Precious, Swiftfoot Boots) — stacking with Forensic Gadgeteer — plus a drafted card every upkeep.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Generous Plunderer": {
@@ -1547,30 +1547,30 @@
   },
   "Lady Octopus, Inspired Inventor": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade (owner marked to add, 2026-12-20): one mana; gets an ingenuity counter on your first and second draw each turn (Honden of Seeing Winds and the upkeep draws get there fast), then {T} casts an artifact of that mana value or less free. A cheap early drop the deck lacks.",
+   "text": "In the deck since 2026-12-20 (replaced Arcane Signet). One mana; an ingenuity counter on your first and second draw each turn, then {T} casts an artifact from hand with mana value up to her counters free — Genji Glove, Darksteel Reactor or Tamiyo's Journal within a few turns. She replaced the deck's last two-mana rock, so ramp is now The Soul Stone, Urza, Dalakos and her.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "The Blackstaff of Waterdeep": {
    "group": "Artifact build",
    "text": "Hybrid re-grade: animates an artifact into a 4/4 while tapped. Iron Spider and Does Machines do the Obeka version.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "de7410030560"
    }
   },
   "Bilbo, Thief in the Night": {
    "group": "Engine",
-   "text": "Spells cast from anywhere but your hand cost {1} less — and this deck casts from EXILE constantly (Visions, Charred Foyer, Theater, Bonehoard Dracosaur, Nassari, Xanathar, Laughing Jasper Flint). His attack also recasts an artifact, instant or sorcery from the yard — now including the equipment and artifact engines. A two-drop that pays for the impulse engine.",
+   "text": "CUT 2026-12-20 for Replicator (owner's call). Spells cast from anywhere but your hand cost {1} less — and this deck casts from EXILE constantly (Visions, Charred Foyer, Theater, Bonehoard Dracosaur, Nassari, Xanathar, Laughing Jasper Flint). His attack also recasts an artifact, instant or sorcery from the yard — now including the equipment and artifact engines. A two-drop that pays for the impulse engine.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Does Machines": {
    "group": "Engine",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): marked to add; its first cut (Laughing Jasper) was kept. Level 3 puts three +1/+1 counters on an artifact Obeka every combat (Mycosynth and Unctus are in the deck), so +3 upkeeps a turn, cumulative. Suggested cut: Ninja's Blades.",
+   "text": "In the deck since 2026-12-20 (replaced Ninja's Blades). Level 1 loots two; level 2 returns two artifact cards from the yard; level 3 puts three +1/+1 counters on an artifact you control every combat. With Obeka an artifact (Encroaching Mycosynth, or Unctus's {U/P}) that is +3 power — three more upkeeps per hit — every turn, cumulative.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
@@ -1673,9 +1673,9 @@
   },
   "Forensic Gadgeteer": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade (owner marked to add, 2026-12-20): activated abilities of your artifacts cost {1} less (never below one) — every EQUIP cost here drops (Wizard's Staff and Genji Glove 3→2, Hard-Won Jitte and My Precious 2→1), and Clues crack for {1}. A Clue per artifact spell cast feeds Golbez, Fateful Discovery and Mechanized Production.",
+   "text": "In the deck since 2026-12-20 (replaced Search for Azcanta). Activated abilities of your artifacts cost {1} less (never below one): Wizard's Staff and Genji Glove equip for 2, Hard-Won Jitte and My Precious for 1, Clues crack for 1, Replicator copies for 1. A Clue per artifact spell feeds Golbez, Fateful Discovery and Mechanized Production.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Ichormoon Gauntlet": {
@@ -1834,9 +1834,9 @@
   },
   "Fateful Discovery": {
    "group": "Card flow",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): marked to add; its first cut (Seymour Flux) was kept. A card per artifact entering: each upkeep's Treasure and Clue, every Mechanized Production copy. Suggested cut: The Temporal Anchor.",
+   "text": "In the deck since 2026-12-20 (replaced The Temporal Anchor). A card whenever an artifact you control enters: each upkeep's Treasure (Quark, Smaug, Bonehoard, Generous Plunderer if added) and Clue (Tamiyo's Journal), every Mechanized Production copy, every Replicator copy. On an Obeka turn that is several cards on top of the upkeep triggers themselves.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Ironheart, Clever Champion": {
@@ -1932,9 +1932,9 @@
   },
   "Ninja's Blades": {
    "group": "Engine",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck, but the weakest power boost now that Hard-Won Jitte, Genji Glove and Roaming Throne are in. Suggested cut for Does Machines.",
+   "text": "CUT 2026-12-20 for Does Machines (owner's call). Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck, but the weakest power boost now that Hard-Won Jitte, Genji Glove and Roaming Throne are in. Suggested cut for Does Machines.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Overflow Submatrix": {
@@ -1962,7 +1962,7 @@
    "group": "Engine",
    "text": "Hybrid re-grade: makes Obeka (and everything else) an artifact, which switches on Unctus and Iron Man's +1/+1 (more upkeeps per hit) and Padeem's hexproof for her. Fateful Discovery and Mechanized Production gain targets. Four mana that does nothing alone. In the deck since 2026-12-20 (replaced Triumphant Getaway).",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Shimmer Dragon": {
@@ -2233,30 +2233,30 @@
   },
   "Arcane Signet": {
    "group": "Ramp",
-   "text": "Added from outside the pile. A two-mana rock for all three colours: Obeka comes down on turn three, and the six- and seven-drop engines (Sheoldred, Virtue, Xanathar, Shadow of the Second Sun) arrive a turn early. Quark stops Treasures being spent, so the deck's ramp is this, The Soul Stone, Urza (which taps the Treasures) and Dalakos — keep it.",
+   "text": "CUT 2026-12-20 for Lady Octopus (owner's call). Added from outside the pile. A two-mana rock for all three colours: Obeka comes down on turn three, and the six- and seven-drop engines (Sheoldred, Virtue, Xanathar, Shadow of the Second Sun) arrive a turn early. Quark stops Treasures being spent, so the deck's ramp is this, The Soul Stone, Urza (which taps the Treasures) and Dalakos — keep it.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Talisman of Dominance": {
    "group": "Ramp",
    "text": "CUT 2026-12-20 in the hybrid pass. Added from outside the pile. A two-mana U/B rock; see Arcane Signet. One damage per coloured tap is negligible here.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Talisman of Creativity": {
    "group": "Ramp",
    "text": "CUT 2026-12-20 in the hybrid pass. Added from outside the pile. A two-mana U/R rock; see Arcane Signet.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Talisman of Indulgence": {
    "group": "Ramp",
    "text": "CUT 2026-12-20 in the hybrid pass. Added from outside the pile. A two-mana B/R rock; see Arcane Signet.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   },
   "Infernal Grasp": {
@@ -2457,9 +2457,9 @@
   },
   "Replicator": {
    "group": "Engine",
-   "text": "Added from outside the pile (owner's question, 2026-12-20). {2},{T}: a tapped copy of a token you control. The best targets here: Urza's Construct (+1/+1 per artifact, so a second huge body), Dragonmaster Outcast's 5/5 flying Dragon, a Bonehoard Dinosaur, or a Treasure/Clue (another artifact entering for Golbez and Fateful Discovery, another name for Mechanized Production). Shadow of the Second Sun untaps it for a second use each turn. Two mana, and owned.",
+   "text": "In the deck since 2026-12-20 (replaced Bilbo). Added from outside the pile (owner's question, 2026-12-20). {2},{T}: a tapped copy of a token you control. The best targets here: Urza's Construct (+1/+1 per artifact, so a second huge body), Dragonmaster Outcast's 5/5 flying Dragon, a Bonehoard Dinosaur, or a Treasure/Clue (another artifact entering for Golbez and Fateful Discovery, another name for Mechanized Production). Shadow of the Second Sun untaps it for a second use each turn. Two mana, and owned.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "de7410030560"
    }
   }
  },
@@ -2658,6 +2658,103 @@
     "Wizard's Staff",
     "Xanathar, Guild Kingpin",
     "Xander's Lounge"
+   ],
+   "de7410030560": [
+    "Armor Wars",
+    "Arms Scavenger",
+    "As Foretold",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bonehoard Dracosaur",
+    "Chandra, Chill of Compliance",
+    "Charred Foyer // Warped Space",
+    "Clearwater Pathway // Murkwater Pathway",
+    "Command Tower",
+    "Dalakos, Crafter of Wonders",
+    "Darkslick Shores",
+    "Darksteel Reactor",
+    "Does Machines",
+    "Dragonmaster Outcast",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Encroaching Mycosynth",
+    "Extravagant Replication",
+    "Fabled Passage",
+    "Fateful Discovery",
+    "Feed the Swarm",
+    "Fiery Islet",
+    "Forensic Gadgeteer",
+    "Galvanic Blast",
+    "Genji Glove",
+    "Gloomlake Verge",
+    "Go for the Throat",
+    "Golbez, Crystal Collector",
+    "Hard-Won Jitte",
+    "Honden of Infinite Rage",
+    "Honden of Night's Reach",
+    "Honden of Seeing Winds",
+    "Infernal Grasp",
+    "Inventors' Fair",
+    "Iron Man, Modern Marvel",
+    "Island",
+    "Kolaghan's Command",
+    "Lady Octopus, Inspired Inventor",
+    "Laughing Jasper Flint",
+    "Lightning Bolt",
+    "Mechanized Production",
+    "Mountain",
+    "My Precious",
+    "Nicol Bolas, God-Pharaoh",
+    "Obeka, Splitter of Seconds",
+    "Oscorp Industries",
+    "Padeem, Consul of Innovation",
+    "Paradox Haze",
+    "Planetarium of Wan Shi Tong",
+    "Prismatic Vista",
+    "Quakebringer",
+    "Quark, Humble Proprietor",
+    "Raucous Theater",
+    "Replicator",
+    "Revel in Riches",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Robe of the Archmagi",
+    "Saw It Coming",
+    "Seat of the Synod",
+    "Seymour Flux",
+    "Shadow of the Second Sun",
+    "Sheoldred, Whispering One",
+    "Shimmer Dragon",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Swiftfoot Boots",
+    "Tamiyo's Journal",
+    "Terminate",
+    "Tezzeret, Betrayer of Flesh",
+    "Tezzeret, Master of the Bridge",
+    "Thassa, God of the Sea",
+    "The Soul Stone",
+    "Theater of Horrors",
+    "Thundering Falls",
+    "Unctus, Grand Metatect",
+    "Undercity Sewers",
+    "Underground River",
+    "Urza, Lord High Artificer",
+    "Uvilda, Dean of Perfection",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Visions of Phyrexia",
+    "Wan Shi Tong, All-Knowing",
+    "Watery Grave",
+    "Wizard's Staff",
+    "Xanathar, Guild Kingpin",
+    "Xander's Lounge"
    ]
   }
  },
@@ -2665,1219 +2762,1219 @@
   "Search for Azcanta // Azcanta, the Sunken Ruin": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Tamiyo's Journal": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Ivory Tower": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Eye of Jace": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "As Foretold": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Cosima, God of the Voyage // The Omenkeel": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Estrid's Invocation": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Midnight Clock": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Paradox Haze": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Thassa, God of the Sea": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "The Everflowing Well": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Uvilda, Dean of Perfection": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Forgotten Creation": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Kumena's Awakening": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Mechanized Production": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Mindsplice Apparatus": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Padeem, Consul of Innovation": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Sphinx of Foresight": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Extravagant Replication": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "The Temporal Anchor": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "The Magic Mirror": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Ingenious Prodigy": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "The Soul Stone": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Spectacle of Destruction": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Tithing Blade // Consuming Sepulcher": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Withercrown": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Morgul-Knife Wound": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Vengeful Strangler // Strangling Grasp": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Cemetery Tampering": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Inevitable End": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Grave Researcher": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Stab Wound": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Accursed Witch // Infectious Curse": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Honden of Night's Reach": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Invasion of Eldraine // Prickle Faeries": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Torment of Scarabs": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Twilight Prophet": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Revel in Riches": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Seymour Flux": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Cruel Reality": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Sheoldred, Whispering One": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Forgefire Automaton": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Virtue of Persistence // Locthwain Scorn": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Sphere of Annihilation": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Dragonmaster Outcast": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Arms Scavenger": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Generous Plunderer": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Charged Conjuration": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Honden of Infinite Rage": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Quark, Humble Proprietor": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Smaug the Magnificent": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Visions of Phyrexia": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Quakebringer": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Charred Foyer // Warped Space": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Runo Stromkirk // Krothuss, Lord of the Deep": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "The Scarab God": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Xanathar, Guild Kingpin": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Laughing Jasper Flint": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Theater of Horrors": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Grenzo, Crooked Jailer": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Emry, Lurker of the Loch": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Valkyrie Aerial Unit": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Tezzeret, Master of the Bridge": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Don & Raph, Hard Science": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Imskir Iron-Eater": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Planetarium of Wan Shi Tong": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Wan Shi Tong, Librarian": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Wan Shi Tong, All-Knowing": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "The Legend of Kuruk": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Deep Space 9": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Portal to Phyrexia": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Inventors' Fair": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Lady Octopus, Inspired Inventor": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "The Blackstaff of Waterdeep": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Bilbo, Thief in the Night": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Does Machines": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Gwyndala, the Progeny": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Romulan Bird-of-Prey": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Shuri, Wakandan Inventor": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Spaceshift": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "The Key to the Vault": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Surge Engine": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Thieving Skydiver": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Tony Stark": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Wizard's Staff": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Chandra, Chill of Compliance": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Donatello, Gadget Master": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Donatello, Way with Machines": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Fabricate": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Forensic Gadgeteer": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Ichormoon Gauntlet": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Lieutenant Commander Data": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Moonlit Meditation": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Mysterious Tome // Chilling Chronicle": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Network Marauder": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Robe of the Archmagi": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Skystrike Officer": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Tamiyo's Logbook": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Thief's Knife": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Trove Mage": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Unctus, Grand Metatect": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Zefram Cochrane, Warp Pioneer": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Arcum Dagsson": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Cloudsculpt Armorer": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Invasion of Kamigawa // Rooftop Saboteurs": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Iron Man, Modern Marvel": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Inventive Iteration": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Mu Yanling, Wind Rider": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Tezzeret, Betrayer of Flesh": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Urza, Lord High Artificer": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Vedalken Archmage": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Data, Exploring Humanity": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Fateful Discovery": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Ironheart, Clever Champion": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Mechan Assembler": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Origin of Iron Man": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Replication Specialist": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Seat of the Synod": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Uthros, Titanic Godcore": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Ashnod, Flesh Mechanist": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Mukotai Soulripper": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Reezug, the Bonecobbler": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "The Sackville-Bagginses": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Thran Vigil": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Al Bhed Salvagers": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Grim Reaper's Scythe": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Ninja's Blades": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Overflow Submatrix": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Cryptcaller Chariot": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Landlore Navigator": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Encroaching Mycosynth": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Shimmer Dragon": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Krang, Master Mind": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Seer of Stolen Sight": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Ruthless Technomancer": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Monoist Circuit-Feeder": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Big Spender": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Galvanic Blast": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Yotia Declares War": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Pia, Determined Rebuilder": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Daretti, Rocketeer Engineer": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Indomitable Creativity": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Golbez, Crystal Collector": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Invasion of Kaladesh": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Armor Wars": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Dalakos, Crafter of Wonders": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Storm the Vault": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Smaug, Wicked Worm": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Galazeth Prismari": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Iron Spider, Stark Upgrade": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Karn, the Great Creator": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Radiant Lotus": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Metalwork Colossus": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Norman Osborn": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Maestros Ascendancy": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Maestros Diabolist": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Marchesa, Dealer of Death": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Spelldrain Assassin": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Fire Lord Azula": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Doctor Doom, King of Latveria": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Cormela, Glamour Thief": {
    "O": {
     "m": "△",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Mai and Zuko": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Saruman, the White Hand": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Triumphant Getaway": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Kefka, Court Mage": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Glamorous Outlaw": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Nicol Bolas, God-Pharaoh": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Sauron, Lord of the Rings": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Sauron, the Dark Lord": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Arcane Signet": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Talisman of Dominance": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Talisman of Creativity": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Talisman of Indulgence": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Infernal Grasp": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Go for the Throat": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Terminate": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Feed the Swarm": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Lightning Bolt": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Kolaghan's Command": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Counterspell": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Saw It Coming": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Hard-Won Jitte": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Genji Glove": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Roaming Throne": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Lwaxana Troi, Charming Guest": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Shadow of the Second Sun": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "My Precious": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Commander's Plate": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Swiftfoot Boots": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Honden of Seeing Winds": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Bonehoard Dracosaur": {
    "O": {
     "m": "★★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Outpost Siege": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Fireshrieker": {
    "O": {
     "m": "◇",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Gogo, Master of Mimicry": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Echo, Perceptive Prodigy": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Rogue's Passage": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Champion's Helm": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Thought-String Analyst": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Urabrask, Heretic Praetor": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Darksteel Reactor": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Replicating Ring": {
    "O": {
     "m": "★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   },
   "Replicator": {
    "O": {
     "m": "★★",
-    "graded_at": "0163a0b132ee"
+    "graded_at": "de7410030560"
    }
   }
  }
