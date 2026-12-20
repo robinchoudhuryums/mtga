@@ -4305,6 +4305,36 @@ Goldspan Dragon,{3}{R}{R},5,Flying;Treasure;Haste
 "Urza, Lord Protector",{1}{W}{U},3,Meld
 There and Back Again,{3}{R}{R},5,Treasure;Haste
 Federation Outpost,,0,Surveil
+Turncoat Kunoichi,{2}{W},3,Sneak
+"Splinter, the Mentor",{1}{B},2,Partner;Menace
+Swarm Saboteur,{1}{B},2,Ninjutsu;Conjure;Deathtouch
+"Nashi, Moon Sage's Scion",{1}{B}{B},3,Ninjutsu
+"Shredder, Shadow Master",{3}{B}{B},5,
+Golden Sidekick,{W}{B},2,Flying;Lifelink
+"Syr Vondam, Sunstar Exemplar",{W}{B},2,Vigilance;Menace
+Grateful Apparition,{1}{W},2,Flying;Proliferate
+"Black Widow, Double Agent",{1}{W}{B},3,Deathtouch
+Barbed Servitor,{3}{B},4,Indestructible;Suspect
+"Elas il-Kor, Sadistic Pilgrim",{W}{B},2,Deathtouch
+Yathan Tombguard,{2}{B},3,Menace
+Indulging Patrician,{1}{W}{B},3,Flying;Lifelink
+"Rev, Tithe Extractor",{3}{B},4,Treasure
+"Squall, SeeD Mercenary",{2}{W}{B},4,Rough Divide
+"Veko, Death's Doorkeeper",{W}{B},2,Extort
+Teysa Karlov,{2}{W}{B},4,
+"Niv-Mizzet, Ghost Counsel",{2}{W}{W}{B}{B},6,Flying
+"Vito, Thorn of the Dusk Rose",{2}{B},3,
+"Sorin, Vengeful Bloodlord",{2}{W}{B},4,
+Cardassia Prime,,0,
+Foot Headquarters,,0,
+Fisk Tower,,0,
+Meticulous Commons,,0,
+Silent Clearing,,0,
+Brightclimb Pathway // Grimclimb Pathway,,0,
+Caves of Koilos,,0,
+Concealed Courtyard,,0,
+Isolated Chapel,,0,
+Shambling Vent,,0,
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -5612,7 +5642,6 @@ Yavimaya Sojourner,{7}{G},8,Domain
 "Astor, Bearer of Blades",{2}{R}{W},4,
 "Baird, Argivian Recruiter",{R}{W},2,
 Bortuk Bonerattle,{4}{B}{G},6,Domain
-"Elas il-Kor, Sadistic Pilgrim",{W}{B},2,Deathtouch
 Ertai Resurrected,{2}{U}{B},4,Flash
 "Ivy, Gleeful Spellthief",{G}{U},2,Flying
 "Jhoira, Ageless Innovator",{U}{R},2,
@@ -5652,7 +5681,6 @@ Vanquisher's Axe,{1},1,Equip
 Walking Bulwark,{1},1,Defender
 Weatherlight Compleated,{2},2,Scry;Flying
 Adarkar Wastes,,0,
-Caves of Koilos,,0,
 Contaminated Aquifer,,0,
 Geothermal Bog,,0,
 Haunted Mire,,0,
@@ -5828,7 +5856,6 @@ Voltaic Servant,{2},2,
 Weatherlight,{4},4,Flying;Crew
 Cabal Stronghold,,0,
 Hinterland Harbor,,0,
-Isolated Chapel,,0,
 Memorial to Unity,,0,
 Memorial to War,,0,
 Zhalfirin Void,,0,Scry
@@ -6471,7 +6498,6 @@ Mutinous Massacre,{3}{B}{B}{R}{R},7,
 Singularity Rupture,{3}{U}{B}{B},6,Mill
 Space-Time Anomaly,{2}{W}{U},4,Mill
 Station Monitor,{W}{U},2,
-"Syr Vondam, Sunstar Exemplar",{W}{B},2,Vigilance;Menace
 "Tannuk, Memorial Ensign",{1}{R}{G},3,Landfall
 All-Fates Scroll,{3},3,
 Dauntless Scrapbot,{3},3,
@@ -6501,7 +6527,6 @@ Needle Spires,,0,
 Petrified Field,,0,
 Power Depot,,0,Modular
 Scavenger Grounds,,0,
-Shambling Vent,,0,
 Swarmyard,,0,Heal;Regenerate
 Terrain Generator,,0,
 Thespian's Stage,,0,
@@ -6862,7 +6887,6 @@ Hope Estheim,{W}{U},2,Lifelink;Mill
 Rufus Shinra,{1}{W}{B},3,
 "Rydia, Summoner of Mist",{R}{G},2,Summon;Landfall
 Serah Farron // Crystallized Serah,{1}{G}{W},3,Transform
-"Squall, SeeD Mercenary",{2}{W}{B},4,Rough Divide
 "Terra, Magical Adept // Esper Terra",{1}{R}{G},3,Flying;Transform;Mill;Trance
 "Ultimecia, Time Sorceress // Ultimecia, Omnipotent",{3}{U}{B},5,Surveil;Transform;Menace;Time Compression
 Blitzball,{3},3,GOOOOAAAALLL!
@@ -7017,7 +7041,6 @@ Medic's Kitesail,{2},2,Equip
 Murmuring Volume,{3},3,
 Formidable Commons,,0,
 Innovative Commons,,0,
-Meticulous Commons,,0,
 Roiling Canopy,,0,
 Room of Refuge,,0,
 Shipwreck Marsh,,0,
@@ -7069,7 +7092,6 @@ Ghalta the Unstoppable,{8}{G},9,Trample
 "Avacyn, Angel of Horror",{5}{B}{B}{B},8,Deathtouch;Flying
 "Jhoira, Weatherlight Corsair",{4}{B}{B},6,
 "Venser, Fervent Forger",{4}{R}{R},6,Flash
-"Niv-Mizzet, Ghost Counsel",{2}{W}{W}{B}{B},6,Flying
 "Tamiyo, Upriser Crowned",{4}{R}{W},6,Flying;Haste;Double strike
 The Ur-Sphinx,{6}{W}{U}{B},9,Flying;Eminence;Mill
 "Ginger, Queen of Sweets",{6},6,
@@ -7380,7 +7402,6 @@ Acidic Slime,{3}{G}{G},5,Deathtouch
 Tooth and Nail,{5}{G}{G},7,Entwine
 Mortarpod,{2},2,Equip;Living weapon
 Nurturing Peatland,,0,
-Silent Clearing,,0,
 Waterlogged Grove,,0,
 "Klement, Novice Acolyte",{1}{W},2,Specialize
 "Lae'zel, Githyanki Warrior",{3}{W},4,Double strike;Specialize
@@ -8188,7 +8209,6 @@ Starnheim Memento,{3},3,
 "Fumulus, the Infestation",{3}{B},4,Deathtouch;Flying
 "Nazar, the Velvet Fang",{3}{B},4,Menace
 "Ozox, the Clattering King",{2}{B},3,
-"Rev, Tithe Extractor",{3}{B},4,Treasure
 "Anep, Vizier of Hazoret",{2}{R},3,Trample;Exert
 "Cleon, Merry Champion",{2}{R},3,Heroic;Double strike
 "General Kreat, the Boltbringer",{2}{R},3,
@@ -8210,7 +8230,6 @@ Shroofus Sproutsire,{2}{G},3,Trample
 Isareth the Awakener,{1}{B}{B},3,Deathtouch
 "Taborax, Hope's Demise",{2}{B},3,Flying
 "Vilis, Broker of Blood",{5}{B}{B}{B},8,Flying
-"Vito, Thorn of the Dusk Rose",{2}{B},3,
 Brothers Yamazaki,{2}{R},3,Bushido
 "Rionya, Fire Dancer",{3}{R}{R},5,
 "Zada, Hedron Grinder",{3}{R},4,
@@ -10760,7 +10779,6 @@ Alpine Houndmaster,{R}{W},2,
 Conclave Mentor,{G}{W},2,
 Dire Fleet Warmonger,{1}{B}{R},3,
 Experimental Overload,{2}{U}{R},4,
-Indulging Patrician,{1}{W}{B},3,Flying;Lifelink
 Leafkin Avenger,{2}{R}{G},4,
 Lorescale Coatl,{1}{G}{U},3,
 "Niambi, Esteemed Speaker",{W}{U},2,Flash
@@ -11463,7 +11481,6 @@ Steamcore Scholar,{2}{U},3,Flying;Vigilance
 Surveillance Monitor,{3}{U},4,Collect evidence
 Unauthorized Exit,{1}{U},2,Surveil
 Agency Coroner,{4}{B},5,
-Barbed Servitor,{3}{B},4,Indestructible;Suspect
 Basilica Stalker,{5}{B},6,Flying;Surveil;Disguise
 Case of the Stashed Skeleton,{1}{B},2,Solved;Suspect
 Cerebral Confiscation,{2}{B},3,
@@ -12110,10 +12127,8 @@ Bruce Banner // The Incredible Hulk,{U} // {2}{R}{R}{G}{G},1,Reach;Enrage;Transf
 S.H.I.E.L.D. Flying Car,{2}{U},3,Flying;Crew;Flash
 Tony Stark // The Invincible Iron Man,{1}{U} // {4}{U}{R},2,Flying;Transform;Haste
 "Misty Knight, Hero for Hire",{1}{R},2,
-"Black Widow, Double Agent",{1}{W}{B},3,Deathtouch
 "King T'Challa // Black Panther, Hope Enduring",{1}{W}{U} // {4}{W}{U},3,Transform;Double strike;Flash
 A.I.M. Labs,,0,
-Fisk Tower,,0,
 Hell's Kitchen,,0,
 Los Diablos Missile Base,,0,
 "Anafenza, Kin-Tree Spirit",{W}{W},2,Bolster
@@ -12228,7 +12243,6 @@ Malicious Malfunction,{1}{B}{B},3,
 March of Wretched Sorrow,{X}{B},1,
 Mukotai Ambusher,{3}{B},4,Lifelink;Ninjutsu
 Mukotai Soulripper,{1}{B},2,Crew
-"Nashi, Moon Sage's Scion",{1}{B}{B},3,Ninjutsu
 Nezumi Bladeblesser,{2}{B},3,
 Nezumi Prowler,{1}{B},2,Ninjutsu
 Okiba Reckoner Raid // Nezumi Road Captain,{B},1,Transform;Menace
@@ -12691,7 +12705,6 @@ Sandstorm Verge,,0,
 Bucolic Ranch,,0,
 Blooming Marsh,,0,
 Botanical Sanctum,,0,
-Concealed Courtyard,,0,
 Jace Reawakened,{U}{U},2,Plot
 Fell the Mighty,{4}{W},5,
 Journey to Nowhere,{1}{W},2,
@@ -13318,7 +13331,6 @@ Sphinx of New Prahv,{W}{W}{U}{U},4,Flying;Vigilance
 Sphinx's Insight,{2}{W}{U},4,Addendum
 Sunder Shaman,{R}{R}{G}{G},4,
 Syndicate Guildmage,{W}{B},2,
-Teysa Karlov,{2}{W}{B},4,
 Theater of Horrors,{1}{B}{R},3,
 "Zegana, Utopian Speaker",{2}{G}{U},4,Adapt
 Zhur-Taa Goblin,{R}{G},2,Riot
@@ -14384,7 +14396,6 @@ Sinkhole Surveyor,{1}{B},2,Endure;Flying
 Strategic Betrayal,{1}{B},2,
 Unrooted Ancestor,{2}{B},3,Flash
 Wail of War,{2}{B},3,
-Yathan Tombguard,{2}{B},3,Menace
 Channeled Dragonfire,{R},1,Harmonize
 Cori-Steel Cutter,{1}{R},2,Flurry;Equip
 Fleeting Effigy,{R},1,Haste
@@ -14871,13 +14882,11 @@ Gamble,{R},1,
 Obscuring Haze,{2}{G},3,
 Worldly Tutor,{G},1,
 "Leonardo, the Balance",{3}{W},4,Partner
-"Splinter, the Mentor",{1}{B},2,Partner;Menace
 Heroes in a Half Shell,{W}{U}{B}{R}{G},5,Vigilance;Haste;Trample;Menace
 "April O'Neil, Live on the Scene",{1}{U},2,Investigate;Partner
 "Irma, Part-Time Mutant",{2}{U},3,
 "Bebop, Skull & Crossbones",{1}{B},2,Partner with;Partner;Deathtouch
 "Rat King, Pale Piper",{3}{B},4,Menace
-"Shredder, Shadow Master",{3}{B}{B},5,
 "Casey Jones, Back Alley Brute",{3}{R},4,Menace
 "Tempestra, Dame of Games",{1}{R},2,
 "Tokka & Rahzar, Unsupervised",{2}{R},3,First strike;Treasure
@@ -14893,7 +14902,6 @@ Dimensional Exile,{1}{W},2,Enchant
 Leonardo's Technique,{3}{W},4,Sneak
 Make Your Move,{2}{W},3,
 Prehistoric Pet,{W},1,
-Turncoat Kunoichi,{2}{W},3,Sneak
 "April O'Neil, Hacktivist",{3}{U},4,
 Does Machines,{1}{U},2,Mill
 Donatello's Technique,{2}{U},3,Sneak
@@ -14915,7 +14923,6 @@ Lessons from Life,{2}{G}{U},4,
 "Tokka & Rahzar, Terrible Twos",{B/R}{B/R},2,Menace
 Turtle Van,{3},3,Crew;Double
 Dimension X,,0,
-Foot Headquarters,,0,
 Northampton Farm,,0,
 TCRI Building,,0,
 "Worf, Defiant Commander",{2}{R}{W}{B},5,Battlefront
@@ -15078,7 +15085,6 @@ Tricorder,{1},1,Surveil;Equip
 "U.S.S. Cerritos, Following Up",{5},5,Station
 Andoria,,0,
 Bajor,,0,
-Cardassia Prime,,0,
 Ferenginar,,0,
 Orion,,0,
 Qo'noS,,0,
@@ -15335,7 +15341,6 @@ Finale of Glory,{X}{W}{W},2,
 Gideon's Sacrifice,{W},1,
 Gideon's Triumph,{1}{W},2,
 God-Eternal Oketra,{3}{W}{W},5,Double strike
-Grateful Apparition,{1}{W},2,Flying;Proliferate
 Ignite the Beacon,{4}{W},5,
 Law-Rune Enforcer,{W},1,
 Loxodon Sergeant,{3}{W},4,Vigilance
@@ -15489,7 +15494,6 @@ Ral's Outburst,{2}{U}{R},4,
 Role Reversal,{U}{U}{R},3,
 Rubblebelt Rioters,{1}{R}{G},3,Haste
 Solar Blaze,{2}{R}{W},4,
-"Sorin, Vengeful Bloodlord",{2}{W}{B},4,
 Soul Diviner,{U}{B},2,
 "Storrev, Devkarin Lich",{1}{B}{B}{G},4,Trample
 "Tamiyo, Collector of Tales",{2}{G}{U},4,
@@ -16094,7 +16098,6 @@ Wary Zone Guard,{2}{G},3,Survival
 "Effie, Fast Learner",{1}{G}{W},3,Seek;Survival;Enlist
 Enduring Friendship,{1}{U}{R},3,Double team
 Fear of Change,{G}{U},2,Conjure
-Golden Sidekick,{W}{B},2,Flying;Lifelink
 Mangled Soulrager,{1}{U}{R},3,Flying;Cycling
 Mischievous Lookout,{W}{B},2,
 Polterheist,{1}{B}{R},3,Ward;Heist
@@ -16263,7 +16266,6 @@ Juggle the Performance,{1}{B}{R},3,Conjure
 Scour the Scene,{W}{U},2,
 "Tajic, Legion's Valor",{2}{R}{W},4,Indestructible;Haste;Conjure
 Thought-String Analyst,{U}{B},2,
-"Veko, Death's Doorkeeper",{W}{B},2,Extort
 Inchblade Companion,{W},1,Reconfigure
 Fragment Reality,{W},1,
 Mothrider Cavalry,{2}{W}{W},4,Flying
@@ -16272,7 +16274,6 @@ Futurist Spellthief,{2}{U},3,Flash;Conjure
 Semblance Scanner,{2}{U},3,Conjure;Reconfigure
 Saiba Syphoner,{2}{U}{U},4,Flash
 Painful Bond,{1}{B},2,
-Swarm Saboteur,{1}{B},2,Ninjutsu;Conjure;Deathtouch
 Kami of Mourning,{2}{B},3,
 Undercity Plunder,{1}{B},2,Conjure
 Soul Servitude,{2}{B},3,Conjure
@@ -16623,7 +16624,6 @@ Stonework Packbeast,{2},2,
 Utility Knife,{1},1,Equip
 Base Camp,,0,
 Branchloft Pathway // Boulderloft Pathway,,0,
-Brightclimb Pathway // Grimclimb Pathway,,0,
 Clearwater Pathway // Murkwater Pathway,,0,
 Needleverge Pathway // Pillarverge Pathway,,0,
 Throne of Makindi,,0,

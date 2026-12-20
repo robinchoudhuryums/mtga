@@ -9379,3 +9379,75 @@ When this land enters untapped, choose one —
 • You gain 2 life.
 • Surveil 1.
 {T}: Add {W}.",W,lifegain; mana; etb; surveil; graveyard,TRK,282,1
+Turncoat Kunoichi,Creature — Mutant Ninja Fox,"Sneak {2}{W}{B} (You may cast this spell for {2}{W}{B} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+When this creature enters, choose target creature an opponent controls. Exile that creature until this creature leaves the battlefield. If this creature's sneak cost was paid, instead exile the chosen creature.",W/B,Mutant; Ninja; Fox; etb; sneak; tempo; cost-reduction,TMT,26,1
+"Splinter, the Mentor",Legendary Creature — Mutant Ninja Rat,"Menace
+Whenever Splinter or another nontoken creature you control leaves the battlefield, create a Mutagen token.
+Partner—Character select (You can have two commanders if both have this ability.)",B,Mutant; Ninja; Rat; tokens; partner; menace; evasion,TMC,3,1
+Swarm Saboteur,Creature — Human Ninja,"Ninjutsu {B}
+Deathtouch
+Whenever this creature deals combat damage to a player, conjure a card named Virus Beetle into your hand.",B,Human; Ninja; ninjutsu; evasion; tempo; conjure; deathtouch; combat; removal,YNEO,13,1
+"Nashi, Moon Sage's Scion",Legendary Creature — Rat Ninja,"Ninjutsu {3}{B} ({3}{B}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)
+Whenever Nashi deals combat damage to a player, exile the top card of each player's library. Until end of turn, you may play one of those cards. If you cast a spell this way, pay life equal to its mana value rather than paying its mana cost.",B,Rat; Ninja; pay life; impulse; ninjutsu; evasion; tempo,NEO,114,1
+"Shredder, Shadow Master",Legendary Creature — Human Ninja,"Whenever Shredder attacks a player, for each other opponent, create a token that's a copy of Shredder tapped and attacking that player, except it isn't legendary. Sacrifice those tokens at end of combat.
+Whenever Shredder deals combat damage to a player, that player loses half their life, rounded up.",B,Human; Ninja; sacrifice; tokens,TMC,20,1
+Golden Sidekick,Enchantment Creature — Bat Glimmer,"Flying, Lifelink
+Whenever you gain life, a random creature card in your hand perpetually gets +X/+X, where X is the amount of life you gained.",W/B,Bat; Glimmer; lifegain; pump; flying; evasion; lifelink,YDSK,23,1
+"Syr Vondam, Sunstar Exemplar",Legendary Creature — Human Knight,"Vigilance, menace
+Whenever another creature you control dies or is put into exile, put a +1/+1 counter on Syr Vondam and you gain 1 life.
+When Syr Vondam dies or is put into exile while its power is 4 or greater, destroy up to one target nonland permanent.",W/B,Human; Knight; counters; lifegain; vigilance; combat; menace; evasion,EOE,231,1
+Grateful Apparition,Creature — Spirit,"Flying
+Whenever this creature deals combat damage to a player or planeswalker, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",W,Spirit; flying; evasion; proliferate; counters,WAR,17,1
+"Black Widow, Double Agent",Legendary Creature — Human Hero Villain,"Deathtouch
+Whenever a creature you control attacks alone, it gains first strike and menace until end of turn. (It can't be blocked except by two or more creatures.)",W/B,Human; Hero; Villain; deathtouch; combat; removal; menace; evasion; first strike,MSH,208,1
+Barbed Servitor,Artifact Creature — Construct,"Indestructible
+When this creature enters, suspect it. (It has menace and can't block.)
+Whenever this creature deals combat damage to a player, you draw a card and you lose 1 life.
+Whenever this creature is dealt damage, target opponent loses that much life.",B,Construct; pay life; card draw; etb; indestructible; resilience; suspect; aristocrats,MKM,77,1
+"Elas il-Kor, Sadistic Pilgrim",Legendary Creature — Phyrexian Kor Cleric,"Deathtouch
+Whenever another creature you control enters, you gain 1 life.
+Whenever another creature you control dies, each opponent loses 1 life.",W/B,Phyrexian; Kor; Cleric; lifegain; deathtouch; combat; removal,DMU,198,1
+Yathan Tombguard,Creature — Human Warrior,"Menace (This creature can't be blocked except by two or more creatures.)
+Whenever a creature you control with a counter on it deals combat damage to a player, you draw a card and you lose 1 life.",B,Human; Warrior; counters; pay life; card draw; menace; evasion,TDM,100,1
+Indulging Patrician,Creature — Vampire Noble,"Flying
+Lifelink (Damage dealt by this creature also causes you to gain that much life.)
+At the beginning of your end step, if you gained 3 or more life this turn, each opponent loses 3 life.",W/B,Vampire; Noble; lifegain; flying; evasion; lifelink,M21,219,1
+"Rev, Tithe Extractor",Legendary Creature — Human Rogue,"Whenever you attack, target creature gains deathtouch until end of turn.
+Whenever one or more creatures you control deal combat damage to a player, create a Treasure token, then look at the top card of that player's library and exile it face down. You may cast that card for as long as it remains exiled. (A Treasure token is an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",B,Human; Rogue; heist; tokens; treasure; selection; deathtouch; combat; removal,J25,45,1
+"Squall, SeeD Mercenary",Legendary Creature — Human Knight Mercenary,"Rough Divide — Whenever a creature you control attacks alone, it gains double strike until end of turn.
+Whenever Squall deals combat damage to a player, return target permanent card with mana value 3 or less from your graveyard to the battlefield.",W/B,Human; Knight; Mercenary; reanimator; graveyard; double strike; combat; aggro,FIN,243,1
+"Veko, Death's Doorkeeper",Legendary Creature — Spirit Cleric,"Extort
+{T}, Sacrifice a non-Spirit creature: Return target creature card from your graveyard to your hand. It perpetually becomes a Spirit, has base power and toughness 1/1, and gains ""You may pay {W/B} rather than pay this spell's mana cost."" Activate only as a sorcery.",W/B,Spirit; Cleric; graveyard; sacrifice; extort; lifegain; drain,YMKM,30,1
+Teysa Karlov,Legendary Creature — Human Advisor,"If a creature dying causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.
+Creature tokens you control have vigilance and lifelink.",W/B,Human; Advisor; lifegain; lifelink; vigilance; combat,RNA,212,1
+"Niv-Mizzet, Ghost Counsel",Legendary Creature — Spirit Dragon,"Flying
+Whenever you gain life, you may pay that much life. If you do, draw that many cards.
+{T}: Each opponent loses 1 life and you gain 1 life.",W/B,Spirit; Dragon; lifegain; card draw; flying; evasion,FRC,10,1
+"Vito, Thorn of the Dusk Rose",Legendary Creature — Vampire Cleric,"Whenever you gain life, target opponent loses that much life.
+{3}{B}{B}: Creatures you control gain lifelink until end of turn.",B,Vampire; Cleric; lifegain,J25,71,1
+"Sorin, Vengeful Bloodlord",Legendary Planeswalker — Sorin,"During your turn, creatures and planeswalkers you control have lifelink.
++2: Sorin deals 1 damage to target player or planeswalker.
+−X: Return target creature card with mana value X from your graveyard to the battlefield. That creature is a Vampire in addition to its other types.",W/B,Sorin; planeswalker; reanimator; graveyard; lifegain; burn; noncombat damage; lifelink,WAR,217,1
+Cardassia Prime,Land — Planet,"This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {W} or {B}.",W/B,Planet; lifegain; mana; etb,TRK,280,1
+Foot Headquarters,Land,"This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {W} or {B}.",W/B,lifegain; mana; etb,TMT,185,1
+Fisk Tower,Land,"This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {W} or {B}.",W/B,lifegain; mana; etb,MSH,265,1
+Meticulous Commons,Land,"This land enters tapped unless you control a planeswalker.
+{T}: Add {W} or {B}.",W/B,mana,FRA,184,1
+Silent Clearing,Land,"{T}, Pay 1 life: Add {W} or {B}.
+{1}, {T}, Sacrifice this land: Draw a card.",W/B,pay life; card draw; sacrifice,HA7,24,1
+Brightclimb Pathway // Grimclimb Pathway,Land // Land,{T}: Add {W}. // {T}: Add {B}.,W/B,mana,ZNR,259,1
+Caves of Koilos,Land,"{T}: Add {C}.
+{T}: Add {W} or {B}. This land deals 1 damage to you.",W/B,mana,DMU,244,1
+Concealed Courtyard,Land,"This land enters tapped unless you control two or fewer other lands.
+{T}: Add {W} or {B}.",W/B,mana,OTJ,268,1
+Isolated Chapel,Land,"This land enters tapped unless you control a Plains or a Swamp.
+{T}: Add {W} or {B}.",W/B,mana,DOM,241,1
+Shambling Vent,Land,"This land enters tapped.
+{T}: Add {W} or {B}.
+{1}{W}{B}: Until end of turn, this land becomes a 2/3 white and black Elemental creature with lifelink. It's still a land.",W/B,lifegain; mana,EOS,38,1

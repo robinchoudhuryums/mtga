@@ -182,8 +182,6 @@ I, II — Look at the top seven cards of your library. You may reveal a non-Saga
 III — Put up to two non-Saga permanent cards from your hand onto the battlefield.",G,saga; selection; read ahead,DMU,189,Mythic,117,,6.5,seed
 Adarkar Wastes,Land,"{T}: Add {C}.
 {T}: Add {W} or {U}. This land deals 1 damage to you.",W/U,mana,DMU,243,Rare,91; 85; 95,,4.0,seed
-Caves of Koilos,Land,"{T}: Add {C}.
-{T}: Add {W} or {B}. This land deals 1 damage to you.",W/B,mana,DMU,244,Rare,91; 113,,4.0,seed
 Sulfurous Springs,Land,"{T}: Add {C}.
 {T}: Add {B} or {R}. This land deals 1 damage to you.",B/R,mana,DMU,256,Rare,116; 122,,4.0,seed
 Vodalian Hexcatcher,Creature — Merfolk Wizard,"Flash
@@ -196,8 +194,6 @@ Tap an untapped legendary creature you control: Add one mana of any color.",Colo
 −8: You get an emblem with ""Whenever you draw a card, exile target permanent an opponent controls.""",W/U,Teferi; planeswalker; card draw,DOM,207,Mythic,86,"Not craftable on Arena (owner, 2026-10-24); dropped from deck 90 for Golos.",10.0,seed
 Hinterland Harbor,Land,"This land enters tapped unless you control a Forest or an Island.
 {T}: Add {G} or {U}.",U/G,mana,DOM,240,Rare,95; 75-historic-brawl; 96; 115,,4.0,seed
-Isolated Chapel,Land,"This land enters tapped unless you control a Plains or a Swamp.
-{T}: Add {W} or {B}.",W/B,mana,DOM,241,Rare,91; 113,,4.0,seed
 Kamahl's Druidic Vow,Legendary Sorcery,"(You may cast a legendary sorcery only if you control a legendary creature or planeswalker.)
 Look at the top X cards of your library. You may put any number of land and/or legendary permanent cards with mana value X or less from among them onto the battlefield. Put the rest into your graveyard.",G,graveyard; selection,DOM,166,Rare,75-historic-brawl,,3.5,seed
 "Marwyn, the Nurturer",Legendary Creature — Elf Druid,"Whenever another Elf you control enters, put a +1/+1 counter on Marwyn.
@@ -444,9 +440,6 @@ When this creature enters, mill four cards. When you do, return target land card
 "Proft, Consulting Detective",Legendary Creature — Human Detective,"Whenever you scry or surveil, you may pay {2}. If you do, put a +1/+1 counter on Proft and draw a card. (Draw after you scry or surveil.)",U,Human; Detective; counters; card draw; scry,FRA,218,Uncommon,96,,5.5,seed
 "Saheeli, Jewel of Avishkar",Legendary Creature — Human Artificer,"Thopters you control have haste.
 Whenever you cast a noncreature spell, create a 1/1 colorless Thopter artifact creature token with flying.",U/R,Human; Artificer; Thopter; tokens; spellslinger; haste; aggro,FRA,275,Uncommon,116,,4.5,seed
-"Niv-Mizzet, Ghost Counsel",Legendary Creature — Spirit Dragon,"Flying
-Whenever you gain life, you may pay that much life. If you do, draw that many cards.
-{T}: Each opponent loses 1 life and you gain 1 life.",W/B,Spirit; Dragon; lifegain; card draw; flying; evasion,FRC,10,Rare,113,,8.5,seed
 "Vraska, Golgari Queen",Legendary Planeswalker — Vraska,"+2: You may sacrifice another permanent. If you do, you gain 1 life and draw a card.
 −3: Destroy target nonland permanent with mana value 3 or less.
 −9: You get an emblem with ""Whenever a creature you control deals combat damage to a player, that player loses the game.""",B/G,Vraska; planeswalker; lifegain; card draw; sacrifice; removal,GRN,213,Mythic,75-historic-brawl,,10.0,seed
@@ -477,8 +470,6 @@ Grave Titan,Creature — Giant,"Deathtouch
 Whenever this creature enters or attacks, create two 2/2 black Zombie creature tokens.",B,Giant; tokens; deathtouch; combat; removal,HA7,6,Mythic,121,,6.5,seed
 Nurturing Peatland,Land,"{T}, Pay 1 life: Add {B} or {G}.
 {1}, {T}, Sacrifice this land: Draw a card.",B/G,pay life; card draw; sacrifice,HA7,23,Rare,89,,3.0,seed
-Silent Clearing,Land,"{T}, Pay 1 life: Add {W} or {B}.
-{1}, {T}, Sacrifice this land: Draw a card.",W/B,pay life; card draw; sacrifice,HA7,24,Rare,91,,3.0,seed
 Waterlogged Grove,Land,"{T}, Pay 1 life: Add {G} or {U}.
 {1}, {T}, Sacrifice this land: Draw a card.",U/G,pay life; card draw; sacrifice,HA7,25,Rare,75-historic-brawl; 111,Thranduil package 2026-11-05,3.0,seed
 "Kagha, Shadow Archdruid",Legendary Creature — Elf Druid,"Whenever Kagha attacks, it gains deathtouch until end of turn. Mill two cards. (Put the top two cards of your library into your graveyard.)
@@ -832,10 +823,6 @@ Archdruid's Charm,Instant,"Choose one —
 • Put a +1/+1 counter on target creature you control. It deals damage equal to its power to target creature you don't control.
 • Exile target artifact or enchantment.",G,counters; removal; ramp,MKM,151,Rare,119,,5.5,seed
 Assassin's Trophy,Instant,"Destroy target permanent an opponent controls. Its controller may search their library for a basic land card, put it onto the battlefield, then shuffle.",B/G,removal,MKM,187,Rare,96,,5.0,seed
-Barbed Servitor,Artifact Creature — Construct,"Indestructible
-When this creature enters, suspect it. (It has menace and can't block.)
-Whenever this creature deals combat damage to a player, you draw a card and you lose 1 life.
-Whenever this creature is dealt damage, target opponent loses that much life.",B,Construct; pay life; card draw; etb; indestructible; resilience; suspect; aristocrats,MKM,77,Rare,92,,7.0,seed
 Case of the Locked Hothouse,Enchantment — Case,"You may play an additional land on each of your turns.
 To solve — You control seven or more lands. (If unsolved, solve at the beginning of your end step.)
 Solved — You may look at the top card of your library any time, and you may play lands and cast creature and enchantment spells from the top of your library.",G,Case; card advantage; selection; solved,MKM,155,Rare,119,,4.0,seed
@@ -935,9 +922,6 @@ Thriving Bluff,Land,"This land enters tapped. As it enters, choose a color other
 {T}: Add {R} or one mana of the chosen color.",R,mana,MSC,578,Common,92,,1.5,seed
 Thriving Moor,Land,"This land enters tapped. As it enters, choose a color other than black.
 {T}: Add {B} or one mana of the chosen color.",B,mana,MSC,582,Common,92,,1.5,seed
-Fisk Tower,Land,"This land enters tapped.
-When this land enters, you gain 1 life.
-{T}: Add {W} or {B}.",W/B,lifegain; mana; etb,MSH,265,Common,41,"manabase: WB dual for a basic — +1 source to the off-colour, gain 1 life",2.0,seed
 "Grimgrin, Corpse-Born",Legendary Creature — Zombie Warrior,"Grimgrin enters tapped and doesn't untap during your untap step.
 Sacrifice another creature: Untap Grimgrin and put a +1/+1 counter on it.
 Whenever Grimgrin attacks, destroy target creature defending player controls, then put a +1/+1 counter on Grimgrin.",U/B,Zombie; Warrior; counters; sacrifice; removal,MUL,41,Mythic,91,,8.0,seed
@@ -1022,8 +1006,6 @@ Blooming Marsh,Land,"This land enters tapped unless you control two or fewer oth
 {T}: Add {B} or {G}.",B/G,mana,OTJ,266,Rare,21; 6; 75-historic-brawl; 96,Manabase upgrade: de-tapland Gastromancer (21) B->A; reusable across WB/BG/GW decks. Also firms deck 8's thin green (Killmonger/Ygra) — fungible. | Also Abzan reanimator deck 6 (Dead or Alive) — same WBG fixing; fungible craft.,6.5,hand
 Botanical Sanctum,Land,"This land enters tapped unless you control two or fewer other lands.
 {T}: Add {G} or {U}.",U/G,mana,OTJ,267,Rare,95; 75-historic-brawl; 96,,4.0,seed
-Concealed Courtyard,Land,"This land enters tapped unless you control two or fewer other lands.
-{T}: Add {W} or {B}.",W/B,mana,OTJ,268,Rare,21; 6; 91; 93; 113,Manabase upgrade: de-tapland Gastromancer (21) B->A; reusable across WB/BG/GW decks. Also de-taplands + firms black in deck 20 (Honor Among Thieves) — fungible. | Also Abzan reanimator deck 6 (Dead or Alive) — same WBG fixing; fungible craft.,6.5,hand
 "Fblthp, Lost on the Range",Legendary Creature — Homunculus,"Ward {2}
 You may look at the top card of your library any time.
 The top card of your library has plot. The plot cost is equal to its mana cost.
@@ -1258,8 +1240,6 @@ Whenever one or more cards leave your graveyard during your turn, create a Treas
 Renew — {2}{B}{G}{U}, Exile this card from your graveyard: Put two +1/+1 counters and a flying counter on target creature. Activate only as a sorcery.",U/B/G,Dragon; counters; graveyard; tokens; treasure; flying; evasion; renew,TDM,199,Uncommon,83; 83a,,5.0,seed
 Runescale Stormbrood // Chilling Screech,Creature — Dragon // Instant — Omen,"Flying
 Whenever you cast a noncreature spell or a Dragon spell, this creature gets +2/+0 until end of turn. // Counter target spell with mana value 2 or less. (Then shuffle this card into its owner's library.)",U/R,Dragon; Omen; counterspell; pump; flying; evasion,TDM,221,Uncommon,49,Deck 49: a 4-drop DRAGON that is also a Dragon payoff (+2/+0 on every noncreature or Dragon spell). Hidden from every red filter because its identity is U/R from the {1}{U} Omen half - the FRONT face is {3}{R} and mono-red castable (G-58 bulk-triage variant).,7.2,hand
-Yathan Tombguard,Creature — Human Warrior,"Menace (This creature can't be blocked except by two or more creatures.)
-Whenever a creature you control with a counter on it deals combat damage to a player, you draw a card and you lose 1 life.",B,Human; Warrior; counters; pay life; card draw; menace; evasion,TDM,100,Uncommon,92,,4.0,seed
 "Ashiok, Nightmare Muse",Legendary Planeswalker — Ashiok,"+1: Create a 2/3 blue and black Nightmare creature token with ""Whenever this token attacks or blocks, each opponent exiles the top two cards of their library.""
 −3: Return target nonland permanent to its owner's hand, then that player exiles a card from their hand.
 −7: You may cast up to three spells from among face-up cards your opponents own from exile without paying their mana costs.",U/B,Ashiok; planeswalker; heist; tokens; bounce,THB,208,Mythic,96; 116,,7.0,seed
@@ -1386,9 +1366,6 @@ Dimensional Exile,Enchantment — Aura,"Enchant basic land you control
 When this Aura enters, exile target creature an opponent controls until this Aura leaves the battlefield.",W,aura; removal; etb; enchant,TMT,4,Uncommon,117,,3.5,seed
 Donatello's Technique,Sorcery,"Sneak {U} (You may cast this spell for {U} if you also return an unblocked attacker you control to hand during the declare blockers step.)
 Draw two cards.",U,card draw; sneak; tempo; cost-reduction,TMT,39,Uncommon,54b,,3.5,seed
-Foot Headquarters,Land,"This land enters tapped.
-When this land enters, you gain 1 life.
-{T}: Add {W} or {B}.",W/B,lifegain; mana; etb,TMT,185,Common,41,"manabase: WB dual for a basic — +1 source to the off-colour, gain 1 life",2.0,seed
 "Data, Exploring Humanity",Legendary Artifact Creature — Android Scientist,"Seek out — Whenever you draw your second card each turn, discover 4. (Exile cards from the top of your library until you exile a nonland card with mana value 4 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)",U,Android; Scientist; card advantage; seek; card draw; seek out; discover; value; spellslinger,TRC,40,Rare,120,,3.5,seed
 Dr. Joseph M'Benga,Legendary Creature — Human Doctor,"Other creatures you control with counters on them have hexproof.
 If you would put one or more counters on a creature you control, put twice that many of each of those kinds of counters on that creature instead.",G,Human; Doctor; counters; hexproof; protection,TRK,196,Mythic,114,,7.5,seed
@@ -1491,7 +1468,6 @@ Oasis of Renewal,Legendary Enchantment,"When Oasis of Renewal enters and wheneve
 When Oasis of Renewal enters and whenever a nonland card leaves your graveyard, seek a nonland card. This ability triggers only once each turn.",U/B/G,graveyard; etb; seek,YTDM,24,Rare,75-historic-brawl,,7.0,seed
 "Moraug, Fury of Akoum",Legendary Creature — Minotaur Warrior,"Each creature you control gets +1/+0 for each time it has attacked this turn.
 Landfall — Whenever a land you control enters, if it's your main phase, there's an additional combat phase after this phase. At the beginning of that combat, untap all creatures you control.",R,Minotaur; Warrior; landfall; pump; lands,ZNR,150,Mythic,92,,7.0,seed
-Brightclimb Pathway // Grimclimb Pathway,Land // Land,{T}: Add {W}. // {T}: Add {B}.,W/B,mana,ZNR,259,Rare,113,,4.0,seed
 Clearwater Pathway // Murkwater Pathway,Land // Land,{T}: Add {U}. // {T}: Add {B}.,U/B,mana,ZNR,260,Rare,91; 75-historic-brawl; 96; 122,,4.0,seed
 "Kaza, Roil Chaser",Legendary Creature — Human Wizard,"Flying, haste
 {T}: The next instant or sorcery spell you cast this turn costs {X} less to cast, where X is the number of Wizards you control as this ability resolves.",U/R,Human; Wizard; cost-reduction; flying; evasion; haste; aggro,ZNR,225,Rare,116,,5.5,seed
