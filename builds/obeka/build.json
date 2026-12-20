@@ -1645,9 +1645,9 @@
   },
   "Chandra, Chill of Compliance": {
    "group": "Interaction",
-   "text": "Three-mana walker: +1 surveil (Planetarium fuel) that keeps a spell, +1 mana, and −X stuns a blocker so Obeka connects (F3). An emblem that draws per spell at −6.",
+   "text": "In the deck — re-graded 2026-12-20 after a full re-read (an earlier note sold her as only a blocker stun, which was wrong). All four abilities work here: +1 surveil 1 and keep it if it is a noncreature, nonland card — most of this deck — and every surveil fires Planetarium of Wan Shi Tong; +1 adds {U} for a noncreature spell, which is real ramp now that Arcane Signet is gone and most of the list is equipment, artifacts and enchantments; −X taps and stuns a creature OR an artifact (removal at 3+ counters); −6 is a draw-a-card-per-spell emblem. A three-mana walker that also soaks attacks.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "1c2a0f543244"
    }
   },
   "Donatello, Gadget Master": {
@@ -3374,7 +3374,7 @@
   },
   "Chandra, Chill of Compliance": {
    "O": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "1c2a0f543244"
    }
   },
