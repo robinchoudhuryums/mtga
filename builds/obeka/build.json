@@ -326,7 +326,7 @@
   },
   {
    "name": "Emry, Lurker of the Loch",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -341,7 +341,7 @@
   },
   {
    "name": "Don & Raph, Hard Science",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -371,7 +371,7 @@
   },
   {
    "name": "Deep Space 9",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -386,7 +386,7 @@
   },
   {
    "name": "Lady Octopus, Inspired Inventor",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -476,7 +476,7 @@
   },
   {
    "name": "Forensic Gadgeteer",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -596,7 +596,7 @@
   },
   {
    "name": "Ironheart, Clever Champion",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -836,7 +836,7 @@
   },
   {
    "name": "Mai and Zuko",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -1423,9 +1423,9 @@
   },
   "The Scarab God": {
    "group": "Engine",
-   "text": "The upkeep drain scales with Zombies, and the deck has few, so the value is the activated ability: exile a creature card from any graveyard for a 4/4 Zombie copy. Recursive. Good, not core.",
+   "text": "Hybrid re-grade (owner marked to add, 2026-12-20): {2}{U}{B}: exile a creature card from any graveyard for a 4/4 Zombie copy, repeatable; the upkeep drain scales with those Zombies. Returns to hand when it dies.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Xanathar, Guild Kingpin": {
@@ -1458,7 +1458,7 @@
   },
   "Emry, Lurker of the Loch": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: recasts an artifact from the yard (a destroyed Genji Glove or Wizard's Staff). Useful insurance, not a slot-winner.",
+   "text": "Hybrid re-grade (owner marked to add, 2026-12-20): affinity makes it one or two mana; {T} recasts an artifact from the yard each turn — a destroyed Genji Glove, Wizard's Staff or Metalwork Colossus. Insurance against artifact removal.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -1479,9 +1479,9 @@
   },
   "Don & Raph, Hard Science": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: a second menace attacker whose attack gives one noncreature spell affinity. Fine filler.",
+   "text": "Hybrid re-grade (owner marked to add, 2026-12-20): a second menace attacker; when it attacks, the next noncreature spell has affinity for artifacts — with 20 artifacts out, a free spell in main phase 2 after Obeka's upkeeps. Fine, not core.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Imskir Iron-Eater": {
@@ -1521,9 +1521,9 @@
   },
   "Deep Space 9": {
    "group": "Off-plan",
-   "text": "At each upkeep exile four and put the permanents onto the battlefield — twelve cards on an Obeka turn. Nine mana, and Quark's Treasures can't be spent to help cast it. A dream finisher, not a reliable one.",
+   "text": "Hybrid re-grade (owner marked to add, 2026-12-20): spice. Nine mana — but Urza taps Treasures for mana, so it is reachable late. On entry and every upkeep it exiles four and puts the permanents onto the battlefield: on an Obeka turn that is twelve or more cards. Station 9 gives your creatures +3/+3 (three more upkeeps per hit).",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Portal to Phyrexia": {
@@ -1542,9 +1542,9 @@
   },
   "Lady Octopus, Inspired Inventor": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: free artifact casts scaled by draws per turn. The deck's equipment is cheap anyway.",
+   "text": "Hybrid re-grade (owner marked to add, 2026-12-20): one mana; gets an ingenuity counter on your first and second draw each turn (Honden of Seeing Winds and the upkeep draws get there fast), then {T} casts an artifact of that mana value or less free. A cheap early drop the deck lacks.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "The Blackstaff of Waterdeep": {
@@ -1668,9 +1668,9 @@
   },
   "Forensic Gadgeteer": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: Clues on artifact casts and cheaper artifact abilities (equip is not reduced below one). Marginal.",
+   "text": "Hybrid re-grade (owner marked to add, 2026-12-20): activated abilities of your artifacts cost {1} less (never below one) — every EQUIP cost here drops (Wizard's Staff and Genji Glove 3→2, Hard-Won Jitte and My Precious 2→1), and Clues crack for {1}. A Clue per artifact spell cast feeds Golbez, Fateful Discovery and Mechanized Production.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Ichormoon Gauntlet": {
@@ -1836,7 +1836,7 @@
   },
   "Ironheart, Clever Champion": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: improvise lets tapped Treasures pay for noncreature spells, which works with Quark. Urza (in the deck) does the same job better.",
+   "text": "Hybrid re-grade (owner marked to add, 2026-12-20): noncreature spells gain improvise, so Quark's held Treasures pay for them by tapping. Urza already turns the Treasures into mana; a five-mana flier on top.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -2172,9 +2172,9 @@
   },
   "Mai and Zuko": {
    "group": "Off-plan",
-   "text": "Flash for artifact and Ally spells. Flash Wizard's Staff is cute; not worth a slot.",
+   "text": "Hybrid re-grade (owner marked to add, 2026-12-20): firebending 3 gives {R}{R}{R} only during combat, and flash for artifact spells is narrow (equip is still sorcery speed). The weakest of the new adds.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Saruman, the White Hand": {
@@ -3012,7 +3012,7 @@
   },
   "Emry, Lurker of the Loch": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3030,7 +3030,7 @@
   },
   "Don & Raph, Hard Science": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3066,7 +3066,7 @@
   },
   "Deep Space 9": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3084,7 +3084,7 @@
   },
   "Lady Octopus, Inspired Inventor": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3192,7 +3192,7 @@
   },
   "Forensic Gadgeteer": {
    "O": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3336,7 +3336,7 @@
   },
   "Ironheart, Clever Champion": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3624,7 +3624,7 @@
   },
   "Mai and Zuko": {
    "O": {
-    "m": "△",
+    "m": "◇",
     "graded_at": "0163a0b132ee"
    }
   },
