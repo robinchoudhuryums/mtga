@@ -13,7 +13,7 @@
 #: archetype: The big creatures (Etali, Sheoldred, Vorinclex, Ancient Brass Dragon, Verdant Force)
 #: archetype: are reanimation targets first and hard casts second. DISTINCT from deck 109 (returners), which
 #: archetype: shares the graveyard and reanimator themes but not the commander, the colours or the Saproling engine.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 15, card advantage 11)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 16, card advantage 11)
 #: protect: Tendershoot Dryad; Slimefoot, the Stowaway; Insidious Roots; Korvold, Fae-Cursed King; Fiend Artisan
 #: notes: DRAFTED 2026-12-05 from the owner's 153-card pile (.cycle/slimefoot-analysis.md, board builds/slimefoot).
 #: notes: Nemata exiles opposing creatures that would die, so Tergrid was left out (it would steal nothing).

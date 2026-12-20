@@ -2323,6 +2323,16 @@ _ROLE_PATTERNS = {
         # "a NONTOKEN creature", "a NONLAND permanent", "X creatures" — 29 pool cards.
         r"(?:target|each) (?:player|opponent) sacrifices (?:a|an|two|three|four|x|half)"
         r"(?: of)?(?: the)? (?:[a-z-]+ ){0,2}?(?:creature|permanent)s?",
+        # REPEATING EDICTS on an opponent's upkeep (2026-12-20, deck 122). The form above
+        # names its player; these name it as "that player" after an upkeep clause scoped
+        # to the opponent (Sheoldred, Whispering One; Cruel Reality; Sorin, Solemn
+        # Visitor's −6, which the ultimate-emblem gate still strips), or GRANT the
+        # sacrifice to an enchanted creature, whose controller is the one who sacrifices
+        # (Inevitable End). 4 pool cards, all real.
+        r"at the beginning of (?:each opponent's|enchanted player's) upkeep, that player "
+        r"sacrifices (?:a|an) (?:[a-z-]+ ){0,2}?creature",
+        r"enchanted (?:creature|permanent) has [\"\u201c]at the beginning of your upkeep, "
+        r"sacrifice an? (?:[a-z-]+ )?creature",
         # LIBRARY TUCK (BS8-28): "put target creature on top/bottom of its owner's
         # library" — the pattern below requires "into", so Condemn / Run Aground /
         # Anchor to the Aether (15 pool cards) scored nothing.
@@ -2925,7 +2935,26 @@ _ROLE_PATTERNS = {
                        # activated ability, which accrues to one), never a one-off 1–2.
                        r"\bempower jace (?:[3-9]|\d{2})\b",
                        r"\b(?:whenever|landfall)\b[^.\n]{0,80}?empower jace (?:\d+|x)\b",
-                       r"(?m)^[^\n:]{0,40}:[^.\n]{0,40}?empower jace (?:\d+|x)\b"],
+                       r"(?m)^[^\n:]{0,40}:[^.\n]{0,40}?empower jace (?:\d+|x)\b",
+                       # Three card-advantage shapes found on deck 122 (2026-12-20), each
+                       # a sibling of a pattern above that a sentence break defeated:
+                       # (1) a timed trigger whose draw sits behind "you may pay X. If you
+                       # do," — Seymour Flux, Eye of Vecna, Glint-Sleeve Siphoner (the
+                       # remove-a-counter form above is the same shape with a different
+                       # cost); 5 pool cards. (2) "you may play cards exiled with <this>",
+                       # the general form of the "play lands and cast spells from among
+                       # cards exiled with this" pattern — The Temporal Anchor, Rogue
+                       # Class, Pick Up the Pace; 5 cards. (3) a repeatable "look at the top
+                       # N, put one of them into your hand" — Marchesa, Dealer of Death,
+                       # Firja, Satoru Umezawa, Geometer's Arthropod; 6 cards. All 16 read
+                       # by hand as real before landing.
+                       r"at the beginning of (?:your|each|the) (?:upkeep|end step|draw step"
+                       r"|combat|(?:precombat|first) main phase)[^.]{0,60}?\byou may pay "
+                       r"[^.]{0,30}\.\s*if you do, (?:you )?draws? a card",
+                       r"you may play cards exiled with\b",
+                       r"(?:\bwhenever\b|at the beginning of (?:your|each|the) (?:upkeep"
+                       r"|end step|combat))[^\n]{0,160}?look at the top \w+ cards of your "
+                       r"library\. put (?:one|\w+) of them into your hand"],
     "Ramp / fixing": [r"search your library for .{0,30}?\bland",
                       r"\{t\}: add \{",
                       # TRIGGERED mana that scales ("they add {C} for each counter on it" —
