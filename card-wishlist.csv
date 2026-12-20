@@ -383,6 +383,8 @@ When this creature dies, create X 1/1 blue Squid creature tokens with islandwalk
 Steal — {1}, {T}: Move a counter from target creature an opponent controls onto target creature you control. Activate only as a sorcery.",U,Human; Artificer; counters,FIC,41,Rare,115,,3.5,seed
 Smoldering Marsh,Land — Swamp Mountain,"({T}: Add {B} or {R}.)
 This land enters tapped unless you control two or more basic lands.",B/R,Swamp; Mountain; mana,FIC,425,Rare,116,,3.0,seed
+Spire of Industry,Land,"{T}: Add {C}.
+{T}, Pay 1 life: Add one mana of any color. Activate only if you control an artifact.",Colorless,pay life; mana; artifacts,FIC,426,Rare,122,,4.0,seed
 Sunken Hollow,Land — Island Swamp,"({T}: Add {U} or {B}.)
 This land enters tapped unless you control two or more basic lands.",U/B,Island; Swamp; mana,FIC,429,Rare,91; 96,,3.0,seed
 Mind Stone,Artifact,"{T}: Add {C}.
