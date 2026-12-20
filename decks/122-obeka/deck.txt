@@ -114,3 +114,4 @@
 1 Great Furnace (AA2) 24
 
 #~ +Don & Raph, Hard Science | BENCH (owner, 2026-12-20): second menace attacker; its attack gives the next noncreature spell affinity for artifacts. Benched over Chandra/Armor Wars/Wan Shi Tong.
+#~ +Virtue of Knowledge // Vantress Visions | BENCH (owner, 2026-12-20): doubles any permanent-entering trigger (stacks with Panharmonicon); Vantress Visions copies Obeka's trigger. Best cut if it comes in: Sheoldred.
