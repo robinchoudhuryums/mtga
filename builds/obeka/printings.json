@@ -148,6 +148,7 @@
  "Charred Foyer // Warped Space": [],
  "Cloudsculpt Armorer": [],
  "Commander's Plate": [],
+ "Contraband Kingpin": [],
  "Cormela, Glamour Thief": [
   {
    "a": "Bram Sels",
@@ -404,6 +405,7 @@
  ],
  "Fire Lord Azula": [],
  "Fireshrieker": [],
+ "Flux Channeler": [],
  "Forensic Gadgeteer": [],
  "Forgefire Automaton": [],
  "Forgotten Creation": [],
@@ -612,6 +614,7 @@
    "y": "2025"
   }
  ],
+ "Iron Man, Bleeding Edge": [],
  "Iron Man, Modern Marvel": [],
  "Iron Spider, Stark Upgrade": [],
  "Ironheart, Clever Champion": [],
@@ -639,6 +642,7 @@
    "y": "2022"
   }
  ],
+ "Karn's Bastion": [],
  "Karn, the Great Creator": [
   {
    "a": "Wisnu Tan",
@@ -897,6 +901,7 @@
    "y": "2024"
   }
  ],
+ "Panharmonicon": [],
  "Paradox Haze": [],
  "Pia, Determined Rebuilder": [],
  "Planetarium of Wan Shi Tong": [],
@@ -1027,6 +1032,43 @@
   }
  ],
  "Ruthless Technomancer": [],
+ "Sai, Master Thopterist": [
+  {
+   "a": "Adam Paquette",
+   "art": "https://cards.scryfall.io/art_crop/front/1/9/19316cbb-d1af-4ab7-b588-78637503e986.jpg?1783934583",
+   "cn": "69",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/9/19316cbb-d1af-4ab7-b588-78637503e986.jpg?1783934583",
+   "r": "R",
+   "set": "M19",
+   "sn": "Core Set 2019",
+   "y": "2018"
+  },
+  {
+   "a": "Dai-XT",
+   "art": "https://cards.scryfall.io/art_crop/front/a/1/a1091e0e-a179-4241-8be0-ea92d86f4c08.jpg?1783908851",
+   "cn": "63",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/1/a1091e0e-a179-4241-8be0-ea92d86f4c08.jpg?1783908851",
+   "r": "R",
+   "set": "J25",
+   "sn": "Foundations Jumpstart",
+   "y": "2024"
+  },
+  {
+   "a": "Bryan Sola",
+   "art": "https://cards.scryfall.io/art_crop/front/5/6/5650587a-27a5-4d68-97e2-5745627bd094.jpg?1789776685",
+   "cn": "5",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/6/5650587a-27a5-4d68-97e2-5745627bd094.jpg?1789776685",
+   "r": "M",
+   "set": "FDC",
+   "sn": "Foundations Commander",
+   "y": "2026"
+  }
+ ],
  "Saruman, the White Hand": [],
  "Sauron, Lord of the Rings": [],
  "Sauron, the Dark Lord": [
@@ -1058,6 +1100,7 @@
  "Saw It Coming": [],
  "Search for Azcanta // Azcanta, the Sunken Ruin": [],
  "Seat of the Synod": [],
+ "Secluded Starforge": [],
  "Seer of Stolen Sight": [],
  "Seymour Flux": [],
  "Shadow of the Second Sun": [],
@@ -1260,6 +1303,7 @@
    "y": "2022"
   }
  ],
+ "Tezzeret, Cruel Captain": [],
  "Tezzeret, Master of the Bridge": [],
  "Thassa, God of the Sea": [],
  "The Blackstaff of Waterdeep": [],
@@ -1305,6 +1349,7 @@
  "Triumphant Getaway": [],
  "Trove Mage": [],
  "Twilight Prophet": [],
+ "Ultron, Artificial Malevolence": [],
  "Unctus, Grand Metatect": [],
  "Urabrask, Heretic Praetor": [
   {
@@ -1377,10 +1422,12 @@
  "Valkyrie Aerial Unit": [],
  "Vedalken Archmage": [],
  "Vengeful Strangler // Strangling Grasp": [],
+ "Virtue of Knowledge // Vantress Visions": [],
  "Virtue of Persistence // Locthwain Scorn": [],
  "Visions of Phyrexia": [],
  "Wan Shi Tong, All-Knowing": [],
  "Wan Shi Tong, Librarian": [],
+ "Whirler Rogue": [],
  "Withercrown": [],
  "Wizard's Staff": [],
  "Xanathar, Guild Kingpin": [],

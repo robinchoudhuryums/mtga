@@ -1038,6 +1038,61 @@
    "name": "Replicator",
    "pile": "O",
    "src": "added"
+  },
+  {
+   "name": "Panharmonicon",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Secluded Starforge",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Iron Man, Bleeding Edge",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Virtue of Knowledge // Vantress Visions",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Whirler Rogue",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Ultron, Artificial Malevolence",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Tezzeret, Cruel Captain",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Flux Channeler",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Karn's Bastion",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Sai, Master Thopterist",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Contraband Kingpin",
+   "pile": "O",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1512,9 +1567,9 @@
   },
   "Wan Shi Tong, All-Knowing": {
    "group": "Interaction",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Five-mana flier whose entry tucks a nonland permanent — real removal, but the deck now has 16 answers and the slot buys more as Krang. Suggested cut for Krang.",
+   "text": "CUT 2026-12-20 for Panharmonicon (owner's call). Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Five-mana flier whose entry tucks a nonland permanent — real removal, but the deck now has 16 answers and the slot buys more as Krang. Suggested cut for Krang.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "3e58b828733f"
    }
   },
   "The Legend of Kuruk": {
@@ -1540,9 +1595,9 @@
   },
   "Inventors' Fair": {
    "group": "Lands",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck for an Island. Three artifacts is always met, so it gains a life every upkeep and sacrifices to tutor Genji Glove or Wizard's Staff.",
+   "text": "CUT 2026-12-20 for Secluded Starforge (owner's call). Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck for an Island. Three artifacts is always met, so it gains a life every upkeep and sacrifices to tutor Genji Glove or Wizard's Staff.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "3e58b828733f"
    }
   },
   "Lady Octopus, Inspired Inventor": {
@@ -2461,6 +2516,83 @@
    "graded_at": {
     "122": "de7410030560"
    }
+  },
+  "Panharmonicon": {
+   "group": "Engine",
+   "text": "In the deck since 2026-12-20 (replaced Wan Shi Tong, All-Knowing). If an artifact or creature entering causes a triggered ability of yours to trigger, it triggers again: Fateful Discovery draws two per artifact, Golbez surveils twice (two Planetarium looks), Deep Space 9's entry exile-four and Urza's Construct happen twice. With Encroaching Mycosynth every permanent entering is an artifact.",
+   "graded_at": {
+    "122": "3e58b828733f"
+   }
+  },
+  "Secluded Starforge": {
+   "group": "Engine",
+   "text": "In the deck since 2026-12-20 (replaced Inventors' Fair). {2},{T}, tap X untapped artifacts: target creature gets +X/+0, sorcery speed — before combat on Obeka that is +X upkeeps on a hit. Quark's Treasures cannot be sacrificed but can be tapped, so X is often ten or more. Also makes 2/2 Robots for {5}.",
+   "graded_at": {
+    "122": "3e58b828733f"
+   }
+  },
+  "Iron Man, Bleeding Edge": {
+   "group": "Engine",
+   "text": "Candidate (2026-12-20). Once each turn, copy an artifact spell you cast; the copy is not legendary. With Encroaching Mycosynth that is any permanent spell: a second Roaming Throne (Obeka's trigger three times), Fateful Discovery, Panharmonicon or Shadow of the Second Sun. A 5-mana flier; listed as owned.",
+   "graded_at": {
+    "122": "3e58b828733f"
+   }
+  },
+  "Virtue of Knowledge // Vantress Visions": {
+   "group": "Engine",
+   "text": "Candidate (2026-12-20), spice. Triggers from ANY permanent entering fire again — stacks with Panharmonicon (three Fateful Discovery draws per artifact). The adventure, Vantress Visions ({1}{U}, instant), copies a triggered ability: Obeka's combat-damage trigger, a Honden, Deep Space 9's upkeep. Mythic craft.",
+   "graded_at": {
+    "122": "3e58b828733f"
+   }
+  },
+  "Whirler Rogue": {
+   "group": "Evasion",
+   "text": "Candidate (2026-12-20). Two flying Thopter artifacts on entry (artifacts entering — Fateful Discovery, Panharmonicon), and tap two untapped artifacts (Treasures qualify): target creature can't be blocked. Backup evasion for My Precious.",
+   "graded_at": {
+    "122": "3e58b828733f"
+   }
+  },
+  "Ultron, Artificial Malevolence": {
+   "group": "Engine",
+   "text": "Bench (2026-12-20). Pay {2} to copy any nontoken artifact entering — with Mycosynth any nontoken permanent — and a noncreature copy becomes a 2/2 creature too. Copies of Roaming Throne, Fateful Discovery or Panharmonicon. Three colourless mana; listed as owned.",
+   "graded_at": {
+    "122": "3e58b828733f"
+   }
+  },
+  "Tezzeret, Cruel Captain": {
+   "group": "Card flow",
+   "text": "Bench (2026-12-20). Loyalty per artifact entering; 0 untaps an artifact or creature (another Starforge, Urza or Planetarium use); −3 tutors a mana value 0–1 artifact (Vault of Whispers, Great Furnace, Seat of the Synod); −7 emblem puts three +1/+1 counters on an artifact each combat. Three colourless; listed as owned.",
+   "graded_at": {
+    "122": "3e58b828733f"
+   }
+  },
+  "Flux Channeler": {
+   "group": "Engine",
+   "text": "Bench (2026-12-20). Proliferate on every noncreature spell: Darksteel Reactor charge counters, As Foretold time counters, Does Machines counters and planeswalker loyalty. Listed as owned.",
+   "graded_at": {
+    "122": "3e58b828733f"
+   }
+  },
+  "Karn's Bastion": {
+   "group": "Lands",
+   "text": "Bench (2026-12-20). A colourless land with {4},{T}: proliferate — Darksteel Reactor and As Foretold. Costs a coloured source.",
+   "graded_at": {
+    "122": "3e58b828733f"
+   }
+  },
+  "Sai, Master Thopterist": {
+   "group": "Engine",
+   "text": "Bench (2026-12-20). A flying Thopter per artifact spell — per permanent spell with Mycosynth — and each Thopter is an artifact entering. Sacrifice two artifacts (Clues, Thopters) to draw.",
+   "graded_at": {
+    "122": "3e58b828733f"
+   }
+  },
+  "Contraband Kingpin": {
+   "group": "Card flow",
+   "text": "Bench (2026-12-20). A lifelink two-drop that scries per artifact entering — Planetarium of Wan Shi Tong fuel every upkeep.",
+   "graded_at": {
+    "122": "3e58b828733f"
+   }
   }
  },
  "snapshots": {
@@ -2852,6 +2984,105 @@
     "Watery Grave",
     "Wizard's Staff",
     "Xander's Lounge"
+   ],
+   "3e58b828733f": [
+    "Armor Wars",
+    "Arms Scavenger",
+    "As Foretold",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bonehoard Dracosaur",
+    "Chandra, Chill of Compliance",
+    "Charred Foyer // Warped Space",
+    "Clearwater Pathway // Murkwater Pathway",
+    "Command Tower",
+    "Dalakos, Crafter of Wonders",
+    "Darkslick Shores",
+    "Darksteel Reactor",
+    "Deep Space 9",
+    "Does Machines",
+    "Dragonmaster Outcast",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Emry, Lurker of the Loch",
+    "Encroaching Mycosynth",
+    "Extravagant Replication",
+    "Fabled Passage",
+    "Fateful Discovery",
+    "Feed the Swarm",
+    "Fiery Islet",
+    "Forensic Gadgeteer",
+    "Galvanic Blast",
+    "Genji Glove",
+    "Gloomlake Verge",
+    "Go for the Throat",
+    "Golbez, Crystal Collector",
+    "Great Furnace",
+    "Hard-Won Jitte",
+    "Honden of Infinite Rage",
+    "Honden of Night's Reach",
+    "Honden of Seeing Winds",
+    "Infernal Grasp",
+    "Iron Man, Modern Marvel",
+    "Island",
+    "Kolaghan's Command",
+    "Lady Octopus, Inspired Inventor",
+    "Laughing Jasper Flint",
+    "Lightning Bolt",
+    "Mechanized Production",
+    "Mountain",
+    "My Precious",
+    "Nicol Bolas, God-Pharaoh",
+    "Obeka, Splitter of Seconds",
+    "Oscorp Industries",
+    "Padeem, Consul of Innovation",
+    "Panharmonicon",
+    "Paradox Haze",
+    "Planetarium of Wan Shi Tong",
+    "Prismatic Vista",
+    "Quakebringer",
+    "Quark, Humble Proprietor",
+    "Raucous Theater",
+    "Replicator",
+    "Revel in Riches",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Robe of the Archmagi",
+    "Saw It Coming",
+    "Seat of the Synod",
+    "Secluded Starforge",
+    "Shadow of the Second Sun",
+    "Sheoldred, Whispering One",
+    "Shimmer Dragon",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Swiftfoot Boots",
+    "Tamiyo's Journal",
+    "Terminate",
+    "Tezzeret, Betrayer of Flesh",
+    "Tezzeret, Master of the Bridge",
+    "Thassa, God of the Sea",
+    "The Soul Stone",
+    "Theater of Horrors",
+    "Thundering Falls",
+    "Unctus, Grand Metatect",
+    "Undercity Sewers",
+    "Underground River",
+    "Urza, Lord High Artificer",
+    "Uvilda, Dean of Perfection",
+    "Vault of Whispers",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Visions of Phyrexia",
+    "Watery Grave",
+    "Wizard's Staff",
+    "Xander's Lounge"
    ]
   }
  },
@@ -2859,1219 +3090,1285 @@
   "Search for Azcanta // Azcanta, the Sunken Ruin": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Tamiyo's Journal": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Ivory Tower": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Eye of Jace": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "As Foretold": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Cosima, God of the Voyage // The Omenkeel": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Estrid's Invocation": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Midnight Clock": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Paradox Haze": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Thassa, God of the Sea": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "The Everflowing Well": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Uvilda, Dean of Perfection": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Forgotten Creation": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Kumena's Awakening": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Mechanized Production": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Mindsplice Apparatus": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Padeem, Consul of Innovation": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Sphinx of Foresight": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Extravagant Replication": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "The Temporal Anchor": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "The Magic Mirror": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Ingenious Prodigy": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "The Soul Stone": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Spectacle of Destruction": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Tithing Blade // Consuming Sepulcher": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Withercrown": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Morgul-Knife Wound": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Vengeful Strangler // Strangling Grasp": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Cemetery Tampering": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Inevitable End": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Grave Researcher": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Stab Wound": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Accursed Witch // Infectious Curse": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Honden of Night's Reach": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Invasion of Eldraine // Prickle Faeries": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Torment of Scarabs": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Twilight Prophet": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Revel in Riches": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Seymour Flux": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Cruel Reality": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Sheoldred, Whispering One": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Forgefire Automaton": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Virtue of Persistence // Locthwain Scorn": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Sphere of Annihilation": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Dragonmaster Outcast": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Arms Scavenger": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Generous Plunderer": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Charged Conjuration": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Honden of Infinite Rage": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Quark, Humble Proprietor": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Smaug the Magnificent": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Visions of Phyrexia": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Quakebringer": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Charred Foyer // Warped Space": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Runo Stromkirk // Krothuss, Lord of the Deep": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "The Scarab God": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Xanathar, Guild Kingpin": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Laughing Jasper Flint": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Theater of Horrors": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Grenzo, Crooked Jailer": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Emry, Lurker of the Loch": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Valkyrie Aerial Unit": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Tezzeret, Master of the Bridge": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Don & Raph, Hard Science": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Imskir Iron-Eater": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Planetarium of Wan Shi Tong": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Wan Shi Tong, Librarian": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Wan Shi Tong, All-Knowing": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "The Legend of Kuruk": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Deep Space 9": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Portal to Phyrexia": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Inventors' Fair": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Lady Octopus, Inspired Inventor": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "The Blackstaff of Waterdeep": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Bilbo, Thief in the Night": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Does Machines": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Gwyndala, the Progeny": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Romulan Bird-of-Prey": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Shuri, Wakandan Inventor": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Spaceshift": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "The Key to the Vault": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Surge Engine": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Thieving Skydiver": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Tony Stark": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Wizard's Staff": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Chandra, Chill of Compliance": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Donatello, Gadget Master": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Donatello, Way with Machines": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Fabricate": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Forensic Gadgeteer": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Ichormoon Gauntlet": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Lieutenant Commander Data": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Moonlit Meditation": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Mysterious Tome // Chilling Chronicle": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Network Marauder": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Robe of the Archmagi": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Skystrike Officer": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Tamiyo's Logbook": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Thief's Knife": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Trove Mage": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Unctus, Grand Metatect": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Zefram Cochrane, Warp Pioneer": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Arcum Dagsson": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Cloudsculpt Armorer": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Invasion of Kamigawa // Rooftop Saboteurs": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Iron Man, Modern Marvel": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Inventive Iteration": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Mu Yanling, Wind Rider": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Tezzeret, Betrayer of Flesh": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Urza, Lord High Artificer": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Vedalken Archmage": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Data, Exploring Humanity": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Fateful Discovery": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Ironheart, Clever Champion": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Mechan Assembler": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Origin of Iron Man": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Replication Specialist": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Seat of the Synod": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Uthros, Titanic Godcore": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Ashnod, Flesh Mechanist": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Mukotai Soulripper": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Reezug, the Bonecobbler": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "The Sackville-Bagginses": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Thran Vigil": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Al Bhed Salvagers": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Grim Reaper's Scythe": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Ninja's Blades": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Overflow Submatrix": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Cryptcaller Chariot": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Landlore Navigator": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Encroaching Mycosynth": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Shimmer Dragon": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Krang, Master Mind": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Seer of Stolen Sight": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Ruthless Technomancer": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Monoist Circuit-Feeder": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Big Spender": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Galvanic Blast": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Yotia Declares War": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Pia, Determined Rebuilder": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Daretti, Rocketeer Engineer": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Indomitable Creativity": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Golbez, Crystal Collector": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Invasion of Kaladesh": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Armor Wars": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Dalakos, Crafter of Wonders": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Storm the Vault": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Smaug, Wicked Worm": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Galazeth Prismari": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Iron Spider, Stark Upgrade": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Karn, the Great Creator": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Radiant Lotus": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Metalwork Colossus": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Norman Osborn": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Maestros Ascendancy": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Maestros Diabolist": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Marchesa, Dealer of Death": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Spelldrain Assassin": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Fire Lord Azula": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Doctor Doom, King of Latveria": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Cormela, Glamour Thief": {
    "O": {
     "m": "△",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Mai and Zuko": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Saruman, the White Hand": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Triumphant Getaway": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Kefka, Court Mage": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Glamorous Outlaw": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Nicol Bolas, God-Pharaoh": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Sauron, Lord of the Rings": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Sauron, the Dark Lord": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Arcane Signet": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Talisman of Dominance": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Talisman of Creativity": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Talisman of Indulgence": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Infernal Grasp": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Go for the Throat": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Terminate": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Feed the Swarm": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Lightning Bolt": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Kolaghan's Command": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Counterspell": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Saw It Coming": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Hard-Won Jitte": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Genji Glove": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Roaming Throne": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Lwaxana Troi, Charming Guest": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Shadow of the Second Sun": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "My Precious": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Commander's Plate": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Swiftfoot Boots": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Honden of Seeing Winds": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Bonehoard Dracosaur": {
    "O": {
     "m": "★★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Outpost Siege": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Fireshrieker": {
    "O": {
     "m": "◇",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Gogo, Master of Mimicry": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Echo, Perceptive Prodigy": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Rogue's Passage": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Champion's Helm": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Thought-String Analyst": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Urabrask, Heretic Praetor": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Darksteel Reactor": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Replicating Ring": {
    "O": {
     "m": "★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
    }
   },
   "Replicator": {
    "O": {
     "m": "★★",
-    "graded_at": "1c2a0f543244"
+    "graded_at": "3e58b828733f"
+   }
+  },
+  "Panharmonicon": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "3e58b828733f"
+   }
+  },
+  "Secluded Starforge": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "3e58b828733f"
+   }
+  },
+  "Iron Man, Bleeding Edge": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "3e58b828733f"
+   }
+  },
+  "Virtue of Knowledge // Vantress Visions": {
+   "O": {
+    "m": "★★",
+    "graded_at": "3e58b828733f"
+   }
+  },
+  "Whirler Rogue": {
+   "O": {
+    "m": "★★",
+    "graded_at": "3e58b828733f"
+   }
+  },
+  "Ultron, Artificial Malevolence": {
+   "O": {
+    "m": "★★",
+    "graded_at": "3e58b828733f"
+   }
+  },
+  "Tezzeret, Cruel Captain": {
+   "O": {
+    "m": "★★",
+    "graded_at": "3e58b828733f"
+   }
+  },
+  "Flux Channeler": {
+   "O": {
+    "m": "★",
+    "graded_at": "3e58b828733f"
+   }
+  },
+  "Karn's Bastion": {
+   "O": {
+    "m": "★",
+    "graded_at": "3e58b828733f"
+   }
+  },
+  "Sai, Master Thopterist": {
+   "O": {
+    "m": "★",
+    "graded_at": "3e58b828733f"
+   }
+  },
+  "Contraband Kingpin": {
+   "O": {
+    "m": "★",
+    "graded_at": "3e58b828733f"
    }
   }
  }
