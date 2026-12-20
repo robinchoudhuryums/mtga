@@ -1169,9 +1169,9 @@
   },
   "Extravagant Replication": {
    "group": "Engine",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Six mana; copies a nonland permanent every upkeep. With Darksteel Reactor and Shadow of the Second Sun better at the top end, it is the deck's most expensive non-essential card. Suggested cut for Metalwork Colossus, which is usually free here.",
+   "text": "In the deck — re-graded 2026-12-20 on a full re-read. A token copy of another nonland permanent every upkeep, and the best targets are NOT legendary: Roaming Throne (a second copy means Obeka's trigger fires three times), Fateful Discovery (each copy draws on every artifact entering), Forensic Gadgeteer, Dragonmaster Outcast, Visions of Phyrexia, Paradox Haze. With Encroaching Mycosynth every copy is also an artifact entering (Golbez, Fateful Discovery). Six mana, but exponential on an Obeka turn.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "1c2a0f543244"
    }
   },
   "The Temporal Anchor": {
@@ -2966,7 +2966,7 @@
   },
   "Extravagant Replication": {
    "O": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "1c2a0f543244"
    }
   },

@@ -110,3 +110,5 @@
 1 Inventors' Fair (EOS) 21
 3 Swamp (TRK) 321
 3 Mountain (TRK) 323
+
+#~ +Don & Raph, Hard Science | BENCH (owner, 2026-12-20): second menace attacker; its attack gives the next noncreature spell affinity for artifacts. Benched over Chandra/Armor Wars/Wan Shi Tong.
