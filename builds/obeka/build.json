@@ -106,7 +106,7 @@
   },
   {
    "name": "Padeem, Consul of Innovation",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -336,7 +336,7 @@
   },
   {
    "name": "Tezzeret, Master of the Bridge",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -346,7 +346,7 @@
   },
   {
    "name": "Imskir Iron-Eater",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -381,7 +381,7 @@
   },
   {
    "name": "Inventors' Fair",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -401,7 +401,7 @@
   },
   {
    "name": "Does Machines",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -446,7 +446,7 @@
   },
   {
    "name": "Tony Stark",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -466,12 +466,12 @@
   },
   {
    "name": "Donatello, Way with Machines",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Fabricate",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -556,7 +556,7 @@
   },
   {
    "name": "Iron Man, Modern Marvel",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -571,12 +571,12 @@
   },
   {
    "name": "Tezzeret, Betrayer of Flesh",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Urza, Lord High Artificer",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -591,7 +591,7 @@
   },
   {
    "name": "Fateful Discovery",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -611,7 +611,7 @@
   },
   {
    "name": "Replication Specialist",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -681,17 +681,17 @@
   },
   {
    "name": "Encroaching Mycosynth",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Shimmer Dragon",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
    "name": "Krang, Master Mind",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -751,7 +751,7 @@
   },
   {
    "name": "Armor Wars",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -776,7 +776,7 @@
   },
   {
    "name": "Iron Spider, Stark Upgrade",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -791,7 +791,7 @@
   },
   {
    "name": "Metalwork Colossus",
-   "pile": "N",
+   "pile": "O",
    "src": "added"
   },
   {
@@ -1149,8 +1149,8 @@
    }
   },
   "Padeem, Consul of Innovation": {
-   "group": "Off-plan",
-   "text": "Artifact hexproof and a draw each upkeep if you control the biggest artifact. Good in the artifact build (F7); here the draw clause is conditional and Obeka is not an artifact unless Unctus or Encroaching Mycosynth makes her one.",
+   "group": "Engine",
+   "text": "Hybrid re-grade: artifacts you control have hexproof — every equipment on Obeka, and Obeka herself once Mycosynth or Unctus makes her an artifact. Draws a card EACH upkeep while you control the biggest artifact (Planetarium or Temporal Anchor at 6), so it scales with Obeka. Suggested for Twilight Prophet.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1458,35 +1458,35 @@
   },
   "Emry, Lurker of the Loch": {
    "group": "Artifact build",
-   "text": "Recasts an artifact from the graveyard each turn. In the artifact build (F7) it is an engine; here it would rebuy an equipment at best.",
+   "text": "Hybrid re-grade: recasts an artifact from the yard (a destroyed Genji Glove or Staff). Useful insurance, not a slot-winner.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Valkyrie Aerial Unit": {
    "group": "Artifact build",
-   "text": "An affinity flier with surveil 2. Needs an artifact count this deck will not have; an expensive body otherwise.",
+   "text": "Hybrid re-grade: affinity makes it cheap, but a 5/4 flier with surveil 2 is filler next to Krang and Shimmer Dragon.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Tezzeret, Master of the Bridge": {
-   "group": "Artifact build",
-   "text": "Every ability counts artifacts. Strong in the artifact build (F7); here its +2 drains for a few at most.",
+   "group": "Win",
+   "text": "Hybrid re-grade: +2 drains each opponent for X and gains you X, X = artifacts you control — with the Treasure pile that is a five-to-ten-point swing a turn. Creature spells gain affinity. −8 is a real ultimate. Suggested for Grenzo.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Don & Raph, Hard Science": {
    "group": "Artifact build",
-   "text": "Menace three-drop whose attack trigger gives one noncreature spell affinity. An artifact-build card; no upkeep or Obeka hook.",
+   "text": "Hybrid re-grade: a second menace attacker whose attack gives one noncreature spell affinity. Fine filler.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Imskir Iron-Eater": {
-   "group": "Artifact build",
-   "text": "Affinity draw and artifact-sacrifice burn — wants a dense artifact count (F7).",
+   "group": "Card flow",
+   "text": "Hybrid re-grade: affinity makes it cheap; draws half your artifact count on entry. The burn ability sacrifices an artifact, which cannot be a Treasure under Quark. Good, not core.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1534,22 +1534,22 @@
    }
   },
   "Inventors' Fair": {
-   "group": "Artifact build",
-   "text": "A colourless utility land that tutors an artifact with three out. It can find Wizard's Staff, but a colourless land costs colour in a three-colour deck.",
+   "group": "Lands",
+   "text": "Hybrid re-grade: with three artifacts (easy now) it gains a life each upkeep — three times on an Obeka turn — and sacrifices to tutor Genji Glove or Wizard's Staff. A colourless land is the cost.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Lady Octopus, Inspired Inventor": {
    "group": "Artifact build",
-   "text": "Free artifact casts off draws; an artifact-build engine (F7).",
+   "text": "Hybrid re-grade: free artifact casts scaled by draws per turn. The deck's equipment is cheap anyway.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "The Blackstaff of Waterdeep": {
    "group": "Artifact build",
-   "text": "Turns an artifact into a 4/4; needs artifacts worth animating.",
+   "text": "Hybrid re-grade: animates an artifact into a 4/4 while tapped. Iron Spider and Does Machines do the Obeka version.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1562,15 +1562,15 @@
    }
   },
   "Does Machines": {
-   "group": "Artifact build",
-   "text": "Card filtering then artifact recursion and animation. Artifact-build card.",
+   "group": "Engine",
+   "text": "Hybrid re-grade: level 3 puts three +1/+1 counters on target artifact you control at every combat. With Obeka an artifact (Mycosynth, Unctus) that is +3 power — three more upkeeps — every turn, cumulative. Levels 1–2 loot and regrow two artifacts.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
    "group": "Artifact build",
-   "text": "Discounts instants and sorceries by the equipped creature's power; the pile runs few. The adventure mill 6 is self-mill without a payoff here.",
+   "text": "Hybrid re-grade: instant/sorcery discount by power; the deck runs few.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1584,14 +1584,14 @@
   },
   "Romulan Bird-of-Prey": {
    "group": "Artifact build",
-   "text": "A Spacecraft that stations off noncreature spells; no upkeep or Obeka hook.",
+   "text": "Hybrid re-grade: a Spacecraft charged by noncreature spells. No hook.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Shuri, Wakandan Inventor": {
    "group": "Artifact build",
-   "text": "Artifact cost reduction and copying — an artifact-build card (F7).",
+   "text": "Hybrid re-grade: artifacts cost {1} less, and a sorcery-speed copy of another artifact until end of turn (a second Staff for one combat — but copying happens before combat only at sorcery speed, which works). Narrow.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1612,7 +1612,7 @@
   },
   "Surge Engine": {
    "group": "Artifact build",
-   "text": "A self-contained artifact creature that can become unblockable and draw three. No Obeka hook.",
+   "text": "Hybrid re-grade: a self-contained artifact creature that becomes an unblockable 5/4 and draws three. Not an Obeka card.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1625,8 +1625,8 @@
    }
   },
   "Tony Stark": {
-   "group": "Artifact build",
-   "text": "Digs for artifacts and transforms into an artifact-cheater; an artifact-build card.",
+   "group": "Card flow",
+   "text": "Hybrid re-grade: {1},{T} digs four for an artifact; the transformed Iron Man is a hasty flier that puts an artifact (an Equipment, attached) onto the battlefield each combat.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1647,28 +1647,28 @@
   },
   "Donatello, Gadget Master": {
    "group": "Artifact build",
-   "text": "Copies an artifact on combat damage — wants an artifact worth copying (F7).",
+   "text": "Hybrid re-grade: copies an artifact when HE deals combat damage — a second evasive attacker would be needed. Not Obeka's trigger.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Donatello, Way with Machines": {
-   "group": "Artifact build",
-   "text": "A flier that grows with artifact entries.",
+   "group": "Engine",
+   "text": "Hybrid re-grade: a flier that gets a +1/+1 counter whenever an artifact you control enters — every upkeep Treasure and Clue — so it grows several times per Obeka turn.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Fabricate": {
-   "group": "Artifact build",
-   "text": "An artifact tutor. Here it finds Wizard's Staff or Tamiyo's Journal, which is a real use, but a sorcery tutor for one piece is a slot the engine can spend on another payoff.",
+   "group": "Card flow",
+   "text": "Hybrid re-grade: a sorcery tutor for any artifact — Genji Glove, Wizard's Staff, Roaming Throne or My Precious, the cards that make Obeka work.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Forensic Gadgeteer": {
    "group": "Artifact build",
-   "text": "Clues off artifact casts and cheaper artifact activations. The Clues could feed Mechanized Production, but it needs an artifact cast count this deck will not have.",
+   "text": "Hybrid re-grade: Clues on artifact casts and cheaper artifact abilities (equip is not reduced below one). Marginal.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1682,7 +1682,7 @@
   },
   "Lieutenant Commander Data": {
    "group": "Artifact build",
-   "text": "Grows off noncreature spells and turns counters into cards. No upkeep hook.",
+   "text": "Hybrid re-grade: grows off noncreature spells and trades counters for cards. No upkeep hook.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1696,14 +1696,14 @@
   },
   "Mysterious Tome // Chilling Chronicle": {
    "group": "Artifact build",
-   "text": "A slow rummage rock; the back face taps a permanent once.",
+   "text": "Hybrid re-grade: a slow draw rock.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Network Marauder": {
    "group": "Artifact build",
-   "text": "Perpetual buffs to your artifact creature cards; an artifact-build card (F7).",
+   "text": "Hybrid re-grade: triggers only on artifacts of mana value 3+, so Treasures and Clues do not count.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1724,7 +1724,7 @@
   },
   "Tamiyo's Logbook": {
    "group": "Artifact build",
-   "text": "A draw rock priced by your artifact count.",
+   "text": "Hybrid re-grade: with five or more artifacts it draws for {1}; slow but real. Shimmer Dragon does it better.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1738,28 +1738,28 @@
   },
   "Trove Mage": {
    "group": "Artifact build",
-   "text": "Seeks an artifact on entry. Only as good as the artifact count.",
+   "text": "Hybrid re-grade: seeks an artifact from the top ten — Fabricate is the better tutor here.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Unctus, Grand Metatect": {
    "group": "Engine",
-   "text": "{U/P}: Obeka becomes a blue artifact for the turn, so Iron Man and Unctus's own +1/+1 apply (+1 upkeep each, F2) and Padeem would give her hexproof. Blue creatures loot when they tap — Obeka attacking loots. Good in the artifact build too.",
+   "text": "Hybrid re-grade: {U/P} makes Obeka a blue artifact for the turn, so Unctus's own +1/+1 and Iron Man's apply (more upkeeps per hit) and Padeem gives her hexproof; blue creatures loot when they tap, so her attack loots. Suggested for Torment of Scarabs.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Zefram Cochrane, Warp Pioneer": {
    "group": "Artifact build",
-   "text": "Look at the top card and cast artifacts from it; an artifact-build card.",
+   "text": "Hybrid re-grade: casts artifacts off the top; Spacecraft text is unused here.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Arcum Dagsson": {
    "group": "Artifact build",
-   "text": "Sacrifices an artifact creature to tutor a noncreature artifact onto the battlefield. A combo engine for the artifact build; it can also kill an opposing artifact creature.",
+   "text": "Hybrid re-grade: sacrifice an artifact creature to fetch a noncreature artifact onto the battlefield (Genji Glove, Planetarium). A slow tutor; can also answer an opposing artifact creature.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1779,8 +1779,8 @@
    }
   },
   "Iron Man, Modern Marvel": {
-   "group": "Artifact build",
-   "text": "An artifact-creature lord that draws on attacks. With Unctus or Mycosynth Obeka gets the +1/+1, but that is two cards for one upkeep.",
+   "group": "Engine",
+   "text": "Hybrid re-grade: other artifact creatures get +1/+1 and his attack draws with another artifact creature out. With Mycosynth or Unctus's {U/P}, Obeka is an artifact creature, so +1 upkeep per hit and a card per attack.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1800,22 +1800,22 @@
    }
   },
   "Tezzeret, Betrayer of Flesh": {
-   "group": "Artifact build",
-   "text": "Artifact walker: +1 draw two (discard unless artifact), −2 animate. Artifact-build card.",
+   "group": "Card flow",
+   "text": "Hybrid re-grade: +1 draws two and discards two unless one is an artifact; the first artifact activation each turn costs {2} less (equip costs!). −2 animates an artifact into a 4/4. Good value, not a multiplier.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Urza, Lord High Artificer": {
-   "group": "Artifact build",
-   "text": "Taps artifacts for blue and casts free cards. Mana from Treasures without sacrificing them — but Quark's Treasures cannot be sacrificed anyway, and Urza taps them. That is a real combo with Quark (untapped Treasures for blue), still an artifact card first.",
+   "group": "Ramp",
+   "text": "Hybrid re-grade (F7 revised): tap an untapped artifact for {U}. Quark forbids SACRIFICING Treasures, not tapping them, so Urza turns the held Treasure pile into mana every turn and solves the deck's ramp problem. The Construct grows with every Treasure and Clue the upkeeps make. Suggested for Talisman of Dominance.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Vedalken Archmage": {
    "group": "Artifact build",
-   "text": "Draws per artifact spell; artifact-build card.",
+   "text": "Hybrid re-grade: draws on artifact SPELLS cast, not artifacts entering — the upkeep Treasures and copies do not count. Fewer cast artifacts here than in a pure artifact deck.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1828,22 +1828,22 @@
    }
   },
   "Fateful Discovery": {
-   "group": "Artifact build",
-   "text": "Draws per artifact entering. Treasures count — with Quark, Smaug and Plunderer making a Treasure every upkeep, this draws two or three a turn. Interesting, but five mana for a card that only matters if the Treasure count is high.",
+   "group": "Card flow",
+   "text": "Hybrid re-grade: draw a card whenever an artifact you control enters. Quark, Smaug, Bonehoard and Tamiyo's Journal make an artifact EVERY upkeep, so each Obeka step is a card on top of the trigger itself, and Mechanized Production copies count too. Suggested for Seymour Flux.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Ironheart, Clever Champion": {
    "group": "Artifact build",
-   "text": "Improvise for noncreature spells — Treasures held by Quark can tap for improvise without being sacrificed. Niche.",
+   "text": "Hybrid re-grade: improvise lets tapped Treasures pay for noncreature spells, which works with Quark. Urza does the same job better.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Mechan Assembler": {
    "group": "Artifact build",
-   "text": "A Robot token once a turn per artifact entering. Treasures count, so it fires every upkeep turn. Five mana for 2/2s.",
+   "text": "Hybrid re-grade: a 2/2 Robot when another artifact enters, but only once each turn, so the extra upkeeps add nothing.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1856,8 +1856,8 @@
    }
   },
   "Replication Specialist": {
-   "group": "Artifact build",
-   "text": "Pay {1}{U} to copy nontoken artifacts entering. Treasures are tokens; this wants real artifacts.",
+   "group": "Engine",
+   "text": "Hybrid re-grade: pay {1}{U} to copy a nontoken artifact as it enters — a second Wizard's Staff or Hard-Won Jitte, or a second Tamiyo's Journal. Legendary ones die to the legend rule.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1878,21 +1878,21 @@
   },
   "Ashnod, Flesh Mechanist": {
    "group": "Artifact build",
-   "text": "A one-mana deathtouch body with sacrifice and graveyard-exile token clauses. An aristocrats piece, not an Obeka card.",
+   "text": "Hybrid re-grade: sacrifice-and-token play with no upkeep or Obeka hook.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Mukotai Soulripper": {
    "group": "Artifact build",
-   "text": "A Vehicle that eats a creature or artifact per attack. Off-plan.",
+   "text": "Hybrid re-grade: a Vehicle that sacrifices artifacts or creatures on attack; off plan.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Reezug, the Bonecobbler": {
    "group": "Artifact build",
-   "text": "Recasts creature cards from the yard as artifacts. Graveyard value for an artifact deck.",
+   "text": "Hybrid re-grade: recasts creature cards as artifacts — Sheoldred and Virtue already recur better.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1934,7 +1934,7 @@
   },
   "Overflow Submatrix": {
    "group": "Artifact build",
-   "text": "Recasts artifact creatures from the yard once a turn. Artifact-build card.",
+   "text": "Hybrid re-grade: recasts artifact creatures from the yard; the deck runs few.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1948,28 +1948,28 @@
   },
   "Landlore Navigator": {
    "group": "Artifact build",
-   "text": "Map tokens and a conjured Magpie off two artifacts a turn. Treasures could turn it on; weak.",
+   "text": "Hybrid re-grade: two artifacts entering in a turn (easy) conjures a Thieving Magpie each end step. Cute; weak bodies.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Encroaching Mycosynth": {
-   "group": "Artifact build",
-   "text": "Makes everything an artifact — Obeka included, which turns on Unctus/Iron Man and Padeem's hexproof. The artifact build's glue (F7); here, a four-mana do-nothing alone.",
+   "group": "Engine",
+   "text": "Hybrid re-grade: makes Obeka (and everything else) an artifact, which switches on Unctus and Iron Man's +1/+1 (more upkeeps per hit) and Padeem's hexproof for her. Fateful Discovery and Mechanized Production gain targets. Four mana that does nothing alone. Suggested for Triumphant Getaway.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Shimmer Dragon": {
-   "group": "Artifact build",
-   "text": "Tap two artifacts: draw. Quark's Treasures can be TAPPED (only sacrificing is banned), so with a Treasure pile it draws freely. Six mana, and only if the Treasure count is real.",
+   "group": "Card flow",
+   "text": "Hybrid re-grade: tap two untapped artifacts — Quark's held Treasures qualify — to draw a card, as often as you have pairs. Hexproof with four artifacts. A 5/5 flier. Suggested for Kefka.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Krang, Master Mind": {
-   "group": "Artifact build",
-   "text": "An affinity refill body; wants a dense artifact count.",
+   "group": "Card flow",
+   "text": "Hybrid re-grade: affinity makes him cheap with Treasures and equipment out; refills the hand to four on entry and gets +1/+0 per other artifact. A large flier-less body; a strong refill.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -1990,7 +1990,7 @@
   },
   "Monoist Circuit-Feeder": {
    "group": "Artifact build",
-   "text": "An artifact-count pump/kill on entry. Its +X/+0 could pump Obeka before combat, but not at instant speed.",
+   "text": "Hybrid re-grade: a flier whose entry pumps one creature +X/+0 and shrinks an opposing one -0/-X, X = artifacts — removal at six mana, not at instant speed.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -2011,7 +2011,7 @@
   },
   "Yotia Declares War": {
    "group": "Artifact build",
-   "text": "An artifact Saga: a thopter, an artifact-count fight, a 4/4. Needs artifacts.",
+   "text": "Hybrid re-grade: a thopter, then an artifact-count fight (Treasures tap for it), then a 4/4. Removal-ish, sorcery-speed.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -2025,7 +2025,7 @@
   },
   "Daretti, Rocketeer Engineer": {
    "group": "Artifact build",
-   "text": "Artifact recursion on entry and attack. Artifact-build card.",
+   "text": "Hybrid re-grade: power equals your biggest artifact (6) and recurs an artifact on entry or attack by sacrificing one (not a Treasure under Quark). A decent body; off the main plan.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -2039,21 +2039,21 @@
   },
   "Golbez, Crystal Collector": {
    "group": "Engine",
-   "text": "Surveil whenever an artifact enters — every Treasure from Quark, Smaug and Plunderer, i.e. every upkeep, and each surveil fires Planetarium. At four artifacts it regrows a creature each end step; at eight it drains. A two-drop that loves the Treasure pile.",
+   "text": "Hybrid re-grade: surveil 1 whenever an artifact enters — every upkeep Treasure and Clue, each one firing Planetarium of Wan Shi Tong. With four artifacts it regrows a creature each end step, with eight it also drains that creature's power. Suggested for Vengeful Strangler.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Invasion of Kaladesh": {
    "group": "Artifact build",
-   "text": "A thopter now; the back face is a Vehicle sized by your artifacts.",
+   "text": "Hybrid re-grade: a thopter now, a Vehicle sized by artifacts later. Slow to flip.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Armor Wars": {
-   "group": "Artifact build",
-   "text": "Artifact-count draw, discount and burn.",
+   "group": "Card flow",
+   "text": "Hybrid re-grade: chapter I draws a card per artifact you control (the opponent draws one), II discounts artifacts, III deals damage equal to your biggest artifact's mana value (Planetarium/Anchor: 6). A strong refill once the Treasures are out.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -2087,29 +2087,29 @@
    }
   },
   "Iron Spider, Stark Upgrade": {
-   "group": "Artifact build",
-   "text": "Counters on every artifact creature and Vehicle, then counters into cards. Artifact-build card.",
+   "group": "Engine",
+   "text": "Hybrid re-grade: {T}: a +1/+1 counter on each artifact creature and Vehicle — Obeka included once she is an artifact, so +1 upkeep per hit permanently, every turn. Then cash counters for cards.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Karn, the Great Creator": {
    "group": "Artifact build",
-   "text": "Shuts off opposing artifact abilities and animates or recovers an artifact. Historic Brawl has no sideboard, so the −2 only reaches face-up exiled artifacts.",
+   "text": "Hybrid re-grade: +1 animates an equipment into a creature; −2 recovers a face-up exiled artifact (no sideboard in Brawl). Shuts off opposing artifacts. Fine, not a multiplier.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Radiant Lotus": {
    "group": "Artifact build",
-   "text": "Sacrifices artifacts for three mana each. Quark forbids sacrificing Treasures, the deck's main artifacts.",
+   "text": "Hybrid re-grade: sacrifices artifacts for mana, and Quark forbids sacrificing the Treasures that would feed it.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
   },
   "Metalwork Colossus": {
-   "group": "Artifact build",
-   "text": "Free with enough noncreature artifact mana value. Needs real artifacts, not Treasures (mana value 0).",
+   "group": "Engine",
+   "text": "Hybrid re-grade — spice. Costs {X} less, X = total mana value of noncreature artifacts. The equipment, Planetarium (6), Temporal Anchor (6), Tamiyo's Journal (5) and Genji Glove (5) usually make it free. An 11/11 that returns from the yard by sacrificing two (non-Treasure) artifacts.",
    "graded_at": {
     "122": "6b6c49e0f464"
    }
@@ -2651,7 +2651,7 @@
   },
   "Padeem, Consul of Innovation": {
    "O": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -2921,13 +2921,13 @@
   },
   "Valkyrie Aerial Unit": {
    "O": {
-    "m": "△",
+    "m": "◇",
     "graded_at": "6b6c49e0f464"
    }
   },
   "Tezzeret, Master of the Bridge": {
    "O": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -2981,7 +2981,7 @@
   },
   "Inventors' Fair": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3005,7 +3005,7 @@
   },
   "Does Machines": {
    "O": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3059,7 +3059,7 @@
   },
   "Tony Stark": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3083,13 +3083,13 @@
   },
   "Donatello, Way with Machines": {
    "O": {
-    "m": "△",
+    "m": "★",
     "graded_at": "6b6c49e0f464"
    }
   },
   "Fabricate": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3125,7 +3125,7 @@
   },
   "Network Marauder": {
    "O": {
-    "m": "◇",
+    "m": "△",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3143,7 +3143,7 @@
   },
   "Tamiyo's Logbook": {
    "O": {
-    "m": "△",
+    "m": "◇",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3161,7 +3161,7 @@
   },
   "Unctus, Grand Metatect": {
    "O": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3191,7 +3191,7 @@
   },
   "Iron Man, Modern Marvel": {
    "O": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3209,13 +3209,13 @@
   },
   "Tezzeret, Betrayer of Flesh": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "6b6c49e0f464"
    }
   },
   "Urza, Lord High Artificer": {
    "O": {
-    "m": "◇",
+    "m": "★★★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3233,7 +3233,7 @@
   },
   "Fateful Discovery": {
    "O": {
-    "m": "◇",
+    "m": "★★★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3257,7 +3257,7 @@
   },
   "Replication Specialist": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3275,7 +3275,7 @@
   },
   "Ashnod, Flesh Mechanist": {
    "O": {
-    "m": "◇",
+    "m": "△",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3287,7 +3287,7 @@
   },
   "Reezug, the Bonecobbler": {
    "O": {
-    "m": "◇",
+    "m": "△",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3323,7 +3323,7 @@
   },
   "Overflow Submatrix": {
    "O": {
-    "m": "◇",
+    "m": "△",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3335,25 +3335,25 @@
   },
   "Landlore Navigator": {
    "O": {
-    "m": "△",
+    "m": "◇",
     "graded_at": "6b6c49e0f464"
    }
   },
   "Encroaching Mycosynth": {
    "O": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "6b6c49e0f464"
    }
   },
   "Shimmer Dragon": {
    "O": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "6b6c49e0f464"
    }
   },
   "Krang, Master Mind": {
    "O": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3389,7 +3389,7 @@
   },
   "Yotia Declares War": {
    "O": {
-    "m": "△",
+    "m": "◇",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3413,7 +3413,7 @@
   },
   "Golbez, Crystal Collector": {
    "O": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3425,7 +3425,7 @@
   },
   "Armor Wars": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3455,7 +3455,7 @@
   },
   "Iron Spider, Stark Upgrade": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "6b6c49e0f464"
    }
   },
@@ -3467,13 +3467,13 @@
   },
   "Radiant Lotus": {
    "O": {
-    "m": "◇",
+    "m": "△",
     "graded_at": "6b6c49e0f464"
    }
   },
   "Metalwork Colossus": {
    "O": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "6b6c49e0f464"
    }
   },

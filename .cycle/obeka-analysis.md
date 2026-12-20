@@ -57,10 +57,16 @@ make the same name; (b) **Revel in Riches** + Quark (who also stops Treasures be
 Twilight Prophet, Strangling Grasp); (d) **The Magic Mirror** card overflow (watch decking: 1+2+3
 draws in one turn).
 
-**F7. The artifact half is graded against Obeka, not against an artifact deck.** It earns a slot
-only where it feeds F2/F3 (equipment, Unctus/Iron Man lords once Obeka is an artifact), F6
-(Treasure/Clue makers), or is mana/removal/draw at a good rate. A coherent artifact cluster
-rejected for the same reason is a VARIANT signal (§3), decided at the end.
+**F7. REVISED 2026-12-20 — the owner wants an ARTIFACT HYBRID.** The first pass graded the
+artifact half against an upkeep-only plan and filed 50 cards as a separate "Artifact build"
+variant; that was the wrong frame. The upkeep engine already makes an artifact every upkeep
+(Quark, Smaug, Bonehoard Treasures; Tamiyo's Journal Clues; Mechanized Production copies), and
+the list holds ~16 nonland artifacts (mostly Obeka's equipment). So artifact cards are now graded
+on three hooks: (a) artifact-ENTERS payoffs scale with Obeka's upkeeps (Fateful Discovery,
+Golbez, Donatello); (b) artifact-COUNT payoffs, tapping the Treasures Quark will not let you
+sacrifice (Urza, Shimmer Dragon, Tezzeret, Krang, Metalwork Colossus); (c) OBEKA AS AN ARTIFACT
+(Mycosynth, Unctus) switches on artifact lords and Padeem's hexproof. Cards that SACRIFICE
+artifacts fight Quark and stay out. 19 of the 53 re-graded cards moved into Obeka's pile.
 
 **F8. The floor at 100 cards needs interaction 12 and interaction + card advantage 19 for A.**
 The pile's interaction is thin (a few edicts, Galvanic Blast, Indomitable Creativity, Bolas,
