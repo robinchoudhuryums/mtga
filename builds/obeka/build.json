@@ -1033,6 +1033,11 @@
    "name": "Replicating Ring",
    "pile": "O",
    "src": "added"
+  },
+  {
+   "name": "Replicator",
+   "pile": "O",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2449,6 +2454,13 @@
    "graded_at": {
     "122": "0163a0b132ee"
    }
+  },
+  "Replicator": {
+   "group": "Engine",
+   "text": "Added from outside the pile (owner's question, 2026-12-20). {2},{T}: a tapped copy of a token you control. The best targets here: Urza's Construct (+1/+1 per artifact, so a second huge body), Dragonmaster Outcast's 5/5 flying Dragon, a Bonehoard Dinosaur, or a Treasure/Clue (another artifact entering for Golbez and Fateful Discovery, another name for Mechanized Production). Shadow of the Second Sun untaps it for a second use each turn. Two mana, and owned.",
+   "graded_at": {
+    "122": "0163a0b132ee"
+   }
   }
  },
  "snapshots": {
@@ -3859,6 +3871,12 @@
   "Replicating Ring": {
    "O": {
     "m": "★",
+    "graded_at": "0163a0b132ee"
+   }
+  },
+  "Replicator": {
+   "O": {
+    "m": "★★",
     "graded_at": "0163a0b132ee"
    }
   }
