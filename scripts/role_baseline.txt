@@ -622,6 +622,7 @@ Weapons Vendor
 Web-Warriors
 Welcome to Sweettooth
 Whiplash Wordsmith // Vicious Verse
+Whirler Rogue
 Whirlwind, Killer Cyclone
 Whirlwing Stormbrood
 Whirlwing Stormbrood // Dynamic Soar
