@@ -157,3 +157,11 @@ to removal (F8) and the higher-rate upkeep payoffs.
 Dalakos, Robe of the Archmagi (they multiply or enable Obeka's extra upkeeps, which no tool reads),
 Mechanized Production and Revel in Riches (win conditions), Quark (fuel for both), Bilbo (pays for
 the exile engine). `cuts` will read most of these as low-fit.
+
+**2026-12-20 hybrid pass (applied to deck 122).** 20 swaps from the board (multipliers,
+protection, artifact layer); the deck now runs 20 artifacts. Re-graded all 202 board cards
+against the applied list (38 verdicts changed). Held on the board: Does Machines, Fateful
+Discovery, Metalwork Colossus and Krang, with suggested cuts Ninja's Blades, The Temporal
+Anchor, Extravagant Replication and Wan Shi Tong, All-Knowing (measured: floor A, interaction
+15, card advantage 16). Manabase option not yet taken: Vault of Whispers / Great Furnace for a
+Swamp / Mountain add two artifacts at no colour cost.

@@ -1038,16 +1038,16 @@
  "reasons": {
   "Search for Azcanta // Azcanta, the Sunken Ruin": {
    "group": "Card flow",
-   "text": "Surveil every upkeep, so three surveils on an Obeka turn, which fills the yard to seven fast and flips it into a blue land that digs four deep for a noncreature spell. Each surveil also feeds Planetarium of Wan Shi Tong's free cast. Good at 1× (F5), better at 3×.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Surveil each upkeep feeds Planetarium; the flipped land digs for an artifact or enchantment as well as spells.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Tamiyo's Journal": {
    "group": "Engine",
-   "text": "A Clue every upkeep: three Clues on an Obeka turn is a tutor (sacrifice three) on the same turn. Clues share a name, so Journal is also fuel for Mechanized Production's eight-of-a-name win (F6a). Five mana for a slow card at 1×; the multiplier is what makes it.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. A Clue every upkeep is now worth more than a card: each Clue is an artifact entering (Golbez surveils), a same-name artifact for Mechanized Production, and a tappable artifact for Urza and Shimmer Dragon. Three Clues sacrifice to tutor.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Ivory Tower": {
@@ -1087,7 +1087,7 @@
   },
   "Midnight Clock": {
    "group": "Card flow",
-   "text": "CUT 2026-12-20 for Tezzeret, Betrayer of Flesh. A blue rock whose hour counter goes on EACH upkeep, so Obeka turns run it to twelve and a fresh seven fast — but that shuffles the graveyard back, which works against Sheoldred, Virtue and Golbez's regrowth.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): cut. Its twelfth counter shuffles the yard back, which works against Sheoldred, Virtue and Golbez's regrowth.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -1115,9 +1115,9 @@
   },
   "Uvilda, Dean of Perfection": {
    "group": "Card flow",
-   "text": "Cast the Nassari face ({3}{R}{R}): every upkeep it exiles the top of each opponent's library and lets you cast those cards this turn with any mana, so an Obeka turn hands you three of their cards with main phase 2 to cast them (F4). The Uvilda face's refine counters also tick faster, but the deck runs few instants.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck (kept). Cast as Nassari: exile the top of each opponent's library every upkeep and cast those cards this turn.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Forgotten Creation": {
@@ -1129,7 +1129,7 @@
   },
   "Kumena's Awakening": {
    "group": "Card flow",
-   "text": "CUT 2026-12-20 in the hybrid pass. Each upkeep every player draws; once you control ten permanents (treasures count) only you draw. The extra upkeeps are yours alone, so even before the blessing an Obeka turn is symmetric only on the normal upkeep. Watch decking with Magic Mirror.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): cut, but with ten permanents easy now it is one-sided draw every upkeep. A strong card to come back.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -1164,16 +1164,16 @@
   },
   "Extravagant Replication": {
    "group": "Engine",
-   "text": "A token copy of another nonland permanent every upkeep: three copies on an Obeka turn. Copy non-legendary payoffs (Dragonmaster Outcast, Visions of Phyrexia, Paradox Haze, Shadow of the Second Sun) or a Treasure for Mechanized Production — and every copy is an artifact entering for Golbez. Six mana; legends die to the legend rule.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Six mana; copies a nonland permanent every upkeep. With Darksteel Reactor and Shadow of the Second Sun better at the top end, it is the deck's most expensive non-essential card. Suggested cut for Metalwork Colossus, which is usually free here.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
   },
   "The Temporal Anchor": {
    "group": "Card flow",
-   "text": "Scry 2 each upkeep, and every card you bottom is exiled and playable on your turn: an Obeka turn can bank six cards. Triple blue at six mana is the cost.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Scry 2 each upkeep and play the bottomed cards, but {3}{U}{U}{U} is the deck's hardest cast (about half the time on turn six). Suggested cut for Fateful Discovery, which draws more with no colour strain.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "The Magic Mirror": {
@@ -1206,7 +1206,7 @@
   },
   "Tithing Blade // Consuming Sepulcher": {
    "group": "Interaction",
-   "text": "CUT 2026-12-20 in the hybrid pass. A two-mana edict on entry, then crafts into Consuming Sepulcher: drain 1 every upkeep, three a turn with Obeka (F6c). Removal plus a late drain engine.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): cut. A small edict; its drain half needs a 5-mana in-game craft.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -1241,7 +1241,7 @@
   },
   "Inevitable End": {
    "group": "Interaction",
-   "text": "CUT 2026-12-20 in the hybrid pass. Repeating removal at three: the enchanted creature's controller sacrifices a creature every one of THEIR upkeeps. Does not scale (F1), but it is a real answer that keeps answering.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): cut. Its edict fires on the opponent's upkeep, so it never scales.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -1269,9 +1269,9 @@
   },
   "Honden of Night's Reach": {
    "group": "Interaction",
-   "text": "The opponent discards one card per Shrine every upkeep: three discards on an Obeka turn empties a hand. With Honden of Infinite Rage it is two per step. Hand attack is report-only in the floor (G-25), but in play it is real.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. With Honden of Infinite Rage and Honden of Seeing Winds it is the third Shrine, so it makes the opponent discard three a step and lets the other two count three. Its own discard is hand attack (report-only), but its Shrine count is engine.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Invasion of Eldraine // Prickle Faeries": {
@@ -1283,14 +1283,14 @@
   },
   "Torment of Scarabs": {
    "group": "Interaction",
-   "text": "CUT 2026-12-20 in the hybrid pass. Every one of their upkeeps: three life, a permanent or a card. Does not scale (F1), but it is relentless 1v1 pressure for four mana.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): cut. Opponent-upkeep pressure that never scales.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
   },
   "Twilight Prophet": {
    "group": "Card flow",
-   "text": "CUT 2026-12-20 in the hybrid pass. With the city's blessing (ten permanents; treasures count), every upkeep reveals and draws a card and drains its mana value — three times on an Obeka turn. A 2/4 flier before that.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): cut, but the city's blessing is now easy (Treasures and Clues count as permanents), so it draws and drains every upkeep. A strong card to come back.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -1304,9 +1304,9 @@
   },
   "Seymour Flux": {
    "group": "Card flow",
-   "text": "Pay 1 life: draw and grow, every upkeep. Three cards and +3/+3 on an Obeka turn. Five mana for a body that card-advantages at 1× too.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck (the owner kept it). Pay 1 life to draw and grow each upkeep. Fine, but each extra upkeep costs life; Fateful Discovery draws without the life cost.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Cruel Reality": {
@@ -1353,16 +1353,16 @@
   },
   "Arms Scavenger": {
    "group": "Card flow",
-   "text": "Drafts a playable card every upkeep (three on an Obeka turn) and discounts equip costs — Obeka's equipment (Wizard's Staff, Robe, Key to the Vault) wants that.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Equip costs {1} less with seven equipment in the list (Wizard's Staff, Robe, Jitte, Genji Glove, My Precious, Swiftfoot Boots, Ninja's Blades), plus a drafted card every upkeep.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Generous Plunderer": {
    "group": "Engine",
-   "text": "A Treasure every upkeep (the opponent gets a tapped one too). Treasures feed Production and Revel (F6); menace makes it a second attacker.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): a Treasure every upkeep is now an artifact entering (Golbez), a Production name, and a tappable artifact for Urza and Shimmer Dragon. The best two-drop not in the list.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Charged Conjuration": {
@@ -1430,16 +1430,16 @@
   },
   "Xanathar, Guild Kingpin": {
    "group": "Card flow",
-   "text": "At each upkeep the opponent can't cast spells this turn and you play the top of their library — three re-targets on an Obeka turn, and the lock covers your whole turn. Six mana.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck (kept). Locks the opponent out of casting on your turn and lets you play their top card; six mana.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Laughing Jasper Flint": {
    "group": "Card flow",
-   "text": "Exiles X of the opponent's cards each upkeep to cast this turn, X = outlaws. Obeka is a Warlock (an outlaw) and Jasper a Rogue, so X starts at 2 — six cards on an Obeka turn.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck (kept). Exiles X of the opponent's cards each upkeep, X = outlaws (Obeka and Jasper at least).",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Theater of Horrors": {
@@ -1465,7 +1465,7 @@
   },
   "Valkyrie Aerial Unit": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: affinity makes it cheap, but a 5/4 flier with surveil 2 is filler next to Shimmer Dragon (in the deck) and Krang.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): with 20 artifacts it costs one or two mana: a 5/4 flier with surveil 2. Playable, but Krang and Shimmer Dragon are better bodies.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -1507,7 +1507,7 @@
   },
   "Wan Shi Tong, All-Knowing": {
    "group": "Interaction",
-   "text": "Five-mana flier whose entry tucks any nonland permanent — real removal. Its Spirit clause fires when cards are put into a library (Planetarium's own scry does not move cards from another zone); a bonus at best.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Five-mana flier whose entry tucks a nonland permanent — real removal, but the deck now has 16 answers and the slot buys more as Krang. Suggested cut for Krang.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -1535,7 +1535,7 @@
   },
   "Inventors' Fair": {
    "group": "Lands",
-   "text": "In the deck since 2026-12-20. Hybrid re-grade: with three artifacts (easy now) it gains a life each upkeep — three times on an Obeka turn — and sacrifices to tutor Genji Glove or Wizard's Staff. A colourless land is the cost.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck for an Island. Three artifacts is always met, so it gains a life every upkeep and sacrifices to tutor Genji Glove or Wizard's Staff.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -1563,7 +1563,7 @@
   },
   "Does Machines": {
    "group": "Engine",
-   "text": "Hybrid re-grade: level 3 puts three +1/+1 counters on target artifact you control at every combat. With Obeka an artifact (Encroaching Mycosynth and Unctus are both in the deck) that is +3 power — three more upkeeps — every turn, cumulative. Levels 1–2 loot and regrow two artifacts. Marked to add; its paired cut (Laughing Jasper Flint) was kept, so it needs another cut.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): marked to add; its first cut (Laughing Jasper) was kept. Level 3 puts three +1/+1 counters on an artifact Obeka every combat (Mycosynth and Unctus are in the deck), so +3 upkeeps a turn, cumulative. Suggested cut: Ninja's Blades.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -1577,7 +1577,7 @@
   },
   "Gwyndala, the Progeny": {
    "group": "Engine",
-   "text": "CUT 2026-12-20 in the hybrid pass. Comes with a +1/+1 Equipment token — +1 power on Obeka is +1 upkeep per hit (F2). Its {2} turns Equipment tokens into copies of a real Equipment: a token Wizard's Staff stacks with the real one for a third trigger.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): cut. Its +1/+1 token is the weakest power boost.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -1598,16 +1598,16 @@
   },
   "Spaceshift": {
    "group": "Interaction",
-   "text": "CUT 2026-12-20 in the hybrid pass. Two-mana instant blink for a creature or artifact: it saves Obeka from removal (she returns with a +1/+1 counter — +1 upkeep per hit, F2). Also resets an opponent's token or counters. Cheap protection the pile otherwise lacks.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): cut. My Precious and Swiftfoot Boots protect Obeka permanently.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
   },
   "The Key to the Vault": {
    "group": "Engine",
-   "text": "On Obeka, combat damage looks at that many cards and casts one free. Equip {2}{U} is steep; Arms Scavenger discounts it.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): equip {2}{U}; free casts off combat damage, but the equipment slots are full.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Surge Engine": {
@@ -1731,9 +1731,9 @@
   },
   "Thief's Knife": {
    "group": "Engine",
-   "text": "Job select gives a Hero token now; later on Obeka it is +1/+1 (+1 upkeep, F2) and a card per hit. Equip {4} is the drawback.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): equip {4} for +1/+1 and a card; the deck's power slots are full.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Trove Mage": {
@@ -1801,7 +1801,7 @@
   },
   "Tezzeret, Betrayer of Flesh": {
    "group": "Card flow",
-   "text": "In the deck since 2026-12-20. Hybrid re-grade: +1 draws two and discards two unless one is an artifact; the first artifact activation each turn costs {2} less (equip costs!). −2 animates an artifact into a 4/4. Good value, not a multiplier.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. The first artifact activation each turn costs {2} less, which pays most equip costs (Genji Glove, Wizard's Staff, Jitte); +1 draws two and keeps them if one is an artifact.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -1829,9 +1829,9 @@
   },
   "Fateful Discovery": {
    "group": "Card flow",
-   "text": "Hybrid re-grade: draw a card whenever an artifact you control enters. Quark, Smaug, Bonehoard and Tamiyo's Journal make an artifact EVERY upkeep, so each Obeka step is a card on top of the trigger itself, and Mechanized Production copies count too. Suggested for Seymour Flux.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): marked to add; its first cut (Seymour Flux) was kept. A card per artifact entering: each upkeep's Treasure and Clue, every Mechanized Production copy. Suggested cut: The Temporal Anchor.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Ironheart, Clever Champion": {
@@ -1927,9 +1927,9 @@
   },
   "Ninja's Blades": {
    "group": "Engine",
-   "text": "Job select gives a body now; on Obeka it is +1/+1 (+1 upkeep, F2), and its granted damage trigger loots and drains the discard's mana value — a creature's own trigger, so Wizard's Staff doubles it. Equip {2}.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck, but the weakest power boost now that Hard-Won Jitte, Genji Glove and Roaming Throne are in. Suggested cut for Does Machines.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Overflow Submatrix": {
@@ -1969,9 +1969,9 @@
   },
   "Krang, Master Mind": {
    "group": "Card flow",
-   "text": "Hybrid re-grade: affinity makes him cheap with Treasures and equipment out; refills the hand to four on entry and gets +1/+0 per other artifact. A large flier-less body; a strong refill.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): marked to add; its first cut (Xanathar) was kept. Affinity makes him two or three mana here; he refills the hand to four and gets +1/+0 per other artifact. Suggested cut: Wan Shi Tong, All-Knowing.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Seer of Stolen Sight": {
@@ -2004,9 +2004,9 @@
   },
   "Galvanic Blast": {
    "group": "Interaction",
-   "text": "One-mana instant for 2, or 4 with three artifacts — and Quark's Treasures stay on the battlefield, so metalcraft is usually on. Cheap removal.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. With 20 artifacts plus the upkeep Treasures, metalcraft is always on: one mana, instant, 4 damage.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Yotia Declares War": {
@@ -2053,7 +2053,7 @@
   },
   "Armor Wars": {
    "group": "Card flow",
-   "text": "In the deck since 2026-12-20. Hybrid re-grade: chapter I draws a card per artifact you control (the opponent draws one), II discounts artifacts, III deals damage equal to your biggest artifact's mana value (Planetarium/Anchor: 6). A strong refill once the Treasures are out.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Chapter I draws one card per artifact you control — eight or more once Treasures pile up — then a discount, then damage equal to your biggest artifact (6).",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -2067,9 +2067,9 @@
   },
   "Storm the Vault": {
    "group": "Engine",
-   "text": "A Treasure whenever your creatures connect (Obeka's hit), and at five artifacts it flips into a land tapping for U per artifact — Quark's Treasures count and can be tapped. Feeds F6.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): five artifacts is easy now, so it flips quickly into a land that taps for {U} per artifact; Treasures on combat damage too.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Smaug, Wicked Worm": {
@@ -2109,7 +2109,7 @@
   },
   "Metalwork Colossus": {
    "group": "Engine",
-   "text": "Hybrid re-grade — spice. Costs {X} less, X = total mana value of noncreature artifacts: the equipment, Planetarium (6), Temporal Anchor (6), Tamiyo's Journal (5), Genji Glove (5) and Darksteel Reactor (4) usually make it free. An 11/11 that returns from the yard by sacrificing two (non-Treasure) artifacts. Marked to add; its paired cut (Uvilda) was kept, so it needs another cut.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): marked to add; its first cut (Uvilda) was kept. Noncreature artifacts in the deck total well over 11 mana value (Planetarium 6, Temporal Anchor 6, Genji Glove 5, Tamiyo's Journal 5, Darksteel Reactor 4, Mycosynth 4, plus the equipment), so it is free — an 11/11 that returns from the yard. Suggested cut: Extravagant Replication.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -2333,7 +2333,7 @@
   },
   "Lwaxana Troi, Charming Guest": {
    "group": "Engine",
-   "text": "Added from outside the pile. {2},{T}: Obeka's triggered abilities trigger an additional time for as long as Lwaxana stays tapped, and you may choose not to untap her — so it is permanent after one activation. Not taken; Roaming Throne does the same job permanently.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): Roaming Throne (in the deck) doubles Obeka's trigger permanently; Lwaxana would stack a third trigger for {2} but is redundant.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -2354,9 +2354,9 @@
   },
   "Commander's Plate": {
    "group": "Engine",
-   "text": "Added from outside the pile. +3/+3 is three more upkeeps per hit (F2), and protection from white and green blanks those colours' removal and blockers. Equip commander {3}. Suggested for Ninja's Blades.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): +3/+3 and protection from white and green on Obeka. Dismissed once; still the best pure pump if a power slot opens.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Swiftfoot Boots": {
@@ -2389,7 +2389,7 @@
   },
   "Fireshrieker": {
    "group": "Engine",
-   "text": "Added from outside the pile. A second double-strike equipment (equip {2}) — redundancy for Hard-Won Jitte and Genji Glove, which are both in the deck now; double strike does not stack, so only as a backup.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): double strike does not stack, and Hard-Won Jitte and Genji Glove are both in the deck — no slot.",
    "graded_at": {
     "122": "0163a0b132ee"
    }
@@ -2410,9 +2410,9 @@
   },
   "Rogue's Passage": {
    "group": "Evasion",
-   "text": "Added from outside the pile. A colourless land whose {4},{T} makes Obeka unblockable. Would replace a basic.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): My Precious (in the deck) already makes Obeka unblockable.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   },
   "Champion's Helm": {
@@ -2445,9 +2445,9 @@
   },
   "Replicating Ring": {
    "group": "Ramp",
-   "text": "Added from outside the pile — spice. A rock with a night counter each upkeep; at eight it makes eight tokens named Replicated Ring, which alone satisfies Mechanized Production's eight-of-a-name.",
+   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): a rock that, after eight upkeeps, makes eight same-name artifacts (Production) — with Obeka that is two or three turns.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "0163a0b132ee"
    }
   }
  },
@@ -2658,7 +2658,7 @@
   },
   "Tamiyo's Journal": {
    "O": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -2694,7 +2694,7 @@
   },
   "Midnight Clock": {
    "O": {
-    "m": "★",
+    "m": "◇",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -2760,13 +2760,13 @@
   },
   "Extravagant Replication": {
    "O": {
-    "m": "★★",
+    "m": "★",
     "graded_at": "0163a0b132ee"
    }
   },
   "The Temporal Anchor": {
    "O": {
-    "m": "★★",
+    "m": "★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -2796,7 +2796,7 @@
   },
   "Tithing Blade // Consuming Sepulcher": {
    "O": {
-    "m": "★",
+    "m": "◇",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -2826,7 +2826,7 @@
   },
   "Inevitable End": {
    "O": {
-    "m": "★",
+    "m": "◇",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -2850,7 +2850,7 @@
   },
   "Honden of Night's Reach": {
    "O": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -2862,7 +2862,7 @@
   },
   "Torment of Scarabs": {
    "O": {
-    "m": "★",
+    "m": "◇",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -2922,13 +2922,13 @@
   },
   "Arms Scavenger": {
    "O": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "0163a0b132ee"
    }
   },
   "Generous Plunderer": {
    "O": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3078,7 +3078,7 @@
   },
   "Inventors' Fair": {
    "O": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3114,7 +3114,7 @@
   },
   "Gwyndala, the Progeny": {
    "O": {
-    "m": "★",
+    "m": "◇",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3132,13 +3132,13 @@
   },
   "Spaceshift": {
    "O": {
-    "m": "★",
+    "m": "◇",
     "graded_at": "0163a0b132ee"
    }
   },
   "The Key to the Vault": {
    "O": {
-    "m": "★",
+    "m": "◇",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3246,7 +3246,7 @@
   },
   "Thief's Knife": {
    "O": {
-    "m": "★",
+    "m": "◇",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3306,7 +3306,7 @@
   },
   "Tezzeret, Betrayer of Flesh": {
    "O": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3414,7 +3414,7 @@
   },
   "Ninja's Blades": {
    "O": {
-    "m": "★",
+    "m": "◇",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3480,7 +3480,7 @@
   },
   "Galvanic Blast": {
    "O": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3522,7 +3522,7 @@
   },
   "Armor Wars": {
    "O": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3534,7 +3534,7 @@
   },
   "Storm the Vault": {
    "O": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3762,7 +3762,7 @@
   },
   "Lwaxana Troi, Charming Guest": {
    "O": {
-    "m": "★★",
+    "m": "★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3780,7 +3780,7 @@
   },
   "Commander's Plate": {
    "O": {
-    "m": "★★★",
+    "m": "★★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3810,7 +3810,7 @@
   },
   "Fireshrieker": {
    "O": {
-    "m": "★★",
+    "m": "◇",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3828,7 +3828,7 @@
   },
   "Rogue's Passage": {
    "O": {
-    "m": "★★",
+    "m": "★",
     "graded_at": "0163a0b132ee"
    }
   },
@@ -3858,7 +3858,7 @@
   },
   "Replicating Ring": {
    "O": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "0163a0b132ee"
    }
   }
