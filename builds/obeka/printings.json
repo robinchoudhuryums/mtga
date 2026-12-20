@@ -140,11 +140,14 @@
  "Ashnod, Flesh Mechanist": [],
  "Big Spender": [],
  "Bilbo, Thief in the Night": [],
+ "Bonehoard Dracosaur": [],
  "Cemetery Tampering": [],
+ "Champion's Helm": [],
  "Chandra, Chill of Compliance": [],
  "Charged Conjuration": [],
  "Charred Foyer // Warped Space": [],
  "Cloudsculpt Armorer": [],
+ "Commander's Plate": [],
  "Cormela, Glamour Thief": [
   {
    "a": "Bram Sels",
@@ -283,6 +286,7 @@
  "Cryptcaller Chariot": [],
  "Dalakos, Crafter of Wonders": [],
  "Daretti, Rocketeer Engineer": [],
+ "Darksteel Reactor": [],
  "Data, Exploring Humanity": [],
  "Deep Space 9": [],
  "Doctor Doom, King of Latveria": [],
@@ -291,6 +295,7 @@
  "Donatello, Gadget Master": [],
  "Donatello, Way with Machines": [],
  "Dragonmaster Outcast": [],
+ "Echo, Perceptive Prodigy": [],
  "Emry, Lurker of the Loch": [
   {
    "a": "Livia Prima",
@@ -398,6 +403,7 @@
   }
  ],
  "Fire Lord Azula": [],
+ "Fireshrieker": [],
  "Forensic Gadgeteer": [],
  "Forgefire Automaton": [],
  "Forgotten Creation": [],
@@ -454,6 +460,7 @@
   }
  ],
  "Generous Plunderer": [],
+ "Genji Glove": [],
  "Glamdring, Foe-hammer // Gleam of Death": [],
  "Glamorous Outlaw": [
   {
@@ -482,13 +489,16 @@
   }
  ],
  "Go for the Throat": [],
+ "Gogo, Master of Mimicry": [],
  "Golbez, Crystal Collector": [],
  "Grave Researcher": [],
  "Grenzo, Crooked Jailer": [],
  "Grim Reaper's Scythe": [],
  "Gwyndala, the Progeny": [],
+ "Hard-Won Jitte": [],
  "Honden of Infinite Rage": [],
  "Honden of Night's Reach": [],
+ "Honden of Seeing Winds": [],
  "Ichormoon Gauntlet": [],
  "Imskir Iron-Eater": [],
  "Indomitable Creativity": [
@@ -764,6 +774,7 @@
    "y": "2026"
   }
  ],
+ "Lwaxana Troi, Charming Guest": [],
  "Maestros Ascendancy": [
   {
    "a": "Jodie Muir",
@@ -853,12 +864,14 @@
    "y": "2022"
   }
  ],
+ "My Precious": [],
  "Mysterious Tome // Chilling Chronicle": [],
  "Network Marauder": [],
  "Nicol Bolas, God-Pharaoh": [],
  "Ninja's Blades": [],
  "Norman Osborn": [],
  "Origin of Iron Man": [],
+ "Outpost Siege": [],
  "Overflow Submatrix": [],
  "Padeem, Consul of Innovation": [
   {
@@ -917,9 +930,61 @@
  "Quark, Humble Proprietor": [],
  "Radiant Lotus": [],
  "Reezug, the Bonecobbler": [],
+ "Replicating Ring": [],
  "Replication Specialist": [],
  "Revel in Riches": [],
+ "Roaming Throne": [
+  {
+   "a": "Cristi Balanescu",
+   "art": "https://cards.scryfall.io/art_crop/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg?1783913723",
+   "cn": "258",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg?1783913723",
+   "r": "R",
+   "set": "LCI",
+   "sn": "The Lost Caverns of Ixalan",
+   "y": "2023"
+  },
+  {
+   "a": "Alex Ross",
+   "art": "https://cards.scryfall.io/art_crop/front/6/d/6d3c06a5-a0b2-47a2-a583-d579c24a44c9.jpg?1783903305",
+   "cn": "99",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/d/6d3c06a5-a0b2-47a2-a583-d579c24a44c9.jpg?1783903305",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  }
+ ],
  "Robe of the Archmagi": [],
+ "Rogue's Passage": [
+  {
+   "a": "Christine Choi",
+   "art": "https://cards.scryfall.io/art_crop/front/a/2/a2a424ea-ef32-4ac5-8f8c-3ea1839f01d4.jpg?1783909045",
+   "cn": "264",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/2/a2a424ea-ef32-4ac5-8f8c-3ea1839f01d4.jpg?1783909045",
+   "r": "U",
+   "set": "FDN",
+   "sn": "Foundations",
+   "y": "2024"
+  },
+  {
+   "a": "David Frasheski",
+   "art": "https://cards.scryfall.io/art_crop/front/4/4/4493b62b-f354-47ff-9dcf-cc6e29de77c6.jpg?1785497634",
+   "cn": "212",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/4/4493b62b-f354-47ff-9dcf-cc6e29de77c6.jpg?1785497634",
+   "r": "U",
+   "set": "HOC",
+   "sn": "The Hobbit Eternal",
+   "y": "2026"
+  }
+ ],
  "Romulan Bird-of-Prey": [],
  "Runo Stromkirk // Krothuss, Lord of the Deep": [
   {
@@ -994,6 +1059,7 @@
  "Seat of the Synod": [],
  "Seer of Stolen Sight": [],
  "Seymour Flux": [],
+ "Shadow of the Second Sun": [],
  "Sheoldred, Whispering One": [
   {
    "a": "Flavio Girón",
@@ -1073,6 +1139,55 @@
  ],
  "Storm the Vault": [],
  "Surge Engine": [],
+ "Swiftfoot Boots": [
+  {
+   "a": "Svetlin Velinov",
+   "art": "https://cards.scryfall.io/art_crop/front/e/5/e5a412b9-5cab-486f-a0d3-3f73b33b93ca.jpg?1783919730",
+   "cn": "121",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/5/e5a412b9-5cab-486f-a0d3-3f73b33b93ca.jpg?1783919730",
+   "r": "U",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  },
+  {
+   "a": "Svetlin Velinov",
+   "art": "https://cards.scryfall.io/art_crop/front/4/1/41040541-b129-4cf4-9411-09b1d9d32c19.jpg?1783909047",
+   "cn": "258",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/1/41040541-b129-4cf4-9411-09b1d9d32c19.jpg?1783909047",
+   "r": "U",
+   "set": "FDN",
+   "sn": "Foundations",
+   "y": "2024"
+  },
+  {
+   "a": "Daniel Landerman",
+   "art": "https://cards.scryfall.io/art_crop/front/1/b/1beee53e-9380-481e-86a6-d13645a6a5a5.jpg?1797089358",
+   "cn": "361",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/b/1beee53e-9380-481e-86a6-d13645a6a5a5.jpg?1797089358",
+   "r": "U",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  },
+  {
+   "a": "Barbara Rosiak",
+   "art": "https://cards.scryfall.io/art_crop/front/a/f/aff074f2-6ad9-4c0c-88e2-fc622772d2a1.jpg?1783904750",
+   "cn": "317",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/f/aff074f2-6ad9-4c0c-88e2-fc622772d2a1.jpg?1783904750",
+   "r": "R",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  }
+ ],
  "Talisman of Creativity": [],
  "Talisman of Dominance": [],
  "Talisman of Indulgence": [],
@@ -1181,6 +1296,7 @@
  "Theater of Horrors": [],
  "Thief's Knife": [],
  "Thieving Skydiver": [],
+ "Thought-String Analyst": [],
  "Thran Vigil": [],
  "Tithing Blade // Consuming Sepulcher": [],
  "Tony Stark": [],
@@ -1189,6 +1305,45 @@
  "Trove Mage": [],
  "Twilight Prophet": [],
  "Unctus, Grand Metatect": [],
+ "Urabrask, Heretic Praetor": [
+  {
+   "a": "Simon Dominic",
+   "art": "https://cards.scryfall.io/art_crop/front/d/9/d9a4ec18-1da4-43c6-a79a-03fbd4aef3db.jpg?1783923111",
+   "cn": "129",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/9/d9a4ec18-1da4-43c6-a79a-03fbd4aef3db.jpg?1783923111",
+   "r": "M",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Igor Kieryluk",
+   "art": "https://cards.scryfall.io/art_crop/front/1/2/1269764e-cc05-4487-a75b-be8012287a80.jpg?1783922972",
+   "cn": "446",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/1/2/1269764e-cc05-4487-a75b-be8012287a80.jpg?1783922972",
+   "r": "M",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Richard Whitters",
+   "art": "https://cards.scryfall.io/art_crop/front/c/1/c13670af-e266-4e19-b479-92fae2b15f4a.jpg?1783918179",
+   "cn": "468",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/1/c13670af-e266-4e19-b479-92fae2b15f4a.jpg?1783918179",
+   "r": "M",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2023"
+  }
+ ],
  "Urza, Lord High Artificer": [
   {
    "a": "Grzegorz Rutkowski",

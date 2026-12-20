@@ -933,6 +933,106 @@
    "name": "Saw It Coming",
    "pile": "O",
    "src": "added"
+  },
+  {
+   "name": "Hard-Won Jitte",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Genji Glove",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Roaming Throne",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Lwaxana Troi, Charming Guest",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Shadow of the Second Sun",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "My Precious",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Commander's Plate",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Honden of Seeing Winds",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Bonehoard Dracosaur",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Outpost Siege",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Fireshrieker",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Gogo, Master of Mimicry",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Echo, Perceptive Prodigy",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Rogue's Passage",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Champion's Helm",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Thought-String Analyst",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Urabrask, Heretic Praetor",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Darksteel Reactor",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Replicating Ring",
+   "pile": "O",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2209,6 +2309,146 @@
    "graded_at": {
     "122": "6b6c49e0f464"
    }
+  },
+  "Hard-Won Jitte": {
+   "group": "Engine",
+   "text": "Added from outside the pile (2026-12-20 search). Double strike gives Obeka two combat damage steps, so her trigger fires twice — four extra upkeeps from 2 power, more with pumps. Equip {2}, and Arms Scavenger and Dalakos help pay it. Suggested for Gwyndala.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Genji Glove": {
+   "group": "Engine",
+   "text": "Added from outside the pile — the spice pick. Double strike plus \"untap it, then an additional combat phase\": Obeka hits up to four times a turn, so a 2-power hit becomes eight extra upkeeps. Five to cast and {3} to equip; Dalakos's colourless mana pays both. Suggested for Tithing Blade.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Roaming Throne": {
+   "group": "Engine",
+   "text": "Added from outside the pile. Name Ogre or Warlock: \"if a triggered ability of another creature you control of the chosen type triggers, it triggers an additional time.\" Obeka's trigger fires twice with no equip cost, and it stacks with Wizard's Staff (three triggers). A 4/4 with ward {2}. Suggested for Inevitable End.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Lwaxana Troi, Charming Guest": {
+   "group": "Engine",
+   "text": "Added from outside the pile. {2},{T}: Obeka's triggered abilities trigger an additional time for as long as Lwaxana stays tapped, and you may choose not to untap her — so it is permanent after one activation. A two-drop the deck is short on. Suggested for Torment of Scarabs.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Shadow of the Second Sun": {
+   "group": "Engine",
+   "text": "Added from outside the pile. Enchant yourself: after each of your postcombat main phases you get an additional BEGINNING phase — untap, upkeep and draw. That is one more upkeep every turn (Paradox Haze's twin), an extra draw, and everything untaps, so equip and tap abilities work twice. Six mana. Suggested for Sphinx of Foresight.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "My Precious": {
+   "group": "Evasion",
+   "text": "Added from outside the pile. Equipped creature has hexproof and can't be blocked — both of Obeka's weak spots (F3) on one card. Equip {2} and 2 life. The adventure half draws two by sacrificing a creature. Suggested for Spaceshift.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Commander's Plate": {
+   "group": "Engine",
+   "text": "Added from outside the pile. +3/+3 is three more upkeeps per hit (F2), and protection from white and green blanks those colours' removal and blockers. Equip commander {3}. Suggested for Ninja's Blades.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Swiftfoot Boots": {
+   "group": "Evasion",
+   "text": "Added from outside the pile. Hexproof and haste for equip {1}: a recast Obeka attacks the turn she lands, and spot removal cannot target her. Suggested for Talisman of Indulgence (the deck keeps five rocks).",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Honden of Seeing Winds": {
+   "group": "Card flow",
+   "text": "Added from outside the pile. Draws a card per Shrine each upkeep. With the other two Hondens every Shrine counts three: draw 3, deal 3, they discard 3 — every upkeep. Suggested for Kumena's Awakening, whose draws were symmetric.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Bonehoard Dracosaur": {
+   "group": "Card flow",
+   "text": "Added from outside the pile. A 5/5 flying first striker; each upkeep exiles two cards you may play this turn, plus a 3/1 Dinosaur for a land or a Treasure for a nonland (Treasures feed Production and Revel). Suggested for Marchesa.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Outpost Siege": {
+   "group": "Card flow",
+   "text": "Added from outside the pile. Khans mode: exile the top card each upkeep and play it this turn — a four-mana Visions of Phyrexia. Suggested for Twilight Prophet, which needs ten permanents first.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Fireshrieker": {
+   "group": "Engine",
+   "text": "Added from outside the pile. A second double-strike equipment (equip {2}) — redundancy for Hard-Won Jitte if the owner wants the effect more often.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Gogo, Master of Mimicry": {
+   "group": "Engine",
+   "text": "Added from outside the pile. {X}{X},{T}: copy Obeka's combat-damage trigger (or any upkeep trigger) X times. Mana-hungry but unbounded.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Echo, Perceptive Prodigy": {
+   "group": "Engine",
+   "text": "Added from outside the pile. {1},{T}: copy a creature's triggered ability — Obeka's trigger, Dragonmaster Outcast's Dragon, Bonehoard's exile. Vigilance.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Rogue's Passage": {
+   "group": "Evasion",
+   "text": "Added from outside the pile. A colourless land whose {4},{T} makes Obeka unblockable. Would replace a basic.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Champion's Helm": {
+   "group": "Evasion",
+   "text": "Added from outside the pile. +2/+2 (two more upkeeps per hit) and hexproof because Obeka is legendary. Equip {1}. An alternative to Commander's Plate.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Thought-String Analyst": {
+   "group": "Card flow",
+   "text": "Added from outside the pile. Each upkeep exiles an opponent's card you can play as long as it stays exiled — but you lose its mana value in life each time, which gets steep at three or more upkeeps a turn.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Urabrask, Heretic Praetor": {
+   "group": "Card flow",
+   "text": "Added from outside the pile. Haste body that impulse-draws each of your upkeeps and turns the opponent's draws into play-this-turn exiles.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Darksteel Reactor": {
+   "group": "Win",
+   "text": "Added from outside the pile — spice. Indestructible; a charge counter each upkeep and you win at twenty. With Obeka and Paradox Haze that is four or five turns, and few decks can remove it.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
+  },
+  "Replicating Ring": {
+   "group": "Ramp",
+   "text": "Added from outside the pile — spice. A rock with a night counter each upkeep; at eight it makes eight tokens named Replicated Ring, which alone satisfies Mechanized Production's eight-of-a-name.",
+   "graded_at": {
+    "122": "6b6c49e0f464"
+   }
   }
  },
  "snapshots": {
@@ -3402,6 +3642,126 @@
   "Saw It Coming": {
    "O": {
     "m": "★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Hard-Won Jitte": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Genji Glove": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Roaming Throne": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Lwaxana Troi, Charming Guest": {
+   "O": {
+    "m": "★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Shadow of the Second Sun": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "My Precious": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Commander's Plate": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Swiftfoot Boots": {
+   "O": {
+    "m": "★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Honden of Seeing Winds": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Bonehoard Dracosaur": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Outpost Siege": {
+   "O": {
+    "m": "★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Fireshrieker": {
+   "O": {
+    "m": "★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Gogo, Master of Mimicry": {
+   "O": {
+    "m": "★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Echo, Perceptive Prodigy": {
+   "O": {
+    "m": "★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Rogue's Passage": {
+   "O": {
+    "m": "★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Champion's Helm": {
+   "O": {
+    "m": "★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Thought-String Analyst": {
+   "O": {
+    "m": "★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Urabrask, Heretic Praetor": {
+   "O": {
+    "m": "★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Darksteel Reactor": {
+   "O": {
+    "m": "★★",
+    "graded_at": "6b6c49e0f464"
+   }
+  },
+  "Replicating Ring": {
+   "O": {
+    "m": "◇",
     "graded_at": "6b6c49e0f464"
    }
   }
