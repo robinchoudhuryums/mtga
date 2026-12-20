@@ -281,7 +281,6 @@ Hymn of the Faller
 Hyperion, Supreme Hero
 I Am Iron Man
 Identity Echo
-Inevitable End
 Ingenious Leonin
 Insatiable Skittermaw
 Insurrection
@@ -343,7 +342,6 @@ Mai, Jaded Edge
 Mai, Scornful Striker
 Malboro
 Manifold Key
-Marchesa, Dealer of Death
 Mardu Devotee
 Masked Meower
 Maskwood Nexus
@@ -484,6 +482,7 @@ Sen Triplets
 Serpent of Yawning Depths
 Servant of the Stinger
 Seymour Flux
+Shadow of the Second Sun
 Shark Shredder, Killer Clone
 She-Hulk, Attorney-at-Law
 Sheriff of Safe Passage
@@ -509,7 +508,6 @@ Sozin's Comet
 Spara's Bodyguard
 Spectral Adversary
 Spellchain Scatter
-Sphinx of Foresight
 Spider-Islanders
 Spider-Man, Web-Slinger
 Spider-Punk

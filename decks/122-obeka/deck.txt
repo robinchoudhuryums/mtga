@@ -3,13 +3,24 @@
 #: colors: UBR
 #: commander: Obeka, Splitter of Seconds
 #: plan: midrange
-#: tier: A — PROVISIONAL, untested. Metrics floor A at 100 cards (interaction 19 and card advantage 13 against a scaled bar of 12 and a sum of 19); card advantage under-reads, because each upkeep impulse engine counts once rather than once per upkeep. The one clear weakness is protection for Obeka (Spaceshift, Saw It Coming, Counterspell): the engine needs her alive and connecting, and without her it runs at one upkeep a turn (two with Paradox Haze). Three colours with several double pips make some cards late (The Temporal Anchor, Counterspell).
-#: archetype: Grixis extra-upkeep engine. Obeka (2/5 menace) turns combat damage into that many additional upkeep steps after combat, so every "at the beginning of YOUR upkeep" trigger fires 1 + Obeka's power times on her turn, with main phase 2 still to come. The deck is built from upkeep payoffs that are good at 1x and great at 3x: impulse draws from your own library and the opponent's (Visions of Phyrexia, Charred Foyer, Theater of Horrors, Nassari, Xanathar, Laughing Jasper Flint, Grenzo), upkeep reanimation (Virtue of Persistence, Sheoldred), repeating removal and damage (Honden of Infinite Rage, Quakebringer, Strangling Grasp), and token engines (Dragonmaster Outcast, Extravagant Replication, Tamiyo's Journal). Paradox Haze adds one upkeep every turn without Obeka. Wizard's Staff doubles her trigger; Robe of the Archmagi equips her (a Warlock) for {1}; Thassa, Dalakos, stuns and cheap removal get her through. Two alternate wins share Quark's Treasures: Mechanized Production (eight of one name) and Revel in Riches (ten). Distinct from every other Grixis deck by scaling upkeep triggers rather than spells or artifacts.
-#: protect: Paradox Haze; Wizard's Staff; Thassa, God of the Sea; Dalakos, Crafter of Wonders; Robe of the Archmagi; Mechanized Production; Revel in Riches; Quark, Humble Proprietor; Bilbo, Thief in the Night
-#: notes: Drafted 2026-12-19 from the owner's Obeka pile (Builder project `obeka`, analysis `.cycle/obeka-analysis.md`). Protect-list reasons: Paradox Haze, Wizard's Staff, Thassa, Dalakos and Robe multiply or enable Obeka's extra upkeeps, which no model scores; Production and Revel are the win conditions and Quark fuels both; Bilbo discounts every spell cast from exile, which is most of the card flow. RULES: only YOUR upkeep scales — cards that trigger on an opponent's upkeep (Torment of Scarabs, Inevitable End on their creature) do not; Strangling Grasp's upkeep is yours. The extra steps come after combat: nothing untaps and there is no draw step. Paradox Haze triggers on the first upkeep each turn only. Wizard's Staff doubles triggered abilities OF the equipped creature, including ones Ninja's Blades grants, but not Robe of the Archmagi's own trigger. Quark forbids sacrificing ANY Treasure you control, so Treasures are a win count, not mana — the ramp is rocks.
+#: tier: A — PROVISIONAL, untested. Metrics floor A at 100 cards (interaction 16 and card advantage 14 against a scaled bar of 12 and a sum of 19); card advantage under-reads, because each upkeep impulse engine and each artifact-enters draw counts once rather than once per upkeep. Protection is now 8 (My Precious, Swiftfoot Boots, Padeem, Thassa) after the 2026-12-20 hybrid package. The one clear weakness is the curve: average mana value 3.69 with two rocks plus Urza and Dalakos for acceleration, so slow hands happen; the discounts (As Foretold's free spell, Bilbo's {1} off exiled spells, Tezzeret's affinity for creatures) are not priced in that figure.
+#: archetype: Grixis extra-upkeep engine with an artifact layer. Obeka (2/5 menace) turns combat damage into that many additional upkeep steps after combat, so every "at the beginning of YOUR upkeep" trigger fires 1 + Obeka's damage times on her turn, with main phase 2 still to come. Multipliers: double strike (Hard-Won Jitte; Genji Glove adds a second combat), Wizard's Staff and Roaming Throne (her trigger fires again), Paradox Haze and Shadow of the Second Sun (more upkeeps and a whole extra beginning phase every turn). Payoffs: impulse draws (Visions of Phyrexia, Charred Foyer, Theater of Horrors, Bonehoard Dracosaur, Laughing Jasper Flint, Xanathar, Nassari), upkeep reanimation (Virtue of Persistence, Sheoldred), repeating damage and draws (the three Hondens, Quakebringer), and token engines (Dragonmaster Outcast, Extravagant Replication, Tamiyo's Journal). The artifact layer feeds on the Treasures and Clues those upkeeps make: Urza taps the Treasures Quark will not let you sacrifice, Golbez surveils on each one, Tezzeret and Shimmer Dragon count them, and Encroaching Mycosynth or Unctus make Obeka an artifact for Iron Man, Unctus and Padeem's hexproof. My Precious, Swiftfoot Boots, Thassa and Dalakos get her through. Win conditions: Mechanized Production (eight of one name), Revel in Riches (ten Treasures), Darksteel Reactor (twenty counters) and the drain stack.
+#: protect: Paradox Haze; Wizard's Staff; Thassa, God of the Sea; Dalakos, Crafter of Wonders; Robe of the Archmagi; Mechanized Production; Revel in Riches; Quark, Humble Proprietor; Bilbo, Thief in the Night; Roaming Throne; Genji Glove; Hard-Won Jitte; Shadow of the Second Sun; My Precious; Urza, Lord High Artificer; Encroaching Mycosynth
+#: notes: Drafted 2026-12-19 from the owner's Obeka pile (Builder project `obeka`, analysis `.cycle/obeka-analysis.md`). Protect-list reasons: Paradox Haze, Wizard's Staff, Thassa, Dalakos and Robe multiply or enable Obeka's extra upkeeps, which no model scores; Production and Revel are the win conditions and Quark fuels both; Bilbo discounts every spell cast from exile, which is most of the card flow. RULES: only YOUR upkeep scales — cards that trigger on an opponent's upkeep (Torment of Scarabs, Inevitable End on their creature) do not; Strangling Grasp's upkeep is yours. The extra steps come after combat: nothing untaps and there is no draw step. Paradox Haze triggers on the first upkeep each turn only. Wizard's Staff doubles triggered abilities OF the equipped creature, including ones Ninja's Blades grants, but not Robe of the Archmagi's own trigger. Quark forbids sacrificing ANY Treasure you control, so Treasures are a win count, not mana — the ramp is rocks. 2026-12-20 HYBRID PASS (owner's intent: an upkeep/artifact hybrid): 20 swaps from the board — the multiplier and protection package (Hard-Won Jitte, Genji Glove, Roaming Throne, Shadow of the Second Sun, My Precious, Swiftfoot Boots, Honden of Seeing Winds, Bonehoard Dracosaur, Darksteel Reactor) and the artifact layer (Urza, Golbez, Padeem, Encroaching Mycosynth, Unctus, both Tezzerets, Shimmer Dragon, Iron Man, Armor Wars, Inventors' Fair). Protect-list additions: Roaming Throne, Genji Glove, Hard-Won Jitte and Shadow of the Second Sun multiply Obeka's trigger or upkeeps; My Precious is her protection and evasion; Urza turns Quark's held Treasures into mana; Mycosynth makes her an artifact. RULES: Jitte and Genji Glove both grant double strike, which does not stack — only Genji adds the extra combat. Roaming Throne names Ogre. Shadow of the Second Sun's extra beginning phase untaps everything. HELD on the board (no cut chosen; the owner kept their paired cuts Laughing Jasper Flint, Seymour Flux, Uvilda and Xanathar): Does Machines, Fateful Discovery, Metalwork Colossus, Krang. Infernal Grasp was marked as a cut with no add and was kept so the deck stays at 100.
 
 # Commander
 1 Obeka, Splitter of Seconds (OTJ) 222
+
+# Board picks (builder obeka)
+1 Bonehoard Dracosaur (LCI) 134
+1 Darksteel Reactor (HA1) 20
+1 Genji Glove (FIN) 258
+1 Hard-Won Jitte (TMT) 91
+1 Honden of Seeing Winds (HA3) 7
+1 My Precious (HOB) 176
+1 Roaming Throne (LCI) 258
+1 Shadow of the Second Sun (MH3) 70
+1 Swiftfoot Boots (BRR) 58
 
 # Nonland
 1 Paradox Haze (SPG) 123
@@ -32,40 +43,31 @@
 1 Search for Azcanta // Azcanta, the Sunken Ruin (XLN) 74
 1 Tamiyo's Journal (SIR) 260
 1 Uvilda, Dean of Perfection (STX) 160
-1 Kumena's Awakening (RIX) 42
 1 Extravagant Replication (FDN) 154
 1 The Temporal Anchor (BRO) 82
-1 Twilight Prophet (RIX) 88
+1 Padeem, Consul of Innovation (J25) 62
 1 Seymour Flux (FIN) 558
 1 Xanathar, Guild Kingpin (AFR) 239
 1 Laughing Jasper Flint (OTJ) 215
-1 Grenzo, Crooked Jailer (YOTJ) 22
+1 Tezzeret, Master of the Bridge (WAR) 275
 1 Planetarium of Wan Shi Tong (TLA) 259
 1 Arms Scavenger (YMID) 35
-1 Kefka, Court Mage (FIN) 231
-1 Sphinx of Foresight (RNA) 55
-1 Marchesa, Dealer of Death (OTJ) 220
+1 Shimmer Dragon (J25) 353
 1 Revel in Riches (XLN) 117
 1 Sheoldred, Whispering One (MUL) 16
-1 Triumphant Getaway (YOTJ) 27
+1 Encroaching Mycosynth (ONE) 47
 1 Nicol Bolas, God-Pharaoh (AKR) 247
 1 Chandra, Chill of Compliance (FRA) 212
-1 Tithing Blade // Consuming Sepulcher (LCI) 128
 1 Honden of Night's Reach (HA3) 12
-1 Torment of Scarabs (J25) 495
-1 Inevitable End (THB) 102
-1 Vengeful Strangler // Strangling Grasp (MID) 126
+1 Unctus, Grand Metatect (ONE) 75
+1 Golbez, Crystal Collector (FIN) 225
 1 Galvanic Blast (SOM) 91
-1 Spaceshift (MSC) 640
 1 Wan Shi Tong, All-Knowing (TLE) 98
-1 Invasion of Kamigawa // Rooftop Saboteurs (MOM) 62
-1 Midnight Clock (ELD) 54
+1 Iron Man, Modern Marvel (MSC) 830
+1 Tezzeret, Betrayer of Flesh (NEO) 84
 1 The Soul Stone (SPM) 66
 1 Arcane Signet (FRC) 20
-1 Talisman of Dominance (AA1) 20
-1 Talisman of Creativity (AA1) 18
-1 Talisman of Indulgence (AA1) 23
-1 Gwyndala, the Progeny (TRK) 61
+1 Urza, Lord High Artificer (MH1) 75
 1 Ninja's Blades (FIN) 108
 1 Infernal Grasp (MID) 107
 1 Go for the Throat (J25) 447
@@ -73,7 +75,7 @@
 1 Feed the Swarm (SOA) 29
 1 Lightning Bolt (MSC) 806
 1 Kolaghan's Command (HA5) 20
-1 Counterspell (MAR) 52
+1 Armor Wars (MSH) 203
 1 Saw It Coming (KHM) 76
 
 # Lands
@@ -104,6 +106,7 @@
 1 Thundering Falls (MKM) 269
 1 Raucous Theater (MKM) 266
 1 Seat of the Synod (J25) 773
-3 Island (TRK) 319
+2 Island (TRK) 319
+1 Inventors' Fair (EOS) 21
 3 Swamp (TRK) 321
 3 Mountain (TRK) 323

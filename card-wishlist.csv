@@ -453,12 +453,16 @@ Whenever you gain life, you may pay that much life. If you do, draw that many ca
 Price of Fame,Instant,"This spell costs {2} less to cast if it targets a legendary creature.
 Destroy target creature.
 Surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",B,graveyard; cost-reduction; removal; selection; surveil,GRN,83,Uncommon,75-historic-brawl; 96,,3.0,seed
+Darksteel Reactor,Artifact,"Indestructible (Effects that say ""destroy"" don't destroy this artifact.)
+At the beginning of your upkeep, you may put a charge counter on this artifact.
+When this artifact has twenty or more charge counters on it, you win the game.",Colorless,counters; indestructible; resilience,HA1,20,Rare,122,,3.5,seed
 Ancestral Mask,Enchantment — Aura,"Enchant creature
 Enchanted creature gets +2/+2 for each other enchantment on the battlefield.",G,aura; enchantments; pump; enchant,HA2,13,Common,117,,1.0,seed
 "Ulamog, the Ceaseless Hunger",Legendary Creature — Eldrazi,"When you cast this spell, exile two target permanents.
 Indestructible
 Whenever Ulamog attacks, defending player exiles the top twenty cards of their library.",Colorless,Eldrazi; indestructible; resilience,HA3,1,Mythic,96,,5.0,seed
 Enchantress's Presence,Enchantment,"Whenever you cast an enchantment spell, draw a card.",G,card draw; enchantments,HA3,19,Rare,117,,6.5,seed
+Honden of Seeing Winds,Legendary Enchantment — Shrine,"At the beginning of your upkeep, draw a card for each Shrine you control.",U,Shrine; card draw,HA3,7,Uncommon,122,,5.5,seed
 Abomination of Llanowar,Legendary Creature — Elf Horror,"Vigilance; menace (This creature can't be blocked except by two or more creatures.)
 Abomination of Llanowar's power and toughness are each equal to the number of Elves you control plus the number of Elf cards in your graveyard.",B/G,Elf; Horror; graveyard; vigilance; combat; menace; evasion,HA4,20,Uncommon,75-historic-brawl,Thranduil package 2026-11-05,2.5,seed
 Kolaghan's Command,Instant,"Choose two —
@@ -638,7 +642,7 @@ Sacrifice another creature: Yahenni gains indestructible until end of turn.",B,A
 "Sidisi, Brood Tyrant",Legendary Creature — Snake Shaman,"Whenever Sidisi enters or attacks, mill three cards.
 Whenever one or more creature cards are put into your graveyard from your library, create a 2/2 black Zombie creature token.",U/B/G,Snake; Shaman; graveyard; mill; tokens,KTK,199y,Mythic,75-historic-brawl,,7.0,seed
 Bonehoard Dracosaur,Creature — Dinosaur Dragon,"Flying, first strike
-At the beginning of your upkeep, exile the top two cards of your library. You may play them this turn. If you exiled a land card this way, create a 3/1 red Dinosaur creature token. If you exiled a nonland card this way, create a Treasure token.",R,Dinosaur; Dragon; tokens; treasure; impulse; flying; evasion; first strike; combat,LCI,134,Mythic,49; 118,,7.5,hand
+At the beginning of your upkeep, exile the top two cards of your library. You may play them this turn. If you exiled a land card this way, create a 3/1 red Dinosaur creature token. If you exiled a nonland card this way, create a Treasure token.",R,Dinosaur; Dragon; tokens; treasure; impulse; flying; evasion; first strike; combat,LCI,134,Mythic,49; 118; 122,,7.5,hand
 Sovereign Okinec Ahau,Legendary Creature — Cat Noble,"Ward {2}
 Whenever Sovereign Okinec Ahau attacks, for each creature you control with power greater than that creature's base power, put a number of +1/+1 counters on that creature equal to the difference.",W/G,Cat; Noble; counters; ward; protection,LCI,240,Mythic,117,,5.0,seed
 The Ancient One,Legendary Creature — Spirit God,"Descend 8 — The Ancient One can't attack or block unless there are eight or more permanent cards in your graveyard.
@@ -657,7 +661,7 @@ Whenever this land attacks, target player mills four cards.",U/B,mill; mana; gra
 Roaming Throne,Artifact Creature — Golem,"Ward {2}
 As this creature enters, choose a creature type.
 This creature is the chosen type in addition to its other types.
-If a triggered ability of another creature you control of the chosen type triggers, it triggers an additional time.",Colorless,Golem; ward; protection,LCI,258,Rare,49,"Deck 49: doubles the triggered ability of every chosen-type creature, and SIXTEEN of the deck's Dragons have one - Terror of the Peaks fires twice per creature, Lathliss makes two 5/5s per Dragon, Drakuseth deals 4+3+3 twice per attack. Ward {2} is also the only protection red offers. Found via the K-13 effect-shape search; it never says 'Dragon'.",8.8,hand
+If a triggered ability of another creature you control of the chosen type triggers, it triggers an additional time.",Colorless,Golem; ward; protection,LCI,258,Rare,49; 122,"Deck 49: doubles the triggered ability of every chosen-type creature, and SIXTEEN of the deck's Dragons have one - Terror of the Peaks fires twice per creature, Lathliss makes two 5/5s per Dragon, Drakuseth deals 4+3+3 twice per attack. Ward {2} is also the only protection red offers. Found via the K-13 effect-shape search; it never says 'Dragon'.",8.8,hand
 Souls of the Lost,Creature — Spirit,"As an additional cost to cast this spell, discard a card or sacrifice a permanent.
 Fathomless descent — Souls of the Lost's power is equal to the number of permanent cards in your graveyard and its toughness is equal to that number plus 1.",B,Spirit; graveyard; sacrifice; fathomless descent,LCI,121,Rare,,,3.0,seed
 "Captain Storm, Cosmium Raider",Legendary Creature — Human Pirate,"Whenever an artifact you control enters, put a +1/+1 counter on target Pirate you control.",U/R,Human; Pirate; counters,LCI,227,Uncommon,26b,,4.5,seed
