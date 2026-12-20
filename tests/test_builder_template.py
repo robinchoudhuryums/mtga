@@ -732,15 +732,79 @@ let picks = {opt: {picks: ["addG", "protG"], note: "why this?", pair: {}, own: n
 """
 
 
+def _persist_js():
+    return (_extract_consts(["SERVER", "PFIELDS", "livePair"]) + "\n"
+            + _extract(["pairPatch", "changedFields"]) + "\nasync " + _extract(["persist"])
+            + "\nglobalThis.SERVER = SERVER;")
+
+
+# The real board's `update` merges nested objects RECURSIVELY (measured 2026-12-20: an update of
+# `pair: {}` left `{"O": "Some Card"}` in place), so this store does the same.
+_HARNESS_MERGE = """
+const fs = require('fs');
+const merge = (a, b) => { for (const k of Object.keys(b)) {
+  const v = b[k]; if (v && typeof v === "object" && !Array.isArray(v) && a[k] && typeof a[k] === "object" && !Array.isArray(a[k]))
+    merge(a[k], v); else a[k] = v; } return a; };
+const base = {own: null, hid: [], pile: "G", done: [], note: ""};
+const store = {
+  krang:   Object.assign({card: "Krang", picks: ["addG"], pair: {G: "Opt"}, sug: []}, base),
+  torment: Object.assign({card: "Torment", picks: [], pair: {}, sug: [{v: "addG", why: "x"}],
+                          reply: "Claude's answer", replyTo: "why?"}, base),
+  plain:   Object.assign({card: "Plain", picks: [], pair: {}, sug: [{v: "cutG", why: "y"}]}, base)};
+const calls = [];
+const err = code => Object.assign(new Error(code), {code});
+const db = {collection: () => ({doc: id => ({
+  update: async d => { calls.push(["update", id, JSON.parse(JSON.stringify(d.pair === undefined ? null : d.pair))]);
+                       if (!store[id]) throw err("invalid_argument"); merge(store[id], JSON.parse(JSON.stringify(d))); },
+  set: async d => { calls.push(["set", id]); store[id] = d; },
+  delete: async () => { calls.push(["delete", id]); delete store[id]; }})})};
+let canWrite = true; const writing = {}; const BYID = {krang: {p: "G"}, torment: {p: "G"}, plain: {p: "G"}};
+const nameOf = id => ({krang: "Krang", torment: "Torment", plain: "Plain"})[id];
+const banner = () => {}, saveLocal = () => {}, flashSaved = () => {};
+eval(fs.readFileSync(process.argv[2], 'utf8'));
+Object.keys(store).forEach(id => SERVER[id] = JSON.parse(JSON.stringify(store[id])));
+let picks = {krang:   {picks: ["addG"], note: "", pair: {}, own: null, hid: [], done: [], sug: []},   // owner cleared the cut
+             torment: {picks: [], note: "", pair: {}, own: null, hid: [], done: [], sug: []},         // dismissed the last suggestion
+             plain:   {picks: [], note: "", pair: {}, own: null, hid: [], done: [], sug: []}};
+(async () => {
+  await persist("krang"); await persist("krang"); await persist("torment"); await persist("plain");
+  console.log(JSON.stringify({calls, store}));
+})();
+"""
+
+
+@pytest.mark.skipif(not _NODE, reason="node not installed (CI sets PYTEST_NO_SKIPS, so CI cannot skip)")
+class TestPersistUnderDeepMerge:
+    def test_a_cleared_pair_is_sent_as_null_and_a_reply_keeps_the_record(self, tmp_path):
+        """Deck 122 (2026-12-20): a cleared `pair` came back after a save, and dismissing the
+        last suggestion on a card deleted its record and Claude's reply with it."""
+        js = tmp_path / "fns.js"
+        js.write_text(_persist_js())
+        h = tmp_path / "h.js"
+        h.write_text(_HARNESS_MERGE)
+        out = json.loads(subprocess.run([_NODE, str(h), str(js)], capture_output=True,
+                                        text=True, check=True).stdout)
+        krang = [c for c in out["calls"] if c[1] == "krang"]
+        assert krang == [["update", "krang", {"G": None}]]          # one write; the second had nothing new
+        assert out["store"]["krang"]["pair"] == {"G": None}          # null, which every reader treats as unpaired
+        assert ["delete", "torment"] not in out["calls"]
+        assert out["store"]["torment"]["reply"] == "Claude's answer" and out["store"]["torment"]["sug"] == []
+        assert ["delete", "plain"] in out["calls"]                    # nothing worth keeping: still deleted
+
+    def test_a_snapshot_never_replaces_a_record_with_a_write_in_flight(self):
+        """An accepted swap is two writes to the add; a snapshot landing between them replaced the
+        record with the server's copy, so the queued second write lost the pair."""
+        assert "if(writing[d.id]&&picks[d.id]){ next[d.id]=picks[d.id]; return; }" in SRC
+        assert "Object.keys(writing).forEach(id=>{ if(!next[id]&&picks[id]&&nameOf(id)) next[id]=picks[id]; });" in SRC
+
+
 @pytest.mark.skipif(not _NODE, reason="node not installed (CI sets PYTEST_NO_SKIPS, so CI cannot skip)")
 class TestPersistKeepsReplies:
     def test_save_sends_changed_fields_only_and_never_the_reply(self, tmp_path):
         """A whole-document set from a page holding an older copy erased a reply Claude had
         just written (2026-11-04). The page now updates only the fields the owner changed."""
         js = tmp_path / "fns.js"
-        js.write_text(_extract_consts(["SERVER", "PFIELDS"]) + "\n"
-                      + _extract(["changedFields"]) + "\nasync " + _extract(["persist"])
-                      + "\nglobalThis.SERVER = SERVER;")
+        js.write_text(_persist_js())
         h = tmp_path / "h.js"
         h.write_text(_HARNESS_PERSIST)
         out = json.loads(subprocess.run([_NODE, str(h), str(js)], capture_output=True,

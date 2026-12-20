@@ -1182,8 +1182,15 @@ const writing={};
    rejects a document that does not exist yet, and only then is the record created whole. */
 const SERVER = {};
 const PFIELDS = ["card","picks","note","pair","own","hid","pile","done","sug"];
+/* `update` merges nested objects RECURSIVELY, so a `pair` key the owner cleared would survive a
+   write of the smaller map: the page writes it as null instead, which every reader (this page,
+   `builder.py apply`) reads as unpaired. Compare pairs with nulls dropped, so a null on the server
+   and an absent key here are the same state. */
+const livePair = pr => { const o={}; Object.keys(pr||{}).sort().forEach(k=>{ if(typeof pr[k]==="string") o[k]=pr[k]; }); return o; };
+function pairPatch(local,srv){ const o=livePair(local); Object.keys(livePair(srv)).forEach(k=>{ if(!(k in o)) o[k]=null; }); return o; }
 function changedFields(full,srv){ if(!srv) return Object.assign({},full); const ch={};
-  PFIELDS.forEach(k=>{ if(JSON.stringify(full[k]===undefined?null:full[k])!==JSON.stringify(srv[k]===undefined?null:srv[k])) ch[k]=full[k]; });
+  const norm=(k,x)=>k==="pair"?livePair(x):(x===undefined?null:x);
+  PFIELDS.forEach(k=>{ if(JSON.stringify(norm(k,full[k]))!==JSON.stringify(norm(k,srv[k]))) ch[k]=full[k]; });
   return Object.keys(ch).length?ch:null; }
 function flashSaved(id,local){ document.querySelectorAll(`[data-saved="${id}"]`).forEach(el=>{ el.textContent=local?"Saved in this browser":"Saved"; clearTimeout(el._t); el._t=setTimeout(()=>{el.textContent="";},2500); }); }
 async function persist(id){ const p=picks[id]||{picks:[],note:""};
@@ -1191,8 +1198,11 @@ async function persist(id){ const p=picks[id]||{picks:[],note:""};
   if(writing[id]){ writing[id].again=true; return; } writing[id]={again:false};
   try{ const ref=db.collection("picks").doc(id);
     const ownSet = p.own!==undefined&&p.own!==null&&p.own!=="";
-    if(!(p.picks||[]).length&&!p.note&&!ownSet&&!(p.hid||[]).length&&!(p.done||[]).length&&!(p.sug||[]).length){ await ref.delete(); delete SERVER[id]; }
-    else { const full={card:nameOf(id),picks:p.picks||[],note:p.note||"",pair:p.pair||{},own:ownSet?p.own:null,hid:p.hid||[],pile:(BYID[id]||{}).p||"",
+    /* Delete a record only when nothing in it is worth keeping: a reply Claude wrote, or the
+       `done` history, keeps it (dismissing the last suggestion on a card used to delete both). */
+    const srv=SERVER[id]||{}, kept=(p.done||[]).length||(srv.done||[]).length||String(srv.reply||"").trim()||String(srv.replyTo||"").trim();
+    if(!(p.picks||[]).length&&!p.note&&!ownSet&&!(p.hid||[]).length&&!kept&&!(p.sug||[]).length){ await ref.delete(); delete SERVER[id]; }
+    else { const full={card:nameOf(id),picks:p.picks||[],note:p.note||"",pair:pairPatch(p.pair,srv.pair),own:ownSet?p.own:null,hid:p.hid||[],pile:(BYID[id]||{}).p||"",
       done:p.done||[],sug:p.sug||[]};
       const ch=changedFields(full,SERVER[id]);
       if(ch){ ch.at=new Date().toISOString();
@@ -1400,13 +1410,18 @@ paintThemeBtn(); paintUndo(); applyPane(); renderTabs(); picks=loadLocal(); requ
   const timer=setTimeout(()=>banner("Saved picks have not loaded yet. Marks you make now still save."),10000);
   db.collection("picks").onSnapshot(snap=>{ if(!snap.metadata.fromCache){ clearTimeout(timer); if(canWrite) banner(""); }
     const next={}, upg=[]; Object.keys(SERVER).forEach(k=>delete SERVER[k]);
+    /* A record with a write still queued keeps its LOCAL copy: an accepted swap is two writes to
+       the add (the mark, then its pair), and a snapshot landing between them replaced the record
+       with the server's copy, so the queued write sent no pair. */
     snap.docs.forEach(d=>{ const x=d.data()||{}; SERVER[d.id]=JSON.parse(JSON.stringify(x)); if(!nameOf(d.id)) return;
+      if(writing[d.id]&&picks[d.id]){ next[d.id]=picks[d.id]; return; }
       if(Array.isArray(x.picks)){ const u=upgradeLegacy(d.id,x.picks); if(u!==x.picks){ x.picks=u; upg.push(d.id); } }
       const pair={}; if(x.pair&&typeof x.pair==="object") DK.forEach(k=>{ if(typeof x.pair[k]==="string") pair[k]=x.pair[k]; });
       next[d.id]={picks:Array.isArray(x.picks)?x.picks.filter(v=>PICKLAB[v]):[],note:typeof x.note==="string"?x.note:"",pair,
         own:Number.isInteger(x.own)&&x.own>=0?x.own:null, hid:Array.isArray(x.hid)?x.hid.filter(r=>HROLES.includes(r)):[],
         done:Array.isArray(x.done)?x.done.filter(h=>h&&typeof h.v==="string"):[], reply:typeof x.reply==="string"?x.reply:"",
         replyTo:typeof x.replyTo==="string"?x.replyTo:"", sug:Array.isArray(x.sug)?x.sug.filter(g=>g&&PICKLAB[g.v]):[]}; });
+    Object.keys(writing).forEach(id=>{ if(!next[id]&&picks[id]&&nameOf(id)) next[id]=picks[id]; });   // first write still in flight
     const local=loadLocal(), migrate=[]; Object.keys(local).forEach(id=>{ if(!next[id]&&nameOf(id)&&((local[id].picks||[]).length||local[id].note)){ next[id]=local[id]; migrate.push(id); } });
     const focusedNote=document.activeElement&&document.activeElement.classList.contains("note");
     picks=next; holdScroll(["window"], ()=>{ if(!focusedNote){ render(); } else { updateTabCounts(); } renderDecks(); });

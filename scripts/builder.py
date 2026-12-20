@@ -1547,8 +1547,67 @@ def cleanup_ops(docs, consumed, at=None):
             e["done"].append({"v": code, "at": at})
         if clear_pair:
             e["pair"].pop(code[3:], None)
-    return [e for did, e in sorted(changed.items())
-            if e["picks"] != list(by_id[did].get("picks") or []) or e["pair"] != dict(by_id[did].get("pair") or {})]
+    out = []
+    for did, e in sorted(changed.items()):
+        before = dict(by_id[did].get("pair") or {})
+        if e["picks"] == list(by_id[did].get("picks") or []) and e["pair"] == before:
+            continue
+        # `data` is the exact `update` body. The board's `update` merges nested objects
+        # RECURSIVELY, so writing the smaller `pair` map clears nothing — a cleared key must be
+        # sent as the delete sentinel (measured 2026-12-20: `pair: {}` left the old key in place,
+        # which is how four "cleared" pairs came back on deck 122's board).
+        e["data"] = {"picks": e["picks"], "done": e["done"]}
+        gone = {k: {"__delete__": True} for k in before if k not in e["pair"]}
+        if gone:
+            e["data"]["pair"] = gone
+        out.append(e)
+    return out
+
+
+def cleanup_batches(ops, entry, log_id, size=50):
+    """The cleanup as ready ArtifactData `batch` bodies: one pinned `update` per record (its
+    `data`, with `if_version` when the dump had one) and the log entry's `set`, at most `size`
+    writes per batch."""
+    writes = []
+    for e in ops:
+        w = {"op": "update", "collection": "picks", "doc_id": e["id"], "data": e["data"]}
+        if e.get("if_version"):
+            w["if_version"] = e["if_version"]
+        writes.append(w)
+    writes.append({"op": "set", "collection": "log", "doc_id": log_id, "data": entry})
+    return [writes[i:i + size] for i in range(0, len(writes), size)]
+
+
+def hold_picks(parsed, names):
+    """Drop every pick naming a HELD card (`apply --hold`), so a partial apply needs no edit of the
+    dump. Holding either half of a paired swap holds the whole swap: the owner is saying "not this
+    change yet", and applying the other half alone would be a different change. Returns the
+    (deck, what) pairs held, for the plan to print."""
+    want = {n.strip().lower() for n in names if n and n.strip()}
+    held = []
+    if not want:
+        return held
+    hit = lambda n: _hold_match(n, want)
+    for did, d in parsed["decks"].items():
+        keep = []
+        for cut, add in d["pairs"]:
+            if hit(cut) or hit(add):
+                held.append((did, f"swap −{cut} +{add}"))
+            else:
+                keep.append((cut, add))
+        d["pairs"] = keep
+        for kind in ("adds", "cuts", "protect", "unprotect", "bench", "out"):
+            gone = [n for n in d[kind] if hit(n)]
+            held += [(did, f"{kind} {n}") for n in gone]
+            d[kind] = [n for n in d[kind] if not hit(n)]
+    return held
+
+
+def _hold_match(name, want):
+    """A held name matches the card's full name or its short name (before the first comma), so
+    `--hold "Don & Raph"` holds Don & Raph, Hard Science."""
+    n = name.strip().lower()
+    return n in want or n.split(",")[0].strip() in want
 
 
 def apply_log_entry(plans, log, at=None):
@@ -2585,6 +2644,9 @@ def main(argv=None):
     p.add_argument("--retire-bench", action="store_true",
                    help="also remove this build's #~ bench lines whose card is no longer benched on the board")
     p.add_argument("--cleanup", help="with --db: where to write the board cleanup file (default: <dump>/cleanup.json)")
+    p.add_argument("--hold", action="append", default=[], metavar="CARD",
+                   help="leave this card's picks out of the run (repeatable); holding either half of a "
+                        "paired swap holds the swap, and its marks stay pending on the board")
     p = sub.add_parser("suggest", help="write the board-database batch for suggested swaps / cuts "
                                        "(both halves of a swap, each naming the other)")
     p.add_argument("slug")
@@ -2791,6 +2853,14 @@ def main(argv=None):
                 print(f"# {did}: a SEED deck — nothing is applied to it; draft the deck, then "
                       f"`builder.py attach {args.slug} <key> <id>` and apply again")
                 del parsed["decks"][did]
+            if args.hold:
+                cards = [n for d in parsed["decks"].values()
+                         for n in [x for pr in d["pairs"] for x in pr] + sum((d[k] for k in d if k != "pairs"), [])]
+                for n in args.hold:
+                    if not any(_hold_match(c, {n.strip().lower()}) for c in cards):
+                        print(f"# --hold {n}: no pick names this card — nothing held")
+                for did, what in hold_picks(parsed, args.hold):
+                    print(f"# {did}: HELD — {what}")
             plans = plan_apply(b, parsed, args.slug, retire_bench=args.retire_bench)
             for line in _plan_lines(plans, parsed, args.slug):
                 print(line)
@@ -2817,12 +2887,15 @@ def main(argv=None):
                 entry = apply_log_entry(plans, log)
                 dest = args.cleanup or os.path.join(args.db if os.path.isdir(args.db) else os.path.dirname(args.db),
                                                     "cleanup.json")
+                log_id = "apply-" + (entry.get("at") or "")[:19].replace(":", "").replace("T", "-")
+                batches = cleanup_batches(ops, entry, log_id)
                 with open(dest, "w", encoding="utf-8") as fh:
-                    json.dump({"picks": ops, "log": entry}, fh, indent=1, ensure_ascii=False)
+                    json.dump({"picks": ops, "log": entry, "batches": batches}, fh, indent=1, ensure_ascii=False)
                 print(f"\nBoard cleanup: {len(ops)} record(s) and one log entry → {dest}. Write them to the "
-                      "board now: `update` each `picks` record's picks, pair and done (settled marks move "
-                      "to done, so the board shows them as history), and `set` the log entry in the `log` "
-                      "collection under a new id, so an applied mark cannot come back as a pending pick.")
+                      f"board now: send each of its {len(batches)} `batches` entry as one ArtifactData `batch` "
+                      "(each `update` carries the record's picks, done and any cleared pair key as a delete "
+                      "sentinel — a smaller `pair` map clears nothing, since `update` merges nested objects), "
+                      "so an applied mark cannot come back as a pending pick.")
             else:
                 print("\nThese picks came from copied text: on the page you copied them from, open "
                       "Your picks and press Clear applied marks.")

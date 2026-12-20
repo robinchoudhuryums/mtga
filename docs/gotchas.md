@@ -9725,3 +9725,26 @@ so six reasons about Urza, Lord High Artificer went stale when Lord Protector en
 decks' lists), and `_name_forms` drops those, so such a card is matched by its full name only.
 Measured across every board: 618 stale reasons before and after (none of today's rested on a
 shared head), so it prevents the next false alarm rather than clearing any.
+
+**Moved out of the CLAUDE.md rule 2026-12-20** (word cap): a ONE-DECK build opens on Compare
+with verdict sections, and Copy as text stays deck-named (`FULLLAB`); a board past the
+511-file cap ships large images pile-first (`image_budget`) and shows the rest as text.
+
+**Board writes deep-merge (2026-12-20, deck 122).** The board database's `update` merges
+nested objects RECURSIVELY. Measured on a scratch document: `{"pair": {"O": "X"}}` updated
+with `{"pair": {}}` still read `{"O": "X"}`; a key written as `null` stores `null`, and
+`{"__delete__": true}` (ArtifactData only; the page's `db.update` documents no sentinel)
+removes it. Three bugs had this cause or its neighbour. (1) `apply`'s cleanup wrote the
+smaller `pair` map, so four "cleared" pairs (Does Machines, Fateful Discovery, Krang,
+Metalwork Colossus) survived and read as the page writing stale pairs back; `cleanup_ops` now
+emits each record's exact `update` body with a cleared key as the delete sentinel, and
+`cleanup.json` carries ready `batches`. (2) The page's own clear (choose-a-cut → none) had the
+same flaw; `persist` now writes a cleared key as `null`, which both readers already treated as
+unpaired. (3) An accepted swap is two queued writes to the add (the mark, then its pair), and
+the live snapshot that landed between them REPLACED the record with the server's copy, so the
+second write sent no pair — `apply` read the swap as an unpaired add plus an unpaired cut. The
+snapshot handler now keeps the local copy of any record with a write in flight. Dismissing the
+last suggestion on a card also deleted the record and Claude's reply with it; a record whose
+server copy holds a reply or `done` history is now updated, never deleted. And `apply --hold
+<card>` (repeatable; the short name before a comma matches) leaves named picks out, holding a
+whole swap when either half is named, so a partial apply needs no hand-edited dump.

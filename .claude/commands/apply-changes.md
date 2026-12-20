@@ -29,9 +29,12 @@ cuts, protect changes, bench lines, with every pick the deck already shows skipp
 Confirm it with the owner; read the add list against the conversation, since a card added and
 later cut in chat still carries its add mark. `--apply` writes it (swaps through `deck.py swap`,
 the rest as one INV-04-checked write) and prints the legality, printing and rationale checks;
-then write the `cleanup.json` it leaves beside the dump to the board (its `picks` updates move
-settled marks into `done`; its `log` entry goes in the `log` collection), so an applied mark
-cannot come back and the owner sees what landed. Write each `picks` record with `update` of
+then send each entry of the `batches` list in the `cleanup.json` it leaves beside the dump as
+one ArtifactData `batch` (its `picks` updates move settled marks into `done` and delete cleared
+`pair` keys; its `log` entry goes in the `log` collection), so an applied mark cannot come back
+and the owner sees what landed. `update` merges nested objects recursively, so a smaller `pair`
+map clears nothing — the batches send a cleared key as `{"__delete__": true}`. `--hold "<card>"`
+(repeatable) leaves named picks out of the run. Write each `picks` record with `update` of
 those fields only, never a whole-record `set` (it would erase marks made since the dump).
 Unpaired adds and cuts are recorded in recommendations.csv (`Source` = `builder`, the
 missing half blank), as each swap already is. Bench lines the board no longer marks are only listed

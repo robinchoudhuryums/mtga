@@ -1021,6 +1021,41 @@ class TestApply:
         assert len(by["Counterspell"]["done"]) == 2 and "delete" not in by["Counterspell"]
         assert by["Murder"]["id"] == "murder" and "Not On Board" not in by
 
+    def test_cleanup_sends_a_cleared_pair_key_as_the_delete_sentinel(self):
+        """The board's `update` merges nested objects recursively, so writing the smaller `pair`
+        map cleared nothing: four "cleared" pairs came back on deck 122's board (2026-12-20)."""
+        docs = [{"card": "Murder", "picks": ["addG", "addT"], "pair": {"G": "Counterspell", "T": "Opt"}},
+                {"card": "Duress", "picks": ["cutG"], "pair": {}}]
+        ops = B.cleanup_ops(docs, [("Murder", "addG", True), ("Duress", "cutG", False)], at="T")
+        by = {o["card"]: o for o in ops}
+        assert by["Murder"]["pair"] == {"T": "Opt"}
+        assert by["Murder"]["data"] == {"picks": ["addT"], "done": [{"v": "addG", "at": "T"}],
+                                        "pair": {"G": {"__delete__": True}}}
+        assert "pair" not in by["Duress"]["data"]                     # nothing cleared, so nothing sent
+        by["Murder"]["if_version"] = 7
+        batches = B.cleanup_batches(ops, {"at": "T", "lines": []}, "apply-x", size=2)
+        assert [len(x) for x in batches] == [2, 1]
+        assert batches[0][0] == {"op": "update", "collection": "picks", "doc_id": "duress",
+                                 "data": by["Duress"]["data"]}
+        assert batches[0][1]["if_version"] == 7
+        assert batches[1] == [{"op": "set", "collection": "log", "doc_id": "apply-x",
+                               "data": {"at": "T", "lines": []}}]
+
+    def test_hold_drops_a_whole_swap_and_named_picks_only(self, scratch):
+        deck_path, _ = scratch
+        b = _new(deck_path)
+        docs = [{"card": "Murder", "picks": ["addG"], "pair": {"G": "Counterspell"}},
+                {"card": "Opt", "picks": ["addG"], "pair": {"G": "Duress"}},
+                {"card": "Negate", "picks": ["addG"]},
+                {"card": "Shock", "picks": ["protG"]}]
+        parsed = B.picks_from_db(b, docs)
+        held = B.hold_picks(parsed, ["counterspell", "Shock "])       # the CUT half holds the swap too
+        d = next(iter(parsed["decks"].values()))
+        assert d["pairs"] == [("Duress", "Opt")] and d["adds"] == ["Negate"] and d["protect"] == []
+        assert sorted(w for _k, w in held) == ["protect Shock", "swap −Counterspell +Murder"]
+        assert B.hold_picks(parsed, []) == []
+        assert B._hold_match("Don & Raph, Hard Science", {"don & raph"})
+
     def test_apply_log_entry_names_what_landed(self):
         plans = {"96": {"label": "Glarb", "swaps": [("Counterspell", "Murder")], "adds": ["Opt"], "cuts": [],
                         "protect": [], "unprotect": [], "unprotect_cut": ["Counterspell"], "bench_add": ["Duress"],

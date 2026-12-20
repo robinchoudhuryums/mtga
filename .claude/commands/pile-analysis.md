@@ -308,10 +308,14 @@ the ranking cannot see it.
    and later cut in chat still carries its old add mark and reads as pending until it is
    cleared. Then rerun with `--apply`: swaps go through `deck.py swap`, the rest is one
    INV-04-checked write, and the legality, printing and rationale checks print. It writes
-   `cleanup.json` beside the dump — **write it to the board in the same step** (ArtifactData
-   batch: `update` each `picks` record's `picks`, `pair` and `done` from its `picks` list, and
-   `set` its `log` entry in the `log` collection under a new id; read each record first for its
-   version), so an applied mark cannot come back. A settled mark moves to `done` (history the
+   `cleanup.json` beside the dump — **write it to the board in the same step**: send each entry
+   of its `batches` list as one ArtifactData `batch` (pinned `update`s of each record's `picks`,
+   `done` and any cleared `pair` key, then the `log` entry's `set`), so an applied mark cannot
+   come back. **Never clear a `pair` key by writing a smaller map**: the board's `update` merges
+   nested objects recursively, so `pair: {}` clears nothing — send the key as
+   `{"__delete__": true}` (the batches already do). `apply --hold "<card>"` (repeatable; the short
+   name before a comma is enough) leaves named picks out of a partial apply, and holding either
+   half of a paired swap holds the swap. A settled mark moves to `done` (history the
    page shows), so a mark that leaves `picks` with no `done` entry is one the owner took back.
    **Reply to the owner's notes on the board**: the dry run lists the notes still waiting;
    answer each by updating that record's `reply` (the answer) and `replyTo` (the note text it

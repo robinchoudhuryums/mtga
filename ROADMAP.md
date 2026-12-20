@@ -98,6 +98,10 @@ Stated because a roadmap that never records its own outcomes is a wishlist.
    Haze, Quark, Obeka and Shadow of the Second Sun are correctly roleless. Fix as one batch
    with the K-12 roster before/after diff; deck 122's card-advantage figure under-reads
    until then. — **S/M, 2–3h**
+   **DONE 2026-12-20:** five patterns (repeating upkeep edicts, a granted upkeep edict,
+   pay-to-draw triggers, "play cards exiled with", repeating look-at-top-N-keep-one); 20 pool
+   hits hand-read; roster diff 5 decks, 0 tier floors. Whirler Rogue stays roleless (evasion
+   is a taxonomy question, not a pattern hole).
 7. **Builder board pair handling (found applying deck 122's picks).** Three gaps, one shape:
    (a) a suggestion ACCEPTED on the page leaves the add's `pair` empty, so `builder.py apply`
    reads an accepted swap as an unpaired add plus an unpaired cut (the count still balances,
@@ -108,6 +112,11 @@ Stated because a roadmap that never records its own outcomes is a wishlist.
    `reply`; (c) `apply` has no way to hold back named picks, so a partial apply meant
    editing the local dump by hand. Dismissing a suggestion also deletes the card's whole
    record, which drops its `done` history. — **M, ~half a day**
+   **DONE 2026-12-20, and the cause was the database, not the page:** the board's `update`
+   deep-merges maps, so a smaller `pair` cleared nothing (measured). Cleanup now sends a
+   cleared key as `{"__delete__": true}` in ready `batches`; the page writes it as `null`;
+   a snapshot no longer replaces a record with a write in flight (the lost accepted pair);
+   a reply or `done` history keeps a record from deletion; `apply --hold <card>` added.
 
 ## Tier 2 — Medium-term (weeks–months)
 
