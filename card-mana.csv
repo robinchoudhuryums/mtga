@@ -4335,6 +4335,44 @@ Caves of Koilos,,0,
 Concealed Courtyard,,0,
 Isolated Chapel,,0,
 Shambling Vent,,0,
+"Green Goblin, Back for More",{3}{B}{B},5,Flying;Mayhem;Menace
+Bloodghast,{B}{B},2,Landfall
+Bone Miser,{4}{B},5,
+Haunt of the Dead Marshes,{B},1,Scry
+Flamewake Phoenix,{1}{R}{R},3,Flying;Ferocious;Haste
+"Kroxa, Titan of Death's Hunger",{B}{R},2,Escape
+Highway Reaver,{2}{B}{R},4,Flying;Max speed;Start your engines!
+Bloodsoaked Champion,{B},1,Raid
+Rodolf Duskbringer,{5}{B},6,Deathtouch;Flying;Lifelink
+"Terra, Herald of Hope",{R}{W}{B},3,Mill;Trance
+Kroxa and Kunoros,{3}{R}{W}{B},6,Lifelink;Vigilance;Menace
+"Chainer, Nightmare Adept",{2}{B}{R},4,
+Osteomancer Adept,{1}{B},2,Deathtouch
+The Eldest Reborn,{4}{B},5,
+"Liliana, Heretical Healer // Liliana, Defiant Necromancer",{1}{B}{B},3,Lifelink;Transform
+"Sela, Tal Shiar Paradox",{3}{B},4,
+"Tergrid, God of Fright // Tergrid's Lantern",{3}{B}{B} // {3}{B},5,Menace
+"Ayara, Widow of the Realm // Ayara, Furnace Queen",{1}{B}{B},3,Transform
+"Orcus, Prince of Undeath",{X}{2}{B}{R},4,Flying;Trample
+Forgefire Automaton,{7},7,Prototype
+"Teshar, Ancestor's Apostle",{3}{W},4,Flying
+Isareth the Awakener,{1}{B}{B},3,Deathtouch
+Terror of Towashi,{2}{B}{B},4,Deathtouch
+"Sheoldred, Whispering One",{5}{B}{B},7,Landwalk;Swampwalk
+Gravebreaker Lamia,{4}{B},5,Lifelink
+Grim Reaper's Scythe,{2}{B},3,
+Guardian Scalelord,{4}{W},5,Flying;Backup
+Ruthless Technomancer,{3}{B},4,Treasure
+Necrogoyf,{3}{B}{B},5,Madness
+Archfiend of Ifnir,{3}{B}{B},5,Flying;Cycling
+Hostile Investigator,{3}{B},4,Investigate
+Kardur's Vicious Return,{2}{B}{R},4,
+Vindicate,{1}{W}{B},3,
+Desperate Plea,{1}{B},2,
+Come Back Wrong,{2}{B},3,
+Black Sun's Twilight,{X}{B},1,
+Eject the Warp Core,{1}{B},2,Kicker
+"Takenuma, Abandoned Mire",,0,Mill;Channel
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -4641,7 +4679,6 @@ Gretchen Titchwillow,{G}{U},2,
 "Kalain, Reclusive Painter",{B}{R},2,Treasure
 "Minsc, Beloved Ranger",{R}{G}{W},3,
 Monk Class,{W}{U},2,
-"Orcus, Prince of Undeath",{X}{2}{B}{R},4,Flying;Trample
 Rogue Class,{U}{B},2,
 "Shessra, Death's Whisper",{2}{B}{G},4,
 Skeletal Swarming,{3}{B}{G},5,
@@ -4741,7 +4778,6 @@ Unquenchable Thirst,{1}{U},2,Enchant
 Vizier of the Anointed,{3}{U},4,
 Vizier of Tumbling Sands,{2}{U},3,Cycling
 Winds of Rebuke,{1}{U},2,Mill
-Archfiend of Ifnir,{3}{B}{B},5,Flying;Cycling
 Bontu the Glorified,{2}{B},3,Indestructible;Menace;Scry
 Bontu's Last Reckoning,{1}{B}{B},3,
 Cartouche of Ambition,{2}{B},3,Enchant
@@ -4935,7 +4971,6 @@ Qasali Pridemage,{G}{W},2,Exalted
 Sanctum of Ugin,,0,
 Worldwalker Helm,{2}{U},3,Explore
 Greed's Gambit,{3}{B},4,
-Hostile Investigator,{3}{B},4,Investigate
 Generous Plunderer,{1}{R},2,Treasure;Menace
 Memory Vessel,{3}{R}{R},5,
 Molten Duplication,{1}{R},2,
@@ -4989,7 +5024,6 @@ Glidedive Duo,{4}{B},5,Flying
 Huskburster Swarm,{7}{B},8,Menace;Deathtouch
 Iridescent Vinelasher,{B},1,Offspring;Landfall
 Moonstone Harbinger,{2}{B},3,Deathtouch;Flying
-Osteomancer Adept,{1}{B},2,Deathtouch
 Persistent Marshstalker,{1}{B},2,Threshold
 Ruthless Negotiation,{B},1,Flashback
 Sinister Monolith,{3}{B},4,
@@ -5390,7 +5424,6 @@ Skystreak Engineer,{1}{U},2,Flying;Exhaust
 Spectral Interference,{1}{U},2,
 Stall Out,{1}{U},2,Cycling
 Unstoppable Plan,{2}{U},3,
-Bloodghast,{B}{B},2,Landfall
 Carrion Cruiser,{2}{B},3,Crew;Mill
 Chitin Gravestalker,{5}{B},6,Cycling
 Cryptcaller Chariot,{3}{B},4,Crew;Menace
@@ -5722,7 +5755,6 @@ Sanctum Spirit,{3}{W},4,Lifelink
 Seal Away,{1}{W},2,Flash
 Sergeant-at-Arms,{2}{W},3,Kicker
 Serra Disciple,{1}{W},2,Flying;First strike
-"Teshar, Ancestor's Apostle",{3}{W},4,Flying
 Tragic Poet,{W},1,
 Triumph of Gerrard,{1}{W},2,
 Urza's Ruinous Blast,{4}{W},5,
@@ -5757,7 +5789,6 @@ Demonic Vigor,{B},1,Enchant
 Demonlord Belzenlok,{4}{B}{B},6,Flying;Trample
 Divest,{B},1,
 Drudge Sentinel,{2}{B},3,
-The Eldest Reborn,{4}{B},5,
 Eviscerate,{3}{B},4,
 Final Parting,{3}{B}{B},5,
 Fungal Infection,{B},1,
@@ -5926,7 +5957,6 @@ Twist Reality,{1}{U}{U},3,Manifest;Manifest dread
 Unnerving Grasp,{2}{U},3,Manifest;Manifest dread
 Vanish from Sight,{3}{U},4,Surveil
 Cackling Slasher,{3}{B},4,Deathtouch
-Come Back Wrong,{2}{B},3,
 Commune with Evil,{2}{B},3,
 Cracked Skull,{2}{B},3,Enchant
 Cynical Loner,{1}{B},2,Survival
@@ -6605,7 +6635,6 @@ Exsanguinate,{X}{B}{B},2,
 Reassembling Skeleton,{1}{B},2,
 Rise of the Dark Realms,{7}{B}{B},9,
 Rune-Scarred Demon,{5}{B}{B},7,Flying
-Flamewake Phoenix,{1}{R}{R},3,Flying;Ferocious;Haste
 Spitfire Lagac,{3}{R},4,Landfall
 Thrill of Possibility,{1}{R},2,
 Genesis Wave,{X}{G}{G}{G},3,
@@ -6760,7 +6789,6 @@ Springbloom Druid,{2}{G},3,
 Goblin Grenade,{R},1,
 "Cloud, Ex-SOLDIER",{2}{R}{G}{W},5,Treasure;Haste
 "G'raha Tia, Scion Reborn",{W}{U}{B},3,Lifelink;Throw Wide the Gates
-"Terra, Herald of Hope",{R}{W}{B},3,Mill;Trance
 "Tifa, Martial Artist",{1}{R}{G}{W},4,Melee
 "Y'shtola, Night's Blessed",{1}{W}{U}{B},4,Vigilance
 Tataru Taru,{1}{W},2,Scions' Secretary;Treasure
@@ -7663,7 +7691,6 @@ Pelargir Survivor,{1}{U},2,Mill
 Stern Scolding,{U},1,
 Willow-Wind,{4}{U},5,Scry;Flying
 Bitter Downfall,{3}{B},4,
-Haunt of the Dead Marshes,{B},1,Scry
 Languish,{2}{B}{B},4,
 Merciless Executioner,{2}{B},3,
 Night's Whisper,{1}{B},2,
@@ -8018,7 +8045,6 @@ Legion Vanguard,{1}{B},2,Explore
 Markov Crusader,{4}{B},5,Lifelink
 Mind Rake,{2}{B},3,Overload
 Mob,{4}{B},5,Convoke
-Necrogoyf,{3}{B}{B},5,Madness
 Necromancer's Familiar,{3}{B},4,Flying;Hellbent
 Nested Shambler,{B},1,
 Nether Spirit,{1}{B}{B},3,
@@ -8131,7 +8157,6 @@ Arcbound Shikari,{1}{R}{W},3,First strike;Modular
 Arcus Acolyte,{G}{W},2,Lifelink;Reach;Outlast
 Breathless Knight,{1}{W}{B},3,Flying;Lifelink
 Captured by Lagacs,{1}{G}{W},3,Support;Enchant
-"Chainer, Nightmare Adept",{2}{B}{R},4,
 Chrome Courier,{1}{W}{U},3,Flying
 Cloudshredder Sliver,{R}{W},2,
 Drey Keeper,{3}{B}{G},5,
@@ -8227,7 +8252,6 @@ Shroofus Sproutsire,{2}{G},3,Trample
 "Thryx, the Sudden Storm",{3}{U}{U},5,Flying;Flash
 "Venser, Shaper Savant",{2}{U}{U},4,Flash
 "Gorex, the Tombshell",{6}{B}{B},8,Deathtouch
-Isareth the Awakener,{1}{B}{B},3,Deathtouch
 "Taborax, Hope's Demise",{2}{B},3,Flying
 "Vilis, Broker of Blood",{5}{B}{B}{B},8,Flying
 Brothers Yamazaki,{2}{R},3,Bushido
@@ -8563,9 +8587,7 @@ Powerstone Fracture,{1}{B},2,
 Priest of Forgotten Gods,{1}{B},2,
 Read the Bones,{2}{B},3,Scry
 Reaper from the Abyss,{3}{B}{B}{B},6,Flying;Morbid
-Rodolf Duskbringer,{5}{B},6,Deathtouch;Flying;Lifelink
 Ruthless Knave,{2}{B},3,Treasure
-Ruthless Technomancer,{3}{B},4,Treasure
 Sanctum Seeker,{2}{B}{B},4,
 Scion of Darkness,{5}{B}{B}{B},8,Trample;Cycling
 Scion of the Swarm,{3}{B}{B},5,Flying
@@ -9201,7 +9223,6 @@ Rise of the Dread Marn,{2}{B},3,Foretell
 Rune of Mortality,{1}{B},2,Enchant
 Skemfar Avenger,{1}{B},2,
 Skull Raid,{3}{B},4,Foretell
-"Tergrid, God of Fright // Tergrid's Lantern",{3}{B}{B} // {3}{B},5,Menace
 Tergrid's Shadow,{3}{B}{B},5,Foretell
 "Valki, God of Lies // Tibalt, Cosmic Impostor",{1}{B} // {5}{B}{R},2,
 Vengeful Reaper,{3}{B},4,Foretell;Deathtouch;Flying;Haste
@@ -9276,7 +9297,6 @@ The Bloodsky Massacre,{1}{B}{R},3,
 "Harald, King of Skemfar",{1}{B}{G},3,Menace
 Invasion of the Giants,{U}{R},2,Scry
 "Kardur, Doomscourge",{2}{B}{R},4,
-Kardur's Vicious Return,{2}{B}{R},4,
 King Narfi's Betrayal,{1}{U}{B},3,Mill
 "Koll, the Forgemaster",{R}{W},2,
 "Koma, Cosmos Serpent",{3}{G}{G}{U}{U},7,
@@ -9641,7 +9661,6 @@ Wetland Sambar,{1}{U},2,
 Whirlwind Adept,{4}{U},5,Prowess;Hexproof
 Bellowing Saddlebrute,{3}{B},4,Raid
 Bitter Revelation,{3}{B},4,
-Bloodsoaked Champion,{B},1,Raid
 Dead Drop,{9}{B},10,Delve
 Debilitating Injury,{1}{B},2,Enchant
 Despise,{B},1,
@@ -10937,7 +10956,6 @@ Misty Rainforest,,0,
 Scalding Tarn,,0,
 Verdant Catacombs,,0,
 Upheaval,{4}{U}{U},6,
-Vindicate,{1}{W}{B},3,
 Breaker of Creation,{6}{C}{C},8,Annihilator;Hexproof from;Hexproof
 Devourer of Destiny,{5}{C}{C},7,
 Drownyard Lurker,{7},7,Vigilance;Cycling
@@ -11624,7 +11642,6 @@ Thundering Falls,,0,Surveil
 Underground Mortuary,,0,Surveil
 "Tomik, Wielder of Law",{1}{W}{B},3,Flying;Affinity;Vigilance
 "Voja, Jaws of the Conclave",{2}{R}{G}{W},5,Vigilance;Trample;Ward
-Guardian Scalelord,{4}{W},5,Flying;Backup
 Death-Greeter's Champion,{2}{R},3,Backup;Double strike;Dash
 Katilda and Lier,{G}{W}{U},3,
 Slimefoot and Squee,{B}{R}{G},3,
@@ -11708,7 +11725,6 @@ Zephyr Singer,{2}{U}{U},4,Flying;Vigilance;Convoke
 Zhalfirin Shapecraft,{1}{U},2,
 Aetherblade Agent // Gitaxian Mindstinger,{1}{B},2,Transform;Deathtouch
 Archpriest of Shadows,{3}{B}{B},5,Backup;Deathtouch
-"Ayara, Widow of the Realm // Ayara, Furnace Queen",{1}{B}{B},3,Transform
 Bladed Battle-Fan,{1}{B},2,Equip;Flash
 Blightreaper Thallid // Blightsower Thallid,{1}{B},2,Transform
 Bloated Processor,{2}{B},3,Incubate;Transform
@@ -11845,7 +11861,6 @@ Invasion of Tolvada // The Broken Sky,{3}{W}{B},5,Transform
 Invasion of Xerex // Vertex Paladin,{2}{W}{U},4,Flying;Transform
 Joyful Stormsculptor,{3}{U}{R},5,
 Kogla and Yidaro,{2}{R}{R}{G}{G},6,Fight
-Kroxa and Kunoros,{3}{R}{W}{B},6,Lifelink;Vigilance;Menace
 Marshal of Zhalfir,{W}{U},2,
 Mutagen Connoisseur,{1}{G}{U},3,Flying;Vigilance;Transform
 "Quintorius, Loremaster",{3}{R}{W},5,Vigilance
@@ -11871,7 +11886,6 @@ Referee Squad,{2}{U},3,Vigilance;Convoke
 Zephyr Winder,{1}{U},2,Flying
 Injector Crocodile,{4}{B}{B},6,Incubate;Transform;Landcycling;Typecycling;Cycling;Swampcycling
 Seer of Stolen Sight,{2}{B},3,Surveil;Menace
-Terror of Towashi,{2}{B}{B},4,Deathtouch
 Axgard Artisan,{1}{R},2,Treasure
 Cragsmasher Yeti,{4}{R}{R},6,Mountaincycling;Backup;Landcycling;Trample;Typecycling;Cycling
 "Orthion, Hero of Lavabrink",{3}{R},4,
@@ -12003,8 +12017,6 @@ Armed Assailant,{2}{B},3,Deathtouch
 "Bob, Reluctant HYDRA Agent",{1}{B},2,
 Count Nefaria,{6}{B},7,Flying
 "Fixer, Techno Terror",{1}{B},2,
-"Green Goblin, Back for More",{3}{B}{B},5,Flying;Mayhem;Menace
-Grim Reaper's Scythe,{2}{B},3,
 HYDRA Disintegrator,{4}{B},5,Equip
 "MACH-1, Swooping Scoundrel",{1}{B},2,Flying;Surveil
 Minion Missile,{1}{B},2,
@@ -12137,7 +12149,6 @@ Los Diablos Missile Base,,0,
 "Jin-Gitaxias, Core Augur",{8}{U}{U},10,Flash
 "Horobi, Death's Wail",{2}{B}{B},4,Flying
 "Seizan, Perverter of Truth",{3}{B}{B},5,
-"Sheoldred, Whispering One",{5}{B}{B},7,Landwalk;Swampwalk
 Urabrask the Hidden,{3}{R}{R},5,
 "Vorinclex, Voice of Hunger",{6}{G}{G},8,Trample
 "Yedora, Grave Gardener",{4}{G},5,
@@ -12371,7 +12382,6 @@ Walking Skyscraper,{8},8,Trample
 "Boseiju, Who Endures",,0,Channel
 "Eiganjo, Seat of the Empire",,0,Channel
 Roadside Reliquary,,0,
-"Takenuma, Abandoned Mire",,0,Mill;Channel
 Deceiver Exarch,{2}{U},3,Flash
 Angelic Reward,{3}{W}{W},5,Enchant
 Confront the Assault,{4}{W},5,
@@ -12456,7 +12466,6 @@ Ambulatory Edifice,{2}{B},3,
 Anoint with Affliction,{1}{B},2,Corrupted
 Archfiend of the Dross,{2}{B}{B},4,Flying
 Bilious Skulldweller,{B},1,Toxic;Deathtouch
-Black Sun's Twilight,{X}{B},1,
 Blightbelly Rat,{1}{B},2,Toxic;Proliferate
 Bonepicker Skirge,{2}{B},3,Flying;Corrupted
 Chittering Skitterling,{2}{B},3,Corrupted
@@ -12786,7 +12795,6 @@ Cruel Revival,{4}{B},5,
 Devour Flesh,{1}{B},2,
 Gurmag Angler,{6}{B},7,Delve
 Lifebane Zombie,{1}{B}{B},3,Intimidate
-"Liliana, Heretical Healer // Liliana, Defiant Necromancer",{1}{B}{B},3,Lifelink;Transform
 Ob Nixilis Reignited,{3}{B}{B},5,
 Painful Truths,{2}{B},3,Converge
 Priest of the Blood Rite,{3}{B}{B},5,
@@ -14031,7 +14039,6 @@ Goblin Bushwhacker,{R},1,Kicker
 Akroma's Memorial,{7},7,
 Temporal Manipulation,{3}{U}{U},5,
 Whir of Invention,{X}{U}{U}{U},3,Improvise
-Bone Miser,{4}{B},5,
 Lord of the Undead,{1}{B}{B},3,
 Chandra's Ignition,{3}{R}{R},5,
 Pathbreaker Ibex,{4}{G}{G},6,
@@ -14530,7 +14537,6 @@ Enemy of Enlightenment,{5}{B},6,Flying
 Erebos's Intervention,{X}{B},1,
 Final Death,{4}{B},5,
 Fruit of Tizerus,{B},1,Escape
-Gravebreaker Lamia,{4}{B},5,Lifelink
 Gray Merchant of Asphodel,{3}{B}{B},5,
 Grim Physician,{B},1,
 Hateful Eidolon,{B},1,Lifelink
@@ -14634,7 +14640,6 @@ Eutropia the Twice-Favored,{1}{G}{U},3,Constellation
 Gallia of the Endless Dance,{R}{G},2,Haste
 Haktos the Unscarred,{R}{R}{W}{W},4,
 Hero of the Nyxborn,{1}{R}{W},3,
-"Kroxa, Titan of Death's Hunger",{B}{R},2,Escape
 "Kunoros, Hound of Athreos",{1}{W}{B},3,Lifelink;Vigilance;Menace
 Mischievous Chimera,{U}{R},2,Scry;Flying
 Rise to Glory,{3}{W}{B},5,
@@ -14772,7 +14777,6 @@ Waterbender's Restoration,{U}{U},2,Waterbend
 Whirlwind Technique,{4}{U}{U},6,Airbend
 "Azula, Ruthless Firebender",{2}{B},3,Firebending
 Dai Li Censor,{1}{B},2,
-Desperate Plea,{1}{B},2,
 Fire Lord Ozai,{3}{B},4,
 Fire Nation Occupation,{2}{B},3,
 Fire Nation Salvagers,{3}{B}{B},5,Menace
@@ -14999,7 +15003,6 @@ Automated Warfare System,{2}{B},3,Flying
 Cha'DIch Investigator,{4}{B},5,
 D'Ghor Bloodletter,{2}{B},3,
 De-evolve,{1}{B},2,Enchant;Threshold
-Eject the Warp Core,{1}{B},2,Kicker
 Fugitive Listener,{2}{B},3,
 "General Chang, Cold Warrior",{B},1,
 A Good Day to Die,{B},1,
@@ -15008,7 +15011,6 @@ Grand Nagus Zek,{2}{B},3,Treasure
 "He's Dead, Jim",{3}{B},4,Surveil
 "Khan, Vengeful Heart",{2}{B}{B},4,
 Obsidian Order Operative,{3}{B},4,Face a dilemma
-"Sela, Tal Shiar Paradox",{3}{B},4,
 Storied Veteran,{B},1,
 Stray from History,{2}{B},3,Rewrite the Past;Repair the Timeline
 Tenacious Drone,{1}{B},2,
@@ -16027,7 +16029,6 @@ Perilous Iteration,{R}{G},2,Seek
 "Richlau, Headmaster",{1}{W}{U},3,
 "Rusko, Clockmaker",{2}{U}{B},4,Conjure
 Yotian Courier,{U}{R},2,Flying;Seek
-Forgefire Automaton,{7},7,Prototype
 Gixian Recycler,{2},2,Unearth;Conjure
 Patchplate Resolute,{3},3,Unearth
 Urza's Construction Drone,{3},3,Seek;Conjure
@@ -16046,7 +16047,6 @@ Smog Smasher,{4}{R},5,Max speed;Menace;Conjure;Start your engines!
 Great Fang Chroniclers,{1}{G},2,Double team;Conjure
 Mitotic Ultimus,{7}{G}{G},9,Trample;Conjure
 Routeway Moose,{1}{G},2,Saddle;Seek
-Highway Reaver,{2}{B}{R},4,Flying;Max speed;Start your engines!
 Quickbeast Amulet,{G}{W},2,Equip
 "Sala, Deck Boss",{1}{U}{R},3,
 "Tsagan, Raider Warlord",{R}{W}{B},3,Max speed;Double strike;Start your engines!

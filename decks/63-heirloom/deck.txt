@@ -23,8 +23,9 @@
 #: archetype: every combat. Black supplies the removal suite the other counter decks
 #: archetype: on this roster all lack.
 #: protect: Mikey & Leo, Chaos & Order; The Earth Crystal; Loading Zone; Michelangelo, Weirdness to 11; Drix Fatemaker
-#: tier: B (PROVISIONAL) — an unplayed first draft graded under whatever the floor
-#: tier: says: the deck is a singleton pile of one-ofs whose engine wants specific
+#: tier: A (PROVISIONAL; owner's call 2026-12-21, after Syr Vondam moved the metrics
+#: tier: floor B -> A) — previously B, an unplayed first draft graded under what the floor
+#: tier: said: the deck is a singleton pile of one-ofs whose engine wants specific
 #: tier: pairings (a doubler plus a placer, a payoff plus a grown body), and it has
 #: tier: thin defence for the creature it invests counters into — three modal
 #: tier: answers, the classic counters weakness where a removal spell eats the whole

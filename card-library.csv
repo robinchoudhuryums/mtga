@@ -9451,3 +9451,100 @@ Isolated Chapel,Land,"This land enters tapped unless you control a Plains or a S
 Shambling Vent,Land,"This land enters tapped.
 {T}: Add {W} or {B}.
 {1}{W}{B}: Until end of turn, this land becomes a 2/3 white and black Elemental creature with lifelink. It's still a land.",W/B,lifegain; mana,EOS,38,1
+"Green Goblin, Back for More",Legendary Creature — Goblin Human Villain,"Flying, menace
+At the beginning of combat on your turn, you may discard a card. If you do, each opponent discards a card.
+Mayhem {3}{B}{B} (You may cast this card from your graveyard for {3}{B}{B} if you discarded it this turn. Timing rules still apply.)",B,Goblin; Human; Villain; graveyard; discard; flying; evasion; mayhem; aggro; menace,MSC,657,1
+Bloodghast,Creature — Vampire Spirit,"This creature can't block.
+This creature has haste as long as an opponent has 10 or less life.
+Landfall — Whenever a land you control enters, you may return this card from your graveyard to the battlefield.",B,Vampire; Spirit; reanimator; graveyard; landfall; lands,DFT,77,1
+Bone Miser,Creature — Zombie Wizard,"Whenever you discard a creature card, create a 2/2 black Zombie creature token.
+Whenever you discard a land card, add {B}{B}.
+Whenever you discard a noncreature, nonland card, draw a card.",B,Zombie; Wizard; card draw; tokens,SPG,87,1
+Haunt of the Dead Marshes,Creature — Nightmare Elf,"When this creature enters, scry 1.
+{2}{B}: Return this card from your graveyard to the battlefield tapped. Activate only if you control a legendary creature.",B,Nightmare; Elf; reanimator; graveyard; etb; scry; selection,HOC,186,1
+Flamewake Phoenix,Creature — Phoenix,"Flying, haste
+This creature attacks each combat if able.
+Ferocious — At the beginning of combat on your turn, if you control a creature with power 4 or greater, you may pay {R}. If you do, return this card from your graveyard to the battlefield.",R,Phoenix; reanimator; graveyard; flying; evasion; ferocious; haste; aggro,FDN,198,1
+"Kroxa, Titan of Death's Hunger",Legendary Creature — Elder Giant,"When Kroxa enters, sacrifice it unless it escaped.
+Whenever Kroxa enters or attacks, each opponent discards a card, then each opponent who didn't discard a nonland card this way loses 3 life.
+Escape—{B}{B}{R}{R}, Exile five other cards from your graveyard. (You may cast this card from your graveyard for its escape cost.)",B/R,Elder; Giant; graveyard; sacrifice; etb; discard; escape; recursion,THB,221,1
+Highway Reaver,Creature — Scorpion Dragon,"Flying
+Start your engines!
+Whenever this creature enters or attacks, target creature card in your graveyard without unearth perpetually gains unearth. The unearth cost is equal to its mana cost.
+Max speed — You may pay {0} rather than pay the unearth cost of the first unearth ability you activate each turn.",B/R,Scorpion; Dragon; reanimator; graveyard; flying; evasion; max speed; speed; aggro; start your engines!,YDFT,22,1
+Bloodsoaked Champion,Creature — Human Warrior,"This creature can't block.
+Raid — {1}{B}: Return this card from your graveyard to the battlefield. Activate only if you attacked this turn.",B,Human; Warrior; reanimator; graveyard; raid; aggro,KTK,66,1
+Rodolf Duskbringer,Legendary Creature — Vampire Angel,"Flying, deathtouch, lifelink
+Whenever you gain life, Rodolf Duskbringer gains indestructible until end of turn.
+At the beginning of your end step, you may pay {1}{W/B}. When you do, return target creature card with mana value X or less from your graveyard to the battlefield, where X is the amount of life you gained this turn.",W/B,Vampire; Angel; reanimator; graveyard; lifegain; deathtouch; combat; removal; flying; evasion; lifelink; indestructible; resilience,J25,482,1
+"Terra, Herald of Hope",Legendary Creature — Human Wizard Warrior,"Trance — At the beginning of combat on your turn, mill two cards. Terra gains flying until end of turn.
+Whenever Terra deals combat damage to a player, you may pay {2}. When you do, return target creature card with power 3 or less from your graveyard to the battlefield tapped.",W/B/R,Human; Wizard; Warrior; reanimator; graveyard; mill; flying; evasion,FIC,4,1
+Kroxa and Kunoros,Legendary Creature — Elder Giant Dog,"Vigilance, menace, lifelink
+Whenever Kroxa and Kunoros enters or attacks, you may exile five cards from your graveyard. When you do, return target creature card from your graveyard to the battlefield.",W/B/R,Elder; Giant; Dog; reanimator; graveyard; lifegain; lifelink; vigilance; combat; menace; evasion,MOM,245,1
+"Chainer, Nightmare Adept",Legendary Creature — Human Minion,"Discard a card: You may cast a creature spell from your graveyard this turn. Activate only once each turn.
+Whenever a nontoken creature you control enters, if you didn't cast it from your hand, it gains haste until your next turn.",B/R,Human; Minion; graveyard; haste; aggro,J21,683,1
+Osteomancer Adept,Creature — Squirrel Warlock,"Deathtouch
+{T}: Until end of turn, you may cast creature spells from your graveyard by foraging in addition to paying their other costs. If you cast a spell this way, that creature enters with a finality counter on it. (To forage, exile three cards from your graveyard or sacrifice a Food. If a creature with a finality counter on it would die, exile it instead.)",B,Squirrel; Warlock; counters; graveyard; food; deathtouch; combat; removal,BLB,103,1
+The Eldest Reborn,Enchantment — Saga,"(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — Each opponent sacrifices a creature or planeswalker of their choice.
+II — Each opponent discards a card.
+III — Put target creature or planeswalker card from a graveyard onto the battlefield under your control.",B,saga; reanimator; graveyard; sacrifice; discard,DOM,90,1
+"Liliana, Heretical Healer // Liliana, Defiant Necromancer",Legendary Creature — Human Cleric // Legendary Planeswalker — Liliana,"Lifelink
+Whenever another nontoken creature you control dies, exile Liliana, Heretical Healer, then return her to the battlefield transformed under her owner's control. If you do, create a 2/2 black Zombie creature token. // +2: Each player discards a card.
+−X: Return target nonlegendary creature card with mana value X from your graveyard to the battlefield.
+−8: You get an emblem with ""Whenever a creature dies, return it to the battlefield under your control at the beginning of the next end step.""",B,Human; Cleric; Liliana; planeswalker; reanimator; graveyard; lifegain; tokens; discard; lifelink; transform,PIO,96,1
+"Sela, Tal Shiar Paradox",Legendary Creature — Romulan Human Rogue,"Whenever Sela attacks, exile up to one target card from a graveyard.
+Whenever one or more cards leave your graveyard, create a tapped 2/2 black Romulan creature token.",B,Romulan; Human; Rogue; graveyard; tokens,TRK,128,1
+"Tergrid, God of Fright // Tergrid's Lantern",Legendary Creature — God // Legendary Artifact,"Menace
+Whenever an opponent sacrifices a nontoken permanent or discards a permanent card, you may put that card from a graveyard onto the battlefield under your control. // {T}: Target player loses 3 life unless they sacrifice a nonland permanent of their choice or discard a card.
+{3}{B}: Untap Tergrid's Lantern.",B,God; reanimator; graveyard; sacrifice; discard; menace; evasion,KHM,112,1
+"Ayara, Widow of the Realm // Ayara, Furnace Queen",Legendary Creature — Elf Noble // Legendary Creature — Phyrexian Elf Noble,"{T}, Sacrifice another creature or artifact: Ayara deals X damage to target opponent or battle and you gain X life, where X is the sacrificed permanent's mana value.
+{5}{R/P}: Transform Ayara. Activate only as a sorcery. ({R/P} can be paid with either {R} or 2 life.) // At the beginning of combat on your turn, return up to one target artifact or creature card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step.",B/R,Elf; Noble; Phyrexian; reanimator; graveyard; lifegain; sacrifice; burn; noncombat damage; transform; haste; aggro,MOM,90,1
+"Orcus, Prince of Undeath",Legendary Creature — Demon,"Flying, trample
+When Orcus enters, choose one —
+• Each other creature gets -X/-X until end of turn. You lose X life.
+• Return up to X target creature cards with total mana value X or less from your graveyard to the battlefield. They gain haste until end of turn.",B/R,Demon; reanimator; graveyard; pay life; etb; removal; flying; evasion; trample; haste; aggro,AFR,229,1
+Forgefire Automaton,Artifact Creature — Construct,"Prototype {2}{B} — 3/2
+At the beginning of your upkeep, return target creature card with power less than this creature's power from your graveyard to the battlefield. Its base power perpetually becomes equal to this creature's power.",B,Construct; reanimator; graveyard; prototype; artifacts,YBRO,26,1
+"Teshar, Ancestor's Apostle",Legendary Creature — Bird Cleric,"Flying
+Whenever you cast a historic spell, return target creature card with mana value 3 or less from your graveyard to the battlefield. (Artifacts, legendaries, and Sagas are historic.)",W,Bird; Cleric; reanimator; graveyard; exile cast; flying; evasion,DOM,36,1
+Isareth the Awakener,Legendary Creature — Human Wizard,"Deathtouch
+Whenever Isareth attacks, you may pay {X}. When you do, return target creature card with mana value X from your graveyard to the battlefield with a corpse counter on it. If that creature would leave the battlefield, exile it instead of putting it anywhere else.",B,Human; Wizard; counters; reanimator; graveyard; deathtouch; combat; removal,J25,68,1
+Terror of Towashi,Creature — Phyrexian Ogre,"Deathtouch
+Whenever this creature attacks, you may pay {3}{B}. When you do, return target creature card from your graveyard to the battlefield. It's a Phyrexian in addition to its other types.",B,Phyrexian; Ogre; reanimator; graveyard; deathtouch; combat; removal,MOM,331,1
+"Sheoldred, Whispering One",Legendary Creature — Phyrexian Praetor,"Swampwalk (This creature can't be blocked as long as defending player controls a Swamp.)
+At the beginning of your upkeep, return target creature card from your graveyard to the battlefield.
+At the beginning of each opponent's upkeep, that player sacrifices a creature of their choice.",B,Phyrexian; Praetor; reanimator; graveyard; sacrifice; landwalk,MUL,16,1
+Gravebreaker Lamia,Enchantment Creature — Snake Lamia,"Lifelink
+When this creature enters, search your library for a card, put it into your graveyard, then shuffle.
+Spells you cast from your graveyard cost {1} less to cast.",B,Snake; Lamia; graveyard; lifegain; cost-reduction; exile cast; etb; lifelink,THB,98,1
+Grim Reaper's Scythe,Legendary Artifact,"Whenever one or more creature cards leave your graveyard, create a 2/2 black Zombie creature token.
+{3}{B}, {T}, Sacrifice two creatures: Return target creature card from your graveyard to the battlefield with a finality counter on it. Activate only as a sorcery. (If a creature with a finality counter on it would die, exile it instead.)",B,counters; reanimator; graveyard; sacrifice; tokens,MSC,658,1
+Guardian Scalelord,Creature — Dragon,"Backup 1 (When this creature enters, put a +1/+1 counter on target creature. If that's another creature, it gains the following abilities until end of turn.)
+Flying
+Whenever this creature attacks, return target nonland permanent card with mana value X or less from your graveyard to the battlefield, where X is this creature's power.",W,Dragon; counters; reanimator; graveyard; etb; flying; evasion; backup,MOC,16,1
+Ruthless Technomancer,Creature — Human Wizard,"When this creature enters, you may sacrifice another creature you control. If you do, create a number of Treasure tokens equal to that creature's power.
+{2}{B}, Sacrifice X artifacts: Return target creature card with power X or less from your graveyard to the battlefield. X can't be 0.",B,Human; Wizard; reanimator; graveyard; sacrifice; tokens; etb; treasure,J25,484,1
+Necrogoyf,Creature — Lhurgoyf,"Necrogoyf's power is equal to the number of creature cards in all graveyards.
+At the beginning of each player's upkeep, that player discards a card.
+Madness {1}{B}{B} (If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)",B,Lhurgoyf; graveyard; discard; madness,J21,363,1
+Archfiend of Ifnir,Creature — Demon,"Flying
+Whenever you cycle or discard another card, put a -1/-1 counter on each creature your opponents control.
+Cycling {2} ({2}, Discard this card: Draw a card.)",B,Demon; counters; card draw; flying; evasion; cycling,AKR,91,1
+Hostile Investigator,Creature — Ogre Rogue Detective,"When this creature enters, target opponent discards a card.
+Whenever one or more players discard one or more cards, investigate. This ability triggers only once each turn. (Create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")",B,Ogre; Rogue; Detective; card draw; tokens; etb; clue; discard; investigate,BIG,10,1
+Kardur's Vicious Return,Enchantment — Saga,"(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — You may sacrifice a creature. When you do, this Saga deals 3 damage to any target.
+II — Each player discards a card.
+III — Return target creature card from your graveyard to the battlefield. Put a +1/+1 counter on it. It gains haste until your next turn.",B/R,saga; counters; reanimator; graveyard; sacrifice; burn; discard; noncombat damage; haste; aggro,KHM,217,1
+Vindicate,Sorcery,Destroy target permanent.,W/B,removal,MH2,294,1
+Desperate Plea,Sorcery — Lesson,"As an additional cost to cast this spell, sacrifice a creature.
+Choose one or both —
+• Return target creature card from your graveyard to the battlefield if its power is less than or equal to the sacrificed creature's power.
+• Destroy target creature.",B,Lesson; reanimator; graveyard; sacrifice; removal,TLE,103,1
+Come Back Wrong,Sorcery,"Destroy target creature. If a creature card is put into a graveyard this way, return it to the battlefield under your control. Sacrifice it at the beginning of your next end step.",B,graveyard; sacrifice; removal,DSK,86,1
+Black Sun's Twilight,Instant,"Up to one target creature gets -X/-X until end of turn. If X is 5 or more, return a creature card with mana value X or less from your graveyard to the battlefield tapped.",B,reanimator; graveyard; removal,ONE,84,1
+Eject the Warp Core,Instant,"Kicker—Sacrifice an artifact or creature. (You may sacrifice an artifact or creature in addition to any other costs as you cast this spell.)
+Target creature gets -2/-2 until end of turn. If this spell was kicked, that creature gets -6/-6 until end of turn instead.",B,sacrifice; removal; kicker; value,TRK,105,1
+"Takenuma, Abandoned Mire",Legendary Land,"{T}: Add {B}.
+Channel — {3}{B}, Discard this card: Mill three cards, then return a creature or planeswalker card from your graveyard to your hand. This ability costs {1} less to activate for each legendary creature you control.",B,graveyard; mill; cost-reduction; mana; channel; card advantage,NEO,278,1

@@ -24,15 +24,11 @@ At the beginning of each combat, if Gitrog is untapped, any opponent may sacrifi
 Landfall — Whenever a land you control enters, it perpetually gains ""{B}{G}, {T}, Sacrifice this land: Draw a card.""",B/G,Frog; Horror; card draw; sacrifice; landfall; seek; menace; evasion; lands,,,Rare,112,,7.5,seed
 "Gyox, Brutal Carnivora",Legendary Creature — Phyrexian Warlock,"At the beginning of your end step, put an oil counter on up to one target creature.
 Whenever a nontoken creature you control with one or more oil counters on it dies, conjure X duplicates of it into exile, where X is the number of oil counters on it. Those duplicates perpetually get +X/+X. Then shuffle those duplicates into your library.",B/G,Phyrexian; Warlock; counters; pump; conjure,,,Rare,112,,3.5,seed
-Isareth the Awakener,Legendary Creature — Human Wizard,"Deathtouch
-Whenever Isareth attacks, you may pay {X}. When you do, return target creature card with mana value X from your graveyard to the battlefield with a corpse counter on it. If that creature would leave the battlefield, exile it instead of putting it anywhere else.",B,Human; Wizard; counters; reanimator; graveyard; deathtouch; combat; removal,,,Rare,112,,6.5,seed
 Kinzu of the Bleak Coven,Legendary Creature — Phyrexian Vampire,"Flying
 Whenever another nontoken creature you control dies, you may pay 2 life and exile it. If you do, create a token that's a copy of that creature, except it's 1/1 and has toxic 1. (Players dealt combat damage by it also get a poison counter.)",B,Phyrexian; Vampire; pay life; tokens; flying; evasion,,,Rare,113,,5.5,seed
 Propagator Primordium,Creature — Fungus,"When this creature enters, conjure two cards named Propagator Primordium into your graveyard.
 At the beginning of your upkeep, put a spore counter on this creature.
 Remove three spore counters from this creature: Return target Fungus creature card from your graveyard to the battlefield.",G,Fungus; counters; reanimator; graveyard; etb; conjure,,,Rare,112,,6.0,seed
-Terror of Towashi,Creature — Phyrexian Ogre,"Deathtouch
-Whenever this creature attacks, you may pay {3}{B}. When you do, return target creature card from your graveyard to the battlefield. It's a Phyrexian in addition to its other types.",B,Phyrexian; Ogre; reanimator; graveyard; deathtouch; combat; removal,,,Rare,112,,6.0,seed
 Urabrask's Forge,Artifact,"At the beginning of combat on your turn, put an oil counter on this artifact, then create an X/1 red Phyrexian Horror creature token with trample and haste, where X is the number of oil counters on this artifact. Sacrifice that token at the beginning of the next end step.",R,counters; sacrifice; tokens,,,Rare,112,,5.5,seed
 Verdant Force,Creature — Elemental,"At the beginning of each upkeep, create a 1/1 green Saproling creature token.",G,Elemental; tokens,,,Rare,112,,3.0,seed
 Wight of the Reliquary,Creature — Zombie Knight,"Vigilance
@@ -49,8 +45,6 @@ Pitiless Plunderer,Creature — Human Pirate,"Whenever another creature you cont
 Vat Emergence,Sorcery,"Put target creature card from a graveyard onto the battlefield under your control. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,reanimator; graveyard; proliferate; counters,,,Uncommon,112,,5.0,seed
 Vat of Rebirth,Artifact,"Whenever another artifact or creature you control is put into a graveyard from the battlefield, put an oil counter on this artifact.
 {2}{B}, {T}, Remove four oil counters from this artifact: Return target creature card from your graveyard to the battlefield. Activate only as a sorcery.",B,counters; reanimator; graveyard,,,Uncommon,112,,5.0,seed
-Haunt of the Dead Marshes,Creature — Nightmare Elf,"When this creature enters, scry 1.
-{2}{B}: Return this card from your graveyard to the battlefield tapped. Activate only if you control a legendary creature.",B,Nightmare; Elf; reanimator; graveyard; etb; scry; selection,,,Common,112,,4.0,seed
 Talisman of Creativity,Artifact,"{T}: Add {C}.
 {T}: Add {U} or {R}. This artifact deals 1 damage to you.",U/R,mana,AA1,18,Uncommon,116; 122,,2.5,seed
 Talisman of Curiosity,Artifact,"{T}: Add {C}.
@@ -147,9 +141,6 @@ When this creature enters, you may sacrifice another creature. When you do, dest
 When this creature dies, you may gain 1 life for each creature card in your graveyard. If you do, exile this card from your graveyard.",B/G,Spider; graveyard; lifegain; sacrifice; removal; etb; reach; defense,BRO,221,Uncommon,75-historic-brawl,Thranduil package 2026-11-05,5.5,seed
 Psychosis Crawler,Artifact Creature — Phyrexian Horror,"Psychosis Crawler's power and toughness are each equal to the number of cards in your hand.
 Whenever you draw a card, each opponent loses 1 life.",Colorless,Phyrexian; Horror; card draw,BRR,44,Rare,120,,6.5,seed
-Bloodghast,Creature — Vampire Spirit,"This creature can't block.
-This creature has haste as long as an opponent has 10 or less life.
-Landfall — Whenever a land you control enters, you may return this card from your graveyard to the battlefield.",B,Vampire; Spirit; reanimator; graveyard; landfall; lands,DFT,77,Rare,121,,7.5,seed
 Cryptcaller Chariot,Artifact — Vehicle,"Menace
 Whenever you discard one or more cards, create that many tapped 2/2 black Zombie creature tokens.
 Crew 2",B,vehicle; tokens; crew; vehicles; menace; evasion,DFT,80,Rare,91,,5.5,seed
@@ -261,8 +252,6 @@ Bristlebane Battler,Creature — Kithkin Soldier,"Trample, ward {2}
 This creature enters with five -1/-1 counters on it.
 Whenever another creature you control enters while this creature has a -1/-1 counter on it, remove a -1/-1 counter from this creature.",G,Kithkin; Soldier; counters; trample; evasion; ward; protection,ECL,168,Rare,111,deck 111 (Eshki),5.5,seed
 End-Blaze Epiphany,Instant,"End-Blaze Epiphany deals X damage to target creature. When that creature dies this turn, exile a number of cards from the top of your library equal to its power, then choose a card exiled this way. Until the end of your next turn, you may play that card.",R,burn,ECL,134,Rare,24,X-burn removal + impulse; Quintorius/exile payoff,6.0,hand
-Twilight Diviner,Creature — Elf Cleric,"When this creature enters, surveil 2. (Look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)
-Whenever one or more other creatures you control enter, if they entered or were cast from a graveyard, create a token that's a copy of one of them. This ability triggers only once each turn.",B,Elf; Cleric; graveyard; tokens; etb; selection; surveil,ECL,122,Rare,75-historic-brawl,Thranduil package 2026-11-05,3.0,seed
 Iron-Shield Elf,Creature — Elf Warrior,"Discard a card: This creature gains indestructible until end of turn. Tap it. (Damage and effects that say ""destroy"" don't destroy it. If its toughness is 0 or less, it still dies.)",B,Elf; Warrior,ECL,108,Uncommon,52a,,2.5,seed
 Nightmare Sower,Creature — Faerie Assassin,"Flying, lifelink
 Whenever you cast a spell during an opponent's turn, put a -1/-1 counter on up to one target creature.",B,Faerie; Assassin; counters; lifegain; flying; evasion; lifelink,ECL,114,Uncommon,121,,4.5,seed
@@ -542,9 +531,6 @@ Whenever you cast an Elf spell, you may pay {G}. If you do, draw a card.",G,Elf;
 Lord of the Unreal,Creature — Human Wizard,Illusion creatures you control get +1/+1 and have hexproof. (They can't be the targets of spells or abilities your opponents control.),U,Human; Wizard; Illusion; pump; hexproof; protection,J25,322,Rare,115,,4.0,seed
 Lotus Cobra,Creature — Snake,"Landfall — Whenever a land you control enters, add one mana of any color.",G,Snake; landfall; lands,J25,685,Rare,119,,6.0,seed
 Priest of Forgotten Gods,Creature — Human Cleric,"{T}, Sacrifice two other creatures: Any number of target players each lose 2 life and sacrifice a creature of their choice. You add {B}{B} and draw a card. (Activate only as an instant.)",B,Human; Cleric; card draw; sacrifice,J25,478,Rare,121,,3.0,seed
-Rodolf Duskbringer,Legendary Creature — Vampire Angel,"Flying, deathtouch, lifelink
-Whenever you gain life, Rodolf Duskbringer gains indestructible until end of turn.
-At the beginning of your end step, you may pay {1}{W/B}. When you do, return target creature card with mana value X or less from your graveyard to the battlefield, where X is the amount of life you gained this turn.",W/B,Vampire; Angel; reanimator; graveyard; lifegain; deathtouch; combat; removal; flying; evasion; lifelink; indestructible; resilience,J25,482,Rare,113,,8.5,seed
 Teferi's Ageless Insight,Legendary Enchantment,"If you would draw a card except the first one you draw in each of your draw steps, draw two cards instead.",U,card draw,J25,371,Rare,96; 120,,5.5,seed
 "Thryx, the Sudden Storm",Legendary Creature — Elemental Giant,"Flash (You may cast this spell any time you could cast an instant.)
 Flying
@@ -898,8 +884,6 @@ When this Siege enters, each player mills three cards, then each opponent discar
 Power-up — {5}{U}{U}: Each player shuffles their hand and graveyard into their library, then draws seven cards. Put a +1/+1 counter on Immortus. (Activate each power-up ability only once. Reduce the cost by his mana cost if he entered this turn.)",U,Human; Hero; Villain; counters; graveyard; mana; power-up; payoff,MSC,623,Mythic,120,,7.5,seed
 Devil Dinosaur,Legendary Creature — Dinosaur,"Trample
 Other Dinosaurs you control get +1/+1 and have hexproof. (They can't be the targets of spells or abilities your opponents control.)",G,Dinosaur; pump; trample; evasion; hexproof; protection,MSC,719,Rare,115,,4.5,seed
-Grim Reaper's Scythe,Legendary Artifact,"Whenever one or more creature cards leave your graveyard, create a 2/2 black Zombie creature token.
-{3}{B}, {T}, Sacrifice two creatures: Return target creature card from your graveyard to the battlefield with a finality counter on it. Activate only as a sorcery. (If a creature with a finality counter on it would die, exile it instead.)",B,counters; reanimator; graveyard; sacrifice; tokens,MSC,658,Rare,91,,8.0,seed
 "Hulk, Strongest There Is",Legendary Creature — Gamma Berserker Hero,"Trample
 Hulk enters with a +1/+1 counter on him.
 At the beginning of your upkeep, double the number of +1/+1 counters on each Gamma creature you control.",G,Gamma; Berserker; Hero; counters; trample; evasion; double,MSC,724,Rare,115,,3.5,seed
@@ -928,9 +912,6 @@ Whenever Grimgrin attacks, destroy target creature defending player controls, th
 "Jin-Gitaxias, Core Augur",Legendary Creature — Phyrexian Praetor,"Flash
 At the beginning of your end step, draw seven cards.
 Each opponent's maximum hand size is reduced by seven.",U,Phyrexian; Praetor; card draw; flash; tempo,MUL,11,Mythic,96,,5.0,seed
-"Sheoldred, Whispering One",Legendary Creature — Phyrexian Praetor,"Swampwalk (This creature can't be blocked as long as defending player controls a Swamp.)
-At the beginning of your upkeep, return target creature card from your graveyard to the battlefield.
-At the beginning of each opponent's upkeep, that player sacrifices a creature of their choice.",B,Phyrexian; Praetor; reanimator; graveyard; sacrifice; landwalk,MUL,16,Mythic,75-historic-brawl,,7.5,seed
 "Arixmethes, Slumbering Isle",Legendary Creature — Kraken,"Arixmethes enters tapped with five slumber counters on it.
 As long as Arixmethes has a slumber counter on it, it's a land. (It's not a creature.)
 Whenever you cast a spell, you may remove a slumber counter from Arixmethes.
@@ -1045,10 +1026,6 @@ Your opponents can't gain life.
 "Karametra, God of Harvests",Legendary Enchantment Creature — God,"Indestructible
 As long as your devotion to green and white is less than seven, Karametra isn't a creature.
 Whenever you cast a creature spell, you may search your library for a Forest or Plains card, put it onto the battlefield tapped, then shuffle.",W/G,God; indestructible; resilience,PIO,310,Mythic,117,,7.5,seed
-"Liliana, Heretical Healer // Liliana, Defiant Necromancer",Legendary Creature — Human Cleric // Legendary Planeswalker — Liliana,"Lifelink
-Whenever another nontoken creature you control dies, exile Liliana, Heretical Healer, then return her to the battlefield transformed under her owner's control. If you do, create a 2/2 black Zombie creature token. // +2: Each player discards a card.
-−X: Return target nonlegendary creature card with mana value X from your graveyard to the battlefield.
-−8: You get an emblem with ""Whenever a creature dies, return it to the battlefield under your control at the beginning of the next end step.""",B,Human; Cleric; Liliana; planeswalker; reanimator; graveyard; lifegain; tokens; discard; lifelink; transform,PIO,96,Mythic,91,,9.5,seed
 Ob Nixilis Reignited,Legendary Planeswalker — Nixilis,"+1: You draw a card and you lose 1 life.
 −3: Destroy target creature.
 −8: Target opponent gets an emblem with ""Whenever a player draws a card, you lose 2 life.""",B,Nixilis; planeswalker; pay life; card draw; removal,PIO,99,Mythic,75-historic-brawl; 96,,10.0,seed
@@ -1165,9 +1142,6 @@ Traumatic Critique,Instant,"Traumatic Critique deals X damage to any target. Dra
 Foolish Fate,Instant,"Destroy target creature.
 Infusion — If you gained life this turn, that creature's controller loses 3 life.",B,lifegain; removal; infusion; payoff,SOS,83,Uncommon,41,"drain/value package: unconditional removal + life-to-mana, refunded by the Mister Negative swap",3.0,seed
 Send in the Pest,Sorcery,"Each opponent discards a card. You create a 1/1 black and green Pest creature token with ""Whenever this token attacks, you gain 1 life.""",B,lifegain; tokens; discard,SOS,100,Common,70,,1.5,seed
-Bone Miser,Creature — Zombie Wizard,"Whenever you discard a creature card, create a 2/2 black Zombie creature token.
-Whenever you discard a land card, add {B}{B}.
-Whenever you discard a noncreature, nonland card, draw a card.",B,Zombie; Wizard; card draw; tokens,SPG,87,Mythic,91,,8.0,seed
 Damnation,Sorcery,Destroy all creatures. They can't be regenerated.,B,,SPG,68,Mythic,96,,6.5,seed
 "Skysovereign, Consul Flagship",Legendary Artifact — Vehicle,"Flying
 Whenever Skysovereign enters or attacks, it deals 3 damage to target creature or planeswalker an opponent controls.
@@ -1436,10 +1410,6 @@ Sunpetal Grove,Land,"This land enters tapped unless you control a Forest or a Pl
 Waker of the Wilds,Creature — Merfolk Shaman,{X}{G}{G}: Put X +1/+1 counters on target land you control. That land becomes a 0/0 Elemental creature with haste. It's still a land.,G,Merfolk; Shaman; counters,XLN,215,Rare,119,,3.0,seed
 "Kari Zev, Crew of Two",Legendary Creature — Human Pirate,"Menace, Haste
 Whenever Kari Zev attacks while you don't control a legendary Monkey, conjure a card named Ragavan, Nimble Pilferer onto the battlefield tapped and attacking. At the beginning of the next end step, if that card is on the battlefield, return it to its owner's hand.",R,Human; Pirate; bounce; haste; aggro; menace; evasion; conjure,YDFT,14,Mythic,116,,5.0,seed
-Highway Reaver,Creature — Scorpion Dragon,"Flying
-Start your engines!
-Whenever this creature enters or attacks, target creature card in your graveyard without unearth perpetually gains unearth. The unearth cost is equal to its mana cost.
-Max speed — You may pay {0} rather than pay the unearth cost of the first unearth ability you activate each turn.",B/R,Scorpion; Dragon; reanimator; graveyard; flying; evasion; max speed; speed; aggro; start your engines!,YDFT,22,Rare,116,,6.0,seed
 Cosmic Sovereign,Creature — Dragon,"Flying, Haste
 {R}: This creature gets +1/+0 until end of turn.
 At the beginning of combat on your turn, conjure a random creature card with mana value X onto the battlefield, where X is this creature's power. That creature gains haste. Exile it at the beginning of the next end step.",R,Dragon; pump; flying; evasion; haste; aggro; conjure,YEOE,14,Mythic,116,,4.5,seed
