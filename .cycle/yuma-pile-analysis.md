@@ -1,7 +1,7 @@
-<!-- status: OPEN deck=S since=2026-12-21 -->
+<!-- status: AWAITING-OWNER deck=S since=2026-12-21 -->
 # Yuma pile — analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS.** A pile-first board for a NEW Historic Brawl deck: commander **Yuma,
+**Status: AWAITING OWNER — graded; board at https://claude.ai/artifact/4TAKRcSn4PKJ185xdHcDhA.** A pile-first board for a NEW Historic Brawl deck: commander **Yuma,
 Proud Protector** (Naya, R/G/W), inspired by deck 28 (Standard Naya Dinosaurs). Delete once
 the deck is drafted and these findings are folded into its `#: notes:`. A scratchpad, not a
 source of truth.
