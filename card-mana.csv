@@ -4373,6 +4373,40 @@ Come Back Wrong,{2}{B},3,
 Black Sun's Twilight,{X}{B},1,
 Eject the Warp Core,{1}{B},2,Kicker
 "Takenuma, Abandoned Mire",,0,Mill;Channel
+Ancient Copper Dragon,{4}{R}{R},6,Flying;Treasure
+"Zuko, Seeking Honor",{2}{B/R},3,Firebending
+"Iroh, Dragon of the West",{2}{R}{R},4,Mentor;Haste
+"Neheb, Dreadhorde Champion",{2}{R}{R},4,Trample
+"Avatar Roku, Firebender",{3}{R}{R}{R},6,
+Fire Lord Ozai,{3}{B},4,
+Savage Beating,{3}{R}{R},5,Entwine
+"Moraug, Fury of Akoum",{4}{R}{R},6,Landfall
+Aggravated Assault,{2}{R},3,
+"Zuko, Firebending Master",{1}{R},2,First strike;Firebending
+"Drana, Liberator of Malakir",{1}{B}{B},3,Flying;First strike
+Fire Nation Sentinels,{3}{B}{B},5,
+Fire Nation Turret,{2}{R},3,
+Fire Nation Archers,{3}{R},4,Reach
+Frantic Confrontation,{X}{R},1,
+Insurrection,{5}{R}{R}{R},8,
+"Fang, Roku's Companion",{3}{R}{R},5,Flying
+Explosive Singularity,{8}{R}{R},10,
+"Longshot, Rebel Bowman",{3}{R},4,Reach
+Smaug the Impenetrable,{5}{B}{R},7,Flying;Indestructible;Treasure;Haste
+Embercleave,{4}{R}{R},6,Equip;Flash
+"Zuko, Avatar Hunter",{3}{R}{R},5,Reach
+Fire Nation Occupation,{2}{B},3,
+Lion Vulture,{3}{B},4,Flying
+"Rakdos, Patron of Chaos",{4}{B}{R},6,Flying;Trample
+Efreet Flamepainter,{3}{R},4,Double strike
+Archpriest of Shadows,{3}{B}{B},5,Backup;Deathtouch
+Fiery Confluence,{2}{R}{R},4,
+Noxious Gearhulk,{4}{B}{B},6,Menace
+"Sarkhan, the Dragonspeaker",{3}{R}{R},5,
+Overwhelming Victory,{4}{R},5,
+Thriving Moor,,0,
+Thriving Bluff,,0,
+"Valakut, the Molten Pinnacle",,0,
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -6324,7 +6358,6 @@ Brimstone Trebuchet,{2}{R},3,Reach;Defender
 Burning-Yard Trainer,{4}{R},5,Haste;Trample
 Claim the Firstborn,{R},1,
 Crystal Slipper,{1}{R},2,Equip
-Embercleave,{4}{R}{R},6,Equip;Flash
 Embereth Paladin,{3}{R},4,Adamant;Haste
 Embereth Shieldbreaker // Battle Display,{1}{R} // {R},2,
 Ferocity of the Wilds,{2}{R},3,
@@ -6569,7 +6602,6 @@ Regal Force,{4}{G}{G}{G},7,
 Figure of Destiny,{R/W},1,
 Survival of the Fittest,{1}{G},2,
 "Sram, Senior Edificer",{1}{W},2,
-Ancient Copper Dragon,{4}{R}{R},6,Flying;Treasure
 "Godo, Bandit Warlord",{5}{R},6,
 "Purphoros, God of the Forge",{3}{R},4,Indestructible
 Tymna the Weaver,{1}{W}{B},3,Lifelink;Partner
@@ -7659,7 +7691,6 @@ Bag End Banquet,{6},6,Food
 "Ori, Plate Stacker",{5}{W}{W},7,
 Long-Lost Lances,{2},2,Equip
 Dragon-Cursed Halls,,0,Treasure
-Smaug the Impenetrable,{5}{B}{R},7,Flying;Indestructible;Treasure;Haste
 Bilbo's Burglaring,{4}{U}{U},6,
 Dragon's Desire,{2}{R}{R},4,
 Necklace of Girion,{2}{G},3,
@@ -8956,7 +8987,6 @@ Corpse Traders,{3}{B},4,
 Death's Approach,{B},1,Enchant
 Douse in Gloom,{2}{B},3,
 Drainpipe Vermin,{B},1,
-"Drana, Liberator of Malakir",{1}{B}{B},3,Flying;First strike
 Dutiful Attendant,{2}{B},3,
 Eternal Thirst,{1}{B},2,Enchant
 Exquisite Blood,{4}{B},5,
@@ -9698,7 +9728,6 @@ Jeering Instigator,{1}{R},2,Morph
 Leaping Master,{1}{R},2,
 Mardu Heart-Piercer,{3}{R},4,Raid
 Mardu Warshrieker,{3}{R},4,Raid
-"Sarkhan, the Dragonspeaker",{3}{R}{R},5,
 Summit Prowler,{2}{R}{R},4,
 Swift Kick,{3}{R},4,Fight
 Valley Dasher,{1}{R},2,Haste
@@ -10856,7 +10885,6 @@ Saw in Half,{2}{B},3,
 Goblin Bombardment,{1}{R},2,
 "Najeela, the Blade-Blossom",{2}{R},3,
 Relentless Assault,{2}{R}{R},4,
-Savage Beating,{3}{R}{R},5,Entwine
 Winds of Change,{R},1,
 Arachnogenesis,{2}{G},3,
 Silkguard,{X}{G},1,
@@ -11603,7 +11631,6 @@ Kylox's Voltstrider,{1}{U}{R},3,Collect evidence;Crew
 No More Lies,{W}{U},2,
 Officious Interrogation,{W}{U},2,Investigate
 Private Eye,{1}{W}{U},3,
-"Rakdos, Patron of Chaos",{4}{B}{R},6,Flying;Trample
 Rakish Scoundrel,{2}{B}{G},4,Disguise;Deathtouch
 Relive the Past,{5}{G}{W},7,
 Riftburst Hellion,{5}{R}{G},7,Reach;Disguise
@@ -11724,7 +11751,6 @@ Xerex Strobe-Knight,{2}{U},3,Flying;Vigilance
 Zephyr Singer,{2}{U}{U},4,Flying;Vigilance;Convoke
 Zhalfirin Shapecraft,{1}{U},2,
 Aetherblade Agent // Gitaxian Mindstinger,{1}{B},2,Transform;Deathtouch
-Archpriest of Shadows,{3}{B}{B},5,Backup;Deathtouch
 Bladed Battle-Fan,{1}{B},2,Equip;Flash
 Blightreaper Thallid // Blightsower Thallid,{1}{B},2,Transform
 Bloated Processor,{2}{B},3,Incubate;Transform
@@ -11961,11 +11987,9 @@ Warriors of Wakanda,{3}{G},4,Trample
 "War Machine, James Rhodes",{3}{W/U},4,Flying
 "Victor Mancha, Runaway",{5},5,
 Doom Blade,{1}{B},2,
-Thriving Bluff,,0,
 Thriving Grove,,0,
 Thriving Heath,,0,
 Thriving Isle,,0,
-Thriving Moor,,0,
 Amazing Spider-Girl,{3}{W}{W},5,Flying;Vigilance;Web-slinging
 "Black Panther, Most Dangerous",{2}{W},3,Power-up
 Blur of Heroism,{2}{W},3,
@@ -12273,7 +12297,6 @@ Bronzeplate Boar,{2}{R},3,Trample;Reconfigure
 Crackling Emergence,{1}{R},2,Enchant
 Experimental Synthesizer,{R},1,
 Explosive Entry,{1}{R},2,
-Explosive Singularity,{8}{R}{R},10,
 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki,{2}{R},3,Transform;Treasure
 Flame Discharge,{X}{R},1,
 Gift of Wrath,{3}{R},4,Enchant
@@ -14202,7 +14225,6 @@ Ardent Dustspeaker,{4}{R},5,
 Conspiracy Theorist,{1}{R},2,
 Draconic Intervention,{2}{R}{R},4,
 Dragon's Approach,{2}{R},3,
-Efreet Flamepainter,{3}{R},4,Double strike
 Enthusiastic Study,{2}{R},3,Learn
 Explosive Welcome,{7}{R},8,
 Fervent Mastery,{3}{R}{R},5,
@@ -14717,13 +14739,11 @@ Standstill,{1}{U},2,
 Visions of Beyond,{U},1,
 Black Sun's Zenith,{X}{B}{B},2,
 Cruel Tutor,{2}{B},3,
-Noxious Gearhulk,{4}{B}{B},6,Menace
 Blasphemous Act,{8}{R},9,
 "Diaochan, Artful Beauty",{3}{R},4,
 Dockside Extortionist,{1}{R},2,Treasure
 Fervor,{2}{R},3,
 Humble Defector,{1}{R},2,
-Insurrection,{5}{R}{R}{R},8,
 Rending Volley,{R},1,
 Searing Blood,{R}{R},2,
 Shattering Spree,{R},1,Replicate
@@ -14739,10 +14759,8 @@ Rhys the Redeemed,{G/W},1,
 Sundial of the Infinite,{2},2,
 Tarnished Citadel,,0,
 Treetop Village,,0,
-"Valakut, the Molten Pinnacle",,0,
 "Appa, the Vigilant",{5}{W}{W},7,Flying;Vigilance
 Katara's Reversal,{2}{U}{U},4,
-Fire Nation Turret,{2}{R},3,
 Swampbenders,{4}{G}{G},6,
 Sokka's Charge,{3}{W},4,
 Earthshape,{2}{W},3,Earthbend
@@ -14777,29 +14795,20 @@ Waterbender's Restoration,{U}{U},2,Waterbend
 Whirlwind Technique,{4}{U}{U},6,Airbend
 "Azula, Ruthless Firebender",{2}{B},3,Firebending
 Dai Li Censor,{1}{B},2,
-Fire Lord Ozai,{3}{B},4,
-Fire Nation Occupation,{2}{B},3,
 Fire Nation Salvagers,{3}{B}{B},5,Menace
 Giant Fly,{2}{B},3,Flying
 "Lo and Li, Royal Advisors",{2}{B}{B},4,Mill
 "Nyla, Shirshu Sleuth",{4}{B},5,
 Ruthless Waterbender,{1}{B},2,Waterbend
 Scarring Memories,{3}{B},4,
-"Avatar Roku, Firebender",{3}{R}{R}{R},6,
 "Chong and Lily, Nomads",{3}{R},4,
 Deer-Dog,{1}{R},2,First strike
-"Fang, Roku's Companion",{3}{R}{R},5,Flying
 Founding of Omashu,{2}{R},3,
-Frantic Confrontation,{X}{R},1,
 Freedom Fighter Recruit,{1}{R},2,
-"Iroh, Dragon of the West",{2}{R}{R},4,Mentor;Haste
-"Longshot, Rebel Bowman",{3}{R},4,Reach
 Lost in Memories,{1}{R},2,Enchant;Flash
 "Moku, Meandering Drummer",{1}{R},2,
-Overwhelming Victory,{4}{R},5,
 Reckless Blaze,{3}{R}{R},5,
 Storm of Memories,{2}{R}{R}{R},5,Storm
-"Zuko, Firebending Master",{1}{R},2,First strike;Firebending
 Animal Attendant,{1}{G},2,
 The Art of Tea,{1}{G},2,Food
 "Avatar Kyoshi, Earthbender",{5}{G}{G}{G},8,Earthbend
@@ -14816,7 +14825,6 @@ Tale of Katara and Toph,{2}{G},3,
 Hook Swords,{2}{R/W},3,Equip
 "Katara, Seeking Revenge",{3}{U/B},4,Waterbend
 Stand United,{1}{G/W},2,Scry
-"Zuko, Seeking Honor",{2}{B/R},3,Firebending
 Acrobatic Leap,{W},1,
 Cloudshift,{W},1,
 Duelist's Heritage,{2}{W},3,
@@ -14827,7 +14835,6 @@ Frantic Search,{2}{U},3,
 Bastion of Remembrance,{2}{B},3,
 Dark Deal,{2}{B},3,
 Cathartic Reunion,{1}{R},2,
-Fiery Confluence,{2}{R}{R},4,
 Fists of Flame,{1}{R},2,
 Descendants' Path,{2}{G},3,
 Many Partings,{G},1,Food
@@ -14851,14 +14858,11 @@ Turtle-Seals,{3}{U},4,Vigilance
 Water Whip,{U}{U},2,Waterbend
 Elephant-Rat,{1}{B},2,Menace
 Fire Nation Ambushers,{2}{B},3,Flash
-Fire Nation Sentinels,{3}{B}{B},5,
 Gilacorn,{B},1,Deathtouch
-Lion Vulture,{3}{B},4,Flying
 Purple Pentapus,{B},1,Surveil
 Capital Guard,{1}{R},2,
 Dragon Moose,{3}{R},4,Haste
 Explosive Shot,{1}{R},2,
-Fire Nation Archers,{3}{R},4,Reach
 Fire Nation Soldier,{2}{R},3,Haste
 Fire Nation's Conquest,{2}{R},3,
 "Iroh, Firebending Instructor",{2}{R},3,
@@ -14867,7 +14871,6 @@ Loyal Fire Sage,{2}{R},3,Firebending
 Roku's Mastery,{X}{R}{R},2,Scry
 Warship Scout,{R},1,
 "Zhao, the Seething Flame",{4}{R},5,Menace
-"Zuko, Avatar Hunter",{3}{R}{R},5,Reach
 Zuko's Offense,{R},1,
 "Bumi, Eclectic Earthbender",{3}{G}{G},5,Earthbend
 Earthbending Student,{2}{G},3,Earthbend
@@ -15442,7 +15445,6 @@ Invading Manticore,{5}{R},6,Amass
 Jaya's Greeting,{1}{R},2,Scry
 Mizzium Tank,{1}{R}{R},3,Crew;Trample
 Nahiri's Stoneblades,{1}{R},2,
-"Neheb, Dreadhorde Champion",{2}{R}{R},4,Trample
 Raging Kronch,{2}{R},3,
 Samut's Sprint,{R},1,Scry
 Sarkhan the Masterless,{3}{R}{R},5,
@@ -15774,7 +15776,6 @@ Necropotence,{B}{B}{B},3,
 Oppression,{1}{B}{B},3,
 Oversold Cemetery,{1}{B},2,
 Sanguine Bond,{3}{B}{B},5,
-Aggravated Assault,{2}{R},3,
 Blood Moon,{2}{R},3,
 Leyline of Lightning,{2}{R}{R},4,
 Mana Flare,{2}{R},3,
@@ -16542,7 +16543,6 @@ Inordinate Rage,{1}{R},2,Scry
 Kazuul's Fury // Kazuul's Cliffs,{2}{R},3,
 Magmatic Channeler,{1}{R},2,
 Molten Blast,{2}{R},3,
-"Moraug, Fury of Akoum",{4}{R}{R},6,Landfall
 Nahiri's Lithoforming,{X}{R}{R},2,
 Pyroclastic Hellion,{4}{R},5,
 Relic Robber,{2}{R},3,Haste

@@ -160,7 +160,6 @@
 
 # Lands (37)
 1 Ominous Asylum (SPM) 181
-1 Temple of Malice (FDN) 701
 1 Boiling Rock Prison (TLA) 267
 1 Evolving Wilds (ECL) 264
 1 Starting Town (FIN) 289
@@ -177,3 +176,4 @@
 11 Mountain (MSH) 294
 10 Swamp (MSH) 292
 1 Dragonskull Summit (XLN) 252
+1 Haunted Ridge (FRA) 180

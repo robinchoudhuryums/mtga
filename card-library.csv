@@ -9548,3 +9548,83 @@ Eject the Warp Core,Instant,"Kicker—Sacrifice an artifact or creature. (You ma
 Target creature gets -2/-2 until end of turn. If this spell was kicked, that creature gets -6/-6 until end of turn instead.",B,sacrifice; removal; kicker; value,TRK,105,1
 "Takenuma, Abandoned Mire",Legendary Land,"{T}: Add {B}.
 Channel — {3}{B}, Discard this card: Mill three cards, then return a creature or planeswalker card from your graveyard to your hand. This ability costs {1} less to activate for each legendary creature you control.",B,graveyard; mill; cost-reduction; mana; channel; card advantage,NEO,278,1
+Ancient Copper Dragon,Creature — Elder Dragon,"Flying
+Whenever this creature deals combat damage to a player, roll a d20. You create a number of Treasure tokens equal to the result.",R,Elder; Dragon; tokens; treasure; flying; evasion,FCA,12,1
+"Zuko, Seeking Honor",Legendary Creature — Human Noble,"Firebending 1 (Whenever this creature attacks, add {R}. This mana lasts until end of combat.)
+Whenever you cast a noncreature spell, Zuko gains first strike until end of turn.
+Whenever Zuko deals combat damage to a player, put a +1/+1 counter on him.",B/R,Human; Noble; counters; spellslinger; firebending; bending; first strike; combat,TLE,150,1
+"Iroh, Dragon of the West",Legendary Creature — Human Noble Ally,"Haste
+Mentor (Whenever this creature attacks, put a +1/+1 counter on target attacking creature with lesser power.)
+At the beginning of combat on your turn, each creature you control with a counter on it gains firebending 2 until end of turn. (Whenever it attacks, add {R}{R}. This mana lasts until end of combat.)",R,Human; Noble; Ally; counters; mentor; aggro; haste,TLE,119,1
+"Neheb, Dreadhorde Champion",Legendary Creature — Zombie Minotaur Warrior,"Trample
+Whenever Neheb deals combat damage to a player or planeswalker, you may discard any number of cards. If you do, draw that many cards and add that much {R}. Until end of turn, you don't lose this mana as steps and phases end.",R,Zombie; Minotaur; Warrior; card draw; trample; evasion,WAR,140,1
+"Avatar Roku, Firebender",Legendary Creature — Human Avatar,"Whenever a player attacks, add six {R}. Until end of combat, you don't lose this mana as steps end.
+{R}{R}{R}: Target creature gets +3/+0 until end of turn.",R,Human; Avatar; pump,TLE,112,1
+Fire Lord Ozai,Legendary Creature — Human Noble,"Whenever Fire Lord Ozai attacks, you may sacrifice another creature. If you do, add an amount of {R} equal to the sacrificed creature's power. Until end of combat, you don't lose this mana as steps end.
+{6}: Exile the top card of each opponent's library. Until end of turn, you may play one of those cards without paying its mana cost.",B/R,Human; Noble; sacrifice; impulse,TLE,104,1
+Savage Beating,Instant,"Cast this spell only during combat on your turn.
+Choose one —
+• Creatures you control gain double strike until end of turn.
+• Untap all creatures you control. After this phase, there is an additional combat phase.
+Entwine {1}{R} (Choose both if you pay the entwine cost.)",R,entwine; double strike; combat; aggro,MAR,26,1
+"Moraug, Fury of Akoum",Legendary Creature — Minotaur Warrior,"Each creature you control gets +1/+0 for each time it has attacked this turn.
+Landfall — Whenever a land you control enters, if it's your main phase, there's an additional combat phase after this phase. At the beginning of that combat, untap all creatures you control.",R,Minotaur; Warrior; landfall; pump; lands,ZNR,150,1
+Aggravated Assault,Enchantment,"{3}{R}{R}: Untap all creatures you control. After this main phase, there is an additional combat phase followed by an additional main phase. Activate only as a sorcery.",R,,WOT,39,1
+"Zuko, Firebending Master",Legendary Creature — Human Noble Ally,"First strike
+Firebending X, where X is the number of experience counters you have. (Whenever this creature attacks, add X {R}. This mana lasts until end of combat.)
+Whenever you cast a spell during combat, you get an experience counter.",R,Human; Noble; Ally; first strike; combat; firebending; bending,TLE,127,1
+"Drana, Liberator of Malakir",Legendary Creature — Vampire Ally,"Flying, first strike
+Whenever Drana deals combat damage to a player, put a +1/+1 counter on each attacking creature you control.",B,Vampire; Ally; counters; flying; evasion; first strike; combat,JMP,225,1
+Fire Nation Sentinels,Creature — Human Soldier,"Whenever a nontoken creature an opponent controls dies, put a +1/+1 counter on each creature you control.",B,Human; Soldier; counters,TLE,230,1
+Fire Nation Turret,Artifact,"At the beginning of combat on your turn, up to one target creature gets +2/+0 and gains firebending 2 until end of turn.
+{R}: Put a charge counter on this artifact.
+Remove fifty charge counters from this artifact: It deals 50 damage to any target.",R,counters; burn; pump; noncombat damage,TLE,64,1
+Fire Nation Archers,Creature — Human Archer,"Reach (This creature can block creatures with flying.)
+{5}: This creature deals 2 damage to each opponent. Create a 2/2 red Soldier creature token.",R,Human; Archer; tokens; burn; noncombat damage; reach; defense,TLE,237,1
+Frantic Confrontation,Instant,Target creature you control gets +X/+0 and gains first strike and trample until end of turn.,R,pump; trample; evasion; first strike; combat,TLE,117,1
+Insurrection,Sorcery,Untap all creatures and gain control of them until end of turn. They gain haste until end of turn.,R,theft; haste; aggro,TLE,31,1
+"Fang, Roku's Companion",Legendary Creature — Dragon,"Flying
+Whenever Fang attacks, another target legendary creature you control gets +X/+0 until end of turn, where X is Fang's power.
+When Fang dies, if he wasn't a Spirit, return this card to the battlefield under your control. He's a Spirit in addition to his other types.",R,Dragon; pump; flying; evasion,TLE,115,1
+Explosive Singularity,Sorcery,"As an additional cost to cast this spell, you may tap any number of untapped creatures you control. This spell costs {1} less to cast for each creature tapped this way.
+Explosive Singularity deals 10 damage to any target.",R,cost-reduction; burn,NEO,140,1
+"Longshot, Rebel Bowman",Legendary Creature — Human Rebel Ally,"Reach (This creature can block creatures with flying.)
+Noncreature spells you cast cost {1} less to cast.
+Whenever you cast a noncreature spell, Longshot deals 2 damage to each opponent.",R,Human; Rebel; Ally; cost-reduction; burn; spellslinger; noncombat damage; reach; defense,TLE,120,1
+Smaug the Impenetrable,Legendary Creature — Dragon,"Flying, indestructible, haste
+Whenever Smaug is dealt noncombat damage, create that many Treasure tokens.",B/R,Dragon; tokens; treasure; noncombat damage; flying; evasion; indestructible; resilience; haste; aggro,HOC,9,1
+Embercleave,Legendary Artifact — Equipment,"Flash
+This spell costs {1} less to cast for each attacking creature you control.
+When Embercleave enters, attach it to target creature you control.
+Equipped creature gets +1/+1 and has double strike and trample.
+Equip {3}",R,equipment; cost-reduction; etb; pump; equip; flash; tempo; trample; evasion; double strike; combat; aggro,SPG,0,1
+"Zuko, Avatar Hunter",Legendary Creature — Human Noble,"Reach (This creature can block creatures with flying.)
+Whenever you cast a red spell, create a 2/2 red Soldier creature token.",R,Human; Noble; tokens; reach; defense,TLE,246,1
+Fire Nation Occupation,Enchantment,"When this enchantment enters, create a 2/2 red Soldier creature token with firebending 1. (Whenever it attacks, add {R}. This mana lasts until end of combat.)
+Whenever you cast a spell during an opponent's turn, create a 2/2 red Soldier creature token with firebending 1.",B,tokens; etb,TLE,105,1
+Lion Vulture,Creature — Cat Bird,"Flying (This creature can't be blocked except by creatures with flying or reach.)
+At the beginning of your end step, if an opponent lost life this turn, put a +1/+1 counter on this creature and draw a card. (Damage causes loss of life.)",B,Cat; Bird; counters; card draw; flying; evasion,TLE,232,1
+"Rakdos, Patron of Chaos",Legendary Creature — Demon,"Flying, trample
+At the beginning of your end step, target opponent may sacrifice two nonland, nontoken permanents of their choice. If they don't, you draw two cards.",B/R,Demon; card draw; sacrifice; flying; evasion; trample,MKM,224,1
+Efreet Flamepainter,Creature — Efreet Shaman,"Double strike
+Whenever this creature deals combat damage to a player, you may cast target instant or sorcery card from your graveyard without paying its mana cost. If that spell would be put into your graveyard, exile it instead.",R,Efreet; Shaman; graveyard; double strike; combat; aggro,STX,98,1
+Archpriest of Shadows,Creature — Human Warlock,"Backup 1 (When this creature enters, put a +1/+1 counter on target creature. If that's another creature, it gains the following abilities until end of turn.)
+Deathtouch
+Whenever this creature deals combat damage to a player or battle, return target creature card from your graveyard to the battlefield.",B,Human; Warlock; counters; reanimator; graveyard; etb; backup; deathtouch; combat; removal,MOM,89,1
+Fiery Confluence,Sorcery,"Choose three. You may choose the same mode more than once.
+• Fiery Confluence deals 1 damage to each creature.
+• Fiery Confluence deals 2 damage to each opponent.
+• Destroy target artifact.",R,removal; burn,TLE,165,1
+Noxious Gearhulk,Artifact Creature — Construct,"Menace
+When this creature enters, you may destroy another target creature. If a creature is destroyed this way, you gain life equal to its toughness.",B,Construct; lifegain; etb; menace; evasion,TLE,25,1
+"Sarkhan, the Dragonspeaker",Legendary Planeswalker — Sarkhan,"+1: Until end of turn, Sarkhan becomes a legendary 4/4 red Dragon creature with flying, indestructible, and haste. (He doesn't lose loyalty while he's not a planeswalker.)
+−3: Sarkhan deals 4 damage to target creature.
+−6: You get an emblem with ""At the beginning of your draw step, draw two additional cards"" and ""At the beginning of your end step, discard your hand.""",R,Sarkhan; planeswalker; burn,KTK,119,1
+Overwhelming Victory,Instant — Lesson,"Overwhelming Victory deals 5 damage to target creature. Each creature you control gains trample and gets +X/+0 until end of turn, where X is the amount of excess damage dealt this way.",R,Lesson; burn; pump; trample; evasion,TLE,123,1
+Thriving Moor,Land,"This land enters tapped. As it enters, choose a color other than black.
+{T}: Add {B} or one mana of the chosen color.",B,mana,MSC,582,1
+Thriving Bluff,Land,"This land enters tapped. As it enters, choose a color other than red.
+{T}: Add {R} or one mana of the chosen color.",R,mana,MSC,578,1
+"Valakut, the Molten Pinnacle",Land,"This land enters tapped.
+Whenever a Mountain you control enters, if you control at least five other Mountains, you may have this land deal 3 damage to any target.
+{T}: Add {R}.",R,Mountain; burn; mana; noncombat damage,TLE,61,1
