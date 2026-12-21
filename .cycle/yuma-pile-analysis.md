@@ -40,6 +40,12 @@ types. The pile carries two engines, and the framework grades both.
 - **F6 — The G-42 shape:** a card that empties our graveyard of lands (graveyard hate that
   hits us), or destroys our own lands without returning them, fights F1–F3. Read for it.
 - **F7 — Ownership is information only.** Optimal list first; craft cost reported at the end.
+- **F8 — Dinosaurs are a CO-THEME (owner's call, 2026-12-21), not only finishers.** The
+  candidate list already held 21 Dinosaur cards plus three Dinosaur-token makers — past G-59's
+  payoff bar — so the Dinosaur payoffs are graded against a ~26-Dinosaur list: Pantlaza (discover
+  per Dinosaur), Devil Dinosaur (hexproof for the Ghaltas/Etalis), Regal Imperiosaur, Regisaur
+  Alpha (haste) and Earthshaker Dreadmaw (cards) earn slots. Still out: anything that kills Yuma
+  or the Plants (Wakening Sun's Avatar).
 
 **Variant signal to watch (Stage 2, rule 7):** if the Dinosaur cluster keeps grading as
 "strong card, no help from Yuma", that is a Dinosaur commander (Gishath / Pantlaza / Etali /
@@ -75,17 +81,20 @@ live on the Builder board (project `yuma`), not here. Tally: ★★★ 30 (9 lan
 lands) · ★ 47 (16 lands) · ◇ 21 · △ 21 · ✗ 21.
 
 ## 5. Consolidated plan (live)
-**Candidate 99** = every ★★★ and ★★ card + 11 ★ picks chosen for interaction and early ramp
-(Clash of the Eikons, Needletooth Raptor, Itzquinth, Goobbue Gardener, Intrepid Paleontologist,
-Tenured Tethermage, Sabotender, Deeproot Wayfinder, Nissa, Titanoth Rex, Invasion of Ixalan);
-37 lands (28 nonbasic + 5 Forest / 2 Mountain / 2 Plains). Measured on a scratch copy: legal
-at 100; floor A (interaction 15, card advantage 6, sum 21 against 19); keepable 95.9% within
-Brawl's free mulligan; avg MV 4.08; board power 195. Interaction is 14 of 15 sorcery-speed.
-Not yet drafted into decks/ — that is /draft-deck once the owner has marked the board.
+**Candidate 99, revised for the Dinosaur co-theme (F8).** The first candidate (every ★★★/★★ card
++ 11 ★ picks) with six swaps: +Pantlaza −Sabotender, +Devil Dinosaur −Nissa, +Regal Imperiosaur
+−Deeproot Wayfinder, +Regisaur Alpha −Tenured Tethermage, +Earthshaker Dreadmaw −Clash of the
+Eikons, +Drover of the Mighty −Goobbue Gardener. 26 Dinosaur cards + Dinosaur-token makers;
+the land engine is untouched. Measured on a scratch copy: legal at 100; floor A (interaction 14,
+card advantage 6 — Earthshaker's draws and Pantlaza's discover are not scored, so it under-reads);
+protection 8; board power 214; avg MV 4.27; 95.9% keepable within Brawl's free mulligan.
+Optional spice: Gishath (★, eight mana). Not yet drafted into decks/ — /draft-deck once the
+owner has marked the board.
 
 **Protect list (what the ranking cannot see):** the cycling Deserts and Lotus Field (their
 value is the graveyard, not the mana); Annie Joins Up (doubles Yuma's triggers); Vaultborn
-Tyrant and Railway Brawler (priced by the Plant tokens); the recursion engines.
+Tyrant and Railway Brawler (priced by the Plant tokens); the recursion engines; Devil Dinosaur
+(the Dinosaurs' only protection).
 
 ```
 #: name: Yuma draft (scratch)
@@ -98,6 +107,12 @@ Tyrant and Railway Brawler (priced by the Plant tokens); the recursion engines.
 1 Yuma, Proud Protector (OTC) 4
 
 # Deck
+1 Pantlaza, Sun-Favored (LCC) 4
+1 Devil Dinosaur (MSC) 719
+1 Regal Imperiosaur (DFT) 177
+1 Regisaur Alpha (XLN) 227
+1 Earthshaker Dreadmaw (LCI) 183
+1 Drover of the Mighty (J25) 650
 1 Aftermath Analyst (MKM) 148
 1 Agonasaur Rex (DFT) 151
 1 Annie Joins Up (OTJ) 191
@@ -149,15 +164,9 @@ Tyrant and Railway Brawler (priced by the Plant tokens); the recursion engines.
 1 Triumphant Chomp (LCI) 170
 1 Trumpeting Carnosaur (LCI) 171
 1 Wayward Swordtooth (RIX) 150
-1 Clash of the Eikons (FIN) 180
 1 Needletooth Raptor (RIX) 107
 1 Itzquinth, Firstborn of Gishath (LCI) 230
-1 Goobbue Gardener (FIN) 188
 1 Intrepid Paleontologist (LCI) 193
-1 Tenured Tethermage (FRA) 154
-1 Sabotender (FIN) 153
-1 Deeproot Wayfinder (MOM) 184
-1 Nissa, Voice of Zendikar (PIO) 188
 1 Titanoth Rex (IKO) 174
 1 Invasion of Ixalan // Belligerent Regisaur (MOM) 191
 1 Desert of the Fervent (J25) 764

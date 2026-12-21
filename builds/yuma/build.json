@@ -1475,28 +1475,28 @@
   },
   "Pantlaza, Sun-Favored": {
    "group": "Dinosaurs — payoffs",
-   "text": "Discover X (X = toughness) when a Dinosaur enters, once a turn: good only with a dense Dinosaur count (F4) — grade again once the list is drafted.",
+   "text": "Re-graded for the Dinosaur co-theme (F8): \"whenever Pantlaza or another Dinosaur you control enters, you may discover X, where X is that creature's toughness\", once a turn. With 26 Dinosaurs in the list it fires most turns — a free spell off each big body.",
    "graded_at": {
     "builds/yuma/seed.txt": "c5a7617206b1"
    }
   },
   "Gishath, Sun's Avatar": {
    "group": "Dinosaurs — payoffs",
-   "text": "Eight-mana haste trampler that dumps Dinosaurs from the top on combat damage: needs ~20+ Dinosaurs to hit (F4). Likely belongs to a Dinosaur commander, not Yuma.",
+   "text": "Re-graded for the co-theme (F8): at 26 Dinosaurs in 100, a 6-damage hit reveals six cards and finds one or two Dinosaurs. Real, but eight mana beside an 8-mana commander — a spice slot, not a core one.",
    "graded_at": {
     "builds/yuma/seed.txt": "c5a7617206b1"
    }
   },
   "Devil Dinosaur": {
    "group": "Dinosaurs — payoffs",
-   "text": "4-mana 5/5 trample lord: other Dinosaurs +1/+1 and hexproof. Strong only at real Dinosaur density (F4).",
+   "text": "Re-graded for the co-theme (F8): a 4-mana 5/5 trampler, and \"other Dinosaurs you control get +1/+1 and have hexproof\" — the protection the Ghaltas and Etalis otherwise lack.",
    "graded_at": {
     "builds/yuma/seed.txt": "c5a7617206b1"
    }
   },
   "Earthshaker Dreadmaw": {
    "group": "Dinosaurs — payoffs",
-   "text": "Six-mana 6/6 trample that draws a card per other Dinosaur — a payoff whose value depends on the final Dinosaur count (F4).",
+   "text": "Re-graded for the co-theme (F8): draws a card for each other Dinosaur you control — two to four cards with a Dinosaur board, which the deck's thin card advantage (6) needs.",
    "graded_at": {
     "builds/yuma/seed.txt": "c5a7617206b1"
    }
@@ -1629,14 +1629,14 @@
   },
   "Regal Imperiosaur": {
    "group": "Dinosaurs — payoffs",
-   "text": "A 3-mana 5/4 that pumps other Dinosaurs: a strong body even before the tribal count matters.",
+   "text": "Re-graded for the co-theme (F8): a 3-mana 5/4 that gives every other Dinosaur +1/+1 — a strong early body with 26 Dinosaurs behind it.",
    "graded_at": {
     "builds/yuma/seed.txt": "c5a7617206b1"
    }
   },
   "Regisaur Alpha": {
    "group": "Dinosaurs — payoffs",
-   "text": "Five mana for a 4/4 plus a 3/3 trampling Dinosaur token, and other Dinosaurs get haste: good stats with or without the tribe.",
+   "text": "Re-graded for the co-theme (F8): other Dinosaurs have haste (a Ghalta or Etali attacks the turn it lands) and it brings a 3/3 trampling Dinosaur token.",
    "graded_at": {
     "builds/yuma/seed.txt": "c5a7617206b1"
    }
@@ -1734,7 +1734,7 @@
   },
   "Wakening Sun's Avatar": {
    "group": "Out",
-   "text": "\"Destroy all non-Dinosaur creatures\" kills Yuma (a Human) and every Plant token (F6). A one-sided wrath only in a pure Dinosaur deck — a variant signal.",
+   "text": "Still out under the co-theme: \"destroy all non-Dinosaur creatures\" kills Yuma (a Human) and every Plant token (F6). One-sided only in a pure Dinosaur deck.",
    "graded_at": {
     "builds/yuma/seed.txt": "c5a7617206b1"
    }
@@ -1888,7 +1888,7 @@
   },
   "Drover of the Mighty": {
    "group": "Land engine — ramp",
-   "text": "A 2-mana any-colour dork that becomes a 3/3 once a Dinosaur is out.",
+   "text": "Re-graded for the co-theme: a 2-mana any-colour dork that is a 3/3 once any Dinosaur is out — better than Goobbue Gardener in this list.",
    "graded_at": {
     "builds/yuma/seed.txt": "c5a7617206b1"
    }
@@ -2203,7 +2203,7 @@
   },
   "Kaheera, the Orphanguard": {
    "group": "Dinosaurs — payoffs",
-   "text": "A Dinosaur/Beast/Elemental lord for three; the Plant Warriors are not those types.",
+   "text": "Re-graded for the co-theme (F8): a 3-mana lord for Dinosaurs (and Beasts/Elementals) — +1/+1 and vigilance to 26 Dinosaurs. The Plant tokens are not covered.",
    "graded_at": {
     "builds/yuma/seed.txt": "c5a7617206b1"
    }
@@ -2720,25 +2720,25 @@
   },
   "Pantlaza, Sun-Favored": {
    "S": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "c5a7617206b1"
    }
   },
   "Gishath, Sun's Avatar": {
    "S": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "c5a7617206b1"
    }
   },
   "Devil Dinosaur": {
    "S": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "c5a7617206b1"
    }
   },
   "Earthshaker Dreadmaw": {
    "S": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "c5a7617206b1"
    }
   },
@@ -2852,13 +2852,13 @@
   },
   "Regal Imperiosaur": {
    "S": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "c5a7617206b1"
    }
   },
   "Regisaur Alpha": {
    "S": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "c5a7617206b1"
    }
   },
@@ -3074,7 +3074,7 @@
   },
   "Drover of the Mighty": {
    "S": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "c5a7617206b1"
    }
   },
@@ -3344,7 +3344,7 @@
   },
   "Kaheera, the Orphanguard": {
    "S": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "c5a7617206b1"
    }
   },
