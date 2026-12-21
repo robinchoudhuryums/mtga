@@ -1,0 +1,965 @@
+{
+ "schema": 1,
+ "title": "Yuma pile",
+ "decks": [
+  {
+   "key": "S",
+   "id": "builds/yuma/seed.txt",
+   "label": "Yuma",
+   "seed": true
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Yuma's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Triceraton Commander",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Giant Cindermaw",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Draconautics Engineer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Stegron the Dinosaur Man",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Earthshaker Dreadmaw",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Needletooth Pack",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Boros Charm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Burrowguard Mentor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Flowerfoot Swordmaster",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bushwhack",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Raft Security Officer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Clash of the Eikons",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Agonasaur Rex",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cosmogrand Zenith",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Auspicious Arrival",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Earth Kingdom Jailer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Patchwork Banner",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Okoye, Dora Milaje Leader",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Captain Mar-Vell, Space-Born",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Riling Dawnbreaker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Chronicle of Victory",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kav Landseeker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Zog, Triceraton Castaway",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Serra Redeemer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Belligerent Yearling",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Triumphant Chomp",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Scalestorm Summoner",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Skullspore Nexus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dracosaur Auxiliary",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Regal Imperiosaur",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thrashing Brontodon",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Railway Brawler",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Etali, Primal Storm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ghalta, Primal Hunger",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Itzquinth, Firstborn of Gishath",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Training Compound",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Blossoming Sands",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hushwood Verge",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gathering Place",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Birnin Zana Plaza",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thornspire Verge",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gruul Guildgate",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Omashu City",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sunbillow Verge",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Temple of Triumph",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Abraded Bluffs",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Plains",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Forest",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kyoshi Village",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mountain",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rugged Highlands",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Restless Ridgeline",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gongaga, Reactor Town",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Suburban Sanctuary",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Huatli, Poet of Unity // Roar of the Fifth People",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Miles Morales",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fleetfoot Dancer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Annie Joins Up",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Val, Marooned Surveyor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tifa, Martial Artist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pantlaza, Sun-Favored",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gishath, Sun's Avatar",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Zacama, Primal Calamity",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rocco, Cabaretti Caterer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Desert of the True",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Shefet Dunes",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sand Strangler",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ramunap Ruins",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Desert of the Fervent",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Outcaster Greenblade",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dance of the Tumbleweeds",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Colossal Rattlewurm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Map the Frontier",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cactarantula",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hour of Promise",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Desert of the Indomitable",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hashep Oasis",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bristling Backwoods",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Creosote Heath",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Conduit Pylons",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Arid Archway",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Desert Cenote",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Endless Sands",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mirage Mesa",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sandstorm Verge",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sunscorched Desert",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sabotender",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bristly Bill, Spine Sower",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Goobbue Gardener",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Guildpact Greenwalker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nissa, Voice of Zendikar",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Topiary Stomper",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Foggy Swamp Vinebender",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Blooming Cactusfolk",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jumbo Cactuar",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cactusfolk Sureshot",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Phylath, World Sculptor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Guardian Scalelord",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Restoration Seminar",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fall of the Thran",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thendar, the Overminer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mines of Moria",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Barbarian Ring",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Elvish Reclaimer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Aftermath Analyst",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Deeproot Wayfinder",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mole Man, Moloid Master",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Six",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Icetill Explorer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Splendid Reclamation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "World Shaper",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Elemental Teachings",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Saurian Explorer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Etali, Primal Conqueror // Etali, Primal Sickness",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Quartzwood Crasher",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Regisaur Alpha",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Zilortha, Strength Incarnate",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ravenous Tyrannosaurus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Huatli, Warrior Poet",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Huatli's Raptor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kaheera, the Orphanguard",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ghalta and Mavren",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dal R'El, Augment Orphan",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tenured Tethermage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sunbaked Canyon",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Yasharn, Implacable Earth",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sidequest: Catch a Fish",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Fair Basilica",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Subspace Anomaly",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "She-Hulk, Jennifer Walters",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Will Riker, First in the Field",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Kavaron, Memorial World",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Spatial Anomaly",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Brood Astronomer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Planar Engineering",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Temporal Anomaly",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sheltering Landscape",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Evolving Wilds",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Emergence Zone",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Elven Passage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Eden, Seat of the Sanctum",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fabled Passage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lotus Field",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Prismatic Vista",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Windswept Heath",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wooded Foothills",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Volatile Fault",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Verdant Catacombs",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Unexplored Territory",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tyrite Sanctum",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mythweaver Poq",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Stable Wormhole",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Imperial Aerosaur",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Priest of the Wakening Sun",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bellowing Aegisaur",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Goring Ceratops",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ghalta the Immovable",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wakening Sun's Avatar",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Zetalpa, Primal Dawn",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Raptor Hatchling",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Forerunner of the Empire",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Momentum Rumbler",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Needletooth Raptor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Charging Tuskodon",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rampaging Ceratops",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Trumpeting Carnosaur",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Silverclad Ferocidons",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Drover of the Mighty",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Intrepid Paleontologist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Ixalan // Belligerent Regisaur",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tranquil Frillback",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Wayward Swordtooth",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Devil Dinosaur",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hulking Raptor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Urban Daggertooth",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ancient Imperiosaur",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Etali, Primal Garden",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rampaging Brontodon",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tyrranax Rex",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Vaultborn Tyrant",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ghalta, Stampede Tyrant",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Verdant Sun's Avatar",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ghalta the Unstoppable",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Tarrasque",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Titanoth Rex",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Omnipresence",
+   "pile": null,
+   "src": "added"
+  }
+ ],
+ "reasons": {}
+}
