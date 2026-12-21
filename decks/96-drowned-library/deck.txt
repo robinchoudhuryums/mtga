@@ -151,7 +151,8 @@
 1 Willowrush Verge (DFT) 270
 1 Reflecting Pool (FRC) 23
 1 Starting Town (FIN) 289
-5 Swamp (FRA) 285
+4 Swamp (FRA) 285
+1 Takenuma, Abandoned Mire (NEO) 278
 3 Forest (FRA) 289
 
 #~ +Arwen's Gift | BENCH (builder sultai): benched on the board

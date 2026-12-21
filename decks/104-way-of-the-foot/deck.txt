@@ -145,7 +145,8 @@
 1 Prismatic Vista (SPG) 38
 9 Plains (TRK) 317
 1 Federation Outpost (TRK) 282
-11 Swamp (TRK) 321
+10 Swamp (TRK) 321
+1 Takenuma, Abandoned Mire (NEO) 278
 1 Shambling Vent (EOS) 38
 
 #~ +Ayli, Eternal Pilgrim | BENCH (builder dark-leo): benched on the board
