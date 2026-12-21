@@ -132,7 +132,6 @@
 1 Hushwood Verge (DSK) 261
 1 Mana Confluence (EOS) 25
 1 Gathering Place (MSH) 266
-1 Llanowar Wastes (BRO) 264
 1 Caves of Koilos (DMU) 244
 1 Reflecting Pool (FRC) 23
 1 Deceptive Landscape (MH3) 219
@@ -143,6 +142,7 @@
 1 Plaza of Heroes (DMU) 252
 4 Plains (TRK) 317
 3 Swamp (TRK) 321
+1 Starting Town (FIN) 289
 
 #~ +Beorn's Hospitality | BENCH (builder hamza): benched on the board
 #~ +Blighted Nightmare | BENCH (builder hamza): benched on the board

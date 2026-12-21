@@ -9628,3 +9628,90 @@ Thriving Bluff,Land,"This land enters tapped. As it enters, choose a color other
 "Valakut, the Molten Pinnacle",Land,"This land enters tapped.
 Whenever a Mountain you control enters, if you control at least five other Mountains, you may have this land deal 3 damage to any target.
 {T}: Add {R}.",R,Mountain; burn; mana; noncombat damage,TLE,61,1
+"Hamza, Might of the Yathan",Legendary Creature — Elephant Warrior,"Whenever a creature you control is turned face up, it endures X, where X is that creature's toughness.
+Landfall — Whenever a land you control enters, seek a creature card and manifest it.",W/B/G,Elephant; Warrior; landfall; seek; card draw; endure; counters; tokens; lands,YTDM,21,1
+Felothar the Steadfast,Legendary Creature — Human Warrior,"Each creature you control assigns combat damage equal to its toughness rather than its power.
+Creatures you control can attack as though they didn't have defender.
+{3}, {T}, Sacrifice another creature: Draw cards equal to the sacrificed creature's toughness, then discard cards equal to its power.",W/B/G,Human; Warrior; card draw; sacrifice; toughness matters,TDC,4,1
+"Doran, Besieged by Time",Legendary Creature — Treefolk Druid,"Each creature spell you cast with toughness greater than its power costs {1} less to cast.
+Whenever a creature you control attacks or blocks, it gets +X/+X until end of turn, where X is the difference between its power and toughness.",W/B/G,Treefolk; Druid; cost-reduction; pump,ECL,215,1
+Assault Formation,Enchantment,"Each creature you control assigns combat damage equal to its toughness rather than its power.
+{G}: Target creature with defender can attack this turn as though it didn't have defender.
+{2}{G}: Creatures you control get +0/+1 until end of turn.",G,pump; toughness matters,JMP,378,1
+Bedrock Tortoise,Creature — Turtle,"During your turn, creatures you control have hexproof.
+Each creature you control with toughness greater than its power assigns combat damage equal to its toughness rather than its power.",G,Turtle; toughness matters; hexproof; protection,LCI,176,1
+Basri Ket,Legendary Planeswalker — Basri,"+1: Put a +1/+1 counter on up to one target creature. It gains indestructible until end of turn.
+−2: Whenever one or more nontoken creatures attack this turn, create that many 1/1 white Soldier creature tokens that are tapped and attacking.
+−6: You get an emblem with ""At the beginning of combat on your turn, create a 1/1 white Soldier creature token, then put a +1/+1 counter on each creature you control.""",W,Basri; planeswalker; counters; tokens; indestructible; resilience,M21,7,1
+"Huatli, the Sun's Heart",Legendary Planeswalker — Huatli,"Each creature you control assigns combat damage equal to its toughness rather than its power.
+−3: You gain life equal to the greatest toughness among creatures you control.",W/G,Huatli; planeswalker; lifegain; toughness matters,WAR,230,1
+Catapult Fodder,Creature — Zombie // Creature — Zombie,"At the beginning of combat on your turn, if you control three or more creatures that each have toughness greater than their power, transform this creature. // {2}{B}, {T}, Sacrifice another creature: Target opponent loses life equal to the sacrificed creature's toughness.",B,Zombie; sacrifice; transform,VOW,99,1
+"Teyo, Aegis Adept",Legendary Planeswalker — Teyo,"+1: Up to one target creature's base power perpetually becomes equal to its toughness. It perpetually gains ""This creature can attack as though it didn't have defender.""
+−2: Conjure a card named Lumbering Lightshield onto the battlefield.
+−6: You get an emblem with ""At the beginning of your end step, return target white creature card from your graveyard to the battlefield. You gain life equal to its toughness.""",W,Teyo; planeswalker; reanimator; graveyard; lifegain; conjure,J21,6,1
+Towering Titan,Creature — Giant,"This creature enters with X +1/+1 counters on it, where X is the total toughness of other creatures you control.
+Sacrifice a creature with defender: All creatures gain trample until end of turn.",G,Giant; counters; sacrifice; trample; evasion,JMP,31,1
+Flatman,Legendary Creature — Mutant Hero,Origami-Fu — {2}{G}: Switch Flatman's power and toughness until end of turn.,G,Mutant; Hero,MSC,721,1
+Tree of Perdition,Creature — Plant,"Defender
+{T}: Exchange target opponent's life total with this creature's toughness.",B,Plant; defender; defense,SIR,136,1
+Essence of Antiquity,Artifact Creature — Golem,"Disguise {2}{W} (You may cast this card face down for {3} as a 2/2 creature with ward {2}. Turn it face up any time for its disguise cost.)
+When this creature is turned face up, creatures you control gain hexproof until end of turn. Untap them.",W,Golem; disguise; tempo; hexproof; protection,MKM,15,1
+Nyx-Fleece Ram,Enchantment Creature — Sheep,"At the beginning of your upkeep, you gain 1 life.",W,Sheep; lifegain,J25,231,1
+Slumbering Walker,Creature — Giant Warrior,"This creature enters with two -1/-1 counters on it.
+At the beginning of your end step, you may remove a counter from this creature. When you do, return target creature card with power 2 or less from your graveyard to the battlefield.",W,Giant; Warrior; counters; reanimator; graveyard,ECL,35,1
+Hooded Hydra,Creature — Snake Hydra,"This creature enters with X +1/+1 counters on it.
+When this creature dies, create a 1/1 green Snake creature token for each +1/+1 counter on it.
+Morph {3}{G}{G}
+As this creature is turned face up, put five +1/+1 counters on it.",G,Snake; Hydra; counters; tokens; morph,KTK,136,1
+Threats Around Every Corner,Enchantment,"When this enchantment enters, manifest dread.
+Whenever a face-down permanent you control enters, search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",G,ramp; etb; manifest; tokens; manifest dread; graveyard,DSK,200,1
+"Ashaya, Soul of the Wild",Legendary Creature — Elemental,"Ashaya's power and toughness are each equal to the number of lands you control.
+Nontoken creatures you control are Forest lands in addition to their other types. (They're still affected by summoning sickness.)",G,Elemental,ZNR,179,1
+"Saradoc, Master of Buckland",Legendary Creature — Halfling Citizen,"Whenever Saradoc or another nontoken creature you control with power 2 or less enters, create a 1/1 white Halfling creature token.
+Tap two other untapped Halflings you control: Saradoc gets +2/+0 and gains lifelink until end of turn.",W,Halfling; Citizen; lifegain; tokens; pump; lifelink,LTR,282,1
+Impervious Greatwurm,Creature — Wurm,"Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)
+Indestructible",G,Wurm; indestructible; resilience; convoke; go-wide,GRN,273,1
+Thalia and The Gitrog Monster,Legendary Creature — Human Frog Horror,"First strike, deathtouch
+You may play an additional land on each of your turns.
+Creatures and nonbasic lands your opponents control enter tapped.
+Whenever Thalia and The Gitrog Monster attacks, sacrifice a creature or land, then draw a card.",W/B/G,Human; Frog; Horror; card draw; sacrifice; first strike; combat; deathtouch; removal,MOM,255,1
+Fecund Greenshell,Creature — Elemental Turtle,"Reach
+As long as you control ten or more lands, creatures you control get +2/+2.
+Whenever this creature or another creature you control with toughness greater than its power enters, look at the top card of your library. If it's a land card, you may put it onto the battlefield tapped. Otherwise, put it into your hand.",G,Elemental; Turtle; pump; selection; reach; defense,BLB,171,1
+Loxodon Lifechanter,Creature — Elephant Cleric,"When this creature enters, you may have your life total become the total toughness of creatures you control.
+{5}{W}: This creature gets +X/+X until end of turn, where X is your life total.",W,Elephant; Cleric; etb; pump,M20,27,1
+Akroma's Will,Instant,"Choose one. If you control a commander as you cast this spell, you may choose both instead.
+• Creatures you control gain flying, vigilance, and double strike until end of turn.
+• Creatures you control gain lifelink, indestructible, and protection from each color until end of turn.",W,lifegain; flying; evasion; lifelink; vigilance; combat; indestructible; resilience; double strike; aggro,SOA,1,1
+"Felothar, Dawn of the Abzan",Legendary Creature — Human Warrior,"Trample
+Whenever Felothar enters or attacks, you may sacrifice a nonland permanent. When you do, put a +1/+1 counter on each creature you control.",W/B/G,Human; Warrior; counters; sacrifice; trample; evasion,TDM,184,1
+"Jadzia Dax, Living Legacy",Legendary Creature — Trill Scientist,"At the beginning of your first main phase, put a +1/+1 counter on Jadzia Dax, then add an amount of {G} equal to the number of counters on her.
+Transfer Symbiont — {2}{G}, Discard this card: Put two +1/+1 counters on target creature.",G,Trill; Scientist; counters,TRK,204,1
+Last March of the Ents,Sorcery,"This spell can't be countered.
+Draw cards equal to the greatest toughness among creatures you control, then put any number of creature cards from your hand onto the battlefield.",G,card draw,LTR,172,1
+"Betor, Ancestor's Voice",Legendary Creature — Spirit Dragon,"Flying, lifelink
+At the beginning of your end step, put a number of +1/+1 counters on up to one other target creature you control equal to the amount of life you gained this turn. Return up to one target creature card with mana value less than or equal to the amount of life you lost this turn from your graveyard to the battlefield.",W/B/G,Spirit; Dragon; counters; reanimator; graveyard; lifegain; flying; evasion; lifelink,TDC,1,1
+Kin-Tree Severance,Instant,Exile target permanent with mana value 3 or greater.,W/B/G,removal,TDM,200,1
+Mythos of Nethroi,Instant,Destroy target nonland permanent if it's a creature or if {G}{W} was spent to cast this spell.,W/B/G,removal,IKO,97,1
+Abzan Charm,Instant,"Choose one —
+• Exile target creature with power 3 or greater.
+• You draw two cards and you lose 2 life.
+• Distribute two +1/+1 counters among one or two target creatures.",W/B/G,counters; pay life; card draw; removal,KTK,161,1
+Multiply by Zero,Instant,Target creature has base power and toughness 0/0 until end of turn.,B,,FRA,58,1
+Toxic Deluge,Sorcery,"As an additional cost to cast this spell, pay X life.
+All creatures get -X/-X until end of turn.",B,pay life,MH3,277,1
+Crime /// Punishment,,,,,OTP,39,1
+Selfless Glyphweaver,Creature — Human Cleric // Sorcery,"Exile this creature: Creatures you control gain indestructible until end of turn. // Choose a creature or planeswalker, then destroy all other creatures and planeswalkers.",W/B,Human; Cleric; indestructible; resilience,STX,157,1
+Strength of Will,Instant,"Until end of turn, target creature you control gains indestructible and ""Whenever this creature is dealt damage, put that many +1/+1 counters on it.""",G,counters; indestructible; resilience,SPM,118,1
+Ghalta the Immovable,Legendary Creature — Elder Dinosaur,"This spell costs {X} less to cast, where X is the greatest toughness among creatures you control.
+Creatures you control can attack as though they didn't have defender.
+Each creature you control with toughness greater than its power assigns combat damage equal to its toughness rather than its power.",W,Elder; Dinosaur; cost-reduction; toughness matters,FRA,197,1
+Command Tower,Land,{T}: Add one mana of any color in your commander's color identity.,Colorless,mana,ELD,333,1
+Reflecting Pool,Land,{T}: Add one mana of any type that a land you control could produce.,Colorless,mana,EOS,36,1
+Deceptive Landscape,Land,"{T}: Add {C}.
+{T}, Sacrifice this land: Search your library for a basic Plains, Swamp, or Forest card, put it onto the battlefield tapped, then shuffle.
+Cycling {W}{B}{G} ({W}{B}{G}, Discard this card: Draw a card.)",W/B/G,card draw; sacrifice; ramp; mana; cycling,MH3,219,1
+Plaza of Heroes,Land,"{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast a legendary spell.
+{T}: Add one mana of any color among legendary permanents you control.
+{3}, {T}, Exile this land: Target legendary creature gains hexproof and indestructible until end of turn.",Colorless,mana; hexproof; protection; indestructible; resilience,EOS,33,1
