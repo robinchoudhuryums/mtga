@@ -27,939 +27,3380 @@
  "cards": [
   {
    "name": "Triceraton Commander",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Giant Cindermaw",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Draconautics Engineer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Stegron the Dinosaur Man",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Earthshaker Dreadmaw",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Needletooth Pack",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Boros Charm",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Burrowguard Mentor",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Flowerfoot Swordmaster",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Bushwhack",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Raft Security Officer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Clash of the Eikons",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Agonasaur Rex",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Cosmogrand Zenith",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Auspicious Arrival",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Earth Kingdom Jailer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Patchwork Banner",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Okoye, Dora Milaje Leader",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Captain Mar-Vell, Space-Born",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Riling Dawnbreaker",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Chronicle of Victory",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Kav Landseeker",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Zog, Triceraton Castaway",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Serra Redeemer",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Belligerent Yearling",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Triumphant Chomp",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Scalestorm Summoner",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Skullspore Nexus",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Dracosaur Auxiliary",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Regal Imperiosaur",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Thrashing Brontodon",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Railway Brawler",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Etali, Primal Storm",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ghalta, Primal Hunger",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Itzquinth, Firstborn of Gishath",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Training Compound",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Blossoming Sands",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Hushwood Verge",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Gathering Place",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Birnin Zana Plaza",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Thornspire Verge",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Gruul Guildgate",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Omashu City",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sunbillow Verge",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Temple of Triumph",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Abraded Bluffs",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Plains",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Forest",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Kyoshi Village",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mountain",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Rugged Highlands",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Restless Ridgeline",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Gongaga, Reactor Town",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Suburban Sanctuary",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Huatli, Poet of Unity // Roar of the Fifth People",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Miles Morales",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Fleetfoot Dancer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Annie Joins Up",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Val, Marooned Surveyor",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tifa, Martial Artist",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Pantlaza, Sun-Favored",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Gishath, Sun's Avatar",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Zacama, Primal Calamity",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Rocco, Cabaretti Caterer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Desert of the True",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Shefet Dunes",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sand Strangler",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ramunap Ruins",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Desert of the Fervent",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Outcaster Greenblade",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Dance of the Tumbleweeds",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Colossal Rattlewurm",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Map the Frontier",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Cactarantula",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hour of Promise",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Desert of the Indomitable",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hashep Oasis",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Bristling Backwoods",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Creosote Heath",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Conduit Pylons",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Arid Archway",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Desert Cenote",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Endless Sands",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mirage Mesa",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sandstorm Verge",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sunscorched Desert",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sabotender",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Bristly Bill, Spine Sower",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Goobbue Gardener",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Guildpact Greenwalker",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Nissa, Voice of Zendikar",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Topiary Stomper",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Foggy Swamp Vinebender",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Blooming Cactusfolk",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Jumbo Cactuar",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Cactusfolk Sureshot",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Phylath, World Sculptor",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Guardian Scalelord",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Restoration Seminar",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Fall of the Thran",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Thendar, the Overminer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mines of Moria",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Barbarian Ring",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Elvish Reclaimer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Aftermath Analyst",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Deeproot Wayfinder",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Mole Man, Moloid Master",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Six",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Icetill Explorer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Splendid Reclamation",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "World Shaper",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Elemental Teachings",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Saurian Explorer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Etali, Primal Conqueror // Etali, Primal Sickness",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Quartzwood Crasher",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Regisaur Alpha",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Zilortha, Strength Incarnate",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ravenous Tyrannosaurus",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Huatli, Warrior Poet",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Huatli's Raptor",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Kaheera, the Orphanguard",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ghalta and Mavren",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Dal R'El, Augment Orphan",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tenured Tethermage",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sunbaked Canyon",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Yasharn, Implacable Earth",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sidequest: Catch a Fish",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "The Fair Basilica",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Subspace Anomaly",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "She-Hulk, Jennifer Walters",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Will Riker, First in the Field",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Kavaron, Memorial World",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Spatial Anomaly",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Brood Astronomer",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Planar Engineering",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Temporal Anomaly",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Sheltering Landscape",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Evolving Wilds",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Emergence Zone",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Elven Passage",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Eden, Seat of the Sanctum",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Fabled Passage",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Lotus Field",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Prismatic Vista",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Windswept Heath",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Wooded Foothills",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Volatile Fault",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Verdant Catacombs",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Unexplored Territory",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tyrite Sanctum",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Mythweaver Poq",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Stable Wormhole",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Imperial Aerosaur",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Priest of the Wakening Sun",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Bellowing Aegisaur",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Goring Ceratops",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ghalta the Immovable",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Wakening Sun's Avatar",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Zetalpa, Primal Dawn",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Raptor Hatchling",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Forerunner of the Empire",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Momentum Rumbler",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Needletooth Raptor",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Charging Tuskodon",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Rampaging Ceratops",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Trumpeting Carnosaur",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Silverclad Ferocidons",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Drover of the Mighty",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Intrepid Paleontologist",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Invasion of Ixalan // Belligerent Regisaur",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tranquil Frillback",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Wayward Swordtooth",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Devil Dinosaur",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Hulking Raptor",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Urban Daggertooth",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ancient Imperiosaur",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Etali, Primal Garden",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Rampaging Brontodon",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Tyrranax Rex",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Vaultborn Tyrant",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Ghalta, Stampede Tyrant",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Verdant Sun's Avatar",
-   "pile": null,
+   "pile": "N",
    "src": "added"
   },
   {
    "name": "Ghalta the Unstoppable",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "The Tarrasque",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Titanoth Rex",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Invasion of Ikoria // Zilortha, Apex of Ikoria",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   },
   {
    "name": "Omnipresence",
-   "pile": null,
+   "pile": "S",
    "src": "added"
   }
  ],
- "reasons": {}
+ "reasons": {
+  "Desert of the Fervent": {
+   "group": "Engine lands — cycling Deserts",
+   "text": "Cycling {1}{R} sends a Desert to the graveyard: a 4/2 reach Plant (F2), a Yuma discount (F1) and a card, all for two mana. Early it is a tapped red source. The best land shape in the pile.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Desert of the Indomitable": {
+   "group": "Engine lands — cycling Deserts",
+   "text": "Same as the Fervent cycle (F1/F2): cycle for {1}{G} into a Plant, a discount and a card, or keep as a tapped green source.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Desert of the True": {
+   "group": "Engine lands — cycling Deserts",
+   "text": "Same cycle in white (F1/F2): cycling {1}{W} makes a Plant, lowers Yuma and replaces itself.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Lotus Field": {
+   "group": "Engine lands — sacrifice",
+   "text": "\"When this land enters, sacrifice two lands\" is the upside here: two land cards straight into the graveyard (F1 −2 on Yuma), and two Plants if they are Deserts (F2); it then taps for three of one colour. Hexproof keeps it.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Hashep Oasis": {
+   "group": "Engine lands — sacrifice",
+   "text": "A Desert that is also a Desert sacrifice outlet ({1}{G}{G}, sacrifice a Desert: +3/+3): every activation is a Plant and a discount (F1/F2). Untapped colourless, green for 1 life.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Evolving Wilds": {
+   "group": "Engine lands — fetches",
+   "text": "A fetch is a discount (F1) plus two landfall triggers, and it thins basics for the cycling Deserts to land on. Tapped basic.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Fabled Passage": {
+   "group": "Engine lands — fetches",
+   "text": "Evolving Wilds that untaps from four lands: the same F1 discount and double landfall without the tempo cost late.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Elven Passage": {
+   "group": "Engine lands — fetches",
+   "text": "A third basic fetch: sacrifice (F1) for a tapped basic, 1 life. The Elf untap rarely applies here.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Endless Sands": {
+   "group": "Desert lands — utility",
+   "text": "An untapped Desert that blinks your own creature (dodge removal, re-trigger Yuma's enters draw) and sacrifices itself for a Plant (F2) when it returns them.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Conduit Pylons": {
+   "group": "Desert lands — utility",
+   "text": "Untapped Desert with surveil 1 and a {1} filter to any colour: fixing that every Desert sacrifice outlet can cash in for a Plant.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Mirage Mesa": {
+   "group": "Desert lands — fixing",
+   "text": "A tapped Desert that makes any one chosen colour: fixing plus fodder for Hashep Oasis / Ramunap Ruins / Yuma's sacrifice.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Desert Cenote": {
+   "group": "Desert lands — fixing",
+   "text": "A Desert that makes two chosen colours (tapped if you were on the play): Desert fodder with real fixing.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Abraded Bluffs": {
+   "group": "Desert lands — fixing",
+   "text": "Tapped R/W Desert that pings an opponent: a dual that every Desert sacrifice turns into a Plant.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Bristling Backwoods": {
+   "group": "Desert lands — fixing",
+   "text": "Tapped R/G Desert dual with a ping — the same role as Abraded Bluffs in the other pair.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Creosote Heath": {
+   "group": "Desert lands — fixing",
+   "text": "Tapped G/W Desert dual with a ping, completing the three Naya pairs of Desert duals.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Arid Archway": {
+   "group": "Desert lands — utility",
+   "text": "A Desert that returns a land to hand: re-buy a fetch or a cycling Desert for a second use (F3), but it is tapped colourless {C}{C} and costs a land drop. Situational.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Kyoshi Village": {
+   "group": "Engine lands — sacrifice",
+   "text": "Tapped G/W that sacrifices for a card late ({4}): a land into the graveyard (F1) and card flow in a long game.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Barbarian Ring": {
+   "group": "Engine lands — sacrifice",
+   "text": "Untapped red with a 1-damage tap; with threshold it sacrifices for 2 damage to any target — removal that puts a land in the graveyard (F1). Threshold is easy here, but the pain adds up.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Eden, Seat of the Sanctum": {
+   "group": "Engine lands — sacrifice",
+   "text": "Colourless; {5}: mill two, then sacrifice to return a permanent card (a dead Dinosaur, a used land) to hand. Slow, but a land to the graveyard plus recursion.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Emergence Zone": {
+   "group": "Engine lands — sacrifice",
+   "text": "Sacrifices for flash for a turn: a land into the graveyard (F1) but colourless and a weak effect here.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Kavaron, Memorial World": {
+   "group": "Engine lands — sacrifice",
+   "text": "Station 12+ before its sacrifice ability works; a red land with a slow payoff. Only if the land count needs a red source.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Mines of Moria": {
+   "group": "Out",
+   "text": "Its ability EXILES three cards from your graveyard (F6): the land cards that discount Yuma are exactly what it eats. Enters tapped unless you control a legendary.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Hushwood Verge": {
+   "group": "Fixing lands",
+   "text": "Untapped G/W (white needs a Forest or Plains, which a Naya basic base gives): the best plain dual in this batch.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Gathering Place": {
+   "group": "Fixing lands",
+   "text": "G/W that needs a basic land in play (or the turn it enters): reliable with fetches finding basics.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Gongaga, Reactor Town": {
+   "group": "Fixing lands",
+   "text": "Tapped R/G dual with nothing else; behind the Desert duals that do the same and feed the engine.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Gruul Guildgate": {
+   "group": "Out",
+   "text": "A tapped R/G with no upside; the R/G Desert dual (Bristling Backwoods) does the same job and feeds Plants.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Birnin Zana Plaza": {
+   "group": "Fixing lands",
+   "text": "Tapped G/W gain-land; Creosote Heath is the same colours as a Desert. A late cut.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Blossoming Sands": {
+   "group": "Out",
+   "text": "A second tapped G/W gain-land; outclassed by the Desert duals.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Forest": {
+   "group": "Basics",
+   "text": "Basic Forests are fetch targets and switch on Hushwood Verge / Gathering Place; the count is set when the land base is drafted.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Mountain": {
+   "group": "Basics",
+   "text": "Basic Mountains: fetch targets for the red half; count set at the draft.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Wooded Foothills": {
+   "group": "Engine lands — fetches",
+   "text": "An untapped fetch (Mountain or Forest): the F1 discount and two landfall triggers with no tempo cost. The fetch lands are the cheapest way to fill the graveyard with lands.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Windswept Heath": {
+   "group": "Engine lands — fetches",
+   "text": "Untapped fetch for Forest or Plains — same F1 role as Wooded Foothills on the other pair.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Prismatic Vista": {
+   "group": "Engine lands — fetches",
+   "text": "Untapped fetch for ANY basic: the most flexible F1 discount in the pile.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Verdant Catacombs": {
+   "group": "Engine lands — fetches",
+   "text": "Only its Forest half is live in Naya, but it is still an untapped fetch: an F1 discount and double landfall.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Sheltering Landscape": {
+   "group": "Engine lands — fetches",
+   "text": "Sacrifices for a tapped Naya basic (F1), or cycles for {R}{G}{W} when flooded — the land itself goes to the graveyard either way.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Unexplored Territory": {
+   "group": "Engine lands — fetches",
+   "text": "A {1} basic fetch: slower than the free fetches, still a land into the graveyard (F1).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Ramunap Ruins": {
+   "group": "Engine lands — sacrifice",
+   "text": "A Desert and a Desert sacrifice outlet: {2}{R}{R}, sacrifice a Desert → 2 damage to each opponent, a Plant (F2) and a discount (F1). Repeatable reach that turns every spare Desert into value.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Shefet Dunes": {
+   "group": "Engine lands — sacrifice",
+   "text": "The white Desert outlet: sacrifice a Desert for a team +1/+1 (and a Plant). Good with the Plant tokens it helps make.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Spatial Anomaly": {
+   "group": "Engine lands — sacrifice",
+   "text": "Sacrifices itself to deal 2 to a creature AND leaves a Planet land token that taps for any colour — removal that keeps your land count and puts a land card in the graveyard (F1).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Temporal Anomaly": {
+   "group": "Engine lands — sacrifice",
+   "text": "Sacrifice: mill four (more land cards for F1, Deserts for F2), keep a permanent card, and get a Planet land token back. Card selection that feeds both engines.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Subspace Anomaly": {
+   "group": "Engine lands — sacrifice",
+   "text": "Sacrifice for two 1/1s plus a Planet land token: a land into the graveyard without losing the land drop.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Sunbaked Canyon": {
+   "group": "Engine lands — sacrifice",
+   "text": "Untapped R/W (1 life) that sacrifices for a card late: fixing plus F1.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "The Fair Basilica": {
+   "group": "Engine lands — sacrifice",
+   "text": "Tapped white source that sacrifices for a card for {1}{W}: cheap card flow and a land in the graveyard.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Omashu City": {
+   "group": "Engine lands — sacrifice",
+   "text": "Tapped R/G that sacrifices for a card ({4}): fixing with an F1 outlet late.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Volatile Fault": {
+   "group": "Engine lands — sacrifice",
+   "text": "Sacrifices to destroy an opponent's nonbasic land and make a Treasure: answers a utility land and fills the graveyard (F1).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Sunscorched Desert": {
+   "group": "Desert lands — utility",
+   "text": "An untapped colourless Desert that pings on entry: fodder for every Desert sacrifice outlet.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Sandstorm Verge": {
+   "group": "Desert lands — utility",
+   "text": "Untapped colourless Desert with a can't-block ability for an alpha strike; Desert fodder.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Sunbillow Verge": {
+   "group": "Fixing lands",
+   "text": "Untapped R/W (red needs a Mountain or Plains): one of the best plain duals here.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Thornspire Verge": {
+   "group": "Fixing lands",
+   "text": "Untapped R/G (green needs a Mountain or Forest): the R/G partner to the other Verges.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Training Compound": {
+   "group": "Fixing lands",
+   "text": "R/G that needs a basic in play — reliable once fetches find basics.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Restless Ridgeline": {
+   "group": "Fixing lands",
+   "text": "Tapped R/G that becomes a 3/4 Dinosaur attacker and pumps another attacker: a manland that also counts as a Dinosaur.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Temple of Triumph": {
+   "group": "Fixing lands",
+   "text": "Tapped R/W with scry 1; behind the Desert duals and Verges.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Rugged Highlands": {
+   "group": "Out",
+   "text": "Tapped R/G gain-land; the R/G Desert dual and Thornspire Verge do the job better.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Suburban Sanctuary": {
+   "group": "Fixing lands",
+   "text": "Tapped G/W with a slow surveil sink; a late cut behind the G/W Desert dual.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Tyrite Sanctum": {
+   "group": "Out",
+   "text": "Makes a legendary creature a God with a counter — little for Yuma, colourless otherwise.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Plains": {
+   "group": "Basics",
+   "text": "Basic Plains: fetch targets for the white half; count set at the draft.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Ghalta, Primal Hunger": {
+   "group": "Dinosaurs — finishers",
+   "text": "\"Costs {X} less, where X is the total power of creatures you control\": every Yuma Plant is 4 power, so three Plants make this a {G}{G} 12/12 trample. The land engine pays for it directly (F4).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Ghalta the Unstoppable": {
+   "group": "Dinosaurs — finishers",
+   "text": "Costs less by the GREATEST power you control — a single 4/2 Plant makes it 5 mana — and \"other creatures you control have trample\" turns the Plant army into trampling 4-power attackers.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Agonasaur Rex": {
+   "group": "Dinosaurs — finishers",
+   "text": "A 5-mana 8/8 trampler, or cycling {2}{G} for two +1/+1 counters, trample and indestructible on a creature: never dead in hand and protects a key attacker.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Etali, Primal Conqueror // Etali, Primal Sickness": {
+   "group": "Dinosaurs — finishers",
+   "text": "Seven mana: each player exiles to a nonland card and you cast them all free — two or three spells off one card, then a 7/7 trampler. Raw power that needs nothing from the deck.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Ancient Imperiosaur": {
+   "group": "Dinosaurs — finishers",
+   "text": "Convoke with the Plant tokens, and it enters with two +1/+1 counters per creature that convoked it: three Plants make a cheap 12/12 trample ward 2.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Etali, Primal Storm": {
+   "group": "Dinosaurs — finishers",
+   "text": "Six mana; every attack casts the top card of each library free. Strong repeatable value if it survives to attack.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Etali, Primal Garden": {
+   "group": "Dinosaurs — finishers",
+   "text": "Alchemy Etali: each enter or attack conjures a random Dinosaur into exile to cast free — card advantage on a 7/7 trampler. Actualize rarely discounts it here.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Ghalta and Mavren": {
+   "group": "Dinosaurs — finishers",
+   "text": "Seven-mana 12/12 trample; whenever you attack, a tapped attacking X/X trampling Dinosaur (X = greatest other attacking power, a Plant gives 4) or X lifelink Vampires. Ends games with the Plant board.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Hulking Raptor": {
+   "group": "Dinosaurs — ramp",
+   "text": "A 4-mana 5/3 ward 2 that adds {G}{G} every first main phase: ramp toward Yuma and the 7-drops that also attacks.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
+   "group": "Dinosaurs — tutors",
+   "text": "{X}{G}{G}: search library AND graveyard for a non-Human creature with MV X or less onto the battlefield — a tutor for the best Dinosaur, or a reanimation. Yuma is Human, so not her.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Dracosaur Auxiliary": {
+   "group": "Dinosaurs — finishers",
+   "text": "A 6-mana 4/4 flying haste; saddle 3 (one Plant crews it) makes each attack deal 2 to any target.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Goring Ceratops": {
+   "group": "Dinosaurs — finishers",
+   "text": "Seven mana; when it attacks the whole team gains double strike — with a Plant board that is lethal, but it is a 3/3 for 7 otherwise.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Needletooth Raptor": {
+   "group": "Dinosaurs — interaction",
+   "text": "Enrage: 5 damage to an opponent's creature every time it is dealt damage — repeatable removal if it blocks or is pinged.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Invasion of Ixalan // Belligerent Regisaur": {
+   "group": "Dinosaurs — card selection",
+   "text": "Two mana: look at five, keep a permanent (a land for F1 or a threat), and it can flip into a trampling Dinosaur.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Itzquinth, Firstborn of Gishath": {
+   "group": "Dinosaurs — interaction",
+   "text": "A 2-mana haste body whose ETB (pay {2}) has a Dinosaur you control deal damage equal to its power to a creature — removal once a big Dinosaur is out; weak early.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Quartzwood Crasher": {
+   "group": "Dinosaurs — finishers",
+   "text": "When tramplers connect, an X/X trampling token for the damage dealt: strong beside Ghalta the Unstoppable's team trample.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Ghalta, Stampede Tyrant": {
+   "group": "Dinosaurs — finishers",
+   "text": "Eight mana; puts any number of creatures from hand onto the battlefield. Yuma's draws fill the hand, but at 8 it competes with cheaper Ghaltas.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Pantlaza, Sun-Favored": {
+   "group": "Dinosaurs — payoffs",
+   "text": "Discover X (X = toughness) when a Dinosaur enters, once a turn: good only with a dense Dinosaur count (F4) — grade again once the list is drafted.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Gishath, Sun's Avatar": {
+   "group": "Dinosaurs — payoffs",
+   "text": "Eight-mana haste trampler that dumps Dinosaurs from the top on combat damage: needs ~20+ Dinosaurs to hit (F4). Likely belongs to a Dinosaur commander, not Yuma.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Devil Dinosaur": {
+   "group": "Dinosaurs — payoffs",
+   "text": "4-mana 5/5 trample lord: other Dinosaurs +1/+1 and hexproof. Strong only at real Dinosaur density (F4).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Earthshaker Dreadmaw": {
+   "group": "Dinosaurs — payoffs",
+   "text": "Six-mana 6/6 trample that draws a card per other Dinosaur — a payoff whose value depends on the final Dinosaur count (F4).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Needletooth Pack": {
+   "group": "Dinosaurs — finishers",
+   "text": "Five-mana 4/5 with a morbid counter trigger; Plants dying to blocks turn it on, but it is low impact for the slot.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Bellowing Aegisaur": {
+   "group": "Dinosaurs — finishers",
+   "text": "Enrage: +1/+1 counter on each other creature — strong text on a 6-mana 3/5 that needs to be damaged first.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Belligerent Yearling": {
+   "group": "Out",
+   "text": "A 2-drop whose power copies an entering Dinosaur's; needs Dinosaur density and does little alone.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Charging Tuskodon": {
+   "group": "Out",
+   "text": "Five-mana 4/4 trample that doubles player damage — below the Ghaltas and Etalis for the top-end slots.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Giant Cindermaw": {
+   "group": "Out",
+   "text": "A 3-mana 4/3 trample with \"players can't gain life\" — it shuts off our own gain-lands and has no tie to either engine.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Ghalta the Immovable": {
+   "group": "Out",
+   "text": "Rewards creatures with toughness greater than power; Yuma's Plants are 4/2, the opposite shape.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Huatli's Raptor": {
+   "group": "Out",
+   "text": "A 2-mana 2/3 vigilance with proliferate on entry; few counters to proliferate here.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Imperial Aerosaur": {
+   "group": "Out",
+   "text": "Four-mana 3/3 flyer that lends flying for a turn; filler next to the pile's better four-drops.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Momentum Rumbler": {
+   "group": "Out",
+   "text": "Four-mana 3/3 that earns first strike then double strike on attacks; low impact for the slot.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Vaultborn Tyrant": {
+   "group": "Dinosaurs — card advantage",
+   "text": "\"Whenever this creature or another creature you control with power 4 or greater enters, you gain 3 life and draw a card\" — every Yuma Plant is a 4/2, so each Desert that hits the graveyard draws a card here. Dies into an artifact copy.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Aftermath Analyst": {
+   "group": "Land engine — recursion",
+   "text": "Mill three on entry (land cards for F1, Deserts for F2), then {3}{G}, sacrifice: return ALL land cards from your graveyard to the battlefield. After a few fetches and Desert sacrifices that is a huge ramp and a wave of landfall (F3).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Annie Joins Up": {
+   "group": "Interaction",
+   "text": "Five damage to a creature or planeswalker on entry, and then every triggered ability of a legendary creature you control triggers twice — Yuma's Desert trigger makes TWO Plants and her sacrifice-draw fires twice. Removal plus a commander doubler.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Wayward Swordtooth": {
+   "group": "Land engine — ramp",
+   "text": "Three mana: play an additional land each turn — more lands to sacrifice and fetch, double landfall. It is a 5/5 that only fights with the city's blessing, which ten permanents reach quickly with Plants.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Topiary Stomper": {
+   "group": "Land engine — ramp",
+   "text": "Three mana: fetch a basic onto the battlefield (ramp and a landfall) and a 4/4 vigilance that attacks once you control seven lands — easy in this deck.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Ravenous Tyrannosaurus": {
+   "group": "Dinosaurs — interaction",
+   "text": "Devour 3 can eat spare Plants for counters, and each attack deals its power to another creature with the excess to its controller: repeatable removal on a big body.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Trumpeting Carnosaur": {
+   "group": "Dinosaurs — interaction",
+   "text": "Six mana 7/6 trample that discovers 5 on entry, or discard it for 3 damage to a creature or planeswalker — never dead.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Thrashing Brontodon": {
+   "group": "Interaction",
+   "text": "A 3-mana 3/4 that sacrifices to destroy an artifact or enchantment: the deck's flexible answer on a body.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Tranquil Frillback": {
+   "group": "Interaction",
+   "text": "Three-mana 3/3 that can destroy an artifact or enchantment, exile an OPPONENT'S graveyard and/or gain 4 life — target their graveyard, never ours (F6).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Regal Imperiosaur": {
+   "group": "Dinosaurs — payoffs",
+   "text": "A 3-mana 5/4 that pumps other Dinosaurs: a strong body even before the tribal count matters.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Regisaur Alpha": {
+   "group": "Dinosaurs — payoffs",
+   "text": "Five mana for a 4/4 plus a 3/3 trampling Dinosaur token, and other Dinosaurs get haste: good stats with or without the tribe.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Saurian Explorer": {
+   "group": "Land engine — landfall",
+   "text": "A 4-mana 4/3 with landfall +2/+2, and a {6} sink that makes a land token (another landfall). Fits the land engine.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Rampaging Brontodon": {
+   "group": "Dinosaurs — finishers",
+   "text": "Seven-mana 7/7 trample that gets +1/+1 per land on attack — in a land-heavy deck an 18/18 trampler.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Tyrranax Rex": {
+   "group": "Dinosaurs — finishers",
+   "text": "Seven-mana 8/8 trample, haste, ward 4, toxic 4: a hard-to-answer finisher.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Titanoth Rex": {
+   "group": "Dinosaurs — finishers",
+   "text": "An 11/11 trampler for 9, or cycle it for {1}{G} to give a creature a trample counter: never dead.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Triceraton Commander": {
+   "group": "Dinosaurs — finishers",
+   "text": "{X}{X}{W}{W}: X 2/2 Dinosaur Soldiers, and attacking gives the other Dinosaurs +1/+1 and flying — scales with the mana the land engine makes.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Zog, Triceraton Castaway": {
+   "group": "Dinosaurs — finishers",
+   "text": "Five-mana 5/4 reach trample that stops a blocker, or mountaincycling {2} for a land when you need one.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Zacama, Primal Calamity": {
+   "group": "Dinosaurs — finishers",
+   "text": "Nine mana; untaps your lands when cast and has removal / artifact-enchantment / lifegain abilities. Strong if you reach it; top-heavy beside the Ghaltas.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "The Tarrasque": {
+   "group": "Dinosaurs — finishers",
+   "text": "Nine-mana 10/10 haste, ward 10, fights a creature on each attack — devastating at 9 mana with no discount.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Silverclad Ferocidons": {
+   "group": "Dinosaurs — finishers",
+   "text": "Seven-mana 8/5; enrage makes each opponent sacrifice a permanent — powerful if it gets damaged, slow otherwise.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Blooming Cactusfolk": {
+   "group": "Card advantage",
+   "text": "Five-mana 5/5 trample Plant whose end step perpetually discounts every nonland card in hand — good with Yuma's draws, but a slow payoff.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Stegron the Dinosaur Man": {
+   "group": "Dinosaurs — finishers",
+   "text": "Five-mana 5/4 menace, or discard to pump a creature +3/+1 — filler for a slot.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Zilortha, Strength Incarnate": {
+   "group": "Dinosaurs — finishers",
+   "text": "Five-mana 7/3 trample; damage by power helps the 4/2 Plants survive combat. Fragile for the slot.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Zetalpa, Primal Dawn": {
+   "group": "Dinosaurs — finishers",
+   "text": "Eight-mana 4/8 flying double strike indestructible: a solid finisher, but eight mana with no discount.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Wakening Sun's Avatar": {
+   "group": "Out",
+   "text": "\"Destroy all non-Dinosaur creatures\" kills Yuma (a Human) and every Plant token (F6). A one-sided wrath only in a pure Dinosaur deck — a variant signal.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Raptor Hatchling": {
+   "group": "Out",
+   "text": "A 1/1 that needs to be damaged to make a 3/3; little on its own.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Rampaging Ceratops": {
+   "group": "Out",
+   "text": "Five-mana 5/4 that three blockers stop; filler.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Urban Daggertooth": {
+   "group": "Out",
+   "text": "Enrage proliferate; few counters to proliferate here.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Verdant Sun's Avatar": {
+   "group": "Out",
+   "text": "Seven-mana 5/5 that gains life per creature entering — Plants help, but life is not this deck's axis.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Auspicious Arrival": {
+   "group": "Out",
+   "text": "A +2/+2 combat trick with investigate; low impact.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Elemental Teachings": {
+   "group": "Land engine — ramp",
+   "text": "Search for four lands with different names: two go onto the battlefield and two into the GRAVEYARD — a ramp spell that is also a −2 on Yuma (F1), and two Plants if the opponent picks Deserts for the graveyard (F2).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Elvish Reclaimer": {
+   "group": "Land engine — sacrifice",
+   "text": "{2}, {T}, sacrifice a land: fetch ANY land onto the battlefield — a repeatable F1 discount that can find a specific Desert or sacrifice outlet. A 3/4 once three lands are in the graveyard.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Hour of Promise": {
+   "group": "Land engine — ramp",
+   "text": "Two lands of any kind onto the battlefield (fetch the Desert outlets or Lotus Field), plus two 2/2s with three Deserts out. Ramp that builds the Desert board.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Brood Astronomer": {
+   "group": "Land engine — sacrifice",
+   "text": "Sacrifices a land on entry (F1, and a Plant if it is a Desert) and drafts a Planet land straight onto the battlefield, so the land count stays — then taps for any colour.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Bristly Bill, Spine Sower": {
+   "group": "Land engine — landfall",
+   "text": "Landfall puts a +1/+1 counter on a creature, and {3}{G}{G} doubles every +1/+1 counter you control: fetches and land recursion give two triggers each.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Dal R'El, Augment Orphan": {
+   "group": "Land engine — sacrifice",
+   "text": "Landfall adds {R} or {G}, and {3}, sacrifice a land: draw a card — a second land-to-card outlet beside Yuma (F1, F2 on Deserts).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Colossal Rattlewurm": {
+   "group": "Land engine — Desert",
+   "text": "A 4-mana 6/5 trample with flash once you control a Desert, and from the graveyard it exiles itself to fetch a Desert onto the battlefield: a threat that later becomes ramp and Desert fodder.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Dance of the Tumbleweeds": {
+   "group": "Land engine — ramp",
+   "text": "Spree: put a basic OR a Desert onto the battlefield, and/or an X/X Elemental where X is your land count — ramp early, a big body late.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Cactusfolk Sureshot": {
+   "group": "Plant payoffs",
+   "text": "At the beginning of combat, your other power-4+ creatures gain trample and haste: every 4/2 Plant attacks the turn it is made. Reach and ward 2 on a 4/4.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Boros Charm": {
+   "group": "Interaction",
+   "text": "Two mana: indestructible for all your permanents (protects the board and Yuma from a wrath), 4 damage to face, or double strike on a big trampler.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Earth Kingdom Jailer": {
+   "group": "Interaction",
+   "text": "A 3-mana 3/3 that exiles an opponent's artifact, creature or enchantment with MV 3 or more until it leaves — clean removal on a body.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Bushwhack": {
+   "group": "Interaction",
+   "text": "One mana: fight (removal with a big creature) or fetch a basic land to hand — never dead.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Huatli, Poet of Unity // Roar of the Fifth People": {
+   "group": "Dinosaurs — payoffs",
+   "text": "A basic land to hand on entry, then she flips into a Saga: two 3/3 Dinosaurs, a mana ability for every creature, a Dinosaur tutor and team double strike. Strong even with few Dinosaurs.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Fall of the Thran": {
+   "group": "Land engine — recursion",
+   "text": "Destroys ALL lands, then each player returns two land cards from their graveyard twice. We hold the fullest graveyard of lands (fetches, sacrifices) and every destroyed Desert makes a Plant; opponents rebuild from almost nothing. A risky reset that this deck wins.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Deeproot Wayfinder": {
+   "group": "Land engine — recursion",
+   "text": "When it deals combat damage, surveil 1 and return a land card from the graveyard to the battlefield (F3) — re-buy a fetch or a Desert.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Goobbue Gardener": {
+   "group": "Land engine — ramp",
+   "text": "A 2-mana mana dork that blocks well (1/3): ramp toward Yuma.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Drover of the Mighty": {
+   "group": "Land engine — ramp",
+   "text": "A 2-mana any-colour dork that becomes a 3/3 once a Dinosaur is out.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Clash of the Eikons": {
+   "group": "Interaction",
+   "text": "One-mana fight: cheap removal with a big creature or a Plant.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Draconautics Engineer": {
+   "group": "Dinosaurs — finishers",
+   "text": "Two-mana haste-granter that can later make a 4/4 flying Dinosaur Dragon token: an early drop with a late sink.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Fleetfoot Dancer": {
+   "group": "Plant payoffs",
+   "text": "Four-mana 4/4 trample, lifelink, haste: solid stats in Naya.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Burrowguard Mentor": {
+   "group": "Plant payoffs",
+   "text": "Its power and toughness equal your creature count — big with a Plant board, a 2-mana trampler.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Cactarantula": {
+   "group": "Plant payoffs",
+   "text": "A 6/5 reach that costs 1 less with a Desert out and draws when targeted by an opponent.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Chronicle of Victory": {
+   "group": "Plant payoffs",
+   "text": "Six mana: name Plant (or Dinosaur) for +2/+2, first strike, trample, and a draw per spell of that type. Plant tokens are not cast, so the draw half favours naming Dinosaur.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Forerunner of the Empire": {
+   "group": "Dinosaurs — payoffs",
+   "text": "Puts a Dinosaur on top of the library and pings every creature when a Dinosaur enters — useful only with real Dinosaur density, and the ping can hurt our small creatures.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Guardian Scalelord": {
+   "group": "Land engine — recursion",
+   "text": "A 5-mana flyer that returns a nonland permanent card (MV ≤ its power) on each attack — modest recursion.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Captain Mar-Vell, Space-Born": {
+   "group": "Out",
+   "text": "Five-mana 4/4 flyer with conditional flash; no tie to either engine.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Cosmogrand Zenith": {
+   "group": "Out",
+   "text": "Wants two spells a turn; the deck plays lands and big creatures, not cheap spells.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Flowerfoot Swordmaster": {
+   "group": "Out",
+   "text": "A Mouse valiant payoff; there are no Mice here.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Foggy Swamp Vinebender": {
+   "group": "Out",
+   "text": "Four-mana 4/3 evasive body with a slow counter sink; filler.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Guildpact Greenwalker": {
+   "group": "Out",
+   "text": "Three-mana 4/4 that perpetually buffs a creature card in hand; fine stats, no engine tie.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Icetill Explorer": {
+   "group": "Land engine — recursion",
+   "text": "\"You may play lands from your graveyard\" plus an extra land each turn: replay a sacrificed fetch or Desert every turn — a second Plant from the same Desert (F2/F3) — and landfall mills more lands into the graveyard.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Mole Man, Moloid Master": {
+   "group": "Land engine — recursion",
+   "text": "Play lands from your graveyard (F3), and every landfall makes a 1/1 Moloid. Three mana; the cheapest recursion engine in the pile.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Will Riker, First in the Field": {
+   "group": "Land engine — sacrifice",
+   "text": "Each combat puts the next two lands from your library onto the battlefield, sacrificed at your next end step: two landfall triggers, two land cards into the graveyard (F1), and a Plant for each Desert (F2), every turn.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Splendid Reclamation": {
+   "group": "Land engine — recursion",
+   "text": "Four mana: return ALL land cards from your graveyard to the battlefield — after a few fetches and Desert sacrifices, a huge ramp and a burst of landfall.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "World Shaper": {
+   "group": "Land engine — recursion",
+   "text": "Mills three on each attack (F1, F2), and when it dies returns all land cards from your graveyard — a Splendid Reclamation stapled to a body.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Six": {
+   "group": "Land engine — recursion",
+   "text": "Mills three on attack and keeps a land; during your turn your nonland permanent cards in the graveyard have retrace — recast a dead Dinosaur by discarding a LAND, which is itself a Yuma discount (and a Plant if it is a Desert).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Mythweaver Poq": {
+   "group": "Land engine — landfall",
+   "text": "Conjures a duplicate of each nontoken land you play onto the battlefield (once a turn): doubles every land drop and fetch, and it is a */* the size of your land count.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Railway Brawler": {
+   "group": "Plant payoffs",
+   "text": "Whenever another creature you control enters, it gets +1/+1 counters equal to its power — every 4/2 Plant enters as an 8/6. Five-mana 5/5 reach trample.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Planar Engineering": {
+   "group": "Land engine — ramp",
+   "text": "Sacrifice two lands (F1, and Plants if they are Deserts) to fetch FOUR basics: ramp two lands and fill the graveyard at once.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Thendar, the Overminer": {
+   "group": "Land engine — sacrifice",
+   "text": "Whenever a nonbasic land goes to the graveyard from the battlefield, its controller conjures a tapped Wastes — every fetch and Desert we sacrifice replaces itself with a land. The end-step nonbasic-land destruction points at opponents.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "She-Hulk, Jennifer Walters": {
+   "group": "Land engine — sacrifice",
+   "text": "{2}{R}, sacrifice a land: draw a card and grow — a third land-to-card outlet beside Yuma and Dal R'El (F1, F2 on Deserts).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Map the Frontier": {
+   "group": "Land engine — ramp",
+   "text": "Two basics or DESERTS onto the battlefield: ramp that fetches the Desert sacrifice outlets.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Outcaster Greenblade": {
+   "group": "Land engine — ramp",
+   "text": "Three mana: a basic or a Desert to hand, and +1/+1 for each Desert you control.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Phylath, World Sculptor": {
+   "group": "Plant payoffs",
+   "text": "A 0/1 Plant per basic land on entry, and each landfall puts FOUR +1/+1 counters on a Plant — Yuma's 4/2 Plant Warriors are Plants too.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "The Skullspore Nexus": {
+   "group": "Plant payoffs",
+   "text": "Costs less by your greatest power (a Plant makes it 4 mana); nontoken creatures dying make a Fungus Dinosaur of their total power, and {2},{T} doubles a creature's power.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Huatli, Warrior Poet": {
+   "group": "Interaction",
+   "text": "Five-mana planeswalker: 0 makes a 3/3 trampling Dinosaur each turn, −X divides X damage among creatures. Removal plus a token engine.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Triumphant Chomp": {
+   "group": "Interaction",
+   "text": "One-mana sorcery: damage equal to 2 or your biggest Dinosaur's power — cheap removal that scales.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Sand Strangler": {
+   "group": "Interaction",
+   "text": "A 4-mana 3/3 that deals 3 to a creature if you control a Desert OR have one in the graveyard — always on here.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Rocco, Cabaretti Caterer": {
+   "group": "Dinosaurs — tutors",
+   "text": "{X}{R}{G}{W}: tutor a creature with MV X or less onto the battlefield — finds a Ghalta or a land-engine creature.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Intrepid Paleontologist": {
+   "group": "Land engine — ramp",
+   "text": "A 2-mana any-colour dork that can exile cards from an OPPONENT'S graveyard (keep it off ours, F6) and later cast Dinosaurs exiled with it.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Tenured Tethermage": {
+   "group": "Land engine — sacrifice",
+   "text": "Sacrifices a land on entry (F1) for two Heartwood tokens: an early graveyard filler.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Sabotender": {
+   "group": "Plant payoffs",
+   "text": "A 2-mana Plant: every landfall pings each opponent for 1 — fetches and recursion make it a steady clock.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Scalestorm Summoner": {
+   "group": "Plant payoffs",
+   "text": "A 3-mana 3/3 that makes a 3/1 Dinosaur on each attack while you control a power-4 creature (a Plant counts).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Stable Wormhole": {
+   "group": "Land engine — landfall",
+   "text": "Whenever you attack, a tapped Planet land token: a landfall and a land each turn you attack.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Patchwork Banner": {
+   "group": "Land engine — ramp",
+   "text": "A 3-mana any-colour rock that also pumps a chosen type (Plant or Dinosaur) +1/+1.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Nissa, Voice of Zendikar": {
+   "group": "Plant payoffs",
+   "text": "Three-mana planeswalker: chump Plants each turn, −2 puts a counter on every creature (a Plant board), ultimate draws by land count.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Yasharn, Implacable Earth": {
+   "group": "Land engine — ramp",
+   "text": "A 4-mana 4/4 that tutors a basic Forest AND Plains to hand. Its lock stops sacrificing NONLAND permanents for costs, so our land sacrifices still work (it does stop Thrashing Brontodon).",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Omnipresence": {
+   "group": "Plant payoffs",
+   "text": "Eight mana: cast spells free from hand if their MV is at most your creature count — with a Plant board, every Dinosaur is free. A spicy finisher, slow.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Jumbo Cactuar": {
+   "group": "Plant payoffs",
+   "text": "A 7-mana 1/7 Plant that becomes a 10,000-power attacker; needs trample (Ghalta the Unstoppable) to land. Fun, situational.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Val, Marooned Surveyor": {
+   "group": "Plant payoffs",
+   "text": "2 damage drain whenever you surveil/scry/discover/investigate — the surveil lands and discover cards trigger it, but sparsely.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Tifa, Martial Artist": {
+   "group": "Dinosaurs — payoffs",
+   "text": "Extra combat when a power-7+ creature connects: good with the Ghaltas, idle otherwise.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Kaheera, the Orphanguard": {
+   "group": "Dinosaurs — payoffs",
+   "text": "A Dinosaur/Beast/Elemental lord for three; the Plant Warriors are not those types.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Priest of the Wakening Sun": {
+   "group": "Dinosaurs — tutors",
+   "text": "A 1-drop that tutors a Dinosaur for five mana and a sacrifice; slow.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Miles Morales": {
+   "group": "Plant payoffs",
+   "text": "Counters on two creatures, and a 6-mana flip that doubles counters on attack; a Plant board is not a counters board.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Riling Dawnbreaker": {
+   "group": "Plant payoffs",
+   "text": "A 5-mana flyer (or an Omen that makes a 2/2) that pumps an attacker; filler.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Kav Landseeker": {
+   "group": "Out",
+   "text": "A 4-mana 4/3 menace with a temporary Lander token; weak next to the pile's land fetchers.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Okoye, Dora Milaje Leader": {
+   "group": "Out",
+   "text": "Two 1/1 Soldiers and first strike for attacking tokens; small.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Raft Security Officer": {
+   "group": "Out",
+   "text": "A 2-mana tapper; low impact in a 100-card deck.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Restoration Seminar": {
+   "group": "Out",
+   "text": "Seven mana to return one nonland permanent card; too expensive.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Serra Redeemer": {
+   "group": "Out",
+   "text": "Counters for creatures with power 2 or less; the Plants are 4 power.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  },
+  "Sidequest: Catch a Fish": {
+   "group": "Out",
+   "text": "A slow artifact/creature top-deck filter; no tie to either engine.",
+   "graded_at": {
+    "builds/yuma/seed.txt": "c5a7617206b1"
+   }
+  }
+ },
+ "snapshots": {
+  "builds/yuma/seed.txt": {
+   "c5a7617206b1": [
+    "Yuma, Proud Protector"
+   ]
+  }
+ },
+ "verdicts": {
+  "Desert of the Fervent": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Desert of the Indomitable": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Desert of the True": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Lotus Field": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Hashep Oasis": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Evolving Wilds": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Fabled Passage": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Elven Passage": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Endless Sands": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Conduit Pylons": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Mirage Mesa": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Desert Cenote": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Abraded Bluffs": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Bristling Backwoods": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Creosote Heath": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Arid Archway": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Kyoshi Village": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Barbarian Ring": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Eden, Seat of the Sanctum": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Emergence Zone": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Kavaron, Memorial World": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Mines of Moria": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Hushwood Verge": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Gathering Place": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Gongaga, Reactor Town": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Gruul Guildgate": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Birnin Zana Plaza": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Blossoming Sands": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Forest": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Mountain": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Wooded Foothills": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Windswept Heath": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Prismatic Vista": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Verdant Catacombs": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Sheltering Landscape": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Unexplored Territory": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Ramunap Ruins": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Shefet Dunes": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Spatial Anomaly": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Temporal Anomaly": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Subspace Anomaly": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Sunbaked Canyon": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "The Fair Basilica": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Omashu City": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Volatile Fault": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Sunscorched Desert": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Sandstorm Verge": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Sunbillow Verge": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Thornspire Verge": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Training Compound": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Restless Ridgeline": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Temple of Triumph": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Rugged Highlands": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Suburban Sanctuary": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Tyrite Sanctum": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Plains": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Ghalta, Primal Hunger": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Ghalta the Unstoppable": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Agonasaur Rex": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Etali, Primal Conqueror // Etali, Primal Sickness": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Ancient Imperiosaur": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Etali, Primal Storm": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Etali, Primal Garden": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Ghalta and Mavren": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Hulking Raptor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Dracosaur Auxiliary": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Goring Ceratops": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Needletooth Raptor": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Invasion of Ixalan // Belligerent Regisaur": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Itzquinth, Firstborn of Gishath": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Quartzwood Crasher": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Ghalta, Stampede Tyrant": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Pantlaza, Sun-Favored": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Gishath, Sun's Avatar": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Devil Dinosaur": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Earthshaker Dreadmaw": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Needletooth Pack": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Bellowing Aegisaur": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Belligerent Yearling": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Charging Tuskodon": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Giant Cindermaw": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Ghalta the Immovable": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Huatli's Raptor": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Imperial Aerosaur": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Momentum Rumbler": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Vaultborn Tyrant": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Aftermath Analyst": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Annie Joins Up": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Wayward Swordtooth": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Topiary Stomper": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Ravenous Tyrannosaurus": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Trumpeting Carnosaur": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Thrashing Brontodon": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Tranquil Frillback": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Regal Imperiosaur": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Regisaur Alpha": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Saurian Explorer": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Rampaging Brontodon": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Tyrranax Rex": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Titanoth Rex": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Triceraton Commander": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Zog, Triceraton Castaway": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Zacama, Primal Calamity": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "The Tarrasque": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Silverclad Ferocidons": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Blooming Cactusfolk": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Stegron the Dinosaur Man": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Zilortha, Strength Incarnate": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Zetalpa, Primal Dawn": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Wakening Sun's Avatar": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Raptor Hatchling": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Rampaging Ceratops": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Urban Daggertooth": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Verdant Sun's Avatar": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Auspicious Arrival": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Elemental Teachings": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Elvish Reclaimer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Hour of Promise": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Brood Astronomer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Bristly Bill, Spine Sower": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Dal R'El, Augment Orphan": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Colossal Rattlewurm": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Dance of the Tumbleweeds": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Cactusfolk Sureshot": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Boros Charm": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Earth Kingdom Jailer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Bushwhack": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Huatli, Poet of Unity // Roar of the Fifth People": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Fall of the Thran": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Deeproot Wayfinder": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Goobbue Gardener": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Drover of the Mighty": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Clash of the Eikons": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Draconautics Engineer": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Fleetfoot Dancer": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Burrowguard Mentor": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Cactarantula": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Chronicle of Victory": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Forerunner of the Empire": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Guardian Scalelord": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Captain Mar-Vell, Space-Born": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Cosmogrand Zenith": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Flowerfoot Swordmaster": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Foggy Swamp Vinebender": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Guildpact Greenwalker": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Icetill Explorer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Mole Man, Moloid Master": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Will Riker, First in the Field": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Splendid Reclamation": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "World Shaper": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Six": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Mythweaver Poq": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Railway Brawler": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Planar Engineering": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Thendar, the Overminer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "She-Hulk, Jennifer Walters": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Map the Frontier": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Outcaster Greenblade": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Phylath, World Sculptor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "The Skullspore Nexus": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Huatli, Warrior Poet": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Triumphant Chomp": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Sand Strangler": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Rocco, Cabaretti Caterer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Intrepid Paleontologist": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Tenured Tethermage": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Sabotender": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Scalestorm Summoner": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Stable Wormhole": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Patchwork Banner": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Nissa, Voice of Zendikar": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Yasharn, Implacable Earth": {
+   "S": {
+    "m": "★",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Omnipresence": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Jumbo Cactuar": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Val, Marooned Surveyor": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Tifa, Martial Artist": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Kaheera, the Orphanguard": {
+   "S": {
+    "m": "◇",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Priest of the Wakening Sun": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Miles Morales": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Riling Dawnbreaker": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Kav Landseeker": {
+   "S": {
+    "m": "△",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Okoye, Dora Milaje Leader": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Raft Security Officer": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Restoration Seminar": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Serra Redeemer": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  },
+  "Sidequest: Catch a Fish": {
+   "S": {
+    "m": "✗",
+    "graded_at": "c5a7617206b1"
+   }
+  }
+ }
 }
