@@ -118,6 +118,13 @@ Stated because a roadmap that never records its own outcomes is a wishlist.
    a snapshot no longer replaces a record with a write in flight (the lost accepted pair);
    a reply or `done` history keeps a record from deletion; `apply --hold <card>` added.
 
+8. **Theme the `backup` keyword (acknowledged unindexed 2026-12-21, K-01).** 21 pool cards;
+   backup puts +1/+1 counters on a target, but that text lives in REMINDER text the tagger
+   strips, so a bare-keyword card carries no `counters` tag. Map `backup` → `counters` in
+   `KEYWORD_THEMES`, re-derive the pool (K-10) and run the K-14 roster diff before keeping
+   it. `entwine` and `morph` were acknowledged the same day as cost shapes and need nothing.
+   — **S, ~1h**
+
 ## Tier 2 — Medium-term (weeks–months)
 
 1. **Get 3–4 decks past 20 matches.** Still the item everything in Tier 3 is gated on,

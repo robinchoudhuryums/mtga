@@ -40,6 +40,8 @@ order is what it is.
 """
 
 import argparse
+import csv
+import os
 import re
 import sys
 
@@ -137,11 +139,54 @@ def key(name, set_code, collector):
     return (name.split(" // ")[0].strip().lower(), set_code.lower(), collector.lower())
 
 
-def merge(rows, entries, sum_mode):
+def pool_remap(pool_rows, library_rows):
+    """A remapper for Arena-only set codes: `(name, set, collector) -> (set, collector, note)`.
+
+    Arena spells some sets differently from Scryfall (DAR = DOM, Y24 = YLCI, Y25 = YTDM —
+    G-11), and the pool and library key on Scryfall's code. A printed line in an Arena-only
+    code matched no row, so merge APPENDED a second printing of a card already owned under
+    the Scryfall code, and since every consumer sums across printings, a lower-bound line
+    became an OVER-count (2026-12-21, deck 106: Shalai, Woodland Cemetery, Isolated Chapel
+    and Mythweaver Poq each read 2 against a real 1). A set code that NO pool or library row
+    carries is therefore re-keyed onto the pool's printing of that card before merging, so
+    the ordinary keyed merge takes the max against the row already owned. A card the pool
+    does not hold is left exactly as pasted — there is no printing to move it to."""
+    known = {(r.get("Set Code") or "").strip().lower() for r in list(pool_rows) + list(library_rows)}
+    known.discard("")
+    printing = {}
+    for r in pool_rows:
+        front = (r.get("Card Name") or "").split(" // ")[0].strip().lower()
+        if front and front not in printing:
+            printing[front] = ((r.get("Set Code") or "").strip(), (r.get("Collector #") or "").strip())
+
+    def remap(name, set_code, collector):
+        if not set_code or set_code.lower() in known:
+            return set_code, collector, None
+        hit = printing.get(name.split(" // ")[0].strip().lower())
+        if not hit or not hit[0]:
+            return set_code, collector, None
+        return hit[0], hit[1], (f"{name}: ({set_code}) {collector} is not a Scryfall set code — "
+                                f"matched as the pool's ({hit[0]}) {hit[1]}")
+    return remap
+
+
+def merge(rows, entries, sum_mode, remap=None):
     """Merge parsed entries into rows (list of dicts). Returns (added, updated, notes).
 
-    `notes` are per-line advisories the caller should surface (currently only the
-    set-less-line handling below)."""
+    `notes` are per-line advisories the caller should surface (the set-less-line handling
+    below, and any Arena-only set code `remap` re-keyed — see `pool_remap`)."""
+    notes = []
+    if remap is not None:
+        moved = []
+        for qty, name, set_code, collector in entries:
+            if collector:
+                s, c, note = remap(name, set_code, collector)
+                if note:
+                    notes.append(note)
+                moved.append((qty, name, s, c))
+            else:
+                moved.append((qty, name, set_code, collector))
+        entries = moved
     index = {}
     for r in rows:
         index[key(r.get("Card Name", ""), r.get("Set Code", ""),
@@ -154,7 +199,6 @@ def merge(rows, entries, sum_mode):
         by_front.setdefault(f, []).append(r)
 
     added = updated = 0
-    notes = []
     # PRINTED lines first, set-less lines after. BS8-35 kept `by_front` current so a
     # set-less line could see a printed line appended EARLIER in the same paste — but
     # only in that order: `3 Foo` then `2 Foo (AA1) 5` appended a blank-set phantom (3)
@@ -277,7 +321,12 @@ def main():
     except FileNotFoundError:
         rows = []
 
-    added, updated, notes = merge(rows, entries, args.sum)
+    pool_path = os.path.join(os.path.dirname(os.path.abspath(args.library)), "card-pool.csv")
+    remap = None
+    if os.path.exists(pool_path):
+        with open(pool_path, newline="", encoding="utf-8") as fh:
+            remap = pool_remap(list(csv.DictReader(fh)), rows)
+    added, updated, notes = merge(rows, entries, args.sum, remap=remap)
     for n in notes:
         eprint(f"NOTE:  {n}")
 

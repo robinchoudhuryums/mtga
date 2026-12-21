@@ -135,6 +135,15 @@ class TestApply:
         baks = [f for f in os.listdir(os.path.dirname(world["LIB"])) if f.endswith(".bak")]
         assert baks, "an --apply write must leave timestamped .bak files"
 
+    def test_arena_only_set_code_lands_on_the_owned_pool_printing(self, world):
+        """2026-12-21, deck 106: Arena spells some sets differently (DAR = DOM, M21 here
+        stands in for the Scryfall code). A pasted Arena-only code that matched no pool
+        (set, collector) was recorded verbatim, appending a second printing of a card
+        already owned — read as 3 copies against a real 2."""
+        rc.reconcile(["1 Shock (ZZA) 159"], apply=True)
+        shocks = [r for r in _read_csv(world["LIB"]) if r["Card Name"] == "Shock"]
+        assert [(r["Set Code"], r["Collector #"], r["Quantity Owned"]) for r in shocks] == [("M21", "159", "2")]
+
     def test_existing_card_bumps_not_duplicates(self, world):
         rc.reconcile(["3 Shock (M21) 159"], apply=True)
         rows = [r for r in _read_csv(world["LIB"]) if r["Card Name"] == "Shock"]

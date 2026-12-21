@@ -116,6 +116,10 @@ def reconcile(export_lines, apply=False, set_exact=False):
     alias_front(pool_by_name)
 
     lib = _read(LIB)
+    # Arena-only set codes (DAR = DOM, Y24 = YLCI …) are re-keyed onto the pool's printing
+    # through the SAME remapper import_arena uses, so a pasted Arena spelling lands on the
+    # row already owned instead of appending a second printing (2026-12-21, deck 106).
+    remap = import_arena.pool_remap(list(_read(POOL)), lib)
     lib_keys = {(_front(r["Card Name"]).lower(), r["Set Code"].upper(), str(r["Collector #"])) for r in lib}
     mana = _read(MANA)
     mana_names = {r["Card Name"].lower() for r in mana}
@@ -154,6 +158,7 @@ def reconcile(export_lines, apply=False, set_exact=False):
         if _front(name).strip().lower() in BASICS:
             basics.append(f"{name} ({setc}) {coll} x{qty}")
             continue
+        setc, coll, _note = remap(name, setc, coll)
         exact = pool_by_sc.get((setc.upper(), coll))
         # The name index aliases DFC fronts (above), so one lookup covers both a
         # full-name and a front-name paste.

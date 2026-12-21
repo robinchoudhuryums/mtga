@@ -94,6 +94,45 @@ class TestMergeQuantities:
         assert rows[0]["Card Name"] == "Bottomless Pool // Locker Room"
 
 
+class TestArenaOnlySetCodes:
+    """2026-12-21, deck 106: Arena spells some sets differently from Scryfall (DAR = DOM,
+    Y24 = YLCI), and a printed line in an Arena-only code appended a SECOND printing of a
+    card already owned under the Scryfall code — every consumer sums across printings, so a
+    lower-bound line became an over-count (four cards read 2 against a real 1)."""
+
+    @staticmethod
+    def _row(name, s, cn, q):
+        return {"Card Name": name, "Set Code": s, "Collector #": cn, "Quantity Owned": q,
+                "Type": "", "Card Text": "", "Color(s)": "", "Synergies": ""}
+
+    def _remap(self, rows):
+        pool = [self._row("Shalai, Voice of Plenty", "DOM", "35", ""),
+                self._row("Hamza, Might of the Yathan", "YTDM", "21", ""),
+                self._row("Shock", "M19", "156", "")]
+        return import_arena.pool_remap(pool, rows)
+
+    def test_arena_only_code_matches_the_owned_printing_by_max(self):
+        rows = [self._row("Shalai, Voice of Plenty", "DOM", "35", "1")]
+        added, updated, notes = import_arena.merge(
+            rows, [(1, "Shalai, Voice of Plenty", "DAR", "35")], False, remap=self._remap(rows))
+        assert added == 0 and len(rows) == 1 and rows[0]["Quantity Owned"] == "1"
+        assert any("not a Scryfall set code" in n for n in notes)
+
+    def test_new_card_in_an_arena_only_code_is_stored_under_the_pool_printing(self):
+        rows = []
+        added, _, _ = import_arena.merge(
+            rows, [(1, "Hamza, Might of the Yathan", "Y25", "22")], False, remap=self._remap(rows))
+        assert added == 1 and (rows[0]["Set Code"], rows[0]["Collector #"]) == ("YTDM", "21")
+
+    def test_a_known_set_and_a_card_the_pool_lacks_are_left_as_pasted(self):
+        rows = [self._row("Shock", "M19", "156", "1")]
+        remap = self._remap(rows)
+        import_arena.merge(rows, [(2, "Shock", "M19", "156"), (1, "Not In Pool", "ZZZ", "9")],
+                           False, remap=remap)
+        assert rows[0]["Quantity Owned"] == "2"
+        assert [(r["Set Code"], r["Collector #"]) for r in rows if r["Card Name"] == "Not In Pool"] == [("ZZZ", "9")]
+
+
 class TestTagsFor:
     def test_impending_maps_to_tempo(self):
         tags = ts.tags_for({"Type": "Enchantment Creature", "Card Text": "Impending 4—{1}{G}{G}"}, ["Impending"])

@@ -417,7 +417,9 @@ is protecting.
   (two batches lost 2026-08-18, invisible to `check_all`). Fixed and pinned. [G-10]
 - **MTG Arena set codes can differ from Scryfall** (`DAR` = `DOM`). `enrich.py` maps the
   known ones in `SET_ALIASES` and leaves Collector # blank rather than writing one from
-  an unconfirmed printing. [G-11]
+  an unconfirmed printing. **The two ingest writers re-key an Arena-only code** (DAR, Y24,
+  Y25 — any code no pool or library row carries) onto the pool's printing through
+  `import_arena.pool_remap`, so it lands on the row already owned (max, not a second row). [G-11]
 - **WIP decks legitimately show "missing" cards** in `check_all.py` — craft targets not
   yet owned. Not a failure. [G-12]
 - **Regenerate derived data with `make refresh` — never by hand.** The order is a real

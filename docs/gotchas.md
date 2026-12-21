@@ -856,6 +856,20 @@ never writes a number from an unconfirmed printing: a set it can't resolve
 leaves Collector # blank.
 
 
+
+**The ingest writers re-key Arena-only codes (2026-12-21, deck 106).** `import_arena.py`
+stored a pasted line's set code verbatim, so a card already owned under the Scryfall code
+(Shalai `(DOM) 35`) gained a SECOND row under Arena's spelling (`(DAR) 35`) — and since every
+consumer sums across printings, a lower-bound line became an OVER-count: Shalai, Woodland
+Cemetery, Isolated Chapel and Mythweaver Poq (`Y24` = `YLCI`) each read 2 against a real 1,
+and Hamza (`Y25` = `YTDM`) turned INV-01b red. `enrich.py --repoint` would not have repaired
+it: it SUMS on merge, which is right for a printing that genuinely moved and wrong for a
+duplicate. `reconcile_crafts.py` had the same gap one branch over (it records the PASTED
+printing when the exact pool key misses — right for a real set like ANB, wrong for an Arena
+spelling). Both now route through `import_arena.pool_remap`: a code that NO pool or library
+row carries is re-keyed onto the pool's printing of that card before matching, so the
+ordinary keyed merge takes the max; a card the pool lacks is left exactly as pasted.
+Pinned by `TestArenaOnlySetCodes` and `test_arena_only_set_code_lands_on_the_owned_pool_printing`.
 ## [G-12] WIP decks legitimately show "missing" cards
 
 **WIP decks legitimately show "missing" cards** in `check_all.py` — those are
