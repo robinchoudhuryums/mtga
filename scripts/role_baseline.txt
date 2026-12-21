@@ -403,6 +403,7 @@ Outlaw Stitcher
 Outrageous Robbery
 Ozai's Cruelty
 Pain 101
+Pantlaza, Sun-Favored
 Paradox Haze
 Paradox Surveyor
 Paranormal Analyst
@@ -445,6 +446,7 @@ Raph & Mikey, Troublemakers
 Raphael, the Muscle
 Raphael, the Nightwatcher
 Reckless Velocitaur
+Regisaur Alpha
 Reno and Rude
 Resentful Revelation
 Resolute Reinforcements
@@ -457,6 +459,7 @@ Rikku, Resourceful Guardian
 Rise of the Dark Realms
 Rise of the Varmints
 Riverchurn Monument
+Rocco, Cabaretti Caterer
 Rockalanche
 Rustler Rampage
 Salvation Swan
@@ -491,6 +494,7 @@ Silvergill Mentor
 Silverquill, the Disputant
 Simic Ascendancy
 Sinister Cryologist
+Six
 Skithiryx, the Blight Dragon
 Skyblade's Boon
 Skyskipper Duo
@@ -503,7 +507,6 @@ Souls of the Lost
 Sozin's Comet
 Spara's Bodyguard
 Spectral Adversary
-Spellchain Scatter
 Spider-Islanders
 Spider-Man, Web-Slinger
 Spider-Punk
@@ -569,6 +572,7 @@ Tifa, Martial Artist
 Tiger Shark, Abyssal Hunter
 Tiger-Dillo
 Time Stop
+Titanoth Rex
 Tomik, Izzet Sparkmage
 Toph, Greatest Earthbender
 Toph, the Blind Bandit

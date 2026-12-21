@@ -4,9 +4,8 @@
  "decks": [
   {
    "key": "S",
-   "id": "builds/yuma/seed.txt",
-   "label": "Yuma",
-   "seed": true
+   "id": "123",
+   "label": "Yuma"
   }
  ],
  "piles": [
@@ -1125,9 +1124,9 @@
   },
   "Gathering Place": {
    "group": "Fixing lands",
-   "text": "G/W that needs a basic land in play (or the turn it enters): reliable with fetches finding basics.",
+   "text": "In the deck (land 38): G/W, untapped with a basic out. Added in the draft to lift the fourth land on turn 4 from 54.5% to 59.9% with Training Compound.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "8b9248cc17a9"
    }
   },
   "Gongaga, Reactor Town": {
@@ -1307,9 +1306,9 @@
   },
   "Training Compound": {
    "group": "Fixing lands",
-   "text": "R/G that needs a basic in play — reliable once fetches find basics.",
+   "text": "In the deck (land 39): R/G, untapped with a basic out. Added with Gathering Place; the deck sacrifices lands to Yuma, so 37 was too few.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "8b9248cc17a9"
    }
   },
   "Restless Ridgeline": {
@@ -1440,23 +1439,23 @@
   },
   "Needletooth Raptor": {
    "group": "Dinosaurs — interaction",
-   "text": "Enrage: 5 damage to an opponent's creature every time it is dealt damage — repeatable removal if it blocks or is pinged.",
+   "text": "Cut in the draft for Training Compound. Its removal needs the Raptor to be dealt damage, which this deck does not do to its own creatures; Run Over took the slot as instant-speed removal.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "8b9248cc17a9"
    }
   },
   "Invasion of Ixalan // Belligerent Regisaur": {
    "group": "Dinosaurs — card selection",
-   "text": "Two mana: look at five, keep a permanent (a land for F1 or a threat), and it can flip into a trampling Dinosaur.",
+   "text": "Cut in the draft for Gathering Place: the list needed a 39th land more than a dig-five. Comes back if card advantage is the gap a tune names — it is a real draw-a-permanent at two mana.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "8b9248cc17a9"
    }
   },
   "Itzquinth, Firstborn of Gishath": {
    "group": "Dinosaurs — interaction",
-   "text": "A 2-mana haste body whose ETB (pay {2}) has a Dinosaur you control deal damage equal to its power to a creature — removal once a big Dinosaur is out; weak early.",
+   "text": "Cut in the draft for Run Over: the same fight-style damage, but Run Over is an instant and does not need a Dinosaur already in play. Bench — the haste body is fine with a board.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "8b9248cc17a9"
    }
   },
   "Quartzwood Crasher": {
@@ -2277,1129 +2276,1227 @@
    "c5a7617206b1": [
     "Yuma, Proud Protector"
    ]
+  },
+  "123": {
+   "8b9248cc17a9": [
+    "Abraded Bluffs",
+    "Aftermath Analyst",
+    "Agonasaur Rex",
+    "Ancient Imperiosaur",
+    "Annie Joins Up",
+    "Boros Charm",
+    "Bristling Backwoods",
+    "Bristly Bill, Spine Sower",
+    "Brood Astronomer",
+    "Bushwhack",
+    "Cactusfolk Sureshot",
+    "Colossal Rattlewurm",
+    "Conduit Pylons",
+    "Creosote Heath",
+    "Dal R'El, Augment Orphan",
+    "Dance of the Tumbleweeds",
+    "Desert Cenote",
+    "Desert of the Fervent",
+    "Desert of the Indomitable",
+    "Desert of the True",
+    "Devil Dinosaur",
+    "Drover of the Mighty",
+    "Earth Kingdom Jailer",
+    "Earthshaker Dreadmaw",
+    "Elemental Teachings",
+    "Elven Passage",
+    "Elvish Reclaimer",
+    "Endless Sands",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Etali, Primal Garden",
+    "Etali, Primal Storm",
+    "Evolving Wilds",
+    "Fabled Passage",
+    "Forest",
+    "Gathering Place",
+    "Ghalta and Mavren",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Hashep Oasis",
+    "Hour of Promise",
+    "Huatli, Poet of Unity // Roar of the Fifth People",
+    "Huatli, Warrior Poet",
+    "Hulking Raptor",
+    "Hushwood Verge",
+    "Icetill Explorer",
+    "Intrepid Paleontologist",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Lotus Field",
+    "Map the Frontier",
+    "Mirage Mesa",
+    "Mole Man, Moloid Master",
+    "Mountain",
+    "Mythweaver Poq",
+    "Outcaster Greenblade",
+    "Pantlaza, Sun-Favored",
+    "Phylath, World Sculptor",
+    "Plains",
+    "Planar Engineering",
+    "Prismatic Vista",
+    "Railway Brawler",
+    "Ramunap Ruins",
+    "Ravenous Tyrannosaurus",
+    "Regal Imperiosaur",
+    "Regisaur Alpha",
+    "Rocco, Cabaretti Caterer",
+    "Run Over",
+    "Sand Strangler",
+    "She-Hulk, Jennifer Walters",
+    "Shefet Dunes",
+    "Sheltering Landscape",
+    "Six",
+    "Spatial Anomaly",
+    "Splendid Reclamation",
+    "Sunbaked Canyon",
+    "Sunbillow Verge",
+    "Temporal Anomaly",
+    "The Skullspore Nexus",
+    "Thendar, the Overminer",
+    "Thornspire Verge",
+    "Thrashing Brontodon",
+    "Titanoth Rex",
+    "Topiary Stomper",
+    "Training Compound",
+    "Tranquil Frillback",
+    "Triumphant Chomp",
+    "Trumpeting Carnosaur",
+    "Vaultborn Tyrant",
+    "Verdant Catacombs",
+    "Wayward Swordtooth",
+    "Will Riker, First in the Field",
+    "Windswept Heath",
+    "Wooded Foothills",
+    "World Shaper",
+    "Yuma, Proud Protector"
+   ]
   }
  },
  "verdicts": {
   "Desert of the Fervent": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Desert of the Indomitable": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Desert of the True": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Lotus Field": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Hashep Oasis": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Evolving Wilds": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Fabled Passage": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Elven Passage": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Endless Sands": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Conduit Pylons": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Mirage Mesa": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Desert Cenote": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Abraded Bluffs": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Bristling Backwoods": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Creosote Heath": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Arid Archway": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Kyoshi Village": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Barbarian Ring": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Eden, Seat of the Sanctum": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Emergence Zone": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Kavaron, Memorial World": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Mines of Moria": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Hushwood Verge": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Gathering Place": {
    "S": {
-    "m": "★",
-    "graded_at": "c5a7617206b1"
+    "m": "★★",
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Gongaga, Reactor Town": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Gruul Guildgate": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Birnin Zana Plaza": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Blossoming Sands": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Forest": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Mountain": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Wooded Foothills": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Windswept Heath": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Prismatic Vista": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Verdant Catacombs": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Sheltering Landscape": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Unexplored Territory": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Ramunap Ruins": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Shefet Dunes": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Spatial Anomaly": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Temporal Anomaly": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Subspace Anomaly": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Sunbaked Canyon": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "The Fair Basilica": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Omashu City": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Volatile Fault": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Sunscorched Desert": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Sandstorm Verge": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Sunbillow Verge": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Thornspire Verge": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Training Compound": {
    "S": {
-    "m": "★",
-    "graded_at": "c5a7617206b1"
+    "m": "★★",
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Restless Ridgeline": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Temple of Triumph": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Rugged Highlands": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Suburban Sanctuary": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Tyrite Sanctum": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Plains": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Ghalta, Primal Hunger": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Ghalta the Unstoppable": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Agonasaur Rex": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Etali, Primal Conqueror // Etali, Primal Sickness": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Ancient Imperiosaur": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Etali, Primal Storm": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Etali, Primal Garden": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Ghalta and Mavren": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Hulking Raptor": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Dracosaur Auxiliary": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Goring Ceratops": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Needletooth Raptor": {
    "S": {
-    "m": "★",
-    "graded_at": "c5a7617206b1"
+    "m": "◇",
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Invasion of Ixalan // Belligerent Regisaur": {
    "S": {
-    "m": "★",
-    "graded_at": "c5a7617206b1"
+    "m": "◇",
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Itzquinth, Firstborn of Gishath": {
    "S": {
-    "m": "★",
-    "graded_at": "c5a7617206b1"
+    "m": "◇",
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Quartzwood Crasher": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Ghalta, Stampede Tyrant": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Pantlaza, Sun-Favored": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Gishath, Sun's Avatar": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Devil Dinosaur": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Earthshaker Dreadmaw": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Needletooth Pack": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Bellowing Aegisaur": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Belligerent Yearling": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Charging Tuskodon": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Giant Cindermaw": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Ghalta the Immovable": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Huatli's Raptor": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Imperial Aerosaur": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Momentum Rumbler": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Vaultborn Tyrant": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Aftermath Analyst": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Annie Joins Up": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Wayward Swordtooth": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Topiary Stomper": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Ravenous Tyrannosaurus": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Trumpeting Carnosaur": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Thrashing Brontodon": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Tranquil Frillback": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Regal Imperiosaur": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Regisaur Alpha": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Saurian Explorer": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Rampaging Brontodon": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Tyrranax Rex": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Titanoth Rex": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Triceraton Commander": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Zog, Triceraton Castaway": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Zacama, Primal Calamity": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "The Tarrasque": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Silverclad Ferocidons": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Blooming Cactusfolk": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Stegron the Dinosaur Man": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Zilortha, Strength Incarnate": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Zetalpa, Primal Dawn": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Wakening Sun's Avatar": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Raptor Hatchling": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Rampaging Ceratops": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Urban Daggertooth": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Verdant Sun's Avatar": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Auspicious Arrival": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Elemental Teachings": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Elvish Reclaimer": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Hour of Promise": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Brood Astronomer": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Bristly Bill, Spine Sower": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Dal R'El, Augment Orphan": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Colossal Rattlewurm": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Dance of the Tumbleweeds": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Cactusfolk Sureshot": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Boros Charm": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Earth Kingdom Jailer": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Bushwhack": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Huatli, Poet of Unity // Roar of the Fifth People": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Fall of the Thran": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Deeproot Wayfinder": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Goobbue Gardener": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Drover of the Mighty": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Clash of the Eikons": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Draconautics Engineer": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Fleetfoot Dancer": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Burrowguard Mentor": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Cactarantula": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Chronicle of Victory": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Forerunner of the Empire": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Guardian Scalelord": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Captain Mar-Vell, Space-Born": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Cosmogrand Zenith": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Flowerfoot Swordmaster": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Foggy Swamp Vinebender": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Guildpact Greenwalker": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Icetill Explorer": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Mole Man, Moloid Master": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Will Riker, First in the Field": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Splendid Reclamation": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "World Shaper": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Six": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Mythweaver Poq": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Railway Brawler": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Planar Engineering": {
    "S": {
     "m": "★★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Thendar, the Overminer": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "She-Hulk, Jennifer Walters": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Map the Frontier": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Outcaster Greenblade": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Phylath, World Sculptor": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "The Skullspore Nexus": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Huatli, Warrior Poet": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Triumphant Chomp": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Sand Strangler": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Rocco, Cabaretti Caterer": {
    "S": {
     "m": "★★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Intrepid Paleontologist": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Tenured Tethermage": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Sabotender": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Scalestorm Summoner": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Stable Wormhole": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Patchwork Banner": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Nissa, Voice of Zendikar": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Yasharn, Implacable Earth": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Omnipresence": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Jumbo Cactuar": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Val, Marooned Surveyor": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Tifa, Martial Artist": {
    "S": {
     "m": "◇",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Kaheera, the Orphanguard": {
    "S": {
     "m": "★",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Priest of the Wakening Sun": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Miles Morales": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Riling Dawnbreaker": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Kav Landseeker": {
    "S": {
     "m": "△",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Okoye, Dora Milaje Leader": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Raft Security Officer": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Restoration Seminar": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Serra Redeemer": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   },
   "Sidequest: Catch a Fish": {
    "S": {
     "m": "✗",
-    "graded_at": "c5a7617206b1"
+    "graded_at": "8b9248cc17a9"
    }
   }
  }

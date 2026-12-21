@@ -1,7 +1,7 @@
-<!-- status: AWAITING-OWNER deck=S since=2026-12-21 -->
+<!-- status: DRAFTED deck=123 since=2026-12-21 -->
 # Yuma pile — analysis (TEMPORARY working doc)
 
-**Status: AWAITING OWNER — graded; board at https://claude.ai/artifact/4TAKRcSn4PKJ185xdHcDhA.** A pile-first board for a NEW Historic Brawl deck: commander **Yuma,
+**Status: DRAFTED as deck 123 (`decks/123-yuma/`) 2026-12-21 — the revised 99 in §5 plus three draft swaps: −Invasion of Ixalan +Gathering Place, −Needletooth Raptor +Training Compound, −Itzquinth +Run Over (39 lands; fourth land by turn 4 54.5% → 59.9%; one instant answer). Board seed S now reads deck 123; board at https://claude.ai/artifact/4TAKRcSn4PKJ185xdHcDhA.** A pile-first board for a NEW Historic Brawl deck: commander **Yuma,
 Proud Protector** (Naya, R/G/W), inspired by deck 28 (Standard Naya Dinosaurs). Delete once
 the deck is drafted and these findings are folded into its `#: notes:`. A scratchpad, not a
 source of truth.

@@ -1,8 +1,0 @@
-#: name: Yuma pile (seed)
-#: status: placeholder — a Builder seed deck; `builder.py attach` replaces it with the real deck
-#: format: Historic Brawl
-#: colors: RGW
-#: commander: Yuma, Proud Protector
-
-# Commander
-1 Yuma, Proud Protector (OTC) 4
