@@ -83,6 +83,7 @@
 #: notes: BENCH beyond the board, by role: Guttersnipe, Stella Lee, Thermo-Alchemist, Ral, Monsoon Mage, Harnesser of Storms (cast payoffs); Swiftfoot Boots (hexproof for Vivi); Naru Meha (Wizards +1/+1 is +1 Vivi mana); Roaming Throne (name Wizard); Hall of Storm Giants; Reed Richards, Blue Marvel, Ruric Thar, Thor, Guardian of Midgard (round 7 maybes).
 #: notes: Spellbook research for future picks (castable instants/sorceries in UR): Kayla's Kindling 9/15, Mystical Archive 10/25, Key to the Archive 5/15, Tome of the Infinite 4/10; Tibalt, Remnants of Beleren, Tireless Angler and Experimental Pilot draft none.
 #: notes: Open: Thryx, the Sudden Storm for The Scarlet Witch (alternate cuts Wanda's Vision or Shark Typhoon) is the last undecided swap; the owner has not yet signed off on the deck as finished.
+#: notes: 2026-12-21 (deck 92 ingest, second-home pass): -Spellchain Scatter +Longshot, Rebel Bowman. 'Noncreature spells you cast cost {1} less' plus 'whenever you cast a noncreature spell, Longshot deals 2 damage to each opponent' — a cost reducer and a damage engine in a deck built on noncreature spells. Spellchain Scatter was the lowest-ranked card (fit 6, off-theme).
 
 # Commander (leads from the command zone; also one of the 100)
 1 Vivi Ornitier (FIN) 248
@@ -134,7 +135,7 @@
 
 # Copy engines
 1 Chandra, Hope's Beacon (MOM) 134
-1 Spellchain Scatter (YDMU) 15
+1 Longshot, Rebel Bowman (TLE) 120
 1 Curiosity (JMP) 147
 
 # Card flow and tutors
