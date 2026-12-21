@@ -86,23 +86,23 @@
 1 Desert of the True (AKR) 291
 1 Elven Passage (HOB) 181
 1 Endless Sands (EOS) 15
-1 Evolving Wilds (ECL) 264
+1 Sacred Foundry (EOE) 256
 1 Fabled Passage (BLB) 252
 5 Forest (TRK) 325
 1 Hashep Oasis (AKR) 301
 1 Hushwood Verge (DSK) 261
 1 Lotus Field (M20) 249
-1 Mirage Mesa (OTJ) 262
+1 Command Tower (FRC) 22
 2 Mountain (TRK) 323
 2 Plains (TRK) 317
 1 Prismatic Vista (SPG) 38
 1 Ramunap Ruins (AKR) 326
 1 Shefet Dunes (AKR) 329
 1 Sheltering Landscape (MH3) 227
-1 Spatial Anomaly (TRK) 296
+1 Stomping Ground (EOE) 258
 1 Sunbaked Canyon (TLE) 58
 1 Sunbillow Verge (DFT) 264
-1 Temporal Anomaly (TRK) 302
+1 Temple Garden (ECL) 268
 1 Thornspire Verge (DSK) 270
 1 Verdant Catacombs (MH2) 260
 1 Windswept Heath (MH3) 235
