@@ -4,7 +4,7 @@
 #: commander: Yuma, Proud Protector
 #: plan: midrange
 #: tier: B (PROVISIONAL, untested draft) — floor reads A at the edge: interaction 14 against the 12 a 100-card deck needs, and the resilience sum is 20 against the 19 required. Held at B by two weaknesses where A allows one: the interaction is almost all sorcery-speed (Run Over is the one instant; Zacama adds a repeatable ping), and card advantage is 6 (about 3.6 per 60), carried mostly by Yuma's own land-sacrifice draws. What would move it: a second instant answer and two more repeatable draw sources, or a played record showing the Desert/Plant engine closes games.
-#: archetype: 100-card Brawl, NAYA LANDS-MATTER with a DINOSAUR co-theme around Yuma, Proud Protector: "costs {1} less for each land card in your graveyard", "whenever Yuma enters or attacks, you may sacrifice a land; if you do, draw a card", and "whenever a Desert card is put into your graveyard from anywhere, create a 4/2 green Plant Warrior with reach". THE LAND ENGINE: fetch lands, cycling Deserts and land-sacrifice outlets (Lotus Field, Elvish Reclaimer, Will Riker, Brood Astronomer, Planar Engineering, Elemental Teachings) put lands in the graveyard, which discounts Yuma and turns every Desert into a 4/2 Plant; recursion (Icetill Explorer, Mole Man, Six, Splendid Reclamation, World Shaper, Aftermath Analyst) replays them for more landfall, more Plants and more sacrifices. THE DINOSAUR CO-THEME (26 Dinosaur cards): the 4-power Plants pay for Ghalta, Primal Hunger and Ghalta the Unstoppable, Vaultborn Tyrant draws per Plant, Railway Brawler makes each Plant an 8/6, and Pantlaza, Devil Dinosaur (hexproof), Regal Imperiosaur and Regisaur Alpha (haste) reward the Dinosaur count. Annie Joins Up doubles Yuma's own triggers. DISTINCT from deck 28 (Standard Naya Dinosaur tribal on Triceraton Commander tokens): this deck's engine is lands, and the Dinosaurs ride it.
+#: archetype: 100-card Brawl, NAYA LANDS-MATTER with a DINOSAUR co-theme around Yuma, Proud Protector: "costs {1} less for each land card in your graveyard", "whenever Yuma enters or attacks, you may sacrifice a land; if you do, draw a card", and "whenever a Desert card is put into your graveyard from anywhere, create a 4/2 green Plant Warrior with reach". THE LAND ENGINE: fetch lands, cycling Deserts and land-sacrifice outlets (Lotus Field, Elvish Reclaimer, Will Riker, Brood Astronomer, Planar Engineering) put lands in the graveyard, which discounts Yuma and turns every Desert into a 4/2 Plant; recursion (Icetill Explorer, Mole Man, Six, Splendid Reclamation, World Shaper, Aftermath Analyst) replays them for more landfall, more Plants and more sacrifices. THE DINOSAUR CO-THEME (26 Dinosaur cards): the 4-power Plants pay for Ghalta, Primal Hunger and Ghalta the Unstoppable, Vaultborn Tyrant draws per Plant, Railway Brawler makes each Plant an 8/6, and Pantlaza, Devil Dinosaur (hexproof), Regal Imperiosaur and Regisaur Alpha (haste) reward the Dinosaur count. Annie Joins Up doubles Yuma's own triggers. DISTINCT from deck 28 (Standard Naya Dinosaur tribal on Triceraton Commander tokens): this deck's engine is lands, and the Dinosaurs ride it.
 #: protect: Lotus Field; Desert of the Fervent; Desert of the Indomitable; Desert of the True; Annie Joins Up; Vaultborn Tyrant; Railway Brawler; Devil Dinosaur; Icetill Explorer; Mole Man, Moloid Master
 #: notes: Drafted 2026-12-21 from the owner's Yuma pile (Builder project `yuma`, working doc `.cycle/yuma-pile-analysis.md`). The owner made Dinosaurs a co-theme rather than finishers only (framework rule F8), which brought in Pantlaza, Devil Dinosaur, Regal Imperiosaur, Regisaur Alpha, Earthshaker Dreadmaw and Drover of the Mighty for six non-Dinosaur fillers. Main risk at draft: mana — about eight engine lands make colourless mana or pay life for colour.
 
@@ -51,7 +51,7 @@
 1 Thendar, the Overminer (YEOE) 17
 1 Thrashing Brontodon (FDN) 560
 1 Zacama, Primal Calamity (RIX) 174
-1 Topiary Stomper (J25) 730
+1 Titania, Protector of Argoth (MH2) 287
 1 Tranquil Frillback (MAT) 24
 1 Trumpeting Carnosaur (LCI) 171
 1 Vaultborn Tyrant (BIG) 20
@@ -59,13 +59,13 @@
 1 Will Riker, First in the Field (TRK) 179
 1 World Shaper (RIX) 151
 1 Lotus Cobra (J25) 685
+1 Jadzia Dax, Living Legacy (TRK) 204
 
 # Noncreature spells
 1 Annie Joins Up (OTJ) 191
 1 Boros Charm (FDN) 721
 1 Bushwhack (BRO) 174
-1 Elemental Teachings (TLA) 178
-1 Hour of Promise (AKR) 197
+1 Stable Wormhole (TRK) 215
 1 Huatli, Warrior Poet (XLN) 224
 1 Invasion of Ikoria // Zilortha, Apex of Ikoria (MOM) 190
 1 Temporal Anomaly (TRK) 302
