@@ -231,6 +231,7 @@ Giant Cindermaw
 Giant Opportunity
 Gilded Ambusher
 Gilgamesh, Master-at-Arms
+Gishath, Sun's Avatar
 Glarb, Calamity's Augur
 Glider Kids
 Goblin-town Flunkies
@@ -298,6 +299,7 @@ Jinnie Fay, Jetmir's Second
 Jodah, Archmage Eternal
 Joo Dee, One of Many
 K'un-Lun Warrior
+Kaheera, the Orphanguard
 Kamahl's Druidic Vow
 Kang the Conqueror
 Kari Zev, Crew of Two
@@ -446,7 +448,6 @@ Raph & Mikey, Troublemakers
 Raphael, the Muscle
 Raphael, the Nightwatcher
 Reckless Velocitaur
-Regisaur Alpha
 Reno and Rude
 Resentful Revelation
 Resolute Reinforcements
@@ -459,7 +460,6 @@ Rikku, Resourceful Guardian
 Rise of the Dark Realms
 Rise of the Varmints
 Riverchurn Monument
-Rocco, Cabaretti Caterer
 Rockalanche
 Rustler Rampage
 Salvation Swan
@@ -572,7 +572,6 @@ Tifa, Martial Artist
 Tiger Shark, Abyssal Hunter
 Tiger-Dillo
 Time Stop
-Titanoth Rex
 Tomik, Izzet Sparkmage
 Toph, Greatest Earthbender
 Toph, the Blind Bandit
