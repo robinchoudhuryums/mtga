@@ -1,0 +1,3454 @@
+{
+ "schema": 1,
+ "title": "Horobi — Death's Wail",
+ "decks": [
+  {
+   "key": "H",
+   "id": "121",
+   "label": "Horobi"
+  }
+ ],
+ "piles": [
+  {
+   "key": "H",
+   "label": "Horobi's pile",
+   "deck": "H",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Sugar Rush",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Moment of Defiance",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Skulduggery",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Rabid Attack",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Miasma Demon",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ent-Draught Basin",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Tangle Tumbler",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Suspicious Bookcase",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Gnarlbark Elm",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Lurking Chupacabra",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sangromancer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Yahenni, Undying Partisan",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Malakir Cullblade",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Zulaport Cutthroat",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bastion of Remembrance",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Mirkwood Bats",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Eradicator Valkyrie",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Priest of Forgotten Gods",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Woe Strider",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Plaguecrafter",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Fleshbag Marauder",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Read the Bones",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sign in Blood",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Village Rites",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Gix, Yawgmoth Praetor",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Walls of Ba Sing Se",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Phylactery Lich",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Barbed Servitor",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Zodiark, Umbral God",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Death Is Irrelevant",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Kaldra Compleat",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Go for the Throat",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Liliana's Triumph",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Blood on the Snow",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Massacre Girl",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Thaumaton Torpedo",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ugin, Eye of the Storms",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Coldsteel Heart",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Mutavault",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Urborg, Tomb of Yawgmoth",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bojuka Bog",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Agadeem's Awakening",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Phyrexian Reclamation",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bloodghast",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Diabolic Intent",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Liliana of the Veil",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Darksteel Plate",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Captain America's Shield",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Oblivion's Hunger",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Rampart Hunter",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Slimy Dualleech",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Karfell Kennel-Master",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Liliana, the Last Hope",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ob Nixilis Reignited",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Deadly Dispute",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Orcish Bowmasters",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Warren Soultrader",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Skycoach Waypoint",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dragon-Cursed Halls",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Harvester of Souls",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Nightmare Sower",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sorin, Vampire Lord",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Skysovereign, Consul Flagship",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Myriad Construct",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Forum Necroscribe",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Torment of Hailfire",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Skullport Merchant",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ashnod's Altar",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Secluded Starforge",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Grim Haruspex",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Archpriest of Shadows",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Garruk, Veiled Butcher",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Lightning Greaves",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Ultima Weapon",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ghoulish Procession",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Jadar, Ghoulcaller of Nephalia",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bitterbloom Bearer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ogre Slumlord",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Fumulus, the Infestation",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Minotaur, Roxxon CEO",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Piper of the Swarm",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bloodline Keeper // Lord of Lineage",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Fountainport",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Retrofitter Foundry",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Grave Titan",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Rat King, Pale Piper",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Westvale Abbey // Ormendahl, Profane Prince",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Hangarback Walker",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Arcane Signet",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Night's Whisper",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Rat Out",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ophiomancer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Chittering Witch",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dream Spoilers",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Syr Konrad, the Grim",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Entrancing Lyre",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Spinning Wheel",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Infernal Grasp",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Hagra Mauling // Hagra Broodpit",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Key to the City",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Access Tunnel",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sandstorm Verge",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sunset Saboteur",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Gray Merchant of Asphodel",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Black Market",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Locust Spray",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Mind Stone",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Key to the Side-Door",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Reassembling Skeleton",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Nowhere to Run",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Rat King, Verminister",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Fire Nation Drill",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Day of Black Sun",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Unicomplex",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Midgar, City of Mako // Reactor Raid",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Barad-dûr",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Al Bhed Salvagers",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Darkness Crystal",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Castle Locthwain",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Blood Artist",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bitterblossom",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Jet Medallion",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Hive of the Eye Tyrant",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Cut Down",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bladebrand",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Terrors of the Track",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Falkenrath Noble",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Funeral Room // Awakening Hall",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ring of the Lucii",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Mox Amber",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Relic of Legends",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Fatal Push",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Requiem Monolith",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Yawgmoth, Thran Physician",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Manifold Key",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Shadowspear",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Withering Torment",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Feed the Swarm",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Rev, Tithe Extractor",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Edifice of Authority",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Hylda's Crown of Winter",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dissection Practice",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Drivnod, Carnage Dominus",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Erebos, God of the Dead",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Endling",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Endless Cockroaches",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Putrid Goblin",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Runeblade Raiser",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Krang, Utrom Warlord",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Memnarch, the Warden",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Tyrite Sanctum",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Undying Malice",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Fake Your Own Death",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Bail Out",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Lion Vulture",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Whip of Erebos",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Vengeance Mission",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Midnight Reaper",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Kefnet's Monument",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ayara, First of Locthwain",
+   "pile": "H",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Sugar Rush": {
+   "group": "Horobi spells",
+   "text": "Cut 2026-12-18 for Withering Torment. RULES NOTE: with Horobi out a ONE-target spell is countered on resolution (its target is already dead), so the draw never happens — only the kill. Without Horobi it is a pump cantrip.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Moment of Defiance": {
+   "group": "Horobi spells",
+   "text": "Target creature, then draw — but with Horobi out a ONE-target spell is countered on resolution, so it is a kill with no draw. Without Horobi, a pump-and-lifelink cantrip.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Skulduggery": {
+   "group": "Horobi spells",
+   "text": "Two targets for {B} — but one must be a creature YOU control, so with Horobi it is \"destroy theirs, sacrifice yours\". Strong with Grave Pact or Dictate of Erebos, dead with no creature of your own.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Rabid Attack": {
+   "group": "Horobi spells",
+   "text": "Targets any number of your own creatures: with Horobi a mass instant-speed sacrifice (the draw rider never lands, because they die first). Without Horobi a combat trick that draws on deaths.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Miasma Demon": {
+   "group": "Engines",
+   "text": "Discard N cards: up to N target creatures get -2/-2 — with Horobi a one-sided sweeper (a multi-target ability still resolves for any targets left). Six mana in a curve already at 3.3, and it costs the hand.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Ent-Draught Basin": {
+   "group": "Engines",
+   "text": "{X},{T} where X must equal the target's power, sorcery speed. Repeatable, but pricier than Hylda's Crown or Edifice for big creatures.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Tangle Tumbler": {
+   "group": "Engines",
+   "text": "{3},{T}: +1/+1 counter on target creature — a kill each turn at three mana. Below Edifice ({1}) and Manifold Key on cost.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Suspicious Bookcase": {
+   "group": "Engines",
+   "text": "{3},{T}: target creature can't be blocked — a kill each turn under Horobi from a 0/4 wall. Skycoach Waypoint does the same from a land.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Gnarlbark Elm": {
+   "group": "Engines",
+   "text": "Two activations of -2/-2 and then it is spent. The engine slots want something repeatable forever.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Lurking Chupacabra": {
+   "group": "Engines",
+   "text": "Triggers on explore, which this deck does not do.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Sangromancer": {
+   "group": "Death payoffs",
+   "text": "3 life per opposing creature death on a 3/3 flier — every Horobi kill, edict and sweeper feeds it. Lifegain pays for Bolas's Citadel, Toxic Deluge, Phyrexian Arena and the pay-life engines.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Yahenni, Undying Partisan": {
+   "group": "Death payoffs",
+   "text": "In deck since 2026-12-19 (for Sunset Saboteur). Grows on every opposing death and sacrifices another creature to become indestructible — a sac outlet that saves itself from Horobi's own trigger.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Malakir Cullblade": {
+   "group": "Death payoffs",
+   "text": "Cut 2026-12-19 for Endling, your call. A two-drop that grows on opposing deaths.",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Zulaport Cutthroat": {
+   "group": "Death payoffs",
+   "text": "Drains on your OWN creatures dying only. Blood Artist (cut in the Arena build) and Falkenrath Noble count every creature, either side.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Bastion of Remembrance": {
+   "group": "Death payoffs",
+   "text": "Token plus a drain on your own deaths. Enchantment, so it survives sweepers.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Mirkwood Bats": {
+   "group": "Death payoffs",
+   "text": "Drains when you create or sacrifice a token — Horobi's destroy is not a sacrifice, so only half the engine counts.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Eradicator Valkyrie": {
+   "group": "Interaction",
+   "text": "In deck since 2026-12-19 (for Infernal Grasp). Lifelink flier with a sacrifice-for-edict boast. Owned. Strong; left out on slots only.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Priest of Forgotten Gods": {
+   "group": "Death payoffs",
+   "text": "In deck since 2026-12-19 (for Chittering Witch). Sacrifice two: each opponent sacrifices and loses 2, you draw and ramp. Needs a wide board of fodder.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Woe Strider": {
+   "group": "Fodder",
+   "text": "Goat token plus a free scry sacrifice outlet, and it escapes from the graveyard.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Plaguecrafter": {
+   "group": "Interaction",
+   "text": "Symmetric edict on a body. Answers hexproof; also costs you a creature (fine with Grave Pact).",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Fleshbag Marauder": {
+   "group": "Interaction",
+   "text": "Same as Plaguecrafter, one creature only.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Read the Bones": {
+   "group": "Card advantage",
+   "text": "Scry 2, draw 2. Was in the first draft; trimmed for fodder.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Sign in Blood": {
+   "group": "Card advantage",
+   "text": "Two cards for {B}{B}. Night's Whisper was cut for Deadly Dispute, whose sacrifice is worth more here than the cheaper cost.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Village Rites": {
+   "group": "Card advantage",
+   "text": "Sacrifice a creature: draw two, for {B}. Horobi's destroy is not a sacrifice, so this still matters for Fumulus and Zodiark; redundant otherwise with Deadly Dispute and Midgar's Reactor Raid.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Gix, Yawgmoth Praetor": {
+   "group": "Card advantage",
+   "text": "Draws on combat damage. This deck kills blockers rather than attacking wide.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "The Walls of Ba Sing Se": {
+   "group": "Protection",
+   "text": "Other permanents you control have indestructible — protects Horobi from destroy, but ALSO stops Horobi killing your own creatures, which switches off the free-sacrifice half of the deck while it is out. Eight mana.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Phylactery Lich": {
+   "group": "Protection",
+   "text": "Indestructible 5/5 for {B}{B}{B}, needs a phylactery counter on one of your many artifacts. Immune to Horobi.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Barbed Servitor": {
+   "group": "Protection",
+   "text": "Indestructible artifact creature. Immune to Horobi, but the body is the whole card.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Zodiark, Umbral God": {
+   "group": "Interaction",
+   "text": "Indestructible: Horobi cannot destroy it, so it is the one creature you can safely target yourself (equip Shadowspear onto it). Its entry makes every player sacrifice half their non-God creatures.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Death Is Irrelevant": {
+   "group": "Protection",
+   "text": "Artifact creatures you control have indestructible (only Scuttlemutt here) and assimilates a creature card each end step. Eight mana.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Kaldra Compleat": {
+   "group": "Protection",
+   "text": "Living weapon: the Germ arrives already equipped, so no targeting — the one equipment that survives Horobi. Re-equipping later kills the target.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Go for the Throat": {
+   "group": "Interaction",
+   "text": "Destroy target nonartifact creature. Plain good removal, left out on slots.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Liliana's Triumph": {
+   "group": "Interaction",
+   "text": "{1}{B} edict — answers hexproof, which the engine cannot target.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Blood on the Snow": {
+   "group": "Interaction",
+   "text": "Sweeper that returns a creature after. Six mana; Toxic Deluge and Meathook cover the role.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Massacre Girl": {
+   "group": "Interaction",
+   "text": "Chain-reaction sweeper that kills your own board too.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Thaumaton Torpedo": {
+   "group": "Interaction",
+   "text": "Owned. {1} to deploy, {6} to destroy target nonland permanent — still the deck's only answer to an ARTIFACT.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Ugin, Eye of the Storms": {
+   "group": "Interaction",
+   "text": "Exiles a coloured permanent on cast and on every colourless spell — this list holds about a dozen colourless artifacts. Owned. Seven mana.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Coldsteel Heart": {
+   "group": "Ramp",
+   "text": "Swapped for The Soul Stone, which taps for {B} untapped and is indestructible.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Mutavault": {
+   "group": "Lands",
+   "text": "Creature land with all creature types. Another colourless source in a {B}{B}{B} deck.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Urborg, Tomb of Yawgmoth": {
+   "group": "Lands",
+   "text": "Mono-black: every land is already a Swamp source.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Bojuka Bog": {
+   "group": "Lands",
+   "text": "Graveyard hate on a land. Enters tapped.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Agadeem's Awakening": {
+   "group": "Recursion",
+   "text": "Owned. Mass reanimation, or a land. Recursion is safe under Horobi: a creature CARD is not a creature.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Phyrexian Reclamation": {
+   "group": "Recursion",
+   "text": "Repeatable creature recursion for {1}{B} and 2 life — rebuys the fodder Horobi eats.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Bloodghast": {
+   "group": "Fodder",
+   "text": "In deck since 2026-12-19 (for Black Market). Returns on every landfall — permanent sacrifice fodder.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Diabolic Intent": {
+   "group": "Card advantage",
+   "text": "BENCHED 2026-12-19 for Ayara, First of Locthwain (deck flex line). Sacrifice a creature: tutor any card — Grave Pact, Drivnod or Hylda's Crown.",
+   "graded_at": {
+    "121": "ab76596aa18d"
+   }
+  },
+  "Liliana of the Veil": {
+   "group": "Interaction",
+   "text": "Edict on a planeswalker; the +1 discard is symmetric.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Darksteel Plate": {
+   "group": "Traps",
+   "text": "Equip targets your creature, so Horobi destroys it BEFORE the Plate attaches. The indestructible never lands.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Captain America's Shield": {
+   "group": "Traps",
+   "text": "Equipping kills a normal creature, but it is safe on an INDESTRUCTIBLE one (Zodiark, Erebos as a creature, Yahenni after its sacrifice): then each attack taps target creature defending player controls — a kill per attack.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Oblivion's Hunger": {
+   "group": "Traps",
+   "text": "Only targets your own creature, so under Horobi it is a {1}{B} instant sacrifice with no draw (the spell fizzles). Without Horobi, a protection trick. Weak either way.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Rampart Hunter": {
+   "group": "Traps",
+   "text": "Its entering trigger must target a creature: aim it at an opposing creature and Horobi kills it. Only forced onto your own creature when they have none — and that still feeds Grave Pact. A 4-mana 2/2 deathtouch with a kill attached.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Slimy Dualleech": {
+   "group": "Traps",
+   "text": "Each of your combats it must target a creature you control with power 2 or less — under Horobi a free sacrifice every turn, which is an edict every turn with Grave Pact or Dictate of Erebos out. Bad without them.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Karfell Kennel-Master": {
+   "group": "Traps",
+   "text": "Up to two target creatures on entering — aim both at opposing creatures and Horobi kills both before the indestructible lands. A 5-mana double kill.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Liliana, the Last Hope": {
+   "group": "Engines",
+   "text": "+1: up to one target creature — a kill every turn; never point it at Horobi. −2 returns a creature CARD, which is safe.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Ob Nixilis Reignited": {
+   "group": "Card advantage",
+   "text": "+1 draws a card every turn, −3 destroys target creature. Card advantage and removal in one slot, neither needs Horobi.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Deadly Dispute": {
+   "group": "Card advantage",
+   "text": "In deck since 2026-12-19 (for Night's Whisper). {1}{B} instant: sacrifice an artifact or creature, draw two, make a Treasure — the sacrifice is a death for Grave Pact, Dictate and the other death payoffs.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Orcish Bowmasters": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19 for Piper of the Swarm, your call: Piper makes a Rat every turn where Bowmasters made one body. Flash, 1 damage to any target — a kill with Horobi, an X/1 without — plus an Orc Army body.",
+   "graded_at": {
+    "121": "443586461c70"
+   }
+  },
+  "Warren Soultrader": {
+   "group": "Fodder",
+   "text": "Owned. Pay 1 life, sacrifice another creature: a Treasure. A free instant-speed sac outlet (no mana), so a creature targeted by an opponent's removal can be cashed in first, and Grave Pact fires on your terms.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Skycoach Waypoint": {
+   "group": "Lands",
+   "text": "In deck since 2026-12-19 (for Access Tunnel). Owned. {3},{T}: target creature becomes prepared — ANY creature, so a kill each turn from a land. Strict upgrade on Access Tunnel, which only targets power 3 or less.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Dragon-Cursed Halls": {
+   "group": "Lands",
+   "text": "In deck since 2026-12-19 (for Sandstorm Verge). {1},{T}: target creature gains a Treasure trigger — at instant speed for one mana, the cheapest repeatable kill on a land. Upgrade on Sandstorm Verge ({3}, sorcery only).",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Harvester of Souls": {
+   "group": "Card advantage",
+   "text": "In deck since 2026-12-19 (for Syr Konrad, the Grim). Draw a card whenever ANOTHER nontoken creature dies — either side. Every Horobi kill on an opposing creature draws. Deathtouch 5/5.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Nightmare Sower": {
+   "group": "Engines",
+   "text": "In deck since 2026-12-19 (for Dream Spoilers). Same trigger as Dream Spoilers (a spell on an opponent's turn) but a -1/-1 COUNTER on any creature, plus flying lifelink. Kills X/1s for good without Horobi; Dream Spoilers' -1/-1 wears off.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Sorin, Vampire Lord": {
+   "group": "Engines",
+   "text": "+1: up to one target creature gets +2/+0 — a kill each turn with Horobi out; −2 deals 4 to any target without it. Six mana.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Skysovereign, Consul Flagship": {
+   "group": "Interaction",
+   "text": "RULES: its 3 damage targets, so under Horobi the creature is destroyed before damage — it kills ANY creature, not just 3 toughness. Crewing does not target. Crewed, it is a creature: do not untap it with Manifold Key.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Myriad Construct": {
+   "group": "Spice",
+   "text": "RULES: when a SPELL targets it, both its trigger and Horobi's trigger are yours, so you choose the order — put Horobi's on the stack first so the Construct's sacrifice resolves first and you get the tokens. Abilities (Hylda's Crown etc.) do not trigger it and just destroy it.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Forum Necroscribe": {
+   "group": "Spice",
+   "text": "Owned. Repartee triggers when you CAST an instant or sorcery that targets a creature, so it still fires when Horobi kills the target and the spell fizzles — every Horobi spell and removal spell also reanimates. Six mana.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Torment of Hailfire": {
+   "group": "Finishers",
+   "text": "X-cost finisher: each opponent loses 3 per repetition unless they sacrifice a nonland permanent or discard. Treasures from Revel in Riches, Zek, Dispute and Fountainport fund a big X, and every sacrifice it forces feeds Fumulus. Targets nothing.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Skullport Merchant": {
+   "group": "Fodder",
+   "text": "A Treasure on entering, and {1}{B}: sacrifice another creature or a Treasure, draw a card. Sac outlet with card flow.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Ashnod's Altar": {
+   "group": "Fodder",
+   "text": "Free sacrifice outlet that makes {C}{C}. Ramp off your fodder; does not target.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Secluded Starforge": {
+   "group": "Lands",
+   "text": "{2},{T}, tap X artifacts (X can be 0): target creature gets +X/+0. A kill each turn at sorcery speed — Dragon-Cursed Halls and Skycoach Waypoint, now in the deck, are better.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Grim Haruspex": {
+   "group": "Card advantage",
+   "text": "Draws on your own nontoken creatures dying only. Harvester of Souls, now in the deck, draws on both sides.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Archpriest of Shadows": {
+   "group": "Engines",
+   "text": "Backup 1 targets a creature on entering — one kill — and grants deathtouch plus a reanimation on combat damage. Five mana for one kill.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Garruk, Veiled Butcher": {
+   "group": "Traps",
+   "text": "Owned, and its +2 kills a creature every turn with Horobi — but its static EXILES opposing creatures instead of letting them die, which switches off Revel in Riches, Harvester of Souls, Vein Ripper, Massacre Wurm, Ogre Slumlord and Minotaur on every opposing death.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Lightning Greaves": {
+   "group": "Traps",
+   "text": "Equip {0} targets: the creature dies before it gets shroud. Doubly bad on Horobi itself.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Ultima Weapon": {
+   "group": "Traps",
+   "text": "Equip {7} kills a normal creature, but on an indestructible one (Zodiark, Erebos, an activated Yahenni) each attack destroys target creature — redundant under Horobi. Expensive.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Ghoulish Procession": {
+   "group": "Fodder",
+   "text": "{1}{B} enchantment: once each turn, when ANY nontoken creature dies — yours or theirs — a 2/2 Zombie. Every Horobi kill on an opposing creature makes your next sacrifice. Decayed can't block, which does not matter for fodder.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Jadar, Ghoulcaller of Nephalia": {
+   "group": "Fodder",
+   "text": "Cut from deck 121 on 2026-12-19 for Rat King, Pale Piper, your call. {1}{B}: a 2/2 decayed Zombie every end step you have none — fodder every turn from a two-drop.",
+   "graded_at": {
+    "121": "443586461c70"
+   }
+  },
+  "Bitterbloom Bearer": {
+   "group": "Fodder",
+   "text": "In deck (Arena build, for Bitterblossom). A 1/1 flying Faerie each upkeep for 1 life, on a flash flying body that is itself fodder.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Ogre Slumlord": {
+   "group": "Fodder",
+   "text": "In deck since 2026-12-19 (for Key to the Side-Door). Another nontoken creature dies, either side: a 1/1 Rat, and Rats have deathtouch. Horobi's kills refill your fodder. Five mana.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Fumulus, the Infestation": {
+   "group": "Fodder",
+   "text": "In deck since 2026-12-19 (for Mind Stone). Whenever ANY player sacrifices a nontoken creature, a 1/1 flier. Grave Pact, Dictate, Zodiark and every edict make opponents sacrifice, so this fires on both sides. Flying deathtouch body.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Minotaur, Roxxon CEO": {
+   "group": "Fodder",
+   "text": "In deck since 2026-12-19 (for Key to the City). It or another nontoken creature dies, either side: a 2/1 menace token. Ogre Slumlord's effect with bigger tokens at six mana.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Piper of the Swarm": {
+   "group": "Fodder",
+   "text": "In deck since 2026-12-19 (for Orcish Bowmasters). {1}{B},{T}: a Rat every turn. Its steal ability (sacrifice three Rats: gain control of target creature) targets — with Horobi out it is a kill instead.",
+   "graded_at": {
+    "121": "443586461c70"
+   }
+  },
+  "Bloodline Keeper // Lord of Lineage": {
+   "group": "Fodder",
+   "text": "{T}: a 2/2 flying Vampire every turn from a four-drop flier. Fodder that also flies over for damage.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Fountainport": {
+   "group": "Lands",
+   "text": "In deck since 2026-12-19 (for a Swamp). Owned land. {3},{T}, pay 1: a 1/1 Fish; {2},{T}, sacrifice a token: draw; {4},{T}: a Treasure. A token maker and a token outlet that costs no spell slot.",
+   "graded_at": {
+    "121": "443586461c70"
+   }
+  },
+  "Retrofitter Foundry": {
+   "group": "Fodder",
+   "text": "{1} artifact: {2},{T} a Servo every turn, and it climbs Servo → Thopter → 4/4. A mana sink that never runs out of fodder.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Grave Titan": {
+   "group": "Fodder",
+   "text": "In deck since 2026-12-19 (for Spinning Wheel). Two 2/2 Zombies on entering and every attack, deathtouch 6/6. Six mana — the curve is already heavy.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Rat King, Pale Piper": {
+   "group": "Fodder",
+   "text": "In deck since 2026-12-19 (for Jadar, Ghoulcaller of Nephalia). Your nontoken creatures leaving make a Rat; {2}, sacrifice a token: draw a card. Own side only.",
+   "graded_at": {
+    "121": "443586461c70"
+   }
+  },
+  "Westvale Abbey // Ormendahl, Profane Prince": {
+   "group": "Lands",
+   "text": "In deck (Arena build, for Hive of the Eye Tyrant). {5},{T}, pay 1 life: a 1/1; sacrifice five creatures to flip into a 9/7 flier. Colourless, so black sources are 32.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Hangarback Walker": {
+   "group": "Fodder",
+   "text": "Dies into a Thopter per counter. Target it yourself with Horobi out to cash it in. Slow to grow.",
+   "graded_at": {
+    "121": "467636750b7a"
+   }
+  },
+  "Arcane Signet": {
+   "group": "Ramp",
+   "text": "Cut 2026-12-19 for Liliana, the Last Hope. With Mind Stone also gone, ramp is now thin against a 3.3 curve — the ramp check rates the need HIGH — so a plain two-mana rock is worth a slot again.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Night's Whisper": {
+   "group": "Card advantage",
+   "text": "Cut from deck 121 on 2026-12-19: Deadly Dispute draws the same two and its sacrifice feeds the death payoffs.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Rat Out": {
+   "group": "Horobi spells",
+   "text": "Cut 2026-12-19. RULES NOTE: its only target is 'up to one target creature', so if you pick one, Horobi kills it and the whole spell fizzles — no Rat. Pick no target and you get the Rat; you cannot have both.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Ophiomancer": {
+   "group": "Fodder",
+   "text": "Cut from deck 121 on 2026-12-19: Jadar took its slot first, and Rat King, Pale Piper then replaced Jadar. A deathtouch Snake each upkeep while you have none.",
+   "graded_at": {
+    "121": "443586461c70"
+   }
+  },
+  "Chittering Witch": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: Priest of Forgotten Gods took the sac-outlet slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Dream Spoilers": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: Nightmare Sower has the same trigger with a lasting counter and lifelink.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Syr Konrad, the Grim": {
+   "group": "Death payoffs",
+   "text": "Cut from deck 121 on 2026-12-19: Harvester of Souls draws a card per death where Konrad pinged for 1.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Entrancing Lyre": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: needed X equal to the target's power; Skysovereign kills without Horobi.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Spinning Wheel": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: {5} per kill was the slowest engine; Grave Titan took the slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Infernal Grasp": {
+   "group": "Interaction",
+   "text": "Cut 2026-12-19 for Eradicator Valkyrie. The cleanest instant answer in black; under Horobi the spell fizzles once Horobi's destroy resolves, so you don't lose the 2 life.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Hagra Mauling // Hagra Broodpit": {
+   "group": "Interaction",
+   "text": "Cut 2026-12-19 for Zodiark. Removal that is also a land when you need one.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Key to the City": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: cost a discard per kill; Minotaur took the slot. Removed from #: protect.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Access Tunnel": {
+   "group": "Lands",
+   "text": "Cut from deck 121 on 2026-12-19: only targeted power 3 or less; Skycoach Waypoint does the same with no cap.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Sandstorm Verge": {
+   "group": "Lands",
+   "text": "Cut from deck 121 on 2026-12-19: {3} sorcery-speed; Dragon-Cursed Halls does it for {1} at instant speed.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Sunset Saboteur": {
+   "group": "Engines",
+   "text": "Cut 2026-12-19 for Yahenni. Each attack puts a +1/+1 counter on target creature an opponent controls — a kill per attack under Horobi, on a 2-drop with ward.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Gray Merchant of Asphodel": {
+   "group": "Finishers",
+   "text": "Cut from deck 121 on 2026-12-19: devotion was low with this many colourless artifacts; Myriad Construct took the slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Black Market": {
+   "group": "Death payoffs",
+   "text": "Cut from deck 121 on 2026-12-19: slow five-mana ramp; Bloodghast took the slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Locust Spray": {
+   "group": "Horobi spells",
+   "text": "Cut 2026-12-19 for Diabolic Intent. Under Horobi a one-mana kill (the spell itself fizzles); cycles when there is nothing to target.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Mind Stone": {
+   "group": "Ramp",
+   "text": "Cut 2026-12-19 for Fumulus, your call. Two-mana rock that cycles itself late; ramp is thin against a 3.3 curve.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Key to the Side-Door": {
+   "group": "Engines",
+   "text": "Cut from deck 121 on 2026-12-19: the weakest targeting artifact at {2} per kill; Ogre Slumlord took the slot.",
+   "graded_at": {
+    "121": "bf5bf9e2d4ba"
+   }
+  },
+  "Reassembling Skeleton": {
+   "group": "Fodder",
+   "text": "Cut 2026-12-19 (Malakir Cullblade took its slot, since replaced by Endling). {1}{B}: returns from the graveyard — recursive fodder; Bloodghast and Endling now cover the role.",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Nowhere to Run": {
+   "group": "Engines",
+   "text": "In deck since 2026-12-19 (for Fatal Push). Opponents' creatures can be targeted as though they had no hexproof, and their ward doesn't trigger — every Horobi engine reaches every creature. Flash, and its entry -3/-3 is a kill by itself.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Rat King, Verminister": {
+   "group": "Fodder",
+   "text": "Owned. A Rat plus a +1/+1 counter each end step a permanent left your battlefield — almost every turn here. Sacrifice three Rats: return a creature card (and every card of that name) from your graveyard. Works with Piper of the Swarm and Rat King, Pale Piper.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "The Fire Nation Drill": {
+   "group": "Interaction",
+   "text": "In deck since 2026-12-19 (for Cut Down). Destroys a creature with power 4 or less on entering, no Horobi needed; {1}: opponents' permanents lose hexproof AND indestructible — the one thing Horobi's destroy cannot beat. Crewing never targets.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Day of Black Sun": {
+   "group": "Interaction",
+   "text": "Creatures with MV X or less lose all abilities, then are destroyed — indestructible and death-protection don't save them. CAREFUL: at X 4 or more it also strips and kills Horobi (MV 4). Your small creatures that die still feed Grave Pact, Dictate of Erebos and Funeral Room, which are not creatures and keep their abilities.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "The Unicomplex": {
+   "group": "Lands",
+   "text": "Owned. In deck since 2026-12-19 (for a Swamp). A black source, untapped from your third land on; entering untapped surveils 1 or puts a creature card from your graveyard on top.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Midgar, City of Mako // Reactor Raid": {
+   "group": "Lands",
+   "text": "Owned. In deck since 2026-12-19 (for a Swamp). Cast Reactor Raid first ({2}{B}: sacrifice a creature or artifact, draw two), then play it as a land from exile. Enters tapped.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Barad-dûr": {
+   "group": "Lands",
+   "text": "In deck (Arena build, for Castle Locthwain). Untapped with Horobi or any legendary creature out; amasses Orcs on any turn a creature died — fodder from a land.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Al Bhed Salvagers": {
+   "group": "Death payoffs",
+   "text": "Cut 2026-12-19 for Lion Vulture, your call. Drains on your own creatures and artifacts dying (Treasures count), not on the opposing creatures Horobi kills.",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "The Darkness Crystal": {
+   "group": "Traps",
+   "text": "Cut 2026-12-19 for Ring of the Lucii. A TRAP here: it exiles opposing nontoken creatures instead of letting them die, which switches off every opposing-death payoff in the deck.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Castle Locthwain": {
+   "group": "Lands",
+   "text": "BENCHED by the owner 2026-12-19 until crafted (deck flex line). Repeatable draw land, untapped with a Swamp out; takes a Swamp's slot.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Blood Artist": {
+   "group": "Death payoffs",
+   "text": "Cut in the Arena build (Al Bhed Salvagers took its slot, since replaced by Lion Vulture). Triggers on ANY creature dying, opposing ones included — every Horobi kill drains, and Drivnod would double it.",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Bitterblossom": {
+   "group": "Fodder",
+   "text": "Cut in the Arena build for Bitterbloom Bearer, which is the same engine on a flash flying body.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Jet Medallion": {
+   "group": "Ramp",
+   "text": "Cut in the Arena build. Black spells cost {1} less — nearly every spell here.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Hive of the Eye Tyrant": {
+   "group": "Lands",
+   "text": "Cut in the Arena build for Westvale Abbey. A black-producing creature land; Westvale is colourless.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Cut Down": {
+   "group": "Interaction",
+   "text": "Cut 2026-12-19 for The Fire Nation Drill: total power and toughness 5 or less is narrow in Brawl.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Bladebrand": {
+   "group": "Horobi spells",
+   "text": "Cut in the Arena build. RULES NOTE: with Horobi out a ONE-target spell is countered on resolution (its target is already dead), so the draw does not happen — it is a kill and nothing more.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Terrors of the Track": {
+   "group": "Death payoffs",
+   "text": "Blood Artist on a 2-mana flier, but it triggers only ONCE each turn — worse than Blood Artist in a deck where several creatures die per turn.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Falkenrath Noble": {
+   "group": "Death payoffs",
+   "text": "Blood Artist's exact trigger (every creature, either side) on a 2/2 flier, for four mana.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Funeral Room // Awakening Hall": {
+   "group": "Death payoffs",
+   "text": "In deck since 2026-12-19 (for Requiem Monolith). Drains on your own creatures dying, from an ENCHANTMENT that survives Day of Black Sun and Toxic Deluge; unlocking Awakening Hall ({6}{B}{B}) returns every creature card from your graveyard.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Ring of the Lucii": {
+   "group": "Ramp",
+   "text": "In deck since 2026-12-19 (for The Darkness Crystal). {T}: {C}{C}; {2},{T}, pay 1 life: tap target nonland permanent — ramp AND a kill each turn with Horobi out.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Mox Amber": {
+   "group": "Ramp",
+   "text": "{0}: taps for black once a legendary creature or planeswalker is out — Horobi, Yawgmoth, Zek, Yahenni, Sheoldred, the Rat Kings, Fumulus, Minotaur and both Lilianas.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Relic of Legends": {
+   "group": "Ramp",
+   "text": "Any colour, plus tap a legendary creature for mana. Three mana for one mana.",
+   "graded_at": {
+    "121": "fcd94e150087"
+   }
+  },
+  "Fatal Push": {
+   "group": "Interaction",
+   "text": "Cut 2026-12-19 for Nowhere to Run, your call. Destroy a creature MV 2 or less, or 4 or less with revolt (easy here — a token or Treasure leaving counts).",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Requiem Monolith": {
+   "group": "Engines",
+   "text": "Cut 2026-12-19 for Funeral Room, your call. Its activation costs only {T}, so under Horobi it is a FREE sorcery-speed kill every turn — the cheapest engine in the pool. The granted draw never lands (Horobi's destroy resolves first, and destroy is not damage).",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Yawgmoth, Thran Physician": {
+   "group": "Engines",
+   "text": "RULES: under Horobi, choose a kill OR a draw. Its only target is 'up to one target creature'; if you pick one, Horobi kills it and the ability fizzles, so the draw is lost. Pick no target to draw. The sacrifice (a cost) always happens and always feeds the death payoffs.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Manifold Key": {
+   "group": "Engines",
+   "text": "RULES: never aim its untap at an artifact CREATURE (Scuttlemutt, Myriad Construct, a crewed Skysovereign or Fire Nation Drill) while Horobi is out — that targets a creature and Horobi destroys it. Untap Hylda's Crown or Ring of the Lucii for a second kill; {3},{T} is a kill itself.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Shadowspear": {
+   "group": "Engines",
+   "text": "Its {1} ability is on the Equipment itself, so it works UNEQUIPPED: for {1}, opponents' permanents lose hexproof and indestructible. That overlaps Nowhere to Run (hexproof, static) and The Fire Nation Drill ({1}, both) — a cheap redundant copy of the strip. Equipping kills a normal creature, so only equip an indestructible one (Zodiark, Erebos as a creature, Yahenni after its sacrifice).",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Withering Torment": {
+   "group": "Interaction",
+   "text": "RULES: under Horobi the creature dies to Horobi's trigger first and the spell fizzles — so you don't lose the 2 life. Still answers an enchantment.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Feed the Swarm": {
+   "group": "Interaction",
+   "text": "RULES: under Horobi the creature dies to Horobi first and the spell fizzles — no life loss. Still answers an enchantment.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Rev, Tithe Extractor": {
+   "group": "Engines",
+   "text": "RULES: the attack trigger's target is MANDATORY. With an opposing creature out it is a kill; with none, you must pick one of yours (Rev itself counts) — pick a token, which feeds Grave Pact.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Edifice of Authority": {
+   "group": "Engines",
+   "text": "RULES: {1} at instant speed is a kill each turn, but the brick counter is part of the ability that fizzles, so its 3-brick lock mode never comes online under Horobi.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Hylda's Crown of Winter": {
+   "group": "Engines",
+   "text": "A kill each turn for {0} on your turn, {1} on theirs. Its sacrifice-to-draw counts TAPPED opposing creatures, which this deck kills instead — treat that mode as a minor bonus.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Dissection Practice": {
+   "group": "Horobi spells",
+   "text": "RULES: one {B} spell, two kills — and it still drains 1, because its player target stays legal, so the spell resolves even after Horobi kills both creatures.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Drivnod, Carnage Dominus": {
+   "group": "Death payoffs",
+   "text": "In deck since 2026-12-19 (for Vengeance Mission). Every death-caused trigger on your permanents fires twice — Grave Pact, Dictate, Revel, Harvester, Vein Ripper, Ogre Slumlord, Minotaur, Funeral Room, Zek. Makes itself indestructible without targeting, so it is safe under Horobi.",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Erebos, God of the Dead": {
+   "group": "Card advantage",
+   "text": "In deck since 2026-12-19 (for Midnight Reaper). Indestructible, a creature only at devotion 5 (safe to target). Opponents can't gain life; {1}{B}, pay 2 life: draw a card.",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Endling": {
+   "group": "Fodder",
+   "text": "In deck since 2026-12-19 (for Malakir Cullblade). Its abilities target nothing: {B} gives it undying until end of turn, so a sacrifice or a Horobi kill brings it back with a +1/+1 counter.",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Endless Cockroaches": {
+   "group": "Fodder",
+   "text": "Dies, returns to your hand — fodder you can recast every turn. No targeting anywhere.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Putrid Goblin": {
+   "group": "Fodder",
+   "text": "Persist: dies once and comes back with a -1/-1 counter. Two deaths for {1}{B}.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Runeblade Raiser": {
+   "group": "Fodder",
+   "text": "Owned. Dies once, comes back once. One-mana double fodder.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Krang, Utrom Warlord": {
+   "group": "Protection",
+   "text": "Owned. Other artifact creatures you control have indestructible (Scuttlemutt, Myriad Construct, crewed vehicles, Construct tokens) — static, so it works under Horobi. Nine mana.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Memnarch, the Warden": {
+   "group": "Protection",
+   "text": "Indestructible, two Myr tokens on entering, draws per artifact when it attacks. Ten mana.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Tyrite Sanctum": {
+   "group": "Traps",
+   "text": "Owned. Both abilities TARGET your legendary creature — Horobi destroys it before it becomes a God or gets the indestructible counter.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Undying Malice": {
+   "group": "Traps",
+   "text": "\"Target creature gains 'when this dies, return it'\" — the targeting kills it first, so the return ability never lands. The whole death-return trick family is a trap under Horobi.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Fake Your Own Death": {
+   "group": "Traps",
+   "text": "Owned. Same trap: the target is destroyed before it gains the return ability.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Bail Out": {
+   "group": "Traps",
+   "text": "Owned. Same trap: the target is destroyed before it gains the return ability.",
+   "graded_at": {
+    "121": "1ad4a72ada57"
+   }
+  },
+  "Lion Vulture": {
+   "group": "Card advantage",
+   "text": "In deck since 2026-12-19 (for Al Bhed Salvagers). At your end step, if an opponent lost life this turn, a +1/+1 counter and a card — this deck drains nearly every turn.",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Whip of Erebos": {
+   "group": "Recursion",
+   "text": "In deck since 2026-12-19 (for Kefnet's Monument). Team lifelink (static) pays for the life costs; {2}{B}{B},{T} reanimates a creature CARD for a turn — safe under Horobi, but the creature is exiled instead of dying when it leaves, so sacrificing it triggers no death payoff. Best on entry triggers (Grave Titan, Massacre Wurm).",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Vengeance Mission": {
+   "group": "Death payoffs",
+   "text": "Cut 2026-12-19 for Drivnod, your call. A 1-life ping per death (2 at seven quest counters).",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Midnight Reaper": {
+   "group": "Card advantage",
+   "text": "Cut 2026-12-19 for Erebos, God of the Dead, your call. Draws on your own nontoken creatures dying, 1 damage each.",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Kefnet's Monument": {
+   "group": "Engines",
+   "text": "Cut 2026-12-19 for Whip of Erebos, your call. Every creature spell you cast targeted an opposing creature — a kill per creature cast under Horobi.",
+   "graded_at": {
+    "121": "1242375df941"
+   }
+  },
+  "Ayara, First of Locthwain": {
+   "group": "Death payoffs",
+   "text": "In deck since 2026-12-19 (for Diabolic Intent). Drains 1 whenever she or another BLACK creature enters — nearly every creature and token here is black. {T}, sacrifice another black creature: draw — a free sacrifice outlet that targets nothing, safe under Horobi.",
+   "graded_at": {
+    "121": "ab76596aa18d"
+   }
+  }
+ },
+ "snapshots": {
+  "121": {
+   "467636750b7a": [
+    "Access Tunnel",
+    "Arcane Signet",
+    "Azula Always Lies",
+    "Bitter Triumph",
+    "Bitterblossom",
+    "Black Market",
+    "Black Market Connections",
+    "Bladebrand",
+    "Blood Artist",
+    "Bolas's Citadel",
+    "Castle Locthwain",
+    "Chittering Witch",
+    "Cut Down",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dream Spoilers",
+    "Edifice of Authority",
+    "Entrancing Lyre",
+    "Erebos, Bleak-Hearted",
+    "Fatal Push",
+    "Feed the Swarm",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Gray Merchant of Asphodel",
+    "Hagra Mauling // Hagra Broodpit",
+    "Hero's Downfall",
+    "Hive of the Eye Tyrant",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Infernal Grasp",
+    "Jet Medallion",
+    "Kefnet's Monument",
+    "Key to the City",
+    "Key to the Side-Door",
+    "Liliana, Dreadhorde General",
+    "Locust Spray",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midnight Reaper",
+    "Mind Stone",
+    "Morbid Opportunist",
+    "Night's Whisper",
+    "Ophiomancer",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Rat Out",
+    "Realm of Koh",
+    "Reassembling Skeleton",
+    "Requiem Monolith",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Rogue's Passage",
+    "Sandstorm Verge",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Spinning Wheel",
+    "Sunset Saboteur",
+    "Swamp",
+    "Syr Konrad, the Grim",
+    "Takenuma, Abandoned Mire",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Vengeance Mission",
+    "Wayfarer's Bauble",
+    "Withering Torment",
+    "Yawgmoth, Thran Physician"
+   ],
+   "bf5bf9e2d4ba": [
+    "Azula Always Lies",
+    "Bitter Triumph",
+    "Bitterblossom",
+    "Black Market Connections",
+    "Bladebrand",
+    "Blood Artist",
+    "Bloodghast",
+    "Bolas's Citadel",
+    "Castle Locthwain",
+    "Cut Down",
+    "Deadly Dispute",
+    "Diabolic Intent",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dragon-Cursed Halls",
+    "Edifice of Authority",
+    "Eradicator Valkyrie",
+    "Erebos, Bleak-Hearted",
+    "Fatal Push",
+    "Feed the Swarm",
+    "Fumulus, the Infestation",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Grave Titan",
+    "Harvester of Souls",
+    "Hero's Downfall",
+    "Hive of the Eye Tyrant",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Jadar, Ghoulcaller of Nephalia",
+    "Jet Medallion",
+    "Kefnet's Monument",
+    "Liliana, Dreadhorde General",
+    "Liliana, the Last Hope",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midnight Reaper",
+    "Minotaur, Roxxon CEO",
+    "Morbid Opportunist",
+    "Myriad Construct",
+    "Nightmare Sower",
+    "Ogre Slumlord",
+    "Orcish Bowmasters",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Priest of Forgotten Gods",
+    "Realm of Koh",
+    "Reassembling Skeleton",
+    "Requiem Monolith",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Rogue's Passage",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Skycoach Waypoint",
+    "Skysovereign, Consul Flagship",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Vengeance Mission",
+    "Wayfarer's Bauble",
+    "Withering Torment",
+    "Yahenni, Undying Partisan",
+    "Yawgmoth, Thran Physician",
+    "Zodiark, Umbral God"
+   ],
+   "443586461c70": [
+    "Azula Always Lies",
+    "Bitter Triumph",
+    "Bitterblossom",
+    "Black Market Connections",
+    "Bladebrand",
+    "Blood Artist",
+    "Bloodghast",
+    "Bolas's Citadel",
+    "Castle Locthwain",
+    "Cut Down",
+    "Deadly Dispute",
+    "Diabolic Intent",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dragon-Cursed Halls",
+    "Edifice of Authority",
+    "Eradicator Valkyrie",
+    "Erebos, Bleak-Hearted",
+    "Fatal Push",
+    "Feed the Swarm",
+    "Fountainport",
+    "Fumulus, the Infestation",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Grave Titan",
+    "Harvester of Souls",
+    "Hero's Downfall",
+    "Hive of the Eye Tyrant",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Jet Medallion",
+    "Kefnet's Monument",
+    "Liliana, Dreadhorde General",
+    "Liliana, the Last Hope",
+    "Malakir Cullblade",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midnight Reaper",
+    "Minotaur, Roxxon CEO",
+    "Morbid Opportunist",
+    "Myriad Construct",
+    "Nightmare Sower",
+    "Ogre Slumlord",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Piper of the Swarm",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Priest of Forgotten Gods",
+    "Rat King, Pale Piper",
+    "Realm of Koh",
+    "Requiem Monolith",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Rogue's Passage",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Skycoach Waypoint",
+    "Skysovereign, Consul Flagship",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Vengeance Mission",
+    "Wayfarer's Bauble",
+    "Withering Torment",
+    "Yahenni, Undying Partisan",
+    "Yawgmoth, Thran Physician",
+    "Zodiark, Umbral God"
+   ],
+   "fcd94e150087": [
+    "Al Bhed Salvagers",
+    "Azula Always Lies",
+    "Barad-dûr",
+    "Bitter Triumph",
+    "Bitterbloom Bearer",
+    "Black Market Connections",
+    "Bloodghast",
+    "Bolas's Citadel",
+    "Day of Black Sun",
+    "Deadly Dispute",
+    "Diabolic Intent",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dragon-Cursed Halls",
+    "Edifice of Authority",
+    "Eradicator Valkyrie",
+    "Erebos, Bleak-Hearted",
+    "Fatal Push",
+    "Feed the Swarm",
+    "Fountainport",
+    "Fumulus, the Infestation",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Grave Titan",
+    "Harvester of Souls",
+    "Hero's Downfall",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Kefnet's Monument",
+    "Liliana, Dreadhorde General",
+    "Liliana, the Last Hope",
+    "Malakir Cullblade",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midgar, City of Mako // Reactor Raid",
+    "Midnight Reaper",
+    "Minotaur, Roxxon CEO",
+    "Morbid Opportunist",
+    "Myriad Construct",
+    "Nightmare Sower",
+    "Ogre Slumlord",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Piper of the Swarm",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Priest of Forgotten Gods",
+    "Rat King, Pale Piper",
+    "Realm of Koh",
+    "Requiem Monolith",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Rogue's Passage",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Skycoach Waypoint",
+    "Skysovereign, Consul Flagship",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "The Darkness Crystal",
+    "The Fire Nation Drill",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "The Unicomplex",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Vengeance Mission",
+    "Wayfarer's Bauble",
+    "Westvale Abbey // Ormendahl, Profane Prince",
+    "Withering Torment",
+    "Yahenni, Undying Partisan",
+    "Yawgmoth, Thran Physician",
+    "Zodiark, Umbral God"
+   ],
+   "1ad4a72ada57": [
+    "Al Bhed Salvagers",
+    "Azula Always Lies",
+    "Barad-dûr",
+    "Bitter Triumph",
+    "Bitterbloom Bearer",
+    "Black Market Connections",
+    "Bloodghast",
+    "Bolas's Citadel",
+    "Day of Black Sun",
+    "Deadly Dispute",
+    "Diabolic Intent",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dragon-Cursed Halls",
+    "Edifice of Authority",
+    "Eradicator Valkyrie",
+    "Erebos, Bleak-Hearted",
+    "Feed the Swarm",
+    "Fountainport",
+    "Fumulus, the Infestation",
+    "Funeral Room // Awakening Hall",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Grave Titan",
+    "Harvester of Souls",
+    "Hero's Downfall",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Kefnet's Monument",
+    "Liliana, Dreadhorde General",
+    "Liliana, the Last Hope",
+    "Malakir Cullblade",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midgar, City of Mako // Reactor Raid",
+    "Midnight Reaper",
+    "Minotaur, Roxxon CEO",
+    "Morbid Opportunist",
+    "Myriad Construct",
+    "Nightmare Sower",
+    "Nowhere to Run",
+    "Ogre Slumlord",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Piper of the Swarm",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Priest of Forgotten Gods",
+    "Rat King, Pale Piper",
+    "Realm of Koh",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Ring of the Lucii",
+    "Rogue's Passage",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Skycoach Waypoint",
+    "Skysovereign, Consul Flagship",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "The Fire Nation Drill",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "The Unicomplex",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Vengeance Mission",
+    "Wayfarer's Bauble",
+    "Westvale Abbey // Ormendahl, Profane Prince",
+    "Withering Torment",
+    "Yahenni, Undying Partisan",
+    "Yawgmoth, Thran Physician",
+    "Zodiark, Umbral God"
+   ],
+   "1242375df941": [
+    "Azula Always Lies",
+    "Barad-dûr",
+    "Bitter Triumph",
+    "Bitterbloom Bearer",
+    "Black Market Connections",
+    "Bloodghast",
+    "Bolas's Citadel",
+    "Day of Black Sun",
+    "Deadly Dispute",
+    "Diabolic Intent",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dragon-Cursed Halls",
+    "Drivnod, Carnage Dominus",
+    "Edifice of Authority",
+    "Endling",
+    "Eradicator Valkyrie",
+    "Erebos, Bleak-Hearted",
+    "Erebos, God of the Dead",
+    "Feed the Swarm",
+    "Fountainport",
+    "Fumulus, the Infestation",
+    "Funeral Room // Awakening Hall",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Grave Titan",
+    "Harvester of Souls",
+    "Hero's Downfall",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Liliana, Dreadhorde General",
+    "Liliana, the Last Hope",
+    "Lion Vulture",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midgar, City of Mako // Reactor Raid",
+    "Minotaur, Roxxon CEO",
+    "Morbid Opportunist",
+    "Myriad Construct",
+    "Nightmare Sower",
+    "Nowhere to Run",
+    "Ogre Slumlord",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Piper of the Swarm",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Priest of Forgotten Gods",
+    "Rat King, Pale Piper",
+    "Realm of Koh",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Ring of the Lucii",
+    "Rogue's Passage",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Skycoach Waypoint",
+    "Skysovereign, Consul Flagship",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "The Fire Nation Drill",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "The Unicomplex",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Wayfarer's Bauble",
+    "Westvale Abbey // Ormendahl, Profane Prince",
+    "Whip of Erebos",
+    "Withering Torment",
+    "Yahenni, Undying Partisan",
+    "Yawgmoth, Thran Physician",
+    "Zodiark, Umbral God"
+   ],
+   "ab76596aa18d": [
+    "Ayara, First of Locthwain",
+    "Azula Always Lies",
+    "Barad-dûr",
+    "Bitter Triumph",
+    "Bitterbloom Bearer",
+    "Black Market Connections",
+    "Bloodghast",
+    "Bolas's Citadel",
+    "Day of Black Sun",
+    "Deadly Dispute",
+    "Dictate of Erebos",
+    "Dissection Practice",
+    "Dragon-Cursed Halls",
+    "Drivnod, Carnage Dominus",
+    "Edifice of Authority",
+    "Endling",
+    "Eradicator Valkyrie",
+    "Erebos, Bleak-Hearted",
+    "Erebos, God of the Dead",
+    "Feed the Swarm",
+    "Fountainport",
+    "Fumulus, the Infestation",
+    "Funeral Room // Awakening Hall",
+    "Grand Nagus Zek",
+    "Grave Pact",
+    "Grave Titan",
+    "Harvester of Souls",
+    "Hero's Downfall",
+    "Horobi, Death's Wail",
+    "Hylda's Crown of Winter",
+    "Ifnir Deadlands",
+    "Liliana, Dreadhorde General",
+    "Liliana, the Last Hope",
+    "Lion Vulture",
+    "Manifold Key",
+    "Massacre Wurm",
+    "Midgar, City of Mako // Reactor Raid",
+    "Minotaur, Roxxon CEO",
+    "Morbid Opportunist",
+    "Myriad Construct",
+    "Nightmare Sower",
+    "Nowhere to Run",
+    "Ogre Slumlord",
+    "Phyrexian Arena",
+    "Phyrexian Tower",
+    "Piper of the Swarm",
+    "Pitiless Plunderer",
+    "Plagued Rusalka",
+    "Priest of Forgotten Gods",
+    "Rat King, Pale Piper",
+    "Realm of Koh",
+    "Rev, Tithe Extractor",
+    "Revel in Riches",
+    "Ring of the Lucii",
+    "Rogue's Passage",
+    "Scuttlemutt",
+    "Shadowspear",
+    "Sheoldred's Edict",
+    "Sheoldred, the Apocalypse",
+    "Skycoach Waypoint",
+    "Skysovereign, Consul Flagship",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "The Fire Nation Drill",
+    "The Meathook Massacre",
+    "The Soul Stone",
+    "The Unicomplex",
+    "Toxic Deluge",
+    "Vein Ripper",
+    "Wayfarer's Bauble",
+    "Westvale Abbey // Ormendahl, Profane Prince",
+    "Whip of Erebos",
+    "Withering Torment",
+    "Yahenni, Undying Partisan",
+    "Yawgmoth, Thran Physician",
+    "Zodiark, Umbral God"
+   ]
+  }
+ },
+ "verdicts": {
+  "Sugar Rush": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Moment of Defiance": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Skulduggery": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Rabid Attack": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Miasma Demon": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Ent-Draught Basin": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Tangle Tumbler": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Suspicious Bookcase": {
+   "H": {
+    "m": "△",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Gnarlbark Elm": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Lurking Chupacabra": {
+   "H": {
+    "m": "✗",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Sangromancer": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Yahenni, Undying Partisan": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Malakir Cullblade": {
+   "H": {
+    "m": "★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Zulaport Cutthroat": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Bastion of Remembrance": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Mirkwood Bats": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Eradicator Valkyrie": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Priest of Forgotten Gods": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Woe Strider": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Plaguecrafter": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Fleshbag Marauder": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Read the Bones": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Sign in Blood": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Village Rites": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Gix, Yawgmoth Praetor": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "The Walls of Ba Sing Se": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Phylactery Lich": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Barbed Servitor": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Zodiark, Umbral God": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Death Is Irrelevant": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Kaldra Compleat": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Go for the Throat": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Liliana's Triumph": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Blood on the Snow": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Massacre Girl": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Thaumaton Torpedo": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Ugin, Eye of the Storms": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Coldsteel Heart": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Mutavault": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Urborg, Tomb of Yawgmoth": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Bojuka Bog": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Agadeem's Awakening": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Phyrexian Reclamation": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Bloodghast": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Diabolic Intent": {
+   "H": {
+    "m": "★",
+    "graded_at": "ab76596aa18d"
+   }
+  },
+  "Liliana of the Veil": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Darksteel Plate": {
+   "H": {
+    "m": "✗",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Captain America's Shield": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Oblivion's Hunger": {
+   "H": {
+    "m": "△",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Rampart Hunter": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Slimy Dualleech": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Karfell Kennel-Master": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Liliana, the Last Hope": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Ob Nixilis Reignited": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Deadly Dispute": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Orcish Bowmasters": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Warren Soultrader": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Skycoach Waypoint": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Dragon-Cursed Halls": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Harvester of Souls": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Nightmare Sower": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Sorin, Vampire Lord": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Skysovereign, Consul Flagship": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Myriad Construct": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Forum Necroscribe": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Torment of Hailfire": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Skullport Merchant": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Ashnod's Altar": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Secluded Starforge": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Grim Haruspex": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Archpriest of Shadows": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Garruk, Veiled Butcher": {
+   "H": {
+    "m": "✗",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Lightning Greaves": {
+   "H": {
+    "m": "✗",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Ultima Weapon": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Ghoulish Procession": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Jadar, Ghoulcaller of Nephalia": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Bitterbloom Bearer": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Ogre Slumlord": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Fumulus, the Infestation": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Minotaur, Roxxon CEO": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Piper of the Swarm": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Bloodline Keeper // Lord of Lineage": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Fountainport": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Retrofitter Foundry": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Grave Titan": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Rat King, Pale Piper": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Westvale Abbey // Ormendahl, Profane Prince": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Hangarback Walker": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Arcane Signet": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Night's Whisper": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Rat Out": {
+   "H": {
+    "m": "△",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Ophiomancer": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Chittering Witch": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Dream Spoilers": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Syr Konrad, the Grim": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Entrancing Lyre": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Spinning Wheel": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Infernal Grasp": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Hagra Mauling // Hagra Broodpit": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Key to the City": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Access Tunnel": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Sandstorm Verge": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Sunset Saboteur": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Gray Merchant of Asphodel": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Black Market": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Locust Spray": {
+   "H": {
+    "m": "△",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Mind Stone": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Key to the Side-Door": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Reassembling Skeleton": {
+   "H": {
+    "m": "★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Nowhere to Run": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Rat King, Verminister": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "The Fire Nation Drill": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Day of Black Sun": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "The Unicomplex": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Midgar, City of Mako // Reactor Raid": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Barad-dûr": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Al Bhed Salvagers": {
+   "H": {
+    "m": "★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "The Darkness Crystal": {
+   "H": {
+    "m": "✗",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Castle Locthwain": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Blood Artist": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Bitterblossom": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Jet Medallion": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Hive of the Eye Tyrant": {
+   "H": {
+    "m": "★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Cut Down": {
+   "H": {
+    "m": "△",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Bladebrand": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Terrors of the Track": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Falkenrath Noble": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Funeral Room // Awakening Hall": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Ring of the Lucii": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Mox Amber": {
+   "H": {
+    "m": "★★",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Relic of Legends": {
+   "H": {
+    "m": "◇",
+    "graded_at": "fcd94e150087"
+   }
+  },
+  "Fatal Push": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Requiem Monolith": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Yawgmoth, Thran Physician": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Manifold Key": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Shadowspear": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Withering Torment": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Feed the Swarm": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Rev, Tithe Extractor": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Edifice of Authority": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Hylda's Crown of Winter": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Dissection Practice": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Drivnod, Carnage Dominus": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Erebos, God of the Dead": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Endling": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Endless Cockroaches": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Putrid Goblin": {
+   "H": {
+    "m": "★",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Runeblade Raiser": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Krang, Utrom Warlord": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Memnarch, the Warden": {
+   "H": {
+    "m": "◇",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Tyrite Sanctum": {
+   "H": {
+    "m": "✗",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Undying Malice": {
+   "H": {
+    "m": "✗",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Fake Your Own Death": {
+   "H": {
+    "m": "✗",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Bail Out": {
+   "H": {
+    "m": "✗",
+    "graded_at": "1ad4a72ada57"
+   }
+  },
+  "Lion Vulture": {
+   "H": {
+    "m": "★★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Whip of Erebos": {
+   "H": {
+    "m": "★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Vengeance Mission": {
+   "H": {
+    "m": "△",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Midnight Reaper": {
+   "H": {
+    "m": "★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Kefnet's Monument": {
+   "H": {
+    "m": "★",
+    "graded_at": "1242375df941"
+   }
+  },
+  "Ayara, First of Locthwain": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "ab76596aa18d"
+   }
+  }
+ }
+}

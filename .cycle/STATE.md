@@ -453,6 +453,8 @@ Updated: 2026-12-14 (tooling plan Dec batch D — block 11-tooling-plan-dec-D-br
 - The full history of what was decided against lives in `.cycle/HISTORY.md`.
 
 ## Where I left off
+**2026-12-20 (latest) — role holes + Builder pairs done** (block `11-role-holes-builder-pairs-broad-implement.md`; ROADMAP T1-6/T1-7). Root cause of the pair bugs was the board DB deep-merging maps. **Next:** republish the obeka board with the fixed page; the figure-drift and due-doc follow-ons.
+
 **2026-12-14 (latest) — the 2026-12 tooling plan is COMPLETE** (A–D landed, E declined, plan doc deleted); 14 due working docs folded. **Next:** owner's call — the "Open:" notes in decks 81/93/94/97/103/104/110.
 
 **2026-12-14 (latest) — tooling plan (Dec) batch D done** (block `11-tooling-plan-dec-D-broad-implement.md`). **Next:** fold the 14 due working docs (`python3 scripts/cycle_docs.py --due`), then batch E (measure first).

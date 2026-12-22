@@ -1,0 +1,111 @@
+#: name: Yuma — Desert Stampede
+#: format: Historic Brawl
+#: colors: RGW
+#: commander: Yuma, Proud Protector
+#: plan: midrange
+#: tier: B (PROVISIONAL, untested draft) — floor reads A: interaction 13 against the 12 a 100-card deck needs, and the resilience sum is 20 against the 19 required, with card advantage 7 (about 4.2 per 60) carried by Yuma, She-Hulk and Dal R'El's land-sacrifice draws plus Garruk's Uprising, Tireless Tracker, Earthshaker Dreadmaw and Vaultborn Tyrant. Held at B pending play: the interaction is almost all sorcery-speed (Ram Through is the one instant; Zacama adds a repeatable ping), and the list is untested. A is defensible on the numbers; what would settle it is a second instant answer or a played record showing the Desert/Plant engine closes games.
+#: archetype: 100-card Brawl, NAYA LANDS-MATTER with a DINOSAUR co-theme around Yuma, Proud Protector: "costs {1} less for each land card in your graveyard", "whenever Yuma enters or attacks, you may sacrifice a land; if you do, draw a card", and "whenever a Desert card is put into your graveyard from anywhere, create a 4/2 green Plant Warrior with reach". THE LAND ENGINE: fetch lands, cycling Deserts and land-sacrifice outlets (Lotus Field, Elvish Reclaimer, Will Riker, Brood Astronomer, Planar Engineering) put lands in the graveyard, which discounts Yuma and turns every Desert into a 4/2 Plant; recursion (Icetill Explorer, Mole Man, Six, Undergrowth Recon, Ancient Greenwarden, Aftermath Analyst) replays them for more landfall, more Plants and more sacrifices. THE DINOSAUR CO-THEME (26 Dinosaur cards): the 4-power Plants pay for Ghalta, Primal Hunger and Ghalta the Unstoppable, Vaultborn Tyrant draws per Plant, Railway Brawler makes each Plant an 8/6, and Pantlaza, Devil Dinosaur (hexproof), Kaheera (a lord for Dinosaurs, Elementals and Beasts), Triceraton Commander and Ghalta, Stampede Tyrant reward the Dinosaur count. Annie Joins Up doubles Yuma's own triggers. DISTINCT from deck 28 (Standard Naya Dinosaur tribal on Triceraton Commander tokens): this deck's engine is lands, and the Dinosaurs ride it.
+#: protect: Lotus Field; Desert of the Fervent; Desert of the Indomitable; Desert of the True; Annie Joins Up; Vaultborn Tyrant; Railway Brawler; Devil Dinosaur; Icetill Explorer; Mole Man, Moloid Master
+#: notes: Drafted 2026-12-21 from the owner's Yuma pile (Builder project `yuma`, working doc `.cycle/yuma-pile-analysis.md`). The owner made Dinosaurs a co-theme rather than finishers only (framework rule F8), which brought in Pantlaza, Devil Dinosaur, Regal Imperiosaur (later replaced by Kaheera), Regisaur Alpha (later cut for Ancient Greenwarden), Earthshaker Dreadmaw and Drover of the Mighty for six non-Dinosaur fillers. Main risk at draft: mana — about eight engine lands make colourless mana or pay life for colour.
+
+# Commander
+1 Yuma, Proud Protector (OTC) 4
+
+# Creatures
+1 Aftermath Analyst (MKM) 148
+1 Agonasaur Rex (DFT) 151
+1 Ancient Imperiosaur (MOM) 174
+1 Bristly Bill, Spine Sower (OTJ) 157
+1 Brood Astronomer (YEOE) 18
+1 Cactusfolk Sureshot (OTJ) 199
+1 Colossal Rattlewurm (OTJ) 159
+1 Dal R'El, Augment Orphan (TRK) 231
+1 Devil Dinosaur (MSC) 719
+1 Drover of the Mighty (J25) 650
+1 Earth Kingdom Jailer (TLA) 16
+1 Earthshaker Dreadmaw (LCI) 183
+1 Elvish Reclaimer (M20) 169
+1 Etali, Primal Conqueror // Etali, Primal Sickness (MOM) 137
+1 Ghalta, Stampede Tyrant (LCI) 185
+1 Gishath, Sun's Avatar (LCI) 229
+1 Ghalta and Mavren (MOM) 225
+1 Ghalta the Unstoppable (FRA) 260
+1 Ghalta, Primal Hunger (FDN) 222
+1 Huatli, Poet of Unity // Roar of the Fifth People (LCI) 189
+1 Blooming Cactusfolk (YOTJ) 16
+1 Icetill Explorer (EOE) 192
+1 Tireless Tracker (J25) 729
+1 Mole Man, Moloid Master (MSH) 177
+1 Mythweaver Poq (YLCI) 19
+1 Pantlaza, Sun-Favored (LCC) 4
+1 Phylath, World Sculptor (ZNR) 234
+1 Railway Brawler (OTJ) 175
+1 Ravenous Tyrannosaurus (MAR) 93
+1 Kaheera, the Orphanguard (IKO) 224
+1 Ancient Greenwarden (ZNR) 178
+1 Triceraton Commander (TMT) 25
+1 Quartzwood Crasher (IKO) 201
+1 She-Hulk, Jennifer Walters (MSC) 554
+1 Six (MH3) 169
+1 Thendar, the Overminer (YEOE) 17
+1 Thrashing Brontodon (FDN) 560
+1 Zacama, Primal Calamity (RIX) 174
+1 Titania, Protector of Argoth (MH2) 287
+1 Tranquil Frillback (MAT) 24
+1 Trumpeting Carnosaur (LCI) 171
+1 Vaultborn Tyrant (BIG) 20
+1 Will Riker, First in the Field (TRK) 179
+1 Radagast of Rhosgobel (HOB) 136
+1 Lotus Cobra (J25) 685
+1 Jadzia Dax, Living Legacy (TRK) 204
+
+# Noncreature spells
+1 Annie Joins Up (OTJ) 191
+1 Boros Charm (FDN) 721
+1 Bushwhack (BRO) 174
+1 Stable Wormhole (TRK) 215
+1 Huatli, Warrior Poet (XLN) 224
+1 Invasion of Ikoria // Zilortha, Apex of Ikoria (MOM) 190
+1 Temporal Anomaly (TRK) 302
+1 Planar Engineering (SOS) 158
+1 Garruk's Uprising (M21) 186
+1 The Skullspore Nexus (LCI) 212
+1 Triumphant Chomp (LCI) 170
+1 Ram Through (IKO) 170
+1 Undergrowth Recon (MKM) 181
+1 Invasion of Ixalan // Belligerent Regisaur (MOM) 191
+
+# Lands
+1 Branchloft Pathway // Boulderloft Pathway (ZNR) 258
+1 Bristling Backwoods (OTJ) 253
+1 Conduit Pylons (OTJ) 254
+1 Creosote Heath (OTJ) 255
+1 Desert Cenote (YTDM) 30
+1 Desert of the Fervent (J25) 764
+1 Desert of the Indomitable (AKR) 289
+1 Desert of the True (AKR) 291
+1 Elven Passage (HOB) 181
+1 Endless Sands (EOS) 15
+1 Sacred Foundry (EOE) 256
+1 Fabled Passage (BLB) 252
+6 Forest (TRK) 325
+1 Hashep Oasis (AKR) 301
+1 Hushwood Verge (DSK) 261
+1 Lotus Field (M20) 249
+1 Command Tower (FRC) 22
+2 Mountain (TRK) 323
+1 Plains (TRK) 317
+1 Prismatic Vista (SPG) 38
+1 Ramunap Ruins (AKR) 326
+1 Shefet Dunes (AKR) 329
+1 Sheltering Landscape (MH3) 227
+1 Stomping Ground (EOE) 258
+1 Sunbaked Canyon (TLE) 58
+1 Sunbillow Verge (DFT) 264
+1 Temple Garden (ECL) 268
+1 Thornspire Verge (DSK) 270
+1 Verdant Catacombs (MH2) 260
+1 Windswept Heath (MH3) 235
+1 Wooded Foothills (MH3) 236
+1 Training Compound (MSH) 275
+1 Gathering Place (MSH) 266

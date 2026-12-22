@@ -6,6 +6,7 @@ adamant
 annihilator
 ascend
 assimilate
+backup
 beam me up
 bestow
 blitz
@@ -24,6 +25,7 @@ eerie
 emerge
 empower jace
 enchant
+entwine
 escalate
 exert
 face a dilemma
@@ -41,6 +43,7 @@ landwalk
 madness
 meld
 monstrosity
+morph
 mutate
 nightbound
 partner

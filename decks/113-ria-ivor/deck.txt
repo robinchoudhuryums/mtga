@@ -12,7 +12,7 @@
 #: archetype: and the death payoffs (Liliana Dreadhorde General, Vraan, Teysa, Drivnod, Elenda, Vito) cash it in. Two
 #: archetype: clocks from one board: combat damage and poison. DISTINCT from the roster's other W/B decks: the Mite
 #: archetype: engine and the Phyrexian token payoffs are its own.
-#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 18, card advantage 8)
+#: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 17, card advantage 8)
 #: protect: Skrelv, Defector Mite; Mondrak, Glory Dominus; Elesh Norn, Mother of Machines; Essence of Orthodoxy
 #: notes: 2026-12-07 drafted from the owner's Ria Ivor pile (.cycle/ria-analysis.md; board builds/ria) plus outside cards:
 #: notes: Liliana Dreadhorde General, Elspeth Storm Slayer, Exalted Sunborn, Infernal Grasp, Vanishing Verse, Intangible
@@ -29,6 +29,7 @@
 #: notes: Lifegain engine: Niv-Mizzet draws, Rodolf reanimates and Gul Dukat doubles life loss; order Dukat before Rodolf.
 #: notes: 2026-12-08: −Annex Sentry +Breach the Multiverse (with Chronicle naming Phyrexian, Breach makes the whole team Phyrexian).
 #: notes: 2026-12-08 manabase: −Ancient Den +Caves of Koilos; −Great Arashin City +Concealed Courtyard; −Plains +Isolated Chapel; −Swamp +Brightclimb Pathway (sources W 21→23, B 22→24). Optional next: −Rogue's Passage +Silent Clearing.
+#: notes: 2026-12-21 (deck 104 ingest, second-home pass): -Despark +Rev, Tithe Extractor. Card advantage was the thin axis (8 in 100) and removal the deep one (18 vs a 12 line); Rev turns each connecting combat into a Treasure plus a heisted card, and the go-wide evasive swarm connects every turn (Ria only prevents her ONE target's damage). Despark was the narrowest removal (MV 4+). The classifier does not yet count Rev's 'cast that card while it remains exiled' as card advantage, so the CA figure under-reads by one.
 
 # Commander
 1 Ria Ivor, Bane of Bladehold (ONE) 214
@@ -71,13 +72,13 @@
 1 Ojer Taq, Deepest Foundation // Temple of Civilization (LCI) 26
 1 Athreos, God of Passage (PIO) 303
 1 Tomik, Wielder of Law (MKM) 431
+1 Rev, Tithe Extractor (J25) 45
 
 # Noncreature spells
 1 Concerted Effort (MAR) 42
 1 Infested Fleshcutter (ONE) 17
 1 Skrelv's Hive (ONE) 34
 1 Sunfall (MOM) 40
-1 Despark (WAR) 190
 1 Dire Tactics (IKO) 183
 1 Invasion of New Capenna // Holy Frazzle-Cannon (MOM) 238
 1 Rite of Oblivion (MID) 237

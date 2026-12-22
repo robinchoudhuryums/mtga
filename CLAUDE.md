@@ -417,7 +417,9 @@ is protecting.
   (two batches lost 2026-08-18, invisible to `check_all`). Fixed and pinned. [G-10]
 - **MTG Arena set codes can differ from Scryfall** (`DAR` = `DOM`). `enrich.py` maps the
   known ones in `SET_ALIASES` and leaves Collector # blank rather than writing one from
-  an unconfirmed printing. [G-11]
+  an unconfirmed printing. **The two ingest writers re-key an Arena-only code** (DAR, Y24,
+  Y25 — any code no pool or library row carries) onto the pool's printing through
+  `import_arena.pool_remap`, so it lands on the row already owned (max, not a second row). [G-11]
 - **WIP decks legitimately show "missing" cards** in `check_all.py` — craft targets not
   yet owned. Not a failure. [G-12]
 - **Regenerate derived data with `make refresh` — never by hand.** The order is a real
@@ -756,7 +758,7 @@ is protecting.
   against the deck's OWN lands' types (basics and typed nonbasics) since 2026-09-23 — pass
   `basic_types`, or it reads `check` for a deck that cannot meet it.**
   **NONLAND sources are DISCLOSED since 2026-09-18, never counted**: `consistency` prints
-  `ⓘ N NONLAND mana source(s) are NOT in the counts above` (**121 of 156 decks**). BOARD-dependent
+  `ⓘ N NONLAND mana source(s) are NOT in the counts above` (**124 of 162 decks**). BOARD-dependent
   colour (Vivid) and creature-GRANTED mana are labelled since 2026-10-06, as is a permanent making EVERY land any colour
   (`land_rainbow_enablers`) and firebending (`combat-only`), both 2026-10-25. IDENTITY is a
   fallback ONLY for a text printing no mana ability (Duskmantle's U/B is an activation COST).
@@ -1057,9 +1059,9 @@ is protecting.
   two primitives the ◊ list and the effective figure already use so the three cannot
   disagree (G-40). **DISCLOSURE, never pricing** — report-only for G-25/G-60's reason, and do
   not "finish" it by feeding `tier_band`. **`_UNPRICED_DISCLOSE_FLOOR = 3` is p75 of its own
-  axis, not 1**: across the **78 decks that print an effective figure** the unpriced count
+  axis, not 1**: across the **80 decks that print an effective figure** the unpriced count
   runs p25 1 / p50 2 / p75 3 / p90 5 / max 12, so a floor of 1 fires on 93% (the G-07
-  saturation shape) against **35 of 78 (45%)** at 3. BOTH figures are registered in
+  saturation shape) against **37 of 80 (46%)** at 3. BOTH figures are registered in
   `figure_drift`, which is what caught the population move when impending joined.
   **Until 2026-11-02 it read keywords from a field `load_card_data` never carries**, so
   every KEYWORD discount (convoke, affinity, improvise, delve) was invisible to it while the
@@ -1471,17 +1473,16 @@ is protecting.
   that entered or left the deck is its own card or is NAMED in its reason. Re-read it, never re-stamp. **The theme-fit grade is
   NOT shown**: it misreads graveyard polarity (G-42). **The page edits nothing**: a pick is a
   request; `builder.py apply <slug> --db <dump>` turns the board's picks into a checked plan
-  (dry run), writes it with `--apply` (swaps via `deck.py swap`; unpaired picks reach
-  recommendations.csv), and leaves a `cleanup.json` that moves settled
+  (dry run; `--hold <card>` skips picks), writes it with `--apply` (swaps via `deck.py swap`;
+  unpaired picks reach recommendations.csv), and leaves a `cleanup.json` (send its `batches`) that moves settled
   marks to the record's `done` history and logs what landed. **Write a board record with
   `update` of your own fields only** (`reply`/`replyTo`, `sug`, cleanup) — the page likewise
-  sends only what the owner changed, so neither erases the other. Suggested cuts are `sug`,
+  sends only what the owner changed, so neither erases the other. `update` DEEP-MERGES maps, so a
+  smaller `pair` clears nothing: send `{"__delete__": true}` (the page writes `null`). Suggested cuts are `sug`,
   never picks. Hidden roles sit beside the counted figures, never in the floor (G-25). Restyle
   the TEMPLATE; republish with `builder.py publish-plan <out>` (the
-  page AND its changed images, then `--mark`). A
-  ONE-DECK build opens on Compare with verdict sections; Copy as text stays deck-named
-  (`FULLLAB`). **Alternate printings are VIEW-ONLY**: a deck line keeps the pool's printing
-  (G-65). A board past the 511-file cap ships large images pile-first (`image_budget`); the rest show as text. A deckless pile boards on a SEED (`new --seed`, then `attach`). `/pile-analysis` Stage 6 owns publishing and the request queue. [G-89]
+  page AND its changed images, then `--mark`). **Alternate printings are VIEW-ONLY**: a deck line keeps the pool's printing
+  (G-65). A deckless pile boards on a SEED (`new --seed`, then `attach`). `/pile-analysis` Stage 6 owns publishing and the request queue. [G-89]
 
 ## Known Issues
 

@@ -23,8 +23,9 @@
 #: archetype: every combat. Black supplies the removal suite the other counter decks
 #: archetype: on this roster all lack.
 #: protect: Mikey & Leo, Chaos & Order; The Earth Crystal; Loading Zone; Michelangelo, Weirdness to 11; Drix Fatemaker
-#: tier: B (PROVISIONAL) — an unplayed first draft graded under whatever the floor
-#: tier: says: the deck is a singleton pile of one-ofs whose engine wants specific
+#: tier: A (PROVISIONAL; owner's call 2026-12-21, after Syr Vondam moved the metrics
+#: tier: floor B -> A) — previously B, an unplayed first draft graded under what the floor
+#: tier: said: the deck is a singleton pile of one-ofs whose engine wants specific
 #: tier: pairings (a doubler plus a placer, a payoff plus a grown body), and it has
 #: tier: thin defence for the creature it invests counters into — three modal
 #: tier: answers, the classic counters weakness where a removal spell eats the whole
@@ -71,6 +72,7 @@
 #: notes: draws off the counters), and copies are fungible, so both can run them.
 #: notes: 2026-09-06 LAND SWEEP (owned four-ofs of the untapped-beside-a-basic duals): −Blossoming Sands, −Suburban Sanctuary
 #: notes: +2x Gathering Place. Sources W 13 / B 13 / G 14 → W 13 / B 13 / G 14; unconditional taplands 10 → 8. Same colours, no tempo tax.
+#: notes: 2026-12-21 (deck 104 ingest, second-home pass): -Galuf's Final Act +Syr Vondam, Sunstar Exemplar. A two-drop vigilance/menace body in a deck short on early drops, a natural target for the counter placers, and at power 4+ its death destroys a nonland permanent. Interaction 6 -> 7 moved the measured floor B -> A, but that removal is conditional, so the B letter stays the owner's call.
 
 # Placers — cheap, repeatable counters
 1 Ironpaw Aspirant (LCI) 18
@@ -111,7 +113,7 @@
 # Interaction (counters + removal in one, then the black suite)
 1 Longstalk Brawl (BLB) 182
 1 Spectacular Tactics (SPM) 15
-1 Galuf's Final Act (FIN) 186
+1 Syr Vondam, Sunstar Exemplar (EOE) 231
 1 Origin of Metalbending (TLA) 187
 1 Valorous Stance (FDN) 583
 1 Bitter Triumph (SOA) 26

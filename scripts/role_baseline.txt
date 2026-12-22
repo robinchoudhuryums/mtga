@@ -169,6 +169,7 @@ Earthbending Student
 Earthen Ally
 Echo, Perceptive Prodigy
 Eclipsed Merrow
+Edifice of Authority
 Eerie Gravestone
 Effortless Master
 Emeritus of Woe
@@ -213,8 +214,8 @@ Frantic Strength
 Fraying Sanity
 Frodo, Determined Hero
 Frontier Seeker
+Futurist Spellthief
 Fynn, the Fangbearer
-Galuf's Final Act
 Gangly Stompling
 Gas Guzzler
 Gastal Raider
@@ -230,6 +231,7 @@ Giant Cindermaw
 Giant Opportunity
 Gilded Ambusher
 Gilgamesh, Master-at-Arms
+Gishath, Sun's Avatar
 Glarb, Calamity's Augur
 Glider Kids
 Goblin-town Flunkies
@@ -268,6 +270,7 @@ Honored Knight-Captain
 Hooded Hydra
 Hop to It
 Hope Against Hope
+Horobi, Death's Wail
 Hour of Victory
 How to Start a Riot
 Hulk, Strongest There Is
@@ -296,6 +299,7 @@ Jinnie Fay, Jetmir's Second
 Jodah, Archmage Eternal
 Joo Dee, One of Many
 K'un-Lun Warrior
+Kaheera, the Orphanguard
 Kamahl's Druidic Vow
 Kang the Conqueror
 Kari Zev, Crew of Two
@@ -338,6 +342,7 @@ Magitek Armor
 Mai, Jaded Edge
 Mai, Scornful Striker
 Malboro
+Manifold Key
 Mardu Devotee
 Masked Meower
 Maskwood Nexus
@@ -365,6 +370,7 @@ Most Decrepit Old Bird
 Most Decrepit Old Bird // Speak Secrets
 Multiply by Zero
 Mutable Explorer
+Myriad Construct
 Mysterio, Master of Illusion
 Nahiri's Binding
 Namazu Trader
@@ -383,6 +389,7 @@ Niko, Light of Hope
 Ninja of the Hand
 Nyxbloom Ancient
 Oath of Teferi
+Obeka, Splitter of Seconds
 Oglor, Devoted Assistant
 Okoye, Dora Milaje Leader
 Omnipresence
@@ -398,6 +405,8 @@ Outlaw Stitcher
 Outrageous Robbery
 Ozai's Cruelty
 Pain 101
+Pantlaza, Sun-Favored
+Paradox Haze
 Paradox Surveyor
 Paranormal Analyst
 Pathbreaker Ibex
@@ -409,11 +418,11 @@ Peter Parker // Amazing Spider-Man
 Petrify
 Photon, Lady of Light
 Picard, Leading by Example
-Pick Up the Pace
 Picklock Prankster // Free the Fae
 Pond Prophet
 Pride of the Road
 Prideful Parent
+Priest of Forgotten Gods
 Primal Adversary
 Primary Unimatrix Adjunct
 Primo, the Unbounded
@@ -422,6 +431,7 @@ Prosperous Thief
 Psychic Whorl
 Pym Particles
 Quaketusk Boar
+Quark, Humble Proprietor
 Questing Beast
 Quicksilver, Brash Blur
 Quina, Qu Gourmet
@@ -456,7 +466,6 @@ Salvation Swan
 Samut, Hazoret's Champion
 Sanar, Innovative First-Year
 Sandstorm Salvager
-Satoru Umezawa
 Savage Beating
 Savage Land Dinosaur
 Savage Ventmaw
@@ -472,6 +481,7 @@ Seize the Day
 Sen Triplets
 Serpent of Yawning Depths
 Servant of the Stinger
+Shadow of the Second Sun
 Shark Shredder, Killer Clone
 She-Hulk, Attorney-at-Law
 Sheriff of Safe Passage
@@ -484,6 +494,7 @@ Silvergill Mentor
 Silverquill, the Disputant
 Simic Ascendancy
 Sinister Cryologist
+Six
 Skithiryx, the Blight Dragon
 Skyblade's Boon
 Skyskipper Duo
@@ -496,7 +507,6 @@ Souls of the Lost
 Sozin's Comet
 Spara's Bodyguard
 Spectral Adversary
-Spellchain Scatter
 Spider-Islanders
 Spider-Man, Web-Slinger
 Spider-Punk
@@ -526,6 +536,8 @@ Tangle Tumbler
 Tannuk, Steadfast Second
 Tapestry Warden
 Team Tactics
+Teferi, Mage of Zhalfir
+Teferi, Master of Time
 Teleportation Circle
 Temur Battle Rage
 Tenured Tethermage
@@ -533,6 +545,7 @@ Terrapact Intimidator
 Territorial Kavu
 Test of Priorities
 Tetsuko Umezawa, Pursuer
+Thassa's Oracle
 The Ancient One
 The Boulder, Ready to Rumble
 The Cave of Two Lovers
@@ -609,6 +622,7 @@ Weapons Vendor
 Web-Warriors
 Welcome to Sweettooth
 Whiplash Wordsmith // Vicious Verse
+Whirler Rogue
 Whirlwind, Killer Cyclone
 Whirlwing Stormbrood
 Whirlwing Stormbrood // Dynamic Soar

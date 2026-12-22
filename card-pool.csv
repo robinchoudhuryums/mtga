@@ -3238,7 +3238,7 @@ Argivian Cavalier,Creature — Orc Knight,"Enlist (As this creature attacks, you
 When this creature enters, create a 1/1 white Soldier creature token.",W,Orc; Knight; tokens; etb; enlist,DMU,4,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2022-09-09,2,2
 Artillery Blast,Instant,"Domain — Artillery Blast deals X damage to target tapped creature, where X is 1 plus the number of basic land types among lands you control.",W,burn; domain; lands,DMU,6,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2022-09-09,,
 Benalish Faithbonder,Creature — Human Cleric,"Vigilance
-Enlist (As this creature attacks, you may tap a nonattacking creature you control without summoning sickness. When you do, add its power to this creature's until end of turn.)",W,Human; Cleric; vigilance; combat; enlist,DMU,7,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2022-09-09,1,3
+Enlist (As this creature attacks, you may tap a nonattacking creature you control without summoning sickness. When you do, add its power to this creature's until end of turn.)",W,Human; Cleric; enlist; vigilance; combat,DMU,7,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2022-09-09,1,3
 Benalish Sleeper,Creature — Phyrexian Human Soldier,"Kicker {B} (You may pay an additional {B} as you cast this spell.)
 When this creature enters, if it was kicked, each player sacrifices a creature of their choice.",W/B,Phyrexian; Human; Soldier; sacrifice; etb; kicker; value,DMU,8,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2022-09-09,3,1
 Captain's Call,Sorcery,Create three 1/1 white Soldier creature tokens.,W,tokens,DMU,9,Common,pioneer;modern;legacy;vintage;pauper;historic;timeless;brawl,2022-09-09,,

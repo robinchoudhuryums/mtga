@@ -43,6 +43,7 @@
 #: notes: Tergrid and the discard payoffs, then a hasty reanimation with a counter).
 #: notes: 2026-11-29: -Smellerbee +Necrogoyf (everyone discards each upkeep: Tergrid takes their permanents;
 #: notes: Spider-Man, Archfiend, Hostile Investigator and Bone Miser fire every turn).
+#: notes: 2026-12-21 (deck 104 ingest, second-home pass): -Grand Nagus Zek +Squall, SeeD Mercenary. Squall returns a permanent with MV 3 or less on each hit, and each return enters from the graveyard, so Celes puts a counter on every creature; attacking alone he has double strike, i.e. two returns. Zek was the one cut candidate outside the graveyard engine. Interaction 14 kept intact (Vindicate stays; the sum sits one over the A line).
 
 # Commander (leads from the command zone; also one of the 100)
 1 Celes, Rune Knight (FIC) 1
@@ -97,7 +98,7 @@
 1 U.S.S. Reliant, From Hell's Heart (TRK) 135
 
 # Discard outlets — fill the graveyard
-1 Grand Nagus Zek (TRK) 112
+1 Squall, SeeD Mercenary (FIN) 243
 1 Spider-Man, New Champion (MSC) 705
 1 Liliana the Faultless (FRA) 200
 1 Necrogoyf (J21) 363

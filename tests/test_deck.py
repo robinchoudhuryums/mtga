@@ -1150,6 +1150,51 @@ class TestClassifyRoles:
         for text in self.EDICTS:
             assert "Removal (spot)" in deck.classify_roles(text), text
 
+    def test_repeating_upkeep_edicts_are_removal(self):
+        # Deck 122 (2026-12-20): "that player sacrifices" after an opponent-scoped upkeep
+        # clause, and a sacrifice GRANTED to an enchanted creature, both read nothing.
+        for text in (
+            # Sheoldred, Whispering One
+            "Swampwalk\nAt the beginning of your upkeep, return target creature card from "
+            "your graveyard to the battlefield.\nAt the beginning of each opponent's upkeep, "
+            "that player sacrifices a creature of their choice.",
+            # Cruel Reality
+            "Enchant player\nAt the beginning of enchanted player's upkeep, that player "
+            "sacrifices a creature or planeswalker of their choice. If the player can't, "
+            "they lose 5 life.",
+            # Inevitable End
+            'Enchant creature\nEnchanted creature has "At the beginning of your upkeep, '
+            'sacrifice a creature."',
+        ):
+            assert "Removal (spot)" in deck.classify_roles(text), text
+
+    def test_ultimate_emblem_edict_still_stripped(self):
+        # Sorin, Solemn Visitor's −6 matches the new edict shape; the ultimate-emblem gate
+        # must still keep it out of the floor.
+        assert "Removal (spot)" not in deck.classify_roles(
+            "+1: Until your next turn, creatures you control get +1/+0 and gain lifelink.\n"
+            "−2: Create a 2/2 black Vampire creature token with flying.\n"
+            '−6: You get an emblem with "At the beginning of each opponent\'s upkeep, that '
+            'player sacrifices a creature of their choice."')
+
+    def test_deck122_card_advantage_shapes(self):
+        # Pay-then-draw upkeep, play-cards-exiled-with, and a repeatable look-top-N.
+        for text in (
+            # Seymour Flux
+            "At the beginning of your upkeep, you may pay 1 life. If you do, draw a card "
+            "and put a +1/+1 counter on Seymour Flux.",
+            # The Temporal Anchor
+            "At the beginning of your upkeep, scry 2.\nWhenever you choose to put one or "
+            "more cards on the bottom of your library while scrying, exile that many cards "
+            "from the bottom of your library.\nDuring your turn, you may play cards exiled "
+            "with The Temporal Anchor.",
+            # Marchesa, Dealer of Death
+            "Whenever you commit a crime, you may pay {1}. If you do, look at the top two "
+            "cards of your library. Put one of them into your hand and the other into your "
+            "graveyard.",
+        ):
+            assert "Card advantage" in deck.classify_roles(text), text
+
     def test_x_damage_is_removal(self):
         # Hell to Pay. The fixed-damage patterns all require a DIGIT.
         assert "Removal (spot)" in deck.classify_roles(
