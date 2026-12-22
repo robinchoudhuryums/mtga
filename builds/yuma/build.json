@@ -1978,9 +1978,9 @@
   },
   "Guildpact Greenwalker": {
    "group": "Out",
-   "text": "Three-mana 4/4 that perpetually buffs a creature card in hand; fine stats, no engine tie.",
+   "text": "Three-mana 4/4 that perpetually buffs a creature card in hand, and gives ward {2} to multicoloured creatures: 10 here, Yuma included. Bench.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "0578478c7402"
    }
   },
   "Icetill Explorer": {
@@ -2167,9 +2167,9 @@
   },
   "Yasharn, Implacable Earth": {
    "group": "Land engine — ramp",
-   "text": "A 4-mana 4/4 that tutors a basic Forest AND Plains to hand. Its lock stops sacrificing NONLAND permanents for costs, so our land sacrifices still work (it does stop Thrashing Brontodon).",
+   "text": "Corrected: its lock also stops paying LIFE for abilities, which switches off this deck's five fetches (Windswept Heath, Wooded Foothills, Verdant Catacombs, Prismatic Vista, Elven Passage), the coloured mana of Hashep Oasis, Ramunap Ruins, Shefet Dunes and Sunbaked Canyon, and Aftermath Analyst's and Thrashing Brontodon's sacrifices. Fights the engine; out.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "0578478c7402"
    }
   },
   "Omnipresence": {
@@ -2373,6 +2373,102 @@
     "Wooded Foothills",
     "World Shaper",
     "Yuma, Proud Protector"
+   ],
+   "0578478c7402": [
+    "Abraded Bluffs",
+    "Aftermath Analyst",
+    "Agonasaur Rex",
+    "Ancient Imperiosaur",
+    "Annie Joins Up",
+    "Boros Charm",
+    "Bristling Backwoods",
+    "Bristly Bill, Spine Sower",
+    "Brood Astronomer",
+    "Bushwhack",
+    "Cactusfolk Sureshot",
+    "Colossal Rattlewurm",
+    "Command Tower",
+    "Conduit Pylons",
+    "Creosote Heath",
+    "Dal R'El, Augment Orphan",
+    "Desert Cenote",
+    "Desert of the Fervent",
+    "Desert of the Indomitable",
+    "Desert of the True",
+    "Devil Dinosaur",
+    "Drover of the Mighty",
+    "Earth Kingdom Jailer",
+    "Earthshaker Dreadmaw",
+    "Elemental Teachings",
+    "Elven Passage",
+    "Elvish Reclaimer",
+    "Endless Sands",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Etali, Primal Garden",
+    "Etali, Primal Storm",
+    "Fabled Passage",
+    "Forest",
+    "Gathering Place",
+    "Ghalta and Mavren",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Hashep Oasis",
+    "Hour of Promise",
+    "Huatli, Poet of Unity // Roar of the Fifth People",
+    "Huatli, Warrior Poet",
+    "Hulking Raptor",
+    "Hushwood Verge",
+    "Icetill Explorer",
+    "Intrepid Paleontologist",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Lotus Cobra",
+    "Lotus Field",
+    "Mole Man, Moloid Master",
+    "Mountain",
+    "Mythweaver Poq",
+    "Outcaster Greenblade",
+    "Pantlaza, Sun-Favored",
+    "Phylath, World Sculptor",
+    "Plains",
+    "Planar Engineering",
+    "Prismatic Vista",
+    "Railway Brawler",
+    "Ramunap Ruins",
+    "Ravenous Tyrannosaurus",
+    "Regal Imperiosaur",
+    "Regisaur Alpha",
+    "Rocco, Cabaretti Caterer",
+    "Run Over",
+    "Sacred Foundry",
+    "Sand Strangler",
+    "She-Hulk, Jennifer Walters",
+    "Shefet Dunes",
+    "Sheltering Landscape",
+    "Six",
+    "Splendid Reclamation",
+    "Stomping Ground",
+    "Sunbaked Canyon",
+    "Sunbillow Verge",
+    "Temple Garden",
+    "Temporal Anomaly",
+    "The Skullspore Nexus",
+    "Thendar, the Overminer",
+    "Thornspire Verge",
+    "Thrashing Brontodon",
+    "Topiary Stomper",
+    "Training Compound",
+    "Tranquil Frillback",
+    "Triumphant Chomp",
+    "Trumpeting Carnosaur",
+    "Vaultborn Tyrant",
+    "Verdant Catacombs",
+    "Wayward Swordtooth",
+    "Will Riker, First in the Field",
+    "Windswept Heath",
+    "Wooded Foothills",
+    "World Shaper",
+    "Yuma, Proud Protector",
+    "Zacama, Primal Calamity"
    ]
   }
  },
@@ -3249,8 +3345,8 @@
   },
   "Guildpact Greenwalker": {
    "S": {
-    "m": "△",
-    "graded_at": "8b9248cc17a9"
+    "m": "★",
+    "graded_at": "0578478c7402"
    }
   },
   "Icetill Explorer": {
@@ -3411,8 +3507,8 @@
   },
   "Yasharn, Implacable Earth": {
    "S": {
-    "m": "★",
-    "graded_at": "8b9248cc17a9"
+    "m": "✗",
+    "graded_at": "0578478c7402"
    }
   },
   "Omnipresence": {
