@@ -1,7 +1,7 @@
-<!-- status: OPEN deck=S since=2026-12-22 -->
+<!-- status: AWAITING-OWNER deck=S since=2026-12-22 -->
 # Iroh pile — analysis (TEMPORARY working doc)
 
-**Status: IN PROGRESS.** A pile-first board for a NEW Historic Brawl deck: commander
+**Status: AWAITING OWNER — graded; candidate 99 in §5; board at https://claude.ai/artifact/Hmz7MseBnDSEmrMJD345iz.** A pile-first board for a NEW Historic Brawl deck: commander
 **Iroh, Grand Lotus** ({3}{G}{U}{R}, Temur). Delete once the deck is drafted and the findings
 are folded into its `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
@@ -49,11 +49,40 @@ graveyard has flashback {1}.*
 
 ## 2. Standing error list
 
-(empty — add each misread as it is found)
+- **E1 — An X in a NON-Lesson card survives the Iroh recast; an X in a Lesson does not.** The
+  non-Lesson flashback cost is the printed mana cost, X included (Roku's Mastery, Storm King's
+  Thunder, Frantic Confrontation). A Lesson's flashback is a flat {1}, so X = 0 (Fractal
+  Summoning's recast makes a dead 0/0). First drafted F1 as "X spells recast at X=0" for both.
+- **E2 — Scotty's "beam me up" is instants and sorceries only, and costs returning another
+  creature to hand.** First graded as recasting creatures too; corrected after reading the
+  reminder text the batch pull had stripped. Lesson: the pull strips parentheticals, so read the
+  reminder text of any keyword the deck leans on.
+- **E3 — Paradigm cards exile themselves, so Iroh never recasts them** (Echocasting Symposium,
+  Germination Practicum, Improvisation Capstone). Their free copy each turn is the payoff instead.
+- **E4 — Cards that move your spells to EXILE fight the commander** (Goliath Daydreamer). An
+  Adventure half also goes to exile, so Gleam of Death / Seek Thrills / Storm Reading are never
+  Iroh targets; they are graded on the mill or draw they do once.
 
 ## 3. Cross-batch observations
 
-(to fill)
+- **The pile is creature-heavy and spell-light.** 80 creatures, 41 instants/sorceries (21
+  Lessons). The ★★/★★★ cards hold only 22 instants/sorceries — under F5's ~35. The engine needs
+  MORE spells than this pile carries.
+- **The collection already holds the missing spells, in deck 54.** Deck 54 (same commander,
+  60-card Standard) runs Accumulate Wisdom, Redirect Lightning, Clash of the Eikons, Ashling's
+  Command, Inspiring Call, Elemental Teachings, Earthbending Lesson and Applied Geometry, none of
+  them in this pile. They are the first outside adds to consider in /draft-deck (shared
+  collection — running them in both decks costs nothing).
+- **Three layers make the deck:** (1) ramp to six (Rattleclaw, Herbalist, Paradigm Shifter,
+  Tempest Trapper, Cycle of Renewal, Shared Roots); (2) cost reducers that make Lesson recasts
+  FREE (Bilbo, Doc Aurlock, Uncle Iroh, Case of the Ransacked Lab, Archmage of Runes, Haughty
+  Djinn, Melek, Longshot); (3) per-spell payoffs that count flashback casts (Talrand, Geist of
+  Regret, Nico Minoru, Ashling, Gandalf, Indris, Spider-Verse, Thousand-Year Storm, Longshot).
+- **Iroh is the only engine (F4); Scotty is the only backup** that recasts instants and
+  sorceries. Protection: Octopus Form, Origin of Metalbending, Temur Charm, It'll Quench Ya!.
+- **No variant signal strong enough to split.** The firebending/combat cluster (Avatar Roku,
+  Radha, Savage Ventmaw, Sozin's Comet, Zuko) was rejected for one reason — it wants creatures
+  attacking — and deck 54b already explores that axis in Standard.
 
 ## 4. Running verdicts
 
@@ -62,4 +91,37 @@ live in the Builder project, not here.
 
 ## 5. Consolidated plan (live)
 
-(to fill after grading)
+**Candidate list: 62 nonland from the pile + 37 lands (manabase built in /draft-deck from
+owned Temur lands; White Lotus Hideout, The Mystical Archive and Fire Nation Palace from the
+pile).** Spells count is the weak point: 25 instants/sorceries here, so /draft-deck should swap
+in deck 54's spells (§3) for the weakest creatures below.
+
+- **Lessons (14):** Combustion Technique, Firebending Lesson, Iroh's Demonstration, Overwhelming
+  Victory, Whirlwind Technique, Zuko's Exile, Boomerang Basics, Cycle of Renewal, Energybending,
+  Improvisation Capstone, Octopus Form, Origin of Metalbending, Shared Roots, Teachings of the
+  Archaics.
+- **Other instants/sorceries (11):** Mystical Tutor, Mythos of Illuna, Roku's Mastery, Storm
+  King's Thunder, Temur Charm, Violent Outburst, Volcanic Torrent, Genesis Ultimatum, It'll Quench
+  Ya!, Seismic Sense, True Ancestry. (Chatterstorm is the next one in.)
+- **Engines (11):** Case of the Ransacked Lab, Chakra Meditation, Song of Creation, Spider-Verse,
+  Thousand-Year Storm, Ral, Crackling Wit, Jace Reawakened, Pyromancer's Goggles, Stormchaser's
+  Talent, Keranos, God of Storms.
+- **Ramp creatures (4):** Rattleclaw Mystic, Hermitic Herbalist, Paradigm Shifter, Tempest
+  Trapper.
+- **Cost reducers (7):** Bilbo, Thief in the Night; Doc Aurlock; Uncle Iroh; Haughty Djinn;
+  Melek; Longshot; Archmage of Runes.
+- **Payoffs (8):** Talrand, Geist of Regret, Nico Minoru, Ashling, Gandalf the Grey, Indris,
+  Spider-Man 2099, Rootha.
+- **Card flow (7):** Bruce Banner, Guru Pathik, Loot, Sokka, Toph, Scotty, Ojer Pakpatiq. Ojer's
+  back face is a land, so it doubles as the 38th land.
+
+**First trims if outside spells come in:** Ojer Pakpatiq, Guru Pathik, Loot, Rootha, Seismic
+Sense, Genesis Ultimatum (GGUUURR), Pyromancer's Goggles.
+
+**Benched ★★ (cut for curve):** Prismari, Zaffai, Quandrix (6–7 mana), Storm of Saruman (a
+fifth copy engine), Storm Skreelix, Glamdring Foe-hammer, Gran-Gran (needs to tap).
+
+**Protect list (the ranking can't see these):** Case of the Ransacked Lab, Bilbo, Doc Aurlock,
+Uncle Iroh (each makes Lesson recasts free — a cost reducer reads as a do-nothing body);
+Spider-Verse, Geist of Regret, Nico Minoru (their value is the Iroh flashback, which no tool
+models); Scotty (the only backup engine).
