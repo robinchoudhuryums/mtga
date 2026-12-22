@@ -76,7 +76,7 @@
 1 Invasion of Ixalan // Belligerent Regisaur (MOM) 191
 
 # Lands
-1 Abraded Bluffs (OTJ) 251
+1 Branchloft Pathway // Boulderloft Pathway (ZNR) 258
 1 Bristling Backwoods (OTJ) 253
 1 Conduit Pylons (OTJ) 254
 1 Creosote Heath (OTJ) 255
@@ -88,13 +88,13 @@
 1 Endless Sands (EOS) 15
 1 Sacred Foundry (EOE) 256
 1 Fabled Passage (BLB) 252
-5 Forest (TRK) 325
+6 Forest (TRK) 325
 1 Hashep Oasis (AKR) 301
 1 Hushwood Verge (DSK) 261
 1 Lotus Field (M20) 249
 1 Command Tower (FRC) 22
 2 Mountain (TRK) 323
-2 Plains (TRK) 317
+1 Plains (TRK) 317
 1 Prismatic Vista (SPG) 38
 1 Ramunap Ruins (AKR) 326
 1 Shefet Dunes (AKR) 329
