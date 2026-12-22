@@ -1385,9 +1385,9 @@
   },
   "Forgefire Automaton": {
    "group": "Engine",
-   "text": "Prototype {2}{B} 3/2 that reanimates a creature with less power each upkeep — two-power creatures only at that size. Full seven-mana cast raises the bar. Reanimation ×3 per Obeka turn.",
+   "text": "In the deck (for Lightning Bolt, 2026-12-21). Its upkeep return fires on every extra upkeep Obeka makes; the 3-mana prototype (3/2) returns 13 of the 22 creatures (power under 3), the 7-mana cast returns anything, and it is an artifact creature. Can whiff early on a thin graveyard.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "ee5ac12e0618"
    }
   },
   "Virtue of Persistence // Locthwain Scorn": {
@@ -2344,9 +2344,9 @@
   },
   "Lightning Bolt": {
    "group": "Interaction",
-   "text": "Added from outside the pile. One-mana instant, 3 to any target: a blocker, a planeswalker, or reach.",
+   "text": "Cut for Forgefire Automaton (2026-12-21): the lowest-value removal at 25 life. One mana, 3 to any target; first back in if the deck needs a cheap instant answer.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "ee5ac12e0618"
    }
   },
   "Kolaghan's Command": {
@@ -3182,6 +3182,105 @@
     "Whirler Rogue",
     "Wizard's Staff",
     "Xander's Lounge"
+   ],
+   "ee5ac12e0618": [
+    "Armor Wars",
+    "Arms Scavenger",
+    "As Foretold",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bonehoard Dracosaur",
+    "Chandra, Chill of Compliance",
+    "Charred Foyer // Warped Space",
+    "Clearwater Pathway // Murkwater Pathway",
+    "Command Tower",
+    "Dalakos, Crafter of Wonders",
+    "Darkslick Shores",
+    "Darksteel Reactor",
+    "Deep Space 9",
+    "Does Machines",
+    "Dragonmaster Outcast",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Emry, Lurker of the Loch",
+    "Encroaching Mycosynth",
+    "Extravagant Replication",
+    "Fabled Passage",
+    "Fateful Discovery",
+    "Feed the Swarm",
+    "Fiery Islet",
+    "Forensic Gadgeteer",
+    "Forgefire Automaton",
+    "Galvanic Blast",
+    "Genji Glove",
+    "Gloomlake Verge",
+    "Go for the Throat",
+    "Golbez, Crystal Collector",
+    "Great Furnace",
+    "Hard-Won Jitte",
+    "Honden of Infinite Rage",
+    "Honden of Night's Reach",
+    "Honden of Seeing Winds",
+    "Infernal Grasp",
+    "Iron Man, Bleeding Edge",
+    "Island",
+    "Kolaghan's Command",
+    "Lady Octopus, Inspired Inventor",
+    "Laughing Jasper Flint",
+    "Mechanized Production",
+    "Mountain",
+    "My Precious",
+    "Nicol Bolas, God-Pharaoh",
+    "Obeka, Splitter of Seconds",
+    "Padeem, Consul of Innovation",
+    "Panharmonicon",
+    "Paradox Haze",
+    "Planetarium of Wan Shi Tong",
+    "Prismatic Vista",
+    "Quakebringer",
+    "Quark, Humble Proprietor",
+    "Raucous Theater",
+    "Replicator",
+    "Revel in Riches",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Robe of the Archmagi",
+    "Saw It Coming",
+    "Seat of the Synod",
+    "Secluded Starforge",
+    "Shadow of the Second Sun",
+    "Sheoldred, Whispering One",
+    "Shimmer Dragon",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Spire of Industry",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Tamiyo's Journal",
+    "Terminate",
+    "Tezzeret, Betrayer of Flesh",
+    "Tezzeret, Master of the Bridge",
+    "Thassa, God of the Sea",
+    "The Soul Stone",
+    "Theater of Horrors",
+    "Thundering Falls",
+    "Unctus, Grand Metatect",
+    "Undercity Sewers",
+    "Underground River",
+    "Urza, Lord High Artificer",
+    "Uvilda, Dean of Perfection",
+    "Vault of Whispers",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Visions of Phyrexia",
+    "Watery Grave",
+    "Whirler Rogue",
+    "Wizard's Staff",
+    "Xander's Lounge"
    ]
   }
  },
@@ -3434,8 +3533,8 @@
   },
   "Forgefire Automaton": {
    "O": {
-    "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★",
+    "graded_at": "ee5ac12e0618"
    }
   },
   "Virtue of Persistence // Locthwain Scorn": {
@@ -4256,8 +4355,8 @@
   },
   "Lightning Bolt": {
    "O": {
-    "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "◇",
+    "graded_at": "ee5ac12e0618"
    }
   },
   "Kolaghan's Command": {
