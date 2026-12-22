@@ -1,0 +1,785 @@
+{
+ "schema": 1,
+ "title": "Iroh pile",
+ "decks": [
+  {
+   "key": "S",
+   "id": "builds/iroh/seed.txt",
+   "label": "Iroh",
+   "seed": true
+  }
+ ],
+ "piles": [
+  {
+   "key": "S",
+   "label": "Iroh's pile",
+   "deck": "S",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Temur Devotee",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bruce Banner // The Incredible Hulk",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mythos of Illuna",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Temur Monument",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rattleclaw Mystic",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Beluna Grandsquall // Seek Thrills",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Averna, the Chaos Bloom",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dathon, His Heart Open",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Riku of Many Paths",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Temur Ascendancy",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Songcrafter Mage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Temur Battlecrier",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Eshki Dragonclaw",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Trap Essence",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Temur Charm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Omnath, Locus of the Roil",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Song of Creation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Avalanche Tusker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Storm, Force of Nature",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Illuna, Apex of Wishes",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Loot, the Pathfinder",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Surrak Dragonclaw",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Dragonclaw Strike",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Genesis Ultimatum",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ureni, the Song Unending",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Flusterstorm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Stormchaser's Talent",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Galathul Galecaller // Corvid Squall",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Stormchaser Drake",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Amphibian Downpour",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Galvanic Giant // Storm Reading",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thryx, the Sudden Storm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gigastorm Titan",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Storm of Saruman",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Storm King's Thunder",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Weather the Storm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Chatterstorm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Spider-Man 2099",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ral, Crackling Wit",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Najal, the Storm Runner",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Keranos, God of Storms",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Storm Skreelix",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Indris, the Hydrostatic Surge",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Prismari, the Inspiration",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Thousand-Year Storm",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Quandrix, the Proof",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Volcanic Torrent",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Call Forth the Tempest",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Violent Outburst",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bloodbraid Elf",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Imoti, Celebrant of Bounty",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Maelstrom Colossus",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Meteoric Mace",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "It'll Quench Ya!",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gran-Gran",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Boomerang Basics",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Octopus Form",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Chakra Meditation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Teachings of the Archaics",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Echocasting Symposium",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Whirlwind Technique",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Firebending Lesson",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Combustion Technique",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Iroh's Demonstration",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jeong Jeong, the Deserter",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Overwhelming Victory",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Improvisation Capstone",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Reckless Blaze",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Seismic Sense",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Shared Roots",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Origin of Metalbending",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "True Ancestry",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Cycle of Renewal",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Germination Practicum",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sokka, Bold Boomeranger",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Uncle Iroh",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Toph, Hardheaded Teacher",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hermitic Herbalist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Guru Pathik",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fractal Summoning",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Energybending",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "White Lotus Hideout",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Zuko's Exile",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bilbo, Thief in the Night",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jacob Hauken, Inspector // Hauken's Insight",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Glamdring, Foe-hammer // Gleam of Death",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jace Reawakened",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Yue, the Moon Spirit",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Omnispell Adept",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Surtland Elementalist",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "One with the Multiverse",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Omniscience",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Jadzi, Oracle of Arcavios // Journey to the Oracle",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Brazen Bluff",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Nico Minoru, Runaway",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Goliath Daydreamer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Q, Stacking the Deck",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Spider-Verse",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Immortal Weapons",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Paradigm Shifter",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Doc Aurlock, Grizzled Genius",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Zaffai and the Tempests",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Quandrix Apprentice",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Alaundo the Seer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Glamdring",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Buster Sword",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Mystical Archive",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Firebender Ascension",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Firebending Student",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Zuko, Firebending Master",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fire Sages",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Iroh, Dragon of the West",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fire Nation Palace",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Sozin's Comet",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Avatar Roku, Firebender",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Last Agni Kai",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ashling, Flame Dancer",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Photon, Mighty Marvel",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Grand Warlord Radha",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Savage Ventmaw",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Omnath, Locus of the Void",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Planetarium of Wan Shi Tong",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mystical Tutor",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Archmage's Newt",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Case of the Ransacked Lab",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Haughty Djinn",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Scotty, Miracle Worker",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Tempest Trapper",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Talrand, Sky Summoner",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Geist of Regret",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Archmage of Runes",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Pyromancer's Goggles",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Rootha, Mastering the Moment",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Gandalf the Grey",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Melek, Reforged Researcher",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fblthp, Lost on the Range",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bilbo, Luckwearer // Burglar's Plot",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Roxanne, Starfall Savant",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Lost in Memories",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Longshot, Rebel Bowman",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "The Legend of Roku // Avatar Roku",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Mirrorwing Dragon",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fated Firepower",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Frantic Confrontation",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Roku's Mastery",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Valakut, the Molten Pinnacle",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Fevered Visions",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Hog-Monkey Rampage",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bitter Work",
+   "pile": null,
+   "src": "added"
+  },
+  {
+   "name": "Bulk Up",
+   "pile": null,
+   "src": "added"
+  }
+ ],
+ "reasons": {}
+}
