@@ -1397,9 +1397,9 @@
   },
   "Etali, Primal Garden": {
    "group": "Dinosaurs — finishers",
-   "text": "Alchemy Etali: each enter or attack conjures a random Dinosaur into exile to cast free — card advantage on a 7/7 trampler. Actualize rarely discounts it here.",
+   "text": "Cut for Ghalta, Stampede Tyrant. Its cost reduction counts spells not from your starting deck, which this list almost never casts, so it is a plain 7-drop for one random free Dinosaur.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "9de7b8354604"
    }
   },
   "Ghalta and Mavren": {
@@ -1446,9 +1446,9 @@
   },
   "Invasion of Ixalan // Belligerent Regisaur": {
    "group": "Dinosaurs — card selection",
-   "text": "Cut in the draft for Gathering Place: the list needed a 39th land more than a dig-five. Comes back if card advantage is the gap a tune names — it is a real draw-a-permanent at two mana.",
+   "text": "Back in the deck (for Outcaster Greenblade): two mana, look at five and keep a permanent, and it flips into a trampling Dinosaur that gains indestructible whenever you cast a spell.",
    "graded_at": {
-    "123": "8b9248cc17a9"
+    "123": "9de7b8354604"
    }
   },
   "Itzquinth, Firstborn of Gishath": {
@@ -1467,9 +1467,9 @@
   },
   "Ghalta, Stampede Tyrant": {
    "group": "Dinosaurs — finishers",
-   "text": "Eight mana; puts any number of creatures from hand onto the battlefield. Yuma's draws fill the hand, but at 8 it competes with cheaper Ghaltas.",
+   "text": "In the deck (for Etali, Primal Garden): 8 mana, puts every creature card in hand onto the battlefield. Yuma's land-sacrifice draws keep the hand full, and Blooming Cactusfolk's stacking discount makes it cheaper the longer it waits.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "9de7b8354604"
    }
   },
   "Pantlaza, Sun-Favored": {
@@ -1635,9 +1635,9 @@
   },
   "Regisaur Alpha": {
    "group": "Dinosaurs — payoffs",
-   "text": "Re-graded for the co-theme (F8): other Dinosaurs have haste (a Ghalta or Etali attacks the turn it lands) and it brings a 3/3 trampling Dinosaur token.",
+   "text": "Cut for Ancient Greenwarden. A 5-mana 4/4 that gives other Dinosaurs haste and makes a 3/3 trampler; Greenwarden doubles every landfall trigger and replays lands from the graveyard. Bench.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "9de7b8354604"
    }
   },
   "Saurian Explorer": {
@@ -2069,9 +2069,9 @@
   },
   "Outcaster Greenblade": {
    "group": "Land engine — ramp",
-   "text": "Three mana: a basic or a Desert to hand, and +1/+1 for each Desert you control.",
+   "text": "Cut for Invasion of Ixalan. A 3-mana basic-or-Desert tutor to hand that only grows with Deserts in play; the fetches, Recon and Greenwarden now cover the land job.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "9de7b8354604"
    }
   },
   "Phylath, World Sculptor": {
@@ -2565,6 +2565,102 @@
     "World Shaper",
     "Yuma, Proud Protector",
     "Zacama, Primal Calamity"
+   ],
+   "9de7b8354604": [
+    "Abraded Bluffs",
+    "Aftermath Analyst",
+    "Agonasaur Rex",
+    "Ancient Greenwarden",
+    "Ancient Imperiosaur",
+    "Annie Joins Up",
+    "Blooming Cactusfolk",
+    "Boros Charm",
+    "Bristling Backwoods",
+    "Bristly Bill, Spine Sower",
+    "Brood Astronomer",
+    "Bushwhack",
+    "Cactusfolk Sureshot",
+    "Colossal Rattlewurm",
+    "Command Tower",
+    "Conduit Pylons",
+    "Creosote Heath",
+    "Dal R'El, Augment Orphan",
+    "Desert Cenote",
+    "Desert of the Fervent",
+    "Desert of the Indomitable",
+    "Desert of the True",
+    "Devil Dinosaur",
+    "Drover of the Mighty",
+    "Earth Kingdom Jailer",
+    "Earthshaker Dreadmaw",
+    "Elven Passage",
+    "Elvish Reclaimer",
+    "Endless Sands",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Fabled Passage",
+    "Forest",
+    "Gathering Place",
+    "Ghalta and Mavren",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Ghalta, Stampede Tyrant",
+    "Gishath, Sun's Avatar",
+    "Hashep Oasis",
+    "Huatli, Poet of Unity // Roar of the Fifth People",
+    "Huatli, Warrior Poet",
+    "Hushwood Verge",
+    "Icetill Explorer",
+    "Intrepid Paleontologist",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Invasion of Ixalan // Belligerent Regisaur",
+    "Jadzia Dax, Living Legacy",
+    "Kaheera, the Orphanguard",
+    "Lotus Cobra",
+    "Lotus Field",
+    "Mole Man, Moloid Master",
+    "Mountain",
+    "Mythweaver Poq",
+    "Pantlaza, Sun-Favored",
+    "Phylath, World Sculptor",
+    "Plains",
+    "Planar Engineering",
+    "Prismatic Vista",
+    "Quartzwood Crasher",
+    "Railway Brawler",
+    "Ram Through",
+    "Ramunap Ruins",
+    "Ravenous Tyrannosaurus",
+    "Sacred Foundry",
+    "She-Hulk, Jennifer Walters",
+    "Shefet Dunes",
+    "Sheltering Landscape",
+    "Six",
+    "Splendid Reclamation",
+    "Stable Wormhole",
+    "Stomping Ground",
+    "Sunbaked Canyon",
+    "Sunbillow Verge",
+    "Temple Garden",
+    "Temporal Anomaly",
+    "The Skullspore Nexus",
+    "Thendar, the Overminer",
+    "Thornspire Verge",
+    "Thrashing Brontodon",
+    "Titania, Protector of Argoth",
+    "Training Compound",
+    "Tranquil Frillback",
+    "Triceraton Commander",
+    "Triumphant Chomp",
+    "Trumpeting Carnosaur",
+    "Undergrowth Recon",
+    "Vaultborn Tyrant",
+    "Verdant Catacombs",
+    "Will Riker, First in the Field",
+    "Windswept Heath",
+    "Wooded Foothills",
+    "World Shaper",
+    "Yuma, Proud Protector",
+    "Zacama, Primal Calamity"
    ]
   }
  },
@@ -2943,8 +3039,8 @@
   },
   "Etali, Primal Garden": {
    "S": {
-    "m": "★★",
-    "graded_at": "8b9248cc17a9"
+    "m": "△",
+    "graded_at": "9de7b8354604"
    }
   },
   "Ghalta and Mavren": {
@@ -2985,8 +3081,8 @@
   },
   "Invasion of Ixalan // Belligerent Regisaur": {
    "S": {
-    "m": "◇",
-    "graded_at": "8b9248cc17a9"
+    "m": "★",
+    "graded_at": "9de7b8354604"
    }
   },
   "Itzquinth, Firstborn of Gishath": {
@@ -3003,8 +3099,8 @@
   },
   "Ghalta, Stampede Tyrant": {
    "S": {
-    "m": "◇",
-    "graded_at": "8b9248cc17a9"
+    "m": "★",
+    "graded_at": "9de7b8354604"
    }
   },
   "Pantlaza, Sun-Favored": {
@@ -3147,8 +3243,8 @@
   },
   "Regisaur Alpha": {
    "S": {
-    "m": "★★",
-    "graded_at": "8b9248cc17a9"
+    "m": "◇",
+    "graded_at": "9de7b8354604"
    }
   },
   "Saurian Explorer": {
@@ -3519,8 +3615,8 @@
   },
   "Outcaster Greenblade": {
    "S": {
-    "m": "★★",
-    "graded_at": "8b9248cc17a9"
+    "m": "◇",
+    "graded_at": "9de7b8354604"
    }
   },
   "Phylath, World Sculptor": {

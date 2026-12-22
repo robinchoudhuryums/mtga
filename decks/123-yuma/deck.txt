@@ -4,9 +4,9 @@
 #: commander: Yuma, Proud Protector
 #: plan: midrange
 #: tier: B (PROVISIONAL, untested draft) — floor reads B: interaction 13 clears the 12 a 100-card deck needs, but the resilience sum is 18 against the 19 required, because card advantage is 5 (about 3 per 60), carried mostly by Yuma's own land-sacrifice draws. Also held back by speed: the interaction is almost all sorcery-speed (Ram Through is the one instant; Zacama adds a repeatable ping). What would move it: one more repeatable draw source (enough to lift the floor a band), a second instant answer, or a played record showing the Desert/Plant engine closes games.
-#: archetype: 100-card Brawl, NAYA LANDS-MATTER with a DINOSAUR co-theme around Yuma, Proud Protector: "costs {1} less for each land card in your graveyard", "whenever Yuma enters or attacks, you may sacrifice a land; if you do, draw a card", and "whenever a Desert card is put into your graveyard from anywhere, create a 4/2 green Plant Warrior with reach". THE LAND ENGINE: fetch lands, cycling Deserts and land-sacrifice outlets (Lotus Field, Elvish Reclaimer, Will Riker, Brood Astronomer, Planar Engineering) put lands in the graveyard, which discounts Yuma and turns every Desert into a 4/2 Plant; recursion (Icetill Explorer, Mole Man, Six, Splendid Reclamation, World Shaper, Aftermath Analyst) replays them for more landfall, more Plants and more sacrifices. THE DINOSAUR CO-THEME (26 Dinosaur cards): the 4-power Plants pay for Ghalta, Primal Hunger and Ghalta the Unstoppable, Vaultborn Tyrant draws per Plant, Railway Brawler makes each Plant an 8/6, and Pantlaza, Devil Dinosaur (hexproof), Kaheera (a lord for Dinosaurs, Elementals and Beasts), Triceraton Commander and Regisaur Alpha (haste) reward the Dinosaur count. Annie Joins Up doubles Yuma's own triggers. DISTINCT from deck 28 (Standard Naya Dinosaur tribal on Triceraton Commander tokens): this deck's engine is lands, and the Dinosaurs ride it.
+#: archetype: 100-card Brawl, NAYA LANDS-MATTER with a DINOSAUR co-theme around Yuma, Proud Protector: "costs {1} less for each land card in your graveyard", "whenever Yuma enters or attacks, you may sacrifice a land; if you do, draw a card", and "whenever a Desert card is put into your graveyard from anywhere, create a 4/2 green Plant Warrior with reach". THE LAND ENGINE: fetch lands, cycling Deserts and land-sacrifice outlets (Lotus Field, Elvish Reclaimer, Will Riker, Brood Astronomer, Planar Engineering) put lands in the graveyard, which discounts Yuma and turns every Desert into a 4/2 Plant; recursion (Icetill Explorer, Mole Man, Six, Splendid Reclamation, World Shaper, Aftermath Analyst) replays them for more landfall, more Plants and more sacrifices. THE DINOSAUR CO-THEME (26 Dinosaur cards): the 4-power Plants pay for Ghalta, Primal Hunger and Ghalta the Unstoppable, Vaultborn Tyrant draws per Plant, Railway Brawler makes each Plant an 8/6, and Pantlaza, Devil Dinosaur (hexproof), Kaheera (a lord for Dinosaurs, Elementals and Beasts), Triceraton Commander and Ghalta, Stampede Tyrant reward the Dinosaur count. Annie Joins Up doubles Yuma's own triggers. DISTINCT from deck 28 (Standard Naya Dinosaur tribal on Triceraton Commander tokens): this deck's engine is lands, and the Dinosaurs ride it.
 #: protect: Lotus Field; Desert of the Fervent; Desert of the Indomitable; Desert of the True; Annie Joins Up; Vaultborn Tyrant; Railway Brawler; Devil Dinosaur; Icetill Explorer; Mole Man, Moloid Master
-#: notes: Drafted 2026-12-21 from the owner's Yuma pile (Builder project `yuma`, working doc `.cycle/yuma-pile-analysis.md`). The owner made Dinosaurs a co-theme rather than finishers only (framework rule F8), which brought in Pantlaza, Devil Dinosaur, Regal Imperiosaur (later replaced by Kaheera), Regisaur Alpha, Earthshaker Dreadmaw and Drover of the Mighty for six non-Dinosaur fillers. Main risk at draft: mana — about eight engine lands make colourless mana or pay life for colour.
+#: notes: Drafted 2026-12-21 from the owner's Yuma pile (Builder project `yuma`, working doc `.cycle/yuma-pile-analysis.md`). The owner made Dinosaurs a co-theme rather than finishers only (framework rule F8), which brought in Pantlaza, Devil Dinosaur, Regal Imperiosaur (later replaced by Kaheera), Regisaur Alpha (later cut for Ancient Greenwarden), Earthshaker Dreadmaw and Drover of the Mighty for six non-Dinosaur fillers. Main risk at draft: mana — about eight engine lands make colourless mana or pay life for colour.
 
 # Commander
 1 Yuma, Proud Protector (OTC) 4
@@ -26,7 +26,7 @@
 1 Earthshaker Dreadmaw (LCI) 183
 1 Elvish Reclaimer (M20) 169
 1 Etali, Primal Conqueror // Etali, Primal Sickness (MOM) 137
-1 Etali, Primal Garden (YFRA) 15
+1 Ghalta, Stampede Tyrant (LCI) 185
 1 Gishath, Sun's Avatar (LCI) 229
 1 Ghalta and Mavren (MOM) 225
 1 Ghalta the Unstoppable (FRA) 260
@@ -37,13 +37,12 @@
 1 Intrepid Paleontologist (LCI) 193
 1 Mole Man, Moloid Master (MSH) 177
 1 Mythweaver Poq (YLCI) 19
-1 Outcaster Greenblade (OTJ) 172
 1 Pantlaza, Sun-Favored (LCC) 4
 1 Phylath, World Sculptor (ZNR) 234
 1 Railway Brawler (OTJ) 175
 1 Ravenous Tyrannosaurus (MAR) 93
 1 Kaheera, the Orphanguard (IKO) 224
-1 Regisaur Alpha (XLN) 227
+1 Ancient Greenwarden (ZNR) 178
 1 Triceraton Commander (TMT) 25
 1 Quartzwood Crasher (IKO) 201
 1 She-Hulk, Jennifer Walters (MSC) 554
@@ -74,6 +73,7 @@
 1 Triumphant Chomp (LCI) 170
 1 Ram Through (IKO) 170
 1 Undergrowth Recon (MKM) 181
+1 Invasion of Ixalan // Belligerent Regisaur (MOM) 191
 
 # Lands
 1 Abraded Bluffs (OTJ) 251
