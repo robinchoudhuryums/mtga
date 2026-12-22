@@ -1390,9 +1390,9 @@
   },
   "Etali, Primal Storm": {
    "group": "Dinosaurs — finishers",
-   "text": "Six mana; every attack casts the top card of each library free. Strong repeatable value if it survives to attack.",
+   "text": "Cut for Gishath. Its attack trigger casts random cards off both libraries; Gishath is the bigger, hasty attacker in Yuma's colours.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "d6fd95bbe183"
    }
   },
   "Etali, Primal Garden": {
@@ -1411,9 +1411,9 @@
   },
   "Hulking Raptor": {
    "group": "Dinosaurs — ramp",
-   "text": "A 4-mana 5/3 ward 2 that adds {G}{G} every first main phase: ramp toward Yuma and the 7-drops that also attacks.",
+   "text": "Cut for Blooming Cactusfolk at the owner's call. A 4-mana ward-2 body that adds {G}{G} each first main phase; good ramp, first back in if acceleration falls short.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "d6fd95bbe183"
    }
   },
   "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
@@ -1439,9 +1439,9 @@
   },
   "Needletooth Raptor": {
    "group": "Dinosaurs — interaction",
-   "text": "Cut in the draft for Training Compound. Its removal needs the Raptor to be dealt damage, which this deck does not do to its own creatures; Run Over took the slot as instant-speed removal.",
+   "text": "Cut in the draft for Training Compound. Its removal needs the Raptor to be dealt damage, which this deck does not do to its own creatures; the instant slot went to Run Over and then Ram Through.",
    "graded_at": {
-    "123": "8b9248cc17a9"
+    "123": "d6fd95bbe183"
    }
   },
   "Invasion of Ixalan // Belligerent Regisaur": {
@@ -1453,16 +1453,16 @@
   },
   "Itzquinth, Firstborn of Gishath": {
    "group": "Dinosaurs — interaction",
-   "text": "Cut in the draft for Run Over: the same fight-style damage, but Run Over is an instant and does not need a Dinosaur already in play. Bench — the haste body is fine with a board.",
+   "text": "Cut in the draft. Its ETB damage needs a Dinosaur already out and {2} more; Run Over took the slot, and Ram Through (an instant with trample spill-over) has since replaced Run Over. Bench.",
    "graded_at": {
-    "123": "8b9248cc17a9"
+    "123": "d6fd95bbe183"
    }
   },
   "Quartzwood Crasher": {
    "group": "Dinosaurs — finishers",
-   "text": "When tramplers connect, an X/X trampling token for the damage dealt: strong beside Ghalta the Unstoppable's team trample.",
+   "text": "In the deck (for Sand Strangler): most big creatures here have or are given trample (Cactusfolk Sureshot, Ghalta the Unstoppable), so connecting makes an X/X trampling Dinosaur most turns.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "d6fd95bbe183"
    }
   },
   "Ghalta, Stampede Tyrant": {
@@ -1481,9 +1481,9 @@
   },
   "Gishath, Sun's Avatar": {
    "group": "Dinosaurs — payoffs",
-   "text": "Re-graded for the co-theme (F8): at 26 Dinosaurs in 100, a 6-damage hit reveals six cards and finds one or two Dinosaurs. Real, but eight mana beside an 8-mana commander — a spice slot, not a core one.",
+   "text": "In the deck (for Etali, Primal Storm): an 8-mana haste trampler on Yuma's exact colours; a 7-damage hit reveals seven and puts the Dinosaurs among them onto the battlefield.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "d6fd95bbe183"
    }
   },
   "Devil Dinosaur": {
@@ -1586,9 +1586,9 @@
   },
   "Wayward Swordtooth": {
    "group": "Land engine — ramp",
-   "text": "Three mana: play an additional land each turn — more lands to sacrifice and fetch, double landfall. It is a 5/5 that only fights with the city's blessing, which ten permanents reach quickly with Plants.",
+   "text": "Cut for Undergrowth Recon: its extra land drop overlaps Icetill Explorer, and it can't attack or block until you control ten permanents. Recon instead returns a land from the graveyard every upkeep.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "d6fd95bbe183"
    }
   },
   "Topiary Stomper": {
@@ -1628,9 +1628,9 @@
   },
   "Regal Imperiosaur": {
    "group": "Dinosaurs — payoffs",
-   "text": "Re-graded for the co-theme (F8): a 3-mana 5/4 that gives every other Dinosaur +1/+1 — a strong early body with 26 Dinosaurs behind it.",
+   "text": "Cut for Kaheera, the broader lord (Dinosaurs plus Elementals and Beasts, and vigilance). Bench; comes back if the Dinosaur count matters more than the Elemental tokens.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "d6fd95bbe183"
    }
   },
   "Regisaur Alpha": {
@@ -1670,9 +1670,9 @@
   },
   "Triceraton Commander": {
    "group": "Dinosaurs — finishers",
-   "text": "{X}{X}{W}{W}: X 2/2 Dinosaur Soldiers, and attacking gives the other Dinosaurs +1/+1 and flying — scales with the mana the land engine makes.",
+   "text": "In the deck (for Rocco): {X}{X}{W}{W} for X 2/2 Dinosaurs; with 40 lands and Lotus Cobra / Jadzia mana X=3-4 is normal, and its attack trigger gives the whole Dinosaur team +1/+1 and flying.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "d6fd95bbe183"
    }
   },
   "Zog, Triceraton Castaway": {
@@ -1705,9 +1705,9 @@
   },
   "Blooming Cactusfolk": {
    "group": "Card advantage",
-   "text": "Five-mana 5/5 trample Plant whose end step perpetually discounts every nonland card in hand — good with Yuma's draws, but a slow payoff.",
+   "text": "In the deck (for Hulking Raptor): 5/5 trample Plant whose end step perpetually discounts every nonland card in hand by {1}, stacking each turn, so the 7-9 mana top end gets cheaper the longer it waits.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "d6fd95bbe183"
    }
   },
   "Stegron the Dinosaur Man": {
@@ -2104,16 +2104,16 @@
   },
   "Sand Strangler": {
    "group": "Interaction",
-   "text": "A 4-mana 3/3 that deals 3 to a creature if you control a Desert OR have one in the graveyard — always on here.",
+   "text": "Cut for Quartzwood Crasher at the owner's call (interaction 14 to 13). Still always-on removal here (3 damage with a Desert in play or in the graveyard), so it is the first bench card if interaction runs short.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "d6fd95bbe183"
    }
   },
   "Rocco, Cabaretti Caterer": {
    "group": "Dinosaurs — tutors",
-   "text": "{X}{R}{G}{W}: tutor a creature with MV X or less onto the battlefield — finds a Ghalta or a land-engine creature.",
+   "text": "Cut for Triceraton Commander. An X-cost creature tutor; it costs X+3 to fetch an X-drop, which is slow beside the ramp the deck now runs. Bench.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "d6fd95bbe183"
    }
   },
   "Intrepid Paleontologist": {
@@ -2202,9 +2202,9 @@
   },
   "Kaheera, the Orphanguard": {
    "group": "Dinosaurs — payoffs",
-   "text": "Re-graded for the co-theme (F8): a 3-mana lord for Dinosaurs (and Beasts/Elementals) — +1/+1 and vigilance to 26 Dinosaurs. The Plant tokens are not covered.",
+   "text": "In the deck (for Regal Imperiosaur): a 3-mana lord giving +1/+1 and vigilance to Dinosaurs, Elementals and Beasts, which covers Titania's 5/3 tokens and Ancient Greenwarden too. Hybrid G/W.",
    "graded_at": {
-    "builds/yuma/seed.txt": "c5a7617206b1"
+    "123": "d6fd95bbe183"
    }
   },
   "Priest of the Wakening Sun": {
@@ -2463,6 +2463,102 @@
     "Vaultborn Tyrant",
     "Verdant Catacombs",
     "Wayward Swordtooth",
+    "Will Riker, First in the Field",
+    "Windswept Heath",
+    "Wooded Foothills",
+    "World Shaper",
+    "Yuma, Proud Protector",
+    "Zacama, Primal Calamity"
+   ],
+   "d6fd95bbe183": [
+    "Abraded Bluffs",
+    "Aftermath Analyst",
+    "Agonasaur Rex",
+    "Ancient Imperiosaur",
+    "Annie Joins Up",
+    "Blooming Cactusfolk",
+    "Boros Charm",
+    "Bristling Backwoods",
+    "Bristly Bill, Spine Sower",
+    "Brood Astronomer",
+    "Bushwhack",
+    "Cactusfolk Sureshot",
+    "Colossal Rattlewurm",
+    "Command Tower",
+    "Conduit Pylons",
+    "Creosote Heath",
+    "Dal R'El, Augment Orphan",
+    "Desert Cenote",
+    "Desert of the Fervent",
+    "Desert of the Indomitable",
+    "Desert of the True",
+    "Devil Dinosaur",
+    "Drover of the Mighty",
+    "Earth Kingdom Jailer",
+    "Earthshaker Dreadmaw",
+    "Elven Passage",
+    "Elvish Reclaimer",
+    "Endless Sands",
+    "Etali, Primal Conqueror // Etali, Primal Sickness",
+    "Etali, Primal Garden",
+    "Fabled Passage",
+    "Forest",
+    "Gathering Place",
+    "Ghalta and Mavren",
+    "Ghalta the Unstoppable",
+    "Ghalta, Primal Hunger",
+    "Gishath, Sun's Avatar",
+    "Hashep Oasis",
+    "Huatli, Poet of Unity // Roar of the Fifth People",
+    "Huatli, Warrior Poet",
+    "Hushwood Verge",
+    "Icetill Explorer",
+    "Intrepid Paleontologist",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Jadzia Dax, Living Legacy",
+    "Kaheera, the Orphanguard",
+    "Lotus Cobra",
+    "Lotus Field",
+    "Mole Man, Moloid Master",
+    "Mountain",
+    "Mythweaver Poq",
+    "Outcaster Greenblade",
+    "Pantlaza, Sun-Favored",
+    "Phylath, World Sculptor",
+    "Plains",
+    "Planar Engineering",
+    "Prismatic Vista",
+    "Quartzwood Crasher",
+    "Railway Brawler",
+    "Ram Through",
+    "Ramunap Ruins",
+    "Ravenous Tyrannosaurus",
+    "Regisaur Alpha",
+    "Sacred Foundry",
+    "She-Hulk, Jennifer Walters",
+    "Shefet Dunes",
+    "Sheltering Landscape",
+    "Six",
+    "Splendid Reclamation",
+    "Stable Wormhole",
+    "Stomping Ground",
+    "Sunbaked Canyon",
+    "Sunbillow Verge",
+    "Temple Garden",
+    "Temporal Anomaly",
+    "The Skullspore Nexus",
+    "Thendar, the Overminer",
+    "Thornspire Verge",
+    "Thrashing Brontodon",
+    "Titania, Protector of Argoth",
+    "Training Compound",
+    "Tranquil Frillback",
+    "Triceraton Commander",
+    "Triumphant Chomp",
+    "Trumpeting Carnosaur",
+    "Undergrowth Recon",
+    "Vaultborn Tyrant",
+    "Verdant Catacombs",
     "Will Riker, First in the Field",
     "Windswept Heath",
     "Wooded Foothills",
@@ -2841,8 +2937,8 @@
   },
   "Etali, Primal Storm": {
    "S": {
-    "m": "★★",
-    "graded_at": "8b9248cc17a9"
+    "m": "△",
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Etali, Primal Garden": {
@@ -2859,8 +2955,8 @@
   },
   "Hulking Raptor": {
    "S": {
-    "m": "★★",
-    "graded_at": "8b9248cc17a9"
+    "m": "◇",
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
@@ -2884,7 +2980,7 @@
   "Needletooth Raptor": {
    "S": {
     "m": "◇",
-    "graded_at": "8b9248cc17a9"
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Invasion of Ixalan // Belligerent Regisaur": {
@@ -2896,13 +2992,13 @@
   "Itzquinth, Firstborn of Gishath": {
    "S": {
     "m": "◇",
-    "graded_at": "8b9248cc17a9"
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Quartzwood Crasher": {
    "S": {
-    "m": "★",
-    "graded_at": "8b9248cc17a9"
+    "m": "★★",
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Ghalta, Stampede Tyrant": {
@@ -2920,7 +3016,7 @@
   "Gishath, Sun's Avatar": {
    "S": {
     "m": "★",
-    "graded_at": "8b9248cc17a9"
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Devil Dinosaur": {
@@ -3009,8 +3105,8 @@
   },
   "Wayward Swordtooth": {
    "S": {
-    "m": "★★",
-    "graded_at": "8b9248cc17a9"
+    "m": "△",
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Topiary Stomper": {
@@ -3045,8 +3141,8 @@
   },
   "Regal Imperiosaur": {
    "S": {
-    "m": "★★",
-    "graded_at": "8b9248cc17a9"
+    "m": "◇",
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Regisaur Alpha": {
@@ -3081,8 +3177,8 @@
   },
   "Triceraton Commander": {
    "S": {
-    "m": "★",
-    "graded_at": "8b9248cc17a9"
+    "m": "★★",
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Zog, Triceraton Castaway": {
@@ -3111,8 +3207,8 @@
   },
   "Blooming Cactusfolk": {
    "S": {
-    "m": "◇",
-    "graded_at": "8b9248cc17a9"
+    "m": "★",
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Stegron the Dinosaur Man": {
@@ -3453,14 +3549,14 @@
   },
   "Sand Strangler": {
    "S": {
-    "m": "★★",
-    "graded_at": "8b9248cc17a9"
+    "m": "◇",
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Rocco, Cabaretti Caterer": {
    "S": {
-    "m": "★★",
-    "graded_at": "8b9248cc17a9"
+    "m": "△",
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Intrepid Paleontologist": {
@@ -3537,8 +3633,8 @@
   },
   "Kaheera, the Orphanguard": {
    "S": {
-    "m": "★",
-    "graded_at": "8b9248cc17a9"
+    "m": "★★",
+    "graded_at": "d6fd95bbe183"
    }
   },
   "Priest of the Wakening Sun": {
