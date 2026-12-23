@@ -504,6 +504,33 @@
    "y": "2023"
   }
  ],
+ "Farseek": [
+  {
+   "a": "Yusuke Mogi",
+   "art": "https://cards.scryfall.io/art_crop/front/f/3/f36f237f-6b44-4513-ba5d-fe6b4936f78e.jpg?1783906380",
+   "cn": "45",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/3/f36f237f-6b44-4513-ba5d-fe6b4936f78e.jpg?1783906380",
+   "r": "U",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  },
+  {
+   "a": "Rimas Valeikis",
+   "art": "https://cards.scryfall.io/art_crop/front/5/9/598f6334-4baf-4f9a-a70c-0cc1e8af68c9.jpg?1783903006",
+   "cn": "815",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/9/598f6334-4baf-4f9a-a70c-0cc1e8af68c9.jpg?1783903006",
+   "r": "C",
+   "set": "MSC",
+   "sn": "Marvel Super Heroes Commander",
+   "y": "2026"
+  }
+ ],
  "Fated Firepower": [],
  "Fblthp, Lost on the Range": [],
  "Festival of Embers": [],
@@ -1095,6 +1122,7 @@
    "y": "2022"
   }
  ],
+ "Nature's Lore": [],
  "Neerdiv, Devious Diver": [],
  "Nico Minoru, Runaway": [],
  "Octopus Form": [],

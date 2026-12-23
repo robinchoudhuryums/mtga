@@ -119,7 +119,7 @@
 1 Boseiju, Who Endures (NEO) 266
 1 Sulfur Falls (DOM) 247
 1 Hinterland Harbor (DOM) 240
-3 Island (TRK) 319
+4 Island (TRK) 319
 2 Mountain (TRK) 323
 1 Fire Nation Palace (TLA) 268
-2 Forest (TRK) 325
+1 Forest (TRK) 325
