@@ -4446,6 +4446,35 @@ Strength of Will,{1}{G},2,
 Ghalta the Immovable,{8}{W},9,
 Deceptive Landscape,,0,Cycling
 Vineglimmer Snarl,,0,
+"Imoti, Celebrant of Bounty",{3}{G}{U},5,Cascade
+Rootcoil Creeper,{G}{U},2,
+Haughty Djinn,{1}{U}{U},3,Flying
+"Lier, Disciple of the Drowned",{3}{U}{U},5,
+"Neerdiv, Devious Diver",{2}{U},3,Mill
+"Birgi, God of Storytelling",{2}{R} // {4}{R},3,
+Rattleclaw Mystic,{1}{G},2,Morph
+Archmage Emeritus,{2}{U}{U},4,Magecraft
+"Stella Lee, Wild Card",{1}{U}{R},3,
+Case of the Ransacked Lab,{2}{U},3,Solved
+Chakra Meditation,{2}{U},3,
+Song of Creation,{1}{G}{U}{R},4,
+Introduction to Annihilation,{5},5,
+Whirlwind Technique,{4}{U}{U},6,Airbend
+Mascot Exhibition,{7},7,
+Mystical Tutor,{U},1,
+Faithless Looting,{R},1,Flashback
+Cyclonic Rift,{1}{U},2,Overload
+See the Truth,{1}{U},2,
+Volcanic Torrent,{4}{R},5,Cascade
+Frantic Search,{2}{U},3,
+Mythos of Illuna,{2}{U}{U},4,Fight
+Sink into Stupor,{1}{U}{U},3,
+Shatterskull Smashing,{X}{R}{R},2,
+Farseek,{1}{G},2,
+Misty Rainforest,,0,
+Copperline Gorge,,0,
+Karplusan Forest,,0,
+"Boseiju, Who Endures",,0,Channel
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -5627,7 +5656,6 @@ Defiler of Dreams,{3}{U}{U},5,Flying
 Djinn of the Fountain,{4}{U}{U},6,Scry;Flying
 Founding the Third Path,{1}{U},2,Read Ahead;Mill
 Frostfist Strider,{3}{U}{U},5,Ward
-Haughty Djinn,{1}{U}{U},3,Flying
 Impede Momentum,{1}{U},2,Scry
 Impulse,{1}{U},2,
 Joint Exploration,{1}{U},2,Kicker;Scry
@@ -5790,7 +5818,6 @@ Contaminated Aquifer,,0,
 Geothermal Bog,,0,
 Haunted Mire,,0,
 Idyllic Beachfront,,0,
-Karplusan Forest,,0,
 Molten Tributary,,0,
 Radiant Grove,,0,
 Sacred Peaks,,0,
@@ -7818,7 +7845,6 @@ Frostveil Ambush,{3}{U}{U},5,Cycling
 Hampering Snare,{1}{U},2,Cycling
 Keep Safe,{1}{U},2,
 Mystic Subdual,{1}{U},2,Enchant;Flash
-Mythos of Illuna,{2}{U}{U},4,Fight
 Neutralize,{1}{U}{U},3,Cycling
 Of One Mind,{2}{U},3,
 Phase Dolphin,{2}{U},3,
@@ -7933,7 +7959,6 @@ Skull Prophet,{B}{G},2,Mill
 Skycat Sovereign,{W}{U},2,Flying
 Slitherwisp,{U}{B}{B},3,Flash
 "Snapdax, Apex of the Hunt",{1}{R}{W}{B},4,Mutate;Double strike
-Song of Creation,{1}{G}{U}{R},4,
 Sprite Dragon,{U}{R},2,Flying;Haste
 Titans' Nest,{1}{B}{G}{U},4,Surveil
 Trumpeting Gnarr,{1}{G}{U},3,Mutate
@@ -8286,7 +8311,6 @@ Starnheim Memento,{3},3,
 "Thurid, Mare of Destiny",{2}{W}{W},4,Flying;Lifelink
 "Urdnan, Dromoka Warrior",{1}{W},2,
 "Cynette, Jelly Drover",{3}{U},4,
-"Neerdiv, Devious Diver",{2}{U},3,Mill
 "Plagon, Lord of the Beach",{2}{U},3,
 "Pol Jamaar, Illusionist",{4}{U}{U},6,Flying
 "Taeko, the Patient Avalanche",{3}{U},4,Scry
@@ -9772,7 +9796,6 @@ Kin-Tree Warden,{G},1,Morph;Regenerate
 Longshot Squad,{3}{G},4,Outlast
 Meandering Towershell,{3}{G}{G},5,Landwalk;Islandwalk
 Pine Walker,{3}{G}{G},5,Morph
-Rattleclaw Mystic,{1}{G},2,Morph
 Roar of Challenge,{2}{G},3,Ferocious
 Sagu Archer,{4}{G},5,Reach;Morph
 Savage Punch,{1}{G},2,Ferocious;Fight
@@ -10748,7 +10771,6 @@ Roaming Ghostlight,{3}{U}{U},5,Flying
 Rookie Mistake,{U},1,
 Rousing Read,{2}{U},3,Enchant
 Sanctum of Calm Waters,{3}{U},4,
-See the Truth,{1}{U},2,
 Shacklegeist,{1}{U},2,Flying
 Spined Megalodon,{5}{U}{U},7,Hexproof;Scry
 Stormwing Entity,{3}{U}{U},5,Scry;Flying;Prowess
@@ -11000,7 +11022,6 @@ Academy Manufactor,{3},3,Treasure;Food
 Scion of Draco,{12},12,Flying;Domain
 Arid Mesa,,0,
 Marsh Flats,,0,
-Misty Rainforest,,0,
 Scalding Tarn,,0,
 Verdant Catacombs,,0,
 Upheaval,{4}{U}{U},6,
@@ -11310,7 +11331,6 @@ Galedrifter // Waildrifter,{3}{U},4,Flying;Transform;Disturb
 Geistwave,{1}{U},2,
 Grafted Identity,{2}{U}{U},4,Enchant
 Larder Zombie,{U},1,Surveil;Defender
-"Lier, Disciple of the Drowned",{3}{U}{U},5,
 Malevolent Hermit // Benevolent Geist,{1}{U},2,Flying;Transform;Disturb
 Memory Deluge,{2}{U}{U},4,Flashback
 Mysterious Tome // Chilling Chronicle,{2}{U},3,Transform
@@ -11464,7 +11484,6 @@ Old Stickfingers,{X}{B}{G},2,
 "Rem Karolus, Stalwart Slayer",{1}{R}{W},3,Flying;Haste
 Rite of Harmony,{G}{W},2,Flashback
 Rite of Oblivion,{W}{B},2,Flashback
-Rootcoil Creeper,{G}{U},2,
 Sacred Fire,{R}{W},2,Flashback
 "Sigarda, Champion of Light",{1}{G}{W}{W},4,Flying;Trample;Coven
 Siphon Insight,{U}{B},2,Flashback
@@ -11489,7 +11508,6 @@ Stuffed Bear,{2},2,
 Field of Ruin,,0,
 Hostile Hostel // Creeping Inn,,0,Transform
 Enlightened Tutor,{W},1,
-Mystical Tutor,{U},1,
 Case of the Shattered Pact,{2},2,Solved
 Absolving Lammasu,{4}{W},5,Flying;Suspect
 Assemble the Players,{1}{W},2,
@@ -11521,7 +11539,6 @@ Bubble Smuggler,{1}{U},2,Disguise
 Burden of Proof,{1}{U},2,Enchant;Flash
 Candlestick,{U},1,Surveil;Equip
 Case of the Filched Falcon,{U},1,Investigate;Solved
-Case of the Ransacked Lab,{2}{U},3,Solved
 Cold Case Cracker,{3}{U},4,Flying;Investigate
 Conspiracy Unraveler,{5}{U}{U},7,Flying;Collect evidence
 Coveted Falcon,{1}{U}{U},3,Flying;Disguise
@@ -12149,7 +12166,6 @@ Grapeshot,{1}{R},2,Storm
 Lightning Bolt,{R},1,
 Unlucky Witness,{R},1,
 Commune with Dinosaurs,{G},1,
-Farseek,{1}{G},2,
 Rocket-Powered Goblin Glider,{3},3,Mayhem;Equip
 Spider-Mobile,{3},3,Crew;Trample
 Savage Lands,,0,
@@ -12195,7 +12211,6 @@ Urabrask the Hidden,{3}{R}{R},5,
 "Brudiclad, Telchor Engineer",{4}{U}{R},6,
 Firesong and Sunspeaker,{4}{R}{W},6,
 "Grimgrin, Corpse-Born",{3}{U}{B},5,
-"Imoti, Celebrant of Bounty",{3}{G}{U},5,Cascade
 "Reyav, Master Smith",{R}{W},2,
 "Taigam, Ojutai Master",{2}{W}{U},4,
 Parallax Wave,{2}{W}{W},4,Fading
@@ -12417,7 +12432,6 @@ Surgehacker Mech,{4},4,Crew;Menace
 Thundersteel Colossus,{7},7,Haste;Crew;Trample
 Towashi Guide-Bot,{4},4,
 Walking Skyscraper,{8},8,Trample
-"Boseiju, Who Endures",,0,Channel
 "Eiganjo, Seat of the Empire",,0,Channel
 Roadside Reliquary,,0,
 Deceiver Exarch,{2}{U},3,Flash
@@ -12634,7 +12648,6 @@ Sword of Forge and Frontier,{3},3,Equip
 Tablet of Compleation,{2},2,
 The Autonomous Furnace,,0,
 Blackcleave Cliffs,,0,
-Copperline Gorge,,0,
 Darkslick Shores,,0,
 The Dross Pits,,0,
 The Fair Basilica,,0,
@@ -13426,7 +13439,6 @@ Sen Triplets,{2}{W}{U}{B},5,
 Hull Breach,{R}{G},2,
 Captain Sisay,{2}{G}{W},4,
 "Prosper, Tome-Bound",{2}{B}{R},4,Treasure;Deathtouch
-"Stella Lee, Wild Card",{1}{U}{R},3,
 "Minamo, School at Water's Edge",,0,
 Talon Gates of Madara,,0,
 "Shizo, Death's Storehouse",,0,
@@ -13691,7 +13703,6 @@ Unburial Rites,{4}{B},5,Flashback
 Balefire Dragon,{5}{R}{R},7,Flying
 Brimstone Volley,{2}{R},3,Morbid
 Devil's Play,{X}{R},1,Flashback
-Faithless Looting,{R},1,Flashback
 Kruin Outlaw // Terror of Kruin Pass,{1}{R}{R},3,Transform;First strike;Double strike
 Past in Flames,{3}{R},4,Flashback
 Skirsdag Cultist,{2}{R}{R},4,
@@ -13916,7 +13927,6 @@ Angel's Grace,{W},1,Split second
 Armageddon,{3}{W},4,
 Prismatic Ending,{X}{W},1,Converge
 Winds of Abandon,{1}{W},2,Overload
-Cyclonic Rift,{1}{U},2,Overload
 Flusterstorm,{U},1,Storm
 Pongify,{U},1,
 Ad Nauseam,{3}{B}{B},5,
@@ -14157,9 +14167,7 @@ Electrolyze,{1}{U}{R},3,
 Putrefy,{1}{B}{G},3,
 Environmental Sciences,{2},2,
 Expanded Anatomy,{3},3,
-Introduction to Annihilation,{5},5,
 Introduction to Prophecy,{3},3,Scry
-Mascot Exhibition,{7},7,
 Wandering Archaic // Explore the Vastlands,{5} // {3},5,
 Academic Probation,{1}{W},2,
 Beaming Defiance,{1}{W},2,
@@ -14185,7 +14193,6 @@ Strict Proctor,{1}{W},2,Flying
 Study Break,{1}{W},2,Learn
 Thunderous Orator,{1}{W},2,Vigilance
 Arcane Subtraction,{1}{U},2,Learn
-Archmage Emeritus,{2}{U}{U},4,Magecraft
 Divide by Zero,{2}{U},3,Learn
 Dream Strix,{2}{U},3,Flying;Learn
 Ingenious Mastery,{X}{2}{U},3,Treasure;Scry
@@ -14754,7 +14761,6 @@ Humble Defector,{1}{R},2,
 Rending Volley,{R},1,
 Searing Blood,{R}{R},2,
 Shattering Spree,{R},1,Replicate
-Volcanic Torrent,{4}{R},5,Cascade
 Warstorm Surge,{5}{R},6,
 Elemental Bond,{2}{G},3,
 Heartbeat of Spring,{2}{G},3,
@@ -14791,7 +14797,6 @@ Tale of Momo,{2}{W},3,
 That's Rough Buddy,{1}{W},2,
 Toucan-Puffin,{2}{W},3,Flying
 Baboon Spirit,{2}{U},3,
-Chakra Meditation,{2}{U},3,
 Dutiful Knowledge Seeker,{2}{U},3,
 "Katara, Waterbending Master",{1}{U},2,
 Nightmares and Daydreams,{2}{U},3,Mill
@@ -14799,7 +14804,6 @@ Princess Yue,{2}{U},3,Scry
 "Tui and La, Moon and Ocean",{3}{U},4,
 Unagi's Spray,{U},1,
 Waterbender's Restoration,{U}{U},2,Waterbend
-Whirlwind Technique,{4}{U}{U},6,Airbend
 "Azula, Ruthless Firebender",{2}{B},3,Firebending
 Dai Li Censor,{1}{B},2,
 Fire Nation Salvagers,{3}{B}{B},5,Menace
@@ -14838,7 +14842,6 @@ Duelist's Heritage,{2}{W},3,
 Brainstorm,{U},1,
 Coastal Piracy,{2}{U}{U},4,
 Consider,{U},1,Surveil
-Frantic Search,{2}{U},3,
 Bastion of Remembrance,{2}{B},3,
 Dark Deal,{2}{B},3,
 Cathartic Reunion,{1}{R},2,

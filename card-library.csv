@@ -9717,3 +9717,57 @@ Plaza of Heroes,Land,"{T}: Add {C}.
 {3}, {T}, Exile this land: Target legendary creature gains hexproof and indestructible until end of turn.",Colorless,mana; hexproof; protection; indestructible; resilience,EOS,33,1
 Vineglimmer Snarl,Land,"As this land enters, you may reveal a Forest or Island card from your hand. If you don't, this land enters tapped.
 {T}: Add {G} or {U}.",U/G,mana,STX,274,1
+"Imoti, Celebrant of Bounty",Legendary Creature — Snake Druid,"Cascade (When you cast this spell, exile cards from the top of your library until you exile a nonland card that costs less. You may cast it without paying its mana cost. Put the exiled cards on the bottom in a random order.)
+Spells you cast with mana value 6 or greater have cascade.",U/G,Snake; Druid; card advantage; cascade; value; spellslinger,MUL,108,1
+Rootcoil Creeper,Creature — Plant Horror,"{T}: Add one mana of any color.
+{T}: Add two mana of any one color. Spend this mana only to cast spells from your graveyard.
+{G}{U}, {T}, Exile this creature: Return target card with flashback you own from exile to your hand.",U/G,Plant; Horror; graveyard; mana,MID,238,1
+Haughty Djinn,Creature — Djinn,"Flying
+Haughty Djinn's power is equal to the number of instant and sorcery cards in your graveyard.
+Instant and sorcery spells you cast cost {1} less to cast.",U,Djinn; graveyard; cost-reduction; spellslinger; flying; evasion,DMU,52,1
+"Lier, Disciple of the Drowned",Legendary Creature — Human Wizard,"Spells can't be countered.
+Each instant and sorcery card in your graveyard has flashback. The flashback cost is equal to that card's mana cost.",U,Human; Wizard; graveyard,MID,59,1
+"Neerdiv, Devious Diver",Legendary Creature — Merfolk Rogue,"Whenever Neerdiv becomes tapped, target player mills cards equal to its power.
+Whenever you cast a spell from your graveyard or activate an ability of a card in your graveyard, draw a card and put a +1/+1 counter on Neerdiv.",U,Merfolk; Rogue; counters; graveyard; mill; exile cast; card draw,J25,36,1
+"Birgi, God of Storytelling",Legendary Creature — God // Legendary Artifact,"Whenever you cast a spell, add {R}. Until end of turn, you don't lose this mana as steps and phases end.
+Creatures you control can boast twice during each of your turns rather than once. // Discard a card: Exile the top two cards of your library. You may play those cards this turn.",R,God; impulse,KHM,123,1
+Rattleclaw Mystic,Creature — Human Shaman,"{T}: Add {G}, {U}, or {R}.
+Morph {2} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its morph cost.)
+When this creature is turned face up, add {G}{U}{R}.",U/R/G,Human; Shaman; mana; morph,KTK,144,1
+Archmage Emeritus,Creature — Human Wizard,"Magecraft — Whenever you cast or copy an instant or sorcery spell, draw a card.",U,Human; Wizard; card draw; magecraft; spellslinger,STX,37,1
+"Stella Lee, Wild Card",Legendary Creature — Human Rogue,"Whenever you cast your second spell each turn, exile the top card of your library. Until the end of your next turn, you may play that card.
+{T}: Copy target instant or sorcery spell you control. You may choose new targets for the copy. Activate only if you've cast three or more spells this turn.",U/R,Human; Rogue; impulse; spell copy,SDS,25,1
+Case of the Ransacked Lab,Enchantment — Case,"Instant and sorcery spells you cast cost {1} less to cast.
+To solve — You've cast four or more instant and sorcery spells this turn. (If unsolved, solve at the beginning of your end step.)
+Solved — Whenever you cast an instant or sorcery spell, draw a card.",U,Case; cost-reduction; card draw; spellslinger; solved,MKM,45,1
+Chakra Meditation,Enchantment,"When this enchantment enters, return up to one target instant or sorcery card from your graveyard to your hand.
+Whenever you cast an instant or sorcery spell, draw a card. Then discard a card unless there are three or more Lesson cards in your graveyard.",U,graveyard; card draw; etb; spellslinger,TLE,91,1
+Song of Creation,Enchantment,"You may play an additional land on each of your turns.
+Whenever you cast a spell, draw two cards.
+At the beginning of your end step, discard your hand.",U/R/G,card draw,IKO,210,1
+Introduction to Annihilation,Sorcery — Lesson,Exile target nonland permanent. Its controller draws a card.,Colorless,Lesson; removal,STX,3,1
+Whirlwind Technique,Instant — Lesson,"Target player draws two cards, then discards a card.
+Airbend up to two target creatures. (To airbend a creature, exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)",U,Lesson; discard; airbend; bending,TLE,100,1
+Mascot Exhibition,Sorcery — Lesson,"Create a 2/1 white and black Inkling creature token with flying, a 3/2 red and white Spirit creature token, and a 4/4 blue and red Elemental creature token.",Colorless,Lesson; tokens,STX,5,1
+Mystical Tutor,Instant,"Search your library for an instant or sorcery card, reveal it, then shuffle and put that card on top.",U,,TLE,308,1
+Faithless Looting,Sorcery,"Draw two cards, then discard two cards.
+Flashback {2}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",R,graveyard; card draw; flashback; recursion; spellslinger,STA,38,1
+Cyclonic Rift,Instant,"Return target nonland permanent you don't control to its owner's hand.
+Overload {6}{U} (You may cast this spell for its overload cost. If you do, change ""target"" in its text to ""each."")",U,bounce; overload; spellslinger,SOA,14,1
+See the Truth,Sorcery,"Look at the top three cards of your library. Put one of those cards into your hand and the rest on the bottom of your library in any order. If this spell was cast from anywhere other than your hand, put each of those cards into your hand instead.",U,selection,M21,69,1
+Volcanic Torrent,Sorcery,"Cascade (When you cast this spell, exile cards from the top of your library until you exile a nonland card that costs less. You may cast it without paying its mana cost. Put the exiled cards on the bottom in a random order.)
+Volcanic Torrent deals X damage to each creature and planeswalker your opponents control, where X is the number of spells you've cast this turn.",R,card advantage; burn; cascade; value; spellslinger,TLE,37,1
+Frantic Search,Instant,"Draw two cards, then discard two cards. Untap up to three lands.",U,card draw,TLE,159,1
+Mythos of Illuna,Sorcery,"Create a token that's a copy of target permanent. If {R}{G} was spent to cast this spell, instead create a token that's a copy of that permanent, except the token has ""When this token enters, if it's a creature, it fights up to one target creature you don't control.""",U/R/G,tokens; etb; fight; removal; combat,IKO,58,1
+Sink into Stupor,Instant // Land,"Return target spell or nonland permanent an opponent controls to its owner's hand. // As this land enters, you may pay 3 life. If you don't, it enters tapped.
+{T}: Add {U}.",U,pay life; mana; bounce,MH3,241,1
+Shatterskull Smashing,Sorcery // Land,"Shatterskull Smashing deals X damage divided as you choose among up to two target creatures and/or planeswalkers. If X is 6 or more, Shatterskull Smashing deals twice X damage divided as you choose among them instead. // As this land enters, you may pay 3 life. If you don't, it enters tapped.
+{T}: Add {R}.",R,pay life; burn; mana,ZNR,161,1
+Farseek,Sorcery,"Search your library for a Plains, Island, Swamp, or Mountain card, put it onto the battlefield tapped, then shuffle.",G,ramp,MSC,815,1
+Misty Rainforest,Land,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Island card, put it onto the battlefield, then shuffle.",Colorless,pay life; sacrifice; ramp,MH2,250,1
+Copperline Gorge,Land,"This land enters tapped unless you control two or fewer other lands.
+{T}: Add {R} or {G}.",R/G,mana,ONE,249,1
+Karplusan Forest,Land,"{T}: Add {C}.
+{T}: Add {R} or {G}. This land deals 1 damage to you.",R/G,mana,DMU,250,1
+"Boseiju, Who Endures",Legendary Land,"{T}: Add {G}.
+Channel — {1}{G}, Discard this card: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That player may search their library for a land card with a basic land type, put it onto the battlefield, then shuffle. This ability costs {1} less to activate for each legendary creature you control.",G,cost-reduction; removal; mana; channel; card advantage,NEO,266,1

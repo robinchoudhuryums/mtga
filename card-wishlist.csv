@@ -752,8 +752,6 @@ Proud Pack-Rhino,Creature — Rhino,"When this creature enters, choose one —
 • Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",W,Rhino; counters; etb; proliferate,MH3,41,Uncommon,110,,4.0,seed
 Revitalizing Repast // Old-Growth Grove,Instant // Land,"Put a +1/+1 counter on target creature. It gains indestructible until end of turn. // This land enters tapped.
 {T}: Add {B} or {G}.",B/G,counters; mana; indestructible; resilience,MH3,256,Uncommon,105,,3.0,seed
-Sink into Stupor // Soporific Springs,Instant // Land,"Return target spell or nonland permanent an opponent controls to its owner's hand. // As this land enters, you may pay 3 life. If you don't, it enters tapped.
-{T}: Add {U}.",U,pay life; mana; bounce,MH3,241,Uncommon,120,,3.5,seed
 Strength of the Harvest // Haven of the Harvest,Enchantment — Aura // Land,"Enchant creature
 Enchanted creature gets +1/+1 for each creature and/or enchantment you control. // This land enters tapped.
 {T}: Add {G} or {W}.",W/G,aura; mana; pump; enchant,MH3,258,Uncommon,117,,2.5,seed
@@ -892,8 +890,6 @@ Kaito Shizuki,Legendary Planeswalker — Kaito,"At the beginning of your end ste
 +1: Draw a card. Then discard a card unless you attacked this turn.
 −2: Create a 1/1 blue Ninja creature token with ""This token can't be blocked.""
 −7: You get an emblem with ""Whenever a creature you control deals combat damage to a player, search your library for a blue or black creature card, put it onto the battlefield, then shuffle.""",U/B,Kaito; planeswalker; card draw; tokens,NEO,226,Mythic,116,,8.5,seed
-"Boseiju, Who Endures",Legendary Land,"{T}: Add {G}.
-Channel — {1}{G}, Discard this card: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That player may search their library for a land card with a basic land type, put it onto the battlefield, then shuffle. This ability costs {1} less to activate for each legendary creature you control.",G,cost-reduction; removal; mana; channel; card advantage,NEO,266,Rare,117; 119,,6.0,seed
 "Eiganjo, Seat of the Empire",Legendary Land,"{T}: Add {W}.
 Channel — {2}{W}, Discard this card: It deals 4 damage to target attacking or blocking creature. This ability costs {1} less to activate for each legendary creature you control.",W,cost-reduction; burn; mana; channel; card advantage,NEO,268,Rare,117,,6.0,seed
 "Goro-Goro, Disciple of Ryusei",Legendary Creature — Goblin Samurai,"{R}: Creatures you control gain haste until end of turn.
@@ -1083,8 +1079,6 @@ This land enters tapped.
 Cycling {3} ({3}, Discard this card: Draw a card.)",W/U/B,Plains; Island; Swamp; card draw; mana; cycling,SNC,254,Rare,91,,3.0,seed
 Void Rend,Instant,"This spell can't be countered.
 Destroy target nonland permanent.",W/U/B,removal,SNC,230,Rare,100,deck 100 round 9: any-permanent instant removal for Sheoldred's Edict,5.0,seed
-Cyclonic Rift,Instant,"Return target nonland permanent you don't control to its owner's hand.
-Overload {6}{U} (You may cast this spell for its overload cost. If you do, change ""target"" in its text to ""each."")",U,bounce; overload; spellslinger,SOA,14,Mythic,96; 120,,4.5,seed
 Decorum Dissertation,Sorcery — Lesson,"Target player draws two cards and loses 2 life.
 Paradigm (Then exile this spell. After you first resolve a spell with this name, you may cast a copy of it from exile without paying its mana cost at the beginning of each of your first main phases.)",B,Lesson; paradigm; exile cast; card advantage,SOS,78,Mythic,41; 22,Paradigm: a free draw-2 each main phase once resolved; the life is refunded by the Negative swap,6.0,seed
 Comforting Counsel,Enchantment,"Whenever you gain life, put a growth counter on this enchantment.
