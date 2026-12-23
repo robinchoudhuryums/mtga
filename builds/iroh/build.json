@@ -4,9 +4,8 @@
  "decks": [
   {
    "key": "S",
-   "id": "builds/iroh/seed.txt",
-   "label": "Iroh",
-   "seed": true
+   "id": "124",
+   "label": "Iroh"
   }
  ],
  "piles": [
@@ -779,6 +778,236 @@
    "name": "Bulk Up",
    "pile": "N",
    "src": "added"
+  },
+  {
+   "name": "Lier, Disciple of the Drowned",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kishla Skimmer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Neerdiv, Devious Diver",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Storm-Kiln Artist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rootcoil Creeper",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rite of the Dragoncaller",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mascot Exhibition",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elemental Teachings",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Waterbending Lesson",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Accumulate Wisdom",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Abandon Attachments",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Introduction to Annihilation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sokka's Haiku",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "See the Truth",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Faithless Looting",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Frantic Search",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Past in Flames",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jeska's Will",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Big Score",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Splatter Technique",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cyclonic Rift",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Heroic Intervention",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stormcatch Mentor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Goblin Electromancer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Baral, Chief of Compliance",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Archmage Emeritus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mizzix's Mastery",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Metallurgic Summonings",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Festival of Embers",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Dawning Archaic",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Primal Amulet // Primal Wellspring",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Murmuring Mystic",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Stella Lee, Wild Card",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Magma Opus",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Snapcaster Mage",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Galvanic Iteration",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Jace, Vryn's Prodigy // Jace, Telepath Unbound",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Uro, Titan of Nature's Wrath",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Lightning Greaves",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Water Whip",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Elemental Summoning",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Practical Research",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Seething Song",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Counterspell",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -786,1064 +1015,1481 @@
    "group": "Lessons — interaction",
    "text": "One-mana bounce of any nonland permanent, and it draws a card when you bounce your own (reset an enters trigger). With Iroh out it comes back for {1} (F1), so it is two tempo plays from one card.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Combustion Technique": {
    "group": "Lessons — interaction",
    "text": "Two-mana instant removal that scales with Lessons in the graveyard (2 plus the count) and exiles. Recast for {1} on your turn (F1); with five or six Lessons binned it kills almost anything.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Cycle of Renewal": {
    "group": "Lessons — ramp",
-   "text": "Sacrifice a land for two basics tapped: +1 land and fixing. Recast for {1} it ramps again (F1). Needs basics in the 40 lands; reaching six mana for Iroh is F4's first job.",
+   "text": "Sacrifice a land for two basics tapped: +1 land and fixing. Recast for {1} it ramps again (F1). The list runs eight basics to find.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Echocasting Symposium": {
    "group": "Lessons — payoffs",
    "text": "Six-mana Paradigm token copy of one of your creatures, then a free copy every turn. Paradigm exiles it, so Iroh never recasts it; and a copy of Iroh dies to the legend rule. Worth it only with a spell-payoff creature to copy (Talrand-type).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Energybending": {
    "group": "Lessons — card flow",
    "text": "Two-mana instant cantrip that also fixes (all basic land types for the turn). A spell-count piece that replaces itself twice: once from hand, once for {1} (F1, F3).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Firebending Lesson": {
    "group": "Lessons — interaction",
    "text": "One-mana 2 damage, or 5 kicked. The flashback can still be kicked: {1}+{4} for 5 damage. Cheap early removal and late removal from one card.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Fractal Summoning": {
    "group": "Lessons — threats",
    "text": "X/X Fractal for X+2. Its flashback for {1} sets X=0 and the token dies, so Iroh adds nothing (F1). A plain scalable threat; weaker than the other Lessons.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Germination Practicum": {
    "group": "Lessons — payoffs",
    "text": "Five-mana Paradigm: two +1/+1 counters on each creature you control, then free every turn. Strong only on a board of tokens (Talrand, Chatterstorm); exiles itself, so no Iroh recast.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Improvisation Capstone": {
    "group": "Lessons — payoffs",
    "text": "Seven-mana Paradigm: cast free spells off the top until you hit 4+ total MV, then again every turn for free. A real value engine in a spell-dense list; exiles itself (no Iroh recast).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Iroh's Demonstration": {
    "group": "Lessons — interaction",
    "text": "Two mana: 1 damage to each opposing creature, or 4 to one. Removal or a one-sided small sweep, recast for {1} (F1). Core.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "It'll Quench Ya!": {
    "group": "Lessons — interaction",
-   "text": "Two-mana soft counter. The {1} recast only works on your own turn (F2), so the second cast protects your turn rather than answering theirs.",
+   "text": "Two-mana soft counter. The {1} recast works only on your own turn (F2), and Lier in the drafted list makes spells uncounterable.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Octopus Form": {
    "group": "Lessons — protection",
    "text": "One mana: +1/+1, hexproof and untap. Protects Iroh, the one-card engine (F4), from targeted removal; the {1} recast only on your turn (F2).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Origin of Metalbending": {
    "group": "Lessons — interaction",
    "text": "Two-mana instant: destroy an artifact or enchantment, or a counter plus indestructible on your creature (Iroh protection). Flexible, recast for {1}.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Overwhelming Victory": {
    "group": "Lessons — interaction",
    "text": "Five-mana instant: 5 damage to a creature, and the excess pumps your team with trample. The second cast is {1} (F1), so a five-mana removal spell becomes a one-mana one.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Reckless Blaze": {
    "group": "Lessons — interaction",
-   "text": "Five damage to EVERY creature, Iroh (5/5) included. A recurring {1} sweeper on your own turn, which is strong if the deck is control and bad if it relies on creatures. Decide after the creature count is known.",
+   "text": "Five damage to EVERY creature, Iroh (5/5) included. The drafted list runs over twenty creatures, most of them small engine pieces, so the recurring {1} sweeper hits you hardest.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Seismic Sense": {
    "group": "Lessons — card flow",
    "text": "One mana: look at X cards (X = lands) and take a creature or land. Selection for {1} twice; it can find Iroh's ramp but not spells.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Shared Roots": {
    "group": "Lessons — ramp",
    "text": "Two-mana basic onto the battlefield, and again for {1} with Iroh (F1, F4).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Teachings of the Archaics": {
    "group": "Lessons — card flow",
    "text": "Three-mana draw two (three) if an opponent holds more cards. A spell deck empties its hand fast, so it is usually live, and the {1} recast is a draw-two for one mana.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "True Ancestry": {
    "group": "Lessons — card flow",
    "text": "Two mana: a permanent card from your graveyard back to hand plus a Clue. Gets back a dead creature or land; the Clue is extra card flow. Recast for {1}.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Whirlwind Technique": {
    "group": "Lessons — interaction",
    "text": "Six-mana instant: draw two and discard one, and airbend two creatures (exile; owner may recast for {2}). The discard puts another spell in the graveyard for Iroh, and the second cast costs {1}.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Zuko's Exile": {
    "group": "Lessons — interaction",
    "text": "Five-mana colourless instant exile for any artifact, creature or enchantment (they get a Clue). Recast for {1}: two clean answers.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Brazen Bluff": {
    "group": "Spells — counters",
    "text": "Answers only an opponent's noncreature spell, and only lets you cast a free spell if they refuse to exile it. The Iroh recast happens on your turn, when they are rarely casting.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Bulk Up": {
    "group": "Spells — tricks",
    "text": "Double a creature's power. A combat trick in a deck that wins through spells, and its own flashback costs more than Iroh's.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Call Forth the Tempest": {
    "group": "Spells — payoffs",
    "text": "Eight mana: double cascade, then damage to their creatures equal to the MV of your other spells this turn. Cascade triggers again on the Iroh recast, but it costs eight both times.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Chatterstorm": {
    "group": "Spells — payoffs",
    "text": "Two-mana Squirrel plus storm. Storm counts the turn's flashback casts too (F3), so a late recast can make several. Modest without a dedicated storm turn.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Dragonclaw Strike": {
    "group": "Spells — tricks",
    "text": "Double a creature and fight. Needs a big creature in a spell deck; each {2/X} can be paid with two generic mana.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Flusterstorm": {
    "group": "Spells — counters",
-   "text": "One-mana counter for an instant or sorcery, with storm. Narrow, and the recast only on your turn (F2).",
+   "text": "One-mana counter for an instant or sorcery, with storm. Narrow, its recast works only on your turn (F2), and Lier makes it do nothing.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Frantic Confrontation": {
    "group": "Spells — tricks",
    "text": "X pump with first strike and trample. The Iroh recast sets X=0. Out.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Genesis Ultimatum": {
    "group": "Spells — payoffs",
    "text": "Seven mana: five cards, permanents onto the battlefield and the rest to hand. A huge swing, but GGUUURR is hard on three colours, and it exiles itself (no Iroh recast).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Hog-Monkey Rampage": {
    "group": "Spells — tricks",
    "text": "Two-mana fight, needing a creature with 4+ power. Removal only when you have a body; recastable on your turn.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Mystical Tutor": {
    "group": "Spells — card flow",
    "text": "One-mana instant tutor for any instant or sorcery (to the top). Iroh's recast costs {U}, so it is two tutors: one for the answer you need, one for the finisher.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Mythos of Illuna": {
    "group": "Spells — interaction",
    "text": "Four-mana copy of ANY permanent, including the opponent's best; with {R}{G} spent (easy in Temur) the copy fights on entry. The recast copies again, so two bombs from one card.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Roku's Mastery": {
    "group": "Spells — interaction",
    "text": "X damage instant removal (scry 2 at X≥4). A non-Lesson X spell keeps its X on the Iroh recast, because the flashback cost is the printed cost, X included. Scalable removal twice.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Sozin's Comet": {
    "group": "Spells — payoffs",
    "text": "Firebending 5 on every creature for a turn. Only pays off an attacking board; this deck wants to win with spells. Foretell does not combine with Iroh's flashback.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Storm King's Thunder": {
    "group": "Spells — payoffs",
    "text": "Copy your next instant or sorcery X times. Pairs with the {1} Lesson recasts (copy a removal Lesson three times). RRR is a real pip cost on three colours.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Temur Charm": {
    "group": "Spells — interaction",
-   "text": "Three modes: a fight, a counter unless they pay {3}, or a can't-block finisher. Flexible on the first cast; the Iroh recast (your turn) is the fight or the can't-block mode.",
+   "text": "Three modes: a fight, a counter unless they pay {3}, or a can't-block finisher. The recast (your turn) is the fight or the can't-block mode, and with Lier out the counter mode does nothing.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "The Last Agni Kai": {
    "group": "Spells — tricks",
    "text": "A fight that makes red mana from the excess. Needs a big creature and a target; a creature-deck card.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Trap Essence": {
    "group": "Spells — counters",
-   "text": "Counters a creature spell plus two counters. Its Iroh recast is on your turn, when there is no creature spell to counter, so it is a one-cast card.",
+   "text": "Counters a creature spell and adds two counters. The recast has nothing to counter on your own turn (F2), and Lier makes spells uncounterable.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Violent Outburst": {
    "group": "Spells — card flow",
    "text": "Three-mana instant cascade (into a spell under 3) and a team pump. Cascade triggers again on the Iroh recast, so it is four spells from one card (F3).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Volcanic Torrent": {
    "group": "Spells — interaction",
    "text": "Five-mana cascade plus a one-sided sweeper scaling with spells cast this turn. Late in a flashback turn it wipes the board and planeswalkers, and it can be recast.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Weather the Storm": {
    "group": "Spells — filler",
    "text": "Lifegain with storm. Does nothing the deck needs.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Amphibian Downpour": {
    "group": "Spells — interaction",
    "text": "Flash Aura with storm: turns a creature into a vanilla 1/1, copied for each earlier spell this turn. Removal, but an Aura, so Iroh never recasts it.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Bitter Work": {
    "group": "Permanents — payoffs",
    "text": "Draws when a power-4 creature attacks. A big-creature card, not a spells card.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Buster Sword": {
    "group": "Permanents — payoffs",
    "text": "Equipment that draws and casts a free spell on combat damage. Needs a creature connecting; slow here.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Case of the Ransacked Lab": {
    "group": "Permanents — engines",
    "text": "Instants and sorceries cost {1} less, which applies to flashback too: every Lesson recast becomes FREE. Solved (four spells in a turn) it draws a card per spell. Core.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Chakra Meditation": {
    "group": "Permanents — engines",
    "text": "Returns an instant or sorcery to hand on entry, then each spell cast draws a card (and loots until three Lessons are binned). The discard feeds Iroh's graveyard (F4), so the loot is upside.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Fated Firepower": {
    "group": "Permanents — payoffs",
    "text": "Adds X to every damage source you control. Burn Lessons (Firebending Lesson, Combustion Technique, Iroh's Demonstration) get +X each cast and recast. RRR and an X cost.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Fevered Visions": {
    "group": "Permanents — engines",
    "text": "Both players draw each end step; it pings the opponent at four cards. Card flow for you, but it feeds them too.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Firebender Ascension": {
    "group": "Permanents — payoffs",
    "text": "Copies attack triggers. A creature-combat engine, off-plan.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Glamdring": {
    "group": "Permanents — payoffs",
    "text": "Grows with instants/sorceries in the graveyard and casts a free spell on combat damage. Needs a creature to carry it and connect.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
    "group": "Permanents — engines",
    "text": "The adventure mills six and hands you every instant and sorcery among them; the milled Lessons sit in the yard for Iroh. The equipment then discounts spells by the carrier's power.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Jace Reawakened": {
    "group": "Permanents — engines",
    "text": "Two-mana walker: +1 loot (bins spells for Iroh), +1 plot, and −6 copies every spell for a turn. Can't be cast on turns 1–3.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Lost in Memories": {
    "group": "Permanents — engines",
    "text": "Grants flashback on combat damage — the job Iroh already does for every instant and sorcery.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Meteoric Mace": {
    "group": "Permanents — payoffs",
    "text": "Six-mana equipment with cascade. Slow; the cascade is the only part this deck wants.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Omniscience": {
    "group": "Permanents — payoffs",
    "text": "Ten mana: cast spells from hand free. Does not reach the graveyard flashback casts. A spicy finisher only if the ramp is heavy.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "One with the Multiverse": {
    "group": "Permanents — payoffs",
    "text": "Eight mana: play off the top, plus one free spell each turn. A late-game value engine.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Planetarium of Wan Shi Tong": {
    "group": "Permanents — engines",
    "text": "Six-mana artifact: scry, then cast the top card free once a turn. Value in a long game; slow to start.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Pyromancer's Goggles": {
    "group": "Permanents — engines",
    "text": "A five-mana rock whose red mana COPIES a red instant or sorcery. The red Lessons recast for {1} can be paid with it, so each turn one removal Lesson is cast twice.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Ral, Crackling Wit": {
    "group": "Permanents — engines",
    "text": "Four-mana walker that gains loyalty per noncreature spell: +1 makes prowess Otters, −3 draws three and discards two (bins spells for Iroh). Recasts count too (F3).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Song of Creation": {
    "group": "Permanents — engines",
    "text": "Each spell draws two; you discard your hand at end step. With Iroh, every discarded instant or sorcery is castable from the graveyard on your next turn, so the drawback becomes fuel.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Spider-Verse": {
    "group": "Permanents — engines",
    "text": "Once a turn, copy a spell you cast from anywhere but your hand. Every Iroh flashback qualifies, so each turn one recast (a {1} removal Lesson) is cast twice. Core with Iroh.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Storm of Saruman": {
    "group": "Permanents — engines",
    "text": "Copies your second spell each turn, with ward {3}. A flashback turn reaches two spells easily (F3). Six mana.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Stormchaser's Talent": {
    "group": "Permanents — engines",
    "text": "One-mana Otter with prowess; level 2 returns an instant or sorcery to hand; level 3 makes an Otter per spell. Cheap early play that scales late.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Temur Ascendancy": {
    "group": "Permanents — payoffs",
    "text": "Haste and a draw per power-4 creature. A big-creature card; this deck is spell-led.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Temur Monument": {
    "group": "Permanents — ramp",
    "text": "Two-mana artifact that fetches a basic to hand, later a 5/5 for six. Fixing more than ramp.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "The Legend of Roku // Avatar Roku": {
    "group": "Permanents — card flow",
    "text": "Saga: play three exiled cards, a mana, then a legendary Avatar with firebending 4 and an 8-mana Dragon maker. Card flow early, a threat late.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Thousand-Year Storm": {
    "group": "Permanents — engines",
    "text": "Copies each instant or sorcery once per earlier one that turn. A turn of {1} Lesson recasts becomes a chain of copies (F3). Six mana; a real finisher here.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Alaundo the Seer": {
    "group": "Creatures — card flow",
    "text": "Taps to draw and suspend a card. Steady card advantage; the free cast is delayed.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Archmage of Runes": {
    "group": "Creatures — engines",
    "text": "Instants and sorceries cost {1} less (flashback too: Lessons recast free) and each one draws a card. The best draw engine in the pile for this commander.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Archmage's Newt": {
    "group": "Creatures — engines",
    "text": "Grants flashback on combat damage, which Iroh already gives every instant and sorcery.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Ashling, Flame Dancer": {
    "group": "Creatures — engines",
    "text": "Magecraft loot on every spell (the discard feeds Iroh's yard); the second trigger a turn hits each opponent and their creatures for 2, the third adds {R}{R}{R}{R}. Flashback casts trigger it (F3).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Avalanche Tusker": {
    "group": "Creatures — threats",
    "text": "A 6/4 that forces a block. A vanilla body for this deck.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Avatar Roku, Firebender": {
    "group": "Creatures — threats",
    "text": "Six red mana whenever a player attacks. Great in a combat deck; here it needs attacks to pay off.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Averna, the Chaos Bloom": {
    "group": "Creatures — payoffs",
    "text": "Cascade can put lands onto the battlefield. Only a handful of cascade cards; not enough to build on.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Beluna Grandsquall // Seek Thrills": {
    "group": "Creatures — card flow",
    "text": "Seek Thrills mills seven (Lessons and spells land in the yard for Iroh) and returns Adventure cards. The Adventure half goes to exile, so Iroh never recasts it.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Bilbo, Luckwearer // Burglar's Plot": {
    "group": "Creatures — card flow",
    "text": "Unblockable looter, and the Adventure swaps control of two permanents. Fine, not engine-relevant.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Bilbo, Thief in the Night": {
    "group": "Creatures — engines",
    "text": "Two mana: spells cast from anywhere but your hand cost {1} less (every Lesson recast free, every other flashback {1} cheaper), and attacking casts a spell from the graveyard. Core cost reducer.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Bloodbraid Elf": {
    "group": "Creatures — card flow",
    "text": "Haste cascade body. A two-for-one; cascade into a cheap spell feeds the graveyard.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Bruce Banner // The Incredible Hulk": {
    "group": "Creatures — card flow",
    "text": "One mana: {X}{X}, tap: draw X. A mana sink that turns spare late mana into cards, and a 6-mana Hulk if needed.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Dathon, His Heart Open": {
    "group": "Creatures — payoffs",
    "text": "Draws per enchantment spell; the pile's engines are partly enchantments, but not enough to justify it.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Doc Aurlock, Grizzled Genius": {
    "group": "Creatures — engines",
    "text": "Two mana: spells from the graveyard or exile cost {2} less, so every Iroh flashback is two cheaper and Lesson recasts are free. Core cost reducer beside Bilbo.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Eshki Dragonclaw": {
    "group": "Creatures — card flow",
    "text": "Draws and grows when you've cast a creature and a noncreature spell. Fine body, conditional draw.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Fblthp, Lost on the Range": {
    "group": "Creatures — card flow",
    "text": "Plot cards off the top of the library. Card advantage; slow.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Fire Sages": {
    "group": "Creatures — threats",
    "text": "A 2/2 with firebending 1. Filler.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Firebending Student": {
    "group": "Creatures — threats",
    "text": "Prowess and firebending equal to power: red mana when it attacks. Cute with spells, fragile.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Galathul Galecaller // Corvid Squall": {
    "group": "Creatures — threats",
    "text": "Flash flyer and a Storm Crow storm sorcery. Low impact.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Galvanic Giant // Storm Reading": {
    "group": "Creatures — card flow",
    "text": "Storm Reading draws four and discards two (the discard feeds Iroh); the Giant stuns when you cast a 5+ MV spell.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Gandalf the Grey": {
    "group": "Creatures — engines",
-   "text": "Each instant or sorcery picks an unused mode: tap/untap, 3 damage to each opponent, copy the spell, or tuck himself. Flashback casts count (F3).",
+   "text": "Each instant or sorcery picks an unused mode: tap/untap, 3 damage to each opponent, copy the spell, or tuck himself. Four uses, then he leaves; Birgi took the slot because she pays on every spell and costs two less.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Geist of Regret": {
    "group": "Creatures — engines",
    "text": "5/5 flyer that mills an instant and a sorcery on entry, and COPIES every spell cast from the graveyard. Every Iroh flashback doubles. Core.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Gigastorm Titan": {
    "group": "Creatures — threats",
    "text": "A 4/4 for {1}{U} after any other spell this turn. A cheap threat in a spell deck.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Goliath Daydreamer": {
    "group": "Creatures — engines",
    "text": "Exiles every instant and sorcery cast from your hand instead of letting it reach the graveyard, which switches off Iroh's flashback for that card. It fights the commander (the G-42 shape).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Gran-Gran": {
    "group": "Creatures — engines",
    "text": "One mana: loots whenever it becomes tapped (bins spells for Iroh), and noncreature spells cost {1} less once three Lessons are in the graveyard. A cheap cost reducer; the loot needs it to attack.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Grand Warlord Radha": {
    "group": "Creatures — payoffs",
    "text": "Mana for each attacking creature. A go-wide combat card.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Guru Pathik": {
    "group": "Creatures — card flow",
    "text": "Digs five for a Lesson, Saga or Shrine on entry, and counters a creature per Lesson cast. A Lesson tutor on a body.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Haughty Djinn": {
    "group": "Creatures — engines",
    "text": "Three-mana flyer as big as your graveyard's instants and sorceries, and it makes them cost {1} less (flashback too). Flashback exiles cards, so its size swings, but the discount alone earns it.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Hermitic Herbalist": {
    "group": "Creatures — ramp",
    "text": "Two-mana dork for any colour, or two mana for Lessons. Ramps toward the six-mana commander (F4) and pays for Lessons later.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Illuna, Apex of Wishes": {
    "group": "Creatures — threats",
    "text": "Mutate value creature. A big body, not a spells payoff.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Imoti, Celebrant of Bounty": {
    "group": "Creatures — payoffs",
    "text": "Spells with MV 6+ cascade, and that includes Iroh from the command zone and Whirlwind Technique. A small but real bonus.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Indris, the Hydrostatic Surge": {
    "group": "Creatures — engines",
-   "text": "Draws a card per instant or sorcery (flashback too), and adds four storm Lightning Bolts to the library: more burn for Iroh to recast. Six mana.",
+   "text": "Draws per instant or sorcery and adds four storm Lightning Bolts to the library. Strong, but a six-drop, and the draw engines in the list cost two or three.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Iroh, Dragon of the West": {
    "group": "Creatures — threats",
    "text": "Haste mentor that grants firebending to countered creatures. A creature-deck card.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Jacob Hauken, Inspector // Hauken's Insight": {
    "group": "Creatures — card flow",
    "text": "Taps to draw and stash a card; transformed it plays one exiled card free each turn. Slow value.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Jadzi, Oracle of Arcavios // Journey to the Oracle": {
    "group": "Creatures — engines",
    "text": "Magecraft: cast the top card for {1} on every instant or sorcery. Eight mana to cast, and the Journey half is not an instant/sorcery card in the graveyard, so Iroh cannot recast it.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Jeong Jeong, the Deserter": {
    "group": "Creatures — engines",
    "text": "Three-mana body whose exhaust copies your next Lesson. One copy, once.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Keranos, God of Storms": {
    "group": "Permanents — card flow",
    "text": "Indestructible: a land drawn first each turn draws another card, a nonland deals 3 damage. Steady card flow and reach that removal can't touch.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Longshot, Rebel Bowman": {
    "group": "Creatures — engines",
    "text": "Noncreature spells cost {1} less (flashback too), and each one deals 2 damage to each opponent. A {1} Lesson recast becomes free and pings for 2 — a win condition in a spell deck.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Loot, the Pathfinder": {
    "group": "Creatures — card flow",
    "text": "Exhaust abilities: three mana, three cards, or 3 damage, each once. A haste double-striker that pays for itself.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Maelstrom Colossus": {
    "group": "Creatures — threats",
    "text": "Eight-mana cascade 7/7. Too expensive for what it does here.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Melek, Reforged Researcher": {
    "group": "Creatures — engines",
-   "text": "Your first instant or sorcery each turn costs {3} less (flashback included), and it is twice the graveyard's instant/sorcery count in size. A big discount and a big body.",
+   "text": "Your first instant or sorcery each turn costs {3} less, and the body is twice your graveyard's spell count. Recasting shrinks that count. Rite of the Dragoncaller took the slot as the finisher.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Mirrorwing Dragon": {
    "group": "Creatures — threats",
    "text": "A flyer that splits targeted spells across your creatures. Niche.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Najal, the Storm Runner": {
    "group": "Creatures — engines",
    "text": "Sorceries at flash speed and a paid copy when it attacks. Flash sorceries are nice; the copy needs combat.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Nico Minoru, Runaway": {
    "group": "Creatures — engines",
    "text": "Every spell cast from anywhere but your hand (every Iroh flashback) deals 2 damage to each opponent; its activation discards (feeding the yard) and casts a free card. A win condition with Iroh.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
    "group": "Creatures — engines",
    "text": "Instants cast from hand gain rebound; after the rebound cast they go to the graveyard, so Iroh can cast them a third time. Its back is a land.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Omnath, Locus of the Roil": {
    "group": "Creatures — payoffs",
    "text": "Elemental landfall card; too few Elementals here.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Omnath, Locus of the Void": {
    "group": "Creatures — threats",
    "text": "Big body that hoards unspent mana. Off-plan.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Omnispell Adept": {
    "group": "Creatures — engines",
    "text": "Taps to cast an instant or sorcery from hand free. Value, but slow and hand-only.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Paradigm Shifter": {
    "group": "Creatures — ramp",
    "text": "Three mana: conjures a Paradigm card of your choice (a free spell every turn) and taps for two mana for instants and sorceries. Ramp plus a free engine.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Photon, Mighty Marvel": {
    "group": "Creatures — payoffs",
    "text": "Mana from combat damage. A creature-attack card.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Prismari, the Inspiration": {
    "group": "Creatures — engines",
    "text": "Seven-mana flyer giving every instant and sorcery storm, flashback casts included. A finisher on a turn of recasts.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Q, Stacking the Deck": {
    "group": "Creatures — card flow",
    "text": "Turns a random nonland card into a repeatable copy fed by cards from hand. Variable.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Quandrix Apprentice": {
    "group": "Creatures — ramp",
    "text": "Magecraft land-finding: each spell digs three for a land. Smooths land drops toward six mana.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Quandrix, the Proof": {
    "group": "Creatures — engines",
    "text": "Six-mana flyer with cascade, and every instant or sorcery cast from hand cascades. Doubles the first casts; the Iroh recasts come from the graveyard and do not cascade.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Rattleclaw Mystic": {
    "group": "Creatures — ramp",
    "text": "Two-mana dork for any of Iroh's three colours. Early ramp toward the six-mana commander (F4).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Riku of Many Paths": {
    "group": "Creatures — payoffs",
    "text": "Modal spells (Temur Charm, Iroh's Demonstration, Origin of Metalbending) give impulse draws, counters or Birds. A handful of modal cards; a modest payoff.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Rootha, Mastering the Moment": {
    "group": "Creatures — payoffs",
    "text": "At combat, if you cast an instant or sorcery this turn, an X/X flying haste Elemental (X = highest MV spell). A threat every turn from the spells you already cast.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Roxanne, Starfall Savant": {
    "group": "Creatures — ramp",
    "text": "Meteorite tokens that ping 2 and tap for any colour (twice with her). Ramp and reach on a body.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Savage Ventmaw": {
    "group": "Creatures — payoffs",
    "text": "Six mana on attack. An attacking-creature card.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Scotty, Miracle Worker": {
    "group": "Creatures — engines",
    "text": "During your main phase every instant and sorcery in your graveyard can be cast for its mana cost, if you also return another creature to hand. A second recast engine for when Iroh is gone (F4); bouncing an enters-trigger creature is often upside.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Sokka, Bold Boomeranger": {
    "group": "Creatures — card flow",
    "text": "Two mana: rummage up to two on entry (bins spells for Iroh) and grows with each Lesson. Cheap graveyard setup.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Songcrafter Mage": {
    "group": "Creatures — engines",
    "text": "Flash: gives a graveyard instant or sorcery harmonize for the turn. Flash it on the opponent's turn to recast a counter or removal at instant speed, which Iroh cannot do (F2).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Spider-Man 2099": {
    "group": "Creatures — payoffs",
    "text": "Double strike, and at your end step he deals his power to any target if you cast a spell from anywhere but your hand — every Iroh turn. Can't be cast on turns 1–3.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Storm Skreelix": {
    "group": "Creatures — engines",
    "text": "Five-mana flyer: instants and sorceries cost {1} less and pump it +2/+0 each. Another discount on a threat.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Storm, Force of Nature": {
    "group": "Creatures — payoffs",
    "text": "Storm for your next spell after combat damage. Needs to connect.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Stormchaser Drake": {
    "group": "Creatures — card flow",
    "text": "Draws when your spell targets it. Only a few self-targeting spells (Octopus Form).",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Surrak Dragonclaw": {
    "group": "Creatures — threats",
    "text": "Flash 6/6 that can't be countered. A strong body, not a spells payoff.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Surtland Elementalist": {
    "group": "Creatures — engines",
    "text": "Seven or nine mana, casts a free spell from hand when it attacks. Too slow.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Talrand, Sky Summoner": {
    "group": "Creatures — engines",
    "text": "A 2/2 flying Drake for every instant or sorcery, flashback casts included (F3). The deck's best board-builder.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Tempest Trapper": {
    "group": "Creatures — ramp",
    "text": "Taps for two mana for instants and sorceries, and the third spell each turn exiles a random card you can play free. Ramp and card flow.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Temur Battlecrier": {
    "group": "Creatures — payoffs",
    "text": "Discounts per power-4 creature. A big-creature card.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Temur Devotee": {
    "group": "Creatures — ramp",
    "text": "A 3/3 defender that turns {1} into any Temur colour once a turn. Fixing and an early blocker, not ramp.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "The Immortal Weapons": {
    "group": "Creatures — card flow",
    "text": "Returns an instant or sorcery to hand on entry; pumps a creature per noncreature spell. Fine value body.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Thryx, the Sudden Storm": {
    "group": "Creatures — engines",
    "text": "Flash flyer: spells with MV 5+ cost {1} less and can't be countered (Iroh included). Protects the commander's cast.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Toph, Hardheaded Teacher": {
    "group": "Creatures — card flow",
    "text": "Discard a card to return an instant or sorcery to hand on entry (the discard feeds the yard), and every spell earthbends 1. Board presence from spells.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Uncle Iroh": {
    "group": "Creatures — engines",
    "text": "Three mana: Lessons cost {1} less, so every Lesson recast is free. Hybrid R/G, easy to cast.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Ureni, the Song Unending": {
    "group": "Creatures — threats",
    "text": "Eight-mana 10/10 flyer that splits damage equal to your lands among their creatures. A bomb, but eight mana in a deck already reaching for six.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Yue, the Moon Spirit": {
    "group": "Creatures — engines",
    "text": "Waterbend 5: cast a noncreature spell from hand free. Value later.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Zaffai and the Tempests": {
    "group": "Creatures — engines",
    "text": "Seven mana: once each turn cast an instant or sorcery from hand free. Big value if it survives.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Zuko, Firebending Master": {
    "group": "Creatures — payoffs",
    "text": "Experience from spells cast in combat. A combat card.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Fire Nation Palace": {
    "group": "Lands",
    "text": "Red source that enters untapped with a basic out; activated firebending 4 for a creature.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "The Mystical Archive": {
    "group": "Lands",
    "text": "Drafts a spell, and makes two mana for spells not from your starting deck: the conjured Paradigm card and Indris's Lightning Bolts.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "Valakut, the Molten Pinnacle": {
    "group": "Lands",
    "text": "Needs five other Mountains; a three-colour list will not have them.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
    }
   },
   "White Lotus Hideout": {
    "group": "Lands",
    "text": "Any colour for Lessons, any colour for {1}. Fixing that matches the deck's main spells.",
    "graded_at": {
-    "builds/iroh/seed.txt": "9224f52957d6"
+    "124": "5dceef7485ca"
+   }
+  },
+  "Lier, Disciple of the Drowned": {
+   "group": "Outside find — in the deck",
+   "text": "The backup engine: every instant and sorcery in your graveyard has flashback at its mana cost, on ANY turn, without Iroh. Lier also makes all spells uncounterable, which protects Iroh and turns off your own counters.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Kishla Skimmer": {
+   "group": "Outside find — in the deck",
+   "text": "Two-mana 2/2 flyer that draws the first time a card leaves your graveyard on your turn. Every Iroh flashback sets it off.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Neerdiv, Devious Diver": {
+   "group": "Outside find — in the deck",
+   "text": "Draws a card and grows for EACH spell cast from your graveyard, with no once-a-turn limit. A {1} Lesson recast becomes a cantrip.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Birgi, God of Storytelling // Harnfel, Horn of Bounty": {
+   "group": "Outside find — in the deck",
+   "text": "Adds {R} per spell cast, so {1} Lesson recasts pay for themselves. The back half discards cards for two impulse draws each, and the discards feed Iroh.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Storm-Kiln Artist": {
+   "group": "Outside find — in the deck",
+   "text": "A Treasure for every instant or sorcery cast or copied. {1} Lesson recasts come out even, and copies are pure profit.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Rootcoil Creeper": {
+   "group": "Outside find — in the deck",
+   "text": "Two-mana dork for any colour, or TWO mana for spells cast from the graveyard, which is what Iroh's flashback is.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Rite of the Dragoncaller": {
+   "group": "Outside find — in the deck",
+   "text": "A 5/5 flying Dragon for every instant or sorcery, recasts included. The finisher the spell engine was missing. Six mana.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Mascot Exhibition": {
+   "group": "Outside find — in the deck",
+   "text": "The best Lesson to recast: seven mana for three creatures (9 power), then the same three again for {1}. If it is discarded instead, the one cast you get costs {1}.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Elemental Teachings": {
+   "group": "Outside find — in the deck",
+   "text": "Five-mana Lesson that puts two lands onto the battlefield, and two more for {1}. Ramp that repeats.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Waterbending Lesson": {
+   "group": "Outside find — in the deck",
+   "text": "Draw three, then discard one unless you waterbend {2}. The discard is fuel, and the recast is draw three for {1}.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Accumulate Wisdom": {
+   "group": "Outside find — in the deck",
+   "text": "Two mana: one card of the top three, or all three once three Lessons are in the yard. The recast is {1}.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Abandon Attachments": {
+   "group": "Outside find — in the deck",
+   "text": "Two-mana Lesson: discard one, draw two. Bins an expensive Lesson, then does it again for {1}.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Introduction to Annihilation": {
+   "group": "Outside find — in the deck",
+   "text": "Five colourless mana to exile any nonland permanent (its controller draws a card). The second exile is {1}.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Sokka's Haiku": {
+   "group": "Outside find — in the deck",
+   "text": "Counter a spell, draw, mill three and untap a land. On the {1} recast it needs a spell to target, which on your turn can be your own spare one. With Lier out nothing is countered, but the rest still happens.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "See the Truth": {
+   "group": "Outside find — in the deck",
+   "text": "Two mana: one card of the top three. Cast from anywhere but your hand it takes all three, so the Iroh recast is a two-mana draw three.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Faithless Looting": {
+   "group": "Outside find — in the deck",
+   "text": "One mana to see two cards and bin two. The cheapest way to put a seven-mana Lesson where it costs {1}.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Frantic Search": {
+   "group": "Outside find — in the deck",
+   "text": "Draw two, discard two, untap three lands: free with three lands, and free again from the graveyard.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Past in Flames": {
+   "group": "Outside find — in the deck",
+   "text": "A one-turn stand-in for Iroh: the whole graveyard gains flashback at mana cost. It has its own flashback if it is discarded.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Jeska's Will": {
+   "group": "Outside find — in the deck",
+   "text": "With Iroh out you get both halves: red mana equal to the opponent's hand, and three cards to play. Recast the same turn, it can pay for itself.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Big Score": {
+   "group": "Outside find — in the deck",
+   "text": "Discard one, draw two, make two Treasures. Bins a Lesson and ramps toward Iroh. The discard is paid again on the recast.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Splatter Technique": {
+   "group": "Outside find — in the deck",
+   "text": "Five mana: draw four, or 4 damage to each creature and planeswalker. One mode now, the other from the graveyard. {U}{U}{R}{R} makes it a late card.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Cyclonic Rift": {
+   "group": "Outside find — in the deck",
+   "text": "Two-mana bounce early, one-sided board sweep at seven. The overload has to come from hand: a flashback cast bounces one permanent only.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Heroic Intervention": {
+   "group": "Outside find — in the deck",
+   "text": "Two mana: hexproof and indestructible for the whole board. Protects the one-card engine from removal and sweepers.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Stormcatch Mentor": {
+   "group": "Outside find — bench",
+   "text": "Two-mana hasty reducer. A strong card, but the deck runs seven reducers already and a {1} recast can only drop to free once. First in if you want a lower curve.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Goblin Electromancer": {
+   "group": "Outside find — bench",
+   "text": "Two-mana reducer. Same case as Stormcatch Mentor: the eighth discount adds little.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Baral, Chief of Compliance": {
+   "group": "Outside find — bench",
+   "text": "Two-mana mono-blue reducer, the easiest of the three to cast. Kept out only because the discounts stop stacking on {1} recasts.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Archmage Emeritus": {
+   "group": "Outside find — bench",
+   "text": "Draws on every instant or sorcery cast OR copied. The strongest card left out: another {U}{U} four-drop. Take it over Ral or Talrand if you want more cards and fewer bodies.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Mizzix's Mastery": {
+   "group": "Outside find — upgrade",
+   "text": "Four mana to cast one graveyard spell free, or overload at eight for the whole graveyard at once. A real finisher late; it does not need Iroh.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Metallurgic Summonings": {
+   "group": "Outside find — spice",
+   "text": "A Construct as big as each spell's mana value. A {1} recast of Mascot Exhibition still makes a 7/7. Five mana and slower than Rite of the Dragoncaller.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Festival of Embers": {
+   "group": "Outside find — spice",
+   "text": "Cast your graveyard's spells for 1 life each on your turn. A third backup engine, but it exiles anything else headed for the graveyard, so nothing new reaches Iroh.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "The Dawning Archaic": {
+   "group": "Outside find — spice",
+   "text": "Costs {1} less per instant and sorcery in the graveyard, and casts one free on each attack. Iroh's flashback exiles the cards it counts, so the two compete.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Primal Amulet // Primal Wellspring": {
+   "group": "Outside find — bench",
+   "text": "A four-mana reducer that becomes a land copying a spell each turn. Slow, and it does nothing the turn it lands.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Murmuring Mystic": {
+   "group": "Outside find — bench",
+   "text": "A 1/1 flying Bird per spell on a 1/5 body. Talrand's Drakes are twice the size at the same cost.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Stella Lee, Wild Card": {
+   "group": "Outside find — bench",
+   "text": "An extra card on your second spell each turn, and a free copy each turn after the third. Three mana; close to making the list.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Magma Opus": {
+   "group": "Outside find — spice",
+   "text": "Eight mana: 4 damage, tap two, a 4/4 and two cards. It can be discarded for a Treasure, but the recast is still eight mana because it is not a Lesson.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Snapcaster Mage": {
+   "group": "Outside find — bench",
+   "text": "Flash and flashback for one spell, on any turn. Good without Iroh, redundant with Iroh.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Galvanic Iteration": {
+   "group": "Outside find — bench",
+   "text": "Two mana to copy your next spell. Recast through Iroh it costs two again. Best with Mascot Exhibition or Splatter Technique.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Jace, Vryn's Prodigy // Jace, Telepath Unbound": {
+   "group": "Outside find — bench",
+   "text": "A two-mana looter that flips and recasts one spell. Fragile, and Ashling loots on every spell.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Uro, Titan of Nature's Wrath": {
+   "group": "Outside find — bench",
+   "text": "A strong three-mana draw and land drop, but its escape eats five graveyard cards, which are this deck's second hand.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Swiftfoot Boots": {
+   "group": "Outside find — bench",
+   "text": "Hexproof and haste for Iroh, so the flashbacks and an attack start the turn Iroh lands. The first add if Iroh keeps dying.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Lightning Greaves": {
+   "group": "Outside find — bench",
+   "text": "Shroud and haste for free. Shroud also stops your own Octopus Form from targeting Iroh.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Water Whip": {
+   "group": "Outside find — bench",
+   "text": "A Lesson that bounces two creatures and draws two, but the waterbend {5} is an additional cost, so the recast is {1} plus five, not {1}.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Elemental Summoning": {
+   "group": "Outside find — bench",
+   "text": "A five-mana 4/4 Lesson, then another for {1}. Mascot Exhibition does the same job far better.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Practical Research": {
+   "group": "Outside find — bench",
+   "text": "Five-mana instant: draw four, and discarding one spell feeds Iroh. Strong, but it recasts at full price.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Seething Song": {
+   "group": "Outside find — bench",
+   "text": "Three mana for five: Iroh a turn or two early. Dead late, and a ramp creature does the job every turn.",
+   "graded_at": {
+    "124": "5dceef7485ca"
+   }
+  },
+  "Counterspell": {
+   "group": "Outside find — bench",
+   "text": "Lier makes every spell uncounterable, and an Iroh recast works only on your own turn. The wrong deck for it.",
+   "graded_at": {
+    "124": "5dceef7485ca"
    }
   }
  },
  "snapshots": {
-  "builds/iroh/seed.txt": {
-   "9224f52957d6": [
-    "Iroh, Grand Lotus"
+  "builds/iroh/seed.txt": {},
+  "124": {
+   "5dceef7485ca": [
+    "Abandon Attachments",
+    "Accumulate Wisdom",
+    "Arcane Signet",
+    "Archmage of Runes",
+    "Ashling, Flame Dancer",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Big Score",
+    "Bilbo, Thief in the Night",
+    "Birds of Paradise",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Boomerang Basics",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Breeding Pool",
+    "Case of the Ransacked Lab",
+    "Chakra Meditation",
+    "Combustion Technique",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cycle of Renewal",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Doc Aurlock, Grizzled Genius",
+    "Elemental Teachings",
+    "Fabled Passage",
+    "Faithless Looting",
+    "Fiery Islet",
+    "Firebending Lesson",
+    "Forest",
+    "Frantic Search",
+    "Geist of Regret",
+    "Haughty Djinn",
+    "Hermitic Herbalist",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Improvisation Capstone",
+    "Introduction to Annihilation",
+    "Iroh's Demonstration",
+    "Iroh, Grand Lotus",
+    "Island",
+    "Jeska's Will",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kishla Skimmer",
+    "Lier, Disciple of the Drowned",
+    "Longshot, Rebel Bowman",
+    "Mascot Exhibition",
+    "Misty Rainforest",
+    "Mountain",
+    "Mystical Tutor",
+    "Neerdiv, Devious Diver",
+    "Nico Minoru, Runaway",
+    "Octopus Form",
+    "Origin of Metalbending",
+    "Otawara, Soaring City",
+    "Overwhelming Victory",
+    "Paradigm Shifter",
+    "Past in Flames",
+    "Prismatic Vista",
+    "Ral, Crackling Wit",
+    "Rattleclaw Mystic",
+    "Rite of the Dragoncaller",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Rootcoil Creeper",
+    "Scalding Tarn",
+    "Sea Gate Restoration // Sea Gate, Reborn",
+    "See the Truth",
+    "Shared Roots",
+    "Shatterskull Smashing // Shatterskull, the Hammer Pass",
+    "Shivan Reef",
+    "Sink into Stupor // Soporific Springs",
+    "Sokka's Haiku",
+    "Song of Creation",
+    "Spider-Verse",
+    "Spirebluff Canal",
+    "Splatter Technique",
+    "Steam Vents",
+    "Stomping Ground",
+    "Storm-Kiln Artist",
+    "Sulfur Falls",
+    "Talrand, Sky Summoner",
+    "Tempest Trapper",
+    "Temur Charm",
+    "Thornspire Verge",
+    "Thousand-Year Storm",
+    "Uncle Iroh",
+    "Waterbending Lesson",
+    "Waterlogged Grove",
+    "Whirlwind Technique",
+    "White Lotus Hideout",
+    "Willowrush Verge",
+    "Wooded Foothills",
+    "Yavimaya Coast",
+    "Zuko's Exile"
    ]
   }
  },
@@ -1851,907 +2497,1183 @@
   "Boomerang Basics": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Combustion Technique": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Cycle of Renewal": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Echocasting Symposium": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Energybending": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Firebending Lesson": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Fractal Summoning": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Germination Practicum": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Improvisation Capstone": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Iroh's Demonstration": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "It'll Quench Ya!": {
    "S": {
-    "m": "★",
-    "graded_at": "9224f52957d6"
+    "m": "◇",
+    "graded_at": "5dceef7485ca"
    }
   },
   "Octopus Form": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Origin of Metalbending": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Overwhelming Victory": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Reckless Blaze": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Seismic Sense": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Shared Roots": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Teachings of the Archaics": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "True Ancestry": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Whirlwind Technique": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Zuko's Exile": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Brazen Bluff": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Bulk Up": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Call Forth the Tempest": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Chatterstorm": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Dragonclaw Strike": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Flusterstorm": {
    "S": {
-    "m": "◇",
-    "graded_at": "9224f52957d6"
+    "m": "△",
+    "graded_at": "5dceef7485ca"
    }
   },
   "Frantic Confrontation": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Genesis Ultimatum": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Hog-Monkey Rampage": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Mystical Tutor": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Mythos of Illuna": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Roku's Mastery": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Sozin's Comet": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Storm King's Thunder": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Temur Charm": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "The Last Agni Kai": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Trap Essence": {
    "S": {
-    "m": "◇",
-    "graded_at": "9224f52957d6"
+    "m": "△",
+    "graded_at": "5dceef7485ca"
    }
   },
   "Violent Outburst": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Volcanic Torrent": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Weather the Storm": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Amphibian Downpour": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Bitter Work": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Buster Sword": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Case of the Ransacked Lab": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Chakra Meditation": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Fated Firepower": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Fevered Visions": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Firebender Ascension": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Glamdring": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Jace Reawakened": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Lost in Memories": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Meteoric Mace": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Omniscience": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "One with the Multiverse": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Planetarium of Wan Shi Tong": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Pyromancer's Goggles": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Ral, Crackling Wit": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Song of Creation": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Spider-Verse": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Storm of Saruman": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Stormchaser's Talent": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Temur Ascendancy": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Temur Monument": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "The Legend of Roku // Avatar Roku": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Thousand-Year Storm": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Alaundo the Seer": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Archmage of Runes": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Archmage's Newt": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Ashling, Flame Dancer": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Avalanche Tusker": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Avatar Roku, Firebender": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Averna, the Chaos Bloom": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Beluna Grandsquall // Seek Thrills": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Bilbo, Luckwearer // Burglar's Plot": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Bilbo, Thief in the Night": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Bloodbraid Elf": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Bruce Banner // The Incredible Hulk": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Dathon, His Heart Open": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Doc Aurlock, Grizzled Genius": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Eshki Dragonclaw": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Fblthp, Lost on the Range": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Fire Sages": {
    "S": {
     "m": "✗",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Firebending Student": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Galathul Galecaller // Corvid Squall": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Galvanic Giant // Storm Reading": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Gandalf the Grey": {
    "S": {
-    "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
    }
   },
   "Geist of Regret": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Gigastorm Titan": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Goliath Daydreamer": {
    "S": {
     "m": "✗",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Gran-Gran": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Grand Warlord Radha": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Guru Pathik": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Haughty Djinn": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Hermitic Herbalist": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Illuna, Apex of Wishes": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Imoti, Celebrant of Bounty": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Indris, the Hydrostatic Surge": {
    "S": {
-    "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
    }
   },
   "Iroh, Dragon of the West": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Jacob Hauken, Inspector // Hauken's Insight": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Jadzi, Oracle of Arcavios // Journey to the Oracle": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Jeong Jeong, the Deserter": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Keranos, God of Storms": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Longshot, Rebel Bowman": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Loot, the Pathfinder": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Maelstrom Colossus": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Melek, Reforged Researcher": {
    "S": {
-    "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
    }
   },
   "Mirrorwing Dragon": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Najal, the Storm Runner": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Nico Minoru, Runaway": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Omnath, Locus of the Roil": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Omnath, Locus of the Void": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Omnispell Adept": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Paradigm Shifter": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Photon, Mighty Marvel": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Prismari, the Inspiration": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Q, Stacking the Deck": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Quandrix Apprentice": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Quandrix, the Proof": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Rattleclaw Mystic": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Riku of Many Paths": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Rootha, Mastering the Moment": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Roxanne, Starfall Savant": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Savage Ventmaw": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Scotty, Miracle Worker": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Sokka, Bold Boomeranger": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Songcrafter Mage": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Spider-Man 2099": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Storm Skreelix": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Storm, Force of Nature": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Stormchaser Drake": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Surrak Dragonclaw": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Surtland Elementalist": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Talrand, Sky Summoner": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Tempest Trapper": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Temur Battlecrier": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Temur Devotee": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "The Immortal Weapons": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Thryx, the Sudden Storm": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Toph, Hardheaded Teacher": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Uncle Iroh": {
    "S": {
     "m": "★★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Ureni, the Song Unending": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Yue, the Moon Spirit": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Zaffai and the Tempests": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Zuko, Firebending Master": {
    "S": {
     "m": "◇",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Fire Nation Palace": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "The Mystical Archive": {
    "S": {
     "m": "★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "Valakut, the Molten Pinnacle": {
    "S": {
     "m": "△",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
    }
   },
   "White Lotus Hideout": {
    "S": {
     "m": "★★",
-    "graded_at": "9224f52957d6"
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Lier, Disciple of the Drowned": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Kishla Skimmer": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Neerdiv, Devious Diver": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Birgi, God of Storytelling // Harnfel, Horn of Bounty": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Storm-Kiln Artist": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Rootcoil Creeper": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Rite of the Dragoncaller": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Mascot Exhibition": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Elemental Teachings": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Waterbending Lesson": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Accumulate Wisdom": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Abandon Attachments": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Introduction to Annihilation": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Sokka's Haiku": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "See the Truth": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Faithless Looting": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Frantic Search": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Past in Flames": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Jeska's Will": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Big Score": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Splatter Technique": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Cyclonic Rift": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Heroic Intervention": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Stormcatch Mentor": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Goblin Electromancer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Baral, Chief of Compliance": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Archmage Emeritus": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Mizzix's Mastery": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Metallurgic Summonings": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Festival of Embers": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "The Dawning Archaic": {
+   "S": {
+    "m": "★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Primal Amulet // Primal Wellspring": {
+   "S": {
+    "m": "★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Murmuring Mystic": {
+   "S": {
+    "m": "★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Stella Lee, Wild Card": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Magma Opus": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Snapcaster Mage": {
+   "S": {
+    "m": "★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Galvanic Iteration": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Jace, Vryn's Prodigy // Jace, Telepath Unbound": {
+   "S": {
+    "m": "★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Uro, Titan of Nature's Wrath": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Swiftfoot Boots": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Lightning Greaves": {
+   "S": {
+    "m": "★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Water Whip": {
+   "S": {
+    "m": "◇",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Elemental Summoning": {
+   "S": {
+    "m": "★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Practical Research": {
+   "S": {
+    "m": "★★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Seething Song": {
+   "S": {
+    "m": "★",
+    "graded_at": "5dceef7485ca"
+   }
+  },
+  "Counterspell": {
+   "S": {
+    "m": "△",
+    "graded_at": "5dceef7485ca"
    }
   }
  }

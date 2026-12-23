@@ -1,8 +1,0 @@
-#: name: Iroh pile (seed)
-#: status: placeholder — a Builder seed deck; `builder.py attach` replaces it with the real deck
-#: format: Historic Brawl
-#: colors: URG
-#: commander: Iroh, Grand Lotus
-
-# Commander
-1 Iroh, Grand Lotus (TLA) 227

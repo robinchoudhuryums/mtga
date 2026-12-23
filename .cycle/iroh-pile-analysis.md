@@ -1,7 +1,7 @@
-<!-- status: AWAITING-OWNER deck=S since=2026-12-22 -->
+<!-- status: DRAFTED deck=124 since=2026-12-22 -->
 # Iroh pile — analysis (TEMPORARY working doc)
 
-**Status: AWAITING OWNER — graded; candidate 99 in §5; board at https://claude.ai/artifact/Hmz7MseBnDSEmrMJD345iz.** A pile-first board for a NEW Historic Brawl deck: commander
+**Status: DRAFTED as deck 124 (Iroh — Curriculum) on 2026-12-22, after a whole-pool search (§6); board at https://claude.ai/artifact/Hmz7MseBnDSEmrMJD345iz.** A pile-first board for a NEW Historic Brawl deck: commander
 **Iroh, Grand Lotus** ({3}{G}{U}{R}, Temur). Delete once the deck is drafted and the findings
 are folded into its `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
@@ -125,3 +125,17 @@ fifth copy engine), Storm Skreelix, Glamdring Foe-hammer, Gran-Gran (needs to ta
 Uncle Iroh (each makes Lesson recasts free — a cost reducer reads as a do-nothing body);
 Spider-Verse, Geist of Regret, Nico Minoru (their value is the Iroh flashback, which no tool
 models); Scotty (the only backup engine).
+
+## 6. Outside search and draft (2026-12-22)
+
+Deck 124 took 29 nonland cards that were not in the pile; each one, and the benched finds, has
+a reason on the board. What the search changed against §5:
+
+- **Spell count** went from 25 to 33 instants/sorceries, mostly high-MV Lessons (F1) and
+  looting that bins them.
+- **Lier** replaced Scotty as the backup engine. Lier makes spells uncounterable, so the
+  counterspells came out.
+- **Payoffs that count graveyard casts** (Kishla Skimmer, Neerdiv, Birgi, Storm-Kiln Artist)
+  replaced most of the card-flow creatures. Birgi reads as "tangential" in `screen`: no tag
+  carries "whenever you cast a spell".
+- **Rite of the Dragoncaller** is the finisher; Melek and Gandalf the Grey are the first two out.
