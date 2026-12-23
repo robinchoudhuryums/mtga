@@ -45,6 +45,9 @@ Pitiless Plunderer,Creature — Human Pirate,"Whenever another creature you cont
 Vat Emergence,Sorcery,"Put target creature card from a graveyard onto the battlefield under your control. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,reanimator; graveyard; proliferate; counters,,,Uncommon,112,,5.0,seed
 Vat of Rebirth,Artifact,"Whenever another artifact or creature you control is put into a graveyard from the battlefield, put an oil counter on this artifact.
 {2}{B}, {T}, Remove four oil counters from this artifact: Return target creature card from your graveyard to the battlefield. Activate only as a sorcery.",B,counters; reanimator; graveyard,,,Uncommon,112,,5.0,seed
+Sword of Feast and Famine,Artifact — Equipment,"Equipped creature gets +2/+2 and has protection from black and from green.
+Whenever equipped creature deals combat damage to a player, that player discards a card and you untap all lands you control.
+Equip {2}",Colorless,equipment; pump; discard; equip,AA1,13,Mythic,122,Obeka protection and evasion (2026-12-23),5.0,seed
 Talisman of Creativity,Artifact,"{T}: Add {C}.
 {T}: Add {U} or {R}. This artifact deals 1 damage to you.",U/R,mana,AA1,18,Uncommon,116; 122,,2.5,seed
 Talisman of Curiosity,Artifact,"{T}: Add {C}.
@@ -1042,6 +1045,8 @@ Skewer the Critics deals 3 damage to any target.",R,burn; spectacle,RNA,115,Comm
 "Minamo, School at Water's Edge",Legendary Land,"{T}: Add {U}.
 {U}, {T}: Untap target legendary permanent.",U,mana,SDS,27,Mythic,120,,5.5,seed
 Sen Triplets,Legendary Artifact Creature — Human Wizard,"At the beginning of your upkeep, choose target opponent. This turn, that player can't cast spells or activate abilities and plays with their hand revealed. You may play lands and cast spells from that player's hand this turn.",W/U/B,Human; Wizard; heist,SDS,16,Mythic,100,"deck 100 round 6: upkeep lockout (Arena: Borg Queen, Hateful Legacy)",5.0,seed
+"Shizo, Death's Storehouse",Legendary Land,"{T}: Add {B}.
+{B}, {T}: Target legendary creature gains fear until end of turn. (It can't be blocked except by artifact creatures and/or black creatures.)",B,mana,SDS,30,Mythic,122,Obeka protection and evasion (2026-12-23),5.5,seed
 "Arlinn Kord // Arlinn, Embraced by the Moon",Legendary Planeswalker — Arlinn // Legendary Planeswalker — Arlinn,"+1: Until end of turn, up to one target creature gets +2/+2 and gains vigilance and haste.
 0: Create a 2/2 green Wolf creature token. Transform Arlinn Kord. // +1: Creatures you control get +1/+1 and gain trample until end of turn.
 −1: Arlinn deals 3 damage to any target. Transform Arlinn.
