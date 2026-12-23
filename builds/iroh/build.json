@@ -1038,6 +1038,16 @@
    "name": "Sorcerer Class",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Birds of Paradise",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Arcane Signet",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2233,9 +2243,9 @@
   },
   "Big Score": {
    "group": "Outside find — in the deck",
-   "text": "Discard one, draw two, make two Treasures. Bins a Lesson and ramps toward Iroh. The discard is paid again on the recast.",
+   "text": "Out for Resonating Lute. Discard one, draw two, make two Treasures. The Treasures help cast Iroh, which Lute can't, but it is one-shot ramp and the discard is paid again on the recast.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "a28e073dcee8"
    }
   },
   "Splatter Technique": {
@@ -2436,30 +2446,44 @@
   },
   "Nature's Lore": {
    "group": "Ramp and fixing",
-   "text": "Finds the Triome, Stomping Ground, Breeding Pool or Forest, untapped. As fast as Arcane Signet, but it is a sorcery, so it triggers every spell payoff and Iroh can recast it. Only four lands qualify.",
+   "text": "Finds the Triome, Stomping Ground, Breeding Pool or Forest, untapped. A sorcery, so it triggers every spell payoff and Iroh can recast it. Restores the turn-five Iroh odds lost with Arcane Signet, 33% back to 37%. Only four lands qualify.",
    "graded_at": {
-    "124": "975e1730a1b7"
+    "124": "a28e073dcee8"
    }
   },
   "Great Divide Guide": {
    "group": "Ramp and fixing",
-   "text": "An Ally itself, so it taps for any colour like a normal mana creature, on a 2/3 body. It also makes every land tap for any colour, and Uncle Iroh, Longshot and Iroh tap for mana too. As fast as Birds of Paradise toward Iroh, and far better drawn late.",
+   "text": "In for Birds of Paradise. An Ally itself, so it taps for any colour like a normal mana creature, on a 2/3 body. It also makes every land tap for any colour, and Uncle Iroh, Longshot and Iroh tap for mana too.",
    "graded_at": {
-    "124": "975e1730a1b7"
+    "124": "a28e073dcee8"
    }
   },
   "Resonating Lute": {
    "group": "Ramp and fixing",
-   "text": "Each land makes TWO mana for instants and sorceries. Four lands cast a full-price Mascot Exhibition or an overloaded Mizzix's Mastery without Iroh, and with Iroh out you recast twice as much. It can't help pay for creatures.",
+   "text": "In for Big Score. Each land makes TWO mana for instants and sorceries. Four lands cast a full-price Mascot Exhibition or an overloaded Mizzix's Mastery without Iroh, and with Iroh out you recast twice as much. It can't help pay for creatures.",
    "graded_at": {
-    "124": "975e1730a1b7"
+    "124": "a28e073dcee8"
    }
   },
   "Sorcerer Class": {
    "group": "Ramp and fixing",
-   "text": "Two mana to draw two and discard two, which fills the graveyard early. Level 2 makes every creature tap for spell mana; level 3 burns each opponent harder with each spell that turn. Next in line after Resonating Lute.",
+   "text": "In for Arcane Signet. Two mana to draw two and discard two, which fills the graveyard early. Level 2 makes every creature tap for spell mana; level 3 burns each opponent harder with each spell that turn.",
    "graded_at": {
-    "124": "975e1730a1b7"
+    "124": "a28e073dcee8"
+   }
+  },
+  "Birds of Paradise": {
+   "group": "Ramp and fixing",
+   "text": "Out for Great Divide Guide. One-mana ramp of any colour, but a dead draw late and castable on turn one only about half the time.",
+   "graded_at": {
+    "124": "a28e073dcee8"
+   }
+  },
+  "Arcane Signet": {
+   "group": "Ramp and fixing",
+   "text": "Out for Sorcerer Class. Two-mana ramp of any colour that sweepers don't hit. First back in, with Nature's Lore, if Iroh comes down too slowly.",
+   "graded_at": {
+    "124": "a28e073dcee8"
    }
   }
  },
@@ -2836,6 +2860,105 @@
     "Shivan Reef",
     "Sink into Stupor // Soporific Springs",
     "Song of Creation",
+    "Spider-Verse",
+    "Spirebluff Canal",
+    "Starting Town",
+    "Steam Vents",
+    "Stomping Ground",
+    "Storm-Kiln Artist",
+    "Sulfur Falls",
+    "Talrand, Sky Summoner",
+    "Tempest Trapper",
+    "Thornspire Verge",
+    "Thousand-Year Storm",
+    "Uncle Iroh",
+    "Volcanic Torrent",
+    "Waterbending Lesson",
+    "Waterlogged Grove",
+    "Whirlwind Technique",
+    "White Lotus Hideout",
+    "Willowrush Verge",
+    "Wooded Foothills",
+    "Yavimaya Coast",
+    "Zuko's Exile"
+   ],
+   "a28e073dcee8": [
+    "Abandon Attachments",
+    "Accumulate Wisdom",
+    "Archmage Emeritus",
+    "Archmage of Runes",
+    "Ashling, Flame Dancer",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Bilbo, Thief in the Night",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Boomerang Basics",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Breeding Pool",
+    "Case of the Ransacked Lab",
+    "Chakra Meditation",
+    "Combustion Technique",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cycle of Renewal",
+    "Cyclonic Rift",
+    "Doc Aurlock, Grizzled Genius",
+    "Elemental Teachings",
+    "Fabled Passage",
+    "Faithless Looting",
+    "Farseek",
+    "Fiery Islet",
+    "Fire Nation Palace",
+    "Firebending Lesson",
+    "Forest",
+    "Frantic Search",
+    "Geist of Regret",
+    "Great Divide Guide",
+    "Haughty Djinn",
+    "Hermitic Herbalist",
+    "Heroic Intervention",
+    "Imoti, Celebrant of Bounty",
+    "Improvisation Capstone",
+    "Introduction to Annihilation",
+    "Iroh's Demonstration",
+    "Iroh, Grand Lotus",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kishla Skimmer",
+    "Lier, Disciple of the Drowned",
+    "Longshot, Rebel Bowman",
+    "Mana Confluence",
+    "Mascot Exhibition",
+    "Misty Rainforest",
+    "Mizzix's Mastery",
+    "Mountain",
+    "Mystical Tutor",
+    "Mythos of Illuna",
+    "Neerdiv, Devious Diver",
+    "Nico Minoru, Runaway",
+    "Octopus Form",
+    "Origin of Metalbending",
+    "Otawara, Soaring City",
+    "Overwhelming Victory",
+    "Paradigm Shifter",
+    "Prismatic Vista",
+    "Rattleclaw Mystic",
+    "Resonating Lute",
+    "Rite of the Dragoncaller",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Rootcoil Creeper",
+    "Rootha, Mastering the Moment",
+    "Scalding Tarn",
+    "Sea Gate Restoration // Sea Gate, Reborn",
+    "See the Truth",
+    "Shared Roots",
+    "Shatterskull Smashing // Shatterskull, the Hammer Pass",
+    "Shivan Reef",
+    "Sink into Stupor // Soporific Springs",
+    "Song of Creation",
+    "Sorcerer Class",
     "Spider-Verse",
     "Spirebluff Canal",
     "Starting Town",
@@ -3884,7 +4007,7 @@
   "Big Score": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "a28e073dcee8"
    }
   },
   "Splatter Technique": {
@@ -4058,25 +4181,37 @@
   "Nature's Lore": {
    "S": {
     "m": "★★★",
-    "graded_at": "975e1730a1b7"
+    "graded_at": "a28e073dcee8"
    }
   },
   "Great Divide Guide": {
    "S": {
     "m": "★★★",
-    "graded_at": "975e1730a1b7"
+    "graded_at": "a28e073dcee8"
    }
   },
   "Resonating Lute": {
    "S": {
     "m": "★★★",
-    "graded_at": "975e1730a1b7"
+    "graded_at": "a28e073dcee8"
    }
   },
   "Sorcerer Class": {
    "S": {
+    "m": "★★★",
+    "graded_at": "a28e073dcee8"
+   }
+  },
+  "Birds of Paradise": {
+   "S": {
     "m": "★★",
-    "graded_at": "975e1730a1b7"
+    "graded_at": "a28e073dcee8"
+   }
+  },
+  "Arcane Signet": {
+   "S": {
+    "m": "★★",
+    "graded_at": "a28e073dcee8"
    }
   }
  }

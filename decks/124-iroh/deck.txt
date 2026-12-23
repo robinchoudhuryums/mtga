@@ -3,16 +3,16 @@
 #: colors: URG
 #: commander: Iroh, Grand Lotus
 #: plan: midrange
-#: archetype: 100-card Brawl, TEMUR SPELLS-FROM-THE-GRAVEYARD under Iroh, Grand Lotus: "during your turn, each non-Lesson instant and sorcery card in your graveyard has flashback" at its mana cost, and "each Lesson card in your graveyard has flashback {1}". THE LESSON ENGINE: an expensive Lesson is cast once at full price (or simply binned) and again for {1}, so the list runs the big ones — Mascot Exhibition, Whirlwind Technique, Overwhelming Victory, Zuko's Exile, Introduction to Annihilation, Elemental Teachings, Waterbending Lesson. FILLING THE YARD: Faithless Looting, Frantic Search, Abandon Attachments, Ashling, Chakra Meditation, Neerdiv, and Song of Creation (its discard is fuel, not a cost). REDUCERS make the {1} free: Bilbo, Doc Aurlock, Uncle Iroh, Haughty Djinn, Case of the Ransacked Lab, Archmage of Runes, Longshot; Birgi pays {R} back on every cast. PAYOFFS that count graveyard casts: Kishla Skimmer and Neerdiv draw, Geist of Regret and Spider-Verse copy, Nico Minoru and Longshot burn, Talrand makes 2/2 Drakes and Rite of the Dragoncaller 5/5 Dragons, Storm-Kiln Artist makes Treasure. BACKUP for a one-card engine: Lier gives the same flashback on every turn, and Mizzix's Mastery casts one graveyard spell free (or all of them for eight mana). BIG-SPELL PAYOFFS read mana value, not the {1} paid: Rootha makes a flying haste token that size, and Imoti gives cascade to everything at MV 6 or more, Iroh included. Distinct from deck 54 (the same commander as a 60-card Standard midrange deck): this list always has Iroh, runs the Historic reducers and draw payoffs, and wins from a chain of recasts.
+#: archetype: 100-card Brawl, TEMUR SPELLS-FROM-THE-GRAVEYARD under Iroh, Grand Lotus: "during your turn, each non-Lesson instant and sorcery card in your graveyard has flashback" at its mana cost, and "each Lesson card in your graveyard has flashback {1}". THE LESSON ENGINE: an expensive Lesson is cast once at full price (or simply binned) and again for {1}, so the list runs the big ones — Mascot Exhibition, Whirlwind Technique, Overwhelming Victory, Zuko's Exile, Introduction to Annihilation, Elemental Teachings, Waterbending Lesson. FILLING THE YARD: Faithless Looting, Frantic Search, Abandon Attachments, Ashling, Chakra Meditation, Neerdiv, and Song of Creation (its discard is fuel, not a cost). REDUCERS make the {1} free: Bilbo, Doc Aurlock, Uncle Iroh, Haughty Djinn, Case of the Ransacked Lab, Archmage of Runes, Longshot; Birgi pays {R} back on every cast. PAYOFFS that count graveyard casts: Kishla Skimmer and Neerdiv draw, Geist of Regret and Spider-Verse copy, Nico Minoru and Longshot burn, Talrand makes 2/2 Drakes and Rite of the Dragoncaller 5/5 Dragons, Storm-Kiln Artist makes Treasure. BACKUP for a one-card engine: Resonating Lute makes every land tap for two on instants and sorceries, so the big Lessons are castable without Iroh; Lier gives the same flashback on every turn, and Mizzix's Mastery casts one graveyard spell free (or all of them for eight mana). BIG-SPELL PAYOFFS read mana value, not the {1} paid: Rootha makes a flying haste token that size, and Imoti gives cascade to everything at MV 6 or more, Iroh included. Distinct from deck 54 (the same commander as a 60-card Standard midrange deck): this list always has Iroh, runs the Historic reducers and draw payoffs, and wins from a chain of recasts.
 #: protect: Lier, Disciple of the Drowned; Bilbo, Thief in the Night; Doc Aurlock, Grizzled Genius; Uncle Iroh; Case of the Ransacked Lab; Kishla Skimmer; Neerdiv, Devious Diver; Geist of Regret; Spider-Verse; Mascot Exhibition; White Lotus Hideout; Birgi, God of Storytelling; Rite of the Dragoncaller
 #: tier: A — PROVISIONAL, unplayed. The metrics floor reads A at 100 cards (interaction 12, card advantage 14), and a cast-twice engine makes each of those spells worth more than one card once Iroh is out. Weaknesses that hold it below S: the engine is one six-mana commander, three protection cards guard it, and the three-colour manabase misses its double-pip cards more often than it should.
 #: notes: DRAFTED 2026-12-22 from the graded Iroh pile (builds/iroh) plus a whole-pool search.
 #:   Every spell is priced as two casts: full cost once, then flashback on your own turn. A Lesson's second cast is {1}, so its printed mana value matters only the first time, and a discarded Lesson skips it entirely.
-#:   Flashback EXILES the card, so each spell is cast twice, not every turn. An additional cost (Big Score's discard) is still paid on the recast. A Lesson with X would be recast at X = 0.
+#:   Flashback EXILES the card, so each spell is cast twice, not every turn. An additional cost is still paid on the recast. A Lesson with X would be recast at X = 0.
 #:   Improvisation Capstone exiles itself under Paradigm, so Iroh never recasts it; it gives a free copy each turn instead.
 #:   Lier makes ALL spells uncounterable, the opponent's included: do not add counterspells while Lier is here. Iroh's flashback is own-turn only, which makes them weak anyway.
 #:   Cyclonic Rift recast through flashback costs {1}{U} and hits one permanent; the overload cost cannot be paid on a flashback cast.
-#:   MANA: Paradigm Shifter and Tempest Trapper make spells-only mana, so they cannot help cast Iroh. Birds of Paradise and Arcane Signet were marked as possible cuts and kept for that reason.
+#:   MANA: Paradigm Shifter and Tempest Trapper make spells-only mana, so they cannot help cast Iroh, and neither can Resonating Lute or level 2 of Sorcerer Class. The pieces that can are Great Divide Guide (an Ally itself, so it taps too), Hermitic Herbalist, Rootcoil Creeper, Rattleclaw Mystic, Farseek, Shared Roots, Cycle of Renewal and Elemental Teachings. One-for-one those are equal on speed; the COUNT is what matters, so replace one with another, not with a payoff.
 #:   The tools' colour counts leave out Misty Rainforest, Scalding Tarn and Wooded Foothills, each of which finds all three colours here through the shock lands and the Triome. Read U, R and G as three sources higher than `mana` prints.
 #:   Mythos of Illuna copies a nonlegendary engine best (Rite, Thousand-Year Storm, either Archmage, Song of Creation); a copied Paradigm Shifter conjures again.
 #:   Birgi scores as off-theme in every tool here (no spellslinger tag), but with {1} Lesson recasts the {R} back makes them free.
@@ -21,7 +21,7 @@
 1 Iroh, Grand Lotus (TLA) 227
 
 # Creatures
-1 Birds of Paradise (BLC) 81
+1 Great Divide Guide (TLA) 181
 1 Imoti, Celebrant of Bounty (MUL) 43
 1 Hermitic Herbalist (TLA) 226
 1 Rootcoil Creeper (MID) 238
@@ -47,13 +47,14 @@
 1 Rootha, Mastering the Moment (SOC) 8
 
 # Engines and rocks
-1 Arcane Signet (FRC) 20
+1 Sorcerer Class (AFR) 233
 1 Case of the Ransacked Lab (MKM) 45
 1 Chakra Meditation (TLE) 91
 1 Song of Creation (IKO) 210
 1 Spider-Verse (SPM) 93
 1 Thousand-Year Storm (FDN) 248
 1 Rite of the Dragoncaller (FDN) 92
+1 Resonating Lute (SOS) 221
 
 # Lessons
 1 Firebending Lesson (TLA) 138
@@ -84,7 +85,6 @@
 1 Volcanic Torrent (TLE) 37
 1 Frantic Search (TLE) 159
 1 Mizzix's Mastery (FCA) 41
-1 Big Score (MSC) 802
 1 Mythos of Illuna (IKO) 58
 1 Sink into Stupor // Soporific Springs (MH3) 241
 1 Shatterskull Smashing // Shatterskull, the Hammer Pass (ZNR) 161
