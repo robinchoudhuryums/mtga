@@ -1010,6 +1010,9 @@ When this Aura enters, draw a card for each Aura you control that's attached to 
 Enchanted creature gets +1/+1 for each Aura you control that's attached to a creature.",W,aura; card draw; etb; pump; enchant,PIO,324,Uncommon,117,,4.0,seed
 Sphinx's Tutelage,Enchantment,"Whenever you draw a card, target opponent mills two cards. If two nonland cards that share a color were milled this way, repeat this process.
 {5}{U}: Draw a card, then discard a card.",U,mill; card draw; graveyard,PIO,287,Uncommon,96,,4.0,seed
+Twilight Prophet,Creature — Vampire Cleric,"Flying
+Ascend (If you control ten or more permanents, you get the city's blessing for the rest of the game.)
+At the beginning of your upkeep, if you have the city's blessing, reveal the top card of your library and put it into your hand. Each opponent loses X life and you gain X life, where X is that card's mana value.",B,Vampire; Cleric; lifegain; flying; evasion; ascend,RIX,88,Mythic,122,,6.0,seed
 "Journey to Eternity // Atzal, Cave of Eternity",Legendary Enchantment — Aura // Legendary Land,"Enchant creature you control
 When enchanted creature dies, return it to the battlefield under your control, then return this card to the battlefield transformed under your control. // (Transforms from Journey to Eternity.)
 {T}: Add one mana of any color.
