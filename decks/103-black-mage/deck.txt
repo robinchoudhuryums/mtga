@@ -84,6 +84,7 @@
 #: notes: Spellbook research for future picks (castable instants/sorceries in UR): Kayla's Kindling 9/15, Mystical Archive 10/25, Key to the Archive 5/15, Tome of the Infinite 4/10; Tibalt, Remnants of Beleren, Tireless Angler and Experimental Pilot draft none.
 #: notes: Open: Thryx, the Sudden Storm for The Scarlet Witch (alternate cuts Wanda's Vision or Shark Typhoon) is the last undecided swap; the owner has not yet signed off on the deck as finished.
 #: notes: 2026-12-21 (deck 92 ingest, second-home pass): -Spellchain Scatter +Longshot, Rebel Bowman. 'Noncreature spells you cast cost {1} less' plus 'whenever you cast a noncreature spell, Longshot deals 2 damage to each opponent' — a cost reducer and a damage engine in a deck built on noncreature spells. Spellchain Scatter was the lowest-ranked card (fit 6, off-theme).
+#: notes: 2026-12-23 (deck 124 ingest, owner's picks): −Island +Sink into Stupor, −Mountain +Shatterskull Smashing. Both are lands when you need one and noncreature spells for Vivi when you don't, so the 35-land count is unchanged with two of the 35 double-faced. Open: a slot for Cyclonic Rift ({6}{U} overload is payable with Vivi's mana).
 
 # Commander (leads from the command zone; also one of the 100)
 1 Vivi Ornitier (FIN) 248
@@ -176,11 +177,13 @@
 1 Spirebluff Canal (OTJ) 270
 1 Command Tower (FRC) 22
 1 Frostboil Snarl (STX) 265
-10 Island (TRK) 319
+9 Island (TRK) 319
+1 Sink into Stupor // Soporific Springs (MH3) 241
 1 Stormcarved Coast (SOS) 263
 1 Otawara, Soaring City (NEO) 271
 1 Riverglide Pathway // Lavaglide Pathway (ZNR) 264
-11 Mountain (TRK) 323
+10 Mountain (TRK) 323
+1 Shatterskull Smashing // Shatterskull, the Hammer Pass (ZNR) 161
 1 Mana Confluence (EOS) 25
 1 Sokenzan, Crucible of Defiance (NEO) 276
 

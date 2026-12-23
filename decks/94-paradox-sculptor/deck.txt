@@ -29,7 +29,7 @@
 #: notes: DRAFTED 2026-10-27 from the owner's 141-card pile (.cycle/zimone-pile-analysis.md) plus
 #: notes: owned Simic interaction from outside it (Felling Blow, Bite Down, Hunter's Talent,
 #: notes: Essence Capture, Quandrix Charm, Three Steps Ahead, Mana Sculpt, Season of Gathering,
-#: notes: Pawpatch Formation; Mana Sculpt later swapped out). RULES: Zimone doubles counters only on creatures and artifacts —
+#: notes: Pawpatch Formation; Mana Sculpt and Quandrix Charm later swapped out). RULES: Zimone doubles counters only on creatures and artifacts —
 #: notes: planeswalker loyalty and enchantment counters (Simic Ascendancy's growth) are untouched;
 #: notes: a token COPY of a Hydra or Fractal enters with no counters (copy a static creature or a
 #: notes: doubler instead), while Double Major copies the SPELL and keeps X; stun and -1/-1 counters
@@ -81,6 +81,7 @@
 #: notes: Kami of Whispered Hopes on other-deck usage, not merit) and Shang-Chi, Martial Mentor (left for an owner add) are real multipliers.
 #: notes: Open: the 2026-10-27 fits sweep was never picked from. Upgrades: Swiftfoot Boots (haste lets Zimone double the turn she lands), Doubling Season, Loading Zone, Doc Samson, Super Psychiatrist, Inspiring Call, Sazh Katzroy, Mossborn Hydra, Tezzeret, Cruel Captain (0 untaps a creature: a second doubling), Vorinclex, Unstoppable Plan (end-step untap, like Xolatoyac),
 #: notes: Hardened Scales, Katara's Reversal, Heroic Intervention, Simic Charm. Fits: Marketback Walker (an artifact Zimone doubles), Thunderous Velocipede, Biogenic Upgrade, Armorcraft Judge, Bred for the Hunt, Benthic Biomancer, Dramatic Reversal, The Ozolith, Solid Ground. Spice: Cytoplast Manipulator, Contagion Engine, Paradox Engine, Intruder Alarm.
+#: notes: 2026-12-23 (deck 124 ingest, owner's picks): −Quandrix Charm +Cyclonic Rift, −Forest +Boseiju, Who Endures, −Island +Sink into Stupor (a land or a bounce spell; it stays in the land count).
 
 # Commander (leads from the command zone; also one of the 100)
 1 Zimone, Paradox Sculptor (FDN) 126
@@ -163,7 +164,7 @@
 1 Signature Slam (MH3) 168
 1 Hunter's Talent (BLB) 179
 1 Reject Imperfection (ONE) 67
-1 Quandrix Charm (SOS) 217
+1 Cyclonic Rift (SOA) 14
 1 Three Steps Ahead (OTJ) 75
 1 Origin of Metalbending (TLA) 187
 1 Vivien, Arkbow Ranger (M20) 199
@@ -179,6 +180,8 @@
 1 Ba Sing Se (TLA) 266
 1 Thornwood Falls (FDN) 269
 1 Evolving Wilds (ECL) 264
-13 Forest (FRA) 289
+12 Forest (FRA) 289
+1 Boseiju, Who Endures (NEO) 266
 1 Yavimaya Coast (DMU) 261
-12 Island (FRA) 283
+11 Island (FRA) 283
+1 Sink into Stupor // Soporific Springs (MH3) 241
