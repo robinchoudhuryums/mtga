@@ -139,3 +139,16 @@ a reason on the board. What the search changed against §5:
   replaced most of the card-flow creatures. Birgi reads as "tangential" in `screen`: no tag
   carries "whenever you cast a spell".
 - **Rite of the Dragoncaller** is the finisher; Melek and Gandalf the Grey are the first two out.
+
+## 7. Owner's marks, round 1 (2026-12-23)
+
+4 adds, 4 cuts and 29 benched. Re-read against the drafted list: 6 up, 7 down, 20 hold (each
+reason on the board says which). Proposed, NOT applied: Mountain → Fire Nation Palace,
+Jeska's Will → Mizzix's Mastery, Past in Flames → Archmage Emeritus, Splatter Technique →
+Mythos of Illuna, Ral → Rootha; optional Delighted Halfling → Imoti.
+
+- **Paradigm Shifter and Tempest Trapper cannot pay for Iroh** (spells-only mana), so the
+  ramp that can is only seven cheap pieces. Simulated P(Iroh by turn 5): 37% now, 25% if Birds,
+  Halfling and Signet all go for the marked adds, 37% with the proposed five swaps, 33% with Imoti too.
+- **Groups that raise a grade:** big-Lesson payoffs (Rootha, Imoti: MV ignores the {1} paid);
+  Mastery + early discard; Mythos + nonlegendary engines; red combat mana (Palace, Roku, Ashling).

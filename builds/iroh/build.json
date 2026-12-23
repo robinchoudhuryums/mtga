@@ -116,7 +116,7 @@
   },
   {
    "name": "Storm, Force of Nature",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -596,7 +596,7 @@
   },
   {
    "name": "Avatar Roku, Firebender",
-   "pile": "N",
+   "pile": "S",
    "src": "added"
   },
   {
@@ -1132,7 +1132,7 @@
   },
   "Teachings of the Archaics": {
    "group": "Lessons — card flow",
-   "text": "Three-mana draw two (three) if an opponent holds more cards. A spell deck empties its hand fast, so it is usually live, and the {1} recast is a draw-two for one mana.",
+   "text": "Draws only while the opponent holds more cards. This list runs so many draw engines that the recast is usually blank. Down from ★★.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -1209,7 +1209,7 @@
   },
   "Genesis Ultimatum": {
    "group": "Spells — payoffs",
-   "text": "Seven mana: five cards, permanents onto the battlefield and the rest to hand. A huge swing, but GGUUURR is hard on three colours, and it exiles itself (no Iroh recast).",
+   "text": "{G}{G}{U}{U}{U}{R}{R} is about 16% castable on turn five even in lands this well fixed, and it exiles itself, so Iroh never recasts it. Down from ★★.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -1230,14 +1230,14 @@
   },
   "Mythos of Illuna": {
    "group": "Spells — interaction",
-   "text": "Four-mana copy of ANY permanent, including the opponent's best; with {R}{G} spent (easy in Temur) the copy fights on entry. The recast copies again, so two bombs from one card.",
+   "text": "Copies any permanent, and 13 of the deck's own engines are nonlegendary: a second Rite of the Dragoncaller, Archmage of Runes or Thousand-Year Storm, or a Paradigm Shifter whose copy conjures another Paradigm card. With {R}{G} spent a creature copy also fights. Archmage Emeritus would be the 14th. Up from ★★.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
   },
   "Roku's Mastery": {
    "group": "Spells — interaction",
-   "text": "X damage instant removal (scry 2 at X≥4). A non-Lesson X spell keeps its X on the Iroh recast, because the flashback cost is the printed cost, X included. Scalable removal twice.",
+   "text": "Scalable removal, but X is paid in full on both casts. The Lesson removal recasts for {1}, and Shatterskull Smashing already fills this slot as a land. Down from ★★.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -1251,7 +1251,7 @@
   },
   "Storm King's Thunder": {
    "group": "Spells — payoffs",
-   "text": "Copy your next instant or sorcery X times. Pairs with the {1} Lesson recasts (copy a removal Lesson three times). RRR is a real pip cost on three colours.",
+   "text": "Copies the next spell X times, but {R}{R}{R} plus X on 18 red sources is a late card (31% on turn five). Galvanic Iteration does the job for two mana. Down from ★★.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -1440,7 +1440,7 @@
   },
   "Storm of Saruman": {
    "group": "Permanents — engines",
-   "text": "Copies your second spell each turn, with ward {3}. A flashback turn reaches two spells easily (F3). Six mana.",
+   "text": "Copies one spell a turn, the second. Spider-Verse does that a mana cheaper, and Thousand-Year Storm copies every one after the first. Down from ★★.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -1517,7 +1517,7 @@
   },
   "Avatar Roku, Firebender": {
    "group": "Creatures — threats",
-   "text": "Six red mana whenever a player attacks. Great in a combat deck; here it needs attacks to pay off.",
+   "text": "Six red mana whenever ANY player attacks. Twelve of the Lessons are instants, so {1} recasts can spend it mid-combat, and Ashling keeps red mana from emptying at all. {R}{R}{R} is the problem: about 31% on turn five. Up from ◇, with Ashling and Iroh only.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -1650,7 +1650,7 @@
   },
   "Gran-Gran": {
    "group": "Creatures — engines",
-   "text": "One mana: loots whenever it becomes tapped (bins spells for Iroh), and noncreature spells cost {1} less once three Lessons are in the graveyard. A cheap cost reducer; the loot needs it to attack.",
+   "text": "One-mana 1/2 that loots when tapped, which usually means attacking. The discount needs three Lessons in the graveyard, and Iroh's flashback keeps exiling them. Down from ★★.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -1692,7 +1692,7 @@
   },
   "Imoti, Celebrant of Bounty": {
    "group": "Creatures — payoffs",
-   "text": "Spells with MV 6+ cascade, and that includes Iroh from the command zone and Whirlwind Technique. A small but real bonus.",
+   "text": "Cascades itself, then gives cascade to every spell of MV 6+, recasts included: Iroh, Whirlwind Technique, Mascot Exhibition and each free Capstone copy. The drafted list runs seven such cards, and Iroh is always available. Better still with Quandrix or Prismari. Up from ★.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -1832,7 +1832,7 @@
   },
   "Prismari, the Inspiration": {
    "group": "Creatures — engines",
-   "text": "Seven-mana flyer giving every instant and sorcery storm, flashback casts included. A finisher on a turn of recasts.",
+   "text": "Storm on every instant and sorcery, recasts included: Thousand-Year Storm's effect on a 7/7 flyer with ward, for one more mana. The straight replacement if you want the finisher to be a creature.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -1874,7 +1874,7 @@
   },
   "Rootha, Mastering the Moment": {
    "group": "Creatures — payoffs",
-   "text": "At combat, if you cast an instant or sorcery this turn, an X/X flying haste Elemental (X = highest MV spell). A threat every turn from the spells you already cast.",
+   "text": "A flying haste Elemental every combat, as big as your highest-mana-value spell that turn. Mana value ignores what you paid, so a {1} recast of Mascot Exhibition makes a 7/7, and Improvisation Capstone's free copy makes one every turn. The deck holds ten instants and sorceries at MV 5+. Up from ★★.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -1930,7 +1930,7 @@
   },
   "Storm, Force of Nature": {
    "group": "Creatures — payoffs",
-   "text": "Storm for your next spell after combat damage. Needs to connect.",
+   "text": "A 3/4 flyer whose hit gives your next instant or sorcery storm. After combat, a {1} Mascot Exhibition copies itself for every spell cast that turn. Needs to connect, so it is the spice pick, but it needs no other card. Up from ◇.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -2028,7 +2028,7 @@
   },
   "Zaffai and the Tempests": {
    "group": "Creatures — engines",
-   "text": "Seven mana: once each turn cast an instant or sorcery from hand free. Big value if it survives.",
+   "text": "Seven mana for one free spell from HAND each turn. This deck's value is in the graveyard, and Song of Creation empties the hand. Down from ★★.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -2259,7 +2259,7 @@
   },
   "Mizzix's Mastery": {
    "group": "Outside find — upgrade",
-   "text": "Four mana to cast one graveyard spell free, or overload at eight for the whole graveyard at once. A real finisher late; it does not need Iroh.",
+   "text": "Four mana to cast any spell in the graveyard free, WITHOUT Iroh: bin Mascot Exhibition with Faithless Looting and it is three creatures on turn four. The eight-mana overload casts the whole graveyard at once, and those casts from exile trigger Nico, Birgi, Talrand and Rite. Up from ★★.",
    "graded_at": {
     "124": "5dceef7485ca"
    }
@@ -2598,7 +2598,7 @@
   },
   "Teachings of the Archaics": {
    "S": {
-    "m": "★★",
+    "m": "★",
     "graded_at": "5dceef7485ca"
    }
   },
@@ -2664,7 +2664,7 @@
   },
   "Genesis Ultimatum": {
    "S": {
-    "m": "★★",
+    "m": "◇",
     "graded_at": "5dceef7485ca"
    }
   },
@@ -2682,13 +2682,13 @@
   },
   "Mythos of Illuna": {
    "S": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "5dceef7485ca"
    }
   },
   "Roku's Mastery": {
    "S": {
-    "m": "★★",
+    "m": "★",
     "graded_at": "5dceef7485ca"
    }
   },
@@ -2700,7 +2700,7 @@
   },
   "Storm King's Thunder": {
    "S": {
-    "m": "★★",
+    "m": "★",
     "graded_at": "5dceef7485ca"
    }
   },
@@ -2862,7 +2862,7 @@
   },
   "Storm of Saruman": {
    "S": {
-    "m": "★★",
+    "m": "★",
     "graded_at": "5dceef7485ca"
    }
   },
@@ -2928,7 +2928,7 @@
   },
   "Avatar Roku, Firebender": {
    "S": {
-    "m": "◇",
+    "m": "★",
     "graded_at": "5dceef7485ca"
    }
   },
@@ -3042,7 +3042,7 @@
   },
   "Gran-Gran": {
    "S": {
-    "m": "★★",
+    "m": "★",
     "graded_at": "5dceef7485ca"
    }
   },
@@ -3078,7 +3078,7 @@
   },
   "Imoti, Celebrant of Bounty": {
    "S": {
-    "m": "★",
+    "m": "★★",
     "graded_at": "5dceef7485ca"
    }
   },
@@ -3234,7 +3234,7 @@
   },
   "Rootha, Mastering the Moment": {
    "S": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "5dceef7485ca"
    }
   },
@@ -3282,7 +3282,7 @@
   },
   "Storm, Force of Nature": {
    "S": {
-    "m": "◇",
+    "m": "★★",
     "graded_at": "5dceef7485ca"
    }
   },
@@ -3366,7 +3366,7 @@
   },
   "Zaffai and the Tempests": {
    "S": {
-    "m": "★★",
+    "m": "★",
     "graded_at": "5dceef7485ca"
    }
   },
@@ -3564,7 +3564,7 @@
   },
   "Mizzix's Mastery": {
    "S": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "5dceef7485ca"
    }
   },
