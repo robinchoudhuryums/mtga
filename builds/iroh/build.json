@@ -1023,6 +1023,21 @@
    "name": "Nature's Lore",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Great Divide Guide",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Resonating Lute",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sorcerer Class",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -2421,9 +2436,30 @@
   },
   "Nature's Lore": {
    "group": "Ramp and fixing",
-   "text": "The same job as Farseek, and the land enters untapped, but only four lands here are Forests. Second in line if you want still more speed.",
+   "text": "Finds the Triome, Stomping Ground, Breeding Pool or Forest, untapped. As fast as Arcane Signet, but it is a sorcery, so it triggers every spell payoff and Iroh can recast it. Only four lands qualify.",
    "graded_at": {
-    "124": "38187d6cab69"
+    "124": "975e1730a1b7"
+   }
+  },
+  "Great Divide Guide": {
+   "group": "Ramp and fixing",
+   "text": "An Ally itself, so it taps for any colour like a normal mana creature, on a 2/3 body. It also makes every land tap for any colour, and Uncle Iroh, Longshot and Iroh tap for mana too. As fast as Birds of Paradise toward Iroh, and far better drawn late.",
+   "graded_at": {
+    "124": "975e1730a1b7"
+   }
+  },
+  "Resonating Lute": {
+   "group": "Ramp and fixing",
+   "text": "Each land makes TWO mana for instants and sorceries. Four lands cast a full-price Mascot Exhibition or an overloaded Mizzix's Mastery without Iroh, and with Iroh out you recast twice as much. It can't help pay for creatures.",
+   "graded_at": {
+    "124": "975e1730a1b7"
+   }
+  },
+  "Sorcerer Class": {
+   "group": "Ramp and fixing",
+   "text": "Two mana to draw two and discard two, which fills the graveyard early. Level 2 makes every creature tap for spell mana; level 3 burns each opponent harder with each spell that turn. Next in line after Resonating Lute.",
+   "graded_at": {
+    "124": "975e1730a1b7"
    }
   }
  },
@@ -4021,8 +4057,26 @@
   },
   "Nature's Lore": {
    "S": {
+    "m": "★★★",
+    "graded_at": "975e1730a1b7"
+   }
+  },
+  "Great Divide Guide": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "975e1730a1b7"
+   }
+  },
+  "Resonating Lute": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "975e1730a1b7"
+   }
+  },
+  "Sorcerer Class": {
+   "S": {
     "m": "★★",
-    "graded_at": "38187d6cab69"
+    "graded_at": "975e1730a1b7"
    }
   }
  }
