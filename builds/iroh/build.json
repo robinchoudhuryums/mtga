@@ -1224,9 +1224,9 @@
   },
   "Genesis Ultimatum": {
    "group": "Spells — payoffs",
-   "text": "{G}{G}{U}{U}{U}{R}{R} is about 16% castable on turn five even in lands this well fixed, and it exiles itself, so Iroh never recasts it. Down from ★★.",
+   "text": "{G}{G}{U}{U}{U}{R}{R} is only about 26% castable on turn five by colour alone, and it exiles itself, so Iroh never recasts it. Down from ★★.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "38187d6cab69"
    }
   },
   "Hog-Monkey Rampage": {
@@ -1266,16 +1266,16 @@
   },
   "Storm King's Thunder": {
    "group": "Spells — payoffs",
-   "text": "Copies the next spell X times, but {R}{R}{R} plus X on 18 red sources is a late card (31% on turn five). Galvanic Iteration does the job for two mana. Down from ★★.",
+   "text": "Copies the next spell X times, but {R}{R}{R} plus X on 18 red sources is a late card (42% on turn five). Galvanic Iteration does the job for two mana. Down from ★★.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "38187d6cab69"
    }
   },
   "Temur Charm": {
    "group": "Spells — interaction",
-   "text": "Three modes: a fight, a counter unless they pay {3}, or a can't-block finisher. The recast (your turn) is the fight or the can't-block mode, and with Lier out the counter mode does nothing.",
+   "text": "Out for Volcanic Torrent. A flexible three-mana instant: fight, soft counter, or stop blockers. All three colours on turn three is about 72%, and each mode is small.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "38187d6cab69"
    }
   },
   "The Last Agni Kai": {
@@ -1301,9 +1301,9 @@
   },
   "Volcanic Torrent": {
    "group": "Spells — interaction",
-   "text": "Cascade plus a one-sided sweeper that also hits planeswalkers, scaling with spells cast this turn. It replaces the sweeper lost with Splatter Technique, needs only one red source, and cascades again when Iroh recasts it.",
+   "text": "In for Temur Charm. Cascade plus a one-sided sweeper that also hits planeswalkers, scaling with spells cast this turn. It replaces the sweeper lost with Splatter Technique, needs only one red source, and cascades again when Iroh recasts it.",
    "graded_at": {
-    "124": "77e773f7febc"
+    "124": "38187d6cab69"
    }
   },
   "Weather the Storm": {
@@ -1532,9 +1532,9 @@
   },
   "Avatar Roku, Firebender": {
    "group": "Creatures — threats",
-   "text": "Six red mana whenever ANY player attacks. Twelve of the Lessons are instants, so {1} recasts can spend it mid-combat, and Ashling keeps red mana from emptying at all. {R}{R}{R} is the problem: about 31% on turn five. Up from ◇, with Ashling and Iroh only.",
+   "text": "Six red mana whenever ANY player attacks. Twelve of the Lessons are instants, so {1} recasts can spend it mid-combat, and Ashling keeps red mana from emptying at all. {R}{R}{R} is the problem: about 42% on turn five. Up from ◇, with Ashling and Iroh only.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "38187d6cab69"
    }
   },
   "Averna, the Chaos Bloom": {
@@ -1884,7 +1884,7 @@
    "group": "Creatures — payoffs",
    "text": "Modal spells (Temur Charm, Iroh's Demonstration, Origin of Metalbending) give impulse draws, counters or Birds. A handful of modal cards; a modest payoff.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "38187d6cab69"
    }
   },
   "Rootha, Mastering the Moment": {
@@ -2176,9 +2176,9 @@
   },
   "Sokka's Haiku": {
    "group": "Outside find — in the deck",
-   "text": "Counter a spell, draw, mill three and untap a land. On the {1} recast it needs a spell to target, which on your turn can be your own spare one. With Lier out nothing is countered, but the rest still happens.",
+   "text": "Out for Farseek. A five-mana counterspell in a deck that spends its mana on its own turn; the {1} recast draws a card, mills three and untaps a land.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "38187d6cab69"
    }
   },
   "See the Truth": {
@@ -2225,9 +2225,9 @@
   },
   "Splatter Technique": {
    "group": "Outside find — in the deck",
-   "text": "Out for Mythos of Illuna. Draw four, or 4 damage to each creature and planeswalker, but {U}{U}{R}{R} is only about 45% castable on turn five. First back in if you miss the sweeper.",
+   "text": "Out for Mythos of Illuna. Draw four, or 4 damage to each creature and planeswalker, but {U}{U}{R}{R} is only about 59% castable on turn five. Volcanic Torrent is the sweeper now.",
    "graded_at": {
-    "124": "0ea7313e814e"
+    "124": "38187d6cab69"
    }
   },
   "Cyclonic Rift": {
@@ -2414,16 +2414,16 @@
   },
   "Farseek": {
    "group": "Ramp and fixing",
-   "text": "Two-mana ramp that is also a sorcery, so it triggers every spell payoff and Iroh can recast it. Ten lands here qualify, including the Triome and all three shock lands. Raises a turn-five Iroh from about 33% to 37%.",
+   "text": "In for Sokka's Haiku. Two-mana ramp that is also a sorcery, so it triggers every spell payoff and Iroh can recast it. Ten lands here qualify, including the Triome and all three shock lands. Raises a turn-five Iroh from about 33% to 37%.",
    "graded_at": {
-    "124": "77e773f7febc"
+    "124": "38187d6cab69"
    }
   },
   "Nature's Lore": {
    "group": "Ramp and fixing",
    "text": "The same job as Farseek, and the land enters untapped, but only four lands here are Forests. Second in line if you want still more speed.",
    "graded_at": {
-    "124": "77e773f7febc"
+    "124": "38187d6cab69"
    }
   }
  },
@@ -2625,7 +2625,7 @@
     "Yavimaya Coast",
     "Zuko's Exile"
    ],
-   "77e773f7febc": [
+   "38187d6cab69": [
     "Abandon Attachments",
     "Accumulate Wisdom",
     "Arcane Signet",
@@ -2652,6 +2652,7 @@
     "Elemental Teachings",
     "Fabled Passage",
     "Faithless Looting",
+    "Farseek",
     "Fiery Islet",
     "Fire Nation Palace",
     "Firebending Lesson",
@@ -2700,7 +2701,6 @@
     "Shatterskull Smashing // Shatterskull, the Hammer Pass",
     "Shivan Reef",
     "Sink into Stupor // Soporific Springs",
-    "Sokka's Haiku",
     "Song of Creation",
     "Spider-Verse",
     "Spirebluff Canal",
@@ -2710,10 +2710,10 @@
     "Sulfur Falls",
     "Talrand, Sky Summoner",
     "Tempest Trapper",
-    "Temur Charm",
     "Thornspire Verge",
     "Thousand-Year Storm",
     "Uncle Iroh",
+    "Volcanic Torrent",
     "Waterbending Lesson",
     "Waterlogged Grove",
     "Whirlwind Technique",
@@ -2897,7 +2897,7 @@
   "Genesis Ultimatum": {
    "S": {
     "m": "◇",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "38187d6cab69"
    }
   },
   "Hog-Monkey Rampage": {
@@ -2933,13 +2933,13 @@
   "Storm King's Thunder": {
    "S": {
     "m": "★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "38187d6cab69"
    }
   },
   "Temur Charm": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "38187d6cab69"
    }
   },
   "The Last Agni Kai": {
@@ -2963,7 +2963,7 @@
   "Volcanic Torrent": {
    "S": {
     "m": "★★★",
-    "graded_at": "77e773f7febc"
+    "graded_at": "38187d6cab69"
    }
   },
   "Weather the Storm": {
@@ -3161,7 +3161,7 @@
   "Avatar Roku, Firebender": {
    "S": {
     "m": "★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "38187d6cab69"
    }
   },
   "Averna, the Chaos Bloom": {
@@ -3461,7 +3461,7 @@
   "Riku of Many Paths": {
    "S": {
     "m": "★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "38187d6cab69"
    }
   },
   "Rootha, Mastering the Moment": {
@@ -3713,7 +3713,7 @@
   "Sokka's Haiku": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "38187d6cab69"
    }
   },
   "See the Truth": {
@@ -3755,7 +3755,7 @@
   "Splatter Technique": {
    "S": {
     "m": "★★",
-    "graded_at": "0ea7313e814e"
+    "graded_at": "38187d6cab69"
    }
   },
   "Cyclonic Rift": {
@@ -3917,13 +3917,13 @@
   "Farseek": {
    "S": {
     "m": "★★★",
-    "graded_at": "77e773f7febc"
+    "graded_at": "38187d6cab69"
    }
   },
   "Nature's Lore": {
    "S": {
     "m": "★★",
-    "graded_at": "77e773f7febc"
+    "graded_at": "38187d6cab69"
    }
   }
  }
