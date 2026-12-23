@@ -1063,6 +1063,16 @@
    "name": "Coalition Relic",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Ojer Axonil, Deepest Might // Temple of Power",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sea Gate Restoration // Sea Gate, Reborn",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1635,9 +1645,9 @@
   },
   "Eshki Dragonclaw": {
    "group": "Creatures — card flow",
-   "text": "Draws and grows when you've cast a creature and a noncreature spell. Fine body, conditional draw.",
+   "text": "A 4/4 that draws only when you've cast a creature AND another spell before combat. Once Iroh is out your turns are all recasts, so it stops working just when the deck gets going.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "b0c0e29cfefd"
    }
   },
   "Fblthp, Lost on the Range": {
@@ -1845,9 +1855,9 @@
   },
   "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
    "group": "Creatures — engines",
-   "text": "Instants cast from hand gain rebound; after the rebound cast they go to the graveyard, so Iroh can cast them a third time. Its back is a land.",
+   "text": "Each instant you cast from hand is cast again free next upkeep, then goes to the graveyard for Iroh to recast. The deck has 16 instants. But a rebounding card is in exile that turn, so Iroh can't use it until later. Comes back as a land if it dies.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "b0c0e29cfefd"
    }
   },
   "Omnath, Locus of the Roil": {
@@ -1985,9 +1995,9 @@
   },
   "Storm, Force of Nature": {
    "group": "Creatures — payoffs",
-   "text": "A 3/4 flyer whose hit gives your next instant or sorcery storm. After combat, a {1} Mascot Exhibition copies itself for every spell cast that turn. Needs to connect, so it is the spice pick, but it needs no other card. Up from ◇.",
+   "text": "A 3/4 flyer whose hit gives your next instant or sorcery storm, so a {1} Mascot Exhibition copies itself for every spell cast that turn. Has to survive a turn and connect first. Rootha does a similar job at the same cost without needing the hit.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "b0c0e29cfefd"
    }
   },
   "Stormchaser Drake": {
@@ -2020,9 +2030,9 @@
   },
   "Tempest Trapper": {
    "group": "Creatures — ramp",
-   "text": "Taps for two mana, but only for instants and sorceries, so it can't help cast Iroh, and Resonating Lute already gives the deck that mana. The third spell each turn plays a random card free.",
+   "text": "Out for Transdimensional Bovine. Its two mana only pays for instants and sorceries, so it couldn't help cast Iroh, and Resonating Lute already gives the deck that mana.",
    "graded_at": {
-    "124": "85065eb69519"
+    "124": "b0c0e29cfefd"
    }
   },
   "Temur Battlecrier": {
@@ -2356,9 +2366,9 @@
   },
   "Stella Lee, Wild Card": {
    "group": "Outside find — bench",
-   "text": "An extra card on your second spell each turn, and a free copy each turn after the third. Three mana; close to making the list.",
+   "text": "An extra card on your second spell each turn, and a free copy from your third spell on. With Iroh out, {1} recasts reach three spells easily, and copying a seven-mana Lesson is the best use. Three mana, and useful before Iroh lands. Octopus Form untaps Stella for a second copy.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "b0c0e29cfefd"
    }
   },
   "Magma Opus": {
@@ -2503,9 +2513,9 @@
   },
   "Transdimensional Bovine": {
    "group": "Ramp and fixing",
-   "text": "Two mana of any one colour with no spending limit, on a 0/4 flying blocker. On turn three it sets up Iroh on turn four, which almost nothing else here does. In for Tempest Trapper it takes a turn-five Iroh from 33% to 39%.",
+   "text": "In for Tempest Trapper. Two mana of any one colour with no spending limit, on a 0/4 flying blocker. On turn three it sets up Iroh on turn four, and it takes a turn-five Iroh from 33% to 39%.",
    "graded_at": {
-    "124": "85065eb69519"
+    "124": "b0c0e29cfefd"
    }
   },
   "Planar Genesis": {
@@ -2517,9 +2527,23 @@
   },
   "Coalition Relic": {
    "group": "Ramp and fixing",
-   "text": "Three-mana rock for any colour. Charge it the turn it lands and it gives two mana on turn four, as fast as Transdimensional Bovine and safe from creature removal. No creature or spell text, so nothing else here cares about it.",
+   "text": "Three-mana rock for any colour. Charge it the turn it lands and it gives two mana on turn four, as fast as Transdimensional Bovine, now in the deck, and safe from creature removal. Nothing else here cares about it.",
    "graded_at": {
-    "124": "85065eb69519"
+    "124": "b0c0e29cfefd"
+   }
+  },
+  "Ojer Axonil, Deepest Might // Temple of Power": {
+   "group": "Other options",
+   "text": "Turns each 2 damage from Longshot, Nico Minoru or Ashling into 4. Those are the only steady red damage sources here besides level 3 of Sorcerer Class, so without one it is a plain 4/4.",
+   "graded_at": {
+    "124": "b0c0e29cfefd"
+   }
+  },
+  "Sea Gate Restoration // Sea Gate, Reborn": {
+   "group": "Other options",
+   "text": "A blue land early and a refill late. At seven mana even with Iroh out, because it isn't a Lesson, it is mostly a land. Cutting it for a spell costs about 3 points on a turn-six Iroh.",
+   "graded_at": {
+    "124": "b0c0e29cfefd"
    }
   }
  },
@@ -3115,6 +3139,105 @@
     "Wooded Foothills",
     "Yavimaya Coast",
     "Zuko's Exile"
+   ],
+   "b0c0e29cfefd": [
+    "Abandon Attachments",
+    "Accumulate Wisdom",
+    "Archmage Emeritus",
+    "Archmage of Runes",
+    "Ashling, Flame Dancer",
+    "Bilbo, Thief in the Night",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Boomerang Basics",
+    "Boseiju, Who Endures",
+    "Breeding Pool",
+    "Case of the Ransacked Lab",
+    "Chakra Meditation",
+    "Combustion Technique",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cycle of Renewal",
+    "Cyclonic Rift",
+    "Doc Aurlock, Grizzled Genius",
+    "Dreamroot Cascade",
+    "Elemental Teachings",
+    "Fabled Passage",
+    "Faithless Looting",
+    "Farseek",
+    "Fiery Islet",
+    "Fire Nation Palace",
+    "Firebending Lesson",
+    "Forest",
+    "Frantic Search",
+    "Frontier Bivouac",
+    "Geist of Regret",
+    "Great Divide Guide",
+    "Haughty Djinn",
+    "Hermitic Herbalist",
+    "Heroic Intervention",
+    "Imoti, Celebrant of Bounty",
+    "Improvisation Capstone",
+    "Introduction to Annihilation",
+    "Iroh's Demonstration",
+    "Iroh, Grand Lotus",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kishla Skimmer",
+    "Lier, Disciple of the Drowned",
+    "Longshot, Rebel Bowman",
+    "Mana Confluence",
+    "Mascot Exhibition",
+    "Misty Rainforest",
+    "Mizzix's Mastery",
+    "Mountain",
+    "Mystical Tutor",
+    "Mythos of Illuna",
+    "Neerdiv, Devious Diver",
+    "Nico Minoru, Runaway",
+    "Octopus Form",
+    "Origin of Metalbending",
+    "Otawara, Soaring City",
+    "Overwhelming Victory",
+    "Paradigm Shifter",
+    "Prismatic Vista",
+    "Rattleclaw Mystic",
+    "Resonating Lute",
+    "Rite of the Dragoncaller",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Rootcoil Creeper",
+    "Rootha, Mastering the Moment",
+    "Sea Gate Restoration // Sea Gate, Reborn",
+    "See the Truth",
+    "Shared Roots",
+    "Shatterskull Smashing // Shatterskull, the Hammer Pass",
+    "Shivan Reef",
+    "Sink into Stupor // Soporific Springs",
+    "Song of Creation",
+    "Sorcerer Class",
+    "Spider-Verse",
+    "Spirebluff Canal",
+    "Starting Town",
+    "Steam Vents",
+    "Stomping Ground",
+    "Storm-Kiln Artist",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Talrand, Sky Summoner",
+    "Thornspire Verge",
+    "Thousand-Year Storm",
+    "Transdimensional Bovine",
+    "Uncle Iroh",
+    "Vineglimmer Snarl",
+    "Volcanic Torrent",
+    "Waterbending Lesson",
+    "Whirlwind Technique",
+    "White Lotus Hideout",
+    "Willowrush Verge",
+    "Wooded Foothills",
+    "Yavimaya Coast",
+    "Zuko's Exile"
    ]
   }
  },
@@ -3608,7 +3731,7 @@
   "Eshki Dragonclaw": {
    "S": {
     "m": "★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "b0c0e29cfefd"
    }
   },
   "Fblthp, Lost on the Range": {
@@ -3788,7 +3911,7 @@
   "Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "b0c0e29cfefd"
    }
   },
   "Omnath, Locus of the Roil": {
@@ -3908,7 +4031,7 @@
   "Storm, Force of Nature": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "b0c0e29cfefd"
    }
   },
   "Stormchaser Drake": {
@@ -3938,7 +4061,7 @@
   "Tempest Trapper": {
    "S": {
     "m": "★★",
-    "graded_at": "85065eb69519"
+    "graded_at": "b0c0e29cfefd"
    }
   },
   "Temur Battlecrier": {
@@ -4225,8 +4348,8 @@
   },
   "Stella Lee, Wild Card": {
    "S": {
-    "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "m": "★★★",
+    "graded_at": "b0c0e29cfefd"
    }
   },
   "Magma Opus": {
@@ -4352,7 +4475,7 @@
   "Transdimensional Bovine": {
    "S": {
     "m": "★★★",
-    "graded_at": "85065eb69519"
+    "graded_at": "b0c0e29cfefd"
    }
   },
   "Planar Genesis": {
@@ -4364,7 +4487,19 @@
   "Coalition Relic": {
    "S": {
     "m": "★★",
-    "graded_at": "85065eb69519"
+    "graded_at": "b0c0e29cfefd"
+   }
+  },
+  "Ojer Axonil, Deepest Might // Temple of Power": {
+   "S": {
+    "m": "★",
+    "graded_at": "b0c0e29cfefd"
+   }
+  },
+  "Sea Gate Restoration // Sea Gate, Reborn": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b0c0e29cfefd"
    }
   }
  }
