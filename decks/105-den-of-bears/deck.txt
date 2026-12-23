@@ -34,6 +34,7 @@
 #: notes: 2026-11-23 second pass: 12 swaps (plan A), keeping the Bear-Wolf core over a lands-from-graveyard package
 #: notes: (Advanced Floral Invocations, Nog, Nissa of Shadowed Boughs, Mole Man stay on the builder bench). The cost is the
 #: notes: curve: 11 nonland cards at MV 2 or less. If early games run slow, cheap removal is the first thing to restore.
+#: notes: 2026-12-23 lands (cards owned since the deck 124 crafts): −The Shire +Boseiju, Who Endures. An untapped green land that is also artifact, enchantment or nonbasic-land removal; sources unchanged, mean as-built on-curve +0.3.
 
 
 # Commander
@@ -133,7 +134,7 @@
 1 Evolving Wilds (ECL) 264
 1 Prismatic Vista (SPG) 38
 13 Forest (TRK) 325
-1 The Shire (LTR) 260
+1 Boseiju, Who Endures (NEO) 266
 5 Swamp (TRK) 321
 
 #~ +Chevill, Bane of Monsters | BENCH (builder bear-wolf): benched on the board

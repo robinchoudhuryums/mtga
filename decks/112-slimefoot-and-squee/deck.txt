@@ -49,6 +49,7 @@
 #: notes: Forest): red needs 9 pips over 8 cards; sources B23 R18 G22. A second Mountain swap was measured and declined (Etali 59%).
 #: notes: −1 Forest +Evolving Wilds: Mole Man replays it from the graveyard, so each land drop puts two lands in
 #: notes: (two Minions, two Gitrog draw-lands). Sources B23 R19 G22.
+#: notes: 2026-12-23 lands (cards owned since the deck 124 crafts): −Forest +Boseiju, Who Endures, −Mountain +Karplusan Forest. Green sources 22 -> 23, red stays 19; mean as-built on-curve +0.6. Copperline Gorge was measured and declined: no gain, since it enters tapped after the third land.
 
 # Commander
 1 Slimefoot and Squee (MOC) 447
@@ -140,7 +141,9 @@
 1 Commercial District (MKM) 259
 1 Twisted Landscape (MH3) 232
 7 Swamp (TRK) 321
-6 Forest (TRK) 325
+5 Forest (TRK) 325
+1 Boseiju, Who Endures (NEO) 266
 1 Evolving Wilds (ECL) 264
-3 Mountain (TRK) 323
+2 Mountain (TRK) 323
+1 Karplusan Forest (DMU) 250
 1 Blightstep Pathway (KHM) 252

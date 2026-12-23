@@ -79,6 +79,7 @@
 #: notes: 2026-11-19: Voracious Hydra in for Ram Through. X scales with the deck's mana, Doc Samson adds a
 #: notes: counter, Samut adds +X/+0, and its fight mode is removal that leaves a threat (Ram Through was an
 #: notes: instant; the Hydra is not). Interaction 15, avg MV 3.60.
+#: notes: 2026-12-23 lands (cards owned since the deck 124 crafts): −Forest +Boseiju, Who Endures, −Mountain +Karplusan Forest, −Mountain +Copperline Gorge. Green sources 25 -> 27, red stays 20; mean as-built on-curve +1.3 points a card. The five tapped fetch lands stay: each is two landfall triggers.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Samut, the Driving Force (DFT) 222
@@ -171,7 +172,10 @@
 1 Sheltering Landscape (MH3) 227
 1 Abraded Bluffs (OTJ) 251
 1 Ba Sing Se (TLA) 266
-9 Forest (FRA) 289
+8 Forest (FRA) 289
+1 Boseiju, Who Endures (NEO) 266
 1 Reflecting Pool (FRC) 23
-5 Mountain (FRA) 287
+3 Mountain (FRA) 287
+1 Copperline Gorge (ONE) 249
+1 Karplusan Forest (DMU) 250
 3 Plains (FRA) 281

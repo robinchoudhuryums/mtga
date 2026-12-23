@@ -32,6 +32,7 @@
 #: notes: Graded strong but squeezed out, first back when their axis runs short: Ancient Lumberknot, Tapestry Warden, The Kingpin of Crime, Bark of Doran (if enablers drop under 5); Amaranthine Wall; Harrowing Swarm, Break Down the Door, Enduring Innocence; Kin-Tree Invocation, Abzan Monument, Veteran Beastrider, Inspiring Call; Druid Class; Heroic Intervention, Earthshape, Hakoda.
 #: notes: Off-pile, graded but not taken: Languish, Find // Finality, The Meathook Massacre, Infernal Grasp (removal if interaction thins; the -X/-X ones are one-sided here); Mentor of the Meek, Trail of Mystery, Whisperwood Elemental, Verdant Dread, Reaping Willow (face-down value). Blighted Nightmare's "Blight X" reading is unverified in Arena: check before it leaves the bench.
 #: notes: Tool misreads: Destined Confrontation, Crime // Punishment, Felothar, Dawn of the Abzan and Loxodon Lifechanter score NO role (interaction reads one low); `similar` and the theme tags see none of the toughness / face-down identity, so its similarity figures are generic noise; `cuts` reads every wall and 0-power creature as filler, hence the protect list.
+#: notes: 2026-12-23 lands (cards owned since the deck 124 crafts): −Forest +Boseiju, Who Endures (removal in a land slot, sources unchanged; basics 12 -> 11). The fetches stay: each is a second landfall trigger for Hamza.
 
 # Commander
 1 Hamza, Might of the Yathan (YTDM) 21
@@ -138,7 +139,8 @@
 1 Evolving Wilds (ECL) 264
 1 Fabled Passage (BLB) 252
 1 Prismatic Vista (SPG) 38
-5 Forest (TRK) 325
+4 Forest (TRK) 325
+1 Boseiju, Who Endures (NEO) 266
 1 Plaza of Heroes (DMU) 252
 4 Plains (TRK) 317
 3 Swamp (TRK) 321
