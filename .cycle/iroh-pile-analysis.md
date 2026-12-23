@@ -143,7 +143,7 @@ a reason on the board. What the search changed against §5:
 ## 7. Owner's marks, round 1 (2026-12-23)
 
 4 adds, 4 cuts and 29 benched. Re-read against the drafted list: 6 up, 7 down, 20 hold (each
-reason on the board says which). Proposed, NOT applied: Mountain → Fire Nation Palace,
+reason on the board says which). APPLIED 2026-12-23, Imoti included: Mountain → Fire Nation Palace,
 Jeska's Will → Mizzix's Mastery, Past in Flames → Archmage Emeritus, Splatter Technique →
 Mythos of Illuna, Ral → Rootha; optional Delighted Halfling → Imoti.
 

@@ -1008,6 +1008,11 @@
    "name": "Counterspell",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Delighted Halfling",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1230,9 +1235,9 @@
   },
   "Mythos of Illuna": {
    "group": "Spells — interaction",
-   "text": "Copies any permanent, and 13 of the deck's own engines are nonlegendary: a second Rite of the Dragoncaller, Archmage of Runes or Thousand-Year Storm, or a Paradigm Shifter whose copy conjures another Paradigm card. With {R}{G} spent a creature copy also fights. Archmage Emeritus would be the 14th. Up from ★★.",
+   "text": "In for Splatter Technique. Copies any permanent, and 14 of the deck's own engines are nonlegendary: a second Rite of the Dragoncaller, either Archmage or Thousand-Year Storm, or a Paradigm Shifter whose copy conjures another Paradigm card. With {R}{G} spent a creature copy also fights.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "0ea7313e814e"
    }
   },
   "Roku's Mastery": {
@@ -1419,9 +1424,9 @@
   },
   "Ral, Crackling Wit": {
    "group": "Permanents — engines",
-   "text": "Four-mana walker that gains loyalty per noncreature spell: +1 makes prowess Otters, −3 draws three and discards two (bins spells for Iroh). Recasts count too (F3).",
+   "text": "Out for Rootha. Gains loyalty per noncreature spell, makes 1/1 prowess Otters, and −3 draws three then bins two for Iroh. First back in if you want a card-draw engine that isn't a creature.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "0ea7313e814e"
    }
   },
   "Song of Creation": {
@@ -1692,9 +1697,9 @@
   },
   "Imoti, Celebrant of Bounty": {
    "group": "Creatures — payoffs",
-   "text": "Cascades itself, then gives cascade to every spell of MV 6+, recasts included: Iroh, Whirlwind Technique, Mascot Exhibition and each free Capstone copy. The drafted list runs seven such cards, and Iroh is always available. Better still with Quandrix or Prismari. Up from ★.",
+   "text": "In for Delighted Halfling. Cascades itself, then gives cascade to every spell of MV 6+, recasts included: Iroh, Whirlwind Technique, Mascot Exhibition and each free Capstone copy. The deck runs seven such cards, and Iroh is always available.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "0ea7313e814e"
    }
   },
   "Indris, the Hydrostatic Surge": {
@@ -1874,9 +1879,9 @@
   },
   "Rootha, Mastering the Moment": {
    "group": "Creatures — payoffs",
-   "text": "A flying haste Elemental every combat, as big as your highest-mana-value spell that turn. Mana value ignores what you paid, so a {1} recast of Mascot Exhibition makes a 7/7, and Improvisation Capstone's free copy makes one every turn. The deck holds ten instants and sorceries at MV 5+. Up from ★★.",
+   "text": "In for Ral. A flying haste Elemental every combat, as big as your highest-mana-value spell that turn. Mana value ignores what you paid, so a {1} recast of Mascot Exhibition makes a 7/7, and Improvisation Capstone's free copy makes one every turn. The deck holds nine instants and sorceries at MV 5+.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "0ea7313e814e"
    }
   },
   "Roxanne, Starfall Savant": {
@@ -2042,9 +2047,9 @@
   },
   "Fire Nation Palace": {
    "group": "Lands",
-   "text": "Red source that enters untapped with a basic out; activated firebending 4 for a creature.",
+   "text": "In for a Mountain. The same red source, untapped with a basic out, that can also give a creature firebending 4 to pay for recasts in combat.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "0ea7313e814e"
    }
   },
   "The Mystical Archive": {
@@ -2189,16 +2194,16 @@
   },
   "Past in Flames": {
    "group": "Outside find — in the deck",
-   "text": "A one-turn stand-in for Iroh: the whole graveyard gains flashback at mana cost. It has its own flashback if it is discarded.",
+   "text": "Out for Archmage Emeritus. A one-turn stand-in for Iroh that does nothing while Iroh or Lier is out. Mizzix's Mastery now fills that backup role.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "0ea7313e814e"
    }
   },
   "Jeska's Will": {
    "group": "Outside find — in the deck",
-   "text": "With Iroh out you get both halves: red mana equal to the opponent's hand, and three cards to play. Recast the same turn, it can pay for itself.",
+   "text": "Out for Mizzix's Mastery. With Iroh out you get red mana equal to the opponent's hand and three cards to play; before that it is one half.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "0ea7313e814e"
    }
   },
   "Big Score": {
@@ -2210,9 +2215,9 @@
   },
   "Splatter Technique": {
    "group": "Outside find — in the deck",
-   "text": "Five mana: draw four, or 4 damage to each creature and planeswalker. One mode now, the other from the graveyard. {U}{U}{R}{R} makes it a late card.",
+   "text": "Out for Mythos of Illuna. Draw four, or 4 damage to each creature and planeswalker, but {U}{U}{R}{R} is only about 45% castable on turn five. First back in if you miss the sweeper.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "0ea7313e814e"
    }
   },
   "Cyclonic Rift": {
@@ -2252,16 +2257,16 @@
   },
   "Archmage Emeritus": {
    "group": "Outside find — bench",
-   "text": "Draws on every instant or sorcery cast OR copied. The strongest card left out: another {U}{U} four-drop. Take it over Ral or Talrand if you want more cards and fewer bodies.",
+   "text": "In for Past in Flames. Draws on every instant or sorcery cast OR copied, so Geist of Regret, Spider-Verse and Thousand-Year Storm each add cards.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "0ea7313e814e"
    }
   },
   "Mizzix's Mastery": {
    "group": "Outside find — upgrade",
-   "text": "Four mana to cast any spell in the graveyard free, WITHOUT Iroh: bin Mascot Exhibition with Faithless Looting and it is three creatures on turn four. The eight-mana overload casts the whole graveyard at once, and those casts from exile trigger Nico, Birgi, Talrand and Rite. Up from ★★.",
+   "text": "In for Jeska's Will. Four mana to cast any spell in the graveyard free, WITHOUT Iroh: bin Mascot Exhibition with Faithless Looting and it is three creatures on turn four. The eight-mana overload casts the whole graveyard at once, and those casts from exile trigger Nico, Birgi, Talrand and Rite.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "0ea7313e814e"
    }
   },
   "Metallurgic Summonings": {
@@ -2322,9 +2327,9 @@
   },
   "Galvanic Iteration": {
    "group": "Outside find — bench",
-   "text": "Two mana to copy your next spell. Recast through Iroh it costs two again. Best with Mascot Exhibition or Splatter Technique.",
+   "text": "Two mana to copy your next spell. Recast through Iroh it costs two again. Best with Mascot Exhibition or Whirlwind Technique, and each copy draws with Archmage Emeritus.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "0ea7313e814e"
    }
   },
   "Jace, Vryn's Prodigy // Jace, Telepath Unbound": {
@@ -2388,6 +2393,13 @@
    "text": "Lier makes every spell uncounterable, and an Iroh recast works only on your own turn. The wrong deck for it.",
    "graded_at": {
     "124": "5dceef7485ca"
+   }
+  },
+  "Delighted Halfling": {
+   "group": "Ramp and fixing",
+   "text": "Out for Imoti. One-mana ramp that makes a legendary spell uncounterable, Iroh included. First back in if the deck feels slow.",
+   "graded_at": {
+    "124": "0ea7313e814e"
    }
   }
  },
@@ -2472,6 +2484,104 @@
     "Spider-Verse",
     "Spirebluff Canal",
     "Splatter Technique",
+    "Steam Vents",
+    "Stomping Ground",
+    "Storm-Kiln Artist",
+    "Sulfur Falls",
+    "Talrand, Sky Summoner",
+    "Tempest Trapper",
+    "Temur Charm",
+    "Thornspire Verge",
+    "Thousand-Year Storm",
+    "Uncle Iroh",
+    "Waterbending Lesson",
+    "Waterlogged Grove",
+    "Whirlwind Technique",
+    "White Lotus Hideout",
+    "Willowrush Verge",
+    "Wooded Foothills",
+    "Yavimaya Coast",
+    "Zuko's Exile"
+   ],
+   "0ea7313e814e": [
+    "Abandon Attachments",
+    "Accumulate Wisdom",
+    "Arcane Signet",
+    "Archmage Emeritus",
+    "Archmage of Runes",
+    "Ashling, Flame Dancer",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Big Score",
+    "Bilbo, Thief in the Night",
+    "Birds of Paradise",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Boomerang Basics",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Breeding Pool",
+    "Case of the Ransacked Lab",
+    "Chakra Meditation",
+    "Combustion Technique",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cycle of Renewal",
+    "Cyclonic Rift",
+    "Doc Aurlock, Grizzled Genius",
+    "Elemental Teachings",
+    "Fabled Passage",
+    "Faithless Looting",
+    "Fiery Islet",
+    "Fire Nation Palace",
+    "Firebending Lesson",
+    "Forest",
+    "Frantic Search",
+    "Geist of Regret",
+    "Haughty Djinn",
+    "Hermitic Herbalist",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Imoti, Celebrant of Bounty",
+    "Improvisation Capstone",
+    "Introduction to Annihilation",
+    "Iroh's Demonstration",
+    "Iroh, Grand Lotus",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kishla Skimmer",
+    "Lier, Disciple of the Drowned",
+    "Longshot, Rebel Bowman",
+    "Mascot Exhibition",
+    "Misty Rainforest",
+    "Mizzix's Mastery",
+    "Mountain",
+    "Mystical Tutor",
+    "Mythos of Illuna",
+    "Neerdiv, Devious Diver",
+    "Nico Minoru, Runaway",
+    "Octopus Form",
+    "Origin of Metalbending",
+    "Otawara, Soaring City",
+    "Overwhelming Victory",
+    "Paradigm Shifter",
+    "Prismatic Vista",
+    "Rattleclaw Mystic",
+    "Rite of the Dragoncaller",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Rootcoil Creeper",
+    "Rootha, Mastering the Moment",
+    "Scalding Tarn",
+    "Sea Gate Restoration // Sea Gate, Reborn",
+    "See the Truth",
+    "Shared Roots",
+    "Shatterskull Smashing // Shatterskull, the Hammer Pass",
+    "Shivan Reef",
+    "Sink into Stupor // Soporific Springs",
+    "Sokka's Haiku",
+    "Song of Creation",
+    "Spider-Verse",
+    "Spirebluff Canal",
     "Steam Vents",
     "Stomping Ground",
     "Storm-Kiln Artist",
@@ -2683,7 +2793,7 @@
   "Mythos of Illuna": {
    "S": {
     "m": "★★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "0ea7313e814e"
    }
   },
   "Roku's Mastery": {
@@ -2844,8 +2954,8 @@
   },
   "Ral, Crackling Wit": {
    "S": {
-    "m": "★★★",
-    "graded_at": "5dceef7485ca"
+    "m": "★★",
+    "graded_at": "0ea7313e814e"
    }
   },
   "Song of Creation": {
@@ -3079,7 +3189,7 @@
   "Imoti, Celebrant of Bounty": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "0ea7313e814e"
    }
   },
   "Indris, the Hydrostatic Surge": {
@@ -3235,7 +3345,7 @@
   "Rootha, Mastering the Moment": {
    "S": {
     "m": "★★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "0ea7313e814e"
    }
   },
   "Roxanne, Starfall Savant": {
@@ -3378,8 +3488,8 @@
   },
   "Fire Nation Palace": {
    "S": {
-    "m": "★",
-    "graded_at": "5dceef7485ca"
+    "m": "★★",
+    "graded_at": "0ea7313e814e"
    }
   },
   "The Mystical Archive": {
@@ -3505,13 +3615,13 @@
   "Past in Flames": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "0ea7313e814e"
    }
   },
   "Jeska's Will": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "0ea7313e814e"
    }
   },
   "Big Score": {
@@ -3523,7 +3633,7 @@
   "Splatter Technique": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "0ea7313e814e"
    }
   },
   "Cyclonic Rift": {
@@ -3559,13 +3669,13 @@
   "Archmage Emeritus": {
    "S": {
     "m": "★★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "0ea7313e814e"
    }
   },
   "Mizzix's Mastery": {
    "S": {
     "m": "★★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "0ea7313e814e"
    }
   },
   "Metallurgic Summonings": {
@@ -3619,7 +3729,7 @@
   "Galvanic Iteration": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "0ea7313e814e"
    }
   },
   "Jace, Vryn's Prodigy // Jace, Telepath Unbound": {
@@ -3674,6 +3784,12 @@
    "S": {
     "m": "△",
     "graded_at": "5dceef7485ca"
+   }
+  },
+  "Delighted Halfling": {
+   "S": {
+    "m": "★★",
+    "graded_at": "0ea7313e814e"
    }
   }
  }
