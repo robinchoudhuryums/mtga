@@ -13,7 +13,7 @@
 #:   Lier makes ALL spells uncounterable, the opponent's included: do not add counterspells while Lier is here. Iroh's flashback is own-turn only, which makes them weak anyway.
 #:   Cyclonic Rift recast through flashback costs {1}{U} and hits one permanent; the overload cost cannot be paid on a flashback cast.
 #:   MANA: Paradigm Shifter and Tempest Trapper make spells-only mana, so they cannot help cast Iroh, and neither can Resonating Lute or level 2 of Sorcerer Class. The pieces that can are Great Divide Guide (an Ally itself, so it taps too), Hermitic Herbalist, Rootcoil Creeper, Rattleclaw Mystic, Farseek, Shared Roots, Cycle of Renewal and Elemental Teachings. One-for-one those are equal on speed; the COUNT is what matters, so replace one with another, not with a payoff.
-#:   The tools' colour counts leave out Misty Rainforest, Scalding Tarn and Wooded Foothills, each of which finds all three colours here through the shock lands and the Triome. Read U, R and G as three sources higher than `mana` prints.
+#:   The tools' colour counts leave out Misty Rainforest and Wooded Foothills, each of which finds all three colours here through the shock lands and the Triome. Read U, R and G as two sources higher than `mana` prints.
 #:   Mythos of Illuna copies a nonlegendary engine best (Rite, Thousand-Year Storm, either Archmage, Song of Creation); a copied Paradigm Shifter conjures again.
 #:   Birgi scores as off-theme in every tool here (no spellslinger tag), but with {1} Lesson recasts the {R} back makes them free.
 
@@ -98,12 +98,12 @@
 1 Stomping Ground (EOE) 258
 1 Breeding Pool (EOE) 251
 1 Misty Rainforest (MH2) 250
-1 Scalding Tarn (MH2) 254
+1 Stormcarved Coast (SOS) 263
 1 Wooded Foothills (MH3) 236
 1 Prismatic Vista (SPG) 38
 1 Fabled Passage (BLB) 252
 1 Spirebluff Canal (OTJ) 270
-1 Botanical Sanctum (OTJ) 267
+1 Vineglimmer Snarl (STX) 274
 1 Copperline Gorge (ONE) 249
 1 Shivan Reef (DMU) 255
 1 Yavimaya Coast (DMU) 261
@@ -112,10 +112,10 @@
 1 Thornspire Verge (DSK) 270
 1 Willowrush Verge (DFT) 270
 1 Fiery Islet (HA7) 21
-1 Waterlogged Grove (HA7) 25
+1 Dreamroot Cascade (SOS) 254
 1 White Lotus Hideout (TLA) 281
 1 Riverglide Pathway // Lavaglide Pathway (ZNR) 264
-1 Barkchannel Pathway // Tidechannel Pathway (KHM) 251
+1 Frontier Bivouac (TDM) 256
 1 Otawara, Soaring City (NEO) 271
 1 Boseiju, Who Endures (NEO) 266
 1 Sulfur Falls (DOM) 247

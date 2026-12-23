@@ -1048,6 +1048,21 @@
    "name": "Arcane Signet",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Transdimensional Bovine",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Planar Genesis",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Coalition Relic",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1263,9 +1278,9 @@
   },
   "Mystical Tutor": {
    "group": "Spells — card flow",
-   "text": "One-mana instant tutor for any instant or sorcery (to the top). Iroh's recast costs {U}, so it is two tutors: one for the answer you need, one for the finisher.",
+   "text": "Kept by your call over Nature's Lore. One mana to find the exact spell you need next turn, and Iroh can recast it.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "85065eb69519"
    }
   },
   "Mythos of Illuna": {
@@ -2005,9 +2020,9 @@
   },
   "Tempest Trapper": {
    "group": "Creatures — ramp",
-   "text": "Taps for two mana for instants and sorceries, and the third spell each turn exiles a random card you can play free. Ramp and card flow.",
+   "text": "Taps for two mana, but only for instants and sorceries, so it can't help cast Iroh, and Resonating Lute already gives the deck that mana. The third spell each turn plays a random card free.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "85065eb69519"
    }
   },
   "Temur Battlecrier": {
@@ -2484,6 +2499,27 @@
    "text": "Out for Sorcerer Class. Two-mana ramp of any colour that sweepers don't hit. First back in, with Nature's Lore, if Iroh comes down too slowly.",
    "graded_at": {
     "124": "a28e073dcee8"
+   }
+  },
+  "Transdimensional Bovine": {
+   "group": "Ramp and fixing",
+   "text": "Two mana of any one colour with no spending limit, on a 0/4 flying blocker. On turn three it sets up Iroh on turn four, which almost nothing else here does. In for Tempest Trapper it takes a turn-five Iroh from 33% to 39%.",
+   "graded_at": {
+    "124": "85065eb69519"
+   }
+  },
+  "Planar Genesis": {
+   "group": "Ramp and fixing",
+   "text": "Two-mana instant: takes a land from your top four straight onto the battlefield, or any card to hand if you'd rather. Finds any land, not just basics, and Iroh recasts it for two. Best in as an extra ramp piece, not as a replacement for one.",
+   "graded_at": {
+    "124": "85065eb69519"
+   }
+  },
+  "Coalition Relic": {
+   "group": "Ramp and fixing",
+   "text": "Three-mana rock for any colour. Charge it the turn it lands and it gives two mana on turn four, as fast as Transdimensional Bovine and safe from creature removal. No creature or spell text, so nothing else here cares about it.",
+   "graded_at": {
+    "124": "85065eb69519"
    }
   }
  },
@@ -2980,6 +3016,105 @@
     "Wooded Foothills",
     "Yavimaya Coast",
     "Zuko's Exile"
+   ],
+   "85065eb69519": [
+    "Abandon Attachments",
+    "Accumulate Wisdom",
+    "Archmage Emeritus",
+    "Archmage of Runes",
+    "Ashling, Flame Dancer",
+    "Bilbo, Thief in the Night",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Boomerang Basics",
+    "Boseiju, Who Endures",
+    "Breeding Pool",
+    "Case of the Ransacked Lab",
+    "Chakra Meditation",
+    "Combustion Technique",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cycle of Renewal",
+    "Cyclonic Rift",
+    "Doc Aurlock, Grizzled Genius",
+    "Dreamroot Cascade",
+    "Elemental Teachings",
+    "Fabled Passage",
+    "Faithless Looting",
+    "Farseek",
+    "Fiery Islet",
+    "Fire Nation Palace",
+    "Firebending Lesson",
+    "Forest",
+    "Frantic Search",
+    "Frontier Bivouac",
+    "Geist of Regret",
+    "Great Divide Guide",
+    "Haughty Djinn",
+    "Hermitic Herbalist",
+    "Heroic Intervention",
+    "Imoti, Celebrant of Bounty",
+    "Improvisation Capstone",
+    "Introduction to Annihilation",
+    "Iroh's Demonstration",
+    "Iroh, Grand Lotus",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kishla Skimmer",
+    "Lier, Disciple of the Drowned",
+    "Longshot, Rebel Bowman",
+    "Mana Confluence",
+    "Mascot Exhibition",
+    "Misty Rainforest",
+    "Mizzix's Mastery",
+    "Mountain",
+    "Mystical Tutor",
+    "Mythos of Illuna",
+    "Neerdiv, Devious Diver",
+    "Nico Minoru, Runaway",
+    "Octopus Form",
+    "Origin of Metalbending",
+    "Otawara, Soaring City",
+    "Overwhelming Victory",
+    "Paradigm Shifter",
+    "Prismatic Vista",
+    "Rattleclaw Mystic",
+    "Resonating Lute",
+    "Rite of the Dragoncaller",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Rootcoil Creeper",
+    "Rootha, Mastering the Moment",
+    "Sea Gate Restoration // Sea Gate, Reborn",
+    "See the Truth",
+    "Shared Roots",
+    "Shatterskull Smashing // Shatterskull, the Hammer Pass",
+    "Shivan Reef",
+    "Sink into Stupor // Soporific Springs",
+    "Song of Creation",
+    "Sorcerer Class",
+    "Spider-Verse",
+    "Spirebluff Canal",
+    "Starting Town",
+    "Steam Vents",
+    "Stomping Ground",
+    "Storm-Kiln Artist",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Talrand, Sky Summoner",
+    "Tempest Trapper",
+    "Thornspire Verge",
+    "Thousand-Year Storm",
+    "Uncle Iroh",
+    "Vineglimmer Snarl",
+    "Volcanic Torrent",
+    "Waterbending Lesson",
+    "Whirlwind Technique",
+    "White Lotus Hideout",
+    "Willowrush Verge",
+    "Wooded Foothills",
+    "Yavimaya Coast",
+    "Zuko's Exile"
    ]
   }
  },
@@ -3167,7 +3302,7 @@
   "Mystical Tutor": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "85065eb69519"
    }
   },
   "Mythos of Illuna": {
@@ -3802,8 +3937,8 @@
   },
   "Tempest Trapper": {
    "S": {
-    "m": "★★★",
-    "graded_at": "5dceef7485ca"
+    "m": "★★",
+    "graded_at": "85065eb69519"
    }
   },
   "Temur Battlecrier": {
@@ -4212,6 +4347,24 @@
    "S": {
     "m": "★★",
     "graded_at": "a28e073dcee8"
+   }
+  },
+  "Transdimensional Bovine": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "85065eb69519"
+   }
+  },
+  "Planar Genesis": {
+   "S": {
+    "m": "★★",
+    "graded_at": "85065eb69519"
+   }
+  },
+  "Coalition Relic": {
+   "S": {
+    "m": "★★",
+    "graded_at": "85065eb69519"
    }
   }
  }

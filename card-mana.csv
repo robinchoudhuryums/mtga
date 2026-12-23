@@ -4445,6 +4445,7 @@ Selfless Glyphweaver,{2}{W} // {5}{B}{B}{B},3,
 Strength of Will,{1}{G},2,
 Ghalta the Immovable,{8}{W},9,
 Deceptive Landscape,,0,Cycling
+Vineglimmer Snarl,,0,
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -14377,7 +14378,6 @@ Prismari Campus,,0,Scry
 Quandrix Campus,,0,Scry
 Shineshadow Snarl,,0,
 Silverquill Campus,,0,Scry
-Vineglimmer Snarl,,0,
 Witherbloom Campus,,0,Scry
 "Eshki, Temur's Roar",{G}{U}{R},3,
 "Neriv, Crackling Vanguard",{2}{R}{W}{B},5,Deathtouch;Flying

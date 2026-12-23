@@ -9715,3 +9715,5 @@ Plaza of Heroes,Land,"{T}: Add {C}.
 {T}: Add one mana of any color. Spend this mana only to cast a legendary spell.
 {T}: Add one mana of any color among legendary permanents you control.
 {3}, {T}, Exile this land: Target legendary creature gains hexproof and indestructible until end of turn.",Colorless,mana; hexproof; protection; indestructible; resilience,EOS,33,1
+Vineglimmer Snarl,Land,"As this land enters, you may reveal a Forest or Island card from your hand. If you don't, this land enters tapped.
+{T}: Add {G} or {U}.",U/G,mana,STX,274,1
