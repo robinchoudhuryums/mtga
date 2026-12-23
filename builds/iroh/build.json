@@ -2365,10 +2365,10 @@
    }
   },
   "Stella Lee, Wild Card": {
-   "group": "Outside find — bench",
-   "text": "An extra card on your second spell each turn, and a free copy from your third spell on. With Iroh out, {1} recasts reach three spells easily, and copying a seven-mana Lesson is the best use. Three mana, and useful before Iroh lands. Octopus Form untaps Stella for a second copy.",
+   "group": "Other options",
+   "text": "In for Sea Gate Restoration. An extra card on your second spell each turn, and a free copy from your third spell on. With Iroh out, copying a seven-mana Lesson you recast for {1} is the best use. Octopus Form untaps Stella for a second copy.",
    "graded_at": {
-    "124": "b0c0e29cfefd"
+    "124": "b7e34e00608f"
    }
   },
   "Magma Opus": {
@@ -2541,9 +2541,9 @@
   },
   "Sea Gate Restoration // Sea Gate, Reborn": {
    "group": "Other options",
-   "text": "A blue land early and a refill late. At seven mana even with Iroh out, because it isn't a Lesson, it is mostly a land. Cutting it for a spell costs about 3 points on a turn-six Iroh.",
+   "text": "Out for Stella Lee. A blue land early and a refill late, but it isn't a Lesson, so it costs seven mana even with Iroh out. First back in if the deck gets stuck on lands.",
    "graded_at": {
-    "124": "b0c0e29cfefd"
+    "124": "b7e34e00608f"
    }
   }
  },
@@ -3220,6 +3220,105 @@
     "Spirebluff Canal",
     "Starting Town",
     "Steam Vents",
+    "Stomping Ground",
+    "Storm-Kiln Artist",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Talrand, Sky Summoner",
+    "Thornspire Verge",
+    "Thousand-Year Storm",
+    "Transdimensional Bovine",
+    "Uncle Iroh",
+    "Vineglimmer Snarl",
+    "Volcanic Torrent",
+    "Waterbending Lesson",
+    "Whirlwind Technique",
+    "White Lotus Hideout",
+    "Willowrush Verge",
+    "Wooded Foothills",
+    "Yavimaya Coast",
+    "Zuko's Exile"
+   ],
+   "b7e34e00608f": [
+    "Abandon Attachments",
+    "Accumulate Wisdom",
+    "Archmage Emeritus",
+    "Archmage of Runes",
+    "Ashling, Flame Dancer",
+    "Bilbo, Thief in the Night",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Boomerang Basics",
+    "Boseiju, Who Endures",
+    "Breeding Pool",
+    "Case of the Ransacked Lab",
+    "Chakra Meditation",
+    "Combustion Technique",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cycle of Renewal",
+    "Cyclonic Rift",
+    "Doc Aurlock, Grizzled Genius",
+    "Dreamroot Cascade",
+    "Elemental Teachings",
+    "Fabled Passage",
+    "Faithless Looting",
+    "Farseek",
+    "Fiery Islet",
+    "Fire Nation Palace",
+    "Firebending Lesson",
+    "Forest",
+    "Frantic Search",
+    "Frontier Bivouac",
+    "Geist of Regret",
+    "Great Divide Guide",
+    "Haughty Djinn",
+    "Hermitic Herbalist",
+    "Heroic Intervention",
+    "Imoti, Celebrant of Bounty",
+    "Improvisation Capstone",
+    "Introduction to Annihilation",
+    "Iroh's Demonstration",
+    "Iroh, Grand Lotus",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kishla Skimmer",
+    "Lier, Disciple of the Drowned",
+    "Longshot, Rebel Bowman",
+    "Mana Confluence",
+    "Mascot Exhibition",
+    "Misty Rainforest",
+    "Mizzix's Mastery",
+    "Mountain",
+    "Mystical Tutor",
+    "Mythos of Illuna",
+    "Neerdiv, Devious Diver",
+    "Nico Minoru, Runaway",
+    "Octopus Form",
+    "Origin of Metalbending",
+    "Otawara, Soaring City",
+    "Overwhelming Victory",
+    "Paradigm Shifter",
+    "Prismatic Vista",
+    "Rattleclaw Mystic",
+    "Resonating Lute",
+    "Rite of the Dragoncaller",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Rootcoil Creeper",
+    "Rootha, Mastering the Moment",
+    "See the Truth",
+    "Shared Roots",
+    "Shatterskull Smashing // Shatterskull, the Hammer Pass",
+    "Shivan Reef",
+    "Sink into Stupor // Soporific Springs",
+    "Song of Creation",
+    "Sorcerer Class",
+    "Spider-Verse",
+    "Spirebluff Canal",
+    "Starting Town",
+    "Steam Vents",
+    "Stella Lee, Wild Card",
     "Stomping Ground",
     "Storm-Kiln Artist",
     "Stormcarved Coast",
@@ -4349,7 +4448,7 @@
   "Stella Lee, Wild Card": {
    "S": {
     "m": "★★★",
-    "graded_at": "b0c0e29cfefd"
+    "graded_at": "b7e34e00608f"
    }
   },
   "Magma Opus": {
@@ -4499,7 +4598,7 @@
   "Sea Gate Restoration // Sea Gate, Reborn": {
    "S": {
     "m": "★★",
-    "graded_at": "b0c0e29cfefd"
+    "graded_at": "b7e34e00608f"
    }
   }
  }

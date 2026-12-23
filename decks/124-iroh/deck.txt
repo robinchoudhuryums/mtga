@@ -45,6 +45,7 @@
 1 Rattleclaw Mystic (KTK) 144
 1 Archmage Emeritus (STX) 37
 1 Rootha, Mastering the Moment (SOC) 8
+1 Stella Lee, Wild Card (SDS) 25
 
 # Engines and rocks
 1 Sorcerer Class (AFR) 233
@@ -88,7 +89,6 @@
 1 Mythos of Illuna (IKO) 58
 1 Sink into Stupor // Soporific Springs (MH3) 241
 1 Shatterskull Smashing // Shatterskull, the Hammer Pass (ZNR) 161
-1 Sea Gate Restoration // Sea Gate, Reborn (ZNR) 76
 1 Farseek (MSC) 815
 
 # Lands
