@@ -71,7 +71,6 @@
 1 Overwhelming Victory (TLE) 123
 1 Zuko's Exile (TLA) 3
 1 Introduction to Annihilation (STX) 3
-1 Farseek (MSC) 815
 1 Whirlwind Technique (TLE) 100
 1 Improvisation Capstone (SOS) 120
 1 Mascot Exhibition (STX) 5
@@ -90,6 +89,7 @@
 1 Sink into Stupor // Soporific Springs (MH3) 241
 1 Shatterskull Smashing // Shatterskull, the Hammer Pass (ZNR) 161
 1 Sea Gate Restoration // Sea Gate, Reborn (ZNR) 76
+1 Farseek (MSC) 815
 
 # Lands
 1 Command Tower (FRC) 22
@@ -119,8 +119,9 @@
 1 Otawara, Soaring City (NEO) 271
 1 Boseiju, Who Endures (NEO) 266
 1 Sulfur Falls (DOM) 247
-1 Hinterland Harbor (DOM) 240
-4 Island (TRK) 319
+1 Starting Town (FIN) 289
+3 Island (TRK) 319
+1 Mana Confluence (EOS) 25
 2 Mountain (TRK) 323
 1 Fire Nation Palace (TLA) 268
 1 Forest (TRK) 325
