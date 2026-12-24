@@ -1073,6 +1073,36 @@
    "name": "Sea Gate Restoration // Sea Gate, Reborn",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Tam, Mindful First-Year",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dragonfire Blade",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Curator's Ward",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Leyline Immersion",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Steely Resolve",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Champion's Helm",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1134,9 +1164,9 @@
   },
   "Improvisation Capstone": {
    "group": "Lessons — payoffs",
-   "text": "Seven-mana Paradigm: cast free spells off the top until you hit 4+ total MV, then again every turn for free. A real value engine in a spell-dense list; exiles itself (no Iroh recast).",
+   "text": "In the deck. Seven-mana Paradigm: cast free spells off the top until you hit 4 total mana value, then again every turn for free. It exiles itself, so Iroh never recasts it. The suggested cut for Glamdring.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "3e071b1d5389"
    }
   },
   "Iroh's Demonstration": {
@@ -1154,10 +1184,10 @@
    }
   },
   "Octopus Form": {
-   "group": "Lessons — protection",
-   "text": "One mana: +1/+1, hexproof and untap. Protects Iroh, the one-card engine (F4), from targeted removal; the {1} recast only on your turn (F2).",
+   "group": "Protection",
+   "text": "Cut 2026-12-24 for Tam, Mindful First-Year (your call). One mana: +1/+1, hexproof and untap for one turn; the {1} recast works only on your own turn.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "3e071b1d5389"
    }
   },
   "Origin of Metalbending": {
@@ -1428,9 +1458,9 @@
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
    "group": "Permanents — engines",
-   "text": "The adventure mills six and hands you every instant and sorcery among them; the milled Lessons sit in the yard for Iroh. The equipment then discounts spells by the carrier's power.",
+   "text": "Bench, and the strongest add still open. Instants and sorceries cost {X} less, X being the wearer's power, with no attack needed: at 2 power every {1} Lesson recast is free. The adventure mills six and hands you every instant and sorcery among them. The deck already has seven reducers. Suggested cut: Improvisation Capstone.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "3e071b1d5389"
    }
   },
   "Jace Reawakened": {
@@ -2002,9 +2032,9 @@
   },
   "Stormchaser Drake": {
    "group": "Creatures — card flow",
-   "text": "Draws when your spell targets it. Only a few self-targeting spells (Octopus Form).",
+   "text": "Draws when your spell targets it. With Octopus Form gone almost nothing here does.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "3e071b1d5389"
    }
   },
   "Surrak Dragonclaw": {
@@ -2366,9 +2396,9 @@
   },
   "Stella Lee, Wild Card": {
    "group": "Other options",
-   "text": "In for Sea Gate Restoration. An extra card on your second spell each turn, and a free copy from your third spell on. With Iroh out, copying a seven-mana Lesson you recast for {1} is the best use. Octopus Form untaps Stella for a second copy.",
+   "text": "In for Sea Gate Restoration. An extra card on your second spell each turn, and a free copy from your third spell on. With Iroh out, copying a seven-mana Lesson you recast for {1} is the best use.",
    "graded_at": {
-    "124": "b7e34e00608f"
+    "124": "3e071b1d5389"
    }
   },
   "Magma Opus": {
@@ -2407,17 +2437,17 @@
    }
   },
   "Swiftfoot Boots": {
-   "group": "Outside find — bench",
-   "text": "Hexproof and haste for Iroh, so the flashbacks and an attack start the turn Iroh lands. The first add if Iroh keeps dying.",
+   "group": "Protection",
+   "text": "Bench. Owned. Hexproof and haste for Iroh with equip {1}, so an attack starts the turn Iroh lands. Second choice behind Tam, which has no equip cost and covers every creature.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "3e071b1d5389"
    }
   },
   "Lightning Greaves": {
    "group": "Outside find — bench",
-   "text": "Shroud and haste for free. Shroud also stops your own Octopus Form from targeting Iroh.",
+   "text": "Shroud and haste for equip {0}. Shroud also stops your own spells and other equipment from targeting Iroh.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "3e071b1d5389"
    }
   },
   "Water Whip": {
@@ -2544,6 +2574,48 @@
    "text": "Out for Stella Lee. A blue land early and a refill late, but it isn't a Lesson, so it costs seven mana even with Iroh out. First back in if the deck gets stuck on lands.",
    "graded_at": {
     "124": "b7e34e00608f"
+   }
+  },
+  "Tam, Mindful First-Year": {
+   "group": "Protection",
+   "text": "In the deck since 2026-12-24 (replaced Octopus Form). Each other creature you control has hexproof from its own colours, so Iroh is safe from blue, red and green. Tap in response to make Iroh all colours, and white and black spells miss too. Does not stop colourless removal or sweepers.",
+   "graded_at": {
+    "124": "3e071b1d5389"
+   }
+  },
+  "Dragonfire Blade": {
+   "group": "Protection",
+   "text": "Candidate (2026-12-24). Owned. One mana, and Iroh's three colours cut the equip cost to {1}. +2/+2 and hexproof from monocolored; the extra power also makes Glamdring's discount bigger.",
+   "graded_at": {
+    "124": "3e071b1d5389"
+   }
+  },
+  "Curator's Ward": {
+   "group": "Protection",
+   "text": "Candidate (2026-12-24). Owned. Hexproof on Iroh, and you draw two cards if Iroh leaves the battlefield. The only piece here that pays you back after a sweeper.",
+   "graded_at": {
+    "124": "3e071b1d5389"
+   }
+  },
+  "Leyline Immersion": {
+   "group": "Protection",
+   "text": "Candidate (2026-12-24). Spice. Ward {2}, and Iroh taps for five mana of any colours for spells, which pays for a lot of recasts. Four mana on top of a six-mana commander, and lost if Iroh is swept.",
+   "graded_at": {
+    "124": "3e071b1d5389"
+   }
+  },
+  "Steely Resolve": {
+   "group": "Protection",
+   "text": "Candidate (2026-12-24). Two mana: creatures of one type have shroud. Name Ally for Iroh, Uncle Iroh and the other Allies. Shroud also stops your own spells from targeting them.",
+   "graded_at": {
+    "124": "3e071b1d5389"
+   }
+  },
+  "Champion's Helm": {
+   "group": "Protection",
+   "text": "Candidate (2026-12-24). +2/+2 and hexproof while the wearer is legendary, equip {1}. A sturdier Swiftfoot Boots without the haste.",
+   "graded_at": {
+    "124": "3e071b1d5389"
    }
   }
  },
@@ -3337,6 +3409,105 @@
     "Wooded Foothills",
     "Yavimaya Coast",
     "Zuko's Exile"
+   ],
+   "3e071b1d5389": [
+    "Abandon Attachments",
+    "Accumulate Wisdom",
+    "Archmage Emeritus",
+    "Archmage of Runes",
+    "Ashling, Flame Dancer",
+    "Bilbo, Thief in the Night",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Boomerang Basics",
+    "Boseiju, Who Endures",
+    "Breeding Pool",
+    "Case of the Ransacked Lab",
+    "Chakra Meditation",
+    "Combustion Technique",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cycle of Renewal",
+    "Cyclonic Rift",
+    "Doc Aurlock, Grizzled Genius",
+    "Dreamroot Cascade",
+    "Elemental Teachings",
+    "Fabled Passage",
+    "Faithless Looting",
+    "Farseek",
+    "Fiery Islet",
+    "Fire Nation Palace",
+    "Firebending Lesson",
+    "Forest",
+    "Frantic Search",
+    "Frontier Bivouac",
+    "Geist of Regret",
+    "Great Divide Guide",
+    "Haughty Djinn",
+    "Hermitic Herbalist",
+    "Heroic Intervention",
+    "Imoti, Celebrant of Bounty",
+    "Improvisation Capstone",
+    "Introduction to Annihilation",
+    "Iroh's Demonstration",
+    "Iroh, Grand Lotus",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kishla Skimmer",
+    "Lier, Disciple of the Drowned",
+    "Longshot, Rebel Bowman",
+    "Mana Confluence",
+    "Mascot Exhibition",
+    "Misty Rainforest",
+    "Mizzix's Mastery",
+    "Mountain",
+    "Mystical Tutor",
+    "Mythos of Illuna",
+    "Neerdiv, Devious Diver",
+    "Nico Minoru, Runaway",
+    "Origin of Metalbending",
+    "Otawara, Soaring City",
+    "Overwhelming Victory",
+    "Paradigm Shifter",
+    "Prismatic Vista",
+    "Rattleclaw Mystic",
+    "Resonating Lute",
+    "Rite of the Dragoncaller",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Rootcoil Creeper",
+    "Rootha, Mastering the Moment",
+    "See the Truth",
+    "Shared Roots",
+    "Shatterskull Smashing // Shatterskull, the Hammer Pass",
+    "Shivan Reef",
+    "Sink into Stupor // Soporific Springs",
+    "Song of Creation",
+    "Sorcerer Class",
+    "Spider-Verse",
+    "Spirebluff Canal",
+    "Starting Town",
+    "Steam Vents",
+    "Stella Lee, Wild Card",
+    "Stomping Ground",
+    "Storm-Kiln Artist",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Talrand, Sky Summoner",
+    "Tam, Mindful First-Year",
+    "Thornspire Verge",
+    "Thousand-Year Storm",
+    "Transdimensional Bovine",
+    "Uncle Iroh",
+    "Vineglimmer Snarl",
+    "Volcanic Torrent",
+    "Waterbending Lesson",
+    "Whirlwind Technique",
+    "White Lotus Hideout",
+    "Willowrush Verge",
+    "Wooded Foothills",
+    "Yavimaya Coast",
+    "Zuko's Exile"
    ]
   }
  },
@@ -3392,7 +3563,7 @@
   "Improvisation Capstone": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "3e071b1d5389"
    }
   },
   "Iroh's Demonstration": {
@@ -3410,7 +3581,7 @@
   "Octopus Form": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "3e071b1d5389"
    }
   },
   "Origin of Metalbending": {
@@ -3643,8 +3814,8 @@
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
    "S": {
-    "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "m": "★★★",
+    "graded_at": "3e071b1d5389"
    }
   },
   "Jace Reawakened": {
@@ -4135,8 +4306,8 @@
   },
   "Stormchaser Drake": {
    "S": {
-    "m": "◇",
-    "graded_at": "5dceef7485ca"
+    "m": "△",
+    "graded_at": "3e071b1d5389"
    }
   },
   "Surrak Dragonclaw": {
@@ -4448,7 +4619,7 @@
   "Stella Lee, Wild Card": {
    "S": {
     "m": "★★★",
-    "graded_at": "b7e34e00608f"
+    "graded_at": "3e071b1d5389"
    }
   },
   "Magma Opus": {
@@ -4484,13 +4655,13 @@
   "Swiftfoot Boots": {
    "S": {
     "m": "★★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "3e071b1d5389"
    }
   },
   "Lightning Greaves": {
    "S": {
     "m": "★",
-    "graded_at": "5dceef7485ca"
+    "graded_at": "3e071b1d5389"
    }
   },
   "Water Whip": {
@@ -4599,6 +4770,42 @@
    "S": {
     "m": "★★",
     "graded_at": "b7e34e00608f"
+   }
+  },
+  "Tam, Mindful First-Year": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "3e071b1d5389"
+   }
+  },
+  "Dragonfire Blade": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "3e071b1d5389"
+   }
+  },
+  "Curator's Ward": {
+   "S": {
+    "m": "★★",
+    "graded_at": "3e071b1d5389"
+   }
+  },
+  "Leyline Immersion": {
+   "S": {
+    "m": "★★",
+    "graded_at": "3e071b1d5389"
+   }
+  },
+  "Steely Resolve": {
+   "S": {
+    "m": "★",
+    "graded_at": "3e071b1d5389"
+   }
+  },
+  "Champion's Helm": {
+   "S": {
+    "m": "★★",
+    "graded_at": "3e071b1d5389"
    }
   }
  }

@@ -1,6 +1,7 @@
 {
  "Accursed Witch // Infectious Curse": [],
  "Al Bhed Salvagers": [],
+ "Alesha, Who Laughs at Fate": [],
  "Arcane Signet": [
   {
    "a": "Dan Murayama Scott",
@@ -140,7 +141,37 @@
  "Ashnod, Flesh Mechanist": [],
  "Big Spender": [],
  "Bilbo, Thief in the Night": [],
+ "Bitter Triumph": [
+  {
+   "a": "Donato Giancola",
+   "art": "https://cards.scryfall.io/art_crop/front/0/5/05bdd22c-3e11-4c29-bdfa-d3dfc0e90a9f.jpg?1783913783",
+   "cn": "91",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/5/05bdd22c-3e11-4c29-bdfa-d3dfc0e90a9f.jpg?1783913783",
+   "r": "U",
+   "set": "LCI",
+   "sn": "The Lost Caverns of Ixalan",
+   "y": "2023"
+  },
+  {
+   "a": "Justin Hernandez & Alexis Hernandez",
+   "art": "https://cards.scryfall.io/art_crop/front/d/b/db465858-0593-4850-8f1d-400fe230a18d.jpg?1783903925",
+   "cn": "26",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/d/b/db465858-0593-4850-8f1d-400fe230a18d.jpg?1783903925",
+   "r": "U",
+   "set": "SOA",
+   "sn": "Secrets of Strixhaven Mystical Archive",
+   "y": "2026"
+  }
+ ],
+ "Bitterbloom Bearer": [],
  "Bonehoard Dracosaur": [],
+ "Bria, Riptide Rogue": [],
+ "Buster Sword": [],
  "Cemetery Tampering": [],
  "Champion's Helm": [],
  "Chandra, Chill of Compliance": [],
@@ -148,6 +179,7 @@
  "Charred Foyer // Warped Space": [],
  "Cloudsculpt Armorer": [],
  "Commander's Plate": [],
+ "Conqueror's Flail": [],
  "Contraband Kingpin": [],
  "Cormela, Glamour Thief": [
   {
@@ -285,6 +317,34 @@
  ],
  "Cruel Reality": [],
  "Cryptcaller Chariot": [],
+ "Cyberdrive Awakener": [],
+ "Cyclonic Rift": [
+  {
+   "a": "Chris Rahn",
+   "art": "https://cards.scryfall.io/art_crop/front/6/a/6a6c1a21-5fe1-4329-9df8-cbb854464b2a.jpg?1783915793",
+   "cn": "1",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/a/6a6c1a21-5fe1-4329-9df8-cbb854464b2a.jpg?1783915793",
+   "r": "R",
+   "set": "EA3",
+   "sn": "Explorer Anthology 3",
+   "y": "2023"
+  },
+  {
+   "a": "Matthew G. Lewis",
+   "art": "https://cards.scryfall.io/art_crop/front/7/0/7037f57a-ca89-41bd-bf7f-2f54593c0f48.jpg?1783903929",
+   "cn": "14",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/0/7037f57a-ca89-41bd-bf7f-2f54593c0f48.jpg?1783903929",
+   "r": "M",
+   "set": "SOA",
+   "sn": "Secrets of Strixhaven Mystical Archive",
+   "y": "2026"
+  }
+ ],
  "Dalakos, Crafter of Wonders": [],
  "Daretti, Rocketeer Engineer": [],
  "Darksteel Reactor": [],
@@ -295,6 +355,7 @@
  "Don & Raph, Hard Science": [],
  "Donatello, Gadget Master": [],
  "Donatello, Way with Machines": [],
+ "Dragonfire Blade": [],
  "Dragonmaster Outcast": [],
  "Echo, Perceptive Prodigy": [],
  "Emry, Lurker of the Loch": [
@@ -328,6 +389,30 @@
  "Extravagant Replication": [],
  "Eye of Jace": [],
  "Fabricate": [],
+ "Fake Your Own Death": [
+  {
+   "a": "Kari Christensen",
+   "art": "https://cards.scryfall.io/art_crop/front/b/4/b4e117a8-3291-4f9a-ab00-c820c8e2aa00.jpg?1783923130",
+   "cn": "79",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/4/b4e117a8-3291-4f9a-ab00-c820c8e2aa00.jpg?1783923130",
+   "r": "C",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Monztre",
+   "art": "https://cards.scryfall.io/art_crop/front/7/9/79a17ab9-13c9-41d4-a143-82d8caacfd8b.jpg?1783911832",
+   "cn": "87",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/9/79a17ab9-13c9-41d4-a143-82d8caacfd8b.jpg?1783911832",
+   "r": "C",
+   "set": "OTJ",
+   "sn": "Outlaws of Thunder Junction",
+   "y": "2024"
+  }
+ ],
  "Fateful Discovery": [],
  "Feed the Swarm": [
   {
@@ -614,6 +699,7 @@
    "y": "2025"
   }
  ],
+ "Iron Man Armor": [],
  "Iron Man, Bleeding Edge": [],
  "Iron Man, Modern Marvel": [],
  "Iron Spider, Stark Upgrade": [],
@@ -642,6 +728,8 @@
    "y": "2022"
   }
  ],
+ "Kaito, Cunning Infiltrator": [],
+ "Kappa Cannoneer": [],
  "Karn's Bastion": [],
  "Karn, the Great Creator": [
   {
@@ -833,6 +921,7 @@
  ],
  "Mai and Zuko": [],
  "Marchesa, Dealer of Death": [],
+ "Mask of Griselbrand": [],
  "Mechan Assembler": [],
  "Mechanized Production": [],
  "Metalwork Colossus": [],
@@ -874,6 +963,7 @@
  "Nicol Bolas, God-Pharaoh": [],
  "Ninja's Blades": [],
  "Norman Osborn": [],
+ "Orcrist, Goblin-cleaver": [],
  "Origin of Iron Man": [],
  "Outpost Siege": [],
  "Overflow Submatrix": [],
@@ -903,8 +993,35 @@
  ],
  "Panharmonicon": [],
  "Paradox Haze": [],
+ "Phyrexian Scriptures": [],
  "Pia, Determined Rebuilder": [],
  "Planetarium of Wan Shi Tong": [],
+ "Plaza of Heroes": [
+  {
+   "a": "Gabor Szikszai",
+   "art": "https://cards.scryfall.io/art_crop/front/a/2/a2cfcf67-f83c-43af-9e2d-5513fcdde835.jpg?1783921260",
+   "cn": "252",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/2/a2cfcf67-f83c-43af-9e2d-5513fcdde835.jpg?1783921260",
+   "r": "R",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  },
+  {
+   "a": "John Thacker",
+   "art": "https://cards.scryfall.io/art_crop/front/c/5/c5653373-d4ed-4211-9393-c7839d2d0a73.jpg?1783905854",
+   "cn": "33",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/5/c5653373-d4ed-4211-9393-c7839d2d0a73.jpg?1783905854",
+   "r": "M",
+   "set": "EOS",
+   "sn": "Edge of Eternities: Stellar Sights",
+   "y": "2025"
+  }
+ ],
  "Portal to Phyrexia": [],
  "Quakebringer": [
   {
@@ -938,6 +1055,33 @@
  "Replicating Ring": [],
  "Replication Specialist": [],
  "Replicator": [],
+ "Return the Favor": [
+  {
+   "a": "Eli Minaya",
+   "art": "https://cards.scryfall.io/art_crop/front/a/9/a9cc02d1-799d-42aa-9bc2-4c05452b63b4.jpg?1783911816",
+   "cn": "142",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/9/a9cc02d1-799d-42aa-9bc2-4c05452b63b4.jpg?1783911816",
+   "r": "U",
+   "set": "OTJ",
+   "sn": "Outlaws of Thunder Junction",
+   "y": "2024"
+  },
+  {
+   "a": "Aitor Sebastián",
+   "art": "https://cards.scryfall.io/art_crop/front/e/9/e968efff-635b-4780-9bbe-099e75a1841b.jpg?1783903919",
+   "cn": "47",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/9/e968efff-635b-4780-9bbe-099e75a1841b.jpg?1783903919",
+   "r": "U",
+   "set": "SOA",
+   "sn": "Secrets of Strixhaven Mystical Archive",
+   "y": "2026"
+  }
+ ],
  "Revel in Riches": [],
  "Roaming Throne": [
   {
@@ -1104,6 +1248,7 @@
  "Seer of Stolen Sight": [],
  "Seymour Flux": [],
  "Shadow of the Second Sun": [],
+ "Shark Typhoon": [],
  "Sheoldred, Whispering One": [
   {
    "a": "Flavio Girón",
@@ -1133,9 +1278,63 @@
    "y": "2023"
   }
  ],
+ "Sheoldred, the Apocalypse": [
+  {
+   "a": "Chris Rahn",
+   "art": "https://cards.scryfall.io/art_crop/front/d/6/d67be074-cdd4-41d9-ac89-0a0456c4e4b2.jpg?1783921327",
+   "cn": "107",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/6/d67be074-cdd4-41d9-ac89-0a0456c4e4b2.jpg?1783921327",
+   "r": "M",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  },
+  {
+   "a": "Joe Esposito",
+   "art": "https://cards.scryfall.io/art_crop/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241",
+   "cn": "290",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/c/fc5be7df-16e0-494c-b960-19fd64d57b35.jpg?1783921241",
+   "r": "M",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  },
+  {
+   "a": "Richard Whitters",
+   "art": "https://cards.scryfall.io/art_crop/front/8/d/8df6603a-38c1-4d18-8b84-6211e9a7cc09.jpg?1783918186",
+   "cn": "435",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/d/8df6603a-38c1-4d18-8b84-6211e9a7cc09.jpg?1783918186",
+   "r": "M",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2023"
+  },
+  {
+   "a": "Nicky Barkla",
+   "art": "https://cards.scryfall.io/art_crop/front/c/6/c68629ff-72b3-40a2-b578-cddb6ddb4ccf.jpg?1793238904",
+   "cn": "11",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/6/c68629ff-72b3-40a2-b578-cddb6ddb4ccf.jpg?1793238904",
+   "r": "M",
+   "set": "SDS",
+   "sn": "Stardates",
+   "y": "2026"
+  }
+ ],
  "Shimmer Dragon": [],
+ "Shizo, Death's Storehouse": [],
  "Shuri, Wakandan Inventor": [],
  "Skystrike Officer": [],
+ "Slip Out the Back": [],
  "Smaug the Magnificent": [],
  "Smaug, Wicked Worm": [],
  "Spaceshift": [],
@@ -1232,6 +1431,8 @@
    "y": "2025"
   }
  ],
+ "Sword of Feast and Famine": [],
+ "Sword of Wealth and Power": [],
  "Talisman of Creativity": [],
  "Talisman of Dominance": [],
  "Talisman of Indulgence": [],
@@ -1341,16 +1542,43 @@
  "Theater of Horrors": [],
  "Thief's Knife": [],
  "Thieving Skydiver": [],
+ "Third Path Iconoclast": [],
  "Thought-String Analyst": [],
  "Thran Vigil": [],
  "Tithing Blade // Consuming Sepulcher": [],
  "Tony Stark": [],
  "Torment of Scarabs": [],
+ "Toxic Deluge": [
+  {
+   "a": "Anato Finnstark",
+   "art": "https://cards.scryfall.io/art_crop/front/d/c/dc988247-1072-4e47-a656-8c5b1391dfca.jpg?1783915939",
+   "cn": "209",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/c/dc988247-1072-4e47-a656-8c5b1391dfca.jpg?1783915939",
+   "r": "R",
+   "set": "LTC",
+   "sn": "Tales of Middle-earth Commander",
+   "y": "2023"
+  },
+  {
+   "a": "Svetlin Velinov",
+   "art": "https://cards.scryfall.io/art_crop/front/5/a/5aa02b7d-db31-4924-b75e-eb02f332ca3a.jpg?1783911214",
+   "cn": "277",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/a/5aa02b7d-db31-4924-b75e-eb02f332ca3a.jpg?1783911214",
+   "r": "R",
+   "set": "MH3",
+   "sn": "Modern Horizons 3",
+   "y": "2024"
+  }
+ ],
  "Triumphant Getaway": [],
  "Trove Mage": [],
  "Twilight Prophet": [],
+ "U.S.S. Reliant, From Hell's Heart": [],
  "Ultron, Artificial Malevolence": [],
  "Unctus, Grand Metatect": [],
+ "Untimely Malfunction": [],
  "Urabrask, Heretic Praetor": [
   {
    "a": "Simon Dominic",
@@ -1429,6 +1657,7 @@
  "Wan Shi Tong, Librarian": [],
  "Whirler Rogue": [],
  "Withercrown": [],
+ "Withering Torment": [],
  "Wizard's Staff": [],
  "Xanathar, Guild Kingpin": [],
  "Yotia Declares War": [],

@@ -16,6 +16,7 @@
 #:   The tools' colour counts leave out Misty Rainforest and Wooded Foothills, each of which finds all three colours here through the shock lands and the Triome. Read U, R and G as two sources higher than `mana` prints.
 #:   Mythos of Illuna copies a nonlegendary engine best (Rite, Thousand-Year Storm, either Archmage, Song of Creation); a copied Paradigm Shifter conjures again.
 #:   Birgi scores as off-theme in every tool here (no spellslinger tag), but with {1} Lesson recasts the {R} back makes them free.
+#:   2026-12-24 (owner-confirmed): Octopus Form was CUT for Tam, Mindful First-Year. Each other creature has hexproof from its own colours, and Tam's tap makes Iroh all colours in response to a white or black spell. Under review: Glamdring, Foe-hammer (suggested cut Improvisation Capstone) and Dragonfire Blade.
 
 # Commander
 1 Iroh, Grand Lotus (TLA) 227
@@ -46,6 +47,7 @@
 1 Archmage Emeritus (STX) 37
 1 Rootha, Mastering the Moment (SOC) 8
 1 Stella Lee, Wild Card (SDS) 25
+1 Tam, Mindful First-Year (ECL) 245
 
 # Engines and rocks
 1 Sorcerer Class (AFR) 233
@@ -60,7 +62,6 @@
 # Lessons
 1 Firebending Lesson (TLA) 138
 1 Boomerang Basics (TLA) 46
-1 Octopus Form (TLA) 66
 1 Combustion Technique (TLA) 128
 1 Iroh's Demonstration (TLA) 141
 1 Origin of Metalbending (TLA) 187
