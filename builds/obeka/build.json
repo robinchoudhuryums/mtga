@@ -1320,9 +1320,9 @@
   },
   "Uvilda, Dean of Perfection": {
    "group": "Card flow",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck (kept). Cast as Nassari: exile the top of each opponent's library every upkeep and cast those cards this turn.",
+   "text": "Cut 2026-12-24 for Talisman of Dominance. The front needs instants and sorceries, and the deck has seven. The back, Nassari, casts cards from the opponent's library each upkeep, but costs five.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Forgotten Creation": {
@@ -1558,9 +1558,9 @@
   },
   "Arms Scavenger": {
    "group": "Card flow",
-   "text": "In the deck. Equip costs {1} less with five equipment in the list (Wizard's Staff, Robe of the Archmagi, Hard-Won Jitte, Genji Glove, My Precious) — stacking with Forensic Gadgeteer — plus a drafted card every upkeep.",
+   "text": "In the deck. Equip costs {1} less for every equipment in the list, Hard-Won Jitte and the Swords included — stacking with Forensic Gadgeteer — plus a drafted card every upkeep.",
    "graded_at": {
-    "122": "07273d9ac5f3"
+    "122": "6925c0c72b11"
    }
   },
   "Generous Plunderer": {
@@ -1663,9 +1663,9 @@
   },
   "Emry, Lurker of the Loch": {
    "group": "Artifact build",
-   "text": "In the deck since 2026-12-20. Often one or two mana; mills four, then {T}: cast an artifact card from your graveyard. Better now that the deck runs more equipment worth recasting: Buster Sword, Genji Glove, Sword of Feast and Famine.",
+   "text": "In the deck since 2026-12-20. Often one or two mana; mills four, then {T}: cast an artifact card from your graveyard. Better now that the deck runs more equipment worth recasting: Buster Sword, Hard-Won Jitte, Sword of Feast and Famine.",
    "graded_at": {
-    "122": "8d253d2d5614"
+    "122": "6925c0c72b11"
    }
   },
   "Valkyrie Aerial Unit": {
@@ -1740,9 +1740,9 @@
   },
   "Inventors' Fair": {
    "group": "Lands",
-   "text": "CUT 2026-12-20 for Secluded Starforge (owner's call). Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck for an Island. Three artifacts is always met, so it gains a life every upkeep and sacrifices to tutor Genji Glove or Wizard's Staff.",
+   "text": "CUT 2026-12-20 for Secluded Starforge (owner's call). Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck for an Island. Three artifacts is always met, so it gains a life every upkeep and sacrifices to tutor Wizard's Staff or Hard-Won Jitte.",
    "graded_at": {
-    "122": "3e58b828733f"
+    "122": "6925c0c72b11"
    }
   },
   "Lady Octopus, Inspired Inventor": {
@@ -1754,9 +1754,9 @@
   },
   "The Blackstaff of Waterdeep": {
    "group": "Artifact build",
-   "text": "Animates an artifact into a 4/4 while tapped. Tezzeret, Betrayer of Flesh does it permanently.",
+   "text": "Animates an artifact into a 4/4 while tapped. Too small an effect for a slot.",
    "graded_at": {
-    "122": "cfc704ab6deb"
+    "122": "6925c0c72b11"
    }
   },
   "Bilbo, Thief in the Night": {
@@ -1847,7 +1847,7 @@
    "group": "Interaction",
    "text": "In the deck — re-graded 2026-12-20 after a full re-read (an earlier note sold her as only a blocker stun, which was wrong). All four abilities work here: +1 surveil 1 and keep it if it is a noncreature, nonland card — most of this deck — and every surveil fires Planetarium of Wan Shi Tong; +1 adds {U} for a noncreature spell, which is real ramp when most of the list is equipment, artifacts and enchantments; −X taps and stuns a creature OR an artifact (removal at 3+ counters); −6 is a draw-a-card-per-spell emblem. A three-mana walker that also soaks attacks.",
    "graded_at": {
-    "122": "d25cc491fa83"
+    "122": "6925c0c72b11"
    }
   },
   "Donatello, Gadget Master": {
@@ -1866,16 +1866,16 @@
   },
   "Fabricate": {
    "group": "Card flow",
-   "text": "Hybrid re-grade: a sorcery tutor for any artifact — Genji Glove, Wizard's Staff, Roaming Throne or My Precious, all now in the deck. The best tutor if a slot opens.",
+   "text": "Hybrid re-grade: a sorcery tutor for any artifact — Hard-Won Jitte, Wizard's Staff, Roaming Throne or My Precious, all now in the deck. The best tutor if a slot opens.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Forensic Gadgeteer": {
    "group": "Artifact build",
-   "text": "In the deck since 2026-12-20 (replaced Search for Azcanta). Activated abilities of your artifacts cost {1} less (never below one): Wizard's Staff and Genji Glove equip for 2, Hard-Won Jitte and My Precious for 1, Clues crack for 1, Replicator copies for 1. A Clue per artifact spell feeds Golbez, Fateful Discovery and Mechanized Production.",
+   "text": "In the deck since 2026-12-20 (replaced Search for Azcanta). Activated abilities of your artifacts cost {1} less (never below one): Wizard's Staff equips for 2, Hard-Won Jitte and My Precious for 1, Clues crack for 1, Replicator copies for 1. A Clue per artifact spell feeds Golbez, Fateful Discovery and Mechanized Production.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "6925c0c72b11"
    }
   },
   "Ichormoon Gauntlet": {
@@ -1964,9 +1964,9 @@
   },
   "Arcum Dagsson": {
    "group": "Artifact build",
-   "text": "Sacrifice an artifact creature to fetch a noncreature artifact onto the battlefield (Genji Glove, Planetarium of Wan Shi Tong). Forgefire Automaton and Urza's Construct can feed it. A slow tutor that can also answer an opposing artifact creature.",
+   "text": "Sacrifice an artifact creature to fetch a noncreature artifact onto the battlefield (Planetarium of Wan Shi Tong, Panharmonicon). Forgefire Automaton and Urza's Construct can feed it. A slow tutor that can also answer an opposing artifact creature.",
    "graded_at": {
-    "122": "cfc704ab6deb"
+    "122": "6925c0c72b11"
    }
   },
   "Cloudsculpt Armorer": {
@@ -2006,16 +2006,16 @@
   },
   "Tezzeret, Betrayer of Flesh": {
    "group": "Card flow",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. The first artifact activation each turn costs {2} less, which pays most equip costs (Genji Glove, Wizard's Staff, Jitte); +1 draws two and keeps them if one is an artifact.",
+   "text": "Cut 2026-12-24 for Talisman of Indulgence. Its {2} discount covers only the first artifact ability you activate each turn, and tapping a rock for mana counts as one. +1 still draws two and keeps them if you discard an artifact.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Urza, Lord High Artificer": {
    "group": "Ramp",
-   "text": "Hybrid re-grade (F7 revised): tap an untapped artifact for {U}. Quark forbids SACRIFICING Treasures, not tapping them, so Urza turns the held Treasure pile into mana every turn and solves the deck's ramp problem. The Construct grows with every Treasure and Clue the upkeeps make. In the deck since 2026-12-20 (replaced Talisman of Dominance).",
+   "text": "Hybrid re-grade (F7 revised): tap an untapped artifact for {U}. Quark forbids SACRIFICING Treasures, not tapping them, so Urza turns the held Treasure pile into mana every turn and solves the deck's ramp problem. The Construct grows with every Treasure and Clue the upkeeps make. Every rock also taps for {U} through him. In the deck since 2026-12-20.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Vedalken Archmage": {
@@ -2132,9 +2132,9 @@
   },
   "Ninja's Blades": {
    "group": "Engine",
-   "text": "Cut 2026-12-20. The weakest power boost once Hard-Won Jitte, Genji Glove and Roaming Throne were in, and Buster Sword and two Swords have joined since.",
+   "text": "Cut 2026-12-20. The weakest power boost: Buster Sword, two Swords and Dragonfire Blade all do more.",
    "graded_at": {
-    "122": "cfc704ab6deb"
+    "122": "6925c0c72b11"
    }
   },
   "Overflow Submatrix": {
@@ -2314,9 +2314,9 @@
   },
   "Metalwork Colossus": {
    "group": "Engine",
-   "text": "Marked to add; its first cut (Uvilda) was kept. The deck's noncreature artifacts total well over 11 mana value, so it is usually free: an 11/11 that comes back from the graveyard. No cut chosen.",
+   "text": "Marked to add. The deck's noncreature artifacts total well over 11 mana value, so it is usually free: an 11/11 that comes back from the graveyard. No cut chosen; Uvilda, its old pairing, went to a Talisman.",
    "graded_at": {
-    "122": "8d253d2d5614"
+    "122": "6925c0c72b11"
    }
   },
   "Norman Osborn": {
@@ -2440,23 +2440,23 @@
   },
   "Talisman of Dominance": {
    "group": "Ramp",
-   "text": "Two-mana ramp: colorless, or blue or black for 1 damage. Cut 2026-12-20, but the deck has been too slow without its cheap rocks. Suggested cut: Encroaching Mycosynth.",
+   "text": "In the deck since 2026-12-24 (replaced Uvilda, Dean of Perfection). Two-mana ramp: colorless, or blue or black for 1 damage. Also an artifact for Urza, Golbez and Fateful Discovery.",
    "graded_at": {
-    "122": "d25cc491fa83"
+    "122": "6925c0c72b11"
    }
   },
   "Talisman of Creativity": {
    "group": "Ramp",
-   "text": "Two-mana ramp: colorless, or blue or red for 1 damage. Cut 2026-12-20, but the deck has been too slow without its cheap rocks. Suggested cut: Genji Glove.",
+   "text": "In the deck since 2026-12-24 (replaced Genji Glove). Two-mana ramp: colorless, or blue or red for 1 damage. Also an artifact for Urza, Golbez and Fateful Discovery.",
    "graded_at": {
-    "122": "d25cc491fa83"
+    "122": "6925c0c72b11"
    }
   },
   "Talisman of Indulgence": {
    "group": "Ramp",
-   "text": "Two-mana ramp: colorless, or black or red for 1 damage. Cut 2026-12-20, but the deck has been too slow without its cheap rocks. Suggested cut: Revel in Riches.",
+   "text": "In the deck since 2026-12-24 (replaced Tezzeret, Betrayer of Flesh). Two-mana ramp: colorless, or black or red for 1 damage. Also an artifact for Urza, Golbez and Fateful Discovery.",
    "graded_at": {
-    "122": "d25cc491fa83"
+    "122": "6925c0c72b11"
    }
   },
   "Infernal Grasp": {
@@ -2524,9 +2524,9 @@
   },
   "Genji Glove": {
    "group": "Engine",
-   "text": "Added from outside the pile — the spice pick. Double strike plus \"untap it, then an additional combat phase\": Obeka hits up to four times a turn, so a 2-power hit becomes eight extra upkeeps. Five to cast and {3} to equip; Dalakos's colourless mana pays both. In the deck since 2026-12-20 (replaced Tithing Blade).",
+   "text": "Cut 2026-12-24 for Talisman of Creativity. Double strike plus an extra combat, but eight mana to cast and equip before it does anything.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Roaming Throne": {
@@ -2566,9 +2566,9 @@
   },
   "Swiftfoot Boots": {
    "group": "Evasion",
-   "text": "CUT 2026-12-20 for Whirler Rogue (owner's call). Added from outside the pile. Hexproof and haste for equip {1}: a recast Obeka attacks the turn she lands, and spot removal cannot target her. In the deck since 2026-12-20 (replaced Talisman of Indulgence (the deck keeps five rocks)).",
+   "text": "CUT 2026-12-20 for Whirler Rogue (owner's call). Added from outside the pile. Hexproof and haste for equip {1}: a recast Obeka attacks the turn she lands, and spot removal cannot target her.",
    "graded_at": {
-    "122": "07273d9ac5f3"
+    "122": "6925c0c72b11"
    }
   },
   "Honden of Seeing Winds": {
@@ -2594,9 +2594,9 @@
   },
   "Fireshrieker": {
    "group": "Engine",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): double strike does not stack, and Hard-Won Jitte and Genji Glove are both in the deck — no slot.",
+   "text": "Double strike does not stack. Hard-Won Jitte does the same for less mana; this is the backup copy now that Genji Glove is out.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Gogo, Master of Mimicry": {
@@ -4223,6 +4223,105 @@
     "Whirler Rogue",
     "Wizard's Staff",
     "Xander's Lounge"
+   ],
+   "6925c0c72b11": [
+    "Arcane Signet",
+    "Arms Scavenger",
+    "As Foretold",
+    "Bitter Triumph",
+    "Blazemire Verge",
+    "Blightstep Pathway // Searstep Pathway",
+    "Blood Crypt",
+    "Bonehoard Dracosaur",
+    "Buster Sword",
+    "Chandra, Chill of Compliance",
+    "Charred Foyer // Warped Space",
+    "Choked Estuary",
+    "Command Tower",
+    "Dalakos, Crafter of Wonders",
+    "Deep Space 9",
+    "Dragonfire Blade",
+    "Dragonmaster Outcast",
+    "Dragonskull Summit",
+    "Emry, Lurker of the Loch",
+    "Encroaching Mycosynth",
+    "Extravagant Replication",
+    "Fabled Passage",
+    "Fateful Discovery",
+    "Feed the Swarm",
+    "Fiery Islet",
+    "Forensic Gadgeteer",
+    "Forgefire Automaton",
+    "Gloomlake Verge",
+    "Golbez, Crystal Collector",
+    "Great Furnace",
+    "Hard-Won Jitte",
+    "Haunted Ridge",
+    "Hidden Lair",
+    "Honden of Infinite Rage",
+    "Honden of Night's Reach",
+    "Honden of Seeing Winds",
+    "Infernal Grasp",
+    "Iron Man, Bleeding Edge",
+    "Island",
+    "Kolaghan's Command",
+    "Laughing Jasper Flint",
+    "Mechanized Production",
+    "Mountain",
+    "My Precious",
+    "Nicol Bolas, God-Pharaoh",
+    "Obeka, Splitter of Seconds",
+    "Padeem, Consul of Innovation",
+    "Panharmonicon",
+    "Paradox Haze",
+    "Phyrexian Scriptures",
+    "Planetarium of Wan Shi Tong",
+    "Plaza of Heroes",
+    "Prismatic Vista",
+    "Quakebringer",
+    "Quark, Humble Proprietor",
+    "Replicator",
+    "Revel in Riches",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Robe of the Archmagi",
+    "Saw It Coming",
+    "Seat of the Synod",
+    "Secluded Starforge",
+    "Seething Landscape",
+    "Shark Typhoon",
+    "Sheoldred, Whispering One",
+    "Shivan Reef",
+    "Shizo, Death's Storehouse",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Swamp",
+    "Sword of Feast and Famine",
+    "Sword of Wealth and Power",
+    "Talisman of Creativity",
+    "Talisman of Dominance",
+    "Talisman of Indulgence",
+    "Tamiyo's Journal",
+    "Terminate",
+    "Tezzeret, Master of the Bridge",
+    "Thassa, God of the Sea",
+    "The Soul Stone",
+    "Theater of Horrors",
+    "Twilight Prophet",
+    "Undercity Sewers",
+    "Underground River",
+    "Untimely Malfunction",
+    "Urza, Lord High Artificer",
+    "Vault of Whispers",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Watery Grave",
+    "Whirler Rogue",
+    "Wizard's Staff",
+    "Xander's Lounge"
    ]
   }
  },
@@ -4295,8 +4394,8 @@
   },
   "Uvilda, Dean of Perfection": {
    "O": {
-    "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★",
+    "graded_at": "6925c0c72b11"
    }
   },
   "Forgotten Creation": {
@@ -4500,7 +4599,7 @@
   "Arms Scavenger": {
    "O": {
     "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Generous Plunderer": {
@@ -4590,7 +4689,7 @@
   "Emry, Lurker of the Loch": {
    "O": {
     "m": "★★",
-    "graded_at": "8d253d2d5614"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Valkyrie Aerial Unit": {
@@ -4656,7 +4755,7 @@
   "Inventors' Fair": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Lady Octopus, Inspired Inventor": {
@@ -4668,7 +4767,7 @@
   "The Blackstaff of Waterdeep": {
    "O": {
     "m": "△",
-    "graded_at": "cfc704ab6deb"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Bilbo, Thief in the Night": {
@@ -4746,7 +4845,7 @@
   "Chandra, Chill of Compliance": {
    "O": {
     "m": "★★★",
-    "graded_at": "d25cc491fa83"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Donatello, Gadget Master": {
@@ -4764,13 +4863,13 @@
   "Fabricate": {
    "O": {
     "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Forensic Gadgeteer": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Ichormoon Gauntlet": {
@@ -4848,7 +4947,7 @@
   "Arcum Dagsson": {
    "O": {
     "m": "◇",
-    "graded_at": "cfc704ab6deb"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Cloudsculpt Armorer": {
@@ -4883,14 +4982,14 @@
   },
   "Tezzeret, Betrayer of Flesh": {
    "O": {
-    "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★",
+    "graded_at": "6925c0c72b11"
    }
   },
   "Urza, Lord High Artificer": {
    "O": {
     "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Vedalken Archmage": {
@@ -4992,7 +5091,7 @@
   "Ninja's Blades": {
    "O": {
     "m": "◇",
-    "graded_at": "cfc704ab6deb"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Overflow Submatrix": {
@@ -5148,7 +5247,7 @@
   "Metalwork Colossus": {
    "O": {
     "m": "★★",
-    "graded_at": "8d253d2d5614"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Norman Osborn": {
@@ -5256,19 +5355,19 @@
   "Talisman of Dominance": {
    "O": {
     "m": "★★★",
-    "graded_at": "d25cc491fa83"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Talisman of Creativity": {
    "O": {
     "m": "★★★",
-    "graded_at": "d25cc491fa83"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Talisman of Indulgence": {
    "O": {
     "m": "★★★",
-    "graded_at": "d25cc491fa83"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Infernal Grasp": {
@@ -5327,8 +5426,8 @@
   },
   "Genji Glove": {
    "O": {
-    "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★",
+    "graded_at": "6925c0c72b11"
    }
   },
   "Roaming Throne": {
@@ -5364,7 +5463,7 @@
   "Swiftfoot Boots": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Honden of Seeing Winds": {
@@ -5388,7 +5487,7 @@
   "Fireshrieker": {
    "O": {
     "m": "◇",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Gogo, Master of Mimicry": {
