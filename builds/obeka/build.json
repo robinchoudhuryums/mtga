@@ -1250,9 +1250,9 @@
   },
   "Tamiyo's Journal": {
    "group": "Engine",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. A Clue every upkeep is now worth more than a card: each Clue is an artifact entering (Golbez surveils), a same-name artifact for Mechanized Production, and a tappable artifact for Urza and Shimmer Dragon. Three Clues sacrifice to tutor.",
+   "text": "In the deck. A Clue every upkeep is worth more than a card: each is an artifact entering (Golbez surveils), a same-name artifact for Mechanized Production, and a tappable artifact for Urza. Three Clues sacrifice to tutor.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Ivory Tower": {
@@ -1523,9 +1523,9 @@
   },
   "Sheoldred, Whispering One": {
    "group": "Engine",
-   "text": "Cut 2026-12-23 for Sword of Feast and Famine; you may want her back for the second ability: the opponent sacrifices a creature on each of THEIR upkeeps, with or without Obeka. Her own return overlaps Forgefire Automaton and Virtue of Persistence. Suggested cut: Deep Space 9.",
+   "text": "Back in the deck since 2026-12-24 (replaced Shimmer Dragon). The opponent sacrifices a creature on each of their upkeeps, with or without Obeka, and each of your upkeeps returns a creature from your graveyard.",
    "graded_at": {
-    "122": "8d253d2d5614"
+    "122": "cfc704ab6deb"
    }
   },
   "Forgefire Automaton": {
@@ -1565,9 +1565,9 @@
   },
   "Generous Plunderer": {
    "group": "Engine",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): a Treasure every upkeep is now an artifact entering (Golbez), a Production name, and a tappable artifact for Urza and Shimmer Dragon. The best two-drop not in the list.",
+   "text": "Marked to add, no cut chosen. The best two-drop not in the list: played on turn two, it can make a Treasure in time for a turn-three Obeka, and each upkeep Treasure is an artifact for Golbez, Urza and Mechanized Production. The opponent gets a tapped Treasure each time too.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Charged Conjuration": {
@@ -1670,9 +1670,9 @@
   },
   "Valkyrie Aerial Unit": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): with 20 artifacts it costs one or two mana: a 5/4 flier with surveil 2. Playable, but Krang and Shimmer Dragon are better bodies.",
+   "text": "With about twenty artifacts it costs one or two mana: a 5/4 flier with surveil 2. Playable, but Krang and Kappa Cannoneer are better bodies.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Tezzeret, Master of the Bridge": {
@@ -1754,9 +1754,9 @@
   },
   "The Blackstaff of Waterdeep": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: animates an artifact into a 4/4 while tapped. Iron Spider and Does Machines do the Obeka version.",
+   "text": "Animates an artifact into a 4/4 while tapped. Tezzeret, Betrayer of Flesh does it permanently.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "cfc704ab6deb"
    }
   },
   "Bilbo, Thief in the Night": {
@@ -1767,10 +1767,10 @@
    }
   },
   "Does Machines": {
-   "group": "Engine",
-   "text": "In the deck since 2026-12-20. Level 1 loots two, level 2 returns two artifact cards, level 3 puts three +1/+1 counters on an artifact each combat. On Obeka that needs Encroaching Mycosynth or Phyrexian Scriptures; otherwise it turns an artifact into a growing Robot.",
+   "group": "Cut",
+   "text": "Cut 2026-12-24 for Sword of Wealth and Power (your call). Loots two, then returns two artifact cards; level 3 only helps Obeka while she is an artifact.",
    "graded_at": {
-    "122": "8d253d2d5614"
+    "122": "cfc704ab6deb"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
@@ -1929,9 +1929,9 @@
   },
   "Tamiyo's Logbook": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: with five or more artifacts it draws for {1}; slow but real. Shimmer Dragon (in the deck) does it better.",
+   "text": "With five or more artifacts it draws for {1}; slow but real. Worth a second look now that Shimmer Dragon is out.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Thief's Knife": {
@@ -1964,9 +1964,9 @@
   },
   "Arcum Dagsson": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: sacrifice an artifact creature to fetch a noncreature artifact onto the battlefield (Genji Glove, Planetarium). Iron Man, Shimmer Dragon and Urza's Construct are artifact creatures to feed it. A slow tutor; can also answer an opposing artifact creature.",
+   "text": "Sacrifice an artifact creature to fetch a noncreature artifact onto the battlefield (Genji Glove, Planetarium of Wan Shi Tong). Forgefire Automaton and Urza's Construct can feed it. A slow tutor that can also answer an opposing artifact creature.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Cloudsculpt Armorer": {
@@ -2132,9 +2132,9 @@
   },
   "Ninja's Blades": {
    "group": "Engine",
-   "text": "CUT 2026-12-20 for Does Machines (owner's call). Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck, but the weakest power boost now that Hard-Won Jitte, Genji Glove and Roaming Throne are in. Suggested cut for Does Machines.",
+   "text": "Cut 2026-12-20. The weakest power boost once Hard-Won Jitte, Genji Glove and Roaming Throne were in, and Buster Sword and two Swords have joined since.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "cfc704ab6deb"
    }
   },
   "Overflow Submatrix": {
@@ -2160,16 +2160,16 @@
   },
   "Encroaching Mycosynth": {
    "group": "Engine",
-   "text": "In the deck since 2026-12-20. Makes Obeka and everything else an artifact, for Padeem's hexproof and Does Machines' counters, and gives Fateful Discovery and Mechanized Production more to read. Does nothing alone.",
+   "text": "In the deck since 2026-12-20. Makes Obeka and everything else an artifact, so Padeem gives her hexproof, and gives Fateful Discovery and Mechanized Production more to read. Does nothing alone.",
    "graded_at": {
-    "122": "8d253d2d5614"
+    "122": "cfc704ab6deb"
    }
   },
   "Shimmer Dragon": {
-   "group": "Card flow",
-   "text": "Hybrid re-grade: tap two untapped artifacts — Quark's held Treasures qualify — to draw a card, as often as you have pairs. Hexproof with four artifacts. A 5/5 flier. In the deck since 2026-12-20 (replaced Kefka).",
+   "group": "Cut",
+   "text": "Cut 2026-12-24 for Sheoldred, Whispering One (your call). A 5/6 flier with hexproof at four artifacts that taps pairs of artifacts to draw. The first card back if the deck runs short of cards without Obeka.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Krang, Master Mind": {
@@ -2208,10 +2208,10 @@
    }
   },
   "Galvanic Blast": {
-   "group": "Interaction",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. With 20 artifacts plus the upkeep Treasures, metalcraft is always on: one mana, instant, 4 damage.",
+   "group": "Cut",
+   "text": "Cut 2026-12-24 for Untimely Malfunction (your call). One mana for 4 damage at instant speed. The first card back if small early creatures are beating the deck.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Yotia Declares War": {
@@ -2713,9 +2713,9 @@
   },
   "Flux Channeler": {
    "group": "Engine",
-   "text": "Bench. Proliferates on every noncreature spell: As Foretold's time counters, Does Machines' and Phyrexian Scriptures' +1/+1 counters, planeswalker loyalty. Weaker without Darksteel Reactor.",
+   "text": "Bench. Proliferates on every noncreature spell: As Foretold's time counters, Phyrexian Scriptures' +1/+1 counter, planeswalker loyalty. Weaker without Darksteel Reactor and Does Machines.",
    "graded_at": {
-    "122": "8d253d2d5614"
+    "122": "cfc704ab6deb"
    }
   },
   "Karn's Bastion": {
@@ -2769,9 +2769,9 @@
   },
   "Sword of Feast and Famine": {
    "group": "Evasion",
-   "text": "In the deck since 2026-12-23. Replaced Sheoldred, Whispering One. +2/+2; protection from black and green stops their removal and their blockers. On a hit you untap all lands, which pays for the cards the extra upkeeps exile.",
+   "text": "In the deck since 2026-12-23. +2/+2; protection from black and green stops their removal and their blockers. On a hit you untap all lands, which pays for the cards the extra upkeeps exile.",
    "graded_at": {
-    "122": "8d253d2d5614"
+    "122": "cfc704ab6deb"
    }
   },
   "Buster Sword": {
@@ -2797,23 +2797,23 @@
   },
   "Sword of Wealth and Power": {
    "group": "Evasion",
-   "text": "Candidate (2026-12-24). Owned. +2/+2, a Treasure on each hit, and protection from instants and sorceries of any colour. It does not stop removal from creatures or permanents.",
+   "text": "In the deck since 2026-12-24 (replaced Does Machines). +2/+2, a Treasure on each hit, and protection from instants and sorceries of any colour. It does not stop removal from creatures or permanents.",
    "graded_at": {
-    "122": "8d253d2d5614"
+    "122": "cfc704ab6deb"
    }
   },
   "Untimely Malfunction": {
    "group": "Interaction",
-   "text": "Candidate (2026-12-24). Owned. Two-mana instant, one of three: destroy an artifact, turn a removal spell onto another target, or stop two creatures blocking. It cannot kill a creature, so it is not a clean trade for removal.",
+   "text": "In the deck since 2026-12-24 (replaced Galvanic Blast). Two-mana instant, one of three: destroy an artifact, turn a removal spell onto another target, or stop two creatures blocking. It cannot kill a creature.",
    "graded_at": {
-    "122": "8d253d2d5614"
+    "122": "cfc704ab6deb"
    }
   },
   "Iron Man Armor": {
    "group": "Evasion",
-   "text": "Candidate (2026-12-24). Owned. Attaches free on entry for +2/+1 and flying, so two more upkeeps and two flying blockers needed. For {2} it is also a flier with +1/+1 per artifact you control: a way to win without Obeka.",
+   "text": "Marked to add; its cut (Shimmer Dragon) went to Sheoldred, so it needs a new one. Attaches free on entry for +2/+1 and flying. For {2} it also becomes a flier for the turn with +1/+1 per artifact you control.",
    "graded_at": {
-    "122": "8d253d2d5614"
+    "122": "cfc704ab6deb"
    }
   },
   "Mask of Griselbrand": {
@@ -4025,6 +4025,105 @@
     "Whirler Rogue",
     "Wizard's Staff",
     "Xander's Lounge"
+   ],
+   "cfc704ab6deb": [
+    "Arms Scavenger",
+    "As Foretold",
+    "Bitter Triumph",
+    "Blackcleave Cliffs",
+    "Blood Crypt",
+    "Bonehoard Dracosaur",
+    "Buster Sword",
+    "Chandra, Chill of Compliance",
+    "Charred Foyer // Warped Space",
+    "Clearwater Pathway // Murkwater Pathway",
+    "Command Tower",
+    "Dalakos, Crafter of Wonders",
+    "Darkslick Shores",
+    "Deep Space 9",
+    "Dragonfire Blade",
+    "Dragonmaster Outcast",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Emry, Lurker of the Loch",
+    "Encroaching Mycosynth",
+    "Extravagant Replication",
+    "Fabled Passage",
+    "Fateful Discovery",
+    "Feed the Swarm",
+    "Fiery Islet",
+    "Forensic Gadgeteer",
+    "Forgefire Automaton",
+    "Genji Glove",
+    "Gloomlake Verge",
+    "Golbez, Crystal Collector",
+    "Great Furnace",
+    "Hard-Won Jitte",
+    "Honden of Infinite Rage",
+    "Honden of Night's Reach",
+    "Honden of Seeing Winds",
+    "Infernal Grasp",
+    "Iron Man, Bleeding Edge",
+    "Island",
+    "Kolaghan's Command",
+    "Laughing Jasper Flint",
+    "Mechanized Production",
+    "Mountain",
+    "My Precious",
+    "Nicol Bolas, God-Pharaoh",
+    "Obeka, Splitter of Seconds",
+    "Padeem, Consul of Innovation",
+    "Panharmonicon",
+    "Paradox Haze",
+    "Phyrexian Scriptures",
+    "Planetarium of Wan Shi Tong",
+    "Plaza of Heroes",
+    "Prismatic Vista",
+    "Quakebringer",
+    "Quark, Humble Proprietor",
+    "Raucous Theater",
+    "Replicator",
+    "Revel in Riches",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Robe of the Archmagi",
+    "Saw It Coming",
+    "Seat of the Synod",
+    "Secluded Starforge",
+    "Shadow of the Second Sun",
+    "Shark Typhoon",
+    "Sheoldred, Whispering One",
+    "Shivan Reef",
+    "Shizo, Death's Storehouse",
+    "Smaug the Magnificent",
+    "Spire of Industry",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Sword of Feast and Famine",
+    "Sword of Wealth and Power",
+    "Tamiyo's Journal",
+    "Terminate",
+    "Tezzeret, Betrayer of Flesh",
+    "Tezzeret, Master of the Bridge",
+    "Thassa, God of the Sea",
+    "The Soul Stone",
+    "Theater of Horrors",
+    "Twilight Prophet",
+    "Undercity Sewers",
+    "Underground River",
+    "Untimely Malfunction",
+    "Urza, Lord High Artificer",
+    "Uvilda, Dean of Perfection",
+    "Vault of Whispers",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Watery Grave",
+    "Whirler Rogue",
+    "Wizard's Staff",
+    "Xander's Lounge"
    ]
   }
  },
@@ -4038,7 +4137,7 @@
   "Tamiyo's Journal": {
    "O": {
     "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Ivory Tower": {
@@ -4271,8 +4370,8 @@
   },
   "Sheoldred, Whispering One": {
    "O": {
-    "m": "★★",
-    "graded_at": "8d253d2d5614"
+    "m": "★★★",
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Forgefire Automaton": {
@@ -4308,7 +4407,7 @@
   "Generous Plunderer": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Charged Conjuration": {
@@ -4398,7 +4497,7 @@
   "Valkyrie Aerial Unit": {
    "O": {
     "m": "◇",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Tezzeret, Master of the Bridge": {
@@ -4470,7 +4569,7 @@
   "The Blackstaff of Waterdeep": {
    "O": {
     "m": "△",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Bilbo, Thief in the Night": {
@@ -4482,7 +4581,7 @@
   "Does Machines": {
    "O": {
     "m": "★★",
-    "graded_at": "8d253d2d5614"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
@@ -4620,7 +4719,7 @@
   "Tamiyo's Logbook": {
    "O": {
     "m": "◇",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Thief's Knife": {
@@ -4650,7 +4749,7 @@
   "Arcum Dagsson": {
    "O": {
     "m": "◇",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Cloudsculpt Armorer": {
@@ -4794,7 +4893,7 @@
   "Ninja's Blades": {
    "O": {
     "m": "◇",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Overflow Submatrix": {
@@ -4818,13 +4917,13 @@
   "Encroaching Mycosynth": {
    "O": {
     "m": "★★",
-    "graded_at": "8d253d2d5614"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Shimmer Dragon": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Krang, Master Mind": {
@@ -4860,7 +4959,7 @@
   "Galvanic Blast": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Yotia Declares War": {
@@ -5292,7 +5391,7 @@
   "Flux Channeler": {
    "O": {
     "m": "★",
-    "graded_at": "8d253d2d5614"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Karn's Bastion": {
@@ -5340,7 +5439,7 @@
   "Sword of Feast and Famine": {
    "O": {
     "m": "★★★",
-    "graded_at": "8d253d2d5614"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Buster Sword": {
@@ -5364,19 +5463,19 @@
   "Sword of Wealth and Power": {
    "O": {
     "m": "★★",
-    "graded_at": "8d253d2d5614"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Untimely Malfunction": {
    "O": {
     "m": "★★",
-    "graded_at": "8d253d2d5614"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Iron Man Armor": {
    "O": {
     "m": "★★★",
-    "graded_at": "8d253d2d5614"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Mask of Griselbrand": {

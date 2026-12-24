@@ -1164,7 +1164,7 @@
   },
   "Improvisation Capstone": {
    "group": "Lessons — payoffs",
-   "text": "In the deck. Seven-mana Paradigm: cast free spells off the top until you hit 4 total mana value, then again every turn for free. It exiles itself, so Iroh never recasts it. The suggested cut for Glamdring.",
+   "text": "In the deck. Seven-mana Paradigm: cast free spells off the top until you hit 4 total mana value, then again every turn for free. It exiles itself, so Iroh never recasts it. The suggested cut for Dragonfire Blade.",
    "graded_at": {
     "124": "3e071b1d5389"
    }
@@ -1450,15 +1450,15 @@
    }
   },
   "Glamdring": {
-   "group": "Permanents — payoffs",
-   "text": "Grows with instants/sorceries in the graveyard and casts a free spell on combat damage. Needs a creature to carry it and connect.",
+   "group": "Permanents — engines",
+   "text": "The older Glamdring. It must connect to do anything beyond first strike, equips for {3}, and counts instants and sorceries in your graveyard, which Iroh's recasts exile. Foe-hammer is better here.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "3e071b1d5389"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
    "group": "Permanents — engines",
-   "text": "Bench, and the strongest add still open. Instants and sorceries cost {X} less, X being the wearer's power, with no attack needed: at 2 power every {1} Lesson recast is free. The adventure mills six and hands you every instant and sorcery among them. The deck already has seven reducers. Suggested cut: Improvisation Capstone.",
+   "text": "Marked to add. Instants and sorceries cost {X} less, X being the wearer's power, with no attack needed: any 1-power creature makes every {1} Lesson recast free. The adventure mills six and hands you every instant and sorcery among them. Suggested cut: Song of Creation.",
    "graded_at": {
     "124": "3e071b1d5389"
    }
@@ -1520,10 +1520,10 @@
    }
   },
   "Song of Creation": {
-   "group": "Permanents — engines",
-   "text": "Each spell draws two; you discard your hand at end step. With Iroh, every discarded instant or sorcery is castable from the graveyard on your next turn, so the drawback becomes fuel.",
+   "group": "Permanents — payoffs",
+   "text": "In the deck, and the suggested cut for Glamdring, Foe-hammer. Each spell draws two, but you discard your hand at your end step. Only about 30% of the deck is instants and sorceries Iroh can recast; discarded lands and creatures are lost. Graded ★★★ before, which was too high.",
    "graded_at": {
-    "124": "5dceef7485ca"
+    "124": "3e071b1d5389"
    }
   },
   "Spider-Verse": {
@@ -2585,7 +2585,7 @@
   },
   "Dragonfire Blade": {
    "group": "Protection",
-   "text": "Candidate (2026-12-24). Owned. One mana, and Iroh's three colours cut the equip cost to {1}. +2/+2 and hexproof from monocolored; the extra power also makes Glamdring's discount bigger.",
+   "text": "Marked to add. Owned. One mana, and Iroh's three colours cut the equip cost to {1}. +2/+2 and hexproof from monocolored. Suggested cut: Improvisation Capstone, rather than Farseek.",
    "graded_at": {
     "124": "3e071b1d5389"
    }
@@ -3808,8 +3808,8 @@
   },
   "Glamdring": {
    "S": {
-    "m": "◇",
-    "graded_at": "5dceef7485ca"
+    "m": "△",
+    "graded_at": "3e071b1d5389"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
@@ -3868,8 +3868,8 @@
   },
   "Song of Creation": {
    "S": {
-    "m": "★★★",
-    "graded_at": "5dceef7485ca"
+    "m": "★★",
+    "graded_at": "3e071b1d5389"
    }
   },
   "Spider-Verse": {
