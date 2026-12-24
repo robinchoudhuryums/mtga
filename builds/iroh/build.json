@@ -2241,10 +2241,10 @@
    }
   },
   "Abandon Attachments": {
-   "group": "Outside find — in the deck",
-   "text": "Two-mana Lesson: discard one, draw two. Bins an expensive Lesson, then does it again for {1}. Faithless Looting and Frantic Search do the same job, so it is the suggested cut for Dragonfire Blade.",
+   "group": "Cut",
+   "text": "Cut 2026-12-24 for Dragonfire Blade. Two-mana Lesson: discard one, draw two, then again for {1}. Faithless Looting and Frantic Search do the same job.",
    "graded_at": {
-    "124": "11310443fc14"
+    "124": "17b0a64548cd"
    }
   },
   "Introduction to Annihilation": {
@@ -2585,9 +2585,9 @@
   },
   "Dragonfire Blade": {
    "group": "Protection",
-   "text": "Marked to add. Owned. One mana, and Iroh's three colours cut the equip cost to {1}. +2/+2 and hexproof from monocolored. Suggested cut: Abandon Attachments, rather than Farseek.",
+   "text": "In the deck since 2026-12-24 (replaced Abandon Attachments). One mana, and Iroh's three colours cut the equip cost to {1}. +2/+2 and hexproof from monocolored.",
    "graded_at": {
-    "124": "11310443fc14"
+    "124": "17b0a64548cd"
    }
   },
   "Curator's Ward": {
@@ -3528,6 +3528,105 @@
     "Cycle of Renewal",
     "Cyclonic Rift",
     "Doc Aurlock, Grizzled Genius",
+    "Dreamroot Cascade",
+    "Elemental Teachings",
+    "Fabled Passage",
+    "Faithless Looting",
+    "Farseek",
+    "Fiery Islet",
+    "Fire Nation Palace",
+    "Firebending Lesson",
+    "Forest",
+    "Frantic Search",
+    "Frontier Bivouac",
+    "Geist of Regret",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Great Divide Guide",
+    "Haughty Djinn",
+    "Hermitic Herbalist",
+    "Heroic Intervention",
+    "Imoti, Celebrant of Bounty",
+    "Improvisation Capstone",
+    "Introduction to Annihilation",
+    "Iroh's Demonstration",
+    "Iroh, Grand Lotus",
+    "Island",
+    "Karplusan Forest",
+    "Ketria Triome",
+    "Kishla Skimmer",
+    "Lier, Disciple of the Drowned",
+    "Longshot, Rebel Bowman",
+    "Mana Confluence",
+    "Mascot Exhibition",
+    "Misty Rainforest",
+    "Mizzix's Mastery",
+    "Mountain",
+    "Mystical Tutor",
+    "Mythos of Illuna",
+    "Neerdiv, Devious Diver",
+    "Nico Minoru, Runaway",
+    "Origin of Metalbending",
+    "Otawara, Soaring City",
+    "Overwhelming Victory",
+    "Paradigm Shifter",
+    "Prismatic Vista",
+    "Rattleclaw Mystic",
+    "Resonating Lute",
+    "Rite of the Dragoncaller",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Rootcoil Creeper",
+    "Rootha, Mastering the Moment",
+    "See the Truth",
+    "Shared Roots",
+    "Shatterskull Smashing // Shatterskull, the Hammer Pass",
+    "Shivan Reef",
+    "Sink into Stupor // Soporific Springs",
+    "Sorcerer Class",
+    "Spider-Verse",
+    "Spirebluff Canal",
+    "Starting Town",
+    "Steam Vents",
+    "Stella Lee, Wild Card",
+    "Stomping Ground",
+    "Storm-Kiln Artist",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Talrand, Sky Summoner",
+    "Tam, Mindful First-Year",
+    "Thornspire Verge",
+    "Thousand-Year Storm",
+    "Transdimensional Bovine",
+    "Uncle Iroh",
+    "Vineglimmer Snarl",
+    "Volcanic Torrent",
+    "Waterbending Lesson",
+    "Whirlwind Technique",
+    "White Lotus Hideout",
+    "Willowrush Verge",
+    "Wooded Foothills",
+    "Yavimaya Coast",
+    "Zuko's Exile"
+   ],
+   "17b0a64548cd": [
+    "Accumulate Wisdom",
+    "Archmage Emeritus",
+    "Archmage of Runes",
+    "Ashling, Flame Dancer",
+    "Bilbo, Thief in the Night",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Boomerang Basics",
+    "Boseiju, Who Endures",
+    "Breeding Pool",
+    "Case of the Ransacked Lab",
+    "Chakra Meditation",
+    "Combustion Technique",
+    "Command Tower",
+    "Copperline Gorge",
+    "Cycle of Renewal",
+    "Cyclonic Rift",
+    "Doc Aurlock, Grizzled Genius",
+    "Dragonfire Blade",
     "Dreamroot Cascade",
     "Elemental Teachings",
     "Fabled Passage",
@@ -4586,7 +4685,7 @@
   "Abandon Attachments": {
    "S": {
     "m": "★★",
-    "graded_at": "11310443fc14"
+    "graded_at": "17b0a64548cd"
    }
   },
   "Introduction to Annihilation": {
@@ -4880,7 +4979,7 @@
   "Dragonfire Blade": {
    "S": {
     "m": "★★★",
-    "graded_at": "11310443fc14"
+    "graded_at": "17b0a64548cd"
    }
   },
   "Curator's Ward": {
