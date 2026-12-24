@@ -1285,9 +1285,9 @@
   },
   "Estrid's Invocation": {
    "group": "Engine",
-   "text": "Benched. Enters as a copy of your best nonlegendary enchantment: Paradox Haze, Theater of Horrors or Shadow of the Second Sun. The first card back if an enchantment needs doubling.",
+   "text": "Benched. Enters as a copy of your best nonlegendary enchantment: Paradox Haze, Theater of Horrors or Charred Foyer.",
    "graded_at": {
-    "122": "8d253d2d5614"
+    "122": "d25cc491fa83"
    }
   },
   "Midnight Clock": {
@@ -1845,9 +1845,9 @@
   },
   "Chandra, Chill of Compliance": {
    "group": "Interaction",
-   "text": "In the deck — re-graded 2026-12-20 after a full re-read (an earlier note sold her as only a blocker stun, which was wrong). All four abilities work here: +1 surveil 1 and keep it if it is a noncreature, nonland card — most of this deck — and every surveil fires Planetarium of Wan Shi Tong; +1 adds {U} for a noncreature spell, which is real ramp now that Arcane Signet is gone and most of the list is equipment, artifacts and enchantments; −X taps and stuns a creature OR an artifact (removal at 3+ counters); −6 is a draw-a-card-per-spell emblem. A three-mana walker that also soaks attacks.",
+   "text": "In the deck — re-graded 2026-12-20 after a full re-read (an earlier note sold her as only a blocker stun, which was wrong). All four abilities work here: +1 surveil 1 and keep it if it is a noncreature, nonland card — most of this deck — and every surveil fires Planetarium of Wan Shi Tong; +1 adds {U} for a noncreature spell, which is real ramp when most of the list is equipment, artifacts and enchantments; −X taps and stuns a creature OR an artifact (removal at 3+ counters); −6 is a draw-a-card-per-spell emblem. A three-mana walker that also soaks attacks.",
    "graded_at": {
-    "122": "1c2a0f543244"
+    "122": "d25cc491fa83"
    }
   },
   "Donatello, Gadget Master": {
@@ -2433,30 +2433,30 @@
   },
   "Arcane Signet": {
    "group": "Ramp",
-   "text": "Cut 2026-12-20. A two-mana rock for all three colours. With Lady Octopus gone too, the deck's acceleration is The Soul Stone, Urza, Dalakos and Chandra. Approved to return, waiting for a cut.",
+   "text": "In the deck since 2026-12-24 (replaced Shadow of the Second Sun). Two-mana ramp for all three colours, so Obeka can land on turn three. It is also an artifact for Urza, Golbez and Fateful Discovery.",
    "graded_at": {
-    "122": "8d253d2d5614"
+    "122": "d25cc491fa83"
    }
   },
   "Talisman of Dominance": {
    "group": "Ramp",
-   "text": "CUT 2026-12-20 in the hybrid pass. Added from outside the pile. A two-mana U/B rock; see Arcane Signet. One damage per coloured tap is negligible here.",
+   "text": "Two-mana ramp: colorless, or blue or black for 1 damage. Cut 2026-12-20, but the deck has been too slow without its cheap rocks. Suggested cut: Encroaching Mycosynth.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "d25cc491fa83"
    }
   },
   "Talisman of Creativity": {
    "group": "Ramp",
-   "text": "CUT 2026-12-20 in the hybrid pass. Added from outside the pile. A two-mana U/R rock; see Arcane Signet.",
+   "text": "Two-mana ramp: colorless, or blue or red for 1 damage. Cut 2026-12-20, but the deck has been too slow without its cheap rocks. Suggested cut: Genji Glove.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "d25cc491fa83"
    }
   },
   "Talisman of Indulgence": {
    "group": "Ramp",
-   "text": "CUT 2026-12-20 in the hybrid pass. Added from outside the pile. A two-mana B/R rock; see Arcane Signet.",
+   "text": "Two-mana ramp: colorless, or black or red for 1 damage. Cut 2026-12-20, but the deck has been too slow without its cheap rocks. Suggested cut: Revel in Riches.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "d25cc491fa83"
    }
   },
   "Infernal Grasp": {
@@ -2545,9 +2545,9 @@
   },
   "Shadow of the Second Sun": {
    "group": "Engine",
-   "text": "Added from outside the pile. Enchant yourself: after each of your postcombat main phases you get an additional BEGINNING phase — untap, upkeep and draw. That is one more upkeep every turn (Paradox Haze's twin), an extra draw, and everything untaps, so equip and tap abilities work twice. Six mana. In the deck since 2026-12-20 (replaced Sphinx of Foresight).",
+   "text": "Cut 2026-12-24 at your request. Six mana for a second untap, upkeep and draw each turn: strong once you are ahead, no help when you are behind.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "d25cc491fa83"
    }
   },
   "My Precious": {
@@ -2657,9 +2657,9 @@
   },
   "Replicator": {
    "group": "Engine",
-   "text": "In the deck since 2026-12-20 (replaced Bilbo). Added from outside the pile (owner's question, 2026-12-20). {2},{T}: a tapped copy of a token you control. The best targets here: Urza's Construct (+1/+1 per artifact, so a second huge body), Dragonmaster Outcast's 5/5 flying Dragon, a Bonehoard Dinosaur, or a Treasure/Clue (another artifact entering for Golbez and Fateful Discovery, another name for Mechanized Production). Shadow of the Second Sun untaps it for a second use each turn. Two mana, and owned.",
+   "text": "In the deck since 2026-12-20 (replaced Bilbo). Added from outside the pile (owner's question, 2026-12-20). {2},{T}: a tapped copy of a token you control. The best targets here: Urza's Construct (+1/+1 per artifact, so a second huge body), Dragonmaster Outcast's 5/5 flying Dragon, a Bonehoard Dinosaur, or a Treasure/Clue (another artifact entering for Golbez and Fateful Discovery, another name for Mechanized Production). Two mana, and owned.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "d25cc491fa83"
    }
   },
   "Panharmonicon": {
@@ -2678,9 +2678,9 @@
   },
   "Iron Man, Bleeding Edge": {
    "group": "Engine",
-   "text": "In the deck since 2026-12-20 (replaced Iron Man, Modern Marvel). Once each turn, copy an artifact spell you cast as a non-legendary token. With Encroaching Mycosynth that is any permanent spell: a second Roaming Throne (Obeka's trigger three times), Fateful Discovery, Panharmonicon or Shadow of the Second Sun. A 5-mana flier.",
+   "text": "In the deck since 2026-12-20 (replaced Iron Man, Modern Marvel). Once each turn, copy an artifact spell you cast as a non-legendary token. With Encroaching Mycosynth that is any permanent spell: a second Roaming Throne (Obeka's trigger three times), Fateful Discovery or Panharmonicon. A 5-mana flier.",
    "graded_at": {
-    "122": "07273d9ac5f3"
+    "122": "d25cc491fa83"
    }
   },
   "Virtue of Knowledge // Vantress Visions": {
@@ -2790,9 +2790,9 @@
   },
   "Shizo, Death's Storehouse": {
    "group": "Lands",
-   "text": "Cut 2026-12-24 when you chose to keep your own lands. An untapped black source; {B}, tap gives Obeka fear on top of menace. The first land to add back if you craft one.",
+   "text": "In the deck (you put it in for Dark Fortress on 2026-12-24). An untapped black source; {B}, tap gives Obeka fear on top of menace.",
    "graded_at": {
-    "122": "5671674d2549"
+    "122": "d25cc491fa83"
    }
   },
   "Sword of Wealth and Power": {
@@ -4125,7 +4125,8 @@
     "Wizard's Staff",
     "Xander's Lounge"
    ],
-   "5671674d2549": [
+   "d25cc491fa83": [
+    "Arcane Signet",
     "Arms Scavenger",
     "As Foretold",
     "Bitter Triumph",
@@ -4139,7 +4140,6 @@
     "Choked Estuary",
     "Command Tower",
     "Dalakos, Crafter of Wonders",
-    "Dark Fortress",
     "Deep Space 9",
     "Dragonfire Blade",
     "Dragonmaster Outcast",
@@ -4192,10 +4192,10 @@
     "Seat of the Synod",
     "Secluded Starforge",
     "Seething Landscape",
-    "Shadow of the Second Sun",
     "Shark Typhoon",
     "Sheoldred, Whispering One",
     "Shivan Reef",
+    "Shizo, Death's Storehouse",
     "Smaug the Magnificent",
     "Spirebluff Canal",
     "Steam Vents",
@@ -4266,7 +4266,7 @@
   "Estrid's Invocation": {
    "O": {
     "m": "★",
-    "graded_at": "8d253d2d5614"
+    "graded_at": "d25cc491fa83"
    }
   },
   "Midnight Clock": {
@@ -4746,7 +4746,7 @@
   "Chandra, Chill of Compliance": {
    "O": {
     "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "d25cc491fa83"
    }
   },
   "Donatello, Gadget Master": {
@@ -5249,26 +5249,26 @@
   },
   "Arcane Signet": {
    "O": {
-    "m": "★★",
-    "graded_at": "8d253d2d5614"
+    "m": "★★★",
+    "graded_at": "d25cc491fa83"
    }
   },
   "Talisman of Dominance": {
    "O": {
-    "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★★",
+    "graded_at": "d25cc491fa83"
    }
   },
   "Talisman of Creativity": {
    "O": {
-    "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★★",
+    "graded_at": "d25cc491fa83"
    }
   },
   "Talisman of Indulgence": {
    "O": {
-    "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★★",
+    "graded_at": "d25cc491fa83"
    }
   },
   "Infernal Grasp": {
@@ -5345,8 +5345,8 @@
   },
   "Shadow of the Second Sun": {
    "O": {
-    "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★",
+    "graded_at": "d25cc491fa83"
    }
   },
   "My Precious": {
@@ -5442,7 +5442,7 @@
   "Replicator": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "d25cc491fa83"
    }
   },
   "Panharmonicon": {
@@ -5460,7 +5460,7 @@
   "Iron Man, Bleeding Edge": {
    "O": {
     "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "d25cc491fa83"
    }
   },
   "Virtue of Knowledge // Vantress Visions": {
@@ -5555,8 +5555,8 @@
   },
   "Shizo, Death's Storehouse": {
    "O": {
-    "m": "★★",
-    "graded_at": "5671674d2549"
+    "m": "★★★",
+    "graded_at": "d25cc491fa83"
    }
   },
   "Sword of Wealth and Power": {
