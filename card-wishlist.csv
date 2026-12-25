@@ -309,7 +309,6 @@ Dash {1}{R} (You may cast this spell for its dash cost. If you do, it gains hast
 "Yawgmoth, Thran Physician",Legendary Creature — Human Cleric,"Protection from Humans
 Pay 1 life, Sacrifice another creature: Put a -1/-1 counter on up to one target creature and draw a card.
 {B}{B}, Discard a card: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,Human; Cleric; counters; card draw; sacrifice; protection; proliferate,FCA,11,Mythic,75-historic-brawl,,5.0,seed
-"Sram, Senior Edificer",Legendary Creature — Dwarf Advisor,"Whenever you cast an Aura, Equipment, or Vehicle spell, draw a card.",W,Dwarf; Advisor; card draw,FCA,3,Rare,117,,7.0,seed
 Fatal Push,Instant,"Destroy target creature if it has mana value 2 or less.
 Revolt — Destroy that creature if it has mana value 4 or less instead if a permanent left the battlefield under your control this turn.",B,removal; revolt,FCA,9,Uncommon,75-historic-brawl,Thranduil package 2026-11-05,3.0,seed
 "Muldrotha, the Gravetide",Legendary Creature — Elemental Avatar,"During each of your turns, you may play a land and cast a permanent spell of each permanent type from your graveyard. (If a card has multiple permanent types, choose one as you play it.)",U/B/G,Elemental; Avatar; graveyard,FDN,243,Mythic,83; 83a; 75-historic-brawl,,5.5,seed
@@ -1011,8 +1010,6 @@ Rapid Hybridization,Instant,Destroy target creature. It can't be regenerated. Th
 Sage's Reverie,Enchantment — Aura,"Enchant creature
 When this Aura enters, draw a card for each Aura you control that's attached to a creature.
 Enchanted creature gets +1/+1 for each Aura you control that's attached to a creature.",W,aura; card draw; etb; pump; enchant,PIO,324,Uncommon,117,,4.0,seed
-Sphinx's Tutelage,Enchantment,"Whenever you draw a card, target opponent mills two cards. If two nonland cards that share a color were milled this way, repeat this process.
-{5}{U}: Draw a card, then discard a card.",U,mill; card draw; graveyard,PIO,287,Uncommon,96,,4.0,seed
 Twilight Prophet,Creature — Vampire Cleric,"Flying
 Ascend (If you control ten or more permanents, you get the city's blessing for the rest of the game.)
 At the beginning of your upkeep, if you have the city's blessing, reveal the top card of your library and put it into your hand. Each opponent loses X life and you gain X life, where X is that card's mana value.",B,Vampire; Cleric; lifegain; flying; evasion; ascend,RIX,88,Mythic,122,,6.0,seed
