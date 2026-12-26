@@ -9995,3 +9995,72 @@ Other untapped creatures you control have hexproof.
 {1}, {T}: Untap another target creature or land you control.",G,Human; Warlock; deathtouch; combat; removal; hexproof; protection,MID,197,1
 Revitalizing Repast,Instant // Land,"Put a +1/+1 counter on target creature. It gains indestructible until end of turn. // This land enters tapped.
 {T}: Add {B} or {G}.",B/G,counters; mana; indestructible; resilience,MH3,256,1
+Monk Gyatso,Legendary Creature — Human Monk,"Whenever another creature you control becomes the target of a spell or ability, you may airbend that creature. (Exile it. While it's exiled, its owner may cast it for {2} rather than its mana cost.)",W,Human; Monk; airbend; bending,TLE,81,1
+"Fblthp, Lost on the Range",Legendary Creature — Homunculus,"Ward {2}
+You may look at the top card of your library any time.
+The top card of your library has plot. The plot cost is equal to its mana cost.
+You may plot nonland cards from the top of your library.",U,Homunculus; exile cast; selection; plot; tempo; cost-reduction; ward; protection,OTJ,48,1
+Spirited Simulacrum,Artifact Creature — Robot,"When this creature enters, seek a land card and put it onto the battlefield tapped.
+When this creature leaves the battlefield, seek a nonland card.
+Warp {4}",Colorless,Robot; exile cast; etb; seek; card draw; warp; tempo; cost-reduction,YEOE,30,1
+"Kellan, Inquisitive Prodigy",Legendary Creature — Human Faerie Detective // Sorcery — Adventure,"Flying, vigilance
+Whenever Kellan attacks, destroy up to one target artifact. If you controlled that permanent, draw a card. // Investigate. You may play an additional land this turn. (Then exile this card. You may cast the creature later from exile.)",U/G,Human; Faerie; Detective; Adventure; exile cast; card draw; clue; flying; evasion; investigate; tokens; vigilance; combat,MKM,212,1
+"Chimil, the Inner Sun",Legendary Artifact,"Spells you control can't be countered.
+At the beginning of your end step, discover 5. (Exile cards from the top of your library until you exile a nonland card with mana value 5 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)",Colorless,card advantage; discover; value; spellslinger,LCI,249,1
+Conspiracy Unraveler,Creature — Sphinx Detective,"Flying
+You may collect evidence 10 rather than pay the mana cost for spells you cast. (To collect evidence 10, exile cards with total mana value 10 or greater from your graveyard.)",U,Sphinx; Detective; graveyard; flying; evasion; collect evidence,MKM,47,1
+"Mm'menon, the Right Hand",Legendary Creature — Jellyfish Advisor,"Flying
+You may look at the top card of your library any time.
+You may cast artifact spells from the top of your library.
+Artifacts you control have ""{T}: Add {U}. Spend this mana only to cast a spell from anywhere other than your hand.""",U,Jellyfish; Advisor; exile cast; card advantage; mana; artifacts; selection; flying; evasion,EOE,68,1
+"Falco Spara, Pactweaver",Legendary Creature — Bird Demon,"Flying, trample
+Falco Spara enters with a shield counter on it.
+You may look at the top card of your library any time.
+You may cast spells from the top of your library by removing a counter from a creature you control in addition to paying their other costs.",W/U/G,Bird; Demon; counters; card advantage; selection; flying; evasion; trample,SNC,186,1
+Elven Chorus,Enchantment,"You may look at the top card of your library any time.
+You may cast creature spells from the top of your library.
+Creatures you control have ""{T}: Add one mana of any color.""",G,card advantage; mana; selection,LTR,160,1
+"Data, Exploring Humanity",Legendary Artifact Creature — Android Scientist,"Seek out — Whenever you draw your second card each turn, discover 4. (Exile cards from the top of your library until you exile a nonland card with mana value 4 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)",U,Android; Scientist; card advantage; seek; card draw; seek out; discover; value; spellslinger,TRC,40,1
+"Irma, Part-Time Mutant",Legendary Creature — Human Mutant Shapeshifter,"At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her.",U,Human; Mutant; Shapeshifter; counters,TMC,12,1
+"Hamza, Guardian of Arashin",Legendary Creature — Elephant Warrior,"This spell costs {1} less to cast for each creature you control with a +1/+1 counter on it.
+Creature spells you cast cost {1} less to cast for each creature you control with a +1/+1 counter on it.",W/G,Elephant; Warrior; counters; cost-reduction,HA4,18,1
+"Ezrim, Agency Chief",Legendary Creature — Archon Detective,"Flying
+When Ezrim enters, investigate twice. (To investigate, create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")
+{1}, Sacrifice an artifact: Ezrim gains your choice of vigilance, lifelink, or hexproof until end of turn.",W/U,Archon; Detective; lifegain; card draw; sacrifice; tokens; etb; clue; flying; evasion; investigate; lifelink; vigilance; combat; hexproof; protection,MKM,202,1
+Constable Odo,Legendary Creature — Shapeshifter Detective,"When Constable Odo enters, choose one —
+• Tap target creature an opponent controls. Put two stun counters on it. (If a permanent with a stun counter would become untapped, remove one from it instead.)
+• Investigate twice. (To investigate, create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")",W/U,Shapeshifter; Detective; counters; card draw; tokens; etb; clue; investigate,TRK,230,1
+"Alquist Proft, Master Sleuth",Legendary Creature — Human Detective,"Vigilance
+When Alquist Proft enters, investigate. (Create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")
+{X}{W}{U}{U}, {T}, Sacrifice a Clue: You draw X cards and gain X life.",W/U,Human; Detective; lifegain; card draw; sacrifice; tokens; etb; clue; investigate; vigilance; combat,MKM,185,1
+"Lonis, Cryptozoologist",Legendary Creature — Snake Elf Scout,"Whenever another nontoken creature you control enters, investigate.
+{T}, Sacrifice X Clues: Target opponent reveals the top X cards of their library. You may put a nonland permanent card with mana value X or less from among them onto the battlefield under your control. That player puts the rest on the bottom of their library in a random order.",U/G,Snake; Elf; Scout; sacrifice; clue; investigate; tokens; card draw,J21,703,1
+Tireless Tracker,Creature — Human Scout,"Landfall — Whenever a land you control enters, investigate. (Create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")
+Whenever you sacrifice a Clue, put a +1/+1 counter on this creature.",G,Human; Scout; counters; card draw; sacrifice; tokens; landfall; clue; investigate; lands,J25,729,1
+Sharp-Eyed Rookie,Creature — Human Detective,"Vigilance
+Whenever a creature you control enters, if its power is greater than this creature's power or its toughness is greater than this creature's toughness, put a +1/+1 counter on this creature and investigate. (Create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")",G,Human; Detective; counters; card draw; tokens; clue; investigate; vigilance; combat,MKM,176,1
+Restoration Angel,Creature — Angel,"Flash
+Flying
+When this creature enters, you may exile target non-Angel creature you control, then return that card to the battlefield under your control.",W,Angel; etb; blink; flying; evasion; flash; tempo,J21,117,1
+Eagle of Deliverance,Creature — Bird Soldier,"Flying
+When this creature enters, put an indestructible counter on another target creature you control. Draw a card if that creature's power is 2 or less.",W,Bird; Soldier; counters; card draw; etb; flying; evasion,LTR,824,1
+"Photon, Lady of Light",Legendary Creature — Human Hero,"Flying
+Whenever Photon attacks, exile up to one other target creature you control, then return that card to the battlefield under its owner's control.",W,Human; Hero; blink; flying; evasion,MSC,606,1
+Imperial Cosmographer,Creature — Kree Scientist,"Vigilance
+Whenever another creature you control leaves the battlefield without dying, put two +1/+1 counters on this creature.",U,Kree; Scientist; counters; vigilance; combat,MSC,624,1
+Spara's Bodyguard,Creature — Rhino Warrior,"When this creature enters, you may choose a creature card in your hand. If you do, it perpetually gains ""This creature enters with an additional shield counter on it."" Otherwise, put a shield counter on this creature. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
+At the beginning of each combat, this creature gets +1/+1 until end of turn for each shield counter among other creatures you control.",W/U/G,Rhino; Warrior; counters; etb; pump,YSNC,28,1
+"McCoy, Not a Bricklayer",Legendary Creature — Human Doctor,"Whenever McCoy or another Doctor you control enters, put a +1/+1 counter on each creature you control.
+Creatures you control with counters on them have lifelink.",W/G,Human; Doctor; counters; lifegain; lifelink,TRC,99,1
+"Lagrella, the Magpie",Legendary Creature — Human Soldier,"When Lagrella enters, exile any number of other target creatures controlled by different players until Lagrella leaves the battlefield. When an exiled card enters under your control this way, put two +1/+1 counters on it.",W/U/G,Human; Soldier; counters; etb,SNC,196,1
+"Wakka, Devoted Guardian",Legendary Creature — Human Warrior,"Reach, trample
+Whenever Wakka deals combat damage to a player, destroy up to one target artifact that player controls and put a +1/+1 counter on Wakka.
+Blitzball Captain — At the beginning of your end step, if a counter was put on Wakka this turn, put a +1/+1 counter on each other creature you control.",W/G,Human; Warrior; counters; reach; defense; trample; evasion,FIC,97,1
+Katara's Reversal,Instant,"Counter up to four target spells and/or abilities.
+Untap up to four target artifacts and/or creatures.",U,,TLE,63,1
+Risa,Land — Planet,"This land enters tapped.
+When this land enters, you gain 1 life.
+{T}: Add {G} or {W}.",W/G,Planet; lifegain; mana; etb,TRK,293,1
+Archway of Innovation,Land,"This land enters tapped unless you control an Island.
+{T}: Add {U}.
+{U}, {T}: The next spell you cast this turn has improvise. (Your artifacts can help cast that spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)",U,mana,MH3,214,1

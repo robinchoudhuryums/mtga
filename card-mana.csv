@@ -4577,6 +4577,35 @@ Maelstrom Pulse,{1}{B}{G},3,
 "Kogla, the Titan Ape",{3}{G}{G}{G},6,Fight
 "Saryth, the Viper's Fang",{2}{G}{G},4,
 Revitalizing Repast,{B/G},1,
+Monk Gyatso,{3}{W},4,Airbend
+"Fblthp, Lost on the Range",{1}{U}{U},3,Plot;Ward
+Spirited Simulacrum,{4},4,Seek;Warp
+"Kellan, Inquisitive Prodigy",{2}{G}{U} // {G}{U},4,Flying;Investigate;Vigilance
+"Chimil, the Inner Sun",{6},6,Discover
+Conspiracy Unraveler,{5}{U}{U},7,Flying;Collect evidence
+"Mm'menon, the Right Hand",{3}{U}{U},5,Flying
+"Falco Spara, Pactweaver",{1}{G}{W}{U},4,Flying;Trample
+Elven Chorus,{3}{G},4,
+"Data, Exploring Humanity",{4}{U},5,Seek;Seek out;Discover
+"Irma, Part-Time Mutant",{2}{U},3,
+"Hamza, Guardian of Arashin",{4}{G}{W},6,
+"Ezrim, Agency Chief",{1}{W}{W}{U}{U},5,Flying;Investigate
+Constable Odo,{3}{W/U}{W/U},5,Investigate
+"Alquist Proft, Master Sleuth",{1}{W}{U},3,Investigate;Vigilance
+"Lonis, Cryptozoologist",{G}{U},2,Investigate
+Tireless Tracker,{2}{G},3,Investigate;Landfall
+Sharp-Eyed Rookie,{1}{G},2,Investigate;Vigilance
+Restoration Angel,{3}{W},4,Flying;Flash
+Eagle of Deliverance,{4}{W}{W},6,Flying
+"Photon, Lady of Light",{3}{W},4,Flying
+Imperial Cosmographer,{2}{U},3,Vigilance
+Spara's Bodyguard,{G}{W}{U},3,
+"McCoy, Not a Bricklayer",{3}{G}{W},5,
+"Lagrella, the Magpie",{G}{W}{U},3,
+"Wakka, Devoted Guardian",{2}{G}{W},4,Reach;Trample;Blitzball Captain
+Katara's Reversal,{2}{U}{U},4,
+Risa,,0,
+Archway of Innovation,,0,
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -6663,7 +6692,6 @@ Illvoi Infiltrator,{2}{U},3,
 Illvoi Light Jammer,{1}{U},2,Equip;Flash
 Mechan Navigator,{1}{U},2,
 Mechan Shieldmate,{1}{U},2,Defender
-"Mm'menon, the Right Hand",{3}{U}{U},5,Flying
 Scour for Scrap,{3}{U},4,
 Selfcraft Mechan,{3}{U},4,
 Unravel,{1}{U}{U},3,
@@ -6986,7 +7014,6 @@ Tataru Taru,{1}{W},2,Scions' Secretary;Treasure
 Emet-Selch of the Third Seat,{2}{U}{B},4,
 Estinien Varlineau,{2}{W}{B},4,
 "Locke, Treasure Hunter",{1}{B}{R},3,Treasure;Mill;Mug
-"Wakka, Devoted Guardian",{2}{G}{W},4,Reach;Trample;Blitzball Captain
 Lingering Souls,{2}{W},3,Flashback
 Sun Titan,{4}{W}{W},6,Vigilance
 Swords to Plowshares,{W},1,
@@ -7564,7 +7591,6 @@ Flameblade Adept,{R},1,Menace
 Goblin Gaveleer,{R},1,Trample
 Lys Alana Huntmaster,{2}{G}{G},4,
 Sawtusk Demolisher,{4}{G}{G},6,Mutate;Trample
-"Hamza, Guardian of Arashin",{4}{G}{W},6,
 Collected Conjuring,{2}{U}{R},4,
 Bonesplitter,{1},1,Equip
 Coldsteel Heart,{2},2,
@@ -8134,7 +8160,6 @@ Lancer Sliver,{2}{W},3,
 Late to Dinner,{3}{W},4,Food
 Radiant's Judgment,{2}{W},3,Cycling
 Reprobation,{1}{W},2,Enchant
-Restoration Angel,{3}{W},4,Flying;Flash
 Roc Egg,{2}{W},3,Defender
 Scour the Desert,{3}{W}{W},5,
 Segovian Angel,{W},1,Flying;Vigilance
@@ -8341,7 +8366,6 @@ Graceful Restoration,{3}{W}{B},5,
 Ingenious Infiltrator,{2}{U}{B},4,Ninjutsu
 Lavabelly Sliver,{1}{R}{W},3,
 Lazotep Chancellor,{U}{B},2,Amass
-"Lonis, Cryptozoologist",{G}{U},2,Investigate
 Munitions Expert,{B}{R},2,Flash
 Nimbus Swimmer,{X}{G}{U},2,Flying
 Prophetic Titan,{4}{U}{R},6,Delirium
@@ -8969,7 +8993,6 @@ Tail Swipe,{G},1,Fight
 Territorial Scythecat,{2}{G},3,Trample;Landfall
 Thundering Spineback,{5}{G}{G},7,
 Time to Feed,{2}{G},3,Fight
-Tireless Tracker,{2}{G},3,Investigate;Landfall
 Topiary Stomper,{1}{G}{G},3,Vigilance
 Trail of Crumbs,{1}{G},2,Food
 Tukatongue Thallid,{G},1,
@@ -10139,7 +10162,6 @@ Wail of the Forgotten,{U}{B},2,Descend
 Buried Treasure,{2},2,Discover
 Careening Mine Cart,{3},3,Treasure;Crew
 Cartographer's Companion,{3},3,Explore
-"Chimil, the Inner Sun",{6},6,Discover
 Compass Gnome,{2},2,
 Contested Game Ball,{2},2,Treasure
 Digsite Conservator,{2},2,Discover
@@ -10299,7 +10321,6 @@ Brandywine Farmer,{2}{G},3,Food
 Chance-Met Elves,{2}{G},3,
 Delighted Halfling,{G},1,
 Dúnedain Rangers,{3}{G},4,Landfall
-Elven Chorus,{3}{G},4,
 Elven Farsight,{G},1,Scry
 Enraged Huorn,{4}{G},5,Trample
 Entish Restoration,{2}{G},3,
@@ -10396,7 +10417,6 @@ Fires of Mount Doom,{2}{R},3,
 "The Balrog, Flame of Udûn",{3}{B}{R},5,Trample
 Bilbo's Ring,{3},3,Equip
 Trailblazer's Boots,{2},2,Equip
-Eagle of Deliverance,{4}{W}{W},6,Flying
 Warg Rider,{4}{B},5,Amass;Menace
 Riders of the Mark,{6}{R},7,Affinity;Haste;Trample
 Mirkwood Channeler,{3}{G},4,
@@ -11273,7 +11293,6 @@ Idol of False Gods,{2},2,
 Solar Transformer,{2},2,
 Vexing Bauble,{1},1,
 Winter Moon,{2},2,
-Archway of Innovation,,0,
 Bloodstained Mire,,0,
 Bountiful Landscape,,0,Cycling
 Flooded Strand,,0,
@@ -11599,7 +11618,6 @@ Burden of Proof,{1}{U},2,Enchant;Flash
 Candlestick,{U},1,Surveil;Equip
 Case of the Filched Falcon,{U},1,Investigate;Solved
 Cold Case Cracker,{3}{U},4,Flying;Investigate
-Conspiracy Unraveler,{5}{U}{U},7,Flying;Collect evidence
 Coveted Falcon,{1}{U}{U},3,Flying;Disguise
 Crimestopper Sprite,{2}{U},3,Flying;Collect evidence
 Cryptic Coat,{2}{U},3,Cloak
@@ -11691,12 +11709,10 @@ The Pride of Hull Clade,{10}{G},11,Defender
 Rope,{G},1,Equip
 Rubblebelt Maverick,{G},1,Surveil
 Sample Collector,{2}{G},3,Collect evidence
-Sharp-Eyed Rookie,{1}{G},2,Investigate;Vigilance
 They Went This Way,{2}{G},3,Investigate
 Topiary Panther,{4}{G}{G},6,Landcycling;Trample;Basic landcycling;Typecycling;Cycling
 Tunnel Tipster,{1}{G},2,
 Vitu-Ghazi Inspector,{1}{G},2,Collect evidence;Reach
-"Alquist Proft, Master Sleuth",{1}{W}{U},3,Investigate;Vigilance
 "Aurelia, the Law Above",{3}{R}{W},5,Flying;Vigilance;Haste
 Break Out,{R}{G},2,
 Coerced to Kill,{3}{U}{B},5,Enchant
@@ -11708,7 +11724,6 @@ Dog Walker,{R}{W},2,Vigilance;Disguise
 Drag the Canal,{U}{B},2,Surveil;Investigate
 "Etrata, Deadly Fugitive",{1}{U}{B},3,Cloak;Deathtouch
 Evidence Examiner,{G}{U},2,Collect evidence;Investigate
-"Ezrim, Agency Chief",{1}{W}{W}{U}{U},5,Flying;Investigate
 Faerie Snoop,{1}{U}{B},3,Flying;Disguise
 Gadget Technician,{2}{U}{R},4,Disguise
 Granite Witness,{2}{W}{U},4,Flying;Vigilance;Disguise
@@ -12096,7 +12111,6 @@ Hyperion's Atomic Vision,{1}{W},2,Behold;Scry
 Infinity Formula,{2}{W},3,Equip
 "Nighthawk, Dark Defender",{1}{W},2,Flying
 Origin of Captain America,{2}{W},3,
-"Photon, Lady of Light",{3}{W},4,Flying
 Quantum Entanglement,{1}{W},2,Flash
 Secure Detention,{3}{W},4,Enchant
 Strategic Intervention,{1}{W},2,
@@ -12112,7 +12126,6 @@ Fantastic Bounce,{3}{U},4,
 Flying Drone,{1}{U},2,Flying;Vigilance
 "Happy Hogan, Bodyguard",{5}{U},6,Vigilance
 "Immortus, Master of Eternity",{2}{U}{U},4,Power-up
-Imperial Cosmographer,{2}{U},3,Vigilance
 Impossible Man,{2}{U},3,Flying
 Living Lies of Loki,{1}{U},2,
 Multiversal Recruitment,{3}{U},4,Flashback
@@ -12738,7 +12751,6 @@ Trained Arynx,{1}{W},2,Saddle;Scry
 Wanted Griffin,{3}{W},4,Flying
 Daring Thunder-Thief,{3}{U},4,Flash
 Duelist of the Mind,{1}{U},2,Flying;Vigilance
-"Fblthp, Lost on the Range",{1}{U}{U},3,Plot;Ward
 Fleeting Reflection,{1}{U},2,
 Harrier Strix,{U},1,Flying
 Metamorphic Blast,{U},1,Spree
@@ -13910,7 +13922,6 @@ Darling of the Masses,{2}{G}{W},4,
 Disciplined Duelist,{G}{W}{U},3,Double strike
 "Evelyn, the Covetous",{2}{U/B}{B}{B/R},5,Flash
 Exotic Pets,{1}{W}{U},3,
-"Falco Spara, Pactweaver",{1}{G}{W}{U},4,Flying;Trample
 Fatal Grudge,{B}{R},2,
 Fleetfoot Dancer,{1}{R}{G}{W},4,Lifelink;Haste;Trample
 Forge Boss,{2}{B}{R},4,
@@ -13918,7 +13929,6 @@ Glamorous Outlaw,{3}{U}{B}{R},6,Scry
 Hostile Takeover,{2}{U}{B}{R},5,
 Incandescent Aria,{R}{G}{W},3,
 Jetmir's Fixer,{R}{G},2,
-"Lagrella, the Magpie",{G}{W}{U},3,
 Maestros Diabolist,{U}{B}{R},3,Haste;Deathtouch
 Masked Bandits,{3}{B}{R}{G},6,Vigilance;Menace
 Meeting of the Five,{3}{W}{U}{B}{R}{G},8,
@@ -14812,7 +14822,6 @@ Sundial of the Infinite,{2},2,
 Tarnished Citadel,,0,
 Treetop Village,,0,
 "Appa, the Vigilant",{5}{W}{W},7,Flying;Vigilance
-Katara's Reversal,{2}{U}{U},4,
 Swampbenders,{4}{G}{G},6,
 Sokka's Charge,{3}{W},4,
 Earthshape,{2}{W},3,Earthbend
@@ -14827,7 +14836,6 @@ Inspired Insurgent,{1}{W},2,
 "Jet, Rebel Leader",{3}{W},4,
 Kindly Customer,{1}{W},2,
 Koala-Sheep,{2}{W},3,
-Monk Gyatso,{3}{W},4,Airbend
 "Pipsqueak, Rebel Strongarm",{2}{W},3,
 "Sokka, Swordmaster",{2}{W},3,Vigilance
 Sokka's Sword Training,{1}{W},2,
@@ -14939,7 +14947,6 @@ Worldly Tutor,{G},1,
 "Leonardo, the Balance",{3}{W},4,Partner
 Heroes in a Half Shell,{W}{U}{B}{R}{G},5,Vigilance;Haste;Trample;Menace
 "April O'Neil, Live on the Scene",{1}{U},2,Investigate;Partner
-"Irma, Part-Time Mutant",{2}{U},3,
 "Bebop, Skull & Crossbones",{1}{B},2,Partner with;Partner;Deathtouch
 "Rat King, Pale Piper",{3}{B},4,Menace
 "Casey Jones, Back Alley Brute",{3}{R},4,Menace
@@ -14981,11 +14988,9 @@ Dimension X,,0,
 Northampton Farm,,0,
 TCRI Building,,0,
 "Worf, Defiant Commander",{2}{R}{W}{B},5,Battlefront
-"Data, Exploring Humanity",{4}{U},5,Seek;Seek out;Discover
 "Captain Kirk, Boldly Going",{1}{G}{W}{U},4,Vigilance
 Commander William Riker,{1}{R}{W},3,Vigilance;Haste
 "Kor, Cause of Vengeance",{1}{R}{W}{B},4,
-"McCoy, Not a Bricklayer",{3}{G}{W},5,
 Evasive Maneuvers,{W},1,
 Head of Security,{1}{W},2,First strike
 Shuttle Crew,{2}{W},3,Flying
@@ -15117,7 +15122,6 @@ Temporal Conqueror,{2}{G},3,Treasure;Mill
 Test of Courage,{G},1,Obliterate the Transwarp Network;Alter the Past
 Xenobotanist,{1}{G},2,
 All Good Things...,{3}{G}{U},5,
-Constable Odo,{3}{W/U}{W/U},5,Investigate
 "Dal R'El, Augment Orphan",{1}{R}{G},3,Landfall
 "The Doctor, EMH",{3}{G/W}{G/W},5,
 The Duras Sisters,{B/R}{B/R},2,
@@ -15139,7 +15143,6 @@ Ferenginar,,0,
 Orion,,0,
 Qo'noS,,0,
 Quark's Bar,,0,Surveil
-Risa,,0,
 Romulus,,0,
 Unexplored Territory,,0,
 Vulcan,,0,
@@ -16164,7 +16167,6 @@ Ambassador of Evendo,{G}{U},2,Landfall
 Sliver Weftwinder,{W}{U}{B}{R}{G},5,Warp;Conjure
 "Vv'viza, Orbital Overseer",{1}{G}{W}{U},4,Flying;Vigilance;Conjure
 Drix Interlacer,{1},1,
-Spirited Simulacrum,{4},4,Seek;Warp
 "Oko, Lord of the Fae",{1}{W}{W},3,Conjure
 Asymmetry Sage,{U},1,Flying;Magecraft
 Crux of the Theory,{1}{U},2,Actualize;Empower Jace;Heist
@@ -16385,7 +16387,6 @@ Obscura Polymorphist,{1}{W}{U},3,Seek
 Racketeer Boss,{R}{G},2,Treasure
 Riveteers Provocateur,{B}{R},2,Blitz;Menace
 Rope Line Attendant,{G}{W},2,
-Spara's Bodyguard,{G}{W}{U},3,
 Spelldrain Assassin,{U}{B}{R},3,
 Syndicate Recruiter,{2}{U}{B},4,Flying;Ward;Mill;Conjure
 Unbreakable Remnant,{W},1,Escape

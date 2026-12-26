@@ -784,8 +784,6 @@ Ill-Timed Explosion,Sorcery,"Draw two cards. Then you may discard two cards. Whe
 "Izoni, Center of the Web",Legendary Creature — Elf Detective,"Menace
 Whenever Izoni enters or attacks, you may collect evidence 4. If you do, create two 2/1 black and green Spider creature tokens with menace and reach.
 Sacrifice four tokens: Surveil 2, then draw two cards. You gain 2 life.",B/G,Elf; Detective; lifegain; card draw; sacrifice; tokens; collect evidence; graveyard; surveil; menace; evasion,MKM,209,Rare,31,"Card-advantage engine for deck 31 (Golgari Elf/poison) — Elf Detective, collect evidence -> Spider tokens, sac 4 tokens: surveil 2, draw 2, gain 2. Fills the deck-31 card-advantage gap (was 1) + on-theme tokens/graveyard/sac.",6.5,hand
-"Kellan, Inquisitive Prodigy // Tail the Suspect",Legendary Creature — Human Faerie Detective // Sorcery — Adventure,"Flying, vigilance
-Whenever Kellan attacks, destroy up to one target artifact. If you controlled that permanent, draw a card. // Investigate. You may play an additional land this turn. (Then exile this card. You may cast the creature later from exile.)",U/G,Human; Faerie; Detective; Adventure; exile cast; card draw; clue; flying; evasion; investigate; tokens; vigilance; combat,MKM,212,Rare,115,,7.0,seed
 "Krenko, Baron of Tin Street",Legendary Creature — Goblin,"Haste
 {T}, Sacrifice an artifact: Put a +1/+1 counter on each Goblin you control.
 Whenever an artifact is put into a graveyard from the battlefield, you may pay {R}. If you do, create a 1/1 red Goblin creature token. It gains haste until end of turn.",R,Goblin; counters; reanimator; graveyard; sacrifice; tokens; haste; aggro,MKM,135,Rare,10,Goblin/artifact-aristocrats engine (sac artifact -> pump; artifact death -> Goblin) — fits Mad Villainy BR artifacts,6.0,hand
@@ -802,8 +800,6 @@ When this land enters, surveil 1. (Look at the top card of your library. You may
 Shadowy Backstreet,Land — Plains Swamp,"({T}: Add {W} or {B}.)
 This land enters tapped.
 When this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",W/B,Plains; Swamp; graveyard; mana; etb; selection; surveil,MKM,268,Rare,21; 6,Manabase upgrade: de-tapland Gastromancer (21) B->A; reusable across WB/BG/GW decks. Also de-taplands + firms black in deck 20 (Honor Among Thieves) — fungible. | Also Abzan reanimator deck 6 (Dead or Alive) — same WBG fixing; fungible craft.,5.5,hand
-Sharp-Eyed Rookie,Creature — Human Detective,"Vigilance
-Whenever a creature you control enters, if its power is greater than this creature's power or its toughness is greater than this creature's toughness, put a +1/+1 counter on this creature and investigate. (Create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")",G,Human; Detective; counters; card draw; sacrifice; tokens; clue; investigate; vigilance; combat,MKM,176,Rare,13,grows + investigates when a bigger creature enters — its own flex-noted home (counters/value). Also a ★ card-advantage engine for deck 9 (Gruul counters/smash) — every bigger creature entering = counter + Clue.,5.0,hand
 Thundering Falls,Land — Island Mountain,"({T}: Add {U} or {R}.)
 This land enters tapped.
 When this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)",U/R,Island; Mountain; graveyard; mana; etb; selection; surveil,MKM,269,Rare,122,,3.0,seed
@@ -941,10 +937,6 @@ Blooming Marsh,Land,"This land enters tapped unless you control two or fewer oth
 {T}: Add {B} or {G}.",B/G,mana,OTJ,266,Rare,21; 6; 75-historic-brawl; 96,Manabase upgrade: de-tapland Gastromancer (21) B->A; reusable across WB/BG/GW decks. Also firms deck 8's thin green (Killmonger/Ygra) — fungible. | Also Abzan reanimator deck 6 (Dead or Alive) — same WBG fixing; fungible craft.,6.5,hand
 Botanical Sanctum,Land,"This land enters tapped unless you control two or fewer other lands.
 {T}: Add {G} or {U}.",U/G,mana,OTJ,267,Rare,95; 75-historic-brawl; 96,,4.0,seed
-"Fblthp, Lost on the Range",Legendary Creature — Homunculus,"Ward {2}
-You may look at the top card of your library any time.
-The top card of your library has plot. The plot cost is equal to its mana cost.
-You may plot nonland cards from the top of your library.",U,Homunculus; exile cast; selection; plot; tempo; cost-reduction; ward; protection,OTJ,48,Rare,,,3.5,seed
 Hellspur Posse Boss,Creature — Lizard Rogue,"Other outlaws you control have haste. (Assassins, Mercenaries, Pirates, Rogues, and Warlocks are outlaws.)
 When this creature enters, create two 1/1 red Mercenary creature tokens with ""{T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery.""",R,Lizard; Rogue; tokens; etb; pump; haste; aggro,OTJ,128,Rare,93,,3.5,seed
 "Lilah, Undefeated Slickshot",Legendary Creature — Human Rogue,"Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
@@ -1227,7 +1219,6 @@ Brainstorm,Instant,"Draw three cards, then put two cards from your hand on top o
 Waste Not,Enchantment,"Whenever an opponent discards a creature card, create a 2/2 black Zombie creature token.
 Whenever an opponent discards a land card, add {B}{B}.
 Whenever an opponent discards a noncreature, nonland card, draw a card.",B,card draw; tokens; discard,TMC,132,Mythic,91,,8.0,seed
-"Irma, Part-Time Mutant",Legendary Creature — Human Mutant Shapeshifter,"At the beginning of combat on your turn, Irma becomes a copy of up to one other target creature you control, except her name is Irma, Part-Time Mutant and she has this ability. Then put a +1/+1 counter on her.",U,Human; Mutant; Shapeshifter; counters,TMC,12,Rare,115,,5.5,seed
 "Rat King, Pale Piper",Legendary Creature — Rat Avatar,"Menace
 Whenever Rat King or another nontoken creature you control leaves the battlefield, create a 1/1 black Rat creature token.
 {2}, Sacrifice a token: Draw a card.",B,Rat; Avatar; card draw; sacrifice; tokens; menace; evasion,TMC,19,Rare,121,,7.0,seed
@@ -1248,7 +1239,6 @@ Dimensional Exile,Enchantment — Aura,"Enchant basic land you control
 When this Aura enters, exile target creature an opponent controls until this Aura leaves the battlefield.",W,aura; removal; etb; enchant,TMT,4,Uncommon,117,,3.5,seed
 Donatello's Technique,Sorcery,"Sneak {U} (You may cast this spell for {U} if you also return an unblocked attacker you control to hand during the declare blockers step.)
 Draw two cards.",U,card draw; sneak; tempo; cost-reduction,TMT,39,Uncommon,54b,,3.5,seed
-"Data, Exploring Humanity",Legendary Artifact Creature — Android Scientist,"Seek out — Whenever you draw your second card each turn, discover 4. (Exile cards from the top of your library until you exile a nonland card with mana value 4 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)",U,Android; Scientist; card advantage; seek; card draw; seek out; discover; value; spellslinger,TRC,40,Rare,120,,3.5,seed
 "Gul Dukat, Colonial Prefect",Legendary Creature — Cardassian Rogue,"Menace
 At the beginning of each end step, each opponent loses life equal to the life that player lost this turn. You gain life equal to the life lost this way. (Damage causes loss of life.)",B,Cardassian; Rogue; lifegain; menace; evasion,TRK,113,Mythic,113,,6.0,seed
 Lieutenant Commander Data,Legendary Artifact Creature — Android Scientist,"Whenever a player casts a noncreature spell, put a +1/+1 counter on Lieutenant Commander Data.

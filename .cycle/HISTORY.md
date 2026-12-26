@@ -19,6 +19,22 @@ re-proposing a fix that was already declined.
 
 ---
 
+## 2026-12-26 - pack ingest and decks 105/107 crafted: swaps the owner DECLINED
+
+The owner skipped these after two rounds of grading; do not re-propose them unasked. Applied from the
+same round: deck 109, Skyclave Apparition for Eject the Warp Core.
+- 91: Skyclave Apparition for Outlaw Stitcher; Oversold Cemetery for Fallen Shinobi; Ace Flockbringer
+  for Eternal of Harsh Truths.
+- 120: Gadwick, the Wizened for Mind's Dilation. 113: Lord Skitter for Breach the Multiverse.
+- 42a: Lord Skitter for Oltec Matterweaver. 104: Preacher of the Schism for Barbed Servitor.
+- 69: Maelstrom Pulse for Moon-Vigil Adherents (Head of the Hunt was the wrong cut).
+- 106: Mortality Spear for Multiply by Zero (withdrawn: Multiply by Zero is uncounted 2-mana removal).
+- 107: Bramble Familiar for Irma, Hamza (Guardian of Arashin), Dr. M'Benga or Spara's Bodyguard. The
+  combo is real if it is ever wanted: airbent or plotted, its 7-mana Adventure half is castable from
+  exile for {2} or free, a Kellan trigger of mana value 7.
+
+---
+
 ## NEXT-SESSION.md records, moved 2026-12-14
 
 Everything below this heading down to the next `## 2026-` section was `.cycle/NEXT-SESSION.md` from its
