@@ -10155,3 +10155,81 @@ Stump Stomp,Sorcery // Land,"Target creature you control deals damage equal to i
 {T}: Add {R} or {G}.",R/G,mana; removal,MH3,259,1
 Grove of the Burnwillows,Land,"{T}: Add {C}.
 {T}: Add {R} or {G}. Each opponent gains 1 life.",R/G,mana,EOS,17,1
+Slimefoot and Squee,Legendary Creature — Fungus Goblin,"Whenever Slimefoot and Squee enters or attacks, create a 1/1 green Saproling creature token.
+{1}{B}{R}{G}, Sacrifice a Saproling: Return this card and up to one other target creature card from your graveyard to the battlefield. Activate only as a sorcery.",B/R/G,Fungus; Goblin; reanimator; graveyard; sacrifice; tokens,MOC,447,1
+Tendershoot Dryad,Creature — Dryad,"Ascend (If you control ten or more permanents, you get the city's blessing for the rest of the game.)
+At the beginning of each upkeep, create a 1/1 green Saproling creature token.
+Saprolings you control get +2/+2 as long as you have the city's blessing.",G,Dryad; Saproling; tokens; pump; ascend,RIX,147,1
+"Slimefoot, the Stowaway",Legendary Creature — Fungus,"Whenever a Saproling you control dies, Slimefoot deals 1 damage to each opponent and you gain 1 life.
+{4}: Create a 1/1 green Saproling creature token.",B/G,Fungus; lifegain; tokens; burn; noncombat damage,DOM,205,1
+"Evereth, Viceroy of Plunder",Legendary Creature — Vampire Soldier,"Flying
+Sacrifice another creature or artifact: Put a +1/+1 counter on Evereth. If the sacrificed permanent was a Treasure, Evereth gains lifelink until end of turn. Activate only as a sorcery.
+When Evereth dies, you may pay {1}{B/R}. When you do, Evereth deals damage equal to its power to each opponent.",B/R,Vampire; Soldier; counters; lifegain; sacrifice; treasure; flying; evasion; lifelink,J25,41,1
+Propagator Primordium,Creature — Fungus,"When this creature enters, conjure two cards named Propagator Primordium into your graveyard.
+At the beginning of your upkeep, put a spore counter on this creature.
+Remove three spore counters from this creature: Return target Fungus creature card from your graveyard to the battlefield.",G,Fungus; counters; reanimator; graveyard; etb; conjure,YLCI,20,1
+"Nemata, Primeval Warden",Legendary Creature — Treefolk,"Reach
+If a creature an opponent controls would die, exile it instead. When you do, create a 1/1 green Saproling creature token.
+{G}, Sacrifice a Saproling: Nemata gets +2/+2 until end of turn.
+{1}{B}, Sacrifice two Saprolings: Draw a card.",B/G,Treefolk; card draw; sacrifice; tokens; pump; reach; defense,DMU,209,1
+The Mycotyrant,Legendary Creature — Elder Fungus,"Trample
+The Mycotyrant's power and toughness are each equal to the number of creatures you control that are Fungi and/or Saprolings.
+At the beginning of your end step, create X 1/1 black Fungus creature tokens with ""This token can't block,"" where X is the number of times you descended this turn. (You descend each time a permanent card is put into your graveyard from anywhere.)",B/G,Elder; Fungus; graveyard; tokens; trample; evasion,LCI,235,1
+Verdeloth the Ancient,Legendary Creature — Treefolk,"Kicker {X} (You may pay an additional {X} as you cast this spell.)
+Saproling creatures and other Treefolk creatures get +1/+1.
+When Verdeloth enters, if it was kicked, create X 1/1 green Saproling creature tokens.",G,Treefolk; tokens; etb; pump; kicker; value,J25,737,1
+"Vash, Freelance Archaeologist",Legendary Creature — Human Rogue Scientist,"At the beginning of your upkeep, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+Whenever a card leaves your graveyard, draw a card. This ability triggers only once each turn.",B/G,Human; Rogue; Scientist; graveyard; card draw; selection; surveil,TRK,255,1
+Vorinclex,Legendary Creature — Phyrexian Praetor // Enchantment — Saga,"Reach, trample
+When Vorinclex enters, search your library for up to two Forest cards, reveal them, put them into your hand, then shuffle.
+{6}{G}{G}: Exile Vorinclex, then return it to the battlefield transformed under its owner's control. Activate only as a sorcery. // (As this Saga enters and after your draw step, add a lore counter.)
+I — Mill ten cards. Put up to two creature cards from among the milled cards onto the battlefield.
+II — Distribute seven +1/+1 counters among any number of target creatures you control.
+III — Until end of turn, creatures you control gain ""{1}: This creature fights target creature you don't control."" Exile this Saga, then return it to the battlefield (front face up).",G,Phyrexian; Praetor; saga; counters; mill; etb; blink; reach; defense; transform; trample; evasion; fight; removal; combat; graveyard,MOM,213,1
+Pitiless Plunderer,Creature — Human Pirate,"Whenever another creature you control dies, create a Treasure token. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",B,Human; Pirate; tokens; treasure,J25,476,1
+Ancient Brass Dragon,Creature — Elder Dragon,"Flying
+Whenever this creature deals combat damage to a player, roll a d20. When you do, put any number of target creature cards with total mana value X or less from graveyards onto the battlefield under your control, where X is the result.",B,Elder; Dragon; graveyard; flying; evasion,HBG,141,1
+Wight of the Reliquary,Creature — Zombie Knight,"Vigilance
+This creature gets +1/+1 for each creature card in your graveyard.
+{T}, Sacrifice another creature: Search your library for a land card, put it onto the battlefield tapped, then shuffle.",B/G,Zombie; Knight; graveyard; sacrifice; ramp; pump; vigilance; combat,MH3,207,1
+"Gyox, Brutal Carnivora",Legendary Creature — Phyrexian Warlock,"At the beginning of your end step, put an oil counter on up to one target creature.
+Whenever a nontoken creature you control with one or more oil counters on it dies, conjure X duplicates of it into exile, where X is the number of oil counters on it. Those duplicates perpetually get +X/+X. Then shuffle those duplicates into your library.",B/G,Phyrexian; Warlock; counters; pump; conjure,YONE,22,1
+"Gitrog, Horror of Zhava",Legendary Creature — Frog Horror,"Menace
+At the beginning of each combat, if Gitrog is untapped, any opponent may sacrifice a nontoken creature of their choice. If they do, tap Gitrog, then seek a land card and put it onto the battlefield tapped.
+Landfall — Whenever a land you control enters, it perpetually gains ""{B}{G}, {T}, Sacrifice this land: Draw a card.""",B/G,Frog; Horror; card draw; sacrifice; landfall; seek; menace; evasion; lands,YMID,58,1
+Shroofus Sproutsire,Legendary Creature — Saproling,"Trample
+Whenever a Saproling you control deals combat damage to a player, create that many 1/1 green Saproling creature tokens.",G,Saproling; tokens; trample; evasion,J25,54,1
+Deathbonnet Sprout,Creature — Fungus // Creature — Fungus Horror,"At the beginning of your upkeep, mill a card. Then if there are three or more creature cards in your graveyard, transform this creature. (To mill a card, put the top card of your library into your graveyard.) // At the beginning of your upkeep, you may exile a card from a graveyard. If a creature card was exiled this way, put a +1/+1 counter on this creature.",G,Fungus; Horror; counters; graveyard; mill; transform,MID,181,1
+"Migloz, Maze Crusher",Legendary Creature — Phyrexian Beast,"Migloz enters with five oil counters on it.
+{1}, Remove an oil counter from Migloz: It gains vigilance and menace until end of turn.
+{2}, Remove two oil counters from Migloz: It gets +2/+2 until end of turn.
+{3}, Remove three oil counters from Migloz: Destroy target artifact or enchantment.",R/G,Phyrexian; Beast; removal; pump; menace; evasion; vigilance; combat,ONE,210,1
+"Coram, the Undertaker",Legendary Creature — Human Warrior,"Coram gets +X/+0, where X is the greatest power among creature cards in all graveyards.
+Whenever Coram attacks, each player mills a card.
+During each of your turns, you may play a land and cast a spell from among cards in graveyards that were put there from libraries this turn.",B/R/G,Human; Warrior; graveyard; mill; pump,M3C,7,1
+Verdant Force,Creature — Elemental,"At the beginning of each upkeep, create a 1/1 green Saproling creature token.",G,Elemental; tokens,DOM,187,1
+"Gorma, the Gullet",Legendary Creature — Pest Frog,"Lifelink
+Whenever another creature you control dies, put a +1/+1 counter on Gorma.
+Nontoken creatures you control enter with an additional +1/+1 counter on them for each creature that died under your control this turn.",B/G,Pest; Frog; counters; lifegain; lifelink,SOC,3,1
+Cryptolith Rite,Enchantment,"Creatures you control have ""{T}: Add one mana of any color.""",G,mana,SIR,192,1
+Soul Enervation,Enchantment,"Flash
+When this enchantment enters, target creature gets -4/-4 until end of turn.
+Whenever one or more creature cards leave your graveyard, each opponent loses 1 life and you gain 1 life.",B,graveyard; lifegain; etb; removal; flash; tempo,MKM,106,1
+Chalk Outline,Enchantment,"Whenever one or more creature cards leave your graveyard, create a 2/2 white and blue Detective creature token, then investigate. (Create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")",G,graveyard; card draw; tokens; clue; investigate,MKM,157,1
+Vat of Rebirth,Artifact,"Whenever another artifact or creature you control is put into a graveyard from the battlefield, put an oil counter on this artifact.
+{2}{B}, {T}, Remove four oil counters from this artifact: Return target creature card from your graveyard to the battlefield. Activate only as a sorcery.",B,counters; reanimator; graveyard,ONE,113,1
+"Grist, the Hunger Tide",Legendary Planeswalker — Grist,"As long as Grist isn't on the battlefield, it's a 1/1 Insect creature in addition to its other types.
++1: Create a 1/1 black and green Insect creature token, then mill a card. If an Insect card was milled this way, put a loyalty counter on Grist and repeat this process.
+−2: You may sacrifice a creature. When you do, destroy target creature or planeswalker.
+−5: Each opponent loses life equal to the number of creature cards in your graveyard.",B/G,Grist; planeswalker; counters; graveyard; mill; sacrifice; tokens; removal,AA2,16,1
+Virtue of Persistence,Enchantment // Sorcery — Adventure,"At the beginning of your upkeep, put target creature card from a graveyard onto the battlefield under your control. // Target creature gets -3/-3 until end of turn. You gain 2 life.",B,Adventure; reanimator; graveyard; lifegain; exile cast; removal,WOE,115,1
+Invasion of Ikoria,Battle — Siege // Legendary Creature — Dinosaur,"(As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)
+When this Siege enters, search your library and/or graveyard for a non-Human creature card with mana value X or less and put it onto the battlefield. If you search your library this way, shuffle. // Reach
+For each non-Human creature you control, you may have that creature assign its combat damage as though it weren't blocked.",G,Siege; Dinosaur; Battle; graveyard; etb; reach; defense; transform,MOM,190,1
+Rise of the Witch-king,Sorcery,"Each player sacrifices a creature of their choice. If you sacrificed a creature this way, you may return another permanent card from your graveyard to the battlefield.",B/G,reanimator; graveyard; sacrifice,LTR,221,1
+Diregraf Rebirth,Sorcery,"This spell costs {1} less to cast for each creature that died this turn.
+Return target creature card from your graveyard to the battlefield.
+Flashback {5}{B}{G} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",B/G,reanimator; graveyard; cost-reduction; flashback; recursion; spellslinger,MID,220,1
+Drown in Ichor,Sorcery,"Target creature gets -4/-4 until end of turn. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,removal; proliferate; counters,ONE,91,1
+Moldervine Reclamation,Enchantment,"Whenever a creature you control dies, you gain 1 life and draw a card.",B/G,lifegain; card draw,M20,214,1
+Goblin Bombardment,Enchantment,Sacrifice a creature: This enchantment deals 1 damage to any target.,R,sacrifice; burn; noncombat damage,MAR,23,1
