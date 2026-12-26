@@ -3438,10 +3438,10 @@
   },
   "Squall, SeeD Mercenary": {
    "group": "Graveyard",
-   "text": "Zuko: off-plan. Celes: returns a 3-or-less permanent on each hit.",
+   "text": "Now in Celes (2026-12-21, for Grand Nagus Zek). Zuko: off-plan. Celes: returns a permanent of mana value 3 or less on each hit, and twice when he attacks alone (double strike); each return is a Celes trigger.",
    "graded_at": {
-    "108": "4f0d619d9a1c",
-    "109": "bfcf1d218add"
+    "108": "4440a41e030a",
+    "109": "49ada79c9caf"
    }
   },
   "Form a Posse": {
@@ -3510,10 +3510,10 @@
   },
   "Eject the Warp Core": {
    "group": "Interaction",
-   "text": "Now in Celes (added 2026-11-28). Zuko: fine. Celes: the kicker sacrifice is free with recursive creatures, so it is a 2-mana -6/-6.",
+   "text": "Out of Celes (2026-12-26, for Skyclave Apparition). Zuko: fine. Celes: the kicker sacrifice is free with recursive creatures, so it is a 2-mana -6/-6 — the first cheap instant to bring back if the deck runs short of them.",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "49ada79c9caf"
    }
   },
   "Elegy Acolyte": {
@@ -4054,10 +4054,10 @@
   },
   "Grand Nagus Zek": {
    "group": "Treasure",
-   "text": "Now in Celes (added 2026-11-27). Zuko: fine. Celes: a Treasure every turn a creature dies, which a sacrifice-and-return deck makes happen constantly.",
+   "text": "Out of Celes (2026-12-21, for Squall). Zuko: fine. Celes: a Treasure every turn a creature dies, which a sacrifice-and-return deck makes happen constantly.",
    "graded_at": {
-    "108": "4d3a00896885",
-    "109": "543a55f115bb"
+    "108": "4440a41e030a",
+    "109": "49ada79c9caf"
    }
   },
   "Bloodtithe Harvester": {
@@ -5574,10 +5574,10 @@
   },
   "Midnight Reaper": {
    "group": "Card advantage",
-   "text": "Celes (the named partners are now in the deck): draws whenever a nontoken creature you control dies, and the deck makes them die on purpose (Ayara, Desperate Plea, Eject the Warp Core's kicker, Technomancer, Scythe, Fiendish Panda) with fodder that returns by itself (Bloodghast, Bloodsoaked Champion, Haunt, the Phoenixes): a card on the way out, a Celes trigger on the way back. Best single replacement for Bonehoard. Owned.",
+   "text": "Celes (the named partners are in the deck): draws whenever a nontoken creature you control dies, and the deck makes them die on purpose (Ayara, Desperate Plea, Technomancer, Scythe, Fiendish Panda) with fodder that returns by itself (Bloodghast, Bloodsoaked Champion, Haunt, the Phoenixes): a card on the way out, a Celes trigger on the way back. Best single replacement for Bonehoard. Owned.",
    "graded_at": {
     "108": "4440a41e030a",
-    "109": "c4d14ecde857"
+    "109": "49ada79c9caf"
    }
   },
   "Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel": {
@@ -6954,6 +6954,97 @@
     "Sorin, Vengeful Bloodlord",
     "Spider-Man, New Champion",
     "Spider-Verse",
+    "Starting Town",
+    "Sunbaked Canyon",
+    "Sunbillow Verge",
+    "Swamp",
+    "Takenuma, Abandoned Mire",
+    "Tergrid, God of Fright // Tergrid's Lantern",
+    "Terra, Herald of Hope",
+    "Terror of Towashi",
+    "Teshar, Ancestor's Apostle",
+    "The Eldest Reborn",
+    "The Soul Stone",
+    "Twilight Diviner",
+    "U.S.S. Reliant, From Hell's Heart",
+    "Ultimate Green Goblin",
+    "Unforgiving One",
+    "Valgavoth, the Lifeline",
+    "Vindicate"
+   ],
+   "49ada79c9caf": [
+    "Agadeem's Awakening // Agadeem, the Undercrypt",
+    "Alesha, Who Laughs at Fate",
+    "Anguished Unmaking",
+    "Archfiend of Ifnir",
+    "Ayara, Widow of the Realm // Ayara, Furnace Queen",
+    "Black Market Connections",
+    "Black Sun's Twilight",
+    "Blazemire Verge",
+    "Bleachbone Verge",
+    "Blightstep Pathway // Searstep Pathway",
+    "Blood Crypt",
+    "Bloodghast",
+    "Bloodsoaked Champion",
+    "Bone Miser",
+    "Celes, Rune Knight",
+    "Chainer, Nightmare Adept",
+    "Clifftop Retreat",
+    "Come Back Wrong",
+    "Command Tower",
+    "Crucias, Titan of the Waves",
+    "Dalkovan Encampment",
+    "Dark Fortress",
+    "Desperate Plea",
+    "Dragonskull Summit",
+    "Evolving Wilds",
+    "Fiendish Panda",
+    "Flamewake Phoenix",
+    "Forgefire Automaton",
+    "Forum Necroscribe",
+    "Godless Shrine",
+    "Gravebreaker Lamia",
+    "Green Goblin, Back for More",
+    "Grim Reaper's Scythe",
+    "Guardian Scalelord",
+    "Haunt of the Dead Marshes",
+    "Highway Reaver",
+    "Hostile Investigator",
+    "Inspiring Vantage",
+    "Isareth the Awakener",
+    "Kardur's Vicious Return",
+    "Kaya the Inexorable",
+    "Kroxa and Kunoros",
+    "Kroxa, Titan of Death's Hunger",
+    "Liliana the Faultless",
+    "Liliana, Dreadhorde General",
+    "Liliana, Heretical Healer // Liliana, Defiant Necromancer",
+    "Mana Confluence",
+    "Mountain",
+    "Necrogoyf",
+    "Nico Minoru, Runaway",
+    "Nomad Outpost",
+    "Olivia, Crimson Bride",
+    "Orcus, Prince of Undeath",
+    "Osteomancer Adept",
+    "Plains",
+    "Prismatic Vista",
+    "Ral Zarek, Guest Lecturer",
+    "Raucous Carnival",
+    "Rodolf Duskbringer",
+    "Ruthless Technomancer",
+    "Sacred Foundry",
+    "Sela, Tal Shiar Paradox",
+    "Serra Paragon",
+    "Shattered Sanctum",
+    "Sheoldred, Whispering One",
+    "Skyclave Apparition",
+    "Smile at Death",
+    "Solphim, Mayhem Dominus",
+    "Sorin, Vengeful Bloodlord",
+    "Spider-Man, New Champion",
+    "Spider-Verse",
+    "Squall, SeeD Mercenary",
     "Starting Town",
     "Sunbaked Canyon",
     "Sunbillow Verge",

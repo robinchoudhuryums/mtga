@@ -13,8 +13,8 @@
 #: archetype: each historic cast, Serra Paragon, Osteomancer Adept, Valgavoth after lifegain, Chainer, flipped Ayara,
 #: archetype: Alesha Who Laughs at Fate, Rodolf Duskbringer at end step), plus Forum Necroscribe on every targeted spell.
 #: archetype: Twilight Diviner copies each return. Self-returning fodder (Bloodghast, Bloodsoaked Champion, Haunt of the
-#: archetype: Dead Marshes, Flamewake Phoenix, Kroxa) feeds the sacrifice outlets (Ayara, Desperate Plea, Eject the Warp
-#: archetype: Core, Ruthless Technomancer, Grim Reaper's Scythe, Fiendish Panda), and Liliana Dreadhorde General draws
+#: archetype: Dead Marshes, Flamewake Phoenix, Kroxa) feeds the sacrifice outlets (Ayara, Desperate Plea,
+#: archetype: Ruthless Technomancer, Grim Reaper's Scythe, Fiendish Panda), and Liliana Dreadhorde General draws
 #: archetype: on every death. Celes, Crucias and Gravebreaker Lamia put big creatures in the yard for the uncapped
 #: archetype: returners to bring back without paying for them. Tergrid takes what opponents discard or sacrifice.
 #: protect: Chainer, Nightmare Adept; Tergrid, God of Fright // Tergrid's Lantern; Smile at Death
@@ -44,6 +44,11 @@
 #: notes: 2026-11-29: -Smellerbee +Necrogoyf (everyone discards each upkeep: Tergrid takes their permanents;
 #: notes: Spider-Man, Archfiend, Hostile Investigator and Bone Miser fire every turn).
 #: notes: 2026-12-21 (deck 104 ingest, second-home pass): -Grand Nagus Zek +Squall, SeeD Mercenary. Squall returns a permanent with MV 3 or less on each hit, and each return enters from the graveyard, so Celes puts a counter on every creature; attacking alone he has double strike, i.e. two returns. Zek was the one cut candidate outside the graveyard engine. Interaction 14 kept intact (Vindicate stays; the sum sits one over the A line).
+#: notes: 2026-12-26 (owner): -Eject the Warp Core +Skyclave Apparition. A returnable answer: it exiles a nonland,
+#: notes: nontoken permanent of MV 4 or less each time it enters, and at MV 3 / power 2 nearly every returner reaches
+#: notes: it (Smile at Death, Forgefire, Alesha, Ral, Sorin, Teshar, Serra Paragon, Reliant, Terra). Leaving gives the
+#: notes: owner an X/X token, never the card; sacrificing it with the enters trigger on the stack exiles for good and
+#: notes: gives no token. Interaction stays 14; the cost is one cheap instant.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Celes, Rune Knight (FIC) 1
@@ -114,7 +119,7 @@
 1 Anguished Unmaking (OTP) 35
 1 Come Back Wrong (DSK) 86
 1 Black Sun's Twilight (ONE) 84
-1 Eject the Warp Core (TRK) 105
+1 Skyclave Apparition (ZNR) 39
 1 Liliana, Dreadhorde General (FDN) 176
 1 Kaya the Inexorable (KHM) 218
 
