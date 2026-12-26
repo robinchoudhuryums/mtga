@@ -10105,3 +10105,53 @@ When this creature enters, discover 5.
 {2}{R}, Discard this card: It deals 3 damage to target creature or planeswalker.",R,Dinosaur; burn; etb; discover; value; spellslinger; trample; evasion,LCI,171,1
 "Eiganjo, Seat of the Empire",Legendary Land,"{T}: Add {W}.
 Channel — {2}{W}, Discard this card: It deals 4 damage to target attacking or blocking creature. This ability costs {1} less to activate for each legendary creature you control.",W,cost-reduction; burn; mana; channel; card advantage,NEO,268,1
+"Eshki, Temur's Roar",Legendary Creature — Human Warrior,"Whenever you cast a creature spell, put a +1/+1 counter on Eshki. If that spell's power is 4 or greater, draw a card. If that spell's power is 6 or greater, Eshki deals damage equal to Eshki's power to each opponent.",U/R/G,Human; Warrior; counters; card draw,TDC,3,1
+Temur Battlecrier,Creature — Orc Ranger,"During your turn, spells you cast cost {1} less to cast for each creature you control with power 4 or greater.",U/R/G,Orc; Ranger; cost-reduction,TDM,228,1
+"Uro, Titan of Nature's Wrath",Legendary Creature — Elder Giant,"When Uro enters, sacrifice it unless it escaped.
+Whenever Uro enters or attacks, you gain 3 life and draw a card, then you may put a land card from your hand onto the battlefield.
+Escape—{G}{G}{U}{U}, Exile five other cards from your graveyard. (You may cast this card from your graveyard for its escape cost.)",U/G,Elder; Giant; graveyard; lifegain; card draw; sacrifice; etb; escape; recursion,THB,229,1
+"Miirym, Sentinel Wyrm",Legendary Creature — Dragon Spirit,"Flying, ward {2}
+Whenever another nontoken Dragon you control enters, create a token that's a copy of it, except the token isn't legendary.",U/R/G,Dragon; Spirit; tokens; flying; evasion; ward; protection,HBG,242,1
+Ureni of the Unwritten,Legendary Creature — Spirit Dragon,"Flying, trample
+Whenever Ureni enters or attacks, look at the top eight cards of your library. You may put a Dragon creature card from among them onto the battlefield. Put the rest on the bottom of your library in a random order.",U/R/G,Spirit; Dragon; selection; flying; evasion; trample,TDC,9,1
+"Sarkhan, Soul Aflame",Legendary Creature — Human Shaman,"Dragon spells you cast cost {1} less to cast.
+Whenever a Dragon you control enters, you may have Sarkhan become a copy of it until end of turn, except its name is Sarkhan, Soul Aflame and it's legendary in addition to its other types.",U/R,Human; Shaman; cost-reduction,MAT,46,1
+Thrakkus the Butcher,Legendary Creature — Dragon Peasant,"Trample
+Whenever Thrakkus attacks, double the power of each Dragon you control until end of turn.",R/G,Dragon; Peasant; trample; evasion; double,HBG,250,1
+Dragonlord Atarka,Legendary Creature — Elder Dragon,"Flying, trample
+When Dragonlord Atarka enters, it deals 5 damage divided as you choose among any number of target creatures and/or planeswalkers your opponents control.",R/G,Elder; Dragon; burn; etb; flying; evasion; trample,PIO,216,1
+"Goro-Goro, Disciple of Ryusei",Legendary Creature — Goblin Samurai,"{R}: Creatures you control gain haste until end of turn.
+{3}{R}{R}: Create a 5/5 red Dragon Spirit creature token with flying. Activate only if you control an attacking modified creature. (Equipment, Auras you control, and counters are modifications.)",R,Goblin; Samurai; tokens; haste; aggro,NEO,145,1
+Fearsome Whelp,Creature — Dragon,"Flying, Haste
+At the beginning of your end step, each Dragon card in your hand perpetually gains ""This spell costs {1} less to cast.""",R,Dragon; cost-reduction; flying; evasion; haste; aggro,YMID,40,1
+Earthquake Dragon,Creature — Elemental Dragon,"This spell costs {X} less to cast, where X is the total mana value of Dragons you control.
+Flying, trample
+{2}{G}, Sacrifice a land: Return this card from your graveyard to your hand.",G,Elemental; Dragon; graveyard; cost-reduction; sacrifice; flying; evasion; trample,HBG,209,1
+Bristlebane Battler,Creature — Kithkin Soldier,"Trample, ward {2}
+This creature enters with five -1/-1 counters on it.
+Whenever another creature you control enters while this creature has a -1/-1 counter on it, remove a -1/-1 counter from this creature.",G,Kithkin; Soldier; counters; trample; evasion; ward; protection,ECL,168,1
+"Arixmethes, Slumbering Isle",Legendary Creature — Kraken,"Arixmethes enters tapped with five slumber counters on it.
+As long as Arixmethes has a slumber counter on it, it's a land. (It's not a creature.)
+Whenever you cast a spell, you may remove a slumber counter from Arixmethes.
+{T}: Add {G}{U}.",U/G,Kraken; counters; mana,MUL,32,1
+Pathbreaker Ibex,Creature — Goat,"Whenever this creature attacks, creatures you control gain trample and get +X/+X until end of turn, where X is the greatest power among creatures you control.",G,Goat; pump; trample; evasion,SPG,91,1
+Ghalta the Unstoppable,Legendary Creature — Elder Dinosaur,"This spell costs {X} less to cast, where X is the greatest power among creatures you control.
+Trample
+Other creatures you control have trample.",G,Elder; Dinosaur; cost-reduction; trample; evasion,FRA,260,1
+Temur Ascendancy,Enchantment,"Creatures you control have haste.
+Whenever a creature you control with power 4 or greater enters, you may draw a card.",U/R/G,card draw; haste; aggro,KTK,207,1
+Temur Charm,Instant,"Choose one —
+• Target creature you control gets +1/+1 until end of turn. It fights target creature you don't control.
+• Counter target spell unless its controller pays {3}.
+• Creatures with power 3 or less can't block this turn.",U/R/G,counterspell; pump; fight; removal; combat,KTK,208,1
+Sarkhan's Unsealing,Enchantment,"Whenever you cast a creature spell with power 4, 5, or 6, this enchantment deals 4 damage to any target.
+Whenever you cast a creature spell with power 7 or greater, this enchantment deals 4 damage to each opponent and each creature and planeswalker they control.",R,burn; noncombat damage,JMP,361,1
+Hardened Bonds,Enchantment,"Whenever a +1/+1 counter is put on a creature you control, seek a creature card. That card perpetually gets +1/+1. This ability triggers only once each turn.",G,counters; pump; seek; card draw,YTDM,16,1
+Primal Empathy,Enchantment,"At the beginning of your upkeep, draw a card if you control a creature with the greatest power among creatures on the battlefield. Otherwise, put a +1/+1 counter on a creature you control.",U/G,counters; card draw,IKO,200,1
+"Sarkhan, Wanderer to Shiv",Legendary Planeswalker — Sarkhan,"+1: Dragon cards in your hand perpetually gain ""This spell costs {1} less to cast"", and ""You may pay {X} rather than pay this spell's mana cost, where X is its mana value.""
++1: Conjure a card named Shivan Dragon into your hand.
+−2: Sarkhan deals 3 damage to target creature.",R,Sarkhan; planeswalker; cost-reduction; burn; conjure,J21,22,1
+Stump Stomp,Sorcery // Land,"Target creature you control deals damage equal to its power to target creature or planeswalker you don't control. // This land enters tapped.
+{T}: Add {R} or {G}.",R/G,mana; removal,MH3,259,1
+Grove of the Burnwillows,Land,"{T}: Add {C}.
+{T}: Add {R} or {G}. Each opponent gains 1 life.",R/G,mana,EOS,17,1

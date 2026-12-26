@@ -34,6 +34,8 @@ same round: deck 109, Skyclave Apparition for Eject the Warp Core.
   exile for {2} or free, a Kellan trigger of mana value 7.
 - 97: Tireless Tracker for West Wind Avatar (skipped "for now"; the fit is real - Peregrin Took and
   Tippy-Toe add a Food to each Clue - so it may be offered again if deck 97 is tuned).
+- Bonehoard Dracosaur (owned since the deck 108 ingest): 49 for Draconautics Engineer (the deck's own
+  flex line) and 111 for Goro-Goro, Disciple of Ryusei. Both passed on.
 
 ---
 

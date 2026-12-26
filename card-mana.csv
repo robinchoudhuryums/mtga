@@ -4626,6 +4626,29 @@ Terminal Agony,{2}{B}{R},4,Madness
 Lightning Axe,{R},1,
 Trumpeting Carnosaur,{4}{R}{R},6,Discover;Trample
 "Eiganjo, Seat of the Empire",,0,Channel
+"Eshki, Temur's Roar",{G}{U}{R},3,
+Temur Battlecrier,{G}{U}{R},3,
+"Uro, Titan of Nature's Wrath",{1}{G}{U},3,Escape
+"Miirym, Sentinel Wyrm",{3}{G}{U}{R},6,Flying;Ward
+Ureni of the Unwritten,{4}{G}{U}{R},7,Flying;Trample
+"Sarkhan, Soul Aflame",{1}{U}{R},3,
+Thrakkus the Butcher,{3}{R}{G},5,Trample;Double
+Dragonlord Atarka,{5}{R}{G},7,Flying;Trample
+"Goro-Goro, Disciple of Ryusei",{1}{R},2,
+Fearsome Whelp,{1}{R},2,Flying;Haste
+Earthquake Dragon,{14}{G},15,Flying;Trample
+Bristlebane Battler,{1}{G},2,Trample;Ward
+"Arixmethes, Slumbering Isle",{2}{G}{U},4,
+Pathbreaker Ibex,{4}{G}{G},6,
+Ghalta the Unstoppable,{8}{G},9,Trample
+Temur Ascendancy,{G}{U}{R},3,
+Temur Charm,{G}{U}{R},3,Fight
+Sarkhan's Unsealing,{3}{R},4,
+Hardened Bonds,{G},1,Seek
+Primal Empathy,{1}{G}{U},3,
+"Sarkhan, Wanderer to Shiv",{3}{R},4,Conjure
+Stump Stomp,{1}{R/G},2,
+Grove of the Burnwillows,,0,
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -6438,7 +6461,6 @@ Squawkroaster,{3}{R},4,Double strike;Vivid
 Warren Torchmaster,{1}{R},2,Blight
 Assert Perfection,{1}{G},2,
 Blossoming Defense,{G},1,
-Bristlebane Battler,{1}{G},2,Trample;Ward
 Crossroads Watcher,{2}{G},3,Trample
 Dundoolin Weaver,{1}{G},2,
 Formidable Speaker,{2}{G},3,
@@ -6782,7 +6804,6 @@ Dust Bowl,,0,
 Eldrazi Temple,,0,
 Endless Sands,,0,
 Gemstone Caverns,,0,
-Grove of the Burnwillows,,0,
 High Market,,0,
 Inkmoth Nexus,,0,
 Lumbering Falls,,0,
@@ -7332,7 +7353,6 @@ Kiora of Fire and Ashes,{4}{R}{R},6,
 "Pia, Determined Rebuilder",{2}{R},3,
 "Winter, Team Player",{4}{R},5,Convoke
 "Fblthp, Knows the Way",{X}{G}{G},2,Domain
-Ghalta the Unstoppable,{8}{G},9,Trample
 "Loot, the Nexus",{2}{G},3,
 "Marwyn, the Preserver",{1}{G},2,
 "Pia, Aether Ascetic",{2}{G},3,
@@ -7794,7 +7814,6 @@ Draconic Muralists,{3}{G},4,
 Dread Linnorm // Scale Deflection,{6}{G} // {3}{G},7,
 Druid of the Emerald Grove,{3}{G},4,
 Druidic Ritual,{2}{G},3,Mill
-Earthquake Dragon,{14}{G},15,Flying;Trample
 Emerald Dragon // Dissonant Wave,{4}{G}{G} // {2}{G},6,Flying;Trample
 Ettercap // Web Shot,{4}{G} // {2}{G},5,Reach
 Monster Manual // Zoological Study,{3}{G} // {2}{G},4,Mill
@@ -7811,10 +7830,8 @@ Catti-brie of Mithral Hall,{G}{W},2,Reach;First strike
 "Kagha, Shadow Archdruid",{2}{B}{G},4,Mill
 "Korlessa, Scale Singer",{G}{U},2,
 "Mazzy, Truesword Paladin",{1}{R}{G}{W},4,
-"Miirym, Sentinel Wyrm",{3}{G}{U}{R},6,Flying;Ward
 Nalia de'Arnise,{1}{W}{B},3,
 "Raphael, Fiendish Savior",{3}{B}{R},5,Flying
-Thrakkus the Butcher,{3}{R}{G},5,Trample;Double
 Chardalyn Dragon,{6},6,Flying
 Cloak of the Bat,{2},2,Equip
 Fraying Line,{4},4,
@@ -8083,7 +8100,6 @@ Lore Drakkis,{1}{U}{R},3,Mutate
 Necropanther,{1}{W}{B},3,Mutate
 Offspring's Revenge,{2}{R}{W}{B},5,
 Parcelbeast,{2}{G}{U},4,Mutate
-Primal Empathy,{1}{G}{U},3,
 Quartzwood Crasher,{2}{R}{R}{G},5,Trample
 Regal Leosaur,{R}{W},2,Mutate
 Skull Prophet,{B}{G},2,Mill
@@ -8139,7 +8155,6 @@ Plaguecrafter's Familiar,{1}{B},2,Deathtouch
 Subversive Acolyte,{1}{B},2,
 Managorger Phoenix,{R}{R},2,Flying
 Reckless Ringleader,{R},1,Haste
-"Sarkhan, Wanderer to Shiv",{3}{R},4,Conjure
 Sarkhan's Scorn,{2}{R},3,
 Scion of Shiv,{2}{R}{R},4,Flying
 Static Discharge,{1}{R},2,Intensity
@@ -9254,7 +9269,6 @@ Pillar of Flame,{R},1,
 Pyroclastic Elemental,{3}{R}{R},5,
 Rageblood Shaman,{1}{R}{R},3,Trample
 Riddle of Lightning,{3}{R}{R},5,Scry
-Sarkhan's Unsealing,{3}{R},4,
 Seismic Elemental,{3}{R}{R},5,
 Sin Prodder,{2}{R},3,Menace
 Spitting Earth,{1}{R},2,
@@ -9960,8 +9974,6 @@ Siege Rhino,{1}{W}{B}{G},4,Trample
 "Sorin, Solemn Visitor",{2}{W}{B},4,
 Sultai Soothsayer,{2}{B}{G}{U},5,
 Surrak Dragonclaw,{2}{G}{U}{R},5,Flash
-Temur Ascendancy,{G}{U}{R},3,
-Temur Charm,{G}{U}{R},3,Fight
 Trap Essence,{G}{U}{R},3,
 Utter End,{2}{W}{B},4,
 Warden of the Eye,{2}{U}{R}{W},5,
@@ -11097,7 +11109,6 @@ Nahiri's Resolve,{3}{R}{W},5,
 "Niv-Mizzet, Supreme",{W}{U}{B}{R}{G},5,Flying;Hexproof from;Hexproof
 Rebuild the City,{3}{B}{R}{G},6,
 "Samut, Vizier of Naktamun",{1}{R}{G},3,Vigilance;First strike;Haste
-"Sarkhan, Soul Aflame",{1}{U}{R},3,
 "Karn, Legacy Reforged",{5},5,
 Drannith Ruins,,0,
 Leonin Relic-Warder,{W}{W},2,
@@ -12286,7 +12297,6 @@ Los Diablos Missile Base,,0,
 Urabrask the Hidden,{3}{R}{R},5,
 "Vorinclex, Voice of Hunger",{6}{G}{G},8,Trample
 "Yedora, Grave Gardener",{4}{G},5,
-"Arixmethes, Slumbering Isle",{2}{G}{U},4,
 "Brudiclad, Telchor Engineer",{4}{U}{R},6,
 Firesong and Sunspeaker,{4}{R}{W},6,
 "Grimgrin, Corpse-Born",{3}{U}{B},5,
@@ -12409,7 +12419,6 @@ Explosive Entry,{1}{R},2,
 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki,{2}{R},3,Transform;Treasure
 Flame Discharge,{X}{R},1,
 Gift of Wrath,{3}{R},4,Enchant
-"Goro-Goro, Disciple of Ryusei",{1}{R},2,
 "Heiko Yamazaki, the General",{3}{R},4,Trample
 Invoke Calamity,{1}{R}{R}{R}{R},5,
 Ironhoof Boar,{5}{R},6,Haste;Trample;Channel
@@ -12991,7 +13000,6 @@ Cartel Aristocrat,{W}{B},2,
 Chromanticore,{W}{U}{B}{R}{G},5,Flying;Lifelink;Vigilance;First strike;Trample;Bestow
 Counterflux,{U}{U}{R},3,Overload
 Destructive Revelry,{R}{G},2,
-Dragonlord Atarka,{5}{R}{G},7,Flying;Trample
 Dragonlord Kolaghan,{4}{B}{R},6,Flying;Haste
 Dragonlord Ojutai,{3}{W}{U},5,Flying
 Dragonlord Silumgar,{4}{U}{B},6,Deathtouch;Flying
@@ -14143,7 +14151,6 @@ Temporal Manipulation,{3}{U}{U},5,
 Whir of Invention,{X}{U}{U}{U},3,Improvise
 Lord of the Undead,{1}{B}{B},3,
 Chandra's Ignition,{3}{R}{R},5,
-Pathbreaker Ibex,{4}{G}{G},6,
 "Skysovereign, Consul Flagship",{5},5,Flying;Crew
 Robe of Stars,{1}{W},2,Equip
 Paradox Haze,{2}{U},3,Enchant
@@ -14441,8 +14448,6 @@ Quandrix Campus,,0,Scry
 Shineshadow Snarl,,0,
 Silverquill Campus,,0,Scry
 Witherbloom Campus,,0,Scry
-"Eshki, Temur's Roar",{G}{U}{R},3,
-Ureni of the Unwritten,{4}{G}{U}{R},7,Flying;Trample
 Hero of Bladehold,{2}{W}{W},4,Battle Cry
 Arashin Sunshield,{3}{W},4,
 Bearer of Glory,{1}{W},2,
@@ -14543,7 +14548,6 @@ Roar of Endless Song,{2}{G}{U}{R},5,Double
 Runescale Stormbrood // Chilling Screech,{3}{R} // {1}{U},4,Flying
 Severance Priest,{W}{B}{G},3,Deathtouch
 Songcrafter Mage,{G}{U}{R},3,Flash
-Temur Battlecrier,{G}{U}{R},3,
 "Teval, Arbiter of Virtue",{2}{B}{G}{U},5,Flying;Lifelink
 Thunder of Unity,{R}{W}{B},3,
 Twinmaw Stormbrood // Charring Bite,{5}{W} // {1}{R},6,Flying
@@ -14736,7 +14740,6 @@ Rise to Glory,{3}{W}{B},5,
 "Siona, Captain of the Pyleas",{1}{G}{W},3,
 Slaughter-Priest of Mogis,{B}{R},2,
 Staggering Insight,{W}{U},2,Enchant
-"Uro, Titan of Nature's Wrath",{1}{G}{U},3,Escape
 Warden of the Chained,{1}{R}{G},3,Trample
 Altar of the Pantheon,{3},3,
 Bronze Sword,{1},1,Equip
@@ -16253,7 +16256,6 @@ Bloodrage Alpha,{3}{R},4,Fight
 Brittle Blast,{2}{R},3,
 Conductive Current,{R}{R}{R},3,
 Electrostatic Blast,{1}{R},2,
-Fearsome Whelp,{1}{R},2,Flying;Haste
 "Rahilda, Wanted Cutthroat // Rahilda, Feral Outlaw",{1}{R},2,Transform;Daybound;First strike;Double strike;Nightbound
 "Tibalt, Wicked Tormentor",{3}{R}{R},5,Draft from a spellbook
 Toralf's Disciple,{2}{R},3,Haste;Conjure
@@ -16417,7 +16419,6 @@ Sibsig's Artisan,{1}{B},2,Renew
 Dragonsoul Prodigy,{2}{R},3,Conjure
 Dragon Typhoon,{4}{R}{R},6,Draft from a spellbook;Channel
 Swiftspear's Teachings,{R},1,
-Hardened Bonds,{G},1,Seek
 Pampered Loamfrill,{G},1,Renew;Conjure;Deathtouch
 Audacious Knuckleblade,{G}{U}{R},3,Surveil;Seek;Exhaust
 Song of Seasons,{1}{R}{G},3,Seek
