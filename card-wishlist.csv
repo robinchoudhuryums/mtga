@@ -298,8 +298,6 @@ Sunstar Expansionist,Creature — Human Knight,"When this creature enters, if an
 Landfall — Whenever a land you control enters, this creature gets +1/+0 until end of turn.",W,Human; Knight; sacrifice; tokens; ramp; etb; landfall; pump; lands,EOE,41,Uncommon,36,,3.0,hand
 Mutavault,Land,"{T}: Add {C}.
 {1}: This land becomes a 2/2 creature with all creature types until end of turn. It's still a land.",Colorless,mana,EOS,28,Mythic,115,,5.0,seed
-"Ragavan, Nimble Pilferer",Legendary Creature — Monkey Pirate,"Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.
-Dash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",R,Monkey; Pirate; heist; tokens; treasure; dash; aggro,FCA,43,Mythic,116,,7.0,seed
 "Yawgmoth, Thran Physician",Legendary Creature — Human Cleric,"Protection from Humans
 Pay 1 life, Sacrifice another creature: Put a -1/-1 counter on up to one target creature and draw a card.
 {B}{B}, Discard a card: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,Human; Cleric; counters; card draw; sacrifice; protection; proliferate,FCA,11,Mythic,75-historic-brawl,,5.0,seed
@@ -602,8 +600,6 @@ Whenever a creature an opponent controls dies, put a +1/+1 counter on Yahenni.
 Sacrifice another creature: Yahenni gains indestructible until end of turn.",B,Aetherborn; Vampire; counters; sacrifice; haste; aggro; indestructible; resilience,KLR,111,Rare,121,,6.0,seed
 "Sidisi, Brood Tyrant",Legendary Creature — Snake Shaman,"Whenever Sidisi enters or attacks, mill three cards.
 Whenever one or more creature cards are put into your graveyard from your library, create a 2/2 black Zombie creature token.",U/B/G,Snake; Shaman; graveyard; mill; tokens,KTK,199y,Mythic,75-historic-brawl,,7.0,seed
-Bonehoard Dracosaur,Creature — Dinosaur Dragon,"Flying, first strike
-At the beginning of your upkeep, exile the top two cards of your library. You may play them this turn. If you exiled a land card this way, create a 3/1 red Dinosaur creature token. If you exiled a nonland card this way, create a Treasure token.",R,Dinosaur; Dragon; tokens; treasure; impulse; flying; evasion; first strike; combat,LCI,134,Mythic,49; 118; 122,,7.5,hand
 Sovereign Okinec Ahau,Legendary Creature — Cat Noble,"Ward {2}
 Whenever Sovereign Okinec Ahau attacks, for each creature you control with power greater than that creature's base power, put a number of +1/+1 counters on that creature equal to the difference.",W/G,Cat; Noble; counters; ward; protection,LCI,240,Mythic,117,,5.0,seed
 The Ancient One,Legendary Creature — Spirit God,"Descend 8 — The Ancient One can't attack or block unless there are eight or more permanent cards in your graveyard.
@@ -876,8 +872,6 @@ Kaito Shizuki,Legendary Planeswalker — Kaito,"At the beginning of your end ste
 +1: Draw a card. Then discard a card unless you attacked this turn.
 −2: Create a 1/1 blue Ninja creature token with ""This token can't be blocked.""
 −7: You get an emblem with ""Whenever a creature you control deals combat damage to a player, search your library for a blue or black creature card, put it onto the battlefield, then shuffle.""",U/B,Kaito; planeswalker; card draw; tokens,NEO,226,Mythic,116,,8.5,seed
-"Eiganjo, Seat of the Empire",Legendary Land,"{T}: Add {W}.
-Channel — {2}{W}, Discard this card: It deals 4 damage to target attacking or blocking creature. This ability costs {1} less to activate for each legendary creature you control.",W,cost-reduction; burn; mana; channel; card advantage,NEO,268,Rare,117,,6.0,seed
 "Goro-Goro, Disciple of Ryusei",Legendary Creature — Goblin Samurai,"{R}: Creatures you control gain haste until end of turn.
 {3}{R}{R}: Create a 5/5 red Dragon Spirit creature token with flying. Activate only if you control an attacking modified creature. (Equipment, Auras you control, and counters are modifications.)",R,Goblin; Samurai; tokens; haste; aggro,NEO,145,Rare,116,,3.5,seed
 Mindlink Mech,Artifact — Vehicle,"Flying

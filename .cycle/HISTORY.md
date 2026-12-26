@@ -32,6 +32,8 @@ same round: deck 109, Skyclave Apparition for Eject the Warp Core.
 - 107: Bramble Familiar for Irma, Hamza (Guardian of Arashin), Dr. M'Benga or Spara's Bodyguard. The
   combo is real if it is ever wanted: airbent or plotted, its 7-mana Adventure half is castable from
   exile for {2} or free, a Kellan trigger of mana value 7.
+- 97: Tireless Tracker for West Wind Avatar (skipped "for now"; the fit is real - Peregrin Took and
+  Tippy-Toe add a Food to each Clue - so it may be offered again if deck 97 is tuned).
 
 ---
 

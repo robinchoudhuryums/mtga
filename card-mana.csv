@@ -4606,6 +4606,26 @@ Spara's Bodyguard,{G}{W}{U},3,
 Katara's Reversal,{2}{U}{U},4,
 Risa,,0,
 Archway of Innovation,,0,
+Containment Construct,{2},2,
+"Axavar, Fate Thief",{2}{B}{R},4,Warp;Void;Heist
+Dream Devourer,{1}{B},2,
+Heroes for Hire,{3}{R}{R},5,Treasure
+Polterheist,{1}{B}{R},3,Ward;Heist
+"Prosper, Tome-Bound",{2}{B}{R},4,Treasure;Deathtouch
+"Ragavan, Nimble Pilferer",{R},1,Treasure;Dash
+Theater of Horrors,{1}{B}{R},3,
+"Neriv, Crackling Vanguard",{2}{R}{W}{B},5,Deathtouch;Flying
+Teleportation Circle,{3}{W},4,
+"Florian, Voldaren Scion",{1}{B}{R},3,First strike
+Bonehoard Dracosaur,{3}{R}{R},5,Flying;First strike;Treasure
+"Grenzo, Crooked Jailer",{4}{B}{R},6,Heist
+Ruinous Ultimatum,{R}{R}{W}{W}{W}{B}{B},7,
+"Ob Nixilis, Captive Kingpin",{2}{B}{R},4,Flying;Trample
+Dalkovan Outrider,{1}{B}{R},3,Mobilize
+Terminal Agony,{2}{B}{R},4,Madness
+Lightning Axe,{R},1,
+Trumpeting Carnosaur,{4}{R}{R},6,Discover;Trample
+"Eiganjo, Seat of the Empire",,0,Channel
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -4739,7 +4759,6 @@ Priest of Ancient Lore,{2}{W},3,
 Rally Maneuver,{2}{W},3,
 Ranger's Hawk,{W},1,Flying;Venture into the dungeon
 Steadfast Paladin,{1}{W},2,Lifelink
-Teleportation Circle,{3}{W},4,
 Veteran Dungeoneer,{3}{W},4,Venture into the dungeon
 White Dragon,{4}{W}{W},6,Flying
 You Hear Something on Watch,{1}{W},2,
@@ -6791,7 +6810,6 @@ Survival of the Fittest,{1}{G},2,
 Tymna the Weaver,{1}{W}{B},3,Lifelink;Partner
 Wall of Omens,{1}{W},2,Defender
 "Teferi, Mage of Zhalfir",{2}{U}{U}{U},5,Flash
-"Ragavan, Nimble Pilferer",{R},1,Treasure;Dash
 Carpet of Flowers,{G},1,
 Nature's Claim,{G},1,
 Primeval Titan,{4}{G}{G},6,Trample
@@ -8068,7 +8086,6 @@ Parcelbeast,{2}{G}{U},4,Mutate
 Primal Empathy,{1}{G}{U},3,
 Quartzwood Crasher,{2}{R}{R}{G},5,Trample
 Regal Leosaur,{R}{W},2,Mutate
-Ruinous Ultimatum,{R}{R}{W}{W}{W}{B}{B},7,
 Skull Prophet,{B}{G},2,Mill
 Skycat Sovereign,{W}{U},2,Flying
 Slitherwisp,{U}{B}{B},3,Flash
@@ -9222,7 +9239,6 @@ Heartfire,{1}{R},2,
 Homing Lightning,{2}{R}{R},4,
 Hungry Flames,{2}{R},3,
 Inferno Hellion,{3}{R},4,Trample
-Lightning Axe,{R},1,
 Lightning Diadem,{5}{R},6,Enchant
 Lightning Elemental,{3}{R},4,Haste
 Lightning Shrieker,{4}{R},5,Flying;Haste;Trample
@@ -9396,7 +9412,6 @@ Demonic Gifts,{1}{B},2,
 Dogged Pursuit,{3}{B},4,
 Draugr Recruiter,{3}{B},4,Boast
 Dread Rider,{5}{B},6,
-Dream Devourer,{1}{B},2,
 Duskwielder,{B},1,Boast
 "Egon, God of Death // Throne of Death",{2}{B} // {B},3,Mill;Deathtouch
 Feed the Serpent,{2}{B}{B},4,
@@ -10073,7 +10088,6 @@ Tarrian's Journal // The Tomb of Aclazotz,{1}{B},2,Transform
 Terror Tide,{2}{B}{B},4,Fathomless descent
 Tithing Blade // Consuming Sepulcher,{1}{B},2,Craft;Transform
 Visage of Dread // Dread Osseosaur,{1}{B},2,Craft;Transform;Menace;Mill
-Bonehoard Dracosaur,{3}{R}{R},5,Flying;First strike;Treasure
 "Brass's Tunnel-Grinder // Tecutlan, the Searing Rift",{2}{R},3,Transform;Discover
 Brazen Blademaster,{2}{R},3,
 "Breeches, Eager Pillager",{2}{R},3,First strike;Treasure
@@ -10100,7 +10114,6 @@ Saheeli's Lattice // Mastercraft Raptor,{1}{R},2,Craft;Transform
 Seismic Monstrosaur,{4}{R}{R},6,Mountaincycling;Landcycling;Trample;Typecycling;Cycling
 Sunshot Militia,{1}{R},2,
 Tectonic Hazard,{R},1,
-Trumpeting Carnosaur,{4}{R}{R},6,Discover;Trample
 Volatile Wanderglyph,{1}{R},2,
 Zoyowa's Justice,{1}{R},2,Discover
 Basking Capybara,{1}{G},2,Descend
@@ -11082,7 +11095,6 @@ The Kenriths' Royal Funeral,{2}{W}{B},4,
 Nahiri's Resolve,{3}{R}{W},5,
 "Nashi, Moon's Legacy",{B}{G}{U},3,Menace;Ward
 "Niv-Mizzet, Supreme",{W}{U}{B}{R}{G},5,Flying;Hexproof from;Hexproof
-"Ob Nixilis, Captive Kingpin",{2}{B}{R},4,Flying;Trample
 Rebuild the City,{3}{B}{R}{G},6,
 "Samut, Vizier of Naktamun",{1}{R}{G},3,Vigilance;First strike;Haste
 "Sarkhan, Soul Aflame",{1}{U}{R},3,
@@ -11550,7 +11562,6 @@ Dire-Strain Rampage,{1}{R}{G},3,Flashback
 Diregraf Rebirth,{3}{B}{G},5,Flashback
 Faithful Mending,{W}{U},2,Flashback
 Fleshtaker,{W}{B},2,Scry
-"Florian, Voldaren Scion",{1}{B}{R},3,First strike
 Galvanic Iteration,{U}{R},2,Flashback
 Ghoulcaller's Harvest,{B}{G},2,Flashback
 Grizzly Ghoul,{2}{B}{G},4,Trample
@@ -12164,7 +12175,6 @@ Contract Hero,{2}{R},3,Treasure
 Crossover Collaboration,{2}{R},3,Treasure;Teamwork
 Daredevil's Billy Club,{1}{R},2,Equip
 "Elektra, Femme Fatale",{3}{R},4,
-Heroes for Hire,{3}{R}{R},5,Treasure
 "Hulkling, Young Avenger",{2}{R}{R},4,Flying
 Inspired Fire,{3}{R},4,
 Intrepid Ace,{R},1,
@@ -12483,7 +12493,6 @@ Spirit-Sister's Call,{3}{W}{B},5,
 Automated Artificer,{2},2,
 Brute Suit,{3},3,Vigilance;Crew
 Circuit Mender,{3},3,
-Containment Construct,{2},2,
 Dramatist's Puppet,{4},4,
 Eater of Virtue,{1},1,Equip
 High-Speed Hoverbike,{2},2,Flying;Crew;Flash
@@ -12501,7 +12510,6 @@ Surgehacker Mech,{4},4,Crew;Menace
 Thundersteel Colossus,{7},7,Haste;Crew;Trample
 Towashi Guide-Bot,{4},4,
 Walking Skyscraper,{8},8,Trample
-"Eiganjo, Seat of the Empire",,0,Channel
 Roadside Reliquary,,0,
 Deceiver Exarch,{2}{U},3,Flash
 Angelic Reward,{3}{W}{W},5,Enchant
@@ -12848,7 +12856,6 @@ Indomitable Creativity,{X}{R}{R}{R},3,
 Skullcrack,{1}{R},2,
 Abrupt Decay,{B}{G},2,
 Crime // Punishment,{3}{W}{B} // {X}{B}{G},7,
-Terminal Agony,{2}{B}{R},4,Madness
 Villainous Wealth,{X}{B}{G}{U},3,
 Voidslime,{G}{U}{U},3,
 Contagion Engine,{6},6,Proliferate
@@ -13446,7 +13453,6 @@ Sphinx of New Prahv,{W}{W}{U}{U},4,Flying;Vigilance
 Sphinx's Insight,{2}{W}{U},4,Addendum
 Sunder Shaman,{R}{R}{G}{G},4,
 Syndicate Guildmage,{W}{B},2,
-Theater of Horrors,{1}{B}{R},3,
 "Zegana, Utopian Speaker",{2}{G}{U},4,Adapt
 Footlight Fiend,{B/R},1,
 Rubble Slinger,{2}{R/G},3,Reach
@@ -13493,7 +13499,6 @@ Decree of Pain,{6}{B}{B},8,Cycling
 Sen Triplets,{2}{W}{U}{B},5,
 Hull Breach,{R}{G},2,
 Captain Sisay,{2}{G}{W},4,
-"Prosper, Tome-Bound",{2}{B}{R},4,Treasure;Deathtouch
 "Minamo, School at Water's Edge",,0,
 Talon Gates of Madara,,0,
 "Shizo, Death's Storehouse",,0,
@@ -14437,7 +14442,6 @@ Shineshadow Snarl,,0,
 Silverquill Campus,,0,Scry
 Witherbloom Campus,,0,Scry
 "Eshki, Temur's Roar",{G}{U}{R},3,
-"Neriv, Crackling Vanguard",{2}{R}{W}{B},5,Deathtouch;Flying
 Ureni of the Unwritten,{4}{G}{U}{R},7,Flying;Trample
 Hero of Bladehold,{2}{W}{W},4,Battle Cry
 Arashin Sunshield,{3}{W},4,
@@ -16130,7 +16134,6 @@ Wary Zone Guard,{2}{G},3,Survival
 Enduring Friendship,{1}{U}{R},3,Double team
 Fear of Change,{G}{U},2,Conjure
 Mangled Soulrager,{1}{U}{R},3,Flying;Cycling
-Polterheist,{1}{B}{R},3,Ward;Heist
 Unnatural Summons,{1}{G}{U},3,Manifest;Manifest dread;Rebound
 Valiant Emberkin,{1}{R}{W},3,Haste
 Wingbright Thief,{W}{U},2,Flying
@@ -16163,7 +16166,6 @@ Eumidian Lifeseed,{G},1,Draft from a spellbook
 Mutable Pupa,{G},1,Evolve
 Worldweave,{2}{G},3,Seek
 Ambassador of Evendo,{G}{U},2,Landfall
-"Axavar, Fate Thief",{2}{B}{R},4,Warp;Void;Heist
 Sliver Weftwinder,{W}{U}{B}{R}{G},5,Warp;Conjure
 "Vv'viza, Orbital Overseer",{1}{G}{W}{U},4,Flying;Vigilance;Conjure
 Drix Interlacer,{1},1,
@@ -16356,7 +16358,6 @@ Wagon Wrecker,{1}{R},2,Menace
 Jet Collector,{1}{G},2,Conjure
 "Albiorix, Goose Tyrant // Wild Goose Chase",{1}{G}{U} // {G}{U},3,Flying;Food;Trample;Ward
 Emperor Apatzec Intli IV,{R}{G}{W},3,Seek
-"Grenzo, Crooked Jailer",{4}{B}{R},6,Heist
 "Nashi, Illusion Gadgeteer",{1}{B}{G}{U},4,Menace;Ward;Conjure
 Weave the Nightmare,{1}{U}{B},3,Heist
 Runecarved Obelisk,{4},4,Seek
@@ -16419,7 +16420,6 @@ Swiftspear's Teachings,{R},1,
 Hardened Bonds,{G},1,Seek
 Pampered Loamfrill,{G},1,Renew;Conjure;Deathtouch
 Audacious Knuckleblade,{G}{U}{R},3,Surveil;Seek;Exhaust
-Dalkovan Outrider,{1}{B}{R},3,Mobilize
 Song of Seasons,{1}{R}{G},3,Seek
 Stonehide Ancient // Warning Tremor,{3}{G}{U}{R} // {2}{R},6,Flying;Vigilance
 Dragonweave Tapestry,{4},4,Conjure

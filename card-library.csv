@@ -10064,3 +10064,44 @@ When this land enters, you gain 1 life.
 Archway of Innovation,Land,"This land enters tapped unless you control an Island.
 {T}: Add {U}.
 {U}, {T}: The next spell you cast this turn has improvise. (Your artifacts can help cast that spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)",U,mana,MH3,214,1
+Containment Construct,Artifact Creature — Construct,"Whenever you discard a card, you may exile that card from your graveyard. If you do, you may play that card this turn.",Colorless,Construct; graveyard,NEO,243,1
+"Axavar, Fate Thief",Legendary Creature — Drix Pirate,"Void — At the beginning of your end step, if a nonland permanent left the battlefield this turn or a spell was warped this turn, discard a card, then heist target opponent's library.
+Warp {B/R}",B/R,Drix; Pirate; exile cast; warp; tempo; cost-reduction; void; graveyard; payoff; heist,YEOE,23,1
+Dream Devourer,Creature — Demon Cleric,"Each nonland card in your hand without foretell has foretell. Its foretell cost is equal to its mana cost reduced by {2}. (During your turn, you may pay {2} and exile it from your hand face down. Cast it on a later turn for its foretell cost.)
+Whenever you foretell a card, this creature gets +2/+0 until end of turn.",B,Demon; Cleric; exile cast; pump,KHM,90,1
+Heroes for Hire,Enchantment,"When this enchantment enters, create three Treasure tokens. (They're artifacts with ""{T}, Sacrifice this token: Add one mana of any color."")
+Sacrifice a Treasure: Exile the top card of your library. You may play it this turn.",R,sacrifice; tokens; etb; treasure; impulse,MSC,688,1
+Polterheist,Creature — Spirit,"Ward—Pay 3 life.
+Whenever this creature attacks, heist target opponent's library.",B/R,Spirit; ward; protection; heist,YDSK,26,1
+"Prosper, Tome-Bound",Legendary Creature — Tiefling Warlock,"Deathtouch
+Mystic Arcanum — At the beginning of your end step, exile the top card of your library. Until the end of your next turn, you may play that card.
+Pact Boon — Whenever you play a card from exile, create a Treasure token.",B/R,Tiefling; Warlock; tokens; treasure; impulse; deathtouch; combat; removal,SDS,24,1
+"Ragavan, Nimble Pilferer",Legendary Creature — Monkey Pirate,"Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.
+Dash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)",R,Monkey; Pirate; heist; tokens; treasure; dash; aggro,FCA,43,1
+Theater of Horrors,Enchantment,"At the beginning of your upkeep, exile the top card of your library.
+During your turn, if an opponent lost life this turn, you may play lands and cast spells from among cards exiled with this enchantment.
+{3}{R}: This enchantment deals 1 damage to target opponent or planeswalker.",B/R,burn; impulse; noncombat damage,RNA,213,1
+"Neriv, Crackling Vanguard",Legendary Creature — Spirit Dragon,"Flying, deathtouch
+When Neriv enters, create two 1/1 red Goblin creature tokens.
+Whenever Neriv attacks, exile a number of cards from the top of your library equal to the number of differently named tokens you control. During any turn you attacked with a commander, you may play those cards.",W/B/R,Spirit; Dragon; card advantage; tokens; etb; deathtouch; combat; removal; flying; evasion,TDC,6,1
+Teleportation Circle,Enchantment,"At the beginning of your end step, exile up to one target artifact or creature you control, then return that card to the battlefield under its owner's control.",W,blink,AFR,39,1
+"Florian, Voldaren Scion",Legendary Creature — Vampire Noble,"First strike
+At the beginning of each of your postcombat main phases, look at the top X cards of your library, where X is the total amount of life your opponents lost this turn. Exile one of those cards and put the rest on the bottom of your library in a random order. You may play the exiled card this turn.",B/R,Vampire; Noble; selection; first strike; combat,MID,223,1
+Bonehoard Dracosaur,Creature — Dinosaur Dragon,"Flying, first strike
+At the beginning of your upkeep, exile the top two cards of your library. You may play them this turn. If you exiled a land card this way, create a 3/1 red Dinosaur creature token. If you exiled a nonland card this way, create a Treasure token.",R,Dinosaur; Dragon; tokens; treasure; impulse; flying; evasion; first strike; combat,LCI,134,1
+"Grenzo, Crooked Jailer",Legendary Creature — Goblin Rogue,"When Grenzo enters and at the beginning of your upkeep, heist target opponent's library.
+Once each turn, you may pay {0} rather than pay the mana cost for a spell you cast that you don't own with mana value 3 or less.",B/R,Goblin; Rogue; etb; heist,YOTJ,22,1
+Ruinous Ultimatum,Sorcery,Destroy all nonland permanents your opponents control.,W/B/R,,IKO,204,1
+"Ob Nixilis, Captive Kingpin",Legendary Creature — Demon,"Flying, trample
+Whenever one or more opponents each lose exactly 1 life, put a +1/+1 counter on Ob Nixilis. Exile the top card of your library. Until your next end step, you may play that card.",B/R,Demon; counters; impulse; flying; evasion; trample,MAT,41,1
+Dalkovan Outrider,Creature — Orc Warrior,"Mobilize 2
+Whenever you sacrifice a permanent, the topmost creature card in your library perpetually gets +1/+1.",B/R,Orc; Warrior; sacrifice; pump; mobilize; go-wide; aggro,YTDM,20,1
+Terminal Agony,Sorcery,"Destroy target creature.
+Madness {B}{R} (If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)",B/R,removal; madness,OTP,55,1
+Lightning Axe,Instant,"As an additional cost to cast this spell, discard a card or pay {5}.
+Lightning Axe deals 5 damage to target creature.",R,burn,JMP,341,1
+Trumpeting Carnosaur,Creature — Dinosaur,"Trample
+When this creature enters, discover 5.
+{2}{R}, Discard this card: It deals 3 damage to target creature or planeswalker.",R,Dinosaur; burn; etb; discover; value; spellslinger; trample; evasion,LCI,171,1
+"Eiganjo, Seat of the Empire",Legendary Land,"{T}: Add {W}.
+Channel — {2}{W}, Discard this card: It deals 4 damage to target attacking or blocking creature. This ability costs {1} less to activate for each legendary creature you control.",W,cost-reduction; burn; mana; channel; card advantage,NEO,268,1
