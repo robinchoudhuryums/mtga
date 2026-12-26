@@ -4548,6 +4548,35 @@ Wispweaver Angel,{4}{W}{W},6,Flying
 "Sram, Senior Edificer",{1}{W},2,
 Embraal Bruiser,{1}{B},2,
 Conviction,{1}{W},2,Enchant
+"Sarulf, Realm Eater",{1}{B}{G},3,
+"Ayula, Queen Among Bears",{1}{G},2,Fight
+"Goreclaw, Terror of Qal Sisma",{3}{G},4,
+Gigantic Big Bear,{5}{G}{G},7,Hexproof;Haste
+"Edgar, Moonlit Sovereign",{3}{G}{G},5,Flash
+Descendants' Path,{2}{G},3,
+Howlpack Piper,{3}{G},4,Transform;Daybound;Nightbound
+Surrak and Goreclaw,{4}{G}{G},6,Trample
+Primal Adversary,{2}{G},3,Trample
+Winding Constrictor,{B}{G},2,
+Nightpack Ambusher,{2}{G}{G},4,Flash
+Ram Through,{1}{G},2,
+Ranger Class,{1}{G},2,
+"Toski, Bearer of Secrets",{3}{G},4,Indestructible
+Owlbear Shepherd,{2}{G},3,
+Fight Rigging,{2}{G},3,Hideaway
+Sentinel of the Nameless City,{2}{G},3,Vigilance;Explore
+"Nog, Ambitious Cadet",{B}{G},2,Surveil;Menace
+Elemental Bond,{2}{G},3,
+Path of Discovery,{3}{G},4,Explore
+Titania's Command,{4}{G}{G},6,
+Mortality Spear,{2}{B}{G},4,
+Tovolar's Huntmaster,{4}{G}{G},6,Transform;Daybound;Fight;Nightbound
+Dr. Joseph M'Benga,{2}{G}{G},4,
+Avabruck Caretaker,{4}{G}{G},6,Transform;Daybound;Hexproof;Nightbound
+Maelstrom Pulse,{1}{B}{G},3,
+"Kogla, the Titan Ape",{3}{G}{G}{G},6,Fight
+"Saryth, the Viper's Fang",{2}{G}{G},4,
+Revitalizing Repast,{B/G},1,
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -4829,7 +4858,6 @@ Neverwinter Dryad,{G},1,
 Ochre Jelly,{X}{G},1,Trample
 Old Gnawbone,{5}{G}{G},7,Flying;Treasure
 Purple Worm,{5}{G}{G},7,Ward
-Ranger Class,{1}{G},2,
 Ranger's Longbow,{1}{G},2,Equip
 Scaled Herbalist,{1}{G},2,
 Spoils of the Hunt,{2}{G},3,
@@ -5440,7 +5468,6 @@ Sarinth Steelseeker,{1}{G},2,
 Shoot Down,{3}{G},4,
 Tawnos's Tinkering,{3}{G},4,
 "Titania, Voice of Gaea",{1}{G}{G},3,Reach;Meld
-Titania's Command,{4}{G}{G},6,
 Tomakul Honor Guard,{1}{G},2,Ward
 Wasteful Harvest,{2}{G},3,Mill
 Boulderbranch Golem,{7},7,Prototype
@@ -6895,7 +6922,6 @@ Predator Ooze,{G}{G}{G},3,Indestructible
 Drogskol Reaver,{5}{W}{U},7,Flying;Lifelink;Double strike
 Dryad Militant,{G/W},1,
 Immersturm Predator,{2}{B}{R},4,Flying
-Maelstrom Pulse,{1}{B}{G},3,
 Mortify,{1}{W}{B},3,
 Prime Speaker Zegana,{2}{G}{G}{U}{U},6,
 Teach by Example,{U/R}{U/R},2,
@@ -7260,7 +7286,6 @@ Kiora of Fire and Ashes,{4}{R}{R},6,
 "Marwyn, the Clearcutter",{R},1,
 "Pia, Determined Rebuilder",{2}{R},3,
 "Winter, Team Player",{4}{R},5,Convoke
-"Edgar, Moonlit Sovereign",{3}{G}{G},5,Flash
 "Fblthp, Knows the Way",{X}{G}{G},2,Domain
 Ghalta the Unstoppable,{8}{G},9,Trample
 "Loot, the Nexus",{2}{G},3,
@@ -7729,7 +7754,6 @@ Earthquake Dragon,{14}{G},15,Flying;Trample
 Emerald Dragon // Dissonant Wave,{4}{G}{G} // {2}{G},6,Flying;Trample
 Ettercap // Web Shot,{4}{G} // {2}{G},5,Reach
 Monster Manual // Zoological Study,{3}{G} // {2}{G},4,Mill
-Owlbear Shepherd,{2}{G},3,
 Poison the Blade,{1}{G},2,
 Scaled Nurturer,{1}{G},2,
 Split the Spoils,{2}{G},3,
@@ -7792,7 +7816,6 @@ Ragged Short Spear,{1}{R},2,Equip
 "Smaug, the Great Calamity // Spew Flame",{5}{R}{R} // {4}{R},7,Flying
 Snowslope Hunter,{2}{R},3,
 "Beorn, Reluctant Host // Till and Tend",{4}{G} // {1}{G},5,Trample
-Gigantic Big Bear,{5}{G}{G},7,Hexproof;Haste
 Guardian of the Halls,{1}{G},2,Trample
 Nasty Little Rabbit,{G},1,Ferocious
 Ordinary Bear,{3}{G},4,
@@ -7989,14 +8012,12 @@ Honey Mammoth,{4}{G}{G},6,
 Hornbash Mentor,{2}{G},3,
 Humble Naturalist,{1}{G},2,
 Ivy Elemental,{X}{G},1,
-"Kogla, the Titan Ape",{3}{G}{G}{G},6,Fight
 Lead the Stampede,{2}{G},3,
 Migration Path,{3}{G},4,Cycling
 Migratory Greathorn,{3}{G},4,Mutate
 Monstrous Step,{4}{G},5,Cycling
 Mosscoat Goriak,{2}{G},3,Vigilance
 Mythos of Brokkos,{2}{G}{G},4,
-Ram Through,{1}{G},2,
 Sudden Spinnerets,{G},1,
 Survivors' Bond,{1}{G},2,
 Thwart the Enemy,{2}{G},3,
@@ -8264,7 +8285,6 @@ Viashino Lashclaw,{1}{R},2,
 Adaptive Snapjaw,{4}{G},5,Evolve
 Aetherstream Leopard,{2}{G},3,Trample
 "Aeve, Progenitor Ooze",{2}{G}{G}{G},5,Storm
-"Ayula, Queen Among Bears",{1}{G},2,Fight
 Bannerhide Krushok,{3}{G},4,Scavenge;Trample;Reinforce
 Battering Krasis,{2}{G},3,Evolve;Trample
 Bestial Menace,{3}{G}{G},5,
@@ -9434,7 +9454,6 @@ Rune of Might,{1}{G},2,Enchant
 Sarulf's Packmate,{3}{G},4,Foretell
 Spirit of the Aldergard,{3}{G},4,
 Struggle for Skemfar,{3}{G},4,Fight;Foretell
-"Toski, Bearer of Secrets",{3}{G},4,Indestructible
 Ascent of the Worthy,{1}{W}{B},3,
 Battle for Bretagard,{1}{G}{W},3,
 Battle of Frost and Fire,{3}{U}{R},5,Scry
@@ -9451,7 +9470,6 @@ Moritte of the Frost,{2}{G}{U}{U},5,Changeling
 Niko Aris,{X}{W}{U}{U},3,Scry
 Niko Defies Destiny,{1}{W}{U},3,
 The Raven's Warning,{1}{W}{U},3,
-"Sarulf, Realm Eater",{1}{B}{G},3,
 Showdown of the Skalds,{2}{R}{W},4,
 "Svella, Ice Shaper",{1}{R}{G},3,
 The Three Seasons,{G}{U},2,Mill
@@ -9682,7 +9700,6 @@ Veteran Motorist,{R}{W},2,Scry
 Voltaic Brawler,{R}{G},2,
 Weldfast Engineer,{1}{B}{R},3,
 Whirler Virtuoso,{1}{U}{R},3,
-Winding Constrictor,{B}{G},2,
 Aethersphere Harvester,{3},3,Flying;Crew
 Aetherworks Marvel,{4},4,
 Animation Module,{1},1,
@@ -10094,7 +10111,6 @@ Poison Dart Frog,{1}{G},2,Reach
 Pugnacious Hammerskull,{2}{G},3,
 River Herald Guide,{2}{G},3,Vigilance;Explore
 Seeker of Sunlight,{G},1,Explore
-Sentinel of the Nameless City,{2}{G},3,Vigilance;Explore
 Spelunking,{2}{G},3,
 Staggering Size,{1}{G},2,
 Tendril of the Mycotyrant,{1}{G},2,
@@ -10488,7 +10504,6 @@ Elvish Clancaller,{G}{G},2,
 Elvish Rejuvenator,{2}{G},3,
 Ghastbark Twins,{5}{G}{G},7,Trample
 Giant Spider,{3}{G},4,Reach
-"Goreclaw, Terror of Qal Sisma",{3}{G},4,
 Highland Game,{1}{G},2,
 Hungering Hydra,{X}{G},1,
 Naturalize,{1}{G},2,
@@ -10678,7 +10693,6 @@ Loaming Shaman,{2}{G},3,
 Mammoth Spider,{4}{G},5,Reach
 Natural End,{2}{G},3,
 Netcaster Spider,{2}{G},3,Reach
-Nightpack Ambusher,{2}{G}{G},4,Flash
 Overgrowth Elemental,{2}{G},3,
 Pulse of Murasa,{2}{G},3,
 Sedge Scorpion,{G},1,Deathtouch
@@ -11492,10 +11506,8 @@ Outland Liberator // Frenzied Trapbreaker,{1}{G},2,Transform;Daybound;Nightbound
 Path to the Festival,{2}{G},3,Flashback;Scry
 Pestilent Wolf,{1}{G},2,
 Plummet,{1}{G},2,
-Primal Adversary,{2}{G},3,Trample
 Return to Nature,{1}{G},2,
 Rise of the Ants,{4}{G}{G},6,Flashback
-"Saryth, the Viper's Fang",{2}{G}{G},4,
 Shadowbeast Sighting,{3}{G},4,Flashback
 Storm the Festival,{3}{G}{G}{G},6,Flashback
 Tapping at the Window,{1}{G},2,Flashback
@@ -11995,7 +12007,6 @@ Cragsmasher Yeti,{4}{R}{R},6,Mountaincycling;Backup;Landcycling;Trample;Typecycl
 "Orthion, Hero of Lavabrink",{3}{R},4,
 Fairgrounds Trumpeter,{2}{G},3,
 Ruins Recluse,{1}{G},2,Reach;Deathtouch
-Surrak and Goreclaw,{4}{G}{G},6,Trample
 Vendilion Clique,{1}{U}{U},3,Flying;Flash
 Bitterblossom,{1}{B},2,
 Shared Animosity,{2}{R},3,
@@ -13205,7 +13216,6 @@ Jadecraft Artisan,{3}{G},4,
 Jungleborn Pioneer,{2}{G},3,
 Knight of the Stampede,{3}{G},4,
 Overgrown Armasaur,{3}{G}{G},5,Enrage
-Path of Discovery,{3}{G},4,Explore
 Polyraptor,{6}{G}{G},8,Enrage
 Strength of the Pack,{4}{G}{G},6,
 Swift Warden,{1}{G}{G},3,Flash
@@ -13869,7 +13879,6 @@ Cleanup Crew,{4}{G}{G},6,
 Courier's Briefcase,{1}{G},2,
 Elegant Entourage,{3}{G},4,Alliance
 Evolving Door,{2}{G},3,
-Fight Rigging,{2}{G},3,Hideaway
 Freelance Muscle,{4}{G},5,
 Glittermonger,{3}{G},4,Treasure
 Jewel Thief,{2}{G},3,Vigilance;Treasure;Trample
@@ -14363,7 +14372,6 @@ Magma Opus,{6}{U}{R},8,Treasure
 Make Your Mark,{R/W},1,
 Manifestation Sage,{G/U}{G/U}{G/U}{G/U},4,
 Moldering Karok,{2}{B}{G},4,Lifelink;Trample
-Mortality Spear,{2}{B}{G},4,
 Needlethorn Drake,{G}{U},2,Deathtouch;Flying
 Oggyar Battle-Seer,{3}{U}{R},5,Haste;Scry
 Owlin Shieldmage,{3}{W}{B},5,Flying;Ward
@@ -14794,7 +14802,6 @@ Rending Volley,{R},1,
 Searing Blood,{R}{R},2,
 Shattering Spree,{R},1,Replicate
 Warstorm Surge,{5}{R},6,
-Elemental Bond,{2}{G},3,
 Heartbeat of Spring,{2}{G},3,
 Rites of Flourishing,{2}{G},3,
 Taunting Challenge,{1}{G}{G},3,
@@ -14878,7 +14885,6 @@ Bastion of Remembrance,{2}{B},3,
 Dark Deal,{2}{B},3,
 Cathartic Reunion,{1}{R},2,
 Fists of Flame,{1}{R},2,
-Descendants' Path,{2}{G},3,
 Many Partings,{G},1,Food
 Suspicious Bookcase,{2},2,Defender
 "Aang, Air Nomad",{3}{W}{W},5,Flying;Vigilance
@@ -15094,7 +15100,6 @@ Astute Terraformer,{1}{G},2,Strange new worlds
 Cold-Blooded Crew,{4}{G}{G},6,Landcycling;Basic landcycling;Typecycling;Cycling
 Dathon and Picard at El-Adrel,{2}{G},3,"Temba, His Arms Wide;Shaka, When the Walls Fell"
 "David and Carol Marcus, Creators",{2}{G},3,
-Dr. Joseph M'Benga,{2}{G}{G},4,
 "Dr. Leonard ""Bones"" McCoy",{1}{G}{G},3,Flash
 First Contact,{1}{G},2,Mill
 Hologram Stalker,{4}{G}{G},6,
@@ -15120,7 +15125,6 @@ The Duras Sisters,{B/R}{B/R},2,
 "Kirk, Commanding Officer",{1}{R}{W},3,
 Live Long and Prosper,{5}{W}{U},7,Double
 "Lore, Positronic Provocateur",{1}{U/B}{U/B},3,Surveil
-"Nog, Ambitious Cadet",{B}{G},2,Surveil;Menace
 The Traveler,{G}{U},2,Reach;Vigilance;Strange new worlds
 "Vash, Freelance Archaeologist",{1}{B}{G},3,Surveil
 "Zero, Incorporeal Sensate",{1}{W/B}{W/B},3,Lifelink

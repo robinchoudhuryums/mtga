@@ -2,8 +2,6 @@ Card Name,Type,Card Text,Color(s),Synergies,Set Code,Collector #,Rarity,Target,N
 "Athreos, God of Passage",Legendary Enchantment Creature — God,"Indestructible
 As long as your devotion to white and black is less than seven, Athreos isn't a creature.
 Whenever another creature you own dies, return it to your hand unless target opponent pays 3 life.",W/B,God; indestructible; resilience,,,Mythic,113,,8.0,seed
-Dr. Joseph M'Benga,Legendary Creature — Human Doctor,"Other creatures you control with counters on them have hexproof.
-If you would put one or more counters on a creature you control, put twice that many of each of those kinds of counters on that creature instead.",G,Human; Doctor; counters; hexproof; protection,,,Mythic,111,,7.5,seed
 Goblin Bombardment,Enchantment,Sacrifice a creature: This enchantment deals 1 damage to any target.,R,sacrifice; burn; noncombat damage,,,Mythic,112,,6.0,seed
 "Gorma, the Gullet",Legendary Creature — Pest Frog,"Lifelink
 Whenever another creature you control dies, put a +1/+1 counter on Gorma.
@@ -17,8 +15,6 @@ Ashnod's Altar,Artifact,Sacrifice a creature: Add {C}{C}.,Colorless,sacrifice,,,
 Whenever Casey Jones attacks, put a +1/+1 counter on target attacking creature.
 Whenever you put one or more +1/+1 counters on a creature you control, Casey Jones deals that much damage to target opponent.",R,Human; Berserker; counters; noncombat damage; menace; evasion,,,Rare,114,,5.5,seed
 Cryptolith Rite,Enchantment,"Creatures you control have ""{T}: Add one mana of any color.""",G,mana,,,Rare,112,,4.0,seed
-Fight Rigging,Enchantment,"Hideaway 5 (When this enchantment enters, look at the top five cards of your library, exile one face down, then put the rest on the bottom in a random order.)
-At the beginning of combat on your turn, put a +1/+1 counter on target creature you control. Then if you control a creature with power 7 or greater, you may play the exiled card without paying its mana cost.",G,counters; etb; selection; hideaway; exile cast; card advantage,,,Rare,111; 114,,7.0,seed
 "Gitrog, Horror of Zhava",Legendary Creature — Frog Horror,"Menace
 At the beginning of each combat, if Gitrog is untapped, any opponent may sacrifice a nontoken creature of their choice. If they do, tap Gitrog, then seek a land card and put it onto the battlefield tapped.
 Landfall — Whenever a land you control enters, it perpetually gains ""{B}{G}, {T}, Sacrifice this land: Draw a card.""",B/G,Frog; Horror; card draw; sacrifice; landfall; seek; menace; evasion; lands,,,Rare,112,,7.5,seed
@@ -39,8 +35,6 @@ Campus Composer // Aqueous Aria,Creature — Merfolk Bard // Sorcery,"Ward {2}
 This creature enters prepared. (While it's prepared, you may cast a copy of its spell. Doing so unprepares it.) // Create a 3/3 blue and red Elemental creature token with flying.",U,Merfolk; Bard; tokens; prepared; spellslinger; tempo; ward; protection,,,Uncommon,51a,,2.5,seed
 Expand the Sphere,Sorcery,"Look at the top six cards of your library. Put up to two land cards from among them onto the battlefield tapped and the rest on the bottom of your library in a random order. If you put fewer than two lands onto the battlefield this way, proliferate a number of times equal to the difference. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",G,selection; proliferate; counters,,,Uncommon,112,,4.0,seed
 Moldervine Reclamation,Enchantment,"Whenever a creature you control dies, you gain 1 life and draw a card.",B/G,lifegain; card draw,,,Uncommon,112,,5.5,seed
-Mortality Spear,Instant,"This spell costs {2} less to cast if you gained life this turn.
-Destroy target nonland permanent.",B/G,lifegain; cost-reduction; removal,,,Uncommon,112,,4.0,seed
 Pitiless Plunderer,Creature — Human Pirate,"Whenever another creature you control dies, create a Treasure token. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",B,Human; Pirate; tokens; treasure,,,Uncommon,112; 113,,4.0,seed
 Vat Emergence,Sorcery,"Put target creature card from a graveyard onto the battlefield under your control. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,reanimator; graveyard; proliferate; counters,,,Uncommon,112,,5.0,seed
 Vat of Rebirth,Artifact,"Whenever another artifact or creature you control is put into a graveyard from the battlefield, put an oil counter on this artifact.
@@ -483,16 +477,12 @@ Cycling {3} ({3}, Discard this card: Draw a card.)",U/B/G,Swamp; Forest; Island;
 Primal Empathy,Enchantment,"At the beginning of your upkeep, draw a card if you control a creature with the greatest power among creatures on the battlefield. Otherwise, put a +1/+1 counter on a creature you control.",U/G,counters; card draw,IKO,200,Uncommon,111,deck 111 (Eshki),5.5,seed
 Sprite Dragon,Creature — Faerie Dragon,"Flying, haste
 Whenever you cast a noncreature spell, put a +1/+1 counter on this creature.",U/R,Faerie; Dragon; counters; spellslinger; flying; evasion; haste; aggro,IKO,211,Uncommon,116,,4.0,seed
-Ram Through,Instant,"Target creature you control deals damage equal to its power to target creature you don't control. If the creature you control has trample, excess damage is dealt to that creature's controller instead.",G,removal; trample; evasion,IKO,170,Common,88; 111,,2.0,seed
 "Freyalise, Skyshroud Partisan",Legendary Planeswalker — Freyalise,"+1: Untap up to one target Elf. That Elf and a random Elf creature card in your hand perpetually get +1/+1.
 −1: Seek an Elf card.
 −6: Conjure a card named Regal Force onto the battlefield.",G,Freyalise; planeswalker; pump; seek; card draw; conjure,J21,26,Mythic,75-historic-brawl,Thranduil package 2026-11-05,8.5,seed
 "Sarkhan, Wanderer to Shiv",Legendary Planeswalker — Sarkhan,"+1: Dragon cards in your hand perpetually gain ""This spell costs {1} less to cast"", and ""You may pay {X} rather than pay this spell's mana cost, where X is its mana value.""
 +1: Conjure a card named Shivan Dragon into your hand.
 −2: Sarkhan deals 3 damage to target creature.",R,Sarkhan; planeswalker; cost-reduction; burn; conjure,J21,22,Mythic,111,deck 111 (Eshki),8.5,seed
-"Ayula, Queen Among Bears",Legendary Creature — Bear,"Whenever another Bear you control enters, choose one —
-• Put two +1/+1 counters on target Bear.
-• Target Bear you control fights target creature you don't control.",G,Bear; counters; fight; removal; combat,J21,543,Rare,88,,6.5,seed
 Endling,Creature — Zombie Shapeshifter,"{B}: This creature gains menace until end of turn.
 {B}: This creature gains deathtouch until end of turn.
 {B}: This creature gains undying until end of turn. (When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)
@@ -664,8 +654,6 @@ When Nicol Bolas enters, each opponent discards a card.
 Dragon's Hoard,Artifact,"Whenever a Dragon you control enters, put a gold counter on this artifact.
 {T}, Remove a gold counter from this artifact: Draw a card.
 {T}: Add one mana of any color.",Colorless,counters; card draw; mana,M19,232,Rare,116,,7.0,seed
-"Goreclaw, Terror of Qal Sisma",Legendary Creature — Bear,"Creature spells you cast with power 4 or greater cost {2} less to cast.
-Whenever Goreclaw attacks, each creature you control with power 4 or greater gets +1/+1 and gains trample until end of turn.",G,Bear; cost-reduction; pump; trample; evasion,M19,186,Rare,111,deck 111: power-4+ creature spells cost {2} less,5.5,seed
 Psychic Corrosion,Enchantment,"Whenever you draw a card, each opponent mills two cards.",U,mill; card draw; graveyard,M19,68,Uncommon,96; 120,,4.0,seed
 Satyr Enchanter,Creature — Satyr Druid,"Whenever you cast an enchantment spell, draw a card.",W/G,Satyr; Druid; card draw; enchantments,M19,223,Uncommon,117,,5.5,seed
 "Yarok, the Desecrated",Legendary Creature — Elemental Horror,"Deathtouch, lifelink
@@ -756,16 +744,12 @@ Priest of Titania,Creature — Elf Druid,{T}: Add {G} for each Elf on the battle
 Proud Pack-Rhino,Creature — Rhino,"When this creature enters, choose one —
 • Put a shield counter on target permanent. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
 • Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",W,Rhino; counters; etb; proliferate,MH3,41,Uncommon,110,,4.0,seed
-Revitalizing Repast // Old-Growth Grove,Instant // Land,"Put a +1/+1 counter on target creature. It gains indestructible until end of turn. // This land enters tapped.
-{T}: Add {B} or {G}.",B/G,counters; mana; indestructible; resilience,MH3,256,Uncommon,105,,3.0,seed
 Strength of the Harvest // Haven of the Harvest,Enchantment — Aura // Land,"Enchant creature
 Enchanted creature gets +1/+1 for each creature and/or enchantment you control. // This land enters tapped.
 {T}: Add {G} or {W}.",W/G,aura; mana; pump; enchant,MH3,258,Uncommon,117,,2.5,seed
 Sheltering Landscape,Land,"{T}: Add {C}.
 {T}, Sacrifice this land: Search your library for a basic Mountain, Forest, or Plains card, put it onto the battlefield tapped, then shuffle.
 Cycling {R}{G}{W} ({R}{G}{W}, Discard this card: Draw a card.)",W/R/G,card draw; sacrifice; ramp; mana; cycling,MH3,227,Common,88,,1.5,seed
-Primal Adversary,Creature — Wolf,"Trample
-When this creature enters, you may pay {1}{G} any number of times. When you pay this cost one or more times, put that many +1/+1 counters on this creature, then up to that many target lands you control become 3/3 Wolf creatures with haste that are still lands.",G,Wolf; counters; etb; trample; evasion,MID,194,Mythic,119,,4.5,seed
 Spectral Adversary,Creature — Spirit,"Flash
 Flying
 When this creature enters, you may pay {1}{U} any number of times. When you pay this cost one or more times, put that many +1/+1 counters on this creature, then up to that many other target artifacts, creatures, and/or enchantments phase out.",U,Spirit; counters; etb; flying; evasion; flash; tempo,MID,77,Mythic,115,,4.5,seed
@@ -1234,7 +1218,6 @@ The ""legend rule"" doesn't apply to permanents you control.
 Partner (You can have two commanders if both have partner.)",U,Human; Rogue; partner,TLE,18,Mythic,115,,7.0,seed
 Crystalline Armor,Enchantment — Aura,"Enchant creature
 Enchanted creature gets +1/+1 for each land you control and has trample.",G,aura; pump; enchant; trample; evasion,TLE,137,Rare,117,,3.0,seed
-Descendants' Path,Enchantment,"At the beginning of your upkeep, reveal the top card of your library. If it's a creature card that shares a creature type with a creature you control, you may cast it without paying its mana cost. If you don't cast it, put it on the bottom of your library.",G,,TLE,167,Rare,115,,5.5,seed
 Seismic Tutelage,Enchantment — Aura,"Enchant creature
 When this Aura enters, put a +1/+1 counter on enchanted creature.
 Whenever enchanted creature attacks, double the number of +1/+1 counters on it.",G,aura; counters; etb; enchant; double,TLE,254,Rare,117,,3.0,seed
@@ -1266,8 +1249,6 @@ When this Aura enters, exile target creature an opponent controls until this Aur
 Donatello's Technique,Sorcery,"Sneak {U} (You may cast this spell for {U} if you also return an unblocked attacker you control to hand during the declare blockers step.)
 Draw two cards.",U,card draw; sneak; tempo; cost-reduction,TMT,39,Uncommon,54b,,3.5,seed
 "Data, Exploring Humanity",Legendary Artifact Creature — Android Scientist,"Seek out — Whenever you draw your second card each turn, discover 4. (Exile cards from the top of your library until you exile a nonland card with mana value 4 or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)",U,Android; Scientist; card advantage; seek; card draw; seek out; discover; value; spellslinger,TRC,40,Rare,120,,3.5,seed
-Dr. Joseph M'Benga,Legendary Creature — Human Doctor,"Other creatures you control with counters on them have hexproof.
-If you would put one or more counters on a creature you control, put twice that many of each of those kinds of counters on that creature instead.",G,Human; Doctor; counters; hexproof; protection,TRK,196,Mythic,114,,7.5,seed
 "Gul Dukat, Colonial Prefect",Legendary Creature — Cardassian Rogue,"Menace
 At the beginning of each end step, each opponent loses life equal to the life that player lost this turn. You gain life equal to the life lost this way. (Damage causes loss of life.)",B,Cardassian; Rogue; lifegain; menace; evasion,TRK,113,Mythic,113,,6.0,seed
 Lieutenant Commander Data,Legendary Artifact Creature — Android Scientist,"Whenever a player casts a noncreature spell, put a +1/+1 counter on Lieutenant Commander Data.
@@ -1350,11 +1331,6 @@ At the beginning of your end step, nonland cards in your hand perpetually gain "
 Cabaretti Revels,Enchantment,"Whenever you cast a creature spell, seek a creature card with lesser mana value, then put it onto the battlefield.",R/G,seek; card draw,YSNC,21,Rare,114,,5.5,seed
 Choice of Fortunes,Sorcery,"Seek two cards. You may shuffle them into your library. If you do, seek two cards.
 You have no maximum hand size for the rest of the game.",U,seek; card draw,YSNC,5,Uncommon,120,,3.5,seed
-Advanced Floral Invocations,Enchantment — Class,"Landfall — Whenever a land you control enters, mill two cards.
-{B/G}: Level 2
-Whenever a land you control enters, creature cards in your graveyard perpetually get +1/+1.
-{4}{B/G}{B/G}: Level 3
-You may play lands and cast creature spells from your graveyard. If you cast a spell this way, that creature enters with a finality counter on it.",B/G,Class; counters; graveyard; mill; landfall; pump; lands,YSOS,13,Rare,75-historic-brawl,Thranduil package 2026-11-05,6.0,seed
 Hardened Bonds,Enchantment,"Whenever a +1/+1 counter is put on a creature you control, seek a creature card. That card perpetually gets +1/+1. This ability triggers only once each turn.",G,counters; pump; seek; card draw,YTDM,16,Rare,111,deck 111 (Eshki),5.0,seed
 Oasis of Renewal,Legendary Enchantment,"When Oasis of Renewal enters and whenever a land card leaves your graveyard, seek a land card. This ability triggers only once each turn.
 When Oasis of Renewal enters and whenever a nonland card leaves your graveyard, seek a nonland card. This ability triggers only once each turn.",U/B/G,graveyard; etb; seek,YTDM,24,Rare,75-historic-brawl,,7.0,seed
