@@ -801,6 +801,9 @@ _FETCH_UNTAP_RE = re.compile(r"untap that land", re.I)
 # `unless|if` one, because the two conditions differ in KIND and `tapland_kind` below
 # needs to tell them apart.
 _TAPLAND_COND_RE = re.compile(
+    # "If you were the starting player, this land enters tapped" (Potential Horizon, Desert
+    # Cenote, Rising Chicane) puts its condition first: half the games, not always.
+    r"if you were the starting player, this land enters tapped|"
     r"enters(?: the battlefield)? tapped[^.\n]*\b(?:unless|if )"
     r"|you may pay \d+ life[\s\S]{0,60}?enters(?: the battlefield)? tapped", re.I)
 _TAPLAND_SHOCK_RE = re.compile(
@@ -891,11 +894,16 @@ def typed_fetch(text):
 
 
 def fetch_delivery(text):
-    """For a land that fetches a basic: "untapped" (the basic arrives untapped — Prismatic
+    """For a land that fetches a basic or a land TYPE: "untapped" (the basic arrives untapped — Prismatic
     Vista), "partial" (tapped, untapped once you control four lands — Fabled Passage),
     "tapped" (Evolving Wilds), or "delayed" (the fetch costs MANA on top of tapping and
-    sacrificing — Promising Vein's {1}). None for a land that fetches no basic."""
+    sacrificing — Promising Vein's {1}). None for a land that fetches no land. A land-TYPE
+    fetch ("a Swamp or Forest card") reads "untapped": what it finds may still enter tapped,
+    a fact about the deck's lands that `deck.typed_fetch_reach` answers."""
     t = text or ""
+    tf = typed_fetch(t)
+    if tf:
+        return "tapped" if tf[1] else "untapped"
     m = _FETCH_ABILITY_RE.search(t)
     if m:
         if _FETCH_MANA_COST_RE.search(m.group(1)):

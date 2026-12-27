@@ -1020,6 +1020,9 @@ class TestFetchDelivery:
         assert fetch_delivery(self.VEIN) == "delayed"         # {1} on top of the sacrifice
         assert fetch_delivery(self.HIDEOUT) == "tapped"       # an enters trigger, no colon
         assert fetch_delivery("{T}: Add {U} or {R}.") is None
+        assert fetch_delivery("{T}, Pay 1 life, Sacrifice this land: Search your library for an "
+                              "Island or Mountain card, put it onto the battlefield, then "
+                              "shuffle.") == "untapped"          # a land TYPE, not a basic
 
     def test_the_premium_orders_the_fetches(self):
         import wishlist

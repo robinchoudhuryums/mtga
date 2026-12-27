@@ -22,7 +22,12 @@ The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran 
 2026-10-01 (BS11-65). The NEWEST stamp is always the first one; each supersedes the
 stamps below it where they disagree.
 
-> **STATE STAMP, 2026-12-14 (NEWEST — supersedes the stamps below where they disagree).**
+> **STATE STAMP, 2026-12-27 (NEWEST — supersedes the stamps below where they disagree).**
+> A five-batch tooling plan is PROPOSED and nothing in it is built:
+> `.cycle/tooling-plan-2026-12-27.md` (A faster checks, B small fixes, C land swap planner,
+> D planner across decks, E notes). The rest of this file is brought up to date in batch E.
+>
+> **STATE STAMP, 2026-12-14 (supersedes the stamps below where they disagree).**
 > Decks 115–119 drafted this month (Omo, Goro ×2, Calix, Bumi); 115 got the Kira → Rapid
 > Hybridization and Three Tree Mascot → Wan Shi Tong swaps. **The 2026-12 tooling plan is COMPLETE
 > and its doc deleted** (blocks `.cycle/blocks/11-tooling-plan-dec-A/B/C/D-broad-implement.md`, E
