@@ -4838,6 +4838,60 @@ Phyrexian Tower,,0,
 "Midgar, City of Mako",{2}{B},0,
 Barad-dûr,,0,Amass
 Westvale Abbey,,0,Flying;Lifelink;Indestructible;Transform;Haste
+"Obeka, Splitter of Seconds",{1}{U}{B}{R},4,Menace
+Phyrexian Scriptures,{2}{B}{B},4,
+Talisman of Creativity,{2},2,
+Honden of Seeing Winds,{4}{U},5,
+Whirler Rogue,{2}{U}{U},4,
+Paradox Haze,{2}{U},3,Enchant
+"Thassa, God of the Sea",{2}{U},3,Indestructible;Scry
+"Dalakos, Crafter of Wonders",{1}{U}{R},3,
+Robe of the Archmagi,{2}{U},3,Equip
+Mechanized Production,{2}{U}{U},4,Enchant
+Twilight Prophet,{2}{B}{B},4,Flying;Ascend
+Quakebringer,{3}{R}{R},5,Foretell
+Forensic Gadgeteer,{2}{U},3,Investigate
+Tamiyo's Journal,{5},5,Investigate
+Talisman of Dominance,{2},2,
+"Emry, Lurker of the Loch",{2}{U},3,Affinity;Mill
+Arms Scavenger,{1}{R},2,Draft from a spellbook
+Sword of Feast and Famine,{3},3,Equip
+"Golbez, Crystal Collector",{U}{B},2,Surveil
+Talisman of Indulgence,{2},2,
+Terminate,{B}{R},2,
+Kolaghan's Command,{1}{B}{R},3,
+Saw It Coming,{1}{U}{U},3,Foretell
+"Shizo, Death's Storehouse",,0,
+Underground River,,0,
+Choked Estuary,,0,
+Secluded Starforge,,0,
+Great Furnace,,0,
+"Yuma, Proud Protector",{5}{R}{G}{W},8,
+Ancient Imperiosaur,{5}{G}{G},7,Trample;Ward;Convoke
+Brood Astronomer,{1}{G},2,Draft from a spellbook
+Colossal Rattlewurm,{2}{G}{G},4,Trample
+"Dal R'El, Augment Orphan",{1}{R}{G},3,Landfall
+Drover of the Mighty,{1}{G},2,
+"Ghalta, Stampede Tyrant",{5}{G}{G}{G},8,Trample
+"Gishath, Sun's Avatar",{5}{R}{G}{W},8,Vigilance;Haste;Trample
+"Huatli, Poet of Unity",{2}{G},3,Transform
+"Pantlaza, Sun-Favored",{2}{R}{G}{W},5,Discover
+"Kaheera, the Orphanguard",{1}{G/W}{G/W},3,Vigilance;Companion
+Six,{2}{G},3,Reach;Mill
+"Thendar, the Overminer",{2}{R}{R},4,Menace;Conjure
+"Zacama, Primal Calamity",{6}{R}{G}{W},9,Reach;Vigilance;Trample
+Planar Engineering,{3}{G},4,
+Invasion of Ixalan,{1}{G},2,Transform;Trample
+Creosote Heath,,0,
+Desert of the Fervent,,0,Cycling
+Desert of the Indomitable,,0,Cycling
+Desert of the True,,0,Cycling
+Endless Sands,,0,
+Hashep Oasis,,0,
+Ramunap Ruins,,0,
+Shefet Dunes,,0,
+Sheltering Landscape,,0,Cycling
+"Glamdring, Foe-hammer",{2} // {3}{U},2,Equip;Mill
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -4852,17 +4906,13 @@ Orzhov Signet,{2},2,
 Rakdos Signet,{2},2,
 Selesnya Signet,{2},2,
 Simic Signet,{2},2,
-Sword of Feast and Famine,{3},3,Equip
 Sword of Light and Shadow,{3},3,Equip
 Sword of Truth and Justice,{3},3,Proliferate;Equip
 Sword of War and Peace,{3},3,Equip
 Talisman of Conviction,{2},2,
-Talisman of Creativity,{2},2,
 Talisman of Curiosity,{2},2,
-Talisman of Dominance,{2},2,
 Talisman of Hierarchy,{2},2,
 Talisman of Impulse,{2},2,
-Talisman of Indulgence,{2},2,
 Talisman of Progress,{2},2,
 Talisman of Resilience,{2},2,
 Talisman of Unity,{2},2,
@@ -4885,7 +4935,6 @@ Currency Converter,{1},1,Treasure
 Mox Opal,{0},0,Metalcraft
 Pyrite Spellbomb,{1},1,
 Triplicate Titan,{9},9,Flying;Vigilance;Trample
-Great Furnace,,0,
 Tree of Tales,,0,
 "Emrakul, the Aeons Torn",{15},15,Flying;Annihilator;Protection
 "Ulamog, the Infinite Gyre",{11},11,Indestructible;Annihilator
@@ -5385,15 +5434,10 @@ Watchers of the Dead,{2},2,
 Canyon Slough,,0,Cycling
 Crypt of the Eternals,,0,
 Desert of the Glorified,,0,Cycling
-Desert of the Indomitable,,0,Cycling
 Desert of the Mindful,,0,Cycling
-Desert of the True,,0,Cycling
 Fetid Pools,,0,Cycling
-Hashep Oasis,,0,
 Irrigated Farmland,,0,Cycling
-Ramunap Ruins,,0,
 Scattered Groves,,0,Cycling
-Shefet Dunes,,0,
 Sheltered Thicket,,0,Cycling
 Sunscorched Desert,,0,
 Tidehollow Sculler,{W}{B},2,
@@ -5782,7 +5826,6 @@ Hall of Tagsin,,0,
 Llanowar Wastes,,0,
 Mishra's Foundry,,0,
 Tocasia's Dig Site,,0,Surveil
-Underground River,,0,
 Rescue Retriever,{3}{W}{W},5,Flash
 Geology Enthusiast,{3}{U}{U},5,
 Terror Ballista,{7},7,Unearth;Menace
@@ -6243,7 +6286,6 @@ Final Parting,{3}{B}{B},5,
 Fungal Infection,{B},1,
 "Josu Vess, Lich Knight",{2}{B}{B},4,Menace;Kicker
 Lingering Phantom,{5}{B},6,
-Phyrexian Scriptures,{2}{B}{B},4,
 Rat Colony,{1}{B},2,
 Rite of Belzenlok,{2}{B}{B},4,Trample
 Thallid Omnivore,{3}{B},4,
@@ -6701,7 +6743,6 @@ Animating Faerie // Bring to Life,{2}{U} // {2}{U},3,Flying
 Brazen Borrower // Petty Theft,{1}{U}{U} // {1}{U},3,Flying;Flash
 Corridor Monitor,{1}{U},2,
 Didn't Say Please,{1}{U}{U},3,Mill
-"Emry, Lurker of the Loch",{2}{U},3,Affinity;Mill
 Fae of Wishes // Granted,{1}{U} // {3}{U},2,Flying
 Folio of Fancies,{1}{U},2,Mill
 Frogify,{1}{U},2,Enchant
@@ -6962,14 +7003,12 @@ Survey Mechan,{4},4,Flying;Hexproof
 Thrumming Hivepool,{6},6,Affinity
 "Adagia, Windswept Bastion",,0,Station
 Command Bridge,,0,
-Secluded Starforge,,0,
 Blinkmoth Nexus,,0,
 Cascading Cataracts,,0,Indestructible
 Contested War Zone,,0,
 Crystal Quarry,,0,
 Dust Bowl,,0,
 Eldrazi Temple,,0,
-Endless Sands,,0,
 Gemstone Caverns,,0,
 High Market,,0,
 Inkmoth Nexus,,0,
@@ -7233,7 +7272,6 @@ Inspiring Statuary,{3},3,
 Key to the City,{2},2,
 Mind Stone,{2},2,
 Canopy Vista,,0,
-Choked Estuary,,0,
 Foreboding Ruins,,0,
 Fortified Village,,0,
 Game Trail,,0,
@@ -7318,7 +7356,6 @@ The Emperor of Palamecia // The Lord Master of Hell,{U}{R},2,Starfall;Transform
 "Exdeath, Void Warlock // Neo Exdeath, Dimension's End",{1}{B}{G},3,Transform;Trample
 "Garland, Knight of Cornelia // Chaos, the Endless",{B}{R},2,Flying;Surveil;Transform
 Gladiolus Amicitia,{4}{R}{G},6,Landfall
-"Golbez, Crystal Collector",{U}{B},2,Surveil
 Hope Estheim,{W}{U},2,Lifelink;Mill
 "Joshua, Phoenix's Dominant // Phoenix, Warden of Fire",{1}{R}{W},3,Flying;Lifelink;Transform
 "Kefka, Court Mage // Kefka, Ruler of Ruin",{2}{U}{B}{R},5,Flying;Transform
@@ -7763,7 +7800,6 @@ Momentary Blink,{1}{W},2,Flashback
 Tempered Steel,{1}{W}{W},3,
 Timely Reinforcements,{2}{W},3,
 Body Double,{4}{U},5,
-Honden of Seeing Winds,{4}{U},5,
 Swan Song,{U},1,
 Chainer's Edict,{1}{B},2,Flashback
 Gempalm Polluter,{5}{B},6,Cycling
@@ -7794,7 +7830,6 @@ Ray of Revelation,{1}{W},2,Flashback
 Merfolk Looter,{1}{U},2,
 Reverse Engineer,{3}{U}{U},5,Improvise
 Stifle,{U},1,
-Whirler Rogue,{2}{U}{U},4,
 Vault Skirge,{1}{B/P},2,Flying;Lifelink
 Ancient Grudge,{1}{R},2,Flashback
 Dragonstorm,{8}{R},9,Storm
@@ -7802,7 +7837,6 @@ Trash for Treasure,{2}{R},3,
 Into the North,{1}{G},2,
 Ojutai's Command,{2}{W}{U},4,
 Silumgar's Command,{3}{U}{B},5,
-Kolaghan's Command,{1}{B}{R},3,
 Atarka's Command,{R}{G},2,
 Grisly Salvage,{B}{G},2,
 Relic of Progenitus,{1},1,
@@ -7936,7 +7970,6 @@ Juvenile Mist Dragon,{3}{U}{U},5,Flying;Confounding Clouds
 Kenku Artificer,{2}{U},3,Homunculus Servant
 Lapis Orb of Dragonkind,{2}{U},3,Scry
 Pseudodragon Familiar,{2}{U},3,Flying
-Robe of the Archmagi,{2}{U},3,Equip
 Sword Coast Serpent // Capsizing Wave,{5}{U}{U} // {1}{U},7,
 Tymora's Invoker,{1}{U},2,Sleight of Hand
 Young Blue Dragon // Sand Augury,{4}{U} // {1}{U},5,Scry;Flying
@@ -8264,7 +8297,6 @@ Cunning Nightbonder,{U/B}{U/B},2,Flash
 "Gyruda, Doom of Depths",{4}{U/B}{U/B},6,Companion;Mill
 "Jegantha, the Wellspring",{4}{R/G},5,Companion
 Jubilant Skybonder,{1}{W/U}{W/U},3,Flying
-"Kaheera, the Orphanguard",{1}{G/W}{G/W},3,Vigilance;Companion
 "Keruga, the Macrosage",{3}{G/U}{G/U},5,Companion
 "Lutri, the Spellchaser",{1}{U/R}{U/R},3,Companion;Flash
 "Obosh, the Preypiercer",{3}{B/R}{B/R},5,Companion;Double
@@ -9092,7 +9124,6 @@ Cherished Hatchling,{1}{G},2,Fight
 Colossal Dreadmaw,{4}{G}{G},6,Trample
 Deepwood Denizen,{2}{G},3,Vigilance
 Defend the Celestus,{2}{G}{G},4,
-Drover of the Mighty,{1}{G},2,
 Drowsing Tyrannodon,{1}{G},2,Defender
 Druid of the Anima,{1}{G},2,
 Duskshell Crawler,{1}{G},2,
@@ -9182,7 +9213,6 @@ Treasure Keeper,{4},4,
 Universal Solvent,{1},1,
 Whirlermaker,{3},3,
 Cave of Temptation,,0,
-Desert of the Fervent,,0,Cycling
 Forgotten Cave,,0,Cycling
 Ipnu Rivulet,,0,Mill
 Kabira Crossroads,,0,
@@ -9540,7 +9570,6 @@ Pilfering Hawk,{1}{U},2,Flying
 Ravenform,{2}{U},3,Foretell
 Reflections of Littjara,{4}{U},5,
 Rune of Flight,{1}{U},2,Enchant
-Saw It Coming,{1}{U}{U},3,Foretell
 Strategic Planning,{1}{U},2,
 Blood on the Snow,{4}{B}{B},6,
 Burning-Rune Demon,{4}{B}{B},6,Flying
@@ -9589,7 +9618,6 @@ Hagi Mob,{4}{R},5,Boast
 Immersturm Raider,{1}{R},2,
 "Magda, Brazen Outlaw",{1}{R},2,Treasure
 Open the Omenpaths,{2}{R},3,
-Quakebringer,{3}{R}{R},5,Foretell
 Reckless Crew,{3}{R},4,
 Rune of Speed,{1}{R},2,Enchant
 Shackles of Treachery,{2}{R},3,
@@ -10110,7 +10138,6 @@ Witness of the Ages,{6},6,Morph
 Tomb of the Spirit Dragon,,0,
 "Admiral Brass, Unsinkable",{2}{U}{B}{R},5,Mill
 "Clavileño, First of the Blessed",{1}{W}{B},3,
-"Pantlaza, Sun-Favored",{2}{R}{G}{W},5,Discover
 Abuelo's Awakening,{X}{3}{W},4,
 Adaptive Gemguard,{3}{W},4,
 Attentive Sunscribe,{1}{W},2,Scry
@@ -10251,7 +10278,6 @@ Coati Scavenger,{2}{G},3,Descend
 Cosmium Confluence,{4}{G},5,
 Disturbed Slumber,{1}{G},2,
 Explorer's Cache,{1}{G},2,
-"Ghalta, Stampede Tyrant",{5}{G}{G}{G},8,Trample
 Glimpse the Core,{1}{G},2,
 Glowcap Lantern,{G},1,Explore;Equip
 "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun",{2}{G},3,Transform
@@ -10289,7 +10315,6 @@ The Belligerent,{2}{U}{R},4,Treasure;Crew
 Caparocti Sunborn,{2}{R}{W},4,Discover
 "Captain Storm, Cosmium Raider",{U}{R},2,
 Deepfathom Echo,{2}{G}{U},4,Explore
-"Gishath, Sun's Avatar",{5}{R}{G}{W},8,Vigilance;Haste;Trample
 "Kellan, Daring Traveler // Journey On",{1}{W} // {G},2,
 Master's Guide-Mural // Master's Manufactory,{3}{W}{U},5,Craft;Transform
 Molten Collapse,{B}{R},2,
@@ -11139,7 +11164,6 @@ Winds of Change,{R},1,
 Arachnogenesis,{2}{G},3,
 Silkguard,{X}{G},1,
 Tangle,{1}{G},2,
-Terminate,{B}{R},2,
 Concerted Effort,{2}{W}{W},4,
 Don't Move,{3}{W}{W},5,
 Path to Exile,{W},1,
@@ -11148,7 +11172,6 @@ Righteous Fury,{4}{W}{W},6,
 Steelshaper's Gift,{W},1,
 Teferi's Protection,{2}{W},3,
 Lord of Atlantis,{U}{U},2,
-Mechanized Production,{2}{U}{U},4,Enchant
 Show and Tell,{2}{U},3,
 Final Act,{4}{B}{B},6,
 No Mercy,{2}{B}{B},4,
@@ -11366,7 +11389,6 @@ Nyxborn Hydra,{X}{G},1,Reach;Trample;Bestow
 Path of Annihilation,{3}{G},4,Devoid
 Primal Prayers,{2}{G}{G},4,
 Propagator Drone,{1}{G},2,Devoid
-Six,{2}{G},3,Reach;Mill
 Sowing Mycospawn,{3}{G},4,Devoid;Kicker
 Springheart Nantuko,{1}{G},2,Bestow;Landfall
 Temperamental Oozewagg,{3}{G},4,Adapt
@@ -11414,7 +11436,6 @@ Monumental Henge,,0,
 Perilous Landscape,,0,Cycling
 Polluted Delta,,0,
 Shattered Landscape,,0,Cycling
-Sheltering Landscape,,0,Cycling
 Shifting Woodland,,0,Delirium
 Snow-Covered Wastes,,0,
 Spymaster's Vault,,0,Connive
@@ -11730,7 +11751,6 @@ Curious Inquiry,{U},1,Investigate;Enchant
 Eliminate the Impossible,{1}{U},2,Investigate
 Exit Specialist,{1}{U},2,Disguise
 Fae Flight,{1}{U},2,Enchant;Flash
-Forensic Gadgeteer,{2}{U},3,Investigate
 Forensic Researcher,{2}{U},3,Collect evidence
 Furtive Courier,{2}{U},3,
 Hotshot Investigators,{5}{U},6,Investigate
@@ -12032,7 +12052,6 @@ Urabrask // The Great Work,{2}{R}{R},4,Transform;First strike;Treasure
 Volcanic Spite,{1}{R},2,
 War-Trained Slasher,{3}{R},4,Menace;Double
 Wrenn's Resolve,{1}{R},2,
-Ancient Imperiosaur,{5}{G}{G},7,Trample;Ward;Convoke
 Arachnoid Adaptation,{G},1,
 Atraxa's Fall,{1}{G},2,
 Blighted Burgeoning,{2}{G},3,Incubate;Transform;Enchant
@@ -12811,7 +12830,6 @@ Goblin Piledriver,{1}{R},2,Protection
 Magmatic Insight,{R},1,
 Evolutionary Leap,{1}{G},2,
 "Gonti, Canny Acquisitor",{2}{B}{G}{U},5,
-"Yuma, Proud Protector",{5}{R}{G}{W},8,
 Claim Jumper,{2}{W},3,Vigilance
 Dust Animus,{1}{W},2,Flying;Plot
 Eriette's Lullaby,{1}{W},2,
@@ -12868,7 +12886,6 @@ Trick Shot,{4}{R},5,
 Betrayal at the Vault,{4}{G}{G},6,
 Bristlepack Sentry,{1}{G},2,Defender
 Cactarantula,{4}{G}{G},6,Reach
-Colossal Rattlewurm,{2}{G}{G},4,Trample
 Dance of the Tumbleweeds,{1}{G},2,Spree
 Freestrider Lookout,{2}{G},3,Reach
 Map the Frontier,{3}{G},4,
@@ -12888,7 +12905,6 @@ Form a Posse,{X}{R}{W},2,
 Make Your Own Luck,{3}{G}{U},5,Plot
 "Malcolm, the Eyes",{U}{R},2,Flying;Investigate;Haste
 "Marchesa, Dealer of Death",{U}{B}{R},3,
-"Obeka, Splitter of Seconds",{1}{U}{B}{R},4,Menace
 Pillage the Bog,{B}{G},2,Plot
 Seraphic Steed,{G}{W},2,Lifelink;Saddle;First strike
 Slick Sequence,{U}{R},2,
@@ -12897,7 +12913,6 @@ Lavaspur Boots,{1},1,Equip
 Mobile Homestead,{2},2,Crew
 Silver Deputy,{2},2,
 Sterling Hound,{3},3,Surveil
-Creosote Heath,,0,
 Eroded Canyon,,0,
 Forlorn Flats,,0,
 Jagged Barrens,,0,
@@ -13084,7 +13099,6 @@ Eidolon of Rhetoric,{2}{W},3,
 Evangel of Heliod,{4}{W}{W},6,
 Silumgar Sorcerer,{1}{U}{U},3,Flying;Flash;Exploit
 Sphinx of Magosi,{3}{U}{U}{U},6,Flying
-"Thassa, God of the Sea",{2}{U},3,Indestructible;Scry
 Abhorrent Overlord,{5}{B}{B},7,Flying
 Disciple of Phenax,{2}{B}{B},4,
 Illness in the Ranks,{B},1,
@@ -13256,7 +13270,6 @@ Recover,{2}{B},3,
 Sadistic Skymarcher,{2}{B},3,Flying;Lifelink
 "Tetzimoc, Primal Death",{4}{B}{B},6,Deathtouch
 Tomb Robber,{2}{B},3,Explore;Menace
-Twilight Prophet,{2}{B}{B},4,Flying;Ascend
 Vampire Revenant,{3}{B},4,Flying
 Vona's Hunger,{2}{B},3,Ascend
 Voracious Vampire,{2}{B},3,Menace
@@ -13318,7 +13331,6 @@ Resplendent Griffin,{1}{W}{U},3,Flying;Ascend
 Siegehorn Ceratops,{G}{W},2,Enrage
 Storm Fleet Sprinter,{1}{U}{R},3,Haste
 Storm the Vault // Vault of Catlacan,{2}{U}{R},4,Transform;Treasure
-"Zacama, Primal Calamity",{6}{R}{G}{W},9,Reach;Vigilance;Trample
 Awakened Amalgam,{4},4,
 Azor's Gateway // Sanctum of the Sun,{2},2,Transform
 Captain's Hook,{3},3,Equip
@@ -13557,7 +13569,6 @@ Sen Triplets,{2}{W}{U}{B},5,
 Hull Breach,{R}{G},2,
 Captain Sisay,{2}{G}{W},4,
 Talon Gates of Madara,,0,
-"Shizo, Death's Storehouse",,0,
 Greater Auramancy,{1}{W},2,
 Faerie Macabre,{1}{B}{B},3,Flying
 Polluted Bonds,{3}{B}{B},5,
@@ -13779,7 +13790,6 @@ Neglected Heirloom // Ashmouth Blade,{1},1,Transform;Equip
 Slayer's Plate,{3},3,Equip
 Soul Separator,{3},3,
 Stitcher's Graft,{1},1,Equip
-Tamiyo's Journal,{5},5,Investigate
 True-Faith Censer,{2},2,Equip
 Wild-Field Scarecrow,{3},3,Defender
 Geier Reach Sanitarium,,0,
@@ -14125,7 +14135,6 @@ Comforting Counsel,{1}{G},2,
 Emeritus of Abundance // Regrowth,{2}{G} // {1}{G},3,Vigilance;Prepared
 Infirmary Healer // Stream of Life,{1}{G} // {X}{G},2,Prepared
 Lumaret's Favor,{1}{G},2,Infusion
-Planar Engineering,{3}{G},4,
 Slumbering Trudge,{X}{G},1,
 Studious First-Year // Rampant Growth,{G} // {1}{G},1,Prepared
 Vastlands Scavenger // Bind to Life,{1}{G}{G} // {4}{G},3,Prepared;Mill;Deathtouch
@@ -14194,7 +14203,6 @@ Whir of Invention,{X}{U}{U}{U},3,Improvise
 Lord of the Undead,{1}{B}{B},3,
 Chandra's Ignition,{3}{R}{R},5,
 Robe of Stars,{1}{W},2,Equip
-Paradox Haze,{2}{U},3,Enchant
 Darkness,{B},1,
 Magus of the Moon,{2}{R},3,
 Sliver Overlord,{W}{U}{B}{R}{G},5,
@@ -14765,7 +14773,6 @@ Allure of the Unknown,{3}{B}{R},5,
 "Ashiok, Nightmare Muse",{3}{U}{B},5,
 "Atris, Oracle of Half-Truths",{2}{U}{B},4,Menace
 Bronzehide Lion,{G}{W},2,
-"Dalakos, Crafter of Wonders",{1}{U}{R},3,
 Devourer of Memory,{U}{B},2,Mill
 Dream Trawler,{2}{W}{W}{U}{U},6,Flying;Lifelink
 Enigmatic Incarnation,{2}{G}{U},4,
@@ -15156,7 +15163,6 @@ Temporal Conqueror,{2}{G},3,Treasure;Mill
 Test of Courage,{G},1,Obliterate the Transwarp Network;Alter the Past
 Xenobotanist,{1}{G},2,
 All Good Things...,{3}{G}{U},5,
-"Dal R'El, Augment Orphan",{1}{R}{G},3,Landfall
 "The Doctor, EMH",{3}{G/W}{G/W},5,
 The Duras Sisters,{B/R}{B/R},2,
 "D'Vana Tendi, Optimistic Ensign",{1}{G/U}{G/U},3,Surveil
@@ -16179,8 +16185,6 @@ Adherent's Heirloom,{3},3,Seek
 Gravitic Herald,{3}{B},4,Lifelink;Seek
 Monoist Gravliner,{1}{B},2,Station
 Cosmic Sovereign,{3}{R}{R},5,Flying;Haste;Conjure
-"Thendar, the Overminer",{2}{R}{R},4,Menace;Conjure
-Brood Astronomer,{1}{G},2,Draft from a spellbook
 Eumidian Lifeseed,{G},1,Draft from a spellbook
 Mutable Pupa,{G},1,Evolve
 Worldweave,{2}{G},3,Seek
@@ -16266,7 +16270,6 @@ Puppet Raiser,{3}{B},4,Seek
 Sanguine Brushstroke,{1}{B}{B},3,Conjure
 Sap Vitality,{B}{B},2,
 Veteran Ghoulcaller,{1}{B},2,Menace;Conjure
-Arms Scavenger,{1}{R},2,Draft from a spellbook
 Bloodrage Alpha,{3}{R},4,Fight
 Brittle Blast,{2}{R},3,
 Conductive Current,{R}{R}{R},3,

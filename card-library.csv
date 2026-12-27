@@ -10591,3 +10591,142 @@ Barad-dûr,Legendary Land,"Barad-dûr enters tapped unless you control a legenda
 Westvale Abbey,Land // Legendary Creature — Demon,"{T}: Add {C}.
 {5}, {T}, Pay 1 life: Create a 1/1 white and black Human Cleric creature token.
 {5}, {T}, Sacrifice five creatures: Transform this land, then untap it. // Flying, lifelink, indestructible, haste",B,Demon; lifegain; pay life; sacrifice; tokens; mana; flying; evasion; lifelink; indestructible; resilience; transform; haste; aggro,SIR,275,1
+"Obeka, Splitter of Seconds",Legendary Creature — Ogre Warlock,"Menace
+Whenever Obeka deals combat damage to a player, you get that many additional upkeep steps after this phase.",U/B/R,Ogre; Warlock; menace; evasion,OTJ,222,1
+Phyrexian Scriptures,Enchantment — Saga,"(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+I — Put a +1/+1 counter on up to one target creature. That creature becomes an artifact in addition to its other types.
+II — Destroy all nonartifact creatures.
+III — Exile all opponents' graveyards.",B,saga; counters; graveyard,DOM,100,1
+Talisman of Creativity,Artifact,"{T}: Add {C}.
+{T}: Add {U} or {R}. This artifact deals 1 damage to you.",U/R,mana,AA1,18,1
+Honden of Seeing Winds,Legendary Enchantment — Shrine,"At the beginning of your upkeep, draw a card for each Shrine you control.",U,Shrine; card draw,HA3,7,1
+Whirler Rogue,Creature — Human Rogue Artificer,"When this creature enters, create two 1/1 colorless Thopter artifact creature tokens with flying.
+Tap two untapped artifacts you control: Target creature can't be blocked this turn.",U,Human; Rogue; Artificer; tokens; etb; artifacts,HA5,9,1
+Paradox Haze,Enchantment — Aura,"Enchant player
+At the beginning of enchanted player's first upkeep each turn, that player gets an additional upkeep step after this step.",U,aura; enchant,SPG,123,1
+"Thassa, God of the Sea",Legendary Enchantment Creature — God,"Indestructible
+As long as your devotion to blue is less than five, Thassa isn't a creature. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)
+At the beginning of your upkeep, scry 1.
+{1}{U}: Target creature you control can't be blocked this turn.",U,God; scry; indestructible; resilience; selection,PIO,288,1
+"Dalakos, Crafter of Wonders",Legendary Creature — Merfolk Artificer,"{T}: Add {C}{C}. Spend this mana only to cast artifact spells or activate abilities of artifacts.
+Equipped creatures you control have flying and haste.",U/R,Merfolk; Artificer; mana; artifacts; flying; evasion; haste; aggro,THB,212,1
+Robe of the Archmagi,Artifact — Equipment,"Whenever equipped creature deals combat damage to a player, you draw that many cards.
+Equip {4}
+Equip Shaman, Warlock, or Wizard {1}",U,equipment; card draw; equip,HBG,131,1
+Mechanized Production,Enchantment — Aura,"Enchant artifact you control
+At the beginning of your upkeep, create a token that's a copy of enchanted artifact. Then if you control eight or more artifacts with the same name as one another, you win the game.",U,aura; tokens; artifacts; enchant,MAR,57,1
+Twilight Prophet,Creature — Vampire Cleric,"Flying
+Ascend (If you control ten or more permanents, you get the city's blessing for the rest of the game.)
+At the beginning of your upkeep, if you have the city's blessing, reveal the top card of your library and put it into your hand. Each opponent loses X life and you gain X life, where X is that card's mana value.",B,Vampire; Cleric; lifegain; flying; evasion; ascend,RIX,88,1
+Quakebringer,Creature — Giant Berserker,"Your opponents can't gain life.
+At the beginning of your upkeep, Quakebringer deals 2 damage to each opponent. This ability triggers only if Quakebringer is on the battlefield or if Quakebringer is in your graveyard and you control a Giant.
+Foretell {2}{R}{R}",R,Giant; Berserker; graveyard; exile cast; burn; noncombat damage; foretell,KHM,145,1
+Forensic Gadgeteer,Creature — Vedalken Artificer Detective,"Whenever you cast an artifact spell, investigate. (Create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")
+Activated abilities of artifacts you control cost {1} less to activate. This effect can't reduce the mana in that cost to less than one mana.",U,Vedalken; Artificer; Detective; cost-reduction; card draw; tokens; clue; artifacts; investigate,MKM,57,1
+Tamiyo's Journal,Legendary Artifact — Book,"At the beginning of your upkeep, investigate. (Create a Clue token. It's an artifact with ""{2}, Sacrifice this token: Draw a card."")
+{T}, Sacrifice three Clues: Search your library for a card, put that card into your hand, then shuffle.",Colorless,Book; card draw; sacrifice; tokens; clue; investigate,SIR,260,1
+Talisman of Dominance,Artifact,"{T}: Add {C}.
+{T}: Add {U} or {B}. This artifact deals 1 damage to you.",U/B,mana,AA1,20,1
+"Emry, Lurker of the Loch",Legendary Creature — Merfolk Wizard,"Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)
+When Emry enters, mill four cards.
+{T}: Choose target artifact card in your graveyard. You may cast that card this turn. (You still pay its costs. Timing rules still apply.)",U,Merfolk; Wizard; graveyard; mill; cost-reduction; etb; affinity; artifacts,ELD,43,1
+Arms Scavenger,Creature — Human Warrior,"At the beginning of your upkeep, draft a card from Arms Scavenger's spellbook, then exile it. Until end of turn, you may play that card.
+Equip abilities you activate cost {1} less to activate.",R,Human; Warrior; cost-reduction; equipment; draft from a spellbook,YMID,35,1
+Sword of Feast and Famine,Artifact — Equipment,"Equipped creature gets +2/+2 and has protection from black and from green.
+Whenever equipped creature deals combat damage to a player, that player discards a card and you untap all lands you control.
+Equip {2}",Colorless,equipment; pump; discard; equip,AA1,13,1
+"Golbez, Crystal Collector",Legendary Creature — Human Wizard,"Whenever an artifact you control enters, surveil 1.
+At the beginning of your end step, if you control four or more artifacts, return target creature card from your graveyard to your hand. Then if you control eight or more artifacts, each opponent loses life equal to that card's power.",U/B,Human; Wizard; graveyard; artifacts; surveil,FIN,225,1
+Talisman of Indulgence,Artifact,"{T}: Add {C}.
+{T}: Add {B} or {R}. This artifact deals 1 damage to you.",B/R,mana,AA1,23,1
+Terminate,Instant,Destroy target creature. It can't be regenerated.,B/R,removal,MAR,40,1
+Kolaghan's Command,Instant,"Choose two —
+• Return target creature card from your graveyard to your hand.
+• Target player discards a card.
+• Destroy target artifact.
+• Kolaghan's Command deals 2 damage to any target.",B/R,graveyard; removal; burn; discard,HA5,20,1
+Saw It Coming,Instant,"Counter target spell.
+Foretell {1}{U} (During your turn, you may pay {2} and exile this card from your hand face down. Cast it on a later turn for its foretell cost.)",U,counterspell; exile cast; foretell,KHM,76,1
+"Shizo, Death's Storehouse",Legendary Land,"{T}: Add {B}.
+{B}, {T}: Target legendary creature gains fear until end of turn. (It can't be blocked except by artifact creatures and/or black creatures.)",B,mana,SDS,30,1
+Underground River,Land,"{T}: Add {C}.
+{T}: Add {U} or {B}. This land deals 1 damage to you.",U/B,mana,BRO,267,1
+Choked Estuary,Land,"As this land enters, you may reveal an Island or Swamp card from your hand. If you don't, this land enters tapped.
+{T}: Add {U} or {B}.",U/B,mana,FIC,379,1
+Secluded Starforge,Land,"{T}: Add {C}.
+{2}, {T}, Tap X untapped artifacts you control: Target creature gets +X/+0 until end of turn. Activate only as a sorcery.
+{5}, {T}: Create a 2/2 colorless Robot artifact creature token.",Colorless,tokens; mana; artifacts; pump,EOE,257,1
+Great Furnace,Artifact Land,{T}: Add {R}.,R,mana,AA2,24,1
+"Yuma, Proud Protector",Legendary Creature — Human Ranger,"This spell costs {1} less to cast for each land card in your graveyard.
+Whenever Yuma enters or attacks, you may sacrifice a land. If you do, draw a card.
+Whenever a Desert card is put into your graveyard from anywhere, create a 4/2 green Plant Warrior creature token with reach.",W/R/G,Human; Ranger; graveyard; cost-reduction; card draw; sacrifice; tokens,OTC,4,1
+Ancient Imperiosaur,Creature — Dinosaur,"Convoke (Your creatures can help cast this spell. Each creature you tap while casting this spell pays for {1} or one mana of that creature's color.)
+Trample, ward {2}
+This creature enters with two +1/+1 counters on it for each creature that convoked it.",G,Dinosaur; counters; trample; evasion; ward; protection; convoke; go-wide,MOM,174,1
+Brood Astronomer,Creature — Insect Scientist,"When this creature enters, you may sacrifice a land. If you do, draft a card from the Planets Spellbook and put it onto the battlefield tapped.
+{T}: Add one mana of any color. If you control a Planet with twelve or more charge counters on it, add three mana of any one color instead.",G,Insect; Scientist; sacrifice; mana; etb; draft from a spellbook,YEOE,18,1
+Colossal Rattlewurm,Creature — Wurm,"Colossal Rattlewurm has flash as long as you control a Desert.
+Trample
+{1}{G}, Exile this card from your graveyard: Search your library for a Desert card, put it onto the battlefield tapped, then shuffle.",G,Wurm; reanimator; graveyard; trample; evasion; flash; tempo,OTJ,159,1
+"Dal R'El, Augment Orphan",Legendary Creature — Human Mutant Rogue,"Landfall — Whenever a land you control enters, add {R} or {G}.
+{3}, Sacrifice a land: Draw a card.",R/G,Human; Mutant; Rogue; card draw; sacrifice; landfall; lands,TRK,231,1
+Drover of the Mighty,Creature — Human Druid,"This creature gets +2/+2 as long as you control a Dinosaur.
+{T}: Add one mana of any color.",G,Human; Druid; mana; pump,J25,650,1
+"Ghalta, Stampede Tyrant",Legendary Creature — Elder Dinosaur,"Trample
+When Ghalta enters, put any number of creature cards from your hand onto the battlefield.",G,Elder; Dinosaur; etb; trample; evasion,LCI,185,1
+"Gishath, Sun's Avatar",Legendary Creature — Dinosaur Avatar,"Vigilance, trample, haste
+Whenever Gishath deals combat damage to a player, reveal that many cards from the top of your library. Put any number of Dinosaur creature cards from among them onto the battlefield and the rest on the bottom of your library in a random order.",W/R/G,Dinosaur; Avatar; card advantage; vigilance; combat; haste; aggro; trample; evasion,LCI,229,1
+"Huatli, Poet of Unity",Legendary Creature — Human Warrior Bard // Enchantment — Saga,"When Huatli enters, search your library for a basic land card, reveal it, put it into your hand, then shuffle.
+{3}{R/W}{R/W}: Exile Huatli, then return her to the battlefield transformed under her owner's control. Activate only as a sorcery. // (As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+I — Create two 3/3 green Dinosaur creature tokens.
+II — This Saga gains ""Creatures you control have '{T}: Add {R}, {G}, or {W}.'""
+III — Search your library for a Dinosaur card, reveal it, put it into your hand, then shuffle.
+IV — Dinosaurs you control gain double strike and trample until end of turn.",W/R/G,Human; Warrior; Bard; saga; Dinosaur; tokens; ramp; mana; etb; transform; trample; evasion; double strike; combat; aggro,LCI,189,1
+"Pantlaza, Sun-Favored",Legendary Creature — Dinosaur,"Whenever Pantlaza or another Dinosaur you control enters, you may discover X, where X is that creature's toughness. Do this only once each turn. (Exile cards from the top of your library until you exile a nonland card with that mana value or less. Cast it without paying its mana cost or put it into your hand. Put the rest on the bottom in a random order.)",W/R/G,Dinosaur; card advantage; discover; value; spellslinger,LCC,4,1
+"Kaheera, the Orphanguard",Legendary Creature — Cat Beast,"Companion — Each creature card in your starting deck is a Cat, Elemental, Nightmare, Dinosaur, or Beast card. (If this card is your chosen companion, you may put it into your hand from outside the game for {3} as a sorcery.)
+Vigilance
+Each other creature you control that's a Cat, Elemental, Nightmare, Dinosaur, or Beast gets +1/+1 and has vigilance.",W/G,Cat; Beast; pump; vigilance; combat; companion,IKO,224,1
+Six,Legendary Creature — Treefolk,"Reach
+Whenever Six attacks, mill three cards. You may put a land card from among them into your hand.
+During your turn, nonland permanent cards in your graveyard have retrace. (You may cast permanent cards from your graveyard by discarding a land card in addition to paying their other costs.)",G,Treefolk; graveyard; mill; reach; defense,MH3,169,1
+"Thendar, the Overminer",Legendary Creature — Kavu Pirate,"Menace
+Whenever a nonbasic land is put into a graveyard from the battlefield, its controller conjures a card named Wastes onto the battlefield tapped.
+At the beginning of your end step, if you control two or more tapped creatures, destroy up to one target nonbasic land.",R,Kavu; Pirate; graveyard; menace; evasion; conjure,YEOE,17,1
+"Zacama, Primal Calamity",Legendary Creature — Elder Dinosaur,"Reach, vigilance, trample
+When Zacama enters, if you cast it, untap all lands you control.
+{2}{R}: Zacama deals 3 damage to target creature.
+{2}{G}: Destroy target artifact or enchantment.
+{2}{W}: You gain 3 life.",W/R/G,Elder; Dinosaur; lifegain; removal; burn; etb; reach; defense; vigilance; combat; trample; evasion,RIX,174,1
+Planar Engineering,Sorcery,"Sacrifice two lands. Search your library for four basic land cards, put them onto the battlefield tapped, then shuffle.",G,sacrifice,SOS,158,1
+Invasion of Ixalan,Battle — Siege // Creature — Dinosaur,"(As a Siege enters, choose an opponent to protect it. You and others can attack it. When it's defeated, exile it, then cast it transformed.)
+When this Siege enters, look at the top five cards of your library. You may reveal a permanent card from among them and put it into your hand. Put the rest on the bottom of your library in a random order. // Trample
+Whenever you cast a spell, this creature gains indestructible until end of turn.",G,Siege; Dinosaur; Battle; etb; selection; transform; trample; evasion; indestructible; resilience,MOM,191,1
+Creosote Heath,Land — Desert,"This land enters tapped.
+When this land enters, it deals 1 damage to target opponent.
+{T}: Add {G} or {W}.",W/G,Desert; burn; mana; etb; noncombat damage,OTJ,255,1
+Desert of the Fervent,Land — Desert,"This land enters tapped.
+{T}: Add {R}.
+Cycling {1}{R} ({1}{R}, Discard this card: Draw a card.)",R,Desert; card draw; mana; cycling,J25,764,1
+Desert of the Indomitable,Land — Desert,"This land enters tapped.
+{T}: Add {G}.
+Cycling {1}{G} ({1}{G}, Discard this card: Draw a card.)",G,Desert; card draw; mana; cycling,AKR,289,1
+Desert of the True,Land — Desert,"This land enters tapped.
+{T}: Add {W}.
+Cycling {1}{W} ({1}{W}, Discard this card: Draw a card.)",W,Desert; card draw; mana; cycling,AKR,291,1
+Endless Sands,Land — Desert,"{T}: Add {C}.
+{2}, {T}: Exile target creature you control.
+{4}, {T}, Sacrifice this land: Return each creature card exiled with this land to the battlefield under its owner's control.",Colorless,Desert; sacrifice; mana; blink,EOS,15,1
+Hashep Oasis,Land — Desert,"{T}: Add {C}.
+{T}, Pay 1 life: Add {G}.
+{1}{G}{G}, {T}, Sacrifice a Desert: Target creature gets +3/+3 until end of turn. Activate only as a sorcery.",G,Desert; pay life; sacrifice; mana; pump,AKR,301,1
+Ramunap Ruins,Land — Desert,"{T}: Add {C}.
+{T}, Pay 1 life: Add {R}.
+{2}{R}{R}, {T}, Sacrifice a Desert: This land deals 2 damage to each opponent.",R,Desert; pay life; sacrifice; burn; mana; noncombat damage,AKR,326,1
+Shefet Dunes,Land — Desert,"{T}: Add {C}.
+{T}, Pay 1 life: Add {W}.
+{2}{W}{W}, {T}, Sacrifice a Desert: Creatures you control get +1/+1 until end of turn. Activate only as a sorcery.",W,Desert; pay life; sacrifice; mana; pump,AKR,329,1
+Sheltering Landscape,Land,"{T}: Add {C}.
+{T}, Sacrifice this land: Search your library for a basic Mountain, Forest, or Plains card, put it onto the battlefield tapped, then shuffle.
+Cycling {R}{G}{W} ({R}{G}{W}, Discard this card: Draw a card.)",W/R/G,card draw; sacrifice; ramp; mana; cycling,MH3,227,1
+"Glamdring, Foe-hammer",Legendary Artifact — Equipment // Sorcery — Adventure,"Instant and sorcery spells you cast cost {X} less to cast, where X is equipped creature's power.
+Equip {2} // Mill six cards, then put all instant and sorcery cards from among them into your hand. (Then exile this card. You may cast the artifact later from exile.)",U,equipment; Adventure; mill; cost-reduction; exile cast; spellslinger; equip; graveyard,HOB,174,1
