@@ -10280,3 +10280,64 @@ Cinder Glade,Land — Mountain Forest,"({T}: Add {R} or {G}.)
 This land enters tapped unless you control two or more basic lands.",R/G,Mountain; Forest; mana,FIC,380,1
 Rootbound Crag,Land,"This land enters tapped unless you control a Mountain or a Forest.
 {T}: Add {R} or {G}.",R/G,mana,XLN,256,1
+"Omo, Queen of Vesuva",Legendary Creature — Shapeshifter Noble,"Whenever Omo enters or attacks, put an everything counter on each of up to one target land and up to one target creature.
+Each land with an everything counter on it is every land type in addition to its other types.
+Each nonland creature with an everything counter on it is every creature type.",U/G,Shapeshifter; Noble; counters,M3C,2,1
+Maskwood Nexus,Artifact,"Creatures you control are every creature type. The same is true for creature spells you control and creature cards you own that aren't on the battlefield.
+{3}, {T}: Create a 2/2 blue Shapeshifter creature token with changeling. (It is every creature type.)",Colorless,tokens,KHM,240,1
+Krovikan Mist,Creature — Illusion,"Flying
+Krovikan Mist's power and toughness are each equal to the number of Illusions on the battlefield.",U,Illusion; flying; evasion,J25,319,1
+"Orvar, the All-Form",Legendary Creature — Shapeshifter,"Changeling
+Whenever you cast an instant or sorcery spell, if it targets one or more other permanents you control, create a token that's a copy of one of those permanents.
+When a spell or ability an opponent controls causes you to discard this card, create a token that's a copy of target permanent.",U,Shapeshifter; tokens; spellslinger; changeling; tribal,KHM,70,1
+Augmenter Pugilist,Creature — Troll Druid // Sorcery,"Trample
+As long as you control eight or more lands, this creature gets +5/+5. // Choose target creature you control. Each other creature you control becomes a copy of it until end of turn, except those creatures aren't legendary.",U/G,Troll; Druid; pump; trample; evasion,STX,147,1
+Lord of the Unreal,Creature — Human Wizard,Illusion creatures you control get +1/+1 and have hexproof. (They can't be the targets of spells or abilities your opponents control.),U,Human; Wizard; Illusion; pump; hexproof; protection,J25,322,1
+Biogenic Ooze,Creature — Ooze,"When this creature enters, create a 2/2 green Ooze creature token.
+At the beginning of your end step, put a +1/+1 counter on each Ooze you control.
+{1}{G}{G}{G}: Create a 2/2 green Ooze creature token.",G,Ooze; counters; tokens; etb,RNA,122,1
+Master of the Pearl Trident,Creature — Merfolk,Other Merfolk creatures you control get +1/+1 and have islandwalk. (They can't be blocked as long as defending player controls an Island.),U,Merfolk; pump,J21,214,1
+Roaming Throne,Artifact Creature — Golem,"Ward {2}
+As this creature enters, choose a creature type.
+This creature is the chosen type in addition to its other types.
+If a triggered ability of another creature you control of the chosen type triggers, it triggers an additional time.",Colorless,Golem; ward; protection,LCI,258,1
+Docent of Perfection,Creature — Insect Horror // Creature — Eldrazi Insect,"Flying
+Whenever you cast an instant or sorcery spell, create a 1/1 blue Human Wizard creature token. Then if you control three or more Wizards, transform this creature. // Flying
+Wizards you control get +2/+1 and have flying.
+Whenever you cast an instant or sorcery spell, create a 1/1 blue Human Wizard creature token.",U,Insect; Horror; Eldrazi; Wizard; tokens; pump; spellslinger; flying; evasion; transform,SIR,61,1
+Hamlet Vanguard,Creature — Human Warrior,"Ward {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)
+This creature enters with two +1/+1 counters on it for each other nontoken Human you control.",G,Human; Warrior; counters; ward; protection,VOW,201,1
+"Rikku, Resourceful Guardian",Legendary Creature — Human Artificer,"Whenever you put one or more counters on a creature, until end of turn, that creature can't be blocked by creatures your opponents control.
+Steal — {1}, {T}: Move a counter from target creature an opponent controls onto target creature you control. Activate only as a sorcery.",U,Human; Artificer; counters,FIC,41,1
+Devil Dinosaur,Legendary Creature — Dinosaur,"Trample
+Other Dinosaurs you control get +1/+1 and have hexproof. (They can't be the targets of spells or abilities your opponents control.)",G,Dinosaur; pump; trample; evasion; hexproof; protection,MSC,719,1
+"Hulk, Strongest There Is",Legendary Creature — Gamma Berserker Hero,"Trample
+Hulk enters with a +1/+1 counter on him.
+At the beginning of your upkeep, double the number of +1/+1 counters on each Gamma creature you control.",G,Gamma; Berserker; Hero; counters; trample; evasion; double,MSC,724,1
+Prosperous Thief,Creature — Human Ninja,"Ninjutsu {1}{U} ({1}{U}, Return an unblocked attacker you control to hand: Put this card onto the battlefield from your hand tapped and attacking.)
+Whenever one or more Ninja or Rogue creatures you control deal combat damage to a player, create a Treasure token. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",U,Human; Ninja; Rogue; tokens; treasure; ninjutsu; evasion; tempo,J25,346,1
+"Rashmi, Eternities Crafter",Legendary Creature — Elf Druid,"Whenever you cast your first spell each turn, reveal the top card of your library. You may cast it without paying its mana cost if it's a spell with lesser mana value. If you don't cast it, put it into your hand.",U/G,Elf; Druid,KLR,202,1
+Kindred Discovery,Enchantment,"As this enchantment enters, choose a creature type.
+Whenever a creature you control of the chosen type enters or attacks, draw a card.",U,card draw,WOT,22,1
+Moonlight Hunt,Instant,Choose target creature you don't control. Each creature you control that's a Wolf or a Werewolf deals damage equal to its power to that creature.,G,,SIR,205,1
+Absorb Identity,Instant,Return target creature to its owner's hand. You may have Shapeshifters you control become copies of that creature until end of turn.,U,Shapeshifter; bounce,KHM,383,1
+Savage Stomp,Sorcery,"This spell costs {2} less to cast if it targets a Dinosaur you control.
+Put a +1/+1 counter on target creature you control. Then that creature fights target creature you don't control. (Each deals damage equal to its power to the other.)",G,counters; cost-reduction; fight; removal; combat,J25,710,1
+Thing Swing,Instant,"This spell costs {2} less to cast if it targets a Hero you control.
+Target creature you control deals damage equal to twice its power to target creature an opponent controls.",G,cost-reduction,MSC,564,1
+Sharktocrab,Creature — Shark Octopus Crab,"{2}{G}{U}: Adapt 1. (If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.)
+Whenever one or more +1/+1 counters are put on this creature, tap target creature an opponent controls. That creature doesn't untap during its controller's next untap step.",U/G,Shark; Octopus; Crab; counters; adapt,RNA,206,1
+Spectral Adversary,Creature — Spirit,"Flash
+Flying
+When this creature enters, you may pay {1}{U} any number of times. When you pay this cost one or more times, put that many +1/+1 counters on this creature, then up to that many other target artifacts, creatures, and/or enchantments phase out.",U,Spirit; counters; etb; flying; evasion; flash; tempo,MID,77,1
+Serpent of Yawning Depths,Enchantment Creature — Serpent,"Krakens, Leviathans, Octopuses, and Serpents you control can't be blocked except by Krakens, Leviathans, Octopuses, and Serpents.",U,Serpent,THB,291,1
+Rapid Hybridization,Instant,Destroy target creature. It can't be regenerated. That creature's controller creates a 3/3 green Frog Lizard creature token.,U,tokens; removal,PIO,70,1
+"Goldberry, River-Daughter",Legendary Creature — Nymph,"{T}: Move a counter of each kind not on Goldberry from another target permanent you control onto Goldberry.
+{U}, {T}: Move one or more counters from Goldberry onto another target permanent you control. If you do, draw a card.",U,Nymph; counters; card draw,LTR,52,1
+"Greensleeves, Maro-Sorcerer",Legendary Creature — Elemental Sorcerer,"Protection from planeswalkers and from Wizards
+Greensleeves's power and toughness are each equal to the number of lands you control.
+Landfall — Whenever a land you control enters, create a 3/3 green Badger creature token.",G,Elemental; Sorcerer; tokens; landfall; protection; lands,DMC,27,1
+Hinterland Harbor,Land,"This land enters tapped unless you control a Forest or an Island.
+{T}: Add {G} or {U}.",U/G,mana,DOM,240,1
+Mutavault,Land,"{T}: Add {C}.
+{1}: This land becomes a 2/2 creature with all creature types until end of turn. It's still a land.",Colorless,mana,EOS,28,1
