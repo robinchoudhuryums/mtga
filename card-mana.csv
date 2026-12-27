@@ -4932,6 +4932,9 @@ Shared Animosity,{2}{R},3,
 Adept Watershaper,{2}{W},3,
 "Myrel, Shield of Argive",{3}{W},4,
 "Witch-king, Bringer of Ruin",{4}{B}{B},6,Flying
+Adarkar Wastes,,0,
+Hengegate Pathway,,0,
+Flooded Strand,,0,
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -6239,7 +6242,6 @@ Shield-Wall Sentinel,{4},4,Defender
 Vanquisher's Axe,{1},1,Equip
 Walking Bulwark,{1},1,Defender
 Weatherlight Compleated,{2},2,Scry;Flying
-Adarkar Wastes,,0,
 Contaminated Aquifer,,0,
 Geothermal Bog,,0,
 Haunted Mire,,0,
@@ -11447,7 +11449,6 @@ Vexing Bauble,{1},1,
 Winter Moon,{2},2,
 Bloodstained Mire,,0,
 Bountiful Landscape,,0,Cycling
-Flooded Strand,,0,
 Foreboding Landscape,,0,Cycling
 Monumental Henge,,0,
 Perilous Landscape,,0,Cycling

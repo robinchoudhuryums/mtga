@@ -112,8 +112,6 @@ This creature enters with X +1/+1 counters on it.",R,Dragon; Hydra; counters; fl
 The World Spell,Enchantment — Saga,"Read ahead (Choose a chapter and start with that many lore counters. Add one after your draw step. Skipped chapters don't trigger. Sacrifice after III.)
 I, II — Look at the top seven cards of your library. You may reveal a non-Saga permanent card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.
 III — Put up to two non-Saga permanent cards from your hand onto the battlefield.",G,saga; selection; read ahead,DMU,189,Mythic,117,,6.5,seed
-Adarkar Wastes,Land,"{T}: Add {C}.
-{T}: Add {W} or {U}. This land deals 1 damage to you.",W/U,mana,DMU,243,Rare,91; 85; 95,,4.0,seed
 Sulfurous Springs,Land,"{T}: Add {C}.
 {T}: Add {B} or {R}. This land deals 1 damage to you.",B/R,mana,DMU,256,Rare,116; 122,,4.0,seed
 Vodalian Hexcatcher,Creature — Merfolk Wizard,"Flash
@@ -380,7 +378,6 @@ Sacrifice another Serpent: Choose one —
 • Tap target permanent. Its activated abilities can't be activated this turn.
 • Koma gains indestructible until end of turn.",U/G,Serpent; sacrifice; tokens; indestructible; resilience,KHM,221,Mythic,115,,5.0,seed
 Barkchannel Pathway // Tidechannel Pathway,Land // Land,{T}: Add {G}. // {T}: Add {U}.,U/G,mana,KHM,251,Rare,95; 111,,4.0,seed
-Hengegate Pathway // Mistgate Pathway,Land // Land,{T}: Add {W}. // {T}: Add {U}.,W/U,mana,KHM,260,Rare,95,,4.0,seed
 In Search of Greatness,Enchantment,"At the beginning of your upkeep, you may cast a permanent spell from your hand with mana value equal to 1 plus the greatest mana value among other permanents you control without paying its mana cost. If you don't, scry 1.",G,scry; selection,KHM,177,Rare,117,,5.5,seed
 Reflections of Littjara,Enchantment,"As this enchantment enters, choose a creature type.
 Whenever you cast a spell of the chosen type, copy that spell. (A copy of a permanent spell becomes a token.)",U,spell copy,KHM,73,Rare,115,,5.5,seed

@@ -25,9 +25,9 @@
 #: tier: ten that hit a noncreature permanent, most paid with a token (Killmonger, Skyfisher Spider, Annihilating
 #: tier: Glare, Chatterfang). What the floor cannot see: Yarok doubling Thranduil's draw-two and every landfall,
 #: tier: Leyline making every creature an Elf for Thranduil's borrowed abilities and the lords, and the recursion
-#: tier: suite (Muldrotha, Kotis, Cauldron, Mycoid Resurrection, Twilight Diviner). The one clear weakness is the
-#: tier: budget manabase: owned stand-ins enter tapped often enough to cost tempo, and the wishlisted rare lands
-#: tier: are the fix. Protection is thin (Tyvar's Stand, Glissa, Yawgmoth) for a commander the plan runs through.
+#: tier: suite (Muldrotha, Kotis, Cauldron, Mycoid Resurrection, Twilight Diviner). The budget
+#: tier: manabase was the one clear weakness until the 2026-12-27 land swaps (tapped lands now cost 2.1 points of
+#: tier: on-curve chance a card, 3.3 before). Protection is thin (Tyvar's Stand, Glissa, Yawgmoth) for a commander the plan runs through.
 #: notes: DRAFTED 2026-11-01 with /draft-deck from the Sultai pile analysis (owner's pick: Graveyard & Elves
 #: notes: under Thranduil; the draw/mill/exile deck under Glarb is next). The optimal list, crafts included.
 #: notes: ENGINE CAVEAT (G-42): Thranduil only has the abilities of Elf cards that STAY in the graveyard, so
@@ -98,6 +98,11 @@
 #: notes: Nashi, Moon's Legacy graded top-tier on the re-read (23 of the legendary nonland cards are non-Elves, so its exile need not cost a tool) and was cut anyway on the owner's call, 2026-11-04. Interaction upgrades if a removal slot opens: Hero's Downfall, Murderous Rider // Swift End, Tear Asunder (kicked, any nonland permanent);
 #: notes: Bitter Triumph and Sheoldred's Edict are already on the bench. TOOL MISREADS here (G-67, record only): High Perfect Morcant's repeatable "each opponent blights 1" scores no removal role; Kamahl's Druidic Vow scores no role though it puts lands and legends onto the battlefield; screen and suggest-homes rate every generic removal spell tangential because removal shares no theme.
 #: notes: Grade those from the text.
+#: notes: 2026-12-27 lands (owner; all owned): −Evolving Wilds +Verdant Catacombs, −Terramorphic Expanse +Misty Rainforest, −Opulent Palace +Zagoth Triome, −Temple of Mystery +Yavimaya Coast, −Gloomlake Verge +Underground River,
+#: notes: −Hidden Lair +Darkbore Pathway, −Dreamroot Cascade +Flooded Strand, −Swamp +Mana Confluence, −Willowrush Verge +Starting Town. `consistency --tempo`, one land a turn: 43.3% → 48.0% on curve, tapped-land cost 3.3 → 2.1.
+#: notes: KEPT for the graveyard engine, though the land model scores them low: Foggy Bottom Swamp and Meditation Pools (sacrifice to draw, then replay), Surveillance Room and Undercity Sewers (surveil), Agna Qel'a (loot), Three Tree City (Elf).
+#: notes: Nine cards bring lands back or play them from the yard (Muldrotha, Ancient Greenwarden, Floral, both Wrenns, Teval, Analyst, Sindarin Liege, Trystan's Command) and four pay on landfall, so each fetch is worth more than the figure says.
+#: notes: `consistency` lists fewer sources after these swaps because it does not count a fetch for typed lands (Catacombs, Rainforest, Strand each reach B, G and U here); trust the --tempo figure, which does.
 
 
 # Commander (leads from the command zone; also one of the 100)
@@ -187,26 +192,27 @@
 1 Breeding Pool (EOE) 251
 1 Watery Grave (EOE) 261
 1 Woodland Cemetery (DOM) 248
-1 Dreamroot Cascade (SOS) 254
-1 Gloomlake Verge (DSK) 260
-1 Evolving Wilds (ECL) 264
+1 Flooded Strand (MH3) 220
+1 Underground River (BRO) 267
+1 Verdant Catacombs (MH2) 260
 1 Three Tree City (BLB) 260
-1 Terramorphic Expanse (MSC) 828
+1 Misty Rainforest (MH2) 250
 1 Agna Qel'a (TLA) 264
-1 Opulent Palace (TDM) 264
+1 Zagoth Triome (IKO) 259
 1 Foggy Bottom Swamp (TLA) 269
 1 Surveillance Room (MSH) 274
 1 Undercity Sewers (PZA) 0
-1 Hidden Lair (MSH) 269
+1 Darkbore Pathway // Slitherbore Pathway (KHM) 254
 1 Ba Sing Se (TLA) 266
-1 Temple of Mystery (FDN) 702
+1 Yavimaya Coast (DMU) 261
 5 Forest (FRA) 289
 1 Meditation Pools (TLA) 272
-1 Willowrush Verge (DFT) 270
+1 Starting Town (FIN) 289
 1 Reflecting Pool (FRC) 23
 1 Wastewood Verge (DFT) 268
 1 Elven Passage (HOB) 181
-5 Swamp (FRA) 285
+4 Swamp (FRA) 285
+1 Mana Confluence (EOS) 25
 2 Island (FRA) 283
 
 #~ +Bitter Triumph | BENCH (builder sultai): benched on the board

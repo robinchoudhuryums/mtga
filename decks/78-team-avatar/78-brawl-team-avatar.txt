@@ -180,6 +180,16 @@
 #: notes: mythic, 12 rare, 4 uncommon, 1 common). The Great Henge, Tribute to the World
 #: notes: Tree, Leyline Binding and Buried in the Garden are among them but came from the
 #: notes: owner's own pile, so they are owned and simply not catalogued yet.
+#: notes: 2026-12-27 lands (owner; all owned; ends the 2026-09-30 stand-ins): −Evolving Wilds +Windswept Heath,
+#: notes: −Brokers Hideout +Misty Rainforest, −Tranquil Landscape +Flooded Strand, −Blossoming Sands +Temple
+#: notes: Garden, −Thornwood Falls +Yavimaya Coast, −Tranquil Cove +Adarkar Wastes, −Kyoshi Village
+#: notes: +Branchloft Pathway, −North Pole Gates +Hengegate Pathway, −Meditation Pools +Mana Confluence,
+#: notes: −Gleaming Bastion +Spara's Headquarters. `consistency --tempo`, one land a turn: 46.7% → 52.6% on
+#: notes: curve, tapped-land cost 6.3 → 2.2. Given up: four 1-life enter triggers (14 other lifegain
+#: notes: sources stay for Heliod, Ajani and Way of the Mentor) and three sacrifice-to-draw lands. KEPT: both
+#: notes: Temples (the doublers copy the scry), Urban Retreat, Three Tree City and Secluded Courtyard (name
+#: notes: Ally). A fetch land earthbent by Toph or Aang comes back when sacrificed, so it can be cracked again.
+#: notes: `consistency` lists fewer sources now because it does not count a typed fetch; --tempo does.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Katara, the Fearless (TLA) 230
@@ -261,30 +271,30 @@
 1 Floodfarm Verge (DSK) 259
 1 Hallowed Fountain (ECL) 265
 1 Urban Retreat (SPM) 187
-1 Gleaming Bastion (MSH) 267
+1 Spara's Headquarters (SNC) 257
 1 Willowrush Verge (DFT) 270
 1 Breeding Pool (EOE) 251
 1 Starting Town (FIN) 289
 1 Secluded Courtyard (FDN) 267
 1 Three Tree City (BLB) 260
 1 Command Tower (FRC) 22
-1 Evolving Wilds (ECL) 264
-1 Blossoming Sands (M21) 244
-1 North Pole Gates (TLA) 274
-1 Meditation Pools (TLA) 272
-1 Kyoshi Village (TLA) 271
+1 Windswept Heath (MH3) 235
+1 Temple Garden (ECL) 268
+1 Hengegate Pathway // Mistgate Pathway (KHM) 260
+1 Mana Confluence (EOS) 25
+1 Branchloft Pathway // Boulderloft Pathway (ZNR) 258
 1 Temple of Enlightenment (FDN) 698
 1 Temple of Plenty (FDN) 703
-1 Tranquil Landscape (MH3) 231
-1 Tranquil Cove (TDM) 270
-1 Thornwood Falls (FDN) 269
+1 Flooded Strand (MH3) 220
+1 Adarkar Wastes (DMU) 243
+1 Yavimaya Coast (DMU) 261
 1 Deserted Beach (FRA) 176
 1 Dreamroot Cascade (SOS) 254
 1 Overgrown Farmland (FRA) 185
 4 Plains (HOB) 189
 1 Reflecting Pool (FRC) 23
 2 Forest (HOB) 193
-1 Brokers Hideout (SNC) 248
+1 Misty Rainforest (MH2) 250
 1 Ba Sing Se (TLA) 266
 2 Island (HOB) 190
 
