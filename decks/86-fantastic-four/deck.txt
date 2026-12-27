@@ -90,6 +90,11 @@
 #: notes: Kept out: Shuri, the Black Panther (needs three to six artifacts); T'Challa, the Black Panther (wants MV-4+ artifact spells); The Scarlet Witch (MV-4+ instants and sorceries are few); Namor the Sub-Mariner and Namor, Atlantean King (need blue noncreature spells); Mondo Gecko, Old Hob, Alleycat Blues, Darwin, Adaptive Mutant, Flatman, Wolverine, Best There Is,
 #: notes: Groundchuck & Dirtbag, Leatherhead, Iron Gator. Mutants are played only where they also hit a four or the counters.
 #: notes: Bench (strong in the pile, not in the list): Hulk, Strongest There Is and Hulk, Gamma Goliath (count Gamma first), Scarlet Spider, Ben Reilly, Ms. Marvel, Elastic Ally, Silk, Web Weaver, Web-Warriors, Mona Lisa, Science Geek, Irma, Part-Time Mutant, Biomancer's Familiar, Slash, Reptile Rampager, Ajani, Mentor of Heroes (a noncreature spell), Sigarda, Heron's Grace.
+#: notes: 2026-12-27 (owner): All Will Be One in for Storm, Force of Nature. About 35 cards put counters on something or make
+#: notes: Mutagen tokens, and each placement deals that much damage; planeswalker loyalty, a permanent entering with counters and
+#: notes: Black Panther, Wakandan King's land counter all count. It is a noncreature spell, so it turns on the members' combat checks.
+#: notes: Storm's copy ability had only six instants and sorceries to work with. {R}{R} is there about 65% of the time by turn five
+#: notes: from lands alone. Next cut if another slot is needed: Raph & Mikey, Troublemakers (seven mana, not a four).
 
 # Commander (leads from the command zone; also one of the 100)
 1 The Fantastic Four (MSC) 741
@@ -110,6 +115,7 @@
 1 Loading Zone (EOE) 196
 1 X-23, Deadly Weapon (MSC) 738
 1 Matt Murdock, Justice Seeker (MSC) 602
+1 All Will Be One (ONE) 118
 
 # Four-power bodies — each one a commander trigger (power, toughness or mana value 4)
 1 Hulk, Brutal Brawler (MSC) 833
@@ -127,7 +133,6 @@
 1 Roalesk, Apex Hybrid (WAR) 213
 1 Venus, Torn Between Worlds (TMT) 136
 1 Mutagen Man, Living Ooze (TMT) 124
-1 Storm, Force of Nature (MAR) 94
 1 Colossus, Steel Stalwart (MSC) 717
 1 Sally Pride, Lioness Leader (TMT) 24
 1 Giant-Man, Gargantuan Genius (MSC) 722

@@ -25,6 +25,7 @@ eerie
 emerge
 empower jace
 enchant
+enlist
 entwine
 escalate
 exert
@@ -32,6 +33,7 @@ face a dilemma
 federation
 ferocious
 food
+for mirrodin!
 foretell
 heist
 hexproof from
@@ -40,6 +42,7 @@ incubate
 intensity
 jump
 landwalk
+living weapon
 madness
 meld
 monstrosity
