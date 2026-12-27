@@ -76,6 +76,7 @@
 #: notes: First back if interaction thins (cut as surplus; each is an instant, so a Hero on their turn): Absorb, Mortify, Void Rend, Fracture, Despark, Consecrate // Consume; Spider-Woman, Secret Agent (flash lock). Revival // Revenge is the biggest life refill if the budget runs dry; Quake, Agent of S.H.I.E.L.D. taps on EVERY noncreature spell, no once-a-turn cap.
 #: notes: Combos to keep together: Y'shtola + any MV 4+ spell (the life payment is the draw trigger); Ephara + a Hero on each turn (two draws a round); Skyblade's Boon + Sram; Serra Redeemer (+2 counters per token). Kaya, Geist Hunter's -2 is read as giving every doubled token the counters (the standard ruling): confirm in play the first time.
 #: notes: Tool blind spots: no model counts the Hero tokens as bodies (G-86), the life-payment economy or the second token on the opponent's turn, so count those by hand; `stats` scores no role for Petrify, Nahiri's Binding, Skyblade's Boon, Angelic Destiny and Leyline of Anticipation; card-mana.csv books split cards combined and X at 0, so size a token from the stack MV.
+#: notes: 2026-12-27 lands (owner; all owned): −Tranquil Cove +Misty Rainforest, −Temple of Silence +Caves of Koilos, −Scoured Barrens +Concealed Courtyard, −Contaminated Landscape +Brightclimb Pathway, −Swamp +Underground River, −Swamp +Verdant Catacombs, −Swamp +Isolated Chapel, −Plains +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 49.4% -> 52.5%, commander 44.1% -> 49.5%, tapped-land cost 2.0 -> 0.9. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 G'raha Tia, Scion Reborn (FIC) 3
@@ -169,17 +170,21 @@
 1 Deserted Beach (FRA) 176
 1 Dalkovan Encampment (TDM) 253
 1 Restless Anchorage (LCI) 280
-1 Tranquil Cove (TDM) 270
-1 Temple of Silence (FDN) 704
+1 Misty Rainforest (MH2) 250
+1 Caves of Koilos (DMU) 244
 1 Reflecting Pool (FRC) 23
 1 Prismatic Vista (SPG) 38
 1 Mana Confluence (EOS) 25
-1 Scoured Barrens (M21) 250
-5 Plains (FRA) 281
-1 Contaminated Landscape (MH3) 218
+1 Concealed Courtyard (OTJ) 268
+4 Plains (FRA) 281
+1 Windswept Heath (MH3) 235
+1 Brightclimb Pathway // Grimclimb Pathway (ZNR) 259
 1 Undercity Sewers (PZA) 0
 1 Gleaming Bastion (MSH) 267
 5 Island (FRA) 283
-4 Swamp (FRA) 285
+1 Swamp (FRA) 285
+1 Isolated Chapel (DOM) 241
+1 Verdant Catacombs (MH2) 260
+1 Underground River (BRO) 267
 
 #~ +Teferi, Who Slows the Sunset | FLEX 2026-11-10: cut for Heliod, God of the Sun. +1 taps/untaps and gains 2, −2 digs; a sixth walker for Ichormoon Gauntlet's 0: Proliferate. Back in if the deck wants a walker over a steal Aura (Hope Against Hope, Light of Promise).

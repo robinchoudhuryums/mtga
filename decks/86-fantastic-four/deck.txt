@@ -20,7 +20,7 @@
 #: tier: and card advantage 11 against an A line of 12 and a sum of 19, protection 8. The engine is
 #: tier: layered: counter multipliers, two token doublers (Parallel Lives and Donatello's Mutagen),
 #: tier: and Reed Richards turning each turn's first extra draw into four. Weaknesses: four colours
-#: tier: (the commander is 58% on turn four from lands alone), several double-pip cards, and removal
+#: tier: (the commander is about 38% on turn four with one land drop a turn, 31% before the 2026-12-27 lands), several double-pip cards, and removal
 #: tier: that mostly needs one of your own creatures to fight or deal the damage.
 #: protect: The Fantastic Four; Mister Fantastic; Doc Samson, Super Psychiatrist; Michelangelo, Weirdness to 11; Shang-Chi, Martial Mentor; Annie Joins Up
 #: notes: DRAFTED 2026-10-19 from the owner's 79-card Fantastic Four pile
@@ -95,6 +95,7 @@
 #: notes: Black Panther, Wakandan King's land counter all count. It is a noncreature spell, so it turns on the members' combat checks.
 #: notes: Storm's copy ability had only six instants and sorceries to work with. {R}{R} is there about 65% of the time by turn five
 #: notes: from lands alone. Next cut if another slot is needed: Raph & Mikey, Troublemakers (seven mana, not a four).
+#: notes: 2026-12-27 lands (owner; all owned): −Evolving Wilds +Wooded Foothills, −Terramorphic Expanse +Windswept Heath, −Frontier Bivouac +Misty Rainforest, −Forest +Verdant Catacombs, −Training Compound +Karplusan Forest. `consistency --tempo`, one land a turn: mean on curve 46.0% -> 48.8%, commander 30.8% -> 37.8%, tapped-land cost 2.9 -> 1.9. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 The Fantastic Four (MSC) 741
@@ -178,7 +179,7 @@
 1 Sacred Foundry (EOE) 256
 1 Hallowed Fountain (ECL) 265
 1 Breeding Pool (EOE) 251
-1 Frontier Bivouac (TDM) 256
+1 Misty Rainforest (MH2) 250
 1 Mystic Monastery (TDM) 262
 1 Urban Retreat (SPM) 187
 1 Riverpyre Verge (DFT) 260
@@ -188,16 +189,17 @@
 1 Hushwood Verge (DSK) 261
 1 Thornspire Verge (DSK) 270
 1 Starting Town (FIN) 289
-1 Evolving Wilds (ECL) 264
-1 Terramorphic Expanse (MSC) 828
+1 Wooded Foothills (MH3) 236
+1 Windswept Heath (MH3) 235
 1 Secluded Courtyard (FDN) 267
 1 Avengers Tower (MSH) 260
 1 Ketria Triome (IKO) 250
 1 Spara's Headquarters (SNC) 257
 1 Jetmir's Garden (SNC) 250
 1 Reflecting Pool (FRC) 23
-1 Training Compound (MSH) 275
-3 Forest (FRA) 289
+1 Karplusan Forest (DMU) 250
+2 Forest (FRA) 289
+1 Verdant Catacombs (MH2) 260
 1 Zanarkand, Ancient Metropolis // Lasting Fayth (FIN) 293
 1 Temple Garden (ECL) 268
 1 Stomping Ground (EOE) 258

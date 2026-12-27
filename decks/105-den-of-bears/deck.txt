@@ -35,6 +35,7 @@
 #: notes: (Advanced Floral Invocations, Nog, Nissa of Shadowed Boughs, Mole Man stay on the builder bench). The cost is the
 #: notes: curve: 11 nonland cards at MV 2 or less. If early games run slow, cheap removal is the first thing to restore.
 #: notes: 2026-12-23 lands (cards owned since the deck 124 crafts): −The Shire +Boseiju, Who Endures. An untapped green land that is also artifact, enchantment or nonbasic-land removal; sources unchanged, mean as-built on-curve +0.3.
+#: notes: 2026-12-27 lands (owner; all owned): −Evolving Wilds +Verdant Catacombs. `consistency --tempo`, one land a turn: mean on curve 49.2% -> 49.6%, commander 58.8% -> 59.6%, tapped-land cost 1.5 -> 1.2. The source counts read the typed fetchlands as no source, so they run low. Held as too small to call clear: −3 Forest +Windswept Heath, +Misty Rainforest, +Wooded Foothills (mean +0.2, commander +2.4 more).
 
 
 # Commander
@@ -131,7 +132,7 @@
 1 Command Tower (FRC) 22
 1 Ba Sing Se (TLA) 266
 1 Fabled Passage (BLB) 252
-1 Evolving Wilds (ECL) 264
+1 Verdant Catacombs (MH2) 260
 1 Prismatic Vista (SPG) 38
 13 Forest (TRK) 325
 1 Boseiju, Who Endures (NEO) 266

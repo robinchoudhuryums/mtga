@@ -46,6 +46,7 @@
 #: notes: 2026-11-28: -Cool but Rude +Daredevil, Man Without Fear (an impulse card every attack, Radar Sense sees it first).
 #: notes: 2026-11-28: -Magmakin Artillerist +Neriv, Heart of the Storm (Spider-Man does Magmakin's job at any
 #: notes: target; ~12 haste or enters-attacking creatures for the doubler). Run beside Crackling Vanguard, not instead.
+#: notes: 2026-12-27 lands (owner; all owned): −Nomad Outpost +Reflecting Pool, −Evolving Wilds +Wooded Foothills, −Shattered Sanctum +Concealed Courtyard, −Raucous Carnival +Needleverge Pathway, −Mountain +Battlefield Forge, −Mountain +Windswept Heath, −Mountain +Caves of Koilos, −Mountain +Isolated Chapel, −Swamp +Verdant Catacombs. `consistency --tempo`, one land a turn: mean on curve 50.3% -> 53.3%, commander 49.5% -> 58.5%, tapped-land cost 1.9 -> 1.0. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Fire Lord Zuko (TLA) 221
@@ -124,7 +125,7 @@
 
 # Lands (37)
 1 Command Tower (FRC) 22
-1 Nomad Outpost (TDM) 263
+1 Reflecting Pool (FRC) 23
 1 Godless Shrine (EOE) 254
 1 Sacred Foundry (EOE) 256
 1 Blood Crypt (ECL) 262
@@ -132,22 +133,27 @@
 1 Bleachbone Verge (DFT) 250
 1 Sunbillow Verge (DFT) 264
 1 Blazemire Verge (DSK) 256
-1 Shattered Sanctum (SOS) 260
+1 Concealed Courtyard (OTJ) 268
 1 Dark Fortress (MSH) 264
 1 Mana Confluence (EOS) 25
-1 Raucous Carnival (DSK) 266
+1 Needleverge Pathway // Pillarverge Pathway (ZNR) 263
 1 Sunbaked Canyon (TLE) 58
 1 Prismatic Vista (SPG) 38
 1 Inspiring Vantage (OTJ) 269
 1 Blightstep Pathway // Searstep Pathway (KHM) 252
 1 Clifftop Retreat (DOM) 239
-1 Evolving Wilds (ECL) 264
+1 Wooded Foothills (MH3) 236
 2 Plains (FRA) 281
 1 Eiganjo, Seat of the Empire (NEO) 268
-8 Mountain (FRA) 287
+4 Mountain (FRA) 287
+1 Isolated Chapel (DOM) 241
+1 Caves of Koilos (DMU) 244
+1 Windswept Heath (MH3) 235
+1 Battlefield Forge (BRO) 257
 1 Dalkovan Encampment (TDM) 253
 1 Dragonskull Summit (XLN) 252
-5 Swamp (FRA) 285
+4 Swamp (FRA) 285
+1 Verdant Catacombs (MH2) 260
 
 #~ +Alchemist's Greeting | BENCH (builder zuko): owner's bench pick
 #~ +Angrath, the Flame-Chained | BENCH (builder zuko): owner's bench pick

@@ -49,6 +49,7 @@
 #: notes: it (Smile at Death, Forgefire, Alesha, Ral, Sorin, Teshar, Serra Paragon, Reliant, Terra). Leaving gives the
 #: notes: owner an X/X token, never the card; sacrificing it with the enters trigger on the stack exiles for good and
 #: notes: gives no token. Interaction stays 14; the cost is one cheap instant.
+#: notes: 2026-12-27 lands (owner; all owned): −Nomad Outpost +Reflecting Pool, −Evolving Wilds +Wooded Foothills, −Shattered Sanctum +Concealed Courtyard, −Raucous Carnival +Needleverge Pathway, −Swamp +Verdant Catacombs, −Swamp +Caves of Koilos, −Swamp +Isolated Chapel. `consistency --tempo`, one land a turn: mean on curve 46.2% -> 48.2%, commander 39.4% -> 45.3%, tapped-land cost 1.8 -> 1.0. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Celes, Rune Knight (FIC) 1
@@ -125,7 +126,7 @@
 
 # Lands (37)
 1 Command Tower (FRC) 22
-1 Nomad Outpost (TDM) 263
+1 Reflecting Pool (FRC) 23
 1 Godless Shrine (EOE) 254
 1 Sacred Foundry (EOE) 256
 1 Blood Crypt (ECL) 262
@@ -133,20 +134,23 @@
 1 Bleachbone Verge (DFT) 250
 1 Sunbillow Verge (DFT) 264
 1 Blazemire Verge (DSK) 256
-1 Shattered Sanctum (SOS) 260
+1 Concealed Courtyard (OTJ) 268
 1 Dark Fortress (MSH) 264
 1 Mana Confluence (EOS) 25
-1 Raucous Carnival (DSK) 266
+1 Needleverge Pathway // Pillarverge Pathway (ZNR) 263
 1 Sunbaked Canyon (TLE) 58
 1 Prismatic Vista (SPG) 38
 1 Inspiring Vantage (OTJ) 269
 1 Blightstep Pathway // Searstep Pathway (KHM) 252
 1 Clifftop Retreat (DOM) 239
-1 Evolving Wilds (ECL) 264
+1 Wooded Foothills (MH3) 236
 1 Plains (FRA) 281
 3 Mountain (FRA) 287
 1 Dalkovan Encampment (TDM) 253
 1 Dragonskull Summit (XLN) 252
-10 Swamp (FRA) 285
+7 Swamp (FRA) 285
+1 Isolated Chapel (DOM) 241
+1 Caves of Koilos (DMU) 244
+1 Verdant Catacombs (MH2) 260
 1 Takenuma, Abandoned Mire (NEO) 278
 1 Agadeem's Awakening // Agadeem, the Undercrypt (ZNR) 90

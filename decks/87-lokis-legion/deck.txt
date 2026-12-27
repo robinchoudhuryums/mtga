@@ -67,6 +67,7 @@
 #: notes: (any permanent, instant; Villainous Wrath kept for the Thunderbolts plan), −Evolving Wilds +Prismatic Vista,
 #: notes: −Boiling Rock Prison +Blightstep Pathway (owned untapped lands: tapped-land cost 3.1 -> 2.2 points a card).
 #: notes: Answers now reach artifact 2 / enchantment 1 / planeswalker 3; the MIX flag clears.
+#: notes: 2026-12-27 lands (owner; all owned): −Temple of Epiphany +Shivan Reef, −Dismal Backwater +Underground River, −Razortrap Gorge +Haunted Ridge, −Treno, Dark City +Mana Confluence, −Soured Springs +Reflecting Pool, −Swamp +Verdant Catacombs, −Swamp +Xander's Lounge, −Island +Misty Rainforest, −Mountain +Wooded Foothills. `consistency --tempo`, one land a turn: mean on curve 49.6% -> 52.0%, commander 40.4% -> 45.4%, tapped-land cost 2.1 -> 1.1. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Loki, the Deceiver (MSC) 86
@@ -150,20 +151,24 @@
 1 Command Tower (FRC) 22
 1 Dark Fortress (MSH) 264
 1 Serpent's Pass (TLA) 279
-1 Razortrap Gorge (DSK) 267
-1 Treno, Dark City (FIN) 290
+1 Haunted Ridge (FRA) 180
+1 Mana Confluence (EOS) 25
 1 Gloomlake Verge (DSK) 260
 1 Hidden Lair (MSH) 269
 1 Prismatic Vista (SPG) 38
 1 Riverpyre Verge (DFT) 260
 1 Steam Vents (ECL) 267
-1 Temple of Epiphany (FDN) 699
-1 Soured Springs (OTJ) 264
+1 Shivan Reef (DMU) 255
+1 Reflecting Pool (FRC) 23
 1 Villainous Hideout (MSH) 276
 1 Watery Grave (EOE) 261
 1 Starting Town (FIN) 289
-7 Swamp (FRA) 285
+5 Swamp (FRA) 285
+1 Xander's Lounge (SNC) 260
+1 Verdant Catacombs (MH2) 260
 1 Seething Landscape (MH3) 225
-4 Island (FRA) 283
-2 Mountain (FRA) 287
-1 Dismal Backwater (FDN) 261
+3 Island (FRA) 283
+1 Misty Rainforest (MH2) 250
+1 Mountain (FRA) 287
+1 Wooded Foothills (MH3) 236
+1 Underground River (BRO) 267
