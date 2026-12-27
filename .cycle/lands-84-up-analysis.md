@@ -8,6 +8,7 @@ Method: `consistency --tempo`'s simulator (deck.tempo_cast_rows), means over pri
 Noise about 0.8 points. 'Choose a colour' taplands are over-credited by the simulator (any colour each turn), so none are proposed.
 Decks 95 and 104 keep every land that gains 1 life on entering (13 and 10 lifegain payoffs). Deck 85 keeps its Mountains (Koth).
 Deck 90 keeps White Lotus Hideout (any colour for Shrines). Deck 88/89/105/106 swap fetches only for other fetches (landfall, Szarel).
+Decks 118-121 (one colour; 119 already runs the four fetches): no change. Deck 116 and 117 still list unowned rare lands.
 Deck 99 (Standard): no change; every package measured inside the noise.
 
 | Deck | Mean on curve | Commander | Swaps (cut = add) |
@@ -35,3 +36,21 @@ Deck 99 (Standard): no change; every package measured inside the noise.
 | 105 | 49.2 → 49.8 | 58.8 → 62.0 | Evolving Wilds=Verdant Catacombs; Forest=Windswept Heath; Forest=Misty Rainforest; Forest=Wooded Foothills |
 | 106 | 48.6 → 50.7 | 34.9 → 36.0 | Sandsteppe Citadel=Windswept Heath; Evolving Wilds=Verdant Catacombs; Deceptive Landscape=Misty Rainforest; Forest=Wooded Foothills |
 | 107 | 47.1 → 48.3 | 44.4 → 49.1 | Urban Retreat=Misty Rainforest; Glacial Floodplain=Windswept Heath; Gleaming Bastion=Verdant Catacombs; Gathering Place=Wooded Foothills |
+| 108 | 50.3 → 53.3 | 49.5 → 58.5 | Nomad Outpost=Reflecting Pool; Evolving Wilds=Wooded Foothills; Shattered Sanctum=Concealed Courtyard; Raucous Carnival=Needleverge Pathway; Mountain=Battlefield Forge; Mountain=Windswept Heath; Mountain=Caves of Koilos; Mountain=Isolated Chapel; Swamp=Verdant Catacombs |
+| 109 | 46.2 → 48.2 | 39.4 → 45.3 | Nomad Outpost=Reflecting Pool; Evolving Wilds=Wooded Foothills; Shattered Sanctum=Concealed Courtyard; Raucous Carnival=Needleverge Pathway; Swamp=Verdant Catacombs; Swamp=Caves of Koilos; Swamp=Isolated Chapel |
+| 110 | 46.4 → 49.2 | 44.1 → 50.4 | Gleaming Bastion=Misty Rainforest; Plains=Windswept Heath; Island=Mana Confluence; Mountain=Wooded Foothills; Mountain=Needleverge Pathway |
+| 111 | 43.8 → 46.3 | 47.6 → 56.7 | Frontier Bivouac=Mana Confluence; Vineglimmer Snarl=Misty Rainforest; Fabled Passage=Wooded Foothills; Training Compound=Reflecting Pool; Dreamroot Cascade=Hinterland Harbor; Forest=Verdant Catacombs; Forest=Windswept Heath |
+| 112 | 49.3 → 52.7 | 46.1 → 54.4 | Commercial District=Reflecting Pool; Riveteers Overlook=Verdant Catacombs; Evolving Wilds=Wooded Foothills; Training Compound=Misty Rainforest; Forest=Windswept Heath; Swamp=Haunted Ridge |
+| 113 | 50.6 → 51.6 | 51.3 → 51.7 | Scoured Barrens=Silent Clearing; Swamp=Verdant Catacombs; Plains=Windswept Heath |
+| 114 | 57.6 → 58.5 | 66.6 → 67.2 | Fabled Passage=Wooded Foothills; Mountain=Reflecting Pool |
+| 115 | 51.5 → 53.1 | 0.0 → 0.0 | Temple of Mystery=Command Tower; Pym Technologies=Misty Rainforest; Forest=Reflecting Pool; Island=Mana Confluence |
+| 116 | 55.2 → 57.4 | 55.1 → 62.0 | Fabled Passage=Wooded Foothills; Mountain=Verdant Catacombs; Mountain=Misty Rainforest; Mountain=Reflecting Pool |
+| 117 | 55.9 → 57.0 | 65.1 → 65.8 | Fabled Passage=Windswept Heath; Forest=Wooded Foothills; Forest=Verdant Catacombs |
+| 122 | 48.4 → 51.9 | 43.5 → 46.5 | Choked Estuary=Misty Rainforest; Fabled Passage=Verdant Catacombs; Seething Landscape=Wooded Foothills; Stormcarved Coast=Mana Confluence; Hidden Lair=Reflecting Pool |
+| 123 | 52.7 → 53.4 | 38.8 → 39.4 | Elven Passage=Misty Rainforest |
+| 124 | 54.2 → 55.4 | 31.4 → 32.5 | Frontier Bivouac=Reflecting Pool; Vineglimmer Snarl=Hinterland Harbor; Fabled Passage=Verdant Catacombs |
+
+Deck 116 all-owned option (on top of its row; the six unowned rares out): Smoldering Marsh=Blazemire Verge; Drowned
+Catacomb=Gloomlake Verge; Sulfurous Springs=Dark Fortress; Blackcleave Cliffs=Razortrap Gorge; Darkslick Shores=Hidden Lair;
+Shipwreck Marsh=Undercity Sewers. Mean 56.3, commander 57.8 (current list with the rares 55.2 / 55.1; row above 57.4 / 62.0).
+Deck 115's commander is colourless to cast, so no commander figure. Deck 123: the Deserts and Fabled Passage stay (landfall, Desert cards).
