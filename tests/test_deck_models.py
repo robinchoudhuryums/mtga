@@ -1831,6 +1831,53 @@ class TestTypedBasicFetches:
         assert src["B"] == 5 + 1 and src["R"] == 5 + 1   # only the untyped one
         assert (1, "Brokers Hideout") in notes["fetch"]
 
+    # 2026-12-27: a fetch for a land TYPE ("a Swamp or Forest card") matched no fetch pattern
+    # and counted as ZERO sources, so `consistency` showed colours falling when one went in.
+    CATACOMBS = ("{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or "
+                 "Forest card, put it onto the battlefield, then shuffle.")
+    HORIZON = ("If you were the starting player, this land enters tapped.\n{T}, Sacrifice this "
+               "land: Search your library for a land card with a basic land type, put it onto "
+               "the battlefield, then shuffle.")
+
+    def _tcd(self):
+        return dict(self._cd(), **{
+            "verdant catacombs": {"name": "Verdant Catacombs", "type": "Land",
+                                  "text": self.CATACOMBS, "colors": ""},
+            "potential horizon": {"name": "Potential Horizon", "type": "Land",
+                                  "text": self.HORIZON, "colors": ""},
+            "watery grave": {"name": "Watery Grave", "type": "Land — Island Swamp",
+                             "text": "({T}: Add {U} or {B}.)\nAs this land enters, you may pay "
+                                     "2 life. If you don't, it enters tapped.", "colors": "U/B"}})
+
+    def test_typed_fetch_is_read_and_stays_apart_from_a_basic_fetch(self):
+        import lib
+        assert lib.typed_fetch(self.CATACOMBS) == (frozenset("BG"), False)
+        assert lib.typed_fetch(self.HORIZON) == (frozenset("WUBRG"), False)
+        assert lib.typed_fetch(self.HIDEOUT) is None and lib.typed_fetch(self.WILDS) is None
+        p = lib.land_production(self.CATACOMBS)
+        assert p["fetch_land"] == frozenset("BG") and not p["fetch"] and not p["free"]
+        assert lib.land_production(self.WILDS)["fetch_land"] is None
+        # A land that costs {3} to crack for ANY land is not a source on curve.
+        assert lib.typed_fetch("{3}, {T}, Sacrifice this land: Search your library for a land "
+                               "card, put it onto the battlefield tapped, then shuffle.") is None
+
+    def test_a_typed_fetch_counts_the_basics_of_its_types(self):
+        cards = [(1, "Verdant Catacombs", "", ""), (5, "Swamp", "", ""), (5, "Island", "", "")]
+        src, _nl, _t, notes = deck.deck_source_profile(cards, {}, {}, self._tcd())
+        assert (src["B"], src["U"], src["G"]) == (6, 5, 0)      # no Forest to find
+        assert notes["fetch-type"] == [(1, "Verdant Catacombs")] and not notes["fetch"]
+
+    def test_a_typed_dual_widens_it(self):
+        cards = [(1, "Verdant Catacombs", "", ""), (1, "Watery Grave", "", ""),
+                 (5, "Forest", "", "")]
+        src = deck.deck_source_profile(cards, {}, {}, self._tcd())[0]
+        assert (src["G"], src["B"], src["U"]) == (6, 2, 2)      # Grave is a Swamp: {U} too
+
+    def test_a_typed_fetch_with_nothing_to_find_counts_as_nothing(self):
+        cards = [(2, "Verdant Catacombs", "", ""), (5, "Mountain", "", "")]
+        src = deck.deck_source_profile(cards, {}, {}, self._tcd())[0]
+        assert src == {"W": 0, "U": 0, "B": 0, "R": 5, "G": 0}
+
     def test_land_value_prices_the_hideout_as_one_colour_in_brg(self):
         import wishlist
         hide = wishlist._land_value({"Card Text": self.HIDEOUT, "Color(s)": ""}, set("BRG"))

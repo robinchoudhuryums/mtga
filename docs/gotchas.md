@@ -3316,8 +3316,19 @@ Maestros Theater (Island / Swamp / Mountain) as a green source. `fetch_types` no
 types (None = any basic) and `deck_source_profile` counts the intersection with the deck's basics. Pool:
 146 untyped, 45 typed, none misread. Roster diff: ONE deck's sources moved (89: G 25 → 24), 0 tier floors.
 **Residual, measured and left:** a NONBASIC typed fetch (Misty Rainforest, Polluted Delta, Scalding
-Tarn — "a Forest or Island card") does not match `_FETCH_BASIC_RE` at all and counts as NO source; its
-real reach is the deck's basics AND typed duals of those types. Only deck 89 runs them (3 cards).
+Tarn — "a Forest or Island card") did not match `_FETCH_BASIC_RE` at all and counts as NO source; its
+real reach is the deck's basics AND typed duals of those types. Only deck 89 ran them (3 cards).
+
+**CLOSED 2026-12-27, once 38 decks ran them.** The residual had stopped being small: the 2026-12-27 land
+swaps put real fetches in most Brawl decks, and `consistency` showed colours FALLING as they went in (deck
+78: U 21 → 18, its commander 74% → 67% on turn three) while `--tempo`, which had its own reading of the same
+text, showed a gain. `lib.typed_fetch` is now the one reading, used by both; `land_production` returns the
+types as `fetch_land`, and `deck_source_profile` counts the fetch for each colour of every land in the deck
+carrying one of them. Roster: 38 of 163 decks' sources rose, none fell, 0 tier floors moved (the floor reads
+no sources), and `check_all`'s "below 50% on curve" sweep fell from 63 cards to 38. Convention kept from
+basic fetches: one findable dual makes the fetch a full source of its colours; depletion is not modelled.
+**Residual:** `suggest --lands` still cannot propose a true fetch: `suggest_lands` and
+`wishlist._land_value` read `fetch`, not `fetch_land`, so a land printing no mana is skipped as making nothing.
 
 Moved here from the rule to keep it under the word cap: the nonland exclusion is right (a rock is not a
 land drop) and its SILENCE was not; Vivid-style colour is `land_production`'s `board` bucket, never

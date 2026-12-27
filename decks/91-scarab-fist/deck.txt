@@ -79,7 +79,7 @@
 #: notes: come off this list.
 #: notes: Pride of the Road and Wight were re-graded 2026-10-25 and held: Pride is a {3}{W} that does
 #: notes: nothing below max speed; Wight needs deathtouch it no longer gets without Death Baron.)
-#: notes: 2026-12-27 lands (owner; all owned): −Dismal Backwater +Underground River, −Temple of Silence +Caves of Koilos, −Dalkovan Encampment +Isolated Chapel, −Swamp +Concealed Courtyard, −Swamp +Silent Clearing, −Swamp +Verdant Catacombs, −Island +Misty Rainforest, −Swamp +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 49.7% -> 52.3%, commander 41.4% -> 48.7%, tapped-land cost 2.0 -> 1.3. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
+#: notes: 2026-12-27 lands (owner; all owned): −Dismal Backwater +Underground River, −Temple of Silence +Caves of Koilos, −Dalkovan Encampment +Isolated Chapel, −Swamp +Concealed Courtyard, −Swamp +Silent Clearing, −Swamp +Verdant Catacombs, −Island +Misty Rainforest, −Swamp +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 49.7% -> 52.3%, commander 41.4% -> 48.7%, tapped-land cost 2.0 -> 1.3. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Hashaton, Scarab's Fist (DRC) 1

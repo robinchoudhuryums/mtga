@@ -147,7 +147,7 @@
 #: notes: Boiling Rock Prison and Omashu City (three {4}-sacrifice-draw taplands, so three fewer Szarel
 #: notes: triggers). Modelled on-curve mean 44.0 -> 46.5%, tapped-land cost 9.4 -> 6.7 points a card.
 #: notes: The tool counts each Anomaly as an any-colour source; it taps for {C} until sacrificed.
-#: notes: 2026-12-27 lands (owner; all owned): −Riveteers Overlook +Verdant Catacombs, −Maestros Theater +Wooded Foothills, −Terramorphic Expanse +Misty Rainforest, −Elven Passage +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 48.5% -> 51.7%, commander 29.7% -> 31.8%, tapped-land cost 5.0 -> 2.9. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
+#: notes: 2026-12-27 lands (owner; all owned): −Riveteers Overlook +Verdant Catacombs, −Maestros Theater +Wooded Foothills, −Terramorphic Expanse +Misty Rainforest, −Elven Passage +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 48.5% -> 51.7%, commander 29.7% -> 31.8%, tapped-land cost 5.0 -> 2.9. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Szarel, Genesis Shepherd (EOC) 4

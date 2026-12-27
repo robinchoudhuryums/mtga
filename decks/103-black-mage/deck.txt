@@ -85,7 +85,7 @@
 #: notes: Open: Thryx, the Sudden Storm for The Scarlet Witch (alternate cuts Wanda's Vision or Shark Typhoon) is the last undecided swap; the owner has not yet signed off on the deck as finished.
 #: notes: 2026-12-21 (deck 92 ingest, second-home pass): -Spellchain Scatter +Longshot, Rebel Bowman. 'Noncreature spells you cast cost {1} less' plus 'whenever you cast a noncreature spell, Longshot deals 2 damage to each opponent' — a cost reducer and a damage engine in a deck built on noncreature spells. Spellchain Scatter was the lowest-ranked card (fit 6, off-theme).
 #: notes: 2026-12-23 (deck 124 ingest, owner's picks): −Island +Sink into Stupor, −Mountain +Shatterskull Smashing. Both are lands when you need one and noncreature spells for Vivi when you don't, so the 35-land count is unchanged with two of the 35 double-faced. Cyclonic Rift ({6}{U} overload is payable with Vivi's mana) is benched.
-#: notes: 2026-12-27 lands (owner; all owned): −Frostboil Snarl +Reflecting Pool, −Mountain +Misty Rainforest, −Mountain +Wooded Foothills. `consistency --tempo`, one land a turn: mean on curve 44.3% -> 45.5%, commander 57.3% -> 58.5%, tapped-land cost 1.4 -> 0.6. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
+#: notes: 2026-12-27 lands (owner; all owned): −Frostboil Snarl +Reflecting Pool, −Mountain +Misty Rainforest, −Mountain +Wooded Foothills. `consistency --tempo`, one land a turn: mean on curve 44.3% -> 45.5%, commander 57.3% -> 58.5%, tapped-land cost 1.4 -> 0.6. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Vivi Ornitier (FIN) 248

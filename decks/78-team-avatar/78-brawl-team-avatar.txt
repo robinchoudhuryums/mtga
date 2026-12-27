@@ -189,7 +189,7 @@
 #: notes: sources stay for Heliod, Ajani and Way of the Mentor) and three sacrifice-to-draw lands. KEPT: both
 #: notes: Temples (the doublers copy the scry), Urban Retreat, Three Tree City and Secluded Courtyard (name
 #: notes: Ally). A fetch land earthbent by Toph or Aang comes back when sacrificed, so it can be cracked again.
-#: notes: `consistency` lists fewer sources now because it does not count a typed fetch; --tempo does.
+#: notes: Sources W 26, U 21, G 22 (each fetch reaches all three colours through the typed duals).
 
 # Commander (leads from the command zone; also one of the 100)
 1 Katara, the Fearless (TLA) 230

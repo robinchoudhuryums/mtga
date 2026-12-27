@@ -95,7 +95,7 @@
 #: notes: Black Panther, Wakandan King's land counter all count. It is a noncreature spell, so it turns on the members' combat checks.
 #: notes: Storm's copy ability had only six instants and sorceries to work with. {R}{R} is there about 65% of the time by turn five
 #: notes: from lands alone. Next cut if another slot is needed: Raph & Mikey, Troublemakers (seven mana, not a four).
-#: notes: 2026-12-27 lands (owner; all owned): −Evolving Wilds +Wooded Foothills, −Terramorphic Expanse +Windswept Heath, −Frontier Bivouac +Misty Rainforest, −Forest +Verdant Catacombs, −Training Compound +Karplusan Forest. `consistency --tempo`, one land a turn: mean on curve 46.0% -> 48.8%, commander 30.8% -> 37.8%, tapped-land cost 2.9 -> 1.9. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
+#: notes: 2026-12-27 lands (owner; all owned): −Evolving Wilds +Wooded Foothills, −Terramorphic Expanse +Windswept Heath, −Frontier Bivouac +Misty Rainforest, −Forest +Verdant Catacombs, −Training Compound +Karplusan Forest. `consistency --tempo`, one land a turn: mean on curve 46.0% -> 48.8%, commander 30.8% -> 37.8%, tapped-land cost 2.9 -> 1.9. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 The Fantastic Four (MSC) 741

@@ -49,7 +49,7 @@
 #: notes: it (Smile at Death, Forgefire, Alesha, Ral, Sorin, Teshar, Serra Paragon, Reliant, Terra). Leaving gives the
 #: notes: owner an X/X token, never the card; sacrificing it with the enters trigger on the stack exiles for good and
 #: notes: gives no token. Interaction stays 14; the cost is one cheap instant.
-#: notes: 2026-12-27 lands (owner; all owned): −Nomad Outpost +Reflecting Pool, −Evolving Wilds +Wooded Foothills, −Shattered Sanctum +Concealed Courtyard, −Raucous Carnival +Needleverge Pathway, −Swamp +Verdant Catacombs, −Swamp +Caves of Koilos, −Swamp +Isolated Chapel. `consistency --tempo`, one land a turn: mean on curve 46.2% -> 48.2%, commander 39.4% -> 45.3%, tapped-land cost 1.8 -> 1.0. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
+#: notes: 2026-12-27 lands (owner; all owned): −Nomad Outpost +Reflecting Pool, −Evolving Wilds +Wooded Foothills, −Shattered Sanctum +Concealed Courtyard, −Raucous Carnival +Needleverge Pathway, −Swamp +Verdant Catacombs, −Swamp +Caves of Koilos, −Swamp +Isolated Chapel. `consistency --tempo`, one land a turn: mean on curve 46.2% -> 48.2%, commander 39.4% -> 45.3%, tapped-land cost 1.8 -> 1.0. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Celes, Rune Knight (FIC) 1

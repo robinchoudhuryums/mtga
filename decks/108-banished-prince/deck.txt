@@ -46,7 +46,7 @@
 #: notes: 2026-11-28: -Cool but Rude +Daredevil, Man Without Fear (an impulse card every attack, Radar Sense sees it first).
 #: notes: 2026-11-28: -Magmakin Artillerist +Neriv, Heart of the Storm (Spider-Man does Magmakin's job at any
 #: notes: target; ~12 haste or enters-attacking creatures for the doubler). Run beside Crackling Vanguard, not instead.
-#: notes: 2026-12-27 lands (owner; all owned): −Nomad Outpost +Reflecting Pool, −Evolving Wilds +Wooded Foothills, −Shattered Sanctum +Concealed Courtyard, −Raucous Carnival +Needleverge Pathway, −Mountain +Battlefield Forge, −Mountain +Windswept Heath, −Mountain +Caves of Koilos, −Mountain +Isolated Chapel, −Swamp +Verdant Catacombs. `consistency --tempo`, one land a turn: mean on curve 50.3% -> 53.3%, commander 49.5% -> 58.5%, tapped-land cost 1.9 -> 1.0. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
+#: notes: 2026-12-27 lands (owner; all owned): −Nomad Outpost +Reflecting Pool, −Evolving Wilds +Wooded Foothills, −Shattered Sanctum +Concealed Courtyard, −Raucous Carnival +Needleverge Pathway, −Mountain +Battlefield Forge, −Mountain +Windswept Heath, −Mountain +Caves of Koilos, −Mountain +Isolated Chapel, −Swamp +Verdant Catacombs. `consistency --tempo`, one land a turn: mean on curve 50.3% -> 53.3%, commander 49.5% -> 58.5%, tapped-land cost 1.9 -> 1.0. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Fire Lord Zuko (TLA) 221

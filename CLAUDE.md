@@ -745,8 +745,8 @@ is protecting.
   An extra-cost any-colour land IS counted and labelled (a Gate-only colour is `board`);
   spend-only mana is NOT; a basic
   fetch counts for each basic the deck runs that it can FIND — a TYPED one ("a basic Forest,
-  Plains, or Island") only for those types (`fetch_types`); residual: a
-  NONBASIC typed fetch ("a Forest or Island card") counts as nothing. **`free` MEANT FOUR THINGS
+  Plains, or Island") only for those types (`fetch_types`); a land-TYPE fetch ("a Forest or
+  Island card") for each colour of the lands it finds, duals too (2026-12-27). **`free` MEANT FOUR THINGS
   until 2026-09-04**:
   choose-ONCE-on-entry sets `chosen` (counted for ACCESS, denied BREADTH);
   transform-gated, GRANTED and extra-tap clauses are out; an entry-turn-only colour (Mirrex) is `entry`, never counted (2026-11-06). **`lib.tapland_kind` is the ONE tapping predicate** (the tempo

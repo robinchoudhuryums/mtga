@@ -315,8 +315,7 @@ def _pattern_groups():
     # The land-entry readers behind `consistency --tempo` (2026-10-28). Dead, a slowland,
     # Starting Town or a snarl silently reads as an always-TAPPED land and the simulation
     # over-charges the deck for tempo it does not lose.
-    for name in ("_SIM_SLOW_RE", "_SIM_EARLY_RE", "_SIM_REVEAL_RE", "_SIM_CHECK_COUNT_RE", "_SIM_OWN_MANA_RE", "_SIM_TYPED_FETCH_RE",
-                 "_SIM_FETCH_TAPPED_RE"):
+    for name in ("_SIM_SLOW_RE", "_SIM_EARLY_RE", "_SIM_REVEAL_RE", "_SIM_CHECK_COUNT_RE", "_SIM_OWN_MANA_RE", "_SIM_FETCH_TAPPED_RE"):
         out.append((f"deck.{name}", getattr(deck, name), "norm"))
     # The typed-sink qualifier reads ORIGINAL case (Magic capitalizes creature types).
     out.append(("deck._LAND_SINK_TYPED_RE", deck._LAND_SINK_TYPED_RE, "raw"))
@@ -426,6 +425,9 @@ def _pattern_groups():
                  # hideouts, the Landscapes) is back to a source of every colour the deck
                  # runs a basic of — the over-count `fetch_types` removed.
                  "_FETCH_TYPES_RE",
+                 # 2026-12-27: a fetch for a land TYPE. Dead, the ten true fetch lands are
+                 # back to ZERO sources in every count and to blanks in the tempo sim.
+                 "_TYPED_FETCH_RE",
                  # 2026-10-25: energy / counter costs and Gate-bounded colour. Dead, Aether
                  # Hub, Mirrodin's Core and Plaza of Harmony read as free rainbow lands again.
                  "_EXTRA_RESOURCE_COST_RE", "_GATE_ONLY_RE",
