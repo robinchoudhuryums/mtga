@@ -53,4 +53,4 @@ Deck 99 (Standard): no change; every package measured inside the noise.
 Deck 116 all-owned option (on top of its row; the six unowned rares out): Smoldering Marsh=Blazemire Verge; Drowned
 Catacomb=Gloomlake Verge; Sulfurous Springs=Dark Fortress; Blackcleave Cliffs=Razortrap Gorge; Darkslick Shores=Hidden Lair;
 Shipwreck Marsh=Undercity Sewers. Mean 56.3, commander 57.8 (current list with the rares 55.2 / 55.1; row above 57.4 / 62.0).
-Deck 115's commander is colourless to cast, so no commander figure. Deck 123: the Deserts and Fabled Passage stay (landfall, Desert cards).
+Deck 115's commander costs {2}{G/U}, payable with either colour, so the simulator prints no commander figure. Deck 123: the Deserts and Fabled Passage stay (landfall, Desert cards).
