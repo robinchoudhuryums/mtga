@@ -36,6 +36,8 @@ same round: deck 109, Skyclave Apparition for Eject the Warp Core.
   Tippy-Toe add a Food to each Clue - so it may be offered again if deck 97 is tuned).
 - Bonehoard Dracosaur (owned since the deck 108 ingest): 49 for Draconautics Engineer (the deck's own
   flex line) and 111 for Goro-Goro, Disciple of Ryusei. Both passed on.
+- Kindred Discovery (owned since the deck 115 ingest): 87 for Mysterio's Mirage. Passed on. Xenagos, God of Revels in 111
+  for Kraven, Proud Predator was offered after the deck 114 ingest and not answered.
 
 ---
 
