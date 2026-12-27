@@ -8548,6 +8548,7 @@ def _commitment(n):
 _SOURCE_KINDS = (("any", "any colour, no extra cost"),
                  ("any-cost", "any colour for an extra mana (counted — a real source from the turn after it lands, a filter on curve)"),
                  ("fetch", "basic-land fetch (counted for each colour the deck runs a basic of that it can find)"),
+                 ("fetch-type", "land-type fetch (counted for each colour of the deck's lands it can find, typed duals included)"),
                  ("restricted", "spend-only mana (NOT counted — read the restriction)"),
                  ("gated", "colour gated on a land TYPE (counted by the chance a land of that type is out by turn three — G-87)"),
                  ("entry", "colour only on the turn it enters (NOT counted — it makes {C} after that)"))
@@ -8565,7 +8566,9 @@ def deck_source_profile(cards, by_key, by_name, carddata, meta=None, deck_meta=N
     colour from the turn after it lands, and labelled so a reader can discount it on
     curve), and a basic-land fetch, counted for each colour the deck runs a basic of — only
     the basic TYPES a typed fetch names (`fetch_types`: a hideout's "basic Forest, Plains, or
-    Island"), every basic for an untyped one (2026-10-23).
+    Island"), every basic for an untyped one (2026-10-23). A fetch for a land TYPE ("a Swamp
+    or Forest card") counts for each colour of every land in the deck carrying one of those
+    types, so a shockland or triome widens it (2026-12-27; it used to count as nothing).
     Spend-only mana ("Spend this mana only to cast a creature spell") is NOT counted and
     is reported instead — whether it is a source depends on what you are casting. Mana
     dorks are not lands and are never counted.
@@ -8642,6 +8645,12 @@ def deck_source_profile(cards, by_key, by_name, carddata, meta=None, deck_meta=N
             ft = prod.get("fetch_types")
             counted |= basics_present if ft is None else basics_present & ft
             notes["fetch"].append((q, n))
+        if prod.get("fetch_land"):
+            for _qq, _n, pp, tt, _bb in lands:
+                if tt & prod["fetch_land"]:
+                    counted |= tt | (set(pp["free"]) - set(pp.get("gated") or {})
+                                     if pp else set())
+            notes["fetch-type"].append((q, n))
         if prod["any"]:
             if set("WUBRG") <= prod["free"]:
                 notes["any"].append((q, n))
@@ -9138,14 +9147,6 @@ _SIM_FETCH_TAPPED_RE = re.compile(r"onto the battlefield tapped", re.I)
 # "{T}: Add {C}.") is an UNTAPPED land the turn it lands — you tap it for mana and crack it
 # later — so it costs no tempo. Read off the text: `land_production` reports no colour for
 # {C}, so its `free` set alone cannot tell these apart from Evolving Wilds (2026-10-28).
-# A TYPED fetch ("Search your library for a Swamp or Forest card, put it onto the
-# battlefield") finds any land of those TYPES — a shockland as well as a basic — and the
-# Onslaught/Zendikar cycle puts it in UNTAPPED. `land_production` reads only basic fetches
-# (the G-35 residual), so the simulation reads this one itself.
-_SIM_TYPED_FETCH_RE = re.compile(
-    r"search your library for an? (?P<t1>Plains|Island|Swamp|Mountain|Forest) or (?:an? )?"
-    r"(?P<t2>Plains|Island|Swamp|Mountain|Forest) card, put it onto the battlefield"
-    r"(?P<tapped> tapped)?", re.I)
 _SIM_OWN_MANA_RE = re.compile(r"^\{T\}(?:, Pay \d+ life)?: Add \{", re.I | re.M)
 
 
@@ -9188,10 +9189,11 @@ def sim_land_model(name, text, type_line, colors_cell=None, commander=None):
     if prod["fetch"]:
         ft = prod.get("fetch_types")
         fetch = 31 if ft is None else _mask(ft)
-    tf = _SIM_TYPED_FETCH_RE.search(text)
+    # A typed fetch finds any land of its TYPES, a shockland as well as a basic; the same
+    # `lib.typed_fetch` reading `deck_source_profile` counts with.
+    tf = lib.typed_fetch(text)
     if fetch is None and tf:
-        fetch, typed = _mask(BASIC_TYPE_COLORS[g.lower()] for g in (tf.group("t1"),
-                                                                   tf.group("t2"))), True
+        fetch, typed = _mask(tf[0]), True
     kind = tapland_kind(text)
     need, need_n = 0, 1
     rv = _SIM_REVEAL_RE.search(text)
@@ -9223,7 +9225,7 @@ def sim_land_model(name, text, type_line, colors_cell=None, commander=None):
                 type_line or "") or False, "enter": enter, "need": need,
             "need_n": need_n, "fetch": fetch,
             "fetch_typed": typed,
-            "fetch_tapped": (bool(tf.group("tapped")) if typed else
+            "fetch_tapped": (tf[1] if typed else
                              bool(_SIM_FETCH_TAPPED_RE.search(text))) if fetch else False,
             "own_mana": bool(_SIM_OWN_MANA_RE.search(text)) if fetch else False}
 

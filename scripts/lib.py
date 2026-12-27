@@ -757,6 +757,16 @@ _FETCH_TYPES_RE = re.compile(
     r"search your library for (?:a|an|up to \w+|one or more) basic "
     r"((?:land|plains|island|swamp|mountain|forest)"
     r"(?:,?\s+(?:or\s+|and/or\s+)?(?:land|plains|island|swamp|mountain|forest))*)", re.I)
+# A fetch for a land TYPE rather than a basic ("Search your library for a Swamp or Forest
+# card" — the Onslaught/Zendikar cycle; Potential Horizon's "a land card with a basic land
+# type"). It finds a shockland or triome as well as a basic, so what it can make is a fact
+# about the DECK's lands, not about its basics. `_FETCH_BASIC_RE` wants the word "basic"
+# and never matched one, so until 2026-12-27 every source count read these ten lands as
+# ZERO sources and `consistency` showed colours FALLING when one replaced a tapped dual.
+_TYPED_FETCH_RE = re.compile(
+    r"search your library for (?:an? (?P<t1>Plains|Island|Swamp|Mountain|Forest) or (?:an? )?"
+    r"(?P<t2>Plains|Island|Swamp|Mountain|Forest) card|(?P<any>a land card with a basic land type)), "
+    r"put it onto the battlefield(?P<tapped> tapped)?", re.I)
 _BASIC_TYPE_COLOR = {"plains": "W", "island": "U", "swamp": "B", "mountain": "R",
                      "forest": "G"}
 # A mana ability that works only while you control a land of a named TYPE. Two templatings
@@ -867,6 +877,19 @@ _FETCH_UNTAP_LANDS_RE = re.compile(
     r"if you control (?:four|five|\w+) or more lands, untap that land", re.I)
 
 
+def typed_fetch(text):
+    """(types, tapped) for a land that fetches a land TYPE — `types` a frozenset of WUBRG
+    letters ("a Swamp or Forest card" -> {"B", "G"}; "a land card with a basic land type" ->
+    all five), `tapped` whether the land arrives tapped. None for anything else, a BASIC
+    fetch included (`land_production`'s `fetch` / `fetch_types` own those)."""
+    m = _TYPED_FETCH_RE.search(text or "")
+    if not m:
+        return None
+    types = (frozenset("WUBRG") if m.group("any") else
+             frozenset(_BASIC_TYPE_COLOR[m.group(g).lower()] for g in ("t1", "t2")))
+    return types, bool(m.group("tapped"))
+
+
 def fetch_delivery(text):
     """For a land that fetches a basic: "untapped" (the basic arrives untapped — Prismatic
     Vista), "partial" (tapped, untapped once you control four lands — Fabled Passage),
@@ -969,6 +992,10 @@ def land_production(text, colors_cell=None, commander=None):
                    frozenset of WUBRG letters for the basic types it names ("a basic
                    Forest, Plains, or Island card" -> {"G", "W", "U"}). Callers credit a
                    fetch only with the deck's basics of those types (2026-10-23).
+      fetch_land   the land TYPES a nonbasic typed fetch names, as WUBRG letters ("a Swamp
+                   or Forest card" -> {"B", "G"}), else None. Not folded into `fetch`: it
+                   finds typed duals as well as basics, so only a caller holding the whole
+                   manabase can say which colours it reaches (`deck_source_profile`).
       gated        {colour: frozenset of WUBRG letters} for a colour in `free` that the
                    land adds ONLY while you control a land of a named basic TYPE — the
                    Verge cycle's second colour ("Activate only if you control a Mountain
@@ -1095,6 +1122,7 @@ def land_production(text, colors_cell=None, commander=None):
     return {"free": free, "restricted": restricted, "conditional": conditional,
             "chosen": chosen, "any": any_color, "fetch": fetch,
             "fetch_types": fetch_types, "gated": gated,
+            "fetch_land": (typed_fetch(txt) or (None,))[0],
             "board": board - free - restricted - conditional,
             "entry": entry - free - restricted - conditional}
 

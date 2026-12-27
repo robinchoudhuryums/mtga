@@ -102,7 +102,7 @@
 #: notes: −Hidden Lair +Darkbore Pathway, −Dreamroot Cascade +Flooded Strand, −Swamp +Mana Confluence, −Willowrush Verge +Starting Town. `consistency --tempo`, one land a turn: 43.3% → 48.0% on curve, tapped-land cost 3.3 → 2.1.
 #: notes: KEPT for the graveyard engine, though the land model scores them low: Foggy Bottom Swamp and Meditation Pools (sacrifice to draw, then replay), Surveillance Room and Undercity Sewers (surveil), Agna Qel'a (loot), Three Tree City (Elf).
 #: notes: Nine cards bring lands back or play them from the yard (Muldrotha, Ancient Greenwarden, Floral, both Wrenns, Teval, Analyst, Sindarin Liege, Trystan's Command) and four pay on landfall, so each fetch is worth more than the figure says.
-#: notes: `consistency` lists fewer sources after these swaps because it does not count a fetch for typed lands (Catacombs, Rainforest, Strand each reach B, G and U here); trust the --tempo figure, which does.
+#: notes: Catacombs, Rainforest and Strand each reach B, G and U here through the typed duals: sources U 20, B 23, G 25.
 
 
 # Commander (leads from the command zone; also one of the 100)

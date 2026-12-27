@@ -34,7 +34,8 @@ re-proposing a fix that was already declined.
   turn: 56.3 -> 57.2, 43.3 -> 48.0, 46.7 -> 52.6. Homes for the three: applied in 107, 95, 98, 100, 101 and 84
   (+0.9 to +2.0 each, 16 swaps). Measured and left alone (0.8-0.9): 110, 91, 86, 85; Strand alone ~0.5: 106, 108, 96, 90, 88.
   Found: `consistency`'s source table counts a fetch for typed lands ("a Forest or Island card") as zero, so it shows
-  sources FALLING after a fetch goes in; `--tempo` prices it correctly. Not fixed.
+  sources FALLING after a fetch goes in; `--tempo` prices it correctly. FIXED the same day (`lib.typed_fetch`, G-35):
+  38 of 163 decks' sources rose, none fell, 0 floors moved. Open: `suggest --lands` still cannot propose a true fetch.
 - **Land review of 56, 75 and 78-brawl: first proposal, superseded by the entry above.** 56: Furycalm Snarl -> Mana
   Confluence. 75: Evolving Wilds -> Verdant Catacombs, Terramorphic Expanse -> Misty Rainforest,
   Opulent Palace -> Zagoth Triome, Temple of Mystery -> Yavimaya Coast, Gloomlake Verge ->
