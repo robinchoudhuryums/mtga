@@ -4730,6 +4730,48 @@ Rapid Hybridization,{U},1,
 "Greensleeves, Maro-Sorcerer",{3}{G}{G},5,Protection;Landfall
 Hinterland Harbor,,0,
 Mutavault,,0,
+Hexgold Halberd,{1}{R},2,For Mirrodin!;Equip
+"Godo, Bandit Warlord",{5}{R},6,
+"Raubahn, Bull of Ala Mhigo",{1}{R},2,Ward
+Thundering Raiju,{2}{R}{R},4,Haste
+Rebel Salvo,{2}{R},3,Affinity
+Upriser Renegade,{1}{R},2,
+All Will Be One,{3}{R}{R},5,
+Voldaren Thrillseeker,{2}{R},3,Backup
+Dragonkin Berserker,{1}{R},2,First strike;Boast
+"General Kreat, the Boltbringer",{2}{R},3,
+Lizard Blades,{1}{R},2,Double strike;Reconfigure
+Fable of the Mirror-Breaker,{2}{R},3,Transform;Treasure
+Fury,{3}{R}{R},5,Evoke;Double strike
+Lightning Bolt,{R},1,
+Arni Metalbrow,{2}{R},3,
+"Zhao, the Moon Slayer",{1}{R},2,Menace
+Arni Brokenbrow,{2}{R},3,Boast;Haste
+Blood Moon,{2}{R},3,
+Dwarven Mine,,0,
+"Bumi, Eclectic Earthbender",{3}{G}{G},5,Earthbend
+Earthbending Student,{2}{G},3,Earthbend
+"Avatar Kyoshi, Earthbender",{5}{G}{G}{G},8,Earthbend
+"Nissa, Who Shakes the World",{3}{G}{G},5,
+Wildgrove Summoner,{2}{G}{G}{G},5,Seek
+Awaken the Woods,{X}{G}{G},2,
+Lotus Cobra,{1}{G},2,Landfall
+Earth Rumble,{3}{G},4,Fight;Earthbend
+Baloth Prime,{3}{G},4,
+Waker of the Wilds,{2}{G}{G},4,
+Beast Within,{2}{G},3,
+Tail Swipe,{G},1,Fight
+Cankerbloom,{1}{G},2,Proliferate
+Kenrith's Transformation,{1}{G},2,Enchant
+Tranquil Frillback,{2}{G},3,
+Archdruid's Charm,{G}{G}{G},3,
+Elvish Reclaimer,{G},1,
+Case of the Locked Hothouse,{3}{G},4,Solved
+Lair of the Hydra,,0,
+Castle Garenbrig,,0,
+"Argoth, Sanctum of Nature",,0,Mill
+Verdant Catacombs,,0,
+Windswept Heath,,0,
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -5059,7 +5101,6 @@ Den of the Bugbear,,0,
 Dungeon Descent,,0,Venture into the dungeon
 Hall of Storm Giants,,0,
 Hive of the Eye Tyrant,,0,
-Lair of the Hydra,,0,
 Temple of the Dragon Queen,,0,
 Treasure Vault,,0,Treasure
 Carnifex Demon,{4}{B}{B},6,Flying
@@ -5600,7 +5641,6 @@ Skitterbeam Battalion,{9},9,Haste;Trample;Prototype
 Alloy Animist,{G},1,
 Argothian Opportunist,{2}{G},3,
 Argothian Sprite,{1}{G},2,
-Awaken the Woods,{X}{G}{G},2,
 Blanchwood Prowler,{1}{G},2,Mill
 Burrowing Razormaw,{2}{G},3,Mill
 Citanul Stalwart,{G},1,
@@ -5670,7 +5710,6 @@ Symmetry Matrix,{4},4,
 Thran Power Suit,{2},2,Equip
 Thran Spider,{3},3,Reach
 Tower Worker,{3},3,Reach
-"Argoth, Sanctum of Nature",,0,Mill
 Battlefield Forge,,0,
 Blast Zone,,0,
 Brushland,,0,
@@ -6690,7 +6729,6 @@ Flaxen Intruder // Welcome Home,{G} // {5}{G}{G},1,
 Garenbrig Carver // Shield's Might,{3}{G} // {1}{G},4,
 Garenbrig Paladin,{4}{G},5,Adamant
 Garenbrig Squire,{1}{G},2,
-Kenrith's Transformation,{1}{G},2,Enchant
 Lovestruck Beast // Heart's Desire,{2}{G} // {G},3,
 Oakhame Adversary,{3}{G},4,Deathtouch
 Once and Future,{3}{G},4,Adamant
@@ -6746,10 +6784,8 @@ Weapon Rack,{4},4,
 Witch's Oven,{1},1,Food
 Castle Ardenvale,,0,
 Castle Embereth,,0,
-Castle Garenbrig,,0,
 Castle Locthwain,,0,
 Castle Vantress,,0,Scry
-Dwarven Mine,,0,
 Gingerbread Cabin,,0,Food
 Idyllic Grange,,0,
 Mystic Sanctuary,,0,
@@ -6777,7 +6813,6 @@ Gluttonous Troll,{2}{B}{G},4,Food;Trample
 Knights' Charge,{1}{W}{B},3,
 "Syr Gwyn, Hero of Ashvale",{3}{R}{W}{B},6,Vigilance;Menace
 Tome of Legends,{2},2,
-Baloth Prime,{3}{G},4,
 Astelli Reclaimer,{3}{W}{W},5,Flying;Warp
 Auxiliary Boosters,{4}{W},5,Equip
 Beyond the Quiet,{3}{W}{W},5,
@@ -6898,7 +6933,6 @@ Helix Pinnacle,{G},1,Shroud
 Regal Force,{4}{G}{G}{G},7,
 Figure of Destiny,{R/W},1,
 Survival of the Fittest,{1}{G},2,
-"Godo, Bandit Warlord",{5}{R},6,
 "Purphoros, God of the Forge",{3}{R},4,Indestructible
 Tymna the Weaver,{1}{W}{B},3,Lifelink;Partner
 Wall of Omens,{1}{W},2,Defender
@@ -7202,7 +7236,6 @@ Item Shopkeep,{1}{R},2,
 Laughing Mad,{2}{R},3,Flashback
 Light of Judgment,{4}{R},5,
 Opera Love Song,{1}{R},2,
-"Raubahn, Bull of Ala Mhigo",{1}{R},2,Ward
 Red Mage's Rapier,{1}{R},2,Job select;Equip
 Sandworm,{4}{R},5,Haste
 "Sidequest: Play Blitzball // World Champion, Celestial Weapon",{2}{R},3,Double Overdrive;Transform;Equip;Double
@@ -8529,7 +8562,6 @@ Starnheim Memento,{3},3,
 "Ozox, the Clattering King",{2}{B},3,
 "Anep, Vizier of Hazoret",{2}{R},3,Trample;Exert
 "Cleon, Merry Champion",{2}{R},3,Heroic;Double strike
-"General Kreat, the Boltbringer",{2}{R},3,
 "Gornog, the Red Reaper",{2}{R},3,Haste
 "Ivora, Insatiable Heir",{1}{R},2,Trample
 Braulios of Pheres Band,{3}{G}{G},5,
@@ -9049,7 +9081,6 @@ Krosan Tusker,{5}{G}{G},7,Cycling
 Kujar Seedsculptor,{1}{G},2,
 Leaf-Crowned Visionary,{G}{G},2,
 Llanowar Visionary,{2}{G},3,
-Lotus Cobra,{1}{G},2,Landfall
 Maraleaf Rider,{1}{G},2,
 Merfolk Branchwalker,{1}{G},2,Explore
 Might of the Masses,{G},1,
@@ -9080,7 +9111,6 @@ Spore Crawler,{2}{G},3,
 Spore Swarm,{3}{G},4,
 Sporemound,{3}{G}{G},5,Landfall
 Stony Strength,{G},1,
-Tail Swipe,{G},1,Fight
 Territorial Scythecat,{2}{G},3,Trample;Landfall
 Thundering Spineback,{5}{G}{G},7,
 Time to Feed,{2}{G},3,Fight
@@ -9502,7 +9532,6 @@ Tergrid's Shadow,{3}{B}{B},5,Foretell
 Vengeful Reaper,{3}{B},4,Foretell;Deathtouch;Flying;Haste
 Weigh Down,{B},1,
 Withercrown,{1}{B},2,Enchant
-Arni Brokenbrow,{2}{R},3,Boast;Haste
 Basalt Ravager,{3}{R},4,
 "Birgi, God of Storytelling // Harnfel, Horn of Bounty",{2}{R} // {4}{R},3,
 Breakneck Berserker,{2}{R},3,Haste
@@ -9512,7 +9541,6 @@ Craven Hulk,{3}{R},4,
 Crush the Weak,{2}{R},3,Foretell
 Demon Bolt,{2}{R},3,Foretell
 Doomskar Titan,{4}{R}{R},6,Foretell
-Dragonkin Berserker,{1}{R},2,First strike;Boast
 Dual Strike,{R}{R},2,Foretell
 Dwarven Hammer,{2}{R},3,Equip
 Dwarven Reinforcements,{3}{R},4,Foretell
@@ -10773,7 +10801,6 @@ Barkhide Troll,{G}{G},2,
 Brightwood Tracker,{3}{G},4,
 Cavalier of Thorns,{2}{G}{G}{G},5,Reach
 Centaur Courser,{2}{G},3,
-Elvish Reclaimer,{G},1,
 Ferocious Pup,{2}{G},3,
 "Gargos, Vicious Watcher",{3}{G}{G}{G},6,Vigilance;Fight
 Gift of Paradise,{2}{G},3,Enchant
@@ -11100,7 +11127,6 @@ No Mercy,{2}{B}{B},4,
 Fury of the Horde,{5}{R}{R},7,
 Seize the Day,{3}{R},4,Flashback
 Bedlam,{2}{R}{R},4,
-Beast Within,{2}{G},3,
 Defense of the Heart,{3}{G},4,
 Force of Vigor,{2}{G}{G},4,
 Primal Vigor,{4}{G},5,
@@ -11125,7 +11151,6 @@ Blot Out,{2}{B},3,
 Death-Rattle Oni,{6}{B},7,Flash
 Markov Baron,{2}{B},3,Lifelink;Madness;Convoke
 Urborg Scavengers,{2}{B},3,
-Arni Metalbrow,{2}{R},3,
 Kolaghan Warmonger,{2}{R},3,Haste
 Plargg and Nassari,{3}{R}{R},5,
 Reckless Handling,{1}{R},2,
@@ -11133,7 +11158,6 @@ Animist's Might,{2}{G},3,
 Leyline Immersion,{3}{G},4,Enchant
 "Nissa, Resurgent Animist",{2}{G},3,Landfall
 Open the Way,{X}{G}{G},2,
-Tranquil Frillback,{2}{G},3,
 Undercity Upheaval,{1}{G}{G},3,Undergrowth
 "Calix, Guided by Fate",{1}{G}{W},3,Constellation
 Campus Renovation,{3}{R}{W},5,
@@ -11172,7 +11196,6 @@ Scion of Draco,{12},12,Flying;Domain
 Arid Mesa,,0,
 Marsh Flats,,0,
 Scalding Tarn,,0,
-Verdant Catacombs,,0,
 Upheaval,{4}{U}{U},6,
 Breaker of Creation,{6}{C}{C},8,Annihilator;Hexproof from;Hexproof
 Devourer of Destiny,{5}{C}{C},7,
@@ -11369,7 +11392,6 @@ Snow-Covered Wastes,,0,
 Spymaster's Vault,,0,Connive
 Ugin's Labyrinth,,0,Imprint
 Urza's Cave,,0,
-Windswept Heath,,0,
 "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",{1}{W},2,Transform
 Razorgrass Ambush // Razorgrass Field,{1}{W},2,
 Witch Enchanter // Witch-Blessed Meadow,{3}{W},4,
@@ -11746,11 +11768,9 @@ Reckless Detective,{1}{R},2,
 Red Herring,{1}{R},2,Haste
 Torch the Witness,{X}{R},1,Investigate
 Vengeful Tracker,{1}{R},2,
-Archdruid's Charm,{G}{G}{G},3,
 Audience with Trostani,{2}{G},3,
 Axebane Ferox,{2}{G}{G},4,Collect evidence;Haste;Ward;Deathtouch
 Bite Down on Crime,{3}{G},4,Collect evidence
-Case of the Locked Hothouse,{3}{G},4,Solved
 Culvert Ambusher,{3}{G}{G},5,Disguise
 Fanatical Strength,{1}{G},2,
 Flourishing Bloom-Kin,{1}{G},2,Disguise
@@ -11986,7 +12006,6 @@ Thrashing Frontliner,{1}{R},2,Trample
 Trailblazing Historian,{1}{R},2,Haste
 Urabrask // The Great Work,{2}{R}{R},4,Transform;First strike;Treasure
 Volcanic Spite,{1}{R},2,
-Voldaren Thrillseeker,{2}{R},3,Backup
 War-Trained Slasher,{3}{R},4,Menace;Double
 Wrenn's Resolve,{1}{R},2,
 Ancient Imperiosaur,{5}{G}{G},7,Trample;Ward;Convoke
@@ -12282,7 +12301,6 @@ Doomsday,{B}{B}{B},3,
 "Swarm, Being of Bees",{2}{B},3,Flying;Mayhem;Flash
 Big Score,{3}{R},4,Treasure
 Grapeshot,{1}{R},2,Storm
-Lightning Bolt,{R},1,
 Unlucky Witness,{R},1,
 Commune with Dinosaurs,{G},1,
 Rocket-Powered Goblin Glider,{3},3,Mayhem;Equip
@@ -12454,7 +12472,6 @@ Ironhoof Boar,{5}{R},6,Haste;Trample;Channel
 Kami of Industry,{4}{R},5,
 Kami's Flare,{1}{R},2,
 Kumano Faces Kakkazan // Etching of Kumano,{R},1,Transform;Haste
-Lizard Blades,{1}{R},2,Double strike;Reconfigure
 March of Reckless Joy,{X}{R},1,
 Ogre-Head Helm,{1}{R},2,Reconfigure
 Peerless Samurai,{2}{R},3,Menace
@@ -12467,9 +12484,7 @@ The Shattered States Era // Nameless Conqueror,{4}{R},5,Transform;Haste;Trample
 Simian Sling,{R},1,Reconfigure
 Sokenzan Smelter,{1}{R},2,
 Tempered in Solitude,{1}{R},2,
-Thundering Raiju,{2}{R}{R},4,Haste
 Towashi Songshaper,{1}{R},2,
-Upriser Renegade,{1}{R},2,
 Voltage Surge,{R},1,
 Azusa's Many Journeys // Likeness of the Seeker,{1}{G},2,Transform
 Bamboo Grove Archer,{1}{G},2,Reach;Defender;Channel
@@ -12658,7 +12673,6 @@ Testament Bearer,{3}{B},4,
 Vat Emergence,{4}{B},5,Proliferate
 Vraska's Fall,{2}{B},3,
 Whisper of the Dross,{B},1,Proliferate
-All Will Be One,{3}{R}{R},5,
 Awaken the Sleeper,{3}{R},4,
 Axiom Engraver,{1}{R},2,
 Barbed Batterfist,{1}{R},2,For Mirrodin!;Equip
@@ -12672,13 +12686,11 @@ Forgehammer Centurion,{2}{R},3,
 Furnace Punisher,{2}{R},3,Menace
 Furnace Strider,{4}{R},5,
 Hazardous Blast,{3}{R},4,
-Hexgold Halberd,{1}{R},2,For Mirrodin!;Equip
 Hexgold Slash,{R},1,
 Kuldotha Cackler,{2}{R},3,Trample
 Magmatic Sprinter,{2}{R},3,Haste
 Molten Rebuke,{4}{R},5,
 Oxidda Finisher,{5}{R}{R},7,Affinity;Trample
-Rebel Salvo,{2}{R},3,Affinity
 Red Sun's Twilight,{X}{R}{R},2,
 Sawblade Scamp,{R},1,Haste
 Shrapnel Slinger,{1}{R},2,
@@ -12689,7 +12701,6 @@ Vindictive Flamestoker,{R},1,
 Vulshok Splitter,{3}{R},4,For Mirrodin!;Equip
 Adaptive Sporesinger,{2}{G},3,Vigilance;Proliferate
 Branchblight Stalker,{1}{G},2,Toxic
-Cankerbloom,{1}{G},2,Proliferate
 Carnivorous Canopy,{2}{G},3,Proliferate
 Conduit of Worlds,{2}{G}{G},4,
 Contagious Vorrac,{2}{G},3,Proliferate
@@ -14148,7 +14159,6 @@ Thought-Knot Seer,{3}{C},4,
 Solitude,{3}{W}{W},5,Lifelink;Evoke;Flash
 Subtlety,{2}{U}{U},4,Flying;Evoke;Flash
 Grief,{2}{B}{B},4,Evoke;Menace
-Fury,{3}{R}{R},5,Evoke;Double strike
 Endurance,{1}{G}{G},3,Reach;Evoke;Flash
 Relentless Rats,{1}{B}{B},3,
 Kindred Charge,{4}{R}{R},6,
@@ -14800,8 +14810,6 @@ Fire Nation Engineer,{2}{B},3,Raid
 The Rise of Sozin // Fire Lord Sozin,{4}{B}{B},6,Transform;Firebending;Menace
 Fire Nation Attacks,{4}{R},5,Flashback
 The Legend of Roku // Avatar Roku,{2}{R}{R},4,Transform;Firebending
-"Zhao, the Moon Slayer",{1}{R},2,Menace
-Earth Rumble,{3}{G},4,Fight;Earthbend
 The Legend of Kyoshi // Avatar Kyoshi,{4}{G}{G},6,Transform;Earthbend
 Rocky Rebuke,{1}{G},2,
 "Aang, at the Crossroads // Aang, Destined Savior",{2}{G}{W}{U},5,Flying;Transform;Earthbend
@@ -14892,7 +14900,6 @@ Reckless Blaze,{3}{R}{R},5,
 Storm of Memories,{2}{R}{R}{R},5,Storm
 Animal Attendant,{1}{G},2,
 The Art of Tea,{1}{G},2,Food
-"Avatar Kyoshi, Earthbender",{5}{G}{G}{G},8,Earthbend
 Bison Whistle,{1}{G},2,
 Cracked Earth Technique,{4}{G},5,Earthbend
 Creeping Crystal Coating,{2}{G},3,Food;Enchant;Flash
@@ -14951,8 +14958,6 @@ Roku's Mastery,{X}{R}{R},2,Scry
 Warship Scout,{R},1,
 "Zhao, the Seething Flame",{4}{R},5,Menace
 Zuko's Offense,{R},1,
-"Bumi, Eclectic Earthbender",{3}{G}{G},5,Earthbend
-Earthbending Student,{2}{G},3,Earthbend
 Eel-Hounds,{3}{G},4,Trample
 Frog-Squirrels,{1}{G},2,Reach
 Hippo-Cows,{4}{G},5,Trample
@@ -15531,7 +15536,6 @@ Forced Landing,{1}{G},2,
 God-Eternal Rhonas,{3}{G}{G},5,Double;Deathtouch
 Kraul Stinger,{2}{G},3,Deathtouch
 Kronch Wrangler,{1}{G},2,Trample
-"Nissa, Who Shakes the World",{3}{G}{G},5,
 Nissa's Triumph,{G}{G},2,
 Planewide Celebration,{5}{G}{G},7,Proliferate
 Pollenbright Druid,{1}{G},2,Proliferate
@@ -15828,7 +15832,6 @@ Spreading Seas,{1}{U},2,Enchant
 Necropotence,{B}{B}{B},3,
 Oppression,{1}{B}{B},3,
 Sanguine Bond,{3}{B}{B},5,
-Blood Moon,{2}{R},3,
 Leyline of Lightning,{2}{R}{R},4,
 Mana Flare,{2}{R},3,
 Repercussion,{1}{R}{R},3,
@@ -15997,7 +16000,6 @@ Tishana's Wayfinder,{2}{G},3,Explore
 Verdant Rebirth,{1}{G},2,
 Verdant Sun's Avatar,{5}{G}{G},7,
 Vineshaper Mystic,{2}{G},3,
-Waker of the Wilds,{2}{G}{G},4,
 Wildgrowth Walker,{1}{G},2,Explore
 Admiral Beckett Brass,{1}{U}{B}{R},4,
 Belligerent Brontodon,{5}{G}{W},7,
@@ -16159,7 +16161,6 @@ Blighted Nightmare,{2}{B},3,
 Infestation,{3}{B}{B},5,Evoke;Conjure;Wither
 Limitless Rekindling,{3}{R}{R},5,Storm;Conjure
 Tend to the Kiln,{1}{R},2,Conjure
-Wildgrove Summoner,{2}{G}{G}{G},5,Seek
 Circadian Struggle,{4}{G/U}{G/U},6,Seek;Vivid
 Kithkin Brinefarer,{1}{G}{W},3,Conjure
 "Oura, the Imitator",{1}{U}{B},3,Flying;Lifelink;Flash
