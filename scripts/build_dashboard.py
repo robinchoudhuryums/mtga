@@ -2429,7 +2429,11 @@ renderWishlist(); renderSim();
   function parseLine(raw){ const line = raw.trim(); if (!line) return null;
     if (line.startsWith('#') || line.startsWith('//')) return null;   // comment, not a card
     const m = line.match(/^(\d+)\s*[xX]?\s+(.+?)(?:\s+\(([^)]+)\)(?:\s+\S+)?)?$/);
-    if (!m) return null; const name = m[2].trim(); if (!name) return null;
+    if (!m) return null;
+    // Arena exports a split card as `Crime /// Punishment`; same rules as
+    // lib.normalize_card_name, which leaves a bare `//` inside a name (SP//dr) alone.
+    const name = m[2].trim().replace(/\s+/g,' ').replace(/\s*\/{3,}\s*/g,' // ').replace(/\s+\/\/\s*|\s*\/\/\s+/g,' // ');
+    if (!name) return null;
     // Front-face normalized, mirroring deck._ms_key. The stored side of this compare is
     // deck._multiset (serialized into d.cards), so keying the pasted side on the raw name
     // would report a phantom +1/-1 for every `Front // Back` card whose two legitimate

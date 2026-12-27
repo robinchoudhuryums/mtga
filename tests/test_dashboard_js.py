@@ -69,6 +69,9 @@ DECKS = [
      "cards": {"shock": ["Shock", 1], "island": ["Island", 20], "opt": ["Opt", 1]}},
     {"id": "10", "name": "B", "format": "Standard",
      "cards": {"shock": ["Shock", 4], "island": ["Island", 20], "opt": ["Opt", 4]}},
+    {"id": "106", "name": "C", "format": "Standard",
+     "cards": {"crime": ["Crime // Punishment", 1], "swamp": ["Swamp", 20],
+               "sp//dr, piloted by peni": ["SP//dr, Piloted by Peni", 1]}},
 ]
 PASTES = [
     ["4 Shock (M21) 159", "20 Island (M21) 1", "4 Opt (M21) 2"],   # exact tie: 3 vs 10
@@ -81,6 +84,8 @@ PASTES = [
     ["4 Shock (M21) 159", "10 Island (M21) 1", "4 Opt (M21) 2"],
     # The MIRROR (BS11-10): 40 cards against a 28-card deck — two decks run together.
     ["4 Shock (M21) 159", "20 Island (M21) 1", "4 Opt (M21) 2", "12 Forest (M21) 9"],
+    # Arena's three-slash split spelling, beside a name whose bare `//` is not a separator.
+    ["1 Crime /// Punishment (OTP) 39", "20 Swamp (M21) 9", "1 SP//dr, Piloted by Peni (SPM) 1"],
 ]
 
 
@@ -186,6 +191,11 @@ class TestDashboardMatcherAgreesWithPython:
         assert [r.get("oversized") for r in js_side] == [
             r.get("oversized") for r in _python_side()]
         assert js_side[0]["oversized"] is False
+
+    def test_a_three_slash_split_card_is_not_drift(self, js_side):
+        """2026-12-27: deck 106 pasted from Arena read -1 Crime // Punishment / +1
+        Crime /// Punishment. Python's `_ms_key` normalised the separator; the page did not."""
+        assert js_side[5]["id"] == "106" and js_side[5]["sync"] is True, js_side[5]
 
     def test_the_codepoint_tiebreak_is_what_decides_an_exact_tie(self, js_side):
         """Decks 3 and 10 are identical here, so only the id tie-break separates them.
