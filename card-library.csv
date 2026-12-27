@@ -10263,11 +10263,6 @@ Choose one or more —
 • Destroy target artifact.
 • Destroy target enchantment.
 • Target creature gains hexproof and indestructible until end of turn.",G,removal; escalate; hexproof; protection; indestructible; resilience,MH3,147,1
-Embercleave,Legendary Artifact — Equipment,"Flash
-This spell costs {1} less to cast for each attacking creature you control.
-When Embercleave enters, attach it to target creature you control.
-Equipped creature gets +1/+1 and has double strike and trample.
-Equip {3}",R,equipment; cost-reduction; etb; pump; equip; flash; tempo; trample; evasion; double strike; combat; aggro,ELD,120,1
 Sunder Shaman,Creature — Giant Shaman,"This creature can't be blocked by more than one creature.
 Whenever this creature deals combat damage to a player, destroy target artifact or enchantment that player controls.",R/G,Giant; Shaman; removal,RNA,210,1
 Questing Beast,Legendary Creature — Beast,"Vigilance, deathtouch, haste
