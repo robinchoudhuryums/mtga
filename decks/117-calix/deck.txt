@@ -9,6 +9,7 @@
 #: notes: 2026-12-11 drafted from the owner's Calix pile (.cycle/calix-analysis.md; board builds/calix). Outside the pile: Chains of Custody, Faith Unbroken, Banishing Light, Ossification, Cast Out, Stasis Snare, Prayer of Binding, Kenrith's Transformation, Elspeth Conquers Death, Cartouche of Strength, Lion Umbra, Alseid of Life's Bounty, Eidolon of Blossoms, Setessan Champion, Enchantress's Presence, Sram, Starfield of Nyx, Ajani, Mentor of Heroes, Rancor, Gryff's Boon, All That Glitters, Ancestral Mask, Kor Spiritdancer, Archon of Sun's Grace, Doubling Season, Hardened Scales, Utopia Sprawl, Sanctum Weaver, Arcane Signet, New Horizons, and the manabase. Land pass at draft: Temple of Plenty, Scattered Groves, Lush Portico and Stirring Wildwood swapped for Mana Confluence, Reflecting Pool and two Plains (tapped lands cost 4.4 → 2.0 points a card).
 #: notes: 2026-12-11 round 1 (owner): −Alseid of Life's Bounty +Katilda, Dawnhart Martyr; −Arcane Signet +Karametra; −Botanical Brawler +Weaver of Harmony; −Cartouche of Strength +Fall of the Impostor; −Kenrith's Transformation +Steelbane Hydra; −Pitiless Fists +Dromoka's Command; −Storm, Windrider +Psemilla; −Transcendent Envoy +Pearl-Ear.
 #: notes: 2026-12-11 round 2 (owner): −Ajani +Aragorn and Arwen, Wed; −Eidolon of Blossoms +Crystalline Armor; −Trostani +Halvar; −Sram +Hydra's Growth; −Hardened Scales +In Search of Greatness; −New Horizons +Omnipresence; −Satyr Enchanter +Sage's Reverie; −Sovereign Okinec Ahau +Sandwurm Convergence; −Utopia Sprawl +Selvala; −Privileged Position +Stable Wormhole. Then −Gryff's Boon +Overlord of the Hauntwoods; −Stasis Snare +The World Spell (read ahead to chapter III cheats Sandwurm or Omnipresence in from hand). Round 4 (owner): −Conclave Mentor +Colossification; −Secure Detention +Dimensional Exile; −Siona +Fleecemane Lion; −Rancor +Glyph Elemental. Benched: Brilliant Restoration, Springheart Nantuko, Verdant Rejuvenation. Then −Castle Ardenvale +Fight Rigging.
+#: notes: 2026-12-27 lands (owner; all owned): −Fabled Passage +Windswept Heath, −Forest +Wooded Foothills, −Forest +Verdant Catacombs. `consistency --tempo`, one land a turn: mean on curve 55.9% -> 57.0%, commander 65.1% -> 65.8%, tapped-land cost 1.2 -> 0.8. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
 # Commander
 1 Calix, Guided by Fate (MAT) 26
 
@@ -97,7 +98,7 @@
 1 Razorverge Thicket (ONE) 257
 1 Hushwood Verge (DSK) 261
 1 Prismatic Vista (SPG) 38
-1 Fabled Passage (BLB) 252
+1 Windswept Heath (MH3) 235
 1 Overgrown Farmland (FRA) 185
 1 Mana Confluence (EOS) 25
 1 Reflecting Pool (FRC) 23
@@ -105,5 +106,7 @@
 1 Boseiju, Who Endures (NEO) 266
 1 Eiganjo, Seat of the Empire (NEO) 268
 1 Shifting Woodland (MH3) 228
-9 Forest (TRK) 325
+7 Forest (TRK) 325
+1 Verdant Catacombs (MH2) 260
+1 Wooded Foothills (MH3) 236
 10 Plains (TRK) 317

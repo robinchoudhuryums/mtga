@@ -108,6 +108,7 @@
 #: notes: Bench (graded strong in the pile, not in the list): Narset of the Ancient Way, Lita, Mechanical Engineer (untaps the artifact creatures each end step), Alacrian Armory, Jaya, Fiery Negotiator, Ojutai Exemplars, Malcator, Purity Overseer, Cid, Timeless Artificer, Cephalopod Sentry, Iron Man, Titan of Innovation, Windcrag Siege, Halo Fountain,
 #: notes: Dollmaker's Shop // Porcelain Gallery Unctus, Grand Metatect, Mm'menon, the Right Hand; earlier cuts Monk Class, Sami, Wildcat Captain, Iron Man, Master of Machines and Anim Pakal, Thousandth Moon stay eligible.
 #: notes: Open: Cloudsculpt Armorer for Starship Enterprise sits on the Builder board as a suggestion, beside the owner's older unpaired add marks and bench marks. (Proud Pack-Rhino, first suggested for Elsha, came in for Mu Yanling in round 23.)
+#: notes: 2026-12-27 lands (owner; all owned): −Gleaming Bastion +Misty Rainforest, −Plains +Windswept Heath, −Island +Mana Confluence, −Mountain +Wooded Foothills, −Mountain +Needleverge Pathway. `consistency --tempo`, one land a turn: mean on curve 46.4% -> 49.2%, commander 44.1% -> 50.4%, tapped-land cost 1.2 -> 1.2. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -211,11 +212,15 @@
 1 Otawara, Soaring City (NEO) 271
 1 Ni'Var Science Academy (TRK) 287
 1 Federation Outpost (TRK) 282
-1 Gleaming Bastion (MSH) 267
+1 Misty Rainforest (MH2) 250
 1 Rocky Roads (DFT) 261
-5 Plains (TRK) 317
-3 Island (TRK) 319
-3 Mountain (TRK) 323
+4 Plains (TRK) 317
+1 Windswept Heath (MH3) 235
+2 Island (TRK) 319
+1 Mana Confluence (EOS) 25
+1 Mountain (TRK) 323
+1 Needleverge Pathway // Pillarverge Pathway (ZNR) 263
+1 Wooded Foothills (MH3) 236
 
 #~ +Lieutenant Commander Data | BENCH (builder vraska): cut for Padeem in round 21; a counter per noncreature spell, three counters for a card
 #~ +Stoic Star-Captain | BENCH (builder vraska): cut for Flux Channeler in round 23; proliferate now does most of its station work

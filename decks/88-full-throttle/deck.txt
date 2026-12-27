@@ -80,6 +80,7 @@
 #: notes: counter, Samut adds +X/+0, and its fight mode is removal that leaves a threat (Ram Through was an
 #: notes: instant; the Hydra is not). Interaction 15, avg MV 3.60.
 #: notes: 2026-12-23 lands (cards owned since the deck 124 crafts): −Forest +Boseiju, Who Endures, −Mountain +Karplusan Forest, −Mountain +Copperline Gorge. Green sources 25 -> 27, red stays 20; mean as-built on-curve +1.3 points a card. The five tapped fetch lands stay: each is two landfall triggers.
+#: notes: 2026-12-27 lands (owner; all owned): −Gathering Place +Temple Garden, −Training Compound +Stomping Ground, −Abraded Bluffs +Mana Confluence, −Temple of Abandon +Cragcrown Pathway, −Temple of Plenty +Branchloft Pathway, −Bristling Backwoods +Needleverge Pathway, −Evolving Wilds +Wooded Foothills, −Terramorphic Expanse +Windswept Heath, −Hobbit Hole +Prismatic Vista, −Elven Passage +Verdant Catacombs, −Plains +Jetmir's Garden. `consistency --tempo`, one land a turn: mean on curve 47.9% -> 53.9%, commander 28.5% -> 32.4%, tapped-land cost 4.5 -> 1.3. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Samut, the Driving Force (DFT) 222
@@ -154,23 +155,23 @@
 
 # Lands (37)
 1 Amonkhet Raceway (DFT) 248
-1 Gathering Place (MSH) 266
-1 Training Compound (MSH) 275
+1 Temple Garden (ECL) 268
+1 Stomping Ground (EOE) 258
 1 Thornspire Verge (DSK) 270
 1 Hushwood Verge (DSK) 261
 1 Sacred Foundry (EOE) 256
 1 Command Tower (FRC) 22
-1 Evolving Wilds (ECL) 264
-1 Terramorphic Expanse (MSC) 828
-1 Hobbit Hole (HOB) 184
+1 Wooded Foothills (MH3) 236
+1 Windswept Heath (MH3) 235
+1 Prismatic Vista (SPG) 38
 1 Vibrant Cityscape (SPM) 188
-1 Elven Passage (HOB) 181
+1 Verdant Catacombs (MH2) 260
 1 Starting Town (FIN) 289
-1 Temple of Abandon (FDN) 696
-1 Temple of Plenty (FDN) 703
-1 Bristling Backwoods (OTJ) 253
+1 Cragcrown Pathway // Timbercrown Pathway (ZNR) 261
+1 Branchloft Pathway // Boulderloft Pathway (ZNR) 258
+1 Needleverge Pathway // Pillarverge Pathway (ZNR) 263
 1 Sheltering Landscape (MH3) 227
-1 Abraded Bluffs (OTJ) 251
+1 Mana Confluence (EOS) 25
 1 Ba Sing Se (TLA) 266
 8 Forest (FRA) 289
 1 Boseiju, Who Endures (NEO) 266
@@ -178,4 +179,5 @@
 3 Mountain (FRA) 287
 1 Copperline Gorge (ONE) 249
 1 Karplusan Forest (DMU) 250
-3 Plains (FRA) 281
+2 Plains (FRA) 281
+1 Jetmir's Garden (SNC) 250

@@ -19,6 +19,26 @@ re-proposing a fix that was already declined.
 
 ---
 
+## 2026-12-27 - Builder boards closed: the marks left on them
+
+The owner asked to clear the boards. Eighteen closed; `obeka` stays open (six adds and one cut unanswered).
+Reopen with `python3 scripts/builder.py close <slug> --reopen`. The marks below were older than each deck's
+final list, or never got a cut, and were not applied. Not declines: they may be offered again in a tune.
+
+- iroh (deck 124) - marks: cut Farseek; cut Heroic Intervention.
+- yuma (deck 123) - marks: cut Boros Charm; add Miles Morales; add Omnipresence; add Yasharn, Implacable Earth; add Zilortha, Strength Incarnate.
+- horobi (deck 121) - marks: add Archpriest of Shadows; add Barbed Servitor; add Forum Necroscribe; add Sangromancer; add Sorin, Vampire Lord; add Torment of Hailfire.
+- katara (deck 120) - marks: add Archmage's Newt; add Glamdring; add Mocking Sprite; add Scrawling Crawler; add Tezzeret's Gambit; add Ultimecia, Temporal Threat.
+- bumi-earth (deck 119) - marks: cut Earth Rumble; add Ghalta, Stampede Tyrant; add Glowcap Lantern; add Jake Sisko, War Correspondent; add Jukai Liberator; cut Kenrith's Transformation; add Monstrous Vortex; add Part in Friendship; add Replicator; add Routeway Moose; add Springheart Nantuko; add Temporal Anomaly; add The Shire; add Tifa Lockhart; add Tireless Provisioner; add U.S.S. Discovery, at Black Alert; add Undergrowth Champion; add Weather Maker; add World War Hulk; add Yedora, Grave Gardener | suggestions of mine never answered: Lumra, Bellow of the Woods; Tireless Tracker; Tribute to the World Tree; Vivien, Arkbow Ranger; Worldweave.
+- omo (deck 115) - marks: add Ashaya, Soul of the Wild; add Avabruck Caretaker // Hollowhenge Huntmaster; add Bred for the Hunt; add Deepfathom Echo; add Deeproot Pilgrimage; add Eluge, the Shoreless Sea; add Howlpack Resurgence; add Leaf-Leap Guide; add Living Lies of Loki; add Mindspring Merfolk; add Namor, Scourge of the Seas; add Namor the Sub-Mariner; add Nissa, Steward of Elements; add Reservoir Kraken; add Sab-Sunen, Luxa Embodied; add Verdant Kraken | suggestions of mine never answered: Captain Kathryn Janeway; Chitterspitter; Howlpack Resurgence; Namor the Sub-Mariner; Nissa, Steward of Elements; Pummeler for Hire; Thranduil, Sindarin Liege // Silvan Rally.
+- calix (deck 117) - suggestions of mine never answered: Danitha Capashen, Paragon; Lion Umbra.
+- goro (deck 116) - suggestions of mine never answered: Captain Lannery Storm.
+- wolverine (deck 114) - marks: add Ashaya, Soul of the Wild; add Bilbo's Ring; add Cacophony Scamp; add Exponential Growth; add Ghalta, Primal Hunger; add Goldvein Hydra; add Grunn, the Lonely King; add Invasion of Ixalan // Belligerent Regisaur; add Kogla, the Titan Ape; add Targ Nar, Demon-Fang Gnoll; add Tifa Lockhart; add Two-Handed Axe // Sweeping Cleave; add Worldsoul's Rage; add Zopandrel, Hunger Dominus | suggestions of mine never answered: Darwin, Adaptive Mutant; Khenra Charioteer; Kogla, the Titan Ape; Michelangelo, Mutant BFF; Unnatural Growth; Wolverine, Fierce Fighter.
+- ria (deck 113) - marks: add Athreos, Shroud-Veiled; cut Infernal Grasp.
+- slimefoot (deck 112) - suggestions of mine never answered: Assassin's Trophy; Cankerbloom; Deathbonnet Sprout // Deathbonnet Hulk; Migloz, Maze Crusher.
+- temur (deck 111) - marks: add Leaf-Leap Guide | suggestions of mine never answered: Beast Within; Bonders' Enclave; Chandra, Torch of Defiance; Decisive Denial; Rishkar's Expertise; Wistfulness.
+- bear-wolf (deck 105) - held adds without a cut: Beorn's Hospitality, Ravening Warg.
+
 ## 2026-12-26 - pack ingest and decks 105/107 crafted: swaps the owner DECLINED
 
 The owner skipped these after two rounds of grading; do not re-propose them unasked. Applied from the

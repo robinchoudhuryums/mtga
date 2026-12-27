@@ -48,6 +48,7 @@
 #: notes: this deck carries graveyard as a central theme because it fills THEIR yard, so screen and suggest-homes rate OWN-graveyard recursion KEY for it (the G-42 polarity trap); ignore those.
 #: notes: Glarb's cast-from-top scores no card advantage, no tag sees Matoya turning Glarb's surveil into a card each turn, and Scavenger's Talent's mill and Ominous Seas' Krakens are uncounted, so card advantage under-reads. POSSIBLE FUTURE DECKS from the same pile, never built (its third group was cards good in BOTH decks, shared rather than a deck):
 #: notes: a Muldrotha, the Gravetide graveyard-recursion deck (the pile's deck A before it merged into 75-historic-brawl) and a Gonti / Kotis, the Fangkeeper combat-theft deck that casts the opponent's cards; Maralen is parked above. Wizards (13 payoffs in the pool) and Mutate (17 creatures) are not decks.
+#: notes: 2026-12-27 lands (owner; all owned): −Temple of Mystery +Misty Rainforest, −Dismal Backwater +Underground River, −Temple of Malady +Verdant Catacombs, −Opulent Palace +Zagoth Triome, −Island +Yavimaya Coast, −Island +Hinterland Harbor, −Island +Windswept Heath, −Swamp +Darkbore Pathway. `consistency --tempo`, one land a turn: mean on curve 46.2% -> 48.6%, commander 44.5% -> 51.3%, tapped-land cost 2.3 -> 1.2. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
 
 # Commander
 1 Glarb, Calamity's Augur (BLB) 215
@@ -133,12 +134,12 @@
 1 Overgrown Tomb (ECL) 266
 1 Breeding Pool (EOE) 251
 1 Woodland Cemetery (DOM) 248
-1 Temple of Mystery (FDN) 702
-1 Dismal Backwater (FDN) 261
-1 Temple of Malady (FDN) 700
+1 Misty Rainforest (MH2) 250
+1 Underground River (BRO) 267
+1 Verdant Catacombs (MH2) 260
 1 Hidden Lair (MSH) 269
 1 Wastewood Verge (DFT) 268
-1 Opulent Palace (TDM) 264
+1 Zagoth Triome (IKO) 259
 1 Mana Confluence (EOS) 25
 1 Prismatic Vista (SPG) 38
 1 Undercity Sewers (PZA) 0
@@ -146,12 +147,16 @@
 1 Conduit Pylons (OTJ) 254
 1 Jidoor, Aristocratic Capital // Overture (FIN) 284
 1 Serpent's Pass (TLA) 279
-6 Island (FRA) 283
+3 Island (FRA) 283
+1 Windswept Heath (MH3) 235
+1 Hinterland Harbor (DOM) 240
+1 Yavimaya Coast (DMU) 261
 1 Gloomlake Verge (DSK) 260
 1 Willowrush Verge (DFT) 270
 1 Reflecting Pool (FRC) 23
 1 Starting Town (FIN) 289
-4 Swamp (FRA) 285
+3 Swamp (FRA) 285
+1 Darkbore Pathway // Slitherbore Pathway (KHM) 254
 1 Takenuma, Abandoned Mire (NEO) 278
 3 Forest (FRA) 289
 

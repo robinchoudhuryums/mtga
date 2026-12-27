@@ -6,8 +6,8 @@
 #: tier: A — graded by the owner 2026-10-26. A-floor on the scaled Brawl table (interaction 15
 #: tier: against a needed 12, card advantage 10, a sum of 25 against 19), a coherent engine (Ozai keeps
 #: tier: firebending and Treasure mana, which feeds extra combats and the red sinks), and protection 5.
-#: tier: The one clear weakness is the manabase: owned taplands replaced the rare duals, so Ozai on
-#: tier: turn 5 is 61.8% and the deck is a turn slower than its curve when it draws them.
+#: tier: The one clear weakness is the mana: Ozai's {B}{B}{R}{R} is about 32% on turn 5 with one land drop
+#: tier: a turn (`consistency --tempo`), though tapped lands cost only 1.5 points a card since 2026-12-27.
 #: archetype: 100-card Brawl (Arena's "Brawl" queue, Historic card pool), RAKDOS FIREBENDING
 #: archetype: around Ozai, the Phoenix King, built out of deck 1 Black Sun's sacrifice-and-drain
 #: archetype: list. Ozai says "If you would lose unspent mana, that mana becomes red instead": while
@@ -76,6 +76,7 @@
 #: notes: Falkenrath Marauders, Etched Slith, Darkness.
 #: notes: 2026-10-28 -1 Swamp +Dragonskull Summit (owned): `consistency --tempo` measured it
 #: notes: best here (mean on-curve 47.8% -> 48.2%); a tapland swap gained less colour access.
+#: notes: 2026-12-27 lands (owner; all owned): −Ominous Asylum +Command Tower, −Thriving Moor +Blightstep Pathway, −Thriving Bluff +Wooded Foothills, −Evolving Wilds +Verdant Catacombs, −Swamp +Reflecting Pool. `consistency --tempo`, one land a turn: mean on curve 47.7% -> 50.0%, commander 31.3% -> 32.1%, tapped-land cost 3.5 -> 1.5. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Ozai, the Phoenix King (TLA) 235
@@ -159,9 +160,9 @@
 1 Day of Black Sun (TLA) 94
 
 # Lands (37)
-1 Ominous Asylum (SPM) 181
+1 Command Tower (FRC) 22
 1 Boiling Rock Prison (TLA) 267
-1 Evolving Wilds (ECL) 264
+1 Verdant Catacombs (MH2) 260
 1 Starting Town (FIN) 289
 1 Fire Nation Palace (TLA) 268
 1 Blazemire Verge (DSK) 256
@@ -169,11 +170,12 @@
 1 Blood Crypt (ECL) 262
 1 Dark Fortress (MSH) 264
 1 Realm of Koh (TLA) 276
-1 Thriving Moor (MSC) 582
-1 Thriving Bluff (MSC) 578
+1 Blightstep Pathway // Searstep Pathway (KHM) 252
+1 Wooded Foothills (MH3) 236
 1 Valakut, the Molten Pinnacle (TLE) 61
 1 White Lotus Hideout (TLA) 281
 11 Mountain (MSH) 294
-10 Swamp (MSH) 292
+9 Swamp (MSH) 292
+1 Reflecting Pool (FRC) 23
 1 Dragonskull Summit (XLN) 252
 1 Haunted Ridge (FRA) 180

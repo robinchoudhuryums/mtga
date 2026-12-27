@@ -2184,7 +2184,8 @@ function renderBuilder(){
   const host = $('builderout'); if (!host) return; host.innerHTML = '';
   const B = D.builds || {projects: []};
   if (B.error){ host.appendChild(el('p','auditnote','Builder projects could not be read: ' + B.error + ' — run `python3 scripts/builder.py check <slug>`.')); return; }
-  if (!B.projects.length){ host.appendChild(el('p','auditnote','No builder projects yet — `/pile-analysis` keeps a finished pile as one (`python3 scripts/builder.py new`).')); return; }
+  if (!B.projects.length){ host.appendChild(el('p','auditnote','No open builder projects — `/pile-analysis` starts one.')); }
+  else {
   const grid = el('div','buildgrid');
   B.projects.forEach(p => {
     const a = el('a','buildcard'); a.href = SITE_BASE + p.page;
@@ -2194,7 +2195,8 @@ function renderBuilder(){
     grid.appendChild(a);
   });
   host.appendChild(grid);
-  const all = el('a', null, 'All builder projects →'); all.href = SITE_BASE + 'builder.html';
+  }
+  const all = el('a', null, 'All builder projects, closed ones included →'); all.href = SITE_BASE + 'builder.html';
   const pp = el('p','auditnote'); pp.appendChild(all); host.appendChild(pp);
 }
 { const bb = $('btnbuilder'); if (bb) bb.href = SITE_BASE + 'builder.html'; }

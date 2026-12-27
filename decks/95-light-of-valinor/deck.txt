@@ -106,6 +106,7 @@
 #: notes: Silver Surfer's whole-board blink re-triggers them. Mana Confluence is the one unowned land left
 #: notes: (stand-in if wanted: Urban Retreat). Variants measured and passed over: basics-heavy (48.5, G 16),
 #: notes: lifegain only (48.9), an Annex in place of the basics (49.3, tapped cost 3.4).
+#: notes: 2026-12-27 land review, nothing applied: −Gathering Place +Windswept Heath, −Gleaming Bastion +Misty Rainforest, −Plains +Verdant Catacombs, −Island +Yavimaya Coast measured +0.9 on curve (inside the noise). The lands that gain 1 life stay on purpose: 13 cards here pay off gaining life.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Galadriel, Light of Valinor (HOC) 32
