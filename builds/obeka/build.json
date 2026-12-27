@@ -1093,6 +1093,151 @@
    "name": "Contraband Kingpin",
    "pile": "O",
    "src": "added"
+  },
+  {
+   "name": "Phyrexian Scriptures",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Bitter Triumph",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Shark Typhoon",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Dragonfire Blade",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Sword of Feast and Famine",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Buster Sword",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Plaza of Heroes",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Shizo, Death's Storehouse",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Sword of Wealth and Power",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Untimely Malfunction",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Iron Man Armor",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Mask of Griselbrand",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Orcrist, Goblin-cleaver",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Bria, Riptide Rogue",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Kaito, Cunning Infiltrator",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Kappa Cannoneer",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Alesha, Who Laughs at Fate",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Fake Your Own Death",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Slip Out the Back",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Return the Favor",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "U.S.S. Reliant, From Hell's Heart",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Conqueror's Flail",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Toxic Deluge",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Cyclonic Rift",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Withering Torment",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Bitterbloom Bearer",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Third Path Iconoclast",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Cyberdrive Awakener",
+   "pile": "O",
+   "src": "added"
+  },
+  {
+   "name": "Sheoldred, the Apocalypse",
+   "pile": "O",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1105,9 +1250,9 @@
   },
   "Tamiyo's Journal": {
    "group": "Engine",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. A Clue every upkeep is now worth more than a card: each Clue is an artifact entering (Golbez surveils), a same-name artifact for Mechanized Production, and a tappable artifact for Urza and Shimmer Dragon. Three Clues sacrifice to tutor.",
+   "text": "In the deck. A Clue every upkeep is worth more than a card: each is an artifact entering (Golbez surveils), a same-name artifact for Mechanized Production, and a tappable artifact for Urza. Three Clues sacrifice to tutor.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Ivory Tower": {
@@ -1140,16 +1285,16 @@
   },
   "Estrid's Invocation": {
    "group": "Engine",
-   "text": "Enters as a copy of your best non-legendary enchantment: a second Paradox Haze (two first-upkeep triggers, two more steps every turn), Visions of Phyrexia, Theater of Horrors or Shadow of the Second Sun (two extra beginning phases). Copying a legendary Honden dies to the legend rule. The upkeep blink is optional; never blink As Foretold, which resets its counters. Benched: it lost its slot, but it is the first card back if an enchantment needs doubling.",
+   "text": "Benched. Enters as a copy of your best nonlegendary enchantment: Paradox Haze, Theater of Horrors or Charred Foyer.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "d25cc491fa83"
    }
   },
   "Midnight Clock": {
    "group": "Card flow",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): cut. Its twelfth counter shuffles the yard back, which works against Sheoldred, Virtue and Golbez's regrowth.",
+   "text": "Cut. Its twelfth counter shuffles your graveyard back, which works against Virtue of Persistence, Forgefire Automaton and Golbez.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "8d253d2d5614"
    }
   },
   "Paradox Haze": {
@@ -1175,9 +1320,9 @@
   },
   "Uvilda, Dean of Perfection": {
    "group": "Card flow",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck (kept). Cast as Nassari: exile the top of each opponent's library every upkeep and cast those cards this turn.",
+   "text": "Cut 2026-12-24 for Talisman of Dominance. The front needs instants and sorceries, and the deck has seven. The back, Nassari, casts cards from the opponent's library each upkeep, but costs five.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Forgotten Creation": {
@@ -1210,9 +1355,9 @@
   },
   "Padeem, Consul of Innovation": {
    "group": "Engine",
-   "text": "Hybrid re-grade: artifacts you control have hexproof — every equipment on Obeka, and Obeka herself once Mycosynth or Unctus makes her an artifact. Draws a card EACH upkeep while you control the biggest artifact (Planetarium or Temporal Anchor at 6), so it scales with Obeka. In the deck since 2026-12-20 (replaced Twilight Prophet).",
+   "text": "In the deck since 2026-12-20. Your artifacts have hexproof: every equipment, and Obeka herself once Encroaching Mycosynth or Phyrexian Scriptures makes her an artifact. Draws each upkeep while you control the biggest artifact (Planetarium of Wan Shi Tong at 6).",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "8d253d2d5614"
    }
   },
   "Sphinx of Foresight": {
@@ -1224,9 +1369,9 @@
   },
   "Extravagant Replication": {
    "group": "Engine",
-   "text": "In the deck — re-graded 2026-12-20 on a full re-read. A token copy of another nonland permanent every upkeep, and the best targets are NOT legendary: Roaming Throne (a second copy means Obeka's trigger fires three times), Fateful Discovery (each copy draws on every artifact entering), Forensic Gadgeteer, Dragonmaster Outcast, Visions of Phyrexia, Paradox Haze. With Encroaching Mycosynth every copy is also an artifact entering (Golbez, Fateful Discovery). Six mana, but exponential on an Obeka turn.",
+   "text": "In the deck, and one of the best Obeka payoffs (your note): a copy of another nonland permanent every upkeep. Best targets are not legendary: Roaming Throne (her trigger fires three times), Buster Sword or another equipment, Fateful Discovery, Dragonmaster Outcast, Paradox Haze. Six mana.",
    "graded_at": {
-    "122": "1c2a0f543244"
+    "122": "8d253d2d5614"
    }
   },
   "The Temporal Anchor": {
@@ -1294,9 +1439,9 @@
   },
   "Cemetery Tampering": {
    "group": "Card flow",
-   "text": "Mill three each upkeep (nine on an Obeka turn) toward twenty, then the hideaway card is free. Self-mill feeds Azcanta's flip and Sheoldred/Virtue targets, but nine cards a turn is a lot in a deck that also draws heavily. Not in the list.",
+   "text": "Mills three each upkeep toward a free hideaway card, and fills the yard for Forgefire Automaton and Virtue of Persistence. A lot of milling in a deck that also draws heavily. Not in the list.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "8d253d2d5614"
    }
   },
   "Inevitable End": {
@@ -1350,9 +1495,9 @@
   },
   "Twilight Prophet": {
    "group": "Card flow",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): cut, but the city's blessing is now easy (Treasures and Clues count as permanents), so it draws and drains every upkeep. A strong card to come back.",
+   "text": "In the deck since 2026-12-23 (replaced Visions of Phyrexia). With ten permanents in play, each upkeep puts your top card into your hand and drains its mana value, so an Obeka turn is several cards and a life swing.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "8d253d2d5614"
    }
   },
   "Revel in Riches": {
@@ -1378,9 +1523,9 @@
   },
   "Sheoldred, Whispering One": {
    "group": "Engine",
-   "text": "Reanimates on YOUR upkeep (three times on an Obeka turn) and edicts on THEIRS. Swampwalk rarely matters in Brawl. Seven mana, worth it.",
+   "text": "Back in the deck since 2026-12-24 (replaced Shimmer Dragon). The opponent sacrifices a creature on each of their upkeeps, with or without Obeka, and each of your upkeeps returns a creature from your graveyard.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "cfc704ab6deb"
    }
   },
   "Forgefire Automaton": {
@@ -1413,16 +1558,16 @@
   },
   "Arms Scavenger": {
    "group": "Card flow",
-   "text": "In the deck. Equip costs {1} less with five equipment in the list (Wizard's Staff, Robe of the Archmagi, Hard-Won Jitte, Genji Glove, My Precious) — stacking with Forensic Gadgeteer — plus a drafted card every upkeep.",
+   "text": "In the deck. Equip costs {1} less for every equipment in the list, Hard-Won Jitte and the Swords included — stacking with Forensic Gadgeteer — plus a drafted card every upkeep.",
    "graded_at": {
-    "122": "07273d9ac5f3"
+    "122": "6925c0c72b11"
    }
   },
   "Generous Plunderer": {
    "group": "Engine",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): a Treasure every upkeep is now an artifact entering (Golbez), a Production name, and a tappable artifact for Urza and Shimmer Dragon. The best two-drop not in the list.",
+   "text": "Marked to add, no cut chosen. The best two-drop not in the list: played on turn two, it can make a Treasure in time for a turn-three Obeka, and each upkeep Treasure is an artifact for Golbez, Urza and Mechanized Production. The opponent gets a tapped Treasure each time too.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Charged Conjuration": {
@@ -1454,10 +1599,10 @@
    }
   },
   "Visions of Phyrexia": {
-   "group": "Card flow",
-   "text": "Exile the top card each upkeep and play it this turn: three extra cards on an Obeka turn, all castable in main phase 2 (F4). A Powerstone if you miss.",
+   "group": "",
+   "text": "CUT 2026-12-23 for Twilight Prophet (owner's call), whose card goes to hand and comes with a drain.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "5acdef8a47bb"
    }
   },
   "Quakebringer": {
@@ -1469,9 +1614,9 @@
   },
   "Charred Foyer // Warped Space": {
    "group": "Card flow",
-   "text": "Charred Foyer is Visions of Phyrexia for four; unlocking Warped Space later makes one exiled spell a turn free. Grade the Foyer face first (G-43).",
+   "text": "In the deck. Exile your top card each upkeep and play it that turn; unlocking Warped Space makes one exiled spell a turn free.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "8d253d2d5614"
    }
   },
   "Runo Stromkirk // Krothuss, Lord of the Deep": {
@@ -1518,16 +1663,16 @@
   },
   "Emry, Lurker of the Loch": {
    "group": "Artifact build",
-   "text": "In the deck since 2026-12-20 (replaced Seymour Flux). Affinity for artifacts makes her one or two mana; mill four on entry, then {T}: cast an artifact card from your graveyard this turn — a destroyed Genji Glove, Wizard's Staff, Darksteel Reactor, or an artifact creature such as Iron Man or Shimmer Dragon. Insurance against artifact removal, and a cheap early body.",
+   "text": "In the deck since 2026-12-20. Often one or two mana; mills four, then {T}: cast an artifact card from your graveyard. Better now that the deck runs more equipment worth recasting: Buster Sword, Hard-Won Jitte, Sword of Feast and Famine.",
    "graded_at": {
-    "122": "1c2a0f543244"
+    "122": "6925c0c72b11"
    }
   },
   "Valkyrie Aerial Unit": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): with 20 artifacts it costs one or two mana: a 5/4 flier with surveil 2. Playable, but Krang and Shimmer Dragon are better bodies.",
+   "text": "With about twenty artifacts it costs one or two mana: a 5/4 flier with surveil 2. Playable, but Krang and Kappa Cannoneer are better bodies.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Tezzeret, Master of the Bridge": {
@@ -1595,23 +1740,23 @@
   },
   "Inventors' Fair": {
    "group": "Lands",
-   "text": "CUT 2026-12-20 for Secluded Starforge (owner's call). Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck for an Island. Three artifacts is always met, so it gains a life every upkeep and sacrifices to tutor Genji Glove or Wizard's Staff.",
+   "text": "CUT 2026-12-20 for Secluded Starforge (owner's call). Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck for an Island. Three artifacts is always met, so it gains a life every upkeep and sacrifices to tutor Wizard's Staff or Hard-Won Jitte.",
    "graded_at": {
-    "122": "3e58b828733f"
+    "122": "6925c0c72b11"
    }
   },
   "Lady Octopus, Inspired Inventor": {
-   "group": "Artifact build",
-   "text": "In the deck since 2026-12-20 (replaced Arcane Signet). One mana; an ingenuity counter on your first and second draw each turn, then {T} casts an artifact from hand with mana value up to her counters free — Genji Glove, Darksteel Reactor or Tamiyo's Journal within a few turns. She replaced the deck's last two-mana rock, so ramp is now The Soul Stone, Urza, Dalakos and her.",
+   "group": "Cut",
+   "text": "Cut 2026-12-24 for Buster Sword (your call). One mana, but she gains at most two counters a turn and only casts artifacts from hand, so she needed several turns to matter.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "8d253d2d5614"
    }
   },
   "The Blackstaff of Waterdeep": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: animates an artifact into a 4/4 while tapped. Iron Spider and Does Machines do the Obeka version.",
+   "text": "Animates an artifact into a 4/4 while tapped. Too small an effect for a slot.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "6925c0c72b11"
    }
   },
   "Bilbo, Thief in the Night": {
@@ -1622,10 +1767,10 @@
    }
   },
   "Does Machines": {
-   "group": "Engine",
-   "text": "In the deck since 2026-12-20 (replaced Ninja's Blades). Level 1 loots two; level 2 returns two artifact cards from the yard; level 3 puts three +1/+1 counters on an artifact you control every combat. With Obeka an artifact (Encroaching Mycosynth, or Unctus's {U/P}) that is +3 power — three more upkeeps per hit — every turn, cumulative.",
+   "group": "Cut",
+   "text": "Cut 2026-12-24 for Sword of Wealth and Power (your call). Loots two, then returns two artifact cards; level 3 only helps Obeka while she is an artifact.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "cfc704ab6deb"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
@@ -1700,9 +1845,9 @@
   },
   "Chandra, Chill of Compliance": {
    "group": "Interaction",
-   "text": "In the deck — re-graded 2026-12-20 after a full re-read (an earlier note sold her as only a blocker stun, which was wrong). All four abilities work here: +1 surveil 1 and keep it if it is a noncreature, nonland card — most of this deck — and every surveil fires Planetarium of Wan Shi Tong; +1 adds {U} for a noncreature spell, which is real ramp now that Arcane Signet is gone and most of the list is equipment, artifacts and enchantments; −X taps and stuns a creature OR an artifact (removal at 3+ counters); −6 is a draw-a-card-per-spell emblem. A three-mana walker that also soaks attacks.",
+   "text": "In the deck — re-graded 2026-12-20 after a full re-read (an earlier note sold her as only a blocker stun, which was wrong). All four abilities work here: +1 surveil 1 and keep it if it is a noncreature, nonland card — most of this deck — and every surveil fires Planetarium of Wan Shi Tong; +1 adds {U} for a noncreature spell, which is real ramp when most of the list is equipment, artifacts and enchantments; −X taps and stuns a creature OR an artifact (removal at 3+ counters); −6 is a draw-a-card-per-spell emblem. A three-mana walker that also soaks attacks.",
    "graded_at": {
-    "122": "1c2a0f543244"
+    "122": "6925c0c72b11"
    }
   },
   "Donatello, Gadget Master": {
@@ -1721,16 +1866,16 @@
   },
   "Fabricate": {
    "group": "Card flow",
-   "text": "Hybrid re-grade: a sorcery tutor for any artifact — Genji Glove, Wizard's Staff, Roaming Throne or My Precious, all now in the deck. The best tutor if a slot opens.",
+   "text": "Hybrid re-grade: a sorcery tutor for any artifact — Hard-Won Jitte, Wizard's Staff, Roaming Throne or My Precious, all now in the deck. The best tutor if a slot opens.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Forensic Gadgeteer": {
    "group": "Artifact build",
-   "text": "In the deck since 2026-12-20 (replaced Search for Azcanta). Activated abilities of your artifacts cost {1} less (never below one): Wizard's Staff and Genji Glove equip for 2, Hard-Won Jitte and My Precious for 1, Clues crack for 1, Replicator copies for 1. A Clue per artifact spell feeds Golbez, Fateful Discovery and Mechanized Production.",
+   "text": "In the deck since 2026-12-20 (replaced Search for Azcanta). Activated abilities of your artifacts cost {1} less (never below one): Wizard's Staff equips for 2, Hard-Won Jitte and My Precious for 1, Clues crack for 1, Replicator copies for 1. A Clue per artifact spell feeds Golbez, Fateful Discovery and Mechanized Production.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "6925c0c72b11"
    }
   },
   "Ichormoon Gauntlet": {
@@ -1784,9 +1929,9 @@
   },
   "Tamiyo's Logbook": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: with five or more artifacts it draws for {1}; slow but real. Shimmer Dragon (in the deck) does it better.",
+   "text": "With five or more artifacts it draws for {1}; slow but real. Worth a second look now that Shimmer Dragon is out.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Thief's Knife": {
@@ -1804,10 +1949,10 @@
    }
   },
   "Unctus, Grand Metatect": {
-   "group": "Engine",
-   "text": "Hybrid re-grade: {U/P} makes Obeka a blue artifact for the turn, so Unctus's own +1/+1 and Iron Man's apply (more upkeeps per hit) and Padeem gives her hexproof; blue creatures loot when they tap, so her attack loots. In the deck since 2026-12-20 (replaced Torment of Scarabs).",
+   "group": "Cut",
+   "text": "Cut 2026-12-23 for Dragonfire Blade: the Blade protects Obeka by itself and adds two upkeeps a hit, where Unctus only helped blue or artifact creatures.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "c9cfa5cccebb"
    }
   },
   "Zefram Cochrane, Warp Pioneer": {
@@ -1819,9 +1964,9 @@
   },
   "Arcum Dagsson": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: sacrifice an artifact creature to fetch a noncreature artifact onto the battlefield (Genji Glove, Planetarium). Iron Man, Shimmer Dragon and Urza's Construct are artifact creatures to feed it. A slow tutor; can also answer an opposing artifact creature.",
+   "text": "Sacrifice an artifact creature to fetch a noncreature artifact onto the battlefield (Planetarium of Wan Shi Tong, Panharmonicon). Forgefire Automaton and Urza's Construct can feed it. A slow tutor that can also answer an opposing artifact creature.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Cloudsculpt Armorer": {
@@ -1840,9 +1985,9 @@
   },
   "Iron Man, Modern Marvel": {
    "group": "Engine",
-   "text": "CUT 2026-12-20 for Iron Man, Bleeding Edge (owner's call). In the deck since 2026-12-20. Hybrid re-grade: other artifact creatures get +1/+1 and his attack draws with another artifact creature out. With Mycosynth or Unctus's {U/P}, Obeka is an artifact creature, so +1 upkeep per hit and a card per attack.",
+   "text": "Cut 2026-12-20 for Iron Man, Bleeding Edge (your call). Other artifact creatures get +1/+1 and his attack draws with another one out. Obeka counts once Encroaching Mycosynth or Phyrexian Scriptures makes her an artifact.",
    "graded_at": {
-    "122": "07273d9ac5f3"
+    "122": "8d253d2d5614"
    }
   },
   "Inventive Iteration": {
@@ -1861,16 +2006,16 @@
   },
   "Tezzeret, Betrayer of Flesh": {
    "group": "Card flow",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. The first artifact activation each turn costs {2} less, which pays most equip costs (Genji Glove, Wizard's Staff, Jitte); +1 draws two and keeps them if one is an artifact.",
+   "text": "Cut 2026-12-24 for Talisman of Indulgence. Its {2} discount covers only the first artifact ability you activate each turn, and tapping a rock for mana counts as one. +1 still draws two and keeps them if you discard an artifact.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Urza, Lord High Artificer": {
    "group": "Ramp",
-   "text": "Hybrid re-grade (F7 revised): tap an untapped artifact for {U}. Quark forbids SACRIFICING Treasures, not tapping them, so Urza turns the held Treasure pile into mana every turn and solves the deck's ramp problem. The Construct grows with every Treasure and Clue the upkeeps make. In the deck since 2026-12-20 (replaced Talisman of Dominance).",
+   "text": "Hybrid re-grade (F7 revised): tap an untapped artifact for {U}. Quark forbids SACRIFICING Treasures, not tapping them, so Urza turns the held Treasure pile into mana every turn and solves the deck's ramp problem. The Construct grows with every Treasure and Clue the upkeeps make. Every rock also taps for {U} through him. In the deck since 2026-12-20.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Vedalken Archmage": {
@@ -1952,9 +2097,9 @@
   },
   "Reezug, the Bonecobbler": {
    "group": "Artifact build",
-   "text": "Hybrid re-grade: recasts creature cards as artifacts — Sheoldred and Virtue already recur better.",
+   "text": "Recasts creature cards as artifacts. Forgefire Automaton and Virtue of Persistence already recur better.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "8d253d2d5614"
    }
   },
   "The Sackville-Bagginses": {
@@ -1980,16 +2125,16 @@
   },
   "Grim Reaper's Scythe": {
    "group": "Off-plan",
-   "text": "A 2/2 Zombie whenever creature cards leave your yard — the upkeep reanimators (Virtue, Sheoldred, Soul Stone, Forgefire) each make one, and Zombies feed The Scarab God. A cute link, one step removed.",
+   "text": "A 2/2 Zombie whenever creature cards leave your graveyard, so each upkeep return (Virtue, Soul Stone, Forgefire Automaton) makes one. A cute link, one step removed.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "8d253d2d5614"
    }
   },
   "Ninja's Blades": {
    "group": "Engine",
-   "text": "CUT 2026-12-20 for Does Machines (owner's call). Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck, but the weakest power boost now that Hard-Won Jitte, Genji Glove and Roaming Throne are in. Suggested cut for Does Machines.",
+   "text": "Cut 2026-12-20. The weakest power boost: Buster Sword, two Swords and Dragonfire Blade all do more.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "6925c0c72b11"
    }
   },
   "Overflow Submatrix": {
@@ -2015,16 +2160,16 @@
   },
   "Encroaching Mycosynth": {
    "group": "Engine",
-   "text": "Hybrid re-grade: makes Obeka (and everything else) an artifact, which switches on Unctus and Iron Man's +1/+1 (more upkeeps per hit) and Padeem's hexproof for her. Fateful Discovery and Mechanized Production gain targets. Four mana that does nothing alone. In the deck since 2026-12-20 (replaced Triumphant Getaway).",
+   "text": "In the deck since 2026-12-20. Makes Obeka and everything else an artifact, so Padeem gives her hexproof, and gives Fateful Discovery and Mechanized Production more to read. Does nothing alone.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "cfc704ab6deb"
    }
   },
   "Shimmer Dragon": {
-   "group": "Card flow",
-   "text": "Hybrid re-grade: tap two untapped artifacts — Quark's held Treasures qualify — to draw a card, as often as you have pairs. Hexproof with four artifacts. A 5/5 flier. In the deck since 2026-12-20 (replaced Kefka).",
+   "group": "Cut",
+   "text": "Cut 2026-12-24 for Sheoldred, Whispering One (your call). A 5/6 flier with hexproof at four artifacts that taps pairs of artifacts to draw. The first card back if the deck runs short of cards without Obeka.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Krang, Master Mind": {
@@ -2063,10 +2208,10 @@
    }
   },
   "Galvanic Blast": {
-   "group": "Interaction",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. With 20 artifacts plus the upkeep Treasures, metalcraft is always on: one mana, instant, 4 damage.",
+   "group": "Cut",
+   "text": "Cut 2026-12-24 for Untimely Malfunction (your call). One mana for 4 damage at instant speed. The first card back if small early creatures are beating the deck.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "cfc704ab6deb"
    }
   },
   "Yotia Declares War": {
@@ -2112,10 +2257,10 @@
    }
   },
   "Armor Wars": {
-   "group": "Card flow",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): in the deck. Chapter I draws one card per artifact you control — eight or more once Treasures pile up — then a discount, then damage equal to your biggest artifact (6).",
+   "group": "",
+   "text": "CUT 2026-12-23 for Shark Typhoon (owner's call): it needs artifacts already in play to draw.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "5acdef8a47bb"
    }
   },
   "Dalakos, Crafter of Wonders": {
@@ -2169,9 +2314,9 @@
   },
   "Metalwork Colossus": {
    "group": "Engine",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): marked to add; its first cut (Uvilda) was kept. Noncreature artifacts in the deck total well over 11 mana value (Planetarium 6, Temporal Anchor 6, Genji Glove 5, Tamiyo's Journal 5, Darksteel Reactor 4, Mycosynth 4, plus the equipment), so it is free — an 11/11 that returns from the yard. Suggested cut: Extravagant Replication.",
+   "text": "Marked to add. The deck's noncreature artifacts total well over 11 mana value, so it is usually free: an 11/11 that comes back from the graveyard. No cut chosen; Uvilda, its old pairing, went to a Talisman.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Norman Osborn": {
@@ -2288,30 +2433,30 @@
   },
   "Arcane Signet": {
    "group": "Ramp",
-   "text": "CUT 2026-12-20 for Lady Octopus (owner's call). A two-mana rock for all three colours that put Obeka down on turn three and the six- to nine-drops (Sheoldred, Virtue, Shadow of the Second Sun, Deep Space 9) a turn early. Without it the deck's acceleration is The Soul Stone, Urza (tapping Treasures), Dalakos and Lady Octopus.",
+   "text": "In the deck since 2026-12-24 (replaced Shadow of the Second Sun). Two-mana ramp for all three colours, so Obeka can land on turn three. It is also an artifact for Urza, Golbez and Fateful Discovery.",
    "graded_at": {
-    "122": "1c2a0f543244"
+    "122": "d25cc491fa83"
    }
   },
   "Talisman of Dominance": {
    "group": "Ramp",
-   "text": "CUT 2026-12-20 in the hybrid pass. Added from outside the pile. A two-mana U/B rock; see Arcane Signet. One damage per coloured tap is negligible here.",
+   "text": "In the deck since 2026-12-24 (replaced Uvilda, Dean of Perfection). Two-mana ramp: colorless, or blue or black for 1 damage. Also an artifact for Urza, Golbez and Fateful Discovery.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "6925c0c72b11"
    }
   },
   "Talisman of Creativity": {
    "group": "Ramp",
-   "text": "CUT 2026-12-20 in the hybrid pass. Added from outside the pile. A two-mana U/R rock; see Arcane Signet.",
+   "text": "In the deck since 2026-12-24 (replaced Genji Glove). Two-mana ramp: colorless, or blue or red for 1 damage. Also an artifact for Urza, Golbez and Fateful Discovery.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "6925c0c72b11"
    }
   },
   "Talisman of Indulgence": {
    "group": "Ramp",
-   "text": "CUT 2026-12-20 in the hybrid pass. Added from outside the pile. A two-mana B/R rock; see Arcane Signet.",
+   "text": "In the deck since 2026-12-24 (replaced Tezzeret, Betrayer of Flesh). Two-mana ramp: colorless, or black or red for 1 damage. Also an artifact for Urza, Golbez and Fateful Discovery.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "6925c0c72b11"
    }
   },
   "Infernal Grasp": {
@@ -2322,10 +2467,10 @@
    }
   },
   "Go for the Throat": {
-   "group": "Interaction",
-   "text": "Added from outside the pile. Two-mana instant for any non-artifact creature — clears a blocker before Obeka attacks (F3) or answers a threat.",
+   "group": "",
+   "text": "CUT 2026-12-23 for Bitter Triumph (owner's call), which also hits artifact creatures and planeswalkers.",
    "graded_at": {
-    "122": "6b6c49e0f464"
+    "122": "f502b8a246fc"
    }
   },
   "Terminate": {
@@ -2379,9 +2524,9 @@
   },
   "Genji Glove": {
    "group": "Engine",
-   "text": "Added from outside the pile — the spice pick. Double strike plus \"untap it, then an additional combat phase\": Obeka hits up to four times a turn, so a 2-power hit becomes eight extra upkeeps. Five to cast and {3} to equip; Dalakos's colourless mana pays both. In the deck since 2026-12-20 (replaced Tithing Blade).",
+   "text": "Cut 2026-12-24 for Talisman of Creativity. Double strike plus an extra combat, but eight mana to cast and equip before it does anything.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Roaming Throne": {
@@ -2400,9 +2545,9 @@
   },
   "Shadow of the Second Sun": {
    "group": "Engine",
-   "text": "Added from outside the pile. Enchant yourself: after each of your postcombat main phases you get an additional BEGINNING phase — untap, upkeep and draw. That is one more upkeep every turn (Paradox Haze's twin), an extra draw, and everything untaps, so equip and tap abilities work twice. Six mana. In the deck since 2026-12-20 (replaced Sphinx of Foresight).",
+   "text": "Cut 2026-12-24 at your request. Six mana for a second untap, upkeep and draw each turn: strong once you are ahead, no help when you are behind.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "d25cc491fa83"
    }
   },
   "My Precious": {
@@ -2421,9 +2566,9 @@
   },
   "Swiftfoot Boots": {
    "group": "Evasion",
-   "text": "CUT 2026-12-20 for Whirler Rogue (owner's call). Added from outside the pile. Hexproof and haste for equip {1}: a recast Obeka attacks the turn she lands, and spot removal cannot target her. In the deck since 2026-12-20 (replaced Talisman of Indulgence (the deck keeps five rocks)).",
+   "text": "CUT 2026-12-20 for Whirler Rogue (owner's call). Added from outside the pile. Hexproof and haste for equip {1}: a recast Obeka attacks the turn she lands, and spot removal cannot target her.",
    "graded_at": {
-    "122": "07273d9ac5f3"
+    "122": "6925c0c72b11"
    }
   },
   "Honden of Seeing Winds": {
@@ -2442,16 +2587,16 @@
   },
   "Outpost Siege": {
    "group": "Card flow",
-   "text": "Added from outside the pile. Khans mode: exile the top card each upkeep and play it this turn — a four-mana Visions of Phyrexia. Not taken (the owner kept the deck's other impulse engines).",
+   "text": "Khans mode: exile the top card each upkeep and play it that turn, for four mana. Not taken; you kept the deck's other impulse engines.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "8d253d2d5614"
    }
   },
   "Fireshrieker": {
    "group": "Engine",
-   "text": "Hybrid re-grade (2026-12-20, deck 122 as applied): double strike does not stack, and Hard-Won Jitte and Genji Glove are both in the deck — no slot.",
+   "text": "Double strike does not stack. Hard-Won Jitte does the same for less mana; this is the backup copy now that Genji Glove is out.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "6925c0c72b11"
    }
   },
   "Gogo, Master of Mimicry": {
@@ -2497,10 +2642,10 @@
    }
   },
   "Darksteel Reactor": {
-   "group": "Win",
-   "text": "In the deck since 2026-12-20. Added from outside the pile — spice. Indestructible; a charge counter each upkeep and you win at twenty. With Obeka and Paradox Haze that is four or five turns, and few decks can remove it.",
+   "group": "",
+   "text": "CUT 2026-12-23 for Phyrexian Scriptures (owner's call, after the first games): twenty counters is too slow whenever Obeka is not connecting.",
    "graded_at": {
-    "122": "0163a0b132ee"
+    "122": "f502b8a246fc"
    }
   },
   "Replicating Ring": {
@@ -2512,9 +2657,9 @@
   },
   "Replicator": {
    "group": "Engine",
-   "text": "In the deck since 2026-12-20 (replaced Bilbo). Added from outside the pile (owner's question, 2026-12-20). {2},{T}: a tapped copy of a token you control. The best targets here: Urza's Construct (+1/+1 per artifact, so a second huge body), Dragonmaster Outcast's 5/5 flying Dragon, a Bonehoard Dinosaur, or a Treasure/Clue (another artifact entering for Golbez and Fateful Discovery, another name for Mechanized Production). Shadow of the Second Sun untaps it for a second use each turn. Two mana, and owned.",
+   "text": "In the deck since 2026-12-20 (replaced Bilbo). Added from outside the pile (owner's question, 2026-12-20). {2},{T}: a tapped copy of a token you control. The best targets here: Urza's Construct (+1/+1 per artifact, so a second huge body), Dragonmaster Outcast's 5/5 flying Dragon, a Bonehoard Dinosaur, or a Treasure/Clue (another artifact entering for Golbez and Fateful Discovery, another name for Mechanized Production). Two mana, and owned.",
    "graded_at": {
-    "122": "de7410030560"
+    "122": "d25cc491fa83"
    }
   },
   "Panharmonicon": {
@@ -2533,16 +2678,16 @@
   },
   "Iron Man, Bleeding Edge": {
    "group": "Engine",
-   "text": "In the deck since 2026-12-20 (replaced Iron Man, Modern Marvel). Once each turn, copy an artifact spell you cast as a non-legendary token. With Encroaching Mycosynth that is any permanent spell: a second Roaming Throne (Obeka's trigger three times), Fateful Discovery, Panharmonicon or Shadow of the Second Sun. A 5-mana flier.",
+   "text": "In the deck since 2026-12-20 (replaced Iron Man, Modern Marvel). Once each turn, copy an artifact spell you cast as a non-legendary token. With Encroaching Mycosynth that is any permanent spell: a second Roaming Throne (Obeka's trigger three times), Fateful Discovery or Panharmonicon. A 5-mana flier.",
    "graded_at": {
-    "122": "07273d9ac5f3"
+    "122": "d25cc491fa83"
    }
   },
   "Virtue of Knowledge // Vantress Visions": {
    "group": "Engine",
-   "text": "Candidate (2026-12-20), spice. Triggers from ANY permanent entering fire again — stacks with Panharmonicon. The adventure, Vantress Visions ({1}{U}, instant), copies a triggered ability, Obeka's included. Owner asked about Visions of Phyrexia as its cut; recommended against (Visions scales with every Obeka upkeep and makes Powerstones). Better cut: Sheoldred, Whispering One.",
+   "text": "Bench, spice. Triggers from any permanent entering fire again, stacking with Panharmonicon. Vantress Visions ({1}{U}, instant) copies a triggered ability, Obeka's included. No cut chosen.",
    "graded_at": {
-    "122": "07273d9ac5f3"
+    "122": "8d253d2d5614"
    }
   },
   "Whirler Rogue": {
@@ -2568,16 +2713,16 @@
   },
   "Flux Channeler": {
    "group": "Engine",
-   "text": "Bench (2026-12-20). Proliferate on every noncreature spell: Darksteel Reactor charge counters, As Foretold time counters, Does Machines counters and planeswalker loyalty. Listed as owned.",
+   "text": "Bench. Proliferates on every noncreature spell: As Foretold's time counters, Phyrexian Scriptures' +1/+1 counter, planeswalker loyalty. Weaker without Darksteel Reactor and Does Machines.",
    "graded_at": {
-    "122": "3e58b828733f"
+    "122": "cfc704ab6deb"
    }
   },
   "Karn's Bastion": {
    "group": "Lands",
-   "text": "Bench (2026-12-20). A colourless land with {4},{T}: proliferate — Darksteel Reactor and As Foretold. Costs a coloured source.",
+   "text": "Bench. A colourless land that proliferates for {4}. Little left to proliferate without Darksteel Reactor, and it costs a coloured source.",
    "graded_at": {
-    "122": "3e58b828733f"
+    "122": "8d253d2d5614"
    }
   },
   "Sai, Master Thopterist": {
@@ -2592,6 +2737,209 @@
    "text": "Bench (2026-12-20). A lifelink two-drop that scries per artifact entering — Planetarium of Wan Shi Tong fuel every upkeep.",
    "graded_at": {
     "122": "3e58b828733f"
+   }
+  },
+  "Phyrexian Scriptures": {
+   "group": "Interaction",
+   "text": "In the deck since 2026-12-23. Replaced Darksteel Reactor. Chapter I gives Obeka a +1/+1 counter and makes her an artifact, then chapter II destroys every nonartifact creature. Attach Sword of Feast and Famine after chapter I: protection from black stops it targeting her.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Bitter Triumph": {
+   "group": "Interaction",
+   "text": "In the deck since 2026-12-23. Two-mana instant for any creature or planeswalker; discard a card or pay 3 life. A discarded creature is a target for Forgefire Automaton and Virtue of Persistence.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Shark Typhoon": {
+   "group": "Win",
+   "text": "In the deck since 2026-12-23. Replaced Armor Wars. A second plan: cycle it for an instant flying Shark and a card, or cast it and every noncreature spell makes a Shark as big as its mana value. No Obeka needed.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Dragonfire Blade": {
+   "group": "Evasion",
+   "text": "In the deck since 2026-12-23. Replaced Unctus. +2/+2 is two more upkeeps per hit, and hexproof from monocolored stops most spot removal. Her three colours cut the equip cost from {4} to {1}.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Sword of Feast and Famine": {
+   "group": "Evasion",
+   "text": "In the deck since 2026-12-23. +2/+2; protection from black and green stops their removal and their blockers. On a hit you untap all lands, which pays for the cards the extra upkeeps exile.",
+   "graded_at": {
+    "122": "cfc704ab6deb"
+   }
+  },
+  "Buster Sword": {
+   "group": "Card flow",
+   "text": "In the deck since 2026-12-24 (replaced Lady Octopus). +3/+2 is three more upkeeps per hit. On a hit you draw, then cast a spell from hand free with mana value up to the damage, before the extra upkeeps, so a Honden cast this way triggers on all of them.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Plaza of Heroes": {
+   "group": "Lands",
+   "text": "In the deck since 2026-12-23. Replaced Thundering Falls. Any colour for a legendary spell, or {3}, tap and exile it to give Obeka hexproof and indestructible for a turn. Its coloured mana helps nonlegendary spells only once a legend of that colour is out.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Shizo, Death's Storehouse": {
+   "group": "Lands",
+   "text": "In the deck (you put it in for Dark Fortress on 2026-12-24). An untapped black source; {B}, tap gives Obeka fear on top of menace.",
+   "graded_at": {
+    "122": "d25cc491fa83"
+   }
+  },
+  "Sword of Wealth and Power": {
+   "group": "Evasion",
+   "text": "In the deck since 2026-12-24 (replaced Does Machines). +2/+2, a Treasure on each hit, and protection from instants and sorceries of any colour. It does not stop removal from creatures or permanents.",
+   "graded_at": {
+    "122": "cfc704ab6deb"
+   }
+  },
+  "Untimely Malfunction": {
+   "group": "Interaction",
+   "text": "In the deck since 2026-12-24 (replaced Galvanic Blast). Two-mana instant, one of three: destroy an artifact, turn a removal spell onto another target, or stop two creatures blocking. It cannot kill a creature.",
+   "graded_at": {
+    "122": "cfc704ab6deb"
+   }
+  },
+  "Iron Man Armor": {
+   "group": "Evasion",
+   "text": "Marked to add; its cut (Shimmer Dragon) went to Sheoldred, so it needs a new one. Attaches free on entry for +2/+1 and flying. For {2} it also becomes a flier for the turn with +1/+1 per artifact you control.",
+   "graded_at": {
+    "122": "cfc704ab6deb"
+   }
+  },
+  "Mask of Griselbrand": {
+   "group": "Evasion",
+   "text": "Candidate (2026-12-24). Flying and lifelink, the deck's repeatable life gain, and when the wearer dies you may pay life equal to its power to draw that many cards. Equip {3} is the drawback.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Orcrist, Goblin-cleaver": {
+   "group": "Win",
+   "text": "Candidate (2026-12-24). Owned. +2/+2, trample, and on a hit a Treasure for each creature you control of one type. The types are scattered, so expect one to three. No protection, equip {3}.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Bria, Riptide Rogue": {
+   "group": "Evasion",
+   "text": "Candidate (2026-12-24). Owned. Each noncreature spell makes a creature unblockable and gives the others prowess, so Obeka also gains +1/+1 and an upkeep. About forty of those spells in the list.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Kaito, Cunning Infiltrator": {
+   "group": "Evasion",
+   "text": "Candidate (2026-12-24). Owned. +1: a creature is unblockable and you draw then discard; he gains loyalty each time a creature connects. −2 makes a 2/1 blocker.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Kappa Cannoneer": {
+   "group": "Win",
+   "text": "Candidate (2026-12-24). Owned. A second plan that does not need Obeka: ward {4}, and each artifact entering grows it and makes it unblockable. Improvise makes it cheap.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Alesha, Who Laughs at Fate": {
+   "group": "Engine",
+   "text": "Candidate (2026-12-24). Owned. Returns a creature with mana value up to her power at end of turn if you attacked. She starts at 2 power and needs 4 for Obeka: two attacks, or an equipment. Forgefire Automaton does this sooner.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Fake Your Own Death": {
+   "group": "Interaction",
+   "text": "Candidate (2026-12-24). Owned. Two mana at instant speed: +2/+0 (two more upkeeps), and if she dies she comes back with a Treasure. Does nothing against exile or bounce, and she returns without her equipment.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Slip Out the Back": {
+   "group": "Interaction",
+   "text": "Candidate (2026-12-24). Owned. One mana: a permanent +1/+1 counter, and she phases out with her equipment, dodging removal, exile and sweepers. She cannot attack that turn, so use it on theirs.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Return the Favor": {
+   "group": "Interaction",
+   "text": "Candidate (2026-12-24). Owned. {1}{R}{R} redirects a removal spell or copies Obeka's trigger for a second full set of upkeeps; {2}{R}{R} does both. Double red.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "U.S.S. Reliant, From Hell's Heart": {
+   "group": "Engine",
+   "text": "Candidate (2026-12-24). Owned. A four-mana artifact that returns a creature of mana value 4 or less on entry, Obeka included. Its finality counter means she is exiled the next time she dies. Dead with an empty graveyard.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Conqueror's Flail": {
+   "group": "Evasion",
+   "text": "Candidate (2026-12-24). Owned. +1/+1 per colour among your permanents (up to three more upkeeps), and opponents cannot cast spells on your turn. No help on their turn.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Toxic Deluge": {
+   "group": "Interaction",
+   "text": "Candidate (2026-12-24). Approved, waiting for a cut. Three-mana sweeper you size with life, so it can spare your bigger creatures.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Cyclonic Rift": {
+   "group": "Interaction",
+   "text": "Candidate (2026-12-24). Approved, waiting for a cut. Two-mana bounce early, a one-sided board bounce for seven later.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Withering Torment": {
+   "group": "Interaction",
+   "text": "Candidate (2026-12-24). Approved, waiting for a cut. Instant: destroy a creature or enchantment, lose 2 life. The upgrade for Feed the Swarm, which is a sorcery.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Bitterbloom Bearer": {
+   "group": "Engine",
+   "text": "Candidate (2026-12-24). Approved, waiting for a cut. Flash flier that makes a 1/1 flier each upkeep, so blockers every turn and several on an Obeka turn. Each costs 1 life.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Third Path Iconoclast": {
+   "group": "Win",
+   "text": "Candidate (2026-12-24). Approved, waiting for a cut. A 1/1 artifact Soldier for each noncreature spell: early blockers that feed every artifact count.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Cyberdrive Awakener": {
+   "group": "Win",
+   "text": "Candidate (2026-12-24). Approved, waiting for a cut. Six mana: your noncreature artifacts become 4/4 fliers for the turn. A finisher that needs only a pile of Treasures and equipment.",
+   "graded_at": {
+    "122": "8d253d2d5614"
+   }
+  },
+  "Sheoldred, the Apocalypse": {
+   "group": "Win",
+   "text": "Candidate (2026-12-24). The steady life gain: 2 life per card you draw, 2 damage per card they draw, on a 4/5 deathtouch body. Upkeep impulse exile does not count as drawing.",
+   "graded_at": {
+    "122": "8d253d2d5614"
    }
   }
  },
@@ -3281,6 +3629,699 @@
     "Whirler Rogue",
     "Wizard's Staff",
     "Xander's Lounge"
+   ],
+   "f502b8a246fc": [
+    "Armor Wars",
+    "Arms Scavenger",
+    "As Foretold",
+    "Bitter Triumph",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bonehoard Dracosaur",
+    "Chandra, Chill of Compliance",
+    "Charred Foyer // Warped Space",
+    "Clearwater Pathway // Murkwater Pathway",
+    "Command Tower",
+    "Dalakos, Crafter of Wonders",
+    "Darkslick Shores",
+    "Deep Space 9",
+    "Does Machines",
+    "Dragonmaster Outcast",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Emry, Lurker of the Loch",
+    "Encroaching Mycosynth",
+    "Extravagant Replication",
+    "Fabled Passage",
+    "Fateful Discovery",
+    "Feed the Swarm",
+    "Fiery Islet",
+    "Forensic Gadgeteer",
+    "Forgefire Automaton",
+    "Galvanic Blast",
+    "Genji Glove",
+    "Gloomlake Verge",
+    "Golbez, Crystal Collector",
+    "Great Furnace",
+    "Hard-Won Jitte",
+    "Honden of Infinite Rage",
+    "Honden of Night's Reach",
+    "Honden of Seeing Winds",
+    "Infernal Grasp",
+    "Iron Man, Bleeding Edge",
+    "Island",
+    "Kolaghan's Command",
+    "Lady Octopus, Inspired Inventor",
+    "Laughing Jasper Flint",
+    "Mechanized Production",
+    "Mountain",
+    "My Precious",
+    "Nicol Bolas, God-Pharaoh",
+    "Obeka, Splitter of Seconds",
+    "Padeem, Consul of Innovation",
+    "Panharmonicon",
+    "Paradox Haze",
+    "Phyrexian Scriptures",
+    "Planetarium of Wan Shi Tong",
+    "Prismatic Vista",
+    "Quakebringer",
+    "Quark, Humble Proprietor",
+    "Raucous Theater",
+    "Replicator",
+    "Revel in Riches",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Robe of the Archmagi",
+    "Saw It Coming",
+    "Seat of the Synod",
+    "Secluded Starforge",
+    "Shadow of the Second Sun",
+    "Sheoldred, Whispering One",
+    "Shimmer Dragon",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Spire of Industry",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Tamiyo's Journal",
+    "Terminate",
+    "Tezzeret, Betrayer of Flesh",
+    "Tezzeret, Master of the Bridge",
+    "Thassa, God of the Sea",
+    "The Soul Stone",
+    "Theater of Horrors",
+    "Thundering Falls",
+    "Unctus, Grand Metatect",
+    "Undercity Sewers",
+    "Underground River",
+    "Urza, Lord High Artificer",
+    "Uvilda, Dean of Perfection",
+    "Vault of Whispers",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Visions of Phyrexia",
+    "Watery Grave",
+    "Whirler Rogue",
+    "Wizard's Staff",
+    "Xander's Lounge"
+   ],
+   "5acdef8a47bb": [
+    "Arms Scavenger",
+    "As Foretold",
+    "Bitter Triumph",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bonehoard Dracosaur",
+    "Chandra, Chill of Compliance",
+    "Charred Foyer // Warped Space",
+    "Clearwater Pathway // Murkwater Pathway",
+    "Command Tower",
+    "Dalakos, Crafter of Wonders",
+    "Darkslick Shores",
+    "Deep Space 9",
+    "Does Machines",
+    "Dragonmaster Outcast",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Emry, Lurker of the Loch",
+    "Encroaching Mycosynth",
+    "Extravagant Replication",
+    "Fabled Passage",
+    "Fateful Discovery",
+    "Feed the Swarm",
+    "Fiery Islet",
+    "Forensic Gadgeteer",
+    "Forgefire Automaton",
+    "Galvanic Blast",
+    "Genji Glove",
+    "Gloomlake Verge",
+    "Golbez, Crystal Collector",
+    "Great Furnace",
+    "Hard-Won Jitte",
+    "Honden of Infinite Rage",
+    "Honden of Night's Reach",
+    "Honden of Seeing Winds",
+    "Infernal Grasp",
+    "Iron Man, Bleeding Edge",
+    "Island",
+    "Kolaghan's Command",
+    "Lady Octopus, Inspired Inventor",
+    "Laughing Jasper Flint",
+    "Mechanized Production",
+    "Mountain",
+    "My Precious",
+    "Nicol Bolas, God-Pharaoh",
+    "Obeka, Splitter of Seconds",
+    "Padeem, Consul of Innovation",
+    "Panharmonicon",
+    "Paradox Haze",
+    "Phyrexian Scriptures",
+    "Planetarium of Wan Shi Tong",
+    "Prismatic Vista",
+    "Quakebringer",
+    "Quark, Humble Proprietor",
+    "Raucous Theater",
+    "Replicator",
+    "Revel in Riches",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Robe of the Archmagi",
+    "Saw It Coming",
+    "Seat of the Synod",
+    "Secluded Starforge",
+    "Shadow of the Second Sun",
+    "Shark Typhoon",
+    "Sheoldred, Whispering One",
+    "Shimmer Dragon",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Spire of Industry",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Tamiyo's Journal",
+    "Terminate",
+    "Tezzeret, Betrayer of Flesh",
+    "Tezzeret, Master of the Bridge",
+    "Thassa, God of the Sea",
+    "The Soul Stone",
+    "Theater of Horrors",
+    "Thundering Falls",
+    "Twilight Prophet",
+    "Unctus, Grand Metatect",
+    "Undercity Sewers",
+    "Underground River",
+    "Urza, Lord High Artificer",
+    "Uvilda, Dean of Perfection",
+    "Vault of Whispers",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Watery Grave",
+    "Whirler Rogue",
+    "Wizard's Staff",
+    "Xander's Lounge"
+   ],
+   "c9cfa5cccebb": [
+    "Arms Scavenger",
+    "As Foretold",
+    "Bitter Triumph",
+    "Blackcleave Cliffs",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bonehoard Dracosaur",
+    "Chandra, Chill of Compliance",
+    "Charred Foyer // Warped Space",
+    "Clearwater Pathway // Murkwater Pathway",
+    "Command Tower",
+    "Dalakos, Crafter of Wonders",
+    "Darkslick Shores",
+    "Deep Space 9",
+    "Does Machines",
+    "Dragonfire Blade",
+    "Dragonmaster Outcast",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Emry, Lurker of the Loch",
+    "Encroaching Mycosynth",
+    "Extravagant Replication",
+    "Fabled Passage",
+    "Fateful Discovery",
+    "Feed the Swarm",
+    "Fiery Islet",
+    "Forensic Gadgeteer",
+    "Forgefire Automaton",
+    "Galvanic Blast",
+    "Genji Glove",
+    "Gloomlake Verge",
+    "Golbez, Crystal Collector",
+    "Great Furnace",
+    "Hard-Won Jitte",
+    "Honden of Infinite Rage",
+    "Honden of Night's Reach",
+    "Honden of Seeing Winds",
+    "Infernal Grasp",
+    "Iron Man, Bleeding Edge",
+    "Island",
+    "Kolaghan's Command",
+    "Lady Octopus, Inspired Inventor",
+    "Laughing Jasper Flint",
+    "Mechanized Production",
+    "Mountain",
+    "My Precious",
+    "Nicol Bolas, God-Pharaoh",
+    "Obeka, Splitter of Seconds",
+    "Padeem, Consul of Innovation",
+    "Panharmonicon",
+    "Paradox Haze",
+    "Phyrexian Scriptures",
+    "Planetarium of Wan Shi Tong",
+    "Plaza of Heroes",
+    "Prismatic Vista",
+    "Quakebringer",
+    "Quark, Humble Proprietor",
+    "Raucous Theater",
+    "Replicator",
+    "Revel in Riches",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Robe of the Archmagi",
+    "Saw It Coming",
+    "Seat of the Synod",
+    "Secluded Starforge",
+    "Shadow of the Second Sun",
+    "Shark Typhoon",
+    "Sheoldred, Whispering One",
+    "Shimmer Dragon",
+    "Shivan Reef",
+    "Smaug the Magnificent",
+    "Spire of Industry",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Tamiyo's Journal",
+    "Terminate",
+    "Tezzeret, Betrayer of Flesh",
+    "Tezzeret, Master of the Bridge",
+    "Thassa, God of the Sea",
+    "The Soul Stone",
+    "Theater of Horrors",
+    "Twilight Prophet",
+    "Undercity Sewers",
+    "Underground River",
+    "Urza, Lord High Artificer",
+    "Uvilda, Dean of Perfection",
+    "Vault of Whispers",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Watery Grave",
+    "Whirler Rogue",
+    "Wizard's Staff",
+    "Xander's Lounge"
+   ],
+   "8d253d2d5614": [
+    "Arms Scavenger",
+    "As Foretold",
+    "Bitter Triumph",
+    "Blackcleave Cliffs",
+    "Blood Crypt",
+    "Bonehoard Dracosaur",
+    "Buster Sword",
+    "Chandra, Chill of Compliance",
+    "Charred Foyer // Warped Space",
+    "Clearwater Pathway // Murkwater Pathway",
+    "Command Tower",
+    "Dalakos, Crafter of Wonders",
+    "Darkslick Shores",
+    "Deep Space 9",
+    "Does Machines",
+    "Dragonfire Blade",
+    "Dragonmaster Outcast",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Emry, Lurker of the Loch",
+    "Encroaching Mycosynth",
+    "Extravagant Replication",
+    "Fabled Passage",
+    "Fateful Discovery",
+    "Feed the Swarm",
+    "Fiery Islet",
+    "Forensic Gadgeteer",
+    "Forgefire Automaton",
+    "Galvanic Blast",
+    "Genji Glove",
+    "Gloomlake Verge",
+    "Golbez, Crystal Collector",
+    "Great Furnace",
+    "Hard-Won Jitte",
+    "Honden of Infinite Rage",
+    "Honden of Night's Reach",
+    "Honden of Seeing Winds",
+    "Infernal Grasp",
+    "Iron Man, Bleeding Edge",
+    "Island",
+    "Kolaghan's Command",
+    "Laughing Jasper Flint",
+    "Mechanized Production",
+    "Mountain",
+    "My Precious",
+    "Nicol Bolas, God-Pharaoh",
+    "Obeka, Splitter of Seconds",
+    "Padeem, Consul of Innovation",
+    "Panharmonicon",
+    "Paradox Haze",
+    "Phyrexian Scriptures",
+    "Planetarium of Wan Shi Tong",
+    "Plaza of Heroes",
+    "Prismatic Vista",
+    "Quakebringer",
+    "Quark, Humble Proprietor",
+    "Raucous Theater",
+    "Replicator",
+    "Revel in Riches",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Robe of the Archmagi",
+    "Saw It Coming",
+    "Seat of the Synod",
+    "Secluded Starforge",
+    "Shadow of the Second Sun",
+    "Shark Typhoon",
+    "Shimmer Dragon",
+    "Shivan Reef",
+    "Shizo, Death's Storehouse",
+    "Smaug the Magnificent",
+    "Spire of Industry",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Sword of Feast and Famine",
+    "Tamiyo's Journal",
+    "Terminate",
+    "Tezzeret, Betrayer of Flesh",
+    "Tezzeret, Master of the Bridge",
+    "Thassa, God of the Sea",
+    "The Soul Stone",
+    "Theater of Horrors",
+    "Twilight Prophet",
+    "Undercity Sewers",
+    "Underground River",
+    "Urza, Lord High Artificer",
+    "Uvilda, Dean of Perfection",
+    "Vault of Whispers",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Watery Grave",
+    "Whirler Rogue",
+    "Wizard's Staff",
+    "Xander's Lounge"
+   ],
+   "cfc704ab6deb": [
+    "Arms Scavenger",
+    "As Foretold",
+    "Bitter Triumph",
+    "Blackcleave Cliffs",
+    "Blood Crypt",
+    "Bonehoard Dracosaur",
+    "Buster Sword",
+    "Chandra, Chill of Compliance",
+    "Charred Foyer // Warped Space",
+    "Clearwater Pathway // Murkwater Pathway",
+    "Command Tower",
+    "Dalakos, Crafter of Wonders",
+    "Darkslick Shores",
+    "Deep Space 9",
+    "Dragonfire Blade",
+    "Dragonmaster Outcast",
+    "Dragonskull Summit",
+    "Drowned Catacomb",
+    "Emry, Lurker of the Loch",
+    "Encroaching Mycosynth",
+    "Extravagant Replication",
+    "Fabled Passage",
+    "Fateful Discovery",
+    "Feed the Swarm",
+    "Fiery Islet",
+    "Forensic Gadgeteer",
+    "Forgefire Automaton",
+    "Genji Glove",
+    "Gloomlake Verge",
+    "Golbez, Crystal Collector",
+    "Great Furnace",
+    "Hard-Won Jitte",
+    "Honden of Infinite Rage",
+    "Honden of Night's Reach",
+    "Honden of Seeing Winds",
+    "Infernal Grasp",
+    "Iron Man, Bleeding Edge",
+    "Island",
+    "Kolaghan's Command",
+    "Laughing Jasper Flint",
+    "Mechanized Production",
+    "Mountain",
+    "My Precious",
+    "Nicol Bolas, God-Pharaoh",
+    "Obeka, Splitter of Seconds",
+    "Padeem, Consul of Innovation",
+    "Panharmonicon",
+    "Paradox Haze",
+    "Phyrexian Scriptures",
+    "Planetarium of Wan Shi Tong",
+    "Plaza of Heroes",
+    "Prismatic Vista",
+    "Quakebringer",
+    "Quark, Humble Proprietor",
+    "Raucous Theater",
+    "Replicator",
+    "Revel in Riches",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Robe of the Archmagi",
+    "Saw It Coming",
+    "Seat of the Synod",
+    "Secluded Starforge",
+    "Shadow of the Second Sun",
+    "Shark Typhoon",
+    "Sheoldred, Whispering One",
+    "Shivan Reef",
+    "Shizo, Death's Storehouse",
+    "Smaug the Magnificent",
+    "Spire of Industry",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Sulfur Falls",
+    "Sulfurous Springs",
+    "Swamp",
+    "Sword of Feast and Famine",
+    "Sword of Wealth and Power",
+    "Tamiyo's Journal",
+    "Terminate",
+    "Tezzeret, Betrayer of Flesh",
+    "Tezzeret, Master of the Bridge",
+    "Thassa, God of the Sea",
+    "The Soul Stone",
+    "Theater of Horrors",
+    "Twilight Prophet",
+    "Undercity Sewers",
+    "Underground River",
+    "Untimely Malfunction",
+    "Urza, Lord High Artificer",
+    "Uvilda, Dean of Perfection",
+    "Vault of Whispers",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Watery Grave",
+    "Whirler Rogue",
+    "Wizard's Staff",
+    "Xander's Lounge"
+   ],
+   "d25cc491fa83": [
+    "Arcane Signet",
+    "Arms Scavenger",
+    "As Foretold",
+    "Bitter Triumph",
+    "Blazemire Verge",
+    "Blightstep Pathway // Searstep Pathway",
+    "Blood Crypt",
+    "Bonehoard Dracosaur",
+    "Buster Sword",
+    "Chandra, Chill of Compliance",
+    "Charred Foyer // Warped Space",
+    "Choked Estuary",
+    "Command Tower",
+    "Dalakos, Crafter of Wonders",
+    "Deep Space 9",
+    "Dragonfire Blade",
+    "Dragonmaster Outcast",
+    "Dragonskull Summit",
+    "Emry, Lurker of the Loch",
+    "Encroaching Mycosynth",
+    "Extravagant Replication",
+    "Fabled Passage",
+    "Fateful Discovery",
+    "Feed the Swarm",
+    "Fiery Islet",
+    "Forensic Gadgeteer",
+    "Forgefire Automaton",
+    "Genji Glove",
+    "Gloomlake Verge",
+    "Golbez, Crystal Collector",
+    "Great Furnace",
+    "Hard-Won Jitte",
+    "Haunted Ridge",
+    "Hidden Lair",
+    "Honden of Infinite Rage",
+    "Honden of Night's Reach",
+    "Honden of Seeing Winds",
+    "Infernal Grasp",
+    "Iron Man, Bleeding Edge",
+    "Island",
+    "Kolaghan's Command",
+    "Laughing Jasper Flint",
+    "Mechanized Production",
+    "Mountain",
+    "My Precious",
+    "Nicol Bolas, God-Pharaoh",
+    "Obeka, Splitter of Seconds",
+    "Padeem, Consul of Innovation",
+    "Panharmonicon",
+    "Paradox Haze",
+    "Phyrexian Scriptures",
+    "Planetarium of Wan Shi Tong",
+    "Plaza of Heroes",
+    "Prismatic Vista",
+    "Quakebringer",
+    "Quark, Humble Proprietor",
+    "Replicator",
+    "Revel in Riches",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Robe of the Archmagi",
+    "Saw It Coming",
+    "Seat of the Synod",
+    "Secluded Starforge",
+    "Seething Landscape",
+    "Shark Typhoon",
+    "Sheoldred, Whispering One",
+    "Shivan Reef",
+    "Shizo, Death's Storehouse",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Swamp",
+    "Sword of Feast and Famine",
+    "Sword of Wealth and Power",
+    "Tamiyo's Journal",
+    "Terminate",
+    "Tezzeret, Betrayer of Flesh",
+    "Tezzeret, Master of the Bridge",
+    "Thassa, God of the Sea",
+    "The Soul Stone",
+    "Theater of Horrors",
+    "Twilight Prophet",
+    "Undercity Sewers",
+    "Underground River",
+    "Untimely Malfunction",
+    "Urza, Lord High Artificer",
+    "Uvilda, Dean of Perfection",
+    "Vault of Whispers",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Watery Grave",
+    "Whirler Rogue",
+    "Wizard's Staff",
+    "Xander's Lounge"
+   ],
+   "6925c0c72b11": [
+    "Arcane Signet",
+    "Arms Scavenger",
+    "As Foretold",
+    "Bitter Triumph",
+    "Blazemire Verge",
+    "Blightstep Pathway // Searstep Pathway",
+    "Blood Crypt",
+    "Bonehoard Dracosaur",
+    "Buster Sword",
+    "Chandra, Chill of Compliance",
+    "Charred Foyer // Warped Space",
+    "Choked Estuary",
+    "Command Tower",
+    "Dalakos, Crafter of Wonders",
+    "Deep Space 9",
+    "Dragonfire Blade",
+    "Dragonmaster Outcast",
+    "Dragonskull Summit",
+    "Emry, Lurker of the Loch",
+    "Encroaching Mycosynth",
+    "Extravagant Replication",
+    "Fabled Passage",
+    "Fateful Discovery",
+    "Feed the Swarm",
+    "Fiery Islet",
+    "Forensic Gadgeteer",
+    "Forgefire Automaton",
+    "Gloomlake Verge",
+    "Golbez, Crystal Collector",
+    "Great Furnace",
+    "Hard-Won Jitte",
+    "Haunted Ridge",
+    "Hidden Lair",
+    "Honden of Infinite Rage",
+    "Honden of Night's Reach",
+    "Honden of Seeing Winds",
+    "Infernal Grasp",
+    "Iron Man, Bleeding Edge",
+    "Island",
+    "Kolaghan's Command",
+    "Laughing Jasper Flint",
+    "Mechanized Production",
+    "Mountain",
+    "My Precious",
+    "Nicol Bolas, God-Pharaoh",
+    "Obeka, Splitter of Seconds",
+    "Padeem, Consul of Innovation",
+    "Panharmonicon",
+    "Paradox Haze",
+    "Phyrexian Scriptures",
+    "Planetarium of Wan Shi Tong",
+    "Plaza of Heroes",
+    "Prismatic Vista",
+    "Quakebringer",
+    "Quark, Humble Proprietor",
+    "Replicator",
+    "Revel in Riches",
+    "Riverglide Pathway // Lavaglide Pathway",
+    "Riverpyre Verge",
+    "Roaming Throne",
+    "Robe of the Archmagi",
+    "Saw It Coming",
+    "Seat of the Synod",
+    "Secluded Starforge",
+    "Seething Landscape",
+    "Shark Typhoon",
+    "Sheoldred, Whispering One",
+    "Shivan Reef",
+    "Shizo, Death's Storehouse",
+    "Smaug the Magnificent",
+    "Spirebluff Canal",
+    "Steam Vents",
+    "Stormcarved Coast",
+    "Sulfur Falls",
+    "Swamp",
+    "Sword of Feast and Famine",
+    "Sword of Wealth and Power",
+    "Talisman of Creativity",
+    "Talisman of Dominance",
+    "Talisman of Indulgence",
+    "Tamiyo's Journal",
+    "Terminate",
+    "Tezzeret, Master of the Bridge",
+    "Thassa, God of the Sea",
+    "The Soul Stone",
+    "Theater of Horrors",
+    "Twilight Prophet",
+    "Undercity Sewers",
+    "Underground River",
+    "Untimely Malfunction",
+    "Urza, Lord High Artificer",
+    "Vault of Whispers",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Watery Grave",
+    "Whirler Rogue",
+    "Wizard's Staff",
+    "Xander's Lounge"
    ]
   }
  },
@@ -3294,7 +4335,7 @@
   "Tamiyo's Journal": {
    "O": {
     "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Ivory Tower": {
@@ -3324,13 +4365,13 @@
   "Estrid's Invocation": {
    "O": {
     "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "d25cc491fa83"
    }
   },
   "Midnight Clock": {
    "O": {
     "m": "◇",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "8d253d2d5614"
    }
   },
   "Paradox Haze": {
@@ -3353,8 +4394,8 @@
   },
   "Uvilda, Dean of Perfection": {
    "O": {
-    "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★",
+    "graded_at": "6925c0c72b11"
    }
   },
   "Forgotten Creation": {
@@ -3384,7 +4425,7 @@
   "Padeem, Consul of Innovation": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "8d253d2d5614"
    }
   },
   "Sphinx of Foresight": {
@@ -3395,8 +4436,8 @@
   },
   "Extravagant Replication": {
    "O": {
-    "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★★",
+    "graded_at": "8d253d2d5614"
    }
   },
   "The Temporal Anchor": {
@@ -3456,7 +4497,7 @@
   "Cemetery Tampering": {
    "O": {
     "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "8d253d2d5614"
    }
   },
   "Inevitable End": {
@@ -3503,8 +4544,8 @@
   },
   "Twilight Prophet": {
    "O": {
-    "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★★",
+    "graded_at": "8d253d2d5614"
    }
   },
   "Revel in Riches": {
@@ -3527,8 +4568,8 @@
   },
   "Sheoldred, Whispering One": {
    "O": {
-    "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★★",
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Forgefire Automaton": {
@@ -3558,13 +4599,13 @@
   "Arms Scavenger": {
    "O": {
     "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Generous Plunderer": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Charged Conjuration": {
@@ -3606,7 +4647,7 @@
   "Charred Foyer // Warped Space": {
    "O": {
     "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "8d253d2d5614"
    }
   },
   "Runo Stromkirk // Krothuss, Lord of the Deep": {
@@ -3647,14 +4688,14 @@
   },
   "Emry, Lurker of the Loch": {
    "O": {
-    "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★",
+    "graded_at": "6925c0c72b11"
    }
   },
   "Valkyrie Aerial Unit": {
    "O": {
     "m": "◇",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Tezzeret, Master of the Bridge": {
@@ -3714,19 +4755,19 @@
   "Inventors' Fair": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Lady Octopus, Inspired Inventor": {
    "O": {
     "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "8d253d2d5614"
    }
   },
   "The Blackstaff of Waterdeep": {
    "O": {
     "m": "△",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Bilbo, Thief in the Night": {
@@ -3738,7 +4779,7 @@
   "Does Machines": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Glamdring, Foe-hammer // Gleam of Death": {
@@ -3804,7 +4845,7 @@
   "Chandra, Chill of Compliance": {
    "O": {
     "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Donatello, Gadget Master": {
@@ -3822,13 +4863,13 @@
   "Fabricate": {
    "O": {
     "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Forensic Gadgeteer": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Ichormoon Gauntlet": {
@@ -3876,7 +4917,7 @@
   "Tamiyo's Logbook": {
    "O": {
     "m": "◇",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Thief's Knife": {
@@ -3906,7 +4947,7 @@
   "Arcum Dagsson": {
    "O": {
     "m": "◇",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Cloudsculpt Armorer": {
@@ -3924,7 +4965,7 @@
   "Iron Man, Modern Marvel": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "8d253d2d5614"
    }
   },
   "Inventive Iteration": {
@@ -3941,14 +4982,14 @@
   },
   "Tezzeret, Betrayer of Flesh": {
    "O": {
-    "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★",
+    "graded_at": "6925c0c72b11"
    }
   },
   "Urza, Lord High Artificer": {
    "O": {
     "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Vedalken Archmage": {
@@ -4020,7 +5061,7 @@
   "Reezug, the Bonecobbler": {
    "O": {
     "m": "△",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "8d253d2d5614"
    }
   },
   "The Sackville-Bagginses": {
@@ -4044,13 +5085,13 @@
   "Grim Reaper's Scythe": {
    "O": {
     "m": "◇",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "8d253d2d5614"
    }
   },
   "Ninja's Blades": {
    "O": {
     "m": "◇",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Overflow Submatrix": {
@@ -4074,13 +5115,13 @@
   "Encroaching Mycosynth": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Shimmer Dragon": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Krang, Master Mind": {
@@ -4116,7 +5157,7 @@
   "Galvanic Blast": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Yotia Declares War": {
@@ -4206,7 +5247,7 @@
   "Metalwork Colossus": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Norman Osborn": {
@@ -4307,26 +5348,26 @@
   },
   "Arcane Signet": {
    "O": {
-    "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★★",
+    "graded_at": "d25cc491fa83"
    }
   },
   "Talisman of Dominance": {
    "O": {
-    "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★★",
+    "graded_at": "6925c0c72b11"
    }
   },
   "Talisman of Creativity": {
    "O": {
-    "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★★",
+    "graded_at": "6925c0c72b11"
    }
   },
   "Talisman of Indulgence": {
    "O": {
-    "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★★",
+    "graded_at": "6925c0c72b11"
    }
   },
   "Infernal Grasp": {
@@ -4385,8 +5426,8 @@
   },
   "Genji Glove": {
    "O": {
-    "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★",
+    "graded_at": "6925c0c72b11"
    }
   },
   "Roaming Throne": {
@@ -4403,8 +5444,8 @@
   },
   "Shadow of the Second Sun": {
    "O": {
-    "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "m": "★★",
+    "graded_at": "d25cc491fa83"
    }
   },
   "My Precious": {
@@ -4422,7 +5463,7 @@
   "Swiftfoot Boots": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Honden of Seeing Winds": {
@@ -4440,13 +5481,13 @@
   "Outpost Siege": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "8d253d2d5614"
    }
   },
   "Fireshrieker": {
    "O": {
     "m": "◇",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "6925c0c72b11"
    }
   },
   "Gogo, Master of Mimicry": {
@@ -4500,7 +5541,7 @@
   "Replicator": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "d25cc491fa83"
    }
   },
   "Panharmonicon": {
@@ -4518,13 +5559,13 @@
   "Iron Man, Bleeding Edge": {
    "O": {
     "m": "★★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "d25cc491fa83"
    }
   },
   "Virtue of Knowledge // Vantress Visions": {
    "O": {
     "m": "★★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "8d253d2d5614"
    }
   },
   "Whirler Rogue": {
@@ -4548,13 +5589,13 @@
   "Flux Channeler": {
    "O": {
     "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "graded_at": "cfc704ab6deb"
    }
   },
   "Karn's Bastion": {
    "O": {
-    "m": "★",
-    "graded_at": "07273d9ac5f3"
+    "m": "△",
+    "graded_at": "8d253d2d5614"
    }
   },
   "Sai, Master Thopterist": {
@@ -4567,6 +5608,180 @@
    "O": {
     "m": "★",
     "graded_at": "07273d9ac5f3"
+   }
+  },
+  "Phyrexian Scriptures": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Bitter Triumph": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Shark Typhoon": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Dragonfire Blade": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Sword of Feast and Famine": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "cfc704ab6deb"
+   }
+  },
+  "Buster Sword": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Plaza of Heroes": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Shizo, Death's Storehouse": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "d25cc491fa83"
+   }
+  },
+  "Sword of Wealth and Power": {
+   "O": {
+    "m": "★★",
+    "graded_at": "cfc704ab6deb"
+   }
+  },
+  "Untimely Malfunction": {
+   "O": {
+    "m": "★★",
+    "graded_at": "cfc704ab6deb"
+   }
+  },
+  "Iron Man Armor": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "cfc704ab6deb"
+   }
+  },
+  "Mask of Griselbrand": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Orcrist, Goblin-cleaver": {
+   "O": {
+    "m": "★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Bria, Riptide Rogue": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Kaito, Cunning Infiltrator": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Kappa Cannoneer": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Alesha, Who Laughs at Fate": {
+   "O": {
+    "m": "★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Fake Your Own Death": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Slip Out the Back": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Return the Favor": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "U.S.S. Reliant, From Hell's Heart": {
+   "O": {
+    "m": "★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Conqueror's Flail": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Toxic Deluge": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Cyclonic Rift": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Withering Torment": {
+   "O": {
+    "m": "★★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Bitterbloom Bearer": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Third Path Iconoclast": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Cyberdrive Awakener": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
+   }
+  },
+  "Sheoldred, the Apocalypse": {
+   "O": {
+    "m": "★★",
+    "graded_at": "8d253d2d5614"
    }
   }
  }

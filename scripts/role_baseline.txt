@@ -186,9 +186,11 @@ Essence of Orthodoxy
 Eternal Skylord
 Ethereal Armor
 Exuberant Wolfbear
+Faithless Looting
 Fall of the Impostor
 Fallen Shinobi
 Fang, Roku's Companion
+Farseek
 Fated Firepower
 Fauna Shaman
 Fear of Isolation
@@ -210,6 +212,7 @@ Foggy Swamp Vinebender
 Foggy Swamp Visions
 Fortune, Loyal Steed
 Frantic Confrontation
+Frantic Search
 Frantic Strength
 Fraying Sanity
 Frodo, Determined Hero
@@ -344,6 +347,7 @@ Mai, Scornful Striker
 Malboro
 Manifold Key
 Mardu Devotee
+Mascot Exhibition
 Masked Meower
 Maskwood Nexus
 Master Pakku
@@ -372,6 +376,7 @@ Multiply by Zero
 Mutable Explorer
 Myriad Construct
 Mysterio, Master of Illusion
+Mystical Tutor
 Nahiri's Binding
 Namazu Trader
 Namor, Scourge of the Seas
@@ -474,6 +479,7 @@ Scarlet Spider, Ben Reilly
 Scarlet Spider, Kaine
 Season of Weaving
 Secret of Bloodbending
+See the Truth
 Seedglaive Mentor
 Seismic Sense
 Seismic Tutelage
@@ -481,7 +487,6 @@ Seize the Day
 Sen Triplets
 Serpent of Yawning Depths
 Servant of the Stinger
-Shadow of the Second Sun
 Shark Shredder, Killer Clone
 She-Hulk, Attorney-at-Law
 Sheriff of Safe Passage

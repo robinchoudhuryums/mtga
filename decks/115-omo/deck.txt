@@ -19,6 +19,7 @@
 #: notes: 2026-12-10 lands: −Turtle Lair +Prismatic Vista; −Eclipsed Realms +Hinterland Harbor. Blue and green sources 20→22 each; cards under 90% on curve 52→40. Kept Mutavault, Three Tree City and Oakhollow Village for their abilities.
 #: notes: 2026-12-14: −Kira, Great Glass-Spinner +Rapid Hybridization. Kira counters the FIRST time each creature becomes the target of a spell or ability each turn — Omo's own enters/attack trigger included — so the everything counter never landed on a Kira-protected creature (found in play). Interaction 10→11; floor B, one short of A.
 #: notes: 2026-12-14: −Three Tree Mascot +Wan Shi Tong, All-Knowing. Filled the two empty answer types (planeswalker; gone-for-good): its enter trigger tucks any nonland permanent and that move makes two Spirits. A counterspell was declined — 4 of the 11 answers were already counters. Interaction 11→12, floor A.
+#: notes: 2026-12-23 lands (cards owned since the deck 124 crafts): −Forest +Boseiju, Who Endures (removal in a land slot, sources unchanged). Oakhollow Village was the bigger mana gain as the cut, but it is kept for its ability.
 
 # Commander
 1 Omo, Queen of Vesuva (M3C) 2
@@ -111,7 +112,8 @@
 1 Mutavault (EOS) 28
 1 Mutant Town (TMT) 187
 1 Pym Technologies (MSH) 271
-11 Forest (TRK) 325
+10 Forest (TRK) 325
+1 Boseiju, Who Endures (NEO) 266
 1 Three Tree City (BLB) 260
 11 Island (TRK) 319
 1 Prismatic Vista (SPG) 38

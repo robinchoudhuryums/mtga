@@ -7,6 +7,7 @@
 #: archetype: 100-card Brawl, NAYA LANDS-MATTER with a DINOSAUR co-theme around Yuma, Proud Protector: "costs {1} less for each land card in your graveyard", "whenever Yuma enters or attacks, you may sacrifice a land; if you do, draw a card", and "whenever a Desert card is put into your graveyard from anywhere, create a 4/2 green Plant Warrior with reach". THE LAND ENGINE: fetch lands, cycling Deserts and land-sacrifice outlets (Lotus Field, Elvish Reclaimer, Will Riker, Brood Astronomer, Planar Engineering) put lands in the graveyard, which discounts Yuma and turns every Desert into a 4/2 Plant; recursion (Icetill Explorer, Mole Man, Six, Undergrowth Recon, Ancient Greenwarden, Aftermath Analyst) replays them for more landfall, more Plants and more sacrifices. THE DINOSAUR CO-THEME (26 Dinosaur cards): the 4-power Plants pay for Ghalta, Primal Hunger and Ghalta the Unstoppable, Vaultborn Tyrant draws per Plant, Railway Brawler makes each Plant an 8/6, and Pantlaza, Devil Dinosaur (hexproof), Kaheera (a lord for Dinosaurs, Elementals and Beasts), Triceraton Commander and Ghalta, Stampede Tyrant reward the Dinosaur count. Annie Joins Up doubles Yuma's own triggers. DISTINCT from deck 28 (Standard Naya Dinosaur tribal on Triceraton Commander tokens): this deck's engine is lands, and the Dinosaurs ride it.
 #: protect: Lotus Field; Desert of the Fervent; Desert of the Indomitable; Desert of the True; Annie Joins Up; Vaultborn Tyrant; Railway Brawler; Devil Dinosaur; Icetill Explorer; Mole Man, Moloid Master
 #: notes: Drafted 2026-12-21 from the owner's Yuma pile (Builder project `yuma`, working doc `.cycle/yuma-pile-analysis.md`). The owner made Dinosaurs a co-theme rather than finishers only (framework rule F8), which brought in Pantlaza, Devil Dinosaur, Regal Imperiosaur (later replaced by Kaheera), Regisaur Alpha (later cut for Ancient Greenwarden), Earthshaker Dreadmaw and Drover of the Mighty for six non-Dinosaur fillers. Main risk at draft: mana — about eight engine lands make colourless mana or pay life for colour.
+#: notes: 2026-12-23 lands (cards owned since the deck 124 crafts): −Gathering Place +Boseiju, Who Endures, −Training Compound +Karplusan Forest. Both cuts need a basic in play to make colours and the deck runs only nine; every basic stays for Phylath, Planar Engineering and the fetches. Mean as-built on-curve +0.6.
 
 # Commander
 1 Yuma, Proud Protector (OTC) 4
@@ -107,5 +108,5 @@
 1 Verdant Catacombs (MH2) 260
 1 Windswept Heath (MH3) 235
 1 Wooded Foothills (MH3) 236
-1 Training Compound (MSH) 275
-1 Gathering Place (MSH) 266
+1 Karplusan Forest (DMU) 250
+1 Boseiju, Who Endures (NEO) 266
