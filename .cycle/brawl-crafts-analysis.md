@@ -8,7 +8,7 @@ deck's `#: notes:`). A scratchpad, not a source of truth — decks/ are.
 ## Method (the same for every deck)
 
 - **Scope:** the Brawl decks that are not fully owned (`deck.py wildcards`, 2026-11-20):
-  93 (9M 12R), 88 (13M 9R), 56-historic-brawl (7M 17R), 96 (18M 10R), 92 (16M 18R),
+  93 (9M 12R), 88 (13M 9R), 56-brawl (7M 17R), 96 (18M 10R), 92 (16M 18R),
   91 (18M 15R), 98 (15M 15R), 89 (21M 12R). Smallest gap first.
 - **What counts as a replacement:** an OWNED card of any rarity, or an UNOWNED card of a LOWER
   rarity than the craft it replaces (a rare for a mythic; an uncommon or common for a rare).
@@ -110,7 +110,7 @@ their value is the power-4+ and landfall reads it does not score.
 **If every replacement is taken:** 4 mythics and 2 rares to craft (#1–6), down from 13M 9R.
 With the fallbacks for #3–6, only Samut and Unnatural Growth remain (2 rares).
 
-## Deck 56-historic-brawl — One Fell Swoop (Feather, the Redeemed, Boros Voltron) — 7M 17R missing
+## Deck 56-brawl — One Fell Swoop (Feather, the Redeemed, Boros Voltron) — 7M 17R missing
 
 Engine: Feather returns every instant or sorcery that TARGETS your own creature to hand at end
 step, so a self-targeting spell is a spell every turn. Equipment is the second layer, and the
@@ -211,7 +211,7 @@ spare mana accumulate; at six unspent Ozai has flying and indestructible. Extra 
 firebending and combat-damage payoffs; red sinks spend the pile. The owned Rakdos pool is deep
 in firebending bodies, Treasure makers and X-damage sinks, so most crafts here are replaceable.
 **Shared with earlier decks** (count once): Smellerbee (93), Professional Face-Breaker (93),
-Embercleave and Fiery Confluence (56-historic-brawl), Rakdos, the Muscle (93).
+Embercleave and Fiery Confluence (56-brawl), Rakdos, the Muscle (93).
 
 ### Craft first — no acceptable replacement found
 
@@ -222,9 +222,9 @@ Embercleave and Fiery Confluence (56-historic-brawl), Rakdos, the Muscle (93).
 | 3 | Fire Lord Ozai | M | Protected. Sacrifice for red on attack, and a {6} impulse sink every turn. | none |
 | 4 | Aggravated Assault | R | A REPEATABLE extra combat for {3}{R}{R}: with Ozai's stored mana it is several combats a turn, each re-firing firebending. | Genji Glove (owned R) — one extra combat |
 | 5 | Smellerbee, Rebel Fighter | R | Protected. Haste plus an attack-scaled hand refill. Also craft-first in deck 93. | Samut, Hazoret's Champion (owned R) — haste only, as in deck 93 |
-| 6 | Embercleave | M | Flash it in mid-combat with stored mana. Also craft-first in deck 56-historic-brawl. | Genji Glove (owned R), if not used for #4 |
+| 6 | Embercleave | M | Flash it in mid-combat with stored mana. Also craft-first in deck 56-brawl. | Genji Glove (owned R), if not used for #4 |
 | 7 | Moraug, Fury of Akoum | M | An extra combat on every main-phase land drop. | Full Throttle (owned R) — two combats, one-shot |
-| 8 | Fiery Confluence | R | Also craft-first in deck 56-historic-brawl. | none as flexible |
+| 8 | Fiery Confluence | R | Also craft-first in deck 56-brawl. | none as flexible |
 
 ### Replaceable — an owned card covers the job
 

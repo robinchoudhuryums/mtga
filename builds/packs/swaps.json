@@ -23,8 +23,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-craterous-stomp",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-craterous-stomp",
+   "deck": "56-brawl",
    "add": "Craterous Stomp",
    "cut": "Mishra's Command",
    "verdict": "sidegrade",
@@ -33,8 +33,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-forging-the-tyrite-sword",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-forging-the-tyrite-sword",
+   "deck": "56-brawl",
    "add": "Forging the Tyrite Sword",
    "cut": "Stoneforge Mystic",
    "verdict": "sidegrade",
@@ -43,8 +43,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-storm-kiln-artist",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-storm-kiln-artist",
+   "deck": "56-brawl",
    "add": "Storm-Kiln Artist",
    "cut": "Erratic Cyclops",
    "verdict": "sidegrade",
@@ -53,8 +53,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-meteoric-mace",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-meteoric-mace",
+   "deck": "56-brawl",
    "add": "Meteoric Mace",
    "cut": "Embercleave",
    "verdict": "spice",
@@ -63,8 +63,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-stormforged-armor",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-stormforged-armor",
+   "deck": "56-brawl",
    "add": "Stormforged Armor",
    "cut": "Kaldra Compleat",
    "verdict": "spice",

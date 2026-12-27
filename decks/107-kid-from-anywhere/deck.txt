@@ -1,5 +1,5 @@
 #: name: Kid from Anywhere
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: GWU
 #: commander: Kellan, the Kid
 #: plan: midrange

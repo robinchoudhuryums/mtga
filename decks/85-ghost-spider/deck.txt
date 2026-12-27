@@ -1,5 +1,5 @@
 #: name: Ghost-Spider's Gauntlet — Brawl
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: WUR
 #: commander: Gwen Stacy // Ghost-Spider
 #: plan: midrange

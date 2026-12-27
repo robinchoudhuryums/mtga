@@ -19,6 +19,24 @@ re-proposing a fix that was already declined.
 
 ---
 
+## 2026-12-27 - One Brawl category, and the unowned-land study
+
+- **"Historic Brawl" is gone** (owner's call): 43 decks are `#: format: Brawl`, the four 60-card
+  ones `Standard Brawl`; ids `NN-historic-brawl` -> `NN-brawl`, old 60-card `NN-brawl` ->
+  `NN-standard-brawl`. Notes and commits before this day use the old, inverted names (G-08/G-09).
+- **Unowned lands, crafted alone:** no single land is worth more than about a point of
+  cast-on-curve in any Brawl deck; the six missing fetchlands lead at ~0.5 a deck.
+- **Shared packages:** Scalding Tarn + Polluted Delta + Marsh Flats lifts 21 decks by 1 point or
+  more, + Bloodstained Mire 24, all six fetchlands 26 (mean +1.6 over 36 decks).
+- **Land review of 56, 75 and 78-brawl: proposed, not applied.** 56: Furycalm Snarl -> Mana
+  Confluence. 75: Evolving Wilds -> Verdant Catacombs, Terramorphic Expanse -> Misty Rainforest,
+  Opulent Palace -> Zagoth Triome, Temple of Mystery -> Yavimaya Coast, Gloomlake Verge ->
+  Underground River, Agna Qel'a -> Mana Confluence, Foggy Bottom Swamp -> Darkbore Pathway,
+  Surveillance Room -> Starting Town (+5.5). 78: Evolving Wilds -> Windswept Heath, Blossoming
+  Sands -> Temple Garden, Thornwood Falls -> Mana Confluence, Kyoshi Village -> Branchloft Pathway,
+  Meditation Pools -> Yavimaya Coast, Brokers Hideout -> Misty Rainforest, Tranquil Cove ->
+  Prismatic Vista, North Pole Gates -> Spara's Headquarters (+4.9).
+
 ## 2026-12-27 - Builder boards closed: the marks left on them
 
 The owner asked to clear the boards. Eighteen closed; `obeka` stays open (six adds and one cut unanswered).

@@ -1,5 +1,5 @@
 #: name: Bloodbending — Standard Brawl
-#: format: Brawl
+#: format: Standard Brawl
 #: colors: UB
 #: based-on: deck.txt
 #: commander: Hama, the Bloodbender
@@ -74,4 +74,4 @@
 4 Swamp (MSH) 292
 
 # Flex — Brawl notes (comments; not part of the 60)
-#~ note: Color-identity swaps vs the Standard list: −Professor Zei, Anthropologist / −Abandon Attachments (both U/R identity → illegal under U/B Hama) → +Kang, Temporal Tyrant / +Madame Masque (U/B, owned, on the Villain/card-draw plan). `deck.py legal 22-brawl` confirms clean.
+#~ note: Color-identity swaps vs the Standard list: −Professor Zei, Anthropologist / −Abandon Attachments (both U/R identity → illegal under U/B Hama) → +Kang, Temporal Tyrant / +Madame Masque (U/B, owned, on the Villain/card-draw plan). `deck.py legal 22-standard-brawl` confirms clean.

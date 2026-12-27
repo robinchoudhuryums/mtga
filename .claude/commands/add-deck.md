@@ -9,14 +9,14 @@ Steps:
    (group nonland / lands for readability — grouping is cosmetic).
    **A Brawl export** starts with a `Commander` block. Put the commander's line under a
    `# Commander` section in the file (it counts toward the size) and add
-   `#: commander: <name>`. Mind the inverted format labels (G-09): Arena's 100-card
-   "Brawl" is `#: format: Historic Brawl` here, Arena's 60-card "Standard Brawl" is
-   `#: format: Brawl`. A `Sideboard` / `Companion` block is not maindeck; leave it out.
+   `#: commander: <name>`. The format names are Arena's (G-09): the 100-card
+   queue is `#: format: Brawl`, the 60-card one `#: format: Standard Brawl`; never write
+   "Historic Brawl". A `Sideboard` / `Companion` block is not maindeck; leave it out.
 1b. `python3 scripts/deck.py resolve --check NN` — every `(SET) COLLECTOR#` checked
    against known printings, strictly. An export can carry a printing the pool no longer
    holds (Scryfall moves printings, G-79); repair with `resolve --fix NN --apply`, never by
    retyping the fields.
-1c. `python3 scripts/deck.py legal NN` — size (60, or exactly 100 for Historic Brawl),
+1c. `python3 scripts/deck.py legal NN` — size (60, or exactly 100 for Brawl),
    copy limit, format legality, and for Brawl the commander and every card's colour
    identity. A pasted Arena deck is legal in Arena by construction, so a failure here
    usually means a wrong `#: format:` label.

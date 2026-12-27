@@ -1,5 +1,5 @@
 #: name: Loki's Legion — Brawl
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: UBR
 #: commander: Loki, the Deceiver
 #: plan: midrange
@@ -15,7 +15,7 @@
 #: archetype: connive (Leader, Super-Genius adds a card to each) is the second engine; the
 #: archetype: deathtouch Heroes (Black Widow, Deadly Hunter draws per deathtouch hit) a third.
 #: archetype: DISTINCT from deck 11 (Villainous: 60-card mono-black Standard): three colours,
-#: archetype: Historic Brawl, and the Loki copy engine.
+#: archetype: Brawl, and the Loki copy engine.
 #: tier: A — set by the owner 2026-10-21. The measurable floor reads A at 100 cards: interaction
 #: tier: 14 and card advantage 14 against an A line of 12 and a sum of 19 — interaction two above
 #: tier: the line (Leader, Super-Genius and Black Cat, Cunning Thief count as card advantage since

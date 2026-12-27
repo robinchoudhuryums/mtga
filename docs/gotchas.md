@@ -408,7 +408,7 @@ never brought along: every surface tested the raw format string against the pool
 `Legalities` column, whose keys are Scryfall's — and Scryfall's `brawl` is Arena's
 100-card Historic Brawl, with no `standardbrawl` key in the pool at all. So a
 `#: format: Brawl` (60-card Standard Brawl) deck was checked against the Historic card
-pool: Manamorphose passed `legal` in deck 3-brawl, `suggest` on it returned 2,238 of
+pool: Manamorphose passed `legal` in deck 3-standard-brawl, `suggest` on it returned 2,238 of
 3,228 picks that were not Standard-legal, and a `Historic Brawl` deck got no legality
 check ("isn't tracked"). `check_agreement` samples exactly those decks against the same
 wrong key, so it passed. `deck.pool_format_key` maps `brawl` → `standard` and
@@ -434,7 +434,7 @@ Python preferred more shared cards then the lower id — same paste, two answers
 exactly the sibling-variant case the low-confidence flag exists for (broad-scan F-08).
 Both now sort by `(drift asc, shared desc, id asc)`, and the JS uses `<`/`>` on the id
 rather than `localeCompare`, because Python compares CODEPOINTS and locale collation can
-ignore the hyphen in an id like `3-brawl`. Dry-run by default; `--apply` writes each with a `.bak` and the INV-04
+ignore the hyphen in an id like `3-standard-brawl`. Dry-run by default; `--apply` writes each with a `.bak` and the INV-04
 re-check. Line-level editing, so an existing card keeps its printing and section position
 and only its QUANTITY changes, dropped cards lose their line, new cards are appended after
 the last card line, and the `#:` header / `# Creatures` comments / `#~` flex lines all
@@ -500,7 +500,7 @@ a legendary creature/planeswalker in the deck, and every card's **color identity
 sit within the commander's (Brawl's defining rule, which is stricter than Standard's
 castability check — a `W/R`-identity card is fine in a mono-W Standard deck but illegal
 under a mono-W commander). Game-type variants are organized as `<core>-<format>` decks
-(e.g. `3-brawl`) — see `decks/README.md`. **`deck.py brawl`** is the roster-wide
+(e.g. `3-standard-brawl`) — see `decks/README.md`. **`deck.py brawl`** is the roster-wide
 counterpart: it ranks every deck by *distance to a legal Brawl conversion* (duplicates
 to trim to singleton + cards outside the best in-deck commander's color identity) and
 names that commander, so you can see which decks convert cleanest — a shortlist like
@@ -606,6 +606,17 @@ moved OFF Vizier of the Menagerie, one of the fixers the tooling is meant to pro
 
 ### 2026-08-09 — Arena's two Brawl formats, and the alias that was missing
 
+**2026-12-27 — the names were switched to Arena's.** `#: format: Brawl` is the 100-card queue
+and `Standard Brawl` the 60-card one; "Historic Brawl" is no longer written anywhere, only
+accepted as an alias. The owner found three decks (then `56-`, `75-` and `78-historic-brawl`)
+filed apart from forty others in the same format, and asked for no "historic brawl" decks at
+all. Forty-three headers, seven deck ids and filenames, and the ids in recommendations.csv,
+the wishlist and the Builder projects moved together: `NN-historic-brawl` is now `NN-brawl`,
+and the old 60-card `NN-brawl` is `NN-standard-brawl`. `find_deck` still resolves an old
+`NN-historic-brawl` id; an old 60-card `NN-brawl` id cannot be told apart, so read notes and
+commits dated before this day with that in mind. Everything below describes the old, inverted names.
+
+
 Arena renamed Historic Brawl to plain **"Brawl"** and calls the 60-card version
 **"Standard Brawl"**. This repo kept the older names, so the two labels are INVERTED
 against the client UI:
@@ -615,7 +626,7 @@ against the client UI:
 | Brawl | 100, singleton, Historic pool | `Historic Brawl` |
 | Standard Brawl | 60, singleton, Standard pool | `Brawl` |
 
-Deck 40-brawl (Paradox Drive) is a **Standard Brawl** conversion and correctly carries
+Deck 40-standard-brawl (Paradox Drive) is a **Standard Brawl** conversion and correctly carries
 `#: format: Brawl`.
 
 The latent bug found while documenting this: `#: format:` is hand-written free text,
@@ -1613,7 +1624,7 @@ Single-target bounce was the inconsistent case: it hands the card back after a t
 same line, yet 167 of the pool's 194 bounce cards scored `Removal (spot)`. The owner moved it
 (2026-10-07). Measured on the roster, asserting zero errors: 19 decks' interaction changed (17
 down from bounce, 2 up from steal Auras), card advantage 0, **8 tier floors moved down** (18,
-40a, 47 and 51 A→B; 22, 22-brawl, 67 and 68 B→C) against a simulation that predicted 6 — its
+40a, 47 and 51 A→B; 22, 22-standard-brawl, 67 and 68 B→C) against a simulation that predicted 6 — its
 narrower regex missed the multi-target ETB form. No claimed letter ends up two bands above its
 floor. 15 decks' `#: tier:` figures were re-grounded the same day. MASS bounce stays a Sweeper: a
 whole board returned is not a one-card tempo play, and that call was the owner's to revisit.
@@ -2436,7 +2447,7 @@ card that leaves Standard next year. A 2026-09-08 discoverability review first r
 omission as skill drift (G-53's shape) and was corrected by the owner. Recorded here because
 the rule's own imperative is what would make the next session "fix" it back.
 
-**2026-10-02 (BS11-13/14).** Under `--any-format` the filter format is the empty string, and `suggest --lands/--ramp/--interaction` took that as "no format, so no rotation" — 78-historic-brawl and every Standard deck alike lost the ⚠rot flag on exactly the run meant to widen the search. They fall back to the deck's own `#: format:` now. `suggest_lands`' copy limit had the same confusion the other way, reading `--format` instead of the deck. **Residual:** plain `suggest` (`suggest_scored`) still drops ⚠rot entirely under `--any-format`, now the one surface that differs from its siblings.
+**2026-10-02 (BS11-13/14).** Under `--any-format` the filter format is the empty string, and `suggest --lands/--ramp/--interaction` took that as "no format, so no rotation" — 78-brawl and every Standard deck alike lost the ⚠rot flag on exactly the run meant to widen the search. They fall back to the deck's own `#: format:` now. `suggest_lands`' copy limit had the same confusion the other way, reading `--format` instead of the deck. **Residual:** plain `suggest` (`suggest_scored`) still drops ⚠rot entirely under `--any-format`, now the one surface that differs from its siblings.
 
 ## [G-31] `deck.py suggest-homes <card>` automates the "which of my decks does this new card improve" fit 
 
@@ -2933,7 +2944,7 @@ toward boosts that are capped below what a sum reaches anyway. `cut_keep_score`'
 two axes (Doubling Season, Primal Vigor).
 
 - Code alone, roster: `✱` re-priced Doubling Season on **counters** in decks 4 (27
-  feeders, was tokens 14), 78 (13, was 11) and 78-brawl (12, was 11); in deck 30 (scratch
+  feeders, was tokens 14), 78 (13, was 11) and 78-standard-brawl (12, was 11); in deck 30 (scratch
   copy without `#: protect:`) counters 18 against tokens 9, keep-score 11.77 → 12.67.
   0 tier floors, 0 interaction/card-advantage changes, 0 `cuts` #1 changes.
 - `suggest-homes "Doubling Season"`: 40 of 42 rows re-ordered, 6 counters decks promoted
@@ -2950,7 +2961,7 @@ rejected: 90 cards, mostly "remove all counters on" / "the number of counters on
 `--merge` tagged 4 library rows.
 
 - Tags, roster: Doubling Season left the `cuts` top 3 in **5 decks** (4, 58, 69b, 78,
-  78-brawl) and Doc Samson left deck 4's; 0 `cuts` #1 changes; 0 tier floors. Deck 7's
+  78-standard-brawl) and Doc Samson left deck 4's; 0 `cuts` #1 changes; 0 tier floors. Deck 7's
   central themes moved 14 → 12 (Doc Samson's tag concentrated its weight on counters) and
   its `#: tier:` figure was re-grounded.
 - `suggest-homes "Loading Zone"`: 13 rows / KEY 4 → **47 / 26** — the same as its
@@ -4801,7 +4812,7 @@ predicate (`<= declared`), not by remembering which functions were converted.
 
 ### 2026-09-29 — three holes from one craft list, and the guard that kept a fourth out
 
-Found by grading a 37-card craft list for 78-historic-brawl, not by a gate: three cards read
+Found by grading a 37-card craft list for 78-brawl, not by a gate: three cards read
 as nothing the tier floor counts while their text is removal or card advantage.
 
 **Tuck, family disagreement.** `target creature[^.]{0,80}?into (their|its) … library` read
@@ -6026,7 +6037,7 @@ REMINDER text the role reader strips, so the trigger is the EMPOWER: `empower ja
 empower inside a `whenever`/landfall clause or an activated ability, while a one-off empower 1–2
 stays uncounted. Pool: Card advantage +116, Lifegain +42, Burn/drain +22, Ramp +11, nothing lost.
 Roster: card advantage up in 11 decks (88 8→9; 22 7→8, 24 12→14, 51 10→11, 70 6→7,
-78-historic-brawl 6→7, 80 3→7, 82 12→15, 89 12→13, 90 to 16), interaction unchanged, **0 tier
+78-brawl 6→7, 80 3→7, 82 12→15, 89 12→13, 90 to 16), interaction unchanged, **0 tier
 floors moved**. The six decks whose prose quoted the old figure were re-grounded the same day.
 
 **A draw offered as a MODE of a recurring trigger (later on 2026-10-25).** Black Market
@@ -6063,7 +6074,7 @@ on the pool before it landed (64 cards gained the role, none lost it; card advan
   condition cannot cross a period or comma, and the EFFECT window the if-clause note warns
   about is unchanged (21).
 Eighteen decks' `#: tier:` prose quoted the old count and was re-grounded in the same change:
-deck 87's "Leader and Black Cat score no role" stopped being true, and 78-historic-brawl's
+deck 87's "Leader and Black Cat score no role" stopped being true, and 78-brawl's
 "losing two interaction or card-advantage cards puts the floor back at B" became interaction
 only, since the sum now has three to spare.
 
@@ -6149,7 +6160,7 @@ and stun counters graded by count.** Each measured on the pool first:
   Out, Impede Momentum, Procrastinate, Riverwheel Sweep, Dreamdew Entrancer, Chandra, Chill of
   Compliance's −X, Omega).
 
-Roster diff (147 decks): **16 decks changed, interaction up in 4 (68, 82, 98, 40-brawl), card
+Roster diff (147 decks): **16 decks changed, interaction up in 4 (68, 82, 98, 40-standard-brawl), card
 advantage up in 12, 0 tier floors moved.** Nine decks' `#: tier:` quoted the old figure and were
 re-grounded (30, 54, 54b, 71, 82, 92, 94, 100, 102); deck 82 now sits one above its A line.
 
@@ -7385,7 +7396,7 @@ the threshold was set.
 
 **Calibration (134 deck files):** 37 decks run a keep-legendary copy effect (68 rows). The
 legendary share of the copyable pool runs p25 0.35 / p50 0.51 / p75 0.59. A threshold of
-0.67 flags 8 decks (22%): 12, 22-brawl, 38, 54, 71, 78-historic-brawl, 84 and 94. Deck 32
+0.67 flags 8 decks (22%): 12, 22-standard-brawl, 38, 54, 71, 78-brawl, 84 and 94. Deck 32
 itself now reads 55% after its tune and is not flagged.
 
 **Residuals:**
@@ -9491,7 +9502,7 @@ each choice (`delta`: tier floor plus the changed quality-vector figures, from t
 `update`; the page writes only its own fields (`update` once a record exists), so a reply is
 never erased. A Swap or Keep folds the pair to one line, reopened with a click.
 
-**Where it came from (2026-11-01).** The Sultai pile (426 cards for decks 75-historic-brawl
+**Where it came from (2026-11-01).** The Sultai pile (426 cards for decks 75-brawl
 and 96) was first reviewed on a hand-built claude.ai board whose page held every figure
 directly: each deck's interaction, card advantage, sources, crafts and the `cuts` ranks of
 its list. The first swap made them wrong, and nothing could tell — the page had no link back

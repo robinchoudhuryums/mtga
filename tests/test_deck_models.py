@@ -378,13 +378,13 @@ class TestLegalityCardRulesAndBrawlShape:
     def test_the_override_also_lifts_singleton(self):
         rep = deck.legality_report({"commander": "Hero"},
                                    self._cards((1, "Hero"), (9, "Slime"), (50, "Forest")),
-                                   "Brawl", {}, carddata=self.CD)
+                                   "Standard Brawl", {}, carddata=self.CD)
         assert not any("Slime" in p for p in rep["problems"])
 
     def test_a_brawl_deck_over_its_size_is_illegal(self):
         rep = deck.legality_report({"commander": "Hero"},
                                    self._cards((1, "Hero"), (61, "Forest")),
-                                   "Brawl", {}, carddata=self.CD)
+                                   "Standard Brawl", {}, carddata=self.CD)
         assert any("exactly 60" in p for p in rep["problems"])
 
     def test_a_standard_deck_over_sixty_is_fine(self):
@@ -395,7 +395,7 @@ class TestLegalityCardRulesAndBrawlShape:
     def test_an_off_identity_basic_is_flagged_in_brawl(self):
         rep = deck.legality_report({"commander": "Hero"},
                                    self._cards((1, "Hero"), (55, "Forest"), (4, "Mountain")),
-                                   "Brawl", {}, carddata=self.CD)
+                                   "Standard Brawl", {}, carddata=self.CD)
         assert any("Mountain" in p and "identity" in p for p in rep["problems"])
         assert not any("copies" in p for p in rep["problems"])
 
@@ -468,8 +468,8 @@ class TestDeckNeeds:
     def test_a_100_card_format_scales_the_interaction_minimum(self, synth):
         """The one COUNT on the needs profile is scaled per 60 like the tier floor: six
         answers clear a 60-card deck's minimum of 5 but not a 100-card deck's 9. Before
-        2026-09-29 a Historic Brawl deck read "adequate" here on a 60-card target."""
-        hdr = "#: name: Synth\n#: format: Historic Brawl\n#: colors: B\n"
+        2026-09-29 a Brawl deck read "adequate" here on a 60-card target."""
+        hdr = "#: name: Synth\n#: format: Brawl\n#: colors: B\n"
         big = deck.deck_needs(synth(
             ["2 Zap", "2 Slow Zap", "2 Shatter", "54 Bear", "40 Swamp"], header=hdr))
         assert big["int_target"] == 9
@@ -1738,12 +1738,12 @@ class TestScan11Batch6FormatDrift:
     def test_rotation_sweep_includes_the_standard_pool_brawl_decks(self):
         brawl = [d["id"] for d in deck.roster_decks()
                  if deck.normalize_format(
-                     (deck.parse_deck_file(d["path"])[0].get("format") or "")) == "brawl"]
+                     (deck.parse_deck_file(d["path"])[0].get("format") or "")) == "standard brawl"]
         ids = {x["id"] for x in deck.rotation_sweep("standard")[0]}
         assert brawl and set(brawl) <= ids
 
     def test_lands_keep_the_decks_singleton_rule_and_rotation(self):
-        d = deck.find_deck("78-historic-brawl")
+        d = deck.find_deck("78-brawl")
         res = deck.suggest_lands(d, limit=0, fmt="standard")
         assert not any((p.get("in_deck") or 0) for p in res["picks"])
         res = deck.suggest_lands(d, limit=0, any_format=True)
@@ -1781,7 +1781,7 @@ class TestScan11Batch6FormatDrift:
         assert "B" in lp["free"] and "B" not in lp["chosen"]
 
     def test_an_unplaceable_commander_says_the_lock_is_off(self, capsys):
-        meta = {"format": "Brawl", "commander": "Zzz Not A Card Batch Six"}
+        meta = {"format": "Standard Brawl", "commander": "Zzz Not A Card Batch Six"}
         assert deck.commander_identity_lock(meta, {}) is None
         assert "lock is OFF" in capsys.readouterr().err
 

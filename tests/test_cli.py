@@ -444,7 +444,7 @@ class TestRotationTakesADeckId:
 
 class TestBrawlFormatAwareness:
     """The 100-card Brawl pass (2026-09-29): Arena's Brawl queues give a FREE first
-    mulligan, and Historic Brawl is an eternal pool, so `consistency` and `rotation` must
+    mulligan, and Brawl is an eternal pool, so `consistency` and `rotation` must
     read the deck's `#: format:` rather than assume 60-card Standard. Pinned at the CLI
     because both are printed lines, not model outputs."""
 
@@ -458,7 +458,7 @@ class TestBrawlFormatAwareness:
         return str(p)
 
     def test_brawl_formats_price_the_free_mulligan_and_standard_does_not(self, tmp_path):
-        rc, out = _run(["scripts/deck.py", "consistency", self._as_format(tmp_path, "Historic Brawl")])
+        rc, out = _run(["scripts/deck.py", "consistency", self._as_format(tmp_path, "Brawl")])
         assert rc == 0 and TRACEBACK not in out
         assert "free first mulligan" in out
         rc, out = _run(["scripts/deck.py", "consistency", self._as_format(tmp_path, "Standard")])
@@ -475,7 +475,7 @@ class TestBrawlFormatAwareness:
         body = "\n".join(l for l in src.splitlines()
                          if not l.startswith(("#: format:", "#: commander:")))
         p = tmp_path / "scratch-brawl.txt"
-        p.write_text(f"#: format: Historic Brawl\n#: commander: {lead}\n{body}\n",
+        p.write_text(f"#: format: Brawl\n#: commander: {lead}\n{body}\n",
                      encoding="utf-8")
         rc, out = _run(["scripts/deck.py", "arena", str(p)])
         assert rc == 0 and TRACEBACK not in out
@@ -488,7 +488,7 @@ class TestBrawlFormatAwareness:
         assert out.splitlines()[0] == "Deck"
 
     def test_an_eternal_format_does_not_rotate(self, tmp_path):
-        rc, out = _run(["scripts/deck.py", "rotation", self._as_format(tmp_path, "Historic Brawl")])
+        rc, out = _run(["scripts/deck.py", "rotation", self._as_format(tmp_path, "Brawl")])
         assert rc == 0 and TRACEBACK not in out
         assert "does not rotate" in out
         rc, out = _run(["scripts/deck.py", "rotation", self._as_format(tmp_path, "Standard")])

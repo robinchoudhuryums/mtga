@@ -1,5 +1,5 @@
 #: name: Den of Bears and Wolves
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: BG
 #: commander: Sarulf, Realm Eater
 #: plan: midrange

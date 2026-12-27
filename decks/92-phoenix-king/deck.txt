@@ -1,5 +1,5 @@
 #: name: Phoenix King
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: BR
 #: commander: Ozai, the Phoenix King
 #: plan: midrange

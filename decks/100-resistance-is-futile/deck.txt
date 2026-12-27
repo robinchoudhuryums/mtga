@@ -1,5 +1,5 @@
 #: name: Resistance Is Futile — Borg
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: WUB
 #: commander: Locutus of Borg
 #: plan: midrange

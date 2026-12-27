@@ -1,5 +1,5 @@
 #: name: Banished Prince
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: RWB
 #: commander: Fire Lord Zuko
 #: plan: midrange

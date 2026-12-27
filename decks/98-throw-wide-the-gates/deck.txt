@@ -1,5 +1,5 @@
 #: name: Throw Wide the Gates
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: WUB
 #: commander: G'raha Tia, Scion Reborn
 #: plan: control

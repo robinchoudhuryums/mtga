@@ -243,7 +243,7 @@ Legend: ★★★ take · ★★ strong · ★ real · ◇ situational · △ ma
 | Orion | – | ★ | |
 | Stomping Ground | – | ★★ | |
 | Cleveland Booker | – | ◇ | landfall signal |
-| Worf, Honor-Bound Warrior | – | ◇ | (queued for deck 56-historic-brawl) |
+| Worf, Honor-Bound Warrior | – | ◇ | (queued for deck 56-brawl) |
 | Phlox | – | ◇ | GW signal |
 | The Doctor, EMH | – | ◇ | GW signal |
 

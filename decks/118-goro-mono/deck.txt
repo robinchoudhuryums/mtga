@@ -1,5 +1,5 @@
 #: name: Goro-Goro — Dragon Spirit Forge
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: R
 #: commander: Goro-Goro, Disciple of Ryusei
 #: plan: midrange

@@ -2517,7 +2517,7 @@ class TestDeckIdNormalization:
         # The padding strip must touch the NUMERIC prefix only: a variant suffix and a
         # game-type variant id have to survive it intact.
         assert deck._norm_deck_id("52a") == "52a"
-        assert deck._norm_deck_id("3-brawl") == "3-brawl"
+        assert deck._norm_deck_id("3-standard-brawl") == "3-standard-brawl"
         assert deck._norm_deck_id("0a") == "0a"
         assert deck._norm_deck_id("0") == "0"
 
@@ -3063,10 +3063,10 @@ class TestTierBand:
         assert set(bands) == {"A", "B", "C", "D"}
 
     def test_a_100_card_format_is_graded_per_60(self):
-        # The table is per 60 cards. The 100-card 78-historic-brawl read A on 11
+        # The table is per 60 cards. The 100-card 78-brawl read A on 11
         # interaction and 5 card advantage: about 6.6 and 3 per 60, which is B density.
         big = dict(_vec("midrange", 11, 5), size=100,
-                   floor_scale=deck._floor_scale("Historic Brawl", 100))
+                   floor_scale=deck._floor_scale("Brawl", 100))
         assert deck.tier_band(big) == "B"
         ai, ar = deck.floor_requirements(big, "A")
         assert (ai, ar) == (12, 19)            # ceil(7 * 100/60), ceil(11 * 100/60)
@@ -3077,8 +3077,8 @@ class TestTierBand:
     def test_scaling_is_keyed_on_the_format_not_the_count(self):
         # A 61-card Standard deck must not need an extra removal spell.
         assert deck._floor_scale("Standard", 61) == 1.0
-        assert deck._floor_scale("Brawl", 60) == 1.0          # 60-card Standard Brawl
-        assert deck._floor_scale("Historic Brawl", 100) == pytest.approx(100 / 60)
+        assert deck._floor_scale("Standard Brawl", 60) == 1.0          # 60-card Standard Brawl
+        assert deck._floor_scale("Brawl", 100) == pytest.approx(100 / 60)
         v = _vec("midrange", 7, 4)                            # no floor_scale key at all
         assert deck.floor_requirements(v, "A") == deck.TIER_FLOOR_REQ["A"]
 
@@ -3734,7 +3734,7 @@ class TestSyncPaste:
                              [(self._d("1"), self._ms(A=4, B=4, C=4))])
         assert m.get("unmatched") is True
 
-    # --- the FORMAT tie-breaker (deck 3 vs 3-brawl confusion) ----------------------
+    # --- the FORMAT tie-breaker (deck 3 vs 3-standard-brawl confusion) ----------------------
     # A Standard deck and its Brawl sibling share most card NAMES, so drift alone put
     # each inside the other's low-confidence window — while the paste itself carried an
     # unambiguous structural signal (Commander heading / deck size). `paste_format_hint`
@@ -3758,31 +3758,31 @@ class TestSyncPaste:
         # the format-consistent deck must win.
         m = deck.match_paste(self._ms(A=4, B=4, C=4),
                              [(self._df("3", "standard"), self._ms(A=4, B=4, C=2)),
-                              (self._df("3-brawl", "brawl"), self._ms(A=4, B=4, C=4))],
+                              (self._df("3-standard-brawl", "brawl"), self._ms(A=4, B=4, C=4))],
                              fmt_hint="sixty")
         assert m["deck"]["id"] == "3"
 
     def test_commander_paste_prefers_brawl_sibling(self):
         m = deck.match_paste(self._ms(A=1, B=1, C=1, D=1),
                              [(self._df("3", "standard"), self._ms(A=4, B=1, C=1, D=1)),
-                              (self._df("3-brawl", "brawl"), self._ms(A=1, B=1, C=1, E=1))],
+                              (self._df("3-standard-brawl", "brawl"), self._ms(A=1, B=1, C=1, E=1))],
                              fmt_hint="commander")
-        assert m["deck"]["id"] == "3-brawl"
+        assert m["deck"]["id"] == "3-standard-brawl"
 
     def test_format_mismatch_does_not_trigger_low_confidence(self):
         # The Brawl sibling is within 2 drift with plenty of shared cards — exactly the
         # shape that used to fire lowconf. A format-mismatched rival must not.
         m = deck.match_paste(self._ms(A=4, B=4, C=4, D=4),
                              [(self._df("3", "standard"), self._ms(A=4, B=4, C=4, D=4)),
-                              (self._df("3-brawl", "brawl"), self._ms(A=4, B=4, C=4, D=2))],
+                              (self._df("3-standard-brawl", "brawl"), self._ms(A=4, B=4, C=4, D=2))],
                              fmt_hint="sixty")
         assert m["deck"]["id"] == "3" and m["lowconf"] is False
 
     def test_no_hint_keeps_pure_drift_behavior(self):
         m = deck.match_paste(self._ms(A=4, B=4, C=4),
                              [(self._df("3", "standard"), self._ms(A=4, B=4, C=2)),
-                              (self._df("3-brawl", "brawl"), self._ms(A=4, B=4, C=4))])
-        assert m["deck"]["id"] == "3-brawl"
+                              (self._df("3-standard-brawl", "brawl"), self._ms(A=4, B=4, C=4))])
+        assert m["deck"]["id"] == "3-standard-brawl"
 
     def test_unknown_deck_format_is_never_penalized(self):
         m = deck.match_paste(self._ms(A=4, B=4, C=4),
@@ -6232,8 +6232,8 @@ class TestRationaleStalenessLiveMisses:
 
 class TestFormatNormalization:
     """Arena renamed these and the repo kept the old names, so the labels are INVERTED
-    against the client UI: Arena's "Brawl" is 100-card Historic Brawl, Arena's
-    "Standard Brawl" is the 60-card one. `#: format:` is hand-written, so the spellings
+    against the client UI until 2026-12-27; now "Brawl" is the 100-card format and
+    "Standard Brawl" the 60-card one, as Arena has them. `#: format:` is hand-written, so the spellings
     a person reaches for must resolve — `historic-brawl` (a real slug in _FORMAT_SLUGS)
     previously matched NEITHER construction set, silently giving a 100-card singleton
     deck a 60-card floor and no copy limit, with `legal` reporting clean."""
@@ -6244,11 +6244,19 @@ class TestFormatNormalization:
 
     def test_arena_standard_brawl_label_maps_to_the_60_card_format(self):
         c = deck.normalize_format("Standard Brawl")
-        assert c == "brawl"
+        assert c == "standard brawl"
         assert c not in deck.BIG_DECK_FORMATS and c in deck.SINGLETON_FORMATS
 
     def test_case_and_spacing_are_normalized(self):
-        assert deck.normalize_format("  HISTORIC  BRAWL ") == "historic brawl"
+        assert deck.normalize_format("  HISTORIC  BRAWL ") == "brawl"
+
+    def test_no_stored_deck_is_labelled_historic_brawl(self):
+        # The owner's call (2026-12-27): one Brawl category, under Arena's own names.
+        for d in deck.discover_decks():
+            fmt = (deck.parse_deck_file(d["path"])[0].get("format") or "").lower()
+            assert "historic" not in fmt, d["id"]
+            assert "historic-brawl" not in d["id"]
+        assert deck.find_deck("78-historic-brawl")["id"] == "78-brawl"
 
     def test_plain_formats_pass_through(self):
         assert deck.normalize_format("Standard") == "standard"
@@ -7265,18 +7273,18 @@ class TestPossessiveDeckCitationSuppression:
 class TestCommanderIdentityLock:
     """In Brawl / Commander, colour IDENTITY is the construction rule, and castability is not
     legality: every recommender gated on castability alone, so on 2026-09-29 205 of
-    78-historic-brawl's 435 land picks and 385 of its 8,054 `suggest` picks were cards the
+    78-brawl's 435 land picks and 385 of its 8,054 `suggest` picks were cards the
     deck cannot legally run. One lock, read by the shared gates."""
 
     def test_the_lock_is_the_commander_identity(self):
         lock = deck.commander_identity_lock(
-            {"format": "Historic Brawl", "commander": "Katara, the Fearless"})
+            {"format": "Brawl", "commander": "Katara, the Fearless"})
         assert lock == frozenset("GWU")
 
     def test_no_lock_outside_a_commander_format_or_without_a_commander(self):
         assert deck.commander_identity_lock(
             {"format": "Standard", "commander": "Katara, the Fearless"}) is None
-        assert deck.commander_identity_lock({"format": "Brawl"}) is None
+        assert deck.commander_identity_lock({"format": "Standard Brawl"}) is None
 
     def test_a_castable_hybrid_outside_the_identity_is_refused(self):
         """Jet, Freedom Fighter's shape: every pip payable with white, identity R/W."""
@@ -7309,15 +7317,16 @@ class TestCommanderIdentityLock:
 
 
 class TestPoolFormatKey:
-    """BS8-04: the pool's Legalities keys are Scryfall's, whose `brawl` is Historic
-    Brawl; the repo's 60-card `Brawl` (G-08) is checked against `standard`."""
+    """BS8-04: the pool's Legalities keys are Scryfall's, whose `brawl` is the
+    100-card format; the 60-card `Standard Brawl` (G-08) is checked against `standard`."""
 
     def test_sixty_card_brawl_reads_standard(self):
-        assert deck.pool_format_key("Brawl") == "standard"
+        assert deck.pool_format_key("Standard Brawl") == "standard"
         assert deck.pool_format_key("standard-brawl") == "standard"
 
-    def test_historic_brawl_reads_scryfalls_brawl(self):
-        assert deck.pool_format_key("Historic Brawl") == "brawl"
+    def test_brawl_reads_scryfalls_brawl(self):
+        assert deck.pool_format_key("Brawl") == "brawl"
+        assert deck.pool_format_key("Brawl") == "brawl"
         assert deck.pool_format_key("historic-brawl") == "brawl"
 
     def test_plain_formats_pass_through_and_untracked_is_blank(self):
@@ -7326,10 +7335,10 @@ class TestPoolFormatKey:
         assert deck.pool_format_key("") == ""
 
     def test_legality_report_uses_the_key(self):
-        meta = {"format": "Brawl"}
+        meta = {"format": "Standard Brawl"}
         cards = [(1, "Historic Only Card", "X", "1")]
         leg = {"historic only card": {"brawl", "historic"}}
-        rep = deck.legality_report(meta, cards, "Brawl", leg)
+        rep = deck.legality_report(meta, cards, "Standard Brawl", leg)
         assert any("Historic Only Card" in p for p in rep["problems"])
 
     def _resolve_warning(self, monkeypatch, capsys, fmt):
@@ -7344,22 +7353,23 @@ class TestPoolFormatKey:
         return capsys.readouterr().err
 
     def test_only_standard_and_alchemy_rotate(self):
-        # 2026-09-29: `check` flagged four craft targets in the 100-card Historic Brawl
+        # 2026-09-29: `check` flagged four craft targets in the 100-card Brawl
         # deck as rotating; Standard rotation never removes a card from that format.
         assert deck.format_rotates("Standard") and deck.format_rotates(None)
-        assert deck.format_rotates("Brawl")                   # 60-card Standard Brawl
+        assert deck.format_rotates("Standard Brawl")          # the 60-card format
+        assert not deck.format_rotates("Brawl")
         assert deck.format_rotates("Alchemy")
-        assert not deck.format_rotates("Historic Brawl")
+        assert not deck.format_rotates("Brawl")
         assert not deck.format_rotates("historic-brawl")
         assert not deck.format_rotates("Commander")
         pool_rot = {"old card": ("2022-01-01", {"standard", "historic"}, "XYZ")}
         assert deck.craft_rot_note("Old Card", pool_rot, rotates=False) == ""
 
     def test_resolve_checks_the_pool_key_not_the_raw_name(self, monkeypatch, capsys):
-        # `Historic Brawl` matched no Scryfall key, so resolve called EVERY card illegal;
-        # `Brawl` tested Scryfall's 100-card `brawl`, so a non-Standard card passed.
-        assert "NOT legal" not in self._resolve_warning(monkeypatch, capsys, "Historic Brawl")
-        assert "NOT legal" in self._resolve_warning(monkeypatch, capsys, "Brawl")
+        # A format with no Scryfall key of its own (`Standard Brawl`) made resolve call
+        # EVERY card illegal; it reads Standard's pool.
+        assert "NOT legal" not in self._resolve_warning(monkeypatch, capsys, "Brawl")
+        assert "NOT legal" in self._resolve_warning(monkeypatch, capsys, "Standard Brawl")
         assert "NOT legal" not in self._resolve_warning(monkeypatch, capsys, "any")
 
 
@@ -8273,7 +8283,7 @@ class TestSwapIdentityGate:
     Balance ({W}{U}{B}{R}{G} activation, so B in identity) was written into a G/R/U/W
     Brawl deck and only `preflight` caught it after the fact."""
 
-    LINES = ["#: name: T", "#: format: Historic Brawl", "#: colors: WURG",
+    LINES = ["#: name: T", "#: format: Brawl", "#: colors: WURG",
              "#: commander: The Fantastic Four", "", "# Commander",
              "1 The Fantastic Four (MSC) 741", "", "# Body",
              "1 Storm, Windrider (MSH) 230", "", "# Lands", "98 Forest"]
@@ -9129,18 +9139,18 @@ class TestDeckSizeLine:
     `legal` enforces — one definition (G-70). A scratch 99-card Brawl copy was reported as 100."""
 
     def test_size_problem_matches_the_legal_rule(self):
-        assert deck.deck_size_problem("Historic Brawl", 100) is None
-        assert "minimum is 100" in deck.deck_size_problem("Historic Brawl", 99)
-        assert "exactly 100" in deck.deck_size_problem("Historic Brawl", 101)
-        assert "exactly 60" in deck.deck_size_problem("Brawl", 61)
+        assert deck.deck_size_problem("Brawl", 100) is None
+        assert "minimum is 100" in deck.deck_size_problem("Brawl", 99)
+        assert "exactly 100" in deck.deck_size_problem("Brawl", 101)
+        assert "exactly 60" in deck.deck_size_problem("Standard Brawl", 61)
         assert deck.deck_size_problem("Standard", 62) is None              # 60 is a minimum there
         assert "minimum is 60" in deck.deck_size_problem("Standard", 59)
         assert deck.deck_size_problem("", 12) is None                     # no format, no claim
 
     def test_line_carries_the_count_and_the_warning(self):
         cards = [(98, "Island", "", ""), (1, "Opt", "", "")]
-        assert deck.deck_size_line({"format": "Historic Brawl"}, cards).startswith("Cards: 99  ⚠ deck has 99")
-        assert deck.deck_size_line({"format": "Historic Brawl"}, cards + [(1, "Shock", "", "")]) == "Cards: 100"
+        assert deck.deck_size_line({"format": "Brawl"}, cards).startswith("Cards: 99  ⚠ deck has 99")
+        assert deck.deck_size_line({"format": "Brawl"}, cards + [(1, "Shock", "", "")]) == "Cards: 100"
 
     def test_legal_reports_the_same_sentence(self):
         rep = deck.legality_report({}, [(59, "Island", "", "")], "Standard", {})

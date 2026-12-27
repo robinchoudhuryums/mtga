@@ -160,7 +160,7 @@ META_RE = re.compile(r"^#:\s*([A-Za-z_][A-Za-z_-]*)\s*:\s*(.*)$")
 # deck's* Brawl/Alchemy version, distinct from a Standard sub-variant (3a). The format
 # token here is only for the id/organization; the deck's `#: format:` header remains the
 # authoritative format for the legality/rotation tooling.
-_FORMAT_SLUGS = ("alchemy", "historic-brawl", "brawl", "timeless", "explorer",
+_FORMAT_SLUGS = ("alchemy", "standard-brawl", "brawl", "timeless", "explorer",
                  "pioneer", "modern", "pauper", "historic")
 FORMAT_VARIANT_RE = re.compile(r"^(\d+)-(" + "|".join(_FORMAT_SLUGS) + r")(?:[-.])", re.I)
 
@@ -299,8 +299,8 @@ def discover_decks():
                     decks.append(_record(core, core, p, core, False))
                 else:
                     # A GAME-TYPE variant — `<core>-<format>[-slug].txt` (e.g.
-                    # 3-brawl-knights-edge.txt) gets the id `<core>-<format>` (e.g.
-                    # `3-brawl`), so an Alchemy/Brawl adaptation of core deck 3 reads as
+                    # 3-standard-brawl-knights-edge.txt) gets the id `<core>-<format>` (e.g.
+                    # `3-standard-brawl`), so an Alchemy/Brawl adaptation of core deck 3 reads as
                     # deck 3's Brawl version, NOT as another Standard sub-variant like 3a.
                     fmv = FORMAT_VARIANT_RE.match(fn)
                     if fmv:
@@ -336,6 +336,9 @@ def _norm_deck_id(raw):
     against a core of `6`. No such file exists today, which is why nothing caught it.
     """
     t = (raw or "").strip().lower()
+    # Until 2026-12-27 the 100-card variants carried `<core>-historic-brawl`; old notes and
+    # git history still spell it that way.
+    t = re.sub(r"^(\d+)-historic-brawl$", r"\1-brawl", t)
     m = re.match(r"^0+(\d.*)$", t)
     return m.group(1) if m else t
 
@@ -6831,14 +6834,13 @@ def unreleased_pool_cards(pool_path=None):
     return out
 
 
-# Formats whose card pool ROTATES with Standard. Everything else — Historic Brawl,
+# Formats whose card pool ROTATES with Standard. Everything else — the 100-card Brawl,
 # Historic, Timeless, Commander — keeps a card after its set leaves Standard, so a ⚠rot
 # on one of those decks reports a legality change that never happens to it: on
-# 2026-09-29 `check` flagged four craft targets in the 100-card 78-historic-brawl, while
+# 2026-09-29 `check` flagged four craft targets in the 100-card 78-brawl, while
 # `suggest` (BS8-12) already knew better. ONE predicate, read by every craft view, so the
 # views cannot disagree about which decks rotate (G-40). It takes a deck FORMAT NAME, never
-# a pool key: the repo's `Brawl` is Scryfall's `standard`, and Scryfall's `brawl` is the
-# repo's `Historic Brawl` (G-08), so passing a key here would invert the answer.
+# a pool key: `Standard Brawl` is checked against Scryfall's `standard` (G-08).
 _ROTATING_POOL_KEYS = frozenset({"standard", "alchemy"})
 
 
@@ -6900,10 +6902,9 @@ def _deck_atrisk(cards, fmt, pool, years, within, this_year):
     `unverified` counts lines the pool cannot place. Shared with `deck_rotation` so the
     roster sweep and the single-deck view cannot disagree on what rotates.
 
-    `fmt` is a POOL KEY (`pool_format_key`), never a raw `#: format:` string (BS11-06): the
-    repo's `Brawl` is Scryfall's `standard`, and Scryfall's `brawl` is the repo's
-    `Historic Brawl` (G-08), so the raw string tested a Brawl deck's cards against the
-    wrong format's legality."""
+    `fmt` is a POOL KEY (`pool_format_key`), never a raw `#: format:` string (BS11-06): a
+    60-card `Standard Brawl` deck is checked against Scryfall's `standard` (G-08), a key
+    the raw string does not name."""
     atrisk, unverified = [], 0
     for q, n, s, _c in cards:
         nl = n.lower()
@@ -6979,7 +6980,7 @@ def rotation_sweep(fmt="standard", years=3, within=2):
     this_year = datetime.date.today().year
     pool, has_released = _pool_rotation_index()
     # Decks are selected by the POOL a format draws from, not by the raw header string
-    # (BS11-06): a 60-card `Brawl` (or `Standard Brawl`) deck plays Standard's pool and
+    # (BS11-06): a 60-card `Standard Brawl` deck plays Standard's pool and
     # rotates with it, and the string test left all four of them out of the roster view.
     # A deck with no header is the repo default, Standard.
     key = pool_format_key(fmt) if fmt else ""
@@ -7037,7 +7038,7 @@ def brawl_readiness(fmt_filter="standard"):
     leg = load_legalities()
     # cores that already have a Brawl variant (so we can mark them done)
     converted = {d["core"] for d in roster_decks()
-                 if str(d["id"]).endswith("-brawl")}
+                 if str(d["id"]).endswith("-standard-brawl")}
     fmt_filter = (fmt_filter or "").strip().lower()
     rows = []
     for d in roster_decks():
@@ -7055,7 +7056,7 @@ def brawl_readiness(fmt_filter="standard"):
         dup = sum(1 for nl, q in tot.items() if q > 1)
         notlegal = sum(1 for nl in tot
                        if leg.get(nl)
-                       and pool_format_key("brawl") not in leg[nl])
+                       and pool_format_key("standard brawl") not in leg[nl])
         idents = {nl: card_colors((carddata.get(nl) or carddata.get(nl.split(" // ")[0])
                                    or {}).get("colors", "")) for nl in tot}
 
@@ -9599,7 +9600,7 @@ def cmd_consistency(args):
     # mulligan free: a bad seven costs a redraw, not a card. So the number that decides
     # whether the land count is wrong is the chance of a keepable hand within two sevens,
     # 1 - (1 - k)^2. Reading the single-seven figure there told the 100-card
-    # 78-historic-brawl to "consider more lands (most 60-card decks run 23–26)" at 81%,
+    # 78-brawl to "consider more lands (most 60-card decks run 23–26)" at 81%,
     # which is 96% once the free mulligan is counted (2026-09-29).
     _dfmt = normalize_format(meta.get("format"))
     _free_mull = _dfmt in _FREE_MULLIGAN_FORMATS
@@ -10742,7 +10743,7 @@ def add_rank_stats(rows=None):
         "in_window_pct": int(math.floor(100 * in_window / n + 0.5)),
         # The rank as a share of the candidates it was ranked AMONG (`Add Of`), for the
         # rows that recorded both. A raw rank is not comparable across decks: a 100-card
-        # Historic Brawl deck ranks its adds against ~8,100 candidates where a Standard
+        # 100-card Brawl deck ranks its adds against ~8,100 candidates where a Standard
         # deck ranks against ~2,000, and raw rank tracks pool size at r = 0.585 over 79
         # decks. Deck 89 read "median 1678, four times the roster's 433" on 2026-10-23 and
         # its median percentile was 0.206 against the roster's 0.208 — the same.
@@ -11821,23 +11822,23 @@ def cmd_apply_flex(args):
 # --- deck-construction legality lint ---------------------------------------- #
 # Formats where the deck is singleton (at most one of each nonbasic) and/or has a
 # larger minimum size than the 60-card constructed default.
-SINGLETON_FORMATS = {"brawl", "historic brawl", "commander", "oathbreaker", "duel"}
-BIG_DECK_FORMATS = {"commander", "historic brawl", "oathbreaker"}
+SINGLETON_FORMATS = {"brawl", "standard brawl", "commander", "oathbreaker", "duel"}
+BIG_DECK_FORMATS = {"commander", "brawl", "oathbreaker"}
 # Arena's Brawl queues, both sizes, give a free first mulligan (see cmd_consistency).
-_FREE_MULLIGAN_FORMATS = {"brawl", "historic brawl"}
-# ARENA RENAMED THESE AND THE REPO KEPT THE OLD NAMES, so the two labels are INVERTED
-# against the client's UI: Arena's "Brawl" is 100-card Historic Brawl (`historic brawl`
-# here) and Arena's "Standard Brawl" is the 60-card one (`brawl` here). A `#: format:`
-# is hand-written free text, so the spellings a person will actually reach for have to
-# resolve — and before this map, `historic-brawl` (the hyphenated slug that IS in
-# `_FORMAT_SLUGS` for legality lookup) matched NEITHER set, silently giving a 100-card
-# singleton deck a 60-card floor AND no copy limit at all: both construction checks off
-# at once, with `legal` still printing a clean bill. Normalize before every set test.
+_FREE_MULLIGAN_FORMATS = {"brawl", "standard brawl"}
+# THE NAMES ARE ARENA'S: "Brawl" is the 100-card queue (Historic card pool) and "Standard
+# Brawl" the 60-card one. The repo carried them INVERTED until 2026-12-27 (`Historic Brawl`
+# and `Brawl`), and the owner asked for no "historic brawl" anywhere; Scryfall's `brawl` is
+# the 100-card format too, so all three now agree. "Historic Brawl" stays an ALIAS, because
+# a `#: format:` is hand-written free text and an unresolved spelling matches NEITHER set
+# below — a 100-card singleton deck then gets a 60-card floor and no copy limit, with
+# `legal` printing a clean bill. Normalize before every set test.
 _FORMAT_ALIASES = {
-    "historic-brawl": "historic brawl",
-    "historicbrawl": "historic brawl",
-    "standard brawl": "brawl",
-    "standard-brawl": "brawl",
+    "historic brawl": "brawl",
+    "historic-brawl": "brawl",
+    "historicbrawl": "brawl",
+    "standard-brawl": "standard brawl",
+    "standardbrawl": "standard brawl",
 }
 
 
@@ -11848,15 +11849,13 @@ def normalize_format(fmt):
     return _FORMAT_ALIASES.get(f, f)
 
 
-# The pool's `Legalities` column carries SCRYFALL's keys, and Scryfall's `brawl` is
-# Arena's 100-card HISTORIC Brawl. The repo's `Brawl` (G-08) is Arena's 60-card Standard
-# Brawl, whose card pool is Standard's — so a `#: format: Brawl` deck must be checked and
-# recommended against `standard`, and a `Historic Brawl` deck against `brawl`. Until
-# BS8-04 every legality surface tested the raw string: a Historic-only card passed
-# `legal` in deck 3-brawl, `suggest` on it returned 2,238 of 3,228 picks that were not
-# Standard-legal, and a Historic Brawl deck got no legality check at all ("isn't
-# tracked"). ONE mapping, read by every site that asks "is this card legal here".
-_POOL_FORMAT_KEY = {"brawl": "standard", "historic brawl": "brawl"}
+# The pool's `Legalities` column carries SCRYFALL's keys. Its `brawl` is the 100-card
+# format, the same as ours; Standard Brawl has no key of its own, and its card pool is
+# Standard's. Until BS8-04 every legality surface tested the raw string: a Historic-only
+# card passed `legal` in the 60-card 3-standard-brawl and `suggest` on it returned 2,238 of
+# 3,228 picks that were not Standard-legal. ONE mapping, read by every site that asks "is
+# this card legal here".
+_POOL_FORMAT_KEY = {"standard brawl": "standard"}
 
 
 def pool_format_key(fmt):
@@ -11867,7 +11866,7 @@ def pool_format_key(fmt):
     return key if key in POOL_FORMATS else ""
 # Formats led by a legendary creature/planeswalker commander with a color-identity lock
 # (Oathbreaker's PW-commander + signature-spell rules differ, so it's excluded here).
-_COMMANDER_FORMATS = {"brawl", "historic brawl", "commander", "duel"}
+_COMMANDER_FORMATS = {"brawl", "standard brawl", "commander", "duel"}
 
 
 def commander_identity_lock(meta, carddata=None):
@@ -11877,7 +11876,7 @@ def commander_identity_lock(meta, carddata=None):
 
     Castability is not legality in these formats. `legal` has always checked identity, but
     every RECOMMENDER gated on castability alone, so Brawl decks were offered cards they
-    cannot run: measured 2026-09-29, 53 of 78-historic-brawl's 1,237 `--interaction` picks
+    cannot run: measured 2026-09-29, 53 of 78-brawl's 1,237 `--interaction` picks
     and 52 of its 410 `--ramp` picks sat outside Katara's G/W/U, and a hybrid like Jet,
     Freedom Fighter reached the first Brawl draft that way. Read by `_candidate_castability`
     (`lock=`), `_filler_castable` and `suggest_lands`, so every surface agrees with `legal`."""
@@ -12018,7 +12017,7 @@ def deck_size_problem(fmt, total):
         return f"deck has {total} cards — {fmt} minimum is {min_size}"
     if cfmt in SINGLETON_FORMATS and total > min_size:
         # Brawl and Commander decks are an EXACT size (60 / 100), not a minimum: a
-        # 107-card Historic Brawl list read "✓ No construction issues" (BS11-02).
+        # 107-card Brawl list read "✓ No construction issues" (BS11-02).
         return f"deck has {total} cards — {fmt} is exactly {min_size}"
     return None
 
@@ -12924,7 +12923,7 @@ def paste_format_hint(block, total):
     export says sixty. ``None`` when the block is ambiguous (76–89 cards, no heading),
     so the matcher falls back to pure drift — the pre-hint behavior. This exists
     because a Standard deck and its Brawl sibling share most card NAMES: matching on
-    drift alone put deck 3 and 3-brawl inside each other's low-confidence window, when
+    drift alone put deck 3 and 3-standard-brawl inside each other's low-confidence window, when
     the paste itself said unambiguously which family it belonged to."""
     for ln in block:
         if ln.strip().lower() == "commander":
@@ -12938,11 +12937,11 @@ def paste_format_hint(block, total):
 
 def _deck_format_class(d):
     """'commander' | 'sixty' | None for a stored deck record — from `#: format:`."""
-    # normalize_format (BS11-06): `Standard Brawl` / `historic-brawl` are Brawl decks too.
+    # normalize_format (BS11-06): `Standard Brawl` / `historic-brawl` are commander decks too.
     fmt = normalize_format((d.get("meta") or {}).get("format") or d.get("format") or "")
     if not fmt:
         return None
-    return "commander" if fmt in ("brawl", "commander", "historic brawl") else "sixty"
+    return "commander" if fmt in _COMMANDER_FORMATS else "sixty"
 
 
 def match_paste(pasted, decks, fmt_hint=None):
@@ -15199,9 +15198,8 @@ def cmd_resolve(args):
     # Ascension, a TLE supplemental card, reached a finished 60 and was only caught two
     # validation steps later by `deck.py legal`. Surfacing it here means the name list is
     # checked at the moment it becomes deck lines.
-    # Checked against the POOL's key, not the raw name (G-08/BS8-04): `Historic Brawl`
-    # matched no Scryfall key, so every card read illegal, and `Brawl` tested Scryfall's
-    # `brawl` (the 100-card format), so a non-Standard card passed a 60-card Brawl deck.
+    # Checked against the POOL's key, not the raw name (G-08/BS8-04): `Standard Brawl` has
+    # no Scryfall key of its own, so the raw name called every card illegal.
     fmt = (getattr(args, "format", None) or "standard").strip().lower()
     lkey = pool_format_key(fmt) if fmt != "any" else ""
     if fmt != "any" and not lkey:
@@ -16269,7 +16267,7 @@ TIER_FLOOR_REQ = {"S": (7, 11), "A": (7, 11), "B": (4, 7), "C": (0, 2), "D": (0,
 
 # The table above is PER 60 CARDS: it was derived from a roster of 60-card decks, and
 # interaction / card advantage are COUNTS, so a 100-card deck clears it on size alone. On
-# 2026-09-29 the 100-card 78-historic-brawl read floor A on interaction 11 and card
+# 2026-09-29 the 100-card 78-brawl read floor A on interaction 11 and card
 # advantage 5 — about 6.6 and 3 per 60, which is B density. A 100-card FORMAT
 # (`BIG_DECK_FORMATS`) therefore has its requirements scaled by size / 60, in raw card
 # counts, rounded UP. Keyed on the FORMAT, never on the card count alone: a 61-card
@@ -19842,7 +19840,7 @@ def _cmd_rotation_deck(args):
                "rotation dates are available. Nothing to report until then.")
         return 1
     if not args.fmt and not format_rotates(meta["fmt"]):
-        # Historic Brawl / Historic / Timeless are eternal pools: Standard's rotation is not
+        # Brawl / Historic / Timeless are eternal pools: Standard's rotation is not
         # a legality fact about them, so any count here would be answering the wrong format.
         print(f"Deck {d['id']}: {d['name'] or d['path']} — rotation: `{meta['fmt']}` does not "
               "rotate, so no card leaves this deck. (Pass --format standard to see what "

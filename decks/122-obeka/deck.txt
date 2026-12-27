@@ -1,5 +1,5 @@
 #: name: Obeka — Splitter of Seconds
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: UBR
 #: commander: Obeka, Splitter of Seconds
 #: plan: midrange

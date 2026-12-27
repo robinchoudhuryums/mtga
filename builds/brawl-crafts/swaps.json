@@ -17,9 +17,9 @@
    "tier_why": "The deck does not exist without them. Rares before mythics.",
    "card": "Feather, the Redeemed",
    "decks": [
-    "56-historic-brawl"
+    "56-brawl"
    ],
-   "why": "Commander of deck 56-historic-brawl.",
+   "why": "Commander of deck 56-brawl.",
    "fallbacks": []
   },
   {
@@ -57,7 +57,7 @@
    "tier_why": "One craft, two decks. Each has no owned stand-in that does the same job.",
    "card": "Fiery Confluence",
    "decks": [
-    "56-historic-brawl",
+    "56-brawl",
     "92"
    ],
    "why": "Sweeper, 6 to the face, or artifact removal in one card.",
@@ -82,7 +82,7 @@
    "card": "Raiyuu, Storm's Edge",
    "decks": [
     "93",
-    "56-historic-brawl"
+    "56-brawl"
    ],
    "why": "Protected in 93. A repeatable extra combat for a creature attacking alone.",
    "fallbacks": [
@@ -95,7 +95,7 @@
    "tier_why": "One craft, two decks. Each has no owned stand-in that does the same job.",
    "card": "Embercleave",
    "decks": [
-    "56-historic-brawl",
+    "56-brawl",
     "92"
    ],
    "why": "Protected in 56b. Flash, double strike, trample, cheaper while attacking.",
@@ -108,7 +108,7 @@
    "tier_why": "Ordered to finish decks: the decks with the fewest remaining crafts come first.",
    "card": "Seize the Day",
    "decks": [
-    "56-historic-brawl"
+    "56-brawl"
    ],
    "why": "Feather returns it every turn: an extra combat every turn.",
    "fallbacks": [
@@ -512,7 +512,7 @@
    "tier_why": "Craft these once tier 3 is done for the deck; until then the stand-in plays the slot.",
    "card": "Akiri, Fearless Voyager",
    "decks": [
-    "56-historic-brawl"
+    "56-brawl"
    ],
    "why": "Repeatable draw for an equipped attacker.",
    "fallbacks": [
@@ -1050,8 +1050,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-stoneforge-mystic-cloud-midgar-mercenary",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-stoneforge-mystic-cloud-midgar-mercenary",
+   "deck": "56-brawl",
    "add": "Cloud, Midgar Mercenary",
    "cut": "Stoneforge Mystic",
    "verdict": "upgrade",
@@ -1060,8 +1060,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-akroma-s-will-divine-resilience",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-akroma-s-will-divine-resilience",
+   "deck": "56-brawl",
    "add": "Divine Resilience",
    "cut": "Akroma's Will",
    "verdict": "upgrade",
@@ -1070,8 +1070,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-sword-of-forge-and-frontier-buster-sword",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-sword-of-forge-and-frontier-buster-sword",
+   "deck": "56-brawl",
    "add": "Buster Sword",
    "cut": "Sword of Forge and Frontier",
    "verdict": "upgrade",
@@ -1080,8 +1080,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-kaldra-compleat-orcrist-goblin-cleaver",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-kaldra-compleat-orcrist-goblin-cleaver",
+   "deck": "56-brawl",
    "add": "Orcrist, Goblin-cleaver",
    "cut": "Kaldra Compleat",
    "verdict": "standin",
@@ -1090,8 +1090,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-kaldra-compleat-meteoric-mace",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-kaldra-compleat-meteoric-mace",
+   "deck": "56-brawl",
    "add": "Meteoric Mace",
    "cut": "Kaldra Compleat",
    "verdict": "standin",
@@ -1100,8 +1100,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-mishra-s-command-hulk-smash",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-mishra-s-command-hulk-smash",
+   "deck": "56-brawl",
    "add": "HULK SMASH!",
    "cut": "Mishra's Command",
    "verdict": "standin",
@@ -1110,8 +1110,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-teyo-aegis-adept-nahiri-heir-of-the-ancients",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-teyo-aegis-adept-nahiri-heir-of-the-ancients",
+   "deck": "56-brawl",
    "add": "Nahiri, Heir of the Ancients",
    "cut": "Teyo, Aegis Adept",
    "verdict": "upgrade",
@@ -1120,8 +1120,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-erratic-cyclops-crackling-cyclops",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-erratic-cyclops-crackling-cyclops",
+   "deck": "56-brawl",
    "add": "Crackling Cyclops",
    "cut": "Erratic Cyclops",
    "verdict": "sidegrade",
@@ -1130,8 +1130,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-kirk-enterprising-captain-chandra-torch-of-defiance",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-kirk-enterprising-captain-chandra-torch-of-defiance",
+   "deck": "56-brawl",
    "add": "Chandra, Torch of Defiance",
    "cut": "Kirk, Enterprising Captain",
    "verdict": "upgrade",
@@ -1140,8 +1140,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-owyn-fearless-knight-stasis-snare",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-owyn-fearless-knight-stasis-snare",
+   "deck": "56-brawl",
    "add": "Stasis Snare",
    "cut": "Éowyn, Fearless Knight",
    "verdict": "sidegrade",
@@ -1150,8 +1150,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-raubahn-bull-of-ala-mhigo-frodo-determined-hero",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-raubahn-bull-of-ala-mhigo-frodo-determined-hero",
+   "deck": "56-brawl",
    "add": "Frodo, Determined Hero",
    "cut": "Raubahn, Bull of Ala Mhigo",
    "verdict": "sidegrade",
@@ -1160,8 +1160,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-shadowspear-meteoric-mace",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-shadowspear-meteoric-mace",
+   "deck": "56-brawl",
    "add": "Meteoric Mace",
    "cut": "Shadowspear",
    "verdict": "standin",
@@ -1170,8 +1170,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-odric-lunarch-marshal-captain-america-liberator",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-odric-lunarch-marshal-captain-america-liberator",
+   "deck": "56-brawl",
    "add": "Captain America, Liberator",
    "cut": "Odric, Lunarch Marshal",
    "verdict": "upgrade",
@@ -1180,8 +1180,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-jor-kadeen-first-goldwarden-firion-wild-rose-warrior",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-jor-kadeen-first-goldwarden-firion-wild-rose-warrior",
+   "deck": "56-brawl",
    "add": "Firion, Wild Rose Warrior",
    "cut": "Jor Kadeen, First Goldwarden",
    "verdict": "upgrade",
@@ -1190,8 +1190,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-zada-hedron-grinder-aziza-mage-tower-captain",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-zada-hedron-grinder-aziza-mage-tower-captain",
+   "deck": "56-brawl",
    "add": "Aziza, Mage Tower Captain",
    "cut": "Zada, Hedron Grinder",
    "verdict": "standin",
@@ -1200,8 +1200,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-krenko-tin-street-kingpin-solitary-cell",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-krenko-tin-street-kingpin-solitary-cell",
+   "deck": "56-brawl",
    "add": "Solitary Cell",
    "cut": "Krenko, Tin Street Kingpin",
    "verdict": "standin",
@@ -1210,8 +1210,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-esper-sentinel-banishing-light",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-esper-sentinel-banishing-light",
+   "deck": "56-brawl",
    "add": "Banishing Light",
    "cut": "Esper Sentinel",
    "verdict": "upgrade",
@@ -1220,8 +1220,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-battlefield-forge-asgardian-citadel",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-battlefield-forge-asgardian-citadel",
+   "deck": "56-brawl",
    "add": "Asgardian Citadel",
    "cut": "Battlefield Forge",
    "verdict": "standin",
@@ -1230,8 +1230,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-needleverge-pathway-pillarverge-pathway-rabanastre-royal-city",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-needleverge-pathway-pillarverge-pathway-rabanastre-royal-city",
+   "deck": "56-brawl",
    "add": "Rabanastre, Royal City",
    "cut": "Needleverge Pathway // Pillarverge Pathway",
    "verdict": "standin",
@@ -1240,8 +1240,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-embercleave-genji-glove",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-embercleave-genji-glove",
+   "deck": "56-brawl",
    "add": "Genji Glove",
    "cut": "Embercleave",
    "verdict": "standin",
@@ -1250,8 +1250,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-seize-the-day-full-throttle",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-seize-the-day-full-throttle",
+   "deck": "56-brawl",
    "add": "Full Throttle",
    "cut": "Seize the Day",
    "verdict": "standin",
@@ -1260,8 +1260,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-akiri-fearless-voyager-buster-sword",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-akiri-fearless-voyager-buster-sword",
+   "deck": "56-brawl",
    "add": "Buster Sword",
    "cut": "Akiri, Fearless Voyager",
    "verdict": "standin",
@@ -1270,8 +1270,8 @@
    "confirmed": true
   },
   {
-   "id": "56-historic-brawl-raiyuu-storm-s-edge-genji-glove",
-   "deck": "56-historic-brawl",
+   "id": "56-brawl-raiyuu-storm-s-edge-genji-glove",
+   "deck": "56-brawl",
    "add": "Genji Glove",
    "cut": "Raiyuu, Storm's Edge",
    "verdict": "standin",

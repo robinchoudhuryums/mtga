@@ -340,7 +340,7 @@ def craft_rows(d, problems=None):
 # reads the format through the canonical helper, never the raw string. This is the one
 # surface that still read the raw string, so it routes through `normalize_format` too and
 # then title-cases for display — `normalize_format` lowercases (it is built for the
-# construction-rule sets), and a shelf heading wants "Historic Brawl", not "historic brawl".
+# construction-rule sets), and a shelf heading wants "Standard Brawl", not "standard brawl".
 # An EMPTY header still yields "", which the template turns into "Unspecified" as before.
 def _display_format(raw):
     """The `#: format:` header as ONE canonical display label, via `normalize_format`."""
@@ -2060,7 +2060,7 @@ function renderDecks(){
     // Group into per-format "shelves" (Standard / Alchemy / Brawl / …) when the filtered
     // set spans more than one format; otherwise a single flat grid. Template-only — reads
     // d.format straight from the payload.
-    const FMT_ORDER = ['Standard','Alchemy','Brawl','Historic','Historic Brawl','Timeless','Explorer','Pioneer','Pauper','Unspecified'];
+    const FMT_ORDER = ['Standard','Alchemy','Brawl','Standard Brawl','Historic','Timeless','Explorer','Pioneer','Pauper','Unspecified'];
     const groups = {};
     list.forEach(d => { const k = d.format || 'Unspecified'; (groups[k] = groups[k] || []).push(d); });
     const keys = Object.keys(groups).sort((a,b) => {
@@ -2449,7 +2449,7 @@ renderWishlist(); renderSim();
   // 'commander' | 'sixty' | null — mirrors deck.paste_format_hint: a Commander heading
   // or ~100-card size says commander-shaped; <=75 says sixty; between is ambiguous.
   function formatHint(seg, nCards){ for (const ln of seg){ if (/^commander\s*$/i.test(ln.trim())) return 'commander'; } if (nCards >= 90) return 'commander'; if (nCards > 0 && nCards <= 75) return 'sixty'; return null; }
-  function deckFormatClass(d){ const f = (d.format||'').trim().toLowerCase(); if (!f) return null; return (f === 'brawl' || f === 'commander' || f === 'historic brawl') ? 'commander' : 'sixty'; }
+  function deckFormatClass(d){ const f = (d.format||'').trim().toLowerCase(); if (!f) return null; return (f === 'brawl' || f === 'commander' || f === 'standard brawl') ? 'commander' : 'sixty'; }
   function multiset(lines){ const m = {}; for (const ln of lines){ const p = parseLine(ln); if (!p) continue; if (m[p.nl]) m[p.nl][1] += p.qty; else m[p.nl] = [p.disp, p.qty]; } return m; }
   function diffSets(pasted, stored){ const names = new Set([...Object.keys(pasted), ...Object.keys(stored)]); let added = 0, removed = 0; const diffs = []; for (const nl of names){ const p = pasted[nl]?pasted[nl][1]:0, s = stored[nl]?stored[nl][1]:0; const disp = (pasted[nl]&&pasted[nl][0]) || (stored[nl]&&stored[nl][0]) || nl; if (p > s){ added += p-s; diffs.push({sign:'+', qty:p-s, name:disp}); } else if (s > p){ removed += s-p; diffs.push({sign:'-', qty:s-p, name:disp}); } } diffs.sort((a,b) => a.sign===b.sign ? a.name.localeCompare(b.name) : (a.sign==='-'?-1:1)); return {added, removed, diffs}; }
   // Ranked with deck.match_paste's EXACT key — (drift asc, shared desc, id asc) — then
@@ -2469,10 +2469,10 @@ renderWishlist(); renderSim();
     });
     // Plain < / > on the id, NOT localeCompare: Python sorts strings by CODEPOINT, while
     // locale collation can ignore punctuation at the primary level and would order
-    // "3-brawl" against "3b" differently. Deck ids carry hyphens, so that is reachable.
+    // "3-standard-brawl" against "3b" differently. Deck ids carry hyphens, so that is reachable.
     // Format-mismatched decks sort behind ALL format-consistent ones, and the runner-up
     // is the best SAME-class rival — a Brawl sibling must neither win a sixty-shaped
-    // paste nor trigger low confidence on it (the deck 3 vs 3-brawl confusion). Mirrors
+    // paste nor trigger low confidence on it (the deck 3 vs 3-standard-brawl confusion). Mirrors
     // deck.match_paste exactly; change both or neither.
     ranked.sort((a,b) => (a.mm - b.mm) || (a.drift - b.drift) || (b.shared - a.shared)
                       || (a.deck.id < b.deck.id ? -1 : a.deck.id > b.deck.id ? 1 : 0));

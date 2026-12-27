@@ -1,5 +1,5 @@
 #: name: Stone Fleet
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: WUR
 #: commander: Vraska, Soul of Stone
 #: plan: midrange

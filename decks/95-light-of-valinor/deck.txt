@@ -1,5 +1,5 @@
 #: name: Light of Valinor
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: GWU
 #: commander: Galadriel, Light of Valinor
 #: plan: midrange

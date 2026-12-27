@@ -342,7 +342,7 @@ Date,Deck,Source,Cut,Add,Cut Rank,Cut Of,Cut Protected,Add Surfaced,Add Rank,Add
 2026-08-11,50,swap,Badgermole Cub,Noxious Newt,20,30,no,no,512,1239
 2026-08-11,50a,swap,Badgermole Cub,Earthbender Ascension,19,29,no,yes,3,1233
 2026-08-11,22,swap,Gran-Gran,"Kitsa, Otterball Elite",33,36,no,no,96,1964
-2026-08-11,22-brawl,swap,Gran-Gran,"Kitsa, Otterball Elite",31,36,no,no,256,6087
+2026-08-11,22-standard-brawl,swap,Gran-Gran,"Kitsa, Otterball Elite",31,36,no,no,256,6087
 2026-08-11,26b,swap,Gran-Gran,Cryogen Relic,15,32,no,no,186,1976
 2026-08-11,51a,swap,Gran-Gran,Plan the Heist,27,27,no,yes,2,1209
 2026-08-11,54,swap,Gran-Gran,Guru Pathik,26,29,no,no,76,2800
@@ -1310,32 +1310,32 @@ Date,Deck,Source,Cut,Add,Cut Rank,Cut Of,Cut Protected,Add Surfaced,Add Rank,Add
 2026-09-27,21,swap,Jungle Hollow,Evolving Wilds,,36,no,no,,2577
 2026-09-27,21,swap,Jungle Hollow,Evolving Wilds,,36,no,no,,2577
 2026-09-27,21,swap,Castle Doom,Evolving Wilds,,36,no,no,,2577
-2026-09-29,78-historic-brawl,swap,Kyoshi Warriors,The Great Henge,39,53,no,no,98,8053
-2026-09-29,78-historic-brawl,swap,Relief Captain,Tribute to the World Tree,25,53,no,no,2870,8053
-2026-09-29,78-historic-brawl,swap,Rumor Gatherer,An Unexpected Party // At the Door,13,53,no,no,4122,8053
-2026-09-29,78-historic-brawl,swap,Skyclave Apparition,Leyline Binding,14,53,no,no,243,8053
-2026-09-29,78-historic-brawl,swap,Get Lost,Buried in the Garden,18,53,no,no,3715,8055
-2026-09-29,78-historic-brawl,swap,Invasion Reinforcements,"Silk, Web Weaver",44,53,no,no,107,8055
-2026-09-29,78-historic-brawl,swap,Forecasting Fortune Teller,Kellan Joins Up,40,47,no,no,1304,8055
-2026-09-29,78-historic-brawl,swap,Earth Kingdom Protectors,Vault Guardsman,35,47,no,no,374,7669
-2026-09-29,78-historic-brawl,swap,Duty Beyond Death,Flowering of the White Tree,9,47,no,no,6047,7670
-2026-09-29,78-historic-brawl,swap,Starry-Eyed Skyrider,Multiversal Recruitment,20,47,no,no,6138,7670
-2026-09-29,78-historic-brawl,swap,Arcane Signet,"Black Panther, Wakandan King",11,47,no,no,147,7792
-2026-09-30,78-historic-brawl,swap,Hermitic Herbalist,Beastmaster Ascension,32,47,no,no,4217,7792
-2026-09-30,78-historic-brawl,swap,The Millennium Calendar,"Wan Shi Tong, All-Knowing",3,47,no,no,608,7788
-2026-09-30,78-historic-brawl,swap,Plains,Bloom Tender,,47,no,no,7121,7784
-2026-09-30,78-historic-brawl,swap,Forest,Ba Sing Se,,48,no,no,,7789
-2026-09-30,78-historic-brawl,swap,Etched Cornfield,Abandoned Air Temple,,48,no,no,,7789
-2026-09-30,78-historic-brawl,swap,Glacial Fortress,Temple of Enlightenment,,48,no,no,,7789
-2026-09-30,78-historic-brawl,swap,Hengegate Pathway // Mistgate Pathway,North Pole Gates,,48,no,no,,7789
-2026-09-30,78-historic-brawl,swap,Seachrome Coast,Tranquil Cove,,48,no,no,,7789
-2026-09-30,78-historic-brawl,swap,Sunpetal Grove,Temple of Plenty,,48,no,no,,7789
-2026-09-30,78-historic-brawl,swap,Branchloft Pathway // Boulderloft Pathway,Kyoshi Village,,48,no,no,,7789
-2026-09-30,78-historic-brawl,swap,Temple Garden,Blossoming Sands,,48,no,no,,7789
-2026-09-30,78-historic-brawl,swap,Hinterland Harbor,Temple of Mystery,,48,no,no,,7789
-2026-09-30,78-historic-brawl,swap,Barkchannel Pathway // Tidechannel Pathway,Meditation Pools,,48,no,no,,7789
-2026-09-30,78-historic-brawl,swap,Botanical Sanctum,Thornwood Falls,,48,no,no,,7789
-2026-09-30,78-historic-brawl,swap,Spara's Headquarters,Evolving Wilds,,48,no,no,,7789
+2026-09-29,78-brawl,swap,Kyoshi Warriors,The Great Henge,39,53,no,no,98,8053
+2026-09-29,78-brawl,swap,Relief Captain,Tribute to the World Tree,25,53,no,no,2870,8053
+2026-09-29,78-brawl,swap,Rumor Gatherer,An Unexpected Party // At the Door,13,53,no,no,4122,8053
+2026-09-29,78-brawl,swap,Skyclave Apparition,Leyline Binding,14,53,no,no,243,8053
+2026-09-29,78-brawl,swap,Get Lost,Buried in the Garden,18,53,no,no,3715,8055
+2026-09-29,78-brawl,swap,Invasion Reinforcements,"Silk, Web Weaver",44,53,no,no,107,8055
+2026-09-29,78-brawl,swap,Forecasting Fortune Teller,Kellan Joins Up,40,47,no,no,1304,8055
+2026-09-29,78-brawl,swap,Earth Kingdom Protectors,Vault Guardsman,35,47,no,no,374,7669
+2026-09-29,78-brawl,swap,Duty Beyond Death,Flowering of the White Tree,9,47,no,no,6047,7670
+2026-09-29,78-brawl,swap,Starry-Eyed Skyrider,Multiversal Recruitment,20,47,no,no,6138,7670
+2026-09-29,78-brawl,swap,Arcane Signet,"Black Panther, Wakandan King",11,47,no,no,147,7792
+2026-09-30,78-brawl,swap,Hermitic Herbalist,Beastmaster Ascension,32,47,no,no,4217,7792
+2026-09-30,78-brawl,swap,The Millennium Calendar,"Wan Shi Tong, All-Knowing",3,47,no,no,608,7788
+2026-09-30,78-brawl,swap,Plains,Bloom Tender,,47,no,no,7121,7784
+2026-09-30,78-brawl,swap,Forest,Ba Sing Se,,48,no,no,,7789
+2026-09-30,78-brawl,swap,Etched Cornfield,Abandoned Air Temple,,48,no,no,,7789
+2026-09-30,78-brawl,swap,Glacial Fortress,Temple of Enlightenment,,48,no,no,,7789
+2026-09-30,78-brawl,swap,Hengegate Pathway // Mistgate Pathway,North Pole Gates,,48,no,no,,7789
+2026-09-30,78-brawl,swap,Seachrome Coast,Tranquil Cove,,48,no,no,,7789
+2026-09-30,78-brawl,swap,Sunpetal Grove,Temple of Plenty,,48,no,no,,7789
+2026-09-30,78-brawl,swap,Branchloft Pathway // Boulderloft Pathway,Kyoshi Village,,48,no,no,,7789
+2026-09-30,78-brawl,swap,Temple Garden,Blossoming Sands,,48,no,no,,7789
+2026-09-30,78-brawl,swap,Hinterland Harbor,Temple of Mystery,,48,no,no,,7789
+2026-09-30,78-brawl,swap,Barkchannel Pathway // Tidechannel Pathway,Meditation Pools,,48,no,no,,7789
+2026-09-30,78-brawl,swap,Botanical Sanctum,Thornwood Falls,,48,no,no,,7789
+2026-09-30,78-brawl,swap,Spara's Headquarters,Evolving Wilds,,48,no,no,,7789
 2026-09-30,1,swap,Blazemire Verge,Swamp,,33,no,no,,1767
 2026-09-30,1,swap,Blood Crypt,Mountain,,33,no,no,,1767
 2026-09-30,60,swap,"Far Fortune, End Boss","Chandra, Spark Hunter",,17,yes,yes,5,1755
@@ -1923,22 +1923,22 @@ Date,Deck,Source,Cut,Add,Cut Rank,Cut Of,Cut Protected,Add Surfaced,Add Rank,Add
 2026-10-17,51a,swap,Nightwhorl Hermit,"Bilbo, Luckwearer // Burglar's Plot",25,31,no,no,226,1004
 2026-10-17,51a,swap,Octopus Form,Secret Invasion,6,31,no,no,387,1004
 2026-10-17,51a,swap,"Echo, Perceptive Prodigy","Kaito, Cunning Infiltrator",12,31,no,no,271,1011
-2026-10-18,78-historic-brawl,swap,Roaming Throne,Gandalf the White,,48,yes,no,4594,7941
-2026-10-18,78-historic-brawl,swap,Knight of Autumn,Mirror Room // Fractured Realm,26,49,no,no,5141,7932
-2026-10-18,78-historic-brawl,swap,Path to Exile,Fractured Identity,2,49,no,no,4117,7931
-2026-10-18,78-historic-brawl,swap,Flowering of the White Tree,In the Trenches,5,49,no,no,5176,7931
-2026-10-18,78-historic-brawl,swap,Bloom Tender,"Heliod, Sun-Crowned",4,49,no,no,2078,7931
-2026-10-18,78-historic-brawl,swap,Multiversal Recruitment,Ajani's Welcome,7,49,no,no,5098,7926
-2026-10-18,78-historic-brawl,swap,Allies at Last,Final Showdown,4,49,no,no,5880,7761
-2026-10-18,78-historic-brawl,swap,The Astonishing Ant-Man,Way of the Mentor,34,49,no,no,144,7748
-2026-10-18,78-historic-brawl,swap,"Jet, Rebel Leader","Toph, Earthbending Master",23,49,no,no,112,7915
-2026-10-18,78-historic-brawl,swap,Virtue of Knowledge // Vantress Visions,"Ms. Marvel, Elastic Ally",3,49,no,no,4907,7914
-2026-10-18,78-historic-brawl,swap,An Unexpected Party // At the Door,Sage of the Skies,11,49,no,no,1214,7914
-2026-10-18,78-historic-brawl,swap,Swords to Plowshares,Gideon Blackblade,9,49,no,no,1312,7915
-2026-10-18,78-historic-brawl,swap,"Niko, Light of Hope",Ajani Resolute,38,49,no,no,367,7915
-2026-10-18,78-historic-brawl,swap,Overlord of the Mistmoors,"Brimaz, King of Oreskos",15,49,no,no,3127,7896
-2026-10-18,78-historic-brawl,swap,Temple of Mystery,Tranquil Landscape,,49,no,no,,7901
-2026-10-18,78-historic-brawl,swap,Forest,Brokers Hideout,,49,no,no,,7901
+2026-10-18,78-brawl,swap,Roaming Throne,Gandalf the White,,48,yes,no,4594,7941
+2026-10-18,78-brawl,swap,Knight of Autumn,Mirror Room // Fractured Realm,26,49,no,no,5141,7932
+2026-10-18,78-brawl,swap,Path to Exile,Fractured Identity,2,49,no,no,4117,7931
+2026-10-18,78-brawl,swap,Flowering of the White Tree,In the Trenches,5,49,no,no,5176,7931
+2026-10-18,78-brawl,swap,Bloom Tender,"Heliod, Sun-Crowned",4,49,no,no,2078,7931
+2026-10-18,78-brawl,swap,Multiversal Recruitment,Ajani's Welcome,7,49,no,no,5098,7926
+2026-10-18,78-brawl,swap,Allies at Last,Final Showdown,4,49,no,no,5880,7761
+2026-10-18,78-brawl,swap,The Astonishing Ant-Man,Way of the Mentor,34,49,no,no,144,7748
+2026-10-18,78-brawl,swap,"Jet, Rebel Leader","Toph, Earthbending Master",23,49,no,no,112,7915
+2026-10-18,78-brawl,swap,Virtue of Knowledge // Vantress Visions,"Ms. Marvel, Elastic Ally",3,49,no,no,4907,7914
+2026-10-18,78-brawl,swap,An Unexpected Party // At the Door,Sage of the Skies,11,49,no,no,1214,7914
+2026-10-18,78-brawl,swap,Swords to Plowshares,Gideon Blackblade,9,49,no,no,1312,7915
+2026-10-18,78-brawl,swap,"Niko, Light of Hope",Ajani Resolute,38,49,no,no,367,7915
+2026-10-18,78-brawl,swap,Overlord of the Mistmoors,"Brimaz, King of Oreskos",15,49,no,no,3127,7896
+2026-10-18,78-brawl,swap,Temple of Mystery,Tranquil Landscape,,49,no,no,,7901
+2026-10-18,78-brawl,swap,Forest,Brokers Hideout,,49,no,no,,7901
 2026-10-18,84,swap,"Hawkeye, Bowslinger","Captain America, Liberator",48,58,no,no,72,8067
 2026-10-18,84,swap,"Falcon, Joaquin Torres",Tony Stark // The Invincible Iron Man,56,58,no,no,24,8067
 2026-10-18,84,swap,"Black Panther, Most Dangerous","Iron Man, Modern Marvel",36,58,no,yes,13,8070
@@ -2473,22 +2473,22 @@ Date,Deck,Source,Cut,Add,Cut Rank,Cut Of,Cut Protected,Add Surfaced,Add Rank,Add
 2026-11-01,95,swap,Botanical Sanctum,Pym Technologies,,59,no,no,,7904
 2026-11-01,95,swap,Hinterland Harbor,Spara's Headquarters,,59,no,no,,7904
 2026-11-01,95,swap,Yavimaya Coast,Forest,,59,no,no,,7904
-2026-11-01,75-historic-brawl,swap,Opulent Palace,Clearwater Pathway // Murkwater Pathway,,58,no,no,,7890
-2026-11-01,75-historic-brawl,swap,Forest,Darkbore Pathway // Slitherbore Pathway,,58,no,no,,7890
-2026-11-01,75-historic-brawl,swap,Forest,Wastewood Verge,,58,no,no,,7890
-2026-11-01,75-historic-brawl,swap,Island,Swamp,,58,no,no,,7890
+2026-11-01,75-brawl,swap,Opulent Palace,Clearwater Pathway // Murkwater Pathway,,58,no,no,,7890
+2026-11-01,75-brawl,swap,Forest,Darkbore Pathway // Slitherbore Pathway,,58,no,no,,7890
+2026-11-01,75-brawl,swap,Forest,Wastewood Verge,,58,no,no,,7890
+2026-11-01,75-brawl,swap,Island,Swamp,,58,no,no,,7890
 2026-11-01,96,swap,"Ashiok, Dream Render",The Master of Lake-town,51,58,no,yes,15,7863
 2026-11-01,96,swap,Talisman of Resilience,"Kaito, Bane of Nightmares",19,58,no,yes,12,7863
 2026-11-01,96,swap,Thought Scour,Theorix Charm,51,58,no,no,24,7997
-2026-11-02,75-historic-brawl,swap,"Dwynen, Gilt-Leaf Daen","Yarok, the Desecrated",24,58,no,no,2156,7890
-2026-11-02,75-historic-brawl,swap,Shaman of the Pack,"Sidisi, Brood Tyrant",18,58,no,no,540,7848
-2026-11-02,75-historic-brawl,swap,Abomination of Llanowar,Wrenn and Seven,44,58,no,no,697,7853
-2026-11-02,75-historic-brawl,swap,Elvish Warmaster,Deathrite Shaman,45,58,no,no,23,7853
-2026-11-02,75-historic-brawl,swap,Skemfar Avenger,"Eladamri, Korvecdal",23,58,no,no,1746,7853
-2026-11-02,75-historic-brawl,swap,Elderfang Ritualist,"Kinnan, Bonder Prodigy",27,58,no,no,4200,7862
-2026-11-02,75-historic-brawl,swap,Morcant's Loyalist,"Yawgmoth, Thran Physician",39,58,no,no,3575,7904
-2026-11-02,75-historic-brawl,swap,Bounty of Skemfar,"Kotis, Sibsig Champion",1,58,no,no,1961,7906
-2026-11-02,75-historic-brawl,swap,"Harald, King of Skemfar",Ioreth of the Healing House,28,58,no,no,7731,7917
+2026-11-02,75-brawl,swap,"Dwynen, Gilt-Leaf Daen","Yarok, the Desecrated",24,58,no,no,2156,7890
+2026-11-02,75-brawl,swap,Shaman of the Pack,"Sidisi, Brood Tyrant",18,58,no,no,540,7848
+2026-11-02,75-brawl,swap,Abomination of Llanowar,Wrenn and Seven,44,58,no,no,697,7853
+2026-11-02,75-brawl,swap,Elvish Warmaster,Deathrite Shaman,45,58,no,no,23,7853
+2026-11-02,75-brawl,swap,Skemfar Avenger,"Eladamri, Korvecdal",23,58,no,no,1746,7853
+2026-11-02,75-brawl,swap,Elderfang Ritualist,"Kinnan, Bonder Prodigy",27,58,no,no,4200,7862
+2026-11-02,75-brawl,swap,Morcant's Loyalist,"Yawgmoth, Thran Physician",39,58,no,no,3575,7904
+2026-11-02,75-brawl,swap,Bounty of Skemfar,"Kotis, Sibsig Champion",1,58,no,no,1961,7906
+2026-11-02,75-brawl,swap,"Harald, King of Skemfar",Ioreth of the Healing House,28,58,no,no,7731,7917
 2026-11-03,96,swap,Assassin's Trophy,Way of the Necromancer,11,96,no,no,57,8056
 2026-11-03,96,swap,Wizard's Retort,Reject Imperfection,4,53,no,no,5247,8026
 2026-11-03,96,swap,Go for the Throat,Cankerbloom,3,53,no,no,3337,8026
@@ -2512,54 +2512,54 @@ Date,Deck,Source,Cut,Add,Cut Rank,Cut Of,Cut Protected,Add Surfaced,Add Rank,Add
 2026-11-03,96,swap,Ruin Crab,Master's Councillors,32,54,no,no,609,8030
 2026-11-03,96,swap,Elven Chorus,Deepmuck Desperado,12,54,no,no,2036,8026
 2026-11-03,96,swap,"Doctor Doom, Unrivaled",Echocasting Symposium,33,54,no,no,5355,8026
-2026-11-04,75-historic-brawl,swap,Overlord of the Balemurk,Leyline of Transformation,32,67,no,no,,7944
-2026-11-04,75-historic-brawl,builder,Isareth the Awakener,,57,67,no,,,
-2026-11-04,75-historic-brawl,builder,"Nashi, Moon's Legacy",,37,67,no,,,
-2026-11-04,75-historic-brawl,builder,"Pol Jamaar, Illusionist",,24,67,no,,,
-2026-11-04,75-historic-brawl,builder,"Selvala, Heart of the Wilds",,44,67,no,,,
-2026-11-04,75-historic-brawl,builder,"Sheoldred, Whispering One",,26,67,no,,,
-2026-11-04,75-historic-brawl,builder,The Ancient One,,29,67,no,,,
-2026-11-05,75-historic-brawl,swap,Go for the Throat,Assassin's Trophy,4,61,no,no,5799,7947
-2026-11-05,75-historic-brawl,swap,Infernal Grasp,Fatal Push,6,61,no,no,5574,7947
-2026-11-05,75-historic-brawl,swap,Price of Fame,Drag to the Roots,26,61,no,no,1614,7947
-2026-11-05,75-historic-brawl,swap,"Liliana, Death Mage","Killmonger, Scourge of Wakanda",29,61,no,no,338,7947
-2026-11-05,75-historic-brawl,swap,Cloud of Darkness,Skyfisher Spider,36,61,no,no,366,7948
-2026-11-05,75-historic-brawl,swap,Deathrite Shaman,Annihilating Glare,44,61,no,no,4304,7948
-2026-11-05,75-historic-brawl,swap,Leaf-Crowned Visionary,Champions of the Perfect,33,61,no,no,2154,7948
-2026-11-05,75-historic-brawl,swap,"Madame Hydra, Reanimated",Abomination of Llanowar,38,61,no,no,242,7999
-2026-11-05,75-historic-brawl,swap,Cantankerous Keepers,Aftermath Analyst,54,61,no,no,22,7999
-2026-11-05,75-historic-brawl,swap,"Sin, Spira's Punishment","Chatterfang, Squirrel General",32,61,no,no,1993,7982
-2026-11-05,75-historic-brawl,swap,The Cloning of Shredder,Mycoid Resurrection,17,61,no,no,1132,7982
-2026-11-05,75-historic-brawl,swap,"Tamiyo, Compleated Sage",Tyvar's Stand,37,61,no,no,6611,7982
-2026-11-05,75-historic-brawl,swap,"Garruk, Caller of Beasts",Ancient Greenwarden,3,61,no,no,1479,7989
-2026-11-05,75-historic-brawl,swap,Nissa of Shadowed Boughs,Thranduil's Company,25,61,no,no,1529,7989
-2026-11-05,75-historic-brawl,swap,"Kagha, Shadow Archdruid",Glissa Sunslayer,56,61,no,no,269,7993
-2026-11-05,75-historic-brawl,swap,Deathbloom Ritualist,Fiend Artisan,54,61,no,no,1184,7993
-2026-11-05,75-historic-brawl,swap,"Nashi, Illusion Gadgeteer",Twilight Diviner,35,61,no,no,70,7995
-2026-11-05,75-historic-brawl,swap,"Invasion of Ikoria // Zilortha, Apex of Ikoria","Freyalise, Skyshroud Partisan",23,61,no,no,3467,7982
-2026-11-05,75-historic-brawl,swap,"Journey to Eternity // Atzal, Cave of Eternity",Cauldron of Essence,38,61,no,no,398,7975
-2026-11-05,75-historic-brawl,swap,"Leader, Super-Genius",Blooming Cactusfolk,33,61,no,no,5594,7930
-2026-11-05,75-historic-brawl,swap,Elvish Mystic,Advanced Floral Invocations,35,61,no,no,159,7930
-2026-11-05,75-historic-brawl,builder,"Leovold, Emissary of Trest",,17,61,no,,,
-2026-11-05,75-historic-brawl,builder,Woodland Weavemaster,,50,60,no,,,
-2026-11-05,75-historic-brawl,builder,"Lluwen, Imperfect Naturalist",,56,60,no,,,
-2026-11-05,75-historic-brawl,swap,Forest,Reflecting Pool,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Forest,Willowrush Verge,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Forest,Waterlogged Grove,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Zagoth Triome,Opulent Palace,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Waterlogged Grove,Meditation Pools,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Underground Mortuary,Foggy Bottom Swamp,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Hedge Maze,Surveillance Room,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Hinterland Harbor,Dreamroot Cascade,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Botanical Sanctum,Temple of Mystery,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Drowned Catacomb,Gloomlake Verge,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Darkslick Shores,Hidden Lair,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Clearwater Pathway // Murkwater Pathway,Agna Qel'a,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Blooming Marsh,Ba Sing Se,,58,no,no,,7933
-2026-11-05,75-historic-brawl,swap,Darkbore Pathway // Slitherbore Pathway,Elven Passage,,58,no,no,,7936
-2026-11-05,75-historic-brawl,swap,Llanowar Wastes,Evolving Wilds,,58,no,no,,7956
-2026-11-05,75-historic-brawl,swap,Underground River,Terramorphic Expanse,,58,no,no,,7956
-2026-11-05,75-historic-brawl,swap,Yavimaya Coast,Three Tree City,,58,no,no,,7956
+2026-11-04,75-brawl,swap,Overlord of the Balemurk,Leyline of Transformation,32,67,no,no,,7944
+2026-11-04,75-brawl,builder,Isareth the Awakener,,57,67,no,,,
+2026-11-04,75-brawl,builder,"Nashi, Moon's Legacy",,37,67,no,,,
+2026-11-04,75-brawl,builder,"Pol Jamaar, Illusionist",,24,67,no,,,
+2026-11-04,75-brawl,builder,"Selvala, Heart of the Wilds",,44,67,no,,,
+2026-11-04,75-brawl,builder,"Sheoldred, Whispering One",,26,67,no,,,
+2026-11-04,75-brawl,builder,The Ancient One,,29,67,no,,,
+2026-11-05,75-brawl,swap,Go for the Throat,Assassin's Trophy,4,61,no,no,5799,7947
+2026-11-05,75-brawl,swap,Infernal Grasp,Fatal Push,6,61,no,no,5574,7947
+2026-11-05,75-brawl,swap,Price of Fame,Drag to the Roots,26,61,no,no,1614,7947
+2026-11-05,75-brawl,swap,"Liliana, Death Mage","Killmonger, Scourge of Wakanda",29,61,no,no,338,7947
+2026-11-05,75-brawl,swap,Cloud of Darkness,Skyfisher Spider,36,61,no,no,366,7948
+2026-11-05,75-brawl,swap,Deathrite Shaman,Annihilating Glare,44,61,no,no,4304,7948
+2026-11-05,75-brawl,swap,Leaf-Crowned Visionary,Champions of the Perfect,33,61,no,no,2154,7948
+2026-11-05,75-brawl,swap,"Madame Hydra, Reanimated",Abomination of Llanowar,38,61,no,no,242,7999
+2026-11-05,75-brawl,swap,Cantankerous Keepers,Aftermath Analyst,54,61,no,no,22,7999
+2026-11-05,75-brawl,swap,"Sin, Spira's Punishment","Chatterfang, Squirrel General",32,61,no,no,1993,7982
+2026-11-05,75-brawl,swap,The Cloning of Shredder,Mycoid Resurrection,17,61,no,no,1132,7982
+2026-11-05,75-brawl,swap,"Tamiyo, Compleated Sage",Tyvar's Stand,37,61,no,no,6611,7982
+2026-11-05,75-brawl,swap,"Garruk, Caller of Beasts",Ancient Greenwarden,3,61,no,no,1479,7989
+2026-11-05,75-brawl,swap,Nissa of Shadowed Boughs,Thranduil's Company,25,61,no,no,1529,7989
+2026-11-05,75-brawl,swap,"Kagha, Shadow Archdruid",Glissa Sunslayer,56,61,no,no,269,7993
+2026-11-05,75-brawl,swap,Deathbloom Ritualist,Fiend Artisan,54,61,no,no,1184,7993
+2026-11-05,75-brawl,swap,"Nashi, Illusion Gadgeteer",Twilight Diviner,35,61,no,no,70,7995
+2026-11-05,75-brawl,swap,"Invasion of Ikoria // Zilortha, Apex of Ikoria","Freyalise, Skyshroud Partisan",23,61,no,no,3467,7982
+2026-11-05,75-brawl,swap,"Journey to Eternity // Atzal, Cave of Eternity",Cauldron of Essence,38,61,no,no,398,7975
+2026-11-05,75-brawl,swap,"Leader, Super-Genius",Blooming Cactusfolk,33,61,no,no,5594,7930
+2026-11-05,75-brawl,swap,Elvish Mystic,Advanced Floral Invocations,35,61,no,no,159,7930
+2026-11-05,75-brawl,builder,"Leovold, Emissary of Trest",,17,61,no,,,
+2026-11-05,75-brawl,builder,Woodland Weavemaster,,50,60,no,,,
+2026-11-05,75-brawl,builder,"Lluwen, Imperfect Naturalist",,56,60,no,,,
+2026-11-05,75-brawl,swap,Forest,Reflecting Pool,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Forest,Willowrush Verge,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Forest,Waterlogged Grove,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Zagoth Triome,Opulent Palace,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Waterlogged Grove,Meditation Pools,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Underground Mortuary,Foggy Bottom Swamp,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Hedge Maze,Surveillance Room,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Hinterland Harbor,Dreamroot Cascade,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Botanical Sanctum,Temple of Mystery,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Drowned Catacomb,Gloomlake Verge,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Darkslick Shores,Hidden Lair,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Clearwater Pathway // Murkwater Pathway,Agna Qel'a,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Blooming Marsh,Ba Sing Se,,58,no,no,,7933
+2026-11-05,75-brawl,swap,Darkbore Pathway // Slitherbore Pathway,Elven Passage,,58,no,no,,7936
+2026-11-05,75-brawl,swap,Llanowar Wastes,Evolving Wilds,,58,no,no,,7956
+2026-11-05,75-brawl,swap,Underground River,Terramorphic Expanse,,58,no,no,,7956
+2026-11-05,75-brawl,swap,Yavimaya Coast,Three Tree City,,58,no,no,,7956
 2026-11-06,97,swap,Angel of Invention,Doubling Season,51,52,no,no,748,8071
 2026-11-06,97,swap,Greenhouse Propagator,Caretaker's Talent,24,52,no,no,969,8071
 2026-11-06,97,swap,Ka-Zar of the Savage Land,Scalesoul Gnome,33,52,no,no,5417,8071
@@ -2646,63 +2646,63 @@ Date,Deck,Source,Cut,Add,Cut Rank,Cut Of,Cut Protected,Add Surfaced,Add Rank,Add
 2026-11-10,98,swap,Plains,Undercity Sewers,,56,no,no,,8060
 2026-11-10,98,swap,Plains,Contaminated Landscape,,56,no,no,,8060
 2026-11-10,98,swap,"Teferi, Who Slows the Sunset","Heliod, God of the Sun",29,56,no,no,2688,8060
-2026-11-10,56-historic-brawl,swap,"Speedball, New Warrior",Boros Reckoner,,49,yes,no,3013,5495
-2026-11-10,56-historic-brawl,swap,Unleash Fury,Monastery Mentor,1,49,no,no,968,5495
-2026-11-10,56-historic-brawl,swap,Return the Favor,Fiery Confluence,5,49,no,no,1946,5495
-2026-11-10,56-historic-brawl,swap,Sigarda's Aid,Tome of Legends,7,49,no,no,4024,5492
-2026-11-11,56-historic-brawl,swap,Energybending,"Akiri, Fearless Voyager",20,49,no,no,594,5492
-2026-11-11,56-historic-brawl,swap,Get Lost,"Aurelia, Exemplar of Justice",20,49,no,yes,20,5492
-2026-11-11,56-historic-brawl,swap,Gods Willing,Bladehold War-Whip,5,49,no,no,106,5492
-2026-11-11,56-historic-brawl,swap,Heroic Reinforcements,Blazing Crescendo,24,49,no,no,3189,5492
-2026-11-11,56-historic-brawl,swap,Reckless Impulse,Bruenor Battlehammer,1,49,no,no,2030,5492
-2026-11-11,56-historic-brawl,swap,Sword of Body and Mind,Sword of Truth and Justice,35,49,no,no,793,5496
-2026-11-11,56-historic-brawl,swap,Unexpected Windfall,Champion of the Flame,7,49,no,no,935,5496
-2026-11-11,56-historic-brawl,swap,Mountain,Rogue's Passage,,49,no,no,,5496
-2026-11-11,56-historic-brawl,swap,Lightning Greaves,Collective Inferno,22,49,no,no,4110,5496
-2026-11-11,56-historic-brawl,swap,Crackling Cyclops,Kaldra Compleat,19,49,no,yes,1,5496
-2026-11-11,56-historic-brawl,swap,Path to Exile,Rabid Gnaw,3,49,no,no,2568,5493
-2026-11-11,56-historic-brawl,swap,Demonic Ruckus,"Laelia, the Blade Reforged",41,49,no,no,1034,5493
-2026-11-11,56-historic-brawl,swap,Ferocification,Maul of the Skyclaves,32,49,no,no,79,5493
-2026-11-11,56-historic-brawl,swap,"Speed, Young Avenger","Reyav, Master Smith",21,49,no,no,1859,5493
-2026-11-11,56-historic-brawl,swap,Loran's Escape,Showdown of the Skalds,19,49,no,no,3200,5491
-2026-11-11,56-historic-brawl,swap,Tome of Legends,Sigarda's Aid,7,49,no,no,4104,5492
-2026-11-11,56-historic-brawl,swap,Choreographed Sparks,Temur Battle Rage,14,49,no,no,501,5492
-2026-11-11,56-historic-brawl,swap,Team Tactics,Tenth District Legionnaire,39,49,no,no,1173,5485
-2026-11-11,56-historic-brawl,swap,"War Machine, Legacy of Iron","Zada, Hedron Grinder",30,49,no,no,4802,5485
-2026-11-11,56-historic-brawl,swap,Light Up the Stage,Giantfall,2,49,no,no,4911,5499
-2026-11-11,56-historic-brawl,swap,Untimely Malfunction,The Wandering Emperor,3,49,no,no,270,5499
-2026-11-11,56-historic-brawl,swap,Shelter,Elspeth Resplendent,1,49,no,no,2001,5502
-2026-11-11,56-historic-brawl,swap,Sheltering Light,"Danitha Capashen, Paragon",13,49,no,no,464,5502
-2026-11-11,56-historic-brawl,swap,Swords to Plowshares,Fall of the Hammer,8,49,no,no,,5502
-2026-11-11,56-historic-brawl,swap,Red Hulk,Seize the Day,37,49,no,no,4778,5503
-2026-11-11,56-historic-brawl,swap,Boros Reckoner,"Raph & Leo, Sibling Rivals",,49,yes,no,,5499
-2026-11-11,56-historic-brawl,swap,Monastery Mentor,"Aurelia, the Warleader",27,50,no,no,117,5499
-2026-11-11,56-historic-brawl,swap,Sigarda's Aid,Bre of Clan Stoutarm,7,50,no,no,929,5499
-2026-11-11,56-historic-brawl,swap,Defiant Strike,Furious Rise,10,50,no,no,5051,5503
-2026-11-11,56-historic-brawl,swap,Lightning Helix,Bionic Blow,10,50,no,no,3980,5503
-2026-11-11,56-historic-brawl,swap,Restoration Magic,"Thorin, Mountain-king",19,50,no,no,738,5503
-2026-11-11,56-historic-brawl,swap,Mountain,Legion Leadership // Legion Stronghold,,50,no,no,1583,5503
-2026-11-11,56-historic-brawl,swap,Enter the Avatar State,Great Train Heist,41,51,no,no,377,5502
-2026-11-11,56-historic-brawl,swap,Champion of the Flame,Sif's Spearmaster,31,51,no,no,5278,5504
-2026-11-11,56-historic-brawl,swap,Chandra's Ignition,Response // Resurgence,,51,yes,no,1569,5504
-2026-11-11,56-historic-brawl,swap,Grand Abolisher,Mishra's Command,,52,yes,no,311,5503
-2026-11-11,56-historic-brawl,swap,"Delney, Streetwise Lookout","Éowyn, Fearless Knight",,53,yes,no,622,5503
-2026-11-11,56-historic-brawl,swap,Giver of Runes,"Jor Kadeen, First Goldwarden",,54,yes,no,932,5501
-2026-11-11,56-historic-brawl,swap,Maul of the Skyclaves,Chainsaw,51,55,no,no,289,5501
-2026-11-11,56-historic-brawl,swap,Titan's Strength,Two-Handed Axe // Sweeping Cleave,13,55,no,no,332,5501
-2026-11-11,56-historic-brawl,swap,Response // Resurgence,"Raiyuu, Storm's Edge",19,55,no,no,2279,5501
-2026-11-11,56-historic-brawl,swap,"Aurelia, Exemplar of Justice","Lightning, Army of One",53,55,no,no,124,5501
-2026-11-11,56-historic-brawl,swap,Crystal Barricade,"Teyo, Aegis Adept",,55,yes,no,2394,5501
-2026-11-11,56-historic-brawl,swap,"Reyav, Master Smith","Raubahn, Bull of Ala Mhigo",27,56,no,no,2185,5495
-2026-11-11,56-historic-brawl,swap,Bladehold War-Whip,"Odric, Lunarch Marshal",51,56,no,no,835,5495
-2026-11-11,56-historic-brawl,swap,Sword of Truth and Justice,"Krenko, Tin Street Kingpin",29,56,no,no,3641,5495
-2026-11-11,56-historic-brawl,swap,Spinerock Tyrant,Combustion Man,38,56,no,no,2925,5495
-2026-11-11,56-historic-brawl,swap,Collective Inferno,Erratic Cyclops,12,56,no,no,1243,5496
-2026-11-11,56-historic-brawl,swap,Boros Charm,Esper Sentinel,40,56,no,no,1598,5498
-2026-11-11,56-historic-brawl,swap,Fall of the Hammer,Balduvian Berserker,1,56,no,no,4800,5498
-2026-11-11,56-historic-brawl,swap,Mountain,Kazuul's Fury // Kazuul's Cliffs,,56,no,no,2559,5500
-2026-11-12,56-historic-brawl,swap,Plains,Mountain,,56,no,no,,5499
-2026-11-12,56-historic-brawl,swap,Plains,Fire Nation Palace,,56,no,no,,5499
+2026-11-10,56-brawl,swap,"Speedball, New Warrior",Boros Reckoner,,49,yes,no,3013,5495
+2026-11-10,56-brawl,swap,Unleash Fury,Monastery Mentor,1,49,no,no,968,5495
+2026-11-10,56-brawl,swap,Return the Favor,Fiery Confluence,5,49,no,no,1946,5495
+2026-11-10,56-brawl,swap,Sigarda's Aid,Tome of Legends,7,49,no,no,4024,5492
+2026-11-11,56-brawl,swap,Energybending,"Akiri, Fearless Voyager",20,49,no,no,594,5492
+2026-11-11,56-brawl,swap,Get Lost,"Aurelia, Exemplar of Justice",20,49,no,yes,20,5492
+2026-11-11,56-brawl,swap,Gods Willing,Bladehold War-Whip,5,49,no,no,106,5492
+2026-11-11,56-brawl,swap,Heroic Reinforcements,Blazing Crescendo,24,49,no,no,3189,5492
+2026-11-11,56-brawl,swap,Reckless Impulse,Bruenor Battlehammer,1,49,no,no,2030,5492
+2026-11-11,56-brawl,swap,Sword of Body and Mind,Sword of Truth and Justice,35,49,no,no,793,5496
+2026-11-11,56-brawl,swap,Unexpected Windfall,Champion of the Flame,7,49,no,no,935,5496
+2026-11-11,56-brawl,swap,Mountain,Rogue's Passage,,49,no,no,,5496
+2026-11-11,56-brawl,swap,Lightning Greaves,Collective Inferno,22,49,no,no,4110,5496
+2026-11-11,56-brawl,swap,Crackling Cyclops,Kaldra Compleat,19,49,no,yes,1,5496
+2026-11-11,56-brawl,swap,Path to Exile,Rabid Gnaw,3,49,no,no,2568,5493
+2026-11-11,56-brawl,swap,Demonic Ruckus,"Laelia, the Blade Reforged",41,49,no,no,1034,5493
+2026-11-11,56-brawl,swap,Ferocification,Maul of the Skyclaves,32,49,no,no,79,5493
+2026-11-11,56-brawl,swap,"Speed, Young Avenger","Reyav, Master Smith",21,49,no,no,1859,5493
+2026-11-11,56-brawl,swap,Loran's Escape,Showdown of the Skalds,19,49,no,no,3200,5491
+2026-11-11,56-brawl,swap,Tome of Legends,Sigarda's Aid,7,49,no,no,4104,5492
+2026-11-11,56-brawl,swap,Choreographed Sparks,Temur Battle Rage,14,49,no,no,501,5492
+2026-11-11,56-brawl,swap,Team Tactics,Tenth District Legionnaire,39,49,no,no,1173,5485
+2026-11-11,56-brawl,swap,"War Machine, Legacy of Iron","Zada, Hedron Grinder",30,49,no,no,4802,5485
+2026-11-11,56-brawl,swap,Light Up the Stage,Giantfall,2,49,no,no,4911,5499
+2026-11-11,56-brawl,swap,Untimely Malfunction,The Wandering Emperor,3,49,no,no,270,5499
+2026-11-11,56-brawl,swap,Shelter,Elspeth Resplendent,1,49,no,no,2001,5502
+2026-11-11,56-brawl,swap,Sheltering Light,"Danitha Capashen, Paragon",13,49,no,no,464,5502
+2026-11-11,56-brawl,swap,Swords to Plowshares,Fall of the Hammer,8,49,no,no,,5502
+2026-11-11,56-brawl,swap,Red Hulk,Seize the Day,37,49,no,no,4778,5503
+2026-11-11,56-brawl,swap,Boros Reckoner,"Raph & Leo, Sibling Rivals",,49,yes,no,,5499
+2026-11-11,56-brawl,swap,Monastery Mentor,"Aurelia, the Warleader",27,50,no,no,117,5499
+2026-11-11,56-brawl,swap,Sigarda's Aid,Bre of Clan Stoutarm,7,50,no,no,929,5499
+2026-11-11,56-brawl,swap,Defiant Strike,Furious Rise,10,50,no,no,5051,5503
+2026-11-11,56-brawl,swap,Lightning Helix,Bionic Blow,10,50,no,no,3980,5503
+2026-11-11,56-brawl,swap,Restoration Magic,"Thorin, Mountain-king",19,50,no,no,738,5503
+2026-11-11,56-brawl,swap,Mountain,Legion Leadership // Legion Stronghold,,50,no,no,1583,5503
+2026-11-11,56-brawl,swap,Enter the Avatar State,Great Train Heist,41,51,no,no,377,5502
+2026-11-11,56-brawl,swap,Champion of the Flame,Sif's Spearmaster,31,51,no,no,5278,5504
+2026-11-11,56-brawl,swap,Chandra's Ignition,Response // Resurgence,,51,yes,no,1569,5504
+2026-11-11,56-brawl,swap,Grand Abolisher,Mishra's Command,,52,yes,no,311,5503
+2026-11-11,56-brawl,swap,"Delney, Streetwise Lookout","Éowyn, Fearless Knight",,53,yes,no,622,5503
+2026-11-11,56-brawl,swap,Giver of Runes,"Jor Kadeen, First Goldwarden",,54,yes,no,932,5501
+2026-11-11,56-brawl,swap,Maul of the Skyclaves,Chainsaw,51,55,no,no,289,5501
+2026-11-11,56-brawl,swap,Titan's Strength,Two-Handed Axe // Sweeping Cleave,13,55,no,no,332,5501
+2026-11-11,56-brawl,swap,Response // Resurgence,"Raiyuu, Storm's Edge",19,55,no,no,2279,5501
+2026-11-11,56-brawl,swap,"Aurelia, Exemplar of Justice","Lightning, Army of One",53,55,no,no,124,5501
+2026-11-11,56-brawl,swap,Crystal Barricade,"Teyo, Aegis Adept",,55,yes,no,2394,5501
+2026-11-11,56-brawl,swap,"Reyav, Master Smith","Raubahn, Bull of Ala Mhigo",27,56,no,no,2185,5495
+2026-11-11,56-brawl,swap,Bladehold War-Whip,"Odric, Lunarch Marshal",51,56,no,no,835,5495
+2026-11-11,56-brawl,swap,Sword of Truth and Justice,"Krenko, Tin Street Kingpin",29,56,no,no,3641,5495
+2026-11-11,56-brawl,swap,Spinerock Tyrant,Combustion Man,38,56,no,no,2925,5495
+2026-11-11,56-brawl,swap,Collective Inferno,Erratic Cyclops,12,56,no,no,1243,5496
+2026-11-11,56-brawl,swap,Boros Charm,Esper Sentinel,40,56,no,no,1598,5498
+2026-11-11,56-brawl,swap,Fall of the Hammer,Balduvian Berserker,1,56,no,no,4800,5498
+2026-11-11,56-brawl,swap,Mountain,Kazuul's Fury // Kazuul's Cliffs,,56,no,no,2559,5500
+2026-11-12,56-brawl,swap,Plains,Mountain,,56,no,no,,5499
+2026-11-12,56-brawl,swap,Plains,Fire Nation Palace,,56,no,no,,5499
 2026-11-12,99,swap,Xindi Surveyors,"Don & Leo, Problem Solvers",19,32,no,no,2655,2825
 2026-11-12,99,swap,Shields Up!,Spectacular Tactics,11,32,no,no,663,2828
 2026-11-12,99,swap,"David and Carol Marcus, Creators","Dawnsire, Sunstar Dreadnought",24,32,no,no,815,2828
@@ -2749,11 +2749,11 @@ Date,Deck,Source,Cut,Add,Cut Rank,Cut Of,Cut Protected,Add Surfaced,Add Rank,Add
 2026-11-13,101,swap,Jeskai Charm,Brokers Charm,11,56,no,no,2304,14840
 2026-11-13,101,swap,Temur Charm,Inscription of Abundance,22,56,no,no,2501,14840
 2026-11-13,101,swap,Obsidian Order Operative,Umezawa's Jitte,20,56,no,no,4225,14840
-2026-11-13,56-historic-brawl,swap,Tenth District Legionnaire,"Worf, Honor-Bound Warrior",41,56,no,no,4348,5621
-2026-11-13,56-historic-brawl,swap,Valorous Stance,Exploratory Mission,13,56,no,no,4854,5623
-2026-11-13,56-historic-brawl,swap,Blazing Crescendo,"Kirk, Enterprising Captain",14,56,no,no,1857,5624
-2026-11-13,56-historic-brawl,swap,Chainsaw,Combadge,47,56,no,no,3779,5624
-2026-11-13,56-historic-brawl,swap,Showdown of the Skalds,"Picard, Leading by Example",12,56,no,no,2731,5624
+2026-11-13,56-brawl,swap,Tenth District Legionnaire,"Worf, Honor-Bound Warrior",41,56,no,no,4348,5621
+2026-11-13,56-brawl,swap,Valorous Stance,Exploratory Mission,13,56,no,no,4854,5623
+2026-11-13,56-brawl,swap,Blazing Crescendo,"Kirk, Enterprising Captain",14,56,no,no,1857,5624
+2026-11-13,56-brawl,swap,Chainsaw,Combadge,47,56,no,no,3779,5624
+2026-11-13,56-brawl,swap,Showdown of the Skalds,"Picard, Leading by Example",12,56,no,no,2731,5624
 2026-11-13,101,swap,"U.S.S. Cerritos, Following Up",The Vision,28,56,no,no,366,14856
 2026-11-13,101,swap,Captain Sisay,"Cayth, Famed Mechanist",4,56,no,no,2035,14860
 2026-11-13,101,swap,Boros Charm,Collective Effort,9,57,no,no,6581,14863
@@ -3098,12 +3098,12 @@ Date,Deck,Source,Cut,Add,Cut Rank,Cut Of,Cut Protected,Add Surfaced,Add Rank,Add
 2026-11-25,107,swap,Sunpetal Grove,Overgrown Farmland,,54,no,no,,8173
 2026-11-25,107,swap,Razorverge Thicket,Gathering Place,,54,no,no,,8173
 2026-11-25,107,swap,Brushland,Hushwood Verge,,54,no,no,,8173
-2026-11-26,78-brawl,swap,Plains,Deserted Beach,,31,no,no,,2664
-2026-11-26,78-brawl,swap,Forest,Dreamroot Cascade,,31,no,no,,2664
+2026-11-26,78-standard-brawl,swap,Plains,Deserted Beach,,31,no,no,,2664
+2026-11-26,78-standard-brawl,swap,Forest,Dreamroot Cascade,,31,no,no,,2664
 2026-11-26,106,swap,Sunpetal Grove,Overgrown Farmland,,51,no,no,,8324
 2026-11-26,106,swap,Brushland,Gathering Place,,51,no,no,,8324
-2026-11-26,78-brawl,swap,Forest,Temple Garden,,31,no,no,,2664
-2026-11-26,22-brawl,swap,Island,Watery Grave,,36,no,no,,1787
+2026-11-26,78-standard-brawl,swap,Forest,Temple Garden,,31,no,no,,2664
+2026-11-26,22-standard-brawl,swap,Island,Watery Grave,,36,no,no,,1787
 2026-11-26,101,swap,Plains,Starting Town,,57,no,no,,14879
 2026-11-26,100,swap,Plains,Reflecting Pool,,59,no,no,,8187
 2026-11-26,90,swap,Plains,Reflecting Pool,,55,no,no,,14803
@@ -3113,8 +3113,8 @@ Date,Deck,Source,Cut,Add,Cut Rank,Cut Of,Cut Protected,Add Surfaced,Add Rank,Add
 2026-11-26,94,swap,Forest,Yavimaya Coast,,56,no,no,,5346
 2026-11-26,88,swap,Forest,Reflecting Pool,,53,no,no,,8265
 2026-11-26,102,swap,Island,Yavimaya Coast,,58,no,no,,14947
-2026-11-26,78-historic-brawl,swap,Plains,Reflecting Pool,,49,no,no,,8111
-2026-11-26,56-historic-brawl,swap,Plains,Reflecting Pool,,56,no,no,,5623
+2026-11-26,78-brawl,swap,Plains,Reflecting Pool,,49,no,no,,8111
+2026-11-26,56-brawl,swap,Plains,Reflecting Pool,,56,no,no,,5623
 2026-11-26,93,swap,Temple of Triumph,Inspiring Vantage,,52,no,no,,8475
 2026-11-26,93,swap,Temple of Malice,Blightstep Pathway // Searstep Pathway,,52,no,no,,8475
 2026-11-26,93,swap,Sun-Blessed Peak,Clifftop Retreat,,52,no,no,,8475

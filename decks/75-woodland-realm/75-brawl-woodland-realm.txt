@@ -1,5 +1,5 @@
 #: name: Woodland Realm — Brawl
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: BGU
 #: commander: Thranduil, the Elvenking
 #: plan: midrange
@@ -14,7 +14,7 @@
 #: archetype: he activates one. Self-mill Elves (Aftermath Analyst, Trystan,
 #: archetype: Thranduil, Sindarin Liege's adventure) and Fauna Shaman's discard stock the yard; Teval, Muldrotha,
 #: archetype: Oasis of Renewal and Insidious Roots turn graveyard recasting into tokens and cards. The 100-card
-#: archetype: Historic Brawl sibling of deck 75 (the 60-card Standard Elvenking list): Thranduil is the COMMANDER
+#: archetype: Brawl sibling of deck 75 (the 60-card Standard Elvenking list): Thranduil is the COMMANDER
 #: archetype: here, always available, and the Historic pool adds the mana Elves (Priest of Titania, Circle of
 #: archetype: Dreams Druid, Marwyn) Standard lacks. Distinct from deck 31 (Golgari go-wide drain): this is an
 #: archetype: engine deck where the graveyard is the second hand. Built from the owner's 250-card Sultai pile

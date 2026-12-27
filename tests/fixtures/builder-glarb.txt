@@ -2,7 +2,7 @@
 # Not a roster deck (it lives outside decks/). Counterspell and Dictate of Kruphix are IN it;
 # Krang, Murder and Opt are OUT. Never edit it to track the live deck — that is the point.
 #: name: Drowned Library
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: BGU
 #: commander: Glarb, Calamity's Augur
 #: plan: control
@@ -22,7 +22,7 @@
 #: archetype: Water Crystal): this is a 100-card Sultai draw engine whose mill is a by-product of drawing.
 #: protect: Glarb, Calamity's Augur; Bruvac the Grandiloquent; Matoya, Archon Elder; Sphinx's Tutelage; Ashiok, Nightmare Muse; Jace, Memory Adept; Sheoldred, the Apocalypse; Teferi, Temporal Pilgrim; The Theorist, Jace Beleren
 #: notes: DRAFTED 2026-11-01 with /draft-deck from the Sultai pile analysis (owner's pick 2 of 2: draw + mill/exile
-#: notes: under Glarb; pick 1 is 75-historic-brawl). The optimal list, crafts included. Brawl is 1v1 at 25 life with
+#: notes: under Glarb; pick 1 is 75-brawl). The optimal list, crafts included. Brawl is 1v1 at 25 life with
 #: notes: a ~92-card library after the opening hand, so mill needs ~90 cards: a doubler plus one big mill does it.
 #: notes: Symmetric draw (Dictate of Kruphix, CUT in the 2026-11-03 trim) was deliberate — every card the opponent draws is a card off the clock.
 #: notes: DRAFT SWAPS: Ashiok, Dream Render was CUT before commit — its −1 exiles the opponent's graveyard, which

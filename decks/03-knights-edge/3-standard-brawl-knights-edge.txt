@@ -1,5 +1,5 @@
 #: name: Knight's Edge — Standard Brawl
-#: format: Brawl
+#: format: Standard Brawl
 #: colors: W
 #: based-on: deck.txt
 #: commander: Dion, Bahamut's Dominant
@@ -57,4 +57,4 @@
 24 Plains (MSH) 288
 
 # Flex — Brawl notes (comments; not part of the 60)
-#~ note: Color-identity swaps vs the Standard list (Standard ignores identity, Brawl locks it to the commander): −EPF Point Squad / −Raph & Leo, Sibling Rivals (both W/R identity → illegal under mono-W Dion) → +Flowerfoot Swordmaster / +Rayblade Trooper (mono-W, owned, on-theme). `deck.py legal 3-brawl` confirms clean.
+#~ note: Color-identity swaps vs the Standard list (Standard ignores identity, Brawl locks it to the commander): −EPF Point Squad / −Raph & Leo, Sibling Rivals (both W/R identity → illegal under mono-W Dion) → +Flowerfoot Swordmaster / +Rayblade Trooper (mono-W, owned, on-theme). `deck.py legal 3-standard-brawl` confirms clean.

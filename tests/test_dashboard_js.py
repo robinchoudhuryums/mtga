@@ -65,7 +65,7 @@ console.log(JSON.stringify(out.map(r => r && (r.unmatched ? {unmatched: true} : 
 DECKS = [
     {"id": "3", "name": "A", "format": "Standard",
      "cards": {"shock": ["Shock", 4], "island": ["Island", 20], "opt": ["Opt", 4]}},
-    {"id": "3-brawl", "name": "A Brawl", "format": "Brawl",
+    {"id": "3-standard-brawl", "name": "A Brawl", "format": "Standard Brawl",
      "cards": {"shock": ["Shock", 1], "island": ["Island", 20], "opt": ["Opt", 1]}},
     {"id": "10", "name": "B", "format": "Standard",
      "cards": {"shock": ["Shock", 4], "island": ["Island", 20], "opt": ["Opt", 4]}},
