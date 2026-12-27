@@ -40,6 +40,9 @@ same round: deck 109, Skyclave Apparition for Eject the Warp Core.
   for Kraven, Proud Predator was offered after the deck 114 ingest and not answered.
 
 ---
+- 86: Proft's Eidetic Memory for Raph & Mikey, Troublemakers (also weighed: Venus, Torn Between Worlds;
+  Raphael, the Nightwatcher; The Thing, Ben Grimm). Declined 2026-12-27.
+- 75-historic-brawl: Six for Blooming Cactusfolk. Declined 2026-12-27.
 
 ## NEXT-SESSION.md records, moved 2026-12-14
 

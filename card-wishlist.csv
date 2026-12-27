@@ -82,8 +82,6 @@ If one or more tokens would be created under your control, those tokens plus tha
 {B}, Sacrifice X Squirrels: Target creature gets +X/-X until end of turn.",B/G,Squirrel; Warrior; sacrifice; tokens; pump; removal; landwalk,BLC,82,Mythic,75-historic-brawl,Thranduil package 2026-11-05,5.0,seed
 Birds of Paradise,Creature — Bird,"Flying
 {T}: Add one mana of any color.",G,Bird; mana; flying; evasion,BLC,81,Rare,96,,4.0,seed
-Battlefield Forge,Land,"{T}: Add {C}.
-{T}: Add {R} or {W}. This land deals 1 damage to you.",W/R,mana,BRO,257,Rare,85,,4.0,seed
 Brushland,Land,"{T}: Add {C}.
 {T}: Add {G} or {W}. This land deals 1 damage to you.",W/G,mana,BRO,259,Rare,95; 117,,4.0,seed
 Deathbloom Ritualist,Creature — Elf Warlock,"{T}: Add X mana of any one color, where X is the number of creature cards in your graveyard.",B/G,Elf; Warlock; graveyard; mana,BRO,208,Rare,75-historic-brawl,,4.0,seed
@@ -373,7 +371,6 @@ Sanctum Weaver,Enchantment Creature — Dryad,"{T}: Add X mana of any one color,
 Lazotep Chancellor,Creature — Zombie Wizard,"Whenever you discard a card, you may pay {1}. If you do, amass Zombies 2. (Put two +1/+1 counters on an Army you control. It's also a Zombie. If you don't control an Army, create a 0/0 black Zombie Army creature token first.)",U/B,Zombie; Wizard; counters; tokens; amass; go-wide,J21,702,Uncommon,91,,2.0,seed
 Army of the Damned,Sorcery,"Create thirteen tapped 2/2 black Zombie creature tokens.
 Flashback {7}{B}{B}{B} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",B,graveyard; tokens; flashback; recursion; spellslinger,J25,399,Mythic,91,,4.5,seed
-Combat Celebrant,Creature — Human Warrior,"If this creature hasn't been exerted this turn, you may exert it as it attacks. When you do, untap all other creatures you control and after this phase, there is an additional combat phase. (An exerted creature won't untap during your next untap step.)",R,Human; Warrior; exert,J25,531,Mythic,116,,4.5,seed
 "Liliana, Death's Majesty",Legendary Planeswalker — Liliana,"+1: Create a 2/2 black Zombie creature token. Mill two cards.
 −3: Return target creature card from your graveyard to the battlefield. That creature is a black Zombie in addition to its other colors and types.
 −7: Destroy all non-Zombie creatures.",B,Liliana; planeswalker; reanimator; graveyard; mill; tokens,J25,458,Mythic,91,,10.0,seed
@@ -389,8 +386,6 @@ Whenever this creature deals combat damage to a player, put two +1/+1 counters o
 Leaf-Crowned Visionary,Creature — Elf Druid,"Other Elves you control get +1/+1.
 Whenever you cast an Elf spell, you may pay {G}. If you do, draw a card.",G,Elf; Druid; card draw; pump,J25,683,Rare,75-historic-brawl,,7.0,seed
 Voice of the Woods,Creature — Elf,Tap five untapped Elves you control: Create a 7/7 green Elemental creature token with trample. (It can deal excess combat damage to the player or planeswalker it's attacking.),G,Elf; tokens,J25,738,Rare,75-historic-brawl,,3.0,seed
-"Danitha Capashen, Paragon",Legendary Creature — Human Knight,"First strike, vigilance, lifelink
-Aura and Equipment spells you cast cost {1} less to cast.",W,Human; Knight; lifegain; cost-reduction; lifelink; vigilance; combat; first strike,J25,59,Uncommon,117,,5.0,seed
 Go for the Throat,Instant,Destroy target nonartifact creature.,B,removal,J25,447,Uncommon,75-historic-brawl; 96; 116; 122,,3.0,seed
 Paradise Druid,Creature — Elf Druid,"This creature has hexproof as long as it's untapped. (It can't be the target of spells or abilities your opponents control.)
 {T}: Add one mana of any color.",G,Elf; Druid; mana; hexproof; protection,J25,698,Uncommon,75-historic-brawl; 96,,3.0,seed

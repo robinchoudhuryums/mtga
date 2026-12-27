@@ -10730,3 +10730,79 @@ Sheltering Landscape,Land,"{T}: Add {C}.
 Cycling {R}{G}{W} ({R}{G}{W}, Discard this card: Draw a card.)",W/R/G,card draw; sacrifice; ramp; mana; cycling,MH3,227,1
 "Glamdring, Foe-hammer",Legendary Artifact — Equipment // Sorcery — Adventure,"Instant and sorcery spells you cast cost {X} less to cast, where X is equipped creature's power.
 Equip {2} // Mill six cards, then put all instant and sorcery cards from among them into your hand. (Then exile this card. You may cast the artifact later from exile.)",U,equipment; Adventure; mill; cost-reduction; exile cast; spellslinger; equip; graveyard,HOB,174,1
+"Feather, the Redeemed",Legendary Creature — Angel,"Flying
+Whenever you cast an instant or sorcery spell that targets a creature you control, exile that card instead of putting it into your graveyard as it resolves. If you do, return it to your hand at the beginning of the next end step.",W/R,Angel; graveyard; spellslinger; flying; evasion,WAR,197,1
+Sif's Spearmaster,Creature — God Warrior Hero,{T}: This creature deals damage equal to its power to target opponent.,R,God; Warrior; Hero,MSC,765,1
+Erratic Cyclops,Creature — Cyclops Shaman,"Trample
+Whenever you cast an instant or sorcery spell, this creature gets +X/+0 until end of turn, where X is that spell's mana value.",R,Cyclops; Shaman; pump; spellslinger; trample; evasion,GRN,98,1
+"Krenko, Tin Street Kingpin",Legendary Creature — Goblin,"Whenever Krenko attacks, put a +1/+1 counter on it, then create a number of 1/1 red Goblin creature tokens equal to Krenko's power.",R,Goblin; counters; tokens,J25,572,1
+"Kirk, Enterprising Captain",Legendary Creature — Human Officer,"Menace (This creature can't be blocked except by two or more creatures.)
+Whenever Kirk attacks while creatures you control have total power 8 or greater, exile the top card of your library. You may play that card this turn.",R,Human; Officer; impulse; menace; evasion,TRC,198,1
+"Éowyn, Fearless Knight",Legendary Creature — Human Knight,"Haste
+When Éowyn enters, exile target creature an opponent controls with greater power. Legendary creatures you control gain protection from each of that creature's colors until end of turn.",W/R,Human; Knight; removal; etb; haste; aggro,LTR,201,1
+"Zada, Hedron Grinder",Legendary Creature — Goblin Ally,"Whenever you cast an instant or sorcery spell that targets only Zada, copy that spell for each other creature you control that the spell could target. Each copy targets a different one of those creatures.",R,Goblin; Ally; spellslinger; spell copy,J25,76,1
+Mother of Runes,Creature — Human Cleric,{T}: Target creature you control gains protection from the color of your choice until end of turn.,W,Human; Cleric,AA2,1,1
+"Jor Kadeen, First Goldwarden",Legendary Creature — Human Rebel,"Trample
+Whenever Jor Kadeen attacks, it gets +X/+X until end of turn, where X is the number of equipped creatures you control. Then if Jor Kadeen's power is 4 or greater, draw a card.",W/R,Human; Rebel; card draw; pump; trample; evasion,ONE,203,1
+Stoneforge Mystic,Creature — Kor Artificer,"When this creature enters, you may search your library for an Equipment card, reveal it, put it into your hand, then shuffle.
+{1}{W}, {T}: You may put an Equipment card from your hand onto the battlefield.",W,Kor; Artificer; equipment; etb,WWK,20,1
+"Danitha Capashen, Paragon",Legendary Creature — Human Knight,"First strike, vigilance, lifelink
+Aura and Equipment spells you cast cost {1} less to cast.",W,Human; Knight; lifegain; cost-reduction; lifelink; vigilance; combat; first strike,J25,59,1
+"Akiri, Fearless Voyager",Legendary Creature — Kor Warrior,"Whenever you attack a player with one or more equipped creatures, draw a card.
+{W}: You may unattach an Equipment from a creature you control. If you do, tap that creature and it gains indestructible until end of turn.",W/R,Kor; Warrior; equipment; card draw; indestructible; resilience,ZNR,220,1
+Bruenor Battlehammer,Legendary Creature — Dwarf Warrior,"Each creature you control gets +2/+0 for each Equipment attached to it.
+You may pay {0} rather than pay the equip cost of the first equip ability you activate each turn.",W/R,Dwarf; Warrior; equipment; pump,AFR,219,1
+Esper Sentinel,Artifact Creature — Human Soldier,"Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is this creature's power.",W,Human; Soldier; card draw,J21,75,1
+Balduvian Berserker,Creature — Kor Berserker,"Enlist (As this creature attacks, you may tap a nonattacking creature you control without summoning sickness. When you do, add its power to this creature's until end of turn.)
+When this creature dies, it deals damage equal to its power to any target.",R,Kor; Berserker; enlist,DMU,116,1
+"Picard, Leading by Example",Legendary Creature — Human Officer,"{1}, {T}: Another target creature gets +X/+X until end of turn, where X is Picard's power. Activate only as a sorcery.",W,Human; Officer; pump,TRK,29,1
+Temur Battle Rage,Instant,"Target creature gains double strike until end of turn.
+Ferocious — That creature also gains trample until end of turn if you control a creature with power 4 or greater.",R,ferocious; trample; evasion; double strike; combat; aggro,EA1,10,1
+Seize the Day,Sorcery,"Untap target creature. After this main phase, there is an additional combat phase followed by an additional main phase.
+Flashback {2}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)",R,graveyard; flashback; recursion; spellslinger,MAR,73,1
+Mishra's Command,Sorcery,"Choose two —
+• Choose target player. They may discard up to X cards. Then they draw a card for each card discarded this way.
+• This spell deals X damage to target creature.
+• This spell deals X damage to target planeswalker.
+• Target creature gets +X/+0 and gains haste until end of turn.",R,card draw; burn; pump; haste; aggro,BRO,141,1
+Bionic Blow,Sorcery,Target creature you control gets +X/+0 until end of turn. Then it deals damage equal to its power to up to one other target creature.,R,pump,MSC,680,1
+Sword of Forge and Frontier,Artifact — Equipment,"Equipped creature gets +2/+2 and has protection from red and from green.
+Whenever equipped creature deals combat damage to a player, exile the top two cards of your library. You may play those cards this turn. You may play an additional land this turn.
+Equip {2}",Colorless,equipment; pump; impulse; equip,ONE,244,1
+Kaldra Compleat,Legendary Artifact — Equipment,"Living weapon
+Indestructible
+Equipped creature gets +5/+5 and has first strike, trample, indestructible, haste, and ""Whenever this creature deals combat damage to a creature, exile that creature.""
+Equip {7}",Colorless,equipment; pump; indestructible; resilience; equip; living weapon; trample; evasion; first strike; combat; haste; aggro,AA3,21,1
+"Odric, Lunarch Marshal",Legendary Creature — Human Soldier,"At the beginning of each combat, creatures you control gain first strike until end of turn if a creature you control has first strike. The same is true for flying, deathtouch, double strike, haste, hexproof, indestructible, lifelink, menace, reach, skulk, trample, and vigilance.",W,Human; Soldier; lifegain; first strike; combat,SIR,39,1
+Exploratory Mission,Enchantment,"Landfall — Whenever a land you control enters, put a quest counter on this enchantment. Then exile cards from the top of your library until you exile a nonland card. You may play that card this turn. If this enchantment has five or more quest counters on it, add {R}{R}.",R,counters; card advantage; landfall; lands,TRK,150,1
+Battlefield Forge,Land,"{T}: Add {C}.
+{T}: Add {R} or {W}. This land deals 1 damage to you.",W/R,mana,BRO,257,1
+Needleverge Pathway,Land // Land,{T}: Add {R}. // {T}: Add {W}.,W/R,mana,ZNR,263,1
+Kazuul's Fury,Instant // Land,"As an additional cost to cast this spell, sacrifice a creature.
+Kazuul's Fury deals damage equal to the sacrificed creature's power to any target. // This land enters tapped.
+{T}: Add {R}.",R,sacrifice; mana,ZNR,146,1
+Legion Leadership,Instant // Land,"Until end of turn, double target creature's power and it gains first strike. // This land enters tapped.
+{T}: Add {R} or {W}.",W/R,mana; double; first strike; combat,MH3,255,1
+Combat Celebrant,Creature — Human Warrior,"If this creature hasn't been exerted this turn, you may exert it as it attacks. When you do, untap all other creatures you control and after this phase, there is an additional combat phase. (An exerted creature won't untap during your next untap step.)",R,Human; Warrior; exert,J25,531,1
+Mardu Ascendancy,Enchantment,"Whenever a nontoken creature you control attacks, create a 1/1 red Goblin creature token that's tapped and attacking.
+Sacrifice this enchantment: Creatures you control get +0/+3 until end of turn.",W/B/R,sacrifice; tokens; pump,KTK,185,1
+Skyknight Vanguard,Creature — Human Knight,"Flying
+Whenever this creature attacks, create a 1/1 white Soldier creature token that's tapped and attacking.",W/R,Human; Knight; tokens; flying; evasion,M20,218,1
+"Adeline, Resplendent Cathar",Legendary Creature — Human Knight,"Vigilance
+Adeline's power is equal to the number of creatures you control.
+Whenever you attack, for each opponent, create a 1/1 white Human creature token that's tapped and attacking that player or a planeswalker they control.",W,Human; Knight; tokens; vigilance; combat,J25,57,1
+Shared Animosity,Enchantment,"Whenever a creature you control attacks, it gets +1/+0 until end of turn for each other attacking creature that shares a creature type with it.",R,pump,MOR,104,1
+"Aurelia, the Law Above",Legendary Creature — Angel,"Flying, vigilance, haste
+Whenever a player attacks with three or more creatures, you draw a card.
+Whenever a player attacks with five or more creatures, Aurelia deals 3 damage to each of your opponents and you gain 3 life.",W/R,Angel; lifegain; card draw; burn; noncombat damage; flying; evasion; vigilance; combat; haste; aggro,MKM,188,1
+"Kor, Cause of Vengeance",Legendary Creature — Klingon Warrior Officer,"Whenever you attack, you may sacrifice another creature. If you do, draw a card, then Klingons and Warriors you control get +2/+2 until end of turn.",W/B/R,Klingon; Warrior; Officer; card draw; sacrifice; pump,TRC,96,1
+"Locke, Treasure Hunter",Legendary Creature — Human Rogue,"Locke can't be blocked by creatures with greater power.
+Mug — Whenever Locke attacks, each player mills a card. If a land card was milled this way, create a Treasure token. Until end of turn, you may cast a spell from among those cards.",B/R,Human; Rogue; mill; tokens; treasure; graveyard,FIC,87,1
+"Merry, Esquire of Rohan",Legendary Creature — Halfling Knight,"Haste
+Merry has first strike as long as it's equipped.
+Whenever you attack with Merry and another legendary creature, draw a card.",W/R,Halfling; Knight; card draw; haste; aggro; first strike; combat,LTR,215,1
+Adept Watershaper,Creature — Merfolk Cleric,Other tapped creatures you control have indestructible.,W,Merfolk; Cleric; indestructible; resilience,ECL,3,1
+"Myrel, Shield of Argive",Legendary Creature — Human Soldier,"During your turn, your opponents can't cast spells or activate abilities of artifacts, creatures, or enchantments.
+Whenever Myrel attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control.",W,Human; Soldier; tokens,BRO,18,1
+"Witch-king, Bringer of Ruin",Legendary Creature — Wraith Noble,"Flying
+Whenever Witch-king attacks, defending player sacrifices a creature with the least power among creatures they control.",B,Wraith; Noble; sacrifice; flying; evasion,LTR,293,1

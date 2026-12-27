@@ -25,6 +25,7 @@ eerie
 emerge
 empower jace
 enchant
+enlist
 entwine
 escalate
 exert
@@ -41,6 +42,7 @@ incubate
 intensity
 jump
 landwalk
+living weapon
 madness
 meld
 monstrosity
