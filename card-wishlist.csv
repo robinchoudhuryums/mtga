@@ -4,9 +4,6 @@ As long as your devotion to white and black is less than seven, Athreos isn't a 
 Whenever another creature you own dies, return it to your hand unless target opponent pays 3 life.",W/B,God; indestructible; resilience,,,Mythic,113,,8.0,seed
 Mox Amber,Legendary Artifact,{T}: Add one mana of any color among legendary creatures and planeswalkers you control.,Colorless,mana,,,Mythic,113,,5.5,seed
 Ashnod's Altar,Artifact,Sacrifice a creature: Add {C}{C}.,Colorless,sacrifice,,,Rare,113,,3.0,seed
-"Casey Jones, Back Alley Brute",Legendary Creature — Human Berserker,"Menace
-Whenever Casey Jones attacks, put a +1/+1 counter on target attacking creature.
-Whenever you put one or more +1/+1 counters on a creature you control, Casey Jones deals that much damage to target opponent.",R,Human; Berserker; counters; noncombat damage; menace; evasion,,,Rare,114,,5.5,seed
 Kinzu of the Bleak Coven,Legendary Creature — Phyrexian Vampire,"Flying
 Whenever another nontoken creature you control dies, you may pay 2 life and exile it. If you do, create a token that's a copy of that creature, except it's 1/1 and has toxic 1. (Players dealt combat damage by it also get a poison counter.)",B,Phyrexian; Vampire; pay life; tokens; flying; evasion,,,Rare,113,,5.5,seed
 Urabrask's Forge,Artifact,"At the beginning of combat on your turn, put an oil counter on this artifact, then create an X/1 red Phyrexian Horror creature token with trample and haste, where X is the number of oil counters on this artifact. Sacrifice that token at the beginning of the next end step.",R,counters; sacrifice; tokens,,,Rare,112,,5.5,seed
@@ -429,8 +426,6 @@ Minas Tirith Garrison,Creature — Human Soldier,"Minas Tirith Garrison's power 
 Whenever this creature attacks, you may tap any number of untapped Humans you control. Draw a card for each Human tapped this way.",U,Human; Soldier; card draw,HOC,180,Rare,115,,6.5,seed
 Elvish Mystic,Creature — Elf Druid,{T}: Add {G}.,G,Elf; Druid; mana,HOC,205,Common,75-historic-brawl,,1.5,seed
 Genesis Ultimatum,Sorcery,Look at the top five cards of your library. Put any number of permanent cards from among them onto the battlefield and the rest into your hand. Exile Genesis Ultimatum.,U/R/G,selection,IKO,189,Rare,111,deck 111 (Eshki),3.0,seed
-Quartzwood Crasher,Creature — Dinosaur Beast,"Trample
-Whenever one or more creatures you control with trample deal combat damage to a player, create an X/X green Dinosaur Beast creature token with trample, where X is the amount of damage those creatures dealt to that player.",R/G,Dinosaur; Beast; tokens; trample; evasion,IKO,201,Rare,114,,5.5,seed
 Zagoth Triome,Land — Swamp Forest Island,"({T}: Add {B}, {G}, or {U}.)
 This land enters tapped.
 Cycling {3} ({3}, Discard this card: Draw a card.)",U/B/G,Swamp; Forest; Island; card draw; mana; cycling,IKO,259,Rare,75-historic-brawl; 96,,3.0,seed
@@ -582,8 +577,6 @@ Ixalli's Lorekeeper,Creature — Human Druid,{T}: Add one mana of any color. Spe
 Poison Dart Frog,Creature — Frog,"Reach
 {T}: Add one mana of any color.
 {2}: This creature gains deathtouch until end of turn.",G,Frog; mana; reach; defense,LCI,207,Common,50,,1.5,seed
-Legolas's Quick Reflexes,Instant,"Split second (As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)
-Untap target creature. Until end of turn, it gains reach, hexproof, and ""Whenever this creature becomes tapped, it deals damage equal to its power to up to one target creature.""",G,split second; hexproof; protection; reach; defense,LTC,493,Rare,114,,4.5,seed
 "Aragorn and Arwen, Wed",Legendary Creature — Human Elf Noble,"Vigilance
 Whenever Aragorn and Arwen enters or attacks, put a +1/+1 counter on each other creature you control. You gain 1 life for each other creature you control.",W/G,Human; Elf; Noble; counters; lifegain; vigilance; combat,LTR,287,Mythic,117,,7.0,seed
 Barad-dûr,Legendary Land,"Barad-dûr enters tapped unless you control a legendary creature.
@@ -627,9 +620,6 @@ Whenever this creature enters or deals combat damage to a player, draw a card, t
 +1: Draw a card, then discard a card.
 −3: Target creature you don't control phases out. (Treat it and anything attached to it as though they don't exist until its controller's next turn.)
 −10: Take two extra turns after this one.",U,Teferi; planeswalker; card draw,M21,75,Mythic,120,,7.0,seed
-"Radha, Heart of Keld",Legendary Creature — Elf Warrior,"During your turn, Radha has first strike.
-You may look at the top card of your library any time, and you may play lands from the top of your library.
-{4}{R}{G}: Radha gets +X/+X until end of turn, where X is the number of lands you control.",R/G,Elf; Warrior; card advantage; pump; selection; first strike; combat,M21,224,Rare,114,,3.5,seed
 Conclave Mentor,Creature — Centaur Cleric,"If one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters are put on that creature instead.
 When this creature dies, you gain life equal to its power.",W/G,Centaur; Cleric; counters; lifegain,M21,216,Uncommon,117,,4.5,seed
 Rewind,Instant,Counter target spell. Untap up to four lands.,U,counterspell,M21,63,Uncommon,120,,3.0,seed
@@ -648,8 +638,6 @@ Other permanents you control have hexproof. (They can't be the targets of spells
 Rancor,Enchantment — Aura,"Enchant creature
 Enchanted creature gets +2/+0 and has trample.
 When this Aura is put into a graveyard from the battlefield, return it to its owner's hand.",G,aura; graveyard; pump; bounce; enchant; trample; evasion,MAR,82,Mythic,117,,4.5,seed
-Ravenous Tyrannosaurus,Creature — Dinosaur,"Devour 3 (As this creature enters, you may sacrifice any number of creatures. It enters with three times that many +1/+1 counters on it.)
-Whenever this creature attacks, it deals damage equal to its power to up to one other target creature. Excess damage is dealt to that creature's controller instead.",R/G,Dinosaur; counters; devour; sacrifice; tokens,MAR,93,Mythic,114,,6.0,seed
 "Skithiryx, the Blight Dragon",Legendary Creature — Phyrexian Dragon Skeleton,"Flying
 Infect (This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)
 {B}: Skithiryx gains haste until end of turn.
@@ -795,8 +783,6 @@ At the beginning of your upkeep, double the number of +1/+1 counters on each Gam
 "Minotaur, Roxxon CEO",Legendary Creature — Minotaur Villain,"Whenever Minotaur, Roxxon CEO or another nontoken creature dies, you create a 2/1 black Villain creature token with menace. (It can't be blocked except by two or more creatures.)",B,Minotaur; Villain; tokens,MSC,539,Rare,121,,5.5,seed
 Pick Up the Pace,Enchantment,"Whenever a creature you control that entered this turn attacks, exile the top card of your library.
 You may play cards exiled with this enchantment as long as you attacked this turn.",R,impulse,MSC,702,Rare,116,,3.0,seed
-"Darwin, Adaptive Mutant",Legendary Creature — Mutant Hero,"Evolve (Whenever a creature you control enters, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)
-Remove two +1/+1 counters from Darwin: He gains indestructible until end of turn. (Damage and effects that say ""destroy"" don't destroy him.)",G,Mutant; Hero; counters; evolve; indestructible; resilience,MSC,718,Uncommon,114,,2.5,seed
 Lightning Bolt,Instant,Lightning Bolt deals 3 damage to any target.,R,burn,MSC,806,Uncommon,116; 118; 122,,3.0,seed
 Secure Detention,Enchantment — Aura,"Enchant artifact or creature
 When this Aura enters, create a 1/1 white Soldier creature token.
@@ -946,8 +932,6 @@ At the beginning of your end step, put a +1/+1 counter on each Ooze you control.
 −8: You get an emblem with ""At the beginning of each end step, create a 4/4 red and green Beast creature token with trample.""",R/G,Domri; planeswalker; counters; tokens; selection,RNA,166,Mythic,114,,8.5,seed
 Sharktocrab,Creature — Shark Octopus Crab,"{2}{G}{U}: Adapt 1. (If this creature has no +1/+1 counters on it, put a +1/+1 counter on it.)
 Whenever one or more +1/+1 counters are put on this creature, tap target creature an opponent controls. That creature doesn't untap during its controller's next untap step.",U/G,Shark; Octopus; Crab; counters; adapt,RNA,206,Uncommon,115,,2.0,seed
-Sunder Shaman,Creature — Giant Shaman,"This creature can't be blocked by more than one creature.
-Whenever this creature deals combat damage to a player, destroy target artifact or enchantment that player controls.",R/G,Giant; Shaman; removal,RNA,210,Uncommon,114,,4.5,seed
 Skewer the Critics,Sorcery,"Spectacle {R} (You may cast this spell for its spectacle cost rather than its mana cost if an opponent lost life this turn.)
 Skewer the Critics deals 3 damage to any target.",R,burn; spectacle,RNA,115,Common,93,,2.0,seed
 "Minamo, School at Water's Edge",Legendary Land,"{T}: Add {U}.
@@ -1249,7 +1233,6 @@ Futurist Spellthief,Creature — Moonfolk Wizard,"Flash
 When this creature enters, conjure a duplicate of target spell into your hand. That card perpetually gains prismatic.",U,Moonfolk; Wizard; etb; flash; tempo; conjure,YNEO,8,Rare,120,,3.0,seed
 Blooming Cactusfolk,Creature — Plant Druid,"Trample
 At the beginning of your end step, nonland cards in your hand perpetually gain ""This spell costs {1} less to cast.""",G,Plant; Druid; cost-reduction; trample; evasion,YOTJ,16,Rare,75-historic-brawl,Thranduil package 2026-11-05,3.0,seed
-Cabaretti Revels,Enchantment,"Whenever you cast a creature spell, seek a creature card with lesser mana value, then put it onto the battlefield.",R/G,seek; card draw,YSNC,21,Rare,114,,5.5,seed
 Choice of Fortunes,Sorcery,"Seek two cards. You may shuffle them into your library. If you do, seek two cards.
 You have no maximum hand size for the rest of the game.",U,seek; card draw,YSNC,5,Uncommon,120,,3.5,seed
 Oasis of Renewal,Legendary Enchantment,"When Oasis of Renewal enters and whenever a land card leaves your graveyard, seek a land card. This ability triggers only once each turn.

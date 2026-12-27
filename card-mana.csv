@@ -4682,6 +4682,25 @@ Diregraf Rebirth,{3}{B}{G},5,Flashback
 Drown in Ichor,{1}{B},2,Proliferate
 Moldervine Reclamation,{3}{B}{G},5,
 Goblin Bombardment,{1}{R},2,
+"Wolverine, Best There Is",{1}{R}{G},3,Heal;Regenerate;Unrivaled Lethality;Double
+"Radha, Heart of Keld",{1}{R}{G},3,
+Legolas's Quick Reflexes,{G},1,Split second
+"Domri, Anarch of Bolas",{1}{R}{G},3,Fight
+"Casey Jones, Back Alley Brute",{3}{R},4,Menace
+"Darwin, Adaptive Mutant",{1}{G},2,Evolve
+Unnatural Growth,{1}{G}{G}{G}{G},5,Double
+"Xenagos, God of Revels",{3}{R}{G},5,Indestructible
+Quartzwood Crasher,{2}{R}{R}{G},5,Trample
+Neyith of the Dire Hunt,{2}{G}{G},4,Double
+Cabaretti Revels,{1}{R}{G},3,Seek
+Collective Resistance,{1}{G},2,Escalate
+Sunder Shaman,{R}{R}{G}{G},4,
+Questing Beast,{2}{G}{G},4,Vigilance;Haste;Deathtouch
+Ravenous Tyrannosaurus,{4}{R}{G},6,Devour
+Khenra Charioteer,{1}{R}{G},3,Trample
+Fiendlash,{1}{R},2,Equip
+Cinder Glade,,0,
+Rootbound Crag,,0,
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -5192,7 +5211,6 @@ Grind // Dust,{1}{B} // {3}{W},6,Aftermath
 "Hapatra, Vizier of Poisons",{B}{G},2,
 Heaven // Earth,{X}{G} // {X}{R}{R},3,Aftermath
 Honored Crop-Captain,{R}{W},2,
-Khenra Charioteer,{1}{R}{G},3,Trample
 Leave // Chance,{1}{W} // {3}{R},6,Aftermath
 The Locust God,{4}{U}{R},6,Flying
 Lord of Extinction,{3}{B}{G},5,
@@ -6650,7 +6668,6 @@ Lovestruck Beast // Heart's Desire,{2}{G} // {G},3,
 Oakhame Adversary,{3}{G},4,Deathtouch
 Once and Future,{3}{G},4,Adamant
 Outmuscle,{3}{G},4,Adamant;Fight
-Questing Beast,{2}{G}{G},4,Vigilance;Haste;Deathtouch
 Return of the Wildspeaker,{4}{G},5,
 Rosethorn Acolyte // Seasonal Ritual,{2}{G} // {G},3,
 Rosethorn Halberd,{G},1,Equip
@@ -7102,7 +7119,6 @@ Key to the City,{2},2,
 Mind Stone,{2},2,
 Canopy Vista,,0,
 Choked Estuary,,0,
-Cinder Glade,,0,
 Foreboding Ruins,,0,
 Fortified Village,,0,
 Game Trail,,0,
@@ -7829,7 +7845,6 @@ Sigil of Myrkul,{2}{B},3,Mill
 Summon Undead,{4}{B},5,Mill
 Wand of Orcus,{2}{B},3,Equip
 Breath Weapon,{2}{R},3,
-Fiendlash,{1}{R},2,Equip
 Nalfeshnee,{5}{R},6,Flying
 Reckless Barbarian,{1}{R},2,
 Swashbuckler Extraordinaire,{2}{R},3,Treasure
@@ -8128,7 +8143,6 @@ Lore Drakkis,{1}{U}{R},3,Mutate
 Necropanther,{1}{W}{B},3,Mutate
 Offspring's Revenge,{2}{R}{W}{B},5,
 Parcelbeast,{2}{G}{U},4,Mutate
-Quartzwood Crasher,{2}{R}{R}{G},5,Trample
 Regal Leosaur,{R}{W},2,Mutate
 Skull Prophet,{B}{G},2,Mill
 Skycat Sovereign,{W}{U},2,Flying
@@ -9111,7 +9125,6 @@ Living Lightning,{3}{R},4,
 Spiteful Prankster,{2}{R},3,
 "Zurzoth, Chaos Rider",{2}{R},3,
 Allosaurus Shepherd,{G},1,
-Neyith of the Dire Hunt,{2}{G}{G},4,Double
 Lightning-Core Excavator,{1},1,
 Aegis of the Heavens,{1}{W},2,
 Aerial Assault,{2}{W},3,
@@ -10255,7 +10268,6 @@ Shelldock Isle,,0,Hideaway
 "Saruman, the White Hand",{1}{U}{B}{R},4,Amass
 The Gaffer,{2}{W},3,
 Relic of Sauron,{4},4,
-Legolas's Quick Reflexes,{G},1,Split second
 Banish from Edoras,{4}{W},5,
 The Battle of Bywater,{1}{W}{W},3,Food
 Bill the Pony,{3}{W},4,Food
@@ -11004,7 +11016,6 @@ Leafkin Avenger,{2}{R}{G},4,
 Lorescale Coatl,{1}{G}{U},3,
 "Niambi, Esteemed Speaker",{W}{U},2,Flash
 Obsessive Stitcher,{1}{U}{B},3,
-"Radha, Heart of Keld",{1}{R}{G},3,
 Twinblade Assassins,{3}{B}{G},5,
 Watcher of the Spheres,{W}{U},2,Flying
 Chrome Replicator,{5},5,
@@ -11084,9 +11095,7 @@ Rancor,{G},1,Enchant
 Steely Resolve,{1}{G},2,
 Fight to the Death,{R}{W},2,
 Privileged Position,{2}{G/W}{G/W}{G/W},5,
-Ravenous Tyrannosaurus,{4}{R}{G},6,Devour
 Sundering Growth,{G/W}{G/W},2,Populate
-"Wolverine, Best There Is",{1}{R}{G},3,Heal;Regenerate;Unrivaled Lethality;Double
 Horn of Greed,{3},3,
 Coppercoat Vanguard,{1}{W},2,
 Deification,{1}{W},2,
@@ -11278,7 +11287,6 @@ Voidpouncer,{1}{R},2,Devoid;Kicker
 Wheel of Potential,{2}{R},3,
 Basking Broodscale,{1}{G},2,Devoid;Adapt
 Birthing Ritual,{1}{G},2,
-Collective Resistance,{1}{G},2,Escalate
 Colossal Dreadmask,{4}{G}{G},6,Equip;Living weapon
 Eldrazi Repurposer,{2}{G},3,Devoid
 Evolution Witness,{2}{G},3,Adapt
@@ -11575,7 +11583,6 @@ Timberland Guide,{1}{G},2,
 Tireless Hauler // Dire-Strain Brawler,{4}{G},5,Vigilance;Transform;Daybound;Nightbound
 Tovolar's Huntmaster // Tovolar's Packleader,{4}{G}{G},6,Transform;Daybound;Fight;Nightbound
 Turn the Earth,{G},1,Flashback
-Unnatural Growth,{1}{G}{G}{G}{G},5,Double
 Willow Geist,{G},1,Trample
 Angelfire Ignition,{1}{R}{W},3,Flashback
 Arcane Infusion,{U}{R},2,Flashback
@@ -12219,7 +12226,6 @@ Accelerated Evolution,{2}{G},3,Enchant;Flash
 Advancing the Spirit,{2}{G},3,
 Beast Mode,{1}{G},2,Teamwork
 Big Bertha,{X}{G},1,Vigilance
-"Darwin, Adaptive Mutant",{1}{G},2,Evolve
 Devil Dinosaur,{2}{G}{G},4,Trample
 Doorman,{1}{G},2,
 Hit-Monkey,{3}{G},4,Reach;Vigilance;Hexproof;Haste;Deathtouch
@@ -13064,7 +13070,6 @@ Growing Ranks,{2}{G/W}{G/W},4,Populate
 "Kruphix, God of Horizons",{3}{G}{U},5,Indestructible
 Nightveil Specter,{U/B}{U/B}{U/B},3,Flying
 "Phenax, God of Deception",{3}{U}{B},5,Indestructible;Mill
-"Xenagos, God of Revels",{3}{R}{G},5,Indestructible
 Ajani Steadfast,{3}{W},4,
 Call the Gatewatch,{2}{W},3,
 "Elspeth, Sun's Champion",{4}{W}{W},6,
@@ -13469,7 +13474,6 @@ Seraph of the Scales,{2}{W}{B},4,Flying;Afterlife
 Sharktocrab,{2}{G}{U},4,Adapt
 Sphinx of New Prahv,{W}{W}{U}{U},4,Flying;Vigilance
 Sphinx's Insight,{2}{W}{U},4,Addendum
-Sunder Shaman,{R}{R}{G}{G},4,
 Syndicate Guildmage,{W}{B},2,
 "Zegana, Utopian Speaker",{2}{G}{U},4,Adapt
 Footlight Fiend,{B/R},1,
@@ -14964,7 +14968,6 @@ Heroes in a Half Shell,{W}{U}{B}{R}{G},5,Vigilance;Haste;Trample;Menace
 "April O'Neil, Live on the Scene",{1}{U},2,Investigate;Partner
 "Bebop, Skull & Crossbones",{1}{B},2,Partner with;Partner;Deathtouch
 "Rat King, Pale Piper",{3}{B},4,Menace
-"Casey Jones, Back Alley Brute",{3}{R},4,Menace
 "Tempestra, Dame of Games",{1}{R},2,
 "Tokka & Rahzar, Unsupervised",{2}{R},3,First strike;Treasure
 "Leatherhead, Iron Gator",{5}{G}{G},7,Haste;Trample
@@ -15541,7 +15544,6 @@ Angrath's Rampage,{B}{R},2,
 Cruel Celebrant,{W}{B},2,
 Deathsprout,{1}{B}{B}{G},4,
 Despark,{W}{B},2,
-"Domri, Anarch of Bolas",{1}{R}{G},3,Fight
 Domri's Ambush,{R}{G},2,
 Dreadhorde Butcher,{B}{R},2,Haste
 Elite Guardmage,{2}{W}{U},4,Flying
@@ -16023,7 +16025,6 @@ Thaumatic Compass // Spires of Orazca,{2},2,Transform
 Vanquisher's Banner,{5},5,
 Drowned Catacomb,,0,
 Glacial Fortress,,0,
-Rootbound Crag,,0,
 Sunpetal Grove,,0,
 Unclaimed Territory,,0,
 "Jace, Ingenious Mind-Mage",{4}{U}{U},6,
@@ -16387,7 +16388,6 @@ Back-Alley Gardener,{R}{G}{W},3,Seek;Alliance
 Bank Job,{1}{B}{R},3,Treasure
 Bind to Secrecy,{U}{B},2,Draft from a spellbook;Conjure
 Brokers' Safeguard,{W}{U},2,
-Cabaretti Revels,{1}{R}{G},3,Seek
 Diviner of Fates,{W}{U}{B},3,Seek;Connive
 Effluence Devourer,{B}{R}{G},3,Blitz
 Obscura Polymorphist,{1}{W}{U},3,Seek

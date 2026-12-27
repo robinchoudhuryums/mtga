@@ -10233,3 +10233,55 @@ Flashback {5}{B}{G} (You may cast this card from your graveyard for its flashbac
 Drown in Ichor,Sorcery,"Target creature gets -4/-4 until end of turn. Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",B,removal; proliferate; counters,ONE,91,1
 Moldervine Reclamation,Enchantment,"Whenever a creature you control dies, you gain 1 life and draw a card.",B/G,lifegain; card draw,M20,214,1
 Goblin Bombardment,Enchantment,Sacrifice a creature: This enchantment deals 1 damage to any target.,R,sacrifice; burn; noncombat damage,MAR,23,1
+"Wolverine, Best There Is",Legendary Creature — Mutant Berserker Hero,"Unrivaled Lethality — Double all damage Wolverine would deal.
+At the beginning of each end step, if Wolverine dealt damage to another creature this turn, put a +1/+1 counter on him.
+{1}{G}: Regenerate Wolverine. (The next time he would be destroyed this turn, instead tap him, remove him from combat, and heal all damage on him.)",R/G,Mutant; Berserker; Hero; counters; regenerate; double,MAR,97,1
+"Radha, Heart of Keld",Legendary Creature — Elf Warrior,"During your turn, Radha has first strike.
+You may look at the top card of your library any time, and you may play lands from the top of your library.
+{4}{R}{G}: Radha gets +X/+X until end of turn, where X is the number of lands you control.",R/G,Elf; Warrior; card advantage; pump; selection; first strike; combat,M21,224,1
+Legolas's Quick Reflexes,Instant,"Split second (As long as this spell is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)
+Untap target creature. Until end of turn, it gains reach, hexproof, and ""Whenever this creature becomes tapped, it deals damage equal to its power to up to one target creature.""",G,split second; hexproof; protection; reach; defense,LTC,493,1
+"Domri, Anarch of Bolas",Legendary Planeswalker — Domri,"Creatures you control get +1/+0.
++1: Add {R} or {G}. Creature spells you cast this turn can't be countered.
+−2: Target creature you control fights target creature you don't control.",R/G,Domri; planeswalker; pump; fight; removal; combat,WAR,191,1
+"Casey Jones, Back Alley Brute",Legendary Creature — Human Berserker,"Menace
+Whenever Casey Jones attacks, put a +1/+1 counter on target attacking creature.
+Whenever you put one or more +1/+1 counters on a creature you control, Casey Jones deals that much damage to target opponent.",R,Human; Berserker; counters; noncombat damage; menace; evasion,TMC,22,1
+"Darwin, Adaptive Mutant",Legendary Creature — Mutant Hero,"Evolve (Whenever a creature you control enters, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)
+Remove two +1/+1 counters from Darwin: He gains indestructible until end of turn. (Damage and effects that say ""destroy"" don't destroy him.)",G,Mutant; Hero; counters; evolve; indestructible; resilience,MSC,718,1
+Unnatural Growth,Enchantment,"At the beginning of each combat, double the power and toughness of each creature you control until end of turn.",G,double,MID,206,1
+"Xenagos, God of Revels",Legendary Enchantment Creature — God,"Indestructible
+As long as your devotion to red and green is less than seven, Xenagos isn't a creature.
+At the beginning of combat on your turn, another target creature you control gains haste and gets +X/+X until end of turn, where X is that creature's power.",R/G,God; pump; indestructible; resilience; haste; aggro,PIO,318,1
+Quartzwood Crasher,Creature — Dinosaur Beast,"Trample
+Whenever one or more creatures you control with trample deal combat damage to a player, create an X/X green Dinosaur Beast creature token with trample, where X is the amount of damage those creatures dealt to that player.",R/G,Dinosaur; Beast; tokens; trample; evasion,IKO,201,1
+Neyith of the Dire Hunt,Legendary Creature — Human Warrior,"Whenever one or more creatures you control fight or become blocked, draw a card.
+At the beginning of combat on your turn, you may pay {2}{R/G}. If you do, double target creature's power until end of turn. That creature must be blocked this combat if able. ({R/G} can be paid with either {R} or {G}.)",R/G,Human; Warrior; card draw; double,JMP,30,1
+Cabaretti Revels,Enchantment,"Whenever you cast a creature spell, seek a creature card with lesser mana value, then put it onto the battlefield.",R/G,seek; card draw,YSNC,21,1
+Collective Resistance,Instant,"Escalate {G} (Pay this cost for each mode chosen beyond the first.)
+Choose one or more —
+• Destroy target artifact.
+• Destroy target enchantment.
+• Target creature gains hexproof and indestructible until end of turn.",G,removal; escalate; hexproof; protection; indestructible; resilience,MH3,147,1
+Embercleave,Legendary Artifact — Equipment,"Flash
+This spell costs {1} less to cast for each attacking creature you control.
+When Embercleave enters, attach it to target creature you control.
+Equipped creature gets +1/+1 and has double strike and trample.
+Equip {3}",R,equipment; cost-reduction; etb; pump; equip; flash; tempo; trample; evasion; double strike; combat; aggro,ELD,120,1
+Sunder Shaman,Creature — Giant Shaman,"This creature can't be blocked by more than one creature.
+Whenever this creature deals combat damage to a player, destroy target artifact or enchantment that player controls.",R/G,Giant; Shaman; removal,RNA,210,1
+Questing Beast,Legendary Creature — Beast,"Vigilance, deathtouch, haste
+Questing Beast can't be blocked by creatures with power 2 or less.
+Combat damage that would be dealt by creatures you control can't be prevented.
+Whenever Questing Beast deals combat damage to an opponent, it deals that much damage to target planeswalker that player controls.",G,Beast; vigilance; combat; haste; aggro; deathtouch; removal,ELD,171,1
+Ravenous Tyrannosaurus,Creature — Dinosaur,"Devour 3 (As this creature enters, you may sacrifice any number of creatures. It enters with three times that many +1/+1 counters on it.)
+Whenever this creature attacks, it deals damage equal to its power to up to one other target creature. Excess damage is dealt to that creature's controller instead.",R/G,Dinosaur; counters; devour; sacrifice; tokens,MAR,93,1
+Khenra Charioteer,Creature — Jackal Warrior,"Trample
+Other creatures you control have trample.",R/G,Jackal; Warrior; trample; evasion,AKR,241,1
+Fiendlash,Artifact — Equipment,"Equipped creature gets +2/+0 and has reach.
+Whenever equipped creature is dealt damage, it deals damage equal to its power to target player or planeswalker.
+Equip {2}{R}",R,equipment; pump; equip; reach; defense,HBG,182,1
+Cinder Glade,Land — Mountain Forest,"({T}: Add {R} or {G}.)
+This land enters tapped unless you control two or more basic lands.",R/G,Mountain; Forest; mana,FIC,380,1
+Rootbound Crag,Land,"This land enters tapped unless you control a Mountain or a Forest.
+{T}: Add {R} or {G}.",R/G,mana,XLN,256,1
