@@ -10435,3 +10435,159 @@ Castle Garenbrig,Land,"This land enters tapped unless you control a Forest.
 (Melds with Titania, Voice of Gaea.)",G,mill; tokens; mana; graveyard,BRO,256,1
 Verdant Catacombs,Land,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or Forest card, put it onto the battlefield, then shuffle.",Colorless,pay life; sacrifice; ramp,MH2,260,1
 Windswept Heath,Land,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Plains card, put it onto the battlefield, then shuffle.",Colorless,pay life; sacrifice; ramp,MH3,235,1
+"Katara, Waterbending Master",Legendary Creature — Human Warrior Ally,"Whenever you cast a spell during an opponent's turn, you get an experience counter.
+Whenever Katara attacks, you may draw a card for each experience counter you have. If you do, discard a card.",U,Human; Warrior; Ally; card draw,TLE,93,1
+Brazen Borrower,Creature — Faerie Rogue // Instant — Adventure,"Flash
+Flying
+This creature can block only creatures with flying. // Return target nonland permanent an opponent controls to its owner's hand.",U,Faerie; Rogue; Adventure; exile cast; bounce; flying; evasion; flash; tempo,ELD,39,1
+"Teferi, Master of Time",Legendary Planeswalker — Teferi,"You may activate loyalty abilities of Teferi on any player's turn any time you could cast an instant.
++1: Draw a card, then discard a card.
+−3: Target creature you don't control phases out. (Treat it and anything attached to it as though they don't exist until its controller's next turn.)
+−10: Take two extra turns after this one.",U,Teferi; planeswalker; card draw,M21,75,1
+Disallow,Instant,"Counter target spell, activated ability, or triggered ability. (Mana abilities can't be targeted.)",U,counterspell,KLR,46,1
+Spellgyre,Instant,"Choose one —
+• Counter target spell.
+• Surveil 2, then draw two cards. (To surveil 2, look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)",U,counterspell; graveyard; card draw; selection; surveil,BLB,72,1
+Mystic Confluence,Instant,"Choose three. You may choose the same mode more than once.
+• Counter target spell unless its controller pays {3}.
+• Return target creature to its owner's hand.
+• Draw a card.",U,counterspell; card draw; bounce,MAR,12,1
+"Lulu, Stern Guardian",Legendary Creature — Human Wizard,"Whenever an opponent attacks you, choose target creature attacking you. Put a stun counter on that creature.
+{3}{U}: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",U,Human; Wizard; counters; proliferate,FIC,38,1
+Leyline of Anticipation,Enchantment,"If this card is in your opening hand, you may begin the game with it on the battlefield.
+You may cast spells as though they had flash.",U,,M20,64,1
+"Immortus, Master of Eternity",Legendary Creature — Human Hero Villain,"{T}: Add {U} for each card you've drawn this turn. Spend this mana only to cast noncreature spells.
+Power-up — {5}{U}{U}: Each player shuffles their hand and graveyard into their library, then draws seven cards. Put a +1/+1 counter on Immortus. (Activate each power-up ability only once. Reduce the cost by his mana cost if he entered this turn.)",U,Human; Hero; Villain; counters; graveyard; mana; power-up; payoff,MSC,623,1
+Mithril Coat,Legendary Artifact — Equipment,"Flash
+Indestructible
+When Mithril Coat enters, attach it to target legendary creature you control.
+Equipped creature has indestructible.
+Equip {3}",Colorless,equipment; etb; indestructible; resilience; equip; flash; tempo,LTR,245,1
+"Teferi, Mage of Zhalfir",Legendary Creature — Human Wizard,"Flash
+Creature cards you own that aren't on the battlefield have flash.
+Each opponent can cast spells only any time they could cast a sorcery.",U,Human; Wizard; flash; tempo,FCA,32,1
+The Water Crystal,Legendary Artifact,"Blue spells you cast cost {1} less to cast.
+If an opponent would mill one or more cards, they mill that many cards plus four instead.
+{4}{U}{U}, {T}: Each opponent mills cards equal to the number of cards in your hand.",U,mill; cost-reduction; graveyard,FIN,85,1
+Stinging Lionfish,Enchantment Creature — Fish,"Whenever you cast your first spell during each opponent's turn, you may tap or untap target nonland permanent.",U,Fish,J25,367,1
+Cavalier of Gales,Creature — Elemental Knight,"Flying
+When this creature enters, draw three cards, then put two cards from your hand on top of your library in any order.
+When this creature dies, shuffle it into its owner's library, then scry 2. (Look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)",U,Elemental; Knight; card draw; etb; scry; selection; flying; evasion,J25,296,1
+Proft's Eidetic Memory,Legendary Enchantment,"When Proft's Eidetic Memory enters, draw a card.
+You have no maximum hand size.
+At the beginning of combat on your turn, if you've drawn more than one card this turn, put X +1/+1 counters on target creature you control, where X is the number of cards you've drawn this turn minus one.",U,counters; card draw; etb,MKM,67,1
+Chasm Skulker,Creature — Squid Horror,"Whenever you draw a card, put a +1/+1 counter on this creature.
+When this creature dies, create X 1/1 blue Squid creature tokens with islandwalk, where X is the number of +1/+1 counters on this creature. (They can't be blocked as long as defending player controls an Island.)",U,Squid; Horror; counters; card draw; tokens,FIC,262,1
+Psychosis Crawler,Artifact Creature — Phyrexian Horror,"Psychosis Crawler's power and toughness are each equal to the number of cards in your hand.
+Whenever you draw a card, each opponent loses 1 life.",Colorless,Phyrexian; Horror; card draw,BRR,44,1
+Teferi's Ageless Insight,Legendary Enchantment,"If you would draw a card except the first one you draw in each of your draw steps, draw two cards instead.",U,card draw,J25,371,1
+Serum Sovereign,Creature — Phyrexian Sphinx,"Flying
+Whenever you cast a noncreature spell, put an oil counter on this creature.
+{U}, Remove an oil counter from this creature: Draw a card, then scry 2.",U,Phyrexian; Sphinx; counters; card draw; scry; spellslinger; selection; flying; evasion,ONE,405,1
+Wavebreak Hippocamp,Enchantment Creature — Horse Fish,"Whenever you cast your first spell during each opponent's turn, draw a card.",U,Horse; Fish; card draw,J25,387,1
+"Fblthp, Impossibly Lost",Legendary Creature — Homunculus,"When one or more of your opponents are dealt combat damage during your turn, draw two cards. If your library has no cards in it, you win the game. Fblthp's owner shuffles him into their library. (If you draw from an empty library this way, you still win the game.)",U,Homunculus; card draw,FRA,213,1
+"Thryx, the Sudden Storm",Legendary Creature — Elemental Giant,"Flash (You may cast this spell any time you could cast an instant.)
+Flying
+Spells you cast with mana value 5 or greater cost {1} less to cast and can't be countered.",U,Elemental; Giant; cost-reduction; flying; evasion; flash; tempo,J25,65,1
+Mind's Dilation,Enchantment,"Whenever an opponent casts their first spell each turn, that player exiles the top card of their library. If it's a nonland card, you may cast it without paying its mana cost.",U,heist,SIR,82,1
+Futurist Spellthief,Creature — Moonfolk Wizard,"Flash
+When this creature enters, conjure a duplicate of target spell into your hand. That card perpetually gains prismatic.",U,Moonfolk; Wizard; etb; flash; tempo; conjure,YNEO,8,1
+Triskaidekaphile,Creature — Human Wizard,"You have no maximum hand size.
+At the beginning of your upkeep, if you have exactly thirteen cards in your hand, you win the game.
+{3}{U}: Draw a card.",U,Human; Wizard; card draw,MID,81,1
+Psychic Corrosion,Enchantment,"Whenever you draw a card, each opponent mills two cards.",U,mill; card draw; graveyard,M19,68,1
+Thassa's Oracle,Creature — Merfolk Wizard,"When this creature enters, look at the top X cards of your library, where X is your devotion to blue. Put up to one of them on top of your library and the rest on the bottom of your library in a random order. If X is greater than or equal to the number of cards in your library, you win the game. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)",U,Merfolk; Wizard; etb; selection,THB,73,1
+Mystic Sanctuary,Land — Island,"({T}: Add {U}.)
+This land enters tapped unless you control three or more other Islands.
+When this land enters untapped, you may put target instant or sorcery card from your graveyard on top of your library.",U,Island; graveyard; mana; etb,ELD,247,1
+"Minamo, School at Water's Edge",Legendary Land,"{T}: Add {U}.
+{U}, {T}: Untap target legendary permanent.",U,mana,SDS,27,1
+"Horobi, Death's Wail",Legendary Creature — Spirit,"Flying
+Whenever a creature becomes the target of a spell or ability, destroy that creature.",B,Spirit; flying; evasion,MUL,14,1
+Scuttlemutt,Artifact Creature — Scarecrow,"{T}: Add one mana of any color.
+{T}: Target creature becomes the color or colors of your choice until end of turn.",Colorless,Scarecrow; mana,JMP,484,1
+Edifice of Authority,Artifact,"{1}, {T}: Target creature can't attack this turn. Put a brick counter on this artifact.
+{1}, {T}: Until your next turn, target creature can't attack or block and its activated abilities can't be activated. Activate only if there are three or more brick counters on this artifact.",Colorless,counters,AKR,270,1
+Manifold Key,Artifact,"{1}, {T}: Untap another target artifact.
+{3}, {T}: Target creature can't be blocked this turn.",Colorless,,M20,230,1
+"Skysovereign, Consul Flagship",Legendary Artifact — Vehicle,"Flying
+Whenever Skysovereign enters or attacks, it deals 3 damage to target creature or planeswalker an opponent controls.
+Crew 3 (Tap any number of creatures you control with total power 3 or more: This Vehicle becomes an artifact creature until end of turn.)",Colorless,vehicle; burn; flying; evasion; crew; vehicles,SPG,93,1
+Shadowspear,Legendary Artifact — Equipment,"Equipped creature gets +1/+1 and has trample and lifelink.
+{1}: Permanents your opponents control lose hexproof and indestructible until end of turn.
+Equip {2}",Colorless,equipment; lifegain; pump; equip; trample; evasion,THB,236,1
+Nightmare Sower,Creature — Faerie Assassin,"Flying, lifelink
+Whenever you cast a spell during an opponent's turn, put a -1/-1 counter on up to one target creature.",B,Faerie; Assassin; counters; lifegain; flying; evasion; lifelink,ECL,114,1
+"Liliana, the Last Hope",Legendary Planeswalker — Liliana,"+1: Up to one target creature gets -2/-1 until your next turn.
+−2: Mill two cards, then you may return a creature card from your graveyard to your hand.
+−7: You get an emblem with ""At the beginning of your end step, create X 2/2 black Zombie creature tokens, where X is two plus the number of Zombies you control.""",B,Liliana; Zombie; planeswalker; graveyard; mill; tokens; removal,SIR,119,1
+Piper of the Swarm,Creature — Human Warlock,"Rats you control have menace.
+{1}{B}, {T}: Create a 1/1 black Rat creature token.
+{2}{B}{B}, {T}, Sacrifice three Rats: Gain control of target creature.",B,Human; Warlock; Rat; sacrifice; tokens; theft; menace; evasion,ELD,100,1
+Plagued Rusalka,Creature — Spirit,"{B}, Sacrifice a creature: Target creature gets -1/-1 until end of turn.",B,Spirit; sacrifice; removal,JMP,268,1
+"Erebos, Bleak-Hearted",Legendary Enchantment Creature — God,"Indestructible
+As long as your devotion to black is less than five, Erebos isn't a creature.
+Whenever another creature you control dies, you may pay 2 life. If you do, draw a card.
+{1}{B}, Sacrifice another creature: Target creature gets -2/-1 until end of turn.",B,God; pay life; card draw; sacrifice; removal; indestructible; resilience,THB,93,1
+Priest of Forgotten Gods,Creature — Human Cleric,"{T}, Sacrifice two other creatures: Any number of target players each lose 2 life and sacrifice a creature of their choice. You add {B}{B} and draw a card. (Activate only as an instant.)",B,Human; Cleric; card draw; sacrifice,J25,478,1
+The Fire Nation Drill,Legendary Artifact — Vehicle,"Trample
+When The Fire Nation Drill enters, you may tap it. When you do, destroy target creature with power 4 or less.
+{1}: Permanents your opponents control lose hexproof and indestructible until end of turn.
+Crew 2",B,vehicle; removal; etb; crew; vehicles; trample; evasion,TLA,98,1
+The Meathook Massacre,Legendary Enchantment,"When The Meathook Massacre enters, each creature gets -X/-X until end of turn.
+Whenever a creature you control dies, each opponent loses 1 life.
+Whenever a creature an opponent controls dies, you gain 1 life.",B,lifegain; etb; removal,MID,112,1
+Revel in Riches,Enchantment,"Whenever a creature an opponent controls dies, create a Treasure token. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")
+At the beginning of your upkeep, if you control ten or more Treasures, you win the game.",B,tokens; treasure,XLN,117,1
+Harvester of Souls,Creature — Demon,"Deathtouch (Any amount of damage this deals to a creature is enough to destroy it.)
+Whenever another nontoken creature dies, you may draw a card.",B,Demon; card draw; deathtouch; combat; removal,J25,453,1
+Grand Nagus Zek,Legendary Creature — Ferengi Noble,"Grand Nagus Zek gets +1/+1 for each Treasure you control.
+Whenever another creature dies, create a Treasure token. This ability triggers only once each turn. (It's an artifact with ""{T}, Sacrifice this token: Add one mana of any color."")",B,Ferengi; Noble; tokens; treasure; pump,TRK,112,1
+"Yahenni, Undying Partisan",Legendary Creature — Aetherborn Vampire,"Haste
+Whenever a creature an opponent controls dies, put a +1/+1 counter on Yahenni.
+Sacrifice another creature: Yahenni gains indestructible until end of turn.",B,Aetherborn; Vampire; counters; sacrifice; haste; aggro; indestructible; resilience,KLR,111,1
+Whip of Erebos,Legendary Enchantment Artifact,"Creatures you control have lifelink.
+{2}{B}{B}, {T}: Return target creature card from your graveyard to the battlefield. It gains haste. Exile it at the beginning of the next end step. If it would leave the battlefield, exile it instead of putting it anywhere else. Activate only as a sorcery.",B,reanimator; graveyard; lifegain; lifelink; haste; aggro,PIO,119,1
+"Ayara, First of Locthwain",Legendary Creature — Elf Noble,"Whenever Ayara or another black creature you control enters, each opponent loses 1 life and you gain 1 life.
+{T}, Sacrifice another black creature: Draw a card.",B,Elf; Noble; lifegain; card draw; sacrifice,ELD,75,1
+Bolas's Citadel,Legendary Artifact,"You may look at the top card of your library any time.
+You may play lands and cast spells from the top of your library. If you cast a spell this way, pay life equal to its mana value rather than pay its mana cost.
+{T}, Sacrifice ten nonland permanents: Each opponent loses 10 life.",B,pay life; card advantage; sacrifice; selection,WAR,79,1
+Morbid Opportunist,Creature — Human Rogue,"Whenever one or more other creatures die, draw a card. This ability triggers only once each turn.",B,Human; Rogue; card draw,J25,464,1
+"Erebos, God of the Dead",Legendary Enchantment Creature — God,"Indestructible
+As long as your devotion to black is less than five, Erebos isn't a creature. (Each {B} in the mana costs of permanents you control counts toward your devotion to black.)
+Your opponents can't gain life.
+{1}{B}, Pay 2 life: Draw a card.",B,God; pay life; card draw; indestructible; resilience,PIO,291,1
+"Rat King, Pale Piper",Legendary Creature — Rat Avatar,"Menace
+Whenever Rat King or another nontoken creature you control leaves the battlefield, create a 1/1 black Rat creature token.
+{2}, Sacrifice a token: Draw a card.",B,Rat; Avatar; card draw; sacrifice; tokens; menace; evasion,TMC,19,1
+Myriad Construct,Artifact Creature — Construct,"Kicker {3}
+If this creature was kicked, it enters with a +1/+1 counter on it for each nonbasic land your opponents control.
+When this creature becomes the target of a spell, sacrifice it and create a number of 1/1 colorless Construct artifact creature tokens equal to its power.",Colorless,Construct; counters; sacrifice; tokens; kicker; value,ZNR,246,1
+Grave Titan,Creature — Giant,"Deathtouch
+Whenever this creature enters or attacks, create two 2/2 black Zombie creature tokens.",B,Giant; tokens; deathtouch; combat; removal,HA7,6,1
+Ogre Slumlord,Creature — Ogre Rogue,"Whenever another nontoken creature dies, you may create a 1/1 black Rat creature token.
+Rats you control have deathtouch.",B,Ogre; Rogue; Rat; tokens; deathtouch; combat; removal,JMP,260,1
+"Minotaur, Roxxon CEO",Legendary Creature — Minotaur Villain,"Whenever Minotaur, Roxxon CEO or another nontoken creature dies, you create a 2/1 black Villain creature token with menace. (It can't be blocked except by two or more creatures.)",B,Minotaur; Villain; tokens,MSC,539,1
+"Fumulus, the Infestation",Legendary Creature — Vampire Insect,"Flying, deathtouch
+Whenever a player sacrifices a nontoken creature, create a 1/1 black Insect creature token with flying.
+Whenever an Insect, Leech, Slug, or Worm you control attacks, defending player loses 1 life and you gain 1 life.",B,Vampire; Insect; lifegain; sacrifice; tokens; deathtouch; combat; removal; flying; evasion,J25,42,1
+Endling,Creature — Zombie Shapeshifter,"{B}: This creature gains menace until end of turn.
+{B}: This creature gains deathtouch until end of turn.
+{B}: This creature gains undying until end of turn. (When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner's control with a +1/+1 counter on it.)
+{1}: This creature gets +1/-1 or -1/+1 until end of turn.",B,Zombie; Shapeshifter; counters; pump; removal; deathtouch; combat; menace; evasion,J21,322,1
+Wayfarer's Bauble,Artifact,"{2}, {T}, Sacrifice this artifact: Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.",Colorless,sacrifice; ramp,HOC,211,1
+Ring of the Lucii,Legendary Artifact,"{T}: Add {C}{C}.
+{2}, {T}, Pay 1 life: Tap target nonland permanent.",Colorless,pay life; mana,FIN,269,1
+Dragon-Cursed Halls,Land,"{T}: Add {C}.
+{1}, {T}: Until end of turn, target creature gains ""Whenever this creature deals combat damage to a player, create a Treasure token.""",Colorless,tokens; mana; treasure,HOC,8,1
+Phyrexian Tower,Legendary Land,"{T}: Add {C}.
+{T}, Sacrifice a creature: Add {B}{B}.",B,sacrifice; mana,MH3,303,1
+"Midgar, City of Mako",Land — Town // Sorcery — Adventure,"This land enters tapped.
+{T}: Add {B}. // You may sacrifice an artifact or creature. If you do, draw two cards. (Then exile this card. You may play the land later from exile.)",B,Town; Adventure; exile cast; card draw; sacrifice; mana,FIN,286,1
+Barad-dûr,Legendary Land,"Barad-dûr enters tapped unless you control a legendary creature.
+{T}: Add {B}.
+{X}{X}{B}, {T}: Amass Orcs X. Activate only if a creature died this turn.",B,mana; amass; tokens; go-wide,LTR,253,1
+Westvale Abbey,Land // Legendary Creature — Demon,"{T}: Add {C}.
+{5}, {T}, Pay 1 life: Create a 1/1 white and black Human Cleric creature token.
+{5}, {T}, Sacrifice five creatures: Transform this land, then untap it. // Flying, lifelink, indestructible, haste",B,Demon; lifegain; pay life; sacrifice; tokens; mana; flying; evasion; lifelink; indestructible; resilience; transform; haste; aggro,SIR,275,1
