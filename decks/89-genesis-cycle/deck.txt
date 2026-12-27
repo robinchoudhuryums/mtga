@@ -1,5 +1,5 @@
 #: name: Genesis Cycle — Brawl
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: BRG
 #: commander: Szarel, Genesis Shepherd
 #: plan: midrange

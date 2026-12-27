@@ -1,5 +1,5 @@
 #: name: Yuma — Desert Stampede
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: RGW
 #: commander: Yuma, Proud Protector
 #: plan: midrange

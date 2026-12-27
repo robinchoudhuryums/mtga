@@ -1,9 +1,9 @@
 #: name: Temur's Roar
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: GUR
 #: commander: Eshki, Temur's Roar
 #: plan: midrange
-#: archetype: 100-card Historic Brawl, Temur DRAGONS AND BIG CREATURES around Eshki, Temur's Roar: every
+#: archetype: 100-card Brawl, Temur DRAGONS AND BIG CREATURES around Eshki, Temur's Roar: every
 #: archetype: creature SPELL grows Eshki, a power-4+ spell draws a card and a power-6+ spell deals Eshki's
 #: archetype: power to each opponent (31 of the 43 creatures in the 99 have printed power 4+ and 20 have 6+;
 #: archetype: Mythweaver Poq's power is your land count, Kraven's the greatest mana value you control), so it casts big

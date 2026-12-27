@@ -37,7 +37,7 @@ the picks are applied or dropped. Decks are the source of truth, not this file.
 - **Unfinished decks (owner's rule, 2026-11-17):** in a deck that still has unowned cards, a newly owned
   card that can stand in for an UNOWNED card is worth logging even as a sidegrade or spice pick: it
   takes the deck one craft closer to buildable. So the cut column prefers an unowned card there, marked
-  `UNOWNED:`. Decks affected so far: 48 (5 unowned), 56 Historic Brawl (35), 88 (27), 91 (44), 92 (40),
+  `UNOWNED:`. Decks affected so far: 48 (5 unowned), 56 Brawl (35), 88 (27), 91 (44), 92 (40),
   93 (24), 94 (30), 96 (39), 100 (38).
 - **Deck 96 mills the OPPONENT** (Tutelages, Bruvac, The Water Crystal). Cards that mill YOU work
   against it in a long game, so batch 2-3's self-mill picks for 96 were downgraded to skips.
@@ -51,15 +51,15 @@ the picks are applied or dropped. Decks are the source of truth, not this file.
 | 38 Armory | Combadge | role-player | Equipment that copies itself when cast (two for 3); a creature wearing one can't be blocked while another wears the other. Equip {2}. | Shrike Force | 3 |
 | 48 Doombots | Pinnacle Emissary | sidegrade | As in 26: a Robot that turns artifact spells into flying Drones. | UNOWNED: Mm'menon, Uthros Exile (an artifact-enters payoff; Leyline makes either a Robot) | 3 |
 | 55 Mardu Waves | L'Rell, Fierce Visionary | role-player | A hasty 2/1 Klingon token at every combat (sacrificed at end step), plus a sacrifice outlet that surveils. | owned deck: confirm with `cuts 55` | 4 |
-| 56 Historic Brawl | Craterous Stomp | sidegrade | Instant: 3 damage to an opponent's creature; their other creatures can't block Giants or Warriors that turn. | UNOWNED: Mishra's Command (X-cost modal sorcery) | 5 |
-| 56 Historic Brawl | Forging the Tyrite Sword | sidegrade | Two Treasures, then chapter III tutors any Equipment (Embercleave, Kaldra) to hand. | UNOWNED: Stoneforge Mystic (also an Equipment tutor; it also cheats one in) | 4 |
-| 56 Historic Brawl | Meteoric Mace | spice | Cascade on cast plus +4/+0 and trample; much weaker than Embercleave, but owned. | UNOWNED: Embercleave (a stand-in until it is crafted) | 3 |
-| 56 Historic Brawl | Spectral Steel | role-player | +2/+2 Aura that later returns an Aura or Equipment from the graveyard to hand. | UNOWNED: Shadowspear (a stand-in; much weaker) | 4 |
-| 56 Historic Brawl | Storm-Kiln Artist | sidegrade | A Treasure for every instant you cast on your own creature; +1/+0 per artifact. | UNOWNED: Erratic Cyclops (also rewards casting instants) | 4 |
-| 56 Historic Brawl | Stormforged Armor | spice | Equip by paying 3 life; the creature conjures an attacking Ball Lightning on every attack. | UNOWNED: Kaldra Compleat (a stand-in until it is crafted) | 4 |
+| 56 Brawl | Craterous Stomp | sidegrade | Instant: 3 damage to an opponent's creature; their other creatures can't block Giants or Warriors that turn. | UNOWNED: Mishra's Command (X-cost modal sorcery) | 5 |
+| 56 Brawl | Forging the Tyrite Sword | sidegrade | Two Treasures, then chapter III tutors any Equipment (Embercleave, Kaldra) to hand. | UNOWNED: Stoneforge Mystic (also an Equipment tutor; it also cheats one in) | 4 |
+| 56 Brawl | Meteoric Mace | spice | Cascade on cast plus +4/+0 and trample; much weaker than Embercleave, but owned. | UNOWNED: Embercleave (a stand-in until it is crafted) | 3 |
+| 56 Brawl | Spectral Steel | role-player | +2/+2 Aura that later returns an Aura or Equipment from the graveyard to hand. | UNOWNED: Shadowspear (a stand-in; much weaker) | 4 |
+| 56 Brawl | Storm-Kiln Artist | sidegrade | A Treasure for every instant you cast on your own creature; +1/+0 per artifact. | UNOWNED: Erratic Cyclops (also rewards casting instants) | 4 |
+| 56 Brawl | Stormforged Armor | spice | Equip by paying 3 life; the creature conjures an attacking Ball Lightning on every attack. | UNOWNED: Kaldra Compleat (a stand-in until it is crafted) | 4 |
 | 74 Iron Hills Forge | Combadge | role-player | Two Equipment for 3 (it copies itself), so two bodies of equip-trigger fodder; equip {2}. | owned deck: confirm with `cuts 74` | 4 |
-| 75 Historic Brawl | Elvish Elegy | role-player | {B/G}: mill three, permanent +1/+1 to graveyard creatures, an Elf or land to hand. | Leyline of Transformation | 1 |
-| 75 Historic Brawl | Perennial Gravewarden | role-player | 2-mana Elf that returns from the graveyard on a turn a creature entered and one died. | Leyline of Transformation | 1 |
+| 75 Brawl | Elvish Elegy | role-player | {B/G}: mill three, permanent +1/+1 to graveyard creatures, an Elf or land to hand. | Leyline of Transformation | 1 |
+| 75 Brawl | Perennial Gravewarden | role-player | 2-mana Elf that returns from the graveyard on a turn a creature entered and one died. | Leyline of Transformation | 1 |
 | 85 Ghost-Spider | Concert Kaboomist | flavour | Damage to an opponent equal to noncreature spells cast since your last turn. | Torbran | 2 |
 | 85 Ghost-Spider | Fiery Inscription | flavour | 2 damage to each opponent per instant or sorcery you cast; worth it only with a high spell count. | Torbran | 3 |
 | 85 Ghost-Spider | Ghitu Journeymage | role-player | 2 damage to each opponent on entering if you control another Wizard; deck runs 7 Wizards. | Torbran | 1 |
@@ -108,13 +108,13 @@ the picks are applied or dropped. Decks are the source of truth, not this file.
 
 | Card | Deck matched | Why not |
 |---|---|---|
-| Gilt-Leaf Alchemist | 75 Historic Brawl | Needs two Elf cards already in the graveyard. |
+| Gilt-Leaf Alchemist | 75 Brawl | Needs two Elf cards already in the graveyard. |
 | Val, Marooned Surveyor | 97 | Few scry / investigate effects there. |
 | Ominous Seas, Splendor Mare, Zagoth Crystal, Flourishing Fox, Go for Blood, Easy Prey, Raking Claws | 101 | Match on "cycling" only. |
 | Dathon, His Heart Open | 101 | Rewards casting enchantments; matched only on the Officer type. |
 | Lich's Mastery | 101 | "You can't lose" with a lose-the-game rider; not this deck's plan. |
-| Krydle of Baldur's Gate | 75 Historic Brawl, 96 | A 2-mana evasion enabler; lateral at best. |
-| Glory-Bound Initiate | 78 Historic Brawl | Matched on Warrior only. |
+| Krydle of Baldur's Gate | 75 Brawl, 96 | A 2-mana evasion enabler; lateral at best. |
+| Glory-Bound Initiate | 78 Brawl | Matched on Warrior only. |
 | Gnawing Vermin | 96 | A 1-mana mill-two; minor. |
 | Scourge of Valkas, Goblin Chainwhirler | 85 | {R}{R}{R} in a three-colour deck; few Dragons. |
 | Hoshi Sato, Starfleet Academy | 100 | Their Federation count reads only non-Borg creature types, and deck 100 is nearly all Borg. |
@@ -127,9 +127,9 @@ the picks are applied or dropped. Decks are the source of truth, not this file.
 | Mindless Conscription | 93 | Triggers on your third card drawn each turn, which the deck rarely reaches. |
 | Raking Claws, Chittering Skullspeaker, Pact Weapon, Free Borg Revolutionaries, Reconnaissance Mission, Resolute Rejection, Shefet Monitor | 101 | Cycling or pay-life matches only. |
 | Fangs of Kalonia | 88 | Doubles +1/+1 counters; deck 88 scales on power, not counters. |
-| Soul-Scar Mage, Fiery Inscription, Masterpiece Vault | 56 Historic Brawl | Off the one-protected-attacker plan, or random value. |
+| Soul-Scar Mage, Fiery Inscription, Masterpiece Vault | 56 Brawl | Off the one-protected-attacker plan, or random value. |
 | Winota, Joiner of Forces; Glory-Bound Initiate; Battershield Warrior; Kargan Warleader; Thunderbond Vanguard | 85 | Matched on Warrior only. |
-| Boreal Outrider, Bramblearmor Brawler | 78 Historic Brawl | Matched on Warrior only. |
+| Boreal Outrider, Bramblearmor Brawler | 78 Brawl | Matched on Warrior only. |
 | Tempest Trapper, Atmosphere Surgeon, Raff Weatherlight Stalwart, Geistchanneler, Merfolk Trickster, Reflective Rimekin, Phyrexian Censor | 91 | Matched on Wizard only; none is a Zombie or a discard card. Phyrexian Censor also locks your own spells. |
 | Primary Unimatrix Adjunct, Antagonist Incorporator, Command Subadjunct | 74 | Already in deck 100; Borg artifacts are off-tribe in the Dwarf deck. |
 | Sunset Saboteur | 44, 44a | Its attack puts a +1/+1 counter on an OPPONENT's creature (your removal rule). |

@@ -1,9 +1,9 @@
 #: name: Slimefoot and Squee — Spore Return
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: BRG
 #: commander: Slimefoot and Squee
 #: plan: midrange
-#: archetype: 100-card Historic Brawl, Jund SAPROLING REANIMATOR around Slimefoot and Squee. The commander's
+#: archetype: 100-card Brawl, Jund SAPROLING REANIMATOR around Slimefoot and Squee. The commander's
 #: archetype: graveyard ability ({1}{B}{R}{G}, sacrifice a Saproling) returns ITSELF plus any creature card, so
 #: archetype: the deck sends its own commander to the graveyard (Korvold, Ziatora, Evereth, Yawgmoth, Goblin
 #: archetype: Bombardment, Wight of the Reliquary, Fiend Artisan) and loops it, with Saproling makers (Tendershoot Dryad,

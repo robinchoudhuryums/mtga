@@ -1,5 +1,5 @@
 #: name: Light of Valinor
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: GWU
 #: commander: Galadriel, Light of Valinor
 #: plan: midrange
@@ -107,6 +107,7 @@
 #: notes: (stand-in if wanted: Urban Retreat). Variants measured and passed over: basics-heavy (48.5, G 16),
 #: notes: lifegain only (48.9), an Annex in place of the basics (49.3, tapped cost 3.4).
 #: notes: 2026-12-27 land review, nothing applied: −Gathering Place +Windswept Heath, −Gleaming Bastion +Misty Rainforest, −Plains +Verdant Catacombs, −Island +Yavimaya Coast measured +0.9 on curve (inside the noise). The lands that gain 1 life stay on purpose: 13 cards here pay off gaining life.
+#: notes: 2026-12-27 lands, second pass (owner; newly owned): −1 Island +Hengegate Pathway, −Willowrush Verge +Adarkar Wastes, −1 Forest +Flooded Strand. `consistency --tempo`, one land a turn: 49.3% → 50.7% on curve.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Galadriel, Light of Valinor (HOC) 32
@@ -205,7 +206,7 @@
 1 Birnin Zana Plaza (MSH) 262
 1 Hushwood Verge (DSK) 261
 1 Gleaming Bastion (MSH) 267
-1 Willowrush Verge (DFT) 270
+1 Adarkar Wastes (DMU) 243
 1 Floodfarm Verge (DSK) 259
 1 Mana Confluence (EOS) 25
 1 Reflecting Pool (FRC) 23
@@ -216,6 +217,8 @@
 1 Deserted Beach (FRA) 176
 1 Tranquil Cove (TDM) 270
 1 Thornwood Falls (FDN) 269
-4 Forest (FRA) 289
-5 Island (FRA) 283
+3 Forest (FRA) 289
+1 Flooded Strand (MH3) 220
+4 Island (FRA) 283
+1 Hengegate Pathway // Mistgate Pathway (KHM) 260
 6 Plains (FRA) 281

@@ -691,7 +691,7 @@ def _theme_model():
         if not dk.is_roster_deck(dd):
             continue
         dm, cards = dk.parse_deck_file(dd["path"])
-        # 60-card constructed OR 100-card singleton (Historic Brawl). The window used to
+        # 60-card constructed OR 100-card singleton (Brawl). The window used to
         # be 55-70 alone, which silently dropped any 100-card deck from the fingerprint
         # set — so cards targeted at one would rank "review"/generic while
         # `--audit-targets` still accepted its id as valid, two views disagreeing about

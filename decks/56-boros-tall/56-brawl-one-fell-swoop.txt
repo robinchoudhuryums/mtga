@@ -1,5 +1,5 @@
 #: name: One Fell Swoop — Brawl
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: RW
 #: based-on: deck.txt
 #: commander: Feather, the Redeemed
@@ -18,7 +18,7 @@
 #: archetype: every attack, Erratic Cyclops grows per spell (Teyo locks its 8 toughness as power), Esper Sentinel taxes
 #: archetype: with it, and Balduvian Berserker carries it into a death trigger. The Wandering Emperor and Elspeth
 #: archetype: Resplendent grow the body; Bre of Clan Stoutarm, Furious Rise, Showdown and Laelia refill.
-#: archetype: DISTINCT from deck 88 (Naya Historic Brawl, Full Throttle) and deck 85 (Jeskai heroes): mono-target Voltron.
+#: archetype: DISTINCT from deck 88 (Naya Brawl, Full Throttle) and deck 85 (Jeskai heroes): mono-target Voltron.
 #: protect: Feather, the Redeemed; Self-Destruct; The Last Agni Kai; Bulk Up; Swiftfoot Boots; Embercleave; Iron Fist, Living Weapon; Mother of Runes; Danitha Capashen, Paragon
 #: notes: Drafted 2026-11-10 from deck 56 (all 34 of its nonland cards carry over; the 2-ofs Bulk Up and Self-Destruct
 #: notes: become singles). Ownership is information only; the list is the optimal one.
@@ -72,6 +72,7 @@
 #: notes: Bench (strong): Desert Were-Worm (the carrier alone meets its 12-power extra-combat trigger), Heartfire Hero, Savage Beating, Lunar Frenzy, The Akroan War, Origin of Thor, Frontline Rush; carrier maybes Orcish Siegemaster (best, Krenko combo), Molten-Core Maestro, Guardian Scalelord, Cosmic Sovereign, Dragonborn Immolator; Thunderbond Vanguard, Devilish Valet (Krenko combos).
 #: notes: Crystal Barricade (flex) prevents the Self-Destruct damage Pain for All needs, so the two conflict; weigh that before it returns. Kazuul's Fury // Kazuul's Cliffs is counted as a spell by `consistency`, so its keepable figure under-reads it as a land.
 #: notes: Tool blind spots here: no model knows Feather returns spells, lifegain on the body (Bre of Clan Stoutarm turns it into free spells) or "attacks alone" vs go-wide polarity; grade those by hand.
+#: notes: 2026-12-27 lands (owner; all owned): −Furycalm Snarl +Mana Confluence. `consistency --tempo`, one land a turn: 56.3% → 57.2% on curve. Flooded Strand (fetching a Plains) measured +0.1 here: not a fit.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Feather, the Redeemed (WAR) 197
@@ -164,7 +165,7 @@
 1 Temple of Triumph (FDN) 705
 1 Sun-Blessed Peak (TLA) 280
 1 Abraded Bluffs (OTJ) 251
-1 Furycalm Snarl (STX) 266
+1 Mana Confluence (EOS) 25
 9 Plains (FRA) 281
 1 Reflecting Pool (FRC) 23
 1 Fire Nation Palace (TLA) 268

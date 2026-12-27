@@ -1,5 +1,5 @@
 #: name: Black Mage — Vivi
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: UR
 #: commander: Vivi Ornitier
 #: plan: midrange

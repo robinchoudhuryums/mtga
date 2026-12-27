@@ -74,7 +74,7 @@ floors moved, both already settled.
 `python3 scripts/deck.py rotation`
 
 Cards that leave Standard, by STANDARD YEAR (the rotation the set belongs to, not
-release + 3 — G-30), soonest first, plus the most-exposed decks. **Historic Brawl does
+release + 3 — G-30), soonest first, plus the most-exposed decks. **100-card Brawl does
 not rotate**, so those decks show nothing here; Standard Brawl rotates with Standard. Use it to decide what NOT to craft. If it prints a rebuild
 prompt, the pool predates the `Released` column — run `/refresh` first.
 

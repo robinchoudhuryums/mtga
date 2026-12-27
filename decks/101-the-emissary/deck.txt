@@ -1,5 +1,5 @@
 #: name: The Emissary — Sisko
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: WUBRG
 #: commander: Captain Benjamin Sisko
 #: plan: midrange
@@ -23,6 +23,7 @@
 #: notes: count. Sisko counts dilemmas when his end-step trigger resolves, so stack an end-step mode (Abiding Grace-style) first.
 #: notes: Built alongside deck 100: the owner splits shared cards between the two on the trek-borg Builder board.
 #: notes: 2026-12-27 lands (owner; all owned): −Fabled Passage +Wooded Foothills, −Riverglide Pathway +Misty Rainforest, −Cragcrown Pathway +Verdant Catacombs, −Branchloft Pathway +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 45.2% -> 48.3%, commander 60.1% -> 67.2%, tapped-land cost 4.0 -> 3.2. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
+#: notes: 2026-12-27 lands, second pass (owner; newly owned): −Prismatic Vista +Flooded Strand, −Darkbore Pathway +Adarkar Wastes. `consistency --tempo`, one land a turn: 48.5% → 49.5% on curve.
 
 # Commander
 1 Captain Benjamin Sisko (TRK) 6
@@ -120,14 +121,14 @@
 1 Jetmir's Garden (SNC) 250
 1 Raffine's Tower (SNC) 254
 1 Wooded Foothills (MH3) 236
-1 Prismatic Vista (SPG) 38
+1 Flooded Strand (MH3) 220
 1 Q Continuum (TRK) 290
 1 Ni'Var Science Academy (TRK) 287
 1 Subspace Anomaly (TRK) 300
 1 Windswept Heath (MH3) 235
 1 Misty Rainforest (MH2) 250
 1 Verdant Catacombs (MH2) 260
-1 Darkbore Pathway // Slitherbore Pathway (KHM) 254
+1 Adarkar Wastes (DMU) 243
 1 Starting Town (FIN) 289
 1 Island (TRK) 319
 1 Swamp (TRK) 321

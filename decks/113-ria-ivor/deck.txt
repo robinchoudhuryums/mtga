@@ -1,5 +1,5 @@
 #: name: Ria Ivor — Mite Legion
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: WB
 #: commander: Ria Ivor, Bane of Bladehold
 #: plan: aggro

@@ -25,7 +25,7 @@ concept's signature theme, `--full` to read a card's text before including it).
 `deck.py suggest --lands --owned <existing-deck-in-colors>` is a quick owned-manabase
 scan if a same-color deck exists to borrow the land read from.
 
-**A 100-card Brawl deck** (most recent drafts: decks 100–110 are all Historic Brawl) also
+**A 100-card Brawl deck** (most recent drafts: decks 100–110 are all 100-card Brawl) also
 needs acceleration and fixing chosen up front, not discovered at the end. Run the role
 survey for `ramp` with `--unowned` too, and once a first list exists, `deck.py suggest NN
 --ramp` / `--needs` (Stage 5). Deck 100 shipped with 35 lands and two rocks and lost its
@@ -36,7 +36,7 @@ list is still a draft.
 Pick a coherent list, leaning on owned cards and marking craft targets:
 - **60-card** (Standard, Historic, Standard Brawl): ≈24–26 lands + ramp + card advantage
   + interaction + payoffs/finishers.
-- **100-card Historic Brawl**: the commander plus 99, singleton, every card inside the
+- **100-card Brawl**: the commander plus 99, singleton, every card inside the
   commander's colour identity, and **36–40 lands plus ramp** (the norm `consistency`
   prints; Brawl's free first mulligan is already in its keepable figure). Count rocks
   and mana creatures as ramp, never as lands.
@@ -44,7 +44,7 @@ Pick a coherent list, leaning on owned cards and marking craft targets:
 Then turn the names into valid deck lines instead of hand-looking-up printings:
 `python3 scripts/deck.py resolve <names…>`  (or pipe a name list on stdin; optional
 leading quantity per line). It reports unresolved/ambiguous names — fix those, don't
-guess. Pass `--expect 60` (or **`--expect 100`** for Historic Brawl, commander
+guess. Pass `--expect 60` (or **`--expect 100`** for Brawl, commander
 included): the resolver prints a total-count line and hard-fails a miscount (the
 59-card off-by-one shipped twice before that flag existed). Pass `--format "historic
 brawl"` too, so a card legal elsewhere but not in the deck's format is flagged now.
@@ -57,9 +57,9 @@ signature cards the tooling must never propose cutting). **Leave `#: tier:` unti
 Stage 5** — grade it from the floor, don't guess.
 
 **Brawl headers.** Add `#: commander: <name>` and put the commander's own line under a
-`# Commander` section (it counts toward the 100). Mind the inverted labels (G-09):
-Arena's 100-card "Brawl" is `#: format: Historic Brawl` here, and Arena's 60-card
-"Standard Brawl" is `#: format: Brawl`. Add `#: plan:` deliberately — it is a grading
+`# Commander` section (it counts toward the 100). The format names are Arena's (G-09):
+the 100-card queue is `#: format: Brawl`, the 60-card one `#: format: Standard Brawl`;
+never write "Historic Brawl". Add `#: plan:` deliberately — it is a grading
 input, not a label (an `aggro` plan swaps the interaction floor for a clock score).
 
 ## Stage 4 — Read it, then validate
@@ -82,7 +82,7 @@ input, not a label (an `aggro` plan swaps the interaction floor for a clock scor
 1. `python3 scripts/deck.py text NN` — read the FULL oracle text of the whole deck
    once now (cheapest time): catches mistyped/mismatched names (a wrong printing
    reads blank/wrong), off-color cards, and hidden `⚠` effects.
-2. `python3 scripts/deck.py legal NN` — size (60, or exactly 100 for Historic Brawl) +
+2. `python3 scripts/deck.py legal NN` — size (60, or exactly 100 for Brawl) +
    copy limit + format legality; a Brawl deck also validates `#: commander:` and every
    card's colour identity (a craft target reads as `not in library`, not illegal — that's
    fine for a WIP).

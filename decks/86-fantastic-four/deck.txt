@@ -1,5 +1,5 @@
 #: name: Fantastic Four — Brawl
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: WURG
 #: commander: The Fantastic Four
 #: plan: midrange

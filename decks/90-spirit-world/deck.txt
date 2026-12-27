@@ -1,5 +1,5 @@
 #: name: Spirit World — Brawl
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: WUBRG
 #: commander: Hei Bai, Forest Guardian
 #: plan: midrange

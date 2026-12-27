@@ -726,11 +726,11 @@ class TestDashboardSurfacesTheDeckFileProse:
     def test_one_format_spelling_makes_one_shelf(self):
         bd = self._mod()
         assert bd._display_format("standard") == bd._display_format("Standard") == "Standard"
-        assert bd._display_format("historic-brawl") == bd._display_format("Historic Brawl")
+        assert bd._display_format("historic-brawl") == bd._display_format("Brawl") == "Brawl"
         # …and the label the shelf sorts on must be one FMT_ORDER knows.
         src = open(bd.__file__, encoding="utf-8").read()
         order = src[src.find("const FMT_ORDER"):].split("]")[0]
-        for raw in ("standard", "Brawl", "historic brawl", "alchemy"):
+        for raw in ("standard", "Brawl", "standard brawl", "alchemy"):
             assert "'%s'" % bd._display_format(raw) in order, raw
         assert bd._display_format("") == "", "an empty header still falls through to Unspecified"
 

@@ -3367,7 +3367,7 @@
   },
   "Leaf-Leap Guide": {
    "group": "Lords and type payoffs",
-   "text": "Every creature entering grows itself and the new one by +1/+1 perpetually (Quina Frogs, Tendershoot Saprolings count); {1},{T} rebuys an enters trigger or saves a creature (the everything counter is lost). Alchemy, legal in Historic Brawl; a mythic craft.",
+   "text": "Every creature entering grows itself and the new one by +1/+1 perpetually (Quina Frogs, Tendershoot Saprolings count); {1},{T} rebuys an enters trigger or saves a creature (the everything counter is lost). Alchemy, legal in Brawl; a mythic craft.",
    "graded_at": {
     "115": "f505650178f4"
    }
@@ -3409,7 +3409,7 @@
   },
   "Vodalian Tide Mage": {
    "group": "Card advantage",
-   "text": "A Merfolk Wizard that conjures a copy of a nontoken creature that connected; with the unblockable pieces it is a card a turn. Alchemy, legal in Historic Brawl.",
+   "text": "A Merfolk Wizard that conjures a copy of a nontoken creature that connected; with the unblockable pieces it is a card a turn. Alchemy, legal in Brawl.",
    "graded_at": {
     "115": "f505650178f4"
    }

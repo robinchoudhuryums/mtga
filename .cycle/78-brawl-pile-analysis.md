@@ -1,10 +1,10 @@
-<!-- status: OPEN deck=78-historic-brawl since=2026-09-30 -->
-# 78-historic-brawl pile — analysis (TEMPORARY working doc)
+<!-- status: OPEN deck=78-brawl since=2026-09-30 -->
+# 78-brawl pile — analysis (TEMPORARY working doc)
 
 **Status: IN PROGRESS.** Delete once the swaps land and the findings are folded into the
 deck file's `#: notes:` block. A scratchpad, not a source of truth — decks/ are.
 
-**Target:** `decks/78-team-avatar/78-historic-brawl-team-avatar.txt` — Team Avatar — Brawl,
+**Target:** `decks/78-team-avatar/78-brawl-team-avatar.txt` — Team Avatar — Brawl,
 Arena's 100-card Brawl queue (`#: format: Historic Brawl`), commander Katara, the Fearless.
 
 **Source list:** 73 owned cards named by the owner on 2026-09-29, resolved with

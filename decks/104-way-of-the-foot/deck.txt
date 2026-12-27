@@ -1,5 +1,5 @@
 #: name: Way of the Foot
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: WB
 #: commander: Dark Leo & Shredder
 #: plan: aggro

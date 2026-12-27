@@ -10806,3 +10806,7 @@ Adept Watershaper,Creature — Merfolk Cleric,Other tapped creatures you control
 Whenever Myrel attacks, create X 1/1 colorless Soldier artifact creature tokens, where X is the number of Soldiers you control.",W,Human; Soldier; tokens,BRO,18,1
 "Witch-king, Bringer of Ruin",Legendary Creature — Wraith Noble,"Flying
 Whenever Witch-king attacks, defending player sacrifices a creature with the least power among creatures they control.",B,Wraith; Noble; sacrifice; flying; evasion,LTR,293,1
+Adarkar Wastes,Land,"{T}: Add {C}.
+{T}: Add {W} or {U}. This land deals 1 damage to you.",W/U,mana,DMU,243,1
+Hengegate Pathway,Land // Land,{T}: Add {W}. // {T}: Add {U}.,W/U,mana,KHM,260,1
+Flooded Strand,Land,"{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Island card, put it onto the battlefield, then shuffle.",Colorless,pay life; sacrifice; ramp,MH3,220,1

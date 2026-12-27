@@ -1,5 +1,5 @@
 #: name: Full Throttle
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: RGW
 #: commander: Samut, the Driving Force
 #: plan: midrange

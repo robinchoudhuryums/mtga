@@ -1,5 +1,5 @@
 #: name: Paradox Drive — Standard Brawl
-#: format: Brawl
+#: format: Standard Brawl
 #: colors: GU
 #: based-on: deck.txt
 #: commander: Ignis Scientia

@@ -172,7 +172,7 @@ castability · curve · central-theme density), with the intangibles moving a de
   model can't see those), so it **under-rates by design.** An uncastable stray CAPS the floor at C
   rather than SETTING it, so a dead card can no longer RAISE a D-floor deck, and a card
   the deck's `#: uncastable-ok:` header declares intentional is not counted at all.
-- **A GOOD DECK CAN SIT AT A LOW FLOOR, AND THAT IS THE MODEL WORKING (investigated 2026-09-03, prompted by deck 78 playing above its B).** The floor reads TWO of the eleven terms `deck_quality_vector` produces; **21 of deck 78's 36 nonland cards contribute nothing to it** — 11 payoff/engine plus 10 with no role at all, Doubling Season / Starfield Vocalist / Katara among them, i.e. the entire trigger-doubling thesis. That is not deck-78-specific: the roster's MEDIAN deck has 71% of its nonland cards invisible to the floor (78 is 75%, rank 42 of 115). **A payoff-density term was simulated and DECLINED**: +1 per 4 payoff cards capped at +3 moved 16 decks, cut the C band 9→1 and pushed A to 62% — re-starting the saturation BS8-06 had just fixed — **and left deck 78 at B anyway.** So the answer to "does a well-playing deck mean the rubric is wrong" is no on both halves: the intended remedy is the human letter, which the rubric already lets sit ONE band above the floor. Three things say leave the table alone: the spread is healthy (A 107 / B 46 / C 3, re-measured 2026-12-14; the C band, empty since deck 73 left it, refilled on 2026-10-07 when single-target bounce moved from interaction to the report-only tempo line and took decks 22, 22-brawl, 67 and 68 there — top band 69% against the 85% alarm, after the 2026-11-05 power-only-shrink fix took decks 34 and 96 to B; the 2026-09-22 plan-header pass moved four decks A→B and widened it further, and the 2026-09-29 per-60 scaling moved one more, the 100-card 78-historic-brawl, which a removal add took back to A on 2026-09-30, and deck 55, whose 2026-10-01 swaps raised its curve and moved it A→B until a card-advantage add and a 25th land took it back to A the same day), the record cannot arbitrate (**79 matches, and int+ca correlates with winning at r = −0.03**; nothing clears the ±0.22 noise band, so this is not evidence the floor is wrong, it is evidence the sample sees nothing), and deck 78's 5-2 is one win above the 54% pooled baseline at n=7 against a 20-match floor. **Re-derive the table when `tier_floor_spread` says so; do not re-derive it because a deck outperformed its letter.**
+- **A GOOD DECK CAN SIT AT A LOW FLOOR, AND THAT IS THE MODEL WORKING (investigated 2026-09-03, prompted by deck 78 playing above its B).** The floor reads TWO of the eleven terms `deck_quality_vector` produces; **21 of deck 78's 36 nonland cards contribute nothing to it** — 11 payoff/engine plus 10 with no role at all, Doubling Season / Starfield Vocalist / Katara among them, i.e. the entire trigger-doubling thesis. That is not deck-78-specific: the roster's MEDIAN deck has 71% of its nonland cards invisible to the floor (78 is 75%, rank 42 of 115). **A payoff-density term was simulated and DECLINED**: +1 per 4 payoff cards capped at +3 moved 16 decks, cut the C band 9→1 and pushed A to 62% — re-starting the saturation BS8-06 had just fixed — **and left deck 78 at B anyway.** So the answer to "does a well-playing deck mean the rubric is wrong" is no on both halves: the intended remedy is the human letter, which the rubric already lets sit ONE band above the floor. Three things say leave the table alone: the spread is healthy (A 107 / B 46 / C 3, re-measured 2026-12-14; the C band, empty since deck 73 left it, refilled on 2026-10-07 when single-target bounce moved from interaction to the report-only tempo line and took decks 22, 22-standard-brawl, 67 and 68 there — top band 69% against the 85% alarm, after the 2026-11-05 power-only-shrink fix took decks 34 and 96 to B; the 2026-09-22 plan-header pass moved four decks A→B and widened it further, and the 2026-09-29 per-60 scaling moved one more, the 100-card 78-brawl, which a removal add took back to A on 2026-09-30, and deck 55, whose 2026-10-01 swaps raised its curve and moved it A→B until a card-advantage add and a 25th land took it back to A the same day), the record cannot arbitrate (**79 matches, and int+ca correlates with winning at r = −0.03**; nothing clears the ±0.22 noise band, so this is not evidence the floor is wrong, it is evidence the sample sees nothing), and deck 78's 5-2 is one win above the 54% pooled baseline at n=7 against a 20-match floor. **Re-derive the table when `tier_floor_spread` says so; do not re-derive it because a deck outperformed its letter.**
 - **The floor is ARCHETYPE-aware** (#4): an aggro deck closes on a fast clock, not an
   interaction suite, so for an **aggro** plan a bounded `_clock_score` (low curve +
   cheap threats + reach, 0–7) SUBSTITUTES for the interaction the resilience floor
@@ -192,7 +192,7 @@ castability · curve · central-theme density), with the intangibles moving a de
   a draft-time change of plan does not rewrite the header.
 - **A 100-CARD BRAWL DECK IS GRADED PER 60 (2026-09-29).** Interaction and card advantage
   are COUNTS and `TIER_FLOOR_REQ` was derived from 60-card decks, so an unscaled 100-card
-  list clears A on size alone: 78-historic-brawl read A on interaction 11, about 6.6 per 60.
+  list clears A on size alone: 78-brawl read A on interaction 11, about 6.6 per 60.
   For a `BIG_DECK_FORMATS` deck over 60 cards, `floor_requirements` scales the table by
   size / 60 and rounds UP (A at 100 cards needs 12 and a sum of 19). It is the one reader
   of the table for both `tier_band` and `tier_gap`, so `tier --to` aims at the scaled gap.
@@ -201,14 +201,14 @@ castability · curve · central-theme density), with the intangibles moving a de
   `tier` prints the scale and the per-60 density. **Keyed on the FORMAT, not the count** —
   a 61-card Standard deck and a 60-card Standard Brawl deck are unscaled. The bounded 0–7
   aggro clock is NOT scaled (it is a score, not a count). Roster diff: 1 of 116 decks moved,
-  78-historic-brawl A→B. **The needs model's interaction minimum scales the same way**
+  78-brawl A→B. **The needs model's interaction minimum scales the same way**
   (`deck_needs`, through the shared `_scale_count`: 5 per 60, 9 at 100 cards). It is a
   MINIMUM, not the A floor, so `suggest --interaction` printing "adequate (11 ≥ 9)" beside a
   `tier --to A` gap on the same axis is two different bars, not a contradiction; 0 decks
   flipped SHORT/adequate. **Castability is not legality in Brawl**: a card outside the
   commander's colour identity is illegal however payable it is (`{2}{R/W}{R/W}{R/W}` under a
   G/W/U commander), and every RECOMMENDER gated on castability alone — measured 2026-09-29,
-  205 of 78-historic-brawl's 435 `--lands` picks and 385 of its 8,054 `suggest` picks were
+  205 of 78-brawl's 435 `--lands` picks and 385 of its 8,054 `suggest` picks were
   illegal there. A "commander's color identity" land (Command Tower) produces the COMMANDER's colours in
   `mana`, `consistency` and the dashboard (`land_production(commander=)`, BS11-17) — residual:
   `deck_color_sources`, `pip_depth_warning` and `_land_value` still read it as five colours.
@@ -218,7 +218,7 @@ castability · curve · central-theme density), with the intangibles moving a de
   with `legal`; residual: `cross_deck_breadth`'s Decks count (variants collapse to their
   parent, so it barely moves). Two more Brawl facts the tools read now: Arena's Brawl queues give
   a FREE first mulligan, so `consistency` prints a within-two-sevens keepable figure and
-  bases its land advice on it (with a 36–40 land norm at 100 cards); and **Historic Brawl
+  bases its land advice on it (with a 36–40 land norm at 100 cards); and **100-card Brawl
   does not rotate** (`format_rotates`), so every ⚠rot flag, `check`'s owned-rotation footer
   and `rotation <id>` are off for it — Standard Brawl still rotates with Standard. What
   stays a human read in a Brawl tune: the commander is a card you always have (taxed {2}
@@ -367,21 +367,19 @@ is protecting.
   `--apply` would have rewritten the 60 down to the fragment (`--force` overrides,
   for a deliberate cut); an OVERSIZED paste (>125%) is skipped the same way, and a
   `Companion` block is a board like `Sideboard` (BS11-10/12). **The pool's `Legalities` keys are SCRYFALL's, and Scryfall's
-  `brawl` is the 100-card Historic Brawl — so every legality/recommender surface reads
-  the deck's format through `deck.pool_format_key` (60-card `Brawl` → `standard`,
-  `Historic Brawl` → `brawl`), never the raw string: until BS8-04 a Historic-only card
-  passed `legal` in 3-brawl and `suggest` on it returned 2,238 non-Standard picks.** `pool.py
+  `brawl` is the 100-card format, ours too — so every legality/recommender surface reads
+  the deck's format through `deck.pool_format_key` (60-card `Standard Brawl` → `standard`),
+  never the raw string: until BS8-04 a Historic-only card
+  passed `legal` in 3-standard-brawl and `suggest` on it returned 2,238 non-Standard picks.** `pool.py
   --legal` and the rotation views read it too since BS11-06/40, so `--legal brawl` is the
-  60-card format and an unknown name is refused — and since 2026-10-23 it SAYS so and names
-  `--legal "historic brawl"`, because the pool-key note alone was read past in a 100-card sweep. [G-08]
+  100-card format, `--legal "standard brawl"` the 60-card one, and an unknown name is refused. [G-08]
 - **`check` answers "do I own this deck"; `legal <id>` answers "is it a LEGAL deck"** —
   size, copy limit and each nonbasic's legality in the deck's `#: format:`, format-aware
   for Alchemy and Brawl (a Brawl deck also validates `#: commander:`, every card's colour
   identity, basics too, and its EXACT size); a card's own copy-limit text wins.
-  **ARENA'S BRAWL LABELS ARE INVERTED HERE**: Arena's "Brawl" is
-  100-card = `#: format: Historic Brawl`; Arena's "Standard Brawl" is 60-card =
-  `#: format: Brawl` (`normalize_format` aliases the spellings — `historic-brawl` once
-  matched NEITHER set). A pool-absent card, or a BLANK legality cell (`check_all` counts
+  **THE BRAWL NAMES ARE ARENA'S since 2026-12-27** (inverted before, so older notes read
+  the other way): 100 cards = `#: format: Brawl`, id `<core>-brawl`; 60 = `Standard Brawl`,
+  `<core>-standard-brawl`. Never write "Historic Brawl" (now only an alias). A pool-absent card, or a BLANK legality cell (`check_all` counts
   them), is *unverified*, not illegal. `deck.py brawl` is
   the roster-wide counterpart. **`deck.py cuts <id>` ranks weakest-fit cards and is a
   SHORTLIST, not a GRADE** — it cannot see raw power or spice, and on a creature-heavy deck

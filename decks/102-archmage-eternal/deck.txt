@@ -1,5 +1,5 @@
 #: name: Archmage Eternal — Jodah
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: WUBRG
 #: commander: Jodah, Archmage Eternal
 #: plan: midrange

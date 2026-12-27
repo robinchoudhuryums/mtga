@@ -215,7 +215,7 @@ bolted on through `normalize_format` and its inverted labels. The pool carries f
 data across 16,067 rows and the collection is 2,368 printings. A genuinely format-neutral
 layer — "what is the best Historic deck in this collection that I have not built" — asks a
 different question than any current command, and the data to answer it is already on disk.
-The 100-card Historic Brawl build already queued (seed 35a with Terra as commander, who
+The 100-card Brawl build already queued (seed 35a with Terra as commander, who
 casts for `{1}{R}{G}` while carrying a five-colour identity) is the smallest version of this.
 
 ---

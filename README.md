@@ -318,9 +318,8 @@ python3 scripts/pool.py --regex 'exchange control of|gain control of target' --u
 ```
 
 `--legal` takes the repo's format names and reads them the way `deck.py legal` does:
-`brawl` is the 60-card Standard Brawl and `historic brawl` the 100-card format (Scryfall's
-`brawl` key), with a one-line note when the two spellings differ (and, for `brawl`, a second line pointing a
-100-card search at `--legal "historic brawl"`). An unknown format is
+`brawl` is the 100-card format and `standard brawl` the 60-card one (checked against
+Scryfall's `standard`), with a one-line note naming the size each search covers. An unknown format is
 refused with the list, rather than silently matching nothing.
 
 `--color` matches the identity set, as in `query.py` (`--color R` excludes
@@ -569,7 +568,7 @@ than a signal** and grade from the printed oracle text. It is **report-only and 
 into a score** — the scoring terms are bounded and gated by `check_suggest` so they
 can't silently reorder a tuned deck, and an automatic re-weighting would defeat that
 invisibly. The rank of each chosen add is also printed as a **percentile** of the candidates it was
-ranked among: a 100-card Historic Brawl deck ranks against about four times as many cards as
+ranked among: a 100-card Brawl deck ranks against about four times as many cards as
 a Standard deck, so its raw ranks run about four times higher for the same quality of pick —
 compare decks on the percentile. Note that "add not surfaced" is expected to be common: `suggest` filters to
 cards sharing a synergy theme, so it is structurally blind to lands and off-theme
@@ -1041,8 +1040,8 @@ copy limit (4 of any nonbasic — or 1 in singleton formats like Brawl — unles
 own text says otherwise: "any number of cards named …" or "up to seven …"), basic lands
 against a Brawl commander's colour identity, and every nonbasic card's legality in the deck's
 `#: format:` (using the pool's `Legalities` column; `--format` overrides). The pool's
-keys are Scryfall's, whose `brawl` is the 100-card Historic Brawl, so a 60-card `Brawl`
-deck is checked against `standard` and a `Historic Brawl` deck against `brawl`
+keys are Scryfall's, whose `brawl` is the 100-card format, so a 60-card `Standard Brawl`
+deck is checked against `standard` and a `Brawl` deck against `brawl`
 (`deck.pool_format_key` — every recommender applies the same mapping). Basics
 are exempt; a card absent from the pool is reported as *legality-unverified* rather
 than failed, and the command exits non-zero on a real construction violation — so a
@@ -1193,10 +1192,10 @@ checked that at first, which is how Deadly Dispute and Dovin's Veto, neither
 Standard-legal, were offered to Standard decks.)
 
 **A 100-card Brawl deck is graded per 60.** Interaction and card advantage are counts, so a
-100-card list would clear the 60-card floor on size alone; for `#: format: Historic Brawl`
+100-card list would clear the 60-card floor on size alone; for `#: format: Brawl`
 the floor (and `suggest --needs`' interaction minimum) scales by size / 60. Every Brawl
 recommender also holds to the commander's colour identity, `consistency` counts Arena's
-free first mulligan, and Historic Brawl does not rotate, so it shows no rotation flags.
+free first mulligan, and 100-card Brawl does not rotate, so it shows no rotation flags.
 The same per-60 scale reaches `cuts`, `audit` and `mana`'s thresholds, and a
 "commander's color identity" land such as Command Tower counts as the commander's colours
 in `mana`, `consistency` and the dashboard (the `suggest` recommenders still read it as
@@ -1390,8 +1389,8 @@ floor, interaction, card advantage, sources and `cuts` ranks — is derived from
 when the page is built, so a page can never show stale deck figures.
 
 ```bash
-python3 scripts/builder.py new sultai --decks 75-historic-brawl 96 --keys T G
-python3 scripts/builder.py new borg --seed --format "Historic Brawl" --commander "Locutus of Borg"
+python3 scripts/builder.py new sultai --decks 75-brawl 96 --keys T G
+python3 scripts/builder.py new borg --seed --format "Brawl" --commander "Locutus of Borg"
                                 # a pile-first board: a seed deck until the real one is drafted
 python3 scripts/builder.py attach borg S 110    # …then swap the drafted deck in (marks carry over)
 python3 scripts/builder.py add sultai --file pile.txt --pile B     # Arena export lines work

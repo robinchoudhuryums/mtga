@@ -1,5 +1,5 @@
 #: name: Calix — Copied Fates
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: GW
 #: commander: Calix, Guided by Fate
 #: plan: midrange

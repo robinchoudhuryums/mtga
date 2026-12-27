@@ -70,7 +70,7 @@ drafted) boards on a SEED instead — a placeholder deck holding only the comman
 `builds/<slug>/seed.txt` and outside every roster view:
 
 ```
-python3 scripts/builder.py new <slug> --seed --format "Historic Brawl" --colors WUB \
+python3 scripts/builder.py new <slug> --seed --format "Brawl" --colors WUB \
     --commander "<commander>" --title "<pile name>"
 ```
 

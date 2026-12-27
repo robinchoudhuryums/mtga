@@ -1,5 +1,5 @@
 #: name: Returners
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: RWB
 #: commander: Celes, Rune Knight
 #: plan: midrange

@@ -1,5 +1,5 @@
 #: name: Goro-Goro and Satoru — Dragon Rush
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: UBR
 #: commander: Goro-Goro and Satoru
 #: plan: midrange

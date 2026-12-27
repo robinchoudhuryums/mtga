@@ -1,5 +1,5 @@
 #: name: Paradox Sculptor
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: GU
 #: commander: Zimone, Paradox Sculptor
 #: plan: midrange

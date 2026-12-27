@@ -289,7 +289,7 @@ def _agree_role_fillers(errs):
     # roster spans more than one format, or the sample stops covering the input space.
     for d in deck.roster_decks()[:_ROLE_FILLER_DECKS]:
         meta, _cards = deck.parse_deck_file(d["path"])
-        fmt = (meta.get("format") or "").strip().lower()
+        fmt = deck.pool_format_key(meta.get("format"))     # the pool key, never the raw name (G-08)
         if not fmt:
             continue
         # `limit` MUST be lifted. Both halves sort cheapest-first and then truncate, so

@@ -1,5 +1,5 @@
 #: name: Omo — Everything Counters
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: GU
 #: commander: Omo, Queen of Vesuva
 #: plan: midrange

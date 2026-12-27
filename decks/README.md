@@ -25,11 +25,11 @@ decks/
   where the id is the core number plus a letter (`1a`, `1b`, …).
 - **Game-type (format) variants** — an Alchemy or Brawl adaptation of a core deck is
   named `<core>-<format>[-slug].txt` and gets the id `<core>-<format>` (e.g.
-  `3-brawl-knights-edge.txt` → id `3-brawl`), so it reads as *that deck's* Brawl/Alchemy
+  `3-standard-brawl-knights-edge.txt` → id `3-standard-brawl`), so it reads as *that deck's* Brawl/Alchemy
   version, **not** as another Standard sub-variant like `3a`. Recognized format tokens:
-  `alchemy`, `brawl`, `historic-brawl`, `timeless`, `explorer`, `pioneer`, `modern`,
+  `alchemy`, `standard-brawl` (60 cards), `brawl` (100 cards), `timeless`, `explorer`, `pioneer`, `modern`,
   `pauper`, `historic`. The token is only for the id — the deck's `#: format:` header
-  is the authoritative format the tooling checks. A **Brawl** deck adds a
+  is the authoritative format the tooling checks. A **Brawl** or **Standard Brawl** deck adds a
   `#: commander:` header (a legendary creature/planeswalker); `deck.py legal` then
   enforces singleton (1-of) **and** that every card sits within the commander's color
   identity. (Alchemy needs no separate file unless you want to tune it apart — a

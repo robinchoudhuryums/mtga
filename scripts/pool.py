@@ -272,7 +272,7 @@ def main():
         args.legal = None
 
     # --legal through `deck.pool_format_key` (BS11-40), the ONE format→pool-key map every
-    # other legality surface reads (G-08): the raw string made `--legal "historic brawl"`
+    # other legality surface reads (G-08): the raw string made `--legal "standard brawl"`
     # match nothing, `--legal brawl` silently mean the 100-card format, and a typo return
     # a clean 0 — the silent-zero shape BS2-35 removed from --role.
     args._legal_key = ""
@@ -282,18 +282,15 @@ def main():
         if not args._legal_key:
             eprint(f"ERROR: unknown format {args.legal!r} for --legal.\n"
                    f"       Formats: {', '.join(sorted(_deck.POOL_FORMATS))} "
-                   "(plus `brawl` = 60-card Standard Brawl, `historic brawl`).")
+                   "(plus `standard brawl`; `brawl` is the 100-card format).")
             return 2
         if args._legal_key != _deck.normalize_format(args.legal):
             eprint(f"(--legal {args.legal!r} checks the pool's {args._legal_key!r} legality — "
                    "the repo's format names, G-08.)")
-        # `brawl` is the 60-card format here, which is Arena's "Standard Brawl" — and the
-        # mapping note above names a pool KEY ('standard'), which does not say "you may
-        # have meant the 100-card format". The deck-89 pile sweep (2026-10-23) searched
-        # `--legal brawl` for a Historic Brawl deck with that note on screen. Say it.
+        # Both formats are called Brawl in Arena; say which size this search covers.
         if _deck.normalize_format(args.legal) == "brawl":
-            eprint("(`brawl` is the 60-card format — Arena's \"Standard Brawl\". For a "
-                   "100-card deck use --legal \"historic brawl\".)")
+            eprint("(`brawl` is the 100-card format. For a 60-card deck use "
+                   "--legal \"standard brawl\".)")
 
     # Resolve --role names case-insensitively against the canonical labels AND the
     # aliases, and REJECT anything that matches neither (BS2-35): `--role recursion`

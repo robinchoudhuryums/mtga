@@ -1,5 +1,5 @@
 #: name: Katara — Waterbending Master (draft)
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: U
 #: commander: Katara, Waterbending Master
 #: plan: control

@@ -63,7 +63,7 @@ class TestBuildFile:
     def test_two_decks_get_an_either_pile_and_distinct_keys(self, scratch):
         deck_path, tmp = scratch
         other = tmp / "deck75.txt"
-        shutil.copy(D.find_deck("75-historic-brawl")["path"], other)
+        shutil.copy(D.find_deck("75-brawl")["path"], other)
         b = B.new_build("two", [deck_path, str(other)])
         keys = [d["key"] for d in b["decks"]]
         assert len(set(keys)) == 2
@@ -623,7 +623,7 @@ class TestAddDeck:
     def test_a_deck_joins_with_its_own_pile_before_the_shared_ones(self, scratch):
         deck_path, tmp = scratch
         other = tmp / "deck75.txt"
-        shutil.copy(D.find_deck("75-historic-brawl")["path"], other)
+        shutil.copy(D.find_deck("75-brawl")["path"], other)
         b = _new(deck_path)
         B.add_cards(b, ["Opt"], pile="G")
         B.set_reason(b, "Opt", "fine")
@@ -645,7 +645,7 @@ class TestSeedDeck:
     builds/<slug>/, and `attach` swaps the real deck in under the same key."""
 
     def _seed(self, **kw):
-        return B.new_build("s", [], title="Seed", seed={"format": "Historic Brawl",
+        return B.new_build("s", [], title="Seed", seed={"format": "Brawl",
                            "colors": "WUB", "commander": "Locutus of Borg", **kw})
 
     def test_new_seed_writes_a_placeholder_deck_with_a_resolved_commander(self, scratch):

@@ -1,5 +1,5 @@
 #: name: Horobi — Death's Wail
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: B
 #: commander: Horobi, Death's Wail
 #: plan: midrange

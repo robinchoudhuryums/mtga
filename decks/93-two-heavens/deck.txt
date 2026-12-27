@@ -1,5 +1,5 @@
 #: name: Two Heavens
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: RWB
 #: commander: Isshin, Two Heavens as One
 #: plan: midrange
@@ -29,7 +29,7 @@
 #: protect: Isshin, Two Heavens as One; Sothera, the Supervoid; Pyre-Sledge Arsonist; Aurelia, the Warleader; Raph & Leo, Sibling Rivals; Raiyuu, Storm's Edge; Zurgo, Thunder's Decree; Voice of Victory; Djeru and Hazoret; Stormforged Armor
 #: notes: DRAFTED 2026-10-26 from the owner's 130-card pile (.cycle/isshin-pile-analysis.md) plus
 #: notes: owned attack-trigger cards from outside it. The pile held 12 cards Isshin doubles; the
-#: notes: owned Mardu Historic-Brawl pool holds ~160. What Isshin does NOT double: combat-DAMAGE
+#: notes: owned Mardu Brawl pool holds ~160. What Isshin does NOT double: combat-DAMAGE
 #: notes: triggers, enters triggers (tokens made "tapped and attacking" never attacked), cast
 #: notes: triggers, beginning-of-combat triggers, opponents' permanents. A doubled effect is only
 #: notes: worth twice when it STACKS (lifelink twice is lifelink). Zurgo keeps Warrior tokens from

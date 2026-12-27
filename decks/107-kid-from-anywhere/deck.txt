@@ -1,5 +1,5 @@
 #: name: Kid from Anywhere
-#: format: Historic Brawl
+#: format: Brawl
 #: colors: GWU
 #: commander: Kellan, the Kid
 #: plan: midrange
@@ -40,6 +40,7 @@
 #: notes: BENCH — more Kellan-trigger sources if the count runs thin: Torrential Gearhulk; Scholar of the Lost Trove; Make Your Own Luck; Railway Brawler; Visage Bandit; Glamdring, Foe-hammer // Gleam of Death; Appa, Loyal Sky Bison; Idol of Endurance; Spara's Adjudicators; The Key to the Vault.
 #: notes: Value bench: Teferi's Protection; Teferi, Who Slows the Sunset; Riptide Gearhulk; Ephara, God of the Polis; Abuelo, Ancestral Echo; Wiccan, Rising Magician; Mondrak, Glory Dominus; Forensic Gadgeteer; The Measure of a Man; Land Tax; Reclamation Sage; Delighted Halfling.
 #: notes: 2026-12-27 lands (owner; all owned): −Urban Retreat +Misty Rainforest, −Glacial Floodplain +Windswept Heath, −Gleaming Bastion +Verdant Catacombs, −Gathering Place +Wooded Foothills. `consistency --tempo`, one land a turn: mean on curve 47.1% -> 48.3%, commander 44.4% -> 49.1%, tapped-land cost 2.5 -> 1.8. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
+#: notes: 2026-12-27 lands, second pass (owner; newly owned): −1 Forest +Hengegate Pathway, −Fabled Passage +Adarkar Wastes, −1 Plains +Flooded Strand. `consistency --tempo`, one land a turn: 48.4% → 50.4% on curve. Eight basics left for Genesis Device.
 
 # Commander
 1 Kellan, the Kid (OTJ) 213
@@ -143,11 +144,13 @@
 1 Mana Confluence (EOS) 25
 1 Reflecting Pool (FRC) 23
 1 Risa (TRK) 293
-1 Fabled Passage (BLB) 252
+1 Adarkar Wastes (DMU) 243
 1 Prismatic Vista (SPG) 38
 3 Island (TRK) 319
 1 Evendo, Waking Haven (EOE) 253
 1 Uthros, Titanic Godcore (EOE) 260
-4 Plains (TRK) 317
-3 Forest (TRK) 325
+3 Plains (TRK) 317
+1 Flooded Strand (MH3) 220
+2 Forest (TRK) 325
+1 Hengegate Pathway // Mistgate Pathway (KHM) 260
 1 Archway of Innovation (MH3) 214
