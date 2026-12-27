@@ -30,7 +30,7 @@ Phase: implement — **Batches 1 (ingest), 2 (deck legality + parse gates) and 3
 Scope: broad
 Test Command: `python3 scripts/check_all.py`
 Subsystem cycles since last Seams audit: 3 (counter adopted 2026-09-08; no Seams audit has run)
-Updated: 2026-12-14 (tooling plan Dec batch D — block 11-tooling-plan-dec-D-broad-implement.md)
+Updated: 2026-12-27 (tooling plan 12-27 batch A — block 11-tooling-plan-1227-A-broad-implement.md)
 
 ## In progress (facts to carry forward — NOT judgments)
 - **Broad scan #10 is fully implemented — nothing outstanding from the scan.** Four
@@ -46,6 +46,7 @@ Updated: 2026-12-14 (tooling plan Dec batch D — block 11-tooling-plan-dec-D-br
 
 ## Completed this cycle
 
+- **2026-12-27 — tooling plan (12-27) batch A** (block `11-tooling-plan-1227-A-broad-implement.md`): full test suite about 9 min → about 80 s (pool index instead of a re-read per lookup, pytest-xdist, two memoized recommender helpers); the G-88 guard runs in the xdist controller only.
 - **2026-12-14 — 14 working docs folded into their decks' notes and deleted; Batch E measured and DECLINED** (block `11-tooling-plan-dec-E-declined.md`, G-42 long form). The 2026-12 tooling plan is complete; its doc is deleted.
 - **2026-12-14 — tooling plan (Dec) batch D** (block `11-tooling-plan-dec-D-broad-implement.md`): working docs carry a machine-readable status line (34 migrated); `scripts/cycle_docs.py` + a soft check_all sweep (14 due); CLAUDE.md's hand list replaced; NEXT-SESSION.md split to ~70 lines (records moved verbatim to HISTORY.md).
 - **2026-12-14 — tooling plan (Dec) batch C** (block `11-tooling-plan-dec-C-broad-implement.md`): a name that resolves to nothing says why (on Arena but pool stale / not on Arena / typo / Scryfall unreachable) in resolve, screen, suggest-homes, card.py; wishlist --add names live-enriched cards; build_pool prints the new/gone delta and warns on an identical refetch (G-79). Also closed 13 finished Builder boards (owner).
@@ -453,6 +454,8 @@ Updated: 2026-12-14 (tooling plan Dec batch D — block 11-tooling-plan-dec-D-br
 - The full history of what was decided against lives in `.cycle/HISTORY.md`.
 
 ## Where I left off
+**2026-12-27 (latest) — tooling plan (12-27) batch A done** (`.cycle/tooling-plan-2026-12-27.md`). **Next:** batch B (three-slash names, a fetch-target warning, the `backup` keyword), then C (land swap planner).
+
 **2026-12-20 (latest) — role holes + Builder pairs done** (block `11-role-holes-builder-pairs-broad-implement.md`; ROADMAP T1-6/T1-7). Root cause of the pair bugs was the board DB deep-merging maps. **Next:** republish the obeka board with the fixed page; the figure-drift and due-doc follow-ons.
 
 **2026-12-14 (latest) — the 2026-12 tooling plan is COMPLETE** (A–D landed, E declined, plan doc deleted); 14 due working docs folded. **Next:** owner's call — the "Open:" notes in decks 81/93/94/97/103/104/110.

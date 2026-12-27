@@ -9440,6 +9440,14 @@ will fail the run, and that is correct (it is the 2026-09-20 "no source edits mi
 rule extended to data). If it fires: `git checkout -- <file>`, delete the new `.bak`, and
 give the offending test a fixture that repoints the path.
 
+**Under pytest-xdist only the controller checks (2026-12-27).** The suite runs across workers
+now, and each worker is a pytest session of its own. A worker's window is not the run's: one
+that starts after a bad write records the damage as its baseline, and one that is open during
+another worker's write would blame itself. The controller fingerprints before the first worker
+starts and after the last one exits, so it covers every test and reports once.
+`tests/test_conftest_data_guard.py` pins it with a deliberate write, in one process and in two
+workers, and was watched failing with the check removed.
+
 ## [K-17] The tagger invented tribes and split every type theme into two spellings
 
 **Found by scan #11 (BS11-75…79), fixed 2026-10-02.**

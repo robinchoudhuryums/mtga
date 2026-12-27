@@ -1,6 +1,7 @@
 # Tooling plan: the eight items surfaced 2026-12-27 (TEMPORARY)
 
-**Status: PROPOSED, nothing built.** Delete this file and `.cycle/land-planner-prototype/`
+**Status: batch A DONE 2026-12-27** (block `.cycle/blocks/11-tooling-plan-1227-A-broad-implement.md`);
+B to E not started. Delete this file and `.cycle/land-planner-prototype/`
 when batch E lands. The record is then `.cycle/blocks/`, one block per batch.
 
 Each batch is one `/broad-implement` run: its own block, tests, `check_all`, commit and push.
@@ -15,8 +16,7 @@ Order: **A, B, C, D, E**. Item 8 needs the owner and can happen at any point.
 | E. Notes and write-ups | 7 | M | last, so it records A to D once |
 | Owner step. Full collection export | 8 | S | the owner's export file |
 
-Before A: commit `30ad535` (true fetch lands in `suggest --lands`) is on the branch only.
-Merge it first so A starts from main.
+Before A: the true-fetch fix to `suggest --lands` went to main as PR 234.
 
 ---
 

@@ -1928,8 +1928,9 @@ drift in either surfaces immediately; `make verify` runs both before you commit.
 A **pytest unit layer** (`tests/`) complements the gate — fast, isolated tests that
 pin the pure helper functions (color/DFC parsing, mana pips, role tally, tier floor,
 engine roles, rotation math, ingest/tagging). It's dev-only: `pip install -r
-requirements-dev.txt` then `pytest` (or `make test-units`, or `make verify` for both
-gates at once — the integrity check alone passes while a unit test is red); the core tooling and
+requirements-dev.txt` then `make test-units`, which runs it across your CPU cores (a bare
+`pytest` runs one test at a time and takes several times as long), or `make verify` for both
+gates at once — the integrity check alone passes while a unit test is red; the core tooling and
 `check_all.py` stay pure standard library. Both run in CI (`.github/workflows/tests.yml`).
 
 Claude Code slash commands live in `.claude/commands/`:

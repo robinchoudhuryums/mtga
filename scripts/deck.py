@@ -3948,6 +3948,32 @@ _INT_CUE_PATS = [_INT_CUES] + [p for lbl in sorted(_INTERACTION_ROLES)
 _CA_CUE_PATS = [_CA_CUES] + _ROLE_COMPILED_MAP["Card advantage"]
 
 
+# Same shape as `_ROLE_MEMO` below: keyed on the identity of the pattern tables, so a test
+# that swaps one gets a fresh cache.
+_CUE_MEMO = {"tables": None, "hits": {}}
+
+
+def _text_cues(text):
+    """(interaction cue?, card-advantage cue?) for one card's oracle text — the broad half of
+    `role_coverage_flags`, memoized per text. A package preview or a swap board re-reads the
+    same 60–100 cards for every pair, and this matching was the second-largest cost there
+    after the pool re-read (2026-12-27)."""
+    tables = (_INT_CUE_PATS, _CA_CUE_PATS, _LOOT_RE, _REMINDER_RE, _ULTIMATE_EMBLEM_RE)
+    if _CUE_MEMO["tables"] is None or any(
+            a is not b for a, b in zip(_CUE_MEMO["tables"], tables)):
+        _CUE_MEMO["tables"], _CUE_MEMO["hits"] = tables, {}
+    hit = _CUE_MEMO["hits"].get(text)
+    if hit is None:
+        t = _ULTIMATE_EMBLEM_RE.sub(" ", _REMINDER_RE.sub(" ", _norm_role_text(text)))
+        # A loot is deliberately NOT card advantage, so strip it before testing the
+        # card-advantage cue — otherwise every looter would be reported as an under-read
+        # of the very rule that excludes it.
+        unlooted = _LOOT_RE.sub(" ", t)
+        hit = _CUE_MEMO["hits"][text] = (any(p.search(t) for p in _INT_CUE_PATS),
+                                         any(p.search(unlooted) for p in _CA_CUE_PATS))
+    return hit
+
+
 def role_coverage_flags(cards, carddata):
     """Cards whose oracle text likely holds a role the precise classifier MISSED — a
     coverage self-audit so a silent under-count becomes an explicit 'read these.'
@@ -3985,15 +4011,12 @@ def role_coverage_flags(cards, carddata):
         # — anything a role pattern sees in reminder text is already a tagged role.
         # An ultimate's emblem is excluded from the floor roles on purpose (batch 4), so
         # it must not come back here as a "missed" role either — same reason as the loot.
-        t = _ULTIMATE_EMBLEM_RE.sub(" ", _REMINDER_RE.sub(" ", _norm_role_text(text)))
+        # `_text_cues` holds that matching, once per text.
+        int_cue, ca_cue = _text_cues(text)
         missed = []
-        if any(p.search(t) for p in _INT_CUE_PATS) and not (roles & _INTERACTION_ROLES):
+        if int_cue and not (roles & _INTERACTION_ROLES):
             missed.append("interaction")
-        # A loot is deliberately NOT card advantage, so strip it before testing the
-        # card-advantage cue — otherwise every looter would be reported as an
-        # under-read of the very rule that excludes it.
-        if (any(p.search(_LOOT_RE.sub(" ", t)) for p in _CA_CUE_PATS)
-                and "Card advantage" not in roles):
+        if ca_cue and "Card advantage" not in roles:
             missed.append("card advantage")
         if missed:
             under_read.append((n, "/".join(missed)))
@@ -6169,15 +6192,18 @@ _LANE_PER_SOURCE = 1.0
 _LANE_CAP = 12.0
 
 
+@functools.lru_cache(maxsize=1 << 16)
 def multiplier_axes(text):
-    """The counters/tokens axes this card MULTIPLIES — a doubler or a plus-one replacement."""
+    """The counters/tokens axes this card MULTIPLIES — a doubler or a plus-one replacement.
+    A FROZENSET, memoized per text: `_lane_count` asks it of every card in the deck for
+    every candidate a recommender scores."""
     t = _REMINDER_RE.sub(" ", text or "")
     axes = {a for a in doubler_axes(t) if a in ("counters", "tokens")}
     if _PLUS_ONE_COUNTER_RE.search(t):
         axes.add("counters")
     if _PLUS_TOKEN_RE.search(t):
         axes.add("tokens")
-    return axes
+    return frozenset(axes)
 
 
 def feeder_axes(text):
@@ -6192,8 +6218,9 @@ def feeder_axes(text):
     return axes
 
 
+@functools.lru_cache(maxsize=1 << 16)
 def artifact_payoff(text):
-    """True when the card pays off artifacts — K-15's `_ARTIFACT_MATTERS_RE` (one definition,
+    """True when the card pays off artifacts (memoized per text) — K-15's `_ARTIFACT_MATTERS_RE` (one definition,
     in the tagger, read on its reminder-stripped text) or a cost that falls per artifact."""
     from tag_synergies import _ARTIFACT_MATTERS_RE, _clean_text
     t = text or ""
@@ -6875,10 +6902,12 @@ def craft_rot_note(name, pool_rot, rotates=True):
     return f"  ⚠rot~{rotation_year(released, set_code=set_code)}"
 
 
+@_file_memo("POOL_CSV")
 def _pool_rotation_index():
     """name_lower (full AND DFC front) -> (released, {legalities}, set_code) from the pool.
     Returns (index, has_released). `has_released` is False for a pool built before the
-    Released column existed — callers then warn instead of silently reporting nothing."""
+    Released column existed — callers then warn instead of silently reporting nothing.
+    Memoized, so SHARED: read-only for callers (G-71), and the legality sets are frozen."""
     idx, has_released = {}, False
     if not os.path.exists(POOL_CSV):
         return idx, has_released
@@ -6890,7 +6919,8 @@ def _pool_rotation_index():
             if not nl:
                 continue
             info = ((r.get("Released") or "").strip(),
-                    {x.strip().lower() for x in (r.get("Legalities") or "").split(";") if x.strip()},
+                    frozenset(x.strip().lower() for x in (r.get("Legalities") or "").split(";")
+                              if x.strip()),
                     (r.get("Set Code") or "").strip())
             idx.setdefault(nl, info)
     return alias_front(idx), has_released
@@ -10069,57 +10099,63 @@ def _printing_of(name):
     # under a bare front name are the long-standing convention and parse fine, so
     # nothing downstream complains. Resolve the printing and the DISPLAY separately.
     canon = ""
-    for path, owned_pref in ((DEFAULT_CSV, True), (POOL_CSV, False)):
-        if not os.path.exists(path):
-            continue
-        with open(path, newline="", encoding="utf-8") as fh:
-            for r in csv.DictReader(fh):
-                disp = (r.get("Card Name") or "").strip()
-                dl = disp.lower()
-                if dl != nl and dl.split(" // ")[0] != nl:
-                    continue
-                setc = (r.get("Set Code") or "").strip()
-                cn = (r.get("Collector #") or "").strip()
-                if not setc:
-                    continue
-                if " // " in disp and not canon:
-                    canon = disp
-                if owned_pref:
-                    try:
-                        q = int(r.get("Quantity Owned") or 0)
-                    except ValueError:
-                        q = 0
-                    if q > 0:
-                        # printing from the owned row, display from the canonical name
-                        owned = (disp, setc, cn)
-                        if canon:
-                            return (canon, setc, cn)
-                        best_owned = owned
-                        for r2 in _pool_rows_for(nl):
-                            d2 = (r2.get("Card Name") or "").strip()
-                            if " // " in d2:
-                                return (d2, setc, cn)
-                        return best_owned
-                if not best[1]:
-                    best = (disp, setc, cn)
+    for rows, owned_pref in ((_library_printings().get(nl, ()), True),
+                             (_pool_printings().get(nl, ()), False)):
+        for disp, setc, cn, qty in rows:
+            if not setc:
+                continue
+            if " // " in disp and not canon:
+                canon = disp
+            if owned_pref and qty > 0:
+                # printing from the owned row, display from the canonical name
+                if not canon:
+                    canon = next((d2 for d2, *_ in _pool_printings().get(nl, ())
+                                  if " // " in d2), "")
+                return (canon or disp, setc, cn)
+            if not best[1]:
+                best = (disp, setc, cn)
     if canon and best[1]:
         return (canon, best[1], best[2])
     return best
 
 
-def _pool_rows_for(nl):
-    """Pool rows whose name equals `nl` or fronts to it. Only reached when an OWNED
-    library row resolved first and we still need the canonical `Front // Back` display
-    (the library files a crafted DFC under its front name by design)."""
-    if not os.path.exists(POOL_CSV):
-        return []
-    out = []
-    with open(POOL_CSV, newline="", encoding="utf-8") as fh:
+def _printing_rows(path):
+    """`{lowercased name: ((display, set, collector#, owned qty), …)}` for one card CSV, each
+    row filed under its full name AND its front face, in file order.
+
+    Both spellings point at EVERY row that carries them, so a front name shared by a
+    two-faced card and a distinct card returns both (no `setdefault` claim, G-63).
+
+    Built once per file version instead of re-read per lookup: `_printing_of` parsed the
+    whole 16k-row pool on every call, which was 72% of a swap board's build and most of the
+    slowest test in the suite (2026-12-27)."""
+    out = {}
+    if not os.path.exists(path):
+        return out
+    with open(path, newline="", encoding="utf-8") as fh:
         for r in csv.DictReader(fh):
-            d = (r.get("Card Name") or "").strip().lower()
-            if d == nl or d.split(" // ")[0] == nl:
-                out.append(r)
-    return out
+            disp = (r.get("Card Name") or "").strip()
+            if not disp:
+                continue
+            try:
+                qty = int(r.get("Quantity Owned") or 0)
+            except ValueError:
+                qty = 0
+            row = (disp, (r.get("Set Code") or "").strip(),
+                   (r.get("Collector #") or "").strip(), qty)
+            for key in {disp.lower(), disp.lower().split(" // ")[0]}:
+                out.setdefault(key, []).append(row)
+    return {k: tuple(v) for k, v in out.items()}
+
+
+@_file_memo("DEFAULT_CSV")
+def _library_printings():
+    return _printing_rows(DEFAULT_CSV)
+
+
+@_file_memo("POOL_CSV")
+def _pool_printings():
+    return _printing_rows(POOL_CSV)
 
 
 def _card_line_name(line):

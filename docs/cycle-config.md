@@ -285,6 +285,13 @@ A **pytest unit layer** (`tests/`, run with `pytest` or `make test-units`, deps 
 edge-case behaviour of the pure helper functions. It is NOT part of the Test Command
 above (check_all stays zero-dependency); both run in CI via `.github/workflows/tests.yml`.
 
+**It runs in parallel since 2026-12-27** (`pytest -n auto --dist loadfile`, pytest-xdist) from
+`make test-units`, CI and the SessionStart hook; a bare `pytest` still runs in sequence. Full
+suite on 4 cores: about 9 min in sequence → 4 min 14 s in parallel → **about 80 s** once
+`deck._printing_of` stopped re-reading the pool on every call. `loadfile` keeps a file on one
+worker, so module-scoped fixtures (test_cli runs every subcommand in one) are built once. The
+G-88 repo-data guard runs in the CONTROLLER only, whose window covers every worker.
+
 
 ## [C-02] Subsystem: Data
 

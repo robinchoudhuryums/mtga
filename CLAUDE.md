@@ -1766,7 +1766,7 @@ earned it: [C-01]
   scripts/build_dashboard.py, dashboard.html, .github/workflows/pages.yml,
   scripts/app.py, templates/, Makefile, scripts/builder.py + scripts/builder_template.html
   + builds/ (the Builder, G-89) [C-06]
-- Testing: tests/ (36 test files + conftest: the markup-contract, CLI-entry-point and
+- Testing: tests/ (37 test files + conftest: the markup-contract, CLI-entry-point and
   command-output, analysis-model, gate-pinning, shared-primitive and ingest layers, the
   2026-08 ingest-writer / sync-guard / resilience-layer / CLI-filter coverage of the
   formerly untested scripts, plus test_check_all.py, the gate runner's own mutation layer;
@@ -1782,7 +1782,8 @@ earned it: [C-01]
   pytest.ini, .github/workflows/tests.yml, + test_templates.py's TOKEN gate (a GENERATED
   page must define every `var(--x)` it emits — G-72 one file over), + conftest's
   REPO-DATA guard (the run fails if a test wrote a canonical CSV, a deck file or a `.bak`
-  beside one — G-88) [C-07]
+  beside one — G-88; `test_conftest_data_guard.py` proves it under parallel workers, which
+  `make test-units`, CI and the SessionStart hook use via pytest-xdist) [C-07]
 - Decks: decks/
 
 **Invariant Library:**

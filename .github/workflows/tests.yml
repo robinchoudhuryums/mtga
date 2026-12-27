@@ -29,6 +29,6 @@ jobs:
         # optional dependency cannot quietly take a module out of CI coverage.
         env:
           PYTEST_NO_SKIPS: "1"
-        run: pytest
+        run: pytest -n auto --dist loadfile
       - name: Integrity gate (check_all)
         run: python3 scripts/check_all.py

@@ -4978,6 +4978,31 @@ class TestPrintingOfDFC:
         assert disp == "Frontface Only // Backface Half", "display must be canonical"
         assert (setc, cn) == ("OWN", "11"), "printing must come from the OWNED row"
 
+    def test_the_files_are_read_once_not_once_per_lookup(self, tmp_path, monkeypatch):
+        """Re-reading the pool on every call was 72% of a swap board's build (2026-12-27).
+        And the index must follow the FILE: a rewrite in a long-running process is seen."""
+        lib_csv, pool_csv = tmp_path / "lib.csv", tmp_path / "pool.csv"
+        lib_csv.write_text("Card Name,Set Code,Collector #,Quantity Owned\n", encoding="utf-8")
+        pool_csv.write_text("Card Name,Set Code,Collector #\nOne,AAA,1\nTwo,AAA,2\n",
+                            encoding="utf-8")
+        monkeypatch.setattr(deck, "DEFAULT_CSV", str(lib_csv))
+        monkeypatch.setattr(deck, "POOL_CSV", str(pool_csv))
+        reads, real = [], deck._printing_rows
+        monkeypatch.setattr(deck, "_printing_rows", lambda p: reads.append(p) or real(p))
+        assert deck._printing_of("One") == ("One", "AAA", "1")
+        assert deck._printing_of("Two") == ("Two", "AAA", "2")
+        assert sorted(reads) == sorted([str(lib_csv), str(pool_csv)])
+        lib_csv.write_text("Card Name,Set Code,Collector #,Quantity Owned\nOne,OWN,7,1\n",
+                           encoding="utf-8")
+        assert deck._printing_of("One") == ("One", "OWN", "7")
+
+    def test_a_front_name_shared_with_a_distinct_card_keeps_both(self, tmp_path, monkeypatch):
+        """G-63: neither card may claim the shared key and hide the other."""
+        p = tmp_path / "pool.csv"
+        p.write_text("Card Name,Set Code,Collector #\nFire // Ice,AAA,1\nFire,BBB,2\n",
+                     encoding="utf-8")
+        assert [r[0] for r in deck._printing_rows(str(p))["fire"]] == ["Fire // Ice", "Fire"]
+
 
 class TestSwapApplyWritePath:
     """`swap --apply` is the sanctioned way to edit a deck, and it had NO test.
