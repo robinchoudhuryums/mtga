@@ -23,7 +23,7 @@ The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran 
 stamps below it where they disagree.
 
 > **STATE STAMP, 2026-12-27 (NEWEST — supersedes the stamps below where they disagree).**
-> A five-batch tooling plan is under way; batch A is done, B is next:
+> A five-batch tooling plan is under way; batches A and B are done, C (the land swap planner) is next:
 > `.cycle/tooling-plan-2026-12-27.md` (A faster checks, B small fixes, C land swap planner,
 > D planner across decks, E notes). The rest of this file is brought up to date in batch E.
 >

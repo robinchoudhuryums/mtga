@@ -9700,7 +9700,6 @@ Abzan Charm,Instant,"Choose one —
 Multiply by Zero,Instant,Target creature has base power and toughness 0/0 until end of turn.,B,,FRA,58,1
 Toxic Deluge,Sorcery,"As an additional cost to cast this spell, pay X life.
 All creatures get -X/-X until end of turn.",B,pay life,MH3,277,1
-Crime /// Punishment,,,,,OTP,39,1
 Selfless Glyphweaver,Creature — Human Cleric // Sorcery,"Exile this creature: Creatures you control gain indestructible until end of turn. // Choose a creature or planeswalker, then destroy all other creatures and planeswalkers.",W/B,Human; Cleric; indestructible; resilience,STX,157,1
 Strength of Will,Instant,"Until end of turn, target creature you control gains indestructible and ""Whenever this creature is dealt damage, put that many +1/+1 counters on it.""",G,counters; indestructible; resilience,SPM,118,1
 Ghalta the Immovable,Legendary Creature — Elder Dinosaur,"This spell costs {X} less to cast, where X is the greatest toughness among creatures you control.

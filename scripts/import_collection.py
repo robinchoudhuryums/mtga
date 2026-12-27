@@ -59,7 +59,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import (BASICS as lib_BASICS, DEFAULT_CSV, REPO_ROOT, load_rows, write_rows,  # noqa: E402
-                 atomic_write, eprint, write_collection_stamp)
+                 atomic_write, eprint, normalize_card_name, write_collection_stamp)
 
 MANA_CSV = os.path.join(REPO_ROOT, "card-mana.csv")
 MANA_HEADER = ["Card Name", "Mana Cost", "Mana Value", "Keywords"]
@@ -182,7 +182,7 @@ def parse_export(text, overrides=None):
     printing_cols = bool(cols.get("set") or cols.get("collector"))
     groups, order, name_rows = {}, [], {}
     for i, r in enumerate(rows, start=2):          # row 1 is the header
-        name = (r.get(cols["name"]) or "").strip()
+        name = normalize_card_name(r.get(cols["name"]))
         if not name:
             continue                               # blank spacer row
         raw = (r.get(cols["qty"]) or "").strip()

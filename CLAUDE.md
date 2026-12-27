@@ -775,9 +775,9 @@ is protecting.
   that colour rather than skipped (G-32). **Its → note is a JOINT plan** (`joint_source_plan`,
   BS11-68): the probability multiplies across colours, so per-colour advice left a
   two-colour card below target, and 136 below-target rows printed no note at all. An
-  empty deck file is refused, not priced as 60 cards. **Two ⓘ lines since 2026-10-23:**
-  basic fetches outnumbering basics (naming land-replay cards — the counts price only the
-  FIRST search), and `basic_rebalance_hint`, the ONE basic swap between colours the deck
+  empty deck file is refused, not priced as 60 cards. **Three ⓘ lines:** basic
+  fetches outnumbering basics and true fetches outnumbering lands to find (the counts price
+  only the FIRST search), and `basic_rebalance_hint`, the ONE basic swap between colours the deck
   already runs that most lowers summed cast-on-curve shortfall, gains printed beside costs.
   Its floor (16 points) is p75 of the roster's gains, so it fires on 17 of 124; it moves a
   SOURCE, not a land TYPE, and is a hint, never an edit. **`--tempo` (2026-10-28) simulates
@@ -797,11 +797,11 @@ is protecting.
   after the score, never a score term — the smallest fixing step is 0.1, so any additive
   nudge would re-rank lands on something other than fixing. The default view footnotes
   the OWNED lands its window hid.
-  **`/tune-deck` runs this EVERY run since 2026-09-23** — it was gated on a scorecard mana
-  deficit, which is the one deck this list has nothing to say to. **A FETCH is scored by how
+  **`/tune-deck` runs this EVERY run since 2026-09-23**, not only on a
+  mana deficit. **A FETCH is scored by how
   its basic ARRIVES since 2026-11-30** (`lib.fetch_delivery`: untapped full premium, four-lands
   half, tapped none, {1}-later −0.5). **True fetches (Flooded Strand) are picks since
-  2026-12-27**, priced on what this deck's lands let them find; `·finds N` counts those. [G-37]
+  2026-12-27**, priced on what this deck's lands let them find; `·finds N` counts those, `⚠N fetches` a crowd. [G-37]
 - **`suggest --ramp / --interaction / --needs` are the NEEDS model** — the structural
   axes theme-`suggest` is blind to (fixing, acceleration, interaction). **If the scorecard
   says the deficit is interaction or mana, the fix comes from here, not from plain
@@ -1145,7 +1145,7 @@ is protecting.
   too, on `_ms_key`, and read a `#:` header's card names through
   `deck._header_card_keys`.** Typed input passes through `lib.normalize_card_name` first,
   so `A /// B` reaches the same key as `A // B` — and a bare `//` inside a name (SP//dr)
-  is left alone. Gated by `check_dfc`'s registry, its AST scan for name-index
+  is left alone. The ingest writers and INV-01's key do the same since 2026-12-27. Gated by `check_dfc`'s registry, its AST scan for name-index
   BUILDERS and its editor-payload scan. That scan was POOL-scoped — hiding FOUR
   library-side indexes from a gate built for its own bug class (BS6-01) — and now covers
   both files; **a gate whose scope excludes the file the bug lives in is absent, not
@@ -1787,7 +1787,7 @@ earned it: [C-01]
 - Decks: decks/
 
 **Invariant Library:**
-- INV-01 | card-library.csv has the canonical 8-column header, every row has 8 fields, no duplicate (Card Name — front face, so `A // B` and `A` collide — Set Code, Collector #) printing, and Quantity Owned is blank or a non-negative integer | Subsystem: Data | Verify: scripts/check_all.py (via validate.py)
+- INV-01 | card-library.csv has the canonical 8-column header, every row has 8 fields, no duplicate (Card Name — front face, so `A // B`, `A /// B` and `A` collide — Set Code, Collector #) printing, and Quantity Owned is blank or a non-negative integer | Subsystem: Data | Verify: scripts/check_all.py (via validate.py)
 - INV-01b | Every card-library.csv row's Set Code is one some card-pool.csv printing carries — the library twin of INV-04's `bad_set` (BS8-34: a fabricated `(ZZZ) 999` printing became owned inventory with every gate green; the exact collector pairing is deliberately not checked, since the pool keys one printing per card) | Subsystem: Data | Verify: scripts/check_all.py (`check_library_printings`)
 - INV-02 | Every Card Name in card-library.csv has a row in card-mana.csv | Subsystem: Data | Verify: scripts/check_all.py
 - INV-03 | Derived reference files exist AND keep their own schema: card-mana.csv (Card Name/Mana Cost/Mana Value/Keywords), card-pool.csv (…/Rarity; Legalities+Released+Power+Toughness warn if absent), gallery.html AND dashboard.html (each has usable CONTENT — non-trivial size + the `#data` island — since existence alone passed a truncated build) | Subsystem: Data/Presentation | Verify: scripts/check_all.py

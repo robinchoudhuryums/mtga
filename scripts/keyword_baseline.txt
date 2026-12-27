@@ -6,7 +6,6 @@ adamant
 annihilator
 ascend
 assimilate
-backup
 beam me up
 bestow
 blitz

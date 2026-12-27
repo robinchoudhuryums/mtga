@@ -896,9 +896,12 @@ two decks had hand-written the workaround into their own notes before the tool s
 Nothing about the numbers changes; the line tells you every cast-on-curve figure below it
 is a floor for that deck.
 
-Two more notes appear only when they apply. When the deck's **basic fetches outnumber its
+Three more notes appear only when they apply. When the deck's **basic fetches outnumber its
 basics**, it says so and names any card that replays lands from the graveyard, because every
-count prices a fetch's *first* search, not a library that has run out of basics. And a
+count prices a fetch's *first* search, not a library that has run out of basics. True fetch
+lands (Windswept Heath) get the same check: one is named when the lands it can find number
+no more than the fetches that share them, and `suggest --lands` marks a fetch that would be
+in that position once added (`⚠4 fetches`). And a
 **basic rebalance** line proposes the one basic swap between colours you already run (say a
 Mountain for a Forest) that most lowers the deck's summed cast-on-curve shortfall, printing
 the cards it helps beside the cards it costs. It is calibrated to speak on roughly one deck

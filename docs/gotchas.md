@@ -881,6 +881,15 @@ spelling). Both now route through `import_arena.pool_remap`: a code that NO pool
 row carries is re-keyed onto the pool's printing of that card before matching, so the
 ordinary keyed merge takes the max; a card the pool lacks is left exactly as pasted.
 Pinned by `TestArenaOnlySetCodes` and `test_arena_only_set_code_lands_on_the_owned_pool_printing`.
+**A split card's SEPARATOR is an Arena spelling too (2026-12-27).** Arena exports `Crime /// Punishment`;
+Scryfall and every file here write `Crime // Punishment`. `import_arena.parse` kept the three slashes, so
+an ingest of deck 106's list appended a second row for a printing already owned as `Crime` (OTP) 39, with
+blank text and a blank mana row. INV-01's duplicate key split on ` // ` only and stayed green; the owned
+count read 1, so nothing else noticed. The paste parser (and so `reconcile_crafts`, `verify_ingest` and
+`deck.py sync`), the tracker reader, `wishlist --add`, the Sheet pull and the editor's Add now pass names
+through `lib.normalize_card_name`, and `validate.py` builds its key from it. The gate was watched failing
+on the live row before that row was removed.
+
 ## [G-12] WIP decks legitimately show "missing" cards
 
 **WIP decks legitimately show "missing" cards** in `check_all.py` — those are
@@ -3472,6 +3481,15 @@ enter tapped before a Swamp or Mountain), Summit for a tapland gained ~0.3 point
 REPORT-ONLY for G-25's reason — it never reaches `tier_band`. Not modelled: mulligans,
 card draw, a shock's life, colours behind an extra mana cost.
 
+**True fetches run out too (2026-12-27).** `fetch_target_pressure` is the land-TYPE twin of the
+basic-fetch line: it names a fetch whose findable lands number no more than the fetches that share them,
+counting a shared land once. Deck 84 ran three fetches over three findable lands, so the third could find
+nothing, while the source counts credited all three in full. Measured on the 38 decks running a true
+fetch: it fires on 5 (84, 98, 100, 107, 110). Counting basic fetches as competitors too would
+fire on 12, and was left out: a basic fetch can usually take a different basic. `suggest --lands`
+prints `⚠N fetches` on a pick that would be crowded once added. No score or source count changes;
+`--tempo` already removes each land it fetches.
+
 ## [G-37] `deck.py suggest --lands <id>` is the manabase RECOMMENDER `consistency` was missing
 
 **`deck.py suggest --lands <id>` is the manabase RECOMMENDER `consistency` was missing.**
@@ -3724,7 +3742,7 @@ unconditional. Roster: fetches appear in 43 of 161 decks (every deck that has a 
 legal), the #1 pick changed in 23, and no other land's order moved. Checked against `simulate_tempo` on four
 decks (one basic swapped for each candidate): the fetches landed level with the best untapped duals, Potential
 Horizon below them on the play, and tapped basic fetches last. Single-land differences there are within noise,
-so read the top group as a tie. **Residual:** depletion is not modelled (`·finds 3` scores as `·finds 14`),
+so read the top group as a tie. **Residual:** depletion is not SCORED (`·finds 3` scores as `·finds 14`; a crowded pick is marked, G-36),
 and `wishlist --rank` has no deck, so it credits a fetch only with the types it names.
 
 ## [G-38] `deck.py suggest --ramp / --interaction / --needs` are the NEEDS model — the structural axes the
@@ -5411,6 +5429,10 @@ Three stay baselined, for three different reasons:
 - ascend counts PERMANENTS, which no theme here measures.
 - conjure is Alchemy card creation whose effects vary card by card.
 - partner is a deckbuilding rule with no play effect.
+
+**`backup` → `counters` (2026-12-27).** The gap was smaller than ROADMAP said: 20 of the 21 backup cards
+already carried `counters`, because the pool prints their reminder text. Doomskar Warrior prints the bare
+keyword and was the one miss. Diff: 1 pool tag, 0 of 163 decks' tier floors or cut lists.
 
 ## [K-02] `forage` was THEMED rather than baselined, and the 7-of-9 split is the lesson
 

@@ -286,6 +286,14 @@ class TestAddStampsTargetAndNote:
         row = wishlist.load_wishlist()[0]
         assert row["Target"] == "6" and row["Note"] == "home deck"
 
+    def test_a_three_slash_name_is_stored_with_two(self, tmp_path, monkeypatch):
+        """Arena's `Crime /// Punishment` missed the pool index and was stored verbatim."""
+        batch = self._world(tmp_path, monkeypatch)
+        with open(batch, "w", encoding="utf-8") as fh:
+            fh.write("1 Crime /// Punishment (SET) 9\n")
+        assert wishlist.cmd_add(batch) == 0
+        assert [r["Card Name"] for r in wishlist.load_wishlist()] == ["Crime // Punishment"]
+
     def test_an_unknown_target_is_refused_and_writes_nothing(self, tmp_path, monkeypatch):
         # Asymmetric validation, as parse_matches uses (G-74): a bad deck id would write a
         # DANGLING Target, so it is refused BEFORE any Scryfall work rather than after.

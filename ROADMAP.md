@@ -124,6 +124,8 @@ Stated because a roadmap that never records its own outcomes is a wishlist.
    `KEYWORD_THEMES`, re-derive the pool (K-10) and run the K-14 roster diff before keeping
    it. `entwine` and `morph` were acknowledged the same day as cost shapes and need nothing.
    — **S, ~1h**
+   **DONE 2026-12-27:** the gap was one card, not 21 (Doomskar Warrior; the others print their
+   reminder text and were already tagged). Diff: 1 pool tag, 0 tier floors, 0 cut lists.
 
 ## Tier 2 — Medium-term (weeks–months)
 

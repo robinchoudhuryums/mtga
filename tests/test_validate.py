@@ -43,6 +43,12 @@ class TestInv01:
                 _row("Bottomless Pool", "DSK", "43")]
         assert validate(_write(tmp_path, rows)) == 1
 
+    def test_a_three_slash_name_is_the_same_printing(self, tmp_path):
+        """2026-12-27: `Crime` and Arena's `Crime /// Punishment`, both (OTP) 39, sat in the
+        library as two rows. The key split on " // " only, so the gate stayed green."""
+        rows = [_row("Crime", "OTP", "39"), _row("Crime /// Punishment", "OTP", "39")]
+        assert validate(_write(tmp_path, rows)) == 1
+
     def test_same_name_different_printing_passes(self, tmp_path):
         assert validate(_write(tmp_path, [_row("Shock", cn="1"), _row("Shock", cn="2")])) == 0
 

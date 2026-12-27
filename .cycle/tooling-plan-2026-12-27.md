@@ -1,7 +1,7 @@
 # Tooling plan: the eight items surfaced 2026-12-27 (TEMPORARY)
 
-**Status: batch A DONE 2026-12-27** (block `.cycle/blocks/11-tooling-plan-1227-A-broad-implement.md`);
-B to E not started. Delete this file and `.cycle/land-planner-prototype/`
+**Status: batches A and B DONE 2026-12-27** (blocks `.cycle/blocks/11-tooling-plan-1227-A-broad-implement.md`
+and `…-B-broad-implement.md`); C to E not started. Delete this file and `.cycle/land-planner-prototype/`
 when batch E lands. The record is then `.cycle/blocks/`, one block per batch.
 
 Each batch is one `/broad-implement` run: its own block, tests, `check_all`, commit and push.

@@ -1976,6 +1976,41 @@ class TestFetchPoolPressure:
         assert deck.fetch_pool_pressure(cards, self._notes(cards, cd), cd) is None
 
 
+class TestFetchTargetPressure:
+    """A true fetch is priced on its FIRST search. Deck 84 (2026-12-27) ran three fetches
+    over three findable lands, so the third could find nothing, and nothing said so."""
+
+    CD = TestTypedBasicFetches()._tcd()
+
+    def test_fires_when_the_fetches_reach_their_shared_targets(self):
+        cards = [(2, "Verdant Catacombs", "", ""), (1, "Swamp", "", ""), (1, "Forest", "", ""),
+                 (8, "Mountain", "", "")]
+        assert deck.fetch_target_pressure(cards, self.CD) == [("Verdant Catacombs", 2, 2)]
+
+    def test_silent_with_a_spare_target_or_no_fetch(self):
+        cards = [(2, "Verdant Catacombs", "", ""), (2, "Swamp", "", ""), (1, "Forest", "", "")]
+        assert deck.fetch_target_pressure(cards, self.CD) == []
+        assert deck.fetch_target_pressure([(9, "Swamp", "", "")], self.CD) == []
+
+    def test_a_target_two_fetches_share_is_counted_once(self):
+        """Horizon and Catacombs both find the Grave: two fetches over it, not one each."""
+        cards = [(1, "Verdant Catacombs", "", ""), (1, "Potential Horizon", "", ""),
+                 (1, "Watery Grave", "", ""), (1, "Mountain", "", "")]
+        assert deck.fetch_target_pressure(cards, self.CD) == [
+            ("Verdant Catacombs", 1, 2), ("Potential Horizon", 2, 2)]
+
+    def test_a_basic_fetch_is_not_a_true_fetch(self):
+        cards = [(4, "Evolving Wilds", "", ""), (1, "Forest", "", "")]
+        assert deck.fetch_target_pressure(cards, self.CD) == []
+
+    def test_a_candidate_counts_itself(self):
+        cards = [(1, "Verdant Catacombs", "", ""), (2, "Swamp", "", "")]
+        assert deck.fetch_target_pressure(cards, self.CD) == []
+        assert deck.fetch_target_pressure(
+            cards, self.CD, candidate=("Bloodstained Mire", frozenset("BR"))) == [
+                ("Verdant Catacombs", 2, 2), ("Bloodstained Mire", 2, 2)]
+
+
 class TestBasicRebalanceHint:
     """No surface asked whether a deck's EXISTING basics sit in the right colours; deck 89's
     Forest-for-Mountain fix was found by hand-built scratch variants (2026-10-23)."""

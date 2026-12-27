@@ -7636,6 +7636,11 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
             "in_deck": have_in_deck,
             "fix": fix, "syn": syn, "short": short, "score": round(fix + syn + short, 2),
             "fetch": lib.fetch_delivery(txt), "finds": finds,
+            # How many fetches would share those lands with this one, only when they are
+            # enough to run it out (report-only, like the `consistency` line).
+            "crowded": next((f for nm, _t, f in fetch_target_pressure(
+                cards, carddata, candidate=(name, lp["fetch_land"])) if nm == name), 0)
+            if lp.get("fetch_land") else 0,
             "util": util, "util_label": util_label,
             "produces": "".join(c for c in "WUBRG" if c in on_color),
             "tapped": tapped, "cond_tapped": cond_tapped, "cond_label": cond_label,
@@ -7706,6 +7711,7 @@ def cmd_suggest_lands(args, d):
                else " ·tapped") if p["tapped"] else ""
         tap += " ·restricted" if p.get("restricted") else ""
         tap += f" ·finds {p['finds']}" if p.get("finds") else ""
+        tap += f" ⚠{p['crowded']} fetches" if p.get("crowded") else ""
         # Only a CRAFT pick's rotation matters here — an owned land costs no wildcard.
         rot = f" {p['rot']}" if p.get("rot") and not p["owned"] else ""
         rotting += 1 if rot else 0
@@ -7748,6 +7754,9 @@ def cmd_suggest_lands(args, d):
     if any(p.get("finds") for p in res["picks"]):
         print("·finds N = a land-type fetch, and how many of this deck's lands it can find "
               "(typed duals and basics); Prod is every colour those lands make.")
+    if any(p.get("crowded") for p in res["picks"]):
+        print("⚠N fetches = with this one added, N fetch lands would share those lands, as many "
+              "or more than there are to find, so a late one can find nothing. Not in the score.")
     oi = res.get("owned_info") or {}
     if not args.unowned and not getattr(args, "owned", False) and oi.get("total"):
         shown = sum(1 for p in res["picks"] if p["owned"])
@@ -8818,6 +8827,46 @@ def fetch_pool_pressure(cards, source_notes, carddata, deck_meta=None):
     return fetchers, basics, replayers
 
 
+def fetch_target_pressure(cards, carddata, candidate=None):
+    """[(fetch, targets, fetches)] for each true fetch land whose findable lands number no
+    more than the deck's fetches that share them, in deck order. The land-TYPE twin of
+    `fetch_pool_pressure`.
+
+    `deck_source_profile` counts a fetch as a source of every colour it can find, which is
+    true of the FIRST search only. Deck 84 (2026-12-27) ran three fetches over three
+    findable lands: once two are drawn or fetched the third fetch finds nothing. A land two
+    fetches share is ONE target, and `fetches` counts every fetch reaching any of them, this
+    one included. Basic fetches are left out (`fetch_pool_pressure` owns those). Report-only:
+    `consistency --tempo` already removes each land it fetches. Fired on 5 of the 38 decks
+    running a true fetch when it landed.
+
+    `candidate` is a (name, types) fetch not in the deck, counted as if it were."""
+    fetches, lands = [], []
+    for q, n, _s, _c in cards:
+        nl = n.lower()
+        col = BASIC_TYPE_COLORS.get(nl.removeprefix("snow-covered "))
+        if col:
+            lands.append((q, frozenset({col})))
+            continue
+        cd = carddata.get(nl) or {}
+        if "Land" not in _primary_type(cd.get("type") or ""):
+            continue
+        lands.append((q, land_basic_types(cd["type"])))
+        tf = lib.typed_fetch(cd.get("text") or "")
+        if tf:
+            fetches.append((q, n, tf[0]))
+    if candidate:
+        fetches.append((1, *candidate))
+    out = []
+    for _q, name, types in fetches:
+        found = [(q, tt) for q, tt in lands if tt & types]
+        sharing = sum(fq for fq, _n, ft in fetches if any(tt & ft for _qq, tt in found))
+        targets = sum(q for q, _tt in found)
+        if found and targets <= sharing:
+            out.append((name, targets, sharing))
+    return out
+
+
 _NONLAND_COND_LABEL = {True: ", extra cost", "board": ", board-dependent",
                        "granted": ", granted to creatures", "combat": ", combat-only"}
 
@@ -9735,6 +9784,13 @@ def cmd_consistency(args):
                 "basics.\n    A search that finds nothing still sacrifices the fetch (a "
                 "sacrifice payoff still triggers), but the land drop is lost. More basics, "
                 "or fetches that also find typed duals, ease it.")
+    _ftp = fetch_target_pressure(cards, carddata)
+    if _ftp:
+        print("\n  ⓘ fetch land(s) that can run out of lands to find: "
+              + ", ".join(f"{nm} ({t} target{'s' if t != 1 else ''}, {f} fetches share them)"
+                          for nm, t, f in _ftp)
+              + ".\n    The counts above price the FIRST search. Each land you draw or fetch "
+                "leaves one fewer; more lands\n    of the types they name ease it.")
     # The heading above says "lands producing each color" and means it — so say what that
     # EXCLUDES. Every figure on this page is priced off the land count (G-35), while
     # `suggest --ramp` recommends the nonland sources that count cannot see; the two

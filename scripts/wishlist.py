@@ -44,7 +44,8 @@ import sys
 
 from lib import (DEFAULT_CSV, REPO_ROOT, load_rows, eprint, atomic_write, owned_qty,
                  alias_front, card_colors, card_distinctiveness, color_matches,
-                 primary_type, land_production, tapland_kind, fetch_delivery, type_matches, pool_built_date)
+                 primary_type, land_production, tapland_kind, fetch_delivery, type_matches, pool_built_date,
+                 normalize_card_name)
 from scryfall import ScryfallUnavailable
 
 WISHLIST_CSV = os.path.join(REPO_ROOT, "card-wishlist.csv")
@@ -414,7 +415,7 @@ def cmd_add(path, target=None, note=None):
         if not m:
             eprint(f"WARN:  line {lineno}: could not parse {raw.strip()!r}")
             continue
-        entries.append((m.group(2).strip(), (m.group(3) or "").strip(),
+        entries.append((normalize_card_name(m.group(2)), (m.group(3) or "").strip(),
                         (m.group(4) or "").strip()))
     if not entries:
         eprint("No card lines found.")
