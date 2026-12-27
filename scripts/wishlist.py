@@ -892,9 +892,12 @@ _CHECKLAND_BASIC_FLOOR = 12
 # The fetch half of the untapped premium (see `_land_value`): what each `lib.fetch_delivery`
 # kind adds. "untapped" matches the 1.5 an untapped dual earns.
 _FETCH_DELIVERY_PREMIUM = {"untapped": 1.5, "partial": 0.75, "tapped": 0.0, "delayed": -0.5}
+# A land-type fetch that enters tapped itself: Potential Horizon does when you go first.
+_TAPS_ON_ENTRY = {"conditional": "partial", "unconditional": "tapped"}
 
 
-def _land_value(row, deck_colors, basics=None, basic_types=None, gate_credit=None):
+def _land_value(row, deck_colors, basics=None, basic_types=None, gate_credit=None,
+                fetch_reach=None):
     """0–10 MANABASE value of a land for its target deck (F03) — the theme-fit axis
     is meaningless for lands (no synergy tags), so score fixing instead: reward
     producing colors the deck actually runs (a WB dual in mono-W is half-dead),
@@ -925,6 +928,20 @@ def _land_value(row, deck_colors, basics=None, basic_types=None, gate_credit=Non
         # not a tri-land. None means any basic, the old full credit.
         _ft = lp.get("fetch_types")
         free |= set(deck_colors) if _ft is None else set(deck_colors) & _ft
+    # A land-TYPE fetch ("a Swamp or Forest card") reaches the colours of whatever lands
+    # carry those types, so the DECK answers it: `fetch_reach` is (colours, arrives
+    # untapped) from `deck.typed_fetch_reach`, the reading `deck_source_profile` counts
+    # with (2026-12-27). A deckless caller (`--rank`) credits the basics it names, exactly
+    # as a typed basic fetch is credited above.
+    delivery = fetch_delivery(txt)
+    if lp.get("fetch_land"):
+        fetch = True
+        reach, untapped = fetch_reach if fetch_reach is not None else (lp["fetch_land"], True)
+        free |= set(deck_colors or ()) & set(reach)
+        if not untapped:
+            delivery = "tapped"
+        elif _TAPS_ON_ENTRY.get(tapland_kind(txt)):     # the fetch ITSELF enters tapped
+            delivery = _TAPS_ON_ENTRY[tapland_kind(txt)]
     prod = free | restricted_only
     if not prod or not deck_colors:
         return 3.5  # colorless/utility land, or no known target — neutral
@@ -1003,7 +1020,7 @@ def _land_value(row, deck_colors, basics=None, basic_types=None, gate_credit=Non
     # untapped, half for "untap it if you control four or more lands" (Fabled Passage, untapped
     # from turn four), none when tapped, and a small discount when the fetch also costs mana.
     if fetch:
-        base += _FETCH_DELIVERY_PREMIUM.get(fetch_delivery(txt), 0.0)
+        base += _FETCH_DELIVERY_PREMIUM.get(delivery, 0.0)
     # Halve the fixing PREMIUM (never the 3.5 neutral floor) when every color this deck
     # wants from the land is restricted. Bounded and one-directional: it can only lower a
     # land, never raise one, so it cannot invent a recommendation. Half rather than zero

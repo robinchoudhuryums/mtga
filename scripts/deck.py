@@ -7329,6 +7329,23 @@ def _land_utility(txt):
     return 0.0, ""
 
 
+def typed_fetch_reach(types, lands):
+    """(colours, count, untapped) a land-TYPE fetch ("a Swamp or Forest card") reaches among
+    `lands`, an iterable of (qty, basic types, `land_production` dict or None, enter kind).
+    Colours are every colour a findable land makes, so a shockland or triome widens it; count
+    is how many lands it can find; untapped says one of them can enter untapped, which a deck
+    whose only Forest is a triome cannot promise. ONE reading for the source count
+    (`deck_source_profile`) and the recommender (`suggest_lands`)."""
+    colours, count, untapped = set(), 0, False
+    for q, tt, prod, kind in lands:
+        if not tt & types:
+            continue
+        colours |= tt | (set(prod["free"]) - set(prod.get("gated") or {}) if prod else set())
+        count += q
+        untapped = untapped or kind in (None, "shock", "fast", "check")
+    return colours, count, untapped
+
+
 def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=False):
     """Recommend LANDS for a deck's manabase — the axis theme-based `suggest` is blind to
     (it filters candidates to cards sharing a synergy theme, and lands rarely do, so it can
@@ -7459,6 +7476,20 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
     # "do I control a land of type X" differently (2026-10-06).
     for _q, _tt, _bb in _deck_lands:
         deck_basic_types |= _tt
+    # The same lands as a land-TYPE fetch sees them: what each makes and how it enters.
+    _findable = []
+    for q, n, _s, _c in cards:
+        nl = (n or "").lower()
+        if nl in BASICS:
+            _bc = BASIC_TYPE_COLORS.get(nl)
+            _findable.append((q, frozenset({_bc}) if _bc else frozenset(), None, None))
+            continue
+        _cd = carddata.get(nl) or {}
+        if "Land" in _primary_type(_cd.get("type") or ""):
+            _tx = _cd.get("text") or ""
+            _findable.append((q, land_basic_types(_cd.get("type") or ""),
+                              land_production(_tx, _cd.get("colors")),
+                              tapland_kind(_tx, deck_basic_types)))
 
     def _gate_credit(lp_gated):
         out = {}
@@ -7502,6 +7533,13 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
         if lp["fetch"]:
             _ft = lp.get("fetch_types")
             prod |= set(deck_colors) if _ft is None else set(deck_colors) & _ft
+        # A land-TYPE fetch was skipped here as making nothing until 2026-12-27, so the ten
+        # true fetch lands could never be recommended. One that finds nothing still is.
+        reach, finds = None, 0
+        if lp.get("fetch_land"):
+            _cols, finds, _unt = typed_fetch_reach(lp["fetch_land"], _findable)
+            reach = (_cols, _unt)
+            prod |= _cols
         on_color = prod & deck_colors
         if not on_color:
             continue  # off-color / colorless-only: doesn't fix THIS deck's manabase
@@ -7518,7 +7556,8 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
         # guessed: `wishlist --rank` has no deck and keeps the conservative score.
         fix = wishlist._land_value(r, deck_colors, basics=deck_basics,
                                    basic_types=deck_basic_types,
-                                   gate_credit=_gate_credit(lp.get("gated")))
+                                   gate_credit=_gate_credit(lp.get("gated")),
+                                   fetch_reach=reach)
         tags = [t.strip() for t in (r.get("Synergies") or "").split(";") if t.strip()]
         # A BASIC FETCH MAKES MANA THROUGH ITS BASIC (2026-11-30). Every land that taps for
         # mana carries the `mana` tag and a fetch never says "Add", so in a deck whose central
@@ -7566,7 +7605,7 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
             "name": name, "rarity": (r.get("Rarity") or "").strip(), "owned": h,
             "in_deck": have_in_deck,
             "fix": fix, "syn": syn, "short": short, "score": round(fix + syn + short, 2),
-            "fetch": lib.fetch_delivery(txt),
+            "fetch": lib.fetch_delivery(txt), "finds": finds,
             "util": util, "util_label": util_label,
             "produces": "".join(c for c in "WUBRG" if c in on_color),
             "tapped": tapped, "cond_tapped": cond_tapped, "cond_label": cond_label,
@@ -7591,8 +7630,10 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
     # On an exact tie, a land untapped from turn one comes before a fetch untapped only from
     # turn four (Fabled Passage, half premium): left to the name, "Fabled" beat "Hallowed
     # Fountain" and lost to "Blood Crypt" for no reason (14 of 31 #1 changes, 2026-11-30).
+    # A land-type fetch also yields an exact tie: it needs a dual left to find, and the dual
+    # needs nothing. Among those fetches, the one that can find more lands comes first.
     picks.sort(key=lambda p: (-p["score"], -p["util"], p.get("fetch") == "partial",
-                              p["name"].lower()))
+                              p["finds"] > 0, -p["finds"], p["name"].lower()))
     # Counted BEFORE the window cuts the list: the default view leads with craft targets,
     # so the owned options sat below it unseen (2026-10-20, deck 85 — the owned Boros duals
     # surfaced only once `--owned` was added by hand).
@@ -7634,6 +7675,7 @@ def cmd_suggest_lands(args, d):
         tap = ((" " + (p.get("cond_label") or "·tapped?")) if p.get("cond_tapped")
                else " ·tapped") if p["tapped"] else ""
         tap += " ·restricted" if p.get("restricted") else ""
+        tap += f" ·finds {p['finds']}" if p.get("finds") else ""
         # Only a CRAFT pick's rotation matters here — an owned land costs no wildcard.
         rot = f" {p['rot']}" if p.get("rot") and not p["owned"] else ""
         rotting += 1 if rot else 0
@@ -7673,6 +7715,9 @@ def cmd_suggest_lands(args, d):
     if any(p.get("restricted") for p in res["picks"]):
         print("·restricted = the colored mana has a 'spend this only to…' clause. Its "
               "fixing premium is halved; judge it against what your deck actually casts.")
+    if any(p.get("finds") for p in res["picks"]):
+        print("·finds N = a land-type fetch, and how many of this deck's lands it can find "
+              "(typed duals and basics); Prod is every colour those lands make.")
     oi = res.get("owned_info") or {}
     if not args.unowned and not getattr(args, "owned", False) and oi.get("total"):
         shown = sum(1 for p in res["picks"] if p["owned"])
@@ -8646,10 +8691,8 @@ def deck_source_profile(cards, by_key, by_name, carddata, meta=None, deck_meta=N
             counted |= basics_present if ft is None else basics_present & ft
             notes["fetch"].append((q, n))
         if prod.get("fetch_land"):
-            for _qq, _n, pp, tt, _bb in lands:
-                if tt & prod["fetch_land"]:
-                    counted |= tt | (set(pp["free"]) - set(pp.get("gated") or {})
-                                     if pp else set())
+            counted |= typed_fetch_reach(prod["fetch_land"],
+                                         ((qq, tt, pp, None) for qq, _n, pp, tt, _bb in lands))[0]
             notes["fetch-type"].append((q, n))
         if prod["any"]:
             if set("WUBRG") <= prod["free"]:

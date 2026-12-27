@@ -3327,8 +3327,7 @@ types as `fetch_land`, and `deck_source_profile` counts the fetch for each colou
 carrying one of them. Roster: 38 of 163 decks' sources rose, none fell, 0 tier floors moved (the floor reads
 no sources), and `check_all`'s "below 50% on curve" sweep fell from 63 cards to 38. Convention kept from
 basic fetches: one findable dual makes the fetch a full source of its colours; depletion is not modelled.
-**Residual:** `suggest --lands` still cannot propose a true fetch: `suggest_lands` and
-`wishlist._land_value` read `fetch`, not `fetch_land`, so a land printing no mana is skipped as making nothing.
+**The recommender half closed the same day**: see the 2026-12-27 entry under G-37.
 
 Moved here from the rule to keep it under the word cap: the nonland exclusion is right (a rock is not a
 land drop) and its SILENCE was not; Vivid-style colour is `land_production`'s `board` bucket, never
@@ -3712,6 +3711,21 @@ fetch; by name alone, "Fabled" beat "Hallowed Fountain" and lost to "Blood Crypt
 (10 Prismatic Vista, 7 Fabled Passage where its breadth scores strictly higher, 1 Blooming
 Marsh replacing the delayed Demolition Field); best OWNED pick changed in 32 (Promising Vein
 lost all 5 of its).
+
+**2026-12-27: the true fetch lands.** `suggest_lands` skipped any land that prints no mana, so the ten
+Onslaught/Zendikar fetches and Potential Horizon could not be recommended to any deck, however many shocklands
+they could find; `wishlist --rank` priced the three on the wishlist as neutral (3.5). `deck.typed_fetch_reach`
+is now the one reading `deck_source_profile` and `suggest_lands` share: the colours of every land carrying a
+named type, how many there are (`·finds N`), and whether any of them can enter untapped (a deck whose only
+Forest is a triome earns no untapped premium). A fetch that finds nothing is still skipped. On an exact tie an
+untapped dual comes first (it needs nothing left in the library), then the fetch that finds more. Potential
+Horizon enters tapped when you go first, so it earns half the premium; `tapland_kind` read it as
+unconditional. Roster: fetches appear in 43 of 161 decks (every deck that has a target and where they are
+legal), the #1 pick changed in 23, and no other land's order moved. Checked against `simulate_tempo` on four
+decks (one basic swapped for each candidate): the fetches landed level with the best untapped duals, Potential
+Horizon below them on the play, and tapped basic fetches last. Single-land differences there are within noise,
+so read the top group as a tie. **Residual:** depletion is not modelled (`·finds 3` scores as `·finds 14`),
+and `wishlist --rank` has no deck, so it credits a fetch only with the types it names.
 
 ## [G-38] `deck.py suggest --ramp / --interaction / --needs` are the NEEDS model — the structural axes the
 

@@ -525,6 +525,14 @@ POOL_CARDS = [
     ("Pool Dork", "Creature — Elf", "{T}: Add {B}.", "B", "ramp;mana", "Common"),
     ("Pool Rock", "Artifact", "{T}: Add one mana of any color.", "", "ramp;mana", "Uncommon"),
     ("Pool Dual", "Land", "{T}: Add {B} or {G}.", "", "", "Rare"),
+    # A land-TYPE fetch, a second whose types a Swamp deck never holds, and a typed dual.
+    ("Pool Type Fetch", "Land", "{T}, Pay 1 life, Sacrifice this land: Search your library "
+     "for a Swamp or Forest card, put it onto the battlefield, then shuffle.",
+     "", "sacrifice; ramp; pay life", "Rare"),
+    ("Pool Whiff Fetch", "Land", "{T}, Pay 1 life, Sacrifice this land: Search your library "
+     "for a Mountain or Plains card, put it onto the battlefield, then shuffle.",
+     "", "sacrifice; ramp; pay life", "Rare"),
+    ("Pool Typed Dual", "Land — Swamp Island", "({T}: Add {U} or {B}.)", "UB", "", "Rare"),
     ("Pool Offcolor Land", "Land", "{T}: Add {W} or {U}.", "", "", "Rare"),
     ("Pool Bear", "Creature — Bear", "", "B", "Bear", "Common"),
     ("Pool Counters Guy", "Creature — Elf",
@@ -761,6 +769,24 @@ class TestStructuralSuggesters:
         d = world(["1 Bear", "20 Swamp"], owned=["Pool Dual", "Pool Offcolor Land"])
         names = [p["name"] for p in deck.suggest_lands(d, owned=True)["picks"]]
         assert "Pool Offcolor Land" not in names
+
+    def test_suggest_lands_offers_a_land_type_fetch(self, world):
+        """2026-12-27: the ten true fetch lands print no mana, so the recommender skipped
+        them as making nothing. Prod is what the deck's own lands let one reach."""
+        d = world(["1 Bear", "1 Pool Typed Dual", "19 Swamp"], colors="UB",
+                  owned=["Pool Type Fetch", "Pool Whiff Fetch"])
+        by_name = {p["name"]: p for p in deck.suggest_lands(d, limit=0)["picks"]}
+        fetch = by_name["Pool Type Fetch"]
+        assert fetch["produces"] == "UB" and fetch["finds"] == 20     # the dual gives it {U}
+        assert fetch["fix"] == by_name["Pool Typed Dual"]["fix"]      # both untapped, both UB
+        assert "Pool Whiff Fetch" not in by_name                      # nothing to find
+
+    def test_a_dual_wins_an_exact_tie_with_a_fetch(self, world):
+        d = world(["1 Bear", "1 Pool Typed Dual", "19 Swamp"], colors="UB")
+        picks = {p["name"]: (i, p["score"])
+                 for i, p in enumerate(deck.suggest_lands(d, limit=0)["picks"])}
+        dual, fetch = picks["Pool Typed Dual"], picks["Pool Type Fetch"]
+        assert dual[1] > fetch[1] or dual[0] < fetch[0]
 
     def test_suggest_lands_offers_another_copy_of_a_land_the_deck_runs(self, world):
         """THE RECOMMENDER'S LARGEST BLIND SPOT until 2026-09-20. `suggest` proper must
@@ -1877,6 +1903,25 @@ class TestTypedBasicFetches:
         cards = [(2, "Verdant Catacombs", "", ""), (5, "Mountain", "", "")]
         src = deck.deck_source_profile(cards, {}, {}, self._tcd())[0]
         assert src == {"W": 0, "U": 0, "B": 0, "R": 5, "G": 0}
+
+    def test_reach_says_whether_the_found_land_can_enter_untapped(self):
+        triome = (1, frozenset("BG"), {"free": {"B", "G", "U"}, "gated": {}}, "unconditional")
+        swamp = (3, frozenset("B"), None, None)
+        assert deck.typed_fetch_reach(frozenset("G"), [triome, swamp]) == (set("BGU"), 1, False)
+        assert deck.typed_fetch_reach(frozenset("BG"), [triome, swamp]) == (set("BGU"), 4, True)
+        assert deck.typed_fetch_reach(frozenset("R"), [triome, swamp]) == (set(), 0, False)
+
+    def test_land_value_prices_a_typed_fetch_by_reach_and_arrival(self):
+        import wishlist
+        def val(text, **kw):
+            return wishlist._land_value({"Card Text": text, "Color(s)": ""}, set("BGU"), **kw)
+        full = val(self.CATACOMBS, fetch_reach=(set("BGU"), True))
+        assert full == val("{T}, Pay 1 life, Sacrifice this land: Search your library for a basic "
+                           "land card, put it onto the battlefield, then shuffle.")     # Vista
+        assert full > val(self.CATACOMBS, fetch_reach=(set("BGU"), False))   # only a triome left
+        assert full > val(self.CATACOMBS) > val("{T}: Add {C}.")     # deckless: its named types
+        # Potential Horizon enters tapped when you go first: less than a clean fetch.
+        assert val(self.HORIZON, fetch_reach=(set("BGU"), True)) < full
 
     def test_land_value_prices_the_hideout_as_one_colour_in_brg(self):
         import wishlist

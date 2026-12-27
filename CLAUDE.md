@@ -790,9 +790,8 @@ is protecting.
   for SHOCKLANDS until 2026-09-04, and for FASTLANDS and met CHECKLANDS until 2026-09-20 — all three earn the premium
   and print `·shock` / `·fast` / `·check` (G-35, BS11-31). **The G-35 breadth credit re-ranks the #1 pick
   in 22 of 115 decks** — fetches beat untapped duals on FIXING; `_LAND_BREADTH_PER_COLOR`
-  is the dial; a TYPED fetch is priced only on the colours it reaches. **A LAND ALREADY IN THE DECK IS A PICK (2026-09-20)** — it had inherited
-  `suggest`'s skip-what-you-run filter (G-04's `+In` bug), so it could not propose a SECOND
-  copy of an untapped dual you already run. Only the format copy limit and basics exclude now, and an `In` column labels
+  is the dial; a TYPED fetch is priced only on the colours it reaches. **A LAND ALREADY IN THE DECK IS A PICK (2026-09-20)** — a SECOND
+  copy of an untapped dual is often the fix. Only the format copy limit and basics exclude, and an `In` column labels
   the duplicate. **The RIDER breaks ties, and only ties (2026-09-06)**: `_land_utility` (creature /
   draw / scry / surveil / sink / ping / life; `sink~` = one creature type) is a SORT KEY
   after the score, never a score term — the smallest fixing step is 0.1, so any additive
@@ -801,7 +800,8 @@ is protecting.
   **`/tune-deck` runs this EVERY run since 2026-09-23** — it was gated on a scorecard mana
   deficit, which is the one deck this list has nothing to say to. **A FETCH is scored by how
   its basic ARRIVES since 2026-11-30** (`lib.fetch_delivery`: untapped full premium, four-lands
-  half, tapped none, {1}-later −0.5). [G-37]
+  half, tapped none, {1}-later −0.5). **True fetches (Flooded Strand) are picks since
+  2026-12-27**, priced on what this deck's lands let them find; `·finds N` counts those. [G-37]
 - **`suggest --ramp / --interaction / --needs` are the NEEDS model** — the structural
   axes theme-`suggest` is blind to (fixing, acceleration, interaction). **If the scorecard
   says the deficit is interaction or mana, the fix comes from here, not from plain
