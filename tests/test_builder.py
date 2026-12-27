@@ -589,6 +589,21 @@ class TestSite:
         assert s == [{"slug": "t", "title": "Test", "decks": [{"id": deck_path, "label": b["decks"][0]["label"]}],
                       "cards": 2, "reasons": 0, "page": "builds/t.html"}]
 
+    def test_a_closed_board_leaves_the_dashboard_and_folds_on_the_picker(self, scratch, tmp_path, monkeypatch):
+        deck_path, _ = scratch
+        for slug, closed in (("live", False), ("done", True)):
+            b = B.new_build(slug, [deck_path], keys=["G"], title=slug.title())
+            B.set_status(b, closed)
+            B.save_build(slug, b)
+        assert [p["slug"] for p in B.summaries()] == ["live"]
+        monkeypatch.setattr(B, "_offline", lambda: None)
+        projects, failures = B.site(str(tmp_path / "site"), tempo=False)
+        assert not failures and {p["slug"]: p["closed"] for p in projects} == {"live": False, "done": True}
+        page = (tmp_path / "site" / "builder.html").read_text()
+        head, tail = page.split("<details>")
+        assert "builds/live.html" in head and "builds/done.html" not in head
+        assert "Closed projects (1)" in tail and "builds/done.html" in tail
+
 
 class TestDashboardAndDeploy:
     def test_dashboard_has_the_builder_link_section_and_payload(self):

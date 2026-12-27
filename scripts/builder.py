@@ -2515,6 +2515,8 @@ li{background:var(--panel);border:1px solid var(--line);border-top:2px solid var
 li a.t{font:600 1.1rem/1.3 Georgia,serif;text-decoration:none}
 li .m{color:var(--muted);font-size:.9rem;margin-top:2px}
 .empty{color:var(--muted);font-style:italic}
+details{margin-top:22px} summary{cursor:pointer;color:var(--muted);margin-bottom:10px}
+summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -2547,27 +2549,35 @@ def site(out_dir, tempo=True, home="index.html"):
                              "decks": [{"id": d["id"], "label": d.get("label") or d["id"]} for d in b["decks"]],
                              "cards": len(b["cards"]), "reasons": len(b.get("reasons", {})),
                              "page": f"builds/{slug}.html", "no_image": len(r["no_image"]),
+                             "closed": is_closed(b),
                              "refreshed": datetime.date.today().isoformat()})
         except Exception as e:  # one bad project must not take the others down
             failures.append(f"{slug}: {type(e).__name__}: {e}")
     os.makedirs(bdir, exist_ok=True)
     atomic_write(os.path.join(bdir, "index.json"),
                  lambda fh: fh.write(json.dumps({"projects": projects}, indent=1) + "\n"), backup=False)
-    items = "".join(
-        f'<li><a class="t" href="{_html.escape(p["page"])}">{_html.escape(p["title"])}</a>'
-        f'<div class="m">{" · ".join(_html.escape(d["label"]) + " (deck " + _html.escape(d["id"]) + ")" for d in p["decks"])}'
-        f' · {p["cards"]} cards · {p["reasons"]} reasons</div></li>' for p in projects)
-    page = PICKER.replace("__HOME__", _html.escape(home)).replace(
-        "__LIST__", f"<ul>{items}</ul>" if items else '<p class="empty">No builder projects yet.</p>')
+    def cards(ps):
+        return "".join(
+            f'<li><a class="t" href="{_html.escape(p["page"])}">{_html.escape(p["title"])}</a>'
+            f'<div class="m">{" · ".join(_html.escape(d["label"]) + " (deck " + _html.escape(d["id"]) + ")" for d in p["decks"])}'
+            f' · {p["cards"]} cards · {p["reasons"]} reasons</div></li>' for p in ps)
+    live, done = [p for p in projects if not p["closed"]], [p for p in projects if p["closed"]]
+    listing = f"<ul>{cards(live)}</ul>" if live else '<p class="empty">No open builder projects.</p>'
+    if done:
+        listing += f"<details><summary>Closed projects ({len(done)})</summary><ul>{cards(done)}</ul></details>"
+    page = PICKER.replace("__HOME__", _html.escape(home)).replace("__LIST__", listing)
     atomic_write(os.path.join(out_dir, "builder.html"), lambda fh: fh.write(page), backup=False)
     return projects, failures
 
 
 def summaries():
-    """Light per-project facts for the dashboard (no derivation): title, decks, counts."""
+    """Light per-project facts for the dashboard (no derivation): title, decks, counts.
+    OPEN boards only: a closed one is history, and the picker page still lists it."""
     out = []
     for slug in all_builds():
         b = load_build(slug)
+        if is_closed(b):
+            continue
         out.append({"slug": slug, "title": b.get("title") or slug,
                     "decks": [{"id": d["id"], "label": d.get("label") or d["id"]} for d in b["decks"]],
                     "cards": len(b["cards"]), "reasons": len(b.get("reasons", {})),
@@ -2628,7 +2638,7 @@ def main(argv=None):
     p.add_argument("--file", help="lines of card<TAB>deck<TAB>mark; - for stdin")
     p.add_argument("--pre", action="store_true",
                    help="graded before the deck existed in its current form (an import): shown as pre-draft")
-    p = sub.add_parser("close", help="mark a finished board closed (the roster sweep skips it); --reopen undoes")
+    p = sub.add_parser("close", help="mark a finished board closed (off the dashboard list, skipped by the roster sweep); --reopen undoes")
     p.add_argument("slug")
     p.add_argument("--reopen", action="store_true")
     p = sub.add_parser("check", help="stale reasons, unresolved names, unplaced cards")
