@@ -76,7 +76,7 @@
 #: notes: Falkenrath Marauders, Etched Slith, Darkness.
 #: notes: 2026-10-28 -1 Swamp +Dragonskull Summit (owned): `consistency --tempo` measured it
 #: notes: best here (mean on-curve 47.8% -> 48.2%); a tapland swap gained less colour access.
-#: notes: 2026-12-27 lands (owner; all owned): −Ominous Asylum +Command Tower, −Thriving Moor +Blightstep Pathway, −Thriving Bluff +Wooded Foothills, −Evolving Wilds +Verdant Catacombs, −Swamp +Reflecting Pool. `consistency --tempo`, one land a turn: mean on curve 47.7% -> 50.0%, commander 31.3% -> 32.1%, tapped-land cost 3.5 -> 1.5. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
+#: notes: 2026-12-27 lands (owner; all owned): −Ominous Asylum +Command Tower, −Thriving Moor +Blightstep Pathway, −Thriving Bluff +Wooded Foothills, −Evolving Wilds +Verdant Catacombs, −Swamp +Reflecting Pool. `consistency --tempo`, one land a turn: mean on curve 47.7% -> 50.0%, commander 31.3% -> 32.1%, tapped-land cost 3.5 -> 1.5. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Ozai, the Phoenix King (TLA) 235

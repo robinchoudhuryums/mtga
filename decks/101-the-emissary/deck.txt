@@ -22,7 +22,7 @@
 #: notes: left out. A mode is a dilemma; a TARGET is not, so "choose up to one target creature" (Agrus Kos, Aurelia) does not
 #: notes: count. Sisko counts dilemmas when his end-step trigger resolves, so stack an end-step mode (Abiding Grace-style) first.
 #: notes: Built alongside deck 100: the owner splits shared cards between the two on the trek-borg Builder board.
-#: notes: 2026-12-27 lands (owner; all owned): −Fabled Passage +Wooded Foothills, −Riverglide Pathway +Misty Rainforest, −Cragcrown Pathway +Verdant Catacombs, −Branchloft Pathway +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 45.2% -> 48.3%, commander 60.1% -> 67.2%, tapped-land cost 4.0 -> 3.2. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
+#: notes: 2026-12-27 lands (owner; all owned): −Fabled Passage +Wooded Foothills, −Riverglide Pathway +Misty Rainforest, −Cragcrown Pathway +Verdant Catacombs, −Branchloft Pathway +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 45.2% -> 48.3%, commander 60.1% -> 67.2%, tapped-land cost 4.0 -> 3.2. Earlier land entries in these notes are history.
 #: notes: 2026-12-27 lands, second pass (owner; newly owned): −Prismatic Vista +Flooded Strand, −Darkbore Pathway +Adarkar Wastes. `consistency --tempo`, one land a turn: 48.5% → 49.5% on curve.
 
 # Commander

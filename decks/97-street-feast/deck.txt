@@ -64,7 +64,7 @@
 #: notes: Tool misreads: `engines`' Food PAYOFF side misses "sacrifice three Foods" (Peregrin Took, Samwise) and the sacrifice-an-artifact payoffs that eat Foods (Biotech Specialist), so it reads the Food payoffs low; pool-absent cards read "!!NOT-BRAWL" in the pull, which is UNVERIFIED (no pool row), not illegal.
 #: notes: BENCH beyond the board: crafts worth it are Trail of Crumbs and Dawn of Hope (Anointed Procession only if fewer doublers land); owned upgrades previewed 2026-11-05 and not taken are Parallel Lives, Exalted Sunborn, Elspeth, Storm Slayer, Arahbo, Valakut Exploration and Bloombrute; Well of Lost Dreams, Vision of Love and Kwia Vigorbloom are the lifegain-to-cards bench.
 #: notes: Open: whether to deepen Dogs — the pool's Dog payoffs are thin, so more Dogs means trading Cats or engine pieces.
-#: notes: 2026-12-27 lands (owner; all owned): −Cabaretti Courtyard +Windswept Heath, −Evolving Wilds +Wooded Foothills, −Overgrown Farmland +Verdant Catacombs, −Training Compound +Karplusan Forest, −Rockfall Vale +Copperline Gorge. `consistency --tempo`, one land a turn: mean on curve 53.3% -> 55.8%, commander 45.5% -> 50.5%, tapped-land cost 2.0 -> 1.0. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
+#: notes: 2026-12-27 lands (owner; all owned): −Cabaretti Courtyard +Windswept Heath, −Evolving Wilds +Wooded Foothills, −Overgrown Farmland +Verdant Catacombs, −Training Compound +Karplusan Forest, −Rockfall Vale +Copperline Gorge. `consistency --tempo`, one land a turn: mean on curve 53.3% -> 55.8%, commander 45.5% -> 50.5%, tapped-land cost 2.0 -> 1.0. Earlier land entries in these notes are history.
 
 # Commander
 1 Rocco, Street Chef (MAT) 44

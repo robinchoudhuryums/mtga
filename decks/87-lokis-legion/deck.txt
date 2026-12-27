@@ -67,7 +67,7 @@
 #: notes: (any permanent, instant; Villainous Wrath kept for the Thunderbolts plan), −Evolving Wilds +Prismatic Vista,
 #: notes: −Boiling Rock Prison +Blightstep Pathway (owned untapped lands: tapped-land cost 3.1 -> 2.2 points a card).
 #: notes: Answers now reach artifact 2 / enchantment 1 / planeswalker 3; the MIX flag clears.
-#: notes: 2026-12-27 lands (owner; all owned): −Temple of Epiphany +Shivan Reef, −Dismal Backwater +Underground River, −Razortrap Gorge +Haunted Ridge, −Treno, Dark City +Mana Confluence, −Soured Springs +Reflecting Pool, −Swamp +Verdant Catacombs, −Swamp +Xander's Lounge, −Island +Misty Rainforest, −Mountain +Wooded Foothills. `consistency --tempo`, one land a turn: mean on curve 49.6% -> 52.0%, commander 40.4% -> 45.4%, tapped-land cost 2.1 -> 1.1. The source counts read the typed fetchlands as no source, so they run low. Earlier land entries in these notes are history.
+#: notes: 2026-12-27 lands (owner; all owned): −Temple of Epiphany +Shivan Reef, −Dismal Backwater +Underground River, −Razortrap Gorge +Haunted Ridge, −Treno, Dark City +Mana Confluence, −Soured Springs +Reflecting Pool, −Swamp +Verdant Catacombs, −Swamp +Xander's Lounge, −Island +Misty Rainforest, −Mountain +Wooded Foothills. `consistency --tempo`, one land a turn: mean on curve 49.6% -> 52.0%, commander 40.4% -> 45.4%, tapped-land cost 2.1 -> 1.1. Earlier land entries in these notes are history.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Loki, the Deceiver (MSC) 86
