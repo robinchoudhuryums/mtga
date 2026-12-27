@@ -23,7 +23,7 @@
 #: archetype: digs for and arms Equipment, and Frodo attaches a 2- or 3-mana Equipment free. DISTINCT from the Avatar Brawl deck (78, Bant): no enters-
 #: archetype: doublers, no lifegain engine; red damage, Hero density and artifacts.
 #: tier: A — owner's call 2026-11-08 after the eleven-swap tune. The measurable floor reads A at 100 cards
-#: tier: (interaction 18, card advantage 17 against the scaled A line of 12 and a sum of 19), with protection 14.
+#: tier: (interaction 17, card advantage 17 against the scaled A line of 12 and a sum of 19), with protection 14.
 #: tier: (Card advantage 14 → 15 on 2026-11-23: Director Nick Fury's attack dig is now read as a draw engine.)
 #: tier: (Card advantage 15 → 17 on 2026-11-30: activated digs to hand — Tony Stark's and Nahiri's −2 — are now read as draws; Avengers Tower reads one too, but lands sit outside this count.)
 #: tier: Its one clear weakness is the three-colour manabase: tapped lands cost 3.4 points of on-curve chance a card.
@@ -127,6 +127,11 @@
 #: notes: 2026-11-20: Seat of the Synod and Ancient Den in for an Island and a Plains: two more artifacts for
 #: notes: Sami, Shuri and Iron Man, Master of Machines at no spell slot. They carry no basic land type, so the
 #: notes: Verges and check lands lose a little gated credit: sources read W 20 -> 19, U 18 -> 17.
+#: notes: 2026-12-27 (owner): Stoneforge Mystic in for Lightning Helix (interaction 18 -> 17). It searches out any of the ten
+#: notes: Equipment, then {1}{W} and a tap puts one into play at instant speed (Mjölnir or Warrior's Blades as removal on
+#: notes: the opponent's turn; Machinist's Arsenal three mana cheaper). Frodo attaches what it finds, and Jane Foster draws off
+#: notes: the Equipment entering and re-buys the search. Putting an Equipment in is not casting it, so cast it instead when
+#: notes: Vraska, Tellah, Thor or The Vision is out. Next cuts if another slot is needed: The Key to the Vault, Matt Murdock.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Director Nick Fury (MSC) 81
@@ -182,6 +187,7 @@
 1 Wraith, Vicious Vigilante (SPM) 160
 1 Lady Octopus, Inspired Inventor (SPM) 35
 1 Ironheart, Clever Champion (MSH) 60
+1 Stoneforge Mystic (WWK) 20
 
 # Protection
 1 Captain America, Super-Soldier (MSH) 9
@@ -192,7 +198,6 @@
 
 # Interaction
 1 Three Steps Ahead (OTJ) 75
-1 Lightning Helix (MKM) 218
 1 Fractured Identity (OTP) 45
 1 The Super Hero Civil War (MSH) 231
 1 Mjölnir, Hammer of Thor (MSH) 146
