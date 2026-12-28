@@ -940,28 +940,28 @@
    "group": "In the deck",
    "text": "In since 2026-12-28, for Herald's Horn. Finds a Knight, your commonest creature type, then taps for creature mana. The Mind Stone can blink it for a Knight every turn.",
    "graded_at": {
-    "3-brawl": "22a576b068fb"
+    "3-brawl": "c0a06edc1135"
    }
   },
   "The One Ring": {
    "group": "In the deck",
    "text": "In since 2026-12-28, for Winnowing. A turn of full protection, then one more card each turn than the last. The Mind Stone can blink it to clear the counters when the life loss gets dangerous.",
    "graded_at": {
-    "3-brawl": "22a576b068fb"
+    "3-brawl": "c0a06edc1135"
    }
   },
   "Metallic Mimic": {
    "group": "Knight payoffs and anthems",
-   "text": "Two mana, and every Knight after it enters with a counter, tokens too. With Basri's Lieutenant, each Knight that dies leaves a new Knight, which does the same. Suggested for Mind Stone, now that the deck has better rocks.",
+   "text": "Two mana, and every Knight after it enters with a counter, tokens too. With Basri's Lieutenant, each Knight that dies leaves a new Knight, which does the same. Suggested for Nadaar.",
    "graded_at": {
-    "3-brawl": "22a576b068fb"
+    "3-brawl": "c0a06edc1135"
    }
   },
   "God-Eternal Oketra": {
-   "group": "More tokens",
-   "text": "Every creature spell adds a 4/4 with vigilance, and you have 29 of them besides her. If she dies or is exiled, she can go back into your library third from the top. Suggested for Nadaar.",
+   "group": "In the deck",
+   "text": "In since 2026-12-28, for Mind Stone. Every creature spell adds a 4/4 with vigilance, and you have 29 of them besides her. If she dies or is exiled, she can go back into your library third from the top.",
    "graded_at": {
-    "3-brawl": "22a576b068fb"
+    "3-brawl": "c0a06edc1135"
    }
   },
   "Mondrak, Glory Dominus": {
@@ -1332,7 +1332,7 @@
    "group": "Cards and mana",
    "text": "A two-mana rock that pays only for Knights. The Mind Stone and Adherent's Heirloom both do more.",
    "graded_at": {
-    "3-brawl": "22a576b068fb"
+    "3-brawl": "c0a06edc1135"
    }
   },
   "White Lotus Tile": {
@@ -1610,9 +1610,9 @@
   },
   "Nadaar, Selfless Paladin": {
    "group": "In the deck",
-   "text": "A dungeon room each time he attacks, then an anthem. The slowest of your three-drops, and the deck has plenty of anthems. Suggested cut for God-Eternal Oketra.",
+   "text": "A dungeon room each time he attacks, then an anthem. The slowest of your three-drops, and the deck has plenty of anthems. Suggested cut for Metallic Mimic.",
    "graded_at": {
-    "3-brawl": "22a576b068fb"
+    "3-brawl": "c0a06edc1135"
    }
   },
   "Hero of Bladehold": {
@@ -1738,7 +1738,7 @@
    "group": "Cut",
    "text": "Cut 2026-12-28 for The Mind Stone. Four small modes at instant speed: a Knight, or destroy a creature with power 4 or more.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "c0a06edc1135"
    }
   },
   "Virtue of Loyalty // Ardenvale Fealty": {
@@ -1861,10 +1861,10 @@
    }
   },
   "Mind Stone": {
-   "group": "In the deck",
-   "text": "A two-mana rock that becomes a card later. Colourless, and now the weakest of six mana cards. Suggested cut for Metallic Mimic.",
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for God-Eternal Oketra. A two-mana rock that becomes a card later, but colourless, and it was the weakest of six mana cards.",
    "graded_at": {
-    "3-brawl": "22a576b068fb"
+    "3-brawl": "c0a06edc1135"
    }
   },
   "Swords to Plowshares": {
@@ -1941,7 +1941,7 @@
    "group": "In the deck",
    "text": "In since 2026-12-28, for Dauntless Bodyguard. Finds Picard, Odric, Cloud or any other legendary creature for three mana. The one Spacecraft Picard can fetch, already a 5/5 flier with the seven counters he gives it. The Mind Stone can blink it for a legend every turn.",
    "graded_at": {
-    "3-brawl": "22a576b068fb"
+    "3-brawl": "c0a06edc1135"
    }
   },
   "U.S.S. Enterprise-A, Free Spirit": {
@@ -2185,6 +2185,82 @@
     "White Orchid Phantom",
     "Winds of Abandon",
     "Worthy Knight"
+   ],
+   "c0a06edc1135": [
+    "Abandoned Air Temple",
+    "Acclaimed Contender",
+    "Adeline, Resplendent Cathar",
+    "Adherent's Heirloom",
+    "Akroma's Will",
+    "An Unexpected Party // At the Door",
+    "Arcane Signet",
+    "Basri's Lieutenant",
+    "Benalish Marshal",
+    "Captain Jean-Luc Picard",
+    "Caretaker's Talent",
+    "Castle Ardenvale",
+    "Cavalier of Dawn",
+    "Cavern of Souls",
+    "Champions of Tyr",
+    "Cloud, Midgar Mercenary",
+    "Crib Swap",
+    "Dalkovan Encampment",
+    "Danitha Capashen, Paragon",
+    "Dion, Bahamut's Dominant // Bahamut, Warden of Light",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth, Storm Slayer",
+    "Emeria's Call // Emeria, Shattered Skyclave",
+    "Erode",
+    "Federation Outpost",
+    "Flowering of the White Tree",
+    "Get Lost",
+    "Gideon, Ally of Zendikar",
+    "God-Eternal Oketra",
+    "Guardian of Faith",
+    "Hero of Bladehold",
+    "History of Benalia",
+    "Horn of the Mark",
+    "Kinsbaile Cavalier",
+    "Knight of the White Orchid",
+    "Knight-Errant of Eos",
+    "Minas Tirith",
+    "Monumental Henge",
+    "Moonshaker Cavalry",
+    "Mutavault",
+    "Nadaar, Selfless Paladin",
+    "Odric, Lunarch Marshal",
+    "Patchwork Banner",
+    "Path to Exile",
+    "Plains",
+    "Roaming Throne",
+    "Sephara, Sky's Blade",
+    "Shadowspear",
+    "Shrike Force",
+    "Sigiled Sword of Valeron",
+    "Skyclave Apparition",
+    "Skyknight Squire",
+    "Stoneforge Mystic",
+    "Stroke of Midnight",
+    "Summon: Knights of Round",
+    "Sword of Feast and Famine",
+    "Sword of Fire and Ice",
+    "Swords to Plowshares",
+    "The Arkenstone // Seek the Heart",
+    "The Circle of Loyalty",
+    "The Mind Stone",
+    "The One Ring",
+    "The Seriema",
+    "Three Tree City",
+    "Tocasia's Welcome",
+    "Umezawa's Jitte",
+    "Urza's Incubator",
+    "Valiant Knight",
+    "Vanquisher's Banner",
+    "Warren Warleader",
+    "Werefox Bodyguard",
+    "White Orchid Phantom",
+    "Winds of Abandon",
+    "Worthy Knight"
    ]
   }
  },
@@ -2192,967 +2268,967 @@
   "Captain Jean-Luc Picard": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Umezawa's Jitte": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Cloud, Midgar Mercenary": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Odric, Lunarch Marshal": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Sephara, Sky's Blade": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "An Unexpected Party // At the Door": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Urza's Incubator": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Winds of Abandon": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Flowering of the White Tree": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Champions of Tyr": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Horn of the Mark": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "The Mind Stone": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Monumental Henge": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Three Tree City": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Emeria's Call // Emeria, Shattered Skyclave": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Adherent's Heirloom": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "The One Ring": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Metallic Mimic": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "God-Eternal Oketra": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Mondrak, Glory Dominus": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Anointed Procession": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Exalted Sunborn": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Serra Paragon": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Elesh Norn, Mother of Machines": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Myrel, Shield of Argive": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Grand Abolisher": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Voice of Victory": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "In the Trenches": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Collective Effort": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Batterskull": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Kaldra Compleat": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Maul of the Skyclaves": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Buster Sword": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Andúril, Narsil Reforged": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Andúril, Flame of the West": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Sword of Hearth and Home": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Sword of Forge and Frontier": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Genji Glove": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Dragoon's Lance": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Adelbert Steiner": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Danitha, Benalia's Hope": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Lyra, Archangel of Dawn": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Vladimir and Godfrey": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Syr Alin, the Lion's Claw": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Lena, Selfless Champion": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Kwende, Pride of Femeref": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Westfold Rider": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Knight of the New Coalition": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Hopeful Vigil": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Zhalfirin Lancer": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Adaptive Automaton": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Rally the Ranks": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Radiant Destiny": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Chronicle of Victory": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Coalition Construct": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Lifecraft Engine": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Banner of Kinship": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Paladin Class": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Always Watching": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Dictate of Heliod": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Elesh Norn, Grand Cenobite": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Cathars' Crusade": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Duelist's Heritage": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Wedding Announcement // Wedding Festivity": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Welcoming Vampire": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Enduring Innocence": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Esper Sentinel": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Trouble in Pairs": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Dawn of a New Age": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Reckoner Bankbuster": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Pearl Medallion": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Pillar of Origins": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "White Lotus Tile": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "The Wandering Emperor": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Gideon Blackblade": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Elspeth, Sun's Champion": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Restoration Angel": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Personify": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Teferi's Protection": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Giver of Runes": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Selfless Spirit": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Boromir, Warden of the Tower": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Solitude": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Luminarch Aspirant": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Moogles' Valor": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "United Front": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Summon: Bahamut": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Divine Visitation": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Recruiter of the Guard": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Soulstone Sanctuary": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Faceless Haven": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Snow-Covered Plains": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Nykthos, Shrine to Nyx": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Plaza of Heroes": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Kabira Takedown // Kabira Plateau": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Echoing Cavern": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Hanweir Militia Captain // Westvale Cult Leader": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Basri, Tomorrow's Champion": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Dauntless Bodyguard": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Worthy Knight": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Knight of the White Orchid": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Honored Knight-Captain": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "White Orchid Phantom": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Skyknight Squire": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Acclaimed Contender": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Adeline, Resplendent Cathar": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Benalish Marshal": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Danitha Capashen, Paragon": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Shrike Force": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Werefox Bodyguard": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Guardian of Faith": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Nadaar, Selfless Paladin": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Hero of Bladehold": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Valiant Knight": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Basri's Lieutenant": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Kinsbaile Cavalier": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Warren Warleader": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Gallant Cavalry": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Thalia's Lancers": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Knight-Errant of Eos": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Cavalier of Dawn": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Silverwing Squadron": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Moonshaker Cavalry": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Summon: Knights of Round": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Stoneforge Mystic": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Roaming Throne": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Skyclave Apparition": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "History of Benalia": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "The Circle of Loyalty": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Battle Menu": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Virtue of Loyalty // Ardenvale Fealty": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Elspeth, Storm Slayer": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Gideon, Ally of Zendikar": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Shadowspear": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Sword of Fire and Ice": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Sword of Feast and Famine": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Sigiled Sword of Valeron": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Mithril Coat": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Vanquisher's Banner": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Icon of Ancestry": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Herald's Horn": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Patchwork Banner": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Caretaker's Talent": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Tocasia's Welcome": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "The Arkenstone // Seek the Heart": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Search for Glory": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Arcane Signet": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Mind Stone": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Swords to Plowshares": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Path to Exile": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Get Lost": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Erode": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Stroke of Midnight": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Crib Swap": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Winnowing": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Kindred Judgment": {
    "K": {
     "m": "◇",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Akroma's Will": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Unbreakable Formation": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "The Seriema": {
    "K": {
     "m": "★★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "U.S.S. Enterprise-A, Free Spirit": {
    "K": {
     "m": "★★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   },
   "Deep Space 9": {
    "K": {
     "m": "★",
-    "graded_at": "22a576b068fb"
+    "graded_at": "c0a06edc1135"
    }
   }
  }

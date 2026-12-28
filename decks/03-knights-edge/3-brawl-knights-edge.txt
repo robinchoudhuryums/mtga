@@ -17,7 +17,7 @@
 #: notes: lifegain and Hero cards were cut because Dion does nothing for them. Summon: Bahamut (nine mana) was cut too;
 #: notes: the flavour slot is open if the owner wants it back.
 #: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/knights-edge (97 candidates);
-#: notes: the owner approved eighteen swaps the same day (fifteen spells, three lands), led by Captain Picard, Umezawa's
+#: notes: the owner approved nineteen swaps the same day (sixteen spells, three lands), led by Captain Picard, Umezawa's
 #: notes: Jitte, Odric and Sephara. Sephara taps four fliers, so pay for her after combat with vigilant Knights.
 #: notes: NAME KNIGHT with Roaming Throne, Vanquisher's Banner, Patchwork Banner, Urza's Incubator, An Unexpected Party,
 #: notes: Three Tree City and Cavern of Souls. Winds of Abandon with overload never touches your side.
@@ -62,6 +62,7 @@
 1 Odric, Lunarch Marshal (SIR) 39
 1 Sephara, Sky's Blade (M20) 36
 1 Cloud, Midgar Mercenary (FIN) 10
+1 God-Eternal Oketra (WAR) 16
 
 # Knight makers and planeswalkers
 1 History of Benalia (DOM) 21
@@ -92,7 +93,6 @@
 
 # Ramp
 1 Arcane Signet (FRC) 20
-1 Mind Stone (FIC) 353
 1 The Mind Stone (MSH) 21
 
 # Interaction and protection
@@ -119,5 +119,4 @@
 1 Three Tree City (BLB) 260
 1 Monumental Henge (MH3) 222
 
-#~ +Metallic Mimic | next in, for Mind Stone: every Knight and Knight token enters with a counter
-#~ +God-Eternal Oketra | next in, for Nadaar: a 4/4 with every creature spell
+#~ +Metallic Mimic | next in, for Nadaar: every Knight and Knight token enters with a counter

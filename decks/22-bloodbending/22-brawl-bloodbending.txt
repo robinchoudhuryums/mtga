@@ -25,6 +25,8 @@
 #: notes: trigger. Cast the exiled card first: it is only castable while that Hama stays on the battlefield.
 #: notes: Foggy Swamp Visions and The Scarab God exile creature cards, which Hama cannot take, so they compete with her
 #: notes: less than the tools' warning suggests; both do shrink Consuming Aberration.
+#: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/hama (120 candidates).
+#: notes: FREE LOOP OUTLETS: Harmonized Trio already runs the Intruder Alarm loop with no mana (it taps three creatures).
 
 # Commander
 1 Hama, the Bloodbender (TLA) 224
