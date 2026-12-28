@@ -24,6 +24,7 @@
 #: notes: Built alongside deck 100: the owner splits shared cards between the two on the trek-borg Builder board.
 #: notes: 2026-12-27 lands (owner; all owned): −Fabled Passage +Wooded Foothills, −Riverglide Pathway +Misty Rainforest, −Cragcrown Pathway +Verdant Catacombs, −Branchloft Pathway +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 45.2% -> 48.3%, commander 60.1% -> 67.2%, tapped-land cost 4.0 -> 3.2. Earlier land entries in these notes are history.
 #: notes: 2026-12-27 lands, second pass (owner; newly owned): −Prismatic Vista +Flooded Strand, −Darkbore Pathway +Adarkar Wastes. `consistency --tempo`, one land a turn: 48.5% → 49.5% on curve.
+#: notes: 2026-12-28 printings matched to the owner's Arena export. Four keep the printing the card pool holds and need Arena's in an import block: Riku of Many Paths (SDS) 23, Territorial Kavu (MH2) 216, Dromoka's Command (DTK) 221, Umezawa's Jitte (PZA) 0.
 
 # Commander
 1 Captain Benjamin Sisko (TRK) 6
@@ -97,9 +98,9 @@
 1 Umezawa's Jitte (PZA) 19
 
 # Lands
-1 Command Tower (FRC) 22
+1 Command Tower (ELD) 333
 1 Mana Confluence (EOS) 25
-1 Reflecting Pool (FRC) 23
+1 Reflecting Pool (EOS) 36
 1 Hallowed Fountain (ECL) 265
 1 Watery Grave (EOE) 261
 1 Blood Crypt (ECL) 262
@@ -130,7 +131,7 @@
 1 Verdant Catacombs (MH2) 260
 1 Adarkar Wastes (DMU) 243
 1 Starting Town (FIN) 289
-1 Island (TRK) 319
-1 Swamp (TRK) 321
-1 Mountain (TRK) 323
-1 Forest (TRK) 325
+1 Island (ANB) 113
+1 Swamp (ANB) 116
+1 Mountain (AKH) 264
+1 Forest (AKH) 267
