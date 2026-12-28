@@ -48,6 +48,7 @@
 #: notes: target; ~12 haste or enters-attacking creatures for the doubler). Run beside Crackling Vanguard, not instead.
 #: notes: 2026-12-27 lands (owner; all owned): −Nomad Outpost +Reflecting Pool, −Evolving Wilds +Wooded Foothills, −Shattered Sanctum +Concealed Courtyard, −Raucous Carnival +Needleverge Pathway, −Mountain +Battlefield Forge, −Mountain +Windswept Heath, −Mountain +Caves of Koilos, −Mountain +Isolated Chapel, −Swamp +Verdant Catacombs. `consistency --tempo`, one land a turn: mean on curve 50.3% -> 53.3%, commander 49.5% -> 58.5%, tapped-land cost 1.9 -> 1.0. Earlier land entries in these notes are history.
 #: notes: 2026-12-28 printings matched to the owner's Arena export. Ten keep the printing the card pool holds and need Arena's in an import block: Crucias (Y23) 18, Axavar (Y25) 23, Polterheist (Y25) 26, Prosper (HBG) 247, Grenzo (Y24) 22, Impetuous Lootmonger (Y24) 12, Bone Miser (SPG) 0, Dalkovan Outrider (Y25) 21, Lightning Axe (SIR) 166, Clifftop Retreat (DAR) 239. Isolated Chapel is (DAR) there too.
+#: notes: 2026-12-28 lands (owner; both owned): −Plains +Savai Triome, −Swamp +Haunted Ridge. `consistency --tempo`: 53.4% → 54.4% on curve; Zuko's colours on turn three 73.8% → 76.5%.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Fire Lord Zuko (TLA) 221
@@ -144,7 +145,8 @@
 1 Blightstep Pathway // Searstep Pathway (KHM) 252
 1 Clifftop Retreat (DOM) 239
 1 Wooded Foothills (MH3) 236
-2 Plains (FRA) 282
+1 Plains (FRA) 282
+1 Savai Triome (IKO) 253
 1 Eiganjo, Seat of the Empire (NEO) 268
 4 Mountain (FRA) 288
 1 Isolated Chapel (DOM) 241
@@ -153,7 +155,8 @@
 1 Battlefield Forge (BRO) 257
 1 Dalkovan Encampment (TDM) 253
 1 Dragonskull Summit (XLN) 252
-4 Swamp (FRA) 286
+3 Swamp (FRA) 286
+1 Haunted Ridge (FRA) 180
 1 Verdant Catacombs (MH2) 260
 
 #~ +Alchemist's Greeting | BENCH (builder zuko): owner's bench pick
