@@ -53,6 +53,7 @@
 #: notes: 2026-12-27 lands (owner; all owned): −Commercial District +Reflecting Pool, −Riveteers Overlook +Verdant Catacombs, −Evolving Wilds +Wooded Foothills, −Training Compound +Misty Rainforest, −Forest +Windswept Heath, −Swamp +Haunted Ridge. `consistency --tempo`, one land a turn: mean on curve 49.3% -> 52.7%, commander 46.1% -> 54.4%, tapped-land cost 2.2 -> 1.2. Earlier land entries in these notes are history.
 #: notes: 2026-12-28 Lasting rules (from the pile write-up): the commander's return ability works only from the GRAVEYARD and needs a Saproling already on the battlefield, so Saproling makers are the scarcest resource and a free sacrifice outlet is an engine piece. It has no mana-value cap, so grade a big creature on what it does arriving free, not on its cost. Cards that fight the plan: Living End (sacrifices your own board), Culling Ritual (destroys your own Saprolings), Ghost Vacuum and other graveyard hate, Tergrid beside Nemata (Nemata exiles what would die).
 #: notes: Open: two proposed swaps never answered: -Alesha, Who Laughs at Fate +Aftermath Analyst and -Migloz, Maze Crusher +Assassin's Trophy (since Ygra makes every creature a Food artifact, Migloz hits creatures too, so weigh that one again). Next in line if interaction is short: Infernal Grasp, Priest of Forgotten Gods. For cards: Gix, Six.
+#: notes: 2026-12-28 printings matched to the owner's Arena export. Twelve keep the printing the card pool holds and need Arena's in an import block: Slimefoot, the Stowaway (DAR) 205, Propagator Primordium (Y24) 20, Sheoldred (MUL) 81, Fiend Artisan (SPG) 0, Gyox (Y23) 22, Gitrog (Y22) 58, Distracted Botanist (Y26) 17, Verdant Force (DAR) 187, Haunt of the Dead Marshes (LTR) 90, Grist, the Hunger Tide (MH2) 202, Mycoid Resurrection (Y24) 26, Woodland Cemetery (DAR) 248.
 
 # Commander
 1 Slimefoot and Squee (MOC) 447
@@ -136,19 +137,19 @@
 1 Cragcrown Pathway // Timbercrown Pathway (ZNR) 261
 1 Stomping Ground (EOE) 258
 1 Misty Rainforest (MH2) 250
-1 Command Tower (FRC) 22
+1 Command Tower (ELD) 333
 1 Mana Confluence (EOS) 25
 1 Fabled Passage (BLB) 252
 1 Ziatora's Proving Ground (SNC) 261
 1 Verdant Catacombs (MH2) 260
 1 Reflecting Pool (FRC) 23
 1 Twisted Landscape (MH3) 232
-6 Swamp (TRK) 321
+6 Swamp (ANB) 116
 1 Haunted Ridge (FRA) 180
-4 Forest (TRK) 325
+4 Forest (AKH) 267
 1 Windswept Heath (MH3) 235
 1 Boseiju, Who Endures (NEO) 266
 1 Wooded Foothills (MH3) 236
-2 Mountain (TRK) 323
+2 Mountain (AKH) 264
 1 Karplusan Forest (DMU) 250
 1 Blightstep Pathway (KHM) 252
