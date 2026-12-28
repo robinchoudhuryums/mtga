@@ -134,6 +134,7 @@
 #: notes: Vraska, Tellah, Thor or The Vision is out. Next cuts if another slot is needed: The Key to the Vault, Matt Murdock.
 #: notes: 2026-12-27 lands (owner; all owned): −Temple of Epiphany +Shivan Reef, −Temple of Triumph +Battlefield Forge, −Temple of Enlightenment +Mana Confluence, −Stark Industries +Sulfur Falls, −Asgardian Citadel +Inspiring Vantage, −Evolving Wilds +Wooded Foothills, −Gleaming Bastion +Misty Rainforest, −Mountain +Needleverge Pathway, −Mountain +Riverglide Pathway, −Mountain +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 43.2% -> 48.3%, commander 38.3% -> 45.4%, tapped-land cost 3.2 -> 1.1. Earlier land entries in these notes are history.
 #: notes: 2026-12-27 lands, second pass (owner; newly owned): −Riverpyre Verge +Hengegate Pathway, −1 Island +Adarkar Wastes. `consistency --tempo`, one land a turn: 48.2% → 49.1% on curve.
+#: notes: 2026-12-28 printings matched to the owner's Arena export. Three keep Scryfall's printing here and need Arena's in an import block: Clifftop Retreat (DAR) 239, Sulfur Falls (DAR) 247, Iron Man, Tony Stark (MSC) 548 (Scryfall lists only 851).
 
 # Commander (leads from the command zone; also one of the 100)
 1 Director Nick Fury (MSC) 81
@@ -224,7 +225,7 @@
 1 Sunbillow Verge (DFT) 264
 1 Floodfarm Verge (DSK) 259
 1 Misty Rainforest (MH2) 250
-1 Command Tower (FRC) 22
+1 Command Tower (ELD) 333
 1 Secluded Courtyard (FDN) 267
 1 Starting Town (FIN) 289
 1 Wooded Foothills (MH3) 236
@@ -233,19 +234,19 @@
 1 Shivan Reef (DMU) 255
 1 Battlefield Forge (BRO) 257
 1 Spirebluff Canal (OTJ) 270
-1 Reflecting Pool (FRC) 23
+1 Reflecting Pool (EOS) 36
 1 Clifftop Retreat (DOM) 239
 1 Sulfur Falls (DOM) 247
 1 Deserted Beach (FRA) 176
 1 Inspiring Vantage (OTJ) 269
-1 Plaza of Heroes (DMU) 252
-4 Plains (FRA) 281
+1 Plaza of Heroes (EOS) 33
+4 Plains (FRA) 282
 1 Ancient Den (AA2) 23
-1 Island (FRA) 283
+1 Island (FRA) 284
 1 Adarkar Wastes (DMU) 243
 1 Seat of the Synod (J25) 773
 1 Uthros, Titanic Godcore (EOE) 260
-1 Mountain (FRA) 287
+1 Mountain (FRA) 288
 1 Windswept Heath (MH3) 235
 1 Riverglide Pathway // Lavaglide Pathway (ZNR) 264
 1 Needleverge Pathway // Pillarverge Pathway (ZNR) 263
