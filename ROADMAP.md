@@ -31,8 +31,6 @@ disagreement worklist, the outcome items, rotation, the meta-gate.
 `.cycle/blocks/11-tooling-plan-1227-A` to `-E`): the full test suite in about 80 s instead of 9 min; `deck.py
 lands`, a measured planner of land swaps for one deck or many (G-90); land placement in
 `suggest-homes`; true fetch lands counted and recommended; a drift tolerance for roster figures.
-**New and small:** `parse_matches.py --report` crashes at its play/draw table (a stray `%` in a
-format string, S, under 1h).
 
 ---
 

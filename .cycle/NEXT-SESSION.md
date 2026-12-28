@@ -56,9 +56,8 @@ stamps below it where they disagree.
 > - Lands worth crafting across 84–124, measured: Waterlogged Grove (6 decks, +2.2 points in all),
 >   Arid Mesa (5, +1.5), Clearwater Pathway (4, +1.5), Marsh Flats (4, +1.3), Bloodstained Mire (4, +1.2).
 >
-> **Known bug, not fixed:** `parse_matches.py --report` crashes with a `ValueError` at its play/draw
-> table (`_print_manual_axes`), now that one side has enough games for a percentage. The per-deck and
-> pooled tables above it print correctly.
+> **FIXED 2026-12-28:** `parse_matches.py --report` crashed at its play/draw table. Four tables and
+> `--report --deck` shared the bug; every rate now goes through `_read_of`.
 >
 > **STATE STAMP, 2026-12-14 (supersedes the stamps below where they disagree).**
 > Decks 115–119 drafted this month (Omo, Goro ×2, Calix, Bumi); 115 got the Kira → Rapid
