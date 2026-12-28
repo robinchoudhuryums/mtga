@@ -4934,6 +4934,8 @@ Adept Watershaper,{2}{W},3,
 Adarkar Wastes,,0,
 Hengegate Pathway,,0,
 Flooded Strand,,0,
+Contagion Engine,{6},6,Proliferate
+Proud Pack-Rhino,{2}{W},3,Proliferate
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -11297,7 +11299,6 @@ Metastatic Evangel,{1}{W},2,Proliferate
 Muster the Departed,{2}{W},3,Populate;Morbid
 Nyxborn Unicorn,{1}{W},2,Mentor;Bestow
 "Pearl-Ear, Imperial Advisor",{1}{W}{W},3,Lifelink
-Proud Pack-Rhino,{2}{W},3,Proliferate
 Rosecot Knight,{4}{W},5,Vigilance
 Solstice Zealot,{2}{W},3,
 Static Prison,{W},1,
@@ -12950,7 +12951,6 @@ Abrupt Decay,{B}{G},2,
 Crime // Punishment,{3}{W}{B} // {X}{B}{G},7,
 Villainous Wealth,{X}{B}{G}{U},3,
 Voidslime,{G}{U}{U},3,
-Contagion Engine,{6},6,Proliferate
 Grindstone,{1},1,Mill
 Mindslaver,{6},6,
 Nature's Lore,{1}{G},2,

@@ -489,9 +489,6 @@ Whenever this creature attacks, other modified creatures you control get +X/+X u
 Lion Umbra,Enchantment — Aura,"Enchant modified creature (Equipment, Auras its controller controls, and counters are modifications.)
 Enchanted creature gets +3/+3 and has reach and vigilance.
 Umbra armor (If enchanted creature would be destroyed, instead remove all damage from it and destroy this Aura.)",G,aura; pump; enchant; vigilance; combat; reach; defense,MH3,160,Uncommon,117,,2.0,seed
-Proud Pack-Rhino,Creature — Rhino,"When this creature enters, choose one —
-• Put a shield counter on target permanent. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
-• Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",W,Rhino; counters; etb; proliferate,MH3,41,Uncommon,110,,4.0,seed
 Strength of the Harvest // Haven of the Harvest,Enchantment — Aura // Land,"Enchant creature
 Enchanted creature gets +1/+1 for each creature and/or enchantment you control. // This land enters tapped.
 {T}: Add {G} or {W}.",W/G,aura; mana; pump; enchant,MH3,258,Uncommon,117,,2.5,seed
@@ -629,8 +626,6 @@ Form a Posse,Sorcery,"Create X 1/1 red Mercenary creature tokens with ""{T}: Tar
 Lassoed by the Law,Enchantment,"When this enchantment enters, exile target nonland permanent an opponent controls until this enchantment leaves the battlefield.
 When this enchantment enters, create a 1/1 red Mercenary creature token with ""{T}: Target creature you control gets +1/+0 until end of turn. Activate only as a sorcery.""",W,tokens; removal; etb; pump,OTJ,18,Uncommon,3; 36a,,5.5,hand
 Make Your Own Luck,Sorcery,"Look at the top three cards of your library. You may exile a nonland card from among them. If you do, it becomes plotted. Put the rest into your hand. (You may cast it as a sorcery on a later turn without paying its mana cost.)",U/G,selection; plot; tempo; cost-reduction,OTJ,218,Uncommon,,,3.5,seed
-Contagion Engine,Artifact,"When this artifact enters, put a -1/-1 counter on each creature target player controls.
-{4}, {T}: Proliferate twice. (Choose any number of permanents and/or players, then give each another counter of each kind already there. Then do it again.)",Colorless,counters; etb; proliferate,OTP,61,Mythic,97; 110,,6.5,seed
 Archive Trap,Instant — Trap,"If an opponent searched their library this turn, you may pay {0} rather than pay this spell's mana cost.
 Target opponent mills thirteen cards.",U,Trap; mill; graveyard,OTP,7,Rare,96,,3.0,seed
 "Ajani, Mentor of Heroes",Legendary Planeswalker — Ajani,"+1: Distribute three +1/+1 counters among one, two, or three target creatures you control.
