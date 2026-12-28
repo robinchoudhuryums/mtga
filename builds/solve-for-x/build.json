@@ -878,6 +878,31 @@
    "name": "Verdant Catacombs",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "The Great Henge",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Valgavoth's Onslaught",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Ozolith",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Simic Ascendancy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Enduring Vitality",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1002,9 +1027,9 @@
   },
   "Lost in the Maze": {
    "group": "Flash and the opponent's turn",
-   "text": "Better now. It gives your tapped creatures hexproof, and Zimone, Rishkar and every creature with a counter can tap for mana in response to removal, so the removal does nothing. It also has flash and X: tap X attackers on the opponent's turn, stun them and trigger Zimone.",
+   "text": "It gives your tapped creatures hexproof, and Zimone, Rishkar and every creature with a counter can tap for mana in response to removal, so the removal does nothing. It also has flash and X: tap X attackers on the opponent's turn, stun them and trigger Zimone.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Teferi, Master of Time": {
@@ -1191,9 +1216,9 @@
   },
   "Flux Channeler": {
    "group": "Counters",
-   "text": "Proliferates on every noncreature spell, 29 of them, so Zimone, the hydras, Jadzia, Astral Cornucopia and Seedshark's Incubators all grow on spells without X. A Wizard, which matters for Mana Sculpt.",
+   "text": "Proliferates on every noncreature spell, 30 of them, so Zimone, the hydras, Jadzia, Astral Cornucopia and Seedshark's Incubators all grow on spells without X. A Wizard, which matters for Mana Sculpt.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Ichormoon Gauntlet": {
@@ -1268,9 +1293,9 @@
   },
   "Evolution Sage": {
    "group": "Counters",
-   "text": "Proliferates on each land drop. With Rishkar out, each creature that has a counter is also a mana source, so spreading them matters more. Still, Flux Channeler triggers more often: the deck runs 29 noncreature spells.",
+   "text": "Proliferates on each land drop. With Rishkar out, each creature that has a counter is also a mana source, so spreading them matters more. Still, Flux Channeler triggers more often: the deck runs 30 noncreature spells.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Ezuri, Stalker of Spheres": {
@@ -1338,9 +1363,9 @@
   },
   "Altered Ego": {
    "group": "More X cards and support",
-   "text": "An uncounterable copy with X extra counters. 16 of the deck's 34 creatures are legendary, and copying one of your own means losing one of the two. Spark Double avoids that and is already here.",
+   "text": "An uncounterable copy with X extra counters. 15 of the deck's 33 creatures are legendary, and copying one of your own means losing one of the two. Spark Double avoids that and is already here.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Marketback Walker": {
@@ -1373,9 +1398,9 @@
   },
   "Kamahl's Druidic Vow": {
    "group": "More X cards and support",
-   "text": "Puts every land and legendary permanent from the top X cards into play. 54 of the other 99 cards qualify, so X=8 finds about four. Leyline Immersion makes that X easy to reach, though any legend must also cost X or less, and Primo dies on arrival. Raised one star.",
+   "text": "Puts every land and legendary permanent from the top X cards into play. 53 of the other 99 cards qualify, so X=8 finds about four. Leyline Immersion makes that X easy to reach, though any legend must also cost X or less, and Primo dies on arrival.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Awaken the Woods": {
@@ -1422,9 +1447,9 @@
   },
   "Parallel Lives": {
    "group": "More X cards and support",
-   "text": "The same token doubling with no body. Deck 94 already runs it.",
+   "text": "The same token doubling as Doubling Season without the counters. Deck 94 already runs it.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Mithril Coat": {
@@ -1464,16 +1489,16 @@
   },
   "Wilderness Reclamation": {
    "group": "Flash and the opponent's turn",
-   "text": "Untaps your lands in your end step, so you can cast an instant X spell with land mana on both turns. More of the deck's mana comes from creatures now, and Unstoppable Plan untaps those for one mana less.",
+   "text": "Untaps your lands in your end step, so you can cast an instant X spell with land mana on both turns. Unstoppable Plan is in the deck now and does this for your creatures, for one mana less.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Unstoppable Plan": {
-   "group": "Flash and the opponent's turn",
-   "text": "Better now. It untaps every nonland permanent in your end step: nine mana creatures, Astral Cornucopia, everything Rishkar turned on, and Zimone with her five from Leyline Immersion. You spend that mana again on the opponent's turn, with seven X instants and Wan Shi Tong to use it. Three mana.",
+   "group": "In the deck",
+   "text": "In the deck since 2026-12-28, for Gadwick. Untaps every nonland permanent in your end step: nine mana creatures, Astral Cornucopia, everything Rishkar turned on, and Zimone with her five from Leyline Immersion. You spend that mana again on the opponent's turn, with seven X instants and Wan Shi Tong to use it.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Magistrate's Scepter": {
@@ -1652,10 +1677,10 @@
    }
   },
   "Gadwick, the Wizened": {
-   "group": "In the deck",
-   "text": "Draws X once and taps something on each blue spell. Three blue pips give him the lowest on-curve chance in the deck, 55%, and his body stays 3/3 whatever X was. The easiest X card to cut.",
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Unstoppable Plan (your call). Draws X once, but three blue pips gave him the lowest on-curve chance in the deck, and he stays a 3/3 whatever X was.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Hydroid Krasis": {
@@ -1709,16 +1734,16 @@
   },
   "Primo, the Unbounded": {
    "group": "In the deck",
-   "text": "Twice X counters with trample. Creatures with base power 0 that connect make a Fractal as big as the damage. Two green and one blue pip make it slower to cast.",
+   "text": "Twice X counters with trample, and it makes Fractals when it connects. Two green and one blue pip make it slower to cast. Valgavoth's Onslaught does more with the same mana and spreads the risk over several creatures.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Stonecoil Serpent": {
    "group": "In the deck",
-   "text": "Any mana casts it, and it's free at X=0 when you only need the Zimone trigger. Trample, reach and protection from multicoloured cards.",
+   "text": "Any mana casts it, and it's free at X=0 when you only need the Zimone trigger. Trample, reach and protection from multicoloured cards. Still, it's the plainest X creature here: a body and nothing else.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Voracious Hydra": {
@@ -1800,9 +1825,9 @@
   },
   "Rashmi, Eternities Crafter": {
    "group": "In the deck",
-   "text": "A card on your first spell every turn, the opponent's included, and sometimes a free one. Four mana for a 2/3, and one of the few repeating draws left after the Beanstalk cut.",
+   "text": "A card on your first spell every turn, the opponent's included, and sometimes a free one. Four mana for a 2/3 that dies to anything. You kept her over Unstoppable Plan; The Great Henge is a stronger replacement for the same job.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Jin-Gitaxias, Progress Tyrant": {
@@ -1835,9 +1860,9 @@
   },
   "Doubling Season": {
    "group": "In the deck",
-   "text": "Doubles counters on Zimone and tokens from Doppelgang, Pest Infestation and Seedshark. Five mana with no effect until the next spell, and there are four other counter doublers. The next cut among the big enchantments.",
+   "text": "Doubles counters on Zimone and Astral Cornucopia, and tokens from Doppelgang, Pest Infestation and Seedshark. Five mana with no effect until the next spell. You passed on cutting it for Lost in the Maze.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Vorinclex, Monstrous Raider": {
@@ -1849,9 +1874,9 @@
   },
   "Birds of Paradise": {
    "group": "In the deck",
-   "text": "One mana for either colour on turn one, and Valley Floodcaller untaps it. Your cut mark is still on it. With Arcane Signet gone I'd keep it, because only Delighted Halfling is left as another one-mana start.",
+   "text": "One mana for either colour on turn one, and Valley Floodcaller untaps it. Your cut mark is still on it. As a turn-one play it changes about one game in thirteen, so it's a fair cut for a card this deck needs more, such as The Ozolith.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Bloom Tender": {
@@ -1905,9 +1930,9 @@
   },
   "Cyclonic Rift": {
    "group": "In the deck",
-   "text": "Bounces one thing early or everything of theirs for seven mana, which this deck reaches. No X, so no Zimone trigger.",
+   "text": "Bounces one thing early or everything of theirs for seven mana, which this deck reaches. No X, so no Zimone trigger. The one card here that can clear their whole board.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Rapid Hybridization": {
@@ -1926,9 +1951,9 @@
   },
   "Mana Sculpt": {
    "group": "In the deck",
-   "text": "A counterspell that returns the mana as colourless while you control a Wizard, and six creatures here are Wizards, Zimone included. That mana goes into X.",
+   "text": "A counterspell that returns the mana as colourless while you control a Wizard, and five creatures here are Wizards, Zimone included. That mana goes into X.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "862bd8adb4b5"
    }
   },
   "Swiftfoot Boots": {
@@ -2077,6 +2102,41 @@
    "graded_at": {
     "125": "4a7b7aa01ddb"
    }
+  },
+  "The Great Henge": {
+   "group": "Payoffs for big spells",
+   "text": "Costs less by your biggest creature's power, so with a 5-power creature it's four mana, and it taps for two green at once. Then every nontoken creature that enters draws a card and gets a counter, including what Anina and Ornate Imitations conjure. Paradox Engine and Unstoppable Plan untap it. An X creature cast at X=0 dies before the counter arrives.",
+   "graded_at": {
+    "125": "862bd8adb4b5"
+   }
+  },
+  "Valgavoth's Onslaught": {
+   "group": "More X cards and support",
+   "text": "Makes X face-down 2/2 creatures with X counters each. The cost has two X, so Zimone's discount counts double: with six counters on her, X=3 costs one green for three 5/5s. The doublers raise every one of them, and Rishkar turns them all into mana. The best finisher not in the deck.",
+   "graded_at": {
+    "125": "862bd8adb4b5"
+   }
+  },
+  "The Ozolith": {
+   "group": "Counters",
+   "text": "One mana. When Zimone or an X creature leaves play, its counters go here, and at your next combat they all move to one creature. The deck's worst problem is losing Zimone's counters with her, and this is the only card here that gives them back.",
+   "graded_at": {
+    "125": "862bd8adb4b5"
+   }
+  },
+  "Simic Ascendancy": {
+   "group": "Spice",
+   "text": "A second way to win. It gains a growth counter for each +1/+1 counter that goes on your creatures, and twenty of them win the game at your upkeep. An X=6 Hydra is six, more with a doubler. It does little when you're behind.",
+   "graded_at": {
+    "125": "862bd8adb4b5"
+   }
+  },
+  "Enduring Vitality": {
+   "group": "More X cards and support",
+   "text": "Every creature taps for any colour, with or without a counter, and it stays as an enchantment when it dies. A second Rishkar, but it wants the same turn as Rishkar and Zimone.",
+   "graded_at": {
+    "125": "862bd8adb4b5"
+   }
   }
  },
  "verdicts": {
@@ -2185,7 +2245,7 @@
   "Lost in the Maze": {
    "S": {
     "m": "★★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Teferi, Master of Time": {
@@ -2347,7 +2407,7 @@
   "Flux Channeler": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Ichormoon Gauntlet": {
@@ -2413,7 +2473,7 @@
   "Evolution Sage": {
    "S": {
     "m": "★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Ezuri, Stalker of Spheres": {
@@ -2473,7 +2533,7 @@
   "Altered Ego": {
    "S": {
     "m": "★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Marketback Walker": {
@@ -2503,7 +2563,7 @@
   "Kamahl's Druidic Vow": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Awaken the Woods": {
@@ -2545,7 +2605,7 @@
   "Parallel Lives": {
    "S": {
     "m": "◇",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Mithril Coat": {
@@ -2581,13 +2641,13 @@
   "Wilderness Reclamation": {
    "S": {
     "m": "★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Unstoppable Plan": {
    "S": {
     "m": "★★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Magistrate's Scepter": {
@@ -2743,7 +2803,7 @@
   "Gadwick, the Wizened": {
    "S": {
     "m": "★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Hydroid Krasis": {
@@ -2791,13 +2851,13 @@
   "Primo, the Unbounded": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Stonecoil Serpent": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Voracious Hydra": {
@@ -2869,7 +2929,7 @@
   "Rashmi, Eternities Crafter": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Jin-Gitaxias, Progress Tyrant": {
@@ -2899,7 +2959,7 @@
   "Doubling Season": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Vorinclex, Monstrous Raider": {
@@ -2911,7 +2971,7 @@
   "Birds of Paradise": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Bloom Tender": {
@@ -2959,7 +3019,7 @@
   "Cyclonic Rift": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Rapid Hybridization": {
@@ -2977,7 +3037,7 @@
   "Mana Sculpt": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "862bd8adb4b5"
    }
   },
   "Swiftfoot Boots": {
@@ -3105,96 +3165,40 @@
     "m": "★★",
     "graded_at": "4a7b7aa01ddb"
    }
+  },
+  "The Great Henge": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "862bd8adb4b5"
+   }
+  },
+  "Valgavoth's Onslaught": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "862bd8adb4b5"
+   }
+  },
+  "The Ozolith": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "862bd8adb4b5"
+   }
+  },
+  "Simic Ascendancy": {
+   "S": {
+    "m": "★★",
+    "graded_at": "862bd8adb4b5"
+   }
+  },
+  "Enduring Vitality": {
+   "S": {
+    "m": "★★",
+    "graded_at": "862bd8adb4b5"
+   }
   }
  },
  "snapshots": {
   "125": {
-   "3408694fe505": [
-    "Anina, Natural Parallelist",
-    "Arcane Signet",
-    "Astral Cornucopia",
-    "Badgermole Cub",
-    "Barkchannel Pathway // Tidechannel Pathway",
-    "Beast Within",
-    "Berta, Wise Extrapolator",
-    "Birds of Paradise",
-    "Bloom Tender",
-    "Blue Sun's Twilight",
-    "Boseiju, Who Endures",
-    "Botanical Sanctum",
-    "Branching Evolution",
-    "Breeding Pool",
-    "Broodguard Elite",
-    "Chord of Calling",
-    "Chrome Host Seedshark",
-    "Command Tower",
-    "Cyclonic Rift",
-    "Delighted Halfling",
-    "Doppelgang",
-    "Doubling Season",
-    "Dr. Joseph M'Benga",
-    "Dreamroot Cascade",
-    "Expansive Reapplication",
-    "Fanatic of Rhonas",
-    "Finale of Devastation",
-    "Forest",
-    "Gadwick, the Wizened",
-    "Geometer's Arthropod",
-    "Glamdring, Foe-hammer // Gleam of Death",
-    "Goldvein Hydra",
-    "Green Sun's Zenith",
-    "Heroic Intervention",
-    "Hinterland Harbor",
-    "Hydroid Krasis",
-    "Incubation Druid",
-    "Innkeeper's Talent",
-    "Island",
-    "Jadzia Dax, Living Legacy",
-    "Jin-Gitaxias // The Great Synthesis",
-    "Jin-Gitaxias, Progress Tyrant",
-    "Kami of Whispered Hopes",
-    "Karn's Bastion",
-    "Kinnan, Bonder Prodigy",
-    "Mana Confluence",
-    "Mana Sculpt",
-    "Mathemagics",
-    "Minamo, School at Water's Edge",
-    "Mind into Matter",
-    "Misty Rainforest",
-    "Nyxbloom Ancient",
-    "Ornate Imitations",
-    "Otawara, Soaring City",
-    "Paradox Engine",
-    "Pest Infestation",
-    "Primo, the Unbounded",
-    "Pull from Tomorrow",
-    "Rapid Hybridization",
-    "Rashmi, Eternities Crafter",
-    "Reflecting Pool",
-    "Repulsive Mutation",
-    "Restless Vinestalk",
-    "Scalar Scholar",
-    "Selvala, Heart of the Wilds",
-    "Slip Out the Back",
-    "Spark Double",
-    "Spectral Denial",
-    "Starting Town",
-    "Stonecoil Serpent",
-    "Swiftfoot Boots",
-    "Thassa's Intervention",
-    "Tyvar's Stand",
-    "Up the Beanstalk",
-    "Valley Floodcaller",
-    "Verdant Catacombs",
-    "Voracious Hydra",
-    "Vorinclex, Monstrous Raider",
-    "Wan Shi Tong, Librarian",
-    "Waterlogged Grove",
-    "Willowrush Verge",
-    "Yavimaya Coast",
-    "Zimone, Infinite Analyst",
-    "Zimone, Paradox Sculptor"
-   ],
    "4a7b7aa01ddb": [
     "Anina, Natural Parallelist",
     "Astral Cornucopia",
@@ -3270,6 +3274,92 @@
     "Swiftfoot Boots",
     "Thassa's Intervention",
     "Tyvar's Stand",
+    "Valley Floodcaller",
+    "Verdant Catacombs",
+    "Voracious Hydra",
+    "Vorinclex, Monstrous Raider",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Yavimaya Coast",
+    "Zimone, Infinite Analyst",
+    "Zimone, Paradox Sculptor"
+   ],
+   "862bd8adb4b5": [
+    "Anina, Natural Parallelist",
+    "Astral Cornucopia",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Within",
+    "Berta, Wise Extrapolator",
+    "Birds of Paradise",
+    "Bloom Tender",
+    "Blue Sun's Twilight",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Branching Evolution",
+    "Breeding Pool",
+    "Broodguard Elite",
+    "Chord of Calling",
+    "Chrome Host Seedshark",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Doppelgang",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Dreamroot Cascade",
+    "Expansive Reapplication",
+    "Fanatic of Rhonas",
+    "Finale of Devastation",
+    "Forest",
+    "Geometer's Arthropod",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Goldvein Hydra",
+    "Green Sun's Zenith",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hydroid Krasis",
+    "Incubation Druid",
+    "Innkeeper's Talent",
+    "Island",
+    "Jadzia Dax, Living Legacy",
+    "Jin-Gitaxias // The Great Synthesis",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kami of Whispered Hopes",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Leyline Immersion",
+    "Mana Confluence",
+    "Mana Sculpt",
+    "Mathemagics",
+    "Minamo, School at Water's Edge",
+    "Mind into Matter",
+    "Misty Rainforest",
+    "Nyxbloom Ancient",
+    "Ornate Imitations",
+    "Otawara, Soaring City",
+    "Paradox Engine",
+    "Pest Infestation",
+    "Primo, the Unbounded",
+    "Pull from Tomorrow",
+    "Rapid Hybridization",
+    "Rashmi, Eternities Crafter",
+    "Reflecting Pool",
+    "Repulsive Mutation",
+    "Restless Vinestalk",
+    "Rishkar, Peema Renegade",
+    "Scalar Scholar",
+    "Selvala, Heart of the Wilds",
+    "Slip Out the Back",
+    "Spark Double",
+    "Spectral Denial",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Swiftfoot Boots",
+    "Thassa's Intervention",
+    "Tyvar's Stand",
+    "Unstoppable Plan",
     "Valley Floodcaller",
     "Verdant Catacombs",
     "Voracious Hydra",

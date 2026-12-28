@@ -36,6 +36,9 @@
 #: notes: Elves, Immortus and Invasion of Ikoria out; Paradox Engine, Broodguard Elite, Glamdring, Jadzia Dax, Berta and
 #: notes: Chord of Calling in. The owner passed on cutting Nyxbloom Ancient, Branching Evolution and Goldvein Hydra.
 #: notes: 2026-12-28 two more, the owner's call: Arcane Signet and Up the Beanstalk out, Rishkar and Leyline Immersion in.
+#: notes: 2026-12-28 Unstoppable Plan in for Gadwick, the owner's call. The owner passed on cutting Doubling Season for
+#: notes: Lost in the Maze. Suggested next: Lost in the Maze, The Great Henge, Valgavoth's Onslaught and The Ozolith.
+#: notes: UNSTOPPABLE PLAN untaps in your own end step, so tap everything on your turn and hold an X instant for theirs.
 #: notes: LEYLINE IMMERSION goes on Zimone once she can tap: five mana at once, for spells only (not equip or abilities).
 #: notes: Hold Tyvar's Stand, Slip Out the Back or Heroic Intervention with it; removal in response takes both cards.
 #: notes: RISHKAR's counters: Zimone and himself, or Incubation Druid, which then taps for three.
@@ -50,7 +53,6 @@
 1 Mathemagics (SOS) 58
 1 Mind into Matter (SOS) 202
 1 Pull from Tomorrow (FIC) 269
-1 Gadwick, the Wizened (ELD) 48
 1 Hydroid Krasis (RNA) 183
 1 Wan Shi Tong, Librarian (TLA) 78
 
@@ -112,6 +114,7 @@
 1 Delighted Halfling (LTR) 158
 1 Paradox Engine (KLR) 259
 1 Leyline Immersion (MAT) 21
+1 Unstoppable Plan (DFT) 72
 
 # Other answers and protection
 1 Cyclonic Rift (SOA) 14
@@ -156,3 +159,9 @@
 #~ +Awaken the Woods | X creature lands; Paradox Engine and Kinnan do not see lands
 #~ +Leyline of Abundance | second Badgermole Cub effect; free in the opening hand, four mana otherwise
 #~ +Mass Manipulation | takes X creatures or planeswalkers; four blue pips
+#~ +Lost in the Maze | flash X spell; tapped creatures get hexproof, so tap for mana in response to removal
+#~ +The Great Henge | cheap with one big creature; draws on every nontoken creature that enters
+#~ +Valgavoth's Onslaught | X creatures with X counters each; the double X suits the discount
+#~ +The Ozolith | keeps Zimone's counters when she leaves
+#~ +Simic Ascendancy | alternate win at twenty growth counters
+#~ +Enduring Vitality | every creature taps for any colour

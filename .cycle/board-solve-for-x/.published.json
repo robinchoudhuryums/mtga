@@ -1,7 +1,7 @@
 {
 "img/arts-0.jpg": "1497968:bb7d0b6ddbeabd25",
 "img/arts-1.jpg": "1613569:0d2bf46968152da7",
-"img/arts-2.jpg": "469577:10f9a6f3fd2ce09f",
+"img/arts-2.jpg": "522877:e8cba12573fbd6d9",
 "img/lg/adrix-and-nev-twincasters.jpg": "140426:9b6bb15c1b91e339",
 "img/lg/altered-ego.jpg": "104318:511c2a344de749bf",
 "img/lg/anina-natural-parallelist.jpg": "119970:6486704021f4154a",
@@ -37,6 +37,7 @@
 "img/lg/doubling-season.jpg": "159336:cedefa450c40ff8b",
 "img/lg/dr-joseph-m-benga.jpg": "109307:023b963023bb2bdb",
 "img/lg/dreamroot-cascade.jpg": "115331:f1f4d519fceac7f2",
+"img/lg/enduring-vitality.jpg": "131366:ee19be401a188713",
 "img/lg/engineered-explosives.jpg": "140752:6f230f3a44386130",
 "img/lg/eternal-witness.jpg": "122797:ac62fe356f6477f0",
 "img/lg/even-the-score.jpg": "148781:bca0500dafe77e80",
@@ -143,6 +144,7 @@
 "img/lg/shark-typhoon.jpg": "119464:0bf56a34a4c3b9ed",
 "img/lg/silkguard.jpg": "124390:b9f606ec562406a8",
 "img/lg/silver-scrutiny.jpg": "147391:c7235f5a986966af",
+"img/lg/simic-ascendancy.jpg": "124326:cd0f1a2b2a66635b",
 "img/lg/slip-out-the-back.jpg": "96847:32b94b6ccfba90bd",
 "img/lg/snowborn-simulacra.jpg": "88671:bb3f5722ac9937fb",
 "img/lg/spark-double.jpg": "137570:76647d41bc862fee",
@@ -157,6 +159,8 @@
 "img/lg/teferi-master-of-time.jpg": "154531:fbbbfce24d1fcc90",
 "img/lg/thassa-s-intervention.jpg": "148197:492ec3a9ed588484",
 "img/lg/the-goose-mother.jpg": "127495:62eb43f4f7950aaf",
+"img/lg/the-great-henge.jpg": "130216:e3f41d21b723a08c",
+"img/lg/the-ozolith.jpg": "150192:a0145dd030d0088a",
 "img/lg/thunderous-snapper.jpg": "155097:70db97f82d287206",
 "img/lg/troyan-gutsy-explorer.jpg": "127513:a84ad81da7249731",
 "img/lg/tyvar-s-stand.jpg": "133409:022d94f812654c28",
@@ -164,6 +168,7 @@
 "img/lg/uncover-the-moon-letters.jpg": "125796:428fd0a542a3ed34",
 "img/lg/unstoppable-plan.jpg": "121928:5506f3ffc2a2b3dc",
 "img/lg/up-the-beanstalk.jpg": "128897:abeceba41eaadb3d",
+"img/lg/valgavoth-s-onslaught.jpg": "144720:e9cf48da22a121ed",
 "img/lg/valley-floodcaller.jpg": "124690:85d1d915fc9d5e3d",
 "img/lg/verdant-catacombs.jpg": "140289:4416a77b8557fabf",
 "img/lg/voracious-hydra.jpg": "156420:1f4310c9c9a42a82",
@@ -178,6 +183,6 @@
 "img/lg/yavimaya-coast.jpg": "123249:7db57f0d63456ace",
 "img/lg/zimone-infinite-analyst.jpg": "111666:274364726cfa97dc",
 "img/lg/zimone-paradox-sculptor.jpg": "136409:ededf8458623dfed",
-"img/thumbs.jpg": "410208:b3b8e8c026f82e0a",
-"index.html": "340108:e383ee8020af32ea"
+"img/thumbs.jpg": "421855:69fc24c38bab656d",
+"index.html": "345414:d9fdbec586254515"
 }

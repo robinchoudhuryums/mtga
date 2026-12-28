@@ -663,6 +663,7 @@
    "y": "2026"
   }
  ],
+ "Enduring Vitality": [],
  "Engineered Explosives": [],
  "Eternal Witness": [],
  "Even the Score": [],
@@ -1649,6 +1650,7 @@
   }
  ],
  "Silver Scrutiny": [],
+ "Simic Ascendancy": [],
  "Slip Out the Back": [],
  "Snowborn Simulacra": [],
  "Spark Double": [],
@@ -1771,6 +1773,34 @@
  ],
  "Thassa's Intervention": [],
  "The Goose Mother": [],
+ "The Great Henge": [
+  {
+   "a": "Adam Paquette",
+   "art": "https://cards.scryfall.io/art_crop/front/a/f/af915ed2-1f34-43f6-85f5-2430325b720f.jpg?1783932609",
+   "cn": "161",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/f/af915ed2-1f34-43f6-85f5-2430325b720f.jpg?1783932609",
+   "r": "M",
+   "set": "ELD",
+   "sn": "Throne of Eldraine",
+   "y": "2019"
+  },
+  {
+   "a": "Viacom",
+   "art": "https://cards.scryfall.io/art_crop/front/5/e/5e861bb6-0841-4a84-9d65-1d45ea87e90d.jpg?1783904849",
+   "cn": "41",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/e/5e861bb6-0841-4a84-9d65-1d45ea87e90d.jpg?1783904849",
+   "r": "M",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  }
+ ],
+ "The Ozolith": [],
  "Thunderous Snapper": [],
  "Troyan, Gutsy Explorer": [],
  "Tyvar's Stand": [],
@@ -1778,6 +1808,7 @@
  "Uncover the Moon-Letters": [],
  "Unstoppable Plan": [],
  "Up the Beanstalk": [],
+ "Valgavoth's Onslaught": [],
  "Valley Floodcaller": [],
  "Verdant Catacombs": [
   {
