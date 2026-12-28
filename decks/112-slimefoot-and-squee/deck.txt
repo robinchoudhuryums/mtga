@@ -54,6 +54,7 @@
 #: notes: 2026-12-28 Lasting rules (from the pile write-up): the commander's return ability works only from the GRAVEYARD and needs a Saproling already on the battlefield, so Saproling makers are the scarcest resource and a free sacrifice outlet is an engine piece. It has no mana-value cap, so grade a big creature on what it does arriving free, not on its cost. Cards that fight the plan: Living End (sacrifices your own board), Culling Ritual (destroys your own Saprolings), Ghost Vacuum and other graveyard hate, Tergrid beside Nemata (Nemata exiles what would die).
 #: notes: Open: two proposed swaps never answered: -Alesha, Who Laughs at Fate +Aftermath Analyst and -Migloz, Maze Crusher +Assassin's Trophy (since Ygra makes every creature a Food artifact, Migloz hits creatures too, so weigh that one again). Next in line if interaction is short: Infernal Grasp, Priest of Forgotten Gods. For cards: Gix, Six.
 #: notes: 2026-12-28 printings matched to the owner's Arena export. Twelve keep the printing the card pool holds and need Arena's in an import block: Slimefoot, the Stowaway (DAR) 205, Propagator Primordium (Y24) 20, Sheoldred (MUL) 81, Fiend Artisan (SPG) 0, Gyox (Y23) 22, Gitrog (Y22) 58, Distracted Botanist (Y26) 17, Verdant Force (DAR) 187, Haunt of the Dead Marshes (LTR) 90, Grist, the Hunger Tide (MH2) 202, Mycoid Resurrection (Y24) 26, Woodland Cemetery (DAR) 248.
+#: notes: 2026-12-28 lands (owner; both owned): −Swamp +Starting Town, −Mountain +Rockfall Vale. `consistency --tempo`: 52.7% → 53.6% on curve; commander's colours on turn three 76.9% → 79.5%. Fabled Passage and Twisted Landscape were kept over a slightly better figure (54.1%): Mole Man replays them for extra landfall.
 
 # Commander
 1 Slimefoot and Squee (MOC) 447
@@ -144,12 +145,14 @@
 1 Verdant Catacombs (MH2) 260
 1 Reflecting Pool (FRC) 23
 1 Twisted Landscape (MH3) 232
-6 Swamp (ANB) 116
+5 Swamp (ANB) 116
+1 Starting Town (FIN) 289
 1 Haunted Ridge (FRA) 180
 4 Forest (AKH) 267
 1 Windswept Heath (MH3) 235
 1 Boseiju, Who Endures (NEO) 266
 1 Wooded Foothills (MH3) 236
-2 Mountain (AKH) 264
+1 Mountain (AKH) 264
+1 Rockfall Vale (FRA) 186
 1 Karplusan Forest (DMU) 250
 1 Blightstep Pathway (KHM) 252
