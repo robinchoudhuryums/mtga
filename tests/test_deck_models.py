@@ -1761,12 +1761,19 @@ class TestScan11Batch6FormatDrift:
         assert deck._deck_format_class({"meta": {"format": "Standard Brawl"}}) == "commander"
         assert deck._deck_format_class({"meta": {"format": "historic-brawl"}}) == "commander"
 
-    def test_rotation_sweep_includes_the_standard_pool_brawl_decks(self):
-        brawl = [d["id"] for d in deck.roster_decks()
-                 if deck.normalize_format(
-                     (deck.parse_deck_file(d["path"])[0].get("format") or "")) == "standard brawl"]
-        ids = {x["id"] for x in deck.rotation_sweep("standard")[0]}
-        assert brawl and set(brawl) <= ids
+    def test_rotation_sweep_includes_the_standard_pool_brawl_decks(self, tmp_path, monkeypatch):
+        # Synthetic: the repo keeps no 60-card Brawl deck (owner's rule, 2026-12-28), so relabel
+        # a Standard deck the sweep already lists rather than reading the format off the roster.
+        listed = deck.rotation_sweep("standard")[0][0]["id"]
+        src = open(deck.find_deck(listed)["path"], encoding="utf-8").read()
+        body = "\n".join(l for l in src.splitlines() if not l.startswith("#: format:"))
+        rows = []
+        for did, fmt in (("901", "Standard Brawl"), ("902", "Brawl")):
+            f = tmp_path / f"{did}.txt"
+            f.write_text(f"#: format: {fmt}\n{body}\n", encoding="utf-8")
+            rows.append({**deck.find_deck(listed), "id": did, "path": str(f)})
+        monkeypatch.setattr(deck, "roster_decks", lambda *a, **k: rows)
+        assert {x["id"] for x in deck.rotation_sweep("standard")[0]} == {"901"}
 
     def test_lands_keep_the_decks_singleton_rule_and_rotation(self):
         d = deck.find_deck("78-brawl")

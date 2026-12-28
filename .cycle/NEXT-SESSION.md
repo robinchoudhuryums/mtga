@@ -18,7 +18,7 @@ commands disagree.
 
 ## 0-current. STATE STAMPS, newest first (READ THIS FIRST)
 
-- **60-card Brawl conversions (2026-12-28, owner's rule: only Standard and 100-card Brawl).** Deck 3 (`3-brawl`, Dion Knights) and deck 22 (`22-brawl`, Hama waterbend) are done, and the 60-card Katara (78) was removed with the owner's approval. Still to convert: `40-standard-brawl` (Ignis Scientia, GU).
+- **60-card Brawl decks are gone (2026-12-28, owner's rule: only Standard and 100-card Brawl).** Deck 3 (`3-brawl`, Dion Knights) and deck 22 (`22-brawl`, Hama waterbend) were converted; the 60-card Katara (78) and Ignis Scientia (40) were deleted by the owner's decision, Ignis because 29 of its 34 nonland cards matched Standard deck 40. Open idea, not requested: no Brawl deck is built on X spells; Zimone, Infinite Analyst would be the commander.
 The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran to
 2026-10-01 (BS11-65). The NEWEST stamp is always the first one; each supersedes the
 stamps below it where they disagree.
