@@ -26,7 +26,7 @@
 #: tier: (interaction 17, card advantage 17 against the scaled A line of 12 and a sum of 19), with protection 14.
 #: tier: (Card advantage 14 → 15 on 2026-11-23: Director Nick Fury's attack dig is now read as a draw engine.)
 #: tier: (Card advantage 15 → 17 on 2026-11-30: activated digs to hand — Tony Stark's and Nahiri's −2 — are now read as draws; Avengers Tower reads one too, but lands sit outside this count.)
-#: tier: Its one clear weakness is the three-colour manabase: many costs carry two colours (tapped lands now cost only 1.1 points of on-curve chance a card, 3.2 before the 2026-12-27 lands).
+#: tier: Its one clear weakness is the three-colour manabase: many costs carry two colours (tapped lands now cost only 1.6 points of on-curve chance a card, 3.2 before the 2026-12-27 lands).
 #: protect: Director Nick Fury; Captain America, Team Leader; Avengers Assemble!; Agent Phil Coulson; Wizard's Staff
 #: notes: (Tier set to A by the owner 2026-11-08; history below.) The measurable floor read A at 100 cards
 #: notes: (interaction 15 and card advantage 12, against an A line of 12 and a sum of 19),
@@ -135,6 +135,7 @@
 #: notes: 2026-12-27 lands (owner; all owned): −Temple of Epiphany +Shivan Reef, −Temple of Triumph +Battlefield Forge, −Temple of Enlightenment +Mana Confluence, −Stark Industries +Sulfur Falls, −Asgardian Citadel +Inspiring Vantage, −Evolving Wilds +Wooded Foothills, −Gleaming Bastion +Misty Rainforest, −Mountain +Needleverge Pathway, −Mountain +Riverglide Pathway, −Mountain +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 43.2% -> 48.3%, commander 38.3% -> 45.4%, tapped-land cost 3.2 -> 1.1. Earlier land entries in these notes are history.
 #: notes: 2026-12-27 lands, second pass (owner; newly owned): −Riverpyre Verge +Hengegate Pathway, −1 Island +Adarkar Wastes. `consistency --tempo`, one land a turn: 48.2% → 49.1% on curve.
 #: notes: 2026-12-28 printings matched to the owner's Arena export. Three keep Scryfall's printing here and need Arena's in an import block: Clifftop Retreat (DAR) 239, Sulfur Falls (DAR) 247, Iron Man, Tony Stark (MSC) 548 (Scryfall lists only 851).
+#: notes: 2026-12-28 land (owner; owned): −Plains +Raugrin Triome: all three colours, every fetch finds it, cycles for {3}. White sources hold, blue 20 → 21, red 19 → 20. `consistency --tempo`: 49.1% → 49.5% on curve, tapped-land cost 1.3 → 1.6.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Director Nick Fury (MSC) 81
@@ -240,7 +241,8 @@
 1 Deserted Beach (FRA) 176
 1 Inspiring Vantage (OTJ) 269
 1 Plaza of Heroes (EOS) 33
-4 Plains (FRA) 282
+3 Plains (FRA) 282
+1 Raugrin Triome (IKO) 251
 1 Ancient Den (AA2) 23
 1 Island (FRA) 284
 1 Adarkar Wastes (DMU) 243
