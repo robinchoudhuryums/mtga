@@ -12,6 +12,8 @@ coin flip and the record silently becomes noise — so the skip-and-warn path is
 carefully as the happy one."""
 import json
 
+import pytest
+
 import parse_matches as pm
 
 ME = "AAAABBBBCCCCDDDDEEEEFFFFGG"
@@ -2637,3 +2639,39 @@ class TestNoZonesMeansNoLandCounts:
         assert set(fact["lands"]["2"]) <= {","} and fact["seen"]["2"] == ""
         cell = pm.suggest_loss_reason([dict(fact, winner=1)])
         assert cell.startswith("none (") and "not readable" in cell
+
+
+class TestEveryRateTableSurvivesTheReadFloor:
+    """`--report` printed its per-deck table and then died with a ValueError on the
+    play/draw one (2026-12-28). Four tables built the rate as an f-string and then
+    `%`-formatted it, so the literal `%` after the rate was read as a format code. The
+    branch runs only from `_MIN_SAMPLE` games up, so every small fixture passed."""
+
+    def _rows(self, n, **cols):
+        return [{"Match ID": f"m{i}", "Date": "2026-12-01", "Deck": "7",
+                 "Result": "W" if i % 2 else "L", **cols} for i in range(n)]
+
+    @pytest.mark.parametrize("cols,label", [
+        ({"On Play": "play"}, "play"),
+        ({"On Play": "draw"}, "draw"),
+        ({"Opponent Archetype": "mono-red"}, "mono-red"),
+        ({"Opponent Colors": "UB"}, "UB"),
+        ({"My Mulligans": "0"}, "kept 7"),
+        ({"My Mulligans": "1"}, "mulliganed"),
+    ])
+    @pytest.mark.parametrize("extra,readable", [(-1, False), (0, True)])
+    def test_the_table_row(self, capsys, cols, label, extra, readable):
+        n = pm._MIN_SAMPLE + extra
+        assert pm.report(self._rows(n, **cols)) == 0
+        row = [ln for ln in capsys.readouterr().out.splitlines()
+               if ln.strip().startswith(label + " ")]
+        assert len(row) == 1, row
+        if readable:
+            assert "50%  (95% CI 30–70%)" in row[0]
+        else:
+            assert f"n={n} — too few to read" in row[0] and "%" not in row[0]
+
+    def test_one_decks_history(self):
+        out = []
+        assert pm.deck_history(self._rows(pm._MIN_SAMPLE), "7", out=out.append) == 0
+        assert "50%  (95% CI 30–70%)" in "\n".join(out)

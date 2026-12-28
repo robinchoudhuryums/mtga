@@ -330,7 +330,7 @@ Updated: 2026-12-28 (tooling plan 12-27 batch E, plan complete — block 11-tool
   (conditional mana) — K-12's long form has the probe. (Soul Immolation closed 2026-10-01.)
 
 ## Open follow-on items
-- **2026-12-28 (batch E) — `parse_matches.py --report` CRASHES** in `_print_manual_axes`: a literal `%` inside an f-string that is then `%`-formatted, reached once a play or draw side has 20 games. It prints the per-deck and pooled tables first. Not fixed there (out of scope). No test covers a side at or over `_MIN_SAMPLE`.
+- **2026-12-28 — `parse_matches.py --report` crash FIXED:** the same format bug sat in four places (play/draw, opponent archetype, the log tables, and `--report --deck`); every rate now goes through `_read_of`, pinned at the 20-game floor by `TestEveryRateTableSurvivesTheReadFloor`.
 - **2026-12-28 (batch E) — deck 34's `#: archetype:` line says changelings grow under Diligent Zookeeper;** its own notes (2026-10-09) say it skips them. A header wording fix, with the owner.
 - **2026-12-28 (batch D) — paid-search lands (Shire Terrace, Demolition Field) read slightly high in the land simulation;** `TestOwnManaFetch` pins it as deliberate and only deck 89 runs any. `lands --all` over the full roster is untimed.
 - **2026-11-20 (block `11-homes-followons-broad-implement.md`) — CLOSED:** the rainbow-fixer overlay priced Planet-token makers (Gaseous Anomaly and five more) as if the land tapped for any colour; type-scoped doublers (Harmonic Prodigy, Splinter, Katara, Twinflame Travelers, Naban, Bifur, Sanctum of All) were counted against the whole deck (G-33's known gap); 21 Star Trek subtypes were missing from the tagger's vocabulary.

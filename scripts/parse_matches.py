@@ -872,9 +872,7 @@ def deck_history(rows, deck_id, out=print):
         if res in b:
             b[res] += 1
         voided += res == VOID
-    n = b["W"] + b["L"]
-    read = (f"n={n} — too few to read (need ~{_MIN_SAMPLE})" if n < _MIN_SAMPLE
-            else f"{100 * b['W'] / n:.0f}%  (95% CI %.0f–%.0f%%)" % _wilson(b["W"], n))
+    read = _read_of(b)
     extra = f" (+{voided} voided, not counted)" if voided else ""
     out(f"Deck {deck_id} — {len(mine) - voided} match(es){extra}, "
         f"{b['W']}-{b['L']}-{b['D']}   {read}\n")
@@ -2042,14 +2040,20 @@ def _tally(rows):
     return b
 
 
-def _read_of(b):
-    """The Read cell for a tally — a rate with its interval, or the distance to one."""
+def _read_of(b, distance=False):
+    """The Read cell for a tally — a rate with its interval, or why there is none yet.
+
+    The ONE place a win rate is formatted. Six tables each wrote their own, and four of
+    them put the literal `%` where a second `%`-format read it as a code, so `--report`
+    crashed the first time one of those tables reached `_MIN_SAMPLE` games (2026-12-28).
+    `distance` words the refusal as games still to go, for the pooled rows."""
     n = b["W"] + b["L"]
     if n >= _MIN_SAMPLE:
         lo, hi = _wilson(b["W"], n)
         return f"{100 * b['W'] / n:.0f}%  (95% CI {lo:.0f}–{hi:.0f}%)"
-    short = _MIN_SAMPLE - n
-    return f"n={n} — {short} more for a read"
+    if distance:
+        return f"n={n} — {_MIN_SAMPLE - n} more for a read"
+    return f"n={n} — too few to read (need ~{_MIN_SAMPLE})"
 
 
 def _print_pooled(rows):
@@ -2078,14 +2082,14 @@ def _print_pooled(rows):
           f"{'L':>3} {'D':>3}   Read")
     print("  " + "-" * 68)
     print(f"  {'ALL DECKS — the player and the roster together':50}  {overall['W']:>3} "
-          f"{overall['L']:>3} {overall['D']:>3}   {_read_of(overall)}")
+          f"{overall['L']:>3} {overall['D']:>3}   {_read_of(overall, distance=True)}")
     by_event = {}
     for r in graded:
         by_event.setdefault((r.get("Event") or "").strip() or "(no event)", []).append(r)
     if len(by_event) > 1:
         for ev in sorted(by_event, key=lambda e: -len(by_event[e])):
             b = _tally(by_event[ev])
-            print(f"    {ev[:48]:48}  {b['W']:>3} {b['L']:>3} {b['D']:>3}   {_read_of(b)}")
+            print(f"    {ev[:48]:48}  {b['W']:>3} {b['L']:>3} {b['D']:>3}   {_read_of(b, distance=True)}")
     print("\n  A pooled rate says whether YOU are winning, never whether a deck is good — "
           "it\n  averages a tuned deck with a brew. Use it to notice a slump; use the "
           "per-deck\n  rows, once they fill, to judge a deck.")
@@ -2432,10 +2436,7 @@ def _print_manual_axes(rows):
         print("  " + "-" * 68)
         for k in sorted(opp, key=lambda k: -(opp[k]["W"] + opp[k]["L"] + opp[k]["D"])):
             b = opp[k]
-            n = b["W"] + b["L"]
-            read = (f"n={n} — too few to read (need ~{_MIN_SAMPLE})" if n < _MIN_SAMPLE
-                    else f"{100*b['W']/n:.0f}%  (95% CI %.0f–%.0f%%)"
-                    % _wilson(b["W"], n))
+            read = _read_of(b)
             print(f"  {k[:32]:32}  {b['W']:>3} {b['L']:>3} {b['D']:>3}   {read}")
 
     play = _tally("On Play")
@@ -2446,9 +2447,7 @@ def _print_manual_axes(rows):
             b = play.get(k)
             if not b:
                 continue
-            n = b["W"] + b["L"]
-            read = (f"n={n} — too few to read (need ~{_MIN_SAMPLE})" if n < _MIN_SAMPLE
-                    else f"{100*b['W']/n:.0f}%  (95% CI %.0f–%.0f%%)" % _wilson(b["W"], n))
+            read = _read_of(b)
             print(f"  {k[:32]:32}  {b['W']:>3} {b['L']:>3} {b['D']:>3}   {read}")
 
     why = {}
@@ -2494,9 +2493,7 @@ def _print_log_axes(rows):
             b = by.get(k)
             if not b:
                 continue
-            n = b["W"] + b["L"]
-            read = (f"n={n} — too few to read (need ~{_MIN_SAMPLE})" if n < _MIN_SAMPLE
-                    else f"{100*b['W']/n:.0f}%  (95% CI %.0f–%.0f%%)" % _wilson(b["W"], n))
+            read = _read_of(b)
             print(f"  {k[:32]:32}  {b['W']:>3} {b['L']:>3} {b['D']:>3}   {read}")
 
     _table("Opponent colours (from the log)", lambda r: (r.get("Opponent Colors") or "").strip())
@@ -2549,12 +2546,7 @@ def report(rows):
     print("  " + "-" * 68)
     for key in sorted(by, key=lambda k: -(by[k]["W"] + by[k]["L"] + by[k]["D"])):
         b = by[key]
-        n = b["W"] + b["L"]
-        if n < _MIN_SAMPLE:
-            read = f"n={n} — too few to read (need ~{_MIN_SAMPLE})"
-        else:
-            lo, hi = _wilson(b["W"], n)
-            read = f"{100*b['W']/n:.0f}%  (95% CI {lo:.0f}–{hi:.0f}%)"
+        read = _read_of(b)
         print(f"  {key[:32]:32}  {b['W']:>3} {b['L']:>3} {b['D']:>3}   {read}")
     _print_pooled(rows)
     _print_manual_axes(rows)
