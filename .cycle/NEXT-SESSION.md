@@ -46,11 +46,11 @@ stamps below it where they disagree.
 > **With the owner, nothing blocked on them:**
 > - A full collection export from a tracker app, for `import_collection.py` (counts have never been exact).
 > - Held land swaps, each about +0.2 to +0.3 points: decks 95, 105, 114. Smaller gains were also seen in
->   85, 86, 88, 90, 91, 96, 106, 108, 110. Deck 116 has an all-owned land option in its notes.
+>   88, 90, 91, 96. Deck 116 has an all-owned land option in its notes.
 > - Proposed swaps never answered: 111 Xenagos for Kraven; 109 Virtue of Persistence for The Eldest
 >   Reborn; 94 Hardened Bonds for Double Major; and the `Open:` lines in decks 111–119.
 > - Whether decks 16, 41, 51, 52a, 54b, 60, 69 and 83 are fully owned.
-> - Deck 106 changed in the repo and still needs importing into Arena.
+> - Decks 84, 85, 86, 101, 102, 106, 108, 110, 111 and 112 are ahead of Arena; import blocks were given to the owner 2026-12-28.
 > - Finished Builder boards are closed in the repo, but 13 pages stay up on claude.ai until the
 >   owner says to remove them.
 > - Lands worth crafting across 84–124, measured: Waterlogged Grove (6 decks, +2.2 points in all),

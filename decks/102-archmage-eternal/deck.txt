@@ -69,6 +69,8 @@
 #: notes: Saruman, the White Hand; Loot, Exuberant Explorer; Obeka, Splitter of Seconds; Prismatic Undercurrents; Leyline of Anticipation; Lithoform Engine; Roaming Throne; Transdimensional Bovine.
 #: notes: Instant interaction bench if the deck needs more answers at instant speed: Sublime Epiphany, Jeskai Revelation, Teferi, Time Raveler, Glen Elendra's Answer, The End, Infernal Grasp, Kolaghan's Command, Gale's Redirection. Owner keeps Jace, Multiverse Architect; Neera, Wild Mage; Warp Speed; and Chromatic Orrery (2026-11-15) — do not offer them as cuts.
 #: notes: 2026-12-27 lands (owner; all owned): −Fabled Passage +Wooded Foothills, −Riverglide Pathway +Misty Rainforest, −Cragcrown Pathway +Verdant Catacombs, −Branchloft Pathway +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 31.2% -> 32.8%, commander 28.3% -> 30.2%, tapped-land cost 1.8 -> 1.4. Earlier land entries in these notes are history.
+#: notes: 2026-12-28 printings matched to the owner's Arena export. Six keep the printing the card pool holds and need Arena's in an import block: Jodah, Archmage Eternal (DAR) 198, Incubation Druid (FIC) 309, Saint Elenda (Y24) 4, Buxton (Y25) 21, Cryptic Command (FCA) 29, Vona de Iedo (Y24) 28.
+#: notes: 2026-12-28 land (owner; owned): −Swamp +Flooded Strand. All five colours from lands by turn five 62.6% → 65.1%, Jodah's colours on turn four 67.3% → 70.9%. Black sources 19 → 18; Prismatic Vista now finds only Plains, Mountain or Forest.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Jodah, Archmage Eternal (DOM) 198
@@ -153,9 +155,9 @@
 1 Black Market Connections (HBG) 145
 
 # Lands (34)
-1 Command Tower (FRC) 22
+1 Command Tower (ELD) 333
 1 Mana Confluence (EOS) 25
-1 Reflecting Pool (FRC) 23
+1 Reflecting Pool (EOS) 36
 1 Hallowed Fountain (ECL) 265
 1 Watery Grave (EOE) 261
 1 Blood Crypt (ECL) 262
@@ -173,7 +175,7 @@
 1 Spara's Headquarters (SNC) 257
 1 Ziatora's Proving Ground (SNC) 261
 1 Xander's Lounge (SNC) 260
-1 Plaza of Heroes (DMU) 252
+1 Plaza of Heroes (EOS) 33
 1 Wooded Foothills (MH3) 236
 1 Prismatic Vista (SPG) 38
 1 The World Tree (KHM) 275
@@ -182,11 +184,11 @@
 1 Misty Rainforest (MH2) 250
 1 Verdant Catacombs (MH2) 260
 1 Darkbore Pathway // Slitherbore Pathway (KHM) 254
-1 Plains (TRK) 317
+1 Plains (ANB) 115
 1 Yavimaya Coast (DMU) 261
-1 Swamp (TRK) 321
-1 Mountain (TRK) 323
-1 Forest (TRK) 325
+1 Flooded Strand (MH3) 220
+1 Mountain (AKH) 264
+1 Forest (AKH) 267
 
 #~ +Wizard's Staff | BENCH (builder jodah): doubles Jodah, the Unifier's cascade for equip {1}; benched 2026-11-15 for Tamiyo
 #~ +Goldspan Dragon | BENCH (builder jodah): hasty flier for Buster Sword; Treasures make two mana; cut 2026-11-15 for Kethis

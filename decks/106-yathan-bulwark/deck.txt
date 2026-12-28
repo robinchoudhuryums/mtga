@@ -34,6 +34,8 @@
 #: notes: Tool misreads: Destined Confrontation, Crime // Punishment, Felothar, Dawn of the Abzan and Loxodon Lifechanter score NO role (interaction reads one low); `similar` and the theme tags see none of the toughness / face-down identity, so its similarity figures are generic noise; `cuts` reads every wall and 0-power creature as filler, hence the protect list.
 #: notes: 2026-12-23 lands (cards owned since the deck 124 crafts): −Forest +Boseiju, Who Endures (removal in a land slot, sources unchanged; basics 12 -> 11). The fetches stay: each is a second landfall trigger for Hamza.
 #: notes: 2026-12-27 lands (owner; all owned): −Sandsteppe Citadel +Windswept Heath, −Evolving Wilds +Verdant Catacombs, −Deceptive Landscape +Misty Rainforest, −Forest +Wooded Foothills. `consistency --tempo`, one land a turn: mean on curve 48.6% -> 50.7%, commander 34.9% -> 36.0%, tapped-land cost 2.0 -> 0.8. Earlier land entries in these notes are history.
+#: notes: 2026-12-28 printings matched to the owner's Arena export. Five are the same printing under Scryfall's code, because the repo refuses Arena-only ones: Hamza (YTDM) 21 = Arena (Y25) 22, Mythweaver Poq (YLCI) 19 = (Y24) 19, and Shalai 35, Woodland Cemetery 248 and Isolated Chapel 241 are (DAR) in Arena, not (DOM). Use the Arena codes in an import block.
+#: notes: 2026-12-28 land (owner; owned): −Swamp +Flooded Strand, a seventh land that gives Hamza two landfalls. It finds four Plains, Godless Shrine, Temple Garden and Indatha Triome, so black and white sources hold and green gains one. `consistency --tempo`: 50.6% → 51.1% on curve. Basics 10 -> 9.
 
 # Commander
 1 Hamza, Might of the Yathan (YTDM) 21
@@ -117,7 +119,7 @@
 1 Ghalta the Immovable (FRA) 197
 
 # Lands — fetches count twice for landfall; Threats Around Every Corner wants basics
-1 Command Tower (FRC) 22
+1 Command Tower (ELD) 333
 1 Windswept Heath (MH3) 235
 1 Indatha Triome (IKO) 248
 1 Overgrown Tomb (ECL) 266
@@ -135,17 +137,18 @@
 1 Mana Confluence (EOS) 25
 1 Gathering Place (MSH) 266
 1 Caves of Koilos (DMU) 244
-1 Reflecting Pool (FRC) 23
+1 Reflecting Pool (EOS) 36
 1 Misty Rainforest (MH2) 250
 1 Verdant Catacombs (MH2) 260
 1 Fabled Passage (BLB) 252
 1 Prismatic Vista (SPG) 38
-3 Forest (TRK) 325
+3 Forest (AKH) 267
 1 Wooded Foothills (MH3) 236
 1 Boseiju, Who Endures (NEO) 266
-1 Plaza of Heroes (DMU) 252
-4 Plains (TRK) 317
-3 Swamp (TRK) 321
+1 Plaza of Heroes (EOS) 33
+4 Plains (ANB) 115
+2 Swamp (ANB) 116
+1 Flooded Strand (MH3) 220
 1 Starting Town (FIN) 289
 
 #~ +Beorn's Hospitality | BENCH (builder hamza): benched on the board
