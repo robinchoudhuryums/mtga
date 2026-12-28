@@ -377,9 +377,9 @@ is protecting.
   size, copy limit and each nonbasic's legality in the deck's `#: format:`, format-aware
   for Alchemy and Brawl (a Brawl deck also validates `#: commander:`, every card's colour
   identity, basics too, and its EXACT size); a card's own copy-limit text wins.
-  **THE BRAWL NAMES ARE ARENA'S since 2026-12-27** (inverted before, so older notes read
-  the other way): 100 cards = `#: format: Brawl`, id `<core>-brawl`; 60 = `Standard Brawl`,
-  `<core>-standard-brawl`. Never write "Historic Brawl" (now only an alias). A pool-absent card, or a BLANK legality cell (`check_all` counts
+  **THE BRAWL NAMES ARE ARENA'S since 2026-12-27** (older notes read
+  inverted): 100 cards = `#: format: Brawl`, id `<core>-brawl`; 60 = `Standard Brawl`,
+  `<core>-standard-brawl`. **The owner keeps only Standard and 100-card Brawl decks.** Never write "Historic Brawl" (now only an alias). A pool-absent card, or a BLANK legality cell (`check_all` counts
   them), is *unverified*, not illegal. `deck.py brawl` is
   the roster-wide counterpart. **`deck.py cuts <id>` ranks weakest-fit cards and is a
   SHORTLIST, not a GRADE** — it cannot see raw power or spice, and on a creature-heavy deck
@@ -1075,9 +1075,9 @@ is protecting.
   two primitives the ◊ list and the effective figure already use so the three cannot
   disagree (G-40). **DISCLOSURE, never pricing** — report-only for G-25/G-60's reason, and do
   not "finish" it by feeding `tier_band`. **`_UNPRICED_DISCLOSE_FLOOR = 3` is p75 of its own
-  axis, not 1**: across the **80 decks that print an effective figure** the unpriced count
+  axis, not 1**: across the **79 decks that print an effective figure** the unpriced count
   runs p25 1 / p50 2 / p75 3 / p90 5 / max 12, so a floor of 1 fires on 93% (the G-07
-  saturation shape) against **37 of 80 (46%)** at 3. BOTH figures are registered in
+  saturation shape) against **37 of 79 (47%)** at 3. BOTH figures are registered in
   `figure_drift`, which is what caught the population move when impending joined.
   **Until 2026-11-02 it read keywords from a field `load_card_data` never carries**, so
   every KEYWORD discount (convoke, affinity, improvise, delve) was invisible to it while the

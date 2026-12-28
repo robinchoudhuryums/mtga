@@ -10,6 +10,7 @@ Aang, at the Crossroads
 Aang, at the Crossroads // Aang, Destined Savior
 Abomination of Llanowar
 Absorbing Man and Titania
+Acclaimed Contender
 Accumulate Wisdom
 Aerial Doombot
 Aerid Konstrari
@@ -219,6 +220,7 @@ Frodo, Determined Hero
 Frontier Seeker
 Futurist Spellthief
 Fynn, the Fangbearer
+Gallant Cavalry
 Gangly Stompling
 Gas Guzzler
 Gastal Raider
@@ -251,6 +253,7 @@ Grievous Wound
 Groundchuck & Dirtbag
 Group Project
 Growth Curve
+Guardian of Faith
 Guidelight Matrix
 Guiding Hydra
 Gyox, Brutal Carnivora
@@ -311,10 +314,12 @@ Katara, Water Tribe's Hope
 Kav Landseeker
 Kavaron Skywarden
 Khenra Charioteer
+Kinsbaile Cavalier
 Kiora's Follower
 Kirol, Attentive First-Year
 Kitsune's Technique
 Klaw, Sonic Subjugator
+Knight of the White Orchid
 Koya, Death from Above
 Kraven, Proud Predator
 Krenko, Mob Boss
@@ -326,7 +331,6 @@ Lagrella, the Magpie
 Lake-town Toymaker
 Large Bear
 Lazotep Chancellor
-Leonardo, Big Brother
 Leyline of Anticipation
 Leyline of Mutation
 Leyline of Transformation
@@ -455,7 +459,6 @@ Raphael, the Nightwatcher
 Reckless Velocitaur
 Reno and Rude
 Resentful Revelation
-Resolute Reinforcements
 Restoration Angel
 Restorative Technique
 Retrieve the Esper
@@ -549,6 +552,7 @@ Terrapact Intimidator
 Territorial Kavu
 Test of Priorities
 Tetsuko Umezawa, Pursuer
+Thalia's Lancers
 Thassa's Oracle
 The Ancient One
 The Boulder, Ready to Rumble
