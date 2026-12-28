@@ -49,4 +49,5 @@ tools/mods/*/tsconfig.json
 .cycle/board-dark-leo/img/
 .cycle/board-katara/img/
 .cycle/board-solve-for-x/img/
+.cycle/board-knights-edge/img/
 .cycle/.land-plans.json*

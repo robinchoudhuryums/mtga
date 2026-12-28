@@ -15,6 +15,8 @@
 #: notes: Dion, Summon: Knights of Round, Battle Menu, Elspeth Storm Slayer, Moonshaker Cavalry, Crib Swap. The Ninja,
 #: notes: lifegain and Hero cards were cut because Dion does nothing for them. Summon: Bahamut (nine mana) was cut too;
 #: notes: the flavour slot is open if the owner wants it back.
+#: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/knights-edge (97 candidates). Suggested,
+#: notes: not applied: twelve spells and three lands, led by Captain Picard, Umezawa's Jitte, Odric and Sephara.
 #: notes: NAME KNIGHT with Roaming Throne, Vanquisher's Banner, Icon of Ancestry, Herald's Horn, Patchwork Banner, Cavern
 #: notes: of Souls, Winnowing and Kindred Judgment. Named that way, both sweepers spare the Knights.
 #: notes: Roaming Throne also doubles the chapters of Summon: Knights of Round (a Knight) and Dion's own Knight token.
@@ -108,3 +110,16 @@
 1 Federation Outpost (TRK) 282
 1 Minas Tirith (LTR) 256
 30 Plains (TRK) 317
+
+#~ +Captain Jean-Luc Picard | team lord that also makes a body with every creature spell
+#~ +Umezawa's Jitte | best equipment for evasive attackers; Stoneforge finds it
+#~ +Cloud, Midgar Mercenary | finds any equipment and doubles its triggers
+#~ +Winds of Abandon | one-sided wrath at six, exile one creature at two
+#~ +An Unexpected Party // At the Door | Knights get +2/+2 for four
+#~ +Urza's Incubator | Knight spells cost two less
+#~ +Champions of Tyr | flying Knight that copies itself into hand
+#~ +Horn of the Mark | attack with two, take a creature from the top five
+#~ +Odric, Lunarch Marshal | shares flying, double strike and lifelink with the team
+#~ +Sephara, Sky's Blade | one white mana with four fliers
+#~ +Flowering of the White Tree | two-mana anthem that wards Dion
+#~ +The Mind Stone | white rock, late it blinks Dion
