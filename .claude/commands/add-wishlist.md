@@ -69,6 +69,8 @@ craft is worth more per wildcard. Two layers, both now reliable:
    means a real shared SPECIFIC theme (a tribe like Wizard/Bird, a real archetype),
    not generic etb/tokens overlap. When one is genuine, add that deck to the Target
    with the multi-target format: `Target = "37a; 19"`. Ignore tangential rows.
+   **A land has no KEY label from its mana**: `suggest-homes` measures it (15–35 seconds), so add
+   the decks where it gains 0.3 points or more.
 
 ## Stage 4 — Audit + verify + commit
 

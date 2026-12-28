@@ -2185,8 +2185,14 @@ class TestUnmetGateReachesTheRecommenders:
         # about the GATE, never about the card.
         assert "NEVER THE CARD" in out
 
-    def test_suggest_homes_reports_a_dead_gate_per_deck(self, capsys):
+    def test_suggest_homes_reports_a_dead_gate_per_deck(self, capsys, monkeypatch):
         from types import SimpleNamespace as NS
+        # The card is a land, so its mana is measured too: a few decks carry the gate.
+        few = [d for d in deck.roster_decks() if d["id"] in ("101", "26b", "42", "89")]
+        monkeypatch.setattr(deck, "roster_decks", lambda: few)
+        monkeypatch.setattr(deck, "LAND_JOBS", 1)
+        monkeypatch.setattr(deck, "LAND_FIT_GAMES", 60)
+        monkeypatch.setattr(deck, "_LP_CROSS", 60)
         rc = deck.cmd_suggest_homes(NS(card="Hobbit Hole", any_format=False))
         out = capsys.readouterr().out
         assert rc == 0
@@ -4977,6 +4983,31 @@ class TestPrintingOfDFC:
         disp, setc, cn = deck._printing_of("Frontface Only")
         assert disp == "Frontface Only // Backface Half", "display must be canonical"
         assert (setc, cn) == ("OWN", "11"), "printing must come from the OWNED row"
+
+    def test_the_files_are_read_once_not_once_per_lookup(self, tmp_path, monkeypatch):
+        """Re-reading the pool on every call was 72% of a swap board's build (2026-12-27).
+        And the index must follow the FILE: a rewrite in a long-running process is seen."""
+        lib_csv, pool_csv = tmp_path / "lib.csv", tmp_path / "pool.csv"
+        lib_csv.write_text("Card Name,Set Code,Collector #,Quantity Owned\n", encoding="utf-8")
+        pool_csv.write_text("Card Name,Set Code,Collector #\nOne,AAA,1\nTwo,AAA,2\n",
+                            encoding="utf-8")
+        monkeypatch.setattr(deck, "DEFAULT_CSV", str(lib_csv))
+        monkeypatch.setattr(deck, "POOL_CSV", str(pool_csv))
+        reads, real = [], deck._printing_rows
+        monkeypatch.setattr(deck, "_printing_rows", lambda p: reads.append(p) or real(p))
+        assert deck._printing_of("One") == ("One", "AAA", "1")
+        assert deck._printing_of("Two") == ("Two", "AAA", "2")
+        assert sorted(reads) == sorted([str(lib_csv), str(pool_csv)])
+        lib_csv.write_text("Card Name,Set Code,Collector #,Quantity Owned\nOne,OWN,7,1\n",
+                           encoding="utf-8")
+        assert deck._printing_of("One") == ("One", "OWN", "7")
+
+    def test_a_front_name_shared_with_a_distinct_card_keeps_both(self, tmp_path, monkeypatch):
+        """G-63: neither card may claim the shared key and hide the other."""
+        p = tmp_path / "pool.csv"
+        p.write_text("Card Name,Set Code,Collector #\nFire // Ice,AAA,1\nFire,BBB,2\n",
+                     encoding="utf-8")
+        assert [r[0] for r in deck._printing_rows(str(p))["fire"]] == ["Fire // Ice", "Fire"]
 
 
 class TestSwapApplyWritePath:

@@ -172,7 +172,7 @@ castability · curve · central-theme density), with the intangibles moving a de
   model can't see those), so it **under-rates by design.** An uncastable stray CAPS the floor at C
   rather than SETTING it, so a dead card can no longer RAISE a D-floor deck, and a card
   the deck's `#: uncastable-ok:` header declares intentional is not counted at all.
-- **A GOOD DECK CAN SIT AT A LOW FLOOR, AND THAT IS THE MODEL WORKING (investigated 2026-09-03, prompted by deck 78 playing above its B).** The floor reads TWO of the eleven terms `deck_quality_vector` produces; **21 of deck 78's 36 nonland cards contribute nothing to it** — 11 payoff/engine plus 10 with no role at all, Doubling Season / Starfield Vocalist / Katara among them, i.e. the entire trigger-doubling thesis. That is not deck-78-specific: the roster's MEDIAN deck has 71% of its nonland cards invisible to the floor (78 is 75%, rank 42 of 115). **A payoff-density term was simulated and DECLINED**: +1 per 4 payoff cards capped at +3 moved 16 decks, cut the C band 9→1 and pushed A to 62% — re-starting the saturation BS8-06 had just fixed — **and left deck 78 at B anyway.** So the answer to "does a well-playing deck mean the rubric is wrong" is no on both halves: the intended remedy is the human letter, which the rubric already lets sit ONE band above the floor. Three things say leave the table alone: the spread is healthy (A 107 / B 46 / C 3, re-measured 2026-12-14; the C band, empty since deck 73 left it, refilled on 2026-10-07 when single-target bounce moved from interaction to the report-only tempo line and took decks 22, 22-standard-brawl, 67 and 68 there — top band 69% against the 85% alarm, after the 2026-11-05 power-only-shrink fix took decks 34 and 96 to B; the 2026-09-22 plan-header pass moved four decks A→B and widened it further, and the 2026-09-29 per-60 scaling moved one more, the 100-card 78-brawl, which a removal add took back to A on 2026-09-30, and deck 55, whose 2026-10-01 swaps raised its curve and moved it A→B until a card-advantage add and a 25th land took it back to A the same day), the record cannot arbitrate (**79 matches, and int+ca correlates with winning at r = −0.03**; nothing clears the ±0.22 noise band, so this is not evidence the floor is wrong, it is evidence the sample sees nothing), and deck 78's 5-2 is one win above the 54% pooled baseline at n=7 against a 20-match floor. **Re-derive the table when `tier_floor_spread` says so; do not re-derive it because a deck outperformed its letter.**
+- **A GOOD DECK CAN SIT AT A LOW FLOOR, AND THAT IS THE MODEL WORKING (investigated 2026-09-03, prompted by deck 78 playing above its B).** The floor reads TWO of the eleven terms `deck_quality_vector` produces; **21 of deck 78's 36 nonland cards contribute nothing to it** — 11 payoff/engine plus 10 with no role at all, Doubling Season / Starfield Vocalist / Katara among them, i.e. the entire trigger-doubling thesis. That is not deck-78-specific: the roster's MEDIAN deck has 71% of its nonland cards invisible to the floor (78 is 75%, rank 42 of 115). **A payoff-density term was simulated and DECLINED**: +1 per 4 payoff cards capped at +3 moved 16 decks, cut the C band 9→1 and pushed A to 62% — re-starting the saturation BS8-06 had just fixed — **and left deck 78 at B anyway.** So the answer to "does a well-playing deck mean the rubric is wrong" is no on both halves: the intended remedy is the human letter, which the rubric already lets sit ONE band above the floor. Three things say leave the table alone: the spread is healthy (A 113 / B 45 / C 3, re-measured 2026-12-28; the C band, empty since deck 73 left it, refilled on 2026-10-07 when single-target bounce moved from interaction to the report-only tempo line and took decks 22, 22-standard-brawl, 67 and 68 there — top band 70% against the 85% alarm, after the 2026-11-05 power-only-shrink fix took decks 34 and 96 to B; the 2026-09-22 plan-header pass moved four decks A→B and widened it further, and the 2026-09-29 per-60 scaling moved one more, the 100-card 78-brawl, which a removal add took back to A on 2026-09-30, and deck 55, whose 2026-10-01 swaps raised its curve and moved it A→B until a card-advantage add and a 25th land took it back to A the same day), the record cannot arbitrate (**79 matches, and int+ca correlates with winning at r = −0.03**; nothing clears the ±0.22 noise band, so this is not evidence the floor is wrong, it is evidence the sample sees nothing), and deck 78's 5-2 is one win above the 54% pooled baseline at n=7 against a 20-match floor. **Re-derive the table when `tier_floor_spread` says so; do not re-derive it because a deck outperformed its letter.**
 - **The floor is ARCHETYPE-aware** (#4): an aggro deck closes on a fast clock, not an
   interaction suite, so for an **aggro** plan a bounded `_clock_score` (low curve +
   cheap threats + reach, 0–7) SUBSTITUTES for the interaction the resilience floor
@@ -210,8 +210,8 @@ castability · curve · central-theme density), with the intangibles moving a de
   G/W/U commander), and every RECOMMENDER gated on castability alone — measured 2026-09-29,
   205 of 78-brawl's 435 `--lands` picks and 385 of its 8,054 `suggest` picks were
   illegal there. A "commander's color identity" land (Command Tower) produces the COMMANDER's colours in
-  `mana`, `consistency` and the dashboard (`land_production(commander=)`, BS11-17) — residual:
-  `deck_color_sources`, `pip_depth_warning` and `_land_value` still read it as five colours.
+  `mana`, `consistency` and the dashboard (`land_production(commander=)`, BS11-17), and since
+  2026-12-28 in `deck_color_sources`, `_land_value` and so every pip warning and recommender.
   `commander_identity_lock` is now read by the shared gates
   (`_candidate_castability`'s `lock=`, `_filler_castable`, `suggest_lands`), so `suggest`,
   `--ramp/--interaction/--lands`, `screen`, `suggest-homes` and the `tier --to` fillers agree
@@ -682,8 +682,8 @@ is protecting.
   (G-40/G-70), each branch at its FLOOR; a SPECIFIC theme still mints alone. **Three
   LANES admit a deck with NO shared theme (2026-11-20):** an artifact payoff meets the
   deck's artifact count, an artifact meets its artifact payoffs, a counters/tokens feeder
-  meets its MULTIPLIERS (plus-one replacements count); and the NEEDS lane ranks removal,
-  ramp and fixing into the ≤5 decks wanting it most. On a 101-card test set KEY
+  meets its MULTIPLIERS (plus-one replacements count); and the NEEDS lane ranks removal
+  and ramp into the ≤5 decks wanting it most. **A LAND takes its own path (G-90).** On a 101-card test set KEY
   fell 218 → 158 and known homes rose 4 → 11 of 16. **RESIDUALS (gotchas section):** a
   ZERO-ROW result is a THEME miss, not a colour-identity fact. **CLOSED 2026-11-29:**
   removal UPGRADES (≤2 rows: beats the weakest instant/sorcery on two of four axes) and a
@@ -756,7 +756,7 @@ is protecting.
   against the deck's OWN lands' types (basics and typed nonbasics) since 2026-09-23 — pass
   `basic_types`, or it reads `check` for a deck that cannot meet it.**
   **NONLAND sources are DISCLOSED since 2026-09-18, never counted**: `consistency` prints
-  `ⓘ N NONLAND mana source(s) are NOT in the counts above` (**124 of 162 decks**). BOARD-dependent
+  `ⓘ N NONLAND mana source(s) are NOT in the counts above` (**125 of 161 decks**). BOARD-dependent
   colour (Vivid) and creature-GRANTED mana are labelled since 2026-10-06, as is a permanent making EVERY land any colour
   (`land_rainbow_enablers`) and firebending (`combat-only`), both 2026-10-25. IDENTITY is a
   fallback ONLY for a text printing no mana ability (Duskmantle's U/B is an activation COST).
@@ -775,9 +775,9 @@ is protecting.
   that colour rather than skipped (G-32). **Its → note is a JOINT plan** (`joint_source_plan`,
   BS11-68): the probability multiplies across colours, so per-colour advice left a
   two-colour card below target, and 136 below-target rows printed no note at all. An
-  empty deck file is refused, not priced as 60 cards. **Two ⓘ lines since 2026-10-23:**
-  basic fetches outnumbering basics (naming land-replay cards — the counts price only the
-  FIRST search), and `basic_rebalance_hint`, the ONE basic swap between colours the deck
+  empty deck file is refused, not priced as 60 cards. **Three ⓘ lines:** basic
+  fetches outnumbering basics and true fetches outnumbering lands to find (the counts price
+  only the FIRST search), and `basic_rebalance_hint`, the ONE basic swap between colours the deck
   already runs that most lowers summed cast-on-curve shortfall, gains printed beside costs.
   Its floor (16 points) is p75 of the roster's gains, so it fires on 17 of 124; it moves a
   SOURCE, not a land TYPE, and is a hint, never an edit. **`--tempo` (2026-10-28) simulates
@@ -797,11 +797,29 @@ is protecting.
   after the score, never a score term — the smallest fixing step is 0.1, so any additive
   nudge would re-rank lands on something other than fixing. The default view footnotes
   the OWNED lands its window hid.
-  **`/tune-deck` runs this EVERY run since 2026-09-23** — it was gated on a scorecard mana
-  deficit, which is the one deck this list has nothing to say to. **A FETCH is scored by how
+  **`/tune-deck` runs this EVERY run since 2026-09-23**, not only on a
+  mana deficit. **A FETCH is scored by how
   its basic ARRIVES since 2026-11-30** (`lib.fetch_delivery`: untapped full premium, four-lands
   half, tapped none, {1}-later −0.5). **True fetches (Flooded Strand) are picks since
-  2026-12-27**, priced on what this deck's lands let them find; `·finds N` counts those. [G-37]
+  2026-12-27**, priced on what this deck's lands let them find; `·finds N` counts those, `⚠N fetches` a crowd. [G-37]
+- **`deck.py lands <id>` PLANS A PACKAGE OF LAND SWAPS (2026-12-28)** — `suggest --lands`
+  ranks adds alone; this names each CUT and measures the set. It plays `consistency --tempo`'s
+  own simulation (`_sim_play`, ONE play rule), adds the best swap until the next is worth
+  under 0.3 points of average on-curve chance, then retests the package on fresh shuffles and
+  drops what does not hold. It PRINTS, never writes: apply with the `swap --package` line it
+  prints. `--owned` / `--unowned` filter; the default considers both and labels each.
+  **It prices MANA and nothing else, so what it refuses to cut is half the tool**
+  (`land_keep_reason`): a land with any ability its whitelist does not know, an artifact land,
+  a `#: protect:` land or one a `#: notes:` sentence says was KEPT, a type another card counts,
+  an enters trigger the deck doubles or is built on (G-42), an untap condition the simulation
+  cannot see, the last basic a fetch or gate needs. Each prints as `kept: <reason>`;
+  `--allow-cut "<land>"` lifts one, `--keep "<land>"` adds one. It never adds a true fetch
+  past the lands it can find. **`--decks 84-124` / `--all` plan many decks, `--craft N` ranks
+  the unowned lands on top of each owned plan** (minutes; saved per deck, so rerun to resume).
+  **`suggest-homes <land>` measures the land in every deck** and names a LAND as the cut. **Read both texts before applying, and the `Life:` line**: life
+  paid for mana costs nothing here, so it likes fetches and painlands more than you may.
+  **Residuals:** a choose-a-colour land and a Pathway are priced as true duals; nonland mana
+  is not counted; it plays five turns, so a late-game cost is invisible. [G-90]
 - **`suggest --ramp / --interaction / --needs` are the NEEDS model** — the structural
   axes theme-`suggest` is blind to (fixing, acceleration, interaction). **If the scorecard
   says the deficit is interaction or mana, the fix comes from here, not from plain
@@ -1072,14 +1090,14 @@ is protecting.
   A floor on resilience while fielding nothing that ends a game, and the only way to see
   that was to hand-roll the sum, done six times in one session before `board_power`
   existed. It is a SEPARATE axis, not a restatement of the floor: **r = −0.147 against a
-  ±0.188 noise band at n=112**. Roster distribution min 23 / p10 42 / **p50 62** / p90 123
-  / max 229 (n=156, 2026-12-14). **REPORT-ONLY, and it must stay so** — a new `tier_band` term silently
+  ±0.188 noise band at n=112**. Roster distribution min 23 / p10 42 / **p50 63** / p90 123
+  / max 229 (n=161, 2026-12-28). **REPORT-ONLY, and it must stay so** — a new `tier_band` term silently
   re-grades the roster, the reason the protection axis (G-25) and the X-cost advisory
   (G-60) are kept out and the reason the payoff-density term was simulated and DECLINED
   2026-09-03. `deck_quality_vector` publishes it, `tier_band` ignores it, and a test pins
   that two decks differing only in creature SIZE land in the same band. **THREE THINGS IT
   CANNOT SEE, disclosed rather than guessed at:** a printed `*`/X power is counted APART
-  and never coerced to 0 (G-16), which is no corner case — **95 of 156 decks** hold one,
+  and never coerced to 0 (G-16), which is no corner case — **98 of 161 decks** hold one,
   so a bare sum would under-report on 61% of the roster; TOKENS and other created bodies
   read ZERO, so a card making two 3/3s contributes nothing; and VEHICLES are counted
   apart, not being creatures until crewed. Read the figure as a FLOOR on what the deck can
@@ -1145,7 +1163,7 @@ is protecting.
   too, on `_ms_key`, and read a `#:` header's card names through
   `deck._header_card_keys`.** Typed input passes through `lib.normalize_card_name` first,
   so `A /// B` reaches the same key as `A // B` — and a bare `//` inside a name (SP//dr)
-  is left alone. Gated by `check_dfc`'s registry, its AST scan for name-index
+  is left alone. The ingest writers and INV-01's key do the same since 2026-12-27. Gated by `check_dfc`'s registry, its AST scan for name-index
   BUILDERS and its editor-payload scan. That scan was POOL-scoped — hiding FOUR
   library-side indexes from a gate built for its own bug class (BS6-01) — and now covers
   both files; **a gate whose scope excludes the file the bug lives in is absent, not
@@ -1702,7 +1720,7 @@ craft recommender would price a wildcard for) — and (2026-09-02) a NINTH, the 
 tier-floor-spread sweep (`deck.tier_floor_spread`: one floor band holding >85% of the
 roster means the thresholds have stopped discriminating), and (2026-09-03) a TENTH, the
 BS8-22 figure-drift sweep (`check_docs.figure_drift`: a MEASUREMENT a CLAUDE.md rule cites
-as its evidence that no longer matches the data — it lived inside a gate that runs and was
+as its evidence that no longer matches the data, with a tolerance on roster and ledger counts — it lived inside a gate that runs and was
 itself reached by nothing but a hand run), and (2026-09-20) an ELEVENTH, the G-10
 collection-freshness sweep (`check_all.collection_freshness_soft`: are the repo's OWNED
 counts trustworthy — `lib.collection_stamp_note` had three states and three consumers and
@@ -1766,7 +1784,7 @@ earned it: [C-01]
   scripts/build_dashboard.py, dashboard.html, .github/workflows/pages.yml,
   scripts/app.py, templates/, Makefile, scripts/builder.py + scripts/builder_template.html
   + builds/ (the Builder, G-89) [C-06]
-- Testing: tests/ (36 test files + conftest: the markup-contract, CLI-entry-point and
+- Testing: tests/ (39 test files + conftest: the markup-contract, CLI-entry-point and
   command-output, analysis-model, gate-pinning, shared-primitive and ingest layers, the
   2026-08 ingest-writer / sync-guard / resilience-layer / CLI-filter coverage of the
   formerly untested scripts, plus test_check_all.py, the gate runner's own mutation layer;
@@ -1776,17 +1794,18 @@ earned it: [C-01]
   mutant writer so the property is proven load-bearing; and test_gates_fire.py, the
   watched-it-fail layer for the seven gates that had none — so all thirteen model-sanity
   gates now have one; and test_dashboard_js.py, the CROSS-LANGUAGE layer running the dashboard's JS
-  matcher under Node against `match_paste`); and test_tempo_sim.py, the `consistency --tempo` land-drop simulation (enter clauses on real text, closed-form agreement), and test_builder.py + test_builder_template.py, the Builder's data model, render/site and the page's own JS under Node against the deck model, requirements-dev.txt + requirements-app.txt
+  matcher under Node against `match_paste`); and test_tempo_sim.py, the `consistency --tempo` land-drop simulation (enter clauses on real text, closed-form agreement), test_land_planner.py and test_land_roster.py, the `deck.py lands` planner on it for one deck and many (G-90), and test_builder.py + test_builder_template.py, the Builder's data model, render/site and the page's own JS under Node against the deck model, requirements-dev.txt + requirements-app.txt
   (CI installs BOTH, and sets PYTEST_NO_SKIPS so a skip FAILS, at collection too since BS8-07 — installing only -dev
   silently skipped the editor's six write-safety pins on every run),
   pytest.ini, .github/workflows/tests.yml, + test_templates.py's TOKEN gate (a GENERATED
   page must define every `var(--x)` it emits — G-72 one file over), + conftest's
   REPO-DATA guard (the run fails if a test wrote a canonical CSV, a deck file or a `.bak`
-  beside one — G-88) [C-07]
+  beside one — G-88; `test_conftest_data_guard.py` proves it under parallel workers, which
+  `make test-units`, CI and the SessionStart hook use via pytest-xdist) [C-07]
 - Decks: decks/
 
 **Invariant Library:**
-- INV-01 | card-library.csv has the canonical 8-column header, every row has 8 fields, no duplicate (Card Name — front face, so `A // B` and `A` collide — Set Code, Collector #) printing, and Quantity Owned is blank or a non-negative integer | Subsystem: Data | Verify: scripts/check_all.py (via validate.py)
+- INV-01 | card-library.csv has the canonical 8-column header, every row has 8 fields, no duplicate (Card Name — front face, so `A // B`, `A /// B` and `A` collide — Set Code, Collector #) printing, and Quantity Owned is blank or a non-negative integer | Subsystem: Data | Verify: scripts/check_all.py (via validate.py)
 - INV-01b | Every card-library.csv row's Set Code is one some card-pool.csv printing carries — the library twin of INV-04's `bad_set` (BS8-34: a fabricated `(ZZZ) 999` printing became owned inventory with every gate green; the exact collector pairing is deliberately not checked, since the pool keys one printing per card) | Subsystem: Data | Verify: scripts/check_all.py (`check_library_printings`)
 - INV-02 | Every Card Name in card-library.csv has a row in card-mana.csv | Subsystem: Data | Verify: scripts/check_all.py
 - INV-03 | Derived reference files exist AND keep their own schema: card-mana.csv (Card Name/Mana Cost/Mana Value/Keywords), card-pool.csv (…/Rarity; Legalities+Released+Power+Toughness warn if absent), gallery.html AND dashboard.html (each has usable CONTENT — non-trivial size + the `#data` island — since existence alone passed a truncated build) | Subsystem: Data/Presentation | Verify: scripts/check_all.py
@@ -1810,7 +1829,7 @@ format.
    covers — check_all proves the library is self-consistent, not that it contains what
    you pasted. [C-08]
 2. Analyze a deck | Subsystem: Deck Tooling Correctness
-   Steps: `deck.py check|mana|consistency|tribes|stats|shape|legal|cuts|tier|tier
+   Steps: `deck.py check|mana|consistency|lands|tribes|stats|shape|legal|cuts|tier|tier
    --audit-rationale|redundancy|targets|text|verify <id>`, plus `feedback`, `suggest <id>
    --lands|--ramp|--interaction|--needs`, `screen <id> <names>`, and roster-wide `audit`
    / `suggest-homes` / `similar` / `resolve` / `rotation` / `pool.py --role`. Also

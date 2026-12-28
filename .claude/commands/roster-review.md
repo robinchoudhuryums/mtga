@@ -101,6 +101,12 @@ raises them. If Robin does give a budget, `wishlist.py --budget "9M 10R 38U 48C"
 SPEND view and the only one that shows every check, including the `⚠rot` flag on a card
 about to rotate.
 
+**Lands need their own question**, since theme fit says nothing about them:
+`python3 scripts/deck.py lands --decks <range> --craft 10` ranks the unowned lands by what they
+add on top of the best plan from owned lands, and `python3 scripts/deck.py lands --all --owned`
+lists the decks whose owned lands already hold an upgrade. Both take minutes and save as they
+go; run them in the background, and rerun the same command to carry on after a stop.
+
 ## 4. Brawl conversions — cheap format wins
 
 `python3 scripts/deck.py brawl`

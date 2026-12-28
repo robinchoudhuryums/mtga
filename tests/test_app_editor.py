@@ -364,6 +364,17 @@ class TestDestructiveEndpoints:
         assert r.status_code == 200, r.get_json()
         assert "Opt,,,,,DOM,60,1" in library.read_text(encoding="utf-8")
 
+    def test_add_stores_two_slashes(self, library, monkeypatch):
+        """Offline, a typed `A /// B` was stored verbatim, a name no lookup joins on."""
+        monkeypatch.setattr(app, "_lookup_card", lambda n: (None, "offline"))
+        monkeypatch.setattr(app, "_pool_set_codes", lambda: {"otp"})
+        r = app.app.test_client().post(
+            "/api/add", data=json.dumps({"name": "Crime /// Punishment", "set": "OTP",
+                                         "collector": "39", "quantity": "1"}),
+            headers={"Content-Type": "application/json"})
+        assert r.status_code == 200, r.get_json()
+        assert "Crime // Punishment,,,,,OTP,39,1" in library.read_text(encoding="utf-8")
+
     def test_add_refuses_a_set_no_pool_printing_carries(self, library, monkeypatch):
         monkeypatch.setattr(app, "_lookup_card", lambda n: (None, "offline"))
         monkeypatch.setattr(app, "_pool_set_codes", lambda: {"dom", "m21"})

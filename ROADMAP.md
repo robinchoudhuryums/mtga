@@ -1,27 +1,38 @@
 # Roadmap — MTG Arena Card Library
 
-Regenerated 2026-08-19 with `/roadmap`; **currency pass 2026-10-03** (BS11-58 — state
-figures, item statuses and dead references brought current; the tiers' reasoning and
+Regenerated 2026-08-19 with `/roadmap`; **currency pass 2026-12-28** (the pass before it was
+2026-10-03): state figures and item statuses are current; the tiers' reasoning and
 ordering are still the 2026-08-19 regeneration's, so a full `/roadmap` run is the next
-step for re-PRIORITISING). Grounded in measured state, not wishes.
+step for re-PRIORITISING.
+Grounded in measured state, not wishes.
 Effort: S ≈ <2h, M ≈ ½–2 days, L ≈ 3+ days (one dev + Claude Code).
 
-State at the 2026-10-03 pass: **2,832 library printings** · 16,047 pool rows · **116 deck
-files** (114 roster-counted) · 35 `deck.py` subcommands · 13 model-sanity gates · ~2,100
-tests in 32 files · `check_all` green with 4 soft warnings.
+State at the 2026-12-28 pass: **4,948 library printings** · 16,461 pool rows · **163 deck
+files** (161 roster-counted; 43 are 100-card Brawl) · 36 `deck.py` subcommands · 13
+model-sanity gates · about 2,650 tests in 39 files · `check_all` green with 3 soft warnings.
 
-- **Tier spread (claimed letters): A 44 / B 64 / C 2 / ungraded 4 — 53 PROVISIONAL.**
-- **`matches.csv` holds 213 matches**, 210 attributed across 50 decks; pooled 108-103-1.
+- **Tier spread (claimed letters): A 69 / B 66 / C 3 / ungraded 25 — 69 PROVISIONAL.** Metrics
+  floors: A 113 / B 45 / C 3.
+- **`matches.csv` holds 254 matches**, 251 attributed across 60 decks; pooled 130-122-1.
   The best per-deck row is n=16 against the floor of 20 — still no deck is readable alone.
-- Rotation exposure: **390** card-instances ~2026, 1,290 ~2027, 2,369 ~2028.
+- Rotation exposure: **370** card slots ~2026, 1,352 ~2027, 2,298 ~2028 (118 Standard and
+  Standard Brawl decks; 100-card Brawl does not rotate).
 
-**Status of the items below at the 2026-10-03 pass** (each is also marked in place):
-DONE — the launchd log archive (Tier 1.2), the ownership FRESHNESS signal (Tier 2.4,
+**Status of the items below at the 2026-12-28 pass** (each is also marked in place):
+DONE — role-classifier holes (Tier 1.6), Builder pairs (1.7) and the `backup` keyword (1.8), all in
+December; the launchd log archive (Tier 1.2), the ownership FRESHNESS signal (Tier 2.4,
 `check_all.collection_freshness_soft` since 2026-09-20), the systems-map regeneration
 (Tier 2.5, 2026-09-03; header re-taken 2026-10-03). CLOSED WITHOUT AN ANSWER — the prune
 calls (Tier 1.3): `prune-analysis.md` was deleted 2026-09-23 at the owner's instruction.
 STILL OPEN — the tracker export (Tier 1.1: there is still no `collection-stamp.json`), the
-disagreement worklist (now baselined at 174), the outcome items, rotation, the meta-gate.
+disagreement worklist, the outcome items, rotation, the meta-gate.
+
+**Built since the last pass and never listed here** (the 2026-12-27 tooling plan, blocks
+`.cycle/blocks/11-tooling-plan-1227-A` to `-E`): the full test suite in about 80 s instead of 9 min; `deck.py
+lands`, a measured planner of land swaps for one deck or many (G-90); land placement in
+`suggest-homes`; true fetch lands counted and recommended; a drift tolerance for roster figures.
+**New and small:** `parse_matches.py --report` crashes at its play/draw table (a stray `%` in a
+format string, S, under 1h).
 
 ---
 
@@ -76,7 +87,7 @@ Stated because a roadmap that never records its own outcomes is a wishlist.
    against Arena's 100-deck cap, so some decks in this repo cannot exist in the client at
    all. The analysis is finished and committed — card-overlap matrix, `similar` sweep,
    three-tier candidate list — and blocked on judgment, not work. — **S, ~2h once decided**
-4. **Read down the disagreement worklist** (138 entries at 2026-08-19; baselined at 174
+4. **Read down the disagreement worklist** (138 entries at 2026-08-19; baselined at 68
    today, K-09). New this cycle: `check_roles --tags`
    now lists every pool card the tagger calls `removal` while the classifier scores no
    interaction role. The known-legitimate classes are graveyard hate (the tagger's
@@ -124,6 +135,8 @@ Stated because a roadmap that never records its own outcomes is a wishlist.
    `KEYWORD_THEMES`, re-derive the pool (K-10) and run the K-14 roster diff before keeping
    it. `entwine` and `morph` were acknowledged the same day as cost shapes and need nothing.
    — **S, ~1h**
+   **DONE 2026-12-27:** the gap was one card, not 21 (Doomskar Warrior; the others print their
+   reminder text and were already tagged). Diff: 1 pool tag, 0 tier floors, 0 cut lists.
 
 ## Tier 2 — Medium-term (weeks–months)
 
@@ -211,8 +224,8 @@ right when it was. The repo already treats a refuted hypothesis as a result wort
 incidental.
 
 **Format-agnostic collection reasoning.** Everything is Standard-shaped today, with Brawl
-bolted on through `normalize_format` and its inverted labels. The pool carries full legality
-data across 16,067 rows and the collection is 2,368 printings. A genuinely format-neutral
+handled through `normalize_format` (its names are Arena's since 2026-12-27). The pool carries full legality
+data across 16,461 rows and the collection is 4,948 printings. A genuinely format-neutral
 layer — "what is the best Historic deck in this collection that I have not built" — asks a
 different question than any current command, and the data to answer it is already on disk.
 The 100-card Brawl build already queued (seed 35a with Terra as commander, who

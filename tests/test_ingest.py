@@ -1236,6 +1236,9 @@ class TestEnchantmentsThemeAndKeywordTriage:
         assert ts.KEYWORD_THEMES["constellation"] == ["enchantments", "payoff"]
         assert ts.KEYWORD_THEMES["battalion"] == ["go-wide", "aggro"]
         assert ts.KEYWORD_THEMES["seek"] == ["card draw"]
+        # backup's counters live in REMINDER text, which the pool can print bare
+        # (Doomskar Warrior, "Backup 1"), so only the keyword map can tag them
+        assert "counters" in ts.tags_for({"Type": "Creature", "Card Text": "Backup 1\nTrample"}, ["Backup"])
         tags = ts.tags_for({"Type": "Creature", "Card Text": "Battalion — Whenever this creature and at least "
                             "two other creatures attack, this creature gets +2/+2 until end of turn."}, ["Battalion"])
         assert {"go-wide", "aggro"} <= set(tags)
@@ -1246,5 +1249,31 @@ class TestEnchantmentsThemeAndKeywordTriage:
         # would read its first word as a separate keyword
         lines = open(os.path.join(os.path.dirname(ts.__file__), "keyword_baseline.txt"), encoding="utf-8")
         base = [l.strip() for l in lines if l.strip() and not l.startswith("#")]
-        assert not {"constellation", "battalion", "seek"} & set(base)
+        assert not {"constellation", "battalion", "seek", "backup"} & set(base)
         assert {"ascend", "conjure", "partner"} <= set(base)     # still deliberately unthemed
+
+
+class TestThreeSlashNames:
+    """Arena exports a split card as `Crime /// Punishment`; every file here spells it
+    `Crime // Punishment`. The paste parser kept the three slashes, so an ingest of a card
+    already owned appended a second row for the same printing (2026-12-27)."""
+
+    LINE = "1 Crime /// Punishment (OTP) 39\n"
+
+    def test_the_paste_parser_normalises_it(self):
+        entries, warnings = import_arena.parse(self.LINE)
+        assert entries == [(1, "Crime // Punishment", "OTP", "39")] and not warnings
+
+    def test_an_owned_front_name_row_is_matched_not_duplicated(self):
+        rows = [{"Card Name": "Crime", "Set Code": "OTP", "Collector #": "39", "Quantity Owned": "1",
+                 "Type": "", "Card Text": "", "Color(s)": "", "Synergies": ""}]
+        added, _u, _n = import_arena.merge(rows, import_arena.parse(self.LINE)[0], sum_mode=False)
+        assert added == 0 and len(rows) == 1 and rows[0]["Quantity Owned"] == "1"
+
+    def test_a_bare_two_slash_name_survives(self):
+        entries, _w = import_arena.parse("1 SP//dr, Piloted by Peni (SPM) 1\n")
+        assert entries[0][1] == "SP//dr, Piloted by Peni"
+
+    def test_the_tracker_export_reader_normalises_it(self):
+        entries, _w, _u = ic.parse_export("Name,Set,Number,Count\nCrime /// Punishment,OTP,39,2\n")
+        assert entries == [(2, "Crime // Punishment", "OTP", "39")]

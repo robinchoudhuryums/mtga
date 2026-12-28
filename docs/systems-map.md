@@ -1,8 +1,8 @@
 # Systems map — task-first
 
 **Status: LIVE.** Regenerate when a cycle adds a subcommand or a skill stage.
-The repo's size today (re-taken **2026-10-03**, BS11-62): 116 deck files, 2,832 owned
-printings, a 16,047-card pool, 35 `deck.py` subcommands and 213 logged matches. The
+The repo's size today (re-taken **2026-12-28**): 163 deck files, 4,948 owned
+printings, a 16,461-card pool, 36 `deck.py` subcommands and 254 logged matches. The
 reconciliation inventory in §6 and the measured agreement rates were last re-measured
 **2026-09-03** (broad-scan #8, BS8-26 — the header had carried the 2026-07-29 measurement
 at 64 decks while calling itself LIVE, which is the "a handoff that IS read and is wrong"
@@ -42,7 +42,7 @@ resolve two answers by hand. Everything else is context for those.
 | 3 | `make refresh` | rebuilt derived data | **13s** no-change / ~5 min full |
 | 4 | `verify_ingest.py <export>` | per-card present / at count / mana-covered | <1s |
 | 5 | `card.py "<name>"` per new card | full text, legality, owned, decks | 0.3s |
-| 6 | `deck.py suggest-homes "<name>"` per new card | ranked homes + a cut hint | 3.1s |
+| 6 | `deck.py suggest-homes "<name>"` per new card | ranked homes + a cut hint (a land: measured gain) | 3.1s; a land 15–35s |
 | 7 | `deck.py check <id>` for touched decks | newly buildable? | 0.3s |
 
 **Reconciliation points**
@@ -93,7 +93,7 @@ resolve two answers by hand. Everything else is context for those.
 
 The longest path, and the one that most needs a map.
 
-**Gather (`/tune-deck` Stage 1)** — 15 commands, ~11s total:
+**Gather (`/tune-deck` Stage 1)** — 16 commands, ~11s total plus `lands` (5–45s):
 
 | Command | Answers | Cost |
 |---|---|---|
@@ -101,6 +101,7 @@ The longest path, and the one that most needs a map.
 | `check` | do I own it | 0.3s |
 | `stats` | curve, roles, interaction profile (speed · answers by type · permanence · enters-trigger repeaters), protection, count uncertainty | 0.7s |
 | `consistency` | keepable %, land drops, P(cast on curve); `--tempo` adds what tapped lands cost on curve (simulated) | 0.6s (`--tempo` ~2s) |
+| `lands` | which lands to swap for which, measured as a package; `kept:` names what it will not cut | 5–45s |
 | `engines` | enabler ↔ payoff balance | 0.5s |
 | `shape` | wide vs tall | 0.3s |
 | `targets` | does the deck hold what its gated cards need; state gates met for free; copy effects against a legend-heavy list | 0.5s |
@@ -158,7 +159,8 @@ swap-out/swap-in pair**, which records both halves to recommendations.csv as dec
 |---|---|---|---|
 | 1 | `wishlist.py --add <export> [--target <id> --note "…"]` | rows + auto-seeded Power, home deck stamped | ~1s |
 | 2 | `wishlist.py --suggest-targets [--write]` | idf-weighted home deck (when step 1 had no obvious one) | ~1s |
-| 3 | `deck.py suggest-homes "<card>"` per card | genuine second homes | 3.1s |
+| 3 | `deck.py suggest-homes "<card>"` per card | genuine second homes (a land: measured gain and a land to cut) | 3.1s; a land 15–35s |
+| 3b | `deck.py lands --decks <range> --craft N` | the unowned lands that help the most decks, on top of each owned plan | minutes, resumable |
 | 4 | `wishlist.py --rank` / `--budget "9M 10R …"` | ranked picks / a wildcard plan | 0.7s |
 | 5 | `wishlist.py --audit-targets` | target a deck can no longer cast | <1s |
 

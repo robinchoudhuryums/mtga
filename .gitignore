@@ -48,3 +48,4 @@ tools/mods/*/tsconfig.json
 .cycle/board-brawl-crafts/img/
 .cycle/board-dark-leo/img/
 .cycle/board-katara/img/
+.cycle/.land-plans.json*

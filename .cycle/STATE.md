@@ -30,7 +30,7 @@ Phase: implement — **Batches 1 (ingest), 2 (deck legality + parse gates) and 3
 Scope: broad
 Test Command: `python3 scripts/check_all.py`
 Subsystem cycles since last Seams audit: 3 (counter adopted 2026-09-08; no Seams audit has run)
-Updated: 2026-12-14 (tooling plan Dec batch D — block 11-tooling-plan-dec-D-broad-implement.md)
+Updated: 2026-12-28 (tooling plan 12-27 batch E, plan complete — block 11-tooling-plan-1227-E-broad-implement.md)
 
 ## In progress (facts to carry forward — NOT judgments)
 - **Broad scan #10 is fully implemented — nothing outstanding from the scan.** Four
@@ -46,6 +46,11 @@ Updated: 2026-12-14 (tooling plan Dec batch D — block 11-tooling-plan-dec-D-br
 
 ## Completed this cycle
 
+- **2026-12-28 — tooling plan (12-27) batch E, plan COMPLETE** (block `11-tooling-plan-1227-E-broad-implement.md`): nine write-ups folded into decks 111–119's notes with `Open:` lines and deleted; roster figures in CLAUDE.md re-measured and given a drift tolerance (counts 10%, medians and shares 5%); NEXT-SESSION, ROADMAP and systems-map brought current; the plan and the land-planner prototype deleted. Soft warnings 12 → 3.
+- **2026-12-28 — tooling plan (12-27) batch D** (block `11-tooling-plan-1227-D-broad-implement.md`): `lands --decks/--all/--craft`, saved per deck; `suggest-homes` measures a land in every deck and names a land to cut; Command Tower makes the commander's colours in every remaining reader. Decided AGAINST a fast land ranking: 0.04–0.19 rank correlation with the measured gain.
+- **2026-12-28 — tooling plan (12-27) batch C** (block `11-tooling-plan-1227-C-broad-implement.md`): `deck.py lands <id>`, a measured package of land swaps with its cuts and a `kept:` list (G-90); `_sim_play` is the one play rule behind it and `consistency --tempo`; Urborg and Yavimaya modelled. Matches or beats the hand packages on decks 56, 75 and 78 (78 with the lands the owner waived).
+- **2026-12-27 — tooling plan (12-27) batch B** (block `11-tooling-plan-1227-B-broad-implement.md`): Arena's three-slash split names normalised in five readers and INV-01's key, one duplicate `Crime` row removed; `fetch_target_pressure` warns on 5 of 38 true-fetch decks; `backup` → `counters` (1 pool tag).
+- **2026-12-27 — tooling plan (12-27) batch A** (block `11-tooling-plan-1227-A-broad-implement.md`): full test suite about 9 min → about 80 s (pool index instead of a re-read per lookup, pytest-xdist, two memoized recommender helpers); the G-88 guard runs in the xdist controller only.
 - **2026-12-14 — 14 working docs folded into their decks' notes and deleted; Batch E measured and DECLINED** (block `11-tooling-plan-dec-E-declined.md`, G-42 long form). The 2026-12 tooling plan is complete; its doc is deleted.
 - **2026-12-14 — tooling plan (Dec) batch D** (block `11-tooling-plan-dec-D-broad-implement.md`): working docs carry a machine-readable status line (34 migrated); `scripts/cycle_docs.py` + a soft check_all sweep (14 due); CLAUDE.md's hand list replaced; NEXT-SESSION.md split to ~70 lines (records moved verbatim to HISTORY.md).
 - **2026-12-14 — tooling plan (Dec) batch C** (block `11-tooling-plan-dec-C-broad-implement.md`): a name that resolves to nothing says why (on Arena but pool stale / not on Arena / typo / Scryfall unreachable) in resolve, screen, suggest-homes, card.py; wishlist --add names live-enriched cards; build_pool prints the new/gone delta and warns on an identical refetch (G-79). Also closed 13 finished Builder boards (owner).
@@ -325,6 +330,9 @@ Updated: 2026-12-14 (tooling plan Dec batch D — block 11-tooling-plan-dec-D-br
   (conditional mana) — K-12's long form has the probe. (Soul Immolation closed 2026-10-01.)
 
 ## Open follow-on items
+- **2026-12-28 (batch E) — `parse_matches.py --report` CRASHES** in `_print_manual_axes`: a literal `%` inside an f-string that is then `%`-formatted, reached once a play or draw side has 20 games. It prints the per-deck and pooled tables first. Not fixed there (out of scope). No test covers a side at or over `_MIN_SAMPLE`.
+- **2026-12-28 (batch E) — deck 34's `#: archetype:` line says changelings grow under Diligent Zookeeper;** its own notes (2026-10-09) say it skips them. A header wording fix, with the owner.
+- **2026-12-28 (batch D) — paid-search lands (Shire Terrace, Demolition Field) read slightly high in the land simulation;** `TestOwnManaFetch` pins it as deliberate and only deck 89 runs any. `lands --all` over the full roster is untimed.
 - **2026-11-20 (block `11-homes-followons-broad-implement.md`) — CLOSED:** the rainbow-fixer overlay priced Planet-token makers (Gaseous Anomaly and five more) as if the land tapped for any colour; type-scoped doublers (Harmonic Prodigy, Splinter, Katara, Twinflame Travelers, Naban, Bifur, Sanctum of All) were counted against the whole deck (G-33's known gap); 21 Star Trek subtypes were missing from the tagger's vocabulary.
 - **Still open from the 2026-11-20 homes work (needs an owner call before building):** the needs lane ranks by NEED only, so a premium answer that upgrades a deck's weakest removal is never offered (Sheoldred's Edict → 98/87/92); and no lane reads what a blink deck gains from an enters-the-battlefield feeder (Deanna Troi / Mikaeus → deck 95). Also: type-scoped doublers now read 12–19 scoped triggers against the `triggers` floor of 20, which was calibrated on unscoped counts — they still show ✱ in `cuts`, but `suggest-homes` KEY for them now rests on theme, not the doubler lane.
 - **CLOSED 2026-11-02 (block `11-carddraw-keywords-broad-implement.md`) — Classifier holes surfaced by deck 96's draft (2026-11-01), acknowledged in role_baseline.txt by postedit:** Jin-Gitaxias, Core Augur ("draw seven cards" at end step) and Dictate of Kruphix ("draws an additional card") score NO card-advantage role — both are pattern holes (G-67). Notion Thief (draw replacement) likewise. The mill cards (Archive Trap, Glimpse, Maddening Cacophony, Fraying Sanity, Sphinx Mindbreaker, Ashiok Nightmare Weaver) score zero because opponent mill is a clock with no role by design (G-62) — not holes. Measure before widening (K-14: diff the floors).
@@ -453,6 +461,16 @@ Updated: 2026-12-14 (tooling plan Dec batch D — block 11-tooling-plan-dec-D-br
 - The full history of what was decided against lives in `.cycle/HISTORY.md`.
 
 ## Where I left off
+**2026-12-28 (latest) — tooling plan (12-27) batch E done; the plan is complete and deleted** (block `11-tooling-plan-1227-E-broad-implement.md`). **Next:** the owner's calls listed in NEXT-SESSION.md, and a pull request for batches A to E, which has not been asked for.
+
+**2026-12-28 — tooling plan (12-27) batch D done** (block `11-tooling-plan-1227-D-broad-implement.md`). **Next:** batch E (notes, due write-ups, figure tolerances). A pull request for A to D has not been asked for.
+
+**2026-12-28 — tooling plan (12-27) batch C done** (block `11-tooling-plan-1227-C-broad-implement.md`): `deck.py lands`. **Next:** batch D (planner across decks, land placement in `suggest-homes`, Command Tower pricing), then E. A pull request for A, B and C has not been asked for.
+
+**2026-12-27 — tooling plan (12-27) batch B done** (block `11-tooling-plan-1227-B-broad-implement.md`): three-slash names normalised at every ingest door and in INV-01's key, a report-only warning for fetch lands that outnumber their targets, `backup` themed. **Next:** batch C (land swap planner, one deck), on the owner's go-ahead.
+
+**2026-12-27 — tooling plan (12-27) batch A done** (plan doc deleted with batch E). **Next:** batch B (three-slash names, a fetch-target warning, the `backup` keyword), then C (land swap planner).
+
 **2026-12-20 (latest) — role holes + Builder pairs done** (block `11-role-holes-builder-pairs-broad-implement.md`; ROADMAP T1-6/T1-7). Root cause of the pair bugs was the board DB deep-merging maps. **Next:** republish the obeka board with the fixed page; the figure-drift and due-doc follow-ons.
 
 **2026-12-14 (latest) — the 2026-12 tooling plan is COMPLETE** (A–D landed, E declined, plan doc deleted); 14 due working docs folded. **Next:** owner's call — the "Open:" notes in decks 81/93/94/97/103/104/110.

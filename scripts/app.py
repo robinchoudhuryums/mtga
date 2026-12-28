@@ -66,7 +66,7 @@ import deck as deckmod
 import scryfall
 from scryfall import ScryfallUnavailable
 from lib import (DEFAULT_CSV, REPO_ROOT, load_rows, write_rows, atomic_write, backup_path,
-                 latest_backup as backup_path_latest, card_colors)
+                 latest_backup as backup_path_latest, card_colors, normalize_card_name)
 from validate import validate
 
 MANIFEST_PATH = os.path.join(REPO_ROOT, "image-manifest.json")
@@ -528,7 +528,7 @@ def add():
     blank mana row is written and a later refresh fills it in.
     """
     data = request.get_json(silent=True) or {}
-    name = str(data.get("name", "")).strip()
+    name = normalize_card_name(str(data.get("name", "")))
     set_code = str(data.get("set", "")).strip()
     collector = str(data.get("collector", "")).strip()
     qty = str(data.get("quantity", "")).strip()

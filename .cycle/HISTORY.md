@@ -19,6 +19,33 @@ re-proposing a fix that was already declined.
 
 ---
 
+## NEXT-SESSION.md records, moved 2026-12-28
+
+> **STATE STAMP, 2026-12-01.**
+> **The `interaction_traits` follow-on is DONE** (it reads its scope from `answer_types`; the old
+> noncreature cue list is deleted; record `.cycle/blocks/deck110-followon-interaction-traits-broad-implement.md`).
+> **Deck 110 (Stone Fleet):** owner rounds 15-21 applied (each in its `#: notes:`), and the deck was
+> ingested as fully crafted (`reconcile_crafts`, 26 cards; deck 102 became buildable too). Proud
+> Pack-Rhino (for Elsha) and Cloudsculpt Armorer (for Starship Enterprise) are board SUGGESTIONS only.
+> **Pool refreshed 2026-12-01 after the MBC fix:** Scryfall stopped listing MBC as an Arena printing,
+> so Oracle of the Alpha was re-keyed to YDMU 4 (`enrich.py --repoint`) and deck 103's line fixed
+> (`resolve --fix`). `build_pool` now warns when a refetch drops a printing the repo holds (G-79).
+>
+> **STATE STAMP, 2026-11-30.**
+> **The six-batch deck-110 tooling plan is DONE (2026-12-01) and its doc deleted;** the record is
+> `.cycle/blocks/deck110-batch12-`, `-batch3-`, `-batch4-`, `-batch5-` and `-batch6-broad-implement.md`.
+> (Its open follow-on, `interaction_traits`, closed 2026-12-01.)
+>
+> **STATE STAMP, 2026-11-29.**
+> **The six-batch tooling plan of 2026-11-29 is DONE** (blocks `11-tooling-plan-AB/CD/EF/F-*`; the
+> plan doc is deleted): Builder publishing safety, board authoring incl. a "Tell Claude" button,
+> spell-count state gates and a card-count warning, a reanimation curve disclosure, removal-upgrade
+> and blink lanes in `suggest-homes`, and pile-first boards (`builder.py new --seed`, then
+> `attach`). Decks 108 and 109 are settled; deck 110
+> (Stone Fleet, Vraska) awaits owner picks on its board (`builds/vraska`, working doc
+> `.cycle/vraska-pile-analysis.md`). New this session: a suggested swap's two halves settle
+> together on the board, and swap-package names open the card image.
+
 ## 2026-12-27 - One Brawl category, and the unowned-land study
 
 - **"Historic Brawl" is gone** (owner's call): 43 decks are `#: format: Brawl`, the four 60-card

@@ -881,6 +881,15 @@ spelling). Both now route through `import_arena.pool_remap`: a code that NO pool
 row carries is re-keyed onto the pool's printing of that card before matching, so the
 ordinary keyed merge takes the max; a card the pool lacks is left exactly as pasted.
 Pinned by `TestArenaOnlySetCodes` and `test_arena_only_set_code_lands_on_the_owned_pool_printing`.
+**A split card's SEPARATOR is an Arena spelling too (2026-12-27).** Arena exports `Crime /// Punishment`;
+Scryfall and every file here write `Crime // Punishment`. `import_arena.parse` kept the three slashes, so
+an ingest of deck 106's list appended a second row for a printing already owned as `Crime` (OTP) 39, with
+blank text and a blank mana row. INV-01's duplicate key split on ` // ` only and stayed green; the owned
+count read 1, so nothing else noticed. The paste parser (and so `reconcile_crafts`, `verify_ingest` and
+`deck.py sync`), the tracker reader, `wishlist --add`, the Sheet pull and the editor's Add now pass names
+through `lib.normalize_card_name`, and `validate.py` builds its key from it. The gate was watched failing
+on the live row before that row was removed.
+
 ## [G-12] WIP decks legitimately show "missing" cards
 
 **WIP decks legitimately show "missing" cards** in `check_all.py` — those are
@@ -3282,7 +3291,7 @@ pinned by its own test: `if not types` merges "any basic satisfies this" with "t
 not a checkland", and merging them would hand the generic cycle to the type check, where
 `need & basic_types` is empty for every deck and every checkland reads unconditional.
 
-**2026-10-02 (BS11-17) — "your commander's color identity" is not five colours.** Command Tower and its kin were read as any-colour lands, so a G/W/U Brawl deck counted a black and a red source it could never produce. `lib.land_production(commander=)` resolves the clause to the commander's colours (an EMPTY set — no commander — produces nothing, which is the rules answer; `None` keeps the old all-five read for callers that cannot know). `deck_source_profile` and `uncounted_mana_sources` take `deck_meta=`, passed by `mana`, `consistency` and the dashboard. **Residual:** `deck_color_sources` — what `pip_depth_warning` and the `suggest` recommenders read — and `wishlist._land_value` take no deck header, so they still read Command Tower as five colours.
+**2026-10-02 (BS11-17) — "your commander's color identity" is not five colours.** Command Tower and its kin were read as any-colour lands, so a G/W/U Brawl deck counted a black and a red source it could never produce. `lib.land_production(commander=)` resolves the clause to the commander's colours (an EMPTY set — no commander — produces nothing, which is the rules answer; `None` keeps the old all-five read for callers that cannot know). `deck_source_profile` and `uncounted_mana_sources` take `deck_meta=`, passed by `mana`, `consistency` and the dashboard. **Residual closed 2026-12-28 (tooling plan batch D):** `deck_color_sources` takes `deck_meta=` and `wishlist._land_value` takes `commander=`, and a test fails any caller that leaves the header out. Roster diff over 161 decks: source counts fell in 36 (only colours outside the commander's identity), no needs header changed, no #1 land pick changed, and Command Tower's own rank rose in the four mono-colour Brawl decks (118 57→11, 119 39→2, 120 55→10, 121 38→4), where five colours had read as four wasted. The live case the fix guards is a hybrid pip: one invented black source made `{W/B}` "either half" in a white deck and silenced the depth warning.
 
 **2026-10-06 — the nonland disclosure's two silences, and a wider any-colour read.**
 Deck 21 runs Bloom Tender (Vivid: "For each color among permanents you control, add one
@@ -3471,6 +3480,15 @@ points: Summit for a basic gained colour access but lost ~0.5 points of turn-2 m
 enter tapped before a Swamp or Mountain), Summit for a tapland gained ~0.3 points a turn.
 REPORT-ONLY for G-25's reason — it never reaches `tier_band`. Not modelled: mulligans,
 card draw, a shock's life, colours behind an extra mana cost.
+
+**True fetches run out too (2026-12-27).** `fetch_target_pressure` is the land-TYPE twin of the
+basic-fetch line: it names a fetch whose findable lands number no more than the fetches that share them,
+counting a shared land once. Deck 84 ran three fetches over three findable lands, so the third could find
+nothing, while the source counts credited all three in full. Measured on the 38 decks running a true
+fetch: it fires on 5 (84, 98, 100, 107, 110). Counting basic fetches as competitors too would
+fire on 12, and was left out: a basic fetch can usually take a different basic. `suggest --lands`
+prints `⚠N fetches` on a pick that would be crowded once added. No score or source count changes;
+`--tempo` already removes each land it fetches.
 
 ## [G-37] `deck.py suggest --lands <id>` is the manabase RECOMMENDER `consistency` was missing
 
@@ -3724,7 +3742,7 @@ unconditional. Roster: fetches appear in 43 of 161 decks (every deck that has a 
 legal), the #1 pick changed in 23, and no other land's order moved. Checked against `simulate_tempo` on four
 decks (one basic swapped for each candidate): the fetches landed level with the best untapped duals, Potential
 Horizon below them on the play, and tapped basic fetches last. Single-land differences there are within noise,
-so read the top group as a tie. **Residual:** depletion is not modelled (`·finds 3` scores as `·finds 14`),
+so read the top group as a tie. **Residual:** depletion is not SCORED (`·finds 3` scores as `·finds 14`; a crowded pick is marked, G-36),
 and `wishlist --rank` has no deck, so it credits a fetch only with the types it names.
 
 ## [G-38] `deck.py suggest --ramp / --interaction / --needs` are the NEEDS model — the structural axes the
@@ -5411,6 +5429,10 @@ Three stay baselined, for three different reasons:
 - ascend counts PERMANENTS, which no theme here measures.
 - conjure is Alchemy card creation whose effects vary card by card.
 - partner is a deckbuilding rule with no play effect.
+
+**`backup` → `counters` (2026-12-27).** The gap was smaller than ROADMAP said: 20 of the 21 backup cards
+already carried `counters`, because the pool prints their reminder text. Doomskar Warrior prints the bare
+keyword and was the one miss. Diff: 1 pool tag, 0 of 163 decks' tier floors or cut lists.
 
 ## [K-02] `forage` was THEMED rather than baselined, and the 7-of-9 split is the lesson
 
@@ -9440,6 +9462,14 @@ will fail the run, and that is correct (it is the 2026-09-20 "no source edits mi
 rule extended to data). If it fires: `git checkout -- <file>`, delete the new `.bak`, and
 give the offending test a fixture that repoints the path.
 
+**Under pytest-xdist only the controller checks (2026-12-27).** The suite runs across workers
+now, and each worker is a pytest session of its own. A worker's window is not the run's: one
+that starts after a bad write records the damage as its baseline, and one that is open during
+another worker's write would blame itself. The controller fingerprints before the first worker
+starts and after the last one exits, so it covers every test and reports once.
+`tests/test_conftest_data_guard.py` pins it with a deliberate write, in one process and in two
+workers, and was watched failing with the check removed.
+
 ## [K-17] The tagger invented tribes and split every type theme into two spellings
 
 **Found by scan #11 (BS11-75…79), fixed 2026-10-02.**
@@ -9798,3 +9828,92 @@ last suggestion on a card also deleted the record and Claude's reply with it; a 
 server copy holds a reply or `done` history is now updated, never deleted. And `apply --hold
 <card>` (repeatable; the short name before a comma matches) leaves named picks out, holding a
 whole swap when either half is named, so a partial apply needs no hand-edited dump.
+
+## [G-90] `deck.py lands` plans a package of land swaps, and refuses to cut what it cannot price
+
+**Why it exists.** `suggest --lands` ranks lands to ADD, on fixing value. It never named a cut
+and could not say what a swap was worth, so the December 2026 rounds (184 land swaps in 35
+decks) ran on throwaway scripts that patched the simulator from outside. This is that search
+as a command (2026-12-28, tooling plan batch C).
+
+**Method.** `simulate_tempo`'s play rule was split out as `_sim_play` and both readers call it,
+so `consistency --tempo` and the planner cannot price one manabase differently (its output was
+byte-identical on five decks before and after). Each round: rank the deck's cuttable lands by
+what their slot is worth over a plain colourless land, rank the candidates in the weakest
+slot, play every pairing of the two short lists, then the best few with more games; take the
+best and repeat until the next is worth under 0.3 points. The score is the mean of
+`consistency --tempo`'s "as built" column, one entry per priced card.
+
+**Why it is fast.** A swap replaces one card in place, so on the same shuffles a game changes
+only if that card was seen, or if a drawn fetch could have looked for it. `_LandTrial.diff`
+replays just those games. Checked against full replays, 75 of 75 random swaps on three decks
+matched to the last digit, and a test keeps pinning it. Runs take 5 to 45 seconds.
+
+**The retest.** The best of hundreds of noisy comparisons is partly luck, so the finished
+package is replayed on 8,000 shuffles the search never saw. A swap stays only if taking it
+back out costs at least 0.15 points and more than twice the standard error.
+
+**Against the hand-made packages** (the pre-swap lists of three decks, owned lands only, all
+scored on 12,000 separate shuffles; percent of cards castable on their turn):
+
+| Deck | Before | By hand | Planner |
+|---|---|---|---|
+| 56-brawl | 56.8 | 57.7 | 58.2 |
+| 75-brawl | 43.8 | 48.4 | 49.5 |
+| 78-brawl | 46.9 | 53.0 | 52.1, or 53.0 with the waived lands allowed |
+
+Deck 78's gap is the keep rule working: Starfield Vocalist doubles the four "gain 1 life"
+lands the owner chose to give up, so the planner keeps them until `--allow-cut` says so.
+
+**What the first drafts cut, and the rule each earned.** Reading the plans, not the scores,
+found every one of these:
+- *Ancient Den and Seat of the Synod* out of artifact deck 110. `_primary_type` reads
+  "Artifact Land" as "Land"; the check reads the printed front face now.
+- *Elven Passage* out of an Elf deck. "You may behold an Elf. If you do, untap that land" is
+  scored as always tapped, so an untap condition the simulation cannot see keeps a land. The
+  same pattern first matched the MOUNT in "a Swamp or a Mountain" and froze every checkland.
+- *Dies and attack doublers.* Teysa Karlov and Windcrag Siege were read as doubling a land's
+  enters trigger. The doubler's event must be a land or a permanent entering.
+- *Seven fetches over four findable lands* in deck 98. Five simulated turns never punish a
+  fetch that finds nothing, so a swap that adds to that shortage is not proposed.
+
+**The keep list is a whitelist on purpose.** `land_extras` knows the wordings of mana, entry,
+fetch and five small riders (scry, surveil, life, ping, cycling); any other line makes the
+land one that "does more than make mana". An unlisted wording therefore keeps a land by
+mistake, which `--allow-cut` fixes, rather than cutting one by mistake, which nothing shows.
+Across the roster's land lines at landing: 1,742 may be cut, 372 are kept for an ability, 38
+for a type another card counts, 38 for a payoff the deck is built on, 31 by the deck's notes,
+14 for a doubler, 11 by the protect list, 10 as artifacts and 10 for an unseen untap condition.
+
+**Not proposed as adds** (`_LP_UNPRICED_RE`, named in the output): lands whose mana has a cost
+or condition the simulation cannot see. Lotus Field, Gemstone Caverns, Aether Hub, Spire of
+Industry, the "sacrifice it unless you pay" lands, Tarnished Citadel.
+
+**Urborg and Yavimaya** give every land a type, so each land taps for that colour and meets a
+checkland or a Verge gate (`grants` in `sim_land_model`). `suggest --lands` still skips them:
+they make no mana of their own. `consistency`'s access table does not count them either.
+
+**Across decks (batch D, 2026-12-28).** `lands --decks 84-124` and `--all` run the same plan per
+deck in up to four worker processes. Each finished deck is saved to `.cycle/.land-plans.json`
+(git-ignored) under a signature of the code, card data and options, so a stopped run carries on
+and a rerun is instant; any edit to those inputs drops the saved rows. `--craft N` plans the
+owned lands first, tries every unowned land on top, measures a shortlist of 2N as a package,
+then the final N again, so a land that only duplicates another earns no slot. Decks 84–124
+with `--craft 10` took 7 minutes and put Waterlogged Grove first (6 decks).
+
+**A land's homes are measured, not ranked on `_land_value`.** `suggest-homes` used to place a
+land by theme tags, so Flooded Strand had no useful answer and its cut hint was a spell. The
+plan for this batch was a fast ranking on the fixing score with `--measure` as an option. On 58
+deck and land pairs the fast score's rank correlation with the measured gain was 0.04 (Flooded
+Strand), 0.07 (Adarkar Wastes) and 0.19 (Hengegate Pathway), and it named the same cut in 19.
+So there is one path and it measures: about a second per deck, 13 seconds for a Brawl-only
+land, 35 for one legal everywhere. On the lists from before the December round, every deck that
+round chose for those three lands gains 0.3 points or more. A land with an ability, or one that
+is an artifact or creature, also keeps the theme rows, with a land as the suggested cut.
+
+**Residuals.** A search that costs mana ("{1}, {T}, Sacrifice …": Shire Terrace, Demolition
+Field) is played as if the mana were free, so such a land reads a little high. Life paid for
+mana is free here (the `Life:` line counts such lands). A land
+that chooses its colour on entry, and a Pathway, are priced as true duals. Nonland mana,
+spending restrictions and anything after turn five are not priced. The keep-by-notes rule
+reads a sentence that names the land and says kept, keep or keeps, so "both Temples" is missed.

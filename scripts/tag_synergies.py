@@ -111,6 +111,9 @@ KEYWORD_THEMES = {
     "mentor": ["counters", "aggro"], "outlast": ["counters"], "graft": ["counters"],
     "evolve": ["counters"], "modular": ["counters", "artifacts"],
     "endure": ["counters", "tokens"], "power-up": ["counters", "payoff"],
+    # Backup puts +1/+1 counters on a creature as it enters. The counters are named only in
+    # its reminder text, which 1 of its 21 cards (Doomskar Warrior) prints without.
+    "backup": ["counters"],
     # Artifacts / cost
     "affinity": ["artifacts", "cost-reduction"], "improvise": ["artifacts", "ramp"],
     "station": ["counters", "artifacts"], "prototype": ["artifacts"],

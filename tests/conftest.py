@@ -126,7 +126,17 @@ def _repo_data_fingerprint(root):
 _REPO_ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
 
+def _is_xdist_worker(config):
+    return hasattr(config, "workerinput")
+
+
+# UNDER pytest-xdist ONLY THE CONTROLLER CHECKS. It fingerprints before any worker starts and
+# again after the last one exits, so its window covers every test. A worker's own window is
+# worse than redundant: it would read another worker's write as its own, or, having started
+# after the write, record the damage as the baseline.
 def pytest_sessionstart(session):
+    if _is_xdist_worker(session.config):
+        return
     session.config._repo_data_fp = _repo_data_fingerprint(_REPO_ROOT)
 
 

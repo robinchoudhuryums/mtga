@@ -121,6 +121,13 @@ class TestPullGuards:
             rows = list(csv.DictReader(fh))
         assert [r["Card Name"] for r in rows] == ["Only Card"]
 
+    def test_a_three_slash_name_is_pulled_with_two(self, world, monkeypatch):
+        lib, _mana, _local = world
+        _use_ws(monkeypatch, _grid([_row("Crime /// Punishment")]))
+        assert ss.pull("x", apply=True, allow_shrink=True) == 0
+        with open(lib, newline="", encoding="utf-8") as fh:
+            assert [r["Card Name"] for r in csv.DictReader(fh)] == ["Crime // Punishment"]
+
     def test_pull_is_dry_run_by_default(self, world, monkeypatch):
         lib, _mana, local = world
         _use_ws(monkeypatch, _grid([_row("Replacement %d" % i, cn=str(i)) for i in range(4)]))

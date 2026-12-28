@@ -505,6 +505,9 @@ python3 scripts/deck.py stats 20a      # curve, colors, types, cost flags, roles
 python3 scripts/deck.py mana 20a       # hybrid-aware color requirements + castability lint
 python3 scripts/deck.py consistency 20a # opening-hand keepable %, land drops, P(cast on curve) + source fix; a ◊ row's discount (convoke, affinity, "costs less") is not priced — it books the printed cost
 python3 scripts/deck.py consistency 20a --tempo # + a simulation of one land a turn and TAPPED lands: what the taplands cost on curve, per card and per turn (report-only; compare two manabases on scratch copies)
+python3 scripts/deck.py lands 20a      # a measured PACKAGE of land swaps: each cut and add with its text and gain, retested on fresh shuffles; --owned / --unowned, --keep / --allow-cut "<land>", --max N (prints, never writes; 5–45s)
+python3 scripts/deck.py lands --decks 84-124 --owned   # the same plan for many decks, most to gain first (--all for the roster); saved deck by deck, so a stopped run carries on
+python3 scripts/deck.py lands --decks 84-124 --craft 10  # the unowned lands that help the most decks, measured on top of each deck's owned plan (minutes)
 python3 scripts/deck.py tribes 20a     # creature-subtype breakdown + type-matters synergies
 python3 scripts/deck.py engines 20a    # enabler ↔ payoff balance for the deck's engine themes
 python3 scripts/deck.py targets 20a    # TARGETS for its own gated effects (MV caps, sac costs) + STATE gates (dead / free / CONFLICT — an attacks-alone card in a go-wide deck) + LEGEND RULE (copy effects vs a legend-heavy list)
@@ -896,9 +899,12 @@ two decks had hand-written the workaround into their own notes before the tool s
 Nothing about the numbers changes; the line tells you every cast-on-curve figure below it
 is a floor for that deck.
 
-Two more notes appear only when they apply. When the deck's **basic fetches outnumber its
+Three more notes appear only when they apply. When the deck's **basic fetches outnumber its
 basics**, it says so and names any card that replays lands from the graveyard, because every
-count prices a fetch's *first* search, not a library that has run out of basics. And a
+count prices a fetch's *first* search, not a library that has run out of basics. True fetch
+lands (Windswept Heath) get the same check: one is named when the lands it can find number
+no more than the fetches that share them, and `suggest --lands` marks a fetch that would be
+in that position once added (`⚠4 fetches`). And a
 **basic rebalance** line proposes the one basic swap between colours you already run (say a
 Mountain for a Forest) that most lowers the deck's summed cast-on-curve shortfall, printing
 the cards it helps beside the cards it costs. It is calibrated to speak on roughly one deck
@@ -1061,6 +1067,10 @@ repeatable across lines; card names contain commas, so `;` is the separator).
 `cuts` then keeps those cards **off** the cut list (and lists them as protected),
 and `swap --cut`-ing one prints a warning. Use it for the cards a deck is built
 around so the tooling never proposes cutting them.
+
+`suggest-homes <land>` measures the land instead: it swaps it into every deck that can play
+it and prints the gain in points of on-curve chance with the land to cut (15–35 seconds). A
+land that does more than make mana also gets the theme rows below.
 
 `suggest-homes <card>` answers "which of my decks does this new card improve" —
 it scans every deck for the ones where the card is *castable* and shares a
@@ -1928,8 +1938,9 @@ drift in either surfaces immediately; `make verify` runs both before you commit.
 A **pytest unit layer** (`tests/`) complements the gate — fast, isolated tests that
 pin the pure helper functions (color/DFC parsing, mana pips, role tally, tier floor,
 engine roles, rotation math, ingest/tagging). It's dev-only: `pip install -r
-requirements-dev.txt` then `pytest` (or `make test-units`, or `make verify` for both
-gates at once — the integrity check alone passes while a unit test is red); the core tooling and
+requirements-dev.txt` then `make test-units`, which runs it across your CPU cores (a bare
+`pytest` runs one test at a time and takes several times as long), or `make verify` for both
+gates at once — the integrity check alone passes while a unit test is red; the core tooling and
 `check_all.py` stay pure standard library. Both run in CI (`.github/workflows/tests.yml`).
 
 Claude Code slash commands live in `.claude/commands/`:

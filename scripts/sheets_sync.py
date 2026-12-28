@@ -51,7 +51,7 @@ import sys
 import tempfile
 
 from lib import (HEADER, DEFAULT_CSV, REPO_ROOT, load_rows, write_rows, eprint,
-                 backup_path, atomic_write)
+                 backup_path, atomic_write, normalize_card_name)
 from validate import validate
 
 SHEET_ID_ENV = "MTGA_SHEET_ID"
@@ -237,6 +237,8 @@ def pull(worksheet_name, apply=False, allow_shrink=False):
         )
         return 1
     rows = [dict(zip(HEADER, row + [""] * (len(HEADER) - len(row)))) for row in data]
+    for r in rows:
+        r["Card Name"] = normalize_card_name(r["Card Name"])
     # Shrink guard (BS-03): validate() passes a header-only, ZERO-row library, so a
     # cleared / wrong / partially-loaded worksheet could replace the whole inventory
     # with nothing. Same floor and escape hatch as import_collection.

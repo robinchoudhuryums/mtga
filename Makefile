@@ -39,9 +39,11 @@ check:
 	python3 scripts/check_all.py
 
 # Fast, isolated unit tests for the pure helper functions (complements `make check`).
+# One worker per CPU core; `--dist loadfile` keeps each file on one worker, so its module-
+# and class-scoped fixtures are built once. Plain `python3 -m pytest` runs them in sequence.
 test-units:
 	python3 -m pip install --quiet -r requirements-dev.txt
-	python3 -m pytest
+	python3 -m pytest -n auto --dist loadfile
 
 # The pre-commit gate. `make check` alone passes while a unit test is red — the unit
 # layer used to run ONLY in CI, so a local cycle could land a change that broke it and

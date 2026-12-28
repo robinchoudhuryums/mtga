@@ -539,6 +539,11 @@ def _live_figures():
         ("G-86 roster walked",
          r"no corner case — \*\*\d+ of (\d+) decks\*\* hold one",
          lambda: _board_counts()[3]),
+        # The SHARE, registered beside the two counts that now carry a tolerance: both
+        # may drift a little, and this is what still warns if they drift APART.
+        ("G-86 unknown-power share %",
+         r"would under-report on (\d+)% of the roster",
+         lambda: round(100 * _board_counts()[1] / max(1, _board_counts()[3]))),
         ("G-35 decks with an uncounted nonland mana source",
          r"NOT in the counts above` \(\*\*(\d+) of \d+ decks\*\*\)",
          lambda: _board_counts()[2]),
@@ -609,12 +614,29 @@ def figure_drift():
 # EVERY tune (2026-10-07: 1112 -> 1135 and 375 -> 387 inside one deck-32 session) and
 # trained the reader to skip it, the G-07 saturation shape. The rule's ARGUMENT ("the
 # median add sits far outside the suggest window") holds until a figure moves by a real
-# margin, so drift inside ±10% is not reported. Everything not listed here stays an
-# EXACT match: a pool count or a constant should never drift silently. Keyed by label,
-# so `_live_figures`' (label, pattern, fn) triples — unpacked by tests — keep their shape.
+# margin, so drift inside ±10% is not reported.
+#
+# The ROSTER figures below joined 2026-12-28 for the same reason: they count over a
+# roster that gains a deck most weeks, and eight of them had drifted by 1-6% with no
+# rule's argument touched. A COUNT gets 10%. A median or a SHARE gets 5%, since growth
+# alone does not move those — so a change in the roster's MIX still warns while its
+# growth does not. The C band stays exact: at 3 decks, one deck is news.
+#
+# Everything not listed here stays an EXACT match: a pool count or a constant should
+# never drift silently. Keyed by label, so `_live_figures`' (label, pattern, fn)
+# triples — unpacked by tests — keep their shape.
 _DRIFT_TOLERANCE = {
     "G-22 applied swaps with a rank": 0.10,
     "G-22 median add rank": 0.10,
+    "tier-floor spread A": 0.10,
+    "tier-floor spread B": 0.10,
+    "G-86 decks with an unknown-power creature": 0.10,
+    "G-86 roster walked": 0.10,
+    "G-35 decks with an uncounted nonland mana source": 0.10,
+    "G-35 roster walked": 0.10,
+    "tier-floor top band %": 0.05,
+    "G-86 roster median board power": 0.05,
+    "G-86 unknown-power share %": 0.05,
 }
 
 

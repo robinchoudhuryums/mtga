@@ -231,7 +231,8 @@ class TestFigureDenominatorsAreRegistered:
 class TestLedgerFiguresCarryATolerance:
     """2026-10-07: G-22's two ledger counts are recomputed from recommendations.csv, which
     every `swap --apply` appends to, so an exact match re-fired the soft warning after
-    every tune. They carry a ±10% relative tolerance; every other figure stays exact."""
+    every tune. They carry a ±10% relative tolerance. The roster counts joined them on
+    2026-12-28 for the same reason; a pool count or a constant still stays exact."""
 
     def _drift(self, monkeypatch, stated, live, label="G-22 median add rank"):
         monkeypatch.setattr(cd, "_read", lambda _p: f"figure {stated} here")
@@ -249,8 +250,41 @@ class TestLedgerFiguresCarryATolerance:
         got = self._drift(monkeypatch, 64, 65, label="G-83 cost-scale pool cards")
         assert got == [("G-83 cost-scale pool cards", "64", "65")]
 
-    def test_only_the_two_ledger_counts_are_tolerant(self):
-        assert set(cd._DRIFT_TOLERANCE) == {"G-22 applied swaps with a rank",
-                                            "G-22 median add rank"}
+    # 2026-12-28: the roster counts joined. Growth alone must stay quiet; a change in the
+    # roster's MIX (a share or a median) must still warn, and sooner than a count does.
+
+    def test_a_growing_roster_is_not_reported(self, monkeypatch):
+        for label, stated, live in (("tier-floor spread A", 107, 113),
+                                    ("tier-floor spread B", 46, 45),
+                                    ("tier-floor top band %", 69, 70),
+                                    ("G-86 roster median board power", 62, 63),
+                                    ("G-86 decks with an unknown-power creature", 95, 98),
+                                    ("G-86 roster walked", 156, 161),
+                                    ("G-35 decks with an uncounted nonland mana source",
+                                     124, 125),
+                                    ("G-35 roster walked", 162, 161)):
+            assert self._drift(monkeypatch, stated, live, label=label) == [], label
+
+    def test_a_roster_count_past_the_tolerance_is_reported(self, monkeypatch):
+        got = self._drift(monkeypatch, 161, 180, label="G-86 roster walked")
+        assert got == [("G-86 roster walked", "161", "180")]
+
+    def test_a_share_warns_sooner_than_a_count(self, monkeypatch):
+        """A 7% move is growth for a count and a different roster for a share."""
+        assert self._drift(monkeypatch, 100, 107, label="tier-floor spread A") == []
+        for label in ("tier-floor top band %", "G-86 unknown-power share %",
+                      "G-86 roster median board power"):
+            assert self._drift(monkeypatch, 100, 107, label=label), label
+
+    def test_the_c_band_stays_exact(self, monkeypatch):
+        assert self._drift(monkeypatch, 3, 4, label="tier-floor spread C")
+
+    def test_only_the_ledger_and_roster_figures_are_tolerant(self):
+        assert set(cd._DRIFT_TOLERANCE) == {
+            "G-22 applied swaps with a rank", "G-22 median add rank",
+            "tier-floor spread A", "tier-floor spread B", "tier-floor top band %",
+            "G-86 roster median board power", "G-86 decks with an unknown-power creature",
+            "G-86 roster walked", "G-86 unknown-power share %",
+            "G-35 decks with an uncounted nonland mana source", "G-35 roster walked"}
         labels = {label for label, _p, _f in cd._live_figures()}
         assert set(cd._DRIFT_TOLERANCE) <= labels, "a tolerance keyed to a dead label"

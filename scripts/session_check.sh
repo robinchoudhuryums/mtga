@@ -1,7 +1,8 @@
 #!/bin/sh
 # SessionStart hook body (called from .claude/settings.json).
 #
-# The full pytest suite (~2-4 min) used to run on EVERY session resume; one long
+# The full pytest suite (~1-2 min in parallel, several times that in sequence) used to
+# run on EVERY session resume; one long
 # session resumed ~a dozen times and spent ~half an hour re-proving an unchanged
 # tree. It also caught a real regression at startup once (the _printing_of DFC
 # display bug greeted a resume as "1 failed"), so the tripwire must stay armed —
@@ -50,7 +51,11 @@ if [ -n "$sig" ] && [ -f "$SIG_FILE" ] && [ "$(cat "$SIG_FILE")" = "$sig" ]; the
     exit 0
 fi
 
-result=$(python3 -m pytest 2>&1 | grep -aE '[0-9]+ (passed|failed|error)' | tail -1)
+# In parallel when pytest-xdist is installed; without it the same suite runs in sequence.
+par=""
+python3 -c 'import xdist' 2>/dev/null && par="-n auto --dist loadfile"
+# shellcheck disable=SC2086  # $par is a list of flags, or nothing
+result=$(python3 -m pytest $par 2>&1 | grep -aE '[0-9]+ (passed|failed|error)' | tail -1)
 echo "[unit tests] $result"
 case "$result" in
     *failed*|*error*) rm -f "$SIG_FILE" ;;

@@ -20,7 +20,7 @@ Usage:
 
 import sys
 
-from lib import HEADER, DEFAULT_CSV, load_rows, eprint
+from lib import HEADER, DEFAULT_CSV, load_rows, normalize_card_name, eprint
 
 
 def validate(path):
@@ -80,9 +80,10 @@ def validate(path):
         # row beside a full-name row of the same (set, collector) is the split-count
         # shape BS2-02 fixed in the writers, and this gate could not see it (broad-scan
         # BS11-27). A collector number is unique within a set, so two DISTINCT cards can
-        # never collide on (front, set, collector).
+        # never collide on (front, set, collector). NORMALISED first: Arena's three-slash
+        # `Crime /// Punishment` never reached the front `Crime` (2026-12-27).
         key = (
-            name.split(" // ")[0].strip().lower(),
+            normalize_card_name(name).split(" // ")[0].strip().lower(),
             (row.get("Set Code") or "").strip().lower(),
             (row.get("Collector #") or "").strip().lower(),
         )

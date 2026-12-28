@@ -45,7 +45,8 @@ import os
 import re
 import sys
 
-from lib import BASICS as lib_BASICS, DEFAULT_CSV, load_rows, write_rows, eprint
+from lib import (BASICS as lib_BASICS, DEFAULT_CSV, load_rows, normalize_card_name,
+                 write_rows, eprint)
 
 # <qty> <name> optionally followed by (SET) and a collector number.
 # The NAME may not contain a TAB. An Arena line never does, while a quantity-first
@@ -111,7 +112,9 @@ def parse(text, skip_basics=False):
             warnings.append(f"line {lineno}: could not parse {raw.strip()!r}")
             continue
         qty = int(m.group(1))
-        name = m.group(2).strip()
+        # Arena writes a split card as `Crime /// Punishment`; every file here uses two
+        # slashes, so the raw name matched no row and appended a second one (2026-12-27).
+        name = normalize_card_name(m.group(2))
         set_code = (m.group(3) or "").strip()
         collector = (m.group(4) or "").strip()
         if skip_basics and name.lower() in BASICS:
