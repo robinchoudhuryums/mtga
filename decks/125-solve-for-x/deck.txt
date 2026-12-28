@@ -35,6 +35,10 @@
 #: notes: 2026-12-28 six more, the owner's picks: Engineered Explosives, Hangarback Walker, March of Swirling Mist, Llanowar
 #: notes: Elves, Immortus and Invasion of Ikoria out; Paradox Engine, Broodguard Elite, Glamdring, Jadzia Dax, Berta and
 #: notes: Chord of Calling in. The owner passed on cutting Nyxbloom Ancient, Branching Evolution and Goldvein Hydra.
+#: notes: 2026-12-28 two more, the owner's call: Arcane Signet and Up the Beanstalk out, Rishkar and Leyline Immersion in.
+#: notes: LEYLINE IMMERSION goes on Zimone once she can tap: five mana at once, for spells only (not equip or abilities).
+#: notes: Hold Tyvar's Stand, Slip Out the Back or Heroic Intervention with it; removal in response takes both cards.
+#: notes: RISHKAR's counters: Zimone and himself, or Incubation Druid, which then taps for three.
 #: notes: Rashmi: a revealed X card has mana value X=0 off the stack, so decline the free cast and put it into your hand.
 #: notes: Mathemagics draws 2^X: X=4 is 16 cards, X=5 is 32. Check your library before going higher.
 #: notes: Doppelgang on a legendary permanent makes copies the legend rule removes; aim it at Hydras, lands and theirs.
@@ -75,7 +79,6 @@
 1 Anina, Natural Parallelist (YSOS) 14
 1 Geometer's Arthropod (SOS) 191
 1 Scalar Scholar (YSOS) 25
-1 Up the Beanstalk (WOE) 195
 1 Rashmi, Eternities Crafter (KLR) 202
 1 Berta, Wise Extrapolator (SOS) 175
 1 Jin-Gitaxias, Progress Tyrant (NEO) 59
@@ -102,12 +105,13 @@
 1 Fanatic of Rhonas (MH3) 152
 1 Kinnan, Bonder Prodigy (IKO) 192
 1 Selvala, Heart of the Wilds (JMP) 429
-1 Arcane Signet (FRC) 20
+1 Rishkar, Peema Renegade (J25) 708
 1 Badgermole Cub (TLA) 167
 1 Astral Cornucopia (BRR) 5
 1 Nyxbloom Ancient (THB) 190
 1 Delighted Halfling (LTR) 158
 1 Paradox Engine (KLR) 259
+1 Leyline Immersion (MAT) 21
 
 # Other answers and protection
 1 Cyclonic Rift (SOA) 14
@@ -145,8 +149,6 @@
 #~ +Lithoform Engine | {3}, {T}: copy an X spell; benched as slow (four mana, then three more)
 #~ +Genesis Wave | huge at X=8+, but every X creature it puts in dies at X=0
 #~ +The Earth Crystal | green spells cost {1} less and +1/+1 counters double; benched to stay apart from deck 94
-#~ +Rishkar, Peema Renegade | two counters on arrival, then Zimone and every creature with a counter tap for green
-#~ +Leyline Immersion | Zimone taps for five mana the turn it lands if she is not summoning sick, and gains ward 2
 #~ +Divergent Equation | instant that returns up to X instants and sorceries; {X}{X} suits the discount, but it is dead early
 #~ +Shang-Chi, Martial Mentor | counter doubler; seven mana makes him a 10/10 the turn he enters
 #~ +Hooded Hydra | leaves a Snake for each counter when it dies; no evasion
