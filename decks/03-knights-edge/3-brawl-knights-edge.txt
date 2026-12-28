@@ -9,18 +9,21 @@
 #: archetype: air. Knight makers (History of Benalia, The Circle of Loyalty, Gideon, Summon: Knights of Round) and
 #: archetype: Captain Picard fill the board; the lords and Knight payoffs (Benalish Marshal, Valiant Knight, Kinsbaile
 #: archetype: Cavalier, Vanquisher's Banner, An Unexpected Party, Patchwork Banner) grow it and draw cards; Odric shares
-#: archetype: flying and double strike with the team; Akroma's Will and Moonshaker Cavalry end the game. DISTINCT from deck 3, the 60-card Standard go-wide list this was converted from.
+#: archetype: flying and double strike with the team; Akroma's Will and Moonshaker Cavalry end the game.
+#: archetype: DISTINCT from deck 3, the 60-card Standard go-wide list this was converted from.
 #: notes: 2026-12-28 converted from the 60-card Standard Brawl version (the repo holds only Standard and 100-card Brawl,
 #: notes: owner's rule) and rebuilt around Knights, since the Historic pool has the density Standard lacked. Carried over:
 #: notes: Dion, Summon: Knights of Round, Elspeth Storm Slayer, Moonshaker Cavalry, Crib Swap. The Ninja,
 #: notes: lifegain and Hero cards were cut because Dion does nothing for them. Summon: Bahamut (nine mana) was cut too;
 #: notes: the flavour slot is open if the owner wants it back.
 #: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/knights-edge (97 candidates);
-#: notes: the owner approved fifteen swaps the same day (twelve spells, three lands), led by Captain Picard, Umezawa's
+#: notes: the owner approved eighteen swaps the same day (fifteen spells, three lands), led by Captain Picard, Umezawa's
 #: notes: Jitte, Odric and Sephara. Sephara taps four fliers, so pay for her after combat with vigilant Knights.
-#: notes: NAME KNIGHT with Roaming Throne, Vanquisher's Banner, Herald's Horn, Patchwork Banner, Urza's Incubator, An
-#: notes: Unexpected Party, Three Tree City and Cavern of Souls. Winnowing keeps every creature sharing a type with the one
-#: notes: you choose, so choose a Human Knight; Winds of Abandon with overload never touches your side.
+#: notes: NAME KNIGHT with Roaming Throne, Vanquisher's Banner, Patchwork Banner, Urza's Incubator, An Unexpected Party,
+#: notes: Three Tree City and Cavern of Souls. Winds of Abandon with overload never touches your side.
+#: notes: The Mind Stone, once harnessed, blinks one permanent each end step: The Seriema finds a legend again, Adherent's
+#: notes: Heirloom a Knight again, Dion makes another Knight, and The One Ring drops its burden counters. Picard's seven
+#: notes: Officers can fetch The Seriema, the deck's one Spacecraft.
 #: notes: Roaming Throne also doubles the chapters of Summon: Knights of Round (a Knight) and Dion's own Knight token.
 #: notes: Akroma's Will gives both modes while Dion is on the battlefield. Crib Swap is a Knight card (changeling).
 
@@ -28,7 +31,6 @@
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
 
 # Knights
-1 Dauntless Bodyguard (DOM) 14
 1 Worthy Knight (ELD) 36
 1 Knight of the White Orchid (PIO) 21
 1 White Orchid Phantom (MH3) 47
@@ -77,7 +79,7 @@
 # Card advantage and Knight payoffs
 1 Vanquisher's Banner (XLN) 251
 1 Urza's Incubator (MH3) 297
-1 Herald's Horn (JMP) 469
+1 Adherent's Heirloom (YECL) 29
 1 Patchwork Banner (BLB) 247
 1 Caretaker's Talent (BLB) 6
 1 Tocasia's Welcome (BRO) 30
@@ -85,6 +87,8 @@
 1 Horn of the Mark (LTR) 241
 1 An Unexpected Party // At the Door (HOB) 29
 1 Flowering of the White Tree (LTR) 15
+1 The Seriema (EOE) 35
+1 The One Ring (LTR) 246
 
 # Ramp
 1 Arcane Signet (FRC) 20
@@ -98,7 +102,6 @@
 1 Erode (SOS) 15
 1 Stroke of Midnight (FDN) 148
 1 Crib Swap (ECL) 11
-1 Winnowing (ECL) 43
 1 Winds of Abandon (SOA) 12
 1 Akroma's Will (SOA) 1
 
@@ -116,6 +119,5 @@
 1 Three Tree City (BLB) 260
 1 Monumental Henge (MH3) 222
 
-#~ +The One Ring | next in: the strongest draw, card draw is the thin area
-#~ +Adherent's Heirloom | next in: finds a Knight, then makes creature mana
-#~ +The Seriema | next in: finds Picard, Odric or Cloud, and Picard can fetch it
+#~ +Metallic Mimic | next in, for Mind Stone: every Knight and Knight token enters with a counter
+#~ +God-Eternal Oketra | next in, for Nadaar: a 4/4 with every creature spell

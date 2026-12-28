@@ -833,9 +833,9 @@
  "reasons": {
   "Captain Jean-Luc Picard": {
    "group": "In the deck",
-   "text": "In since 2026-12-28, for Honored Knight-Captain. A lord for your whole team, and every creature spell also brings a 1/1 Officer that he makes a 2/2. Casting him makes a Knight with The Circle of Loyalty.",
+   "text": "In since 2026-12-28, for Honored Knight-Captain. A lord for your whole team, and every creature or Spacecraft spell brings a 1/1 Officer that he makes a 2/2. Seven untapped Officers fetch The Seriema as a 5/5 flier.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Umezawa's Jitte": {
@@ -847,9 +847,9 @@
   },
   "Cloud, Midgar Mercenary": {
    "group": "In the deck",
-   "text": "In since 2026-12-28, for Search for Glory. Finds any of your five equipment and doubles its triggers while he carries it: Sword of Fire and Ice then draws two and deals 2 twice.",
+   "text": "In since 2026-12-28, for Search for Glory. Finds any of your five equipment and doubles its triggers while he carries it: Sword of Fire and Ice then draws two and deals 2 twice. The Seriema finds him.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Odric, Lunarch Marshal": {
@@ -882,16 +882,16 @@
   },
   "Winds of Abandon": {
    "group": "In the deck",
-   "text": "In since 2026-12-28, for Kindred Judgment. Two mana exiles one creature, six exiles all of theirs and leaves yours alone. They get basic lands in return, so cast the big one when it wins.",
+   "text": "In since 2026-12-28, for Kindred Judgment. Two mana exiles one creature, six exiles all of theirs and leaves yours alone. The deck's only sweeper now. They get basic lands in return.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Flowering of the White Tree": {
    "group": "In the deck",
-   "text": "In since 2026-12-28, for Unbreakable Formation. A two-mana anthem for everyone. Legends get +2/+1 and ward 1 instead: Dion, Picard, Cloud, Odric, Sephara, Adeline and more.",
+   "text": "In since 2026-12-28, for Unbreakable Formation. A two-mana anthem for everyone. Your eight legendary creatures get +2/+1 and ward 1 instead, Dion included.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Champions of Tyr": {
@@ -903,23 +903,23 @@
   },
   "Horn of the Mark": {
    "group": "In the deck",
-   "text": "In since 2026-12-28, for Basri, Tomorrow's Champion. Attack with two or more creatures and take the best creature from the top five. With 30 creatures in the library it finds one about five times in six.",
+   "text": "In since 2026-12-28, for Basri, Tomorrow's Champion. Attack with two or more creatures and take the best creature from the top five. With 29 creatures in the library it finds one about four times in five.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "The Mind Stone": {
    "group": "In the deck",
-   "text": "In since 2026-12-28, for Battle Menu. Makes white mana from turn two. Late, six mana turns it on for good: each end step it blinks a permanent, such as Dion for another Knight.",
+   "text": "In since 2026-12-28, for Battle Menu. White mana from turn two. Six mana turns it on for good, and then it blinks a permanent every end step: The Seriema finds a legend, the Heirloom finds a Knight, Dion makes one. Much better since those joined.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Monumental Henge": {
    "group": "In the deck",
-   "text": "In since 2026-12-28, for a Plains. Also digs five cards deep for a legend, artifact or Saga; you run about 28. It enters untapped beside a Plains.",
+   "text": "In since 2026-12-28, for a Plains. Also digs five cards deep for a legend, artifact or Saga, and 30 of your nonland cards qualify. Enters untapped beside a Plains.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Three Tree City": {
@@ -937,38 +937,38 @@
    }
   },
   "Adherent's Heirloom": {
-   "group": "Cards and mana",
-   "text": "Finds a creature of your library's commonest type, then taps for creature mana. A card and a mana source for three. Suggested for Herald's Horn, whose discount Urza's Incubator now does better.",
+   "group": "In the deck",
+   "text": "In since 2026-12-28, for Herald's Horn. Finds a Knight, your commonest creature type, then taps for creature mana. The Mind Stone can blink it for a Knight every turn.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "The One Ring": {
-   "group": "Cards and mana",
-   "text": "The strongest draw card on Arena: a turn of full protection, then more cards every turn. Card draw is still the deck's thinnest area. Suggested for Winnowing.",
+   "group": "In the deck",
+   "text": "In since 2026-12-28, for Winnowing. A turn of full protection, then one more card each turn than the last. The Mind Stone can blink it to clear the counters when the life loss gets dangerous.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Metallic Mimic": {
    "group": "Knight payoffs and anthems",
-   "text": "Two mana, and every Knight after it enters with a counter, tokens too. With Basri's Lieutenant, each Knight that dies leaves a new Knight, which enters with its own counter and does the same.",
+   "text": "Two mana, and every Knight after it enters with a counter, tokens too. With Basri's Lieutenant, each Knight that dies leaves a new Knight, which does the same. Suggested for Mind Stone, now that the deck has better rocks.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "God-Eternal Oketra": {
    "group": "More tokens",
-   "text": "Every creature spell adds a 4/4 with vigilance. A 3/6 double striker that goes back into the library if they kill it. Five mana.",
+   "text": "Every creature spell adds a 4/4 with vigilance, and you have 29 of them besides her. If she dies or is exiled, she can go back into your library third from the top. Suggested for Nadaar.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Mondrak, Glory Dominus": {
    "group": "More tokens",
-   "text": "Doubles every token, on a 4/4 body for four. 16 of your nonland cards make tokens, Dion and Picard included. You own it, and Elspeth, Storm Slayer already does the same.",
+   "text": "Doubles every token, on a 4/4 body for four. 16 of your nonland cards make tokens, and Picard makes one with every creature. You own it, and The Seriema can find it.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Anointed Procession": {
@@ -980,30 +980,30 @@
   },
   "Exalted Sunborn": {
    "group": "More tokens",
-   "text": "A flying lifelinker that doubles tokens. Warp it for two mana on the turn you cast History of Benalia or The Circle of Loyalty's ability. You own it.",
+   "text": "A flying lifelinker that doubles tokens, so it helps pay for Sephara and gives Odric lifelink to share. Warp it for two mana on the turn you cast History of Benalia. You own it.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Serra Paragon": {
    "group": "Cards and mana",
-   "text": "A 3/4 flier that replays a land or a permanent of mana value 3 or less from your graveyard each turn. 33 of your nonland cards qualify. You own it.",
+   "text": "A 3/4 flier that replays a land or a permanent of mana value 3 or less from your graveyard each turn. 33 of your nonland cards qualify, The Seriema and Cloud included. You own it.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Elesh Norn, Mother of Machines": {
    "group": "More tokens",
-   "text": "Your enter triggers happen twice, 16 creatures' worth, and theirs stop. Dion brings two Knights and Cloud finds two equipment. You own her.",
+   "text": "Enter triggers happen twice for you, 16 creatures' worth plus The Seriema and the Heirloom, and theirs stop. The Seriema can find her. You own her.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Myrel, Shield of Argive": {
    "group": "Answers and protection",
-   "text": "Opponents can't cast anything on your turn, so your attack goes through. Her Soldiers aren't Knights. You own her.",
+   "text": "Opponents can't cast anything on your turn, so your attack goes through. The Seriema can find her. Her Soldiers aren't Knights. You own her.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Grand Abolisher": {
@@ -1022,9 +1022,9 @@
   },
   "In the Trenches": {
    "group": "Knight payoffs and anthems",
-   "text": "A team anthem for three that exiles a permanent once, late. You own it.",
+   "text": "A team anthem for three that exiles a permanent once, late. The deck has about ten anthems and lords already. You own it.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Collective Effort": {
@@ -1043,16 +1043,16 @@
   },
   "Kaldra Compleat": {
    "group": "Equipment",
-   "text": "Stoneforge Mystic puts it into play for two mana: a 5/5 with haste, trample and indestructible. Cloud now finds it too, and Odric shares its keywords with your whole team. You own it.",
+   "text": "Stoneforge Mystic puts it into play for two mana: a 5/5 with haste, trample and indestructible. Cloud finds it too, and Odric shares its keywords with your whole team. The best owned equipment still outside the deck.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Maul of the Skyclaves": {
    "group": "Equipment",
-   "text": "Attaches itself, then gives +2/+2, flying and first strike. Your Knights already fly while Dion is out.",
+   "text": "Attaches itself, then gives +2/+2, flying and first strike. Your Knights already fly while Dion is out, and the Swords do more.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Buster Sword": {
@@ -1071,16 +1071,16 @@
   },
   "Andúril, Flame of the West": {
    "group": "Equipment",
-   "text": "On a legend like Dion, each attack brings two flying Spirits already attacking.",
+   "text": "On any of your eight legendary creatures, each attack brings two flying Spirits already attacking. Those fliers can pay for Sephara next turn.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Sword of Hearth and Home": {
    "group": "Equipment",
-   "text": "A hit blinks Dion for another Knight and finds a land. One more Sword for Stoneforge Mystic to find.",
+   "text": "A hit blinks Dion for another Knight or Cloud for another equipment, and finds a land.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Sword of Forge and Frontier": {
@@ -1092,16 +1092,16 @@
   },
   "Genji Glove": {
    "group": "Spice",
-   "text": "Double strike and a second combat every turn. Odric now gives that double strike to everyone, at both combats. Five mana plus three to equip. Final Fantasy, and you own it.",
+   "text": "Double strike and a second combat every turn, and Odric gives that double strike to everyone at both. Five mana plus three to equip, so it's slow. Final Fantasy, and you own it.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Dragoon's Lance": {
    "group": "Spice",
-   "text": "Two mana for a 1/1 already holding it: a Knight that flies on your turn. Small, but it fits the Final Fantasy theme and you own it.",
+   "text": "Two mana for a small Knight that flies on your turn. Cloud can find it, but he'd rather find anything else. Fits the Final Fantasy theme and you own it.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Adelbert Steiner": {
@@ -1141,16 +1141,16 @@
   },
   "Lena, Selfless Champion": {
    "group": "Knights",
-   "text": "A 1/1 for each nontoken creature. Six mana, and the Soldiers aren't Knights.",
+   "text": "A 1/1 for each nontoken creature. Six mana, the Soldiers aren't Knights, and the deck has better six-mana turns.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Kwende, Pride of Femeref": {
    "group": "Knights",
-   "text": "Double strike for creatures with first strike. You have about four, and Kinsbaile Cavalier gives it to every Knight.",
+   "text": "Double strikes himself, so Odric gives it to the whole team. Kinsbaile Cavalier and Shrike Force already do that job better.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Westfold Rider": {
@@ -1169,37 +1169,37 @@
   },
   "Hopeful Vigil": {
    "group": "Knights",
-   "text": "A 2/2 Knight for two mana, spread over an enchantment. Fine filler.",
+   "text": "A 2/2 Knight for two mana, spread over an enchantment. Filler, and the deck no longer has room for filler.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Zhalfirin Lancer": {
    "group": "Knights",
-   "text": "Grows for a turn when another Knight enters. Only a body on its own.",
+   "text": "Grows for a turn when another Knight enters. Only a body on its own, and your other three-drops all do more.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Adaptive Automaton": {
    "group": "Knight payoffs and anthems",
-   "text": "Another three-mana Knight lord, and it counts as a Knight itself.",
+   "text": "Another three-mana Knight lord. With about ten anthems and lords in the deck, the next one adds little.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Rally the Ranks": {
    "group": "Knight payoffs and anthems",
-   "text": "A two-mana Knight anthem. Flowering of the White Tree, now in the deck, costs the same and does more.",
+   "text": "A two-mana Knight anthem. Flowering of the White Tree costs the same and does more, and the deck has enough of them.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Radiant Destiny": {
    "group": "Knight payoffs and anthems",
-   "text": "A three-mana Knight anthem that adds vigilance at ten permanents.",
+   "text": "A three-mana Knight anthem. The deck has about ten of these effects already.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Chronicle of Victory": {
@@ -1211,65 +1211,65 @@
   },
   "Coalition Construct": {
    "group": "Knight payoffs and anthems",
-   "text": "Knights in play and in hand get +1/+1 for good, even if it dies. Later draws miss out.",
+   "text": "Knights in play and in hand get +1/+1 for good, even if it dies. One more lord in a deck with plenty.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Lifecraft Engine": {
    "group": "Knight payoffs and anthems",
-   "text": "A Knight anthem that can also attack as a 4/4 Vehicle. You own it.",
+   "text": "A Knight anthem that can also attack as a 4/4 Vehicle. The deck has enough anthems. You own it.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Banner of Kinship": {
    "group": "Knight payoffs and anthems",
-   "text": "A huge bonus if you already have a board, and nothing if you don't. Five mana.",
+   "text": "A huge bonus if you already have a board, and nothing if you don't. Five mana, and the deck has enough anthems.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Paladin Class": {
    "group": "Knight payoffs and anthems",
-   "text": "One mana to tax their tricks on your turn, three more for an anthem. Good early and late.",
+   "text": "One mana to tax their tricks on your turn, three more for an anthem. Decent early, but the deck has enough anthems.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Always Watching": {
    "group": "Knight payoffs and anthems",
-   "text": "An anthem with vigilance that skips tokens, and tokens are half your board.",
+   "text": "An anthem with vigilance that skips tokens, and your tokens now include Picard's Officers.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Dictate of Heliod": {
    "group": "Knight payoffs and anthems",
-   "text": "+2/+2 for everyone at instant speed. Five mana, and a surprise in combat.",
+   "text": "+2/+2 for everyone at instant speed. Five mana, and An Unexpected Party gives Knights the same for four.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Elesh Norn, Grand Cenobite": {
    "group": "Knight payoffs and anthems",
-   "text": "+2/+2 for you and -2/-2 for them. It usually wins the game, for seven mana.",
+   "text": "+2/+2 for you and -2/-2 for them. The Seriema can find her, and she covers for the sweeper you cut. Seven mana.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Cathars' Crusade": {
    "group": "Spice",
-   "text": "Every creature that enters puts a counter on the whole team. With your Knight makers it gets out of hand quickly. Five mana, and nothing the turn it lands.",
+   "text": "Every creature that enters puts a counter on the whole team, and Picard makes two enter for each creature spell. Five mana, and nothing the turn it lands.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Duelist's Heritage": {
    "group": "Knight payoffs and anthems",
-   "text": "Double strike for one attacker each combat, yours or a Sword carrier's. Three mana with no upkeep.",
+   "text": "Double strike for one attacker each combat. Kinsbaile Cavalier, Odric with Shrike Force, and Akroma's Will already cover double strike.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Wedding Announcement // Wedding Festivity": {
@@ -1281,16 +1281,16 @@
   },
   "Welcoming Vampire": {
    "group": "Cards and mana",
-   "text": "Draws when a small creature enters, on a flying body. A lord makes your 2/2 Knights enter as 3/3s, and those don't count.",
+   "text": "Draws when a small creature enters, on a flying body. With this many lords and anthems, most of your creatures enter above 2 power.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Enduring Innocence": {
    "group": "Cards and mana",
-   "text": "The same draw with the same problem: your lords push Knight tokens past 2 power. You own it.",
+   "text": "Draws when a small creature enters. With this many lords and anthems, most of yours enter above 2 power. You own it.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Esper Sentinel": {
@@ -1309,30 +1309,30 @@
   },
   "Dawn of a New Age": {
    "group": "Cards and mana",
-   "text": "Draws one card per creature you had when it entered, one a turn. Weak on an empty board. You own it.",
+   "text": "Draws one card per creature you had when it entered, one a turn. The One Ring does this without a board. You own it.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Reckoner Bankbuster": {
    "group": "Cards and mana",
-   "text": "Three slow cards and a 4/4 Vehicle. Colourless and always fine.",
+   "text": "Three slow cards and a 4/4 Vehicle. The One Ring and Horn of the Mark draw faster.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Pearl Medallion": {
    "group": "Cards and mana",
-   "text": "50 of your 63 nonland cards are white, and each costs one less. Urza's Incubator now covers the Knights, so this mostly helps answers and enchantments.",
+   "text": "49 of your 63 nonland cards are white, and each costs one less. The deck now has six ways to make or save mana, so the slot is better spent elsewhere.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Pillar of Origins": {
    "group": "Cards and mana",
-   "text": "A two-mana rock that pays only for Knights. The Mind Stone, now in the deck, pays for anything.",
+   "text": "A two-mana rock that pays only for Knights. The Mind Stone and Adherent's Heirloom both do more.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "White Lotus Tile": {
@@ -1351,9 +1351,9 @@
   },
   "Gideon Blackblade": {
    "group": "Planeswalkers",
-   "text": "A 4/4 attacker for three on your turn that gives another creature vigilance, lifelink or indestructible. You own him.",
+   "text": "A 4/4 attacker for three on your turn that helps another creature. Solid, but not a Knight, and your three-drops are strong. You own him.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Elspeth, Sun's Champion": {
@@ -1365,9 +1365,9 @@
   },
   "Restoration Angel": {
    "group": "Answers and protection",
-   "text": "Saves Dion from removal by blinking him, and he brings another Knight. Also helps pay for Sephara. You own her.",
+   "text": "Saves Dion from removal by blinking him, or blinks Cloud for another equipment. A flier for Sephara. You own her.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Personify": {
@@ -1379,44 +1379,44 @@
   },
   "Teferi's Protection": {
    "group": "Answers and protection",
-   "text": "Your whole board and life total skip a turn. With Unbreakable Formation out, Guardian of Faith and Akroma's Will are the other ways to save the team.",
+   "text": "Your whole board and life total skip a turn. Guardian of Faith and Akroma's Will are the only cards left that save the whole team, so this is worth more than before.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Giver of Runes": {
    "group": "Answers and protection",
-   "text": "Protects Dion every turn for one mana. Not a Knight, and it's a small target.",
+   "text": "Protects Dion every turn for one mana. With Dauntless Bodyguard and Mithril Coat out, nothing else cheap does. It's a small target.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Selfless Spirit": {
    "group": "Answers and protection",
-   "text": "Sacrifice it to save the team from a wrath. More useful now that Unbreakable Formation is out, and it can help pay for Sephara.",
+   "text": "Sacrifice it to save the team from a wrath. Only Guardian of Faith and Akroma's Will still do that, and this flier can also help pay for Sephara. The best protection card to bring in.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Boromir, Warden of the Tower": {
    "group": "Answers and protection",
-   "text": "Saves the team once and counters free spells. Not a Knight.",
+   "text": "Saves the team once and counters free spells. Legendary, so The Seriema finds him and Flowering gives him ward. Only two other cards save the whole team now.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Solitude": {
    "group": "Answers and protection",
-   "text": "Exiles a creature for no mana if you give up a white card. The deck already has 16 answers.",
+   "text": "Exiles a creature for no mana if you give up a white card. The deck has 15 answers, so this is a luxury.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Luminarch Aspirant": {
    "group": "Spice",
-   "text": "A counter every turn. Very strong alone, but it does nothing for Knights.",
+   "text": "A counter every turn. Very strong alone, but it does nothing for Knights and the two-drops are full.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Moogles' Valor": {
@@ -1428,9 +1428,9 @@
   },
   "United Front": {
    "group": "More tokens",
-   "text": "X bodies and a counter for the whole team. They're Allies, not Knights. You own it.",
+   "text": "X bodies and a counter for the whole team. They're Allies, not Knights, and you have better uses for that mana. You own it.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Summon: Bahamut": {
@@ -1442,16 +1442,16 @@
   },
   "Divine Visitation": {
    "group": "Spice",
-   "text": "Your Knight tokens become 4/4 flying Angels. Bigger, but no longer Knights, so your Knight lords and Dion skip them.",
+   "text": "Your Knight tokens become 4/4 flying Angels. No longer Knights, so your Knight lords and Dion skip them, and Picard's Officers stop counting toward his seven.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Recruiter of the Guard": {
    "group": "Cards and mana",
-   "text": "Finds 12 of your creatures, Cloud, Werefox Bodyguard and Kinsbaile Cavalier included. A tutor on a 1/1.",
+   "text": "Finds 11 of your creatures, Cloud, Stoneforge Mystic and Kinsbaile Cavalier included. The Seriema does the same job for legends.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Soulstone Sanctuary": {
@@ -1463,9 +1463,9 @@
   },
   "Faceless Haven": {
    "group": "Lands",
-   "text": "A 4/3 Knight each turn, if your basics are snow-covered. That means swapping all 27 Plains.",
+   "text": "A 4/3 Knight each turn, if your basics are snow-covered. That means swapping all 27 Plains, and Soulstone Sanctuary needs none of it.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Snow-Covered Plains": {
@@ -1477,16 +1477,16 @@
   },
   "Nykthos, Shrine to Nyx": {
    "group": "Lands",
-   "text": "Lots of mana once a few cards with two or three white symbols are out. Makes no white mana early.",
+   "text": "Lots of mana once a few cards with two or three white symbols are out. No white mana early, and Three Tree City already fills that role.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Plaza of Heroes": {
    "group": "Lands",
-   "text": "Makes white only for legends or beside one. It can save Dion once. You own it.",
+   "text": "Makes white for your 19 legendary spells, or for anything beside a white legend, and can save Dion once. The best utility land left to add. You own it.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Kabira Takedown // Kabira Plateau": {
@@ -1498,9 +1498,9 @@
   },
   "Echoing Cavern": {
    "group": "Lands",
-   "text": "White mana only for Knight spells, then finds a Knight once. Cavern of Souls already strains your white. You own it.",
+   "text": "White mana only for Knight spells, then finds a Knight once. You already run Cavern of Souls, and another land like it strains your white. You own it.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Hanweir Militia Captain // Westvale Cult Leader": {
@@ -1518,10 +1518,10 @@
    }
   },
   "Dauntless Bodyguard": {
-   "group": "In the deck",
-   "text": "One mana to protect one creature once, if that creature is already out. A Knight body otherwise.",
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for The Seriema. One mana to protect one creature once, if that creature was already out.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Worthy Knight": {
@@ -1554,30 +1554,30 @@
   },
   "Skyknight Squire": {
    "group": "In the deck",
-   "text": "Grows with every creature and becomes a flying Knight after three.",
+   "text": "Grows with every creature and becomes a flying Knight after three. Picard brings two for each creature spell.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Acclaimed Contender": {
    "group": "In the deck",
-   "text": "Finds a Knight, equipment or legendary artifact in the top five, if you already have a Knight. Dion counts.",
+   "text": "A 3/3 that digs five cards deep if you have another Knight. 31 of your other cards are hits now, so it finds one more than four times in five.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Adeline, Resplendent Cathar": {
    "group": "In the deck",
-   "text": "Big, and brings an attacker every turn. One of the strongest cards in the deck.",
+   "text": "Big, and brings an attacker every turn. One of the strongest cards in the deck, and The Seriema can find her.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Benalish Marshal": {
    "group": "In the deck",
-   "text": "+1/+1 for the whole team at three mana. On curve about 70% of the time.",
+   "text": "+1/+1 for the whole team at three mana. On curve about 67% of the time since the land swaps.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Danitha Capashen, Paragon": {
@@ -1589,9 +1589,9 @@
   },
   "Shrike Force": {
    "group": "In the deck",
-   "text": "Flying, double strike and vigilance. Every anthem and Sword counts twice.",
+   "text": "Flying, double strike and vigilance, and Odric gives all three to the team. Every anthem and Sword counts twice.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Werefox Bodyguard": {
@@ -1603,16 +1603,16 @@
   },
   "Guardian of Faith": {
    "group": "In the deck",
-   "text": "Saves your team from a wrath or Dion from removal, at instant speed.",
+   "text": "Saves your team from a wrath or Dion from removal, at instant speed. One of only two cards left that save the whole team.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Nadaar, Selfless Paladin": {
    "group": "In the deck",
-   "text": "A dungeon room each time he attacks, then an anthem. Slow but steady.",
+   "text": "A dungeon room each time he attacks, then an anthem. The slowest of your three-drops, and the deck has plenty of anthems. Suggested cut for God-Eternal Oketra.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Hero of Bladehold": {
@@ -1659,9 +1659,9 @@
   },
   "Thalia's Lancers": {
    "group": "Cut",
-   "text": "Cut 2026-12-28 for Odric, Lunarch Marshal. Finds a legend, on a 4/4 first striker. More targets now than before, but still five mana.",
+   "text": "Cut 2026-12-28 for Odric, Lunarch Marshal. Finds a legend, on a 4/4 first striker. The Seriema now does it for three mana instead of five.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Knight-Errant of Eos": {
@@ -1701,16 +1701,16 @@
   },
   "Stoneforge Mystic": {
    "group": "In the deck",
-   "text": "Finds your best equipment and puts it into play for two mana.",
+   "text": "Finds your best equipment and puts it into play for two mana. Umezawa's Jitte is usually the one.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Roaming Throne": {
    "group": "In the deck",
-   "text": "Doubles the triggers of your Knights, Dion's token included, and hides behind ward 2.",
+   "text": "Doubles the triggers of your other Knights: Dion, Hero of Bladehold, Adeline, Cavalier of Dawn, Moonshaker Cavalry and the Knights of Round chapters. Hides behind ward 2.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Skyclave Apparition": {
@@ -1729,9 +1729,9 @@
   },
   "The Circle of Loyalty": {
    "group": "In the deck",
-   "text": "An anthem that costs less with each Knight and makes more of them.",
+   "text": "An anthem that costs less with each Knight and makes one whenever you cast a legendary spell. You have 18 others now.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Battle Menu": {
@@ -1785,16 +1785,16 @@
   },
   "Sigiled Sword of Valeron": {
    "group": "In the deck",
-   "text": "A Knight each attack. Its carrier counts as a Knight too.",
+   "text": "A Knight each attack, two if Cloud carries it. Its carrier counts as a Knight too. The weakest of the five equipment, and the one to cut for Kaldra Compleat.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Mithril Coat": {
    "group": "Cut",
-   "text": "Cut 2026-12-28 for Umezawa's Jitte. Makes Dion indestructible at instant speed. The first cut to bring back if Dion keeps dying.",
+   "text": "Cut 2026-12-28 for Umezawa's Jitte. Makes Dion indestructible at instant speed, and Cloud or Stoneforge can find it. The first cut to bring back if Dion keeps dying.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Vanquisher's Banner": {
@@ -1806,16 +1806,16 @@
   },
   "Icon of Ancestry": {
    "group": "Cut",
-   "text": "Cut 2026-12-28 for Urza's Incubator. A small anthem that digs for Knights at three mana a time.",
+   "text": "Cut 2026-12-28 for Urza's Incubator. A small anthem that digs for Knights at three mana a time. The deck has enough anthems and better draw.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Herald's Horn": {
-   "group": "In the deck",
-   "text": "A small discount, and an extra Knight on some turns. Urza's Incubator does the discount better now.",
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Adherent's Heirloom. A small discount and an extra Knight on some turns. Urza's Incubator does the discount better.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Patchwork Banner": {
@@ -1848,9 +1848,9 @@
   },
   "Search for Glory": {
    "group": "Cut",
-   "text": "Cut 2026-12-28 for Cloud, Midgar Mercenary. Finds a legend or a Saga, for a full turn's mana early.",
+   "text": "Cut 2026-12-28 for Cloud, Midgar Mercenary. Finds a legend or a Saga. The Seriema costs the same and stays in play.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Arcane Signet": {
@@ -1862,9 +1862,9 @@
   },
   "Mind Stone": {
    "group": "In the deck",
-   "text": "A two-mana rock that becomes a card later. Colourless mana only.",
+   "text": "A two-mana rock that becomes a card later. Colourless, and now the weakest of six mana cards. Suggested cut for Metallic Mimic.",
    "graded_at": {
-    "3-brawl": "0fa353891842"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Swords to Plowshares": {
@@ -1910,10 +1910,10 @@
    }
   },
   "Winnowing": {
-   "group": "In the deck",
-   "text": "Usually leaves them one creature. Your Knights can help pay for it, and all of them stay. Choose a Human Knight and Picard, Cloud and Odric stay too.",
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for The One Ring. Usually leaves them one creature and keeps your Knights. The first sweeper to bring back if one Winds of Abandon isn't enough.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Kindred Judgment": {
@@ -1932,30 +1932,30 @@
   },
   "Unbreakable Formation": {
    "group": "Cut",
-   "text": "Cut 2026-12-28 for Flowering of the White Tree. Saves the team, or gives it counters on your own turn.",
+   "text": "Cut 2026-12-28 for Flowering of the White Tree. Saves the team, or gives it counters on your own turn. Only two cards save the whole team now, so it's a fair one to bring back.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "The Seriema": {
-   "group": "Cards and mana",
-   "text": "Finds Picard, Odric, Cloud or any other legendary creature for three mana. Your tapped Knights turn it into a 5/5 flier later, and it then makes your tapped legends indestructible. Picard can fetch it. You own it. Suggested for Dauntless Bodyguard.",
+   "group": "In the deck",
+   "text": "In since 2026-12-28, for Dauntless Bodyguard. Finds Picard, Odric, Cloud or any other legendary creature for three mana. The one Spacecraft Picard can fetch, already a 5/5 flier with the seven counters he gives it. The Mind Stone can blink it for a legend every turn.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "U.S.S. Enterprise-A, Free Spirit": {
    "group": "Spice",
-   "text": "Picard's own ship: five mana for three Officers, each a 2/2 with him out, and they count toward the seven he needs to fetch a Spacecraft. A flying lifelinker with ward once it's stationed. You own it.",
+   "text": "Picard's own ship: five mana for three Officers, plus one for casting it with him out. That's over half of the seven he needs to fetch The Seriema. You own it.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   },
   "Deep Space 9": {
    "group": "Spice",
-   "text": "Tap seven Officers and Picard puts this into play: four cards off your library now and four more every upkeep, permanents straight to the battlefield. A dream when it happens, nine mana when it doesn't. You own it.",
+   "text": "With this in the deck, Picard's seven Officers would fetch it instead of The Seriema: four cards off your library now and four more every upkeep, permanents straight into play. Nine mana when you draw it. You own it.",
    "graded_at": {
-    "3-brawl": "b66253979af4"
+    "3-brawl": "22a576b068fb"
    }
   }
  },
@@ -2109,6 +2109,82 @@
     "Winds of Abandon",
     "Winnowing",
     "Worthy Knight"
+   ],
+   "22a576b068fb": [
+    "Abandoned Air Temple",
+    "Acclaimed Contender",
+    "Adeline, Resplendent Cathar",
+    "Adherent's Heirloom",
+    "Akroma's Will",
+    "An Unexpected Party // At the Door",
+    "Arcane Signet",
+    "Basri's Lieutenant",
+    "Benalish Marshal",
+    "Captain Jean-Luc Picard",
+    "Caretaker's Talent",
+    "Castle Ardenvale",
+    "Cavalier of Dawn",
+    "Cavern of Souls",
+    "Champions of Tyr",
+    "Cloud, Midgar Mercenary",
+    "Crib Swap",
+    "Dalkovan Encampment",
+    "Danitha Capashen, Paragon",
+    "Dion, Bahamut's Dominant // Bahamut, Warden of Light",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth, Storm Slayer",
+    "Emeria's Call // Emeria, Shattered Skyclave",
+    "Erode",
+    "Federation Outpost",
+    "Flowering of the White Tree",
+    "Get Lost",
+    "Gideon, Ally of Zendikar",
+    "Guardian of Faith",
+    "Hero of Bladehold",
+    "History of Benalia",
+    "Horn of the Mark",
+    "Kinsbaile Cavalier",
+    "Knight of the White Orchid",
+    "Knight-Errant of Eos",
+    "Minas Tirith",
+    "Mind Stone",
+    "Monumental Henge",
+    "Moonshaker Cavalry",
+    "Mutavault",
+    "Nadaar, Selfless Paladin",
+    "Odric, Lunarch Marshal",
+    "Patchwork Banner",
+    "Path to Exile",
+    "Plains",
+    "Roaming Throne",
+    "Sephara, Sky's Blade",
+    "Shadowspear",
+    "Shrike Force",
+    "Sigiled Sword of Valeron",
+    "Skyclave Apparition",
+    "Skyknight Squire",
+    "Stoneforge Mystic",
+    "Stroke of Midnight",
+    "Summon: Knights of Round",
+    "Sword of Feast and Famine",
+    "Sword of Fire and Ice",
+    "Swords to Plowshares",
+    "The Arkenstone // Seek the Heart",
+    "The Circle of Loyalty",
+    "The Mind Stone",
+    "The One Ring",
+    "The Seriema",
+    "Three Tree City",
+    "Tocasia's Welcome",
+    "Umezawa's Jitte",
+    "Urza's Incubator",
+    "Valiant Knight",
+    "Vanquisher's Banner",
+    "Warren Warleader",
+    "Werefox Bodyguard",
+    "White Orchid Phantom",
+    "Winds of Abandon",
+    "Worthy Knight"
    ]
   }
  },
@@ -2116,967 +2192,967 @@
   "Captain Jean-Luc Picard": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Umezawa's Jitte": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Cloud, Midgar Mercenary": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Odric, Lunarch Marshal": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Sephara, Sky's Blade": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "An Unexpected Party // At the Door": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Urza's Incubator": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Winds of Abandon": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Flowering of the White Tree": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Champions of Tyr": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Horn of the Mark": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "The Mind Stone": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Monumental Henge": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Three Tree City": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Emeria's Call // Emeria, Shattered Skyclave": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Adherent's Heirloom": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "The One Ring": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Metallic Mimic": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "God-Eternal Oketra": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Mondrak, Glory Dominus": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Anointed Procession": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Exalted Sunborn": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Serra Paragon": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Elesh Norn, Mother of Machines": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Myrel, Shield of Argive": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Grand Abolisher": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Voice of Victory": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "In the Trenches": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Collective Effort": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Batterskull": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Kaldra Compleat": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Maul of the Skyclaves": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Buster Sword": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Andúril, Narsil Reforged": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Andúril, Flame of the West": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Sword of Hearth and Home": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Sword of Forge and Frontier": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Genji Glove": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Dragoon's Lance": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Adelbert Steiner": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Danitha, Benalia's Hope": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Lyra, Archangel of Dawn": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Vladimir and Godfrey": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Syr Alin, the Lion's Claw": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Lena, Selfless Champion": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Kwende, Pride of Femeref": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Westfold Rider": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Knight of the New Coalition": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Hopeful Vigil": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Zhalfirin Lancer": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Adaptive Automaton": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Rally the Ranks": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Radiant Destiny": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Chronicle of Victory": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Coalition Construct": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Lifecraft Engine": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Banner of Kinship": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Paladin Class": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Always Watching": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Dictate of Heliod": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Elesh Norn, Grand Cenobite": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Cathars' Crusade": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Duelist's Heritage": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Wedding Announcement // Wedding Festivity": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Welcoming Vampire": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Enduring Innocence": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Esper Sentinel": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Trouble in Pairs": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Dawn of a New Age": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Reckoner Bankbuster": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Pearl Medallion": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Pillar of Origins": {
    "K": {
     "m": "◇",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "White Lotus Tile": {
    "K": {
     "m": "◇",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "The Wandering Emperor": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Gideon Blackblade": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Elspeth, Sun's Champion": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Restoration Angel": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Personify": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Teferi's Protection": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Giver of Runes": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Selfless Spirit": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "★★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Boromir, Warden of the Tower": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "★★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Solitude": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Luminarch Aspirant": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Moogles' Valor": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "United Front": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Summon: Bahamut": {
    "K": {
     "m": "◇",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Divine Visitation": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Recruiter of the Guard": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Soulstone Sanctuary": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Faceless Haven": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Snow-Covered Plains": {
    "K": {
     "m": "◇",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Nykthos, Shrine to Nyx": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Plaza of Heroes": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "★★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Kabira Takedown // Kabira Plateau": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Echoing Cavern": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Hanweir Militia Captain // Westvale Cult Leader": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Basri, Tomorrow's Champion": {
    "K": {
     "m": "◇",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Dauntless Bodyguard": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Worthy Knight": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Knight of the White Orchid": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Honored Knight-Captain": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "White Orchid Phantom": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Skyknight Squire": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Acclaimed Contender": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★★★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Adeline, Resplendent Cathar": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Benalish Marshal": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Danitha Capashen, Paragon": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Shrike Force": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Werefox Bodyguard": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Guardian of Faith": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Nadaar, Selfless Paladin": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Hero of Bladehold": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Valiant Knight": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Basri's Lieutenant": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Kinsbaile Cavalier": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Warren Warleader": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Gallant Cavalry": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Thalia's Lancers": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Knight-Errant of Eos": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Cavalier of Dawn": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Silverwing Squadron": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Moonshaker Cavalry": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Summon: Knights of Round": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Stoneforge Mystic": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Roaming Throne": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★★★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Skyclave Apparition": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "History of Benalia": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "The Circle of Loyalty": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Battle Menu": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Virtue of Loyalty // Ardenvale Fealty": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Elspeth, Storm Slayer": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Gideon, Ally of Zendikar": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Shadowspear": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Sword of Fire and Ice": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Sword of Feast and Famine": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Sigiled Sword of Valeron": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Mithril Coat": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Vanquisher's Banner": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Icon of Ancestry": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Herald's Horn": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Patchwork Banner": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Caretaker's Talent": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Tocasia's Welcome": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "The Arkenstone // Seek the Heart": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Search for Glory": {
    "K": {
-    "m": "★",
-    "graded_at": "b66253979af4"
+    "m": "◇",
+    "graded_at": "22a576b068fb"
    }
   },
   "Arcane Signet": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Mind Stone": {
    "K": {
-    "m": "★★",
-    "graded_at": "b66253979af4"
+    "m": "★",
+    "graded_at": "22a576b068fb"
    }
   },
   "Swords to Plowshares": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Path to Exile": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Get Lost": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Erode": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Stroke of Midnight": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Crib Swap": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Winnowing": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Kindred Judgment": {
    "K": {
     "m": "◇",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Akroma's Will": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Unbreakable Formation": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "The Seriema": {
    "K": {
     "m": "★★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "U.S.S. Enterprise-A, Free Spirit": {
    "K": {
     "m": "★★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   },
   "Deep Space 9": {
    "K": {
     "m": "★",
-    "graded_at": "b66253979af4"
+    "graded_at": "22a576b068fb"
    }
   }
  }
