@@ -19,13 +19,16 @@
 #: notes: only) that is as many Faeries and as much power as you like; with Waterbender Ascension ({4}) the Ruthless
 #: notes: Waterbender can't be blocked; with Katara, Bending Prodigy ({6}) it draws cards. Waterbend taps creatures that
 #: notes: just entered. Without the loop, Intruder Alarm keeps creatures tapped on both sides until one enters.
-#: notes: MILL KILL: Kitsune's Technique mills half their library and Bruvac doubles that to all of it.
+#: notes: ENGINE LOOP: Paradox Engine + Harmonized Trio + two other creatures + Arcane Signet. Tapping the three
+#: notes: prepares Brainstorm, casting it ({U} from the Signet) untaps everything, repeat until the library is drawn.
+#: notes: MILL KILL: Kitsune's Technique mills half their library and Bruvac doubles that to all of it. Jidoor's
+#: notes: Overture does the same from a land slot, rounded down, so it can leave one card.
 #: notes: Bloodchief Ascension, once active, drains 2 for each card that hits their graveyard.
 #: notes: HAMA AGAIN: Thassa, Starfield Vocalist, Echo and Spark Double (a copy that is not legendary) repeat her enters
 #: notes: trigger. Cast the exiled card first: it is only castable while that Hama stays on the battlefield.
 #: notes: The Scarab God exiles creature cards, which Hama cannot take, so he competes with her less than the tools'
 #: notes: warning suggests; he does shrink Consuming Aberration.
-#: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/hama, and thirteen swaps applied
+#: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/hama, and fourteen swaps applied
 #: notes: with the owner's go-ahead.
 #: notes: FREE LOOP OUTLETS: Harmonized Trio already runs the Intruder Alarm loop with no mana (it taps three creatures).
 #: notes: Uthros runs it too (station taps a creature, on your main phase), and with Phenax in play the Wellguard mills
@@ -137,9 +140,12 @@
 1 Minamo, School at Water's Edge (SDS) 27
 1 Otawara, Soaring City (NEO) 271
 1 Takenuma, Abandoned Mire (NEO) 278
-11 Island (TRK) 319
+10 Island (TRK) 319
+1 Jidoor, Aristocratic Capital // Overture (FIN) 284
 1 Uthros, Titanic Godcore (EOE) 260
 5 Swamp (TRK) 321
 
 # Flex — suggested swaps (comments; not part of the deck). See: deck.py flex 22-brawl
-#~ -Island | +Jidoor, Aristocratic Capital // Overture | Overture mills half their library from a land slot, all of it with Bruvac
+#~ -Mind Stone | +Urza, Lord High Artificer | every artifact taps for blue, and Paradox Engine untaps them with each spell
+#~ -Waterbending Lesson | +Emeritus of Woe // Demonic Tutor | a 5/4 body and a tutor for the missing loop piece
+#~ -Virtue of Persistence // Locthwain Scorn | +Sheoldred // The True Scriptures | an edict on entry, then every graveyard's creatures
