@@ -2185,8 +2185,14 @@ class TestUnmetGateReachesTheRecommenders:
         # about the GATE, never about the card.
         assert "NEVER THE CARD" in out
 
-    def test_suggest_homes_reports_a_dead_gate_per_deck(self, capsys):
+    def test_suggest_homes_reports_a_dead_gate_per_deck(self, capsys, monkeypatch):
         from types import SimpleNamespace as NS
+        # The card is a land, so its mana is measured too: a few decks carry the gate.
+        few = [d for d in deck.roster_decks() if d["id"] in ("101", "26b", "42", "89")]
+        monkeypatch.setattr(deck, "roster_decks", lambda: few)
+        monkeypatch.setattr(deck, "LAND_JOBS", 1)
+        monkeypatch.setattr(deck, "LAND_FIT_GAMES", 60)
+        monkeypatch.setattr(deck, "_LP_CROSS", 60)
         rc = deck.cmd_suggest_homes(NS(card="Hobbit Hole", any_format=False))
         out = capsys.readouterr().out
         assert rc == 0

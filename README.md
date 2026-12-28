@@ -506,6 +506,8 @@ python3 scripts/deck.py mana 20a       # hybrid-aware color requirements + casta
 python3 scripts/deck.py consistency 20a # opening-hand keepable %, land drops, P(cast on curve) + source fix; a ◊ row's discount (convoke, affinity, "costs less") is not priced — it books the printed cost
 python3 scripts/deck.py consistency 20a --tempo # + a simulation of one land a turn and TAPPED lands: what the taplands cost on curve, per card and per turn (report-only; compare two manabases on scratch copies)
 python3 scripts/deck.py lands 20a      # a measured PACKAGE of land swaps: each cut and add with its text and gain, retested on fresh shuffles; --owned / --unowned, --keep / --allow-cut "<land>", --max N (prints, never writes; 5–45s)
+python3 scripts/deck.py lands --decks 84-124 --owned   # the same plan for many decks, most to gain first (--all for the roster); saved deck by deck, so a stopped run carries on
+python3 scripts/deck.py lands --decks 84-124 --craft 10  # the unowned lands that help the most decks, measured on top of each deck's owned plan (minutes)
 python3 scripts/deck.py tribes 20a     # creature-subtype breakdown + type-matters synergies
 python3 scripts/deck.py engines 20a    # enabler ↔ payoff balance for the deck's engine themes
 python3 scripts/deck.py targets 20a    # TARGETS for its own gated effects (MV caps, sac costs) + STATE gates (dead / free / CONFLICT — an attacks-alone card in a go-wide deck) + LEGEND RULE (copy effects vs a legend-heavy list)
@@ -1065,6 +1067,10 @@ repeatable across lines; card names contain commas, so `;` is the separator).
 `cuts` then keeps those cards **off** the cut list (and lists them as protected),
 and `swap --cut`-ing one prints a warning. Use it for the cards a deck is built
 around so the tooling never proposes cutting them.
+
+`suggest-homes <land>` measures the land instead: it swaps it into every deck that can play
+it and prints the gain in points of on-curve chance with the land to cut (15–35 seconds). A
+land that does more than make mana also gets the theme rows below.
 
 `suggest-homes <card>` answers "which of my decks does this new card improve" —
 it scans every deck for the ones where the card is *castable* and shares a

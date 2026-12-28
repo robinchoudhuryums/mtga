@@ -1,7 +1,7 @@
 # Tooling plan: the eight items surfaced 2026-12-27 (TEMPORARY)
 
-**Status: batches A and B DONE 2026-12-27, C DONE 2026-12-28** (blocks
-`.cycle/blocks/11-tooling-plan-1227-A-broad-implement.md`, `…-B-…` and `…-C-…`); D and E not started. Delete this file and `.cycle/land-planner-prototype/`
+**Status: batches A and B DONE 2026-12-27, C and D DONE 2026-12-28** (blocks
+`.cycle/blocks/11-tooling-plan-1227-A-broad-implement.md`, `…-B-…`, `…-C-…` and `…-D-…`); E not started. D departs from the text below: land homes are always measured, with no fast ranking and no `--measure` flag (G-90 long form). Delete this file and `.cycle/land-planner-prototype/`
 when batch E lands. The record is then `.cycle/blocks/`, one block per batch.
 
 Each batch is one `/broad-implement` run: its own block, tests, `check_all`, commit and push.

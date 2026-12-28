@@ -30,7 +30,7 @@ Phase: implement — **Batches 1 (ingest), 2 (deck legality + parse gates) and 3
 Scope: broad
 Test Command: `python3 scripts/check_all.py`
 Subsystem cycles since last Seams audit: 3 (counter adopted 2026-09-08; no Seams audit has run)
-Updated: 2026-12-28 (tooling plan 12-27 batch C — block 11-tooling-plan-1227-C-broad-implement.md)
+Updated: 2026-12-28 (tooling plan 12-27 batch D — block 11-tooling-plan-1227-D-broad-implement.md)
 
 ## In progress (facts to carry forward — NOT judgments)
 - **Broad scan #10 is fully implemented — nothing outstanding from the scan.** Four
@@ -46,6 +46,7 @@ Updated: 2026-12-28 (tooling plan 12-27 batch C — block 11-tooling-plan-1227-C
 
 ## Completed this cycle
 
+- **2026-12-28 — tooling plan (12-27) batch D** (block `11-tooling-plan-1227-D-broad-implement.md`): `lands --decks/--all/--craft`, saved per deck; `suggest-homes` measures a land in every deck and names a land to cut; Command Tower makes the commander's colours in every remaining reader. Decided AGAINST a fast land ranking: 0.04–0.19 rank correlation with the measured gain.
 - **2026-12-28 — tooling plan (12-27) batch C** (block `11-tooling-plan-1227-C-broad-implement.md`): `deck.py lands <id>`, a measured package of land swaps with its cuts and a `kept:` list (G-90); `_sim_play` is the one play rule behind it and `consistency --tempo`; Urborg and Yavimaya modelled. Matches or beats the hand packages on decks 56, 75 and 78 (78 with the lands the owner waived).
 - **2026-12-27 — tooling plan (12-27) batch B** (block `11-tooling-plan-1227-B-broad-implement.md`): Arena's three-slash split names normalised in five readers and INV-01's key, one duplicate `Crime` row removed; `fetch_target_pressure` warns on 5 of 38 true-fetch decks; `backup` → `counters` (1 pool tag).
 - **2026-12-27 — tooling plan (12-27) batch A** (block `11-tooling-plan-1227-A-broad-implement.md`): full test suite about 9 min → about 80 s (pool index instead of a re-read per lookup, pytest-xdist, two memoized recommender helpers); the G-88 guard runs in the xdist controller only.
@@ -456,7 +457,9 @@ Updated: 2026-12-28 (tooling plan 12-27 batch C — block 11-tooling-plan-1227-C
 - The full history of what was decided against lives in `.cycle/HISTORY.md`.
 
 ## Where I left off
-**2026-12-28 (latest) — tooling plan (12-27) batch C done** (block `11-tooling-plan-1227-C-broad-implement.md`): `deck.py lands`. **Next:** batch D (planner across decks, land placement in `suggest-homes`, Command Tower pricing), then E. A pull request for A, B and C has not been asked for.
+**2026-12-28 (latest) — tooling plan (12-27) batch D done** (block `11-tooling-plan-1227-D-broad-implement.md`). **Next:** batch E (notes, due write-ups, figure tolerances). A pull request for A to D has not been asked for.
+
+**2026-12-28 — tooling plan (12-27) batch C done** (block `11-tooling-plan-1227-C-broad-implement.md`): `deck.py lands`. **Next:** batch D (planner across decks, land placement in `suggest-homes`, Command Tower pricing), then E. A pull request for A, B and C has not been asked for.
 
 **2026-12-27 — tooling plan (12-27) batch B done** (block `11-tooling-plan-1227-B-broad-implement.md`): three-slash names normalised at every ingest door and in INV-01's key, a report-only warning for fetch lands that outnumber their targets, `backup` themed. **Next:** batch C (land swap planner, one deck), on the owner's go-ahead.
 

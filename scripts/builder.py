@@ -1661,7 +1661,7 @@ def deck_live(did, tempo=True):
     d = deck_ref(did)
     meta, cards = D.parse_deck_file(d["path"])
     vec = D.deck_quality_vector(d)
-    src = D.deck_color_sources(cards, meta, carddata)
+    src = D.deck_color_sources(cards, D.load_card_meta(), carddata, deck_meta=meta)
     rows, _central, prot, _ = D.rank_cut_candidates(d)
     rank = {r[1]: i + 1 for i, r in enumerate(rows)}
     mvs = {r[1]: r[2] for r in rows}

@@ -42,7 +42,7 @@ resolve two answers by hand. Everything else is context for those.
 | 3 | `make refresh` | rebuilt derived data | **13s** no-change / ~5 min full |
 | 4 | `verify_ingest.py <export>` | per-card present / at count / mana-covered | <1s |
 | 5 | `card.py "<name>"` per new card | full text, legality, owned, decks | 0.3s |
-| 6 | `deck.py suggest-homes "<name>"` per new card | ranked homes + a cut hint | 3.1s |
+| 6 | `deck.py suggest-homes "<name>"` per new card | ranked homes + a cut hint (a land: measured gain) | 3.1s; a land 15–35s |
 | 7 | `deck.py check <id>` for touched decks | newly buildable? | 0.3s |
 
 **Reconciliation points**
@@ -159,7 +159,8 @@ swap-out/swap-in pair**, which records both halves to recommendations.csv as dec
 |---|---|---|---|
 | 1 | `wishlist.py --add <export> [--target <id> --note "…"]` | rows + auto-seeded Power, home deck stamped | ~1s |
 | 2 | `wishlist.py --suggest-targets [--write]` | idf-weighted home deck (when step 1 had no obvious one) | ~1s |
-| 3 | `deck.py suggest-homes "<card>"` per card | genuine second homes | 3.1s |
+| 3 | `deck.py suggest-homes "<card>"` per card | genuine second homes (a land: measured gain and a land to cut) | 3.1s; a land 15–35s |
+| 3b | `deck.py lands --decks <range> --craft N` | the unowned lands that help the most decks, on top of each owned plan | minutes, resumable |
 | 4 | `wishlist.py --rank` / `--budget "9M 10R …"` | ranked picks / a wildcard plan | 0.7s |
 | 5 | `wishlist.py --audit-targets` | target a deck can no longer cast | <1s |
 

@@ -463,14 +463,20 @@ _PIP_DEPTH_TARGET = 0.70    # below this, say so; deliberately looser than consi
 _PIP_DEPTH_TARGET_BY_PIPS = {2: 0.55}
 
 
-def deck_color_sources(cards, meta, carddata):
+def deck_color_sources(cards, meta, carddata, deck_meta=None):
     """{colour: number of LANDS in the deck producing it} — the same count `deck.py mana`
     and `consistency` print, via `deck_source_profile` (ONE implementation since BS8-01;
     this used to be a third copy that read colour identity alone, so every any-colour
     land counted as zero). `meta` is accepted for signature compatibility and used only
     as a colour fallback for a card `carddata` does not know.
+
+    `deck_meta` is the DECK header, and a caller that has one must pass it: it is what says
+    a "commander's color identity" land (Command Tower) makes the commander's colours and no
+    others. Without it that land is a source of all five, which hands a mono-white deck a
+    black source and so stops `{W/B}` binding as the white pip it is (2026-12-28).
     """
-    src, _nlands, _total, _notes = deck_source_profile(cards, {}, {}, carddata, meta=meta)
+    src, _nlands, _total, _notes = deck_source_profile(cards, {}, {}, carddata, meta=meta,
+                                                       deck_meta=deck_meta)
     return src
 
 
@@ -4460,7 +4466,7 @@ def deck_needs(d):
     # and deck 30's `--needs` header said G 15 / R 10 / U 12 beside `consistency`'s
     # U 13 / R 11 / G 15. `deficit` is derived from these numbers and feeds `--ramp`'s
     # fixing term and the "scarcest" label, so the disagreement reached a ranking too.
-    _all_src = deck_color_sources(cards, meta, carddata)
+    _all_src = deck_color_sources(cards, meta, carddata, deck_meta=dmeta)
     sources = {c: _all_src.get(c, 0) for c in deck_colors}
     demand = {c: 0 for c in deck_colors}
     nonland = mv_sum = mv_n = heavy = cre = equip = arti = inst = sorc = ench = 0
@@ -6304,18 +6310,15 @@ _NEEDS_INT_HEADROOM = 2    # a deck this far ABOVE its A-line interaction is not
 _NEEDS_ACCEL_MIN = 0.6     # `_accel_want` below this: the curve does not want ramp
 
 
-def needs_axis(text, card_type, card_colors_=None):
-    """The structural job this card does — "interaction", "ramp" or "fixing" — or None.
+def needs_axis(text, card_type):
+    """The structural job this card does — "interaction" or "ramp" — or None.
 
-    Read from `classify_roles` (the same classifier `tier_band` grades on) and, for a land,
-    from what it produces (`land_production`): a land making two or more colours is a
-    fixer; a mono-colour land is not, and an ARTIFACT land reaches its home through the
-    artifact lane instead."""
+    Read from `classify_roles`, the same classifier `tier_band` grades on. A LAND has no
+    lane here: `_print_land_homes` measures what it does to each manabase (2026-12-28; it
+    used to be ranked by how many of the deck's colours it covers)."""
     t = text or ""
     if "Land" in _primary_type(card_type or ""):
-        prod = land_production(t, "".join(sorted(card_colors_ or ())))
-        made = set(prod.get("free") or ()) | set(prod.get("conditional") or ())
-        return "fixing" if (prod.get("any") or len(made) >= 2) else None
+        return None
     roles = set(classify_roles(t))
     if roles & _INTERACTION_ROLES:
         return "interaction"
@@ -6415,7 +6418,6 @@ def _needs_lane_rows(axis, cands, carddata, card_cd, mana=None, card_mv=None):
                    (`_NEEDS_INT_TARGET`, scaled per 60 like the floor), else role-player.
       ramp         decks whose curve wants acceleration (`_accel_want` ≥ 0.6), more colours
                    breaking ties toward a deck a mana rock also fixes; role-player.
-      fixing       decks whose colours the land covers (two or more of them); role-player.
 
     With `mana` given, an interaction card also reaches up to `_UPGRADE_MAX_ROWS` decks the
     need ranking left out, where it beats the deck's weakest answer on `_UPGRADE_MIN_AXES`
@@ -6442,7 +6444,7 @@ def _needs_lane_rows(axis, cands, carddata, card_cd, mana=None, card_mv=None):
             strength = "KEY" if d_int < target else "role-player"
             want = aline - d_int
             label = f"[needs: interaction {d_int} vs A-line {aline}]"
-        elif axis == "ramp":
+        else:   # ramp
             if not d_mvs:
                 continue
             avg = sum(d_mvs) / len(d_mvs)
@@ -6453,16 +6455,6 @@ def _needs_lane_rows(axis, cands, carddata, card_cd, mana=None, card_mv=None):
             want = accel + 0.05 * len(castable)
             strength = "role-player"
             label = f"[needs: ramp, curve wants {accel:.2f}]"
-        else:   # fixing
-            prod = land_production(card_cd.get("text") or "", card_cd.get("colors") or "")
-            made = (set("WUBRG") if prod.get("any") else
-                    set(prod.get("free") or ()) | set(prod.get("conditional") or ()))
-            covered = len(made & set(castable))
-            if covered < 2:
-                continue
-            want = covered + 0.1 * len(castable)
-            strength = "role-player"
-            label = f"[fixing: {covered} of {len(castable)} colours]"
         scored.append((want, dd["id"], dd, dmeta, cards, pipwarn, label, strength))
     scored.sort(key=lambda x: (-x[0], x[1]))
     rows = [(round(max(1.0, w * 5 + 10), 1), dd, dmeta, cards, pw, label, st)
@@ -7376,20 +7368,26 @@ def typed_fetch_reach(types, lands):
     return colours, count, untapped
 
 
-def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=False):
+def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=False,
+                  only=None, cards=None):
     """Recommend LANDS for a deck's manabase — the axis theme-based `suggest` is blind to
     (it filters candidates to cards sharing a synergy theme, and lands rarely do, so it can
     never surface a manabase upgrade). Scores each on-color land by FIXING value
     (`wishlist._land_value`: produces the deck's colors, untapped premium — the DOMINANT
     axis) PLUS a bounded SYNERGY nudge (a land whose ability plays the deck's central themes
     — Air Temple's team-pump in a go-wide deck) and a bounded SHORTFALL nudge (favor the
-    color the deck is scarcest on, from pip-demand vs current sources)."""
+    color the deck is scarcest on, from pip-demand vs current sources).
+
+    `only` scores just the lands named by those `_ms_key`s, ones already at the copy limit
+    included — how `land_fit` prepares one land. `cards` prices that list instead of the deck file's."""
     import wishlist
     meta = load_card_meta()
-    dmeta, cards = parse_deck_file(d["path"])
+    dmeta, _file_cards = parse_deck_file(d["path"])
+    cards = _file_cards if cards is None else cards
     _ident_lock = commander_identity_lock(dmeta)   # Brawl: identity is the rule
     mana_map = load_mana()
     carddata = load_card_data()
+    _cmdr = deck_commander_colors(dmeta, carddata)   # what Command Tower makes here
     pool_rot, _has_released = _pool_rotation_index()
 
     deck_colors = _declared_colors(dmeta)
@@ -7414,7 +7412,7 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
     central_w = {t: theme_w[t] for t in central}
 
     # current color sources (lands) + strict pip demand -> per-color scarcity (deficit)
-    all_sources = deck_color_sources(cards, meta, carddata)   # ONE count (BS8-01)
+    all_sources = deck_color_sources(cards, meta, carddata, deck_meta=dmeta)   # ONE count
     sources = {c: all_sources.get(c, 0) for c in deck_colors}
     demand = {c: 0 for c in deck_colors}
     for q, n, _s, _c in cards:
@@ -7434,9 +7432,10 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
     tot_s = sum(sources.values()) or 1
     deficit = {c: max(0.0, demand[c] / tot_d - sources[c] / tot_s) for c in deck_colors}
 
-    with open(POOL_CSV, newline="", encoding="utf-8") as fh:
-        pool = list(csv.DictReader(fh))
+    pool = load_pool_rows()
     has_leg = bool(pool) and "Legalities" in pool[0]
+    if only is not None:
+        pool = [r for r in pool if _ms_key(r.get("Card Name") or "") in only]
     # Default to the deck's own `#: format:`, exactly as the card-facing `suggest` does
     # (--format overrides, --any-format disables). Without this line the land recommender
     # only filtered when someone passed --format explicitly, so a plain
@@ -7518,7 +7517,7 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
         if "Land" in _primary_type(_cd.get("type") or ""):
             _tx = _cd.get("text") or ""
             _findable.append((q, land_basic_types(_cd.get("type") or ""),
-                              land_production(_tx, _cd.get("colors")),
+                              land_production(_tx, _cd.get("colors"), commander=_cmdr),
                               tapland_kind(_tx, deck_basic_types)))
 
     def _gate_credit(lp_gated):
@@ -7536,7 +7535,7 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
         if not name or nl in BASICS:
             continue
         have_in_deck = in_deck.get(_ms_key(name), 0)
-        if have_in_deck >= copy_limit:
+        if have_in_deck >= copy_limit and only is None:
             continue
         # FRONT face, via `_primary_type` — the same test `wishlist._is_land` was fixed to
         # use in BS2-11, and the manabase RECOMMENDER kept the whole-type-line substring
@@ -7558,7 +7557,7 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
         # picks holding none of them. A fetch produces whichever basics the deck runs;
         # restricted / extra-cost production is admitted here and discounted in
         # `_land_value`, which prints `·restricted` for the human read.
-        lp = land_production(txt, r.get("Color(s)"))
+        lp = land_production(txt, r.get("Color(s)"), commander=_cmdr)
         prod = set(lp["free"]) | set(lp["restricted"]) | set(lp["conditional"])
         if lp["fetch"]:
             _ft = lp.get("fetch_types")
@@ -7587,7 +7586,7 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
         fix = wishlist._land_value(r, deck_colors, basics=deck_basics,
                                    basic_types=deck_basic_types,
                                    gate_credit=_gate_credit(lp.get("gated")),
-                                   fetch_reach=reach)
+                                   fetch_reach=reach, commander=_cmdr)
         tags = [t.strip() for t in (r.get("Synergies") or "").split(";") if t.strip()]
         # A BASIC FETCH MAKES MANA THROUGH ITS BASIC (2026-11-30). Every land that taps for
         # mana carries the `mana` tag and a fetch never says "Add", so in a deck whose central
@@ -8245,7 +8244,8 @@ def cmd_suggest(args):
     # It recommended Elegy Acolyte ({2}{B}{B}) into a deck holding 8 black sources, 45%
     # on curve. Display only: it never filters a pick or moves a score.
     _pipmeta, _pipcards = parse_deck_file(d["path"])
-    _pipsrc = deck_color_sources(_pipcards, load_card_meta(), load_card_data())
+    _pipsrc = deck_color_sources(_pipcards, load_card_meta(), load_card_data(),
+                                 deck_meta=_pipmeta)
     _piptot = sum(q for q, *_ in _pipcards)
     _pipmana = load_mana()
     pipwarns = {}
@@ -9668,6 +9668,11 @@ def _print_tempo_section(cards, mana, sources, N, by_key, by_name, carddata, met
 LAND_PLAN_MIN_GAIN = 0.3        # points of average on-curve chance: below this, stop
 LAND_PLAN_TIE = 0.1             # points: two swaps this close are the same answer
 LAND_PLAN_MAX = 10              # swaps in one plan
+LAND_FIT_GAMES = 3000           # fresh shuffles behind one land's figure in one deck
+LAND_JOBS = min(4, os.cpu_count() or 1)     # worker processes for a many-deck run
+# Finished decks of a many-deck run, so a stopped one can carry on. Never read as a record.
+LAND_PLAN_CACHE = os.path.join(REPO_ROOT, ".cycle", ".land-plans.json")
+_LP_SINGLE_CUTS = 3             # weakest slots a single unowned land is tried in
 LAND_PLAN_RETEST_GAMES = 8000   # fresh shuffles the finished package is judged on
 _LP_SCREEN, _LP_CROSS, _LP_FINAL = 400, 1000, 3000      # games per search stage
 _LP_CUTS, _LP_ADDS, _LP_KEEP_ADDS = 6, 8, 24            # how many survive each stage
@@ -9943,46 +9948,32 @@ class _LandTrial:
         return 100 * mean, 100 * (max(sq / n - mean * mean, 0.0) / n) ** 0.5, 100 * cmd / n
 
 
-def plan_lands(d, *, owned=False, unowned=False, keep=(), allow=(), max_swaps=LAND_PLAN_MAX,
-               retest_games=LAND_PLAN_RETEST_GAMES):
-    """Search for a package of land swaps for one deck. Report-only; returns a dict for
-    `cmd_lands`. Deterministic: every stage is seeded and every tie ends on a name (G-54)."""
+def _land_setup(d, *, owned=False, unowned=False, only=None, cards=None, force=None):
+    """Everything a land search needs for one deck, read once: the priced cards, one slot per
+    card copy, and the candidate lands with their models. `only` limits the candidates to
+    those `_ms_key`s; `cards` prices that list instead of the file's (a package already
+    planned). `force` names a land that is a candidate even if it makes none of the deck's
+    colours, the caller having checked it is legal here. `ok` is False when there is nothing
+    to price."""
+    from types import SimpleNamespace
     by_key, by_name, by_name_qty = load_collection()
-    meta, cards = parse_deck_file(d["path"])
+    meta, file_cards = parse_deck_file(d["path"])
+    cards = file_cards if cards is None else cards
     carddata, mana = load_card_data(), load_mana()
     sources, nlands, N, _notes = deck_source_profile(cards, by_key, by_name, carddata,
                                                       deck_meta=meta)
     rows = cast_on_curve_rows(cards, mana, sources, N, by_key, by_name, True)
     reqs = {n: (t, t, _tempo_demand(strict)) for _p, n, t, strict, *_ in rows}
     if not reqs or not nlands:
-        return {"ok": False, "why": "no card with a coloured cost, or no lands, to price"}
+        return SimpleNamespace(ok=False, why="no card with a coloured cost, or no lands, to price")
     cmdr_colors = deck_commander_colors(meta, carddata)
     cmd_keys = set(_header_card_keys(meta, "commander"))
     commander = next((n for n in reqs if _ms_key(n) in cmd_keys), None)
-    trial = _LandTrial(reqs, commander)
-
-    def model(name):
-        nl = name.lower()
-        base = nl[len("snow-covered "):] if nl.startswith("snow-covered ") else nl
-        if base in BASICS:
-            return sim_land_model(name, "", "Basic Land")
-        cd = carddata.get(nl) or carddata.get(_ms_key(name)) or {}
-        return sim_land_model(name, cd.get("text") or "", cd.get("type") or "",
-                              cd.get("colors") or "", cmdr_colors)
-
-    # One slot per card copy, in deck order, so the shuffles match `consistency --tempo`.
-    names = []
-    for q, n, _s, _c in cards:
-        nl = n.lower()
-        base = nl[len("snow-covered "):] if nl.startswith("snow-covered ") else nl
-        is_land = base in BASICS or "Land" in _primary_type((carddata.get(nl) or {}).get("type")
-                                                            or "")
-        names.extend([n if is_land else None] * q)
-    models = [model(n) if n else None for n in names]
+    names, models = _land_slots(cards, carddata, cmdr_colors)
 
     # Candidates: `suggest --lands`' own list (format, identity, copy limit, ownership), plus
     # the two lands that give every land a type, which make no mana themselves.
-    res = suggest_lands(d, unowned=unowned, owned=owned, limit=0)
+    res = suggest_lands(d, unowned=unowned, owned=owned, limit=0, only=only, cards=cards)
     colors = set(res["colors"])
     info, unpriced = {}, []
     for p in res["picks"]:
@@ -9993,64 +9984,118 @@ def plan_lands(d, *, owned=False, unowned=False, keep=(), allow=(), max_swaps=LA
                            "text": p["text"], "util": p["util"]}
     for r in land_type_granters(d, meta, cards, carddata):
         own = owned_qty(by_name_qty, r["Card Name"].lower())
-        if (owned and not own) or (unowned and own):
+        if (owned and not own) or (unowned and own) or (
+                only is not None and _ms_key(r["Card Name"]) not in only):
             continue
         if {BASIC_TYPE_COLORS[t.lower()] for t in _SIM_GRANT_RE.findall(r["Card Text"])} & colors:
             info[r["Card Name"]] = {"owned": own, "rarity": (r.get("Rarity") or "").strip(),
                                     "rot": "", "text": r["Card Text"], "util": 0.0}
-    for c in sorted(colors):
+    if force and force not in info and force not in unpriced:
+        cd = carddata.get(force.lower()) or {}
+        info[force] = {"owned": owned_qty(by_name_qty, force.lower()), "rarity": "", "rot": "",
+                       "text": cd.get("text") or "", "util": 0.0}
+    for c in sorted(colors) if only is None else ():
         if c in _BASIC_FOR:
             info[_BASIC_FOR[c]] = {"owned": None, "rarity": "", "rot": "", "text": "",
                                    "util": 0.0}
-    limit = 1 if normalize_format(meta.get("format")) in SINGLETON_FORMATS else 4
-    cand = {n: model(n) for n in sorted(info)}
+    return SimpleNamespace(
+        ok=True, meta=meta, cards=cards, carddata=carddata, by_key=by_key, by_name=by_name,
+        sources=sources, colors=colors, priced=len(reqs), commander=commander,
+        trial=_LandTrial(reqs, commander), names=names, models=models, info=info,
+        unpriced=unpriced, ctx=land_keep_context(meta, cards, carddata),
+        cand={n: _land_model(n, carddata, cmdr_colors) for n in sorted(info)},
+        limit=1 if normalize_format(meta.get("format")) in SINGLETON_FORMATS else 4)
 
-    ctx = land_keep_context(meta, cards, carddata)
+
+def _land_model(name, carddata, cmdr_colors):
+    """`sim_land_model` for a land named in a deck or proposed for one."""
+    nl = name.lower()
+    base = nl[len("snow-covered "):] if nl.startswith("snow-covered ") else nl
+    if base in BASICS:
+        return sim_land_model(name, "", "Basic Land")
+    cd = carddata.get(nl) or carddata.get(_ms_key(name)) or {}
+    return sim_land_model(name, cd.get("text") or "", cd.get("type") or "",
+                          cd.get("colors") or "", cmdr_colors)
+
+
+def _land_slots(cards, carddata, cmdr_colors):
+    """(names, models): one entry per card copy in deck order, None for a nonland — the
+    order `consistency --tempo` shuffles, so the two price the same games."""
+    names, models = [], []
+    for q, n, _s, _c in cards:
+        nl = n.lower()
+        base = nl[len("snow-covered "):] if nl.startswith("snow-covered ") else nl
+        is_land = base in BASICS or "Land" in _primary_type((carddata.get(nl) or {}).get("type")
+                                                            or "")
+        names.extend([n if is_land else None] * q)
+        models.extend([_land_model(n, carddata, cmdr_colors) if is_land else None] * q)
+    return names, models
+
+
+def cuttable_lands(names, models, carddata, ctx, *, touched=(), keep=(), allow=()):
+    """({slot: name}, {name: reason}): one slot per land name that may be cut, and why each
+    of the others stays (`land_keep_reason`). `keep` / `allow` are `_ms_key`s."""
+    basics, fetches, needs = {}, 0, set()
+    for n, m in zip(names, models):
+        if m is None:
+            continue
+        if m["basic"]:
+            basics[n] = basics.get(n, 0) + 1
+        if m["fetch"] is not None:
+            fetches += not m.get("fetch_typed")
+            needs |= {c for c, b in _COLOR_BIT.items() if m["fetch"] & b}
+        masks = [need for _b, need in m["gated"]]
+        if m["enter"] in ("check", "reveal"):
+            masks.append(m["need"])
+        for need in masks:
+            needs |= {c for c, b in _COLOR_BIT.items() if need & b} or {""}
+    slots, kept = {}, {}
+    for i, n in enumerate(names):
+        if n is None or i in touched or n in slots or n in kept:
+            continue
+        k = _ms_key(n)
+        why = "you asked to keep it" if k in keep else (
+            None if k in allow else
+            land_keep_reason(n, carddata, ctx, basics=basics, fetches=fetches, needs=needs))
+        if why:
+            kept[n] = why
+        else:
+            slots[n] = i
+    return {i: n for n, i in slots.items()}, kept
+
+
+def _starved_fetches(models):
+    """How many true fetches this manabase holds beyond the lands they can find."""
+    tf = [m for m in models if m is not None and m.get("fetch_typed")]
+    found = [frozenset(i for i, x in enumerate(models) if x is not None and x["types"]
+                       & m["fetch"]) for m in tf]
+    return sum(max(0, sum(1 for o in found if o & f) - len(f)) for f in found)
+
+
+def plan_lands(d, *, owned=False, unowned=False, keep=(), allow=(), max_swaps=LAND_PLAN_MAX,
+               retest_games=LAND_PLAN_RETEST_GAMES, only=None, cards=None):
+    """Search for a package of land swaps for one deck. Report-only; returns a dict for
+    `cmd_lands`. Deterministic: every stage is seeded and every tie ends on a name (G-54).
+
+    `only` and `cards` are `_land_setup`'s."""
+    su = _land_setup(d, owned=owned, unowned=unowned, only=only, cards=cards)
+    if not su.ok:
+        return {"ok": False, "why": su.why}
+    meta, cards, carddata, ctx = su.meta, su.cards, su.carddata, su.ctx
+    trial, names, models, info, cand = su.trial, su.names, su.models, su.info, su.cand
+    commander, limit = su.commander, su.limit
     keep_k, allow_k = {_ms_key(x) for x in keep}, {_ms_key(x) for x in allow}
 
     def cuttable(cur, cur_models, touched):
-        """({slot: name}, {name: reason}) — one slot per land name that may go."""
-        basics, fetches, needs = {}, 0, set()
-        for n, m in zip(cur, cur_models):
-            if m is None:
-                continue
-            if m["basic"]:
-                basics[n] = basics.get(n, 0) + 1
-            if m["fetch"] is not None:
-                fetches += not m.get("fetch_typed")
-                needs |= {c for c, b in _COLOR_BIT.items() if m["fetch"] & b}
-            masks = [need for _b, need in m["gated"]]
-            if m["enter"] in ("check", "reveal"):
-                masks.append(m["need"])
-            for need in masks:
-                needs |= {c for c, b in _COLOR_BIT.items() if need & b} or {""}
-        slots, kept = {}, {}
-        for i, n in enumerate(cur):
-            if n is None or i in touched or n in slots or n in kept:
-                continue
-            k = _ms_key(n)
-            why = "you asked to keep it" if k in keep_k else (
-                None if k in allow_k else
-                land_keep_reason(n, carddata, ctx, basics=basics, fetches=fetches, needs=needs))
-            if why:
-                kept[n] = why
-            else:
-                slots[n] = i
-        return {i: n for n, i in slots.items()}, kept
-
-    def starved(ms):
-        """How many true fetches this manabase holds beyond the lands they can find."""
-        tf = [m for m in ms if m is not None and m.get("fetch_typed")]
-        found = [frozenset(i for i, x in enumerate(ms) if x is not None and x["types"]
-                           & m["fetch"]) for m in tf]
-        return sum(max(0, sum(1 for o in found if o & f) - len(f)) for f in found)
+        return cuttable_lands(cur, cur_models, carddata, ctx, touched=touched, keep=keep_k,
+                              allow=allow_k)
 
     def worse_fed(i, n):
         """The early turns the simulation plays never punish a fetch with nothing left to
         find, so a swap that adds to that shortage is not proposed."""
         after = list(cur_models)
         after[i] = cand[n]
-        return starved(after) > starved(cur_models)
+        return _starved_fetches(after) > _starved_fetches(cur_models)
 
     blank = sim_land_model("", "{T}: Add {C}.", "Land")
     cur, cur_models, swaps, touched = list(names), list(models), [], set()
@@ -10123,21 +10168,325 @@ def plan_lands(d, *, owned=False, unowned=False, keep=(), allow=(), max_swaps=LA
     gain, se, cmd_gain = trial.diff(models, start, {s["slot"]: cand[s["add"]] for s in swaps},
                                     seed) if swaps else (0.0, 0.0, 0.0)
     after_cards = _cards_after_swaps(cards, swaps)
-    after = deck_source_profile(after_cards, by_key, by_name, carddata, deck_meta=meta)[0]
+    after = deck_source_profile(after_cards, su.by_key, su.by_name, carddata,
+                                deck_meta=meta)[0]
     n_g = len(start)
-    return {"ok": True, "meta": meta, "colors": "".join(c for c in "WUBRG" if c in colors),
-            "priced": len(reqs), "commander": commander, "swaps": swaps, "dropped": dropped,
+    return {"ok": True, "meta": meta, "colors": "".join(c for c in "WUBRG" if c in su.colors),
+            "after_cards": after_cards,
+            "priced": su.priced, "commander": commander, "swaps": swaps, "dropped": dropped,
             "before": 100 * sum(s for s, _c in start) / n_g,
             "cmd_before": 100 * sum(c for _s, c in start) / n_g if commander else None,
             "gain": gain, "err": 2 * se, "cmd_gain": cmd_gain, "games": retest_games,
-            "sources": sources, "sources_after": after, "kept": kept, "info": info,
-            "unpriced": sorted(unpriced), "candidates": len(info), "stopped": stopped,
+            "sources": su.sources, "sources_after": after, "kept": kept, "info": info,
+            "unpriced": sorted(su.unpriced), "candidates": len(info), "stopped": stopped,
             "ctx": ctx, "landfall": ctx["landfall"],
             # A package can fill up on fetches and life payments, which the early turns the
             # simulation plays never punish — so both are counted and printed.
             "copies": _copies(after_cards),
             "crowded": fetch_target_pressure(after_cards, carddata) if swaps else [],
             "life": (_life_lands(cards, carddata), _life_lands(after_cards, carddata))}
+
+
+def land_fit(d, card):
+    """What the best single swap for ONE land is worth in this deck, measured: {gain, err,
+    cut} in points of average on-curve chance, negative when the land costs the deck
+    something, or {} when no swap can be made (`_LP_UNPRICED_RE`, every land kept, or a fetch
+    left with nothing to find). A land that clearly does not help is priced on the search's
+    games alone; one that might is priced again on shuffles the search never saw.
+
+    There is no quick estimate beside it on purpose. The `suggest --lands` score difference
+    was tried as one (2026-12-28) and its rank correlation with this figure over 58 deck and
+    land pairs was 0.04 to 0.19, with the same cut a third of the time: it compares lands on
+    fixing alone, and what a swap is worth is decided by the land that leaves."""
+    su = _land_setup(d, only={_ms_key(card)}, force=card)
+    if not su.ok or card not in su.cand:
+        return {}
+    trial, new, seed = su.trial, su.cand[card], TEMPO_SEED + 800
+    slots, _kept = cuttable_lands(su.names, su.models, su.carddata, su.ctx)
+    short = _starved_fetches(su.models)
+    slots = {i: n for i, n in slots.items() if n != card and _starved_fetches(
+        su.models[:i] + [new] + su.models[i + 1:]) <= short}
+    if not slots:
+        return {}
+    base, blank = trial.play(su.models, _LP_CROSS, seed), sim_land_model("", "{T}: Add {C}.", "Land")
+    weak = sorted(slots, key=lambda i: (-trial.diff(su.models, base, {i: blank}, seed)[0],
+                                        slots[i]))[:_LP_CUTS]
+    (gain, se, _c), cut = min(((trial.diff(su.models, base, {i: new}, seed), i) for i in weak),
+                              key=lambda x: (-x[0][0], slots[x[1]]))
+    if gain > 0:
+        seed += 1
+        gain, se, _c = trial.diff(su.models, trial.play(su.models, LAND_FIT_GAMES, seed),
+                                  {cut: new}, seed)
+    return {"gain": gain, "err": 2 * se, "cut": slots[cut]}
+
+
+def land_single_gains(d, cards):
+    """{land: gain} for each UNOWNED land worth at least the planner's bar on its own: its
+    best gain over the deck's weakest slots. One round of the planner's search, so a
+    shortlist for `lands --craft`, which measures the lands it picks as a package."""
+    su = _land_setup(d, unowned=True, cards=cards)
+    if not su.ok or not su.cand:
+        return {}
+    slots, _kept = cuttable_lands(su.names, su.models, su.carddata, su.ctx)
+    have = _copies(cards)
+    adds = [n for n in su.cand if su.info[n]["owned"] is not None
+            and have.get(_ms_key(n), 0) < su.limit]
+    if not slots or not adds:
+        return {}
+    trial, seed = su.trial, TEMPO_SEED + 700
+    blank = sim_land_model("", "{T}: Add {C}.", "Land")
+    base = trial.play(su.models, _LP_SCREEN, seed)
+    weak = sorted(slots, key=lambda i: (-trial.diff(su.models, base, {i: blank}, seed)[0],
+                                        slots[i]))[:_LP_SINGLE_CUTS]
+    ranked = sorted(adds, key=lambda n: (
+        -trial.diff(su.models, base, {weak[0]: su.cand[n]}, seed)[0], n))[:_LP_KEEP_ADDS]
+    base = trial.play(su.models, _LP_CROSS, seed)
+    out = {}
+    for n in ranked:
+        g = max(trial.diff(su.models, base, {i: su.cand[n]}, seed)[0] for i in weak)
+        if g >= LAND_PLAN_MIN_GAIN:
+            out[n] = round(g, 3)
+    return out
+
+
+# --------------------------------------------------------------------------- #
+# The planner across many decks: parallel, saved deck by deck
+# --------------------------------------------------------------------------- #
+def _plan_record(r):
+    """A `plan_lands` result as the plain data a roster run saves and prints."""
+    if not r["ok"]:
+        return {"ok": False, "why": r["why"]}
+    return {"ok": True, "before": r["before"], "gain": r["gain"], "err": r["err"],
+            "more": r["stopped"] == "max",
+            "swaps": [[s["cut"], s["add"], s["gain"], s["err"]] for s in r["swaps"]],
+            "lands": {s["add"]: [r["info"][s["add"]][k] for k in ("owned", "rarity", "rot")]
+                      for s in r["swaps"]}}
+
+
+def _land_job(job):
+    """One unit of roster work: (kind, deck id, options) -> plain data. Module level, so a
+    worker process can run it."""
+    kind, did, opt = job
+    d = find_deck(did)
+    if kind == "fit":
+        return land_fit(d, opt["card"])
+    cards = None
+    if opt.get("base"):
+        cards = _cards_after_swaps(parse_deck_file(d["path"])[1],
+                                   [{"cut": c, "add": a} for c, a in opt["base"]])
+    if kind == "singles":
+        return land_single_gains(d, cards or parse_deck_file(d["path"])[1])
+    return _plan_record(plan_lands(
+        d, owned=opt.get("owned", False), unowned=opt.get("unowned", False), cards=cards,
+        max_swaps=opt.get("max", LAND_PLAN_MAX),
+        only={_ms_key(n) for n in opt["only"]} if "only" in opt else None))
+
+
+def _land_plan_signature():
+    """What a saved plan depends on besides its deck: the code that made it, the card data
+    and the owned counts."""
+    import hashlib
+    h = hashlib.sha256()
+    here = os.path.dirname(os.path.abspath(__file__))
+    for p in [os.path.join(here, f) for f in ("deck.py", "lib.py", "wishlist.py")] + [
+            POOL_CSV, MANA_CSV, DEFAULT_CSV]:
+        if os.path.exists(p):
+            with open(p, "rb") as fh:
+                h.update(hashlib.sha256(fh.read()).digest())
+    return h.hexdigest()
+
+
+def run_land_jobs(jobs, label, *, save=True):
+    """{index: result} for a list of `_land_job`s, in parallel, with progress on stderr.
+
+    With `save`, each result is written to `LAND_PLAN_CACHE` as it finishes, so a run that is
+    stopped carries on from there, and a rerun redoes only decks whose file, card data or
+    code changed."""
+    import hashlib
+    keys, store, sig = [], {}, None
+    if save:
+        sig = _land_plan_signature()
+        try:
+            with open(LAND_PLAN_CACHE, encoding="utf-8") as fh:
+                saved = json.load(fh)
+            store = saved["rows"] if saved.get("sig") == sig else {}
+        except (OSError, ValueError, KeyError, AttributeError):
+            store = {}
+        for kind, did, opt in jobs:
+            with open(find_deck(did)["path"], "rb") as fh:
+                body = hashlib.sha256(fh.read()).hexdigest()
+            keys.append(json.dumps([kind, did, body, opt], sort_keys=True))
+    out = {i: store[k] for i, k in enumerate(keys) if k in store}
+    todo = [i for i in range(len(jobs)) if i not in out]
+    if out and todo:
+        eprint(f"  {label}: {len(out)} of {len(jobs)} already saved")
+
+    def done(i, res):
+        out[i] = res
+        if save:
+            store[keys[i]] = res
+            os.makedirs(os.path.dirname(LAND_PLAN_CACHE), exist_ok=True)
+            tmp = LAND_PLAN_CACHE + ".tmp"
+            with open(tmp, "w", encoding="utf-8") as fh:
+                json.dump({"sig": sig, "rows": store}, fh)
+            os.replace(tmp, LAND_PLAN_CACHE)
+        if len(todo) > 8 and (len(out) % 10 == 0 or len(out) == len(jobs)):
+            eprint(f"  {label}: {len(out)} of {len(jobs)}")
+
+    workers = min(LAND_JOBS, len(todo))
+    if workers < 2:
+        for i in todo:
+            done(i, _land_job(jobs[i]))
+        return out
+    import multiprocessing as mp
+    for load in (load_card_data, load_card_meta, load_pool_rows, load_mana, load_collection,
+                 _pool_rotation_index):
+        load()                       # read once here, shared by every worker
+    ctx = mp.get_context("fork" if "fork" in mp.get_all_start_methods() else None)
+    with ctx.Pool(workers) as pool:
+        for i, res in pool.imap_unordered(_land_job_at, [(i, jobs[i]) for i in todo]):
+            done(i, res)
+    return out
+
+
+def _land_job_at(pair):
+    return pair[0], _land_job(pair[1])
+
+
+def expand_deck_ids(tokens):
+    """(roster decks, unknown tokens) for ids and number ranges: `84-124` is every roster
+    deck numbered 84 to 124, variants included; `56-brawl` is that one deck."""
+    roster, picked, unknown = roster_decks(), [], []
+    for tok in [t for x in tokens for t in x.split(",") if t.strip()]:
+        tok = tok.strip()
+        m = re.fullmatch(r"(\d+)-(\d+)", tok)
+        hits = ([d for d in roster if (n := re.match(r"\d+", d["id"]))
+                 and int(m.group(1)) <= int(n.group()) <= int(m.group(2))] if m else
+                [d for d in roster if _norm_deck_id(d["id"]) == _norm_deck_id(tok)])
+        if not hits:
+            unknown.append(tok)
+        picked += [d for d in hits if d["id"] not in {p["id"] for p in picked}]
+    return picked, unknown
+
+
+def cmd_lands_roster(args):
+    """`lands --decks …` / `--all`: the planner over many decks, and `--craft N`."""
+    if args.id or args.keep or args.allow_cut:
+        eprint("--decks and --all plan many decks: they take no single deck id, --keep or "
+               "--allow-cut. Use `deck.py lands <id>` for those.")
+        return 1
+    if args.craft is not None and (args.craft < 1 or args.owned or args.unowned):
+        eprint("--craft needs a number of at least 1 and no --owned or --unowned: it plans "
+               "your owned lands first, then asks what unowned ones would add.")
+        return 1
+    decks, unknown = (roster_decks(), []) if args.all else expand_deck_ids(args.decks)
+    if unknown:
+        eprint(f"No roster deck for: {', '.join(unknown)}. Try: deck.py list")
+        return 1
+    try:
+        return (_print_craft_lands if args.craft else _print_roster_plans)(args, decks)
+    except KeyboardInterrupt:
+        eprint("\nStopped. Finished decks are saved: the same command carries on from here.")
+        return 130
+
+
+def _print_roster_plans(args, decks):
+    opt = {"owned": args.owned, "unowned": args.unowned, "max": args.max}
+    res = run_land_jobs([("plan", d["id"], opt) for d in decks], "planned")
+    rows = [(d, res[i]) for i, d in enumerate(decks)]
+    scope = "owned lands only" if args.owned else "unowned lands only" if args.unowned else \
+        "owned and unowned lands"
+    print(f"Land swap plans — {len(decks)} decks, {scope}, most to gain first")
+    print("  Each figure is how often a card is castable on its turn, averaged over the deck.\n")
+    gains = sorted((x for x in rows if x[1]["ok"] and x[1]["swaps"]),
+                   key=lambda x: (-x[1]["gain"], x[0]["id"]))
+    print(f"  {'deck':18} {'now':>6} {'with':>6}  {'gain':>11}  swaps")
+    for d, r in gains:
+        print(f"  {d['id']:18} {r['before']:5.1f}% {r['before'] + r['gain']:5.1f}%  "
+              f"{r['gain']:+5.1f} ± {r['err']:.1f}  {len(r['swaps'])}{'+' if r['more'] else ''}")
+        print("      " + "; ".join(f"−{c} +{a}" for c, a, _g, _e in r["swaps"][:3])
+              + (f"; and {len(r['swaps']) - 3} more" if len(r["swaps"]) > 3 else ""))
+    flat = [d["id"] for d, r in rows if r["ok"] and not r["swaps"]]
+    if flat:
+        print(f"\n  Nothing worth swapping in {len(flat)}: {', '.join(flat)}")
+    bad = [d["id"] for d, r in rows if not r["ok"]]
+    if bad:
+        print(f"\n  Could not be priced (no coloured costs or no lands): {', '.join(bad)}")
+    use = {}
+    for _d, r in gains:
+        for a in {a for _c, a, _g, _e in r["swaps"] if a.lower() not in BASICS}:
+            use[a] = use.get(a, 0) + 1
+    top = sorted(use.items(), key=lambda kv: (-kv[1], kv[0]))[:8]
+    if top:
+        print("\n  Added most often: " + "; ".join(
+            f"{n} ({k} deck{'s' if k != 1 else ''})" for n, k in top))
+    if any(r["ok"] and r["more"] for _d, r in rows):
+        print(f"  + marks a plan stopped at {args.max} swaps; --max raises that.")
+    print("\n  This wrote nothing to any deck. For a deck's full plan, with both lands' text and "
+          "what it keeps:\n  python3 scripts/deck.py lands <id>"
+          + (" --owned" if args.owned else " --unowned" if args.unowned else ""))
+    return 0
+
+
+def _print_craft_lands(args, decks):
+    """Which N unowned lands add the most across these decks, over what owned lands do."""
+    own = run_land_jobs([("plan", d["id"], {"owned": True, "unowned": False, "max": args.max})
+                         for d in decks], "owned plans")
+    base = {d["id"]: [[c, a] for c, a, _g, _e in own[i]["swaps"]]
+            for i, d in enumerate(decks) if own[i]["ok"]}
+    decks = [d for d in decks if d["id"] in base]
+    single = run_land_jobs([("singles", d["id"], {"base": base[d["id"]]}) for d in decks],
+                           "unowned lands tried")
+    total = {}
+    for i in range(len(decks)):
+        for n, g in single[i].items():
+            total[n] = total.get(n, 0.0) + g
+
+    def package(names, label):
+        res = run_land_jobs([("set", d["id"], {"base": base[d["id"]], "only": sorted(names),
+                                               "max": args.max}) for d in decks], label)
+        tally = {n: {} for n in names}
+        info = {}
+        for i, d in enumerate(decks):
+            for _c, a, g, _e in res[i].get("swaps", ()):
+                tally[a].setdefault(d["id"], []).append(g)
+            info.update(res[i].get("lands", {}))
+        return res, tally, info
+
+    def order(tally):
+        return sorted(tally, key=lambda n: (-sum(map(sum, tally[n].values())), n))
+
+    # Twice as many as asked for, measured together, then the best N measured on their own:
+    # single gains add up lands that do the same job in the same deck.
+    names = sorted(total, key=lambda n: (-total[n], n))[:2 * args.craft]
+    if names:
+        res, tally, info = package(names, "shortlist measured")
+        if len(names) > args.craft:
+            names = order(tally)[:args.craft]
+            res, tally, info = package(names, "final set measured")
+    print(f"Lands worth crafting — {len(decks)} decks, on top of the best plan from lands you own")
+    names = [n for n in order(tally) if tally[n]] if names else []
+    if not names:
+        print(f"\n  None: no unowned land adds {LAND_PLAN_MIN_GAIN} points to any of them.")
+        return 0
+    print("  Points are the average chance of casting a card on its turn. Each land's share is "
+          "what its deck\n  loses without it, measured with the whole set in place.\n")
+    print(f"  {'land':42} {'rarity':9} {'decks':>5} {'points':>7}  most in")
+    for n in names:
+        by = sorted(((sum(g), d) for d, g in tally[n].items()), key=lambda x: (-x[0], x[1]))
+        copies = max(len(g) for g in tally[n].values())
+        rar, rot = info[n][1], info[n][2]
+        print(f"  {n:42} {rar:9} {len(by):5} {sum(g for g, _d in by):+7.1f}  "
+              + ", ".join(f"{d} {g:+.1f}" for g, d in by[:4])
+              + (f"  [{copies} copies]" if copies > 1 else "") + (f"  {rot.strip()}" if rot else ""))
+    print("\n  Together, by deck (owned plan first, then these lands):")
+    rows = sorted(((res[i]["gain"], res[i]["err"], d["id"], res[i]["before"],
+                    len(res[i]["swaps"])) for i, d in enumerate(decks)
+                   if res[i]["ok"] and res[i]["swaps"]), key=lambda x: (-x[0], x[2]))
+    for g, e, did, now, k in rows:
+        print(f"    {did:18} {now:5.1f}% {g:+5.1f} ± {e:.1f}  from {k} land{'s' if k != 1 else ''}")
+    print("\n  This wrote nothing. A deck's own plan: python3 scripts/deck.py lands <id>")
+    return 0
 
 
 def _copies(cards):
@@ -10191,16 +10540,25 @@ def land_type_granters(d, meta, cards, carddata):
 
 
 def cmd_lands(args):
-    """Print a measured package of land swaps for one deck. Never writes."""
-    d = find_deck(args.id, allow_path=True)
-    if not d:
-        eprint(f"No deck with id {args.id!r}. Try: deck.py list")
+    """Print a measured package of land swaps for one deck, or many. Never writes a deck."""
+    if args.max < 1:
+        eprint("--max must be at least 1.")
         return 1
     if args.owned and args.unowned:
         eprint("--owned and --unowned contradict each other: pick one, or neither for both.")
         return 1
-    if args.max < 1:
-        eprint("--max must be at least 1.")
+    if args.all and args.decks:
+        eprint("--all is every roster deck and --decks is a choice of them: pick one.")
+        return 1
+    if args.all or args.decks:
+        return cmd_lands_roster(args)
+    if args.craft is not None or not args.id:
+        eprint("--craft looks across decks: add --decks 84-124 (ids and ranges) or --all."
+               if args.craft is not None else "Name a deck id, or use --decks or --all.")
+        return 1
+    d = find_deck(args.id, allow_path=True)
+    if not d:
+        eprint(f"No deck with id {args.id!r}. Try: deck.py list")
         return 1
     _meta, cards = parse_deck_file(d["path"])
     here = {_ms_key(n) for _q, n, _s, _c in cards}
@@ -16047,6 +16405,93 @@ def cmd_resolve(args):
     return 1 if (unresolved or ambiguous) else 0
 
 
+def _print_land_homes(card, cd, any_format, card_legals):
+    """Where a LAND helps, measured: for every deck it is legal in and makes a colour for,
+    the best single swap and what it is worth. Returns {deck id: land_fit result}."""
+    carddata = load_card_data()
+    key, ident = _ms_key(card), card_colors(cd.get("colors"))
+    lands, full, illegal = [], [], 0
+    for dd in roster_decks():
+        meta, cards = parse_deck_file(dd["path"])
+        fmt = pool_format_key(meta.get("format"))
+        if not any_format and card_legals and fmt and fmt not in card_legals:
+            illegal += 1
+            continue
+        lock = commander_identity_lock(meta, carddata)
+        res = suggest_lands(dd, limit=0, only={key}, any_format=True, cards=cards)
+        grants = {BASIC_TYPE_COLORS[t.lower()] for t in _SIM_GRANT_RE.findall(cd.get("text") or "")}
+        if not res["picks"] and not (grants & set(res["colors"])
+                                     and (lock is None or ident <= lock)):
+            continue
+        have = _copies(cards).get(key, 0)
+        if have >= (1 if normalize_format(meta.get("format")) in SINGLETON_FORMATS else 4):
+            full.append(dd["id"])
+            continue
+        lands.append((dd["id"], have, res["picks"][0] if res["picks"] else None))
+
+    print("Where it helps the mana — each deck's best single swap for it, measured:\n")
+    blind = _LP_UNPRICED_RE.search(_REMINDER_RE.sub("", cd.get("text") or ""))
+    if blind:
+        print("  Not measured: its mana has a cost or condition the simulation cannot see "
+              f"(“{blind.group(0)}”). It makes a colour for: "
+              + (", ".join(did for did, _h, _p in lands) or "no legal deck") + ".")
+    fits = {} if blind else run_land_jobs(
+        [("fit", did, {"card": card}) for did, _h, _p in lands], "decks measured", save=False)
+    rows, small, stuck = [], [], []
+    for i, (did, have, p) in enumerate(lands):
+        f = fits.get(i)
+        if not f:
+            stuck.append(did)
+        elif f["gain"] < LAND_PLAN_MIN_GAIN or f["gain"] <= f["err"]:
+            small.append((-f["gain"], did))
+        else:
+            rows.append((-f["gain"], did, f, have, p))
+    if rows:
+        print(f"  {'deck':18} {'gain':>10}  {'makes':5}  {'enters':16}  cut")
+        for _g, did, f, have, p in sorted(rows, key=lambda x: x[:2]):
+            print(f"  {did:18} {f['gain']:+4.1f} ± {f['err']:.1f}  {p['produces'] if p else '':5}  "
+                  f"{_land_enters(p, cd):16}  −{f['cut']}"
+                  + (f"   (runs {have} already)" if have else "")
+                  + (f"   ⚠ {p['crowded']} fetches share the lands it finds"
+                     if p and p["crowded"] else ""))
+        print("\n  gain = points of the average chance of casting a card on its turn, ± twice "
+              "the standard error.\n  A deck's lands are best changed as a set, and one copy "
+              "serves every deck: `deck.py lands <id>` plans\n  the whole manabase.")
+    elif not blind and lands:
+        print(f"  No deck gains {LAND_PLAN_MIN_GAIN} points or more from it.")
+    near = [(g, did) for g, did in sorted(small) if g < 0]
+    if near:
+        print(f"\n  Under {LAND_PLAN_MIN_GAIN} points, so not worth a swap for mana: "
+              + ", ".join(f"{did} ({-g:+.2f})" for g, did in near))
+    if len(small) > len(near):
+        print(f"\n  {len(small) - len(near)} more deck(s) would gain nothing or lose by it.")
+    if stuck and not blind:
+        print("\n  No swap to make (every land there is kept, or a fetch would be left with "
+              "nothing to find): " + ", ".join(stuck))
+    if full:
+        print("\n  Already in: " + ", ".join(full))
+    if illegal:
+        print(f"\n  Not legal in the format of {illegal} other deck(s) (--any-format includes "
+              "them).")
+    if not lands and not full:
+        print("  It makes no colour any deck here needs.")
+    print()
+    return {did: fits[i] for i, (did, _h, _p) in enumerate(lands) if fits.get(i)}
+
+
+def _land_enters(pick, cd):
+    """How a land arrives in ONE deck, in words, from its `suggest_lands` row."""
+    if pick is None:
+        return "tapped" if tapland_kind(cd.get("text") or "") else "untapped"
+    if pick["fetch"]:
+        return {"untapped": "finds untapped", "partial": "untapped late",
+                "tapped": "finds tapped", "delayed": "costs {1} more"}[pick["fetch"]]
+    if pick["cond_tapped"]:
+        return {"·shock": "pay life", "·fast": "untapped early",
+                "·check": "needs a basic"}.get(pick["cond_label"], "sometimes tapped")
+    return "tapped" if pick["tapped"] else "untapped"
+
+
 def cmd_suggest_homes(args):
     """For a card you own, scan EVERY deck: where is it both castable and on-theme,
     is it already there, and what's the weakest card it could replace? Automates
@@ -16114,6 +16559,25 @@ def cmd_suggest_homes(args):
             print(f"    {_ln}")
     print()
 
+    # A LAND IS PLACED BY WHAT IT DOES TO THE MANABASE (2026-12-28). The theme path below
+    # listed Flooded Strand's homes by shared "pay life" and "sacrifice" tags and named
+    # spells to cut for it. It still runs for a land that does more than make mana, but as
+    # a second section, and every cut it names is a land.
+    is_land = _primary_type(cd.get("type") or "") == "Land"
+    land_fits = {}
+    if is_land:
+        land_fits = _print_land_homes(card, cd, any_format, card_legals)
+        if not (land_extras(cd.get("text") or "")[1]
+                or re.search(r"\b(?:Artifact|Creature)\b", (cd.get("type") or "").split(" // ")[0])):
+            return 0
+        print("By what else it does — decks sharing a theme with it (strength is theme fit, not "
+              "mana):\n")
+
+    def _cut_hint(dmeta, cards):
+        """The weakest card to cut; a land's is filled in after the loop, by measurement."""
+        return None if is_land else _weakest_cut(dmeta, cards, cardmeta, carddata,
+                                                 add_is_fixer=is_fixer)
+
     # Which quantity (if any) this card DOUBLES — computed once; the per-deck half is the
     # density of that quantity, which is what the boost scales with.
     # A multi-axis doubler (Doubling Season) is priced on its BEST axis per deck, so the
@@ -16130,7 +16594,7 @@ def cmd_suggest_homes(args):
     # blind spot: Vanishing Verse and Sheoldred's Edict, premium removal no deck ran, reached
     # no deck as more than "tangential". A card whose job is structural is ranked instead by
     # how much each castable, legal deck wants that job done (see `_needs_lane_rows`).
-    _needs_axis = needs_axis(_ctext, cd.get("type") or "", ccols)
+    _needs_axis = None if is_land else needs_axis(_ctext, cd.get("type") or "")
     _blink_value = blink_enter_value(card, _ctext, cd.get("type") or "")
     _blink_resets = blink_resets_counters(card, _ctext)
     _needs_cands = []
@@ -16171,7 +16635,8 @@ def cmd_suggest_homes(args):
         # pip_depth_warning supplies the arithmetic (G-32).
         # load_mana values are (cost, mana_value) tuples, not dicts.
         pipwarn = pip_depth_warning(_ce[0] if _ce else "",
-                                    deck_color_sources(cards, cardmeta, carddata),
+                                    deck_color_sources(cards, cardmeta, carddata,
+                                                       deck_meta=dmeta),
                                     total=sum(q for q, *_ in cards))
         # Skip a deck whose format the card isn't legal in (see card_legals above).
         if not any_format and card_legals:
@@ -16210,8 +16675,7 @@ def cmd_suggest_homes(args):
                 # KEY on its own — with no theme in common it is a role-player at most.
                 lstrength = ("KEY" if best[1] >= best[3] and best[0].startswith("artifact")
                              else "role-player")
-                lcut = (None if already0 else
-                        _weakest_cut(dmeta, cards, cardmeta, carddata, add_is_fixer=is_fixer))
+                lcut = None if already0 else _cut_hint(dmeta, cards)
                 lgate = "" if already0 else unmet_gate(card, cards, carddata, mana)
                 results.append((lane_boost(best), dd["id"], already0,
                                 [f"[{best[1]} {best[0]}]"], lcut, lstrength, False, pipwarn,
@@ -16337,8 +16801,7 @@ def cmd_suggest_homes(args):
         curve_mult = _home_curve_fit(card_mv, deck_avg_mv)
         fit *= curve_mult
         top_heavy = curve_mult < 1.0
-        cut = (None if already else
-               _weakest_cut(dmeta, cards, cardmeta, carddata, add_is_fixer=is_fixer))
+        cut = None if already else _cut_hint(dmeta, cards)
         # Does THIS deck hold anything for a gate the card brings (G-66/G-76)? Skipped for
         # a deck already running it — the question there is not whether to add it. ~2.4ms
         # per deck, so at most 0.27s across the whole roster.
@@ -16373,12 +16836,23 @@ def cmd_suggest_homes(args):
             else:
                 _up = re.match(r"\[upgrade: replaces (.+?) — ", label)
                 ncut = (_up.group(1) if _up else
-                        _weakest_cut(dmeta, cards, cardmeta, carddata, add_is_fixer=is_fixer))
+                        _cut_hint(dmeta, cards))
                 ngate = unmet_gate(card, cards, carddata, mana)
                 results.append((need, dd["id"], False, [label], ncut, nstrength, False,
                                 pipwarn, None, ngate, "needs"))
 
-    if skipped_illegal:
+    if is_land:
+        # The land each deck would cut, and what the trade costs its mana: a utility land is
+        # paid for in on-curve points, so the price belongs beside the theme that buys it.
+        want = [r[1] for r in results if not r[2] and r[1] not in land_fits]
+        got = run_land_jobs([("fit", did, {"card": card}) for did in want], "decks measured",
+                            save=False)
+        land_fits.update({did: got[i] for i, did in enumerate(want)})
+        results = [r if r[2] or not land_fits.get(r[1]) else
+                   r[:4] + (f"{land_fits[r[1]]['cut']} ({land_fits[r[1]]['gain']:+.1f} on curve)",)
+                   + r[5:] for r in results]
+
+    if skipped_illegal and not is_land:
         print(f"({skipped_illegal} castable deck(s) skipped — the card isn't legal in "
               f"their format; use --any-format to include them.)\n")
     if not results:
@@ -18049,7 +18523,7 @@ def audited_figure_keys():
     return sorted(labels)
 
 
-def _figure_lookup(vec, cards, carddata):
+def _figure_lookup(vec, cards, carddata, deck_meta=None):
     """The quality vector PLUS the deck's colour-source counts, keyed `sources_W` etc.
 
     One lookup so the figure loop stays single-pass. `deck_color_sources` is the same
@@ -18058,7 +18532,7 @@ def _figure_lookup(vec, cards, carddata):
     stale, which is how this fix was nearly mis-measured on the day it was written."""
     out = dict(vec)
     try:
-        src = deck_color_sources(cards, load_card_meta(), carddata)
+        src = deck_color_sources(cards, load_card_meta(), carddata, deck_meta=deck_meta)
     except Exception:
         return out          # a figure we cannot price is skipped, never guessed
     for col, n in src.items():
@@ -18804,7 +19278,7 @@ def rationale_staleness(d, carddata=None):
     if stale_cards:
         stale_cards = sorted(set(stale_cards))
     vec = deck_quality_vector(d)
-    figure_values = _figure_lookup(vec, cards, carddata)
+    figure_values = _figure_lookup(vec, cards, carddata, deck_meta=meta)
     # The FIGURE half sweeps the SAME two headers as the CARD half above. It read
     # `#: tier:` alone, so a figure in `#: archetype:` could contradict the live vector
     # indefinitely: deck 26a quoted "avg MV 3.05, 15 early drops" against a live 2.97 and
@@ -18949,7 +19423,7 @@ def note_figure_staleness(d, vec=None, meta_cards=None):
     # Same combined lookup as the tier/archetype scan, so a colour-source claim in a
     # `#~ note:` is checked by exactly the rules that check one in `#: tier:` — the
     # deck-78 Orcrist note quoted an avg MV and the two scans must not drift apart.
-    figure_values = _figure_lookup(vec, cards, load_card_data())
+    figure_values = _figure_lookup(vec, cards, load_card_data(), deck_meta=meta)
     own_id = str(d.get("id") or "").lower()
     own_name = (meta or {}).get("name", "").strip()
     out = []
@@ -20758,9 +21232,15 @@ def main():
                         "deck's taplands cost on curve (report-only)")
     p.add_argument("--games", type=int, metavar="N",
                    help=f"games for --tempo (default {TEMPO_GAMES})")
-    p = sub.add_parser("lands", help="a measured package of land swaps for one deck, each "
-                                     "with its cut (prints, never writes)")
-    p.add_argument("id", help="a deck id, or a scratch .txt path")
+    p = sub.add_parser("lands", help="a measured package of land swaps for one deck or many, "
+                                     "each with its cut (prints, never writes)")
+    p.add_argument("id", nargs="?", help="a deck id, or a scratch .txt path")
+    p.add_argument("--decks", nargs="+", metavar="ID",
+                   help="plan these decks instead: ids and number ranges, e.g. 56-brawl 84-124")
+    p.add_argument("--all", action="store_true", help="plan every roster deck")
+    p.add_argument("--craft", type=int, metavar="N",
+                   help="with --decks or --all: the N unowned lands that add the most across "
+                        "them, over what your owned lands already do")
     p.add_argument("--owned", action="store_true", help="only lands you own")
     p.add_argument("--unowned", action="store_true", help="only lands you do not own")
     p.add_argument("--keep", action="append", metavar="LAND",

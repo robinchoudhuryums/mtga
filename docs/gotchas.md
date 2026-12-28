@@ -3291,7 +3291,7 @@ pinned by its own test: `if not types` merges "any basic satisfies this" with "t
 not a checkland", and merging them would hand the generic cycle to the type check, where
 `need & basic_types` is empty for every deck and every checkland reads unconditional.
 
-**2026-10-02 (BS11-17) — "your commander's color identity" is not five colours.** Command Tower and its kin were read as any-colour lands, so a G/W/U Brawl deck counted a black and a red source it could never produce. `lib.land_production(commander=)` resolves the clause to the commander's colours (an EMPTY set — no commander — produces nothing, which is the rules answer; `None` keeps the old all-five read for callers that cannot know). `deck_source_profile` and `uncounted_mana_sources` take `deck_meta=`, passed by `mana`, `consistency` and the dashboard. **Residual:** `deck_color_sources` — what `pip_depth_warning` and the `suggest` recommenders read — and `wishlist._land_value` take no deck header, so they still read Command Tower as five colours.
+**2026-10-02 (BS11-17) — "your commander's color identity" is not five colours.** Command Tower and its kin were read as any-colour lands, so a G/W/U Brawl deck counted a black and a red source it could never produce. `lib.land_production(commander=)` resolves the clause to the commander's colours (an EMPTY set — no commander — produces nothing, which is the rules answer; `None` keeps the old all-five read for callers that cannot know). `deck_source_profile` and `uncounted_mana_sources` take `deck_meta=`, passed by `mana`, `consistency` and the dashboard. **Residual closed 2026-12-28 (tooling plan batch D):** `deck_color_sources` takes `deck_meta=` and `wishlist._land_value` takes `commander=`, and a test fails any caller that leaves the header out. Roster diff over 161 decks: source counts fell in 36 (only colours outside the commander's identity), no needs header changed, no #1 land pick changed, and Command Tower's own rank rose in the four mono-colour Brawl decks (118 57→11, 119 39→2, 120 55→10, 121 38→4), where five colours had read as four wasted. The live case the fix guards is a hybrid pip: one invented black source made `{W/B}` "either half" in a white deck and silenced the depth warning.
 
 **2026-10-06 — the nonland disclosure's two silences, and a wider any-colour read.**
 Deck 21 runs Bloom Tender (Vivid: "For each color among permanents you control, add one
@@ -9893,7 +9893,27 @@ Industry, the "sacrifice it unless you pay" lands, Tarnished Citadel.
 checkland or a Verge gate (`grants` in `sim_land_model`). `suggest --lands` still skips them:
 they make no mana of their own. `consistency`'s access table does not count them either.
 
-**Residuals.** Life paid for mana is free here (the `Life:` line counts such lands). A land
+**Across decks (batch D, 2026-12-28).** `lands --decks 84-124` and `--all` run the same plan per
+deck in up to four worker processes. Each finished deck is saved to `.cycle/.land-plans.json`
+(git-ignored) under a signature of the code, card data and options, so a stopped run carries on
+and a rerun is instant; any edit to those inputs drops the saved rows. `--craft N` plans the
+owned lands first, tries every unowned land on top, measures a shortlist of 2N as a package,
+then the final N again, so a land that only duplicates another earns no slot. Decks 84–124
+with `--craft 10` took 7 minutes and put Waterlogged Grove first (6 decks).
+
+**A land's homes are measured, not ranked on `_land_value`.** `suggest-homes` used to place a
+land by theme tags, so Flooded Strand had no useful answer and its cut hint was a spell. The
+plan for this batch was a fast ranking on the fixing score with `--measure` as an option. On 58
+deck and land pairs the fast score's rank correlation with the measured gain was 0.04 (Flooded
+Strand), 0.07 (Adarkar Wastes) and 0.19 (Hengegate Pathway), and it named the same cut in 19.
+So there is one path and it measures: about a second per deck, 13 seconds for a Brawl-only
+land, 35 for one legal everywhere. On the lists from before the December round, every deck that
+round chose for those three lands gains 0.3 points or more. A land with an ability, or one that
+is an artifact or creature, also keeps the theme rows, with a land as the suggested cut.
+
+**Residuals.** A search that costs mana ("{1}, {T}, Sacrifice …": Shire Terrace, Demolition
+Field) is played as if the mana were free, so such a land reads a little high. Life paid for
+mana is free here (the `Life:` line counts such lands). A land
 that chooses its colour on entry, and a Pathway, are priced as true duals. Nonland mana,
 spending restrictions and anything after turn five are not priced. The keep-by-notes rule
 reads a sentence that names the land and says kept, keep or keeps, so "both Temples" is missed.

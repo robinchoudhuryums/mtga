@@ -861,6 +861,20 @@ def _deck_colors_map():
         return {}
 
 
+def _deck_commander_map():
+    """deck_id(lower) -> what "your commander's color identity" means there
+    (`deck.deck_commander_colors`), for `_land_value`. Same decks as `_deck_colors_map`."""
+    try:
+        import deck as dk
+        cd = dk.load_card_data()
+        return {d["id"].lower(): dk.deck_commander_colors(d["meta"], cd)
+                for d in dk.roster_decks()}
+    except Exception as e:
+        eprint(f"WARN:  commander colours unavailable for land scoring "
+               f"({type(e).__name__}: {e}); Command Tower will score as five colours.")
+        return {}
+
+
 def _is_land(row):
     """FRONT-face land test, via `lib.primary_type` — a whole-type-line substring scan
     reads the BACK face's `// Land` (`lib.primary_type`'s own worked examples), so the
@@ -898,7 +912,7 @@ _TAPS_ON_ENTRY = {"conditional": "partial", "unconditional": "tapped"}
 
 
 def _land_value(row, deck_colors, basics=None, basic_types=None, gate_credit=None,
-                fetch_reach=None):
+                fetch_reach=None, commander=None):
     """0–10 MANABASE value of a land for its target deck (F03) — the theme-fit axis
     is meaningless for lands (no synergy tags), so score fixing instead: reward
     producing colors the deck actually runs (a WB dual in mono-W is half-dead),
@@ -919,7 +933,11 @@ def _land_value(row, deck_colors, basics=None, basic_types=None, gate_credit=Non
     # black source for creatures and NOTHING for a removal spell, so scoring it as plain
     # fixing over-rates it. Mudflat Village ranked #1 of deck 52's land suggestions on
     # exactly this (G-37's live scoring miss).
-    lp = land_production(txt, row.get("Color(s)"))
+    #
+    # `commander` is the target deck's commander identity for a "commander's color identity"
+    # land (Command Tower): it makes those colours only, so reading it as five scored it as
+    # a land three-fifths useful to a three-colour deck. None (unknown) keeps that reading.
+    lp = land_production(txt, row.get("Color(s)"), commander=commander)
     free = set(lp["free"])
     restricted_only = (set(lp["restricted"]) | set(lp["conditional"])) - free
     fetch = bool(lp["fetch"])
@@ -1178,7 +1196,7 @@ def _rank_scores(rows, keep=None):
     """
     fps, idf, spec_idf = _theme_model()
     status_map = _deck_status()
-    deck_colors = _deck_colors_map()
+    deck_colors, deck_commanders = _deck_colors_map(), _deck_commander_map()
     # Rotation guard: join each craft target to the pool's Released date so a card whose
     # Standard-legal set rotates this year or next is flagged ⚠rot — don't spend a
     # wildcard on a card about to leave the format. Uses the shared deck.rotation_year
@@ -1288,13 +1306,13 @@ def _rank_scores(rows, keep=None):
         # target deck's colors. Resolve the first real deck id in the Target.
         land_val = None
         if _is_land(r):
-            dcols = set()
+            dcols, dcmdr = set(), None
             for tok in re.split(r"[;,]", target):
                 t = tok.strip().lower()
                 if t in deck_colors:
-                    dcols = deck_colors[t]
+                    dcols, dcmdr = deck_colors[t], deck_commanders.get(t)
                     break
-            land_val = _land_value(r, dcols)
+            land_val = _land_value(r, dcols, commander=dcmdr)
         # ⚠rot: flag a craft target whose Standard-legal set rotates this year or next.
         rot, rot_year = False, None
         if _rot_soon_year is not None:

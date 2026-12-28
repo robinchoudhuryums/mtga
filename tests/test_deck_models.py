@@ -2151,8 +2151,9 @@ class TestHomesLanes:
     # --- the needs lane ---
     def test_needs_axis(self):
         assert deck.needs_axis("Destroy target creature.", "Instant") == "interaction"
-        assert deck.needs_axis("{T}: Add {U} or {R}.", "Land", {"U", "R"}) == "fixing"
-        assert deck.needs_axis("{T}: Add {U}.", "Artifact Land", {"U"}) is None
+        # A land has no needs lane: `suggest-homes` measures it instead (2026-12-28).
+        assert deck.needs_axis("{T}: Add {U} or {R}.", "Land") is None
+        assert deck.needs_axis("Destroy target creature.", "Land") is None
         assert deck.needs_axis("Draw a card.", "Sorcery") is None
 
     def test_the_top_theme_branch_asks_the_overlay_for_a_generic_theme(self):

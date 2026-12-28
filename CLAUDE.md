@@ -210,8 +210,8 @@ castability · curve · central-theme density), with the intangibles moving a de
   G/W/U commander), and every RECOMMENDER gated on castability alone — measured 2026-09-29,
   205 of 78-brawl's 435 `--lands` picks and 385 of its 8,054 `suggest` picks were
   illegal there. A "commander's color identity" land (Command Tower) produces the COMMANDER's colours in
-  `mana`, `consistency` and the dashboard (`land_production(commander=)`, BS11-17) — residual:
-  `deck_color_sources`, `pip_depth_warning` and `_land_value` still read it as five colours.
+  `mana`, `consistency` and the dashboard (`land_production(commander=)`, BS11-17), and since
+  2026-12-28 in `deck_color_sources`, `_land_value` and so every pip warning and recommender.
   `commander_identity_lock` is now read by the shared gates
   (`_candidate_castability`'s `lock=`, `_filler_castable`, `suggest_lands`), so `suggest`,
   `--ramp/--interaction/--lands`, `screen`, `suggest-homes` and the `tier --to` fillers agree
@@ -682,8 +682,8 @@ is protecting.
   (G-40/G-70), each branch at its FLOOR; a SPECIFIC theme still mints alone. **Three
   LANES admit a deck with NO shared theme (2026-11-20):** an artifact payoff meets the
   deck's artifact count, an artifact meets its artifact payoffs, a counters/tokens feeder
-  meets its MULTIPLIERS (plus-one replacements count); and the NEEDS lane ranks removal,
-  ramp and fixing into the ≤5 decks wanting it most. On a 101-card test set KEY
+  meets its MULTIPLIERS (plus-one replacements count); and the NEEDS lane ranks removal
+  and ramp into the ≤5 decks wanting it most. **A LAND takes its own path (G-90).** On a 101-card test set KEY
   fell 218 → 158 and known homes rose 4 → 11 of 16. **RESIDUALS (gotchas section):** a
   ZERO-ROW result is a THEME miss, not a colour-identity fact. **CLOSED 2026-11-29:**
   removal UPGRADES (≤2 rows: beats the weakest instant/sorcery on two of four axes) and a
@@ -814,10 +814,12 @@ is protecting.
   an enters trigger the deck doubles or is built on (G-42), an untap condition the simulation
   cannot see, the last basic a fetch or gate needs. Each prints as `kept: <reason>`;
   `--allow-cut "<land>"` lifts one, `--keep "<land>"` adds one. It never adds a true fetch
-  past the lands it can find. **Read both texts before applying, and the `Life:` line**: life
+  past the lands it can find. **`--decks 84-124` / `--all` plan many decks, `--craft N` ranks
+  the unowned lands on top of each owned plan** (minutes; saved per deck, so rerun to resume).
+  **`suggest-homes <land>` measures the land in every deck** and names a LAND as the cut. **Read both texts before applying, and the `Life:` line**: life
   paid for mana costs nothing here, so it likes fetches and painlands more than you may.
   **Residuals:** a choose-a-colour land and a Pathway are priced as true duals; nonland mana
-  is not counted; it plays five turns, so a late-game cost is invisible. Takes 5–45 seconds. [G-90]
+  is not counted; it plays five turns, so a late-game cost is invisible. [G-90]
 - **`suggest --ramp / --interaction / --needs` are the NEEDS model** — the structural
   axes theme-`suggest` is blind to (fixing, acceleration, interaction). **If the scorecard
   says the deficit is interaction or mana, the fix comes from here, not from plain
@@ -1782,7 +1784,7 @@ earned it: [C-01]
   scripts/build_dashboard.py, dashboard.html, .github/workflows/pages.yml,
   scripts/app.py, templates/, Makefile, scripts/builder.py + scripts/builder_template.html
   + builds/ (the Builder, G-89) [C-06]
-- Testing: tests/ (38 test files + conftest: the markup-contract, CLI-entry-point and
+- Testing: tests/ (39 test files + conftest: the markup-contract, CLI-entry-point and
   command-output, analysis-model, gate-pinning, shared-primitive and ingest layers, the
   2026-08 ingest-writer / sync-guard / resilience-layer / CLI-filter coverage of the
   formerly untested scripts, plus test_check_all.py, the gate runner's own mutation layer;
@@ -1792,7 +1794,7 @@ earned it: [C-01]
   mutant writer so the property is proven load-bearing; and test_gates_fire.py, the
   watched-it-fail layer for the seven gates that had none — so all thirteen model-sanity
   gates now have one; and test_dashboard_js.py, the CROSS-LANGUAGE layer running the dashboard's JS
-  matcher under Node against `match_paste`); and test_tempo_sim.py, the `consistency --tempo` land-drop simulation (enter clauses on real text, closed-form agreement), test_land_planner.py, the `deck.py lands` planner on it (G-90), and test_builder.py + test_builder_template.py, the Builder's data model, render/site and the page's own JS under Node against the deck model, requirements-dev.txt + requirements-app.txt
+  matcher under Node against `match_paste`); and test_tempo_sim.py, the `consistency --tempo` land-drop simulation (enter clauses on real text, closed-form agreement), test_land_planner.py and test_land_roster.py, the `deck.py lands` planner on it for one deck and many (G-90), and test_builder.py + test_builder_template.py, the Builder's data model, render/site and the page's own JS under Node against the deck model, requirements-dev.txt + requirements-app.txt
   (CI installs BOTH, and sets PYTEST_NO_SKIPS so a skip FAILS, at collection too since BS8-07 — installing only -dev
   silently skipped the editor's six write-safety pins on every run),
   pytest.ini, .github/workflows/tests.yml, + test_templates.py's TOKEN gate (a GENERATED
