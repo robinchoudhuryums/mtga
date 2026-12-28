@@ -222,7 +222,6 @@ Frodo, Determined Hero
 Frontier Seeker
 Futurist Spellthief
 Fynn, the Fangbearer
-Gallant Cavalry
 Gangly Stompling
 Gas Guzzler
 Gastal Raider
@@ -561,7 +560,6 @@ Terrapact Intimidator
 Territorial Kavu
 Test of Priorities
 Tetsuko Umezawa, Pursuer
-Thalia's Lancers
 Thassa's Oracle
 The Ancient One
 The Boulder, Ready to Rumble

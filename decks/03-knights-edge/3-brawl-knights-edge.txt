@@ -6,19 +6,21 @@
 #: plan: midrange
 #: archetype: 100-card Brawl, mono-white KNIGHTS. Dion makes a 2/2 Knight when he enters and gives every other Knight
 #: archetype: flying on your turn, so each Knight body or token is an evasive attacker and each team buff counts in the
-#: archetype: air. Knight makers (History of Benalia, The Circle of Loyalty, Gideon, Summon: Knights of Round, Silverwing
-#: archetype: Squadron) fill the board; the lords and Knight payoffs (Benalish Marshal, Valiant Knight, Kinsbaile Cavalier,
-#: archetype: Vanquisher's Banner, Icon of Ancestry, Patchwork Banner) grow it and draw cards; Akroma's Will and Moonshaker
-#: archetype: Cavalry end the game. DISTINCT from deck 3, the 60-card Standard go-wide list this was converted from.
+#: archetype: air. Knight makers (History of Benalia, The Circle of Loyalty, Gideon, Summon: Knights of Round) and
+#: archetype: Captain Picard fill the board; the lords and Knight payoffs (Benalish Marshal, Valiant Knight, Kinsbaile
+#: archetype: Cavalier, Vanquisher's Banner, An Unexpected Party, Patchwork Banner) grow it and draw cards; Odric shares
+#: archetype: flying and double strike with the team; Akroma's Will and Moonshaker Cavalry end the game. DISTINCT from deck 3, the 60-card Standard go-wide list this was converted from.
 #: notes: 2026-12-28 converted from the 60-card Standard Brawl version (the repo holds only Standard and 100-card Brawl,
 #: notes: owner's rule) and rebuilt around Knights, since the Historic pool has the density Standard lacked. Carried over:
-#: notes: Dion, Summon: Knights of Round, Battle Menu, Elspeth Storm Slayer, Moonshaker Cavalry, Crib Swap. The Ninja,
+#: notes: Dion, Summon: Knights of Round, Elspeth Storm Slayer, Moonshaker Cavalry, Crib Swap. The Ninja,
 #: notes: lifegain and Hero cards were cut because Dion does nothing for them. Summon: Bahamut (nine mana) was cut too;
 #: notes: the flavour slot is open if the owner wants it back.
-#: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/knights-edge (97 candidates). Suggested,
-#: notes: not applied: twelve spells and three lands, led by Captain Picard, Umezawa's Jitte, Odric and Sephara.
-#: notes: NAME KNIGHT with Roaming Throne, Vanquisher's Banner, Icon of Ancestry, Herald's Horn, Patchwork Banner, Cavern
-#: notes: of Souls, Winnowing and Kindred Judgment. Named that way, both sweepers spare the Knights.
+#: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/knights-edge (97 candidates);
+#: notes: the owner approved fifteen swaps the same day (twelve spells, three lands), led by Captain Picard, Umezawa's
+#: notes: Jitte, Odric and Sephara. Sephara taps four fliers, so pay for her after combat with vigilant Knights.
+#: notes: NAME KNIGHT with Roaming Throne, Vanquisher's Banner, Herald's Horn, Patchwork Banner, Urza's Incubator, An
+#: notes: Unexpected Party, Three Tree City and Cavern of Souls. Winnowing keeps every creature sharing a type with the one
+#: notes: you choose, so choose a Human Knight; Winds of Abandon with overload never touches your side.
 #: notes: Roaming Throne also doubles the chapters of Summon: Knights of Round (a Knight) and Dion's own Knight token.
 #: notes: Akroma's Will gives both modes while Dion is on the battlefield. Crib Swap is a Knight card (changeling).
 
@@ -26,11 +28,9 @@
 1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
 
 # Knights
-1 Basri, Tomorrow's Champion (DFT) 3
 1 Dauntless Bodyguard (DOM) 14
 1 Worthy Knight (ELD) 36
 1 Knight of the White Orchid (PIO) 21
-1 Honored Knight-Captain (EOE) 22
 1 White Orchid Phantom (MH3) 47
 1 Skyknight Squire (FDN) 23
 1 Acclaimed Contender (ELD) 1
@@ -46,11 +46,9 @@
 1 Basri's Lieutenant (J25) 171
 1 Kinsbaile Cavalier (SPG) 130
 1 Warren Warleader (BLB) 38
-1 Gallant Cavalry (M19) 12
-1 Thalia's Lancers (SIR) 50
+1 Champions of Tyr (HBG) 21
 1 Knight-Errant of Eos (MOM) 26
 1 Cavalier of Dawn (M20) 10
-1 Silverwing Squadron (ELD) 315
 1 Moonshaker Cavalry (WOE) 21
 1 Summon: Knights of Round (FIN) 36
 
@@ -58,12 +56,14 @@
 1 Stoneforge Mystic (WWK) 20
 1 Roaming Throne (LCI) 258
 1 Skyclave Apparition (ZNR) 39
+1 Captain Jean-Luc Picard (TRK) 7
+1 Odric, Lunarch Marshal (SIR) 39
+1 Sephara, Sky's Blade (M20) 36
+1 Cloud, Midgar Mercenary (FIN) 10
 
 # Knight makers and planeswalkers
 1 History of Benalia (DOM) 21
 1 The Circle of Loyalty (ELD) 9
-1 Battle Menu (FIN) 9
-1 Virtue of Loyalty // Ardenvale Fealty (WOE) 38
 1 Elspeth, Storm Slayer (TDM) 11
 1 Gideon, Ally of Zendikar (PIO) 14
 
@@ -72,21 +72,24 @@
 1 Sword of Fire and Ice (MAR) 100
 1 Sword of Feast and Famine (AA1) 13
 1 Sigiled Sword of Valeron (M19) 244
-1 Mithril Coat (LTR) 245
+1 Umezawa's Jitte (PZA) 19
 
 # Card advantage and Knight payoffs
 1 Vanquisher's Banner (XLN) 251
-1 Icon of Ancestry (M20) 229
+1 Urza's Incubator (MH3) 297
 1 Herald's Horn (JMP) 469
 1 Patchwork Banner (BLB) 247
 1 Caretaker's Talent (BLB) 6
 1 Tocasia's Welcome (BRO) 30
 1 The Arkenstone // Seek the Heart (HOB) 170
-1 Search for Glory (KHM) 27
+1 Horn of the Mark (LTR) 241
+1 An Unexpected Party // At the Door (HOB) 29
+1 Flowering of the White Tree (LTR) 15
 
 # Ramp
 1 Arcane Signet (FRC) 20
 1 Mind Stone (FIC) 353
+1 The Mind Stone (MSH) 21
 
 # Interaction and protection
 1 Swords to Plowshares (FIC) 256
@@ -96,9 +99,8 @@
 1 Stroke of Midnight (FDN) 148
 1 Crib Swap (ECL) 11
 1 Winnowing (ECL) 43
-1 Kindred Judgment (FRA) 13
+1 Winds of Abandon (SOA) 12
 1 Akroma's Will (SOA) 1
-1 Unbreakable Formation (RNA) 29
 
 # Lands
 1 Castle Ardenvale (ELD) 238
@@ -109,17 +111,11 @@
 1 Dalkovan Encampment (TDM) 253
 1 Federation Outpost (TRK) 282
 1 Minas Tirith (LTR) 256
-30 Plains (TRK) 317
+27 Plains (TRK) 317
+1 Emeria's Call // Emeria, Shattered Skyclave (ZNR) 12
+1 Three Tree City (BLB) 260
+1 Monumental Henge (MH3) 222
 
-#~ +Captain Jean-Luc Picard | team lord that also makes a body with every creature spell
-#~ +Umezawa's Jitte | best equipment for evasive attackers; Stoneforge finds it
-#~ +Cloud, Midgar Mercenary | finds any equipment and doubles its triggers
-#~ +Winds of Abandon | one-sided wrath at six, exile one creature at two
-#~ +An Unexpected Party // At the Door | Knights get +2/+2 for four
-#~ +Urza's Incubator | Knight spells cost two less
-#~ +Champions of Tyr | flying Knight that copies itself into hand
-#~ +Horn of the Mark | attack with two, take a creature from the top five
-#~ +Odric, Lunarch Marshal | shares flying, double strike and lifelink with the team
-#~ +Sephara, Sky's Blade | one white mana with four fliers
-#~ +Flowering of the White Tree | two-mana anthem that wards Dion
-#~ +The Mind Stone | white rock, late it blinks Dion
+#~ +The One Ring | next in: the strongest draw, card draw is the thin area
+#~ +Adherent's Heirloom | next in: finds a Knight, then makes creature mana
+#~ +The Seriema | next in: finds Picard, Odric or Cloud, and Picard can fetch it
