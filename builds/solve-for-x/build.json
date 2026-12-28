@@ -40,7 +40,7 @@
    "src": "added"
   },
   {
-   "name": "Jin-Gitaxias",
+   "name": "Jin-Gitaxias // The Great Synthesis",
    "pile": "S",
    "src": "added"
   },
@@ -478,91 +478,136 @@
    "name": "Garruk's Uprising",
    "pile": "N",
    "src": "added"
+  },
+  {
+   "name": "Hardened Scales",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Extraordinary Journey",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Talisman of Curiosity",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Goose Mother",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Paradox Surveyor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Procrastinate",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Troyan, Gutsy Explorer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Finale of Revelation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mockingbird",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
   "Dr. Joseph M'Benga": {
    "group": "Upgrades",
-   "text": "Doubles every counter that goes on your creatures, and every other creature with a counter gets hexproof. That covers Zimone after her first X spell, and every X creature. Green Sun's Zenith and Finale of Devastation can fetch him, which no enchantment doubler allows.",
+   "text": "In the deck since 2026-12-28, for Hardened Scales. Doubles every counter that goes on your creatures, and every other creature with a counter gets hexproof. That covers Zimone after her first X spell, and every X creature. Green Sun's Zenith and Finale of Devastation can fetch him.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Zimone, Paradox Sculptor": {
    "group": "Upgrades",
-   "text": "Each combat she puts a counter on the commander and one more creature, then taps to double all counters on two creatures or artifacts. Double Zimone's counters and the next X spell is close to free. She also doubles Astral Cornucopia's charge counters, so it makes twice the mana.",
+   "text": "In the deck since 2026-12-28, for Extraordinary Journey. Each combat she puts a counter on the commander and one more creature, then taps to double all counters on two creatures or artifacts. Double Zimone's counters and the next X spell is close to free. She also doubles Astral Cornucopia's charge counters.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Badgermole Cub": {
    "group": "Upgrades",
-   "text": "Every creature you tap for mana makes one more green. The deck runs about ten mana creatures, so on two mana this is the best ramp left out. Earthbend also gives you a land that attacks.",
+   "text": "In the deck since 2026-12-28, for Talisman of Curiosity. Every creature you tap for mana makes one more green, and the deck runs about ten. Earthbend also gives you a land that attacks.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
-  "Jin-Gitaxias": {
+  "Jin-Gitaxias // The Great Synthesis": {
    "group": "Upgrades",
-   "text": "A 5/5 with ward 2 that draws a card on every noncreature spell of mana value 3 or more. X counts on the stack, so nearly every X spell draws. Leave the Saga side alone while Zimone has counters: its second chapter returns her to hand.",
+   "text": "In the deck since 2026-12-28, for The Goose Mother. A 5/5 with ward 2 that draws a card on every noncreature spell of mana value 3 or more. X counts on the stack, so nearly every X spell draws. Leave the Saga side alone while Zimone has counters: its second chapter returns her to hand.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Up the Beanstalk": {
    "group": "Upgrades",
-   "text": "Two mana, replaces itself, then draws a card whenever you cast a spell of mana value 5 or more. X counts, and Zimone's discount doesn't lower mana value, so a spell you paid three for still draws.",
+   "text": "In the deck since 2026-12-28, for Paradox Surveyor. Two mana, replaces itself, then draws a card whenever you cast a spell of mana value 5 or more. X counts, and Zimone's discount doesn't lower mana value, so a spell you paid three for still draws.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Chrome Host Seedshark": {
    "group": "Upgrades",
-   "text": "A 2/4 flyer for three that blocks early. Each noncreature spell makes an Incubator with counters equal to its mana value, X included. Kami, Doubling Season and Vorinclex increase those counters. Turning each one into a creature costs {2}.",
+   "text": "In the deck since 2026-12-28, for Procrastinate. A 2/4 flyer for three that blocks early. Each noncreature spell makes an Incubator with counters equal to its mana value, X included. Kami, Doubling Season and Vorinclex increase those counters. Turning each one into a creature costs {2}.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Delighted Halfling": {
    "group": "Upgrades",
-   "text": "A one-drop that casts Zimone on turn two, and she can't be countered when its coloured mana pays for her. The deck's other legends can use that mana too, and its colourless mana pays for X.",
+   "text": "In the deck since 2026-12-28, for Troyan. A one-drop that casts Zimone on turn two, and she can't be countered when its coloured mana pays for her. The deck's other legends can use that mana too, and its colourless mana pays for X.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Valley Floodcaller": {
    "group": "Upgrades",
-   "text": "Your noncreature spells gain flash. Zimone triggers on the first X spell each turn, including the opponent's, so flash turns every draw spell and Doppelgang into a second trigger per round.",
+   "text": "In the deck since 2026-12-28, for Finale of Revelation. Your noncreature spells gain flash. Zimone triggers on the first X spell each turn, including the opponent's, so flash turns every draw spell and Doppelgang into a second trigger per round.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Spark Double": {
    "group": "Upgrades",
-   "text": "Copies Zimone without being legendary, so you keep both. Each one discounts your first X spell and each one gains counters from it. Mockingbird can't do that: its copy of Zimone dies to the legend rule, and her discount lowers the mana spent that it counts.",
+   "text": "In the deck since 2026-12-28, for Mockingbird. Copies Zimone without being legendary, so you keep both. Each one discounts your first X spell and each one gains counters from it.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Minamo, School at Water's Edge": {
    "group": "Lands",
-   "text": "An untapped blue land that can also untap a legendary permanent: Selvala, Immortus, Anina or Zimone, Paradox Sculptor. Testing it over one Island changed nothing in the on-curve numbers.",
+   "text": "In the deck since 2026-12-28, for one Island. An untapped blue land that can also untap a legendary permanent: Selvala, Immortus, Anina or Zimone, Paradox Sculptor. Testing it over the Island changed nothing in the on-curve numbers.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "High Fae Trickster": {
    "group": "Flash and the opponent's turn",
-   "text": "Gives flash to all spells, so the X creatures can come down on the opponent's turn too. A 4/2 flyer that turns on Fanatic of Rhonas. One more mana than Floodcaller; the deck could run both.",
+   "text": "Gives flash to all spells. Valley Floodcaller is in the deck now and covers the noncreature ones, so what this adds is X creatures on the opponent's turn, plus a 4/2 flyer that turns on Fanatic of Rhonas.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Leyline of Anticipation": {
    "group": "Flash and the opponent's turn",
-   "text": "The same flash effect with no body. Free in an opening hand, a slow four mana otherwise. Trickster does the job and attacks.",
+   "text": "The same flash effect with no body, and Valley Floodcaller already covers most of the spells that want it. Free in an opening hand, a slow four mana otherwise.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Wavebreak Hippocamp": {
@@ -574,9 +619,9 @@
   },
   "Chord of Calling": {
    "group": "Flash and the opponent's turn",
-   "text": "An instant X tutor straight to the battlefield, so it gives the second Zimone trigger. Convoke lets your mana creatures help pay. Fetches Vorinclex, Jin-Gitaxias or Nyxbloom Ancient.",
+   "text": "An instant X tutor straight to the battlefield, so it gives the second Zimone trigger. Convoke lets your mana creatures help pay. Fetches Dr. M'Benga, Vorinclex, either Jin-Gitaxias or Nyxbloom Ancient.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Blue Sun's Zenith": {
@@ -602,9 +647,9 @@
   },
   "Lost in the Maze": {
    "group": "Flash and the opponent's turn",
-   "text": "Flash, taps X creatures and stuns the ones that aren't yours. It then gives your tapped creatures hexproof, which covers your mana creatures. A real alternative to Extraordinary Journey, which works only on your own turn.",
+   "text": "Flash, taps X creatures and stuns the ones that aren't yours. It then gives your tapped creatures hexproof, which covers your mana creatures. The best way back to a creature answer now that Extraordinary Journey and Procrastinate are out.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Teferi, Master of Time": {
@@ -630,9 +675,9 @@
   },
   "Archmage of Runes": {
    "group": "Payoffs for big spells",
-   "text": "Every instant and sorcery costs {1} less and draws a card, whatever its size. A 3/6 body at five mana. Jin-Gitaxias also draws from enchantments and artifacts and protects himself.",
+   "text": "Every instant and sorcery costs {1} less and draws a card, whatever its size. A 3/6 body at five mana. The five-mana Jin-Gitaxias, already in the deck, also draws from enchantments and artifacts and protects himself.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Thunderous Snapper": {
@@ -693,44 +738,44 @@
   },
   "Glamdring, Foe-hammer": {
    "group": "Spice",
-   "text": "On Zimone, instants and sorceries cost less by her power, on top of her own discount. With six counters an X spell starts twelve mana down, and it helps spells after the first too. Its Adventure half finds instants and sorceries.",
+   "text": "On Zimone, instants and sorceries cost less by her power, on top of her own discount. With four counters an X spell starts eight mana down, and every later spell that turn still costs four less. The deck has 21 instants and sorceries, 15 of them with X. Its Adventure half finds more of them.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Paradox Engine": {
    "group": "Spice",
-   "text": "Every spell untaps all your mana creatures and rocks. Geometer's Arthropod then finds the next card with each X spell, so one turn can go very long. The strongest and least fair card here; five mana and no effect until the next spell.",
+   "text": "Every spell untaps all your mana creatures and rocks: about ten creatures, Arcane Signet and Astral Cornucopia. With the swaps in, it also untaps Zimone, Paradox Sculptor, so each spell can pay for another doubling of your commander's counters. The strongest and least fair card here. Five mana, and no effect until the next spell.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Leyline Immersion": {
    "group": "Spice",
-   "text": "Zimone taps for five mana and has ward 2. She has no tap ability of her own, so this gives her one. You lose two cards if she is removed, and it needs her past summoning sickness.",
+   "text": "Zimone taps for five mana and has ward 2. She has no tap ability of her own, so this gives her one. You lose two cards if she is removed, and it needs her past summoning sickness. No swap suggested: the deck already leans hard on her surviving.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Jadzi, Steward of Fate // Oracle's Gift": {
    "group": "Spice",
-   "text": "A 2/4 that loots two and carries a free-standing X spell: X Fractals with X counters each. Casting that copy counts as casting an X spell, so it triggers Zimone. Two jobs on one card.",
+   "text": "A 2/4 that loots two and carries a free-standing X spell: X Fractals with X counters each. Casting that copy counts as casting an X spell, so it triggers Zimone. You still pay its cost, and her discount covers the double X.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Broodguard Elite": {
    "group": "Spice",
-   "text": "Warp it for {X}{G}: Zimone triggers, and at end of turn its X counters move to her. You then cast it again later from exile. Two X spells in one card, and the counters are doubled on the way in and on the move.",
+   "text": "Warp it for {X}{G}: Zimone triggers, and at end of turn its X counters move to her. You then cast it again on a later turn from exile. Two X spells in one card, and Dr. M'Benga or Branching Evolution doubles the counters on the way in and again on the move.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Nissa, Steward of Elements": {
    "group": "Spice",
-   "text": "A planeswalker with X in her cost. With Doubling Season or Vorinclex, X=3 enters with six loyalty, enough to attack at once with two 5/5 flying lands.",
+   "text": "A planeswalker with X in her cost. With Doubling Season or Vorinclex out, X=3 enters with six loyalty, enough to attack at once with two 5/5 flying lands. Only three cards double her loyalty, and without one she mostly scries. X creatures she puts in arrive with X at 0 and die.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Snowborn Simulacra": {
@@ -784,16 +829,16 @@
   },
   "Michelangelo, Weirdness to 11": {
    "group": "Counters",
-   "text": "Hardened Scales on a two-mana body that brings a Mutagen for one more counter, and tutors can find him. He dies to removal that Scales ignores.",
+   "text": "One extra counter each time, on a two-mana body that brings a Mutagen for one more. Hardened Scales did the same and was cut for Dr. M'Benga, so this only makes sense as another copy of the effect that tutors can find.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Flux Channeler": {
    "group": "Counters",
-   "text": "Proliferates on every noncreature spell, so Zimone, the hydras and Astral Cornucopia all grow on spells without X. A Wizard, which matters for Mana Sculpt.",
+   "text": "Proliferates on every noncreature spell, so Zimone, the hydras, Astral Cornucopia and Seedshark's Incubators all grow on spells without X. A Wizard, which matters for Mana Sculpt.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Ichormoon Gauntlet": {
@@ -840,16 +885,16 @@
   },
   "Rishkar, Peema Renegade": {
    "group": "Counters",
-   "text": "Two counters on arrival, and every creature with a counter taps for green, Zimone included. Badgermole Cub does more from two mana.",
+   "text": "Two counters on arrival, and every creature with a counter taps for green, Zimone included. Badgermole Cub, now in the deck, adds to each of those taps. Three mana for a small body.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Ozolith, the Shattered Spire": {
    "group": "Counters",
-   "text": "Hardened Scales that can add a counter each turn or be cycled for a card.",
+   "text": "One extra counter each time, the effect Hardened Scales was cut for. This one can also add a counter each turn or be cycled for a card.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Loading Zone": {
@@ -1057,9 +1102,9 @@
   },
   "Leyline of Abundance": {
    "group": "More X cards and support",
-   "text": "The Badgermole Cub effect as an enchantment. Free in an opening hand, four mana otherwise. The Cub is better.",
+   "text": "A second Badgermole Cub effect, as an enchantment. Free in an opening hand, four mana otherwise.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "962223e74221"
    }
   },
   "Wilderness Reclamation": {
@@ -1117,553 +1162,670 @@
    "graded_at": {
     "125": "32999cfeb890"
    }
+  },
+  "Hardened Scales": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Dr. Joseph M'Benga. One extra counter each time, where he doubles them. Still the cheapest way to grow Zimone faster if you want another copy of the effect.",
+   "graded_at": {
+    "125": "962223e74221"
+   }
+  },
+  "Extraordinary Journey": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Zimone, Paradox Sculptor. Exiles X creatures at sorcery speed, but their owner can play them again from exile. It draws you a card when a creature comes back from exile, at most once a turn.",
+   "graded_at": {
+    "125": "962223e74221"
+   }
+  },
+  "Talisman of Curiosity": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Badgermole Cub. One mana a turn, with 1 damage when it's coloured. It survives creature removal, which most of this deck's ramp doesn't.",
+   "graded_at": {
+    "125": "962223e74221"
+   }
+  },
+  "The Goose Mother": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Jin-Gitaxias. An X flyer that brings half X Food and draws when she attacks and you sacrifice one. She has to attack before she draws anything.",
+   "graded_at": {
+    "125": "962223e74221"
+   }
+  },
+  "Paradox Surveyor": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Up the Beanstalk. A 3/3 with reach that finds a land or an X card in the top five, once.",
+   "graded_at": {
+    "125": "962223e74221"
+   }
+  },
+  "Procrastinate": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Chrome Host Seedshark. Taps a creature and stuns it for twice X turns. It holds the creature down but doesn't remove it.",
+   "graded_at": {
+    "125": "962223e74221"
+   }
+  },
+  "Troyan, Gutsy Explorer": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Delighted Halfling. Two mana toward spells of mana value 5 or more or with X, but he costs three, the same turn you want Zimone.",
+   "graded_at": {
+    "125": "962223e74221"
+   }
+  },
+  "Finale of Revelation": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Valley Floodcaller. Draws X, and at X=10 untaps five lands and shuffles your graveyard back first. Six other draw-X cards stay.",
+   "graded_at": {
+    "125": "962223e74221"
+   }
+  },
+  "Mockingbird": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Spark Double. An X copy creature, but its copy of Zimone dies to the legend rule, and her discount lowers the mana spent that it counts.",
+   "graded_at": {
+    "125": "962223e74221"
+   }
   }
  },
  "verdicts": {
   "Dr. Joseph M'Benga": {
    "S": {
     "m": "★★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Zimone, Paradox Sculptor": {
    "S": {
     "m": "★★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Badgermole Cub": {
    "S": {
     "m": "★★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
-  "Jin-Gitaxias": {
+  "Jin-Gitaxias // The Great Synthesis": {
    "S": {
     "m": "★★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Up the Beanstalk": {
    "S": {
     "m": "★★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Chrome Host Seedshark": {
    "S": {
     "m": "★★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Delighted Halfling": {
    "S": {
     "m": "★★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Valley Floodcaller": {
    "S": {
     "m": "★★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Spark Double": {
    "S": {
     "m": "★★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Minamo, School at Water's Edge": {
    "S": {
     "m": "★★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "High Fae Trickster": {
    "S": {
-    "m": "★★",
-    "graded_at": "32999cfeb890"
+    "m": "★",
+    "graded_at": "962223e74221"
    }
   },
   "Leyline of Anticipation": {
    "S": {
-    "m": "★",
-    "graded_at": "32999cfeb890"
+    "m": "◇",
+    "graded_at": "962223e74221"
    }
   },
   "Wavebreak Hippocamp": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Chord of Calling": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Blue Sun's Zenith": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Even the Score": {
    "S": {
     "m": "△",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Silver Scrutiny": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Lost in the Maze": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Teferi, Master of Time": {
    "S": {
     "m": "△",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Metallurgic Summonings": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Shark Typhoon": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Archmage of Runes": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Thunderous Snapper": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Tanufel Rimespeaker": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Muse Seeker": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Uncover the Moon-Letters": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Ultros, Obnoxious Octopus": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Primeval Bounty": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Storm of Saruman": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Primal Amulet // Primal Wellspring": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Glamdring, Foe-hammer": {
    "S": {
-    "m": "★★",
-    "graded_at": "32999cfeb890"
+    "m": "★★★",
+    "graded_at": "962223e74221"
    }
   },
   "Paradox Engine": {
    "S": {
-    "m": "★★",
-    "graded_at": "32999cfeb890"
+    "m": "★★★",
+    "graded_at": "962223e74221"
    }
   },
   "Leyline Immersion": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Jadzi, Steward of Fate // Oracle's Gift": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Broodguard Elite": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Nissa, Steward of Elements": {
    "S": {
-    "m": "★★",
-    "graded_at": "32999cfeb890"
+    "m": "★",
+    "graded_at": "962223e74221"
    }
   },
   "Snowborn Simulacra": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Exponential Growth": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Orvar, the All-Form": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Better Offer": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Mirrorpool": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Omnath, Locus of the Void": {
    "S": {
     "m": "△",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Kruphix, God of Horizons": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Michelangelo, Weirdness to 11": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Flux Channeler": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Ichormoon Gauntlet": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Inexorable Tide": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Berta, Wise Extrapolator": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Jadzia Dax, Living Legacy": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Shang-Chi, Martial Mentor": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Doc Samson, Super Psychiatrist": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Rishkar, Peema Renegade": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Ozolith, the Shattered Spire": {
    "S": {
-    "m": "★",
-    "graded_at": "32999cfeb890"
+    "m": "◇",
+    "graded_at": "962223e74221"
    }
   },
   "Loading Zone": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Primal Vigor": {
    "S": {
     "m": "△",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Evolution Sage": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Ezuri, Stalker of Spheres": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Lieutenant Commander Data": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Eternal Witness": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Nature's Rhythm": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Mass Manipulation": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Divergent Equation": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Wildest Dreams": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Hooded Hydra": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Steelbane Hydra": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Altered Ego": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Marketback Walker": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Mutagen Man, Living Ooze": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Wildwood Scourge": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Green Sun's Twilight": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Kamahl's Druidic Vow": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Awaken the Woods": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Marwyn's Kindred": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Silkguard": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "For the Common Good": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Kozilek's Command": {
    "S": {
     "m": "✗",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Adrix and Nev, Twincasters": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Parallel Lives": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Mithril Coat": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Commander's Plate": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Season of Growth": {
    "S": {
     "m": "△",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Ms. Marvel, Kamala Khan": {
    "S": {
     "m": "△",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Leyline of Abundance": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Wilderness Reclamation": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Unstoppable Plan": {
    "S": {
     "m": "★★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Magistrate's Scepter": {
    "S": {
     "m": "△",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Garruk's Uprising": {
    "S": {
     "m": "△",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Nissa, Who Shakes the World": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Mystic Sanctuary": {
    "S": {
     "m": "★",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Boseiju, Who Shelters All": {
    "S": {
     "m": "△",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
    }
   },
   "Hall of Oracles": {
    "S": {
     "m": "◇",
-    "graded_at": "32999cfeb890"
+    "graded_at": "962223e74221"
+   }
+  },
+  "Hardened Scales": {
+   "S": {
+    "m": "★★",
+    "graded_at": "962223e74221"
+   }
+  },
+  "Extraordinary Journey": {
+   "S": {
+    "m": "★",
+    "graded_at": "962223e74221"
+   }
+  },
+  "Talisman of Curiosity": {
+   "S": {
+    "m": "★",
+    "graded_at": "962223e74221"
+   }
+  },
+  "The Goose Mother": {
+   "S": {
+    "m": "★★",
+    "graded_at": "962223e74221"
+   }
+  },
+  "Paradox Surveyor": {
+   "S": {
+    "m": "★",
+    "graded_at": "962223e74221"
+   }
+  },
+  "Procrastinate": {
+   "S": {
+    "m": "◇",
+    "graded_at": "962223e74221"
+   }
+  },
+  "Troyan, Gutsy Explorer": {
+   "S": {
+    "m": "★★",
+    "graded_at": "962223e74221"
+   }
+  },
+  "Finale of Revelation": {
+   "S": {
+    "m": "★★",
+    "graded_at": "962223e74221"
+   }
+  },
+  "Mockingbird": {
+   "S": {
+    "m": "◇",
+    "graded_at": "962223e74221"
    }
   }
  },
@@ -1753,6 +1915,92 @@
     "Willowrush Verge",
     "Yavimaya Coast",
     "Zimone, Infinite Analyst"
+   ],
+   "962223e74221": [
+    "Anina, Natural Parallelist",
+    "Arcane Signet",
+    "Astral Cornucopia",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Within",
+    "Birds of Paradise",
+    "Bloom Tender",
+    "Blue Sun's Twilight",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Branching Evolution",
+    "Breeding Pool",
+    "Chrome Host Seedshark",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Doppelgang",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Dreamroot Cascade",
+    "Engineered Explosives",
+    "Expansive Reapplication",
+    "Fanatic of Rhonas",
+    "Finale of Devastation",
+    "Forest",
+    "Gadwick, the Wizened",
+    "Geometer's Arthropod",
+    "Goldvein Hydra",
+    "Green Sun's Zenith",
+    "Hangarback Walker",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hydroid Krasis",
+    "Immortus, Master of Eternity",
+    "Incubation Druid",
+    "Innkeeper's Talent",
+    "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+    "Island",
+    "Jin-Gitaxias // The Great Synthesis",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kami of Whispered Hopes",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Llanowar Elves",
+    "Mana Confluence",
+    "Mana Sculpt",
+    "March of Swirling Mist",
+    "Mathemagics",
+    "Minamo, School at Water's Edge",
+    "Mind into Matter",
+    "Misty Rainforest",
+    "Nyxbloom Ancient",
+    "Ornate Imitations",
+    "Otawara, Soaring City",
+    "Pest Infestation",
+    "Primo, the Unbounded",
+    "Pull from Tomorrow",
+    "Rapid Hybridization",
+    "Rashmi, Eternities Crafter",
+    "Reflecting Pool",
+    "Repulsive Mutation",
+    "Restless Vinestalk",
+    "Scalar Scholar",
+    "Selvala, Heart of the Wilds",
+    "Slip Out the Back",
+    "Spark Double",
+    "Spectral Denial",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Swiftfoot Boots",
+    "Thassa's Intervention",
+    "Tyvar's Stand",
+    "Up the Beanstalk",
+    "Valley Floodcaller",
+    "Verdant Catacombs",
+    "Voracious Hydra",
+    "Vorinclex, Monstrous Raider",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Yavimaya Coast",
+    "Zimone, Infinite Analyst",
+    "Zimone, Paradox Sculptor"
    ]
   }
  }

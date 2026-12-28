@@ -18,7 +18,7 @@ commands disagree.
 
 ## 0-current. STATE STAMPS, newest first (READ THIS FIRST)
 
-- **Deck 125 (Solve for X) board is open, awaiting the owner's picks (2026-12-28).** Project `builds/solve-for-x` (91 cards, key S), board https://claude.ai/artifact/HBNSvWaXUpY4NK2adUatfw. Ten swaps are SUGGESTED on it and none is applied; as a package they keep floor A (interaction 13, card advantage 10, protection 9, board power 52). Read the picks with `builder.py apply solve-for-x --db <dump>`.
+- **Deck 125 (Solve for X) board is open, awaiting the owner's picks (2026-12-28).** Project `builds/solve-for-x` (100 cards, key S), board https://claude.ai/artifact/HBNSvWaXUpY4NK2adUatfw. The ten upgrade swaps are APPLIED (floor A, interaction 13, card advantage 10). Four spice swaps are SUGGESTED on the board, not applied: Paradox Engine for Nyxbloom Ancient, Glamdring for Branching Evolution, Broodguard Elite for Goldvein Hydra, Jadzi for Invasion of Ikoria (together they keep floor A; interaction, card advantage and protection unchanged). Read the picks with `builder.py apply solve-for-x --db <dump>`.
 - **60-card Brawl decks are gone (2026-12-28, owner's rule: only Standard and 100-card Brawl).** Deck 3 (`3-brawl`, Dion Knights) and deck 22 (`22-brawl`, Hama waterbend) were converted; the 60-card Katara (78) and Ignis Scientia (40) were deleted by the owner's decision, Ignis because 29 of its 34 nonland cards matched Standard deck 40. The X-spell Brawl deck drafted in its place is deck 125 (Zimone, Infinite Analyst).
 The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran to
 2026-10-01 (BS11-65). The NEWEST stamp is always the first one; each supersedes the
