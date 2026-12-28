@@ -937,24 +937,24 @@
  ],
  "reasons": {
   "Tui and La, Moon and Ocean": {
-   "group": "Paid for being tapped",
-   "text": "Draws a card every time it is tapped, by waterbend, convoke or an attack. Untapping it adds a +1/+1 counter. The best payoff for being tapped that the deck lacks. Suggested for Foggy Swamp Spirit Keeper.",
+   "group": "In the deck",
+   "text": "Draws a card every time it is tapped, by waterbend, convoke or an attack. Untapping it adds a +1/+1 counter, so Unstoppable Plan and Paradox Engine grow it too.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Phenax, God of Deception": {
-   "group": "Paid for being tapped",
-   "text": "Every creature without summoning sickness can tap to mill cards equal to its toughness, so your tapped-creature cards trigger on turns with nothing to pay for. Intruder Alarm, Pestered Wellguard and Phenax mill the whole library. Indestructible. Suggested for Zephyr Singer.",
+   "group": "In the deck",
+   "text": "Every creature without summoning sickness can tap to mill cards equal to its toughness, so your tapped-creature cards trigger on turns with nothing to pay for. Intruder Alarm, Pestered Wellguard and Phenax mill the whole library. Indestructible.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Deeproot Pilgrimage": {
-   "group": "Paid for being tapped",
-   "text": "A second Pestered Wellguard for two mana: each time nontoken Merfolk are tapped, you get a 1/1 Merfolk with hexproof. Only four Merfolk in the deck now, so it wants Disruptor of Currents and Empress Galina beside it. Suggested for Taskmaster.",
+   "group": "In the deck",
+   "text": "A second Pestered Wellguard for two mana: each time nontoken Merfolk are tapped, you get a 1/1 Merfolk with hexproof. Six cards in the deck set it off.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Mechan Navigator": {
@@ -980,9 +980,9 @@
   },
   "Champions of the Shoal": {
    "group": "Paid for being tapped",
-   "text": "Taps and stuns a creature each time it is tapped. It has to exile a Merfolk from your hand or board first, and you have four.",
+   "text": "Taps and stuns a creature each time it is tapped. It has to exile a Merfolk from your hand or board first, and you have six.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Night Market Lookout": {
@@ -1022,9 +1022,9 @@
   },
   "Master Pakku": {
    "group": "Paid for being tapped",
-   "text": "Mills for the Lessons in your graveyard, and the deck has only five.",
+   "text": "Mills for the Lessons in your graveyard, and the deck has only four.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Ghostly Pilferer": {
@@ -1042,10 +1042,10 @@
    }
   },
   "Uthros, Titanic Godcore": {
-   "group": "Loops with Intruder Alarm",
-   "text": "An Island that enters tapped and lets you tap a creature for free on your own turn. That alone keeps the Intruder Alarm loop running, and at twelve counters it taps for one blue mana per artifact. Suggested for an Island.",
+   "group": "In the deck",
+   "text": "An Island that enters tapped and lets you tap a creature for free on your own turn. That alone keeps the Intruder Alarm loop running, and at twelve counters it taps for one blue mana per artifact.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Susur Secundi, Void Altar": {
@@ -1091,24 +1091,24 @@
    }
   },
   "Unstoppable Plan": {
-   "group": "Waterbend and convoke",
-   "text": "Untaps every nonland permanent at your end step. Pay with your creatures on your turn, then again on theirs for Pile On, Mob or Artistic Refusal. Suggested for Waterbender's Restoration.",
+   "group": "In the deck",
+   "text": "Untaps every nonland permanent at your end step. Pay with your creatures on your turn, then again on theirs for Pile On, Disruptor of Currents or Artistic Refusal. Untaps The One Ring too.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Paradox Engine": {
-   "group": "Waterbend and convoke",
-   "text": "Every spell untaps all your creatures and artifacts, so one board pays for spell after spell. The strongest card you could add for this commander. Suggested for Panharmonicon.",
+   "group": "In the deck",
+   "text": "Every spell untaps all your creatures and artifacts, so one board pays for spell after spell. The strongest card in the deck for this commander.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Disruptor of Currents": {
-   "group": "Waterbend and convoke",
-   "text": "Convoke with flash: bounces a nonland permanent and leaves a 3/3 Merfolk, so Deeproot Pilgrimage counts it. Suggested for Temporal Cleansing.",
+   "group": "In the deck",
+   "text": "Convoke with flash: bounces a nonland permanent and leaves a 3/3 Merfolk, which also counts for Deeproot Pilgrimage.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Benevolent River Spirit": {
@@ -1134,9 +1134,9 @@
   },
   "Ironheart, Clever Champion": {
    "group": "Waterbend and convoke",
-   "text": "Noncreature spells can be paid with artifacts. You have eight, and your best noncreature spells already have their own payment.",
+   "text": "Noncreature spells can be paid with artifacts. You have nine, and your best noncreature spells already have their own payment.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Invasion of Segovia // Caetus, Sea Tyrant of Segovia": {
@@ -1148,9 +1148,9 @@
   },
   "Kappa Cannoneer": {
    "group": "Waterbend and convoke",
-   "text": "Ward 4, and grows and becomes unblockable with every artifact you make. Your eight artifacts help pay for it.",
+   "text": "Ward 4, and grows and becomes unblockable with every artifact you make. Your nine artifacts help pay for it.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Katara's Reversal": {
@@ -1162,9 +1162,9 @@
   },
   "Dramatic Reversal": {
    "group": "Waterbend and convoke",
-   "text": "Two mana to untap everything once. Unstoppable Plan does it every turn.",
+   "text": "Two mana to untap everything once. Unstoppable Plan and Paradox Engine already do it every turn.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Thousand-Year Elixir": {
@@ -1218,9 +1218,9 @@
   },
   "Relic of Legends": {
    "group": "Waterbend and convoke",
-   "text": "Seventeen of your creatures are legendary, and each can tap for mana through this.",
+   "text": "Eighteen of your creatures are legendary, and each can tap for mana through this.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Omni-Changeling": {
@@ -1253,9 +1253,9 @@
   },
   "Inspiring Statuary": {
    "group": "Waterbend and convoke",
-   "text": "Lets artifacts pay for spells, and you have eight.",
+   "text": "Lets artifacts pay for spells, and you have nine.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Collation Trimatrix": {
@@ -1266,17 +1266,17 @@
    }
   },
   "Hostage Taker": {
-   "group": "Take what they lose",
-   "text": "Takes a creature or artifact and lets you cast it for any mana. Cast it before Thassa blinks the Taker, or they get it back. Suggested for Mob.",
+   "group": "In the deck",
+   "text": "Takes a creature or artifact and lets you cast it for any mana. Cast it before Thassa blinks the Taker, or they get it back.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "The Master of Lake-town": {
-   "group": "Take what they lose",
-   "text": "Every point of life they lose also mills a card, so combat damage feeds Hama. With Bloodchief Ascension active, the first card milled kills them: each loss mills, each mill drains. Suggested for Foggy Swamp Visions.",
+   "group": "In the deck",
+   "text": "Every point of life they lose also mills a card, so combat damage feeds Hama. With Bloodchief Ascension active, the first card milled kills them: each loss mills, each mill drains. You mill for your own life loss too, so watch Bitterbloom Bearer and Black Market Connections in a long game.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Sheoldred // The True Scriptures": {
@@ -1323,9 +1323,9 @@
   },
   "Yawgmoth's Vile Offering": {
    "group": "Take what they lose",
-   "text": "Reanimates one creature and destroys another. It needs a legendary creature on your side, and you have seventeen.",
+   "text": "Reanimates one creature and destroys another. It needs a legendary creature on your side, and you have eighteen.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Mnemonic Betrayal": {
@@ -1358,9 +1358,9 @@
   },
   "Soaring Thought-Thief": {
    "group": "Take what they lose",
-   "text": "Mills two whenever a Rogue attacks. Six Rogues in the deck.",
+   "text": "Mills two whenever a Rogue attacks. Five Rogues in the deck.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Thieves' Guild Enforcer": {
@@ -1385,10 +1385,10 @@
    }
   },
   "Spark Double": {
-   "group": "Hama again",
-   "text": "A second Hama that is not legendary, so both stay. Three more cards milled and a second spell to cast. Suggested for Superior Spider-Man.",
+   "group": "In the deck",
+   "text": "A second Hama that is not legendary, so both stay. Three more cards milled and a second spell to cast.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Sakashima of a Thousand Faces": {
@@ -1442,9 +1442,9 @@
   },
   "Displacer Kitten": {
    "group": "Hama again",
-   "text": "Each noncreature spell blinks a permanent, and you have 33. Hama gives a new card each time, but you lose the one already exiled.",
+   "text": "Each noncreature spell blinks a permanent, and you have 31. Hama gives a new card each time, but you lose the one already exiled.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Wiccan, Rising Magician": {
@@ -1463,9 +1463,9 @@
   },
   "Jidoor, Aristocratic Capital // Overture": {
    "group": "Mill finish",
-   "text": "A blue land that also mills half their library for six mana. With Bruvac that is all of it, or all but one card. It costs only a tapped land. Suggested for a second Island.",
+   "text": "A blue land that also mills half their library for six mana. With Bruvac that is all of it, or all but one card. It costs only a tapped land. Still suggested, for an Island.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Maddening Cacophony": {
@@ -1511,10 +1511,10 @@
    }
   },
   "Empress Galina": {
-   "group": "Steal the board",
-   "text": "Two blue mana and a tap: take a legendary permanent for good. Every opponent has a commander. Also a Merfolk, and Minamo untaps her. Suggested for Gonti.",
+   "group": "In the deck",
+   "text": "Two blue mana and a tap: take a legendary permanent for good. Every opponent has a commander. Also a Merfolk, and Minamo untaps her.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Dragonlord Silumgar": {
@@ -1533,9 +1533,9 @@
   },
   "Mind Flayer": {
    "group": "Steal the board",
-   "text": "Takes a creature while it stays on the battlefield. Hostage Taker costs less.",
+   "text": "Takes a creature while it stays on the battlefield. Hostage Taker, already in the deck, costs less.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Archmage's Charm": {
@@ -1560,17 +1560,17 @@
    }
   },
   "The One Ring": {
-   "group": "Bodies and cards",
-   "text": "A turn of full protection, then more cards every turn. Minamo and Unstoppable Plan both untap it, and it can pay for waterbend. Suggested for Into the Story.",
+   "group": "In the deck",
+   "text": "A turn of full protection, then more cards every turn. Minamo, Unstoppable Plan and Paradox Engine all untap it, and it can pay for waterbend.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Black Market Connections": {
-   "group": "Bodies and cards",
-   "text": "Every turn a 3/2 body, a Treasure or a card, and all of them help pay for waterbend. The life adds up with Bitterbloom Bearer. Suggested for Unexpected Assistance.",
+   "group": "In the deck",
+   "text": "Every turn a 3/2 body, a Treasure or a card, and all of them help pay for waterbend. The life adds up with Bitterbloom Bearer.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Bitterblossom": {
@@ -1582,16 +1582,16 @@
   },
   "Talrand, Sky Summoner": {
    "group": "Bodies and cards",
-   "text": "A Merfolk that makes a 2/2 flier for each instant or sorcery. You have 22.",
+   "text": "A Merfolk that makes a 2/2 flier for each instant or sorcery. You have 16, and Deeproot Pilgrimage counts him.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Namor the Sub-Mariner": {
    "group": "Bodies and cards",
-   "text": "A Merfolk flier that makes a Merfolk for each blue mana symbol in your noncreature spells. Fuel for every payment.",
+   "text": "A Merfolk flier that makes a Merfolk for each blue mana symbol in your noncreature spells. Fuel for every payment, and Deeproot Pilgrimage counts him.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Enduring Curiosity": {
@@ -1652,9 +1652,9 @@
   },
   "Loki, God of Mischief": {
    "group": "Bodies and cards",
-   "text": "One card a turn when an ability of yours targets something. Hama, Phenax and Waterbender Ascension all count.",
+   "text": "One card a turn when an ability of yours targets something. Hama, Phenax, Empress Galina and Waterbender Ascension all count.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Lost in the Maze": {
@@ -1666,9 +1666,9 @@
   },
   "Tishana's Tidebinder": {
    "group": "Answers and protection",
-   "text": "A Merfolk with flash that counters an ability and can turn off a commander.",
+   "text": "A Merfolk with flash that counters an ability and can turn off a commander. Deeproot Pilgrimage counts her as well.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Three Steps Ahead": {
@@ -1764,9 +1764,9 @@
   },
   "Plaza of Heroes": {
    "group": "Lands and mana",
-   "text": "Fixes for your seventeen legends and can save Hama once. Makes colourless for everything else.",
+   "text": "Fixes for your eighteen legendary creatures and can save Hama once. Makes colourless for everything else.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Mystic Sanctuary": {
@@ -1819,10 +1819,10 @@
    }
   },
   "Waterbender's Restoration": {
-   "group": "In the deck",
-   "text": "Blinks Hama and any others at instant speed, once. It protects them from a sweeper too. Suggested cut for Unstoppable Plan.",
+   "group": "Cut",
+   "text": "Blinks Hama and any others at instant speed, once, and dodges a sweeper. Cut for Unstoppable Plan. The first card to bring back if Hama keeps dying.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Water Whip": {
@@ -1833,10 +1833,10 @@
    }
   },
   "Foggy Swamp Visions": {
-   "group": "In the deck",
-   "text": "A burst of borrowed creatures, but it empties the graveyard that Consuming Aberration and Tinybones use. Suggested cut for The Master of Lake-town.",
+   "group": "Cut",
+   "text": "A burst of borrowed creatures, but it empties the graveyard that Consuming Aberration and Tinybones use. Cut for The Master of Lake-town.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Secret of Bloodbending": {
@@ -1875,17 +1875,17 @@
    }
   },
   "Mob": {
-   "group": "In the deck",
-   "text": "Plain convoke removal, the same job as Pile On and Vote Out for more mana. Suggested cut for Hostage Taker.",
+   "group": "Cut",
+   "text": "Plain convoke removal, the same job as Pile On and Vote Out for more mana. Cut for Hostage Taker.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Temporal Cleansing": {
-   "group": "In the deck",
-   "text": "Answers any nonland permanent, but at sorcery speed and they may redraw it. Suggested cut for Disruptor of Currents.",
+   "group": "Cut",
+   "text": "Answers any nonland permanent, but at sorcery speed and they may redraw it. Cut for Disruptor of Currents.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Artistic Refusal": {
@@ -1896,24 +1896,24 @@
    }
   },
   "Unexpected Assistance": {
-   "group": "In the deck",
-   "text": "Three cards at instant speed with convoke. Good, but only once. Suggested cut for Black Market Connections.",
+   "group": "Cut",
+   "text": "Three cards at instant speed with convoke, once. Cut for Black Market Connections.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Zephyr Singer": {
-   "group": "In the deck",
-   "text": "Gives flying counters to the creatures that paid for it. Only strong with a wide board. Suggested cut for Phenax.",
+   "group": "Cut",
+   "text": "Gives flying counters to the creatures that paid for it. Only strong with a wide board. Cut for Phenax.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Gran-Gran": {
    "group": "In the deck",
-   "text": "One mana and a loot for every tap. Five Lessons is thin for her discount.",
+   "text": "One mana and a loot for every tap. Four Lessons is thin for her discount.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Silvergill Peddler": {
@@ -1966,10 +1966,10 @@
    }
   },
   "Superior Spider-Man": {
-   "group": "In the deck",
-   "text": "Copies a creature from any graveyard for four mana. A second Hama is usually worth more. Suggested cut for Spark Double.",
+   "group": "Cut",
+   "text": "Copies a creature from any graveyard for four mana. Cut for Spark Double, since a second Hama is usually worth more.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Azula, Cunning Usurper": {
@@ -2001,10 +2001,10 @@
    }
   },
   "Gonti, Night Minister": {
-   "group": "In the deck",
-   "text": "Needs creatures to connect, and BB is 70% on turn four. Suggested cut for Empress Galina.",
+   "group": "Cut",
+   "text": "Needs creatures to connect, and BB is hard here. Cut for Empress Galina.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Virtue of Persistence // Locthwain Scorn": {
@@ -2015,10 +2015,10 @@
    }
   },
   "Taskmaster, Mercenary Mimic": {
-   "group": "In the deck",
-   "text": "Copies a creature each turn, from the battlefield or a graveyard. Fun, but he helps no plan here directly. Suggested cut for Deeproot Pilgrimage.",
+   "group": "Cut",
+   "text": "Copies a creature each turn, from the battlefield or a graveyard. Fun, but he helps no plan here directly. Cut for Deeproot Pilgrimage.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Starfield Vocalist": {
@@ -2128,16 +2128,16 @@
   },
   "Swiftfoot Boots": {
    "group": "In the deck",
-   "text": "Haste and hexproof for Hama. One of only three protection cards.",
+   "text": "Haste and hexproof for Hama. One of the few cards that protect her directly.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Foggy Swamp Spirit Keeper": {
-   "group": "In the deck",
-   "text": "A Spirit on turns when you draw twice. Loots help, but it is slower than the other token makers. Suggested cut for Tui and La.",
+   "group": "Cut",
+   "text": "A Spirit on turns when you draw twice. Slower than the other token makers. Cut for Tui and La.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Emeritus of Ideation // Ancestral Recall": {
@@ -2163,23 +2163,23 @@
   },
   "The Mechanist, Aerial Artisan": {
    "group": "In the deck",
-   "text": "A Clue for each of your 33 noncreature spells, and Clues can pay for waterbend.",
+   "text": "A Clue for each of your 31 noncreature spells, and Clues can pay for waterbend.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Into the Story": {
-   "group": "In the deck",
-   "text": "Four cards, for four mana once their graveyard has seven. Suggested cut for The One Ring.",
+   "group": "Cut",
+   "text": "Four cards, for four mana once their graveyard has seven. Cut for The One Ring.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Panharmonicon": {
-   "group": "In the deck",
-   "text": "Only six of your creatures have an enters trigger to double, and Hama is the only one you always have. Suggested cut for Paradox Engine.",
+   "group": "Cut",
+   "text": "Few of your creatures have an enters trigger to double, and Hama is the only one you always have. Cut for Paradox Engine.",
    "graded_at": {
-    "22-brawl": "5575e740be45"
+    "22-brawl": "1a6c0b026ebe"
    }
   },
   "Arcane Signet": {
@@ -2299,6 +2299,94 @@
     "Whirler Rogue",
     "Yue, the Moon Spirit",
     "Zephyr Singer"
+   ],
+   "1a6c0b026ebe": [
+    "Agna Qel'a",
+    "Arcane Signet",
+    "Artistic Refusal",
+    "Azula, Cunning Usurper",
+    "Baleful Strix",
+    "Bitter Triumph",
+    "Bitterbloom Bearer",
+    "Black Market Connections",
+    "Bloodchief Ascension",
+    "Bruvac the Grandiloquent",
+    "Clearwater Pathway // Murkwater Pathway",
+    "Command Tower",
+    "Consuming Aberration",
+    "Counterspell",
+    "Cyclonic Rift",
+    "Darkslick Shores",
+    "Deeproot Pilgrimage",
+    "Disruptor of Currents",
+    "Drown in the Loch",
+    "Drowned Catacomb",
+    "Echo, Perceptive Prodigy",
+    "Emeritus of Ideation // Ancestral Recall",
+    "Empress Galina",
+    "Flooded Strand",
+    "Gloomlake Verge",
+    "Gran-Gran",
+    "Hama, the Bloodbender",
+    "Harmonized Trio // Brainstorm",
+    "Hidden Lair",
+    "Hostage Taker",
+    "Infernal Grasp",
+    "Intruder Alarm",
+    "Island",
+    "Katara, Bending Prodigy",
+    "Kitsune's Technique",
+    "Mana Confluence",
+    "Minamo, School at Water's Edge",
+    "Mind Stone",
+    "Misty Rainforest",
+    "Neerdiv, Devious Diver",
+    "Otawara, Soaring City",
+    "Paradox Engine",
+    "Pestered Wellguard",
+    "Phenax, God of Deception",
+    "Pile On",
+    "Polluted Delta",
+    "Quistis Trepe",
+    "Reflecting Pool",
+    "Restless Reef",
+    "Ruthless Waterbender",
+    "Secret of Bloodbending",
+    "Sheoldred's Edict",
+    "Shipwreck Marsh",
+    "Silvergill Peddler",
+    "Sokka's Haiku",
+    "Spark Double",
+    "Spirit Water Revival",
+    "Springleaf Drum",
+    "Starfield Vocalist",
+    "Starting Town",
+    "Swamp",
+    "Swiftfoot Boots",
+    "Takenuma, Abandoned Mire",
+    "Talisman of Dominance",
+    "Thassa, Deep-Dwelling",
+    "The Legend of Kuruk // Avatar Kuruk",
+    "The Master of Lake-town",
+    "The Mechanist, Aerial Artisan",
+    "The One Ring",
+    "The Scarab God",
+    "Tinybones, the Pickpocket",
+    "Toxic Deluge",
+    "Tui and La, Moon and Ocean",
+    "Unctus, Grand Metatect",
+    "Undercity Sewers",
+    "Underground River",
+    "Unstoppable Plan",
+    "Uthros, Titanic Godcore",
+    "Virtue of Persistence // Locthwain Scorn",
+    "Vote Out",
+    "Water Whip",
+    "Waterbender Ascension",
+    "Waterbending Lesson",
+    "Watery Grave",
+    "Whirler Rogue",
+    "Yue, the Moon Spirit"
    ]
   }
  },
@@ -2306,19 +2394,19 @@
   "Tui and La, Moon and Ocean": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Phenax, God of Deception": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Deeproot Pilgrimage": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Mechan Navigator": {
@@ -2342,7 +2430,7 @@
   "Champions of the Shoal": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Night Market Lookout": {
@@ -2378,7 +2466,7 @@
   "Master Pakku": {
    "H": {
     "m": "◇",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Ghostly Pilferer": {
@@ -2396,7 +2484,7 @@
   "Uthros, Titanic Godcore": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Susur Secundi, Void Altar": {
@@ -2438,19 +2526,19 @@
   "Unstoppable Plan": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Paradox Engine": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Disruptor of Currents": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Benevolent River Spirit": {
@@ -2474,7 +2562,7 @@
   "Ironheart, Clever Champion": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Invasion of Segovia // Caetus, Sea Tyrant of Segovia": {
@@ -2486,7 +2574,7 @@
   "Kappa Cannoneer": {
    "H": {
     "m": "★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Katara's Reversal": {
@@ -2497,8 +2585,8 @@
   },
   "Dramatic Reversal": {
    "H": {
-    "m": "★",
-    "graded_at": "5575e740be45"
+    "m": "◇",
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Thousand-Year Elixir": {
@@ -2546,7 +2634,7 @@
   "Relic of Legends": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Omni-Changeling": {
@@ -2576,7 +2664,7 @@
   "Inspiring Statuary": {
    "H": {
     "m": "◇",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Collation Trimatrix": {
@@ -2588,13 +2676,13 @@
   "Hostage Taker": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "The Master of Lake-town": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Sheoldred // The True Scriptures": {
@@ -2636,7 +2724,7 @@
   "Yawgmoth's Vile Offering": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Mnemonic Betrayal": {
@@ -2666,7 +2754,7 @@
   "Soaring Thought-Thief": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Thieves' Guild Enforcer": {
@@ -2690,7 +2778,7 @@
   "Spark Double": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Sakashima of a Thousand Faces": {
@@ -2738,7 +2826,7 @@
   "Displacer Kitten": {
    "H": {
     "m": "★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Wiccan, Rising Magician": {
@@ -2756,7 +2844,7 @@
   "Jidoor, Aristocratic Capital // Overture": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Maddening Cacophony": {
@@ -2798,7 +2886,7 @@
   "Empress Galina": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Dragonlord Silumgar": {
@@ -2816,7 +2904,7 @@
   "Mind Flayer": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Archmage's Charm": {
@@ -2840,13 +2928,13 @@
   "The One Ring": {
    "H": {
     "m": "★★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Black Market Connections": {
    "H": {
     "m": "★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Bitterblossom": {
@@ -2858,13 +2946,13 @@
   "Talrand, Sky Summoner": {
    "H": {
     "m": "★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Namor the Sub-Mariner": {
    "H": {
     "m": "★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Enduring Curiosity": {
@@ -2918,7 +3006,7 @@
   "Loki, God of Mischief": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Lost in the Maze": {
@@ -2930,7 +3018,7 @@
   "Tishana's Tidebinder": {
    "H": {
     "m": "★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Three Steps Ahead": {
@@ -3014,7 +3102,7 @@
   "Plaza of Heroes": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Mystic Sanctuary": {
@@ -3062,7 +3150,7 @@
   "Waterbender's Restoration": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Water Whip": {
@@ -3073,8 +3161,8 @@
   },
   "Foggy Swamp Visions": {
    "H": {
-    "m": "★",
-    "graded_at": "5575e740be45"
+    "m": "◇",
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Secret of Bloodbending": {
@@ -3110,13 +3198,13 @@
   "Mob": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Temporal Cleansing": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Artistic Refusal": {
@@ -3128,19 +3216,19 @@
   "Unexpected Assistance": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Zephyr Singer": {
    "H": {
-    "m": "★",
-    "graded_at": "5575e740be45"
+    "m": "◇",
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Gran-Gran": {
    "H": {
     "m": "★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Silvergill Peddler": {
@@ -3188,7 +3276,7 @@
   "Superior Spider-Man": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Azula, Cunning Usurper": {
@@ -3218,7 +3306,7 @@
   "Gonti, Night Minister": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Virtue of Persistence // Locthwain Scorn": {
@@ -3230,7 +3318,7 @@
   "Taskmaster, Mercenary Mimic": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Starfield Vocalist": {
@@ -3326,13 +3414,13 @@
   "Swiftfoot Boots": {
    "H": {
     "m": "★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Foggy Swamp Spirit Keeper": {
    "H": {
-    "m": "★",
-    "graded_at": "5575e740be45"
+    "m": "◇",
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Emeritus of Ideation // Ancestral Recall": {
@@ -3356,19 +3444,19 @@
   "The Mechanist, Aerial Artisan": {
    "H": {
     "m": "★★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Into the Story": {
    "H": {
     "m": "★",
-    "graded_at": "5575e740be45"
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Panharmonicon": {
    "H": {
-    "m": "★",
-    "graded_at": "5575e740be45"
+    "m": "◇",
+    "graded_at": "1a6c0b026ebe"
    }
   },
   "Arcane Signet": {

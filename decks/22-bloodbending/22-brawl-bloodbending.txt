@@ -7,13 +7,13 @@
 #: archetype: 100-card Brawl, blue-black BLOODBENDING: your creatures and artifacts pay, and the opponent's graveyard is
 #: archetype: a second hand. Hama mills three, exiles a noncreature card from their graveyard and lets you cast it by
 #: archetype: tapping creatures and artifacts (waterbend). Convoke is the same payment on removal, counters and draw
-#: archetype: (Pile On, Vote Out, Mob, Artistic Refusal). A second set of cards pays you for being tapped (Unctus,
-#: archetype: Gran-Gran, Silvergill Peddler, Pestered Wellguard, Neerdiv), so each payment also draws, mills or makes a
-#: archetype: flier. DISTINCT from deck 22, the 60-card Standard mill-control list this was converted from.
+#: archetype: (Pile On, Vote Out, Disruptor of Currents, Artistic Refusal). A second set of cards pays you for being tapped (Unctus,
+#: archetype: Gran-Gran, Silvergill Peddler, Pestered Wellguard, Deeproot Pilgrimage, Tui and La), so each payment also
+#: archetype: draws, digs or makes a body, and Unstoppable Plan or Paradox Engine untaps the team to pay again. DISTINCT from deck 22, the 60-card Standard mill-control list this was converted from.
 #: notes: 2026-12-28 converted from the 60-card Standard Brawl version (the repo holds only Standard and 100-card Brawl,
 #: notes: owner's rule). Carried over: Katara, Yue, The Legend of Kuruk, Secret of Bloodbending, Spirit Water Revival,
-#: notes: Waterbending Lesson, Sokka's Haiku, Silvergill Peddler, Foggy Swamp Spirit Keeper, Consuming Aberration,
-#: notes: Taskmaster and Kitsune's Technique. The second-draw cards and the cards that want YOUR graveyard full went.
+#: notes: Waterbending Lesson, Sokka's Haiku, Silvergill Peddler, Consuming Aberration
+#: notes: and Kitsune's Technique. The second-draw cards and the cards that want YOUR graveyard full went.
 #: notes: LOOP: Intruder Alarm + Pestered Wellguard + a waterbend ability creatures can pay for alone. Tapping the
 #: notes: Wellguard makes a Faerie, the Faerie untaps every creature, repeat. With Ruthless Waterbender ({2}, your turn
 #: notes: only) that is as many Faeries and as much power as you like; with Waterbender Ascension ({4}) the Ruthless
@@ -21,12 +21,17 @@
 #: notes: just entered. Without the loop, Intruder Alarm keeps creatures tapped on both sides until one enters.
 #: notes: MILL KILL: Kitsune's Technique mills half their library and Bruvac doubles that to all of it.
 #: notes: Bloodchief Ascension, once active, drains 2 for each card that hits their graveyard.
-#: notes: HAMA AGAIN: Thassa, Starfield Vocalist, Panharmonicon, Echo and Waterbender's Restoration repeat her enters
+#: notes: HAMA AGAIN: Thassa, Starfield Vocalist, Echo and Spark Double (a copy that is not legendary) repeat her enters
 #: notes: trigger. Cast the exiled card first: it is only castable while that Hama stays on the battlefield.
-#: notes: Foggy Swamp Visions and The Scarab God exile creature cards, which Hama cannot take, so they compete with her
-#: notes: less than the tools' warning suggests; both do shrink Consuming Aberration.
-#: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/hama (120 candidates).
+#: notes: The Scarab God exiles creature cards, which Hama cannot take, so he competes with her less than the tools'
+#: notes: warning suggests; he does shrink Consuming Aberration.
+#: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/hama, and thirteen swaps applied
+#: notes: with the owner's go-ahead.
 #: notes: FREE LOOP OUTLETS: Harmonized Trio already runs the Intruder Alarm loop with no mana (it taps three creatures).
+#: notes: Uthros runs it too (station taps a creature, on your main phase), and with Phenax in play the Wellguard mills
+#: notes: with each tap, which empties their library.
+#: notes: LIFE LOSS KILL: with Bloodchief Ascension active and The Master of Lake-town in play, one card into their
+#: notes: graveyard ends the game: they lose 2, so they mill 2, and each of those cards drains again.
 
 # Commander
 1 Hama, the Bloodbender (TLA) 224
@@ -37,21 +42,18 @@
 1 Ruthless Waterbender (TLE) 110
 1 Yue, the Moon Spirit (TLA) 83
 1 The Legend of Kuruk // Avatar Kuruk (TLA) 61
-1 Waterbender's Restoration (TLE) 99
+1 Unstoppable Plan (DFT) 72
 1 Water Whip (TLE) 227
-1 Foggy Swamp Visions (TLA) 102
 1 Secret of Bloodbending (TLA) 69
 1 Spirit Water Revival (TLA) 73
 1 Waterbending Lesson (TLA) 80
+1 Paradox Engine (KLR) 259
 
 # Convoke — the same payment on removal, counters and draw
 1 Pile On (MOM) 122
 1 Vote Out (EOE) 126
-1 Mob (J21) 359
-1 Temporal Cleansing (ECL) 78
+1 Disruptor of Currents (ECL) 47
 1 Artistic Refusal (MOM) 46
-1 Unexpected Assistance (ECL) 80
-1 Zephyr Singer (MOM) 86
 
 # Paid for being tapped
 1 Gran-Gran (TLA) 54
@@ -61,28 +63,31 @@
 1 Neerdiv, Devious Diver (J25) 36
 1 Harmonized Trio // Brainstorm (SOS) 52
 1 Intruder Alarm (TLE) 15
+1 Phenax, God of Deception (PIO) 316
+1 Deeproot Pilgrimage (LCI) 52
+1 Tui and La, Moon and Ocean (TLE) 96
 
 # Take what they lose
 1 Consuming Aberration (FDN) 238
-1 Superior Spider-Man (SPM) 155
 1 Azula, Cunning Usurper (TLA) 208
 1 The Scarab God (AKR) 259
 1 Quistis Trepe (FIN) 66
 1 Tinybones, the Pickpocket (OTJ) 109
-1 Gonti, Night Minister (DFT) 87
+1 Empress Galina (SDS) 6
 1 Virtue of Persistence // Locthwain Scorn (WOE) 115
-1 Taskmaster, Mercenary Mimic (MSH) 232
+1 Hostage Taker (XLN) 223
 
 # Hama again
 1 Starfield Vocalist (EOE) 78
 1 Thassa, Deep-Dwelling (THB) 71
 1 Echo, Perceptive Prodigy (MSH) 51
-1 Panharmonicon (KLR) 258
+1 Spark Double (WAR) 68
 
 # Mill finish
 1 Bruvac the Grandiloquent (JMP) 10
 1 Bloodchief Ascension (TLE) 23
 1 Kitsune's Technique (TMT) 42
+1 The Master of Lake-town (HOB) 77
 
 # Interaction
 1 Infernal Grasp (MID) 107
@@ -97,12 +102,12 @@
 1 Swiftfoot Boots (BRR) 58
 
 # Bodies and cards
-1 Foggy Swamp Spirit Keeper (TLA) 222
 1 Emeritus of Ideation // Ancestral Recall (SOS) 45
 1 Whirler Rogue (HA5) 9
 1 Bitterbloom Bearer (ECL) 88
 1 The Mechanist, Aerial Artisan (TLA) 64
-1 Into the Story (ELD) 50
+1 The One Ring (LTR) 246
+1 Black Market Connections (HBG) 145
 
 # Mana
 1 Arcane Signet (FRC) 20
@@ -132,5 +137,9 @@
 1 Minamo, School at Water's Edge (SDS) 27
 1 Otawara, Soaring City (NEO) 271
 1 Takenuma, Abandoned Mire (NEO) 278
-12 Island (TRK) 319
+11 Island (TRK) 319
+1 Uthros, Titanic Godcore (EOE) 260
 5 Swamp (TRK) 321
+
+# Flex — suggested swaps (comments; not part of the deck). See: deck.py flex 22-brawl
+#~ -Island | +Jidoor, Aristocratic Capital // Overture | Overture mills half their library from a land slot, all of it with Bruvac
