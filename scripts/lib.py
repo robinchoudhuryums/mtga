@@ -5,6 +5,7 @@ definition and the load/save logic live here in one place.
 """
 
 import csv
+import functools
 import math
 import os
 import re
@@ -371,6 +372,7 @@ def card_colors(colstr):
     return {ch for ch in s.upper() if ch in "WUBRG"}
 
 
+@functools.lru_cache(maxsize=1 << 16)
 def normalize_card_name(name):
     """Canonical spelling of a card NAME for lookups: stripped, with the split/DFC separator
     written as `" // "`. Scryfall and Arena both spell `Insult // Injury` with two slashes, but
@@ -383,7 +385,10 @@ def normalize_card_name(name):
     `SP//dr, Piloted by Peni` is a real card (deck 65). The first version collapsed every
     `//` and keyed it as "sp" (caught 2026-10-20 by `wildcards --by-set` disagreeing with a
     direct count by one card). So only a run of THREE or more slashes, or a `//` that
-    already touches whitespace, is normalised."""
+    already touches whitespace, is normalised.
+
+    Cached: a pure string function that every name join calls once per deck line, and a swap
+    board calls it 800,000 times for a few thousand distinct names (2026-12-28)."""
     s = " ".join((name or "").split())
     s = re.sub(r"\s*/{3,}\s*", " // ", s)
     return re.sub(r"\s+//\s*|\s*//\s+", " // ", s)

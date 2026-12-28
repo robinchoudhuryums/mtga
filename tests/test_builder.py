@@ -1341,7 +1341,9 @@ class TestSwapBoard:
         r = B.render_swaps(slug, str(tmp_path), images=False)
         page = open(r["page"], encoding="utf-8").read()
         assert r["swaps"] >= 1 and '"swaps"' in page and "__DATA__" not in page
-        data = B.swap_board_data(slug)
+        # Read what the PAGE carries: building the data again doubled the slowest test here.
+        data = json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>', page, re.S)
+                          .group(1).replace("<\\/", "</"))
         for s in data["swaps"]:
             assert s["add"] in data["cards"] and s["cut"] in data["cards"]
             assert s["deck"] in data["decks"]

@@ -2210,6 +2210,13 @@ def swap_board_data(slug):
     printing = _printings()
     _, _, byq = D.load_collection()
     decks, cards, problems, ranked, before = {}, {}, [], {}, {}
+    found_decks = {}
+
+    def find_deck(d):
+        """One roster scan per deck id, not one per pair (a scan reads every deck file)."""
+        if d not in found_decks:
+            found_decks[d] = D.find_deck(d)
+        return found_decks[d]
 
     def card_row(n, tag):
         if n in cards:
@@ -2230,7 +2237,7 @@ def swap_board_data(slug):
     swaps = []
     for sw in spec["swaps"]:
         sw = dict(sw)
-        rec = D.find_deck(sw["deck"])
+        rec = find_deck(sw["deck"])
         if not rec:
             problems.append(f"{sw['id']}: no deck {sw['deck']}")
             continue
@@ -2265,7 +2272,7 @@ def swap_board_data(slug):
         if not card_row(cr["card"], tag):
             continue
         for d in cr.get("decks") or []:
-            rec = D.find_deck(d)
+            rec = find_deck(d)
             if not rec:
                 problems.append(f"{tag}: no deck {d}")
                 continue
