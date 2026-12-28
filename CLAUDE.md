@@ -802,6 +802,22 @@ is protecting.
   its basic ARRIVES since 2026-11-30** (`lib.fetch_delivery`: untapped full premium, four-lands
   half, tapped none, {1}-later −0.5). **True fetches (Flooded Strand) are picks since
   2026-12-27**, priced on what this deck's lands let them find; `·finds N` counts those, `⚠N fetches` a crowd. [G-37]
+- **`deck.py lands <id>` PLANS A PACKAGE OF LAND SWAPS (2026-12-28)** — `suggest --lands`
+  ranks adds alone; this names each CUT and measures the set. It plays `consistency --tempo`'s
+  own simulation (`_sim_play`, ONE play rule), adds the best swap until the next is worth
+  under 0.3 points of average on-curve chance, then retests the package on fresh shuffles and
+  drops what does not hold. It PRINTS, never writes: apply with the `swap --package` line it
+  prints. `--owned` / `--unowned` filter; the default considers both and labels each.
+  **It prices MANA and nothing else, so what it refuses to cut is half the tool**
+  (`land_keep_reason`): a land with any ability its whitelist does not know, an artifact land,
+  a `#: protect:` land or one a `#: notes:` sentence says was KEPT, a type another card counts,
+  an enters trigger the deck doubles or is built on (G-42), an untap condition the simulation
+  cannot see, the last basic a fetch or gate needs. Each prints as `kept: <reason>`;
+  `--allow-cut "<land>"` lifts one, `--keep "<land>"` adds one. It never adds a true fetch
+  past the lands it can find. **Read both texts before applying, and the `Life:` line**: life
+  paid for mana costs nothing here, so it likes fetches and painlands more than you may.
+  **Residuals:** a choose-a-colour land and a Pathway are priced as true duals; nonland mana
+  is not counted; it plays five turns, so a late-game cost is invisible. Takes 5–45 seconds. [G-90]
 - **`suggest --ramp / --interaction / --needs` are the NEEDS model** — the structural
   axes theme-`suggest` is blind to (fixing, acceleration, interaction). **If the scorecard
   says the deficit is interaction or mana, the fix comes from here, not from plain
@@ -1766,7 +1782,7 @@ earned it: [C-01]
   scripts/build_dashboard.py, dashboard.html, .github/workflows/pages.yml,
   scripts/app.py, templates/, Makefile, scripts/builder.py + scripts/builder_template.html
   + builds/ (the Builder, G-89) [C-06]
-- Testing: tests/ (37 test files + conftest: the markup-contract, CLI-entry-point and
+- Testing: tests/ (38 test files + conftest: the markup-contract, CLI-entry-point and
   command-output, analysis-model, gate-pinning, shared-primitive and ingest layers, the
   2026-08 ingest-writer / sync-guard / resilience-layer / CLI-filter coverage of the
   formerly untested scripts, plus test_check_all.py, the gate runner's own mutation layer;
@@ -1776,7 +1792,7 @@ earned it: [C-01]
   mutant writer so the property is proven load-bearing; and test_gates_fire.py, the
   watched-it-fail layer for the seven gates that had none — so all thirteen model-sanity
   gates now have one; and test_dashboard_js.py, the CROSS-LANGUAGE layer running the dashboard's JS
-  matcher under Node against `match_paste`); and test_tempo_sim.py, the `consistency --tempo` land-drop simulation (enter clauses on real text, closed-form agreement), and test_builder.py + test_builder_template.py, the Builder's data model, render/site and the page's own JS under Node against the deck model, requirements-dev.txt + requirements-app.txt
+  matcher under Node against `match_paste`); and test_tempo_sim.py, the `consistency --tempo` land-drop simulation (enter clauses on real text, closed-form agreement), test_land_planner.py, the `deck.py lands` planner on it (G-90), and test_builder.py + test_builder_template.py, the Builder's data model, render/site and the page's own JS under Node against the deck model, requirements-dev.txt + requirements-app.txt
   (CI installs BOTH, and sets PYTEST_NO_SKIPS so a skip FAILS, at collection too since BS8-07 — installing only -dev
   silently skipped the editor's six write-safety pins on every run),
   pytest.ini, .github/workflows/tests.yml, + test_templates.py's TOKEN gate (a GENERATED
@@ -1811,7 +1827,7 @@ format.
    covers — check_all proves the library is self-consistent, not that it contains what
    you pasted. [C-08]
 2. Analyze a deck | Subsystem: Deck Tooling Correctness
-   Steps: `deck.py check|mana|consistency|tribes|stats|shape|legal|cuts|tier|tier
+   Steps: `deck.py check|mana|consistency|lands|tribes|stats|shape|legal|cuts|tier|tier
    --audit-rationale|redundancy|targets|text|verify <id>`, plus `feedback`, `suggest <id>
    --lands|--ramp|--interaction|--needs`, `screen <id> <names>`, and roster-wide `audit`
    / `suggest-homes` / `similar` / `resolve` / `rotation` / `pool.py --role`. Also

@@ -191,6 +191,12 @@ Read the actual card text — never judge by mana value or a single subtype:
    A `·check` rider is deck-aware since 2026-09-22 — it is only credited as untapped
    when the deck actually runs a basic of the type the gate NAMES — so trust the
    marker, but read `·tapped?` as the human call G-37 says it is.
+   **Then `python3 scripts/deck.py lands <id>` for the actual swaps (G-90, 2026-12-28).**
+   `suggest --lands` ranks adds; `lands` searches for a PACKAGE, names each cut, and measures
+   the set on fresh shuffles (5–45 seconds; it prints, never writes). Read both printed texts
+   of each swap, its `gives up:` and `deck note:` lines, and the `kept:` list — a land kept
+   for its ability is the owner's call to release with `--allow-cut "<land>"`. Carry the
+   `swap --package` line into the Recommended-changes block with the package gain beside it.
 5d. **`python3 scripts/deck.py consistency <id> --tempo` — what the tapped lands cost
    (2026-10-28).** The access table above cannot see the turn a tapland costs; `--tempo`
    simulates one land a turn with each land's enter clause read against the lands in
@@ -198,8 +204,8 @@ Read the actual card text — never judge by mana value or a single subtype:
    card and per turn. The roster median is **2.7** points of on-curve chance per card
    (p90 5.3) — a deck above ~5 has a manabase that is costing it games, which is the
    first thing to check when the owner reports losing to faster decks. **Judge a land swap
-   by its measured gain**: build a scratch copy (`consistency <path> --tempo` takes a
-   path) and compare; a single land moves a deck ≤0.5 points, so a land plan is a
+   by its measured gain**: `deck.py lands` prints it per swap; for a swap it did not propose,
+   build a scratch copy (`consistency <path> --tempo` takes a path) and compare; a single land moves a deck ≤0.5 points, so a land plan is a
    package, not one card. Read the land TEXT before swapping — a tapland often carries the
    deck's engine (a self-sacrificing land in a Szarel deck), and the rarer untapped land
    that keeps the engine is the real alternative.

@@ -9828,3 +9828,72 @@ last suggestion on a card also deleted the record and Claude's reply with it; a 
 server copy holds a reply or `done` history is now updated, never deleted. And `apply --hold
 <card>` (repeatable; the short name before a comma matches) leaves named picks out, holding a
 whole swap when either half is named, so a partial apply needs no hand-edited dump.
+
+## [G-90] `deck.py lands` plans a package of land swaps, and refuses to cut what it cannot price
+
+**Why it exists.** `suggest --lands` ranks lands to ADD, on fixing value. It never named a cut
+and could not say what a swap was worth, so the December 2026 rounds (184 land swaps in 35
+decks) ran on throwaway scripts that patched the simulator from outside. This is that search
+as a command (2026-12-28, tooling plan batch C).
+
+**Method.** `simulate_tempo`'s play rule was split out as `_sim_play` and both readers call it,
+so `consistency --tempo` and the planner cannot price one manabase differently (its output was
+byte-identical on five decks before and after). Each round: rank the deck's cuttable lands by
+what their slot is worth over a plain colourless land, rank the candidates in the weakest
+slot, play every pairing of the two short lists, then the best few with more games; take the
+best and repeat until the next is worth under 0.3 points. The score is the mean of
+`consistency --tempo`'s "as built" column, one entry per priced card.
+
+**Why it is fast.** A swap replaces one card in place, so on the same shuffles a game changes
+only if that card was seen, or if a drawn fetch could have looked for it. `_LandTrial.diff`
+replays just those games. Checked against full replays, 75 of 75 random swaps on three decks
+matched to the last digit, and a test keeps pinning it. Runs take 5 to 45 seconds.
+
+**The retest.** The best of hundreds of noisy comparisons is partly luck, so the finished
+package is replayed on 8,000 shuffles the search never saw. A swap stays only if taking it
+back out costs at least 0.15 points and more than twice the standard error.
+
+**Against the hand-made packages** (the pre-swap lists of three decks, owned lands only, all
+scored on 12,000 separate shuffles; percent of cards castable on their turn):
+
+| Deck | Before | By hand | Planner |
+|---|---|---|---|
+| 56-brawl | 56.8 | 57.7 | 58.2 |
+| 75-brawl | 43.8 | 48.4 | 49.5 |
+| 78-brawl | 46.9 | 53.0 | 52.1, or 53.0 with the waived lands allowed |
+
+Deck 78's gap is the keep rule working: Starfield Vocalist doubles the four "gain 1 life"
+lands the owner chose to give up, so the planner keeps them until `--allow-cut` says so.
+
+**What the first drafts cut, and the rule each earned.** Reading the plans, not the scores,
+found every one of these:
+- *Ancient Den and Seat of the Synod* out of artifact deck 110. `_primary_type` reads
+  "Artifact Land" as "Land"; the check reads the printed front face now.
+- *Elven Passage* out of an Elf deck. "You may behold an Elf. If you do, untap that land" is
+  scored as always tapped, so an untap condition the simulation cannot see keeps a land. The
+  same pattern first matched the MOUNT in "a Swamp or a Mountain" and froze every checkland.
+- *Dies and attack doublers.* Teysa Karlov and Windcrag Siege were read as doubling a land's
+  enters trigger. The doubler's event must be a land or a permanent entering.
+- *Seven fetches over four findable lands* in deck 98. Five simulated turns never punish a
+  fetch that finds nothing, so a swap that adds to that shortage is not proposed.
+
+**The keep list is a whitelist on purpose.** `land_extras` knows the wordings of mana, entry,
+fetch and five small riders (scry, surveil, life, ping, cycling); any other line makes the
+land one that "does more than make mana". An unlisted wording therefore keeps a land by
+mistake, which `--allow-cut` fixes, rather than cutting one by mistake, which nothing shows.
+Across the roster's land lines at landing: 1,742 may be cut, 372 are kept for an ability, 38
+for a type another card counts, 38 for a payoff the deck is built on, 31 by the deck's notes,
+14 for a doubler, 11 by the protect list, 10 as artifacts and 10 for an unseen untap condition.
+
+**Not proposed as adds** (`_LP_UNPRICED_RE`, named in the output): lands whose mana has a cost
+or condition the simulation cannot see. Lotus Field, Gemstone Caverns, Aether Hub, Spire of
+Industry, the "sacrifice it unless you pay" lands, Tarnished Citadel.
+
+**Urborg and Yavimaya** give every land a type, so each land taps for that colour and meets a
+checkland or a Verge gate (`grants` in `sim_land_model`). `suggest --lands` still skips them:
+they make no mana of their own. `consistency`'s access table does not count them either.
+
+**Residuals.** Life paid for mana is free here (the `Life:` line counts such lands). A land
+that chooses its colour on entry, and a Pathway, are priced as true duals. Nonland mana,
+spending restrictions and anything after turn five are not priced. The keep-by-notes rule
+reads a sentence that names the land and says kept, keep or keeps, so "both Temples" is missed.

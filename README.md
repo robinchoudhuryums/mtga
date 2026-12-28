@@ -505,6 +505,7 @@ python3 scripts/deck.py stats 20a      # curve, colors, types, cost flags, roles
 python3 scripts/deck.py mana 20a       # hybrid-aware color requirements + castability lint
 python3 scripts/deck.py consistency 20a # opening-hand keepable %, land drops, P(cast on curve) + source fix; a ◊ row's discount (convoke, affinity, "costs less") is not priced — it books the printed cost
 python3 scripts/deck.py consistency 20a --tempo # + a simulation of one land a turn and TAPPED lands: what the taplands cost on curve, per card and per turn (report-only; compare two manabases on scratch copies)
+python3 scripts/deck.py lands 20a      # a measured PACKAGE of land swaps: each cut and add with its text and gain, retested on fresh shuffles; --owned / --unowned, --keep / --allow-cut "<land>", --max N (prints, never writes; 5–45s)
 python3 scripts/deck.py tribes 20a     # creature-subtype breakdown + type-matters synergies
 python3 scripts/deck.py engines 20a    # enabler ↔ payoff balance for the deck's engine themes
 python3 scripts/deck.py targets 20a    # TARGETS for its own gated effects (MV caps, sac costs) + STATE gates (dead / free / CONFLICT — an attacks-alone card in a go-wide deck) + LEGEND RULE (copy effects vs a legend-heavy list)

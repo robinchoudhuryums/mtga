@@ -93,7 +93,7 @@ resolve two answers by hand. Everything else is context for those.
 
 The longest path, and the one that most needs a map.
 
-**Gather (`/tune-deck` Stage 1)** — 15 commands, ~11s total:
+**Gather (`/tune-deck` Stage 1)** — 16 commands, ~11s total plus `lands` (5–45s):
 
 | Command | Answers | Cost |
 |---|---|---|
@@ -101,6 +101,7 @@ The longest path, and the one that most needs a map.
 | `check` | do I own it | 0.3s |
 | `stats` | curve, roles, interaction profile (speed · answers by type · permanence · enters-trigger repeaters), protection, count uncertainty | 0.7s |
 | `consistency` | keepable %, land drops, P(cast on curve); `--tempo` adds what tapped lands cost on curve (simulated) | 0.6s (`--tempo` ~2s) |
+| `lands` | which lands to swap for which, measured as a package; `kept:` names what it will not cut | 5–45s |
 | `engines` | enabler ↔ payoff balance | 0.5s |
 | `shape` | wide vs tall | 0.3s |
 | `targets` | does the deck hold what its gated cards need; state gates met for free; copy effects against a legend-heavy list | 0.5s |

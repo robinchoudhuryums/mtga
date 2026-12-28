@@ -80,6 +80,8 @@ _SCANNED_MODULES = (deck, lib, tag_synergies, wishlist)
 #     where their documented false-negative history is pinned.
 _EXCLUDED = {
     ("deck", "LINE_RE"): "deck-file card-line syntax, not card text",
+    ("deck", "_LP_KEPT_NOTE_RE"): ("a deck's `#: notes:` prose (kept / keeps), not card text; "
+                                   "pinned by test_land_planner"),
     ("deck", "_LIVE_LISTING_RE"): ("tier/archetype RATIONALE prose (the 'Measured:' / "
                                    "'Live vector:' label), not card text; pinned by "
                                    "test_deck.py's live-listing test"),
@@ -317,6 +319,15 @@ def _pattern_groups():
     # over-charges the deck for tempo it does not lose.
     for name in ("_SIM_SLOW_RE", "_SIM_EARLY_RE", "_SIM_REVEAL_RE", "_SIM_CHECK_COUNT_RE", "_SIM_OWN_MANA_RE", "_SIM_FETCH_TAPPED_RE"):
         out.append((f"deck.{name}", getattr(deck, name), "norm"))
+    # The land swap planner (`deck.py lands`): what a land does besides make mana, which
+    # payoffs and doublers keep one, and which candidates it cannot price. A dead pattern
+    # here either cuts a land the deck is built on or freezes one for no reason, and both
+    # print as an ordinary answer (G-90).
+    for name in ("_SIM_GRANT_RE", "_LP_MANA_LINE_RE", "_LP_ENTRY_LINE_RE", "_LP_FETCH_LINE_RE",
+                 "_LP_UNPRICED_RE", "_LP_LANDFALL_RE", "_LP_BASIC_SEARCH_RE",
+                 "_LP_UNREAD_UNTAP_RE", "_LP_LAND_DOUBLER_RE", "_LP_LIFE_RE"):
+        out.append((f"deck.{name}", getattr(deck, name), "raw"))
+    out += [(f"deck._LP_RIDERS[{label}]", rx, "raw") for label, rx in deck._LP_RIDERS]
     # The typed-sink qualifier reads ORIGINAL case (Magic capitalizes creature types).
     out.append(("deck._LAND_SINK_TYPED_RE", deck._LAND_SINK_TYPED_RE, "raw"))
     # `suggest --lands`' rider tie-break. Each cue must still match a real land, else the

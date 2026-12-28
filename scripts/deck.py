@@ -9245,8 +9245,8 @@ CURVE_SWEEP_MAX_TURN = 4
 # the two is the tempo the tapped lands cost; it is paired, so the noise largely cancels.
 #
 # REPORT-ONLY, like the tempo line for spells (G-25), protection, board power and the X-cost
-# advisory: a new `tier_band` term would silently re-grade the roster. Nothing reads it but
-# `consistency --tempo`.
+# advisory: a new `tier_band` term would silently re-grade the roster. Its two readers are
+# `consistency --tempo` and the land swap planner (`deck.py lands`), both print-only.
 _COLOR_BIT = {"W": 1, "U": 2, "B": 4, "R": 8, "G": 16}
 TEMPO_GAMES = 4000
 TEMPO_SEED = 20261028
@@ -9270,6 +9270,10 @@ _SIM_FETCH_TAPPED_RE = re.compile(r"onto the battlefield tapped", re.I)
 # later — so it costs no tempo. Read off the text: `land_production` reports no colour for
 # {C}, so its `free` set alone cannot tell these apart from Evolving Wilds (2026-10-28).
 _SIM_OWN_MANA_RE = re.compile(r"^\{T\}(?:, Pay \d+ life)?: Add \{", re.I | re.M)
+# Urborg, Tomb of Yawgmoth / Yavimaya, Cradle of Growth: every land on the battlefield also
+# has the type, so each taps for that colour and meets a gate naming it (2026-12-28).
+_SIM_GRANT_RE = re.compile(
+    r"\beach land is an? (Plains|Island|Swamp|Mountain|Forest) in addition to its other", re.I)
 
 
 def _mask(cols):
@@ -9288,7 +9292,8 @@ def sim_land_model(name, text, type_line, colors_cell=None, commander=None):
     types it carries), `basic`, `enter` (one of `untapped`, `tapped`, `shock`, `fast`,
     `slow`, `early`, `check`, `reveal`, `board`), `need` (the type mask a checkland or snarl
     asks for; 0 = any basic), `need_n` (how many basics a "two or more basic lands" gate
-    wants), and `fetch` (None, or the bitmask of basic colours it can find).
+    wants), `fetch` (None, or the bitmask of basic colours it can find), and `grants` (the
+    basic type it gives EVERY land in play: Urborg, Yavimaya).
 
     Production comes from `lib.land_production` and entry from `lib.tapland_kind`, so this
     reads a land the way `consistency`'s source count and `suggest --lands` do. Colours
@@ -9300,7 +9305,7 @@ def sim_land_model(name, text, type_line, colors_cell=None, commander=None):
         col = BASIC_COLOR.get(base)
         bit = _COLOR_BIT.get(col, 0) if col else 0
         return {"name": name, "free": bit, "gated": [], "types": bit, "basic": True,
-                "enter": "untapped", "need": 0, "need_n": 1, "fetch": None}
+                "enter": "untapped", "need": 0, "need_n": 1, "fetch": None, "grants": 0}
     text = text or ""
     prod = land_production(text, colors_cell, commander=commander)
     gated = prod.get("gated") or {}
@@ -9346,10 +9351,19 @@ def sim_land_model(name, text, type_line, colors_cell=None, commander=None):
             "types": _mask(land_basic_types(type_line)), "basic": "Basic" in _primary_type(
                 type_line or "") or False, "enter": enter, "need": need,
             "need_n": need_n, "fetch": fetch,
+            "grants": _mask(BASIC_TYPE_COLORS[t.lower()] for t in _SIM_GRANT_RE.findall(text)),
             "fetch_typed": typed,
             "fetch_tapped": (tf[1] if typed else
                              bool(_SIM_FETCH_TAPPED_RE.search(text))) if fetch else False,
             "own_mana": bool(_SIM_OWN_MANA_RE.search(text)) if fetch else False}
+
+
+def _sim_granted(in_play):
+    """The basic types the lands in play give every land (Urborg, Yavimaya) — a bitmask."""
+    g = 0
+    for x in in_play:
+        g |= x.get("grants", 0)
+    return g
 
 
 def _sim_enters_untapped(m, in_play, turn, hand_lands):
@@ -9370,7 +9384,8 @@ def _sim_enters_untapped(m, in_play, turn, hand_lands):
         return turn <= 3
     if e == "check":
         if m["need"]:
-            return any(x["types"] & m["need"] for x in in_play)
+            return any(x["types"] & m["need"] for x in in_play) or bool(
+                _sim_granted(in_play) & m["need"])
         return sum(1 for x in in_play if x["basic"]) >= m["need_n"]
     if e == "reveal":
         return any(x["types"] & m["need"] for x in hand_lands)
@@ -9379,13 +9394,15 @@ def _sim_enters_untapped(m, in_play, turn, hand_lands):
 
 def _sim_mana_masks(in_play):
     """One colour bitmask per land on the battlefield — a gated colour counts only while
-    ANOTHER land in play carries a type its gate names (or any basic, for need 0)."""
+    ANOTHER land in play carries a type its gate names (or any basic, for need 0). A land
+    in play that gives every land a type (`grants`) adds that colour to all of them."""
     out = []
+    granted = _sim_granted(in_play)
     for i, x in enumerate(in_play):
-        m = x["free"]
+        m = x["free"] | granted
         for bit, need in x["gated"]:
-            if any((y["types"] & need) if need else y["basic"]
-                   for j, y in enumerate(in_play) if j != i):
+            if (granted & need) or any((y["types"] & need) if need else y["basic"]
+                                       for j, y in enumerate(in_play) if j != i):
                 m |= bit
         out.append(m)
     return out
@@ -9408,6 +9425,80 @@ def _sim_payable(masks, total, demand):
         if sum(1 for m in masks if m & smask) < need:
             return False
     return True
+
+
+_SIM_LAPSES = ("fast", "early")      # untapped only while the game is young
+
+
+def _sim_play(order, w, target, honour=True, on_play=True):
+    """Play one shuffled deck (`order`: a land model per card, None for a nonland) out to turn
+    `target` and return the colour masks of the lands that can pay on that turn. `w` maps a
+    colour bit to how much the target turn's cards want it; `honour=False` pretends every
+    land enters untapped. THE play rule, shared by `simulate_tempo` (whose docstring states
+    it) and the land swap planner, so the two cannot price one manabase differently."""
+    def wanted(mask, covered):
+        return sum(v for bit, v in w.items() if (bit & mask) and not (bit & covered))
+
+    lib_ = list(order)
+    n_open = 7 if on_play else 8
+    hand, lib_ = lib_[:n_open], lib_[n_open:]
+    in_play, tapped_now = [], False
+
+    def fetch_basic(m, covered):
+        best, best_i = None, None
+        for j, c in enumerate(lib_):
+            if c is not None and ((c["types"] if m.get("fetch_typed") else
+                                   (c["free"] if c["basic"] else 0)) & m["fetch"]):
+                v = (wanted(c["free"], covered), -j)
+                if best is None or v > best:
+                    best, best_i = v, j
+        return lib_.pop(best_i) if best_i is not None else dict(m, free=0, fetch=None)
+
+    for turn in range(1, target + 1):
+        # An own-mana fetch played last turn was cracked at the end of it: its basic
+        # entered tapped then and is untapped now.
+        for k, x in enumerate(in_play):
+            if x.get("fetch") is not None and x.get("own_mana"):
+                cov = 0
+                for mk in _sim_mana_masks(in_play):
+                    cov |= mk
+                in_play[k] = fetch_basic(x, cov)
+        if turn > 1 and lib_:
+            hand.append(lib_.pop(0))
+        lands = [i for i, c in enumerate(hand) if c is not None]
+        tapped_now = False
+        if not lands:
+            continue
+        covered = 0
+        for m in _sim_mana_masks(in_play):
+            covered |= m
+        others = [hand[i] for i in lands]
+
+        def up_of(m):
+            if not honour:
+                return True
+            return _sim_enters_untapped(m, in_play, turn,
+                                        [x for x in others if x is not m])
+
+        def score(i):
+            m = hand[i]
+            val = wanted(m["free"] | (m["fetch"] or 0) | m.get("grants", 0), covered)
+            if turn < target:
+                return (not up_of(m), m["enter"] in _SIM_LAPSES, val, m["name"])
+            return (up_of(m), val, m["name"])
+        pick = max(lands, key=score)
+        m = hand.pop(pick)
+        up = up_of(m)
+        # With every land untapped, any fetch's basic is live at once; honouring enter
+        # clauses, an own-mana fetch taps for its own mana now and converts next turn.
+        if m.get("fetch") is not None and (not m.get("own_mana") or not honour):
+            m = fetch_basic(m, covered)     # finds nothing -> a land with no colour
+        in_play.append(m)
+        tapped_now = not up
+    masks = _sim_mana_masks(in_play)
+    if tapped_now:
+        masks = masks[:-1]
+    return masks
 
 
 def simulate_tempo(deck, reqs, *, games=TEMPO_GAMES, seed=TEMPO_SEED, on_play=True,
@@ -9438,81 +9529,12 @@ def simulate_tempo(deck, reqs, *, games=TEMPO_GAMES, seed=TEMPO_SEED, on_play=Tr
     turns = sorted(t for t in by_turn if 1 <= t <= max_turn)
     hit = {"tempo": {k: 0 for k in reqs}, "untapped": {k: 0 for k in reqs}}
     mana_hit = {"tempo": {t: 0 for t in turns}, "untapped": {t: 0 for t in turns}}
-    _lapses = ("fast", "early")
-
-    def play_to(order, honour, target):
-        w = weights.get(target, {})
-
-        def wanted(mask, covered):
-            return sum(v for bit, v in w.items() if (bit & mask) and not (bit & covered))
-
-        lib_ = list(order)
-        n_open = 7 if on_play else 8
-        hand, lib_ = lib_[:n_open], lib_[n_open:]
-        in_play, tapped_now = [], False
-
-        def fetch_basic(m, covered):
-            best, best_i = None, None
-            for j, c in enumerate(lib_):
-                if c is not None and ((c["types"] if m.get("fetch_typed") else
-                                       (c["free"] if c["basic"] else 0)) & m["fetch"]):
-                    v = (wanted(c["free"], covered), -j)
-                    if best is None or v > best:
-                        best, best_i = v, j
-            return lib_.pop(best_i) if best_i is not None else dict(m, free=0, fetch=None)
-
-        for turn in range(1, target + 1):
-            # An own-mana fetch played last turn was cracked at the end of it: its basic
-            # entered tapped then and is untapped now.
-            for k, x in enumerate(in_play):
-                if x.get("fetch") is not None and x.get("own_mana"):
-                    cov = 0
-                    for mk in _sim_mana_masks(in_play):
-                        cov |= mk
-                    in_play[k] = fetch_basic(x, cov)
-            if turn > 1 and lib_:
-                hand.append(lib_.pop(0))
-            lands = [i for i, c in enumerate(hand) if c is not None]
-            tapped_now = False
-            if not lands:
-                continue
-            covered = 0
-            for m in _sim_mana_masks(in_play):
-                covered |= m
-            others = [hand[i] for i in lands]
-
-            def up_of(m):
-                if not honour:
-                    return True
-                return _sim_enters_untapped(m, in_play, turn,
-                                            [x for x in others if x is not m])
-
-            def score(i):
-                m = hand[i]
-                val = wanted(m["free"] | (m["fetch"] or 0), covered)
-                if turn < target:
-                    return (not up_of(m), m["enter"] in _lapses, val, m["name"])
-                return (up_of(m), val, m["name"])
-            pick = max(lands, key=score)
-            m = hand.pop(pick)
-            up = up_of(m)
-            # With every land untapped, any fetch's basic is live at once; honouring enter
-            # clauses, an own-mana fetch taps for its own mana now and converts next turn.
-            if m.get("fetch") is not None and (not m.get("own_mana") or not honour):
-                m = fetch_basic(m, covered)     # finds nothing -> a land with no colour
-            in_play.append(m)
-            tapped_now = not up
-        masks = _sim_mana_masks(in_play)
-        if tapped_now:
-            masks = masks[:-1]
-        return masks
-
     for _g in range(games):
         order = list(deck)
         rng.shuffle(order)
         for honour, res in ((True, "tempo"), (False, "untapped")):
             for t in turns:
-                masks = play_to(order, honour, t)
+                masks = _sim_play(order, weights.get(t, {}), t, honour, on_play)
                 if len(masks) >= t:
                     mana_hit[res][t] += 1
                 for key, total, demand in by_turn[t]:
@@ -9552,9 +9574,7 @@ def tempo_cast_rows(cards, mana, sources, N, by_key, by_name, carddata, *, deck_
     base_rows = cast_on_curve_rows(cards, mana, sources, N, by_key, by_name, on_play)
     reqs = {}
     for p, n, turn, strict, _w, _need, _x in base_rows:
-        demand = tuple(sorted((_COLOR_BIT[c], k) for c, k in strict.items()
-                              if c in _COLOR_BIT and k > 0))
-        reqs[n] = (turn, turn, demand)
+        reqs[n] = (turn, turn, _tempo_demand(strict))
     if not reqs:
         return [], {}, {}
     res = simulate_tempo(deck, reqs, games=games, seed=seed, on_play=on_play)
@@ -9634,6 +9654,657 @@ def _print_tempo_section(cards, mana, sources, N, by_key, by_name, carddata, met
           "condition (13 life, a planeswalker, an Equipment) counts as tapped.\n  Compare two "
           "manabases with a scratch copy: `consistency <path> --tempo` on each. "
           f"Sampling noise is about ±{100*0.5/games**0.5:.1f} points on a single figure.")
+
+
+# --- `deck.py lands`: a measured package of land swaps ----------------------- #
+# `suggest --lands` ranks ADDS alone, on fixing value; it never names a cut and cannot say
+# what a swap is worth. The December 2026 land rounds (184 swaps in 35 decks) ran on
+# throwaway scripts instead. This is that search as a command: `simulate_tempo`'s play rule
+# (`_sim_play`) prices each swap by how much it moves the average chance of casting a card
+# on its turn, the search adds the best swap until the next is worth too little, and the
+# whole package is then retested on shuffles the search never saw. It PRINTS and never
+# writes (applying is `swap --package --apply`), and nothing here feeds `tier_band`, `cuts`
+# or `suggest`.
+LAND_PLAN_MIN_GAIN = 0.3        # points of average on-curve chance: below this, stop
+LAND_PLAN_TIE = 0.1             # points: two swaps this close are the same answer
+LAND_PLAN_MAX = 10              # swaps in one plan
+LAND_PLAN_RETEST_GAMES = 8000   # fresh shuffles the finished package is judged on
+_LP_SCREEN, _LP_CROSS, _LP_FINAL = 400, 1000, 3000      # games per search stage
+_LP_CUTS, _LP_ADDS, _LP_KEEP_ADDS = 6, 8, 24            # how many survive each stage
+_BASIC_FOR = {"W": "Plains", "U": "Island", "B": "Swamp", "R": "Mountain", "G": "Forest"}
+
+# A land that ONLY makes mana, line by line, on reminder-stripped text. A WHITELIST on
+# purpose: an ability worded in a way nobody listed reads as "does something else" and the
+# land is kept, which is the safe mistake.
+_LP_MANA_LINE_RE = re.compile(
+    r"^(?:(?:\{[^}]+\}|Pay \d+ life)(?:, )?)+: Add (?![^\n]*\bfor each\b)[^.\n]*\."
+    r"(?: This land deals \d damage to you\.| Activate only if [^.\n]*\.)*$", re.I | re.M)
+_LP_ENTRY_LINE_RE = re.compile(
+    r"^(?:As (?:this land|it|[A-Z][^,\n]*) enters, (?:you may (?:pay \d+ life|reveal [^\n]*)|"
+    r"choose (?:a|an opponent|two) colou?rs?[^\n]*)|(?:This land|[A-Z][^.\n]*) enters tapped"
+    r"[^\n]*|If [^\n]*, this land enters tapped\.)", re.I | re.M)
+_LP_FETCH_LINE_RE = re.compile(
+    r"^(?:[^\n:]*Sacrifice this land: |When this land enters, sacrifice it\. When you do, )"
+    r"search your library for [^\n]*onto the battlefield", re.I | re.M)
+# Small extras a swap may give up, printed as such: (label, pattern).
+_LP_RIDERS = (
+    ("scry", re.compile(r"^When this land enters, scry \d\.(?=\s*(?:\(|$))", re.I | re.M)),
+    ("surveil", re.compile(r"^When this land enters, surveil \d\.(?=\s*(?:\(|$))", re.I | re.M)),
+    ("life", re.compile(r"^When this land enters, you gain \d+ life\.$", re.I | re.M)),
+    ("ping", re.compile(r"^When this land enters, it deals \d damage to target opponent\.$", re.I | re.M)),
+    ("cycling", re.compile(r"^Cycling (?:\{[^}]+\})+$", re.I | re.M)),
+)
+_LP_RIDER_WORDS = {"scry": "its scry", "surveil": "its surveil", "life": "its life gain",
+                   "ping": "its 1 damage", "cycling": "its cycling"}
+# How many of the deck's cards must pay off a rider before a land carrying it is kept: the
+# deck is BUILT on it, not merely holding one card that likes it (G-42).
+_LP_REWARD_MIN = 3
+# Mana with a price or a condition the simulation cannot see, so an ADD would look better
+# than it plays. Such a land is never proposed; the plan says how many it left out.
+_LP_UNPRICED_RE = re.compile(
+    r"enters, sacrifice (?:it unless|(?:a|an|two|another)\b[^.\n]* lands?)|\bluck counter\b|"
+    r"\bcharge counter\b|\bPay \{E\}|Activate only if you control an artifact|"
+    r"deals [2-9] damage to you|\breturn (?:a|an)\b[^.\n]*\bland you control to\b", re.I)
+_LP_LANDFALL_RE = re.compile(r"\blandfall\b|whenever (?:a|one or more) lands?\b[^.\n]*enters?\b"
+                             r"[^.\n]*under your control|whenever (?:a|one or more) lands? "
+                             r"you control enters?", re.I)
+_LP_BASIC_SEARCH_RE = re.compile(r"search your library for [^.\n]*\bbasic\b", re.I)
+# Ways to be untapped that the simulation scores as ALWAYS tapped: what you control that is
+# not a land, or a card you can reveal. A life total and a count of other basics are left
+# out — early on, tapped is the right reading of both.
+_LP_UNREAD_UNTAP_RE = re.compile(
+    r"\bbehold\b|enters tapped unless you control (?!(?:two|three|four|\d) or more)[^.\n]*\b"
+    r"(?:planeswalker|creature|Mount|Vehicle|Equipment|artifact|enchantment|token)\b", re.I)
+# A doubler that repeats a LAND's enters trigger: its event is a land or a permanent
+# entering (Yarok, Starfield Vocalist), or it doubles any trigger of a permanent you
+# control. Teysa's "a creature dying" and Panharmonicon's "artifact or creature" do not.
+_LP_LAND_DOUBLER_RE = re.compile(
+    r"\bif [^.]*\b(?:land|permanent)s?\b[^.]*\benter(?:s|ing)\b[^.]*causes a triggered ability|"
+    r"\bif a triggered ability of (?:a|another) (?:land|permanent) you control triggers", re.I)
+_LP_LIFE_RE = re.compile(r"\bpay \d+ life\b|deals \d damage to you", re.I)
+_LP_KEPT_NOTE_RE = re.compile(r"\bkept\b|\bkeeps\b|\bkeep\b", re.I)
+
+
+def _land_lines(text):
+    """A land's rules text as lines, reminder text and face separators removed."""
+    t = _REMINDER_RE.sub("", text or "")
+    return [x for x in (ln.strip() for ln in re.split(r"\n| // ", t)) if x]
+
+
+def land_extras(text):
+    """(riders, other) for a land: the labels of its small extras (`_LP_RIDERS`), and the
+    first line that is neither mana, entry, fetching nor a rider — the land's REAL ability,
+    or None when making mana is all it does. A spending restriction counts as an ability:
+    the simulation cannot price "only creature spells", so it must not judge such a land."""
+    riders, other = [], None
+    for ln in _land_lines(text):
+        lab = next((x for x, rx in _LP_RIDERS if rx.search(ln)), None)
+        if lab:
+            riders.append(lab)
+        elif not (_LP_MANA_LINE_RE.search(ln) or _LP_ENTRY_LINE_RE.search(ln)
+                  or _LP_FETCH_LINE_RE.search(ln) or _SIM_GRANT_RE.search(ln)):
+            other = other or ln
+    return riders, other
+
+
+def _note_sentences(meta):
+    return [s.strip() for s in re.split(r"(?<=[.;])\s+(?=[^a-z])", meta.get("notes") or "")
+            if s.strip()]
+
+
+def _names_land(sentence, name):
+    front = name.split(" // ")[0]
+    return re.search(r"(?<![\w'])" + re.escape(front) + r"(?![\w'])", sentence) is not None
+
+
+def land_keep_context(meta, cards, carddata):
+    """What the deck's OTHER cards make of its lands — read once per plan, for
+    `land_keep_reason`: cards paying off life gained or the graveyard, a card doubling a
+    land's enters trigger, landfall and basic-search cards, and the nonland text that names
+    a land type."""
+    ctx = {"life": [], "surveil": [], "double": [], "landfall": [], "search": [],
+           "texts": [], "c_costs": [], "protect": set(_header_card_keys(meta, "protect")),
+           "notes": _note_sentences(meta)}
+    mana = load_mana()
+    seen = set()
+    for _q, n, _s, _c in cards:
+        nl = n.lower()
+        if nl in seen or nl in BASICS:
+            continue
+        seen.add(nl)
+        cd = carddata.get(nl)
+        if not cd:
+            continue
+        text, is_land = cd.get("text") or "", "Land" in _primary_type(cd.get("type") or "")
+        clean = _REMINDER_RE.sub("", text)
+        ctx["texts"].append((n, clean, is_land))
+        if is_land:
+            continue
+        roles = engine_roles(text)
+        if "payoff" in roles.get("lifegain", ()):
+            ctx["life"].append(n)
+        if "payoff" in roles.get("graveyard", ()):
+            ctx["surveil"].append(n)
+        if "triggers" in doubler_axes(text) and not doubler_type_scope(text) \
+                and doubler_restriction(text) is None \
+                and _LP_LAND_DOUBLER_RE.search(clean):
+            ctx["double"].append(n)
+        if _LP_LANDFALL_RE.search(clean):
+            ctx["landfall"].append(n)
+        if _LP_BASIC_SEARCH_RE.search(clean):
+            ctx["search"].append(n)
+        if "{C}" in ((mana.get(nl) or [""])[0] or ""):
+            ctx["c_costs"].append(n)
+    return ctx
+
+
+def land_keep_reason(name, carddata, ctx, *, basics=None, fetches=0, needs=()):
+    """Why this land is never proposed as a cut, or None when it may be. `basics` counts the
+    deck's basics by name, `fetches` the lands that find a basic, `needs` the colours of the
+    types its fetches and gated lands name ('' = any basic).
+
+    Each reason is something the simulation cannot see (G-42): it prices mana and nothing
+    else, so without this list it would cut the lands a deck is built on."""
+    if _ms_key(name) in ctx["protect"]:
+        return "on the deck's protect list"
+    nl = name.lower()
+    base = nl[len("snow-covered "):] if nl.startswith("snow-covered ") else nl
+    note = next((s for s in ctx["notes"]
+                 if _LP_KEPT_NOTE_RE.search(s) and _names_land(s, name)), None)
+    if note and base not in BASICS:
+        return "the deck's notes say to keep it"
+    cd = carddata.get(nl) or {}
+    tline = "Basic Land — " + base.title() if base in BASICS else (cd.get("type") or "")
+    subs = [t for t in re.split(r"[^\w'-]+", _primary_sub(tline)) if t]
+    for sub in subs:
+        plural = {"Plains": "Plains", "Locus": "Loci"}.get(sub, sub + "s")
+        rx = re.compile(r"\b(?:for each|number of|each|control an?|control \w+ or more(?: other)?|"
+                        r"another|other|target|sacrifice an?|untap(?: \w+)?|play an?)\s+"
+                        rf"(?:[a-z-]+ )?(?:{sub}|{plural})\b|\b{plural}\s+you control", re.I)
+        who = next((n for n, tx, is_land in ctx["texts"]
+                    if not is_land and _ms_key(n) != _ms_key(name) and rx.search(tx)), None)
+        if who:
+            return f"{who} counts {plural}"
+    if base in BASICS:
+        have = sum((basics or {}).values())
+        if fetches and have - 1 < fetches + len(ctx["search"]):
+            return "the deck's basic searches need it"
+        col = BASIC_COLOR.get(base)
+        if (basics or {}).get(name, 0) <= 1 and (col in needs or (have <= 1 and "" in needs)):
+            return "the last basic a fetch or a gated land here needs"
+        return None
+    # The printed front face, not `_primary_type`, which reads an artifact land as "Land".
+    front = tline.split(" // ")[0]
+    if "Artifact" in front or "Creature" in front:
+        return "it is also " + ("an artifact" if "Artifact" in front else "a creature")
+    riders, other = land_extras(cd.get("text") or "")
+    if other:
+        return f"it does more than make mana: “{other}”"
+    unread = next((ln for ln in _land_lines_full(cd.get("text"))
+                   if _LP_UNREAD_UNTAP_RE.search(ln)), None)
+    if unread:
+        return f"it can be untapped in a way the simulation cannot see: “{unread}”"
+    enters = [r for r in riders if r != "cycling"]
+    if enters and ctx["double"]:
+        return f"{ctx['double'][0]} doubles its enters trigger"
+    for r in enters:
+        if len(ctx.get(r) or ()) >= _LP_REWARD_MIN:
+            return (f"{len(ctx[r])} cards here reward "
+                    + {"life": "life gained", "surveil": "a full graveyard"}[r]
+                    + f" ({', '.join(ctx[r][:3])}{', …' if len(ctx[r]) > 3 else ''})")
+    if ctx["c_costs"] and re.search(r"Add \{C\}", cd.get("text") or ""):
+        return f"it makes the {{C}} that {ctx['c_costs'][0]} costs"
+    return None
+
+
+def _primary_sub(type_line):
+    """The subtype half of a type line's FRONT face ("Land — Swamp Mountain" → "Swamp
+    Mountain"), '' when it has none."""
+    front = (type_line or "").split(" // ")[0]
+    return re.split(r"\s+[—-]\s+", front, maxsplit=1)[1] if re.search(r"\s[—-]\s", front) else ""
+
+
+class _LandTrial:
+    """Prices one manabase against another on the SAME shuffles.
+
+    A swap replaces one card in place, so a game changes only if that card was seen by the
+    last turn priced, or if a fetch that could find it was. `diff` replays just those games,
+    which is what makes a search over hundreds of swaps take seconds instead of minutes; a
+    test pins it to a full replay. The score of a game is the share of the deck's priced
+    cards castable on their turn, so its mean is `consistency --tempo`'s "as built" mean."""
+
+    def __init__(self, reqs, commander=None, on_play=True):
+        self.on_play = on_play
+        self.n = len(reqs)
+        groups, self.weights = {}, {}
+        for key, (t, total, demand) in reqs.items():
+            g = groups.setdefault((t, total, demand), [0, 0])
+            g[0] += 1
+            g[1] += key == commander
+            w = self.weights.setdefault(t, {})
+            for bit, k in demand:
+                w[bit] = w.get(bit, 0) + k
+        self.turns = {}
+        for (t, total, demand), (cnt, cmd) in groups.items():
+            self.turns.setdefault(t, []).append((total, demand, cnt, cmd))
+        self.max_turn = max(self.turns) if self.turns else 0
+        self._orders = {}
+
+    def orders(self, size, games, seed):
+        key = (size, games, seed)
+        if key not in self._orders:
+            import random
+            rng, out = random.Random(seed), []
+            for _ in range(games):
+                o = list(range(size))
+                rng.shuffle(o)
+                out.append(o)
+            self._orders = {k: v for k, v in self._orders.items() if k[2] == seed}
+            self._orders[key] = out
+        return self._orders[key]
+
+    def game(self, models, order):
+        dealt = [models[i] for i in order]
+        hits = cmd = 0
+        for t, group in self.turns.items():
+            masks = _sim_play(dealt, self.weights[t], t, True, self.on_play)
+            for total, demand, cnt, c in group:
+                if _sim_payable(masks, total, demand):
+                    hits += cnt
+                    cmd += c
+        return hits / self.n, cmd
+
+    def play(self, models, games, seed):
+        return [self.game(models, o) for o in self.orders(len(models), games, seed)]
+
+    def diff(self, models, base, changes, seed):
+        """(gain, standard error, commander gain) in POINTS for `changes` {slot: model}
+        against `base`, the per-game list `play(models, …, seed)` returned."""
+        new = list(models)
+        for i, m in changes.items():
+            new[i] = m
+        moved = [m for i in changes for m in (models[i], new[i])]
+        slots, n = set(changes), len(base)
+        fetches = {i for ms in (models, new) for i, m in enumerate(ms)
+                   if m is not None and m.get("fetch") is not None}
+        seen = (7 if self.on_play else 8) + self.max_turn - 1 + (self.max_turn if fetches else 0)
+        if any(m is not None and (m["types"] or m["basic"]) for m in moved):
+            slots |= fetches        # a drawn fetch could look for the changed land
+        tot = sq = cmd = 0.0
+        for o, (b, bc) in zip(self.orders(len(models), n, seed), base):
+            if slots.isdisjoint(o[:seen]):
+                continue
+            s, c = self.game(new, o)
+            d = s - b
+            tot += d
+            sq += d * d
+            cmd += c - bc
+        mean = tot / n
+        return 100 * mean, 100 * (max(sq / n - mean * mean, 0.0) / n) ** 0.5, 100 * cmd / n
+
+
+def plan_lands(d, *, owned=False, unowned=False, keep=(), allow=(), max_swaps=LAND_PLAN_MAX,
+               retest_games=LAND_PLAN_RETEST_GAMES):
+    """Search for a package of land swaps for one deck. Report-only; returns a dict for
+    `cmd_lands`. Deterministic: every stage is seeded and every tie ends on a name (G-54)."""
+    by_key, by_name, by_name_qty = load_collection()
+    meta, cards = parse_deck_file(d["path"])
+    carddata, mana = load_card_data(), load_mana()
+    sources, nlands, N, _notes = deck_source_profile(cards, by_key, by_name, carddata,
+                                                      deck_meta=meta)
+    rows = cast_on_curve_rows(cards, mana, sources, N, by_key, by_name, True)
+    reqs = {n: (t, t, _tempo_demand(strict)) for _p, n, t, strict, *_ in rows}
+    if not reqs or not nlands:
+        return {"ok": False, "why": "no card with a coloured cost, or no lands, to price"}
+    cmdr_colors = deck_commander_colors(meta, carddata)
+    cmd_keys = set(_header_card_keys(meta, "commander"))
+    commander = next((n for n in reqs if _ms_key(n) in cmd_keys), None)
+    trial = _LandTrial(reqs, commander)
+
+    def model(name):
+        nl = name.lower()
+        base = nl[len("snow-covered "):] if nl.startswith("snow-covered ") else nl
+        if base in BASICS:
+            return sim_land_model(name, "", "Basic Land")
+        cd = carddata.get(nl) or carddata.get(_ms_key(name)) or {}
+        return sim_land_model(name, cd.get("text") or "", cd.get("type") or "",
+                              cd.get("colors") or "", cmdr_colors)
+
+    # One slot per card copy, in deck order, so the shuffles match `consistency --tempo`.
+    names = []
+    for q, n, _s, _c in cards:
+        nl = n.lower()
+        base = nl[len("snow-covered "):] if nl.startswith("snow-covered ") else nl
+        is_land = base in BASICS or "Land" in _primary_type((carddata.get(nl) or {}).get("type")
+                                                            or "")
+        names.extend([n if is_land else None] * q)
+    models = [model(n) if n else None for n in names]
+
+    # Candidates: `suggest --lands`' own list (format, identity, copy limit, ownership), plus
+    # the two lands that give every land a type, which make no mana themselves.
+    res = suggest_lands(d, unowned=unowned, owned=owned, limit=0)
+    colors = set(res["colors"])
+    info, unpriced = {}, []
+    for p in res["picks"]:
+        if _LP_UNPRICED_RE.search(_REMINDER_RE.sub("", p["text"])):
+            unpriced.append(p["name"])
+            continue
+        info[p["name"]] = {"owned": p["owned"], "rarity": p["rarity"], "rot": p["rot"],
+                           "text": p["text"], "util": p["util"]}
+    for r in land_type_granters(d, meta, cards, carddata):
+        own = owned_qty(by_name_qty, r["Card Name"].lower())
+        if (owned and not own) or (unowned and own):
+            continue
+        if {BASIC_TYPE_COLORS[t.lower()] for t in _SIM_GRANT_RE.findall(r["Card Text"])} & colors:
+            info[r["Card Name"]] = {"owned": own, "rarity": (r.get("Rarity") or "").strip(),
+                                    "rot": "", "text": r["Card Text"], "util": 0.0}
+    for c in sorted(colors):
+        if c in _BASIC_FOR:
+            info[_BASIC_FOR[c]] = {"owned": None, "rarity": "", "rot": "", "text": "",
+                                   "util": 0.0}
+    limit = 1 if normalize_format(meta.get("format")) in SINGLETON_FORMATS else 4
+    cand = {n: model(n) for n in sorted(info)}
+
+    ctx = land_keep_context(meta, cards, carddata)
+    keep_k, allow_k = {_ms_key(x) for x in keep}, {_ms_key(x) for x in allow}
+
+    def cuttable(cur, cur_models, touched):
+        """({slot: name}, {name: reason}) — one slot per land name that may go."""
+        basics, fetches, needs = {}, 0, set()
+        for n, m in zip(cur, cur_models):
+            if m is None:
+                continue
+            if m["basic"]:
+                basics[n] = basics.get(n, 0) + 1
+            if m["fetch"] is not None:
+                fetches += not m.get("fetch_typed")
+                needs |= {c for c, b in _COLOR_BIT.items() if m["fetch"] & b}
+            masks = [need for _b, need in m["gated"]]
+            if m["enter"] in ("check", "reveal"):
+                masks.append(m["need"])
+            for need in masks:
+                needs |= {c for c, b in _COLOR_BIT.items() if need & b} or {""}
+        slots, kept = {}, {}
+        for i, n in enumerate(cur):
+            if n is None or i in touched or n in slots or n in kept:
+                continue
+            k = _ms_key(n)
+            why = "you asked to keep it" if k in keep_k else (
+                None if k in allow_k else
+                land_keep_reason(n, carddata, ctx, basics=basics, fetches=fetches, needs=needs))
+            if why:
+                kept[n] = why
+            else:
+                slots[n] = i
+        return {i: n for n, i in slots.items()}, kept
+
+    def starved(ms):
+        """How many true fetches this manabase holds beyond the lands they can find."""
+        tf = [m for m in ms if m is not None and m.get("fetch_typed")]
+        found = [frozenset(i for i, x in enumerate(ms) if x is not None and x["types"]
+                           & m["fetch"]) for m in tf]
+        return sum(max(0, sum(1 for o in found if o & f) - len(f)) for f in found)
+
+    def worse_fed(i, n):
+        """The early turns the simulation plays never punish a fetch with nothing left to
+        find, so a swap that adds to that shortage is not proposed."""
+        after = list(cur_models)
+        after[i] = cand[n]
+        return starved(after) > starved(cur_models)
+
+    blank = sim_land_model("", "{T}: Add {C}.", "Land")
+    cur, cur_models, swaps, touched = list(names), list(models), [], set()
+    _slots, kept = cuttable(cur, cur_models, touched)
+    pool, stopped = list(cand), "max"
+    while len(swaps) < max_swaps:
+        seed = TEMPO_SEED + 1 + len(swaps)
+        slots, _k = cuttable(cur, cur_models, touched)
+        have = {}
+        for n in cur:
+            if n:
+                have[_ms_key(n)] = have.get(_ms_key(n), 0) + 1
+        adds = [n for n in pool if n.lower() in BASICS or have.get(_ms_key(n), 0) < limit]
+        if not slots or not adds:
+            stopped = "none"
+            break
+        # 1. The lands doing least: what each one's slot is worth over a plain colourless land.
+        base = trial.play(cur_models, _LP_SCREEN, seed)
+        weak = sorted(slots, key=lambda i: (
+            -trial.diff(cur_models, base, {i: blank}, seed)[0], slots[i]))[:_LP_CUTS]
+        # 2. The lands that help most in the weakest slot.
+        ranked = sorted(adds, key=lambda n: (
+            -trial.diff(cur_models, base, {weak[0]: cand[n]}, seed)[0], n))
+        if len(pool) == len(cand):
+            pool = sorted([n for n in ranked if not cand[n].get("fetch_typed")][:_LP_KEEP_ADDS]
+                          + [n for n in ranked if cand[n].get("fetch_typed")])
+        # 3. Every pairing of the two short lists, then the best few with more games.
+        fed = [n for n in ranked if any(not worse_fed(i, n) for i in weak)]
+        base = trial.play(cur_models, _LP_CROSS, seed)
+        pairs = sorted(((trial.diff(cur_models, base, {i: cand[n]}, seed)[0], n, i)
+                        for n in fed[:_LP_ADDS] for i in weak
+                        if slots[i] != n and not worse_fed(i, n)),
+                       key=lambda x: (-x[0], x[1], slots[x[2]]))[:_LP_ADDS]
+        base = trial.play(cur_models, _LP_FINAL, seed)
+        finals = [(trial.diff(cur_models, base, {i: cand[n]}, seed)[0], n, i)
+                  for _g, n, i in pairs]
+        if not finals or max(f[0] for f in finals) < LAND_PLAN_MIN_GAIN:
+            stopped = "gain"
+            break
+        top = max(f[0] for f in finals)
+        near = [f for f in finals if f[0] >= top - LAND_PLAN_TIE]
+        # Among equals: a useful extra, then no life paid per use, then the name.
+        gain, add, slot = min(near, key=lambda f: (
+            -info[f[1]]["util"], bool(re.search(r"Pay \d+ life: Add", info[f[1]]["text"])),
+            f[1], slots[f[2]]))
+        swaps.append({"cut": slots[slot], "add": add, "slot": slot, "search_gain": gain,
+                      "alts": sorted({n for g, n, _i in finals if n != add
+                                      and g >= gain - LAND_PLAN_TIE})})
+        cur[slot], cur_models[slot] = add, cand[add]
+        touched.add(slot)
+
+    # The retest: shuffles the search never saw. A swap stays only if taking it back out of
+    # the finished package costs more than the noise, and at least half the search's bar.
+    seed, dropped = TEMPO_SEED + 900, []
+    start = trial.play(models, retest_games, seed)
+    while True:
+        now = list(models)
+        for s in swaps:
+            now[s["slot"]] = cand[s["add"]]
+        played = trial.play(now, retest_games, seed)
+        for s in swaps:
+            g, se, _c = trial.diff(now, played, {s["slot"]: models[s["slot"]]}, seed)
+            s["gain"], s["err"] = -g, 2 * se
+        weak = [s for s in swaps if s["gain"] < max(LAND_PLAN_MIN_GAIN / 2, s["err"])]
+        if not weak:
+            break
+        out = min(weak, key=lambda s: (s["gain"], s["add"]))
+        swaps.remove(out)
+        dropped.append(out)
+    gain, se, cmd_gain = trial.diff(models, start, {s["slot"]: cand[s["add"]] for s in swaps},
+                                    seed) if swaps else (0.0, 0.0, 0.0)
+    after_cards = _cards_after_swaps(cards, swaps)
+    after = deck_source_profile(after_cards, by_key, by_name, carddata, deck_meta=meta)[0]
+    n_g = len(start)
+    return {"ok": True, "meta": meta, "colors": "".join(c for c in "WUBRG" if c in colors),
+            "priced": len(reqs), "commander": commander, "swaps": swaps, "dropped": dropped,
+            "before": 100 * sum(s for s, _c in start) / n_g,
+            "cmd_before": 100 * sum(c for _s, c in start) / n_g if commander else None,
+            "gain": gain, "err": 2 * se, "cmd_gain": cmd_gain, "games": retest_games,
+            "sources": sources, "sources_after": after, "kept": kept, "info": info,
+            "unpriced": sorted(unpriced), "candidates": len(info), "stopped": stopped,
+            "ctx": ctx, "landfall": ctx["landfall"],
+            # A package can fill up on fetches and life payments, which the early turns the
+            # simulation plays never punish — so both are counted and printed.
+            "copies": _copies(after_cards),
+            "crowded": fetch_target_pressure(after_cards, carddata) if swaps else [],
+            "life": (_life_lands(cards, carddata), _life_lands(after_cards, carddata))}
+
+
+def _copies(cards):
+    """{name key: copies} over a parsed card list."""
+    out = {}
+    for q, n, _s, _c in cards:
+        out[_ms_key(n)] = out.get(_ms_key(n), 0) + q
+    return out
+
+
+def _life_lands(cards, carddata):
+    """How many of the deck's lands cost life to enter untapped or to use."""
+    return sum(q for q, n, _s, _c in cards
+               if (cd := carddata.get(n.lower())) and "Land" in _primary_type(cd.get("type") or "")
+               and _LP_LIFE_RE.search(_REMINDER_RE.sub("", cd.get("text") or "")))
+
+
+def _tempo_demand(strict):
+    """A card's strict pips as the simulator's sorted ((colour bit, count), …)."""
+    return tuple(sorted((_COLOR_BIT[c], k) for c, k in strict.items()
+                        if c in _COLOR_BIT and k > 0))
+
+
+def _cards_after_swaps(cards, swaps):
+    """The parsed card list with each swap's cut taken out and its add put in."""
+    left = {}
+    for s in swaps:
+        left[_ms_key(s["cut"])] = left.get(_ms_key(s["cut"]), 0) + 1
+    out = []
+    for q, n, st, cn in cards:
+        take = min(q, left.get(_ms_key(n), 0))
+        if take:
+            left[_ms_key(n)] -= take
+        if q - take:
+            out.append((q - take, n, st, cn))
+    return out + [(1, s["add"], "", "") for s in swaps]
+
+
+def land_type_granters(d, meta, cards, carddata):
+    """Pool rows for the lands that give every land a basic type (Urborg, Yavimaya), legal in
+    this deck and not already in it. `suggest --lands` skips them: they make no mana."""
+    lkey = pool_format_key(meta.get("format"))
+    lock = commander_identity_lock(meta, carddata)
+    have = {_ms_key(n) for _q, n, _s, _c in cards}
+    return [r for r in load_pool_rows()
+            if _primary_type(r.get("Type") or "") == "Land"
+            and _SIM_GRANT_RE.search(r.get("Card Text") or "")
+            and _ms_key(r["Card Name"]) not in have
+            and (not lkey or lkey in {x.strip() for x in (r.get("Legalities") or "").split(";")})
+            and (lock is None or card_colors(r.get("Color(s)")) <= lock)]
+
+
+def cmd_lands(args):
+    """Print a measured package of land swaps for one deck. Never writes."""
+    d = find_deck(args.id, allow_path=True)
+    if not d:
+        eprint(f"No deck with id {args.id!r}. Try: deck.py list")
+        return 1
+    if args.owned and args.unowned:
+        eprint("--owned and --unowned contradict each other: pick one, or neither for both.")
+        return 1
+    if args.max < 1:
+        eprint("--max must be at least 1.")
+        return 1
+    _meta, cards = parse_deck_file(d["path"])
+    here = {_ms_key(n) for _q, n, _s, _c in cards}
+    for flag, names in (("--keep", args.keep), ("--allow-cut", args.allow_cut)):
+        for n in names or ():
+            if _ms_key(n) not in here:
+                eprint(f"{flag} {n!r} is not a card in deck {args.id}.")
+                return 1
+    r = plan_lands(d, owned=args.owned, unowned=args.unowned, keep=args.keep or (),
+                   allow=args.allow_cut or (), max_swaps=args.max)
+    if not r["ok"]:
+        eprint(f"No plan: {r['why']}.")
+        return 1
+    carddata = load_card_data()
+    scope = " · owned lands only" if args.owned else " · unowned lands only" if args.unowned else ""
+    print(f"Land swap plan — deck {d['id']}: {d['name']} [{r['colors']}]{scope}")
+    cmd = (f"; {r['commander']} {r['cmd_before']:.1f}%" if r["commander"] else "")
+    print(f"  Now: a card is castable on its turn {r['before']:.1f}% of the time "
+          f"(average of {r['priced']} priced cards, one land a turn){cmd}.")
+
+    def text_of(name):
+        if name.lower() in BASICS:
+            return "a basic land."
+        return " / ".join(_land_lines_full((carddata.get(name.lower()) or
+                                            carddata.get(_ms_key(name)) or {}).get("text")))
+
+    def own_of(name, need=1):
+        i = r["info"][name]
+        if i["owned"] is None:
+            return "basic, unlimited"
+        lab = f"own {i['owned']}" if i["owned"] else f"craft ({i['rarity'] or 'rarity unknown'})"
+        if i["owned"] and need > i["owned"]:
+            lab += f", the plan runs {need}"
+        return lab + (f", {i['rot'].strip()}" if i["rot"] and not i["owned"] else "")
+
+    if not r["swaps"]:
+        print(f"\n  No swap is worth making: nothing among {r['candidates']} legal lands gains "
+              f"{LAND_PLAN_MIN_GAIN} points and holds on fresh shuffles.")
+    shown = set()
+    for i, s in enumerate(r["swaps"], 1):
+        print(f"\n  {i}. −{s['cut']}  +{s['add']}   +{s['gain']:.1f} ± {s['err']:.1f}   "
+              f"[{own_of(s['add'], r['copies'].get(_ms_key(s['add']), 1))}]")
+        print(f"       cut: {text_of(s['cut'])}")
+        print(f"       add: {text_of(s['add'])}")
+        cut_cd = carddata.get(s["cut"].lower()) or {}
+        gives = [_LP_RIDER_WORDS[x] for x in land_extras(cut_cd.get("text") or "")[0]]
+        if r["landfall"] and lib.fetch_delivery(cut_cd.get("text") or "") and not (
+                r["info"][s["add"]]["text"] and re.search(r"search your library",
+                                                          r["info"][s["add"]]["text"], re.I)):
+            gives.append(f"its second landfall ({len(r['landfall'])} landfall cards here)")
+        if gives:
+            print(f"       gives up: {', '.join(gives)}")
+        if s["alts"]:
+            print("       about as good: " + "; ".join(f"{n} [{own_of(n)}]" for n in s["alts"][:4]))
+        for name in (s["cut"], s["add"]):
+            if name.lower() in BASICS:
+                continue
+            for sent in [x for x in r["ctx"]["notes"] if _names_land(x, name)][:2]:
+                if sent in shown:
+                    continue
+                shown.add(sent)
+                print(f"       deck note: {sent}")
+    if r["swaps"]:
+        print(f"\n  Package: {r['before']:.1f}% → {r['before'] + r['gain']:.1f}% on curve "
+              f"(+{r['gain']:.1f} ± {r['err']:.1f}, {r['games']} fresh shuffles)"
+              + (f"; {r['commander']} {r['cmd_before']:.1f}% → {r['cmd_before'] + r['cmd_gain']:.1f}%"
+                 if r["commander"] else ""))
+        print("  Sources: " + "  ".join(
+            f"{c} {r['sources'][c]}" + (f" → {r['sources_after'][c]}"
+                                        if r["sources_after"][c] != r["sources"][c] else "")
+            for c in r["colors"]))
+        if r["life"][1] > r["life"][0]:
+            print(f"  Life: {r['life'][1]} lands would cost life to enter or use, "
+                  f"{r['life'][0]} now.")
+        for f, targets, sharing in r["crowded"]:
+            print(f"  ⚠ {f} would have {targets} land(s) to find and {sharing} fetches looking: "
+                  "in a long game one finds nothing.")
+        print("  Each swap's figure is what the finished package loses without it; ± is twice "
+              "the standard error.")
+    if r["dropped"]:
+        print("  Dropped on the retest: "
+              + "; ".join(f"−{s['cut']} +{s['add']} ({s['gain']:+.1f} ± {s['err']:.1f})"
+                          for s in r["dropped"]))
+    if r["stopped"] == "max":
+        print(f"  Stopped at {args.max} swap(s); --max raises that.")
+    if r["kept"]:
+        print("\n  Kept, never proposed as a cut (--allow-cut \"<land>\" lifts one):")
+        for n, why in sorted(r["kept"].items()):
+            print(f"    kept: {n} — {why}")
+    print("\n  Not priced: life paid for mana, spending restrictions, mana from nonland cards, "
+          "and anything a land does besides mana.")
+    if r["unpriced"]:
+        print(f"  Left out, because the mana has a cost or condition the simulation cannot see: "
+              f"{', '.join(r['unpriced'][:6])}{', …' if len(r['unpriced']) > 6 else ''}")
+    if r["swaps"] and not d.get("scratch"):
+        print("\n  Read both texts, then preview or apply (this command wrote nothing):")
+        print(f"  python3 scripts/deck.py swap {d['id']} --package "
+              + " ".join(f'"{s["cut"]}={s["add"]}"' for s in r["swaps"]))
+    return 0
+
+
+def _land_lines_full(text):
+    """Every line of a land's text, reminder text included (a verdict prints the whole card)."""
+    return [x for x in (ln.strip() for ln in (text or "").split("\n")) if x]
 
 
 def cmd_consistency(args):
@@ -20087,6 +20758,17 @@ def main():
                         "deck's taplands cost on curve (report-only)")
     p.add_argument("--games", type=int, metavar="N",
                    help=f"games for --tempo (default {TEMPO_GAMES})")
+    p = sub.add_parser("lands", help="a measured package of land swaps for one deck, each "
+                                     "with its cut (prints, never writes)")
+    p.add_argument("id", help="a deck id, or a scratch .txt path")
+    p.add_argument("--owned", action="store_true", help="only lands you own")
+    p.add_argument("--unowned", action="store_true", help="only lands you do not own")
+    p.add_argument("--keep", action="append", metavar="LAND",
+                   help="never cut this land (repeatable)")
+    p.add_argument("--allow-cut", action="append", metavar="LAND",
+                   help="let the plan cut a land it would keep for its ability (repeatable)")
+    p.add_argument("--max", type=int, default=LAND_PLAN_MAX, metavar="N",
+                   help=f"most swaps to propose (default {LAND_PLAN_MAX})")
     p = sub.add_parser("tribes", help="creature-subtype breakdown + type-matters synergies")
     p.add_argument("id")
     p = sub.add_parser("engines", help="enabler vs payoff balance for the deck's engine themes")
@@ -20299,7 +20981,7 @@ def main():
     return {
         "list": cmd_list, "wildcards": cmd_wildcards, "audit": cmd_audit, "check": cmd_check,
         "diff": cmd_diff, "arena": cmd_arena, "stats": cmd_stats,
-        "mana": cmd_mana, "consistency": cmd_consistency,
+        "mana": cmd_mana, "consistency": cmd_consistency, "lands": cmd_lands,
         "tribes": cmd_tribes, "engines": cmd_engines, "targets": cmd_targets,
         "suggest": cmd_suggest,
         "rotation": cmd_rotation, "brawl": cmd_brawl,
