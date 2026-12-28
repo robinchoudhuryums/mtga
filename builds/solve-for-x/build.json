@@ -175,7 +175,7 @@
    "src": "added"
   },
   {
-   "name": "Glamdring, Foe-hammer",
+   "name": "Glamdring, Foe-hammer // Gleam of Death",
    "pile": "S",
    "src": "added"
   },
@@ -523,6 +523,36 @@
    "name": "Mockingbird",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Engineered Explosives",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Hangarback Walker",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "March of Swirling Mist",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Llanowar Elves",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Immortus, Master of Eternity",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Ikoria // Zilortha, Apex of Ikoria",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -591,9 +621,9 @@
   },
   "Minamo, School at Water's Edge": {
    "group": "Lands",
-   "text": "In the deck since 2026-12-28, for one Island. An untapped blue land that can also untap a legendary permanent: Selvala, Immortus, Anina or Zimone, Paradox Sculptor. Testing it over the Island changed nothing in the on-curve numbers.",
+   "text": "In the deck since 2026-12-28, for one Island. An untapped blue land that can also untap a legendary permanent: Selvala, Anina, Berta or Zimone, Paradox Sculptor. Testing it over the Island changed nothing in the on-curve numbers.",
    "graded_at": {
-    "125": "962223e74221"
+    "125": "3408694fe505"
    }
   },
   "High Fae Trickster": {
@@ -619,9 +649,9 @@
   },
   "Chord of Calling": {
    "group": "Flash and the opponent's turn",
-   "text": "An instant X tutor straight to the battlefield, so it gives the second Zimone trigger. Convoke lets your mana creatures help pay. Fetches Dr. M'Benga, Vorinclex, either Jin-Gitaxias or Nyxbloom Ancient.",
+   "text": "In the deck since 2026-12-28, for Invasion of Ikoria. An instant X tutor straight to the battlefield, so it gives the second Zimone trigger. Convoke lets your mana creatures help pay. Fetches Dr. M'Benga, Vorinclex, either Jin-Gitaxias or Nyxbloom Ancient.",
    "graded_at": {
-    "125": "962223e74221"
+    "125": "3408694fe505"
    }
   },
   "Blue Sun's Zenith": {
@@ -736,25 +766,25 @@
     "125": "32999cfeb890"
    }
   },
-  "Glamdring, Foe-hammer": {
+  "Glamdring, Foe-hammer // Gleam of Death": {
    "group": "Spice",
-   "text": "On Zimone, instants and sorceries cost less by her power, on top of her own discount. With four counters an X spell starts eight mana down, and every later spell that turn still costs four less. The deck has 21 instants and sorceries, 15 of them with X. Its Adventure half finds more of them.",
+   "text": "In the deck since 2026-12-28, for March of Swirling Mist. On Zimone, instants and sorceries cost less by her power, on top of her own discount. With four counters an X spell starts eight mana down, and every later spell that turn still costs four less. The deck has 21 instants and sorceries. Its Adventure half finds more of them.",
    "graded_at": {
-    "125": "962223e74221"
+    "125": "3408694fe505"
    }
   },
   "Paradox Engine": {
    "group": "Spice",
-   "text": "Every spell untaps all your mana creatures and rocks: about ten creatures, Arcane Signet and Astral Cornucopia. With the swaps in, it also untaps Zimone, Paradox Sculptor, so each spell can pay for another doubling of your commander's counters. The strongest and least fair card here. Five mana, and no effect until the next spell.",
+   "text": "In the deck since 2026-12-28, for Engineered Explosives. Every spell untaps your mana creatures, Arcane Signet and Astral Cornucopia, plus Zimone, Paradox Sculptor and Berta, so each spell can pay for another doubling or another Fractal. It doesn't untap lands. Five mana, and no effect until the next spell.",
    "graded_at": {
-    "125": "962223e74221"
+    "125": "3408694fe505"
    }
   },
   "Leyline Immersion": {
    "group": "Spice",
-   "text": "Zimone taps for five mana and has ward 2. She has no tap ability of her own, so this gives her one. You lose two cards if she is removed, and it needs her past summoning sickness. No swap suggested: the deck already leans hard on her surviving.",
+   "text": "Better than I first rated it. If Zimone has been out a turn, she taps for five the moment this lands, so it more than pays for itself at once. She gains ward 2. With Paradox Engine she makes five more after every spell, and Minamo untaps her too. Any legendary creature can carry it, and 15 of the deck's 33 are legendary. You still lose two cards if she is removed in response.",
    "graded_at": {
-    "125": "962223e74221"
+    "125": "3408694fe505"
    }
   },
   "Jadzi, Steward of Fate // Oracle's Gift": {
@@ -766,9 +796,9 @@
   },
   "Broodguard Elite": {
    "group": "Spice",
-   "text": "Warp it for {X}{G}: Zimone triggers, and at end of turn its X counters move to her. You then cast it again on a later turn from exile. Two X spells in one card, and Dr. M'Benga or Branching Evolution doubles the counters on the way in and again on the move.",
+   "text": "In the deck since 2026-12-28, for Hangarback Walker. Warp it for {X}{G}: Zimone triggers, and at end of turn its X counters move to her. You then cast it again on a later turn from exile. Two X spells in one card, and Dr. M'Benga or Branching Evolution doubles the counters on the way in and again on the move.",
    "graded_at": {
-    "125": "962223e74221"
+    "125": "3408694fe505"
    }
   },
   "Nissa, Steward of Elements": {
@@ -857,23 +887,23 @@
   },
   "Berta, Wise Extrapolator": {
    "group": "Counters",
-   "text": "Makes one mana each time counters go on her, and taps for an X/X Fractal every turn. A place to put spare mana that uses all your doublers. Her ability isn't a spell, so it doesn't trigger Zimone.",
+   "text": "In the deck since 2026-12-28, for Immortus. Makes one mana each time counters go on her, and taps for an X/X Fractal every turn. Valley Floodcaller untaps her on each noncreature spell because she's a Frog, and Paradox Engine untaps her on every spell. Her ability isn't a spell, so it doesn't trigger Zimone.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "3408694fe505"
    }
   },
   "Jadzia Dax, Living Legacy": {
    "group": "Counters",
-   "text": "Gains a counter each turn and adds that much green, so with a doubler out she makes a great deal of X mana. Late, discard her to put two counters on Zimone.",
+   "text": "In the deck since 2026-12-28, for Llanowar Elves. Gains a counter each turn and adds that much green, so with a doubler out she makes a great deal of X mana. Late, discard her to put two counters on Zimone.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "3408694fe505"
    }
   },
   "Shang-Chi, Martial Mentor": {
    "group": "Counters",
-   "text": "A counter doubler on a 4/4. Dr. M'Benga does the same for one mana less and protects the team.",
+   "text": "A second Dr. M'Benga effect for +1/+1 counters, one mana more. For seven mana in one turn his power-up costs only {2} and doubles itself, so he lands as a 10/10. Tutors can find him, and power 4 turns on Fanatic of Rhonas. He fits best if Doubling Season ever leaves.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "3408694fe505"
    }
   },
   "Doc Samson, Super Psychiatrist": {
@@ -885,9 +915,9 @@
   },
   "Rishkar, Peema Renegade": {
    "group": "Counters",
-   "text": "Two counters on arrival, and every creature with a counter taps for green, Zimone included. Badgermole Cub, now in the deck, adds to each of those taps. Three mana for a small body.",
+   "text": "Better now that the deck has Berta, Jadzia and Paradox Engine. Put his counters on Zimone and himself: she gets a bigger discount and can tap for green that turn, and he can the next. After that every X creature is a mana creature, with one more from Badgermole Cub or Kinnan. Green, so all the tutors find him.",
    "graded_at": {
-    "125": "962223e74221"
+    "125": "3408694fe505"
    }
   },
   "Ozolith, the Shattered Spire": {
@@ -948,16 +978,16 @@
   },
   "Mass Manipulation": {
    "group": "More X cards and support",
-   "text": "Takes X creatures or planeswalkers for good. Zimone's discount covers the double X, but the four blue pips stay hard to pay.",
+   "text": "Takes X creatures or planeswalkers for good, and Zimone's discount covers the double X. The four blue pips stay hard to pay in an even green-blue deck, and Blue Sun's Twilight already steals a creature for two.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "3408694fe505"
    }
   },
   "Divergent Equation": {
    "group": "More X cards and support",
-   "text": "Instant that returns up to X instants and sorceries. Strong late, dead early.",
+   "text": "Zimone's discount covers both X: at four counters X=2 costs one blue, at instant speed, and returns two of the deck's 21 instants and sorceries. Getting back Doppelgang and Mathemagics is a great late turn. Dead in the first turns, and it exiles itself. The next card in if the deck runs out of gas.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "3408694fe505"
    }
   },
   "Wildest Dreams": {
@@ -969,9 +999,9 @@
   },
   "Hooded Hydra": {
    "group": "More X cards and support",
-   "text": "A solid X creature that leaves a Snake for each counter when it dies. No evasion.",
+   "text": "A solid X creature that leaves a Snake for each counter when it dies, so it's the best X body against a board wipe. No evasion or trample. The morph costs a flat five for a 5/5, which Zimone doesn't discount and which doesn't trigger her.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "3408694fe505"
    }
   },
   "Steelbane Hydra": {
@@ -983,9 +1013,9 @@
   },
   "Altered Ego": {
    "group": "More X cards and support",
-   "text": "An uncounterable copy with X extra counters, so it survives even when it copies an X creature. The legend rule still stops it from copying Zimone.",
+   "text": "An uncounterable copy with X extra counters. Nearly half of the deck's creatures are legendary, and copying one of your own means losing one of the two. Spark Double avoids that and is already here.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "3408694fe505"
    }
   },
   "Marketback Walker": {
@@ -1025,16 +1055,16 @@
   },
   "Awaken the Woods": {
    "group": "More X cards and support",
-   "text": "X creature lands: ramp and blockers together, doubled by Doubling Season. They all die to one sweeper.",
+   "text": "X creature lands: ramp and blockers together, doubled by Doubling Season. Badgermole Cub counts them, but Paradox Engine and Kinnan ignore lands, and one board wipe takes your mana with it.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "3408694fe505"
    }
   },
   "Marwyn's Kindred": {
    "group": "More X cards and support",
-   "text": "X Llanowar Elves and a Marwyn that taps for mana. Later you'd rather draw cards.",
+   "text": "X Llanowar Elves and a Marwyn that taps for mana. The deck just cut its own Llanowar Elves, and late in the game you'd rather draw cards.",
    "graded_at": {
-    "125": "32999cfeb890"
+    "125": "3408694fe505"
    }
   },
   "Silkguard": {
@@ -1102,9 +1132,9 @@
   },
   "Leyline of Abundance": {
    "group": "More X cards and support",
-   "text": "A second Badgermole Cub effect, as an enchantment. Free in an opening hand, four mana otherwise.",
+   "text": "A second Badgermole Cub effect. Free if it's in your opening hand, about one game in fourteen. Otherwise it costs four and does nothing by itself. The eight-mana ability grows the whole team but isn't a spell.",
    "graded_at": {
-    "125": "962223e74221"
+    "125": "3408694fe505"
    }
   },
   "Wilderness Reclamation": {
@@ -1225,607 +1255,685 @@
    "graded_at": {
     "125": "962223e74221"
    }
+  },
+  "Engineered Explosives": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Paradox Engine (your call). It counts colours of mana spent, which Zimone's discount shrinks, and it mostly destroys cheap permanents like your own mana creatures.",
+   "graded_at": {
+    "125": "3408694fe505"
+   }
+  },
+  "Hangarback Walker": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Broodguard Elite (your call). A good use of Zimone's discount, but it pays off when it dies and the deck can't make that happen.",
+   "graded_at": {
+    "125": "3408694fe505"
+   }
+  },
+  "March of Swirling Mist": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Glamdring (your call). Phases out X creatures at instant speed, yours to save them or theirs to stop an attack.",
+   "graded_at": {
+    "125": "3408694fe505"
+   }
+  },
+  "Llanowar Elves": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Jadzia Dax (your call). One mana for one green. Jadzia makes more every turn.",
+   "graded_at": {
+    "125": "3408694fe505"
+   }
+  },
+  "Immortus, Master of Eternity": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Berta. He taps for one blue on most turns and more after a big draw, and his refill gives the opponent seven cards too.",
+   "graded_at": {
+    "125": "3408694fe505"
+   }
+  },
+  "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Chord of Calling. The same kind of tutor at sorcery speed, and it can't find Humans. It can search the graveyard.",
+   "graded_at": {
+    "125": "3408694fe505"
+   }
   }
  },
  "verdicts": {
   "Dr. Joseph M'Benga": {
    "S": {
     "m": "★★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Zimone, Paradox Sculptor": {
    "S": {
     "m": "★★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Badgermole Cub": {
    "S": {
     "m": "★★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Jin-Gitaxias // The Great Synthesis": {
    "S": {
     "m": "★★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Up the Beanstalk": {
    "S": {
     "m": "★★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Chrome Host Seedshark": {
    "S": {
     "m": "★★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Delighted Halfling": {
    "S": {
     "m": "★★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Valley Floodcaller": {
    "S": {
     "m": "★★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Spark Double": {
    "S": {
     "m": "★★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Minamo, School at Water's Edge": {
    "S": {
     "m": "★★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "High Fae Trickster": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Leyline of Anticipation": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Wavebreak Hippocamp": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Chord of Calling": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Blue Sun's Zenith": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Even the Score": {
    "S": {
     "m": "△",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Silver Scrutiny": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Lost in the Maze": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Teferi, Master of Time": {
    "S": {
     "m": "△",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Metallurgic Summonings": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Shark Typhoon": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Archmage of Runes": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Thunderous Snapper": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Tanufel Rimespeaker": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Muse Seeker": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Uncover the Moon-Letters": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Ultros, Obnoxious Octopus": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Primeval Bounty": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Storm of Saruman": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Primal Amulet // Primal Wellspring": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
-  "Glamdring, Foe-hammer": {
+  "Glamdring, Foe-hammer // Gleam of Death": {
    "S": {
     "m": "★★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Paradox Engine": {
    "S": {
     "m": "★★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Leyline Immersion": {
    "S": {
-    "m": "★★",
-    "graded_at": "962223e74221"
+    "m": "★★★",
+    "graded_at": "3408694fe505"
    }
   },
   "Jadzi, Steward of Fate // Oracle's Gift": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Broodguard Elite": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Nissa, Steward of Elements": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Snowborn Simulacra": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Exponential Growth": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Orvar, the All-Form": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Better Offer": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Mirrorpool": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Omnath, Locus of the Void": {
    "S": {
     "m": "△",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Kruphix, God of Horizons": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Michelangelo, Weirdness to 11": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Flux Channeler": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Ichormoon Gauntlet": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Inexorable Tide": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Berta, Wise Extrapolator": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Jadzia Dax, Living Legacy": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Shang-Chi, Martial Mentor": {
    "S": {
-    "m": "★",
-    "graded_at": "962223e74221"
+    "m": "★★",
+    "graded_at": "3408694fe505"
    }
   },
   "Doc Samson, Super Psychiatrist": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Rishkar, Peema Renegade": {
    "S": {
-    "m": "★",
-    "graded_at": "962223e74221"
+    "m": "★★★",
+    "graded_at": "3408694fe505"
    }
   },
   "Ozolith, the Shattered Spire": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Loading Zone": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Primal Vigor": {
    "S": {
     "m": "△",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Evolution Sage": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Ezuri, Stalker of Spheres": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Lieutenant Commander Data": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Eternal Witness": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Nature's Rhythm": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Mass Manipulation": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Divergent Equation": {
    "S": {
-    "m": "★",
-    "graded_at": "962223e74221"
+    "m": "★★",
+    "graded_at": "3408694fe505"
    }
   },
   "Wildest Dreams": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Hooded Hydra": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Steelbane Hydra": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Altered Ego": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Marketback Walker": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Mutagen Man, Living Ooze": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Wildwood Scourge": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Green Sun's Twilight": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Kamahl's Druidic Vow": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Awaken the Woods": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Marwyn's Kindred": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Silkguard": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "For the Common Good": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Kozilek's Command": {
    "S": {
     "m": "✗",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Adrix and Nev, Twincasters": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Parallel Lives": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Mithril Coat": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Commander's Plate": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Season of Growth": {
    "S": {
     "m": "△",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Ms. Marvel, Kamala Khan": {
    "S": {
     "m": "△",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Leyline of Abundance": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Wilderness Reclamation": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Unstoppable Plan": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Magistrate's Scepter": {
    "S": {
     "m": "△",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Garruk's Uprising": {
    "S": {
     "m": "△",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Nissa, Who Shakes the World": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Mystic Sanctuary": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Boseiju, Who Shelters All": {
    "S": {
     "m": "△",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Hall of Oracles": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Hardened Scales": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Extraordinary Journey": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Talisman of Curiosity": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "The Goose Mother": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Paradox Surveyor": {
    "S": {
     "m": "★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Procrastinate": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Troyan, Gutsy Explorer": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Finale of Revelation": {
    "S": {
     "m": "★★",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
    }
   },
   "Mockingbird": {
    "S": {
     "m": "◇",
-    "graded_at": "962223e74221"
+    "graded_at": "3408694fe505"
+   }
+  },
+  "Engineered Explosives": {
+   "S": {
+    "m": "◇",
+    "graded_at": "3408694fe505"
+   }
+  },
+  "Hangarback Walker": {
+   "S": {
+    "m": "★",
+    "graded_at": "3408694fe505"
+   }
+  },
+  "March of Swirling Mist": {
+   "S": {
+    "m": "★",
+    "graded_at": "3408694fe505"
+   }
+  },
+  "Llanowar Elves": {
+   "S": {
+    "m": "★★",
+    "graded_at": "3408694fe505"
+   }
+  },
+  "Immortus, Master of Eternity": {
+   "S": {
+    "m": "★",
+    "graded_at": "3408694fe505"
+   }
+  },
+  "Invasion of Ikoria // Zilortha, Apex of Ikoria": {
+   "S": {
+    "m": "★★",
+    "graded_at": "3408694fe505"
    }
   }
  },
@@ -1972,6 +2080,92 @@
     "Nyxbloom Ancient",
     "Ornate Imitations",
     "Otawara, Soaring City",
+    "Pest Infestation",
+    "Primo, the Unbounded",
+    "Pull from Tomorrow",
+    "Rapid Hybridization",
+    "Rashmi, Eternities Crafter",
+    "Reflecting Pool",
+    "Repulsive Mutation",
+    "Restless Vinestalk",
+    "Scalar Scholar",
+    "Selvala, Heart of the Wilds",
+    "Slip Out the Back",
+    "Spark Double",
+    "Spectral Denial",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Swiftfoot Boots",
+    "Thassa's Intervention",
+    "Tyvar's Stand",
+    "Up the Beanstalk",
+    "Valley Floodcaller",
+    "Verdant Catacombs",
+    "Voracious Hydra",
+    "Vorinclex, Monstrous Raider",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Yavimaya Coast",
+    "Zimone, Infinite Analyst",
+    "Zimone, Paradox Sculptor"
+   ],
+   "3408694fe505": [
+    "Anina, Natural Parallelist",
+    "Arcane Signet",
+    "Astral Cornucopia",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Within",
+    "Berta, Wise Extrapolator",
+    "Birds of Paradise",
+    "Bloom Tender",
+    "Blue Sun's Twilight",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Branching Evolution",
+    "Breeding Pool",
+    "Broodguard Elite",
+    "Chord of Calling",
+    "Chrome Host Seedshark",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Doppelgang",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Dreamroot Cascade",
+    "Expansive Reapplication",
+    "Fanatic of Rhonas",
+    "Finale of Devastation",
+    "Forest",
+    "Gadwick, the Wizened",
+    "Geometer's Arthropod",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Goldvein Hydra",
+    "Green Sun's Zenith",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hydroid Krasis",
+    "Incubation Druid",
+    "Innkeeper's Talent",
+    "Island",
+    "Jadzia Dax, Living Legacy",
+    "Jin-Gitaxias // The Great Synthesis",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kami of Whispered Hopes",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Mana Confluence",
+    "Mana Sculpt",
+    "Mathemagics",
+    "Minamo, School at Water's Edge",
+    "Mind into Matter",
+    "Misty Rainforest",
+    "Nyxbloom Ancient",
+    "Ornate Imitations",
+    "Otawara, Soaring City",
+    "Paradox Engine",
     "Pest Infestation",
     "Primo, the Unbounded",
     "Pull from Tomorrow",

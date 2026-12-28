@@ -262,7 +262,6 @@ Guiding Hydra
 Gyox, Brutal Carnivora
 Hama, the Bloodbender
 Hammerhead, Maggia Boss
-Hangarback Walker
 Hauntwoods Shrieker
 Hawkeye, Young Avenger
 Head of the Hunt
@@ -354,7 +353,6 @@ Mai, Jaded Edge
 Mai, Scornful Striker
 Malboro
 Manifold Key
-March of Swirling Mist
 Mardu Devotee
 Mascot Exhibition
 Masked Meower

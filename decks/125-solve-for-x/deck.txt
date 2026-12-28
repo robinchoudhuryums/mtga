@@ -3,34 +3,38 @@
 #: colors: GU
 #: commander: Zimone, Infinite Analyst
 #: plan: midrange
-#: protect: Anina, Natural Parallelist; Geometer's Arthropod; Scalar Scholar; Doppelgang; Mathemagics; Ornate Imitations; Immortus, Master of Eternity
+#: protect: Anina, Natural Parallelist; Geometer's Arthropod; Scalar Scholar; Doppelgang; Mathemagics; Ornate Imitations
 #: archetype: 100-card Brawl, green-blue X SPELLS. Zimone makes your first X spell each turn cost {1} less for each +1/+1
 #: archetype: counter on her, and casting it puts two more on her, so each big spell pays for a bigger one. "Each turn"
 #: archetype: includes the opponent's, so X instants (Expansive Reapplication, Repulsive Mutation, Thassa's Intervention,
-#: archetype: Spectral Denial, Tyvar's Stand, Pull from Tomorrow, March of Swirling Mist) grow her twice per round. Anina and
+#: archetype: Spectral Denial, Tyvar's Stand, Pull from Tomorrow, Chord of Calling) grow her twice per round. Anina and
 #: archetype: Geometer's Arthropod pay on EVERY X spell. The mana creatures reach X = 4 to 10, and the game ends on one huge
 #: archetype: spell (Doppelgang, Ornate Imitations, Finale of Devastation) or a large trampling X creature. DISTINCT from
 #: archetype: deck 94 (Zimone, Paradox Sculptor), which wins by doubling counters on a Merfolk board, and from Standard
 #: archetype: deck 40, which holds up counterspells for one X draw spell.
 #: notes: 2026-12-28 drafted at the owner's request, after the 60-card Ignis Scientia Brawl deck was removed.
 #: notes: ZIMONE'S DISCOUNT comes off the generic part of the cost only, never the colored part. It suits the {X}{X} and
-#: notes: {X}{X}{X} cards best: Astral Cornucopia for X=1 is free at three counters, Hangarback Walker for X=2 at four.
-#: notes: X=0 COUNTS: Engineered Explosives, Hangarback Walker, Stonecoil Serpent and Astral Cornucopia cost nothing at X=0
-#: notes: and still put two counters on Zimone. Do it only when the card is not needed for more.
-#: notes: IF SHE LEAVES, THE COUNTERS ARE GONE. Swiftfoot Boots, Tyvar's Stand, Heroic Intervention, March of Swirling Mist
-#: notes: and Slip Out the Back keep her; phasing out keeps her counters. Do not add bounce or blink aimed at her.
+#: notes: {X}{X}{X} cards best: Astral Cornucopia for X=1 is free at three counters, Mathemagics for X=2 costs {U}{U} at four.
+#: notes: X=0 COUNTS: Stonecoil Serpent and Astral Cornucopia cost nothing at X=0 and still put two counters on Zimone. Do
+#: notes: it only when the card is not needed for more.
+#: notes: IF SHE LEAVES, THE COUNTERS ARE GONE. Swiftfoot Boots, Tyvar's Stand, Heroic Intervention and Slip Out the Back
+#: notes: keep her; phasing out keeps her counters. Do not add bounce or blink aimed at her.
+#: notes: PARADOX ENGINE untaps nonland permanents only, so it does nothing for lands or for land creatures.
+#: notes: BROODGUARD ELITE: warp it for {X}{G}; at end of turn its counters move to Zimone, and it can be cast again later.
 #: notes: Branching Evolution, Doubling Season, Dr. M'Benga, Vorinclex and Innkeeper's Talent (level 3) double her two
 #: notes: counters per spell; Zimone, Paradox Sculptor doubles all the counters already on her.
-#: notes: TUTORS (Green Sun's Zenith, Finale of Devastation, Invasion of Ikoria) want the non-X creatures: Vorinclex,
+#: notes: TUTORS (Green Sun's Zenith, Finale of Devastation, Chord of Calling) want the non-X creatures: Vorinclex,
 #: notes: Dr. M'Benga, Nyxbloom Ancient, Selvala, Kami, Bloom Tender. An X creature put onto the battlefield has X=0 and
-#: notes: dies. Invasion cannot find a Human (Anina, Dr. M'Benga, the other Zimone), and both Jin-Gitaxias cards and
-#: notes: Immortus are blue, so the Zenith misses them.
+#: notes: dies. Both Jin-Gitaxias cards are blue, so the Zenith misses them; Chord and Finale find them.
 #: notes: JIN-GITAXIAS (the five-mana one): do not flip him into the Saga while Zimone has counters. Its second chapter
 #: notes: returns every non-Phyrexian creature to hand.
 #: notes: 2026-12-28 ten swaps at the owner's request: Hardened Scales, Extraordinary Journey, Talisman of Curiosity, The
 #: notes: Goose Mother, Paradox Surveyor, Procrastinate, Troyan, Finale of Revelation, Mockingbird and one Island out; Dr.
 #: notes: M'Benga, Zimone (Paradox Sculptor), Badgermole Cub, Jin-Gitaxias, Up the Beanstalk, Chrome Host Seedshark,
 #: notes: Delighted Halfling, Valley Floodcaller, Spark Double and Minamo in. Reasons are in builds/solve-for-x.
+#: notes: 2026-12-28 six more, the owner's picks: Engineered Explosives, Hangarback Walker, March of Swirling Mist, Llanowar
+#: notes: Elves, Immortus and Invasion of Ikoria out; Paradox Engine, Broodguard Elite, Glamdring, Jadzia Dax, Berta and
+#: notes: Chord of Calling in. The owner passed on cutting Nyxbloom Ancient, Branching Evolution and Goldvein Hydra.
 #: notes: Rashmi: a revealed X card has mana value X=0 off the stack, so decline the free cast and put it into your hand.
 #: notes: Mathemagics draws 2^X: X=4 is 16 cards, X=5 is 32. Check your library before going higher.
 #: notes: Doppelgang on a legendary permanent makes copies the legend rule removes; aim it at Hydras, lands and theirs.
@@ -51,12 +55,12 @@
 1 Ornate Imitations (YDFT) 23
 1 Finale of Devastation (WAR) 160
 1 Green Sun's Zenith (MBS) 81
-1 Invasion of Ikoria // Zilortha, Apex of Ikoria (MOM) 190
+1 Chord of Calling (EA3) 6
 1 Goldvein Hydra (OTJ) 167
 1 Primo, the Unbounded (SOC) 6
 1 Stonecoil Serpent (ELD) 235
 1 Voracious Hydra (M20) 200
-1 Hangarback Walker (EA1) 19
+1 Broodguard Elite (EOE) 175
 
 # X spells — answers and protection
 1 Expansive Reapplication (YSOS) 18
@@ -65,9 +69,7 @@
 1 Spectral Denial (TDM) 58
 1 Blue Sun's Twilight (ONE) 43
 1 Pest Infestation (C21) 65
-1 Engineered Explosives (TRK) 264
 1 Tyvar's Stand (ONE) 190
-1 March of Swirling Mist (NEO) 61
 
 # Paid for casting X
 1 Anina, Natural Parallelist (YSOS) 14
@@ -75,11 +77,12 @@
 1 Scalar Scholar (YSOS) 25
 1 Up the Beanstalk (WOE) 195
 1 Rashmi, Eternities Crafter (KLR) 202
-1 Immortus, Master of Eternity (MSC) 623
+1 Berta, Wise Extrapolator (SOS) 175
 1 Jin-Gitaxias, Progress Tyrant (NEO) 59
 1 Valley Floodcaller (BLB) 79
 1 Chrome Host Seedshark (MOM) 51
 1 Jin-Gitaxias // The Great Synthesis (MOM) 65
+1 Glamdring, Foe-hammer // Gleam of Death (HOB) 174
 
 # Bigger counters
 1 Branching Evolution (MH3) 285
@@ -92,7 +95,7 @@
 1 Zimone, Paradox Sculptor (FDN) 126
 
 # Mana
-1 Llanowar Elves (M19) 314
+1 Jadzia Dax, Living Legacy (TRK) 204
 1 Birds of Paradise (BLC) 81
 1 Bloom Tender (ECL) 166
 1 Incubation Druid (RNA) 131
@@ -104,6 +107,7 @@
 1 Astral Cornucopia (BRR) 5
 1 Nyxbloom Ancient (THB) 190
 1 Delighted Halfling (LTR) 158
+1 Paradox Engine (KLR) 259
 
 # Other answers and protection
 1 Cyclonic Rift (SOA) 14
@@ -141,3 +145,12 @@
 #~ +Lithoform Engine | {3}, {T}: copy an X spell; benched as slow (four mana, then three more)
 #~ +Genesis Wave | huge at X=8+, but every X creature it puts in dies at X=0
 #~ +The Earth Crystal | green spells cost {1} less and +1/+1 counters double; benched to stay apart from deck 94
+#~ +Rishkar, Peema Renegade | two counters on arrival, then Zimone and every creature with a counter tap for green
+#~ +Leyline Immersion | Zimone taps for five mana the turn it lands if she is not summoning sick, and gains ward 2
+#~ +Divergent Equation | instant that returns up to X instants and sorceries; {X}{X} suits the discount, but it is dead early
+#~ +Shang-Chi, Martial Mentor | counter doubler; seven mana makes him a 10/10 the turn he enters
+#~ +Hooded Hydra | leaves a Snake for each counter when it dies; no evasion
+#~ +Altered Ego | uncounterable copy with X extra counters; cannot keep a copy of your own legends
+#~ +Awaken the Woods | X creature lands; Paradox Engine and Kinnan do not see lands
+#~ +Leyline of Abundance | second Badgermole Cub effect; free in the opening hand, four mana otherwise
+#~ +Mass Manipulation | takes X creatures or planeswalkers; four blue pips
