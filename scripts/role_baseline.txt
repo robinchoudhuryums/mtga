@@ -57,6 +57,7 @@ Awaken the Woods
 Azula, Cunning Usurper
 Badgermole
 Badgermole Cub
+Baleful Strix
 Ball Lightning
 Baxter Stockman
 Bejeweled Warg
@@ -444,6 +445,7 @@ Quark, Humble Proprietor
 Questing Beast
 Quicksilver, Brash Blur
 Quina, Qu Gourmet
+Quistis Trepe
 Radha, Heart of Keld
 Radiant Lotus
 Radioactive Man
@@ -470,6 +472,7 @@ Rise of the Varmints
 Riverchurn Monument
 Rockalanche
 Rustler Rampage
+Ruthless Waterbender
 Salvation Swan
 Samut, Hazoret's Champion
 Sanar, Innovative First-Year
@@ -625,6 +628,7 @@ War Balloon
 War Machine, Legacy of Iron
 Wargling
 Waterbender Ascension
+Waterbender's Restoration
 Way of the Pyromancer
 Weapons Vendor
 Web-Warriors

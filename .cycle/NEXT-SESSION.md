@@ -18,7 +18,7 @@ commands disagree.
 
 ## 0-current. STATE STAMPS, newest first (READ THIS FIRST)
 
-- **60-card Brawl conversions (2026-12-28, owner's rule: only Standard and 100-card Brawl).** Deck 3 is done (`3-brawl`, Dion Knights). Still to convert: `22-standard-brawl` (Hama, UB) and `40-standard-brawl` (Ignis Scientia, GU). `78-standard-brawl` duplicates `78-brawl`: removing it is waiting on the owner.
+- **60-card Brawl conversions (2026-12-28, owner's rule: only Standard and 100-card Brawl).** Deck 3 (`3-brawl`, Dion Knights) and deck 22 (`22-brawl`, Hama waterbend) are done, and the 60-card Katara (78) was removed with the owner's approval. Still to convert: `40-standard-brawl` (Ignis Scientia, GU).
 The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran to
 2026-10-01 (BS11-65). The NEWEST stamp is always the first one; each supersedes the
 stamps below it where they disagree.
