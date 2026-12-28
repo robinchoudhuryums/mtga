@@ -14,7 +14,7 @@
 #: archetype: engine and the Phyrexian token payoffs are its own.
 #: tier: (ungraded — new build, grade after a play session; metrics floor A: interaction 17, card advantage 8)
 #: protect: Skrelv, Defector Mite; Mondrak, Glory Dominus; Elesh Norn, Mother of Machines; Essence of Orthodoxy
-#: notes: 2026-12-07 drafted from the owner's Ria Ivor pile (.cycle/ria-analysis.md; board builds/ria) plus outside cards:
+#: notes: 2026-12-07 drafted from the owner's Ria Ivor pile (board builds/ria) plus outside cards:
 #: notes: Liliana Dreadhorde General, Elspeth Storm Slayer, Exalted Sunborn, Infernal Grasp, Vanishing Verse, Intangible
 #: notes: Virtue, Talisman of Hierarchy, Rogue's Passage, Ojer Taq, Cathars' Crusade, Mirrex, Arcane Signet, Patchwork Banner.
 #: notes: 2026-12-07 round 1 (owner board marks): −Skithiryx +Kinzu of the Bleak Coven; −Phyrexian Awakening +Athreos,
@@ -31,6 +31,8 @@
 #: notes: 2026-12-08 manabase: −Ancient Den +Caves of Koilos; −Great Arashin City +Concealed Courtyard; −Plains +Isolated Chapel; −Swamp +Brightclimb Pathway (sources W 21→23, B 22→24). Optional next: −Rogue's Passage +Silent Clearing.
 #: notes: 2026-12-21 (deck 104 ingest, second-home pass): -Despark +Rev, Tithe Extractor. Card advantage was the thin axis (8 in 100) and removal the deep one (18 vs a 12 line); Rev turns each connecting combat into a Treasure plus a heisted card, and the go-wide evasive swarm connects every turn (Ria only prevents her ONE target's damage). Despark was the narrowest removal (MV 4+). The classifier does not yet count Rev's 'cast that card while it remains exiled' as card advantage, so the CA figure under-reads by one.
 #: notes: 2026-12-27 lands (owner; all owned): −Scoured Barrens +Silent Clearing, −Swamp +Verdant Catacombs, −Plains +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 50.6% -> 51.6%, commander 51.3% -> 51.7%, tapped-land cost 1.1 -> 0.8. Earlier land entries in these notes are history.
+#: notes: 2026-12-28 Lasting rules (from the pile write-up): Ria's prevented hit deals no damage and gives no poison, so aim it at the biggest EVASIVE body and let the Mites carry the toxic; Skithiryx is a Ria target or a poison clock in one combat, never both. Mites cannot block, so tapping them costs nothing. Traps: Phyrexian Censor also limits your own non-Phyrexian spells, Midnight Reaper draws only off NONTOKEN deaths, and Divine Visitation turns Mites into Angels with no toxic that are not Phyrexian. White Sun's Twilight at X 5 or more and Sunfall wipe your own board too. The quadruple-white Vindicator read under 20% on curve at the draft: a late play.
+#: notes: Open: nothing was left undecided in the write-up. Bench, next in line: Phyrexian Obliterator (only if the black sources grow; it was cut once), Lurrus, Sheoldred, Whispering One, Kaya, Intangible Slayer, Scintillating Encore, Gideon Blackblade, The Meathook Massacre.
 
 # Commander
 1 Ria Ivor, Bane of Bladehold (ONE) 214

@@ -1,8 +1,8 @@
 # Systems map — task-first
 
 **Status: LIVE.** Regenerate when a cycle adds a subcommand or a skill stage.
-The repo's size today (re-taken **2026-10-03**, BS11-62): 116 deck files, 2,832 owned
-printings, a 16,047-card pool, 35 `deck.py` subcommands and 213 logged matches. The
+The repo's size today (re-taken **2026-12-28**): 163 deck files, 4,948 owned
+printings, a 16,461-card pool, 36 `deck.py` subcommands and 254 logged matches. The
 reconciliation inventory in §6 and the measured agreement rates were last re-measured
 **2026-09-03** (broad-scan #8, BS8-26 — the header had carried the 2026-07-29 measurement
 at 64 decks while calling itself LIVE, which is the "a handoff that IS read and is wrong"

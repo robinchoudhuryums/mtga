@@ -22,10 +22,43 @@ The heading used to read "THE 2026-08-24 SESSION" while the stamps under it ran 
 2026-10-01 (BS11-65). The NEWEST stamp is always the first one; each supersedes the
 stamps below it where they disagree.
 
-> **STATE STAMP, 2026-12-27 (NEWEST — supersedes the stamps below where they disagree).**
-> A five-batch tooling plan is under way; batches A to D are done (C and D are `deck.py lands` and land placement, G-90), E (notes and write-ups) is next:
-> `.cycle/tooling-plan-2026-12-27.md` (A faster checks, B small fixes, C land swap planner,
-> D planner across decks, E notes). The rest of this file is brought up to date in batch E.
+> **STATE STAMP, 2026-12-28 (NEWEST — supersedes the stamps below where they disagree).**
+>
+> **Decks 120–124 were drafted since the last stamp**, all 100-card Brawl: 120 Katara, 121 Horobi,
+> 122 Obeka, 123 Yuma, 124 Iroh. All are ungraded in play. The owner reports 122 plays badly
+> when the extra upkeeps do not arrive; its `#: notes:` hold the swaps made for that. Decks
+> 105, 107, 108, 111, 112, 114, 115 and 118–124 were ingested as crafted from their deck lists, so
+> owned counts are still minimums.
+>
+> **Brawl names are Arena's since 2026-12-27.** 100 cards is `#: format: Brawl`, 60 cards is
+> `Standard Brawl`; no deck uses "Historic Brawl" any more (it still parses as an alias). Notes dated earlier read the other way.
+>
+> **The December land rounds are applied:** 184 swaps in 35 decks (84–124), then decks 56, 75 and
+> 78's Brawl lists and six more for three new lands, all owned. Each deck's notes carry its line.
+> The tool that replaces the throwaway scripts is `deck.py lands <id>`, `--decks`, `--craft` (G-90).
+>
+> **The eight-item tooling plan of 2026-12-27 is COMPLETE and its doc deleted** (blocks
+> `.cycle/blocks/11-tooling-plan-1227-A/B/C/D/E-broad-implement.md`): full suite 9 min → 80 s;
+> three-slash names, fetch-target warnings, `backup`; the land planner; the roster planner and land
+> placement; nine write-ups folded (decks 111–119, `Open:` lines in their notes) and roster
+> figures in CLAUDE.md given a drift tolerance.
+>
+> **With the owner, nothing blocked on them:**
+> - A full collection export from a tracker app, for `import_collection.py` (counts have never been exact).
+> - Held land swaps, each about +0.2 to +0.3 points: decks 95, 105, 114. Smaller gains were also seen in
+>   85, 86, 88, 90, 91, 96, 106, 108, 110. Deck 116 has an all-owned land option in its notes.
+> - Proposed swaps never answered: 111 Xenagos for Kraven; 109 Virtue of Persistence for The Eldest
+>   Reborn; 94 Hardened Bonds for Double Major; and the `Open:` lines in decks 111–119.
+> - Whether decks 16, 41, 51, 52a, 54b, 60, 69 and 83 are fully owned.
+> - Deck 106 changed in the repo and still needs importing into Arena.
+> - Finished Builder boards are closed in the repo, but 13 pages stay up on claude.ai until the
+>   owner says to remove them.
+> - Lands worth crafting across 84–124, measured: Waterlogged Grove (6 decks, +2.2 points in all),
+>   Arid Mesa (5, +1.5), Clearwater Pathway (4, +1.5), Marsh Flats (4, +1.3), Bloodstained Mire (4, +1.2).
+>
+> **Known bug, not fixed:** `parse_matches.py --report` crashes with a `ValueError` at its play/draw
+> table (`_print_manual_axes`), now that one side has enough games for a percentage. The per-deck and
+> pooled tables above it print correctly.
 >
 > **STATE STAMP, 2026-12-14 (supersedes the stamps below where they disagree).**
 > Decks 115–119 drafted this month (Omo, Goro ×2, Calix, Bumi); 115 got the Kira → Rapid
@@ -37,34 +70,9 @@ stamps below it where they disagree.
 > docs were folded into their decks' `#: notes:` — the "Open:" notes there carry the owner
 > decisions they held (93 tier letter, 97 Dogs depth, 103 Thryx swap, 104 two measured upgrades,
 > 81 Dragon-forge/blue builds, 94 the 2026-10-27 fits sweep, 110 Cloudsculpt Armorer).
->
-> **STATE STAMP, 2026-12-01.**
-> **The `interaction_traits` follow-on is DONE** (it reads its scope from `answer_types`; the old
-> noncreature cue list is deleted; record `.cycle/blocks/deck110-followon-interaction-traits-broad-implement.md`).
-> **Deck 110 (Stone Fleet):** owner rounds 15-21 applied (each in its `#: notes:`), and the deck was
-> ingested as fully crafted (`reconcile_crafts`, 26 cards; deck 102 became buildable too). Proud
-> Pack-Rhino (for Elsha) and Cloudsculpt Armorer (for Starship Enterprise) are board SUGGESTIONS only.
-> **Pool refreshed 2026-12-01 after the MBC fix:** Scryfall stopped listing MBC as an Arena printing,
-> so Oracle of the Alpha was re-keyed to YDMU 4 (`enrich.py --repoint`) and deck 103's line fixed
-> (`resolve --fix`). `build_pool` now warns when a refetch drops a printing the repo holds (G-79).
->
-> **STATE STAMP, 2026-11-30.**
-> **The six-batch deck-110 tooling plan is DONE (2026-12-01) and its doc deleted;** the record is
-> `.cycle/blocks/deck110-batch12-`, `-batch3-`, `-batch4-`, `-batch5-` and `-batch6-broad-implement.md`.
-> (Its open follow-on, `interaction_traits`, closed 2026-12-01.)
->
-> **STATE STAMP, 2026-11-29.**
-> **The six-batch tooling plan of 2026-11-29 is DONE** (blocks `11-tooling-plan-AB/CD/EF/F-*`; the
-> plan doc is deleted): Builder publishing safety, board authoring incl. a "Tell Claude" button,
-> spell-count state gates and a card-count warning, a reanimation curve disclosure, removal-upgrade
-> and blink lanes in `suggest-homes`, and pile-first boards (`builder.py new --seed`, then
-> `attach`). Decks 108 and 109 are settled; deck 110
-> (Stone Fleet, Vraska) awaits owner picks on its board (`builds/vraska`, working doc
-> `.cycle/vraska-pile-analysis.md`). New this session: a suggested swap's two halves settle
-> together on the board, and swap-package names open the card image.
 
-> **Older stamps and every dated section below them (2026-08-09 → 2026-11-02) moved VERBATIM to
-> `.cycle/HISTORY.md` on 2026-12-14**, under "NEXT-SESSION.md records, moved 2026-12-14". This
+> **Older stamps and every dated section below them (2026-08-09 → 2026-12-01) moved VERBATIM to
+> `.cycle/HISTORY.md`**, under "NEXT-SESSION.md records, moved 2026-12-14" and "… moved 2026-12-28". This
 > file is read FIRST by every fresh session and had grown to 1,238 lines; `check_all` now
 > soft-warns past 400 (`scripts/cycle_docs.py`). Keep it to the current state: new stamps go on
 > top, and a stamp older than the last two cycles moves to HISTORY.md.

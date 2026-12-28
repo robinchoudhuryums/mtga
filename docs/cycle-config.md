@@ -257,6 +257,13 @@ shape as the dead-regex bugs: a check that cannot fire is not a check. It is now
 (and `/apply-changes` + `/tune-deck` run the per-deck form at the moment of the edit, where a
 human is present to fix the prose). Soft warnings never fail the build.)
 
+**Figure drift carries a tolerance on counts that grow by design** (`check_docs._DRIFT_TOLERANCE`).
+G-22's two ledger counts got ±10% on 2026-10-07; the roster counts behind the tier-floor spread,
+G-86 and G-35 joined on 2026-12-28, after eight of them had drifted 1–6% with no rule's argument
+touched and made up most of the gate's soft output. Counts get 10%, medians and shares 5%:
+adding decks moves a count but not a share, so a change in the roster's MIX still warns first.
+Pool counts, constants and the 3-deck C band stay exact.
+
 **The reference-table loaders are memoized** (`deck._file_memo`, keyed on each source
 file's `(mtime_ns, size)`). `load_mana` / `load_card_data` / `load_card_meta` /
 `load_collection` / `load_keywords` / `load_rarities` re-parsed their CSVs on EVERY call, and a roster pass
