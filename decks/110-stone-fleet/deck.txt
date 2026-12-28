@@ -110,6 +110,7 @@
 #: notes: Open: Cloudsculpt Armorer for Starship Enterprise sits on the Builder board as a suggestion, beside the owner's older unpaired add marks and bench marks. (Proud Pack-Rhino, first suggested for Elsha, came in for Mu Yanling in round 23.)
 #: notes: 2026-12-27 lands (owner; all owned): −Gleaming Bastion +Misty Rainforest, −Plains +Windswept Heath, −Island +Mana Confluence, −Mountain +Wooded Foothills, −Mountain +Needleverge Pathway. `consistency --tempo`, one land a turn: mean on curve 46.4% -> 49.2%, commander 44.1% -> 50.4%, tapped-land cost 1.2 -> 1.2. Earlier land entries in these notes are history.
 #: notes: 2026-12-28 printings matched to the owner's Arena export. Seven keep the printing the card pool holds and need Arena's in an import block: Lam (Y25) 1, Xho Cai (Y25) 28, Network Marauder (Y25) 8, Support Skyforge (Y25) 26, Hangarback Assembler (Y25) 1, Clifftop Retreat (DAR) 239, Ancient Den (MRD) 278.
+#: notes: 2026-12-28 (owner; all owned): −Worf, Honor-Bound Warrior +Storm the Vault (the owner already ran it in Arena: a noncreature spell, so a Vraska token, and with five artifacts a land that taps for {U} per artifact), −Plains +Raugrin Triome, −Plains +Hengegate Pathway. `consistency --tempo`: 49.2% → 50.1% on curve; Vraska's colours on turn three 69.6% → 72.7%.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -140,7 +141,7 @@
 1 Jeskai Ascendancy (KTK) 180
 1 Elspeth, Storm Slayer (TDM) 11
 1 Shiko and Narset, Unified (TDC) 7
-1 Worf, Honor-Bound Warrior (TRK) 256
+1 Storm the Vault // Vault of Catlacan (RIX) 173
 1 Elsha, Threefold Master (TDC) 2
 1 Xho Cai, Flickering Talon (YTDM) 28
 1 Wizard's Staff (HOB) 59
@@ -215,7 +216,9 @@
 1 Federation Outpost (TRK) 282
 1 Misty Rainforest (MH2) 250
 1 Rocky Roads (DFT) 261
-4 Plains (ANB) 115
+2 Plains (ANB) 115
+1 Hengegate Pathway // Mistgate Pathway (KHM) 260
+1 Raugrin Triome (IKO) 251
 1 Windswept Heath (MH3) 235
 2 Island (ANB) 113
 1 Mana Confluence (EOS) 25
