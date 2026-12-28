@@ -50,7 +50,7 @@ stamps below it where they disagree.
 > - Proposed swaps never answered: 111 Xenagos for Kraven; 109 Virtue of Persistence for The Eldest
 >   Reborn; 94 Hardened Bonds for Double Major; and the `Open:` lines in decks 111–119.
 > - Whether decks 16, 41, 51, 52a, 54b, 60, 69 and 83 are fully owned.
-> - Decks 84, 85, 101, 106 and 111 are ahead of Arena; import blocks were given to the owner 2026-12-28.
+> - Decks 84, 85, 86, 101, 106 and 111 are ahead of Arena; import blocks were given to the owner 2026-12-28.
 > - Finished Builder boards are closed in the repo, but 13 pages stay up on claude.ai until the
 >   owner says to remove them.
 > - Lands worth crafting across 84–124, measured: Waterlogged Grove (6 decks, +2.2 points in all),
