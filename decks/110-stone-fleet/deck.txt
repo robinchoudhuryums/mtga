@@ -109,6 +109,7 @@
 #: notes: Dollmaker's Shop // Porcelain Gallery Unctus, Grand Metatect, Mm'menon, the Right Hand; earlier cuts Monk Class, Sami, Wildcat Captain, Iron Man, Master of Machines and Anim Pakal, Thousandth Moon stay eligible.
 #: notes: Open: Cloudsculpt Armorer for Starship Enterprise sits on the Builder board as a suggestion, beside the owner's older unpaired add marks and bench marks. (Proud Pack-Rhino, first suggested for Elsha, came in for Mu Yanling in round 23.)
 #: notes: 2026-12-27 lands (owner; all owned): −Gleaming Bastion +Misty Rainforest, −Plains +Windswept Heath, −Island +Mana Confluence, −Mountain +Wooded Foothills, −Mountain +Needleverge Pathway. `consistency --tempo`, one land a turn: mean on curve 46.4% -> 49.2%, commander 44.1% -> 50.4%, tapped-land cost 1.2 -> 1.2. Earlier land entries in these notes are history.
+#: notes: 2026-12-28 printings matched to the owner's Arena export. Seven keep the printing the card pool holds and need Arena's in an import block: Lam (Y25) 1, Xho Cai (Y25) 28, Network Marauder (Y25) 8, Support Skyforge (Y25) 26, Hangarback Assembler (Y25) 1, Clifftop Retreat (DAR) 239, Ancient Den (MRD) 278.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -188,7 +189,7 @@
 1 Ironheart, Clever Champion (MSH) 60
 
 # Lands (37)
-1 Command Tower (FRC) 22
+1 Command Tower (ELD) 333
 1 Hallowed Fountain (ECL) 265
 1 Steam Vents (ECL) 267
 1 Sacred Foundry (EOE) 256
@@ -198,14 +199,14 @@
 1 Spirebluff Canal (OTJ) 270
 1 Clifftop Retreat (DOM) 239
 1 Deserted Beach (FRA) 176
-1 Reflecting Pool (FRC) 23
+1 Reflecting Pool (EOS) 36
 1 Starting Town (FIN) 289
 1 Prismatic Vista (SPG) 38
 1 Inspiring Vantage (OTJ) 269
 1 Shivan Reef (DMU) 255
 1 Riverglide Pathway // Lavaglide Pathway (ZNR) 264
 1 Secluded Courtyard (FDN) 267
-1 Plaza of Heroes (DMU) 252
+1 Plaza of Heroes (EOS) 33
 1 Seat of the Synod (J25) 773
 1 Ancient Den (AA2) 23
 1 Uthros, Titanic Godcore (EOE) 260
@@ -214,11 +215,11 @@
 1 Federation Outpost (TRK) 282
 1 Misty Rainforest (MH2) 250
 1 Rocky Roads (DFT) 261
-4 Plains (TRK) 317
+4 Plains (ANB) 115
 1 Windswept Heath (MH3) 235
-2 Island (TRK) 319
+2 Island (ANB) 113
 1 Mana Confluence (EOS) 25
-1 Mountain (TRK) 323
+1 Mountain (AKH) 264
 1 Needleverge Pathway // Pillarverge Pathway (ZNR) 263
 1 Wooded Foothills (MH3) 236
 
