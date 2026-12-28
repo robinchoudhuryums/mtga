@@ -97,6 +97,7 @@
 #: notes: exile itself. Considered: Daredevil, Man Without Fear (two colours only) and Captain
 #: notes: America, First Avenger (an Equipment commander, deck 84's idea).
 #: notes: 2026-12-27 lands (owner; all owned): −Stark Industries +Shivan Reef, −Asgardian Citadel +Battlefield Forge, −Avengers Hangar +Mana Confluence, −Evolving Wilds +Wooded Foothills, −Island +Misty Rainforest, −Plains +Needleverge Pathway. `consistency --tempo`, one land a turn: mean on curve 53.6% -> 56.9%, commander 78.6% -> 82.4%, tapped-land cost 2.1 -> 0.7. Earlier land entries in these notes are history.
+#: notes: 2026-12-28 printings matched to the owner's Arena export. Two keep Scryfall's code here and need Arena's in an import block: Scalesoul Gnome (Y24) 28 and Clifftop Retreat (DAR) 239.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Gwen Stacy // Ghost-Spider (SPM) 78
@@ -197,13 +198,13 @@
 1 Battlefield Forge (BRO) 257
 1 Avengers Tower (MSH) 260
 1 Secluded Courtyard (FDN) 267
-1 Command Tower (FRC) 22
+1 Command Tower (ELD) 333
 1 Clifftop Retreat (DOM) 239
 1 Spirebluff Canal (OTJ) 270
-1 Reflecting Pool (FRC) 23
+1 Reflecting Pool (EOS) 36
 1 Mana Confluence (EOS) 25
-10 Mountain (FRA) 287
-3 Island (FRA) 283
+10 Mountain (FRA) 288
+3 Island (FRA) 284
 1 Misty Rainforest (MH2) 250
-2 Plains (FRA) 281
+2 Plains (FRA) 282
 1 Needleverge Pathway // Pillarverge Pathway (ZNR) 263
