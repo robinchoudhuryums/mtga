@@ -1,0 +1,134 @@
+#: name: Solve for X
+#: format: Brawl
+#: colors: GU
+#: commander: Zimone, Infinite Analyst
+#: plan: midrange
+#: protect: Anina, Natural Parallelist; Geometer's Arthropod; Scalar Scholar; Doppelgang; Mathemagics; Ornate Imitations; Immortus, Master of Eternity
+#: archetype: 100-card Brawl, green-blue X SPELLS. Zimone makes your first X spell each turn cost {1} less for each +1/+1
+#: archetype: counter on her, and casting it puts two more on her, so each big spell pays for a bigger one. "Each turn"
+#: archetype: includes the opponent's, so X instants (Expansive Reapplication, Repulsive Mutation, Thassa's Intervention,
+#: archetype: Spectral Denial, Tyvar's Stand, Pull from Tomorrow, March of Swirling Mist) grow her twice per round. Anina and
+#: archetype: Geometer's Arthropod pay on EVERY X spell. The mana creatures reach X = 4 to 10, and the game ends on one huge
+#: archetype: spell (Doppelgang, Ornate Imitations, Finale of Devastation) or a large trampling X creature. DISTINCT from
+#: archetype: deck 94 (Zimone, Paradox Sculptor), which wins by doubling counters on a Merfolk board, and from Standard
+#: archetype: deck 40, which holds up counterspells for one X draw spell.
+#: notes: 2026-12-28 drafted at the owner's request, after the 60-card Ignis Scientia Brawl deck was removed.
+#: notes: ZIMONE'S DISCOUNT comes off the generic part of the cost only, never the colored part. It suits the {X}{X} and
+#: notes: {X}{X}{X} cards best: Astral Cornucopia for X=1 is free at three counters, Hangarback Walker for X=2 at four.
+#: notes: X=0 COUNTS: Engineered Explosives, Hangarback Walker, Stonecoil Serpent and Astral Cornucopia cost nothing at X=0
+#: notes: and still put two counters on Zimone. Do it only when the card is not needed for more.
+#: notes: IF SHE LEAVES, THE COUNTERS ARE GONE. Swiftfoot Boots, Tyvar's Stand, Heroic Intervention, March of Swirling Mist
+#: notes: and Slip Out the Back keep her; phasing out keeps her counters. Do not add bounce or blink aimed at her.
+#: notes: Branching Evolution, Doubling Season, Vorinclex and Innkeeper's Talent (level 3) double her two counters per spell.
+#: notes: TUTORS (Green Sun's Zenith, Finale of Devastation, Invasion of Ikoria) want the non-X creatures: Vorinclex,
+#: notes: Nyxbloom Ancient, Selvala, Kami, Bloom Tender. An X creature put onto the battlefield has X=0 and dies. Invasion
+#: notes: cannot find a Human (Anina, Zimone), and Jin-Gitaxias and Immortus are blue, so the Zenith misses them.
+#: notes: Rashmi: a revealed X card has mana value X=0 off the stack, so decline the free cast and put it into your hand.
+#: notes: Mathemagics draws 2^X: X=4 is 16 cards, X=5 is 32. Check your library before going higher.
+#: notes: Doppelgang on a legendary permanent makes copies the legend rule removes; aim it at Hydras, lands and theirs.
+
+# Commander
+1 Zimone, Infinite Analyst (SOC) 10
+
+# X spells — cards
+1 Finale of Revelation (FDN) 589
+1 Mathemagics (SOS) 58
+1 Mind into Matter (SOS) 202
+1 Pull from Tomorrow (FIC) 269
+1 Gadwick, the Wizened (ELD) 48
+1 Hydroid Krasis (RNA) 183
+1 Wan Shi Tong, Librarian (TLA) 78
+
+# X spells — finishers and threats
+1 Doppelgang (MKM) 198
+1 Ornate Imitations (YDFT) 23
+1 Finale of Devastation (WAR) 160
+1 Green Sun's Zenith (MBS) 81
+1 Invasion of Ikoria // Zilortha, Apex of Ikoria (MOM) 190
+1 Goldvein Hydra (OTJ) 167
+1 Primo, the Unbounded (SOC) 6
+1 Stonecoil Serpent (ELD) 235
+1 Voracious Hydra (M20) 200
+1 Hangarback Walker (EA1) 19
+1 Mockingbird (BLB) 61
+1 The Goose Mother (WOE) 204
+
+# X spells — answers and protection
+1 Expansive Reapplication (YSOS) 18
+1 Repulsive Mutation (MKM) 227
+1 Thassa's Intervention (THB) 72
+1 Spectral Denial (TDM) 58
+1 Extraordinary Journey (WOE) 48
+1 Procrastinate (SOS) 64
+1 Blue Sun's Twilight (ONE) 43
+1 Pest Infestation (C21) 65
+1 Engineered Explosives (TRK) 264
+1 Tyvar's Stand (ONE) 190
+1 March of Swirling Mist (NEO) 61
+
+# Paid for casting X
+1 Anina, Natural Parallelist (YSOS) 14
+1 Geometer's Arthropod (SOS) 191
+1 Scalar Scholar (YSOS) 25
+1 Troyan, Gutsy Explorer (WOE) 217
+1 Paradox Surveyor (SOS) 208
+1 Rashmi, Eternities Crafter (KLR) 202
+1 Immortus, Master of Eternity (MSC) 623
+1 Jin-Gitaxias, Progress Tyrant (NEO) 59
+
+# Bigger counters
+1 Branching Evolution (MH3) 285
+1 Innkeeper's Talent (BLB) 180
+1 Kami of Whispered Hopes (MOM) 196
+1 Doubling Season (FDN) 216
+1 Hardened Scales (KTK) 133
+1 Vorinclex, Monstrous Raider (KHM) 199
+
+# Mana
+1 Llanowar Elves (M19) 314
+1 Birds of Paradise (BLC) 81
+1 Bloom Tender (ECL) 166
+1 Incubation Druid (RNA) 131
+1 Fanatic of Rhonas (MH3) 152
+1 Kinnan, Bonder Prodigy (IKO) 192
+1 Selvala, Heart of the Wilds (JMP) 429
+1 Arcane Signet (FRC) 20
+1 Talisman of Curiosity (AA1) 19
+1 Astral Cornucopia (BRR) 5
+1 Nyxbloom Ancient (THB) 190
+
+# Other answers and protection
+1 Cyclonic Rift (SOA) 14
+1 Rapid Hybridization (PIO) 70
+1 Beast Within (MAR) 75
+1 Mana Sculpt (SOS) 57
+1 Swiftfoot Boots (BRR) 58
+1 Slip Out the Back (SNC) 62
+1 Heroic Intervention (M21) 188
+
+# Lands
+1 Command Tower (FRC) 22
+1 Breeding Pool (EOE) 251
+1 Yavimaya Coast (DMU) 261
+1 Hinterland Harbor (DOM) 240
+1 Willowrush Verge (DFT) 270
+1 Dreamroot Cascade (SOS) 254
+1 Botanical Sanctum (OTJ) 267
+1 Barkchannel Pathway // Tidechannel Pathway (KHM) 251
+1 Misty Rainforest (MH2) 250
+1 Reflecting Pool (FRC) 23
+1 Mana Confluence (EOS) 25
+1 Starting Town (FIN) 289
+1 Karn's Bastion (WAR) 248
+1 Boseiju, Who Endures (NEO) 266
+1 Otawara, Soaring City (NEO) 271
+1 Restless Vinestalk (WOE) 261
+1 Waterlogged Grove (HA7) 25
+1 Verdant Catacombs (MH2) 260
+10 Forest (TRK) 325
+9 Island (TRK) 319
+
+#~ +Taigam, Master Opportunist | copies your second spell each turn, X included; benched because two spells a turn is slow in a deck of big ones
+#~ +Lithoform Engine | {3}, {T}: copy an X spell; benched as slow (four mana, then three more)
+#~ +Genesis Wave | huge at X=8+, but every X creature it puts in dies at X=0
+#~ +The Earth Crystal | green spells cost {1} less and +1/+1 counters double; benched to stay apart from deck 94

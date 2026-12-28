@@ -49,6 +49,7 @@ As Foretold
 Ashaya, Soul of the Wild
 Ashiok, Nightmare Weaver
 Ashroot Animist
+Astral Cornucopia
 Augmenter Pugilist // Echoing Equation
 Aurelia, the Warleader
 Aurora Awakener
@@ -250,6 +251,7 @@ Goro-Goro, Disciple of Ryusei
 Gravelgill Scoundrel
 Great Ugly-Looking Goblin
 Green Goblin, Back for More
+Green Sun's Zenith
 Grievous Wound
 Groundchuck & Dirtbag
 Group Project
@@ -260,6 +262,7 @@ Guiding Hydra
 Gyox, Brutal Carnivora
 Hama, the Bloodbender
 Hammerhead, Maggia Boss
+Hangarback Walker
 Hauntwoods Shrieker
 Hawkeye, Young Avenger
 Head of the Hunt
@@ -351,12 +354,14 @@ Mai, Jaded Edge
 Mai, Scornful Striker
 Malboro
 Manifold Key
+March of Swirling Mist
 Mardu Devotee
 Mascot Exhibition
 Masked Meower
 Maskwood Nexus
 Master Pakku
 Master's Councillors
+Mathemagics
 Mechanical Mobster
 Miasmic Mummy
 Michelangelo, the Heart
@@ -409,6 +414,7 @@ Omo, Queen of Vesuva
 Oracle of the Alpha
 Ori, Keeper of Songs
 Origin of the Avengers
+Ornate Imitations
 Orphans of the Wheat
 Ostrich-Horse
 Outlaw Stitcher
@@ -480,6 +486,7 @@ Sandstorm Salvager
 Savage Beating
 Savage Land Dinosaur
 Savage Ventmaw
+Scalar Scholar
 Scalesoul Gnome
 Scarlet Spider, Ben Reilly
 Scarlet Spider, Kaine
@@ -511,6 +518,7 @@ Skyblade's Boon
 Skyskipper Duo
 Slick Imitator
 Slime Against Humanity
+Slip Out the Back
 Slumbering Keepguard
 Song of Stupefaction
 Soul Diviner
