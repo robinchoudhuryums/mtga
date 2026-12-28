@@ -37,12 +37,15 @@
 #: notes: Chord of Calling in. The owner passed on cutting Nyxbloom Ancient, Branching Evolution and Goldvein Hydra.
 #: notes: 2026-12-28 two more, the owner's call: Arcane Signet and Up the Beanstalk out, Rishkar and Leyline Immersion in.
 #: notes: 2026-12-28 Unstoppable Plan in for Gadwick, the owner's call. The owner passed on cutting Doubling Season for
-#: notes: Lost in the Maze. Suggested next: Lost in the Maze, The Great Henge, Valgavoth's Onslaught and The Ozolith.
+#: notes: Lost in the Maze.
+#: notes: 2026-12-28 three more, the owner's call: Rashmi, Primo and Birds of Paradise out; The Great Henge, Valgavoth's
+#: notes: Onslaught and Lost in the Maze in. Suggested next: The Ozolith.
+#: notes: LOST IN THE MAZE: tap Zimone or any mana creature in response to removal and it has hexproof.
+#: notes: THE GREAT HENGE: an X creature cast at X=0 dies before its counter arrives.
 #: notes: UNSTOPPABLE PLAN untaps in your own end step, so tap everything on your turn and hold an X instant for theirs.
 #: notes: LEYLINE IMMERSION goes on Zimone once she can tap: five mana at once, for spells only (not equip or abilities).
 #: notes: Hold Tyvar's Stand, Slip Out the Back or Heroic Intervention with it; removal in response takes both cards.
 #: notes: RISHKAR's counters: Zimone and himself, or Incubation Druid, which then taps for three.
-#: notes: Rashmi: a revealed X card has mana value X=0 off the stack, so decline the free cast and put it into your hand.
 #: notes: Mathemagics draws 2^X: X=4 is 16 cards, X=5 is 32. Check your library before going higher.
 #: notes: Doppelgang on a legendary permanent makes copies the legend rule removes; aim it at Hydras, lands and theirs.
 
@@ -63,7 +66,7 @@
 1 Green Sun's Zenith (MBS) 81
 1 Chord of Calling (EA3) 6
 1 Goldvein Hydra (OTJ) 167
-1 Primo, the Unbounded (SOC) 6
+1 Valgavoth's Onslaught (DSK) 204
 1 Stonecoil Serpent (ELD) 235
 1 Voracious Hydra (M20) 200
 1 Broodguard Elite (EOE) 175
@@ -81,7 +84,7 @@
 1 Anina, Natural Parallelist (YSOS) 14
 1 Geometer's Arthropod (SOS) 191
 1 Scalar Scholar (YSOS) 25
-1 Rashmi, Eternities Crafter (KLR) 202
+1 The Great Henge (ELD) 161
 1 Berta, Wise Extrapolator (SOS) 175
 1 Jin-Gitaxias, Progress Tyrant (NEO) 59
 1 Valley Floodcaller (BLB) 79
@@ -101,7 +104,6 @@
 
 # Mana
 1 Jadzia Dax, Living Legacy (TRK) 204
-1 Birds of Paradise (BLC) 81
 1 Bloom Tender (ECL) 166
 1 Incubation Druid (RNA) 131
 1 Fanatic of Rhonas (MH3) 152
@@ -124,6 +126,7 @@
 1 Swiftfoot Boots (BRR) 58
 1 Slip Out the Back (SNC) 62
 1 Heroic Intervention (M21) 188
+1 Lost in the Maze (MKM) 64
 
 # Lands
 1 Command Tower (FRC) 22
@@ -159,9 +162,7 @@
 #~ +Awaken the Woods | X creature lands; Paradox Engine and Kinnan do not see lands
 #~ +Leyline of Abundance | second Badgermole Cub effect; free in the opening hand, four mana otherwise
 #~ +Mass Manipulation | takes X creatures or planeswalkers; four blue pips
-#~ +Lost in the Maze | flash X spell; tapped creatures get hexproof, so tap for mana in response to removal
-#~ +The Great Henge | cheap with one big creature; draws on every nontoken creature that enters
-#~ +Valgavoth's Onslaught | X creatures with X counters each; the double X suits the discount
 #~ +The Ozolith | keeps Zimone's counters when she leaves
 #~ +Simic Ascendancy | alternate win at twenty growth counters
 #~ +Enduring Vitality | every creature taps for any colour
+#~ +Dr. Leonard "Bones" McCoy | flash; returns a permanent, or brings Zimone back if she dies

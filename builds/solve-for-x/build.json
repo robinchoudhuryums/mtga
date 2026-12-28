@@ -903,6 +903,26 @@
    "name": "Enduring Vitality",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Dr. Leonard \"Bones\" McCoy",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Culber and Stamets, Star-Crossed",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Dominion Supervisor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "I'm a Doctor, Not a . . .",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -950,16 +970,16 @@
   },
   "Delighted Halfling": {
    "group": "Upgrades",
-   "text": "In the deck since 2026-12-28, for Troyan. A one-drop that casts Zimone on turn two, and she can't be countered when its coloured mana pays for her. With Arcane Signet gone, the Halfling and Birds of Paradise are your only one-mana starts.",
+   "text": "In the deck since 2026-12-28, for Troyan. A one-drop that casts Zimone on turn two, and she can't be countered when its coloured mana pays for her. It's now the deck's only one-mana start.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b39d4a578e18"
    }
   },
   "Valley Floodcaller": {
    "group": "Upgrades",
-   "text": "In the deck since 2026-12-28, for Finale of Revelation. Your noncreature spells gain flash, so every draw spell and Doppelgang can be a second Zimone trigger on the opponent's turn. Each noncreature spell also untaps Birds of Paradise, Berta and Wan Shi Tong.",
+   "text": "In the deck since 2026-12-28, for Finale of Revelation. Your noncreature spells gain flash, so every draw spell and Doppelgang can be a second Zimone trigger on the opponent's turn. Each noncreature spell also untaps Berta and Wan Shi Tong.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b39d4a578e18"
    }
   },
   "Spark Double": {
@@ -1026,10 +1046,10 @@
    }
   },
   "Lost in the Maze": {
-   "group": "Flash and the opponent's turn",
-   "text": "It gives your tapped creatures hexproof, and Zimone, Rishkar and every creature with a counter can tap for mana in response to removal, so the removal does nothing. It also has flash and X: tap X attackers on the opponent's turn, stun them and trigger Zimone.",
+   "group": "In the deck",
+   "text": "In the deck since 2026-12-28, for Birds of Paradise. It gives your tapped creatures hexproof, and Zimone, Rishkar and every creature with a counter can tap for mana in response to removal, so the removal does nothing. It also has flash and X: tap X attackers on the opponent's turn, stun them and trigger Zimone.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Teferi, Master of Time": {
@@ -1216,9 +1236,9 @@
   },
   "Flux Channeler": {
    "group": "Counters",
-   "text": "Proliferates on every noncreature spell, 30 of them, so Zimone, the hydras, Jadzia, Astral Cornucopia and Seedshark's Incubators all grow on spells without X. A Wizard, which matters for Mana Sculpt.",
+   "text": "Proliferates on every noncreature spell, 33 of them, so Zimone, the hydras, Jadzia, Astral Cornucopia and Seedshark's Incubators all grow on spells without X. A Wizard, which matters for Mana Sculpt.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Ichormoon Gauntlet": {
@@ -1257,10 +1277,10 @@
    }
   },
   "Doc Samson, Super Psychiatrist": {
-   "group": "Counters",
-   "text": "One extra counter of each kind, and he taps for three or more mana of one colour. He is legendary, so he can carry Leyline Immersion. Good stats, but five mana in a crowded slot.",
+   "group": "Doctors",
+   "text": "A Doctor from the Marvel sets, not Star Trek. A second Kami of Whispered Hopes at five mana: one extra counter of every kind, and he taps for his power. Unstoppable Plan untaps him, and a doubler makes his mana jump.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b39d4a578e18"
    }
   },
   "Rishkar, Peema Renegade": {
@@ -1293,9 +1313,9 @@
   },
   "Evolution Sage": {
    "group": "Counters",
-   "text": "Proliferates on each land drop. With Rishkar out, each creature that has a counter is also a mana source, so spreading them matters more. Still, Flux Channeler triggers more often: the deck runs 30 noncreature spells.",
+   "text": "Proliferates on each land drop. With Rishkar out, each creature that has a counter is also a mana source, so spreading them matters more. Still, Flux Channeler triggers more often: the deck runs 33 noncreature spells.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Ezuri, Stalker of Spheres": {
@@ -1363,9 +1383,9 @@
   },
   "Altered Ego": {
    "group": "More X cards and support",
-   "text": "An uncounterable copy with X extra counters. 15 of the deck's 33 creatures are legendary, and copying one of your own means losing one of the two. Spark Double avoids that and is already here.",
+   "text": "An uncounterable copy with X extra counters. 13 of the deck's 30 creatures are legendary, and copying one of your own means losing one of the two. Spark Double avoids that and is already here.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Marketback Walker": {
@@ -1398,9 +1418,9 @@
   },
   "Kamahl's Druidic Vow": {
    "group": "More X cards and support",
-   "text": "Puts every land and legendary permanent from the top X cards into play. 53 of the other 99 cards qualify, so X=8 finds about four. Leyline Immersion makes that X easy to reach, though any legend must also cost X or less, and Primo dies on arrival.",
+   "text": "Puts every land and legendary permanent from the top X cards into play. 52 of the other 99 cards qualify, so X=8 finds about four. Leyline Immersion makes that X easy to reach, though any legend must also cost X or less.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Awaken the Woods": {
@@ -1440,9 +1460,9 @@
   },
   "Adrix and Nev, Twincasters": {
    "group": "More X cards and support",
-   "text": "Doubles Doppelgang, Pest Infestation, Primo and Seedshark tokens, with ward 2. About seven cards here make tokens.",
+   "text": "Doubles Doppelgang, Pest Infestation and Seedshark tokens, with ward 2. About six cards here make tokens.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b39d4a578e18"
    }
   },
   "Parallel Lives": {
@@ -1496,9 +1516,9 @@
   },
   "Unstoppable Plan": {
    "group": "In the deck",
-   "text": "In the deck since 2026-12-28, for Gadwick. Untaps every nonland permanent in your end step: nine mana creatures, Astral Cornucopia, everything Rishkar turned on, and Zimone with her five from Leyline Immersion. You spend that mana again on the opponent's turn, with seven X instants and Wan Shi Tong to use it.",
+   "text": "In the deck since 2026-12-28, for Gadwick. Untaps every nonland permanent in your end step: eight mana creatures, The Great Henge, Astral Cornucopia, everything Rishkar turned on, and Zimone with her five from Leyline Immersion. You spend that mana again on the opponent's turn, with seven X instants and Wan Shi Tong to use it.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Magistrate's Scepter": {
@@ -1733,17 +1753,17 @@
    }
   },
   "Primo, the Unbounded": {
-   "group": "In the deck",
-   "text": "Twice X counters with trample, and it makes Fractals when it connects. Two green and one blue pip make it slower to cast. Valgavoth's Onslaught does more with the same mana and spreads the risk over several creatures.",
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Valgavoth's Onslaught (your call). One big trampler for three coloured pips.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Stonecoil Serpent": {
    "group": "In the deck",
-   "text": "Any mana casts it, and it's free at X=0 when you only need the Zimone trigger. Trample, reach and protection from multicoloured cards. Still, it's the plainest X creature here: a body and nothing else.",
+   "text": "Any mana casts it, and it's free at X=0 when you only need the Zimone trigger. Trample, reach and protection from multicoloured cards. Still, it's the plainest X creature here: a body and nothing else. The first cut for The Ozolith.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Voracious Hydra": {
@@ -1824,10 +1844,10 @@
    }
   },
   "Rashmi, Eternities Crafter": {
-   "group": "In the deck",
-   "text": "A card on your first spell every turn, the opponent's included, and sometimes a free one. Four mana for a 2/3 that dies to anything. You kept her over Unstoppable Plan; The Great Henge is a stronger replacement for the same job.",
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for The Great Henge (your call). A card on your first spell every turn, but on a four-mana 2/3 that dies to anything.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Jin-Gitaxias, Progress Tyrant": {
@@ -1860,9 +1880,9 @@
   },
   "Doubling Season": {
    "group": "In the deck",
-   "text": "Doubles counters on Zimone and Astral Cornucopia, and tokens from Doppelgang, Pest Infestation and Seedshark. Five mana with no effect until the next spell. You passed on cutting it for Lost in the Maze.",
+   "text": "Doubles counters on Zimone and Astral Cornucopia, and tokens from Doppelgang, Pest Infestation and Seedshark. Five mana with no effect until the next spell. You chose to keep it.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Vorinclex, Monstrous Raider": {
@@ -1873,10 +1893,10 @@
    }
   },
   "Birds of Paradise": {
-   "group": "In the deck",
-   "text": "One mana for either colour on turn one, and Valley Floodcaller untaps it. Your cut mark is still on it. As a turn-one play it changes about one game in thirteen, so it's a fair cut for a card this deck needs more, such as The Ozolith.",
+   "group": "Cut",
+   "text": "Cut 2026-12-28 for Lost in the Maze (your call). Best on turn one, which is about one game in thirteen for any single card.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Bloom Tender": {
@@ -1958,9 +1978,9 @@
   },
   "Swiftfoot Boots": {
    "group": "In the deck",
-   "text": "Hexproof keeps Zimone alive. Haste now matters too: with Rishkar or Leyline Immersion, a creature can tap for mana the turn it arrives.",
+   "text": "Hexproof keeps Zimone alive, and haste lets her tap the turn she arrives. Dr. M'Benga, Lost in the Maze and Leyline Immersion now cover some of the same protection, so it's no longer untouchable.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b39d4a578e18"
    }
   },
   "Slip Out the Back": {
@@ -2104,17 +2124,17 @@
    }
   },
   "The Great Henge": {
-   "group": "Payoffs for big spells",
-   "text": "Costs less by your biggest creature's power, so with a 5-power creature it's four mana, and it taps for two green at once. Then every nontoken creature that enters draws a card and gets a counter, including what Anina and Ornate Imitations conjure. Paradox Engine and Unstoppable Plan untap it. An X creature cast at X=0 dies before the counter arrives.",
+   "group": "In the deck",
+   "text": "In the deck since 2026-12-28, for Rashmi. Costs less by your biggest creature's power, so with a 5-power creature it's four mana, and it taps for two green at once. Then every nontoken creature that enters draws a card and gets a counter, including what Anina and Ornate Imitations conjure. Paradox Engine and Unstoppable Plan untap it. An X creature cast at X=0 dies before the counter arrives.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Valgavoth's Onslaught": {
-   "group": "More X cards and support",
-   "text": "Makes X face-down 2/2 creatures with X counters each. The cost has two X, so Zimone's discount counts double: with six counters on her, X=3 costs one green for three 5/5s. The doublers raise every one of them, and Rishkar turns them all into mana. The best finisher not in the deck.",
+   "group": "In the deck",
+   "text": "In the deck since 2026-12-28, for Primo. Makes X face-down 2/2 creatures with X counters each. The cost has two X, so Zimone's discount counts double: with six counters on her, X=3 costs one green for three 5/5s. The doublers raise every one of them, and Rishkar turns them all into mana.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "The Ozolith": {
@@ -2126,9 +2146,9 @@
   },
   "Simic Ascendancy": {
    "group": "Spice",
-   "text": "A second way to win. It gains a growth counter for each +1/+1 counter that goes on your creatures, and twenty of them win the game at your upkeep. An X=6 Hydra is six, more with a doubler. It does little when you're behind.",
+   "text": "A second way to win. It gains a growth counter for each +1/+1 counter that goes on your creatures, and twenty of them win the game at your upkeep. Doubling Season and Vorinclex count twice: a Hydra at X=5 enters with ten counters, and those become twenty growth counters. It does little when you're behind.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b39d4a578e18"
    }
   },
   "Enduring Vitality": {
@@ -2136,6 +2156,34 @@
    "text": "Every creature taps for any colour, with or without a counter, and it stays as an enchantment when it dies. A second Rishkar, but it wants the same turn as Rishkar and Zimone.",
    "graded_at": {
     "125": "862bd8adb4b5"
+   }
+  },
+  "Dr. Leonard \"Bones\" McCoy": {
+   "group": "Doctors",
+   "text": "Flash. Either returns any permanent except a Doctor from your graveyard to your hand, or watches a creature: if Zimone dies this turn and you leave her in the graveyard, she's back at the next end step with a counter. Three mana, and Chord or Green Sun's Zenith can find Bones. The best Star Trek Doctor for this deck after M'Benga.",
+   "graded_at": {
+    "125": "b39d4a578e18"
+   }
+  },
+  "Culber and Stamets, Star-Crossed": {
+   "group": "Doctors",
+   "text": "A 3/4 that enters with one counter for any creature or two mana of one colour. Useful once, then it's only a body.",
+   "graded_at": {
+    "125": "b39d4a578e18"
+   }
+  },
+  "Dominion Supervisor": {
+   "group": "Doctors",
+   "text": "A counter when it enters, and trample for every creature with a counter. Most of the big X creatures here already have trample.",
+   "graded_at": {
+    "125": "b39d4a578e18"
+   }
+  },
+  "I'm a Doctor, Not a . . .": {
+   "group": "Doctors",
+   "text": "One green for a counter and an untap, so Zimone can use Leyline Immersion twice in a turn, or Selvala or Kami can tap again. A clever trick, but one card for one turn. The creature stops being a Wizard until end of turn, which turns off Zimone for Mana Sculpt.",
+   "graded_at": {
+    "125": "b39d4a578e18"
    }
   }
  },
@@ -2179,13 +2227,13 @@
   "Delighted Halfling": {
    "S": {
     "m": "★★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Valley Floodcaller": {
    "S": {
     "m": "★★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Spark Double": {
@@ -2245,7 +2293,7 @@
   "Lost in the Maze": {
    "S": {
     "m": "★★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Teferi, Master of Time": {
@@ -2407,7 +2455,7 @@
   "Flux Channeler": {
    "S": {
     "m": "★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Ichormoon Gauntlet": {
@@ -2442,8 +2490,8 @@
   },
   "Doc Samson, Super Psychiatrist": {
    "S": {
-    "m": "★",
-    "graded_at": "4a7b7aa01ddb"
+    "m": "★★",
+    "graded_at": "b39d4a578e18"
    }
   },
   "Rishkar, Peema Renegade": {
@@ -2473,7 +2521,7 @@
   "Evolution Sage": {
    "S": {
     "m": "★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Ezuri, Stalker of Spheres": {
@@ -2533,7 +2581,7 @@
   "Altered Ego": {
    "S": {
     "m": "★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Marketback Walker": {
@@ -2563,7 +2611,7 @@
   "Kamahl's Druidic Vow": {
    "S": {
     "m": "★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Awaken the Woods": {
@@ -2599,7 +2647,7 @@
   "Adrix and Nev, Twincasters": {
    "S": {
     "m": "★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Parallel Lives": {
@@ -2647,7 +2695,7 @@
   "Unstoppable Plan": {
    "S": {
     "m": "★★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Magistrate's Scepter": {
@@ -2851,13 +2899,13 @@
   "Primo, the Unbounded": {
    "S": {
     "m": "★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Stonecoil Serpent": {
    "S": {
     "m": "★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Voracious Hydra": {
@@ -2929,7 +2977,7 @@
   "Rashmi, Eternities Crafter": {
    "S": {
     "m": "★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Jin-Gitaxias, Progress Tyrant": {
@@ -2959,7 +3007,7 @@
   "Doubling Season": {
    "S": {
     "m": "★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Vorinclex, Monstrous Raider": {
@@ -2971,7 +3019,7 @@
   "Birds of Paradise": {
    "S": {
     "m": "★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Bloom Tender": {
@@ -3042,8 +3090,8 @@
   },
   "Swiftfoot Boots": {
    "S": {
-    "m": "★★★",
-    "graded_at": "4a7b7aa01ddb"
+    "m": "★★",
+    "graded_at": "b39d4a578e18"
    }
   },
   "Slip Out the Back": {
@@ -3169,13 +3217,13 @@
   "The Great Henge": {
    "S": {
     "m": "★★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Valgavoth's Onslaught": {
    "S": {
     "m": "★★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "The Ozolith": {
@@ -3187,13 +3235,37 @@
   "Simic Ascendancy": {
    "S": {
     "m": "★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b39d4a578e18"
    }
   },
   "Enduring Vitality": {
    "S": {
     "m": "★★",
     "graded_at": "862bd8adb4b5"
+   }
+  },
+  "Dr. Leonard \"Bones\" McCoy": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b39d4a578e18"
+   }
+  },
+  "Culber and Stamets, Star-Crossed": {
+   "S": {
+    "m": "★",
+    "graded_at": "b39d4a578e18"
+   }
+  },
+  "Dominion Supervisor": {
+   "S": {
+    "m": "★",
+    "graded_at": "b39d4a578e18"
+   }
+  },
+  "I'm a Doctor, Not a . . .": {
+   "S": {
+    "m": "★",
+    "graded_at": "b39d4a578e18"
    }
   }
  },
@@ -3360,6 +3432,92 @@
     "Thassa's Intervention",
     "Tyvar's Stand",
     "Unstoppable Plan",
+    "Valley Floodcaller",
+    "Verdant Catacombs",
+    "Voracious Hydra",
+    "Vorinclex, Monstrous Raider",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Yavimaya Coast",
+    "Zimone, Infinite Analyst",
+    "Zimone, Paradox Sculptor"
+   ],
+   "b39d4a578e18": [
+    "Anina, Natural Parallelist",
+    "Astral Cornucopia",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Within",
+    "Berta, Wise Extrapolator",
+    "Bloom Tender",
+    "Blue Sun's Twilight",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Branching Evolution",
+    "Breeding Pool",
+    "Broodguard Elite",
+    "Chord of Calling",
+    "Chrome Host Seedshark",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Doppelgang",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Dreamroot Cascade",
+    "Expansive Reapplication",
+    "Fanatic of Rhonas",
+    "Finale of Devastation",
+    "Forest",
+    "Geometer's Arthropod",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Goldvein Hydra",
+    "Green Sun's Zenith",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hydroid Krasis",
+    "Incubation Druid",
+    "Innkeeper's Talent",
+    "Island",
+    "Jadzia Dax, Living Legacy",
+    "Jin-Gitaxias // The Great Synthesis",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kami of Whispered Hopes",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Leyline Immersion",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Mana Sculpt",
+    "Mathemagics",
+    "Minamo, School at Water's Edge",
+    "Mind into Matter",
+    "Misty Rainforest",
+    "Nyxbloom Ancient",
+    "Ornate Imitations",
+    "Otawara, Soaring City",
+    "Paradox Engine",
+    "Pest Infestation",
+    "Pull from Tomorrow",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Repulsive Mutation",
+    "Restless Vinestalk",
+    "Rishkar, Peema Renegade",
+    "Scalar Scholar",
+    "Selvala, Heart of the Wilds",
+    "Slip Out the Back",
+    "Spark Double",
+    "Spectral Denial",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Swiftfoot Boots",
+    "Thassa's Intervention",
+    "The Great Henge",
+    "Tyvar's Stand",
+    "Unstoppable Plan",
+    "Valgavoth's Onslaught",
     "Valley Floodcaller",
     "Verdant Catacombs",
     "Voracious Hydra",
