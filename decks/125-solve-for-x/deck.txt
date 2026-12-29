@@ -58,6 +58,7 @@
 #: notes: RISHKAR's counters: Zimone and himself, or Incubation Druid, which then taps for three.
 #: notes: Mathemagics draws 2^X: X=4 is 16 cards, X=5 is 32. Check your library before going higher.
 #: notes: Doppelgang on a legendary permanent makes copies the legend rule removes; aim it at Hydras, lands and theirs.
+#: notes: 2026-12-29 spells you can also play as lands (owner): −Forest +Disciple of Freyalise. Card draw in a land slot; basics 16 -> 15.
 
 # Commander
 1 Zimone, Infinite Analyst (SOC) 10
@@ -157,7 +158,8 @@
 1 Restless Vinestalk (WOE) 261
 1 Waterlogged Grove (HA7) 25
 1 Verdant Catacombs (MH2) 260
-9 Forest (TRK) 325
+8 Forest (TRK) 325
+1 Disciple of Freyalise // Garden of Freyalise (MH3) 250
 1 Bridgeworks Battle // Tanglespan Bridgeworks (MH3) 249
 7 Island (TRK) 319
 1 Sink into Stupor // Soporific Springs (MH3) 241

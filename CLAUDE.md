@@ -805,20 +805,22 @@ is protecting.
 - **`deck.py lands <id>` PLANS A PACKAGE OF LAND SWAPS (2026-12-28)** — `suggest --lands`
   ranks adds alone; this names each CUT and measures the set. It plays `consistency --tempo`'s
   own simulation (`_sim_play`, ONE play rule), adds the best swap until the next is worth
-  under 0.3 points of average on-curve chance, then retests the package on fresh shuffles and
-  drops what does not hold. It PRINTS, never writes: apply with the `swap --package` line it
-  prints. `--owned` / `--unowned` filter; the default considers both and labels each.
+  under 0.3 points of average on-curve chance, then retests on fresh shuffles and
+  drops what does not hold. It PRINTS, never writes: apply its `swap --package` line.
+  `--owned` / `--unowned` filter.
   **It prices MANA and nothing else, so what it refuses to cut is half the tool**
   (`land_keep_reason`): a land with any ability its whitelist does not know, an artifact land,
   a `#: protect:` land or one a `#: notes:` sentence says was KEPT, a type another card counts,
-  an enters trigger the deck doubles or is built on (G-42), an untap condition the simulation
-  cannot see, the last basic a fetch or gate needs. Each prints as `kept: <reason>`;
-  `--allow-cut "<land>"` lifts one, `--keep "<land>"` adds one. It never adds a true fetch
-  past the lands it can find. **`--decks 84-124` / `--all` plan many decks, `--craft N` ranks
+  an enters trigger the deck doubles or is built on (G-42), an unseen untap condition, a basic
+  that fetches, gates or basic SEARCHES need. Each prints as `kept: <reason>`;
+  `--allow-cut "<land>"` lifts one, `--keep "<land>"` adds one. **Two rules judge the PAIR
+  (`land_swap_refused`):** in a landfall or lands-from-graveyard deck only another
+  self-sacrificing land replaces one, and no swap leaves a search with less to find.
+  **`--decks 84-124` / `--all` plan many decks, `--craft N` ranks
   the unowned lands on top of each owned plan** (minutes; saved per deck, so rerun to resume).
   **`suggest-homes <land>` measures the land in every deck** and names a LAND as the cut. **A spell you can play as a land** (`lib.spell_land_text`) is priced
-  apart, never cut. **Read both texts before applying, and the `Life:` line**: life
-  paid for mana costs nothing here, so it likes fetches and painlands more than you may.
+  apart, never cut. **Read both texts, the `Basics:` line and the `Life:` line**: life paid
+  costs nothing here. **A swap measured by a script skips all of this; use the command.**
   **Residuals:** a choose-a-colour land and a Pathway are priced as true duals; nonland mana
   is not counted; it plays five turns, so a late-game cost is invisible. [G-90]
 - **`suggest --ramp / --interaction / --needs` are the NEEDS model** — the structural

@@ -49,6 +49,7 @@
 #: notes: Glarb's cast-from-top scores no card advantage, no tag sees Matoya turning Glarb's surveil into a card each turn, and Scavenger's Talent's mill and Ominous Seas' Krakens are uncounted, so card advantage under-reads. POSSIBLE FUTURE DECKS from the same pile, never built (its third group was cards good in BOTH decks, shared rather than a deck):
 #: notes: a Muldrotha, the Gravetide graveyard-recursion deck (the pile's deck A before it merged into 75-brawl) and a Gonti / Kotis, the Fangkeeper combat-theft deck that casts the opponent's cards; Maralen is parked above. Wizards (13 payoffs in the pool) and Mutate (17 creatures) are not decks.
 #: notes: 2026-12-27 lands (owner; all owned): −Temple of Mystery +Misty Rainforest, −Dismal Backwater +Underground River, −Temple of Malady +Verdant Catacombs, −Opulent Palace +Zagoth Triome, −Island +Yavimaya Coast, −Island +Hinterland Harbor, −Island +Windswept Heath, −Swamp +Darkbore Pathway. `consistency --tempo`, one land a turn: mean on curve 46.2% -> 48.6%, commander 44.5% -> 51.3%, tapped-land cost 2.3 -> 1.2. Earlier land entries in these notes are history.
+#: notes: 2026-12-29 spells you can also play as lands (owner): −Forest +Fell the Profane. Removal in a land slot; basics 9 -> 8.
 
 # Commander
 1 Glarb, Calamity's Augur (BLB) 215
@@ -158,7 +159,8 @@
 3 Swamp (FRA) 285
 1 Darkbore Pathway // Slitherbore Pathway (KHM) 254
 1 Takenuma, Abandoned Mire (NEO) 278
-3 Forest (FRA) 289
+2 Forest (FRA) 289
+1 Fell the Profane // Fell Mire (MH3) 244
 
 #~ +Arwen's Gift | BENCH (builder sultai): benched on the board
 #~ +Drowned Secrets | BENCH (builder sultai): benched on the board

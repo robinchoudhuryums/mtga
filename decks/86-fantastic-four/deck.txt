@@ -16,7 +16,7 @@
 #: archetype: triggers the commander and the members at once. Annie Joins Up makes the
 #: archetype: commander's trigger happen twice. DISTINCT from the other Brawl decks (78 Bant
 #: archetype: tokens, 84 Jeskai Iron Legion, 85 Jeskai damage): green counters, four colours.
-#: tier: A — set by the owner 2026-10-20. The measurable floor reads A at 100 cards: interaction 12
+#: tier: A — set by the owner 2026-10-20. The measurable floor reads A at 100 cards: interaction 13
 #: tier: and card advantage 11 against an A line of 12 and a sum of 19, protection 8. The engine is
 #: tier: layered: counter multipliers, two token doublers (Parallel Lives and Donatello's Mutagen),
 #: tier: and Reed Richards turning each turn's first extra draw into four. Weaknesses: four colours
@@ -98,6 +98,7 @@
 #: notes: 2026-12-27 lands (owner; all owned): −Evolving Wilds +Wooded Foothills, −Terramorphic Expanse +Windswept Heath, −Frontier Bivouac +Misty Rainforest, −Forest +Verdant Catacombs, −Training Compound +Karplusan Forest. `consistency --tempo`, one land a turn: mean on curve 46.0% -> 48.8%, commander 30.8% -> 37.8%, tapped-land cost 2.9 -> 1.9. Earlier land entries in these notes are history.
 #: notes: 2026-12-28 printings matched to the owner's Arena export. Prayer of Binding keeps (FDN) 739, the printing the card pool holds; Arena's is (FDN) 502.
 #: notes: 2026-12-28 lands (owner; both owned): −Mystic Monastery +Flooded Strand, −Riverpyre Verge +Overgrown Farmland. `consistency --tempo`: 48.8% → 49.6% on curve. Green 22 → 24 and white 20 → 21 sources, red 19 → 18, so {R}{R} by turn five is about 63% (All Will Be One).
+#: notes: 2026-12-29 spells you can also play as lands (owner): −Plains +Witch Enchanter. Artifact and enchantment removal in a land slot; basics 7 -> 6, nothing here searches for one.
 
 # Commander (leads from the command zone; also one of the 100)
 1 The Fantastic Four (MSC) 741
@@ -205,7 +206,8 @@
 1 Zanarkand, Ancient Metropolis // Lasting Fayth (FIN) 293
 1 Temple Garden (ECL) 268
 1 Stomping Ground (EOE) 258
-2 Plains (FRA) 282
+1 Plains (FRA) 282
+1 Witch Enchanter // Witch-Blessed Meadow (MH3) 239
 1 Mana Confluence (EOS) 25
 2 Island (FRA) 284
 1 Yavimaya Coast (DMU) 261

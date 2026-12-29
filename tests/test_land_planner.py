@@ -162,6 +162,83 @@ class TestKeepReasons:
         assert "searches" in _reason("Swamp", basics={"Swamp": 3}, fetches=3)
         assert _reason("Swamp", basics={"Swamp": 4}, fetches=3) is None
 
+    def test_a_card_that_searches_again_and_again_needs_more_than_one(self):
+        # Counted as a single search until 2026-12-29, and not at all without a fetch land.
+        threats = "Threats Around Every Corner"
+        assert "searches" in _reason("Swamp", threats, basics={"Swamp": 5})
+        assert _reason("Swamp", threats, basics={"Swamp": 6}) is None
+        assert "searches" in _reason("Swamp", "Planar Engineering", basics={"Swamp": 4})
+
+    def test_a_card_counting_basics_keeps_them_all(self):
+        assert "Phylath" in _reason("Swamp", "Phylath, World Sculptor", basics={"Swamp": 20})
+        # Domain counts TYPES, which a shockland has too.
+        assert _reason("Swamp", "Leyline Binding", basics={"Swamp": 20}) is None
+
+
+def _ctx(*names, meta=None):
+    cd = D.load_card_data()
+    return D.land_keep_context(meta or {}, [(1, n, "", "") for n in names], cd)
+
+
+class TestBasicSearches:
+    @pytest.mark.parametrize("name,n", [
+        ("Shared Roots", 1), ("Bushwhack", 1), ("Wayfarer's Bauble", 1),
+        ("Cycle of Renewal", 2), ("Planar Engineering", 4), ("Point the Way", 3),
+        ("Threats Around Every Corner", 5), ("The Earth King", 5),
+        ("Koth, Fire of Resistance", 5), ("Journeyer's Kite", 5),
+        ("Path to Exile", 0), ("Lightning Helix", 0)])
+    def test_how_many_basics_a_card_may_look_for(self, name, n):
+        assert D.basic_search_count(D.load_card_data()[name.lower()]["text"]) == n
+
+    def test_a_swap_may_not_leave_a_search_with_nothing_to_find(self):
+        wilds, forest = land("Evolving Wilds", WILDS), basic("Forest")
+        dual = land("Blazemire Verge", BLAZEMIRE)
+        ctx = _ctx("Shared Roots")
+        deck = [forest, forest, wilds, dual, None]              # two basics, two searches
+        assert D.basic_shortage(deck, ctx) == 0
+        assert D.land_swap_refused(deck, 3, wilds, ctx)         # a third search
+        assert D.land_swap_refused(deck, 0, dual, ctx)          # one basic fewer
+        assert not D.land_swap_refused(deck, 3, forest, ctx)
+        # A deck already short may still trade like for like.
+        assert not D.land_swap_refused([forest, wilds, wilds], 1, wilds, ctx)
+
+
+class TestLandsThatSacrificeThemselves:
+    PAYOFFS = ["Evolution Sage", "Ancient Greenwarden", "Titania, Protector of Argoth"]
+
+    def test_three_payoffs_or_the_commander(self):
+        assert _ctx(*self.PAYOFFS)["sac_why"]
+        assert _ctx(*self.PAYOFFS[:2])["sac_why"] is None
+        hamza = "Hamza, Might of the Yathan"
+        assert _ctx(hamza)["sac_why"] is None
+        assert "Hamza" in _ctx(hamza, meta={"commander": hamza})["sac_why"]
+
+    @pytest.mark.parametrize("name,pays", [
+        ("Korvold, Fae-Cursed King", True), ("Icetill Explorer", True),
+        ("World Shaper", True), ("Yuma, Proud Protector", True),
+        ("Zuran Orb", False),                       # sacrificing a land is its COST
+        ("Wrenn and Realmbreaker", False),          # an ultimate's emblem
+        ("Sarulf, Realm Eater", False)])            # an opponent's permanent
+    def test_what_counts_as_a_payoff(self, name, pays):
+        assert (name in _ctx(name)["sac"]) is pays
+
+    def test_only_another_such_land_replaces_one(self):
+        wilds, delta = land("Evolving Wilds", WILDS), land("Polluted Delta", DELTA)
+        dual, swamp = land("Blazemire Verge", BLAZEMIRE), basic("Swamp")
+        deck = [wilds, swamp, swamp, swamp]
+        ctx, plain = _ctx(*self.PAYOFFS), _ctx("Lightning Helix")
+        assert D.land_swap_refused(deck, 0, dual, ctx)
+        assert not D.land_swap_refused(deck, 0, delta, ctx)
+        assert not D.land_swap_refused(deck, 0, dual, plain)
+        assert not D.land_swap_refused(deck, 0, dual, ctx, allow={"evolving wilds"})
+
+    def test_such_lands_never_crowd_out_the_other_cuts(self):
+        wilds, swamp = land("Evolving Wilds", WILDS), basic("Swamp")
+        models = [wilds] * 8 + [swamp] * 8
+        order = list(range(16))
+        assert D._weak_slots(order, models, _ctx("Lightning Helix"), 3) == [0, 1, 2]
+        assert D._weak_slots(order, models, _ctx(*self.PAYOFFS), 3) == [8, 9, 10, 0, 1, 2]
+
 
 @pytest.fixture
 def quick(monkeypatch):
@@ -191,7 +268,7 @@ class TestPlan:
         lock = D.commander_identity_lock(meta, cd)
         have = {D._ms_key(n) for _q, n, _s, _c in cards}
         cuts, adds = [s["cut"] for s in r["swaps"]], [s["add"] for s in r["swaps"]]
-        assert not set(cuts) & set(r["kept"])
+        assert not {c for c in cuts if "only another" not in r["kept"].get(c, "only another")}
         nonbasic = [a for a in adds if a.lower() not in D.BASICS]
         assert len(set(nonbasic)) == len(nonbasic)                       # singleton
         assert not {D._ms_key(a) for a in nonbasic} & have
@@ -239,6 +316,24 @@ class TestPlan:
         r = D.plan_lands(D.find_deck("98"), max_swaps=1, retest_games=100)
         assert {"Lotus Field", "Gemstone Caverns", "Aether Hub"} <= set(r["unpriced"])
         assert not set(r["unpriced"]) & set(r["info"])
+
+
+class TestPlanRespectsTheDeck:
+    def test_a_landfall_deck_keeps_its_fetches(self, quick):
+        # Deck 88 before this rule: −Vibrant Cityscape +Brushland.
+        d = D.find_deck("88")
+        r = D.plan_lands(d, retest_games=200, spells=True)
+        cd = D.load_card_data()
+
+        def fetches(n):
+            return D._land_model(n, cd, "WUBRG")["fetch"] is not None
+        assert r["ctx"]["sac_why"] and any("sacrifices itself" in w for w in r["kept"].values())
+        assert all(fetches(s["add"]) for s in r["swaps"] if fetches(s["cut"]))
+        assert not any(fetches(g["cut"]) for g in r["spells"])
+        have, said = r["basics"]
+        assert have == sum(q for q, n, *_ in D.parse_deck_file(d["path"])[1]
+                           if n.lower() in D.BASICS)
+        assert "Point the Way" in said
 
 
 class TestSpellsPlayableAsLands:

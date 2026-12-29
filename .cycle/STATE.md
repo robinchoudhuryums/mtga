@@ -30,7 +30,7 @@ Phase: implement — **Batches 1 (ingest), 2 (deck legality + parse gates) and 3
 Scope: broad
 Test Command: `python3 scripts/check_all.py`
 Subsystem cycles since last Seams audit: 3 (counter adopted 2026-09-08; no Seams audit has run)
-Updated: 2026-12-28 (tooling plan 12-27 batch E, plan complete — block 11-tooling-plan-1227-E-broad-implement.md)
+Updated: 2026-12-29 (land planner: basics and self-sacrificing lands — block 11-land-planner-basics-sacland-broad-implement.md)
 
 ## In progress (facts to carry forward — NOT judgments)
 - **Broad scan #10 is fully implemented — nothing outstanding from the scan.** Four
@@ -46,6 +46,7 @@ Updated: 2026-12-28 (tooling plan 12-27 batch E, plan complete — block 11-tool
 
 ## Completed this cycle
 
+- **2026-12-29 — land planner basics and sac-land rules** (block `11-land-planner-basics-sacland-broad-implement.md`): `land_swap_refused` judges the pair, repeated basic searches count, a `Basics:` line; 17 spell-land swaps applied in 12 Brawl decks.
 - **2026-12-28 — tooling plan (12-27) batch E, plan COMPLETE** (block `11-tooling-plan-1227-E-broad-implement.md`): nine write-ups folded into decks 111–119's notes with `Open:` lines and deleted; roster figures in CLAUDE.md re-measured and given a drift tolerance (counts 10%, medians and shares 5%); NEXT-SESSION, ROADMAP and systems-map brought current; the plan and the land-planner prototype deleted. Soft warnings 12 → 3.
 - **2026-12-28 — tooling plan (12-27) batch D** (block `11-tooling-plan-1227-D-broad-implement.md`): `lands --decks/--all/--craft`, saved per deck; `suggest-homes` measures a land in every deck and names a land to cut; Command Tower makes the commander's colours in every remaining reader. Decided AGAINST a fast land ranking: 0.04–0.19 rank correlation with the measured gain.
 - **2026-12-28 — tooling plan (12-27) batch C** (block `11-tooling-plan-1227-C-broad-implement.md`): `deck.py lands <id>`, a measured package of land swaps with its cuts and a `kept:` list (G-90); `_sim_play` is the one play rule behind it and `consistency --tempo`; Urborg and Yavimaya modelled. Matches or beats the hand packages on decks 56, 75 and 78 (78 with the lands the owner waived).
@@ -330,6 +331,7 @@ Updated: 2026-12-28 (tooling plan 12-27 batch E, plan complete — block 11-tool
   (conditional mana) — K-12's long form has the probe. (Soul Immolation closed 2026-10-01.)
 
 ## Open follow-on items
+- **2026-12-29 — `swap --package` prints no basics or sac-land note,** so a hand-made land package skips the planner's rules; a fetch replayed from the graveyard still counts as one search.
 - **2026-12-28 — `parse_matches.py --report` crash FIXED:** the same format bug sat in four places (play/draw, opponent archetype, the log tables, and `--report --deck`); every rate now goes through `_read_of`, pinned at the 20-game floor by `TestEveryRateTableSurvivesTheReadFloor`.
 - **2026-12-28 (batch E) — deck 34's `#: archetype:` line says changelings grow under Diligent Zookeeper;** its own notes (2026-10-09) say it skips them. A header wording fix, with the owner.
 - **2026-12-28 (batch D) — paid-search lands (Shire Terrace, Demolition Field) read slightly high in the land simulation;** `TestOwnManaFetch` pins it as deliberate and only deck 89 runs any. `lands --all` over the full roster is untimed.
@@ -461,7 +463,9 @@ Updated: 2026-12-28 (tooling plan 12-27 batch E, plan complete — block 11-tool
 - The full history of what was decided against lives in `.cycle/HISTORY.md`.
 
 ## Where I left off
-**2026-12-28 (latest) — tooling plan (12-27) batch E done; the plan is complete and deleted** (block `11-tooling-plan-1227-E-broad-implement.md`). **Next:** the owner's calls listed in NEXT-SESSION.md, and a pull request for batches A to E, which has not been asked for.
+**2026-12-29 (latest) — land planner basics and sac-land rules done, 17 spell-land swaps applied** (block `11-land-planner-basics-sacland-broad-implement.md`). **Next:** the owner's choice on the 26 other spell-land swaps (NEXT-SESSION.md), and a pull request for `56718ab` onward, not asked for.
+
+**2026-12-28 — tooling plan (12-27) batch E done; the plan is complete and deleted** (block `11-tooling-plan-1227-E-broad-implement.md`). **Next:** the owner's calls listed in NEXT-SESSION.md, and a pull request for batches A to E, which has not been asked for.
 
 **2026-12-28 — tooling plan (12-27) batch D done** (block `11-tooling-plan-1227-D-broad-implement.md`). **Next:** batch E (notes, due write-ups, figure tolerances). A pull request for A to D has not been asked for.
 

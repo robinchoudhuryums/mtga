@@ -9803,7 +9803,32 @@ _LP_UNPRICED_RE = re.compile(
 _LP_LANDFALL_RE = re.compile(r"\blandfall\b|whenever (?:a|one or more) lands?\b[^.\n]*enters?\b"
                              r"[^.\n]*under your control|whenever (?:a|one or more) lands? "
                              r"you control enters?", re.I)
-_LP_BASIC_SEARCH_RE = re.compile(r"search your library for [^.\n]*\bbasic\b", re.I)
+_LP_BASIC_SEARCH_RE = re.compile(r"search your library for (?P<what>[^.\n]*)\bbasic\b", re.I)
+# How many basics one card may look for: the number it prints, `_LP_SEARCH_OPEN` when it
+# prints none ("up to X", "that many"), and `_LP_SEARCH_REPEAT` when it can do it again and
+# again — a trigger, a loyalty ability, an activation that keeps the card. Threats Around
+# Every Corner fetches one for every face-down permanent and used to count as one search.
+# Both are planning figures for a game of about ten turns, not measurements.
+_LP_SEARCH_OPEN, _LP_SEARCH_REPEAT = 3, 5
+_LP_SEARCH_N_RE = re.compile(r"\b(two|three|four|five|x|that many)\s*$", re.I)
+_LP_SEARCH_NUMBER = {"two": 2, "three": 3, "four": 4, "five": 5}
+_LP_REPEATS_RE = re.compile(r"^(?:[^.\n]*? — )?(?:whenever\b|at the beginning of\b|[+0−-]\d*:|"
+                            r"(?![^:\n]*(?:sacrifice (?:this|[A-Z])|discard this card))[^:.\n]*\{[^:.\n]*: )",
+                            re.I)
+# A card that wants basics ON the battlefield: Ossification enchants one, Canopy Vista asks
+# for two. Said on the plan's Basics line; one that COUNTS them keeps every basic.
+_LP_BASIC_IN_PLAY_RE = re.compile(r"enchant basic land|two or more (?:other )?basic lands", re.I)
+_LP_BASIC_COUNT_RE = re.compile(r"\b(?:for each|number of) basic lands?\b(?! type)", re.I)
+# What pays off a land that sacrifices itself, besides landfall: playing or returning lands
+# from your graveyard, counting them there, or a trigger on one being sacrificed. PAYING a
+# land as a cost ("Sacrifice a land: Draw a card") is not on the list.
+_LP_LAND_YARD_RE = re.compile(
+    r"\bplay (?:a )?lands?\b[^.\n]*\bfrom your graveyard\b|"
+    r"\b(?:return|put)\b[^.\n]*\bland cards?\b[^.\n]*\bfrom your (?:hand or )?graveyard\b|"
+    r"\bland cards? in your graveyard\b|"
+    r"\b(?:land|land cards?)\b[^.\n]*\b(?:is|are) put into (?:a|your) graveyard from "
+    r"(?:the battlefield|anywhere)|"
+    r"\bwhenever you sacrifice (?:a|another|one or more) (?:permanent|land)s?\b", re.I)
 # Ways to be untapped that the simulation scores as ALWAYS tapped: what you control that is
 # not a land, or a card you can reveal. A life total and a count of other basics are left
 # out — early on, tapped is the right reading of both.
@@ -9852,12 +9877,29 @@ def _names_land(sentence, name):
     return re.search(r"(?<![\w'])" + re.escape(front) + r"(?![\w'])", sentence) is not None
 
 
+def basic_search_count(text):
+    """How many basic lands one card's own searches may take out of the library: 0 for a card
+    that never looks, `_LP_SEARCH_REPEAT` at least for one that can look repeatedly."""
+    best = 0
+    for ln in _REMINDER_RE.sub("", text or "").split("\n"):
+        ln = ln.strip()
+        m = _LP_BASIC_SEARCH_RE.search(ln)
+        if not m:
+            continue
+        num = _LP_SEARCH_N_RE.search(m.group("what"))
+        n = _LP_SEARCH_NUMBER.get(num.group(1).lower(), _LP_SEARCH_OPEN) if num else 1
+        best = max(best, n, _LP_SEARCH_REPEAT if _LP_REPEATS_RE.match(ln) else 0)
+    return best
+
+
 def land_keep_context(meta, cards, carddata):
     """What the deck's OTHER cards make of its lands — read once per plan, for
-    `land_keep_reason`: cards paying off life gained or the graveyard, a card doubling a
-    land's enters trigger, landfall and basic-search cards, and the nonland text that names
-    a land type."""
-    ctx = {"life": [], "surveil": [], "double": [], "landfall": [], "search": [],
+    `land_keep_reason` and `land_swap_refused`: cards paying off life gained or the
+    graveyard, a card doubling a land's enters trigger, landfall cards and the wider list
+    rewarding a land that sacrifices itself (`sac`), how many basics each card may search for
+    (`search`) or needs in play, and the nonland text that names a land type."""
+    ctx = {"life": [], "surveil": [], "double": [], "landfall": [], "search": {}, "sac": [],
+           "basic_in_play": [], "basic_count": [], "sac_why": None,
            "texts": [], "c_costs": [], "protect": set(_header_card_keys(meta, "protect")),
            "notes": _note_sentences(meta)}
     mana = load_mana()
@@ -9873,6 +9915,8 @@ def land_keep_context(meta, cards, carddata):
         text, is_land = cd.get("text") or "", "Land" in _primary_type(cd.get("type") or "")
         clean = _REMINDER_RE.sub("", text)
         ctx["texts"].append((n, clean, is_land))
+        if _LP_BASIC_IN_PLAY_RE.search(clean):
+            ctx["basic_in_play"].append(n)
         if is_land:
             continue
         roles = engine_roles(text)
@@ -9886,11 +9930,46 @@ def land_keep_context(meta, cards, carddata):
             ctx["double"].append(n)
         if _LP_LANDFALL_RE.search(clean):
             ctx["landfall"].append(n)
-        if _LP_BASIC_SEARCH_RE.search(clean):
-            ctx["search"].append(n)
+        if _LP_LANDFALL_RE.search(clean) or _LP_LAND_YARD_RE.search(
+                _ULTIMATE_EMBLEM_RE.sub("", _norm_role_text(clean))):
+            ctx["sac"].append(n)
+        if _LP_BASIC_COUNT_RE.search(clean):
+            ctx["basic_count"].append(n)
+        if basic_search_count(text):
+            ctx["search"][n] = basic_search_count(text)
         if "{C}" in ((mana.get(nl) or [""])[0] or ""):
             ctx["c_costs"].append(n)
+    # A commander is a card the deck always has, so one is enough (Hamza, Szarel).
+    lead = set(_header_card_keys(meta, "commander"))
+    boss = next((n for n in ctx["sac"] if _ms_key(n) in lead), None)
+    if boss or len(ctx["sac"]) >= _LP_REWARD_MIN:
+        who = [boss] if boss else ctx["sac"]
+        ctx["sac_why"] = (", ".join(who[:3]) + (", …" if len(who) > 3 else "")
+                          + (" rewards" if len(who) == 1 else " reward") + " it")
     return ctx
+
+
+def basic_shortage(models, ctx):
+    """How many more basics this deck's cards may search for than its manabase holds. The
+    early turns the simulation plays never punish a search that finds nothing."""
+    ms = [m for m in models if m is not None]
+    need = sum(ctx["search"].values()) + sum(
+        m["fetch"] is not None and not m.get("fetch_typed") for m in ms)
+    return max(0, need - sum(m["basic"] for m in ms)) if need else 0
+
+
+def land_swap_refused(models, i, add, ctx, allow=()):
+    """Is replacing slot `i` with land model `add` a swap no plan may propose, for a reason
+    that belongs to the PAIR rather than to the land leaving? It leaves a fetch, or a card
+    that searches for a basic, with less to find than now; or it gives up a land that
+    sacrifices itself, in a deck built on that, for one that does not."""
+    old = models[i]
+    if ctx["sac_why"] and old["fetch"] is not None and add["fetch"] is None \
+            and _ms_key(old["name"]) not in allow:
+        return True
+    after = models[:i] + [add] + models[i + 1:]
+    return (_starved_fetches(after) > _starved_fetches(models)
+            or basic_shortage(after, ctx) > basic_shortage(models, ctx))
 
 
 def land_keep_reason(name, carddata, ctx, *, basics=None, fetches=0, needs=()):
@@ -9924,7 +10003,9 @@ def land_keep_reason(name, carddata, ctx, *, basics=None, fetches=0, needs=()):
             return f"{who} counts {plural}"
     if base in BASICS:
         have = sum((basics or {}).values())
-        if fetches and have - 1 < fetches + len(ctx["search"]):
+        if ctx["basic_count"]:
+            return f"{ctx['basic_count'][0]} counts basic lands"
+        if have and have - 1 < fetches + sum(ctx["search"].values()):
             return "the deck's basic searches need it"
         col = BASIC_COLOR.get(base)
         if (basics or {}).get(name, 0) <= 1 and (col in needs or (have <= 1 and "" in needs)):
@@ -10159,7 +10240,23 @@ def cuttable_lands(names, models, carddata, ctx, *, touched=(), keep=(), allow=(
             kept[n] = why
         else:
             slots[n] = i
+    if ctx["sac_why"]:
+        for n, i in slots.items():
+            if models[i]["fetch"] is not None and _ms_key(n) not in allow:
+                kept[n] = ("only another land that sacrifices itself may replace it: "
+                           + ctx["sac_why"])
     return {i: n for n, i in slots.items()}, kept
+
+
+def _weak_slots(ranked, models, ctx, n=None):
+    """The slots a search tries, from all of them ranked weakest first: the first few, and
+    where lands that sacrifice themselves are only swapped for one another
+    (`land_swap_refused`), the first few of those apart, so they never crowd out the rest."""
+    n = n or _LP_CUTS
+    if not ctx["sac_why"]:
+        return ranked[:n]
+    sac = [i for i in ranked if models[i]["fetch"] is not None]
+    return [i for i in ranked if i not in sac][:n] + sac[:n]
 
 
 def _starved_fetches(models):
@@ -10170,7 +10267,7 @@ def _starved_fetches(models):
     return sum(max(0, sum(1 for o in found if o & f) - len(f)) for f in found)
 
 
-def spell_land_groups(su, names, models, slots):
+def spell_land_groups(su, names, models, slots, allow=()):
     """What taking a land out for a SPELL you can play as a land costs the mana:
     [{"gain", "err", "cut", "cards"}], least cost first.
 
@@ -10182,6 +10279,11 @@ def spell_land_groups(su, names, models, slots):
     if not su.spells or not slots:
         return []
     trial, seed = su.trial, TEMPO_SEED + 600
+    spell = _spell_land_model(su.spells[0]["name"], su.spells[0]["face"])
+    slots = {i: n for i, n in slots.items()
+             if not land_swap_refused(models, i, spell, su.ctx, allow)}
+    if not slots:
+        return []
     groups = {}
     for p in su.spells:
         m = _spell_land_model(p["name"], p["face"])
@@ -10222,12 +10324,8 @@ def plan_lands(d, *, owned=False, unowned=False, keep=(), allow=(), max_swaps=LA
         return cuttable_lands(cur, cur_models, carddata, ctx, touched=touched, keep=keep_k,
                               allow=allow_k)
 
-    def worse_fed(i, n):
-        """The early turns the simulation plays never punish a fetch with nothing left to
-        find, so a swap that adds to that shortage is not proposed."""
-        after = list(cur_models)
-        after[i] = cand[n]
-        return _starved_fetches(after) > _starved_fetches(cur_models)
+    def refused(i, n):
+        return land_swap_refused(cur_models, i, cand[n], ctx, allow_k)
 
     blank = sim_land_model("", "{T}: Add {C}.", "Land")
     cur, cur_models, swaps, touched = list(names), list(models), [], set()
@@ -10246,8 +10344,8 @@ def plan_lands(d, *, owned=False, unowned=False, keep=(), allow=(), max_swaps=LA
             break
         # 1. The lands doing least: what each one's slot is worth over a plain colourless land.
         base = trial.play(cur_models, _LP_SCREEN, seed)
-        weak = sorted(slots, key=lambda i: (
-            -trial.diff(cur_models, base, {i: blank}, seed)[0], slots[i]))[:_LP_CUTS]
+        weak = _weak_slots(sorted(slots, key=lambda i: (
+            -trial.diff(cur_models, base, {i: blank}, seed)[0], slots[i])), cur_models, ctx)
         # 2. The lands that help most in the weakest slot.
         ranked = sorted(adds, key=lambda n: (
             -trial.diff(cur_models, base, {weak[0]: cand[n]}, seed)[0], n))
@@ -10255,11 +10353,11 @@ def plan_lands(d, *, owned=False, unowned=False, keep=(), allow=(), max_swaps=LA
             pool = sorted([n for n in ranked if not cand[n].get("fetch_typed")][:_LP_KEEP_ADDS]
                           + [n for n in ranked if cand[n].get("fetch_typed")])
         # 3. Every pairing of the two short lists, then the best few with more games.
-        fed = [n for n in ranked if any(not worse_fed(i, n) for i in weak)]
+        fed = [n for n in ranked if any(not refused(i, n) for i in weak)]
         base = trial.play(cur_models, _LP_CROSS, seed)
         pairs = sorted(((trial.diff(cur_models, base, {i: cand[n]}, seed)[0], n, i)
                         for n in fed[:_LP_ADDS] for i in weak
-                        if slots[i] != n and not worse_fed(i, n)),
+                        if slots[i] != n and not refused(i, n)),
                        key=lambda x: (-x[0], x[1], slots[x[2]]))[:_LP_ADDS]
         base = trial.play(cur_models, _LP_FINAL, seed)
         finals = [(trial.diff(cur_models, base, {i: cand[n]}, seed)[0], n, i)
@@ -10309,7 +10407,7 @@ def plan_lands(d, *, owned=False, unowned=False, keep=(), allow=(), max_swaps=LA
         for s in swaps:
             end_names[s["slot"]], end_models[s["slot"]] = s["add"], cand[s["add"]]
         spell_groups = spell_land_groups(su, end_names, end_models, cuttable(
-            end_names, end_models, {s["slot"] for s in swaps})[0])
+            end_names, end_models, {s["slot"] for s in swaps})[0], allow_k)
     return {"ok": True, "spells": spell_groups, "meta": meta, "colors": "".join(c for c in "WUBRG" if c in su.colors),
             "after_cards": after_cards,
             "priced": su.priced, "commander": commander, "swaps": swaps, "dropped": dropped,
@@ -10322,6 +10420,8 @@ def plan_lands(d, *, owned=False, unowned=False, keep=(), allow=(), max_swaps=LA
             # A package can fill up on fetches and life payments, which the early turns the
             # simulation plays never punish — so both are counted and printed.
             "copies": _copies(after_cards),
+            "basics": _basics_line(cards, carddata, ctx),
+            "basics_after": _basics_line(after_cards, carddata, ctx),
             "crowded": fetch_target_pressure(after_cards, carddata) if swaps else [],
             "life": (_life_lands(cards, carddata), _life_lands(after_cards, carddata))}
 
@@ -10342,9 +10442,8 @@ def land_fit(d, card):
         return {}
     trial, new, seed = su.trial, su.cand[card], TEMPO_SEED + 800
     slots, _kept = cuttable_lands(su.names, su.models, su.carddata, su.ctx)
-    short = _starved_fetches(su.models)
-    slots = {i: n for i, n in slots.items() if n != card and _starved_fetches(
-        su.models[:i] + [new] + su.models[i + 1:]) <= short}
+    slots = {i: n for i, n in slots.items()
+             if n != card and not land_swap_refused(su.models, i, new, su.ctx)}
     if not slots:
         return {}
     base, blank = trial.play(su.models, _LP_CROSS, seed), sim_land_model("", "{T}: Add {C}.", "Land")
@@ -10375,14 +10474,16 @@ def land_single_gains(d, cards):
     trial, seed = su.trial, TEMPO_SEED + 700
     blank = sim_land_model("", "{T}: Add {C}.", "Land")
     base = trial.play(su.models, _LP_SCREEN, seed)
-    weak = sorted(slots, key=lambda i: (-trial.diff(su.models, base, {i: blank}, seed)[0],
-                                        slots[i]))[:_LP_SINGLE_CUTS]
+    weak = _weak_slots(sorted(slots, key=lambda i: (
+        -trial.diff(su.models, base, {i: blank}, seed)[0], slots[i])), su.models, su.ctx,
+        _LP_SINGLE_CUTS)
     ranked = sorted(adds, key=lambda n: (
         -trial.diff(su.models, base, {weak[0]: su.cand[n]}, seed)[0], n))[:_LP_KEEP_ADDS]
     base = trial.play(su.models, _LP_CROSS, seed)
     out = {}
     for n in ranked:
-        g = max(trial.diff(su.models, base, {i: su.cand[n]}, seed)[0] for i in weak)
+        g = max((trial.diff(su.models, base, {i: su.cand[n]}, seed)[0] for i in weak
+                 if not land_swap_refused(su.models, i, su.cand[n], su.ctx)), default=0.0)
         if g >= LAND_PLAN_MIN_GAIN:
             out[n] = round(g, 3)
     return out
@@ -10733,6 +10834,8 @@ def cmd_lands(args):
             lab += f", the plan runs {need}"
         return lab + (f", {i['rot'].strip()}" if i["rot"] and not i["owned"] else "")
 
+    if r["basics"]:
+        print(f"  Basics: {r['basics'][0]}. {r['basics'][1]}.")
     if not r["swaps"]:
         print(f"\n  No swap is worth making: nothing among {r['candidates']} legal lands gains "
               f"{LAND_PLAN_MIN_GAIN} points and holds on fresh shuffles.")
@@ -10769,6 +10872,9 @@ def cmd_lands(args):
             f"{c} {r['sources'][c]}" + (f" → {r['sources_after'][c]}"
                                         if r["sources_after"][c] != r["sources"][c] else "")
             for c in r["colors"]))
+        if r["basics"] and r["basics"][0] != r["basics_after"][0]:
+            print(f"  Basics: {r['basics'][0]} → {r['basics_after'][0]}. "
+                  f"{r['basics_after'][1]}.")
         if r["life"][1] > r["life"][0]:
             print(f"  Life: {r['life'][1]} lands would cost life to enter or use, "
                   f"{r['life'][0]} now.")
@@ -10798,6 +10904,34 @@ def cmd_lands(args):
         print(f"  python3 scripts/deck.py swap {d['id']} --package "
               + " ".join(f'"{s["cut"]}={s["add"]}"' for s in r["swaps"]))
     return 0
+
+
+def _basics_line(cards, carddata, ctx):
+    """The plan's Basics line: how many the deck runs and what asks for one, or None when
+    nothing does. A list so short that a search finds nothing is what five simulated turns
+    cannot show."""
+    have, lands = 0, []
+    for q, n, _s, _c in cards:
+        base = n.lower()[len("snow-covered "):] if n.lower().startswith("snow-covered ") else n.lower()
+        if base in BASICS:
+            have += q
+        elif "Land" in _primary_type((carddata.get(n.lower()) or {}).get("type") or ""):
+            m = _land_model(n, carddata, "WUBRG")
+            if m["fetch"] is not None and not m.get("fetch_typed"):
+                lands += [n] * q
+    names = lands + list(ctx["search"])
+    if not names and not ctx["basic_in_play"]:
+        return None
+    many = [n for n, k in ctx["search"].items() if k > 1]
+    parts = []
+    if names:
+        parts.append(f"{len(names)} card(s) here search for one ({', '.join(names[:5])}"
+                     + (", …" if len(names) > 5 else "") + ")")
+        if many:
+            parts[-1] += f", {', '.join(many[:3])} for more than one"
+    if ctx["basic_in_play"]:
+        parts.append(f"{', '.join(ctx['basic_in_play'][:3])} needs one or more in play")
+    return have, "; ".join(parts)
 
 
 def _print_spell_lands(r):

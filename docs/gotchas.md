@@ -9948,6 +9948,31 @@ untapped ones not yet in the deck cost 0.0 points for a basic, and the tapped on
 the dashboard and the Builder show the land count without them; `lands --all` / `--craft` plan only
 real lands; and the mana lost by casting the spell instead of playing it is not priced.
 
+**Basics and self-sacrificing lands (2026-12-29).** A list of 44 spell-land swaps measured by a
+throwaway script (which never asked `land_keep_reason`) had to be corrected twice, by the owner
+asking "were sac-lands taken into account?" and then "was the number of basics checked?". The
+planner itself failed the first question and half of the second:
+- *A land that sacrifices itself.* It is a second landfall trigger, a land for the graveyard and a
+  sacrifice, and the simulation sees one land. The old plans cut Fabled Passage and Prismatic Vista
+  from Bumi's deck (119) for Command Tower and Reflecting Pool, and Vibrant Cityscape from deck 88
+  for Brushland. With three cards that pay for it, or a commander that does (Hamza), such a land is
+  now swapped only for another. `_LP_LAND_YARD_RE` is the list beside landfall: playing or returning
+  lands from your graveyard, counting them there, or a trigger on one being sacrificed. PAYING a land
+  as a cost (Zuran Orb) and an ultimate's emblem are not on it.
+- *Basics.* A card that searches counted as ONE search however often it could, a deck with no fetch
+  land was not checked at all, and nothing stopped an added basic fetch from outnumbering the
+  basics. `basic_search_count` reads the printed number, 3 for "up to X" and 5 for a card that can
+  search again and again (Threats Around Every Corner, The Earth King). Those two are planning
+  figures, not measurements. A card counting basics in play (Phylath) keeps every one, and the plan
+  prints a `Basics:` line naming what searches for one and what enchants one (Ossification).
+
+Fifteen decks replanned before and after: the plans lost every swap of a sac-land for an ordinary
+land (deck 119 from +3.9 points to +0.5, 89 from +3.5 to +1.3, 105 from +1.3 to nothing), and
+still trade one such land for a better one (Fabled Passage for Marsh Flats in 106). Run time is
+unchanged. **Residuals:** the check asks for one basic per search and never counts a fetch REPLAYED
+from the graveyard; a search for one basic type (Koth's Mountain) is met by any basic; and one or
+two payoffs only print "gives up: its second landfall".
+
 **Residuals.** A search that costs mana ("{1}, {T}, Sacrifice …": Shire Terrace, Demolition
 Field) is played as if the mana were free, so such a land reads a little high. Life paid for
 mana is free here (the `Life:` line counts such lands). A land

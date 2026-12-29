@@ -28,7 +28,7 @@
 #: archetype: draws on every creature entering. DISTINCT from deck 78 (Bant, but Ally trigger-doubling in combat)
 #: archetype: and deck 94 (Simic counters): this one is a value-blink engine.
 #: protect: Galadriel, Light of Valinor; Y'shtola Rhul; Silver Surfer, Cosmic Voyager; Captain Marvel, Shooting Star
-#: tier: A — owner's call, 2026-11-05, matching the metrics floor: the deck has interaction 13 and card advantage
+#: tier: A — owner's call, 2026-11-05, matching the metrics floor: the deck has interaction 14 and card advantage
 #: tier: 11, on the A line scaled to 100 cards, so cutting an interaction piece drops the floor to B. What the floor
 #: tier: cannot see: every blink re-fires an enters trigger, and Y'shtola, Silver Surfer, Elesh Norn and Panharmonicon
 #: tier: multiply them, so Galadriel's modes (mana, a team counter, scry-and-draw) pay out several times a turn.
@@ -108,6 +108,7 @@
 #: notes: lifegain only (48.9), an Annex in place of the basics (49.3, tapped cost 3.4).
 #: notes: 2026-12-27 land review, nothing applied: −Gathering Place +Windswept Heath, −Gleaming Bastion +Misty Rainforest, −Plains +Verdant Catacombs, −Island +Yavimaya Coast measured +0.9 on curve (inside the noise). The lands that gain 1 life stay on purpose: 13 cards here pay off gaining life.
 #: notes: 2026-12-27 lands, second pass (owner; newly owned): −1 Island +Hengegate Pathway, −Willowrush Verge +Adarkar Wastes, −1 Forest +Flooded Strand. `consistency --tempo`, one land a turn: 49.3% → 50.7% on curve.
+#: notes: 2026-12-29 spells you can also play as lands (owner): −Island +Witch Enchanter. Artifact and enchantment removal in a land slot; basics 13 -> 12.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Galadriel, Light of Valinor (HOC) 32
@@ -219,6 +220,7 @@
 1 Thornwood Falls (FDN) 269
 3 Forest (FRA) 289
 1 Flooded Strand (MH3) 220
-4 Island (FRA) 283
+3 Island (FRA) 283
+1 Witch Enchanter // Witch-Blessed Meadow (MH3) 239
 1 Hengegate Pathway // Mistgate Pathway (KHM) 260
 6 Plains (FRA) 281
