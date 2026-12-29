@@ -6245,6 +6245,17 @@ is a draw. Tezzeret's +1 under Encroaching Mycosynth was noted the same week and
 family: the card the ability creates or taps is a cost the classifier cannot price. Measure the
 pool count before widening.
 
+**2026-12-29 — damage "to each of N targets".** Every damage pattern wanted "to target", "to any
+target" or "to up to N target" straight after the size, so a spell hitting SEVERAL creatures scored
+nothing while its one-target twin counted. Found on Spinning Wheel Kick ("deals damage equal to its
+power to each of X target creatures and/or planeswalkers"), a card just added to deck 125 as removal
+that left the deck's interaction count unmoved. One pattern now reads all three sizes (fixed, X,
+"equal to …") with the family's player guard. Pool: 15 cards gained Removal, all read, 0 false
+positives. Roster: decks 103 (17 → 18) and 125 (14 → 15); **0 tier floors moved**. Still unread, a
+separate shape: the fixed-size optional second target ("3 damage to up to one OTHER target
+creature", Sol'Kanar; "2 damage to target opponent and 2 damage to up to one target creature",
+Rakdos Firewheeler).
+
 ## [K-13] A literal type-name search cannot see the choose-a-type category — and the false negative reads as an answer
 
 **A literal type-name search cannot see the choose-a-creature-type category, and a false

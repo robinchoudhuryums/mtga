@@ -2236,6 +2236,16 @@ _ROLE_PATTERNS = {
         # guard is kept anyway, since "to up to one target player" is the same reach the
         # sibling patterns exclude.
         r"deals? damage equal to [^.]{0,80}?to up to \w+ (?:an)?(?:other )?target (?!player|opponent)\w+",
+        # "to EACH OF <n> target(s)" (2026-12-29) — the several-targets templating. Every
+        # damage pattern here wants "to target", "to any target" or "to up to N target"
+        # straight after the size, so a spell that hits SEVERAL creatures read as nothing
+        # while its one-target twin scored: Spinning Wheel Kick ("damage equal to its power
+        # to each of X target creatures"), Volcanic Salvo, Dual Shot, Crackle with Power.
+        # One pattern for all three sizes (fixed, X, "equal to …"), so the family cannot
+        # split again. Same player guard as the siblings above: "each of up to two target
+        # players" is reach, not an answer.
+        r"deals? (?:(?:\w+ times )?(?:\d+|x) damage|damage equal to [^.]{0,80}?) to each of "
+        r"(?:up to )?\w+ (?:or \w+ )?(?:other )?targets?\b(?! (?:players?|opponents?)\b)",
         # TARGET-FIRST word order. The two patterns above both assume "equal to X"
         # precedes "to target"; Magic also templates it the other way round, and that
         # half was a whitelist hole (G-67). Triumphant Chomp — "deals damage to target
