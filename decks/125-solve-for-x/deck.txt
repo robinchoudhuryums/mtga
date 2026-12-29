@@ -17,10 +17,12 @@
 #: notes: {X}{X}{X} cards best: Astral Cornucopia for X=1 is free at three counters, Mathemagics for X=2 costs {U}{U} at four.
 #: notes: X=0 COUNTS: Stonecoil Serpent and Astral Cornucopia cost nothing at X=0 and still put two counters on Zimone. Do
 #: notes: it only when the card is not needed for more.
-#: notes: IF SHE LEAVES, THE COUNTERS ARE GONE. Swiftfoot Boots, Tyvar's Stand, Heroic Intervention and Slip Out the Back
+#: notes: IF SHE LEAVES, THE COUNTERS ARE GONE unless The Ozolith is out. Swiftfoot Boots, Tyvar's Stand, Heroic Intervention and Slip Out the Back
 #: notes: keep her; phasing out keeps her counters. Do not add bounce or blink aimed at her.
 #: notes: PARADOX ENGINE untaps nonland permanents only, so it does nothing for lands or for land creatures.
-#: notes: BROODGUARD ELITE: warp it for {X}{G}; at end of turn its counters move to Zimone, and it can be cast again later.
+#: notes: THE OZOLITH keeps Zimone's counters when she leaves. Recast her in your first main phase, move them to her at
+#: notes: combat, and cast the X spell in your second. Doubling Season, Vorinclex and Innkeeper's Talent (level 3) double
+#: notes: them going onto the Ozolith and again coming off.
 #: notes: Branching Evolution, Doubling Season, Dr. M'Benga, Vorinclex and Innkeeper's Talent (level 3) double her two
 #: notes: counters per spell; Zimone, Paradox Sculptor doubles all the counters already on her.
 #: notes: TUTORS (Green Sun's Zenith, Finale of Devastation, Chord of Calling) want the non-X creatures: Vorinclex,
@@ -39,7 +41,8 @@
 #: notes: 2026-12-28 Unstoppable Plan in for Gadwick, the owner's call. The owner passed on cutting Doubling Season for
 #: notes: Lost in the Maze.
 #: notes: 2026-12-28 three more, the owner's call: Rashmi, Primo and Birds of Paradise out; The Great Henge, Valgavoth's
-#: notes: Onslaught and Lost in the Maze in. Suggested next: The Ozolith.
+#: notes: Onslaught and Lost in the Maze in.
+#: notes: 2026-12-29 The Ozolith in for Broodguard Elite, the owner's call.
 #: notes: LOST IN THE MAZE: tap Zimone or any mana creature in response to removal and it has hexproof.
 #: notes: THE GREAT HENGE: an X creature cast at X=0 dies before its counter arrives.
 #: notes: UNSTOPPABLE PLAN untaps in your own end step, so tap everything on your turn and hold an X instant for theirs.
@@ -69,7 +72,6 @@
 1 Valgavoth's Onslaught (DSK) 204
 1 Stonecoil Serpent (ELD) 235
 1 Voracious Hydra (M20) 200
-1 Broodguard Elite (EOE) 175
 
 # X spells — answers and protection
 1 Expansive Reapplication (YSOS) 18
@@ -101,6 +103,7 @@
 1 Vorinclex, Monstrous Raider (KHM) 199
 1 Spark Double (WAR) 68
 1 Zimone, Paradox Sculptor (FDN) 126
+1 The Ozolith (IKO) 237
 
 # Mana
 1 Jadzia Dax, Living Legacy (TRK) 204
@@ -162,7 +165,6 @@
 #~ +Awaken the Woods | X creature lands; Paradox Engine and Kinnan do not see lands
 #~ +Leyline of Abundance | second Badgermole Cub effect; free in the opening hand, four mana otherwise
 #~ +Mass Manipulation | takes X creatures or planeswalkers; four blue pips
-#~ +The Ozolith | keeps Zimone's counters when she leaves
 #~ +Simic Ascendancy | alternate win at twenty growth counters
 #~ +Enduring Vitality | every creature taps for any colour
 #~ +Dr. Leonard "Bones" McCoy | flash; returns a permanent, or brings Zimone back if she dies

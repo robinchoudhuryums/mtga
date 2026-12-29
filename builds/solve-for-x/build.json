@@ -1165,10 +1165,10 @@
    }
   },
   "Broodguard Elite": {
-   "group": "Spice",
-   "text": "In the deck since 2026-12-28, for Hangarback Walker. Warp it for {X}{G}: Zimone triggers, and at end of turn its X counters move to her. You then cast it again on a later turn from exile. Two X spells in one card, and Dr. M'Benga or Branching Evolution doubles the counters on the way in and again on the move.",
+   "group": "Cut",
+   "text": "Cut 2026-12-29 for The Ozolith (your call). Two X spells in one card, and its counters end up on Zimone. Still the first X creature to bring back.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b6251a68d38a"
    }
   },
   "Nissa, Steward of Elements": {
@@ -1607,9 +1607,9 @@
   },
   "Troyan, Gutsy Explorer": {
    "group": "Cut",
-   "text": "Cut 2026-12-28 for Delighted Halfling. Two mana toward spells of mana value 5 or more or with X, and he can loot. He costs three, the same as Zimone and now Rishkar, so he's harder to fit than before.",
+   "text": "Cut 2026-12-28 for Delighted Halfling. Two mana toward spells of mana value 5 or more or with X, and he can loot. He costs three, the same as Zimone, and does nothing the turn he lands. Every mana piece in the deck costs less or makes more. Enduring Vitality comes first if a slot opens.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b6251a68d38a"
    }
   },
   "Finale of Revelation": {
@@ -1635,9 +1635,9 @@
   },
   "Hangarback Walker": {
    "group": "Cut",
-   "text": "Cut 2026-12-28 for Broodguard Elite (your call). A good use of Zimone's discount, but it pays off when it dies and the deck can't make that happen.",
+   "text": "Cut 2026-12-28 (your call). A good use of Zimone's discount, but it pays off when it dies and the deck can't make that happen.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b6251a68d38a"
    }
   },
   "March of Swirling Mist": {
@@ -1761,9 +1761,9 @@
   },
   "Stonecoil Serpent": {
    "group": "In the deck",
-   "text": "Any mana casts it, and it's free at X=0 when you only need the Zimone trigger. Trample, reach and protection from multicoloured cards. Still, it's the plainest X creature here: a body and nothing else. The first cut for The Ozolith.",
+   "text": "Any mana casts it, and it's free at X=0 when you only need the Zimone trigger. Trample, reach and protection from multicoloured cards. The plainest X creature here, so it's the next one to cut, but The Ozolith now saves its counters when it dies.",
    "graded_at": {
-    "125": "b39d4a578e18"
+    "125": "b6251a68d38a"
    }
   },
   "Voracious Hydra": {
@@ -2138,10 +2138,10 @@
    }
   },
   "The Ozolith": {
-   "group": "Counters",
-   "text": "One mana. When Zimone or an X creature leaves play, its counters go here, and at your next combat they all move to one creature. The deck's worst problem is losing Zimone's counters with her, and this is the only card here that gives them back.",
+   "group": "In the deck",
+   "text": "In the deck since 2026-12-29, for Broodguard Elite. When Zimone or an X creature leaves play, its counters go here, and at your next combat they all move to one creature. Recast Zimone first, move them at combat, then cast the X spell. Doubling Season, Vorinclex and Innkeeper's Talent at level 3 double them going on and again coming off.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b6251a68d38a"
    }
   },
   "Simic Ascendancy": {
@@ -2395,7 +2395,7 @@
   "Broodguard Elite": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "b6251a68d38a"
    }
   },
   "Nissa, Steward of Elements": {
@@ -2772,8 +2772,8 @@
   },
   "Troyan, Gutsy Explorer": {
    "S": {
-    "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "m": "★",
+    "graded_at": "b6251a68d38a"
    }
   },
   "Finale of Revelation": {
@@ -2797,7 +2797,7 @@
   "Hangarback Walker": {
    "S": {
     "m": "★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "b6251a68d38a"
    }
   },
   "March of Swirling Mist": {
@@ -2905,7 +2905,7 @@
   "Stonecoil Serpent": {
    "S": {
     "m": "★★",
-    "graded_at": "b39d4a578e18"
+    "graded_at": "b6251a68d38a"
    }
   },
   "Voracious Hydra": {
@@ -3229,7 +3229,7 @@
   "The Ozolith": {
    "S": {
     "m": "★★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b6251a68d38a"
    }
   },
   "Simic Ascendancy": {
@@ -3515,6 +3515,92 @@
     "Swiftfoot Boots",
     "Thassa's Intervention",
     "The Great Henge",
+    "Tyvar's Stand",
+    "Unstoppable Plan",
+    "Valgavoth's Onslaught",
+    "Valley Floodcaller",
+    "Verdant Catacombs",
+    "Voracious Hydra",
+    "Vorinclex, Monstrous Raider",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Yavimaya Coast",
+    "Zimone, Infinite Analyst",
+    "Zimone, Paradox Sculptor"
+   ],
+   "b6251a68d38a": [
+    "Anina, Natural Parallelist",
+    "Astral Cornucopia",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Within",
+    "Berta, Wise Extrapolator",
+    "Bloom Tender",
+    "Blue Sun's Twilight",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Branching Evolution",
+    "Breeding Pool",
+    "Chord of Calling",
+    "Chrome Host Seedshark",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Doppelgang",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Dreamroot Cascade",
+    "Expansive Reapplication",
+    "Fanatic of Rhonas",
+    "Finale of Devastation",
+    "Forest",
+    "Geometer's Arthropod",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Goldvein Hydra",
+    "Green Sun's Zenith",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hydroid Krasis",
+    "Incubation Druid",
+    "Innkeeper's Talent",
+    "Island",
+    "Jadzia Dax, Living Legacy",
+    "Jin-Gitaxias // The Great Synthesis",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kami of Whispered Hopes",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Leyline Immersion",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Mana Sculpt",
+    "Mathemagics",
+    "Minamo, School at Water's Edge",
+    "Mind into Matter",
+    "Misty Rainforest",
+    "Nyxbloom Ancient",
+    "Ornate Imitations",
+    "Otawara, Soaring City",
+    "Paradox Engine",
+    "Pest Infestation",
+    "Pull from Tomorrow",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Repulsive Mutation",
+    "Restless Vinestalk",
+    "Rishkar, Peema Renegade",
+    "Scalar Scholar",
+    "Selvala, Heart of the Wilds",
+    "Slip Out the Back",
+    "Spark Double",
+    "Spectral Denial",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Swiftfoot Boots",
+    "Thassa's Intervention",
+    "The Great Henge",
+    "The Ozolith",
     "Tyvar's Stand",
     "Unstoppable Plan",
     "Valgavoth's Onslaught",
