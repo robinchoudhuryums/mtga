@@ -9922,6 +9922,32 @@ land, 35 for one legal everywhere. On the lists from before the December round, 
 round chose for those three lands gains 0.3 points or more. A land with an ability, or one that
 is an artifact or creature, also keeps the theme rows, with a land as the suggested cut.
 
+**Spells you can play as lands (2026-12-29).** Bridgeworks Battle and Sink into Stupor went into
+deck 125 by hand, for a Forest and an Island, because every land question here read a card by its
+FRONT face. That is right for the 31 pool cards whose land back is reached by transforming (BS2-11
+and G-37 fixed exactly that over-count) and wrong for the 50 whose back is played from hand.
+`lib.spell_land_text` tells them apart, reading the back's "(Transforms from …)" and the front's
+"transform": Sidequest: Catch a Fish says it only on the front. What each reader does with it:
+- *Source counts* (`deck_source_profile`): a source of its land face's colours, listed under its own
+  label, and not in the land count.
+- *Opening hand and land drops* (`opening_land_stats`): a land against screw and toward every drop,
+  never toward flood, since with lands enough you cast it.
+- *`consistency --tempo` and the planner*: a land drop like any other, played after an equal card
+  that is only a land. It meets no type gate.
+- *`suggest --lands`*: a list of its own under the table. Ranked beside duals, a one-colour land
+  would sit last and never be read.
+- *`lands <id>`*: never a cut ("it is also a spell"), and never in the package search, which adds
+  for mana alone and would always prefer the basic. Instead each is priced as a replacement for the
+  land it costs least to lose, with the spell's text beside the figure. Cards whose land faces
+  behave alike are measured once, so the list adds 3 to 6 seconds.
+
+Measured at landing: 12 decks run one or more and gained 1 or 2 sources; **0 tier floors moved**, no
+rationale went stale, and the 37 castability shortfalls are the same 37. On deck 125 the four
+untapped ones not yet in the deck cost 0.0 points for a basic, and the tapped ones 0.2 to 0.3.
+**Residuals:** `suggest-homes` still places such a card by theme, as a spell; the `stats` type table,
+the dashboard and the Builder show the land count without them; `lands --all` / `--craft` plan only
+real lands; and the mana lost by casting the spell instead of playing it is not priced.
+
 **Residuals.** A search that costs mana ("{1}, {T}, Sacrifice …": Shire Terrace, Demolition
 Field) is played as if the mana were free, so such a land reads a little high. Life paid for
 mana is free here (the `Life:` line counts such lands). A land

@@ -615,6 +615,27 @@ def primary_type(type_line):
     return "Other"
 
 
+def spell_land_text(type_line, text):
+    """The LAND face's rules text of a spell you may play as a land instead (Sink into Stupor
+    // Soporific Springs), or "" for any other card.
+
+    A MODAL card's back is played straight from hand, so it is a land drop whenever you want
+    one. A TRANSFORMING card with a land back (Ojer Axonil, Growing Rites of Itlimoc) is
+    not: that land is reached by the front's ability. Of the pool's 81 nonland // Land cards
+    50 are modal; the other 31 say "(Transforms from …)" on the back or "transform" on the
+    front, and both are read because one of them (Sidequest: Catch a Fish) says it only on
+    the front. `primary_type` still calls every one of them by its front, which is right for
+    a curve or a role; only a question about LAND DROPS asks this."""
+    types, faces = (type_line or "").split(" // "), (text or "").split(" // ")
+    if len(types) != 2 or len(faces) != 2:
+        return ""
+    if primary_type(types[0]) == "Land" or primary_type(types[1]) != "Land":
+        return ""
+    if "(transforms from" in faces[1].lower() or re.search(r"\btransform", faces[0], re.I):
+        return ""
+    return faces[1].strip()
+
+
 def mana_value(cost):
     """Mana value of ONE cost string: generic numbers plus one per non-generic symbol.
 

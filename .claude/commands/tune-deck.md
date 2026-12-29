@@ -195,7 +195,9 @@ Read the actual card text — never judge by mana value or a single subtype:
    `suggest --lands` ranks adds; `lands` searches for a PACKAGE, names each cut, and measures
    the set on fresh shuffles (5–45 seconds; it prints, never writes). Read both printed texts
    of each swap, its `gives up:` and `deck note:` lines, and the `kept:` list — a land kept
-   for its ability is the owner's call to release with `--allow-cut "<land>"`. Carry the
+   for its ability is the owner's call to release with `--allow-cut "<land>"`. Read its last list too,
+   the spells you can also play as a land: each shows what the mana loses, often nothing, for a
+   spell in a land's slot (Brawl decks only; no Standard set has them now). Carry the
    `swap --package` line into the Recommended-changes block with the package gain beside it.
 5d. **`python3 scripts/deck.py consistency <id> --tempo` — what the tapped lands cost
    (2026-10-28).** The access table above cannot see the turn a tapland costs; `--tempo`

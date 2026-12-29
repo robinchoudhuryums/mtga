@@ -241,6 +241,98 @@ class TestPlan:
         assert not set(r["unpriced"]) & set(r["info"])
 
 
+class TestSpellsPlayableAsLands:
+    """2026-12-29: Bridgeworks Battle and Sink into Stupor were found for deck 125 by hand,
+    because every land question read a card by its front face alone."""
+
+    def _face(self, name):
+        cd = D.load_card_data()[name.lower()]
+        return D.lib.spell_land_text(cd["type"], cd["text"])
+
+    @pytest.mark.parametrize("name, made", [
+        ("Sink into Stupor // Soporific Springs", "{U}"),
+        ("Bridgeworks Battle", "{G}"),                       # the front name alone resolves too
+        ("Stump Stomp // Burnwillow Clearing", "{R} or {G}"),
+        ("Jwari Disruption // Jwari Ruins", "{U}")])
+    def test_a_modal_card_has_a_land_face(self, name, made):
+        assert f"Add {made}." in self._face(name)
+
+    @pytest.mark.parametrize("name", [
+        "Ojer Axonil, Deepest Might // Temple of Power",      # transforms on dying
+        "Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun",
+        "Sidequest: Catch a Fish // Cooking Campsite",        # says it only on the front
+        "Needleverge Pathway // Pillarverge Pathway",         # already a land
+        "Jidoor, Aristocratic Capital // Overture", "Lightning Helix", "Forest"])
+    def test_a_card_that_is_no_choice_of_land_has_none(self, name):
+        cd = D.load_card_data().get(name.lower()) or {"type": "Basic Land — Forest", "text": ""}
+        assert D.lib.spell_land_text(cd["type"], cd["text"]) == ""
+
+    def test_it_is_a_source_and_a_land_drop_but_not_a_land(self):
+        cards = [(8, "Forest", "", ""), (1, "Stump Stomp // Burnwillow Clearing", "", ""),
+                 (1, "Bridgeworks Battle // Tanglespan Bridgeworks", "", ""),
+                 (1, "Ojer Axonil, Deepest Might // Temple of Power", "", "")]
+        src, nlands, total, notes = D.deck_source_profile(cards, {}, {}, D.load_card_data())
+        assert (nlands, total) == (8, 11) and (src["G"], src["R"]) == (10, 1)
+        assert D.spell_land_count(notes) == 2
+        assert [n for _q, n in notes["spell"]] == [
+            "Bridgeworks Battle // Tanglespan Bridgeworks (G, tapped unless you pay life)",
+            "Stump Stomp // Burnwillow Clearing (R/G, tapped)"]
+
+    def test_the_opening_hand_counts_it_against_screw_and_never_toward_flood(self):
+        plain, more = D.opening_land_stats(100, 35), D.opening_land_stats(100, 35, spell_lands=2)
+        lands = D.opening_land_stats(100, 37)
+        assert more["flood"] == plain["flood"] < lands["flood"]
+        assert more["screw"] == lands["screw"] < plain["screw"]
+        assert all(more[k] == lands[k] > plain[k] for k in ("hit2", "hit3", "hit4"))
+        assert more["keepable"] > lands["keepable"] > plain["keepable"]
+        assert more["keepable"] + more["screw"] + more["flood"] == pytest.approx(1)
+        assert D._keepable_at(35, 100, 2) == more["keepable"]
+        assert D._keepable_at(35, 100) == pytest.approx(plain["keepable"])
+
+    def test_the_two_simulations_read_the_same_card(self):
+        cd = D.load_card_data()
+        name = "Sink into Stupor // Soporific Springs"
+        names, models = D._land_slots([(1, name, "", ""), (1, "Lightning Helix", "", "")], cd, None)
+        assert names == [name, None] and models[1] is None
+        assert (models[0]["free"], models[0]["enter"], models[0]["spell"]) == (U, "shock", True)
+        assert not models[0]["types"]                         # not an Island: it meets no gate
+
+    def test_the_simulation_plays_a_card_that_is_only_a_land_first(self):
+        # One land drop, two equal candidates: the colourless extra only the plain land makes
+        # shows which was played. The names would pick the spell on their own.
+        spell = D._spell_land_model("Zz", "{T}: Add {U}.")
+        plain = land("Aa", "{T}: Add {U}.\n{T}: Add {B}.")
+        for hand in ([spell, plain], [plain, spell]):
+            assert D._sim_play(hand + [None] * 10, {U: 1}, 1) == [U | B]
+
+    def test_it_is_never_proposed_as_a_cut(self):
+        assert "also a spell" in _reason("Sink into Stupor // Soporific Springs")
+
+    def test_the_land_recommender_lists_them_apart(self):
+        d = D.find_deck("125")
+        _m, cards = D.parse_deck_file(d["path"])
+        have = {D._ms_key(n) for _q, n, _s, _c in cards}
+        res = D.suggest_lands(d, limit=0)
+        spells = {p["name"]: p for p in res["spells"]}
+        assert "Jwari Disruption // Jwari Ruins" in spells
+        assert not {D._ms_key(n) for n in spells} & have      # singleton
+        assert all(set(p["produces"]) <= set("UG") for p in spells.values())
+        assert not set(spells) & {p["name"] for p in res["picks"]}
+        assert not any(p["face"] for p in res["picks"])
+
+    def test_the_plan_prices_a_spell_against_the_land_it_replaces(self, quick, monkeypatch):
+        monkeypatch.setattr(D, "LAND_FIT_GAMES", 200)
+        d = D.find_deck("125")
+        r = D.plan_lands(d, max_swaps=1, retest_games=100, spells=True)
+        assert r["spells"] and [g["gain"] for g in r["spells"]] == sorted(
+            (g["gain"] for g in r["spells"]), reverse=True)
+        named = [p["name"] for g in r["spells"] for p in g["cards"]]
+        assert len(named) == len(set(named)) and "Jwari Disruption // Jwari Ruins" in named
+        assert not {g["cut"] for g in r["spells"]} & set(r["kept"])
+        assert not set(named) & {s["add"] for s in r["swaps"]}
+        assert D.plan_lands(d, max_swaps=1, retest_games=100)["spells"] == []
+
+
 class TestCommandLine:
     @pytest.mark.parametrize("args, said", [
         (["--owned", "--unowned"], "contradict"), (["--max", "0"], "at least 1"),

@@ -816,7 +816,8 @@ is protecting.
   `--allow-cut "<land>"` lifts one, `--keep "<land>"` adds one. It never adds a true fetch
   past the lands it can find. **`--decks 84-124` / `--all` plan many decks, `--craft N` ranks
   the unowned lands on top of each owned plan** (minutes; saved per deck, so rerun to resume).
-  **`suggest-homes <land>` measures the land in every deck** and names a LAND as the cut. **Read both texts before applying, and the `Life:` line**: life
+  **`suggest-homes <land>` measures the land in every deck** and names a LAND as the cut. **A spell you can play as a land** (`lib.spell_land_text`) is priced
+  apart, never cut. **Read both texts before applying, and the `Life:` line**: life
   paid for mana costs nothing here, so it likes fetches and painlands more than you may.
   **Residuals:** a choose-a-colour land and a Pathway are priced as true duals; nonland mana
   is not counted; it plays five turns, so a late-game cost is invisible. [G-90]

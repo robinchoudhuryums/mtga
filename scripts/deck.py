@@ -7538,7 +7538,7 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
             out[col] = gated_source_credit(en, _deck_nlands + 1)
         return out
 
-    picks = []
+    picks, spells = [], []
     for r in pool:
         name = (r.get("Card Name") or "").strip()
         nl = name.lower()
@@ -7555,10 +7555,21 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
         # front). Those are reached by TRANSFORMING, never by a land drop — maindeck one
         # and the deck is a land short with INV-04 seeing nothing wrong, because the line
         # is a perfectly valid card line. G-37's live residual; the G-63 TYPE-column shape.
-        if _primary_type(r.get("Type") or "") != "Land":
+        # A MODAL card's land back IS a land drop (`lib.spell_land_text`, 2026-12-29), so it
+        # is read by its land face and listed apart, in `spells`: next to real duals a
+        # one-colour land would rank last, and what makes it worth a slot is its spell.
+        face = lib.spell_land_text(r.get("Type"), r.get("Card Text"))
+        if face and (only is not None or not _candidate_castability(
+                front_face_cost((mana_map.get(nl) or [""])[0] or ""), card_colors(r.get("Color(s)")),
+                deck_colors, _ident_lock)[0]):
+            continue
+        if _primary_type(r.get("Type") or "") != "Land" and not face:
             continue
         if apply_fmt and lkey not in {x.strip() for x in (r.get("Legalities") or "").split(";")}:
             continue
+        full_text = r.get("Card Text") or ""
+        if face:
+            r = dict(r, **{"Card Text": face, "Type": "Land", "Color(s)": ""})
         txt = (r.get("Card Text") or "")
         # What the land PRODUCES, from its text (`lib.land_production`, BS8-02). The old
         # test was identity plus a bare `{W}` scan, which is EMPTY for every "Add one mana
@@ -7640,7 +7651,7 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
         # score already discounts it; this is what lets a human tell WHY.
         restricted = "spend this mana only" in low
         util, util_label = _land_utility(txt)
-        picks.append({
+        (spells if face else picks).append({
             "name": name, "rarity": (r.get("Rarity") or "").strip(), "owned": h,
             "in_deck": have_in_deck,
             "fix": fix, "syn": syn, "short": short, "score": round(fix + syn + short, 2),
@@ -7654,7 +7665,7 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
             "produces": "".join(c for c in "WUBRG" if c in on_color),
             "tapped": tapped, "cond_tapped": cond_tapped, "cond_label": cond_label,
             "restricted": restricted,
-            "text": txt, "matches": sorted(set(tags) & central),
+            "text": full_text, "face": face, "matches": sorted(set(tags) & central),
             # G-30 on a WILDCARD-SPEND surface. `check`, `wildcards` and `wishlist --rank`
             # all flag a rotating craft target; this recommender — which exists to be
             # spent on — said nothing, and deck 28's plan bought four rotating cards past
@@ -7687,9 +7698,21 @@ def suggest_lands(d, unowned=False, owned=False, limit=20, fmt=None, any_format=
                            if owned_rows else None)}
     if limit and limit > 0:
         picks = picks[:limit]
-    return {"ok": True, "colors": deck_colors, "picks": picks, "fmt": fmt,
+    # Most colours, then untapped, then the spell that shares the most with the deck.
+    spells.sort(key=lambda p: (-len(p["produces"]), p["tapped"] and not p["cond_tapped"],
+                               -p["syn"], p["name"].lower()))
+    return {"ok": True, "colors": deck_colors, "picks": picks, "spells": spells, "fmt": fmt,
             "apply_fmt": apply_fmt, "has_leg": has_leg, "sources": sources, "deficit": deficit,
             "owned_info": owned_info}
+
+
+_SPELL_LANDS_SHOWN = 8
+
+
+def _spell_land_enters(p):
+    """How a spell's land face arrives, in words, from its `suggest_lands` row."""
+    return "tapped unless you pay 3 life" if p["cond_tapped"] else (
+        "tapped" if p["tapped"] else "untapped")
 
 
 def cmd_suggest_lands(args, d):
@@ -7734,6 +7757,18 @@ def cmd_suggest_lands(args, d):
     if rotting:
         print(f"\n⚠ {rotting} craft pick(s) rotate out of Standard this year or next — "
               "see `deck.py rotation` before spending a wildcard.")
+    if res["spells"]:
+        top = res["spells"][:_SPELL_LANDS_SHOWN]
+        print(f"\nSpells you can also play as a land ({len(res['spells'])} legal here; not ranked "
+              "against the lands above — the spell is what earns the slot):")
+        for p in top:
+            have = f"×{p['owned']}" if p["owned"] else "craft"
+            rot = f" {p['rot']}" if p.get("rot") and not p["owned"] else ""
+            print(f"  {have:5} {p['name'][:52]:52} {(p['rarity'] or '?')[:8]:8} "
+                  f"{p['produces']:4} {_spell_land_enters(p)}{rot}")
+        print(("  …" if len(res["spells"]) > len(top) else "  ")
+              + f"`deck.py lands {d['id']}` prints their text and what taking a land out for one "
+                "costs the mana.")
     if getattr(args, "full", False):
         import textwrap
         print("\n── Oracle text of the top picks (grade the ability, not just the fixing) ──")
@@ -8449,24 +8484,33 @@ def joint_source_plan(N, sources, turn, pips, target, on_play=True, cap=None):
     return plan
 
 
-def opening_land_stats(N, lands, on_play=True):
+def opening_land_stats(N, lands, on_play=True, spell_lands=0):
     """Opening-hand + land-drop consistency for a deck of N with `lands` lands:
     keepable (2–5 lands in the opening 7), screw (0–1), flood (6–7), and P(≥n lands
-    by turn n) for n=2,3,4 (land-drop consistency). All exact hypergeometric."""
+    by turn n) for n=2,3,4 (land-drop consistency). All exact hypergeometric.
+
+    `spell_lands` is how many more cards are spells you can play as lands. Each one is a
+    land when you are short and a spell when you are not, so it counts against screw and
+    toward every land drop, and never toward flood: keepable is at least two land drops
+    and at most five cards that are only lands."""
     seven = math.comb(N, 7) if N >= 7 else 0
 
-    def p7(k):  # P(exactly k lands in the opening 7)
-        if not seven or lands < k or N - lands < 7 - k:
+    def p7(k, n):  # P(exactly k of the deck's n such cards in the opening 7)
+        if not seven or n < k or N - n < 7 - k:
             return 0.0
-        return math.comb(lands, k) * math.comb(N - lands, 7 - k) / seven
+        return math.comb(n, k) * math.comb(N - n, 7 - k) / seven
 
-    keepable = sum(p7(k) for k in range(2, 6))
-    screw = sum(p7(k) for k in range(0, 2))
-    flood = sum(p7(k) for k in range(6, 8))
+    drops = lands + spell_lands
+    screw = sum(p7(k, drops) for k in range(0, 2))
+    flood = sum(p7(k, lands) for k in range(6, 8))
+    # Summed directly when there is nothing to tell apart, so an impossible hand (a deck of
+    # fewer than seven cards) stays 0 rather than 1.
+    keepable = (1.0 - screw - flood if spell_lands and seven
+                else sum(p7(k, lands) for k in range(2, 6)))
     return {"keepable": keepable, "screw": screw, "flood": flood,
-            "hit2": hypergeom_at_least(N, lands, cards_seen(2, on_play), 2),
-            "hit3": hypergeom_at_least(N, lands, cards_seen(3, on_play), 3),
-            "hit4": hypergeom_at_least(N, lands, cards_seen(4, on_play), 4)}
+            "hit2": hypergeom_at_least(N, drops, cards_seen(2, on_play), 2),
+            "hit3": hypergeom_at_least(N, drops, cards_seen(3, on_play), 3),
+            "hit4": hypergeom_at_least(N, drops, cards_seen(4, on_play), 4)}
 
 
 def cmd_mana(args):
@@ -8572,7 +8616,9 @@ def cmd_mana(args):
     active = [c for c in "WUBRG" if sources[c] or cards_need[c]]
     if active:
         print("\nColor sources (lands producing each color):")
-        print("  " + "   ".join(f"{c} {sources[c]}" for c in active) + f"   ({nlands} lands)")
+        print("  " + "   ".join(f"{c} {sources[c]}" for c in active) + f"   ({nlands} lands"
+              + (f" and {spell_land_count(source_notes)} playable as a land"
+                 if spell_land_count(source_notes) else "") + ")")
         for line in format_source_notes(source_notes, indent="    "):
             print(line)
         thin, seen_t = [], set()
@@ -8645,7 +8691,8 @@ _SOURCE_KINDS = (("any", "any colour, no extra cost"),
                  ("fetch-type", "land-type fetch (counted for each colour of the deck's lands it can find, typed duals included)"),
                  ("restricted", "spend-only mana (NOT counted — read the restriction)"),
                  ("gated", "colour gated on a land TYPE (counted by the chance a land of that type is out by turn three — G-87)"),
-                 ("entry", "colour only on the turn it enters (NOT counted — it makes {C} after that)"))
+                 ("entry", "colour only on the turn it enters (NOT counted — it makes {C} after that)"),
+                 ("spell", "spell you can play as a land (counted as a source and a land drop, not in the land count)"))
 
 
 def deck_source_profile(cards, by_key, by_name, carddata, meta=None, deck_meta=None):
@@ -8666,6 +8713,10 @@ def deck_source_profile(cards, by_key, by_name, carddata, meta=None, deck_meta=N
     Spend-only mana ("Spend this mana only to cast a creature spell") is NOT counted and
     is reported instead — whether it is a source depends on what you are casting. Mana
     dorks are not lands and are never counted.
+
+    A SPELL YOU CAN PLAY AS A LAND (`lib.spell_land_text`, 2026-12-29) is a source of its
+    land face's colours, listed under `spell`. It is not in `nlands`, which stays the number
+    of cards that are only lands; `land_drops` adds the two for a land-drop question.
 
     `notes` maps each `_SOURCE_KINDS` label to a sorted [(qty, name)] list so a surface
     can print what the count is made of; `_deck_source_counts` drops it for callers that
@@ -8702,6 +8753,14 @@ def deck_source_profile(cards, by_key, by_name, carddata, meta=None, deck_meta=N
         cd = carddata.get(nl)
         tline = (row.get("Type") if row else "") or (cd["type"] if cd else "")
         if "Land" not in _primary_type(tline):
+            back = _spell_land_face(row, cd)
+            if back:
+                made = sorted(land_production(back, commander=_cmdr)["free"], key="WUBRG".index)
+                for col in made:
+                    sources[col] += q
+                how = ("tapped" if tapland_kind(back) == "unconditional" else
+                       "tapped unless you pay life")
+                notes["spell"].append((q, f"{n} ({'/'.join(made)}, {how})"))
             continue
         nlands += q
         colid = (row.get("Color(s)") if row else "") or (cd.get("colors") if cd else "")
@@ -8766,6 +8825,18 @@ def deck_source_profile(cards, by_key, by_name, carddata, meta=None, deck_meta=N
     for k in notes:
         notes[k].sort(key=lambda t: t[1])
     return sources, nlands, total, notes
+
+
+def _spell_land_face(row, cd):
+    """`lib.spell_land_text` of a deck card, from its library row and/or its card data."""
+    return lib.spell_land_text((row.get("Type") if row else "") or (cd or {}).get("type") or "",
+                               (cd or {}).get("text") or (row.get("Card Text") if row else ""))
+
+
+def spell_land_count(notes):
+    """How many cards of a deck are spells it can play as lands, from `deck_source_profile`'s
+    notes."""
+    return sum(q for q, _n in (notes or {}).get("spell", ()))
 
 
 def _deck_source_counts(cards, by_key, by_name, carddata):
@@ -9368,6 +9439,13 @@ def sim_land_model(name, text, type_line, colors_cell=None, commander=None):
             "own_mana": bool(_SIM_OWN_MANA_RE.search(text)) if fetch else False}
 
 
+def _spell_land_model(name, face):
+    """`sim_land_model` for a spell you can play as a land, from its land face's text. The
+    `spell` mark makes the simulation prefer a card that is only a land when both do the
+    job, and makes the planner keep it."""
+    return dict(sim_land_model(name, face, "Land"), spell=True)
+
+
 def _sim_granted(in_play):
     """The basic types the lands in play give every land (Urborg, Yavimaya) — a bitmask."""
     g = 0
@@ -9494,8 +9572,9 @@ def _sim_play(order, w, target, honour=True, on_play=True):
             m = hand[i]
             val = wanted(m["free"] | (m["fetch"] or 0) | m.get("grants", 0), covered)
             if turn < target:
-                return (not up_of(m), m["enter"] in _SIM_LAPSES, val, m["name"])
-            return (up_of(m), val, m["name"])
+                return (not up_of(m), m["enter"] in _SIM_LAPSES, val, not m.get("spell"),
+                        m["name"])
+            return (up_of(m), val, not m.get("spell"), m["name"])
         pick = max(lands, key=score)
         m = hand.pop(pick)
         up = up_of(m)
@@ -9576,7 +9655,8 @@ def tempo_cast_rows(cards, mana, sources, N, by_key, by_name, carddata, *, deck_
         cd = carddata.get(nl)
         tline = (row.get("Type") if row else "") or (cd["type"] if cd else "")
         if "Land" not in _primary_type(tline):
-            deck.extend([None] * q)
+            face = _spell_land_face(row, cd)
+            deck.extend([_spell_land_model(n, face) if face else None] * q)
             continue
         colid = (row.get("Color(s)") if row else "") or (cd.get("colors") if cd else "")
         text = (cd.get("text") if cd else "") or (row.get("Card Text") if row else "") or ""
@@ -9829,6 +9909,8 @@ def land_keep_reason(name, carddata, ctx, *, basics=None, fetches=0, needs=()):
     if note and base not in BASICS:
         return "the deck's notes say to keep it"
     cd = carddata.get(nl) or {}
+    if _spell_land_face(None, cd):
+        return "it is also a spell, and this prices only mana"
     tline = "Basic Land — " + base.title() if base in BASICS else (cd.get("type") or "")
     subs = [t for t in re.split(r"[^\w'-]+", _primary_sub(tline)) if t]
     for sub in subs:
@@ -10012,7 +10094,8 @@ def _land_setup(d, *, owned=False, unowned=False, only=None, cards=None, force=N
         ok=True, meta=meta, cards=cards, carddata=carddata, by_key=by_key, by_name=by_name,
         sources=sources, colors=colors, priced=len(reqs), commander=commander,
         trial=_LandTrial(reqs, commander), names=names, models=models, info=info,
-        unpriced=unpriced, ctx=land_keep_context(meta, cards, carddata),
+        unpriced=unpriced, spells=res["spells"],
+        ctx=land_keep_context(meta, cards, carddata),
         cand={n: _land_model(n, carddata, cmdr_colors) for n in sorted(info)},
         limit=1 if normalize_format(meta.get("format")) in SINGLETON_FORMATS else 4)
 
@@ -10024,19 +10107,24 @@ def _land_model(name, carddata, cmdr_colors):
     if base in BASICS:
         return sim_land_model(name, "", "Basic Land")
     cd = carddata.get(nl) or carddata.get(_ms_key(name)) or {}
+    face = _spell_land_face(None, cd)
+    if face:
+        return _spell_land_model(name, face)
     return sim_land_model(name, cd.get("text") or "", cd.get("type") or "",
                           cd.get("colors") or "", cmdr_colors)
 
 
 def _land_slots(cards, carddata, cmdr_colors):
-    """(names, models): one entry per card copy in deck order, None for a nonland — the
+    """(names, models): one entry per card copy in deck order, None for a card that is no
+    land drop (a spell you can play as a land is one) — the
     order `consistency --tempo` shuffles, so the two price the same games."""
     names, models = [], []
     for q, n, _s, _c in cards:
         nl = n.lower()
         base = nl[len("snow-covered "):] if nl.startswith("snow-covered ") else nl
-        is_land = base in BASICS or "Land" in _primary_type((carddata.get(nl) or {}).get("type")
-                                                            or "")
+        cd = carddata.get(nl) or {}
+        is_land = (base in BASICS or "Land" in _primary_type(cd.get("type") or "")
+                   or bool(_spell_land_face(None, cd)))
         names.extend([n if is_land else None] * q)
         models.extend([_land_model(n, carddata, cmdr_colors) if is_land else None] * q)
     return names, models
@@ -10082,12 +10170,46 @@ def _starved_fetches(models):
     return sum(max(0, sum(1 for o in found if o & f) - len(f)) for f in found)
 
 
+def spell_land_groups(su, names, models, slots):
+    """What taking a land out for a SPELL you can play as a land costs the mana:
+    [{"gain", "err", "cut", "cards"}], least cost first.
+
+    Its own list, never part of the package search. The search adds a land for the mana it
+    makes, and a one-colour land that is tapped or costs life never beats a basic there; what
+    it buys is a spell on turns you have lands enough, which no figure here measures. Cards
+    whose land faces behave alike cost the same, so each such group is measured once, against
+    the deck's weakest land slots, and priced again on shuffles the choice of cut never saw."""
+    if not su.spells or not slots:
+        return []
+    trial, seed = su.trial, TEMPO_SEED + 600
+    groups = {}
+    for p in su.spells:
+        m = _spell_land_model(p["name"], p["face"])
+        groups.setdefault((m["free"], m["enter"]), (m, []))[1].append(p)
+    base = trial.play(models, _LP_CROSS, seed)
+    # Every slot, priced once as a plain colourless land: the weakest few, plus each basic,
+    # since a basic of the spell's own colour is the usual land to take out.
+    blank = sim_land_model("", "{T}: Add {C}.", "Land")
+    weak = set(sorted(slots, key=lambda i: (-trial.diff(models, base, {i: blank}, seed)[0],
+                                            slots[i]))[:_LP_CUTS])
+    weak |= {i for i in slots if models[i]["basic"]}
+    out = []
+    fresh = trial.play(models, LAND_FIT_GAMES, seed + 1)
+    for key in sorted(groups):
+        m, cards = groups[key]
+        cut = min(weak, key=lambda i: (-trial.diff(models, base, {i: m}, seed)[0], slots[i]))
+        gain, se, _c = trial.diff(models, fresh, {cut: m}, seed + 1)
+        out.append({"gain": gain, "err": 2 * se, "cut": slots[cut], "cards": cards})
+    return sorted(out, key=lambda g: (-g["gain"], g["cards"][0]["name"]))
+
+
 def plan_lands(d, *, owned=False, unowned=False, keep=(), allow=(), max_swaps=LAND_PLAN_MAX,
-               retest_games=LAND_PLAN_RETEST_GAMES, only=None, cards=None):
+               retest_games=LAND_PLAN_RETEST_GAMES, only=None, cards=None, spells=False):
     """Search for a package of land swaps for one deck. Report-only; returns a dict for
     `cmd_lands`. Deterministic: every stage is seeded and every tie ends on a name (G-54).
 
-    `only` and `cards` are `_land_setup`'s."""
+    `only` and `cards` are `_land_setup`'s; `spells` also prices the spells you can play as
+    lands, on top of the finished package."""
     su = _land_setup(d, owned=owned, unowned=unowned, only=only, cards=cards)
     if not su.ok:
         return {"ok": False, "why": su.why}
@@ -10181,7 +10303,14 @@ def plan_lands(d, *, owned=False, unowned=False, keep=(), allow=(), max_swaps=LA
     after = deck_source_profile(after_cards, su.by_key, su.by_name, carddata,
                                 deck_meta=meta)[0]
     n_g = len(start)
-    return {"ok": True, "meta": meta, "colors": "".join(c for c in "WUBRG" if c in su.colors),
+    spell_groups = []
+    if spells:
+        end_names, end_models = list(names), list(models)
+        for s in swaps:
+            end_names[s["slot"]], end_models[s["slot"]] = s["add"], cand[s["add"]]
+        spell_groups = spell_land_groups(su, end_names, end_models, cuttable(
+            end_names, end_models, {s["slot"] for s in swaps})[0])
+    return {"ok": True, "spells": spell_groups, "meta": meta, "colors": "".join(c for c in "WUBRG" if c in su.colors),
             "after_cards": after_cards,
             "priced": su.priced, "commander": commander, "swaps": swaps, "dropped": dropped,
             "before": 100 * sum(s for s, _c in start) / n_g,
@@ -10578,7 +10707,7 @@ def cmd_lands(args):
                 eprint(f"{flag} {n!r} is not a card in deck {args.id}.")
                 return 1
     r = plan_lands(d, owned=args.owned, unowned=args.unowned, keep=args.keep or (),
-                   allow=args.allow_cut or (), max_swaps=args.max)
+                   allow=args.allow_cut or (), max_swaps=args.max, spells=True)
     if not r["ok"]:
         eprint(f"No plan: {r['why']}.")
         return 1
@@ -10654,6 +10783,7 @@ def cmd_lands(args):
                           for s in r["dropped"]))
     if r["stopped"] == "max":
         print(f"  Stopped at {args.max} swap(s); --max raises that.")
+    _print_spell_lands(r)
     if r["kept"]:
         print("\n  Kept, never proposed as a cut (--allow-cut \"<land>\" lifts one):")
         for n, why in sorted(r["kept"].items()):
@@ -10668,6 +10798,34 @@ def cmd_lands(args):
         print(f"  python3 scripts/deck.py swap {d['id']} --package "
               + " ".join(f'"{s["cut"]}={s["add"]}"' for s in r["swaps"]))
     return 0
+
+
+def _print_spell_lands(r):
+    """The planner's list of spells that can take a land's slot, with the mana each costs."""
+    if not r["spells"]:
+        return
+    print("\n  Spells you can also play as a land"
+          + (", measured on top of the swaps above" if r["swaps"] else "")
+          + ". The figure is what the mana loses or\n  gains; whether the spell is worth it is a "
+            "read of its text:")
+    left = _SPELL_LANDS_SHOWN
+    for g in r["spells"]:
+        cards = g["cards"]
+        print(f"\n    −{g['cut']} for one of these: {round(g['gain'], 1) + 0.0:+.1f} ± {g['err']:.1f} points   "
+              f"({cards[0]['produces']}, {_spell_land_enters(cards[0])})")
+        for p in cards[:left]:
+            own = f"own {p['owned']}" if p["owned"] else f"craft ({p['rarity'] or 'rarity unknown'})"
+            rot = f", {p['rot'].strip()}" if p["rot"] and not p["owned"] else ""
+            roles = sorted(classify_roles(p["text"].split(" // ")[0]))
+            print(f"      +{p['name']}   [{own}{rot}]"
+                  + (f"   {', '.join(roles)}" if roles else ""))
+            print("          " + " / ".join(_land_lines_full(p["text"].split(" // ")[0])))
+        rest = cards[left:] if left else cards
+        left = max(0, left - len(cards))
+        if rest:
+            print("      also: " + "; ".join(
+                p["name"].split(" // ")[0] + (f" (own {p['owned']})" if p["owned"] else "")
+                for p in rest))
 
 
 def _land_lines_full(text):
@@ -10729,8 +10887,12 @@ def cmd_consistency(args):
     print(f"  ⚠ {_sp}\n" if _sp else "")
 
     # #2 — opening hand + land drops.
-    ls = opening_land_stats(N, nlands, on_play)
-    print(f"Lands: {nlands}/{N}  ({100*nlands/N:.0f}% of the deck)")
+    nspell = spell_land_count(source_notes)
+    ls = opening_land_stats(N, nlands, on_play, nspell)
+    print(f"Lands: {nlands}/{N}  ({100*nlands/N:.0f}% of the deck)"
+          + (f", plus {nspell} spell{'s' if nspell != 1 else ''} you can play as "
+             f"{'lands' if nspell != 1 else 'a land'}: {nlands + nspell} cards make a land drop"
+             if nspell else ""))
     print("Opening hand (7 cards):")
     print(f"  keepable (2–5 lands) : {100*ls['keepable']:5.1f}%")
     print(f"  mana screw (0–1)     : {100*ls['screw']:5.1f}%     "
@@ -10785,7 +10947,7 @@ def cmd_consistency(args):
         # measurement that CAN be optimised.
         want = "more" if nlands < N * 0.40 else "fewer"
         step = 1 if want == "more" else -1
-        alt = _keepable_at(nlands + step, N)
+        alt = _keepable_at(nlands + step, N, nspell)
         alt = _eff(alt) if alt is not None else None
         if alt is not None and alt <= _eff(ls["keepable"]):
             print(f"  △ keepable {100*_eff(ls['keepable']):.0f}% is low, and moving to "
@@ -10889,7 +11051,7 @@ def cmd_consistency(args):
             # advice must lift the product, and a row whose colours each clear the target
             # alone still needs a note when together they do not.
             plan = (joint_source_plan(N, sources, turn, strict, target, on_play,
-                                      cap=nlands) if p < target else None)
+                                      cap=nlands + nspell) if p < target else None)
             if p < target:
                 if need > have_col and have_col <= SPLASH_MAX:
                     # Genuine splash: too few sources to ever be on-curve at this turn.
@@ -10898,12 +11060,12 @@ def cmd_consistency(args):
                     flag = (f"   → {worst_col} is a {have_col}-source splash — cast it late "
                             f"(once you've drawn a source) or cut it; don't chase "
                             f"{100*target:.0f}% on curve")
-                elif need > nlands or plan is None:
+                elif need > nlands + nspell or plan is None:
                     # A main color, but a color-hungry EARLY cost (e.g. {B}{B} on T2) that no
                     # realistic land base guarantees on time — say so instead of "+N sources".
                     flag = (f"   → color-hungry: {100*target:.0f}% at T{turn} would need more "
-                            f"{worst_col} sources than the deck's {nlands} lands can carry"
-                            + (" alongside its other colour(s)" if need <= nlands else "")
+                            f"{worst_col} sources than the deck's {nlands + nspell} lands can carry"
+                            + (" alongside its other colour(s)" if need <= nlands + nspell else "")
                             + f" — expect it a turn or two later than T{turn}")
                 else:
                     adds = [(c, plan[c], plan[c] - sources.get(c, 0))
@@ -17456,15 +17618,12 @@ def _argues_below_floor(meta):
     return bool(_BELOW_FLOOR_ARGUMENT.search(prose))
 
 
-def _keepable_at(nlands, deck_size, hand=7):
-    """P(opening hand holds 2–5 lands) at a hypothetical land count — used to check
+def _keepable_at(nlands, deck_size, spell_lands=0):
+    """`opening_land_stats`' keepable figure at a hypothetical land count — used to check
     whether the land advisory's suggested direction actually improves anything."""
-    if nlands < 0 or nlands > deck_size:
+    if nlands < 0 or nlands + spell_lands > deck_size:
         return None
-    from math import comb
-    tot = comb(deck_size, hand)
-    return sum(comb(nlands, k) * comb(deck_size - nlands, hand - k)
-               for k in range(2, 6) if k <= nlands and hand - k <= deck_size - nlands) / tot
+    return opening_land_stats(deck_size, nlands, spell_lands=spell_lands)["keepable"]
 
 
 # Cards whose value is a COUNT in the deck rather than anything in their own text. The
@@ -18560,7 +18719,8 @@ def _figure_lookup(vec, cards, carddata, deck_meta=None):
     try:
         by_key, by_name, _qty = load_collection()
         _s, nlands, total, _notes = deck_source_profile(cards, by_key, by_name, carddata)
-        out["keepable"] = round(100 * opening_land_stats(total or 60, nlands)["keepable"], 1)
+        out["keepable"] = round(100 * opening_land_stats(
+            total or 60, nlands, spell_lands=spell_land_count(_notes))["keepable"], 1)
     except Exception:
         pass            # same stance as above: a figure we cannot price is skipped
     return out
