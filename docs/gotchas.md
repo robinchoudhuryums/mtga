@@ -10009,3 +10009,36 @@ mana is free here (the `Life:` line counts such lands). A land
 that chooses its colour on entry, and a Pathway, are priced as true duals. Nonland mana,
 spending restrictions and anything after turn five are not priced. The keep-by-notes rule
 reads a sentence that names the land and says kept, keep or keeps, so "both Temples" is missed.
+
+## [G-91] `deck.py coverage` lists what no deck plays, as a shortlist
+
+**Why it exists.** On 2026-12-28 the owner asked which play styles none of the Brawl decks covered.
+The answer took a throwaway script: thirty regexes over the pool, a commander search per gap, and a
+hand count per deck. No command answered it. `similar` compares one deck with the others, `brawl`
+ranks conversions, and `audit` grades what exists.
+
+**What "plays" means.** The bar is 7 cards per 60, and 12 in a 100-card deck. It is measured: the
+size of each deck's largest SPECIFIC theme has its 25th percentile at 7 across the 114 Standard decks
+and at 12 across the 46 Brawl decks. Half the bar is a side theme. The figure is the most copies in
+any ONE deck, because a roster total would call three decks with four Goblins each a Goblin deck.
+
+**What it reuses.** Colours come from `commander_identity_lock`, tribal payoffs from
+`tribe_payoff_refs`, hand attack from `hand_attack_effects`, board wipes from the Sweeper role, and
+themes from the pool's tags. `_COVERAGE_SHAPES` holds only the effects no tag carries, and
+`check_patterns` proves each one still matches the pool.
+
+**Found while building it.**
+- Equipment, Saga and Food topped the first tribe table: a few creatures carry each subtype. A
+  type now counts only when most cards carrying it are creatures.
+- "Don't untap during their next untap step" read as a lock. It is a one-turn freeze, so `next`
+  is excluded.
+- Krenko, Mob Boss was hidden behind weaker Goblin legends. He counts and makes Goblins in one
+  sentence, which `tribe_payoff_refs` skips (K-16's residual), so commanders are ordered by how
+  often their own text names the tribe.
+- Emrakul, the World Anew led "stealing permanents" with three stealing cards a colourless deck
+  could play. A commander whose colours hold fewer cards than the bar now sorts last.
+
+**Residuals.** A style that wins with a few cards (extra turns, alternate wins) reads uncovered in a
+deck that runs two of them. A chosen-type payoff (G-84) serves every tribe and is counted for none.
+A tribe's payoff count inherits K-16's skipped sentences. The commander order is evidence, not a
+grade: read the card.

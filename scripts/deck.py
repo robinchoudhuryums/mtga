@@ -5273,6 +5273,24 @@ def strip_own_name(name, text, placeholder="~"):
     return t
 
 
+def _tribe_forms(t):
+    """The singular and plural spellings of a creature type, as Magic templates them —
+    see `_tribe_ref_re`, which compiles them, and `roster_coverage`, which looks the
+    words of a card up in them."""
+    irregular = {"Mouse": "Mice", "Ox": "Oxen"}
+    if t in irregular:
+        plural = irregular[t]
+    elif t.endswith("y"):
+        plural = t[:-1] + "ies"
+    elif t.endswith("f"):
+        plural = t[:-1] + "ves"
+    elif t.endswith(("s", "x", "z", "ch", "sh")):
+        plural = t + "es"
+    else:
+        plural = t + "s"
+    return [t, plural]
+
+
 def _tribe_ref_re(t):
     """Compiled pattern matching a creature TYPE reference in oracle text — singular
     OR plural. Lords overwhelmingly template plural ("Ninjas you control get +1/+1",
@@ -5281,19 +5299,7 @@ def _tribe_ref_re(t):
     count G-59 says decides tribal viability (broad-scan BS-11). English plurals as
     Magic templates them: -y → -ies (Mercenaries), -f → -ves (Elves, Dwarves,
     Wolves), sibilants → -es (Foxes, Sphinxes), else +s; a couple of irregulars."""
-    forms = [re.escape(t)]
-    irregular = {"Mouse": "Mice", "Ox": "Oxen"}
-    if t in irregular:
-        forms.append(irregular[t])
-    elif t.endswith("y"):
-        forms.append(re.escape(t[:-1] + "ies"))
-    elif t.endswith("f"):
-        forms.append(re.escape(t[:-1] + "ves"))
-    elif t.endswith(("s", "x", "z", "ch", "sh")):
-        forms.append(re.escape(t + "es"))
-    else:
-        forms.append(re.escape(t + "s"))
-    return re.compile(rf"\b(?:{'|'.join(forms)})\b")
+    return re.compile(rf"\b(?:{'|'.join(re.escape(f) for f in _tribe_forms(t))})\b")
 
 
 def tribe_payoff_refs(name, text, deck_types):
@@ -21619,6 +21625,387 @@ def _cmd_rotation_deck(args):
     return 0
 
 
+# --------------------------------------------------------------------------- #
+# coverage — what does NO deck on the roster play?
+# --------------------------------------------------------------------------- #
+# A deck "plays" a style when at least this many of its cards PER 60 carry it. Derived
+# from the roster, not chosen: the count of each deck's largest SPECIFIC theme has its
+# 25th percentile at 7 in Standard and 12 in 100-card Brawl, and 7 per 60 scales to 12 at
+# 100 cards, so one bar serves both (measured 2026-12-29, 114 and 46 decks).
+_COVERAGE_BAR_PER_60 = 7
+
+# The effect shapes no synergy tag carries (K-13: search the shape, not the noun). Read
+# against `_norm_role_text`, so lowercase with reminder text stripped.
+_COVERAGE_SHAPES = {
+    "dungeons": re.compile(r"\bventure into\b|\btake the initiative\b|\bcompleted a dungeon"),
+    "poison": re.compile(r"\bpoison counter"),
+    "dice and coins": re.compile(
+        r"\broll (?:a|an|one|two|three|x|that many)\b[^.]{0,20}\bd\d+|\broll one or more dice"
+        r"|\bflips? (?:a|two|three|x|one)? ?coins?\b"),
+    "taxes and locks": re.compile(
+        r"\b(?:spells|abilities)\b[^.]{0,60}\bcosts? \{\d\} more to (?:cast|activate)"
+        r"|\b(?:opponents|players) can't (?:cast|activate|draw|search)"
+        r"|\bdon't untap during (?:their|each)(?! next)|\beach opponent can't cast"),
+    "land destruction": re.compile(
+        r"\bdestroy (?:target|all|each|up to \w+ target) (?:nonbasic )?lands?\b"
+        r"|\beach player sacrifices [^.]{0,20}\blands?\b"),
+    "extra turns": re.compile(r"\bextra turns?\b"),
+    "extra combats": re.compile(r"\badditional combat phase"),
+    "alternate wins": re.compile(
+        r"\byou win the game\b|\b(?:player|opponent)s? loses? the game\b"),
+    "clones": re.compile(
+        r"\benters?(?: the battlefield)?(?: tapped)? as a copy of|\bbecomes? a copy of"
+        r"|\bcopy of (?:target|another target|that) (?:creature|permanent|artifact)"),
+    "milling the opponent": re.compile(
+        r"\b(?:target player|target opponent|each opponent|that player|an opponent"
+        r"|each player) mills?\b"),
+    "wheels": re.compile(r"\beach player (?:discards|shuffles)[^.]{0,80}\bdraws?\b"),
+    "party": re.compile(r"\byour party\b"),
+    "graveyard hate": re.compile(
+        r"\bexile (?:target player's|all|each player's|each opponent's|target opponent's)"
+        r" graveyards?\b|\bexile all cards from (?:all graveyards|target)"),
+    "crimes": re.compile(r"\bcommit(?:s|ted)? a crime\b"),
+    "monarch": re.compile(r"\bmonarch\b"),
+    "fog and pillow fort": re.compile(
+        r"\bprevent all (?:combat )?damage|\bcan't attack you\b"),
+    "cycling payoffs": re.compile(r"\bwhen(?:ever)? you cycle\b|\bcycle or discard\b"),
+    "X spells matter": re.compile(
+        r"\bmana cost contains \{x\}|\bspells? with \{x\} in (?:its|their)"),
+    "defenders matter": re.compile(r"\bwith defender\b"),
+    "devotion": re.compile(r"\bdevotion to\b"),
+    "historic": re.compile(r"\bhistoric\b"),
+    "-1/-1 counters": re.compile(r"-1/-1 counters?"),
+    "goad": re.compile(r"\bgoads?\b"),
+    "storm": re.compile(
+        r"\bfor each (?:other )?(?:instant and sorcery )?spells?\b[^.]{0,30}\bcast\b"
+        r"[^.]{0,12} this turn"),
+    "group hug": re.compile(r"\beach player (?:draws|may draw|may put)"),
+}
+
+# style -> the synergy tags that already mean it. A style may have a shape above, tags
+# here, or both. Everything else the tagger knows is reported in the "other mechanics"
+# line rather than dropped, since a hand-kept list's misses are invisible (G-67).
+_COVERAGE_TAGS = {
+    "dungeons": ("venture into the dungeon",), "poison": ("toxic", "corrupted", "infect"),
+    "energy": ("energy",), "mutate": ("mutate",), "storm": ("storm",),
+    "goad": ("goad",), "graveyard recasting": ("flashback", "escape", "disturb",
+                                               "aftermath", "unearth", "embalm"),
+    "stealing permanents": ("theft",), "casting their cards": ("heist",),
+    "madness": ("madness",),
+    "face-down cards": ("morph", "disguise", "manifest", "manifest dread", "cloak"),
+    "vehicles and mounts": ("vehicle", "vehicles", "crew", "saddle"),
+    "spacecraft": ("station",), "enchantments": ("enchantments", "constellation", "eerie"),
+    "auras": ("aura", "auras", "enchant", "role token"),
+    "equipment": ("equipment", "equip", "job select"),
+    "sagas": ("saga",), "artifacts": ("artifacts", "affinity", "improvise"),
+    "treasure": ("treasure",), "food": ("food",), "clues": ("clue", "investigate"),
+    "landfall and lands": ("landfall", "lands"), "blink": ("blink",),
+    "bounce": ("bounce",), "reanimator": ("reanimator",),
+    "spellslinger": ("spellslinger", "magecraft"), "spell copying": ("spell copy",),
+    "burn": ("burn", "noncombat damage"), "planeswalkers": ("planeswalker",),
+    "paying life": ("pay life",), "casting from exile": ("exile cast", "impulse"),
+    "flash": ("flash",), "counterspells": ("counterspell",), "self-mill": ("mill",),
+    "proliferate": ("proliferate",), "adventures": ("Adventure",), "lessons": ("Lesson",),
+    "changelings": ("changeling",), "toughness matters": ("toughness matters",),
+    "multicolor matters": ("multicolor", "vivid", "converge"), "domain": ("domain",),
+    "ninjutsu and sneak": ("ninjutsu", "sneak"), "bending": ("bending",),
+    "daybound": ("daybound", "nightbound"), "fighting": ("fight",),
+    "doubling": ("double",), "discover and cascade": ("discover", "cascade"),
+    "speed": ("speed", "max speed", "start your engines!"), "go-wide": ("go-wide",),
+}
+# Styles answered by a primitive this module already owns, so the coverage view and the
+# deck view cannot disagree about the same card (G-40/G-70).
+_COVERAGE_FNS = {
+    "hand attack": hand_attack_effects,
+    "board wipes": lambda text: "Sweeper" in classify_roles(text),
+}
+
+_COLOR_COMBO_NAMES = {
+    "": "colorless", "WU": "Azorius", "UB": "Dimir", "BR": "Rakdos", "RG": "Gruul",
+    "WG": "Selesnya", "WB": "Orzhov", "UR": "Izzet", "BG": "Golgari", "WR": "Boros",
+    "UG": "Simic", "WUB": "Esper", "UBR": "Grixis", "BRG": "Jund", "WRG": "Naya",
+    "WUG": "Bant", "WBG": "Abzan", "WUR": "Jeskai", "UBG": "Sultai", "WBR": "Mardu",
+    "URG": "Temur",
+}
+
+
+def _color_key(colors):
+    return "".join(c for c in "WUBRG" if c in colors)
+
+
+def _color_label(key):
+    name = _COLOR_COMBO_NAMES.get(key)
+    return f"{key} ({name})" if key and name else (name or key)
+
+
+def coverage_styles(tags, text):
+    """The play styles one card carries: a set of names out of `_COVERAGE_TAGS`,
+    `_COVERAGE_SHAPES` and `_COVERAGE_FNS`. Tags are the pool's `Synergies`."""
+    tags = set(tags)
+    out = {s for s, want in _COVERAGE_TAGS.items() if tags.intersection(want)}
+    t = _norm_role_text(text)
+    out |= {s for s, rx in _COVERAGE_SHAPES.items() if rx.search(t)}
+    out |= {s for s, fn in _COVERAGE_FNS.items() if fn(text or "")}
+    return out
+
+
+def coverage_level(best, bar):
+    """'played' at the bar, 'side' from half of it, else 'none' — for the most copies of
+    a style that any ONE deck holds. A roster-wide total would call three decks with four
+    Goblins each a Goblin deck."""
+    if best >= bar:
+        return "played"
+    return "side" if best * 2 >= bar else "none"
+
+
+def _deepest_pair(colorsets):
+    """(count, 'BR') — the two-colour pair that can hold the most of these cards by colour
+    identity, which is what decides whether a style is buildable at all."""
+    best = (0, "")
+    for i, a in enumerate("WUBRG"):
+        for b in "WUBRG"[i + 1:]:
+            n = sum(1 for cs in colorsets if cs <= {a, b})
+            if n > best[0]:                  # WUBRG order breaks ties, so it is total
+                best = (n, a + b)
+    return best
+
+
+def roster_coverage(fmt="brawl"):
+    """What the roster does and does not play in one format. Offline and report-only.
+
+    Returns {fmt, decks, bar, colors, styles, tribes, other}:
+      colors — every colour combination: {key, decks:[id], legends:[...]}, WUBRG order.
+      styles — {name, pool, owned, pair:(n, key), best:(n, id), level, legends}.
+      tribes — the same, plus `payoffs`, for creature types something rewards (G-59: the
+               payoff count decides a tribe, so a type nothing rewards is only counted).
+      other  — [(tag, pool, best)] for uncovered tagged mechanics outside the style table.
+    `legends` is [(name, colour key, owned, copies of the style in its colours)]: those
+    whose colours hold enough of it for a deck, then owned, then (for a tribe) how often it names the type, then a colour combination no
+    deck has, then depth. Every sort ends in the name
+    (G-54). Raises ValueError for a format the pool does not track."""
+    key = pool_format_key(fmt)
+    if not key:
+        raise ValueError(f"unknown format {fmt!r}")
+    leg, cardmeta, data = load_legalities(), load_card_meta(), load_card_data()
+    byq = load_collection()[2]
+    is_commander = normalize_format(fmt) in _COMMANDER_FORMATS
+
+    # --- the pool, once per card
+    cards, as_creature, as_any = [], {}, {}
+    for r in load_pool_rows():
+        name = r.get("Card Name") or ""
+        if key not in leg.get(name.lower(), ()):
+            continue
+        typ = r.get("Type") or ""
+        subs = set(creature_subtypes(typ))
+        front = typ.split("//")[0]
+        for t in subs:
+            as_creature[t] = as_creature.get(t, 0) + 1
+        for t in subs | {w for f in typ.split("//") if "—" in f
+                         for w in f.split("—", 1)[1].split()}:
+            as_any[t] = as_any.get(t, 0) + 1
+        cards.append({
+            "name": name, "text": r.get("Card Text") or "", "subs": subs,
+            "colors": frozenset(card_colors(r.get("Color(s)"))),
+            "tags": set((cardmeta.get(name.lower()) or {}).get("synergies") or ()),
+            "owned": owned(byq, name)[0] > 0,
+            "legend": "Legendary" in front and ("Creature" in front or "Planeswalker" in front),
+        })
+    # Equipment, Saga and Food are subtypes a few creatures share, not tribes: a type is
+    # one only when most of the cards carrying it are creatures.
+    ctypes = {t for t, n in as_creature.items() if n * 2 > as_any[t]}
+    for c in cards:
+        c["subs"] &= ctypes
+    # A tribe is matched by the WORDS of the text first: `tribe_payoff_refs` compiles one
+    # pattern per type it is handed, and 300 types against 16k cards is the whole runtime.
+    by_word = {}
+    for t in ctypes:
+        for form in _tribe_forms(t):
+            by_word.setdefault(form, set()).add(t)
+    in_style, in_tribe, pays, in_tag = {}, {}, {}, {}
+    for i, c in enumerate(cards):
+        for s in coverage_styles(c["tags"], c["text"]):
+            in_style.setdefault(s, []).append(i)
+        for t in c["subs"] | (c["tags"] & ctypes):
+            in_tribe.setdefault(t, []).append(i)
+        for t in c["tags"] - ctypes:
+            in_tag.setdefault(t, []).append(i)
+        named = {t for w in set(re.findall(r"[A-Z]\w*", c["text"])
+                                + re.findall(r"[A-Z][\w'’-]*", c["text"]))
+                 for t in by_word.get(w, ())}
+        if named:
+            for t in tribe_payoff_refs(c["name"], c["text"], named):
+                pays.setdefault(t, set()).add(i)
+
+    # --- the decks
+    decks, combo = [], {}
+    b_style, b_tribe, b_tag = {}, {}, {}
+    for dd in roster_decks():
+        dm, dcards = parse_deck_file(dd["path"])
+        if pool_format_key(dm.get("format")) != key:
+            continue
+        decks.append(dd["id"])
+        lock = commander_identity_lock(dm, data)
+        cols = lock if lock is not None else _declared_colors(dm)
+        combo.setdefault(_color_key(cols or ()), []).append(dd["id"])
+        n_style, n_tribe, n_tag = {}, {}, {}
+        for q, n, _s, _c in dcards:
+            nl = n.lower()
+            if nl in BASICS:
+                continue
+            cd = data.get(nl) or {}
+            tags = set((cardmeta.get(nl) or {}).get("synergies") or ())
+            for s in coverage_styles(tags, cd.get("text")):
+                n_style[s] = n_style.get(s, 0) + q
+            for t in (set(creature_subtypes(cd.get("type") or "")) | tags) & ctypes:
+                n_tribe[t] = n_tribe.get(t, 0) + q
+            for t in tags - ctypes:
+                n_tag[t] = n_tag.get(t, 0) + q
+        for tally, best in ((n_style, b_style), (n_tribe, b_tribe), (n_tag, b_tag)):
+            for k, w in tally.items():
+                if w > best.get(k, (0, ""))[0]:   # roster order breaks a tie
+                    best[k] = (w, dd["id"])
+    size = 100 if normalize_format(fmt) in BIG_DECK_FORMATS else 60
+    bar = _scale_count(_COVERAGE_BAR_PER_60, _floor_scale(fmt, size))
+
+    def legends(idx, tribe=None):
+        """Possible commanders: the style's own legends, best evidence first. For a tribe
+        that is how often the card's own text NAMES the type, not whether
+        `tribe_payoff_refs` credits it: Krenko, Mob Boss counts and makes Goblins in one
+        sentence, which that predicate skips by design (K-16's residual)."""
+        if not is_commander:
+            return []
+        out = []
+        for i in idx:
+            c = cards[i]
+            if not c["legend"]:
+                continue
+            depth = sum(1 for j in idx if cards[j]["colors"] <= c["colors"])
+            ck = _color_key(c["colors"])
+            named = (len(_tribe_ref_re(tribe).findall(
+                strip_own_name(c["name"], _REMINDER_RE.sub(" ", c["text"]), " ~ ")))
+                if tribe else 0)
+            out.append((depth < bar, not c["owned"], -named, ck in combo, -depth,
+                        c["name"], ck))
+        return [(n, ck, not un, -d) for _sh, un, _m, _pl, d, n, ck in sorted(out)]
+
+    def row(name, idx, best, tribe=None):
+        best = best.get(name, (0, ""))
+        return {"name": name, "pool": len(idx), "best": best,
+                "owned": sum(1 for i in idx if cards[i]["owned"]),
+                "pair": _deepest_pair([cards[i]["colors"] for i in idx]),
+                "level": coverage_level(best[0], bar), "legends": legends(idx, tribe)}
+
+    names = sorted(set(_COVERAGE_TAGS) | set(_COVERAGE_SHAPES) | set(_COVERAGE_FNS))
+    styles = [row(s, in_style.get(s, []), b_style) for s in names]
+    styles.sort(key=lambda r: (-r["pair"][0], r["name"]))
+    tribes = []
+    for t in sorted(in_tribe):
+        if t in pays:
+            r = row(t, in_tribe[t], b_tribe, tribe=t)
+            r["payoffs"] = len(pays[t])
+            tribes.append(r)
+    tribes.sort(key=lambda r: (-r["payoffs"], -r["pool"], r["name"]))
+    mapped = {t for want in _COVERAGE_TAGS.values() for t in want}
+    other = [(t, len(ix), b_tag.get(t, (0, ""))) for t, ix in in_tag.items()
+             if t not in mapped and not _theme_is_generic(t) and len(ix) >= bar
+             and coverage_level(b_tag.get(t, (0, ""))[0], bar) == "none"]
+    other.sort(key=lambda r: (-r[1], r[0]))
+
+    from itertools import combinations
+    colors = []
+    for n in range(6):
+        for combo_t in combinations("WUBRG", n):
+            ck = "".join(combo_t)
+            ls = [c for c in cards if is_commander and c["legend"]
+                  and _color_key(c["colors"]) == ck]
+            colors.append({"key": ck, "decks": combo.get(ck, []),
+                           "legends": [(c["name"], ck, c["owned"], 0) for c in
+                                       sorted(ls, key=lambda c: (not c["owned"], c["name"]))]})
+    return {"fmt": key, "decks": decks, "bar": bar, "colors": colors, "styles": styles,
+            "tribes": tribes, "other": other, "commander": is_commander,
+            "no_payoff": sum(1 for t in in_tribe if t not in pays)}
+
+
+def cmd_coverage(args):
+    """Roster-wide gaps: colour combinations, play styles and tribes no deck plays."""
+    try:
+        cov = roster_coverage(args.fmt)
+    except ValueError as e:
+        eprint(f"{e}. Try: --format brawl (100 cards) or --format standard.")
+        return 1
+    if not cov["decks"]:
+        print(f"No {args.fmt} decks on the roster, so everything is uncovered.")
+        return 0
+    limit, bar, cmdr = args.limit, cov["bar"], cov["commander"]
+
+    def faces(ls, n=3):
+        short = [f"{name.split(' // ')[0]} [{ck or 'C'}{f' {d}' if d else ''}"
+                 f"{' ✓' if own else ''}]" for name, ck, own, d in ls[:n]]
+        more = f" +{len(ls) - n} more" if len(ls) > n else ""
+        return ", ".join(short) + more if short else "none"
+
+    print(f"Roster coverage — {len(cov['decks'])} {cov['fmt']} deck(s). A deck plays a style "
+          f"at {bar}+ cards; half of that is a side theme.")
+    print("'pair' is the two colours that hold the most of the style."
+          + (" A commander shows its colours, how\nmany of the style's cards fit them, and "
+             "✓ if you own it." if cmdr else ""))
+
+    missing = [c for c in cov["colors"] if not c["decks"]]
+    print(f"\n── Colour combinations with no deck ({len(missing)} of {len(cov['colors'])}) ──")
+    for c in missing:
+        tail = ""
+        if cmdr:
+            own = sum(1 for x in c["legends"] if x[2])
+            tail = (f"  {len(c['legends'])} possible commanders, {own} owned: "
+                    f"{faces(c['legends'])}")
+        print(f"  {_color_label(c['key'])}{tail}")
+    print("  covered: " + ", ".join(f"{c['key'] or 'colorless'} ×{len(c['decks'])}"
+                                    for c in cov["colors"] if c["decks"]))
+
+    def table(title, rows, tribe=False):
+        shown = rows if not limit else rows[:limit]
+        of = f"top {len(shown)} of {len(rows)}" if len(shown) < len(rows) else f"{len(rows)}"
+        print(f"\n── {title} ({of}) ──")
+        if not rows:
+            print("  none")
+            return
+        print(f"  {'style' if not tribe else 'tribe':22} {'pool':>5} {'owned':>5} "
+              + (f"{'payoffs':>7} " if tribe else "") + f"{'pair':>8}  "
+              + ("most in one deck    possible commanders" if cmdr else "most in one deck"))
+        for r in shown:
+            pn, pk = r["pair"]
+            thin = " ⚠thin" if pn < bar else ""
+            best = f"{r['best'][0]} (deck {r['best'][1]})" if r["best"][0] else "0"
+            print((f"  {r['name']:22} {r['pool']:>5} {r['owned']:>5} "
+                   + (f"{r['payoffs']:>7} " if tribe else "")
+                   + f"{pk + ' ' + str(pn):>8}  {best:18}  "
+                   + (faces(r["legends"]) if cmdr else "")).rstrip() + thin)
+
+    by = lambda rows, lv: [r for r in rows if r["level"] == lv and r["pool"]]
+    table("Play styles no deck plays", by(cov["styles"], "none"))
+    table("Tribes no deck plays, by payoff count", by(cov["tribes"], "none"), tribe=True)
+    side = by(cov["styles"], "side")
+    side_t = by(cov["tribes"], "side")
+    line = lambda rows: ", ".join(f"{r['name']} {r['best'][0]} (deck {r['best'][1]})"
+                                  for r in rows) or "none"
+    print(f"\n── Only a side theme ({(bar + 1) // 2}–{bar - 1} cards in the best deck) ──")
+    print(f"  styles: {line(side)}")
+    print(f"  tribes: {line(side_t if not limit else side_t[:limit])}"
+          + (f" … {len(side_t)} in all" if limit and len(side_t) > limit else ""))
+    if cov["other"]:
+        shown = cov["other"] if not limit else cov["other"][:limit]
+        print(f"\n── Other mechanics no deck plays (tag: pool count; {len(shown)} of "
+              f"{len(cov['other'])}) ──")
+        print("  " + ", ".join(f"{t} {n}" for t, n, _b in shown))
+    print("\nRead it as a shortlist. Counts come from tags and text shapes, so a style that "
+          "wins with\nthree cards (extra turns) reads uncovered when a deck runs two of them, and "
+          "a tribe is only\nas good as its payoffs"
+          f" ({cov['no_payoff']} creature types have none and are left out). ⚠thin = no two "
+          "colours\nhold enough cards for a deck. Next: card.py <commander>, then /draft-deck.")
+    return 0
+
+
 def cmd_brawl(args):
     """Roster-wide Brawl-readiness — which of your decks are closest to a legal Brawl
     conversion, and the best commander for each. Offline. `distance` = cards to change:
@@ -21721,6 +22108,11 @@ def main():
     p.add_argument("id")
     p = sub.add_parser("targets", help="does the deck contain TARGETS for its own gated effects (MV caps, sacrifice costs, count thresholds)")
     p.add_argument("id")
+    p = sub.add_parser("coverage", help="roster-wide gaps: colour combinations, play styles and tribes no deck plays")
+    p.add_argument("--format", dest="fmt", default="brawl", metavar="FMT",
+                   help="which decks and card pool to read (default: brawl, the 100-card format)")
+    p.add_argument("--limit", type=int, default=20,
+                   help="rows per table (default 20; 0 = all)")
     p = sub.add_parser("brawl", help="roster-wide Brawl-readiness — which decks are closest to a legal Brawl conversion")
     p.add_argument("--format", dest="fmt", default="standard",
                    help="which decks to assess (default: standard)")
@@ -21931,6 +22323,7 @@ def main():
         "tribes": cmd_tribes, "engines": cmd_engines, "targets": cmd_targets,
         "suggest": cmd_suggest,
         "rotation": cmd_rotation, "brawl": cmd_brawl,
+        "coverage": cmd_coverage,
         "legal": cmd_legal, "cuts": cmd_cuts,
         "shape": cmd_shape,
         "flex": cmd_flex, "swap": cmd_swap, "apply-flex": cmd_apply_flex,

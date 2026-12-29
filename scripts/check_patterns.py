@@ -345,6 +345,9 @@ def _pattern_groups():
     # calls the restriction half "load-bearing, not a nicety" (unrestricted support
     # over-counted Delney 6x and would have minted a false KEY), so a dead pattern
     # here mis-scores suggest-homes silently.
+    # `coverage`'s shapes: a dead one reports a play style as having no cards at all.
+    out += [(f"deck._COVERAGE_SHAPES[{style}]", rx, "norm")
+            for style, rx in deck._COVERAGE_SHAPES.items()]
     for axis, pats in deck._DOUBLER_AXES.items():
         out += [(f"deck._DOUBLER_AXES[{axis}]", p, "norm") for p in pats]
     # `screen`'s strict-upgrade test normalises a card's SELF-REFERENCE before comparing

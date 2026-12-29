@@ -535,6 +535,7 @@ python3 scripts/deck.py suggest-homes "Crib Swap"    # which decks a card fits, 
 python3 scripts/deck.py rotation             # roster-wide: which Standard decks run cards aging out (what rotates next); --within N, --years N, --format
 python3 scripts/deck.py rotation 20a          # ONE deck's rotating cards by year, OWNED included (check flags craft targets only)
 python3 scripts/deck.py brawl                 # roster-wide: which decks are closest to a legal Brawl conversion + the best commander for each
+python3 scripts/deck.py coverage              # roster-wide: colour combinations, play styles and tribes NO deck plays, with possible commanders; --format standard, --limit 0
 python3 scripts/deck.py preflight 20a         # one-call verify: legal + owned + castable + integrity
 python3 scripts/deck.py quality 20a --json    # deck-quality vector; --vs FILE diffs a before-snapshot
 python3 scripts/deck.py tier 20a              # claimed #: tier: vs the tier its metrics support

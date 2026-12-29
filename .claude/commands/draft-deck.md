@@ -13,6 +13,14 @@ Read CLAUDE.md's Common Gotchas first (especially the build-from-scratch helpers
 `deck.py similar` / `deck.py resolve` and `pool.py --role`, and the Competitive
 Tiering rubric — never auto-write an inflated tier).
 
+## Stage 0 — No concept yet? Start from what the roster lacks
+If the user asked for something new without naming a commander or theme, run
+`python3 scripts/deck.py coverage` (5 seconds; `--format standard` for 60 cards). It lists
+the colour combinations, play styles and tribes no deck plays, each with its pool depth,
+owned count and possible commanders. It is a shortlist from tags and text shapes (G-91):
+read the full text of two or three commanders with `card.py`, offer those as concepts, and
+let the user pick before Stage 1.
+
 ## Stage 1 — Survey the pool by what cards DO (not just tags)
 For the concept's colors + format, list the owned (and craftable) options by
 FUNCTIONAL role, so the skeleton is built from real cards:

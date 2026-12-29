@@ -2325,3 +2325,120 @@ class TestDoublerTypeScope:
         cards = [(1, "Ninja A", "X", "1"), (2, "Rogue B", "X", "2"), (1, "Shifter C", "X", "3")]
         assert deck.doubler_support("triggers", cards, cd) == 4
         assert deck.doubler_support("triggers", cards, cd, types=("Ninja",)) == 2
+
+
+# --------------------------------------------------------------------------- #
+# coverage — what no deck on the roster plays (2026-12-29)
+# --------------------------------------------------------------------------- #
+class TestCoverageStyles:
+    """`coverage_styles` decides whether a style counts as played, so a shape that reads a
+    near neighbour hides a real gap. Oracle text is copied from the cards named."""
+
+    @pytest.mark.parametrize("name,tags,text,want", [
+        ("Nadaar, Selfless Paladin", (), "Whenever Nadaar, Selfless Paladin enters or "
+         "attacks, venture into the dungeon.", "dungeons"),
+        ("Ghostly Prison", (), "Creatures can't attack you unless their controller pays {2} "
+         "for each creature they control that's attacking you.", "fog and pillow fort"),
+        ("Thalia, Guardian of Thraben", (), "First strike\nNoncreature spells cost {1} more "
+         "to cast.", "taxes and locks"),
+        ("Mill step", (), "Target player mills three cards.", "milling the opponent"),
+        ("Energy by tag alone", ("energy",), "", "energy"),
+        ("Duress", (), "Target opponent reveals their hand. You choose a noncreature, "
+         "nonland card from it. That player discards that card.", "hand attack"),
+        ("Wrath of God", (), "Destroy all creatures. They can't be regenerated.",
+         "board wipes"),
+    ])
+    def test_a_card_reads_as_its_style(self, name, tags, text, want):
+        assert want in deck.coverage_styles(tags, text)
+
+    @pytest.mark.parametrize("name,text,never", [
+        # A one-turn freeze is a tempo effect, not a lock (found on the first real run).
+        ("a freeze", "Tap up to two target creatures. Those creatures don't untap during "
+         "their next untap step.", "taxes and locks"),
+        ("Pact of Negation", "Counter target spell.\nAt the beginning of your next upkeep, "
+         "pay {3}{U}{U}. If you don't, you lose the game.", "alternate wins"),
+        ("Storm's Wrath", "Storm's Wrath deals 4 damage to each creature and each "
+         "planeswalker.", "storm"),
+        ("a reminder", "Ward {2} (Whenever this creature becomes the target of a spell, "
+         "that player ventures.) (To venture into the dungeon, enter it.)", "dungeons"),
+    ])
+    def test_a_near_neighbour_does_not(self, name, text, never):
+        assert never not in deck.coverage_styles((), text)
+
+    def test_every_named_tag_is_a_live_pool_tag(self):
+        """A misspelt tag would make its style read as having no cards, silently."""
+        live = {t for m in deck.load_card_meta().values() for t in m["synergies"]}
+        dead = {t for want in deck._COVERAGE_TAGS.values() for t in want} - live
+        assert not dead
+
+    @pytest.mark.parametrize("best,want", [(12, "played"), (11, "side"), (6, "side"),
+                                           (5, "none"), (0, "none")])
+    def test_levels(self, best, want):
+        assert deck.coverage_level(best, 12) == want
+
+    def test_the_deepest_pair_is_by_identity(self):
+        sets = [{"U"}, {"B"}, {"U", "B"}, set(), {"R", "B"}, {"W", "U", "B"}]
+        assert deck._deepest_pair(sets) == (4, "UB")
+
+
+@pytest.fixture(scope="module")
+def brawl_coverage():
+    return deck.roster_coverage("brawl")
+
+
+class TestRosterCoverage:
+    """Contracts on the live roster, never its current gaps (those are meant to close)."""
+
+    def test_the_bar_scales_with_deck_size(self, brawl_coverage):
+        assert brawl_coverage["bar"] == 12          # 7 per 60, rounded up at 100 cards
+
+    def test_every_deck_sits_in_exactly_one_colour_combination(self, brawl_coverage):
+        rows = brawl_coverage["colors"]
+        assert len({r["key"] for r in rows}) == len(rows) == 32
+        assert sorted(i for r in rows for i in r["decks"]) == sorted(brawl_coverage["decks"])
+
+    def test_a_brawl_deck_is_filed_under_its_commanders_identity(self, brawl_coverage):
+        at = {i: r["key"] for r in brawl_coverage["colors"] for i in r["decks"]}
+        for d in deck.roster_decks():
+            if d["id"] in at:
+                meta, _cards = deck.parse_deck_file(d["path"])
+                assert at[d["id"]] == deck._color_key(deck.commander_identity_lock(meta))
+
+    def test_a_tribe_needs_a_payoff_and_to_be_a_creature_type(self, brawl_coverage):
+        names = {r["name"] for r in brawl_coverage["tribes"]}
+        assert all(r["payoffs"] > 0 for r in brawl_coverage["tribes"])
+        assert "Goblin" in names
+        assert not names & {"Equipment", "Saga", "Food", "Treasure", "Aura"}
+
+    def test_the_word_lookup_agrees_with_the_payoff_predicate(self, brawl_coverage):
+        """The lookup only exists for speed; handing `tribe_payoff_refs` the types outright
+        must give the same counts, irregular plurals included."""
+        want = {"Mouse", "Elf", "Werewolf", "Fox", "Ally"}
+        leg, got = deck.load_legalities(), dict.fromkeys(want, 0)
+        for r in deck.load_pool_rows():
+            if "brawl" in leg.get(r["Card Name"].lower(), ()):
+                for t in deck.tribe_payoff_refs(r["Card Name"], r["Card Text"], want):
+                    got[t] += 1
+        rows = {r["name"]: r["payoffs"] for r in brawl_coverage["tribes"]}
+        assert {t: rows.get(t, 0) for t in want} == got
+
+    def test_commanders_whose_colours_hold_the_style_come_first_then_owned(self, brawl_coverage):
+        """Emrakul, the World Anew led "stealing permanents" on the first run, with three
+        stealing cards a colourless deck could play."""
+        data, bar = deck.load_card_data(), brawl_coverage["bar"]
+        for r in brawl_coverage["styles"] + brawl_coverage["tribes"]:
+            order = [(x[3] < bar, not x[2]) for x in r["legends"]]
+            assert order == sorted(order)
+            for name, _ck, _own, depth in r["legends"][:3]:
+                assert "Legendary" in data[name.lower()]["type"]
+                assert 0 < depth <= r["pool"]
+
+    def test_an_unknown_format_is_refused(self, capsys):
+        args = argparse.Namespace(fmt="brawll", limit=5)
+        assert deck.cmd_coverage(args) == 1
+        assert "unknown format" in capsys.readouterr().err
+
+    def test_a_format_with_no_decks_says_so(self, monkeypatch, capsys):
+        monkeypatch.setattr(deck, "roster_decks", lambda: [])
+        assert deck.cmd_coverage(argparse.Namespace(fmt="standard", limit=5)) == 0
+        assert "everything is uncovered" in capsys.readouterr().out

@@ -825,6 +825,15 @@ is protecting.
   costs nothing here. **A swap measured by a script skips all this.**
   **Residuals:** a choose-a-colour land and a Pathway are priced as true duals; nonland mana
   is not counted; it plays five turns, so a late-game cost is invisible. [G-90]
+- **`deck.py coverage` lists what NO deck plays** (2026-12-29; `--format standard` for 60
+  cards): colour combinations by commander identity, play styles, and tribes ranked by PAYOFFS
+  (G-59), each with pool depth, owned count, the most copies in any ONE deck and possible
+  commanders. "Plays" means 7+ cards per 60 (12 at 100 cards), the 25th percentile of a deck's
+  largest specific theme in both formats; half of that is a side theme. **A shortlist, never a
+  verdict:** a style that wins with three cards (extra turns) reads uncovered, and a style in
+  neither `_COVERAGE_SHAPES` nor `_COVERAGE_TAGS` shows only in the "other mechanics" line,
+  which prints so the list's misses stay visible (G-67). Styles this file already measures
+  (hand attack, board wipes) call the same primitive. REPORT-ONLY. [G-91]
 - **`suggest --ramp / --interaction / --needs` are the NEEDS model** — the structural
   axes theme-`suggest` is blind to (fixing, acceleration, interaction). **If the scorecard
   says the deficit is interaction or mana, the fix comes from here, not from plain
