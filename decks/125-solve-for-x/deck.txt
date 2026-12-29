@@ -3,12 +3,12 @@
 #: colors: GU
 #: commander: Zimone, Infinite Analyst
 #: plan: midrange
-#: protect: Anina, Natural Parallelist; Geometer's Arthropod; Scalar Scholar; Doppelgang; Mathemagics; Ornate Imitations
+#: protect: Anina, Natural Parallelist; Scalar Scholar; Doppelgang; Mathemagics; Ornate Imitations
 #: archetype: 100-card Brawl, green-blue X SPELLS. Zimone makes your first X spell each turn cost {1} less for each +1/+1
 #: archetype: counter on her, and casting it puts two more on her, so each big spell pays for a bigger one. "Each turn"
 #: archetype: includes the opponent's, so X instants (Expansive Reapplication, Repulsive Mutation, Thassa's Intervention,
-#: archetype: Spectral Denial, Tyvar's Stand, Pull from Tomorrow, Chord of Calling) grow her twice per round. Anina and
-#: archetype: Geometer's Arthropod pay on EVERY X spell. The mana creatures reach X = 4 to 10, and the game ends on one huge
+#: archetype: Spectral Denial, Tyvar's Stand, Pull from Tomorrow, Chord of Calling) grow her twice per round. Anina
+#: archetype: pays on EVERY X spell. The mana creatures reach X = 4 to 10, and the game ends on one huge
 #: archetype: spell (Doppelgang, Ornate Imitations, Finale of Devastation) or a large trampling X creature. DISTINCT from
 #: archetype: deck 94 (Zimone, Paradox Sculptor), which wins by doubling counters on a Merfolk board, and from Standard
 #: archetype: deck 40, which holds up counterspells for one X draw spell.
@@ -43,7 +43,9 @@
 #: notes: 2026-12-28 three more, the owner's call: Rashmi, Primo and Birds of Paradise out; The Great Henge, Valgavoth's
 #: notes: Onslaught and Lost in the Maze in.
 #: notes: 2026-12-29 The Ozolith in for Broodguard Elite and Spinning Wheel Kick in for Swiftfoot Boots, the owner's call.
-#: notes: The owner keeps Jadzia Dax, Stonecoil Serpent and Berta.
+#: notes: 2026-12-29 Primal Might in for Mana Sculpt and Rhystic Study in for Geometer's Arthropod, the owner's call.
+#: notes: The owner keeps Jadzia Dax, Stonecoil Serpent, Berta and Blue Sun's Twilight.
+#: notes: PRIMAL MIGHT: Zimone's two counters arrive first, so at X=3 a fresh Zimone fights with five power.
 #: notes: SPINNING WHEEL KICK: Zimone's two counters arrive before it resolves. The discount covers both X, so with four
 #: notes: counters on her X=2 costs {G}{G} and she deals six to each target.
 #: notes: LOST IN THE MAZE: tap Zimone or any mana creature in response to removal and it has hexproof.
@@ -85,10 +87,11 @@
 1 Pest Infestation (C21) 65
 1 Tyvar's Stand (ONE) 190
 1 Spinning Wheel Kick (NEO) 207
+1 Primal Might (FDN) 766
 
 # Paid for casting X
 1 Anina, Natural Parallelist (YSOS) 14
-1 Geometer's Arthropod (SOS) 191
+1 Rhystic Study (FCA) 31
 1 Scalar Scholar (YSOS) 25
 1 The Great Henge (ELD) 161
 1 Berta, Wise Extrapolator (SOS) 175
@@ -129,7 +132,6 @@
 1 Cyclonic Rift (SOA) 14
 1 Rapid Hybridization (PIO) 70
 1 Beast Within (MAR) 75
-1 Mana Sculpt (SOS) 57
 1 Slip Out the Back (SNC) 62
 1 Heroic Intervention (M21) 188
 1 Lost in the Maze (MKM) 64
