@@ -3,12 +3,12 @@
 #: colors: GU
 #: commander: Zimone, Infinite Analyst
 #: plan: midrange
-#: protect: Anina, Natural Parallelist; Geometer's Arthropod; Scalar Scholar; Doppelgang; Mathemagics; Ornate Imitations
+#: protect: Anina, Natural Parallelist; Scalar Scholar; Doppelgang; Mathemagics; Ornate Imitations
 #: archetype: 100-card Brawl, green-blue X SPELLS. Zimone makes your first X spell each turn cost {1} less for each +1/+1
 #: archetype: counter on her, and casting it puts two more on her, so each big spell pays for a bigger one. "Each turn"
 #: archetype: includes the opponent's, so X instants (Expansive Reapplication, Repulsive Mutation, Thassa's Intervention,
-#: archetype: Spectral Denial, Tyvar's Stand, Pull from Tomorrow, Chord of Calling) grow her twice per round. Anina and
-#: archetype: Geometer's Arthropod pay on EVERY X spell. The mana creatures reach X = 4 to 10, and the game ends on one huge
+#: archetype: Spectral Denial, Tyvar's Stand, Pull from Tomorrow, Chord of Calling) grow her twice per round. Anina
+#: archetype: pays on EVERY X spell. The mana creatures reach X = 4 to 10, and the game ends on one huge
 #: archetype: spell (Doppelgang, Ornate Imitations, Finale of Devastation) or a large trampling X creature. DISTINCT from
 #: archetype: deck 94 (Zimone, Paradox Sculptor), which wins by doubling counters on a Merfolk board, and from Standard
 #: archetype: deck 40, which holds up counterspells for one X draw spell.
@@ -17,10 +17,12 @@
 #: notes: {X}{X}{X} cards best: Astral Cornucopia for X=1 is free at three counters, Mathemagics for X=2 costs {U}{U} at four.
 #: notes: X=0 COUNTS: Stonecoil Serpent and Astral Cornucopia cost nothing at X=0 and still put two counters on Zimone. Do
 #: notes: it only when the card is not needed for more.
-#: notes: IF SHE LEAVES, THE COUNTERS ARE GONE. Swiftfoot Boots, Tyvar's Stand, Heroic Intervention and Slip Out the Back
-#: notes: keep her; phasing out keeps her counters. Do not add bounce or blink aimed at her.
+#: notes: IF SHE LEAVES, THE COUNTERS ARE GONE unless The Ozolith is out. Tyvar's Stand, Heroic Intervention, Slip Out the
+#: notes: Back and Lost in the Maze keep her; phasing out keeps her counters. Do not add bounce or blink aimed at her.
 #: notes: PARADOX ENGINE untaps nonland permanents only, so it does nothing for lands or for land creatures.
-#: notes: BROODGUARD ELITE: warp it for {X}{G}; at end of turn its counters move to Zimone, and it can be cast again later.
+#: notes: THE OZOLITH keeps Zimone's counters when she leaves. Recast her in your first main phase, move them to her at
+#: notes: combat, and cast the X spell in your second. Doubling Season, Vorinclex and Innkeeper's Talent (level 3) double
+#: notes: them going onto the Ozolith and again coming off.
 #: notes: Branching Evolution, Doubling Season, Dr. M'Benga, Vorinclex and Innkeeper's Talent (level 3) double her two
 #: notes: counters per spell; Zimone, Paradox Sculptor doubles all the counters already on her.
 #: notes: TUTORS (Green Sun's Zenith, Finale of Devastation, Chord of Calling) want the non-X creatures: Vorinclex,
@@ -39,7 +41,15 @@
 #: notes: 2026-12-28 Unstoppable Plan in for Gadwick, the owner's call. The owner passed on cutting Doubling Season for
 #: notes: Lost in the Maze.
 #: notes: 2026-12-28 three more, the owner's call: Rashmi, Primo and Birds of Paradise out; The Great Henge, Valgavoth's
-#: notes: Onslaught and Lost in the Maze in. Suggested next: The Ozolith.
+#: notes: Onslaught and Lost in the Maze in.
+#: notes: 2026-12-29 The Ozolith in for Broodguard Elite and Spinning Wheel Kick in for Swiftfoot Boots, the owner's call.
+#: notes: 2026-12-29 Primal Might in for Mana Sculpt and Rhystic Study in for Geometer's Arthropod, the owner's call.
+#: notes: 2026-12-29 Bridgeworks Battle in for a Forest and Sink into Stupor in for an Island, the owner's call. Both are
+#: notes: spells that can be played as lands, so 37 cards still make land drops; the tools print 35 lands.
+#: notes: The owner keeps Jadzia Dax, Stonecoil Serpent, Berta and Blue Sun's Twilight.
+#: notes: PRIMAL MIGHT: Zimone's two counters arrive first, so at X=3 a fresh Zimone fights with five power.
+#: notes: SPINNING WHEEL KICK: Zimone's two counters arrive before it resolves. The discount covers both X, so with four
+#: notes: counters on her X=2 costs {G}{G} and she deals six to each target.
 #: notes: LOST IN THE MAZE: tap Zimone or any mana creature in response to removal and it has hexproof.
 #: notes: THE GREAT HENGE: an X creature cast at X=0 dies before its counter arrives.
 #: notes: UNSTOPPABLE PLAN untaps in your own end step, so tap everything on your turn and hold an X instant for theirs.
@@ -69,7 +79,6 @@
 1 Valgavoth's Onslaught (DSK) 204
 1 Stonecoil Serpent (ELD) 235
 1 Voracious Hydra (M20) 200
-1 Broodguard Elite (EOE) 175
 
 # X spells — answers and protection
 1 Expansive Reapplication (YSOS) 18
@@ -79,10 +88,12 @@
 1 Blue Sun's Twilight (ONE) 43
 1 Pest Infestation (C21) 65
 1 Tyvar's Stand (ONE) 190
+1 Spinning Wheel Kick (NEO) 207
+1 Primal Might (FDN) 766
 
 # Paid for casting X
 1 Anina, Natural Parallelist (YSOS) 14
-1 Geometer's Arthropod (SOS) 191
+1 Rhystic Study (FCA) 31
 1 Scalar Scholar (YSOS) 25
 1 The Great Henge (ELD) 161
 1 Berta, Wise Extrapolator (SOS) 175
@@ -101,6 +112,7 @@
 1 Vorinclex, Monstrous Raider (KHM) 199
 1 Spark Double (WAR) 68
 1 Zimone, Paradox Sculptor (FDN) 126
+1 The Ozolith (IKO) 237
 
 # Mana
 1 Jadzia Dax, Living Legacy (TRK) 204
@@ -122,8 +134,6 @@
 1 Cyclonic Rift (SOA) 14
 1 Rapid Hybridization (PIO) 70
 1 Beast Within (MAR) 75
-1 Mana Sculpt (SOS) 57
-1 Swiftfoot Boots (BRR) 58
 1 Slip Out the Back (SNC) 62
 1 Heroic Intervention (M21) 188
 1 Lost in the Maze (MKM) 64
@@ -147,8 +157,10 @@
 1 Restless Vinestalk (WOE) 261
 1 Waterlogged Grove (HA7) 25
 1 Verdant Catacombs (MH2) 260
-10 Forest (TRK) 325
-8 Island (TRK) 319
+9 Forest (TRK) 325
+1 Bridgeworks Battle // Tanglespan Bridgeworks (MH3) 249
+7 Island (TRK) 319
+1 Sink into Stupor // Soporific Springs (MH3) 241
 1 Minamo, School at Water's Edge (SDS) 27
 
 #~ +Taigam, Master Opportunist | copies your second spell each turn, X included; benched because two spells a turn is slow in a deck of big ones
@@ -162,7 +174,6 @@
 #~ +Awaken the Woods | X creature lands; Paradox Engine and Kinnan do not see lands
 #~ +Leyline of Abundance | second Badgermole Cub effect; free in the opening hand, four mana otherwise
 #~ +Mass Manipulation | takes X creatures or planeswalkers; four blue pips
-#~ +The Ozolith | keeps Zimone's counters when she leaves
 #~ +Simic Ascendancy | alternate win at twenty growth counters
 #~ +Enduring Vitality | every creature taps for any colour
 #~ +Dr. Leonard "Bones" McCoy | flash; returns a permanent, or brings Zimone back if she dies

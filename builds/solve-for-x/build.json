@@ -923,6 +923,56 @@
    "name": "I'm a Doctor, Not a . . .",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Primal Might",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Spinning Wheel Kick",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rhystic Study",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kenrith's Transformation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cryptolith Rite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mox Amber",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Decisive Denial",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Bridgeworks Battle // Tanglespan Bridgeworks",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Sink into Stupor // Soporific Springs",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Disciple of Freyalise // Garden of Freyalise",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1165,10 +1215,10 @@
    }
   },
   "Broodguard Elite": {
-   "group": "Spice",
-   "text": "In the deck since 2026-12-28, for Hangarback Walker. Warp it for {X}{G}: Zimone triggers, and at end of turn its X counters move to her. You then cast it again on a later turn from exile. Two X spells in one card, and Dr. M'Benga or Branching Evolution doubles the counters on the way in and again on the move.",
+   "group": "Cut",
+   "text": "Cut 2026-12-29 for The Ozolith (your call). Two X spells in one card, and its counters end up on Zimone. Still the first X creature to bring back.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b6251a68d38a"
    }
   },
   "Nissa, Steward of Elements": {
@@ -1236,9 +1286,9 @@
   },
   "Flux Channeler": {
    "group": "Counters",
-   "text": "Proliferates on every noncreature spell, 33 of them, so Zimone, the hydras, Jadzia, Astral Cornucopia and Seedshark's Incubators all grow on spells without X. A Wizard, which matters for Mana Sculpt.",
+   "text": "Proliferates on every noncreature spell, 35 of them, so Zimone, the hydras, Jadzia, Astral Cornucopia and Seedshark's Incubators all grow on spells without X. Three mana for a small body that has to survive.",
    "graded_at": {
-    "125": "b39d4a578e18"
+    "125": "1b82d1860b5d"
    }
   },
   "Ichormoon Gauntlet": {
@@ -1257,9 +1307,9 @@
   },
   "Berta, Wise Extrapolator": {
    "group": "Counters",
-   "text": "In the deck since 2026-12-28, for Immortus. Makes one mana each time counters go on her, so Rishkar's counter and Innkeeper's Talent each pay you back. Taps for an X/X Fractal every turn, though Leyline Immersion's mana can't pay for that. Valley Floodcaller untaps her on each noncreature spell because she's a Frog.",
+   "text": "Makes one mana each time counters go on her, and taps for an X/X Fractal every turn, though not with Leyline Immersion's mana. Rishkar, Innkeeper's Talent and big spells all put counters on her. You chose to keep her.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "1be43a22f626"
    }
   },
   "Jadzia Dax, Living Legacy": {
@@ -1474,9 +1524,9 @@
   },
   "Mithril Coat": {
    "group": "More X cards and support",
-   "text": "Flash and indestructible for Zimone, which matters more with Leyline Immersion on her. It doesn't stop exile or bounce, and Swiftfoot Boots' hexproof does.",
+   "text": "Flash and indestructible for Zimone, which matters more with Leyline Immersion on her and Swiftfoot Boots gone. It doesn't stop exile or bounce, and Lost in the Maze or Slip Out the Back do.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "1be43a22f626"
    }
   },
   "Commander's Plate": {
@@ -1607,9 +1657,9 @@
   },
   "Troyan, Gutsy Explorer": {
    "group": "Cut",
-   "text": "Cut 2026-12-28 for Delighted Halfling. Two mana toward spells of mana value 5 or more or with X, and he can loot. He costs three, the same as Zimone and now Rishkar, so he's harder to fit than before.",
+   "text": "Cut 2026-12-28 for Delighted Halfling. Two mana toward spells of mana value 5 or more or with X, and he can loot. He costs three, the same as Zimone, and does nothing the turn he lands. Every mana piece in the deck costs less or makes more. Enduring Vitality comes first if a slot opens.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b6251a68d38a"
    }
   },
   "Finale of Revelation": {
@@ -1635,9 +1685,9 @@
   },
   "Hangarback Walker": {
    "group": "Cut",
-   "text": "Cut 2026-12-28 for Broodguard Elite (your call). A good use of Zimone's discount, but it pays off when it dies and the deck can't make that happen.",
+   "text": "Cut 2026-12-28 (your call). A good use of Zimone's discount, but it pays off when it dies and the deck can't make that happen.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b6251a68d38a"
    }
   },
   "March of Swirling Mist": {
@@ -1761,9 +1811,9 @@
   },
   "Stonecoil Serpent": {
    "group": "In the deck",
-   "text": "Any mana casts it, and it's free at X=0 when you only need the Zimone trigger. Trample, reach and protection from multicoloured cards. Still, it's the plainest X creature here: a body and nothing else. The first cut for The Ozolith.",
+   "text": "Any mana casts it, and it's free at X=0 when you only need the Zimone trigger. Trample and reach on a body that grows with X, and commanders of two or more colours can't block or target it. You chose to keep it.",
    "graded_at": {
-    "125": "b39d4a578e18"
+    "125": "1be43a22f626"
    }
   },
   "Voracious Hydra": {
@@ -1803,9 +1853,9 @@
   },
   "Blue Sun's Twilight": {
    "group": "In the deck",
-   "text": "Steals a creature of mana value X or less, and at X=5 you get a copy as well. Sorcery speed.",
+   "text": "Steals a creature of mana value X or less, and at X=5 you get a copy as well. Sorcery speed and two blue, so it's a mid-game card. Unlike the fight spells, it works without a creature of yours in play. You chose to keep it.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "1b82d1860b5d"
    }
   },
   "Pest Infestation": {
@@ -1830,10 +1880,10 @@
    }
   },
   "Geometer's Arthropod": {
-   "group": "In the deck",
-   "text": "Digs X deep for a card on every X spell. A fair two-drop that replaces itself quickly. Still on the protected list, which you questioned; it doesn't need to be.",
+   "group": "Cut",
+   "text": "Cut 2026-12-29 for Rhystic Study (your call). Digs X deep for a card on every X spell, but it dies to anything and does nothing on turns without one.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "1b82d1860b5d"
    }
   },
   "Scalar Scholar": {
@@ -1970,17 +2020,17 @@
    }
   },
   "Mana Sculpt": {
-   "group": "In the deck",
-   "text": "A counterspell that returns the mana as colourless while you control a Wizard, and five creatures here are Wizards, Zimone included. That mana goes into X.",
+   "group": "Cut",
+   "text": "Cut 2026-12-29 for Primal Might (your call). A counterspell that returns the mana as colourless while you control a Wizard. Two blue made it hard to cast on turn three.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "1b82d1860b5d"
    }
   },
   "Swiftfoot Boots": {
-   "group": "In the deck",
-   "text": "Hexproof keeps Zimone alive, and haste lets her tap the turn she arrives. Dr. M'Benga, Lost in the Maze and Leyline Immersion now cover some of the same protection, so it's no longer untouchable.",
+   "group": "Cut",
+   "text": "Cut 2026-12-29 for Spinning Wheel Kick (your call). Hexproof for Zimone, and haste so she can tap at once. The first protection card to bring back if she keeps dying.",
    "graded_at": {
-    "125": "b39d4a578e18"
+    "125": "1be43a22f626"
    }
   },
   "Slip Out the Back": {
@@ -2138,10 +2188,10 @@
    }
   },
   "The Ozolith": {
-   "group": "Counters",
-   "text": "One mana. When Zimone or an X creature leaves play, its counters go here, and at your next combat they all move to one creature. The deck's worst problem is losing Zimone's counters with her, and this is the only card here that gives them back.",
+   "group": "In the deck",
+   "text": "In the deck since 2026-12-29, for Broodguard Elite. When Zimone or an X creature leaves play, its counters go here, and at your next combat they all move to one creature. Recast Zimone first, move them at combat, then cast the X spell. Doubling Season, Vorinclex and Innkeeper's Talent at level 3 double them going on and again coming off.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b6251a68d38a"
    }
   },
   "Simic Ascendancy": {
@@ -2181,9 +2231,79 @@
   },
   "I'm a Doctor, Not a . . .": {
    "group": "Doctors",
-   "text": "One green for a counter and an untap, so Zimone can use Leyline Immersion twice in a turn, or Selvala or Kami can tap again. A clever trick, but one card for one turn. The creature stops being a Wizard until end of turn, which turns off Zimone for Mana Sculpt.",
+   "text": "One green for a counter and an untap, so Zimone can use Leyline Immersion twice in a turn, or Selvala or Kami can tap again. A clever trick, but one card for one turn.",
    "graded_at": {
-    "125": "b39d4a578e18"
+    "125": "1b82d1860b5d"
+   }
+  },
+  "Primal Might": {
+   "group": "In the deck",
+   "text": "In the deck since 2026-12-29, for Mana Sculpt. An X fight spell for one green. Zimone's counters arrive first, so at X=3 a fresh Zimone fights with five power. If they remove her in response, you lose the card.",
+   "graded_at": {
+    "125": "1b82d1860b5d"
+   }
+  },
+  "Spinning Wheel Kick": {
+   "group": "In the deck",
+   "text": "In the deck since 2026-12-29, for Swiftfoot Boots. One creature hits X of their creatures and takes no damage back. The discount covers both X: with four counters on Zimone, X=2 costs two green, and she deals six to each. It needs a creature of yours to survive until it resolves.",
+   "graded_at": {
+    "125": "1be43a22f626"
+   }
+  },
+  "Rhystic Study": {
+   "group": "In the deck",
+   "text": "In the deck since 2026-12-29, for Geometer's Arthropod. It draws while you build, or taxes everything they cast. It wants the same third turn as Zimone, so it's often a turn-four play, and it draws less late.",
+   "graded_at": {
+    "125": "1b82d1860b5d"
+   }
+  },
+  "Kenrith's Transformation": {
+   "group": "Upgrades",
+   "text": "Two mana turns any creature into a plain 3/3 and draws a card. It's one of the best answers to an enemy commander, because it stays on the battlefield and can't be recast. Sorcery speed and no X.",
+   "graded_at": {
+    "125": "b6251a68d38a"
+   }
+  },
+  "Cryptolith Rite": {
+   "group": "Upgrades",
+   "text": "Every creature taps for any colour, the same effect as Enduring Vitality for one mana less. It's only an enchantment, not a body too. More useful before Rishkar than beside him.",
+   "graded_at": {
+    "125": "b6251a68d38a"
+   }
+  },
+  "Mox Amber": {
+   "group": "Upgrades",
+   "text": "Free mana once Zimone or another legend is out, and Kinnan, Paradox Engine and Unstoppable Plan all improve it. It does nothing before the first legend, and nothing when Zimone is dead.",
+   "graded_at": {
+    "125": "b6251a68d38a"
+   }
+  },
+  "Decisive Denial": {
+   "group": "Upgrades",
+   "text": "Instant: your creature fights, or it counters a noncreature spell unless they pay three. Never dead, but it has no X, so it doesn't grow Zimone. Next in line if the deck still wants removal.",
+   "graded_at": {
+    "125": "1b82d1860b5d"
+   }
+  },
+  "Bridgeworks Battle // Tanglespan Bridgeworks": {
+   "group": "Lands",
+   "text": "In the deck since 2026-12-29, for a Forest. A green land, untapped for 3 life or tapped for free, that can be a three-mana fight spell instead. As a spell it has no X, and it needs a creature of yours.",
+   "graded_at": {
+    "125": "276369b035f4"
+   }
+  },
+  "Sink into Stupor // Soporific Springs": {
+   "group": "Lands",
+   "text": "In the deck since 2026-12-29, for an Island. A blue land, untapped for 3 life or tapped for free, that can be an instant instead: return their spell or nonland permanent to hand. It buys a turn, it doesn't remove anything for good.",
+   "graded_at": {
+    "125": "276369b035f4"
+   }
+  },
+  "Disciple of Freyalise // Garden of Freyalise": {
+   "group": "Lands",
+   "text": "A green land that can be a six-mana creature: sacrifice one of yours to draw cards and gain life equal to its power. With The Ozolith out, a big Hydra's counters aren't lost. The tutors can find it. Best as a 38th land, not in place of a Forest.",
+   "graded_at": {
+    "125": "1b82d1860b5d"
    }
   }
  },
@@ -2395,7 +2515,7 @@
   "Broodguard Elite": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "b6251a68d38a"
    }
   },
   "Nissa, Steward of Elements": {
@@ -2455,7 +2575,7 @@
   "Flux Channeler": {
    "S": {
     "m": "★★",
-    "graded_at": "b39d4a578e18"
+    "graded_at": "1b82d1860b5d"
    }
   },
   "Ichormoon Gauntlet": {
@@ -2473,7 +2593,7 @@
   "Berta, Wise Extrapolator": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "1be43a22f626"
    }
   },
   "Jadzia Dax, Living Legacy": {
@@ -2659,7 +2779,7 @@
   "Mithril Coat": {
    "S": {
     "m": "★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "1be43a22f626"
    }
   },
   "Commander's Plate": {
@@ -2772,8 +2892,8 @@
   },
   "Troyan, Gutsy Explorer": {
    "S": {
-    "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "m": "★",
+    "graded_at": "b6251a68d38a"
    }
   },
   "Finale of Revelation": {
@@ -2797,7 +2917,7 @@
   "Hangarback Walker": {
    "S": {
     "m": "★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "b6251a68d38a"
    }
   },
   "March of Swirling Mist": {
@@ -2905,7 +3025,7 @@
   "Stonecoil Serpent": {
    "S": {
     "m": "★★",
-    "graded_at": "b39d4a578e18"
+    "graded_at": "1be43a22f626"
    }
   },
   "Voracious Hydra": {
@@ -2941,7 +3061,7 @@
   "Blue Sun's Twilight": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "1b82d1860b5d"
    }
   },
   "Pest Infestation": {
@@ -2965,7 +3085,7 @@
   "Geometer's Arthropod": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "1b82d1860b5d"
    }
   },
   "Scalar Scholar": {
@@ -3085,13 +3205,13 @@
   "Mana Sculpt": {
    "S": {
     "m": "★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "1b82d1860b5d"
    }
   },
   "Swiftfoot Boots": {
    "S": {
     "m": "★★",
-    "graded_at": "b39d4a578e18"
+    "graded_at": "1be43a22f626"
    }
   },
   "Slip Out the Back": {
@@ -3229,7 +3349,7 @@
   "The Ozolith": {
    "S": {
     "m": "★★★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b6251a68d38a"
    }
   },
   "Simic Ascendancy": {
@@ -3265,7 +3385,67 @@
   "I'm a Doctor, Not a . . .": {
    "S": {
     "m": "★",
-    "graded_at": "b39d4a578e18"
+    "graded_at": "1b82d1860b5d"
+   }
+  },
+  "Primal Might": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "1b82d1860b5d"
+   }
+  },
+  "Spinning Wheel Kick": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "1be43a22f626"
+   }
+  },
+  "Rhystic Study": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "1b82d1860b5d"
+   }
+  },
+  "Kenrith's Transformation": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b6251a68d38a"
+   }
+  },
+  "Cryptolith Rite": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b6251a68d38a"
+   }
+  },
+  "Mox Amber": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b6251a68d38a"
+   }
+  },
+  "Decisive Denial": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1b82d1860b5d"
+   }
+  },
+  "Bridgeworks Battle // Tanglespan Bridgeworks": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "276369b035f4"
+   }
+  },
+  "Sink into Stupor // Soporific Springs": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "276369b035f4"
+   }
+  },
+  "Disciple of Freyalise // Garden of Freyalise": {
+   "S": {
+    "m": "★★",
+    "graded_at": "1b82d1860b5d"
    }
   }
  },
@@ -3515,6 +3695,352 @@
     "Swiftfoot Boots",
     "Thassa's Intervention",
     "The Great Henge",
+    "Tyvar's Stand",
+    "Unstoppable Plan",
+    "Valgavoth's Onslaught",
+    "Valley Floodcaller",
+    "Verdant Catacombs",
+    "Voracious Hydra",
+    "Vorinclex, Monstrous Raider",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Yavimaya Coast",
+    "Zimone, Infinite Analyst",
+    "Zimone, Paradox Sculptor"
+   ],
+   "b6251a68d38a": [
+    "Anina, Natural Parallelist",
+    "Astral Cornucopia",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Within",
+    "Berta, Wise Extrapolator",
+    "Bloom Tender",
+    "Blue Sun's Twilight",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Branching Evolution",
+    "Breeding Pool",
+    "Chord of Calling",
+    "Chrome Host Seedshark",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Doppelgang",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Dreamroot Cascade",
+    "Expansive Reapplication",
+    "Fanatic of Rhonas",
+    "Finale of Devastation",
+    "Forest",
+    "Geometer's Arthropod",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Goldvein Hydra",
+    "Green Sun's Zenith",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hydroid Krasis",
+    "Incubation Druid",
+    "Innkeeper's Talent",
+    "Island",
+    "Jadzia Dax, Living Legacy",
+    "Jin-Gitaxias // The Great Synthesis",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kami of Whispered Hopes",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Leyline Immersion",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Mana Sculpt",
+    "Mathemagics",
+    "Minamo, School at Water's Edge",
+    "Mind into Matter",
+    "Misty Rainforest",
+    "Nyxbloom Ancient",
+    "Ornate Imitations",
+    "Otawara, Soaring City",
+    "Paradox Engine",
+    "Pest Infestation",
+    "Pull from Tomorrow",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Repulsive Mutation",
+    "Restless Vinestalk",
+    "Rishkar, Peema Renegade",
+    "Scalar Scholar",
+    "Selvala, Heart of the Wilds",
+    "Slip Out the Back",
+    "Spark Double",
+    "Spectral Denial",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Swiftfoot Boots",
+    "Thassa's Intervention",
+    "The Great Henge",
+    "The Ozolith",
+    "Tyvar's Stand",
+    "Unstoppable Plan",
+    "Valgavoth's Onslaught",
+    "Valley Floodcaller",
+    "Verdant Catacombs",
+    "Voracious Hydra",
+    "Vorinclex, Monstrous Raider",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Yavimaya Coast",
+    "Zimone, Infinite Analyst",
+    "Zimone, Paradox Sculptor"
+   ],
+   "1be43a22f626": [
+    "Anina, Natural Parallelist",
+    "Astral Cornucopia",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Within",
+    "Berta, Wise Extrapolator",
+    "Bloom Tender",
+    "Blue Sun's Twilight",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Branching Evolution",
+    "Breeding Pool",
+    "Chord of Calling",
+    "Chrome Host Seedshark",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Doppelgang",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Dreamroot Cascade",
+    "Expansive Reapplication",
+    "Fanatic of Rhonas",
+    "Finale of Devastation",
+    "Forest",
+    "Geometer's Arthropod",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Goldvein Hydra",
+    "Green Sun's Zenith",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hydroid Krasis",
+    "Incubation Druid",
+    "Innkeeper's Talent",
+    "Island",
+    "Jadzia Dax, Living Legacy",
+    "Jin-Gitaxias // The Great Synthesis",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kami of Whispered Hopes",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Leyline Immersion",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Mana Sculpt",
+    "Mathemagics",
+    "Minamo, School at Water's Edge",
+    "Mind into Matter",
+    "Misty Rainforest",
+    "Nyxbloom Ancient",
+    "Ornate Imitations",
+    "Otawara, Soaring City",
+    "Paradox Engine",
+    "Pest Infestation",
+    "Pull from Tomorrow",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Repulsive Mutation",
+    "Restless Vinestalk",
+    "Rishkar, Peema Renegade",
+    "Scalar Scholar",
+    "Selvala, Heart of the Wilds",
+    "Slip Out the Back",
+    "Spark Double",
+    "Spectral Denial",
+    "Spinning Wheel Kick",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Thassa's Intervention",
+    "The Great Henge",
+    "The Ozolith",
+    "Tyvar's Stand",
+    "Unstoppable Plan",
+    "Valgavoth's Onslaught",
+    "Valley Floodcaller",
+    "Verdant Catacombs",
+    "Voracious Hydra",
+    "Vorinclex, Monstrous Raider",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Yavimaya Coast",
+    "Zimone, Infinite Analyst",
+    "Zimone, Paradox Sculptor"
+   ],
+   "1b82d1860b5d": [
+    "Anina, Natural Parallelist",
+    "Astral Cornucopia",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Within",
+    "Berta, Wise Extrapolator",
+    "Bloom Tender",
+    "Blue Sun's Twilight",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Branching Evolution",
+    "Breeding Pool",
+    "Chord of Calling",
+    "Chrome Host Seedshark",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Doppelgang",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Dreamroot Cascade",
+    "Expansive Reapplication",
+    "Fanatic of Rhonas",
+    "Finale of Devastation",
+    "Forest",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Goldvein Hydra",
+    "Green Sun's Zenith",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hydroid Krasis",
+    "Incubation Druid",
+    "Innkeeper's Talent",
+    "Island",
+    "Jadzia Dax, Living Legacy",
+    "Jin-Gitaxias // The Great Synthesis",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kami of Whispered Hopes",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Leyline Immersion",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Mathemagics",
+    "Minamo, School at Water's Edge",
+    "Mind into Matter",
+    "Misty Rainforest",
+    "Nyxbloom Ancient",
+    "Ornate Imitations",
+    "Otawara, Soaring City",
+    "Paradox Engine",
+    "Pest Infestation",
+    "Primal Might",
+    "Pull from Tomorrow",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Repulsive Mutation",
+    "Restless Vinestalk",
+    "Rhystic Study",
+    "Rishkar, Peema Renegade",
+    "Scalar Scholar",
+    "Selvala, Heart of the Wilds",
+    "Slip Out the Back",
+    "Spark Double",
+    "Spectral Denial",
+    "Spinning Wheel Kick",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Thassa's Intervention",
+    "The Great Henge",
+    "The Ozolith",
+    "Tyvar's Stand",
+    "Unstoppable Plan",
+    "Valgavoth's Onslaught",
+    "Valley Floodcaller",
+    "Verdant Catacombs",
+    "Voracious Hydra",
+    "Vorinclex, Monstrous Raider",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Yavimaya Coast",
+    "Zimone, Infinite Analyst",
+    "Zimone, Paradox Sculptor"
+   ],
+   "276369b035f4": [
+    "Anina, Natural Parallelist",
+    "Astral Cornucopia",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Within",
+    "Berta, Wise Extrapolator",
+    "Bloom Tender",
+    "Blue Sun's Twilight",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Branching Evolution",
+    "Breeding Pool",
+    "Bridgeworks Battle // Tanglespan Bridgeworks",
+    "Chord of Calling",
+    "Chrome Host Seedshark",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Doppelgang",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Dreamroot Cascade",
+    "Expansive Reapplication",
+    "Fanatic of Rhonas",
+    "Finale of Devastation",
+    "Forest",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Goldvein Hydra",
+    "Green Sun's Zenith",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hydroid Krasis",
+    "Incubation Druid",
+    "Innkeeper's Talent",
+    "Island",
+    "Jadzia Dax, Living Legacy",
+    "Jin-Gitaxias // The Great Synthesis",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kami of Whispered Hopes",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Leyline Immersion",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Mathemagics",
+    "Minamo, School at Water's Edge",
+    "Mind into Matter",
+    "Misty Rainforest",
+    "Nyxbloom Ancient",
+    "Ornate Imitations",
+    "Otawara, Soaring City",
+    "Paradox Engine",
+    "Pest Infestation",
+    "Primal Might",
+    "Pull from Tomorrow",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Repulsive Mutation",
+    "Restless Vinestalk",
+    "Rhystic Study",
+    "Rishkar, Peema Renegade",
+    "Scalar Scholar",
+    "Selvala, Heart of the Wilds",
+    "Sink into Stupor // Soporific Springs",
+    "Slip Out the Back",
+    "Spark Double",
+    "Spectral Denial",
+    "Spinning Wheel Kick",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Thassa's Intervention",
+    "The Great Henge",
+    "The Ozolith",
     "Tyvar's Stand",
     "Unstoppable Plan",
     "Valgavoth's Onslaught",
