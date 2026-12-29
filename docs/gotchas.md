@@ -626,7 +626,7 @@ against the client UI:
 | Brawl | 100, singleton, Historic pool | `Historic Brawl` |
 | Standard Brawl | 60, singleton, Standard pool | `Brawl` |
 
-Deck 40-standard-brawl (Paradox Drive) is a **Standard Brawl** conversion and correctly carries
+Deck 40-standard-brawl (Paradox Drive; deleted 2026-12-28) was a **Standard Brawl** conversion and correctly carried
 `#: format: Brawl`.
 
 The latent bug found while documenting this: `#: format:` is hand-written free text,

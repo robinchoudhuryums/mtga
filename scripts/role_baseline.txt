@@ -10,6 +10,7 @@ Aang, at the Crossroads
 Aang, at the Crossroads // Aang, Destined Savior
 Abomination of Llanowar
 Absorbing Man and Titania
+Acclaimed Contender
 Accumulate Wisdom
 Aerial Doombot
 Aerid Konstrari
@@ -48,6 +49,7 @@ As Foretold
 Ashaya, Soul of the Wild
 Ashiok, Nightmare Weaver
 Ashroot Animist
+Astral Cornucopia
 Augmenter Pugilist // Echoing Equation
 Aurelia, the Warleader
 Aurora Awakener
@@ -56,6 +58,7 @@ Awaken the Woods
 Azula, Cunning Usurper
 Badgermole
 Badgermole Cub
+Baleful Strix
 Ball Lightning
 Baxter Stockman
 Bejeweled Warg
@@ -173,6 +176,7 @@ Edifice of Authority
 Eerie Gravestone
 Effortless Master
 Emeritus of Woe
+Emeritus of Woe // Demonic Tutor
 Emil, Vastlands Roamer
 Encroaching Mycosynth
 Encumbered Reejerey
@@ -247,10 +251,12 @@ Goro-Goro, Disciple of Ryusei
 Gravelgill Scoundrel
 Great Ugly-Looking Goblin
 Green Goblin, Back for More
+Green Sun's Zenith
 Grievous Wound
 Groundchuck & Dirtbag
 Group Project
 Growth Curve
+Guardian of Faith
 Guidelight Matrix
 Guiding Hydra
 Gyox, Brutal Carnivora
@@ -311,10 +317,12 @@ Katara, Water Tribe's Hope
 Kav Landseeker
 Kavaron Skywarden
 Khenra Charioteer
+Kinsbaile Cavalier
 Kiora's Follower
 Kirol, Attentive First-Year
 Kitsune's Technique
 Klaw, Sonic Subjugator
+Knight of the White Orchid
 Koya, Death from Above
 Kraven, Proud Predator
 Krenko, Mob Boss
@@ -326,7 +334,6 @@ Lagrella, the Magpie
 Lake-town Toymaker
 Large Bear
 Lazotep Chancellor
-Leonardo, Big Brother
 Leyline of Anticipation
 Leyline of Mutation
 Leyline of Transformation
@@ -352,6 +359,7 @@ Masked Meower
 Maskwood Nexus
 Master Pakku
 Master's Councillors
+Mathemagics
 Mechanical Mobster
 Miasmic Mummy
 Michelangelo, the Heart
@@ -404,6 +412,7 @@ Omo, Queen of Vesuva
 Oracle of the Alpha
 Ori, Keeper of Songs
 Origin of the Avengers
+Ornate Imitations
 Orphans of the Wheat
 Ostrich-Horse
 Outlaw Stitcher
@@ -440,6 +449,7 @@ Quark, Humble Proprietor
 Questing Beast
 Quicksilver, Brash Blur
 Quina, Qu Gourmet
+Quistis Trepe
 Radha, Heart of Keld
 Radiant Lotus
 Radioactive Man
@@ -455,7 +465,6 @@ Raphael, the Nightwatcher
 Reckless Velocitaur
 Reno and Rude
 Resentful Revelation
-Resolute Reinforcements
 Restoration Angel
 Restorative Technique
 Retrieve the Esper
@@ -467,6 +476,7 @@ Rise of the Varmints
 Riverchurn Monument
 Rockalanche
 Rustler Rampage
+Ruthless Waterbender
 Salvation Swan
 Samut, Hazoret's Champion
 Sanar, Innovative First-Year
@@ -474,6 +484,7 @@ Sandstorm Salvager
 Savage Beating
 Savage Land Dinosaur
 Savage Ventmaw
+Scalar Scholar
 Scalesoul Gnome
 Scarlet Spider, Ben Reilly
 Scarlet Spider, Kaine
@@ -505,6 +516,7 @@ Skyblade's Boon
 Skyskipper Duo
 Slick Imitator
 Slime Against Humanity
+Slip Out the Back
 Slumbering Keepguard
 Song of Stupefaction
 Soul Diviner
@@ -603,6 +615,7 @@ Unstoppable Slasher
 Upriser Renegade
 Ureni of the Unwritten
 Valentina Allegra de Fontaine
+Valgavoth's Onslaught
 Venomized Cat
 Verdant Force
 Verdant Kraken

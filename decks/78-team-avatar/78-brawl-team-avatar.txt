@@ -62,9 +62,9 @@
 #: notes: protection Flowering's ward and Throne's ward {2} took out: {1}{W} makes Katara
 #: notes: indestructible, and {3}{W}{W} more is a board wipe. Interaction held at 13 (13 +
 #: notes: card advantage 7 = 20, one above the A line's 19); cut no answer without a replacement.
-#: notes: ARENA'S BRAWL QUEUE (100 cards, Historic card pool). The 60-card version
-#: notes: for Arena's Standard Brawl queue is 78-standard-brawl-team-avatar.txt; this list is
-#: notes: that 60 plus 40 cards the Standard pool does not have.
+#: notes: ARENA'S BRAWL QUEUE (100 cards, Historic card pool). Built from the 60-card Standard Brawl
+#: notes: version plus 40 cards the Standard pool does not have; that version was removed on
+#: notes: 2026-12-28 (the repo holds only Standard and 100-card Brawl).
 #: notes: PILE SWAPS, 2026-09-29, from a 73-card owned pile (.cycle/78-standard-brawl-pile-
 #: notes: analysis.md). In: The Great Henge, Tribute to the World Tree, An Unexpected
 #: notes: Party (name Ally), Leyline Binding, Buried in the Garden, Silk, Web Weaver. Out:

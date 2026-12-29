@@ -1,0 +1,122 @@
+#: name: Knight's Edge — Brawl
+#: format: Brawl
+#: colors: W
+#: based-on: deck.txt
+#: commander: Dion, Bahamut's Dominant
+#: plan: midrange
+#: archetype: 100-card Brawl, mono-white KNIGHTS. Dion makes a 2/2 Knight when he enters and gives every other Knight
+#: archetype: flying on your turn, so each Knight body or token is an evasive attacker and each team buff counts in the
+#: archetype: air. Knight makers (History of Benalia, The Circle of Loyalty, Gideon, Summon: Knights of Round) and
+#: archetype: Captain Picard fill the board; the lords and Knight payoffs (Benalish Marshal, Valiant Knight, Kinsbaile
+#: archetype: Cavalier, Vanquisher's Banner, An Unexpected Party, Patchwork Banner) grow it and draw cards; Odric shares
+#: archetype: flying and double strike with the team; Akroma's Will and Moonshaker Cavalry end the game.
+#: archetype: DISTINCT from deck 3, the 60-card Standard go-wide list this was converted from.
+#: notes: 2026-12-28 converted from the 60-card Standard Brawl version (the repo holds only Standard and 100-card Brawl,
+#: notes: owner's rule) and rebuilt around Knights, since the Historic pool has the density Standard lacked. Carried over:
+#: notes: Dion, Summon: Knights of Round, Elspeth Storm Slayer, Moonshaker Cavalry, Crib Swap. The Ninja,
+#: notes: lifegain and Hero cards were cut because Dion does nothing for them. Summon: Bahamut (nine mana) was cut too;
+#: notes: the flavour slot is open if the owner wants it back.
+#: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/knights-edge (97 candidates);
+#: notes: the owner approved nineteen swaps the same day (sixteen spells, three lands), led by Captain Picard, Umezawa's
+#: notes: Jitte, Odric and Sephara. Sephara taps four fliers, so pay for her after combat with vigilant Knights.
+#: notes: NAME KNIGHT with Roaming Throne, Vanquisher's Banner, Patchwork Banner, Urza's Incubator, An Unexpected Party,
+#: notes: Three Tree City and Cavern of Souls. Winds of Abandon with overload never touches your side.
+#: notes: The Mind Stone, once harnessed, blinks one permanent each end step: The Seriema finds a legend again, Adherent's
+#: notes: Heirloom a Knight again, Dion makes another Knight, and The One Ring drops its burden counters. Picard's seven
+#: notes: Officers can fetch The Seriema, the deck's one Spacecraft.
+#: notes: Roaming Throne also doubles the chapters of Summon: Knights of Round (a Knight) and Dion's own Knight token.
+#: notes: Akroma's Will gives both modes while Dion is on the battlefield. Crib Swap is a Knight card (changeling).
+
+# Commander
+1 Dion, Bahamut's Dominant // Bahamut, Warden of Light (FIN) 16
+
+# Knights
+1 Worthy Knight (ELD) 36
+1 Knight of the White Orchid (PIO) 21
+1 White Orchid Phantom (MH3) 47
+1 Skyknight Squire (FDN) 23
+1 Acclaimed Contender (ELD) 1
+1 Adeline, Resplendent Cathar (J25) 57
+1 Benalish Marshal (DOM) 6
+1 Danitha Capashen, Paragon (J25) 59
+1 Shrike Force (BLB) 31
+1 Werefox Bodyguard (WOE) 39
+1 Guardian of Faith (AFR) 18
+1 Nadaar, Selfless Paladin (AFR) 27
+1 Hero of Bladehold (TDC) 119
+1 Valiant Knight (M19) 42
+1 Basri's Lieutenant (J25) 171
+1 Kinsbaile Cavalier (SPG) 130
+1 Warren Warleader (BLB) 38
+1 Champions of Tyr (HBG) 21
+1 Knight-Errant of Eos (MOM) 26
+1 Cavalier of Dawn (M20) 10
+1 Moonshaker Cavalry (WOE) 21
+1 Summon: Knights of Round (FIN) 36
+
+# Other creatures
+1 Stoneforge Mystic (WWK) 20
+1 Roaming Throne (LCI) 258
+1 Skyclave Apparition (ZNR) 39
+1 Captain Jean-Luc Picard (TRK) 7
+1 Odric, Lunarch Marshal (SIR) 39
+1 Sephara, Sky's Blade (M20) 36
+1 Cloud, Midgar Mercenary (FIN) 10
+1 God-Eternal Oketra (WAR) 16
+
+# Knight makers and planeswalkers
+1 History of Benalia (DOM) 21
+1 The Circle of Loyalty (ELD) 9
+1 Elspeth, Storm Slayer (TDM) 11
+1 Gideon, Ally of Zendikar (PIO) 14
+
+# Equipment
+1 Shadowspear (THB) 236
+1 Sword of Fire and Ice (MAR) 100
+1 Sword of Feast and Famine (AA1) 13
+1 Sigiled Sword of Valeron (M19) 244
+1 Umezawa's Jitte (PZA) 19
+
+# Card advantage and Knight payoffs
+1 Vanquisher's Banner (XLN) 251
+1 Urza's Incubator (MH3) 297
+1 Adherent's Heirloom (YECL) 29
+1 Patchwork Banner (BLB) 247
+1 Caretaker's Talent (BLB) 6
+1 Tocasia's Welcome (BRO) 30
+1 The Arkenstone // Seek the Heart (HOB) 170
+1 Horn of the Mark (LTR) 241
+1 An Unexpected Party // At the Door (HOB) 29
+1 Flowering of the White Tree (LTR) 15
+1 The Seriema (EOE) 35
+1 The One Ring (LTR) 246
+
+# Ramp
+1 Arcane Signet (FRC) 20
+1 The Mind Stone (MSH) 21
+
+# Interaction and protection
+1 Swords to Plowshares (FIC) 256
+1 Path to Exile (MAR) 47
+1 Get Lost (LCI) 14
+1 Erode (SOS) 15
+1 Stroke of Midnight (FDN) 148
+1 Crib Swap (ECL) 11
+1 Winds of Abandon (SOA) 12
+1 Akroma's Will (SOA) 1
+
+# Lands
+1 Castle Ardenvale (ELD) 238
+1 Eiganjo, Seat of the Empire (NEO) 268
+1 Mutavault (EOS) 28
+1 Cavern of Souls (LCI) 269
+1 Abandoned Air Temple (TLA) 263
+1 Dalkovan Encampment (TDM) 253
+1 Federation Outpost (TRK) 282
+1 Minas Tirith (LTR) 256
+27 Plains (TRK) 317
+1 Emeria's Call // Emeria, Shattered Skyclave (ZNR) 12
+1 Three Tree City (BLB) 260
+1 Monumental Henge (MH3) 222
+
+#~ +Metallic Mimic | next in, for Nadaar: every Knight and Knight token enters with a counter
