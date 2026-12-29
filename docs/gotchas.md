@@ -10038,7 +10038,19 @@ themes from the pool's tags. `_COVERAGE_SHAPES` holds only the effects no tag ca
 - Emrakul, the World Anew led "stealing permanents" with three stealing cards a colourless deck
   could play. A commander whose colours hold fewer cards than the bar now sorts last.
 
-**Residuals.** A style that wins with a few cards (extra turns, alternate wins) reads uncovered in a
+**What it left out without saying so (closed the same day).** The owner asked what the report
+checks, and three things were missing. Game plan: 41 of 46 Brawl decks are midrange, 3 control, 2
+aggro and none combo, which no table showed. The generic themes (tokens, counters, lifegain) were
+filtered out in silence, and so was any tagged mechanic at the side level outside the style table
+(connive 11, cycling 10). All three print now, with the styles some deck does play.
+
+**The `discard` tag reads the opponent's half.** Answering that question, the tag was quoted as
+"your own discard: 9 cards in deck 109". Its rule matches "target player discards" and "discards
+a". Read from the text (`self_discard_effects`), deck 108 holds 19 and plays the style. The first
+draft counted "ward—discard a card", which is the opponent's cost (G-42).
+
+**Residuals.** The plan is a hand-set header with midrange as the default, so a crowded midrange row
+partly measures the label. A style that wins with a few cards (extra turns, alternate wins) reads uncovered in a
 deck that runs two of them. A chosen-type payoff (G-84) serves every tribe and is counted for none.
 A tribe's payoff count inherits K-16's skipped sentences. The commander order is evidence, not a
 grade: read the card.

@@ -65,7 +65,7 @@ resolve two answers by hand. Everything else is context for those.
 
 | # | Command | Returns | Cost |
 |---|---|---|---|
-| 0 | `deck.py coverage` (no concept yet) | colours, play styles and tribes no deck plays, with possible commanders | 5s |
+| 0 | `deck.py coverage` (no concept yet) | decks per game plan; colours, play styles and tribes no deck plays, with possible commanders | 5s |
 | 1 | `pool.py --owned --role <role>` (×7 roles) | owned cards by what they DO | ~0.5s each |
 | 1b | `pool.py --within <colors> …` | the same survey scoped to what the deck can CAST (subset test — `--color` is a SUPERSET test and silently drops the gold cards) | ~0.5s |
 | 2 | `deck.py resolve <names…>` | pasteable `<qty> Name (SET) #` lines | 0.4s |

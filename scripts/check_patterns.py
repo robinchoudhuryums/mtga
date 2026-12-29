@@ -348,6 +348,8 @@ def _pattern_groups():
     # `coverage`'s shapes: a dead one reports a play style as having no cards at all.
     out += [(f"deck._COVERAGE_SHAPES[{style}]", rx, "norm")
             for style, rx in deck._COVERAGE_SHAPES.items()]
+    out.append(("deck._SELF_DISCARD_RE", deck._SELF_DISCARD_RE, "norm"))
+    out.append(("deck._OTHER_DISCARDS_RE", deck._OTHER_DISCARDS_RE, "norm"))
     for axis, pats in deck._DOUBLER_AXES.items():
         out += [(f"deck._DOUBLER_AXES[{axis}]", p, "norm") for p in pats]
     # `screen`'s strict-upgrade test normalises a card's SELF-REFERENCE before comparing

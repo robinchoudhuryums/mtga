@@ -16,6 +16,7 @@ Tiering rubric — never auto-write an inflated tier).
 ## Stage 0 — No concept yet? Start from what the roster lacks
 If the user asked for something new without naming a commander or theme, run
 `python3 scripts/deck.py coverage` (5 seconds; `--format standard` for 60 cards). It lists
+how many decks play each game plan (aggro, midrange, control, combo), then
 the colour combinations, play styles and tribes no deck plays, each with its pool depth,
 owned count and possible commanders. It is a shortlist from tags and text shapes (G-91):
 read the full text of two or three commanders with `card.py`, offer those as concepts, and

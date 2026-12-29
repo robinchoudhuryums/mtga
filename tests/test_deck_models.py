@@ -2347,6 +2347,10 @@ class TestCoverageStyles:
          "nonland card from it. That player discards that card.", "hand attack"),
         ("Wrath of God", (), "Destroy all creatures. They can't be regenerated.",
          "board wipes"),
+        ("Bone Miser", (), "Whenever you discard a creature card, create a 2/2 black Zombie "
+         "creature token.", "discarding your own cards"),
+        ("Facet Reader", (), "{1}, {T}: Draw a card, then discard a card.",
+         "discarding your own cards"),
     ])
     def test_a_card_reads_as_its_style(self, name, tags, text, want):
         assert want in deck.coverage_styles(tags, text)
@@ -2361,6 +2365,13 @@ class TestCoverageStyles:
          "planeswalker.", "storm"),
         ("a reminder", "Ward {2} (Whenever this creature becomes the target of a spell, "
          "that player ventures.) (To venture into the dungeon, enter it.)", "dungeons"),
+        ("Ral Zarek, Guest Lecturer", "\u22121: Any number of target players each discard a "
+         "card.", "discarding your own cards"),
+        ("Duress", "Target opponent reveals their hand. You choose a noncreature, nonland "
+         "card from it. That player discards that card.", "discarding your own cards"),
+        ("Spectral Snatcher", "Ward\u2014Discard a card.", "discarding your own cards"),
+        ("a cycling reminder", "Cycling {2} ({2}, Discard this card: Draw a card.)",
+         "discarding your own cards"),
     ])
     def test_a_near_neighbour_does_not(self, name, text, never):
         assert never not in deck.coverage_styles((), text)
@@ -2432,6 +2443,48 @@ class TestRosterCoverage:
             for name, _ck, _own, depth in r["legends"][:3]:
                 assert "Legendary" in data[name.lower()]["type"]
                 assert 0 < depth <= r["pool"]
+
+    def test_every_deck_has_exactly_one_plan_and_it_is_the_tier_floors(self, brawl_coverage):
+        plans = brawl_coverage["plans"]
+        assert set(plans) == {"aggro", "midrange", "control", "combo"}
+        assert sorted(i for ids in plans.values() for i in ids) == \
+            sorted(brawl_coverage["decks"])
+        for p, ids in plans.items():
+            for i in ids[:2]:
+                assert deck.deck_quality_vector(deck.find_deck(i))["plan"] == p
+
+    def test_a_deck_with_no_plan_header_is_disclosed(self, brawl_coverage):
+        want = {d["id"] for d in deck.roster_decks() if d["id"] in brawl_coverage["decks"]
+                and not (deck.parse_deck_file(d["path"])[0].get("plan") or "").strip()}
+        assert set(brawl_coverage["plans_read"]) == want
+
+    def test_common_themes_are_reported_and_only_there(self, brawl_coverage):
+        common = {r["name"]: r for r in brawl_coverage["common"]}
+        assert {"tokens", "counters", "lifegain", "sacrifice", "graveyard"} <= set(common)
+        assert not set(common) & {r[0] for r in brawl_coverage["other"]}
+        for r in common.values():
+            assert (r["decks"] > 0) == (r["level"] == "played")
+            assert r["decks"] <= len(brawl_coverage["decks"])
+
+    def test_no_tagged_mechanic_drops_out_of_the_report(self, brawl_coverage):
+        """Side-level tags outside the style table were filtered out with no word."""
+        bar = brawl_coverage["bar"]
+        named = {r[0] for r in brawl_coverage["other"]} | \
+            {r["name"] for r in brawl_coverage["common"]} | \
+            {t for want in deck._COVERAGE_TAGS.values() for t in want} | \
+            deck._COVERAGE_ANSWERED
+        for t in ("connive", "cycling", "scry", "amass"):
+            assert t in named
+        for _t, _n, best, level in brawl_coverage["other"]:
+            assert level == deck.coverage_level(best[0], bar)
+        assert not {r[0].lower() for r in brawl_coverage["other"]} & set(deck.BASICS)
+
+    def test_the_view_prints_plans_side_mechanics_and_common_themes(self, capsys):
+        assert deck.cmd_coverage(argparse.Namespace(fmt="brawl", limit=3)) == 0
+        out = capsys.readouterr().out
+        for head in ("Game plan", "other mechanics:", "Common themes", "some deck does play"):
+            assert head in out
+        assert "(deck )" not in out
 
     def test_an_unknown_format_is_refused(self, capsys):
         args = argparse.Namespace(fmt="brawll", limit=5)

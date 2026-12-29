@@ -21684,7 +21684,7 @@ _COVERAGE_SHAPES = {
 
 # style -> the synergy tags that already mean it. A style may have a shape above, tags
 # here, or both. Everything else the tagger knows is reported in the "other mechanics"
-# line rather than dropped, since a hand-kept list's misses are invisible (G-67).
+# lines rather than dropped, since a hand-kept list's misses are invisible (G-67).
 _COVERAGE_TAGS = {
     "dungeons": ("venture into the dungeon",), "poison": ("toxic", "corrupted", "infect"),
     "energy": ("energy",), "mutate": ("mutate",), "storm": ("storm",),
@@ -21708,14 +21708,39 @@ _COVERAGE_TAGS = {
     "proliferate": ("proliferate",), "adventures": ("Adventure",), "lessons": ("Lesson",),
     "changelings": ("changeling",), "toughness matters": ("toughness matters",),
     "multicolor matters": ("multicolor", "vivid", "converge"), "domain": ("domain",),
-    "ninjutsu and sneak": ("ninjutsu", "sneak"), "bending": ("bending",),
+    "ninjutsu and sneak": ("ninjutsu", "sneak"),
+    "bending": ("bending", "airbend", "waterbend", "earthbend", "firebending"),
     "daybound": ("daybound", "nightbound"), "fighting": ("fight",),
     "doubling": ("double",), "discover and cascade": ("discover", "cascade"),
     "speed": ("speed", "max speed", "start your engines!"), "go-wide": ("go-wide",),
 }
+# YOU discarding: an outlet or a loot ("discard a card"), or a payoff ("whenever you
+# discard"). The tagger's `discard` theme is the OPPONENT's half only, so it cannot answer
+# this. A clause that hands the discard to someone else ("target player discards", "any
+# number of target players each discard") is dropped first, and so is "ward—discard a
+# card", which is the opponent's cost (G-42).
+_SELF_DISCARD_RE = re.compile(
+    r"(?<!ward—)\bdiscard (?:a|an|one|two|three|x|another|your|any number of|that many|up to \w+|this"
+    r"|the)\b|\byou(?:'ve| have)? discarded\b|\bis discarded\b|\bwhenever a player discards\b")
+_OTHER_DISCARDS_RE = re.compile(
+    r"\b(?:opponents?|target players?|that player|each player|defending player|controller"
+    r"|owner)\b[^.;:]{0,60}\bdiscard\b")
+
+
+def self_discard_effects(text):
+    """True if the card has YOU discard, or pays you for it (reminder-stripped, so a bare
+    cycling or madness keyword does not count)."""
+    return any(_SELF_DISCARD_RE.search(c) and not _OTHER_DISCARDS_RE.search(c)
+               for c in re.split(r"[.\n]", _norm_role_text(text)))
+
+
+# Tags a style below already answers from the text. The tagger's `discard` is hand attack
+# plus a few reminder-text misreads (Time Stop), so it is not listed as a second mechanic.
+_COVERAGE_ANSWERED = {"discard"}
 # Styles answered by a primitive this module already owns, so the coverage view and the
 # deck view cannot disagree about the same card (G-40/G-70).
 _COVERAGE_FNS = {
+    "discarding your own cards": self_discard_effects,
     "hand attack": hand_attack_effects,
     "board wipes": lambda text: "Sweeper" in classify_roles(text),
 }
@@ -21773,12 +21798,17 @@ def _deepest_pair(colorsets):
 def roster_coverage(fmt="brawl"):
     """What the roster does and does not play in one format. Offline and report-only.
 
-    Returns {fmt, decks, bar, colors, styles, tribes, other}:
+    Returns {fmt, decks, bar, plans, plans_read, colors, styles, common, tribes, other}:
+      plans  — {plan: [deck id]} for all four game plans, by `deck_plan` (the tier floor's
+               own answer); `plans_read` holds the ids with no `#: plan:` header, whose plan
+               was read from the archetype text or the curve.
+      common — {name, pool, best, level, decks} for the GENERIC_THEMES (tokens, counters,
+               flying…): most decks carry some, so `decks` counts those at the bar.
       colors — every colour combination: {key, decks:[id], legends:[...]}, WUBRG order.
       styles — {name, pool, owned, pair:(n, key), best:(n, id), level, legends}.
       tribes — the same, plus `payoffs`, for creature types something rewards (G-59: the
                payoff count decides a tribe, so a type nothing rewards is only counted).
-      other  — [(tag, pool, best)] for uncovered tagged mechanics outside the style table.
+      other  — [(tag, pool, best, level)] for tagged mechanics outside the style table.
     `legends` is [(name, colour key, owned, copies of the style in its colours)]: those
     whose colours hold enough of it for a deck, then owned, then (for a tribe) how often it names the type, then a colour combination no
     deck has, then depth. Every sort ends in the name
@@ -21839,12 +21869,22 @@ def roster_coverage(fmt="brawl"):
 
     # --- the decks
     decks, combo = [], {}
-    b_style, b_tribe, b_tag = {}, {}, {}
+    b_style, b_tribe, b_tag, reach = {}, {}, {}, {}
+    plans, plans_read = {p: [] for p in ("aggro", "midrange", "control", "combo")}, []
+    size = 100 if normalize_format(fmt) in BIG_DECK_FORMATS else 60
+    bar = _scale_count(_COVERAGE_BAR_PER_60, _floor_scale(fmt, size))
     for dd in roster_decks():
         dm, dcards = parse_deck_file(dd["path"])
         if pool_format_key(dm.get("format")) != key:
             continue
         decks.append(dd["id"])
+        # The header decides the plan alone; only a deck without one needs the metrics.
+        if (dm.get("plan") or "").strip().lower() in plans:
+            plan = deck_plan(dm)
+        else:
+            plan = deck_quality_vector(dd)["plan"]
+            plans_read.append(dd["id"])
+        plans[plan].append(dd["id"])
         lock = commander_identity_lock(dm, data)
         cols = lock if lock is not None else _declared_colors(dm)
         combo.setdefault(_color_key(cols or ()), []).append(dd["id"])
@@ -21861,12 +21901,13 @@ def roster_coverage(fmt="brawl"):
                 n_tribe[t] = n_tribe.get(t, 0) + q
             for t in tags - ctypes:
                 n_tag[t] = n_tag.get(t, 0) + q
+        for t, w in n_tag.items():
+            if w >= bar:
+                reach[t] = reach.get(t, 0) + 1
         for tally, best in ((n_style, b_style), (n_tribe, b_tribe), (n_tag, b_tag)):
             for k, w in tally.items():
                 if w > best.get(k, (0, ""))[0]:   # roster order breaks a tie
                     best[k] = (w, dd["id"])
-    size = 100 if normalize_format(fmt) in BIG_DECK_FORMATS else 60
-    bar = _scale_count(_COVERAGE_BAR_PER_60, _floor_scale(fmt, size))
 
     def legends(idx, tribe=None):
         """Possible commanders: the style's own legends, best evidence first. For a tribe
@@ -21906,11 +21947,19 @@ def roster_coverage(fmt="brawl"):
             r["payoffs"] = len(pays[t])
             tribes.append(r)
     tribes.sort(key=lambda r: (-r["payoffs"], -r["pool"], r["name"]))
-    mapped = {t for want in _COVERAGE_TAGS.values() for t in want}
-    other = [(t, len(ix), b_tag.get(t, (0, ""))) for t, ix in in_tag.items()
-             if t not in mapped and not _theme_is_generic(t) and len(ix) >= bar
-             and coverage_level(b_tag.get(t, (0, ""))[0], bar) == "none"]
+    mapped = {t for want in _COVERAGE_TAGS.values() for t in want} | _COVERAGE_ANSWERED
+    other, common = [], []
+    for t, ix in in_tag.items():
+        best = b_tag.get(t, (0, ""))
+        level = coverage_level(best[0], bar)
+        if _theme_is_generic(t):
+            common.append({"name": t, "pool": len(ix), "best": best, "level": level,
+                           "decks": reach.get(t, 0)})
+        # A basic land TYPE tag is a triome's type line, not a mechanic anyone plays.
+        elif t not in mapped and len(ix) >= bar and t.lower() not in BASICS:
+            other.append((t, len(ix), best, level))
     other.sort(key=lambda r: (-r[1], r[0]))
+    common.sort(key=lambda r: (-r["decks"], -r["best"][0], r["name"]))
 
     from itertools import combinations
     colors = []
@@ -21922,13 +21971,15 @@ def roster_coverage(fmt="brawl"):
             colors.append({"key": ck, "decks": combo.get(ck, []),
                            "legends": [(c["name"], ck, c["owned"], 0) for c in
                                        sorted(ls, key=lambda c: (not c["owned"], c["name"]))]})
-    return {"fmt": key, "decks": decks, "bar": bar, "colors": colors, "styles": styles,
+    return {"fmt": key, "decks": decks, "bar": bar, "plans": plans,
+            "plans_read": plans_read, "colors": colors, "styles": styles, "common": common,
             "tribes": tribes, "other": other, "commander": is_commander,
             "no_payoff": sum(1 for t in in_tribe if t not in pays)}
 
 
 def cmd_coverage(args):
-    """Roster-wide gaps: colour combinations, play styles and tribes no deck plays."""
+    """Roster-wide gaps: game plans, colour combinations, play styles and tribes no deck
+    plays."""
     try:
         cov = roster_coverage(args.fmt)
     except ValueError as e:
@@ -21950,6 +22001,18 @@ def cmd_coverage(args):
     print("'pair' is the two colours that hold the most of the style."
           + (" A commander shows its colours, how\nmany of the style's cards fit them, and "
              "✓ if you own it." if cmdr else ""))
+
+    print("\n── Game plan (the `#: plan:` header, set by hand; midrange is the default) ──")
+    for p, ids in cov["plans"].items():
+        # The crowded plan is not the gap, so its ids are only counted.
+        crowd = len(ids) * 2 > len(cov["decks"])
+        print(f"  {p:9} {len(ids):>3}" + ("" if ids else "  ← none")
+              + ("" if crowd or not ids else "  decks " + ", ".join(ids)))
+    if cov["plans_read"]:
+        n = len(cov["plans_read"])
+        print(f"  ({n} deck{'s' if n > 1 else ''} with no header, read from the archetype "
+              "text or curve"
+              + (": " + ", ".join(cov["plans_read"]) if n <= 5 else "") + ")")
 
     missing = [c for c in cov["colors"] if not c["decks"]]
     print(f"\n── Colour combinations with no deck ({len(missing)} of {len(cov['colors'])}) ──")
@@ -21987,17 +22050,31 @@ def cmd_coverage(args):
     table("Tribes no deck plays, by payoff count", by(cov["tribes"], "none"), tribe=True)
     side = by(cov["styles"], "side")
     side_t = by(cov["tribes"], "side")
-    line = lambda rows: ", ".join(f"{r['name']} {r['best'][0]} (deck {r['best'][1]})"
-                                  for r in rows) or "none"
+    line = lambda rows: ", ".join(
+        f"{r['name']} {r['best'][0]}" + (f" (deck {r['best'][1]})" if r["best"][0] else "")
+        for r in rows) or "none"
     print(f"\n── Only a side theme ({(bar + 1) // 2}–{bar - 1} cards in the best deck) ──")
     print(f"  styles: {line(side)}")
+    side_o = [{"name": t, "best": b} for t, _n, b, lv in cov["other"] if lv == "side"]
+    print(f"  other mechanics: {line(side_o)}")
     print(f"  tribes: {line(side_t if not limit else side_t[:limit])}"
           + (f" … {len(side_t)} in all" if limit and len(side_t) > limit else ""))
-    if cov["other"]:
-        shown = cov["other"] if not limit else cov["other"][:limit]
+    done = by(cov["styles"], "played") + [
+        {"name": t, "best": b} for t, _n, b, lv in cov["other"] if lv == "played"]
+    print(f"\n── Play styles some deck does play ({bar}+ cards in the best deck) ──")
+    print(f"  {line(done)}")
+    print("\n── Common themes (most decks carry some, so read the deck count) ──")
+    few = [r for r in cov["common"] if r["level"] != "played"]
+    print(f"  {bar}+ cards: " + (", ".join(
+        f"{r['name']} {r['decks']} deck{'s' if r['decks'] != 1 else ''}"
+        for r in cov["common"] if r["level"] == "played") or "none"))
+    print(f"  under {bar} in every deck: {line(few)}")
+    none_o = [r for r in cov["other"] if r[3] == "none"]
+    if none_o:
+        shown = none_o if not limit else none_o[:limit]
         print(f"\n── Other mechanics no deck plays (tag: pool count; {len(shown)} of "
-              f"{len(cov['other'])}) ──")
-        print("  " + ", ".join(f"{t} {n}" for t, n, _b in shown))
+              f"{len(none_o)}) ──")
+        print("  " + ", ".join(f"{t} {n}" for t, n, _b, _lv in shown))
     print("\nRead it as a shortlist. Counts come from tags and text shapes, so a style that "
           "wins with\nthree cards (extra turns) reads uncovered when a deck runs two of them, and "
           "a tribe is only\nas good as its payoffs"
@@ -22108,7 +22185,7 @@ def main():
     p.add_argument("id")
     p = sub.add_parser("targets", help="does the deck contain TARGETS for its own gated effects (MV caps, sacrifice costs, count thresholds)")
     p.add_argument("id")
-    p = sub.add_parser("coverage", help="roster-wide gaps: colour combinations, play styles and tribes no deck plays")
+    p = sub.add_parser("coverage", help="roster-wide gaps: game plans, colour combinations, play styles and tribes no deck plays")
     p.add_argument("--format", dest="fmt", default="brawl", metavar="FMT",
                    help="which decks and card pool to read (default: brawl, the 100-card format)")
     p.add_argument("--limit", type=int, default=20,
