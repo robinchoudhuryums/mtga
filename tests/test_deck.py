@@ -9063,6 +9063,24 @@ class TestRoleHoles20261105:
         assert "Removal (spot)" not in deck.classify_roles(
             "It deals damage equal to its power to up to one target player.")
 
+    def test_damage_to_each_of_several_targets(self):
+        for t in (
+            "Target creature you control deals damage equal to its power to each of X target "
+            "creatures and/or planeswalkers.",                                 # Spinning Wheel Kick
+            "Target creature you control deals damage equal to its power to each of two other "
+            "target creatures.",                                               # Betrayal at the Vault
+            "Volcanic Salvo deals 6 damage to each of up to two target creatures and/or planeswalkers.",
+            "Prismari Charm deals 1 damage to each of one or two targets.",
+            "Crackle with Power deals five times X damage to each of up to X targets.",
+        ):
+            assert "Removal (spot)" in deck.classify_roles(t), t
+        for t in (
+            "It deals 2 damage to each of up to two target players.",
+            "It deals damage equal to its power to each of two target opponents.",
+            "Aurelia deals 3 damage to each of your opponents and you gain 3 life.",
+        ):
+            assert "Removal (spot)" not in deck.classify_roles(t), t
+
     def test_coloured_pip_cost_reduction(self):
         t = ("The first instant or sorcery spell you cast each turn costs {U} (or {1}) less to cast "
              "for each land you control with a flood counter on it.")
