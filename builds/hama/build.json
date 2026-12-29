@@ -1022,9 +1022,9 @@
   },
   "Master Pakku": {
    "group": "Paid for being tapped",
-   "text": "Mills for the Lessons in your graveyard, and the deck has only four.",
+   "text": "Mills for the Lessons in your graveyard, and the deck has only three.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Ghostly Pilferer": {
@@ -1119,10 +1119,10 @@
    }
   },
   "Urza, Lord High Artificer": {
-   "group": "Waterbend and convoke",
-   "text": "Every artifact taps for blue mana, and Paradox Engine untaps them all with each spell. He counts Clues, Thopters and The One Ring, and makes a large Construct. Owned. Suggested for Mind Stone.",
+   "group": "In the deck",
+   "text": "Every artifact taps for blue mana, and Paradox Engine untaps them all with each spell. He counts Clues, Thopters and The One Ring, and makes a large Construct. With him, any artifact can pay for the Brainstorm loop.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Transcendent Message": {
@@ -1134,9 +1134,9 @@
   },
   "Ironheart, Clever Champion": {
    "group": "Waterbend and convoke",
-   "text": "Noncreature spells can be paid with artifacts. You have nine, and Urza does more with them for one mana less.",
+   "text": "Noncreature spells can be paid with artifacts. You have eight, and Urza, already in the deck, does more with them.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Invasion of Segovia // Caetus, Sea Tyrant of Segovia": {
@@ -1148,9 +1148,9 @@
   },
   "Kappa Cannoneer": {
    "group": "Waterbend and convoke",
-   "text": "Ward 4, and grows and becomes unblockable with every artifact you make. Your nine artifacts help pay for it.",
+   "text": "Ward 4, and grows and becomes unblockable with every artifact you make. Your eight artifacts help pay for it.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Katara's Reversal": {
@@ -1218,9 +1218,9 @@
   },
   "Relic of Legends": {
    "group": "Waterbend and convoke",
-   "text": "Eighteen of your creatures are legendary, and each can tap for mana through this. Strong with Paradox Engine, but three mana for a mana artifact is slow.",
+   "text": "Twenty of your creatures are legendary, and each can tap for mana through this. Strong with Paradox Engine, but three mana for a mana artifact is slow.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Omni-Changeling": {
@@ -1253,9 +1253,9 @@
   },
   "Inspiring Statuary": {
    "group": "Waterbend and convoke",
-   "text": "Lets artifacts pay for spells, and you have nine. Urza does the same and leaves a body.",
+   "text": "Lets artifacts pay for spells, and you have eight. Urza already does this.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Collation Trimatrix": {
@@ -1280,10 +1280,10 @@
    }
   },
   "Sheoldred // The True Scriptures": {
-   "group": "Take what they lose",
-   "text": "They sacrifice a creature when she enters. Five mana later she kills another, strips their hand and returns every creature from all graveyards to you. This deck fills their graveyard for her. Owned. Suggested for Virtue of Persistence.",
+   "group": "In the deck",
+   "text": "They sacrifice a creature when she enters, and Thassa repeats it. Five mana later she kills another, strips their hand and returns every creature from all graveyards to you. This deck fills their graveyard for her.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Reanimate": {
@@ -1323,9 +1323,9 @@
   },
   "Yawgmoth's Vile Offering": {
    "group": "Take what they lose",
-   "text": "Reanimates one creature and destroys another. It needs a legendary creature on your side, and you have eighteen.",
+   "text": "Reanimates one creature and destroys another. It needs a legendary creature on your side, and you have twenty.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Mnemonic Betrayal": {
@@ -1393,9 +1393,9 @@
   },
   "Sakashima of a Thousand Faces": {
    "group": "Hama again",
-   "text": "A third Hama after Spark Double, and it turns off the legend rule for your whole board, so you can copy any of your eighteen legends.",
+   "text": "A third Hama after Spark Double, and it turns off the legend rule for your whole board, so you can copy any of your twenty legends.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Y'shtola Rhul": {
@@ -1442,9 +1442,9 @@
   },
   "Displacer Kitten": {
    "group": "Hama again",
-   "text": "Each noncreature spell blinks a permanent, and you have 31. Hama, Azula or Disruptor of Currents trigger again each time, but you lose the card Hama had already exiled.",
+   "text": "Each noncreature spell blinks a permanent, and you have 28. Hama, Azula or Disruptor of Currents trigger again each time, but you lose the card Hama had already exiled.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Wiccan, Rising Magician": {
@@ -1582,9 +1582,9 @@
   },
   "Talrand, Sky Summoner": {
    "group": "Bodies and cards",
-   "text": "A Merfolk that makes a 2/2 flier for each instant or sorcery. You have 16, and Deeproot Pilgrimage counts him.",
+   "text": "A Merfolk that makes a 2/2 flier for each instant or sorcery. You have 15, and Deeproot Pilgrimage counts him.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Namor the Sub-Mariner": {
@@ -1637,10 +1637,10 @@
    }
   },
   "Emeritus of Woe // Demonic Tutor": {
-   "group": "Bodies and cards",
-   "text": "A 5/4 that finds any card for two more mana. The deck now has several two-card and three-card finishes, so a tutor is worth much more than before. Owned. Suggested for Waterbending Lesson.",
+   "group": "In the deck",
+   "text": "A 5/4 that finds any card for two more mana. Best targets: Paradox Engine, or whichever piece of the Intruder Alarm loop is missing.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Kaito, Bane of Nightmares": {
@@ -1757,16 +1757,16 @@
   },
   "Dimir Signet": {
    "group": "Lands and mana",
-   "text": "Makes both colours from the start. Better than Mind Stone while you are short of black mana.",
+   "text": "Makes both colours for two mana. The deck is down to three early mana artifacts, so this is the first one to add if it feels slow.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Plaza of Heroes": {
    "group": "Lands and mana",
-   "text": "Fixes for your eighteen legendary creatures and can save Hama once. Makes colourless for everything else.",
+   "text": "Fixes for your twenty legendary creatures and can save Hama once. Makes colourless for everything else.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Mystic Sanctuary": {
@@ -1854,10 +1854,10 @@
    }
   },
   "Waterbending Lesson": {
-   "group": "In the deck",
-   "text": "Three cards for four mana at sorcery speed. The One Ring and Black Market Connections now draw better. Suggested cut for Emeritus of Woe.",
+   "group": "Cut",
+   "text": "Three cards for four mana at sorcery speed. The One Ring and Black Market Connections draw better. Cut for Emeritus of Woe.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Pile On": {
@@ -1911,9 +1911,9 @@
   },
   "Gran-Gran": {
    "group": "In the deck",
-   "text": "One mana and a loot for every tap. Four Lessons is thin for her discount.",
+   "text": "One mana and a loot for every tap. Her discount needs all three of your Lessons in the graveyard, so ignore it.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Silvergill Peddler": {
@@ -2008,10 +2008,10 @@
    }
   },
   "Virtue of Persistence // Locthwain Scorn": {
-   "group": "In the deck",
-   "text": "Two-mana removal early, a reanimated creature every turn later. Seven mana with BB is slow here. Suggested cut for Sheoldred.",
+   "group": "Cut",
+   "text": "Two-mana removal early, a reanimated creature every turn later. Seven mana with BB is slow here. Cut for Sheoldred.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Taskmaster, Mercenary Mimic": {
@@ -2163,9 +2163,9 @@
   },
   "The Mechanist, Aerial Artisan": {
    "group": "In the deck",
-   "text": "A Clue for each of your 31 noncreature spells, and Clues can pay for waterbend.",
+   "text": "A Clue for each of your 28 noncreature spells, and Clues can pay for waterbend.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Into the Story": {
@@ -2197,10 +2197,10 @@
    }
   },
   "Mind Stone": {
-   "group": "In the deck",
-   "text": "Colourless early mana that becomes a card later. The least useful of the four mana artifacts here. Suggested cut for Urza.",
+   "group": "Cut",
+   "text": "Colourless early mana that becomes a card later. Cut for Urza.",
    "graded_at": {
-    "22-brawl": "73daf87a5187"
+    "22-brawl": "18648ed75fc9"
    }
   },
   "Springleaf Drum": {
@@ -2213,181 +2213,6 @@
  },
  "snapshots": {
   "22-brawl": {
-   "5575e740be45": [
-    "Agna Qel'a",
-    "Arcane Signet",
-    "Artistic Refusal",
-    "Azula, Cunning Usurper",
-    "Baleful Strix",
-    "Bitter Triumph",
-    "Bitterbloom Bearer",
-    "Bloodchief Ascension",
-    "Bruvac the Grandiloquent",
-    "Clearwater Pathway // Murkwater Pathway",
-    "Command Tower",
-    "Consuming Aberration",
-    "Counterspell",
-    "Cyclonic Rift",
-    "Darkslick Shores",
-    "Drown in the Loch",
-    "Drowned Catacomb",
-    "Echo, Perceptive Prodigy",
-    "Emeritus of Ideation // Ancestral Recall",
-    "Flooded Strand",
-    "Foggy Swamp Spirit Keeper",
-    "Foggy Swamp Visions",
-    "Gloomlake Verge",
-    "Gonti, Night Minister",
-    "Gran-Gran",
-    "Hama, the Bloodbender",
-    "Harmonized Trio // Brainstorm",
-    "Hidden Lair",
-    "Infernal Grasp",
-    "Into the Story",
-    "Intruder Alarm",
-    "Island",
-    "Katara, Bending Prodigy",
-    "Kitsune's Technique",
-    "Mana Confluence",
-    "Minamo, School at Water's Edge",
-    "Mind Stone",
-    "Misty Rainforest",
-    "Mob",
-    "Neerdiv, Devious Diver",
-    "Otawara, Soaring City",
-    "Panharmonicon",
-    "Pestered Wellguard",
-    "Pile On",
-    "Polluted Delta",
-    "Quistis Trepe",
-    "Reflecting Pool",
-    "Restless Reef",
-    "Ruthless Waterbender",
-    "Secret of Bloodbending",
-    "Sheoldred's Edict",
-    "Shipwreck Marsh",
-    "Silvergill Peddler",
-    "Sokka's Haiku",
-    "Spirit Water Revival",
-    "Springleaf Drum",
-    "Starfield Vocalist",
-    "Starting Town",
-    "Superior Spider-Man",
-    "Swamp",
-    "Swiftfoot Boots",
-    "Takenuma, Abandoned Mire",
-    "Talisman of Dominance",
-    "Taskmaster, Mercenary Mimic",
-    "Temporal Cleansing",
-    "Thassa, Deep-Dwelling",
-    "The Legend of Kuruk // Avatar Kuruk",
-    "The Mechanist, Aerial Artisan",
-    "The Scarab God",
-    "Tinybones, the Pickpocket",
-    "Toxic Deluge",
-    "Unctus, Grand Metatect",
-    "Undercity Sewers",
-    "Underground River",
-    "Unexpected Assistance",
-    "Virtue of Persistence // Locthwain Scorn",
-    "Vote Out",
-    "Water Whip",
-    "Waterbender Ascension",
-    "Waterbender's Restoration",
-    "Waterbending Lesson",
-    "Watery Grave",
-    "Whirler Rogue",
-    "Yue, the Moon Spirit",
-    "Zephyr Singer"
-   ],
-   "1a6c0b026ebe": [
-    "Agna Qel'a",
-    "Arcane Signet",
-    "Artistic Refusal",
-    "Azula, Cunning Usurper",
-    "Baleful Strix",
-    "Bitter Triumph",
-    "Bitterbloom Bearer",
-    "Black Market Connections",
-    "Bloodchief Ascension",
-    "Bruvac the Grandiloquent",
-    "Clearwater Pathway // Murkwater Pathway",
-    "Command Tower",
-    "Consuming Aberration",
-    "Counterspell",
-    "Cyclonic Rift",
-    "Darkslick Shores",
-    "Deeproot Pilgrimage",
-    "Disruptor of Currents",
-    "Drown in the Loch",
-    "Drowned Catacomb",
-    "Echo, Perceptive Prodigy",
-    "Emeritus of Ideation // Ancestral Recall",
-    "Empress Galina",
-    "Flooded Strand",
-    "Gloomlake Verge",
-    "Gran-Gran",
-    "Hama, the Bloodbender",
-    "Harmonized Trio // Brainstorm",
-    "Hidden Lair",
-    "Hostage Taker",
-    "Infernal Grasp",
-    "Intruder Alarm",
-    "Island",
-    "Katara, Bending Prodigy",
-    "Kitsune's Technique",
-    "Mana Confluence",
-    "Minamo, School at Water's Edge",
-    "Mind Stone",
-    "Misty Rainforest",
-    "Neerdiv, Devious Diver",
-    "Otawara, Soaring City",
-    "Paradox Engine",
-    "Pestered Wellguard",
-    "Phenax, God of Deception",
-    "Pile On",
-    "Polluted Delta",
-    "Quistis Trepe",
-    "Reflecting Pool",
-    "Restless Reef",
-    "Ruthless Waterbender",
-    "Secret of Bloodbending",
-    "Sheoldred's Edict",
-    "Shipwreck Marsh",
-    "Silvergill Peddler",
-    "Sokka's Haiku",
-    "Spark Double",
-    "Spirit Water Revival",
-    "Springleaf Drum",
-    "Starfield Vocalist",
-    "Starting Town",
-    "Swamp",
-    "Swiftfoot Boots",
-    "Takenuma, Abandoned Mire",
-    "Talisman of Dominance",
-    "Thassa, Deep-Dwelling",
-    "The Legend of Kuruk // Avatar Kuruk",
-    "The Master of Lake-town",
-    "The Mechanist, Aerial Artisan",
-    "The One Ring",
-    "The Scarab God",
-    "Tinybones, the Pickpocket",
-    "Toxic Deluge",
-    "Tui and La, Moon and Ocean",
-    "Unctus, Grand Metatect",
-    "Undercity Sewers",
-    "Underground River",
-    "Unstoppable Plan",
-    "Uthros, Titanic Godcore",
-    "Virtue of Persistence // Locthwain Scorn",
-    "Vote Out",
-    "Water Whip",
-    "Waterbender Ascension",
-    "Waterbending Lesson",
-    "Watery Grave",
-    "Whirler Rogue",
-    "Yue, the Moon Spirit"
-   ],
    "73daf87a5187": [
     "Agna Qel'a",
     "Arcane Signet",
@@ -2476,6 +2301,95 @@
     "Watery Grave",
     "Whirler Rogue",
     "Yue, the Moon Spirit"
+   ],
+   "18648ed75fc9": [
+    "Agna Qel'a",
+    "Arcane Signet",
+    "Artistic Refusal",
+    "Azula, Cunning Usurper",
+    "Baleful Strix",
+    "Bitter Triumph",
+    "Bitterbloom Bearer",
+    "Black Market Connections",
+    "Bloodchief Ascension",
+    "Bruvac the Grandiloquent",
+    "Clearwater Pathway // Murkwater Pathway",
+    "Command Tower",
+    "Consuming Aberration",
+    "Counterspell",
+    "Cyclonic Rift",
+    "Darkslick Shores",
+    "Deeproot Pilgrimage",
+    "Disruptor of Currents",
+    "Drown in the Loch",
+    "Drowned Catacomb",
+    "Echo, Perceptive Prodigy",
+    "Emeritus of Ideation // Ancestral Recall",
+    "Emeritus of Woe // Demonic Tutor",
+    "Empress Galina",
+    "Flooded Strand",
+    "Gloomlake Verge",
+    "Gran-Gran",
+    "Hama, the Bloodbender",
+    "Harmonized Trio // Brainstorm",
+    "Hidden Lair",
+    "Hostage Taker",
+    "Infernal Grasp",
+    "Intruder Alarm",
+    "Island",
+    "Jidoor, Aristocratic Capital // Overture",
+    "Katara, Bending Prodigy",
+    "Kitsune's Technique",
+    "Mana Confluence",
+    "Minamo, School at Water's Edge",
+    "Misty Rainforest",
+    "Neerdiv, Devious Diver",
+    "Otawara, Soaring City",
+    "Paradox Engine",
+    "Pestered Wellguard",
+    "Phenax, God of Deception",
+    "Pile On",
+    "Polluted Delta",
+    "Quistis Trepe",
+    "Reflecting Pool",
+    "Restless Reef",
+    "Ruthless Waterbender",
+    "Secret of Bloodbending",
+    "Sheoldred // The True Scriptures",
+    "Sheoldred's Edict",
+    "Shipwreck Marsh",
+    "Silvergill Peddler",
+    "Sokka's Haiku",
+    "Spark Double",
+    "Spirit Water Revival",
+    "Springleaf Drum",
+    "Starfield Vocalist",
+    "Starting Town",
+    "Swamp",
+    "Swiftfoot Boots",
+    "Takenuma, Abandoned Mire",
+    "Talisman of Dominance",
+    "Thassa, Deep-Dwelling",
+    "The Legend of Kuruk // Avatar Kuruk",
+    "The Master of Lake-town",
+    "The Mechanist, Aerial Artisan",
+    "The One Ring",
+    "The Scarab God",
+    "Tinybones, the Pickpocket",
+    "Toxic Deluge",
+    "Tui and La, Moon and Ocean",
+    "Unctus, Grand Metatect",
+    "Undercity Sewers",
+    "Underground River",
+    "Unstoppable Plan",
+    "Urza, Lord High Artificer",
+    "Uthros, Titanic Godcore",
+    "Vote Out",
+    "Water Whip",
+    "Waterbender Ascension",
+    "Watery Grave",
+    "Whirler Rogue",
+    "Yue, the Moon Spirit"
    ]
   }
  },
@@ -2555,7 +2469,7 @@
   "Master Pakku": {
    "H": {
     "m": "◇",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Ghostly Pilferer": {
@@ -2639,7 +2553,7 @@
   "Urza, Lord High Artificer": {
    "H": {
     "m": "★★★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Transcendent Message": {
@@ -2651,7 +2565,7 @@
   "Ironheart, Clever Champion": {
    "H": {
     "m": "★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Invasion of Segovia // Caetus, Sea Tyrant of Segovia": {
@@ -2663,7 +2577,7 @@
   "Kappa Cannoneer": {
    "H": {
     "m": "★★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Katara's Reversal": {
@@ -2723,7 +2637,7 @@
   "Relic of Legends": {
    "H": {
     "m": "★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Omni-Changeling": {
@@ -2753,7 +2667,7 @@
   "Inspiring Statuary": {
    "H": {
     "m": "◇",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Collation Trimatrix": {
@@ -2777,7 +2691,7 @@
   "Sheoldred // The True Scriptures": {
    "H": {
     "m": "★★★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Reanimate": {
@@ -2813,7 +2727,7 @@
   "Yawgmoth's Vile Offering": {
    "H": {
     "m": "★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Mnemonic Betrayal": {
@@ -2873,7 +2787,7 @@
   "Sakashima of a Thousand Faces": {
    "H": {
     "m": "★★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Y'shtola Rhul": {
@@ -2915,7 +2829,7 @@
   "Displacer Kitten": {
    "H": {
     "m": "★★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Wiccan, Rising Magician": {
@@ -3035,7 +2949,7 @@
   "Talrand, Sky Summoner": {
    "H": {
     "m": "★★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Namor the Sub-Mariner": {
@@ -3083,7 +2997,7 @@
   "Emeritus of Woe // Demonic Tutor": {
    "H": {
     "m": "★★★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Kaito, Bane of Nightmares": {
@@ -3185,13 +3099,13 @@
   "Dimir Signet": {
    "H": {
     "m": "★★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Plaza of Heroes": {
    "H": {
     "m": "★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Mystic Sanctuary": {
@@ -3269,7 +3183,7 @@
   "Waterbending Lesson": {
    "H": {
     "m": "★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Pile On": {
@@ -3317,7 +3231,7 @@
   "Gran-Gran": {
    "H": {
     "m": "★★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Silvergill Peddler": {
@@ -3401,7 +3315,7 @@
   "Virtue of Persistence // Locthwain Scorn": {
    "H": {
     "m": "★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Taskmaster, Mercenary Mimic": {
@@ -3533,7 +3447,7 @@
   "The Mechanist, Aerial Artisan": {
    "H": {
     "m": "★★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Into the Story": {
@@ -3563,7 +3477,7 @@
   "Mind Stone": {
    "H": {
     "m": "★",
-    "graded_at": "73daf87a5187"
+    "graded_at": "18648ed75fc9"
    }
   },
   "Springleaf Drum": {

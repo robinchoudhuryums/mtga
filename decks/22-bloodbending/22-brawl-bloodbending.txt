@@ -12,7 +12,7 @@
 #: archetype: draws, digs or makes a body, and Unstoppable Plan or Paradox Engine untaps the team to pay again. DISTINCT from deck 22, the 60-card Standard mill-control list this was converted from.
 #: notes: 2026-12-28 converted from the 60-card Standard Brawl version (the repo holds only Standard and 100-card Brawl,
 #: notes: owner's rule). Carried over: Katara, Yue, The Legend of Kuruk, Secret of Bloodbending, Spirit Water Revival,
-#: notes: Waterbending Lesson, Sokka's Haiku, Silvergill Peddler, Consuming Aberration
+#: notes: Sokka's Haiku, Silvergill Peddler, Consuming Aberration
 #: notes: and Kitsune's Technique. The second-draw cards and the cards that want YOUR graveyard full went.
 #: notes: LOOP: Intruder Alarm + Pestered Wellguard + a waterbend ability creatures can pay for alone. Tapping the
 #: notes: Wellguard makes a Faerie, the Faerie untaps every creature, repeat. With Ruthless Waterbender ({2}, your turn
@@ -21,6 +21,7 @@
 #: notes: just entered. Without the loop, Intruder Alarm keeps creatures tapped on both sides until one enters.
 #: notes: ENGINE LOOP: Paradox Engine + Harmonized Trio + two other creatures + Arcane Signet. Tapping the three
 #: notes: prepares Brainstorm, casting it ({U} from the Signet) untaps everything, repeat until the library is drawn.
+#: notes: With Urza in play any artifact replaces the Signet. Emeritus of Woe's Demonic Tutor finds the missing piece.
 #: notes: MILL KILL: Kitsune's Technique mills half their library and Bruvac doubles that to all of it. Jidoor's
 #: notes: Overture does the same from a land slot, rounded down, so it can leave one card.
 #: notes: Bloodchief Ascension, once active, drains 2 for each card that hits their graveyard.
@@ -28,7 +29,7 @@
 #: notes: trigger. Cast the exiled card first: it is only castable while that Hama stays on the battlefield.
 #: notes: The Scarab God exiles creature cards, which Hama cannot take, so he competes with her less than the tools'
 #: notes: warning suggests; he does shrink Consuming Aberration.
-#: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/hama, and fourteen swaps applied
+#: notes: 2026-12-28 fits, upgrades and spice graded on the Builder board builds/hama, and seventeen swaps applied
 #: notes: with the owner's go-ahead.
 #: notes: FREE LOOP OUTLETS: Harmonized Trio already runs the Intruder Alarm loop with no mana (it taps three creatures).
 #: notes: Uthros runs it too (station taps a creature, on your main phase), and with Phenax in play the Wellguard mills
@@ -49,8 +50,8 @@
 1 Water Whip (TLE) 227
 1 Secret of Bloodbending (TLA) 69
 1 Spirit Water Revival (TLA) 73
-1 Waterbending Lesson (TLA) 80
 1 Paradox Engine (KLR) 259
+1 Urza, Lord High Artificer (MH1) 75
 
 # Convoke — the same payment on removal, counters and draw
 1 Pile On (MOM) 122
@@ -77,7 +78,7 @@
 1 Quistis Trepe (FIN) 66
 1 Tinybones, the Pickpocket (OTJ) 109
 1 Empress Galina (SDS) 6
-1 Virtue of Persistence // Locthwain Scorn (WOE) 115
+1 Sheoldred // The True Scriptures (MOM) 125
 1 Hostage Taker (XLN) 223
 
 # Hama again
@@ -111,11 +112,11 @@
 1 The Mechanist, Aerial Artisan (TLA) 64
 1 The One Ring (LTR) 246
 1 Black Market Connections (HBG) 145
+1 Emeritus of Woe // Demonic Tutor (SOS) 80
 
 # Mana
 1 Arcane Signet (FRC) 20
 1 Talisman of Dominance (AA1) 20
-1 Mind Stone (FIC) 353
 1 Springleaf Drum (ECL) 260
 
 # Lands
@@ -144,8 +145,3 @@
 1 Jidoor, Aristocratic Capital // Overture (FIN) 284
 1 Uthros, Titanic Godcore (EOE) 260
 5 Swamp (TRK) 321
-
-# Flex — suggested swaps (comments; not part of the deck). See: deck.py flex 22-brawl
-#~ -Mind Stone | +Urza, Lord High Artificer | every artifact taps for blue, and Paradox Engine untaps them with each spell
-#~ -Waterbending Lesson | +Emeritus of Woe // Demonic Tutor | a 5/4 body and a tutor for the missing loop piece
-#~ -Virtue of Persistence // Locthwain Scorn | +Sheoldred // The True Scriptures | an edict on entry, then every graveyard's creatures
