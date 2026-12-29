@@ -17,8 +17,8 @@
 #: notes: {X}{X}{X} cards best: Astral Cornucopia for X=1 is free at three counters, Mathemagics for X=2 costs {U}{U} at four.
 #: notes: X=0 COUNTS: Stonecoil Serpent and Astral Cornucopia cost nothing at X=0 and still put two counters on Zimone. Do
 #: notes: it only when the card is not needed for more.
-#: notes: IF SHE LEAVES, THE COUNTERS ARE GONE unless The Ozolith is out. Swiftfoot Boots, Tyvar's Stand, Heroic Intervention and Slip Out the Back
-#: notes: keep her; phasing out keeps her counters. Do not add bounce or blink aimed at her.
+#: notes: IF SHE LEAVES, THE COUNTERS ARE GONE unless The Ozolith is out. Tyvar's Stand, Heroic Intervention, Slip Out the
+#: notes: Back and Lost in the Maze keep her; phasing out keeps her counters. Do not add bounce or blink aimed at her.
 #: notes: PARADOX ENGINE untaps nonland permanents only, so it does nothing for lands or for land creatures.
 #: notes: THE OZOLITH keeps Zimone's counters when she leaves. Recast her in your first main phase, move them to her at
 #: notes: combat, and cast the X spell in your second. Doubling Season, Vorinclex and Innkeeper's Talent (level 3) double
@@ -42,7 +42,10 @@
 #: notes: Lost in the Maze.
 #: notes: 2026-12-28 three more, the owner's call: Rashmi, Primo and Birds of Paradise out; The Great Henge, Valgavoth's
 #: notes: Onslaught and Lost in the Maze in.
-#: notes: 2026-12-29 The Ozolith in for Broodguard Elite, the owner's call.
+#: notes: 2026-12-29 The Ozolith in for Broodguard Elite and Spinning Wheel Kick in for Swiftfoot Boots, the owner's call.
+#: notes: The owner keeps Jadzia Dax, Stonecoil Serpent and Berta.
+#: notes: SPINNING WHEEL KICK: Zimone's two counters arrive before it resolves. The discount covers both X, so with four
+#: notes: counters on her X=2 costs {G}{G} and she deals six to each target.
 #: notes: LOST IN THE MAZE: tap Zimone or any mana creature in response to removal and it has hexproof.
 #: notes: THE GREAT HENGE: an X creature cast at X=0 dies before its counter arrives.
 #: notes: UNSTOPPABLE PLAN untaps in your own end step, so tap everything on your turn and hold an X instant for theirs.
@@ -81,6 +84,7 @@
 1 Blue Sun's Twilight (ONE) 43
 1 Pest Infestation (C21) 65
 1 Tyvar's Stand (ONE) 190
+1 Spinning Wheel Kick (NEO) 207
 
 # Paid for casting X
 1 Anina, Natural Parallelist (YSOS) 14
@@ -126,7 +130,6 @@
 1 Rapid Hybridization (PIO) 70
 1 Beast Within (MAR) 75
 1 Mana Sculpt (SOS) 57
-1 Swiftfoot Boots (BRR) 58
 1 Slip Out the Back (SNC) 62
 1 Heroic Intervention (M21) 188
 1 Lost in the Maze (MKM) 64

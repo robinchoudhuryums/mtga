@@ -1292,9 +1292,9 @@
   },
   "Berta, Wise Extrapolator": {
    "group": "Counters",
-   "text": "Makes one mana each time counters go on her, and taps for an X/X Fractal every turn. Leyline Immersion's mana can't pay for that. Four mana, and she needs help or a free turn before she pays back. The weakest four-drop here.",
+   "text": "Makes one mana each time counters go on her, and taps for an X/X Fractal every turn, though not with Leyline Immersion's mana. Rishkar, Innkeeper's Talent and big spells all put counters on her. You chose to keep her.",
    "graded_at": {
-    "125": "b6251a68d38a"
+    "125": "1be43a22f626"
    }
   },
   "Jadzia Dax, Living Legacy": {
@@ -1509,9 +1509,9 @@
   },
   "Mithril Coat": {
    "group": "More X cards and support",
-   "text": "Flash and indestructible for Zimone, which matters more with Leyline Immersion on her. It doesn't stop exile or bounce, and Swiftfoot Boots' hexproof does.",
+   "text": "Flash and indestructible for Zimone, which matters more with Leyline Immersion on her and Swiftfoot Boots gone. It doesn't stop exile or bounce, and Lost in the Maze or Slip Out the Back do.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "1be43a22f626"
    }
   },
   "Commander's Plate": {
@@ -1796,9 +1796,9 @@
   },
   "Stonecoil Serpent": {
    "group": "In the deck",
-   "text": "Any mana casts it, and it's free at X=0 when you only need the Zimone trigger. Trample, reach and protection from multicoloured cards. The plainest X creature here, so it's the next one to cut. Primal Might would take its slot.",
+   "text": "Any mana casts it, and it's free at X=0 when you only need the Zimone trigger. Trample and reach on a body that grows with X, and commanders of two or more colours can't block or target it. You chose to keep it.",
    "graded_at": {
-    "125": "b6251a68d38a"
+    "125": "1be43a22f626"
    }
   },
   "Voracious Hydra": {
@@ -1838,9 +1838,9 @@
   },
   "Blue Sun's Twilight": {
    "group": "In the deck",
-   "text": "Steals a creature of mana value X or less, and at X=5 you get a copy as well. Sorcery speed.",
+   "text": "Steals a creature of mana value X or less, and at X=5 you get a copy as well. Sorcery speed and two blue, and X has to match their creature, so an early steal costs five or six mana. Primal Might would do the removal job for less.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "1be43a22f626"
    }
   },
   "Pest Infestation": {
@@ -1866,9 +1866,9 @@
   },
   "Geometer's Arthropod": {
    "group": "In the deck",
-   "text": "Digs X deep for a card on every X spell. A fair two-drop that replaces itself quickly. Still on the protected list, which you questioned; it doesn't need to be.",
+   "text": "Digs X deep for a card on every X spell. But it dies to anything, and it does nothing on turns without an X spell. Rhystic Study would give steadier cards and is safe from creature removal. You questioned its protection, and I agree.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "1be43a22f626"
    }
   },
   "Scalar Scholar": {
@@ -2012,10 +2012,10 @@
    }
   },
   "Swiftfoot Boots": {
-   "group": "In the deck",
-   "text": "Hexproof keeps Zimone alive, and haste lets her tap the turn she arrives. Lost in the Maze, Dr. M'Benga and four cheap instants protect her too, and The Ozolith now saves her counters if they fail. The easiest protection card to cut.",
+   "group": "Cut",
+   "text": "Cut 2026-12-29 for Spinning Wheel Kick (your call). Hexproof for Zimone, and haste so she can tap at once. The first protection card to bring back if she keeps dying.",
    "graded_at": {
-    "125": "b6251a68d38a"
+    "125": "1be43a22f626"
    }
   },
   "Slip Out the Back": {
@@ -2229,10 +2229,10 @@
    }
   },
   "Spinning Wheel Kick": {
-   "group": "Upgrades",
-   "text": "One creature hits X of their creatures and takes no damage back. The discount covers both X: with four counters on Zimone, X=2 costs two green, and she deals six to each. The deck's closest thing to a one-sided board wipe at a price you can pay.",
+   "group": "In the deck",
+   "text": "In the deck since 2026-12-29, for Swiftfoot Boots. One creature hits X of their creatures and takes no damage back. The discount covers both X: with four counters on Zimone, X=2 costs two green, and she deals six to each. It needs a creature of yours to survive until it resolves.",
    "graded_at": {
-    "125": "b6251a68d38a"
+    "125": "1be43a22f626"
    }
   },
   "Rhystic Study": {
@@ -2556,8 +2556,8 @@
   },
   "Berta, Wise Extrapolator": {
    "S": {
-    "m": "★",
-    "graded_at": "b6251a68d38a"
+    "m": "★★",
+    "graded_at": "1be43a22f626"
    }
   },
   "Jadzia Dax, Living Legacy": {
@@ -2743,7 +2743,7 @@
   "Mithril Coat": {
    "S": {
     "m": "★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "1be43a22f626"
    }
   },
   "Commander's Plate": {
@@ -2989,7 +2989,7 @@
   "Stonecoil Serpent": {
    "S": {
     "m": "★★",
-    "graded_at": "b6251a68d38a"
+    "graded_at": "1be43a22f626"
    }
   },
   "Voracious Hydra": {
@@ -3024,8 +3024,8 @@
   },
   "Blue Sun's Twilight": {
    "S": {
-    "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "m": "★",
+    "graded_at": "1be43a22f626"
    }
   },
   "Pest Infestation": {
@@ -3048,8 +3048,8 @@
   },
   "Geometer's Arthropod": {
    "S": {
-    "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "m": "★",
+    "graded_at": "1be43a22f626"
    }
   },
   "Scalar Scholar": {
@@ -3174,8 +3174,8 @@
   },
   "Swiftfoot Boots": {
    "S": {
-    "m": "★",
-    "graded_at": "b6251a68d38a"
+    "m": "★★",
+    "graded_at": "1be43a22f626"
    }
   },
   "Slip Out the Back": {
@@ -3361,7 +3361,7 @@
   "Spinning Wheel Kick": {
    "S": {
     "m": "★★★",
-    "graded_at": "b6251a68d38a"
+    "graded_at": "1be43a22f626"
    }
   },
   "Rhystic Study": {
@@ -3724,6 +3724,92 @@
     "Starting Town",
     "Stonecoil Serpent",
     "Swiftfoot Boots",
+    "Thassa's Intervention",
+    "The Great Henge",
+    "The Ozolith",
+    "Tyvar's Stand",
+    "Unstoppable Plan",
+    "Valgavoth's Onslaught",
+    "Valley Floodcaller",
+    "Verdant Catacombs",
+    "Voracious Hydra",
+    "Vorinclex, Monstrous Raider",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Yavimaya Coast",
+    "Zimone, Infinite Analyst",
+    "Zimone, Paradox Sculptor"
+   ],
+   "1be43a22f626": [
+    "Anina, Natural Parallelist",
+    "Astral Cornucopia",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Within",
+    "Berta, Wise Extrapolator",
+    "Bloom Tender",
+    "Blue Sun's Twilight",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Branching Evolution",
+    "Breeding Pool",
+    "Chord of Calling",
+    "Chrome Host Seedshark",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Doppelgang",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Dreamroot Cascade",
+    "Expansive Reapplication",
+    "Fanatic of Rhonas",
+    "Finale of Devastation",
+    "Forest",
+    "Geometer's Arthropod",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Goldvein Hydra",
+    "Green Sun's Zenith",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hydroid Krasis",
+    "Incubation Druid",
+    "Innkeeper's Talent",
+    "Island",
+    "Jadzia Dax, Living Legacy",
+    "Jin-Gitaxias // The Great Synthesis",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kami of Whispered Hopes",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Leyline Immersion",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Mana Sculpt",
+    "Mathemagics",
+    "Minamo, School at Water's Edge",
+    "Mind into Matter",
+    "Misty Rainforest",
+    "Nyxbloom Ancient",
+    "Ornate Imitations",
+    "Otawara, Soaring City",
+    "Paradox Engine",
+    "Pest Infestation",
+    "Pull from Tomorrow",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Repulsive Mutation",
+    "Restless Vinestalk",
+    "Rishkar, Peema Renegade",
+    "Scalar Scholar",
+    "Selvala, Heart of the Wilds",
+    "Slip Out the Back",
+    "Spark Double",
+    "Spectral Denial",
+    "Spinning Wheel Kick",
+    "Starting Town",
+    "Stonecoil Serpent",
     "Thassa's Intervention",
     "The Great Henge",
     "The Ozolith",
