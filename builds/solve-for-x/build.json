@@ -923,6 +923,41 @@
    "name": "I'm a Doctor, Not a . . .",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Primal Might",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Spinning Wheel Kick",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Rhystic Study",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kenrith's Transformation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Cryptolith Rite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mox Amber",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Decisive Denial",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1257,9 +1292,9 @@
   },
   "Berta, Wise Extrapolator": {
    "group": "Counters",
-   "text": "In the deck since 2026-12-28, for Immortus. Makes one mana each time counters go on her, so Rishkar's counter and Innkeeper's Talent each pay you back. Taps for an X/X Fractal every turn, though Leyline Immersion's mana can't pay for that. Valley Floodcaller untaps her on each noncreature spell because she's a Frog.",
+   "text": "Makes one mana each time counters go on her, and taps for an X/X Fractal every turn. Leyline Immersion's mana can't pay for that. Four mana, and she needs help or a free turn before she pays back. The weakest four-drop here.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b6251a68d38a"
    }
   },
   "Jadzia Dax, Living Legacy": {
@@ -1761,7 +1796,7 @@
   },
   "Stonecoil Serpent": {
    "group": "In the deck",
-   "text": "Any mana casts it, and it's free at X=0 when you only need the Zimone trigger. Trample, reach and protection from multicoloured cards. The plainest X creature here, so it's the next one to cut, but The Ozolith now saves its counters when it dies.",
+   "text": "Any mana casts it, and it's free at X=0 when you only need the Zimone trigger. Trample, reach and protection from multicoloured cards. The plainest X creature here, so it's the next one to cut. Primal Might would take its slot.",
    "graded_at": {
     "125": "b6251a68d38a"
    }
@@ -1978,9 +2013,9 @@
   },
   "Swiftfoot Boots": {
    "group": "In the deck",
-   "text": "Hexproof keeps Zimone alive, and haste lets her tap the turn she arrives. Dr. M'Benga, Lost in the Maze and Leyline Immersion now cover some of the same protection, so it's no longer untouchable.",
+   "text": "Hexproof keeps Zimone alive, and haste lets her tap the turn she arrives. Lost in the Maze, Dr. M'Benga and four cheap instants protect her too, and The Ozolith now saves her counters if they fail. The easiest protection card to cut.",
    "graded_at": {
-    "125": "b39d4a578e18"
+    "125": "b6251a68d38a"
    }
   },
   "Slip Out the Back": {
@@ -2184,6 +2219,55 @@
    "text": "One green for a counter and an untap, so Zimone can use Leyline Immersion twice in a turn, or Selvala or Kami can tap again. A clever trick, but one card for one turn. The creature stops being a Wizard until end of turn, which turns off Zimone for Mana Sculpt.",
    "graded_at": {
     "125": "b39d4a578e18"
+   }
+  },
+  "Primal Might": {
+   "group": "Upgrades",
+   "text": "An X fight spell for one green. Zimone's counters arrive first, so at X=3 a fresh Zimone fights with five power. It's cheap removal that also grows her, and the deck has only five answers to a creature already in play. If they remove her in response, you lose the card.",
+   "graded_at": {
+    "125": "b6251a68d38a"
+   }
+  },
+  "Spinning Wheel Kick": {
+   "group": "Upgrades",
+   "text": "One creature hits X of their creatures and takes no damage back. The discount covers both X: with four counters on Zimone, X=2 costs two green, and she deals six to each. The deck's closest thing to a one-sided board wipe at a price you can pay.",
+   "graded_at": {
+    "125": "b6251a68d38a"
+   }
+  },
+  "Rhystic Study": {
+   "group": "Upgrades",
+   "text": "The deck has lost its steady card draw since Up the Beanstalk and Rashmi left. This draws while you build, or taxes everything they cast. It wants the same third turn as Zimone, and draws less late.",
+   "graded_at": {
+    "125": "b6251a68d38a"
+   }
+  },
+  "Kenrith's Transformation": {
+   "group": "Upgrades",
+   "text": "Two mana turns any creature into a plain 3/3 and draws a card. It's one of the best answers to an enemy commander, because it stays on the battlefield and can't be recast. Sorcery speed and no X.",
+   "graded_at": {
+    "125": "b6251a68d38a"
+   }
+  },
+  "Cryptolith Rite": {
+   "group": "Upgrades",
+   "text": "Every creature taps for any colour, the same effect as Enduring Vitality for one mana less. It's only an enchantment, not a body too. More useful before Rishkar than beside him.",
+   "graded_at": {
+    "125": "b6251a68d38a"
+   }
+  },
+  "Mox Amber": {
+   "group": "Upgrades",
+   "text": "Free mana once Zimone or another legend is out, and Kinnan, Paradox Engine and Unstoppable Plan all improve it. It does nothing before the first legend, and nothing when Zimone is dead.",
+   "graded_at": {
+    "125": "b6251a68d38a"
+   }
+  },
+  "Decisive Denial": {
+   "group": "Upgrades",
+   "text": "Instant: your creature fights, or it counters a noncreature spell unless they pay three. Never dead, but it has no X, so it doesn't grow Zimone. Primal Might is the better fight spell here.",
+   "graded_at": {
+    "125": "b6251a68d38a"
    }
   }
  },
@@ -2472,8 +2556,8 @@
   },
   "Berta, Wise Extrapolator": {
    "S": {
-    "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "m": "★",
+    "graded_at": "b6251a68d38a"
    }
   },
   "Jadzia Dax, Living Legacy": {
@@ -3090,8 +3174,8 @@
   },
   "Swiftfoot Boots": {
    "S": {
-    "m": "★★",
-    "graded_at": "b39d4a578e18"
+    "m": "★",
+    "graded_at": "b6251a68d38a"
    }
   },
   "Slip Out the Back": {
@@ -3266,6 +3350,48 @@
    "S": {
     "m": "★",
     "graded_at": "b39d4a578e18"
+   }
+  },
+  "Primal Might": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "b6251a68d38a"
+   }
+  },
+  "Spinning Wheel Kick": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "b6251a68d38a"
+   }
+  },
+  "Rhystic Study": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "b6251a68d38a"
+   }
+  },
+  "Kenrith's Transformation": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b6251a68d38a"
+   }
+  },
+  "Cryptolith Rite": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b6251a68d38a"
+   }
+  },
+  "Mox Amber": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b6251a68d38a"
+   }
+  },
+  "Decisive Denial": {
+   "S": {
+    "m": "★★",
+    "graded_at": "b6251a68d38a"
    }
   }
  },
