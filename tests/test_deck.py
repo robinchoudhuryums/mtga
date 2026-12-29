@@ -8581,6 +8581,75 @@ class TestAutoSection:
         assert path.read_text() == original
 
 
+class TestSpellLandSections:
+    """A spell you can also play as a land is at home under "# Lands" (2026-12-29): `swap`
+    moved four of them out to the spells and they had to be moved back."""
+
+    CARD = "Shatterskull Smashing // Shatterskull, the Hammer Pass"
+
+    def test_it_fits_either_header(self):
+        cd = deck.load_card_data()
+        assert deck.section_fit("Lands (24)", self.CARD, cd)[0] is True
+        assert deck.section_fit("Nonland", self.CARD, cd)[0] is True
+        assert deck.section_fit("Creatures", self.CARD, cd)[0] is False
+        assert deck.section_fit("Lands", "Shock", cd)[0] is False
+        # A transforming card's land back is not a land you can play from hand.
+        assert deck.section_fit("Lands", "Ojer Axonil, Deepest Might // Temple of Power",
+                                cd)[0] is False
+
+    def test_a_header_that_only_excludes_is_judged_on_the_front_face(self):
+        cd = deck.load_card_data()
+        name = "Witch Enchanter // Witch-Blessed Meadow"
+        assert deck.section_fit("Noncreature spells", name, cd)[0] is False
+
+    def test_a_swap_leaves_it_in_the_land_section(self):
+        lines = ["# Spells", "4 Shock (M21) 159", "", "# Lands", f"1 {self.CARD} (ZNR) 161"]
+        assert deck.auto_section(lines, 4, self.CARD, deck.load_card_data()) is None
+
+
+class TestAlsoPlayableAsLand:
+    """The split beside the interaction count, and what the floor reads without it."""
+
+    CARDS = [(1, "Shatterskull Smashing // Shatterskull, the Hammer Pass", "", ""),
+             (2, "Shock", "", ""), (20, "Mountain", "", "")]
+
+    def test_the_count_keeps_the_card_and_says_what_it_also_is(self):
+        t = deck.role_tally(self.CARDS, deck.load_card_data())
+        assert (t["interaction"], t["interaction_also_land"]) == (3, 1)
+        assert deck.count_conf(t, "interaction").startswith("3 (1 also playable as a land")
+
+    def test_the_type_line_for_stats_and_the_pages(self):
+        cd = deck.load_card_data()
+        assert deck.also_land_line(self.CARDS, cd) == (
+            "20 lands + 1 spell you can play as a land = 21 land drops")
+        assert deck.also_land_line(self.CARDS[1:], cd) is None
+
+    def test_the_floor_note_only_when_the_band_rests_on_them(self):
+        vec = {"interaction": 7, "card_advantage": 6, "uncastable": 0, "plan": "midrange",
+               "interaction_also_land": 1, "card_advantage_also_land": 0}
+        assert deck.tier_band(vec) == "A"
+        assert "1 of the interaction): counted only as lands, it would read B" in (
+            deck.also_land_floor_note(vec))
+        assert deck.also_land_floor_note(dict(vec, interaction=9)) is None
+        assert deck.also_land_floor_note(dict(vec, interaction_also_land=0)) is None
+
+
+class TestQualityGuardAndOwnership:
+    def test_an_uncrafted_card_is_information_not_a_regression(self, tmp_path, capsys):
+        import json
+        from types import SimpleNamespace as NS
+        p = tmp_path / "d.txt"
+        p.write_text("#: name: T\n#: colors: R\n4 Not A Real Card\n56 Mountain\n")
+        vec = deck.deck_quality_vector(deck.find_deck(str(p), allow_path=True))
+        assert not vec["buildable"]
+        old = tmp_path / "old.json"
+        old.write_text(json.dumps(dict(vec, buildable=True, missing=0, short=0)))
+        assert deck.cmd_quality(NS(id=str(p), at=None, json=False, vs=str(old), add=None,
+                                   strict=True)) == 0
+        out = capsys.readouterr().out
+        assert "ⓘ to craft: 1 card(s) not owned" in out and "no regressions" in out
+
+
 class TestSwapPackage:
     """Batch 4 of the 2026-10-20 tooling plan: `swap <id> --package "cut=add" …` previews
     several swaps as one change and writes nothing. It replaces a hand-rolled simulator
@@ -8665,6 +8734,24 @@ class TestSwapPackage:
         assert self._pkg(NS, ["Shock=Lava Coil", "Glassworks=Lava Coil"], apply=True) == 1
         assert path.read_text() == before          # the preview refused it: nothing ran
         assert not (tmp_path / "recs.csv").exists()
+
+    def test_package_takes_keep_section(self, tmp_path, monkeypatch, capsys):
+        path, NS = self._setup(tmp_path, monkeypatch)
+        assert self._pkg(NS, ["Shock=Sundown Pass"], keep_section=True) == 0
+        out = capsys.readouterr().out
+        assert "kept in place by --keep-section" in out and "Add `--apply`" in out
+        assert self._pkg(NS, ["Shock=Sundown Pass"], keep_section=True, apply=True) == 0
+        lines = path.read_text().split("\n")
+        assert any("Sundown Pass" in ln for ln in lines[:lines.index("# Lands")])
+        assert "preview only" not in capsys.readouterr().out
+
+    def test_package_prints_the_land_notes(self, tmp_path, monkeypatch, capsys):
+        _path, NS = self._setup(tmp_path, monkeypatch,
+                                ["#: name: T", "#: colors: G", "", "# Lands", "1 Forest",
+                                 "1 Evolving Wilds", "58 Llanowar Elves"])
+        assert self._pkg(NS, ["Forest=Blooming Marsh"]) == 0
+        assert "⚠ basics: cards here may search for 1, and the deck would run 0" in (
+            capsys.readouterr().out)
 
     def test_package_still_refuses_cut_and_add(self, tmp_path, monkeypatch):
         path, NS = self._setup(tmp_path, monkeypatch)

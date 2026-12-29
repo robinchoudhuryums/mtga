@@ -4959,6 +4959,10 @@ def cmd_stats(args):
     print("\nTypes:")
     for t, n in sorted(types.items(), key=lambda kv: -kv[1]):
         print(f"  {t:13} {n:3}  {'#' * n}")
+    _also = also_land_line(cards, carddata)
+    if _also:
+        print(f"  ⓘ {_also} ("
+              + ", ".join(n.split(" // ")[0] for _q, n in also_land_cards(cards, carddata)) + ")")
     print("\nColor identity (rough — run `mana` for hybrid-aware requirements):")
     for ch in "WUBRGC":
         if colors.get(ch):
@@ -5516,6 +5520,7 @@ def role_tally(cards, carddata):
     ward/hexproof/indestructible-class effects — see `protection_effects`)."""
     per_role = {}
     interaction = ca = prot = tempo = hand = 0
+    int_land = ca_land = 0
     tempo_kinds = {}
     for q, n, s, c in cards:
         if n.lower() in BASICS:
@@ -5526,10 +5531,13 @@ def role_tally(cards, carddata):
         roles = set(classify_roles(cd["text"]))
         for r in roles:
             per_role[r] = per_role.get(r, 0) + q
+        also_land = q if _spell_land_face(None, cd) else 0
         if roles & _INTERACTION_ROLES:
             interaction += q
+            int_land += also_land
         if "Card advantage" in roles:
             ca += q
+            ca_land += also_land
         if protection_effects(cd["text"]):
             prot += q
         if hand_attack_effects(cd["text"]):
@@ -5541,6 +5549,11 @@ def role_tally(cards, carddata):
                 tempo_kinds[kind] = tempo_kinds.get(kind, 0) + q
     per_role["interaction"] = interaction
     per_role["card_advantage"] = ca
+    # How many of each are ALSO a land drop (`lib.spell_land_text`). `consistency` counts
+    # the same card as a land, and each copy is only ever one of the two, so the overlap is
+    # printed beside the count. Report-only: `tier_band` reads the whole count.
+    per_role["interaction_also_land"] = int_land
+    per_role["card_advantage_also_land"] = ca_land
     per_role["protection"] = prot
     # Report-only TEMPO (see `tempo_effects`): never read by `tier_band`.
     per_role["tempo"] = tempo
@@ -5664,6 +5677,8 @@ def count_conf(tally, key):
     if unread:
         out += f" +{unread}?"
     notes = []
+    if tally.get(f"{key}_also_land"):
+        notes.append(f"{tally[f'{key}_also_land']} also playable as a land")
     if unclass:
         notes.append(f"{unclass} unclassified")
     if bad:
@@ -8833,6 +8848,25 @@ def _spell_land_face(row, cd):
                                (cd or {}).get("text") or (row.get("Card Text") if row else ""))
 
 
+def also_land_cards(cards, carddata):
+    """[(qty, name)] — the deck's spells you can also play as a land, in deck order. The
+    LIST-level twin of `spell_land_count`, for the surfaces that count cards by type
+    (`stats`, the dashboard, the Builder) and file each of these under its front face."""
+    return [(q, n) for q, n, _s, _c in cards
+            if n.lower() not in BASICS and _spell_land_face(None, carddata.get(n.lower()))]
+
+
+def also_land_line(cards, carddata):
+    """"36 lands + 2 spells you can play as lands", or None when the deck has none."""
+    also = sum(q for q, _n in also_land_cards(cards, carddata))
+    if not also:
+        return None
+    lands = sum(q for q, n, _s, _c in cards if n.lower() in BASICS
+                or "Land" in _primary_type((carddata.get(n.lower()) or {}).get("type") or ""))
+    return (f"{lands} lands + {also} spell{'s' if also != 1 else ''} you can play as "
+            f"{'lands' if also != 1 else 'a land'} = {lands + also} land drops")
+
+
 def spell_land_count(notes):
     """How many cards of a deck are spells it can play as lands, from `deck_source_profile`'s
     notes."""
@@ -9436,7 +9470,8 @@ def sim_land_model(name, text, type_line, colors_cell=None, commander=None):
             "fetch_typed": typed,
             "fetch_tapped": (tf[1] if typed else
                              bool(_SIM_FETCH_TAPPED_RE.search(text))) if fetch else False,
-            "own_mana": bool(_SIM_OWN_MANA_RE.search(text)) if fetch else False}
+            "own_mana": bool(_SIM_OWN_MANA_RE.search(text)) if fetch else False,
+            "fetch_cost": lib.fetch_mana_cost(text) if fetch else 0}
 
 
 def _spell_land_model(name, face):
@@ -9544,9 +9579,16 @@ def _sim_play(order, w, target, honour=True, on_play=True):
 
     for turn in range(1, target + 1):
         # An own-mana fetch played last turn was cracked at the end of it: its basic
-        # entered tapped then and is untapped now.
+        # entered tapped then and is untapped now. A crack that costs mana (Shire Terrace's
+        # {1}) also needs that many OTHER lands untapped, so it cannot happen on turn one.
+        # What the mana would have cast instead is not priced: each target turn is played
+        # out on its own, as for every other land here.
+        ready = len(in_play) - bool(tapped_now)
         for k, x in enumerate(in_play):
             if x.get("fetch") is not None and x.get("own_mana"):
+                if ready < 1 + x.get("fetch_cost", 0):
+                    continue
+                ready -= 1 + x.get("fetch_cost", 0)
                 cov = 0
                 for mk in _sim_mana_masks(in_play):
                     cov |= mk
@@ -9900,7 +9942,7 @@ def land_keep_context(meta, cards, carddata):
     (`search`) or needs in play, and the nonland text that names a land type."""
     ctx = {"life": [], "surveil": [], "double": [], "landfall": [], "search": {}, "sac": [],
            "basic_in_play": [], "basic_count": [], "sac_why": None,
-           "texts": [], "c_costs": [], "protect": set(_header_card_keys(meta, "protect")),
+           "replay": [], "replay_more": 0, "texts": [], "c_costs": [], "protect": set(_header_card_keys(meta, "protect")),
            "notes": _note_sentences(meta)}
     mana = load_mana()
     seen = set()
@@ -9933,6 +9975,8 @@ def land_keep_context(meta, cards, carddata):
         if _LP_LANDFALL_RE.search(clean) or _LP_LAND_YARD_RE.search(
                 _ULTIMATE_EMBLEM_RE.sub("", _norm_role_text(clean))):
             ctx["sac"].append(n)
+        if _LAND_REPLAY_RE.search(clean):
+            ctx["replay"].append(n)
         if _LP_BASIC_COUNT_RE.search(clean):
             ctx["basic_count"].append(n)
         if basic_search_count(text):
@@ -9941,6 +9985,13 @@ def land_keep_context(meta, cards, carddata):
             ctx["c_costs"].append(n)
     # A commander is a card the deck always has, so one is enough (Hamza, Szarel).
     lead = set(_header_card_keys(meta, "commander"))
+    # A fetch land replayed from the graveyard searches again. A commander that does it is
+    # there every game, so it counts as any repeating search; a card you have to draw first
+    # counts as an open-ended one. A second such card adds nothing: you still play one land
+    # a turn.
+    if ctx["replay"]:
+        always = any(_ms_key(n) in lead for n in ctx["replay"])
+        ctx["replay_more"] = (_LP_SEARCH_REPEAT if always else _LP_SEARCH_OPEN) - 1
     boss = next((n for n in ctx["sac"] if _ms_key(n) in lead), None)
     if boss or len(ctx["sac"]) >= _LP_REWARD_MIN:
         who = [boss] if boss else ctx["sac"]
@@ -9949,12 +10000,19 @@ def land_keep_context(meta, cards, carddata):
     return ctx
 
 
+def basic_searches(fetches, ctx):
+    """How many basics this deck may look for: what its spells search for, plus one for each
+    of its `fetches` basic-fetching lands, plus the further searches (`replay_more`) one of
+    them makes when a card here plays lands from your graveyard."""
+    return sum(ctx["search"].values()) + fetches + (ctx["replay_more"] if fetches else 0)
+
+
 def basic_shortage(models, ctx):
     """How many more basics this deck's cards may search for than its manabase holds. The
     early turns the simulation plays never punish a search that finds nothing."""
     ms = [m for m in models if m is not None]
-    need = sum(ctx["search"].values()) + sum(
-        m["fetch"] is not None and not m.get("fetch_typed") for m in ms)
+    need = basic_searches(sum(m["fetch"] is not None and not m.get("fetch_typed") for m in ms),
+                          ctx)
     return max(0, need - sum(m["basic"] for m in ms)) if need else 0
 
 
@@ -9968,7 +10026,8 @@ def land_swap_refused(models, i, add, ctx, allow=()):
             and _ms_key(old["name"]) not in allow:
         return True
     after = models[:i] + [add] + models[i + 1:]
-    return (_starved_fetches(after) > _starved_fetches(models)
+    more = ctx["replay_more"]
+    return (_starved_fetches(after, more) > _starved_fetches(models, more)
             or basic_shortage(after, ctx) > basic_shortage(models, ctx))
 
 
@@ -10005,7 +10064,7 @@ def land_keep_reason(name, carddata, ctx, *, basics=None, fetches=0, needs=()):
         have = sum((basics or {}).values())
         if ctx["basic_count"]:
             return f"{ctx['basic_count'][0]} counts basic lands"
-        if have and have - 1 < fetches + sum(ctx["search"].values()):
+        if have and have - 1 < basic_searches(fetches, ctx):
             return "the deck's basic searches need it"
         col = BASIC_COLOR.get(base)
         if (basics or {}).get(name, 0) <= 1 and (col in needs or (have <= 1 and "" in needs)):
@@ -10040,6 +10099,58 @@ def _primary_sub(type_line):
     Mountain"), '' when it has none."""
     front = (type_line or "").split(" // ")[0]
     return re.split(r"\s+[—-]\s+", front, maxsplit=1)[1] if re.search(r"\s[—-]\s", front) else ""
+
+
+def land_change_notes(meta, before, after, cut, add, carddata):
+    """What one swap does to the deck's LANDS beyond mana, as lines for the `swap` previews:
+    a search left with fewer basics or typed lands to find, a land that sacrifices itself
+    given up where cards reward it, and why the land planner would not have cut this one.
+    [] when neither card is a land and no search is left short.
+
+    The planner (`deck.py lands`) refuses such swaps outright; a swap typed by hand used to
+    go through with no word about any of it. Same rules, same helpers (`basic_shortage`,
+    `_starved_fetches`, `cuttable_lands`), so the two cannot disagree. Advisory: a swap made
+    on purpose is the owner's call."""
+    cmdr = deck_commander_colors(meta, carddata)
+    names, ms = _land_slots(before, carddata, cmdr)
+    _n2, ms2 = _land_slots(after, carddata, cmdr)
+
+    def is_land(name):
+        k = _ms_key(name)
+        return any(n is not None and _ms_key(n) == k for n in names + _n2)
+
+    cut_land, add_land = is_land(cut), is_land(add)
+    add_text = (carddata.get(add.lower()) or {}).get("text") or ""
+    if not (cut_land or add_land or basic_search_count(add_text)):
+        return []
+    ctx, ctx2 = land_keep_context(meta, before, carddata), land_keep_context(meta, after, carddata)
+    out = []
+    short, was = basic_shortage(ms2, ctx2), basic_shortage(ms, ctx)
+    basics = [sum(m["basic"] for m in x if m is not None) for x in (ms, ms2)]
+    if short > was:
+        out.append(f"⚠ basics: cards here may search for {basics[1] + short}, and the deck "
+                   f"would run {basics[1]}" + (f" ({basics[0]} now)" if basics[0] != basics[1] else ""))
+    elif basics[1] < basics[0]:
+        line = _basics_line(after, carddata, ctx2)
+        if line:
+            out.append(f"ⓘ basics: {basics[0]} → {basics[1]}. {line[1]}.")
+    if _starved_fetches(ms2, ctx2["replay_more"]) > _starved_fetches(ms, ctx["replay_more"]):
+        out.append("⚠ fetch lands: they would have fewer lands to find than searches to make")
+    if not cut_land:
+        return out
+    old = _land_model(cut, carddata, cmdr)
+    new = _land_model(add, carddata, cmdr) if add_land else None
+    gives_sac = old["fetch"] is not None and (new is None or new["fetch"] is None)
+    if ctx2["sac_why"] and gives_sac:
+        out.append(f"⚠ {cut} sacrifices itself, and {ctx2['sac_why']}; {add} does not")
+        return out
+    if old["basic"] and new is not None and new["basic"]:
+        return out
+    _slots, kept = cuttable_lands(names, ms, carddata, ctx)
+    why = next((w for n, w in kept.items() if _ms_key(n) == _ms_key(cut)), None)
+    if why and not why.startswith("only another land") and not (short > was and "search" in why):
+        out.append(f"ⓘ the land planner would keep {cut}: {why}")
+    return out
 
 
 class _LandTrial:
@@ -10259,12 +10370,13 @@ def _weak_slots(ranked, models, ctx, n=None):
     return [i for i in ranked if i not in sac][:n] + sac[:n]
 
 
-def _starved_fetches(models):
-    """How many true fetches this manabase holds beyond the lands they can find."""
+def _starved_fetches(models, more=0):
+    """How many searches this manabase's true fetches make beyond the lands they can find.
+    `more`: the further searches one makes in a deck that replays lands (`replay_more`)."""
     tf = [m for m in models if m is not None and m.get("fetch_typed")]
     found = [frozenset(i for i, x in enumerate(models) if x is not None and x["types"]
                        & m["fetch"]) for m in tf]
-    return sum(max(0, sum(1 for o in found if o & f) - len(f)) for f in found)
+    return sum(max(0, sum(1 for o in found if o & f) + more - len(f)) for f in found)
 
 
 def spell_land_groups(su, names, models, slots, allow=()):
@@ -10929,6 +11041,8 @@ def _basics_line(cards, carddata, ctx):
                      + (", …" if len(names) > 5 else "") + ")")
         if many:
             parts[-1] += f", {', '.join(many[:3])} for more than one"
+        if lands and ctx["replay"]:
+            parts[-1] += f", and {ctx['replay'][0]} plays a fetch land again from the graveyard"
     if ctx["basic_in_play"]:
         parts.append(f"{', '.join(ctx['basic_in_play'][:3])} needs one or more in play")
     return have, "; ".join(parts)
@@ -11698,7 +11812,12 @@ def section_fit(header, add_name, carddata):
         return None, "", ""
     types, wanted = claims
     tline = (cd.get("type") or "").split("//")[0].lower()
-    if types and not any(ok(tline) for ok in types):
+    # A spell you can play as a land belongs under a "# Lands" header as well as a spell's:
+    # decks count it in the land slots. `ok("land") and not ok("")` is a header that ASKS
+    # for lands, never one that merely excludes something ("# Noncreature").
+    as_land = bool(_spell_land_face(None, cd))
+    if types and not any(ok(tline) or (as_land and ok("land") and not ok(""))
+                         for ok in types):
         return False, f"is a {tline.split('—')[0].strip() or 'card'}", "type"
     if wanted:
         roles = classify_roles(cd.get("text") or "")
@@ -12891,6 +13010,9 @@ def _do_swap(d, cut, add, apply, flex_entry=None, section=None,
     if gate:
         print(f"  {gate}")
 
+    for n in land_change_notes(dmeta, cards, after, cut, add, carddata):
+        print(f"  {n}")
+
     # COLOUR-IDENTITY GATE (tooling batch 2, 2026-10-20). In a Brawl / Commander deck a
     # card outside the commander's identity is ILLEGAL however payable it is, and `swap`
     # never asked: Leonardo, the Balance ({W}{U}{B}{R}{G} activation, so B in identity)
@@ -13102,7 +13224,7 @@ def _undo_last_swap(d, apply):
     return 0
 
 
-def _package_apply(d, raw_pairs):
+def _package_apply(d, raw_pairs, keep_section=False):
     """`swap <id> --package "cut=add" … --apply`: the preview first (it validates every
     pair against the list as the earlier pairs leave it, and writes nothing), then each
     pair through `_do_swap` IN ORDER, in this one process.
@@ -13114,7 +13236,7 @@ def _package_apply(d, raw_pairs):
     once instead of once per pair: 22 separate calls cost ~2.5 minutes. It stops at the
     first pair that fails and says which pairs landed; `--undo` still reverses ONE swap,
     the last."""
-    if _package_preview(d, raw_pairs) != 0:
+    if _package_preview(d, raw_pairs, keep_section, applying=True) != 0:
         eprint("Package not applied: fix the pair the preview stopped on.")
         return 1
     pairs = [tuple(lib.normalize_card_name(x) for x in raw.split("=", 1))
@@ -13122,7 +13244,7 @@ def _package_apply(d, raw_pairs):
     print(f"\nApplying {len(pairs)} swap(s) to deck {d['id']} in order…")
     for i, (cut, add) in enumerate(pairs, 1):
         print(f"\n── {i}/{len(pairs)}: −{cut} +{add} ──")
-        if _do_swap(d, cut, add, True) != 0:
+        if _do_swap(d, cut, add, True, keep_section=keep_section) != 0:
             eprint(f"Stopped at pair {i} (−{cut} +{add}); pairs 1–{i - 1} were applied "
                    f"and recorded. Nothing after it was attempted.")
             return 1
@@ -13131,7 +13253,7 @@ def _package_apply(d, raw_pairs):
     return 0
 
 
-def _package_preview(d, raw_pairs):
+def _package_preview(d, raw_pairs, keep_section=False, applying=False):
     """`swap <id> --package "cut=add" …`: preview SEVERAL swaps as one change — the
     combined quality vector and tier floor, before → after; one legality check on the
     resulting list; and, per pair, the identity verdict `--apply` would give (G-06) and
@@ -13157,7 +13279,7 @@ def _package_preview(d, raw_pairs):
             return 1
         add_disp, add_set, add_cn = _printing_of(add)
         pairs.append((cut, add_disp, (add_set, add_cn)))
-    dmeta, _cards = parse_deck_file(d["path"])
+    dmeta, now_cards = parse_deck_file(d["path"])
     with open(d["path"], encoding="utf-8") as fh:
         lines = fh.read().rstrip("\n").split("\n")
     carddata = load_card_data()
@@ -13188,7 +13310,13 @@ def _package_preview(d, raw_pairs):
             off += 1
         # The same placement `--apply` makes (Batch 7), applied to the simulated lines
         # so a later pair sees the file as it would really stand.
-        lines, notes, warn = _place_swapped_line(lines, add, carddata)
+        nxt = _cards_after_swap(now_cards, cut, add, pr)
+        if nxt is not None:
+            for n in land_change_notes(dmeta, now_cards, nxt, cut, add, carddata):
+                print(f"       {n}")
+            now_cards = nxt
+        lines, notes, warn = _place_swapped_line(lines, add, carddata,
+                                                 keep_section=keep_section)
         for n in notes:
             print(f"       {n.replace('placed under', 'will place under')}")
         if warn:
@@ -13231,8 +13359,9 @@ def _package_preview(d, raw_pairs):
         print(f"    unverified (no pool legality data): {', '.join(rep['unknown'][:8])}")
     if off:
         print(f"\n  ⛔ {off} add(s) are outside the commander's identity — swap them out first.")
-    print("\n(preview only — nothing written, no ledger row. Apply each pair with "
-          "`swap <id> --cut A --add B --apply`; reverse a mistaken one with `--undo`.)")
+    if not applying:
+        print("\n(preview only — nothing written, no ledger row. Add `--apply` to this command "
+              "to apply every pair in order; `--undo` reverses only the last one.)")
     return 0
 
 
@@ -13246,16 +13375,16 @@ def cmd_swap(args):
     if getattr(args, "package", None):
         clash = [f for f, v in (("--cut", args.cut), ("--add", args.add),
                                 ("--undo", getattr(args, "undo", False)),
-                                ("--section", getattr(args, "section", None)),
-                                ("--keep-section", getattr(args, "keep_section", False)))
+                                ("--section", getattr(args, "section", None)))
                  if v]
         if clash:
             eprint(f"--package takes no {', '.join(clash)}: it previews (or with --apply "
                    "applies) its own `cut=add` pairs.")
             return 1
+        keep = getattr(args, "keep_section", False)
         if args.apply:
-            return _package_apply(d, args.package)
-        return _package_preview(d, args.package)
+            return _package_apply(d, args.package, keep)
+        return _package_preview(d, args.package, keep)
     if getattr(args, "undo", False):
         if args.cut or args.add or getattr(args, "section", None):
             eprint("--undo takes no --cut / --add / --section: it reverses the last swap.")
@@ -17368,7 +17497,7 @@ def deck_quality_vector(d):
     # left a hand-rolled per-name loop behind, keyed on the raw DISPLAY name where
     # `deck_requirements` keys lowercase — so this and `check` could still disagree on a
     # deck listing one card under two spellings, on the number feeding `preflight`'s
-    # verdict and `quality --vs`'s "became UNbuildable" flag (broad-scan BS5-04). Basics
+    # verdict and `quality --vs`'s craft line (broad-scan BS5-04). Basics
     # need no special case: `owned()` already reports them unlimited.
     missing, short = deck_build_gap(cards, qty)
     theme_w, mvs, early = {}, [], 0
@@ -17434,6 +17563,10 @@ def deck_quality_vector(d):
         # The counts again, rendered WITH their uncertainty (see count_conf). The bare
         # ints stay for the tier floor and the F10 guard, which need numbers to compare;
         # these are what a human should read.
+        # How many of each count are spells you can also play as a land. Never a
+        # `tier_band` term (`also_land_floor_note` says what the floor reads without them).
+        "interaction_also_land": _tally["interaction_also_land"],
+        "card_advantage_also_land": _tally["card_advantage_also_land"],
         "interaction_conf": count_conf(_tally, "interaction"),
         "card_advantage_conf": count_conf(_tally, "card_advantage"),
         "avg_mv": round(sum(mvs) / len(mvs), 2) if mvs else 0.0, "early_drops": early,
@@ -17537,7 +17670,9 @@ def cmd_quality(args):
     print("  " + deck_size_line(*parse_deck_file(d["path"])))
     for k in ("buildable", "uncastable", "interaction", "card_advantage",
               "avg_mv", "early_drops", "central_themes"):
-        print(f"  {k:15}: {_early_drops_note(vec) if k == 'early_drops' else vec[k]}")
+        _also = vec.get(f"{k}_also_land")
+        print(f"  {k:15}: {_early_drops_note(vec) if k == 'early_drops' else vec[k]}"
+              + (f"   ({_also} also playable as a land)" if _also else ""))
         if k == "card_advantage":
             print(f"  {'tempo':15}: {_tempo_note(vec)}   (report-only — not in the tier floor)")
             print(f"  {'hand attack':15}: {vec.get('hand_attack', 0)}   (report-only — not in the tier floor)")
@@ -17549,8 +17684,13 @@ def cmd_quality(args):
         except Exception as e:
             eprint(f"could not read --vs snapshot {args.vs!r}: {e}")
             return 1
+        # An uncrafted card is a craft cost, not a worse deck (the Player Profile: build the
+        # optimal list, report ownership as information). This was a regression until
+        # 2026-12-29 and fired on 5 of 12 decks in one round of swaps.
         if before.get("buildable") and not vec["buildable"]:
-            regressions.append("became UNbuildable")
+            print(f"\n  ⓘ to craft: {vec['missing']} card(s) not owned"
+                  + (f", {vec['short']} short of the copies listed" if vec["short"] else "")
+                  + " (none before). Information, not a regression.")
         if vec["uncastable"] > before.get("uncastable", 0):
             regressions.append(f"castability worse ({before.get('uncastable',0)}→{vec['uncastable']})")
         if vec["interaction"] < before.get("interaction", 0):
@@ -17840,6 +17980,25 @@ def tier_band(vec):
     if vec["uncastable"] > 0 and TIER_RANK[band] > TIER_RANK["C"]:
         band = "C"
     return band
+
+
+def also_land_floor_note(vec):
+    """What the floor reads if the spells you can also play as LANDS are counted only as
+    lands, or None when that changes nothing. `consistency` counts Shatterskull Smashing as
+    a land drop and the floor counts it as interaction, and a copy is only ever one of them,
+    so a floor that rests on such cards is softer than it looks. Disclosure: whether they
+    should count is the owner's call, so `tier_band` still reads the whole count."""
+    il, cl = vec.get("interaction_also_land", 0), vec.get("card_advantage_also_land", 0)
+    if not (il or cl):
+        return None
+    now = tier_band(vec)
+    without = tier_band(dict(vec, interaction=vec["interaction"] - il,
+                             card_advantage=vec["card_advantage"] - cl))
+    if without == now:
+        return None
+    parts = [f"{n} of the {lab}" for n, lab in ((il, "interaction"), (cl, "card advantage")) if n]
+    return (f"the {now} floor rests on spells you can also play as lands ({', '.join(parts)}): "
+            f"counted only as lands, it would read {without}")
 
 
 # The measurable FLOOR requirement per band: (min interaction, min interaction+ca).
@@ -19907,6 +20066,9 @@ def cmd_tier(args):
           f"hand attack {vec.get('hand_attack', 0)} · "
           f"board power {vec.get('board_power', 0)} · "
           f"avg MV {vec['avg_mv']} · central themes {vec['central_themes']}")
+    _al = also_land_floor_note(vec)
+    if _al:
+        print(f"  ⓘ {_al}.")
     # An {X} spell is priced with X = 0 (its rules MV off the stack), so the avg MV printed
     # just above under-reads a list that runs several. REPORT-only, like protection — a
     # new term in tier_band would silently re-grade the roster.

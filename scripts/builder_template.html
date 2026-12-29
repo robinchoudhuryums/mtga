@@ -450,7 +450,7 @@ const DECKS = {};
 const DDEFS = META.decks||Object.keys(LIVE).map(k=>({key:k})), DCOL = assignColours(DDEFS.map(dd=>(LIVE[dd.key]||{}).sources));
 DDEFS.forEach((dd,di)=>{ const k=dd.key, L=LIVE[k]||{};
   DECKS[k]={ key:k, label:dd.label||(L.cmd||L.name||k).split(",")[0].split(" ")[0], full:L.name||"", id:L.id||dd.id||"", cmd:L.cmd||"",
-    size:L.size||0, lands:L.lands||0, list:L.list||[], dc:`var(--id${DCOL[di]})`,
+    size:L.size||0, lands:L.lands||0, also:L.also_lands||0, floorNote:L.floor_note||"", list:L.list||[], dc:`var(--id${DCOL[di]})`,
     portrait:{id:slug(L.cmd||""), im:(META.portraits||{})[k]||""} }; });
 const DK = Object.keys(DECKS);
 /* A one-deck build drops everything that only tells decks apart: the deck letter on every
@@ -855,8 +855,9 @@ function project(k){ const L=LIVE[k], adds=[], cutset=new Set();
   const mv1=(L.avg_mv*n0+sum(nl(adds),"mf")-sum(nl(cuts),"mf"))/Math.max(1,n0+nl(adds).length-nl(cuts).length);
   const craft=xs=>xs.filter(x=>!x.o).length;
   return {adds,cuts,i0,i1,c0,c1,i0h,i1h,c0h,c1h,f0:bandOf(k,i0,c0),f1:bandOf(k,i1,c1),mv0:L.avg_mv,mv1:Math.round(mv1*100)/100,cr0:L.crafts,cr1:L.crafts+craft(adds)-craft(cuts),size0:L.size,size1:L.size+adds.length-cuts.length,changed:adds.length+cuts.length>0}; }
-function nextBandHTML(k,i,c){ const nb=nextBand(k,i,c); if(!nb) return `<p class="status">Metrics floor is A, the top band the numbers can show; S is a human call.</p>`;
-  return `<p class="status">To reach a ${nb.b} floor: ${esc(nb.parts.join(", "))}.</p>`; }
+function nextBandHTML(k,i,c){ const nb=nextBand(k,i,c), fn=DECKS[k].floorNote?` As the deck stands, ${esc(DECKS[k].floorNote)}.`:"";
+  if(!nb) return `<p class="status">Metrics floor is A, the top band the numbers can show; S is a human call.${fn}</p>`;
+  return `<p class="status">To reach a ${nb.b} floor: ${esc(nb.parts.join(", "))}.${fn}</p>`; }
 function confHTML(k){ const xs=conflicts().filter(x=>k==null||x.k===k); if(!xs.length) return "";
   return `<div class="conf" role="note"><b>⚠ ${xs.length} conflict${xs.length>1?"s":""}</b><ul>${xs.map(x=>`<li>${esc(x.msg)}</li>`).join("")}</ul></div>`; }
 function projHTML(k){ const pr=project(k);
@@ -879,7 +880,7 @@ function curveHTML(k){ const d=DECKS[k], pr=project(k), B=8, bucket=mv=>Math.min
     <div class="ax" aria-hidden="true">${now.map((n,i)=>`<span>${lab(i)}</span>`).join("")}</div>
     <div class="leg"><span><i style="background:color-mix(in srgb,var(--muted) 45%,transparent)"></i>Now</span><span><i style="background:var(--dc)"></i>After your picks</span></div>
     <figcaption class="status">${ch.length?`Changes: ${esc(ch.join(", "))}.`:pr.changed?"Your picks leave the curve unchanged.":"No picks for this deck yet."} Counts by mana value: ${now.map((n,i)=>`${lab(i)}: ${n}${aft[i]!==n?`→${aft[i]}`:""}`).join(" · ")}.</figcaption></figure>`; }
-function listsHTML(){ return `<div class="lists">`+DK.map(k=>{ const d=DECKS[k]; return `<section class="panel dlist" style="--dc:${d.dc}" aria-label="${esc(d.label)} list"><h3>${esc(d.label)} · ${d.list.length} nonland cards + ${d.lands} lands</h3>${projHTML(k)}
+function listsHTML(){ return `<div class="lists">`+DK.map(k=>{ const d=DECKS[k]; return `<section class="panel dlist" style="--dc:${d.dc}" aria-label="${esc(d.label)} list"><h3>${esc(d.label)} · ${d.list.length} nonland cards + ${d.lands} lands${d.also?` (${d.also} of the nonland cards can also be played as lands)`:""}</h3>${projHTML(k)}
   <div class="tablewrap"><table><thead><tr><th scope="col">Cut rank</th><th scope="col">Card</th><th scope="col">MV</th><th scope="col">Roles</th><th scope="col">Your marks</th></tr></thead><tbody>
   ${[...d.list.filter(c=>!c.prot),null,...d.list.filter(c=>c.prot)].map(c=>{ if(c===null) return `<tr class="protsep"><th colspan="5" scope="rowgroup">Protected — never offered as a cut</th></tr>`;
     const id=slug(c.n), have=!!BYID[id], p=(picks[id]||{}).picks||[], adds=pairedTo(k,c.n), pv=(c.prot?"unprot":"prot")+k;

@@ -203,6 +203,68 @@ class TestBasicSearches:
         assert not D.land_swap_refused([forest, wilds, wilds], 1, wilds, ctx)
 
 
+class TestReplayedFetches:
+    """A fetch land played again from the graveyard searches again (2026-12-29)."""
+
+    def test_a_drawn_card_counts_less_than_a_commander_and_two_count_once(self):
+        ice, szarel = "Icetill Explorer", "Szarel, Genesis Shepherd"
+        assert _ctx("Shared Roots")["replay_more"] == 0
+        assert _ctx(ice)["replay_more"] == _ctx(ice, "Ancient Greenwarden")["replay_more"] == 2
+        assert _ctx(szarel, meta={"commander": szarel})["replay_more"] == 4
+
+    def test_it_counts_only_with_a_fetch_to_replay(self):
+        ctx = _ctx("Icetill Explorer")
+        assert (D.basic_searches(0, ctx), D.basic_searches(1, ctx)) == (0, 3)
+        wilds, forest = land("Evolving Wilds", WILDS), basic("Forest")
+        dual = land("Blazemire Verge", BLAZEMIRE)
+        deck = [forest, forest, forest, wilds]                  # three basics, three searches
+        assert D.land_swap_refused(deck, 0, dual, ctx)
+        assert not D.land_swap_refused(deck, 0, dual, _ctx("Lightning Helix"))
+
+    def test_a_true_fetch_is_replayed_too(self):
+        delta, swamp = land("Polluted Delta", DELTA), basic("Swamp")
+        deck = [delta, swamp, swamp, swamp]
+        assert (D._starved_fetches(deck), D._starved_fetches(deck, 4)) == (0, 2)
+
+
+class TestSwapNotes:
+    """`swap` says what the planner would refuse; a hand-typed land swap used to skip it."""
+
+    def _notes(self, cut, add, *names, meta=None):
+        cd = D.load_card_data()
+        before = [(1, n, "", "") for n in names]
+        after = D._cards_after_swap(before, cut, add, ("", ""))
+        return D.land_change_notes(meta or {}, before, after, cut, add, cd)
+
+    def test_a_search_left_short(self):
+        got = self._notes("Forest", "Llanowar Wastes", "Forest", "Shared Roots")
+        assert got[0] == ("⚠ basics: cards here may search for 1, and the deck would run 0 "
+                          "(1 now)") and len(got) == 1
+
+    def test_a_spell_that_searches_is_asked_too(self):
+        got = self._notes("Lightning Helix", "Planar Engineering", "Forest", "Lightning Helix")
+        assert "search for 4" in got[0]
+
+    def test_a_land_that_sacrifices_itself(self):
+        names = ("Evolving Wilds", "Forest", "Forest", *TestLandsThatSacrificeThemselves.PAYOFFS)
+        got = self._notes("Evolving Wilds", "Llanowar Wastes", *names)
+        assert got[-1].startswith("⚠ Evolving Wilds sacrifices itself, and Evolution Sage")
+        assert not any("sacrifices" in x for x in self._notes(
+            "Evolving Wilds", "Fabled Passage", *names))
+
+    def test_a_land_with_a_real_ability(self):
+        got = self._notes("Boseiju, Who Endures", "Llanowar Wastes", "Boseiju, Who Endures")
+        assert got and got[0].startswith("ⓘ the land planner would keep Boseiju")
+
+    def test_nothing_to_say(self):
+        assert self._notes("Lightning Helix", "Lava Coil", "Lightning Helix", "Forest") == []
+        assert self._notes("Llanowar Wastes", "Blooming Marsh", "Llanowar Wastes") == []
+
+    def test_a_basic_leaving_with_enough_left_is_said_quietly(self):
+        got = self._notes("Swamp", "Llanowar Wastes", "Swamp", "Forest", "Forest", "Shared Roots")
+        assert got[0].startswith("ⓘ basics: 3 → 2. 1 card(s) here search for one")
+
+
 class TestLandsThatSacrificeThemselves:
     PAYOFFS = ["Evolution Sage", "Ancient Greenwarden", "Titania, Protector of Argoth"]
 

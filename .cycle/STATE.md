@@ -30,7 +30,7 @@ Phase: implement — **Batches 1 (ingest), 2 (deck legality + parse gates) and 3
 Scope: broad
 Test Command: `python3 scripts/check_all.py`
 Subsystem cycles since last Seams audit: 3 (counter adopted 2026-09-08; no Seams audit has run)
-Updated: 2026-12-29 (land planner: basics and self-sacrificing lands — block 11-land-planner-basics-sacland-broad-implement.md)
+Updated: 2026-12-29 (tooling gaps 1–5 and three small limits — block 11-tooling-gaps-broad-implement.md)
 
 ## In progress (facts to carry forward — NOT judgments)
 - **Broad scan #10 is fully implemented — nothing outstanding from the scan.** Four
@@ -46,6 +46,7 @@ Updated: 2026-12-29 (land planner: basics and self-sacrificing lands — block 1
 
 ## Completed this cycle
 
+- **2026-12-29 — tooling gaps 1–5 and three small limits** (block `11-tooling-gaps-broad-implement.md`): counts say which cards can also be played as lands; `swap` prints the land planner's checks; spell lands stay in the land section; `quality --vs` treats craft cost as information; one name per card on a Builder board; replayed and paid basic searches modelled. 0 tier floors moved.
 - **2026-12-29 — land planner basics and sac-land rules** (block `11-land-planner-basics-sacland-broad-implement.md`): `land_swap_refused` judges the pair, repeated basic searches count, a `Basics:` line; 17 spell-land swaps applied in 12 Brawl decks.
 - **2026-12-28 — tooling plan (12-27) batch E, plan COMPLETE** (block `11-tooling-plan-1227-E-broad-implement.md`): nine write-ups folded into decks 111–119's notes with `Open:` lines and deleted; roster figures in CLAUDE.md re-measured and given a drift tolerance (counts 10%, medians and shares 5%); NEXT-SESSION, ROADMAP and systems-map brought current; the plan and the land-planner prototype deleted. Soft warnings 12 → 3.
 - **2026-12-28 — tooling plan (12-27) batch D** (block `11-tooling-plan-1227-D-broad-implement.md`): `lands --decks/--all/--craft`, saved per deck; `suggest-homes` measures a land in every deck and names a land to cut; Command Tower makes the commander's colours in every remaining reader. Decided AGAINST a fast land ranking: 0.04–0.19 rank correlation with the measured gain.
@@ -331,7 +332,7 @@ Updated: 2026-12-29 (land planner: basics and self-sacrificing lands — block 1
   (conditional mana) — K-12's long form has the probe. (Soul Immolation closed 2026-10-01.)
 
 ## Open follow-on items
-- **2026-12-29 — `swap --package` prints no basics or sac-land note,** so a hand-made land package skips the planner's rules; a fetch replayed from the graveyard still counts as one search.
+- **2026-12-29 — a roster coverage command** (which colour pairs and themes no deck plays) is wanted by the owner and not built. **With the owner:** whether a spell you can also play as a land counts in full toward the tier floor (decks 91, 94, 96, 110, 124 would read B without them).
 - **2026-12-28 — `parse_matches.py --report` crash FIXED:** the same format bug sat in four places (play/draw, opponent archetype, the log tables, and `--report --deck`); every rate now goes through `_read_of`, pinned at the 20-game floor by `TestEveryRateTableSurvivesTheReadFloor`.
 - **2026-12-28 (batch E) — deck 34's `#: archetype:` line says changelings grow under Diligent Zookeeper;** its own notes (2026-10-09) say it skips them. A header wording fix, with the owner.
 - **2026-12-28 (batch D) — paid-search lands (Shire Terrace, Demolition Field) read slightly high in the land simulation;** `TestOwnManaFetch` pins it as deliberate and only deck 89 runs any. `lands --all` over the full roster is untimed.
@@ -463,7 +464,9 @@ Updated: 2026-12-29 (land planner: basics and self-sacrificing lands — block 1
 - The full history of what was decided against lives in `.cycle/HISTORY.md`.
 
 ## Where I left off
-**2026-12-29 (latest) — land planner basics and sac-land rules done, 17 spell-land swaps applied** (block `11-land-planner-basics-sacland-broad-implement.md`). **Next:** the owner's choice on the 26 other spell-land swaps (NEXT-SESSION.md), and a pull request for `56718ab` onward, not asked for.
+**2026-12-29 (latest) — tooling gaps 1–5 and three small limits done** (block `11-tooling-gaps-broad-implement.md`). **Next:** gap 6, the roster coverage command; the owner's call on spell lands and the tier floor; a pull request for `56718ab` onward, not asked for.
+
+**2026-12-29 — land planner basics and sac-land rules done, 17 spell-land swaps applied** (block `11-land-planner-basics-sacland-broad-implement.md`). **Next:** the owner's choice on the 26 other spell-land swaps (NEXT-SESSION.md), and a pull request for `56718ab` onward, not asked for.
 
 **2026-12-28 — tooling plan (12-27) batch E done; the plan is complete and deleted** (block `11-tooling-plan-1227-E-broad-implement.md`). **Next:** the owner's calls listed in NEXT-SESSION.md, and a pull request for batches A to E, which has not been asked for.
 

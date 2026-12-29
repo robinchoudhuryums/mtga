@@ -685,7 +685,8 @@ always goes to the deck's one land header. The dry run and `--package` say where
 land (`↪ section: will place under …`). When the mismatch is about what the card DOES
 (protection under `# Interaction`), or two headers fit, it only warns and names them,
 because a person may have filed it there on purpose. `--keep-section` leaves the line in
-the cut card's slot. Only a header's leading label counts (`# Lands (24) — duals…` claims
+the cut card's slot, for one swap or a whole `--package`. A spell you can also play as a land
+may sit under either header. Only a header's leading label counts (`# Lands (24) — duals…` claims
 lands; `# Interaction / tricks` claims nothing), and a header that wraps onto several `#`
 lines is one section.
 
@@ -1149,7 +1150,8 @@ integrity — unowned craft targets on a WIP deck are a WARN, not a block).
 interaction / card-advantage role counts · curve · central themes); `--json`
 snapshots it before a change and `--vs FILE` diffs after, flagging **regressions**
 (interaction dropped, castability broke, a central theme lost its last copy, the
-curve got heavier) so a cut/swap that *worsens* the deck self-catches. It's a soft
+curve got heavier) so a cut/swap that *worsens* the deck self-catches. A card you have not
+crafted is printed as information, not as a regression. It's a soft
 guard — intentional trades are fine — so it warns rather than blocking unless
 `--strict`; `--add NAME` warns if a proposed add is only a tangential fit.
 

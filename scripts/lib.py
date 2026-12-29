@@ -944,6 +944,13 @@ def fetch_delivery(text):
     return "untapped"
 
 
+def fetch_mana_cost(text):
+    """How much mana a land's basic fetch costs on top of tapping and sacrificing it: 1 for
+    Shire Terrace's "{1}, {T}, Sacrifice this land", 0 for Evolving Wilds or no fetch."""
+    m = _FETCH_ABILITY_RE.search(text or "")
+    return mana_value("".join(_FETCH_MANA_COST_RE.findall(m.group(1)))) if m else 0
+
+
 def tapland_kind(text, basic_types=None):
     """None | "shock" | "fast" | "check" | "conditional" | "unconditional" — how a land enters.
 

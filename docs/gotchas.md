@@ -3068,6 +3068,10 @@ that *worsens* the deck self-catches. It's a SOFT guard — an intentional trade
 it only warns; grade the flagged axis from full text before accepting or
 reverting. This is what the `/apply-changes` skill runs around every swap.
 
+**Ownership left the regression list on 2026-12-29.** `--vs` used to print "became UNbuildable"
+when an add was not owned, and `--strict` failed on it, so every craft target read as a deck
+getting worse. The Player Profile says craft cost is information; it prints as `ⓘ to craft` now.
+
 
 ## [G-35] `deck.py mana` also lints color SOURCES, not just pip demand
 
@@ -9840,6 +9844,14 @@ server copy holds a reply or `done` history is now updated, never deleted. And `
 <card>` (repeatable; the short name before a comma matches) leaves named picks out, holding a
 whole swap when either half is named, so a partial apply needs no hand-edited dump.
 
+**One card, one name (2026-12-29).** `resolve_name` answered with the library's spelling for an
+owned card and the pool's for an unowned one, so an owned two-faced card went in under its front
+name and a later add under `Front // Back`. Two closed boards (Feather, Zuko) held a card twice,
+each copy with its own reason. The resolver
+now always returns the full pool name; a record already stored under its front name is found by
+its key and keeps its spelling, because the board's marks are filed under it; `check` reports a
+`duplicate`, and a test holds every repo build to one name per card.
+
 ## [G-90] `deck.py lands` plans a package of land swaps, and refuses to cut what it cannot price
 
 **Why it exists.** `suggest --lands` ranks lands to ADD, on fixing value. It never named a cut
@@ -9944,8 +9956,13 @@ and G-37 fixed exactly that over-count) and wrong for the 50 whose back is playe
 Measured at landing: 12 decks run one or more and gained 1 or 2 sources; **0 tier floors moved**, no
 rationale went stale, and the 37 castability shortfalls are the same 37. On deck 125 the four
 untapped ones not yet in the deck cost 0.0 points for a basic, and the tapped ones 0.2 to 0.3.
-**Residuals:** `suggest-homes` still places such a card by theme, as a spell; the `stats` type table,
-the dashboard and the Builder show the land count without them; `lands --all` / `--craft` plan only
+Since the same day `stats`, the dashboard's Types panel and the Builder's deck column print
+"36 lands + 2 spells you can play as lands = 38 land drops", the interaction and card-advantage
+figures say how many of their cards are "also playable as a land", and `tier` prints a line when
+the floor rests on them: counted only as lands, decks 91, 94, 96, 110 and 124 would read B, not A.
+They still count in full; whether they should is the owner's call. `section_fit` accepts such a
+card under a land header, after `swap` had moved four of them out to the spells and each needed a `move` back.
+**Residuals:** `suggest-homes` still places such a card by theme, as a spell; `lands --all` / `--craft` plan only
 real lands; and the mana lost by casting the spell instead of playing it is not priced.
 
 **Basics and self-sacrificing lands (2026-12-29).** A list of 44 spell-land swaps measured by a
@@ -9969,12 +9986,25 @@ planner itself failed the first question and half of the second:
 Fifteen decks replanned before and after: the plans lost every swap of a sac-land for an ordinary
 land (deck 119 from +3.9 points to +0.5, 89 from +3.5 to +1.3, 105 from +1.3 to nothing), and
 still trade one such land for a better one (Fabled Passage for Marsh Flats in 106). Run time is
-unchanged. **Residuals:** the check asks for one basic per search and never counts a fetch REPLAYED
-from the graveyard; a search for one basic type (Koth's Mountain) is met by any basic; and one or
+unchanged. **Residual:** a search for one basic type (Koth's Mountain) is met by any basic; and one or
 two payoffs only print "gives up: its second landfall".
 
-**Residuals.** A search that costs mana ("{1}, {T}, Sacrifice …": Shire Terrace, Demolition
-Field) is played as if the mana were free, so such a land reads a little high. Life paid for
+**Replayed fetches, paid searches, and hand-made swaps (2026-12-29, later the same day).**
+- *A fetch played again from the graveyard searches again.* `replay_more` adds it to both checks
+  (basics, and the lands a true fetch can find): 4 further searches when the COMMANDER does it
+  (Szarel), 2 for a card you have to draw (Icetill Explorer, Mole Man, Ancient Greenwarden), and
+  nothing more for a second one, since you still play one land a turn. The first version used 4 for
+  both; one Mole Man among 60 cards then refused all three of deck 19b's Forest swaps. Both are
+  planning figures. Cost, seen: deck 88 no longer takes Flooded Strand (+0.9 measured), because its
+  four fetches and a replay would share four Plains.
+- *A search that costs mana* (Shire Terrace, Promising Vein: "{1}, {T}, Sacrifice") now cracks in the
+  simulation only when another untapped land can pay. Deck 89, the one deck running them, reads
+  52.6% on curve, not 52.9%.
+- *A swap typed by hand or applied as `--package`* skipped every check the planner makes: the
+  seventeen spell-land swaps went in that way. `land_change_notes` prints the same facts in `swap`'s preview. It
+  warns and never refuses.
+
+**Residuals.** The mana a paid search spends is not charged to the spell it delays. Life paid for
 mana is free here (the `Life:` line counts such lands). A land
 that chooses its colour on entry, and a Pathway, are priced as true duals. Nonland mana,
 spending restrictions and anything after turn five are not priced. The keep-by-notes rule

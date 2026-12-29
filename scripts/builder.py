@@ -115,6 +115,17 @@ def _name_index():
     return cd, disp, D._squash_index(cd, disp)
 
 
+def _full_name(name):
+    """`Front // Back` for a two-faced card given by its front face, else `name`. The library
+    files a crafted two-faced card under its front, so the resolver answered "Jin-Gitaxias"
+    for an owned card and the full name for an unowned one: two names for one card. A front
+    that is ALSO some other card's whole name keeps its bare spelling."""
+    if " // " in name:
+        return name
+    full = {disp for disp, *_ in _deck()._pool_printings().get(name.lower(), ())}
+    return full.pop() if len(full) == 1 else name
+
+
 def resolve_name(name, _idx=None):
     """The canonical card name for `name`, or BuildError. A name not on Arena (absent from
     the pool and the library) is refused rather than stored, since nothing could be
@@ -123,7 +134,7 @@ def resolve_name(name, _idx=None):
     cd, disp, sq = _idx or _name_index()
     key, cands = D._resolve_card_name(name.strip(), cd, disp, sq)
     if key:
-        return disp(key)
+        return _full_name(disp(key))
     if cands:
         raise BuildError(f"{name!r} is ambiguous: {'; '.join(cands[:5])}")
     raise BuildError(f"{name!r} is not a known Arena card (not in card-pool.csv or the library)")
@@ -163,10 +174,42 @@ def save_build(slug, build):
 
 
 def _card_entry(build, name):
+    """The build's record for a card, whichever face spelling either side uses (G-63): an
+    exact match first, then the front face."""
+    k = _deck()._ms_key(name)
+    hit = None
     for c in build["cards"]:
         if c["name"] == name:
             return c
-    return None
+        if hit is None and _deck()._ms_key(c["name"]) == k:
+            hit = c
+    return hit
+
+
+def _on_build(build, name, _idx=None):
+    """The name this build STORES `name` under, or BuildError when the card is not on it.
+    Reasons, verdicts and hidden roles are keyed on that spelling, never on the typed one."""
+    n = resolve_name(name, _idx)
+    c = _card_entry(build, n)
+    if not c:
+        raise BuildError(f"{n!r} is not in this build; add it first")
+    return c["name"]
+
+
+def page_names(build, lists=None):
+    """{card key: the one spelling the page shows for it}: the build's own record first, then
+    the first deck list that runs it. `lists` is [[names]] per deck when the caller has them."""
+    D = _deck()
+    out = {}
+    for c in build["cards"]:
+        out.setdefault(D._ms_key(c["name"]), c["name"])
+    if lists is None:
+        lists = [[n for _q, n, _s, _c in D.parse_deck_file(deck_ref(d["id"])["path"])[1]]
+                 for d in build["decks"]]
+    for names in lists:
+        for n in names:
+            out.setdefault(D._ms_key(n), n)
+    return out
 
 
 def _pile_keys(build):
@@ -358,8 +401,9 @@ def add_cards(build, names, pile=None, src="added"):
     resolved = [resolve_name(n, idx) for n in names if n.strip()]
     added, present = [], []
     for n in resolved:
-        if _card_entry(build, n):
-            present.append(n)
+        have = _card_entry(build, n)
+        if have:
+            present.append(have["name"])
             continue
         build["cards"].append({"name": n, "pile": pile, "src": src})
         added.append(n)
@@ -369,18 +413,13 @@ def add_cards(build, names, pile=None, src="added"):
 def place_card(build, name, pile):
     if pile not in _pile_keys(build):
         raise BuildError(f"no pile {pile!r} (piles: {', '.join(_pile_keys(build))})")
-    n = resolve_name(name)
-    c = _card_entry(build, n)
-    if not c:
-        raise BuildError(f"{n!r} is not in this build; add it first")
-    c["pile"] = pile
+    n = _on_build(build, name)
+    _card_entry(build, n)["pile"] = pile
     return n
 
 
 def set_reason(build, name, text, group=None):
-    n = resolve_name(name)
-    if not _card_entry(build, n):
-        raise BuildError(f"{n!r} is not in this build; add it first")
+    n = _on_build(build, name)
     if not (text or "").strip():
         raise BuildError("a reason needs text")
     hashes = current_hashes(build)
@@ -399,9 +438,7 @@ def set_hidden(build, name, role, remove=False):
     role = role.replace("-", " ").lower()
     if role not in HIDDEN_ROLES:
         raise BuildError(f"unknown role {role!r} — use interaction or card-advantage")
-    n = resolve_name(name)
-    if not _card_entry(build, n):
-        raise BuildError(f"{n!r} is not in this build; add it first")
+    n = _on_build(build, name)
     h = build.setdefault("hidden", {})
     cur = [r for r in h.get(n, []) if r != role]
     if not remove:
@@ -445,9 +482,7 @@ def set_verdict(build, name, deck, mark, pre=False, _idx=None, _hashes=None):
     deck's list hash, so a swap marks the verdict stale; `pre` records a grade written before
     the deck existed in its current form (an import from an analysis doc) — graded_at None,
     which the page shows as "pre-draft" until someone re-grades it."""
-    n = resolve_name(name, _idx)
-    if not _card_entry(build, n):
-        raise BuildError(f"{n!r} is not in this build; add it first")
+    n = _on_build(build, name, _idx)
     k = deck_key_of(build, deck)
     allv = build.setdefault("verdicts", {})
     cur = allv.setdefault(n, {})
@@ -708,6 +743,12 @@ def check_build(build):
         in_any |= {D._ms_key(n) for _q, n, _s, _c in cards}
         current[d["id"]] = _names_of(cards)
     idx = _name_index()
+    spelt = {}
+    for c in build["cards"]:
+        spelt.setdefault(D._ms_key(c["name"]), []).append(c["name"])
+    for names in spelt.values():
+        if len(names) > 1:
+            out.append(("duplicate", f"one card is on the build {len(names)} times: {'; '.join(names)}"))
     for c in build["cards"]:
         try:
             resolve_name(c["name"], idx)
@@ -1095,11 +1136,14 @@ def suggest_ops(build, docs, rows, key=None, versions=None, dump=None):
     in_deck = {D._ms_key(n) for _q, n, _s, _c in cards}
     idx = _name_index()
     by_id = {image_slug(d["card"]): d for d in docs if (d.get("card") or "").strip()}
+    # The page keys a record on ITS spelling of the card, so a suggestion must use that one.
+    shown = page_names(build)
     versions = versions or {}
     sugs = {}            # doc id → (card, {v: entry})
     for add, cut, why_add, why_cut in rows:
         add = resolve_name(add, idx) if (add or "").strip() else ""
         cut = resolve_name(cut, idx) if (cut or "").strip() else ""
+        add, cut = (shown.get(D._ms_key(n), n) if n else "" for n in (add, cut))
         if not add and not cut:
             raise BuildError("a suggestion needs an add, a cut, or both")
         if add:
@@ -1232,6 +1276,7 @@ def plan_apply(build, parsed, slug, retire_bench=False):
     D = _deck()
     idx = _name_index()
     carddata = idx[0]
+    shown = page_names(build)          # a settled mark is found by the page's spelling
     plans = {}
     for b in build["decks"]:
         did, K = b["id"], b["key"]
@@ -1247,7 +1292,8 @@ def plan_apply(build, parsed, slug, retire_bench=False):
 
         def res(n):
             try:
-                return resolve_name(n, idx)
+                n = resolve_name(n, idx)
+                return shown.get(D._ms_key(n), n)
             except BuildError as e:
                 plan["skipped"].append(str(e))
                 return None
@@ -1689,6 +1735,9 @@ def deck_live(did, tempo=True):
                                   and src.get(c)),
             "tapped": _tapped_cost(did) if tempo else "?", "crafts": vec.get("missing", 0),
             "avg_mv": vec.get("avg_mv"), "avg_mv_n": vec.get("avg_mv_n"), "lands": lands,
+            # spells you can also play as lands: in `list` as spells, and a land drop too
+            "also_lands": sum(q for q, _n in D.also_land_cards(cards, carddata)),
+            "floor_note": D.also_land_floor_note(vec) or "",
             "list": nonland, "protect": sorted(prot),
             "req": {b: list(D.floor_requirements(vec, b)) for b in ("A", "B", "C")},
             "keys": sorted({D._ms_key(n) for _q, n, _s, _c in cards}),
@@ -1727,17 +1776,25 @@ def derive(build, tempo=True):
     _, _, qty = D.load_collection()
     live = {d["key"]: deck_live(d["id"], tempo=tempo) for d in build["decks"]}
     keysets = {k: set(v.pop("keys")) for k, v in live.items()}
-    prots = {k: set(v["protect"]) for k, v in live.items()}
+    prots = {k: {D._ms_key(n) for n in v["protect"]} for k, v in live.items()}
     printing = _printings()
     hidden = build.get("hidden", {})
     verdicts, hashes = build.get("verdicts", {}), current_hashes(build)
     names_now = current_names(build)
     ids = {d["key"]: d["id"] for d in build["decks"]}
-    on_board = {c["name"] for c in build["cards"]}
+    # ONE spelling per card across the page, which joins its records and the deck lists by
+    # name: a deck line saying `Front // Back` beside a board card saying `Front` drew the
+    # card twice (Jin-Gitaxias, 2026-12-20).
+    shown = page_names(build, [[x["n"] for x in v["list"]] for v in live.values()])
+    for v in live.values():
+        for x in v["list"]:
+            x["n"] = shown.get(D._ms_key(x["n"]), x["n"])
+        v["protect"] = [shown.get(D._ms_key(n), n) for n in v["protect"]]
+    on_board = {D._ms_key(c["name"]) for c in build["cards"]}
     # Deck-list cards that are on no pile still get a record (pile None), so the page can
     # show them in the Compare view and the card pane like any other card.
     extra = [{"name": x["n"], "pile": None, "src": "deck"} for v in live.values() for x in v["list"]
-             if x["n"] not in on_board]
+             if D._ms_key(x["n"]) not in on_board]
     extra = list({e["name"]: e for e in extra}.values())
     out = []
     for c in build["cards"] + extra:
@@ -1759,7 +1816,7 @@ def derive(build, tempo=True):
         rec["pr"] = printing.get(nl) or printing.get(nl.split(" // ")[0]) or ""
         for k in live:
             rec["i" + k] = D._ms_key(n) in keysets[k]
-            rec["p" + k] = n in prots[k]
+            rec["p" + k] = D._ms_key(n) in prots[k]
         r = build["reasons"].get(n)
         if r:
             rec["g"], rec["w"] = r.get("group", ""), r.get("text", "")

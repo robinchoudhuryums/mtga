@@ -1182,11 +1182,6 @@
    "src": "keyword-sweep"
   },
   {
-   "name": "The Rise of Sozin",
-   "pile": "B",
-   "src": "keyword-sweep"
-  },
-  {
    "name": "Phlage, Titan of Fire's Fury",
    "pile": "C",
    "src": "keyword-sweep"
@@ -4007,14 +4002,6 @@
   "Sandman's Quicksand": {
    "group": "Interaction",
    "text": "Zuko: fine. Celes: discard it, then mayhem for a one-sided -2/-2.",
-   "graded_at": {
-    "108": "4f0d619d9a1c",
-    "109": "bfcf1d218add"
-   }
-  },
-  "The Rise of Sozin": {
-   "group": "Spice",
-   "text": "Either: a wipe that hits your board, then Fire Lord Sozin; Sozin steals from their graveyard.",
    "graded_at": {
     "108": "4f0d619d9a1c",
     "109": "bfcf1d218add"
@@ -9343,16 +9330,6 @@
    },
    "C": {
     "m": "★",
-    "graded_at": "d185a0ec1ac4"
-   }
-  },
-  "The Rise of Sozin": {
-   "Z": {
-    "m": "◇",
-    "graded_at": "4440a41e030a"
-   },
-   "C": {
-    "m": "◇",
     "graded_at": "d185a0ec1ac4"
    }
   },

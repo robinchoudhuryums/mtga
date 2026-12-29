@@ -250,11 +250,6 @@
    "src": "added"
   },
   {
-   "name": "Two-Handed Axe",
-   "pile": "F",
-   "src": "added"
-  },
-  {
    "name": "Swift Kick",
    "pile": "F",
    "src": "added"
@@ -1122,13 +1117,6 @@
   "Kaya's Onslaught": {
    "group": "Real",
    "text": "CRAFT (U). +1/+1 and double strike; foretell for {W}. Left out 2026-11-11: double strike does not stack, and Temur Battle Rage, Embercleave, Agrus Kos, Swiftblade, Sweeping Cleave and Odric already give it.",
-   "graded_at": {
-    "56-brawl": "843be8bee13d"
-   }
-  },
-  "Two-Handed Axe": {
-   "group": "Real",
-   "text": "OWNED. SPICE: the Adventure half is a double-strike instant that targets your creature, so Feather can return it to hand instead of sending it on an adventure; or cast the Equipment that doubles power on attack.",
    "graded_at": {
     "56-brawl": "843be8bee13d"
    }
@@ -2511,12 +2499,6 @@
    }
   },
   "Kaya's Onslaught": {
-   "F": {
-    "m": "★",
-    "graded_at": "c0bc1b4b7c51"
-   }
-  },
-  "Two-Handed Axe": {
    "F": {
     "m": "★",
     "graded_at": "c0bc1b4b7c51"
