@@ -44,6 +44,8 @@
 #: notes: Onslaught and Lost in the Maze in.
 #: notes: 2026-12-29 The Ozolith in for Broodguard Elite and Spinning Wheel Kick in for Swiftfoot Boots, the owner's call.
 #: notes: 2026-12-29 Primal Might in for Mana Sculpt and Rhystic Study in for Geometer's Arthropod, the owner's call.
+#: notes: 2026-12-29 Bridgeworks Battle in for a Forest and Sink into Stupor in for an Island, the owner's call. Both are
+#: notes: spells that can be played as lands, so 37 cards still make land drops; the tools print 35 lands.
 #: notes: The owner keeps Jadzia Dax, Stonecoil Serpent, Berta and Blue Sun's Twilight.
 #: notes: PRIMAL MIGHT: Zimone's two counters arrive first, so at X=3 a fresh Zimone fights with five power.
 #: notes: SPINNING WHEEL KICK: Zimone's two counters arrive before it resolves. The discount covers both X, so with four
@@ -155,8 +157,10 @@
 1 Restless Vinestalk (WOE) 261
 1 Waterlogged Grove (HA7) 25
 1 Verdant Catacombs (MH2) 260
-10 Forest (TRK) 325
-8 Island (TRK) 319
+9 Forest (TRK) 325
+1 Bridgeworks Battle // Tanglespan Bridgeworks (MH3) 249
+7 Island (TRK) 319
+1 Sink into Stupor // Soporific Springs (MH3) 241
 1 Minamo, School at Water's Edge (SDS) 27
 
 #~ +Taigam, Master Opportunist | copies your second spell each turn, X included; benched because two spells a turn is slow in a deck of big ones

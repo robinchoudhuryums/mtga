@@ -2287,16 +2287,16 @@
   },
   "Bridgeworks Battle // Tanglespan Bridgeworks": {
    "group": "Lands",
-   "text": "A green land that can be a fight spell instead. Played as a land it's untapped for 3 life, or tapped for free. In place of a Forest it adds removal without using a spell slot. As a spell it has no X, and it needs a creature of yours.",
+   "text": "In the deck since 2026-12-29, for a Forest. A green land, untapped for 3 life or tapped for free, that can be a three-mana fight spell instead. As a spell it has no X, and it needs a creature of yours.",
    "graded_at": {
-    "125": "1b82d1860b5d"
+    "125": "276369b035f4"
    }
   },
   "Sink into Stupor // Soporific Springs": {
    "group": "Lands",
-   "text": "A blue land that can be an instant instead: return their spell or nonland permanent to hand. Played as a land it's untapped for 3 life, or tapped for free. In place of an Island it adds an answer to almost anything, for a turn.",
+   "text": "In the deck since 2026-12-29, for an Island. A blue land, untapped for 3 life or tapped for free, that can be an instant instead: return their spell or nonland permanent to hand. It buys a turn, it doesn't remove anything for good.",
    "graded_at": {
-    "125": "1b82d1860b5d"
+    "125": "276369b035f4"
    }
   },
   "Disciple of Freyalise // Garden of Freyalise": {
@@ -3433,13 +3433,13 @@
   "Bridgeworks Battle // Tanglespan Bridgeworks": {
    "S": {
     "m": "★★★",
-    "graded_at": "1b82d1860b5d"
+    "graded_at": "276369b035f4"
    }
   },
   "Sink into Stupor // Soporific Springs": {
    "S": {
     "m": "★★★",
-    "graded_at": "1b82d1860b5d"
+    "graded_at": "276369b035f4"
    }
   },
   "Disciple of Freyalise // Garden of Freyalise": {
@@ -3944,6 +3944,94 @@
     "Rishkar, Peema Renegade",
     "Scalar Scholar",
     "Selvala, Heart of the Wilds",
+    "Slip Out the Back",
+    "Spark Double",
+    "Spectral Denial",
+    "Spinning Wheel Kick",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Thassa's Intervention",
+    "The Great Henge",
+    "The Ozolith",
+    "Tyvar's Stand",
+    "Unstoppable Plan",
+    "Valgavoth's Onslaught",
+    "Valley Floodcaller",
+    "Verdant Catacombs",
+    "Voracious Hydra",
+    "Vorinclex, Monstrous Raider",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Yavimaya Coast",
+    "Zimone, Infinite Analyst",
+    "Zimone, Paradox Sculptor"
+   ],
+   "276369b035f4": [
+    "Anina, Natural Parallelist",
+    "Astral Cornucopia",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Within",
+    "Berta, Wise Extrapolator",
+    "Bloom Tender",
+    "Blue Sun's Twilight",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Branching Evolution",
+    "Breeding Pool",
+    "Bridgeworks Battle // Tanglespan Bridgeworks",
+    "Chord of Calling",
+    "Chrome Host Seedshark",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Doppelgang",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Dreamroot Cascade",
+    "Expansive Reapplication",
+    "Fanatic of Rhonas",
+    "Finale of Devastation",
+    "Forest",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Goldvein Hydra",
+    "Green Sun's Zenith",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hydroid Krasis",
+    "Incubation Druid",
+    "Innkeeper's Talent",
+    "Island",
+    "Jadzia Dax, Living Legacy",
+    "Jin-Gitaxias // The Great Synthesis",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kami of Whispered Hopes",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Leyline Immersion",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Mathemagics",
+    "Minamo, School at Water's Edge",
+    "Mind into Matter",
+    "Misty Rainforest",
+    "Nyxbloom Ancient",
+    "Ornate Imitations",
+    "Otawara, Soaring City",
+    "Paradox Engine",
+    "Pest Infestation",
+    "Primal Might",
+    "Pull from Tomorrow",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Repulsive Mutation",
+    "Restless Vinestalk",
+    "Rhystic Study",
+    "Rishkar, Peema Renegade",
+    "Scalar Scholar",
+    "Selvala, Heart of the Wilds",
+    "Sink into Stupor // Soporific Springs",
     "Slip Out the Back",
     "Spark Double",
     "Spectral Denial",
