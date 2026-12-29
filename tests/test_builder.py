@@ -80,6 +80,66 @@ class TestBuildFile:
             B.add_cards(b, ["Opt", "Hedron Crab"], pile="G")   # Hedron Crab is not on Arena
         assert b["cards"] == before                              # nothing half-added
 
+    def test_two_faced_cards_have_one_name(self, scratch):
+        """A card filed under its front in the library resolved to the front and an unowned
+        one to the full name, so one card could sit on a board twice (2026-12-29)."""
+        full = "Jin-Gitaxias // The Great Synthesis"
+        assert B.resolve_name("Jin-Gitaxias") == B.resolve_name(full) == full
+        assert B.resolve_name("Glamdring") == "Glamdring"       # a different card's whole name
+        deck_path, _ = scratch
+        b = _new(deck_path)
+        assert B.add_cards(b, ["Jin-Gitaxias"], pile="G") == ([full], [])
+        assert B.add_cards(b, [full, "Jin-Gitaxias"], pile="G") == ([], [full, full])
+
+    def test_a_record_stored_under_its_front_name_is_still_that_card(self, scratch):
+        full, front = "Jin-Gitaxias // The Great Synthesis", "Jin-Gitaxias"
+        deck_path, _ = scratch
+        b = _new(deck_path)
+        b["cards"].append({"name": front, "pile": "G", "src": "added"})
+        B.set_reason(b, full, "Draws seven.")
+        B.set_verdict(b, full, "G", "★★")
+        B.set_hidden(b, full, "interaction")
+        assert B.place_card(b, full, "N") == front
+        assert set(b["reasons"]) == set(b["verdicts"]) == set(b["hidden"]) == {front}
+        assert B.add_cards(b, [full], pile="G") == ([], [front])
+        # A mark on the page's spelling is settled whichever spelling the deck file uses.
+        parsed = B.picks_from_db(b, [{"card": front, "picks": ["addG"]}])
+        assert (front, "addG", False) in B.plan_apply(b, parsed, "t")[deck_path]["consume"]
+
+    def test_the_page_draws_it_once(self, scratch):
+        full, front = "Jin-Gitaxias // The Great Synthesis", "Jin-Gitaxias"
+        deck_path, _ = scratch
+        text = open(deck_path, encoding="utf-8").read()
+        if front not in text:
+            text = text.replace("# Lands", f"1 {full} (MOM) 65\n\n# Lands", 1)
+        with open(deck_path, "w", encoding="utf-8") as fh:
+            fh.write(text)
+        b = _new(deck_path)
+        b["cards"].append({"name": front, "pile": "G", "src": "added"})
+        data = B.derive(b, tempo=False)
+        assert [c["n"] for c in data["cards"] if c["n"].startswith(front)] == [front]
+        assert [x["n"] for x in data["meta"]["live"]["G"]["list"]
+                if x["n"].startswith(front)] == [front]
+
+    def test_the_deck_figures_say_which_spells_are_also_lands(self, scratch):
+        deck_path, _ = scratch
+        with open(deck_path, encoding="utf-8") as fh:
+            text = fh.read()
+        with open(deck_path, "w", encoding="utf-8") as fh:
+            fh.write(text + "\n1 Fell the Profane // Fell Mire (MH3) 244\n")
+        live = B.derive(_new(deck_path), tempo=False)["meta"]["live"]["G"]
+        want = D.also_land_cards(D.parse_deck_file(deck_path)[1], D.load_card_data())
+        assert live["also_lands"] == len(want) and "Fell the Profane" in str(want)
+        assert isinstance(live["floor_note"], str)
+
+    def test_check_names_a_card_listed_twice(self, scratch):
+        deck_path, _ = scratch
+        b = _new(deck_path)
+        for n in ("Jin-Gitaxias", "Jin-Gitaxias // The Great Synthesis"):
+            b["cards"].append({"name": n, "pile": "G", "src": "added"})
+        assert [m for s, m in B.check_build(b) if s == "duplicate"] == [
+            "one card is on the build 2 times: Jin-Gitaxias; Jin-Gitaxias // The Great Synthesis"]
+
     def test_place_and_reason_validate_their_inputs(self, scratch):
         deck_path, _ = scratch
         b = _new(deck_path)
@@ -333,6 +393,8 @@ class TestRepoBuilds:
             assert b["decks"] and all(D.find_deck(d["id"]) for d in b["decks"]), slug
             assert all(c["pile"] in piles for c in b["cards"]), slug
             assert set(b["reasons"]) <= {c["name"] for c in b["cards"]}, slug
+            keys = [D._ms_key(c["name"]) for c in b["cards"]]
+            assert len(keys) == len(set(keys)), f"{slug}: one card listed under two names"
             assert all("graded_at" in r for r in b["reasons"].values()), slug
 
 

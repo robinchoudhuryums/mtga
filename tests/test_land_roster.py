@@ -199,7 +199,7 @@ class TestRosterRun:
         """In its own process: the test runner is threaded, and forking that is unsafe."""
         code = ("import sys; sys.path.insert(0, 'scripts'); import deck as D\n"
                 "D._LP_CROSS = D.LAND_FIT_GAMES = 80\n"
-                "jobs = [('fit', i, {'card': 'Flooded Strand'}) for i in ('88', '96')]\n"
+                "jobs = [('fit', i, {'card': 'Flooded Strand'}) for i in ('96', '56-brawl')]\n"
                 "D.LAND_JOBS = 1; one = D.run_land_jobs(jobs, 'x', save=False)\n"
                 "D.LAND_JOBS = 2; two = D.run_land_jobs(jobs, 'x', save=False)\n"
                 "assert one[0] and one == two; print('same')")

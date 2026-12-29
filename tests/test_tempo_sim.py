@@ -88,6 +88,28 @@ class TestOwnManaFetch:
         assert res["tempo"]["b2"] > 0      # the turn-1 Terrace is a Swamp by turn 2
 
 
+    def test_a_crack_that_costs_mana_waits_for_another_land(self):
+        # Shire Terrace: "{1}, {T}, Sacrifice". It was a Swamp by turn two however few lands
+        # were in play; Twisted Landscape's crack costs nothing and still is.
+        shire = D.sim_land_model("Shire Terrace", SHIRE_TERRACE, "Land")
+        free = dict(shire, fetch_cost=0)
+        swamp = _basic("Swamp")
+        assert shire["fetch_cost"] == 1
+        assert D.sim_land_model("Evolving Wilds", WILDS, "Land")["fetch_cost"] == 0
+        def masks(m, turn):                 # opening hand of Terraces only: one drop a turn
+            return D._sim_play([m] * 7 + [None] * 10 + [swamp] * 5, {B: 1}, turn)
+        assert sorted(masks(free, 2)) == [0, B]
+        assert sorted(masks(shire, 2)) == [0, 0]        # alone on turn one: cannot pay {1}
+        assert sorted(masks(shire, 3)) == [0, 0, B]     # two in play on turn two: one cracks
+
+    def test_a_tapped_land_cannot_pay_for_the_crack(self):
+        shire = D.sim_land_model("Shire Terrace", SHIRE_TERRACE, "Land")
+        tapped = D.sim_land_model("Guildgate", "This land enters tapped.\n{T}: Add {C}.", "Land")
+        order = [shire] + [None] * 6 + [tapped] + [None] * 5 + [_basic("Swamp")] * 5
+        assert B not in D._sim_play(order, {B: 1}, 3)
+        assert B in D._sim_play(order, {B: 1}, 4)
+
+
 class TestTypedFetch:
     CATACOMBS = ("{T}, Pay 1 life, Sacrifice this land: Search your library for a Swamp or "
                  "Forest card, put it onto the battlefield, then shuffle.")

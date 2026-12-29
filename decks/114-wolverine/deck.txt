@@ -5,7 +5,7 @@
 #: plan: midrange
 #: archetype: Commander-centred fight/bite deck. Wolverine doubles all damage he deals and grows a +1/+1 counter each turn he damages a creature, so every fight or bite through him is removal at twice his power. Power doublers (Xenagos, Unnatural Growth) and damage doublers (Collective Inferno naming Mutant, Absorbing Man and Titania, Twinflame Tyrant, Mjolnir) multiply on top; protection (Heroic Intervention, Overprotect, Dr. Joseph M'Benga) keeps him alive; Neyith, Minsc & Boo and Radha, Heart of Keld refill.
 #: protect: Neyith of the Dire Hunt; Xenagos, God of Revels; Unnatural Growth; Mjölnir, Hammer of Thor; Pain for All; Strength of Will
-#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor A: interaction 18, card advantage 10 (the classifier misses Self-Destruct, so real interaction is one higher). The interaction count is mostly fights and bites, so it depends on having a creature (Wolverine first); its one clear weakness is card advantage per 60.
+#: tier: A — PROVISIONAL (new build, grade after a play session). Metrics floor A: interaction 19, card advantage 10 (the classifier misses Self-Destruct, so real interaction is one higher). The interaction count is mostly fights and bites, so it depends on having a creature (Wolverine first); its one clear weakness is card advantage per 60.
 #: notes: 2026-12-08 drafted from the owner's Wolverine pile (board builds/wolverine) plus owned cards from outside the pile: The Great Henge, Herd Heirloom, Fanatic of Rhonas, Arcane Signet and the manabase.
 #: notes: Colour tension: Unnatural Growth ({G}{G}{G}{G}) casts on turn 5 about 34% on 27 G sources; a late-game play. Gratuitous Violence ({R}{R}{R}, 49%) was CUT for Collective Inferno (named Mutant, 78%).
 #: notes: Unrivaled Lethality doubles only damage WOLVERINE deals: spells (Fling-type), planeswalker abilities and the other Wolverine cards are not doubled.
@@ -19,6 +19,7 @@
 #: notes: 2026-12-27 lands (owner; all owned): −Fabled Passage +Wooded Foothills. `consistency --tempo`, one land a turn: mean on curve 57.6% -> 58.2%, commander 66.6% -> 67.2%, tapped-land cost 1.0 -> 0.7. Held as too small to call clear: −Mountain +Reflecting Pool (+0.3).
 #: notes: 2026-12-28 Lasting rules (from the pile write-up): a fight or bite counts only if WOLVERINE is the damage source. Read a damage doubler's scope: 'to opponents' (Fiendish Duo, Goblin Goliath) never reaches a fight, and a type-scoped one needs his type (Mutant, Berserker, Hero). One POWER doubler and one DAMAGE doubler multiply each other; about six damage doublers is plenty at 25 life. Early, a bite beats a fight (he starts 2/2). Regenerate covers destroy and lethal damage only, so hexproof, ward and phasing are worth more than indestructible. Brawl has no commander damage.
 #: notes: Open: two proposed swaps never answered: -Khenra Charioteer +Kogla, the Titan Ape and -Wolverine, Fierce Fighter +Michelangelo, Mutant BFF. For the thin card advantage: Garruk's Uprising (first proposed over Khenra Charioteer). Also open: a 38th land. Bench: Tyvar, the Pummeler, Bilbo's Ring, Outmuscle, Pitiless Fists, Exponential Growth, Colossification, Hard-Won Jitte, Goldvein Hydra.
+#: notes: 2026-12-29 spells you can also play as lands (owner): −Mountain +Bridgeworks Battle. A fight in a land slot; basics 21 -> 20.
 
 # Commander
 1 Wolverine, Best There Is (MAR) 97
@@ -86,6 +87,7 @@
 1 Herd Heirloom (TDM) 144
 1 Selvala, Heart of the Wilds (JMP) 429
 1 Mona Lisa, Science Geek (TMT) 123
+1 Bridgeworks Battle // Tanglespan Bridgeworks (MH3) 249
 
 # Lands
 1 Stomping Ground (EOE) 258
@@ -105,4 +107,4 @@
 1 Rogue's Passage (HOC) 212
 1 Boseiju, Who Endures (NEO) 266
 12 Forest (TRK) 325
-9 Mountain (TRK) 323
+8 Mountain (TRK) 323

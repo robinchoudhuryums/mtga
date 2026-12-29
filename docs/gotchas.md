@@ -3068,6 +3068,10 @@ that *worsens* the deck self-catches. It's a SOFT guard — an intentional trade
 it only warns; grade the flagged axis from full text before accepting or
 reverting. This is what the `/apply-changes` skill runs around every swap.
 
+**Ownership left the regression list on 2026-12-29.** `--vs` used to print "became UNbuildable"
+when an add was not owned, and `--strict` failed on it, so every craft target read as a deck
+getting worse. The Player Profile says craft cost is information; it prints as `ⓘ to craft` now.
+
 
 ## [G-35] `deck.py mana` also lints color SOURCES, not just pip demand
 
@@ -9840,6 +9844,14 @@ server copy holds a reply or `done` history is now updated, never deleted. And `
 <card>` (repeatable; the short name before a comma matches) leaves named picks out, holding a
 whole swap when either half is named, so a partial apply needs no hand-edited dump.
 
+**One card, one name (2026-12-29).** `resolve_name` answered with the library's spelling for an
+owned card and the pool's for an unowned one, so an owned two-faced card went in under its front
+name and a later add under `Front // Back`. Two closed boards (Feather, Zuko) held a card twice,
+each copy with its own reason. The resolver
+now always returns the full pool name; a record already stored under its front name is found by
+its key and keeps its spelling, because the board's marks are filed under it; `check` reports a
+`duplicate`, and a test holds every repo build to one name per card.
+
 ## [G-90] `deck.py lands` plans a package of land swaps, and refuses to cut what it cannot price
 
 **Why it exists.** `suggest --lands` ranks lands to ADD, on fixing value. It never named a cut
@@ -9922,9 +9934,111 @@ land, 35 for one legal everywhere. On the lists from before the December round, 
 round chose for those three lands gains 0.3 points or more. A land with an ability, or one that
 is an artifact or creature, also keeps the theme rows, with a land as the suggested cut.
 
-**Residuals.** A search that costs mana ("{1}, {T}, Sacrifice …": Shire Terrace, Demolition
-Field) is played as if the mana were free, so such a land reads a little high. Life paid for
+**Spells you can play as lands (2026-12-29).** Bridgeworks Battle and Sink into Stupor went into
+deck 125 by hand, for a Forest and an Island, because every land question here read a card by its
+FRONT face. That is right for the 31 pool cards whose land back is reached by transforming (BS2-11
+and G-37 fixed exactly that over-count) and wrong for the 50 whose back is played from hand.
+`lib.spell_land_text` tells them apart, reading the back's "(Transforms from …)" and the front's
+"transform": Sidequest: Catch a Fish says it only on the front. What each reader does with it:
+- *Source counts* (`deck_source_profile`): a source of its land face's colours, listed under its own
+  label, and not in the land count.
+- *Opening hand and land drops* (`opening_land_stats`): a land against screw and toward every drop,
+  never toward flood, since with lands enough you cast it.
+- *`consistency --tempo` and the planner*: a land drop like any other, played after an equal card
+  that is only a land. It meets no type gate.
+- *`suggest --lands`*: a list of its own under the table. Ranked beside duals, a one-colour land
+  would sit last and never be read.
+- *`lands <id>`*: never a cut ("it is also a spell"), and never in the package search, which adds
+  for mana alone and would always prefer the basic. Instead each is priced as a replacement for the
+  land it costs least to lose, with the spell's text beside the figure. Cards whose land faces
+  behave alike are measured once, so the list adds 3 to 6 seconds.
+
+Measured at landing: 12 decks run one or more and gained 1 or 2 sources; **0 tier floors moved**, no
+rationale went stale, and the 37 castability shortfalls are the same 37. On deck 125 the four
+untapped ones not yet in the deck cost 0.0 points for a basic, and the tapped ones 0.2 to 0.3.
+Since the same day `stats`, the dashboard's Types panel and the Builder's deck column print
+"36 lands + 2 spells you can play as lands = 38 land drops", the interaction and card-advantage
+figures say how many of their cards are "also playable as a land", and `tier` prints a line when
+the floor rests on them: counted only as lands, decks 91, 94, 96, 110 and 124 would read B, not A.
+They still count in full; whether they should is the owner's call. `section_fit` accepts such a
+card under a land header, after `swap` had moved four of them out to the spells and each needed a `move` back.
+**Residuals:** `suggest-homes` still places such a card by theme, as a spell; `lands --all` / `--craft` plan only
+real lands; and the mana lost by casting the spell instead of playing it is not priced.
+
+**Basics and self-sacrificing lands (2026-12-29).** A list of 44 spell-land swaps measured by a
+throwaway script (which never asked `land_keep_reason`) had to be corrected twice, by the owner
+asking "were sac-lands taken into account?" and then "was the number of basics checked?". The
+planner itself failed the first question and half of the second:
+- *A land that sacrifices itself.* It is a second landfall trigger, a land for the graveyard and a
+  sacrifice, and the simulation sees one land. The old plans cut Fabled Passage and Prismatic Vista
+  from Bumi's deck (119) for Command Tower and Reflecting Pool, and Vibrant Cityscape from deck 88
+  for Brushland. With three cards that pay for it, or a commander that does (Hamza), such a land is
+  now swapped only for another. `_LP_LAND_YARD_RE` is the list beside landfall: playing or returning
+  lands from your graveyard, counting them there, or a trigger on one being sacrificed. PAYING a land
+  as a cost (Zuran Orb) and an ultimate's emblem are not on it.
+- *Basics.* A card that searches counted as ONE search however often it could, a deck with no fetch
+  land was not checked at all, and nothing stopped an added basic fetch from outnumbering the
+  basics. `basic_search_count` reads the printed number, 3 for "up to X" and 5 for a card that can
+  search again and again (Threats Around Every Corner, The Earth King). Those two are planning
+  figures, not measurements. A card counting basics in play (Phylath) keeps every one, and the plan
+  prints a `Basics:` line naming what searches for one and what enchants one (Ossification).
+
+Fifteen decks replanned before and after: the plans lost every swap of a sac-land for an ordinary
+land (deck 119 from +3.9 points to +0.5, 89 from +3.5 to +1.3, 105 from +1.3 to nothing), and
+still trade one such land for a better one (Fabled Passage for Marsh Flats in 106). Run time is
+unchanged. **Residual:** a search for one basic type (Koth's Mountain) is met by any basic; and one or
+two payoffs only print "gives up: its second landfall".
+
+**Replayed fetches, paid searches, and hand-made swaps (2026-12-29, later the same day).**
+- *A fetch played again from the graveyard searches again.* `replay_more` adds it to both checks
+  (basics, and the lands a true fetch can find): 4 further searches when the COMMANDER does it
+  (Szarel), 2 for a card you have to draw (Icetill Explorer, Mole Man, Ancient Greenwarden), and
+  nothing more for a second one, since you still play one land a turn. The first version used 4 for
+  both; one Mole Man among 60 cards then refused all three of deck 19b's Forest swaps. Both are
+  planning figures. Cost, seen: deck 88 no longer takes Flooded Strand (+0.9 measured), because its
+  four fetches and a replay would share four Plains.
+- *A search that costs mana* (Shire Terrace, Promising Vein: "{1}, {T}, Sacrifice") now cracks in the
+  simulation only when another untapped land can pay. Deck 89, the one deck running them, reads
+  52.6% on curve, not 52.9%.
+- *A swap typed by hand or applied as `--package`* skipped every check the planner makes: the
+  seventeen spell-land swaps went in that way. `land_change_notes` prints the same facts in `swap`'s preview. It
+  warns and never refuses.
+
+**Residuals.** The mana a paid search spends is not charged to the spell it delays. Life paid for
 mana is free here (the `Life:` line counts such lands). A land
 that chooses its colour on entry, and a Pathway, are priced as true duals. Nonland mana,
 spending restrictions and anything after turn five are not priced. The keep-by-notes rule
 reads a sentence that names the land and says kept, keep or keeps, so "both Temples" is missed.
+
+## [G-91] `deck.py coverage` lists what no deck plays, as a shortlist
+
+**Why it exists.** On 2026-12-28 the owner asked which play styles none of the Brawl decks covered.
+The answer took a throwaway script: thirty regexes over the pool, a commander search per gap, and a
+hand count per deck. No command answered it. `similar` compares one deck with the others, `brawl`
+ranks conversions, and `audit` grades what exists.
+
+**What "plays" means.** The bar is 7 cards per 60, and 12 in a 100-card deck. It is measured: the
+size of each deck's largest SPECIFIC theme has its 25th percentile at 7 across the 114 Standard decks
+and at 12 across the 46 Brawl decks. Half the bar is a side theme. The figure is the most copies in
+any ONE deck, because a roster total would call three decks with four Goblins each a Goblin deck.
+
+**What it reuses.** Colours come from `commander_identity_lock`, tribal payoffs from
+`tribe_payoff_refs`, hand attack from `hand_attack_effects`, board wipes from the Sweeper role, and
+themes from the pool's tags. `_COVERAGE_SHAPES` holds only the effects no tag carries, and
+`check_patterns` proves each one still matches the pool.
+
+**Found while building it.**
+- Equipment, Saga and Food topped the first tribe table: a few creatures carry each subtype. A
+  type now counts only when most cards carrying it are creatures.
+- "Don't untap during their next untap step" read as a lock. It is a one-turn freeze, so `next`
+  is excluded.
+- Krenko, Mob Boss was hidden behind weaker Goblin legends. He counts and makes Goblins in one
+  sentence, which `tribe_payoff_refs` skips (K-16's residual), so commanders are ordered by how
+  often their own text names the tribe.
+- Emrakul, the World Anew led "stealing permanents" with three stealing cards a colourless deck
+  could play. A commander whose colours hold fewer cards than the bar now sorts last.
+
+**Residuals.** A style that wins with a few cards (extra turns, alternate wins) reads uncovered in a
+deck that runs two of them. A chosen-type payoff (G-84) serves every tribe and is counted for none.
+A tribe's payoff count inherits K-16's skipped sentences. The commander order is evidence, not a
+grade: read the card.

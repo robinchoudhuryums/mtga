@@ -56,6 +56,7 @@ COMMANDS = [
     ("tier", ["scripts/deck.py", "tier", "1"]),
     ("suggest", ["scripts/deck.py", "suggest", "1", "--limit", "10"]),
     ("audit", ["scripts/deck.py", "audit"]),
+    ("coverage", ["scripts/deck.py", "coverage", "--limit", "0"]),
     ("lands", ["scripts/deck.py", "lands", "1", "--owned", "--max", "1"]),
     ("wishlist-rank", ["scripts/wishlist.py", "--rank"]),
 ]

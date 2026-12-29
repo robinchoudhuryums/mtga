@@ -73,6 +73,7 @@
 #: notes: Crystal Barricade (flex) prevents the Self-Destruct damage Pain for All needs, so the two conflict; weigh that before it returns. Kazuul's Fury // Kazuul's Cliffs is counted as a spell by `consistency`, so its keepable figure under-reads it as a land.
 #: notes: Tool blind spots here: no model knows Feather returns spells, lifegain on the body (Bre of Clan Stoutarm turns it into free spells) or "attacks alone" vs go-wide polarity; grade those by hand.
 #: notes: 2026-12-27 lands (owner; all owned): −Furycalm Snarl +Mana Confluence. `consistency --tempo`, one land a turn: 56.3% → 57.2% on curve. Flooded Strand (fetching a Plains) measured +0.1 here: not a fit.
+#: notes: 2026-12-29 spells you can also play as lands (owner): −Plains +Sejiri Shelter (always enters tapped): protection in a land slot; basics 18 -> 17.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Feather, the Redeemed (WAR) 197
@@ -166,7 +167,8 @@
 1 Sun-Blessed Peak (TLA) 280
 1 Abraded Bluffs (OTJ) 251
 1 Mana Confluence (EOS) 25
-9 Plains (FRA) 281
+8 Plains (FRA) 281
+1 Sejiri Shelter // Sejiri Glacier (ZNR) 37
 1 Reflecting Pool (FRC) 23
 1 Fire Nation Palace (TLA) 268
 9 Mountain (FRA) 287

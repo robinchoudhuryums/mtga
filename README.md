@@ -505,7 +505,7 @@ python3 scripts/deck.py stats 20a      # curve, colors, types, cost flags, roles
 python3 scripts/deck.py mana 20a       # hybrid-aware color requirements + castability lint
 python3 scripts/deck.py consistency 20a # opening-hand keepable %, land drops, P(cast on curve) + source fix; a ◊ row's discount (convoke, affinity, "costs less") is not priced — it books the printed cost
 python3 scripts/deck.py consistency 20a --tempo # + a simulation of one land a turn and TAPPED lands: what the taplands cost on curve, per card and per turn (report-only; compare two manabases on scratch copies)
-python3 scripts/deck.py lands 20a      # a measured PACKAGE of land swaps: each cut and add with its text and gain, retested on fresh shuffles; --owned / --unowned, --keep / --allow-cut "<land>", --max N (prints, never writes; 5–45s)
+python3 scripts/deck.py lands 20a      # a measured PACKAGE of land swaps: each cut and add with its text and gain, retested on fresh shuffles, then the spells you can also play as a land and what each costs the mana; --owned / --unowned, --keep / --allow-cut "<land>", --max N (prints, never writes; 5–45s)
 python3 scripts/deck.py lands --decks 84-124 --owned   # the same plan for many decks, most to gain first (--all for the roster); saved deck by deck, so a stopped run carries on
 python3 scripts/deck.py lands --decks 84-124 --craft 10  # the unowned lands that help the most decks, measured on top of each deck's owned plan (minutes)
 python3 scripts/deck.py tribes 20a     # creature-subtype breakdown + type-matters synergies
@@ -535,6 +535,7 @@ python3 scripts/deck.py suggest-homes "Crib Swap"    # which decks a card fits, 
 python3 scripts/deck.py rotation             # roster-wide: which Standard decks run cards aging out (what rotates next); --within N, --years N, --format
 python3 scripts/deck.py rotation 20a          # ONE deck's rotating cards by year, OWNED included (check flags craft targets only)
 python3 scripts/deck.py brawl                 # roster-wide: which decks are closest to a legal Brawl conversion + the best commander for each
+python3 scripts/deck.py coverage              # roster-wide: colour combinations, play styles and tribes NO deck plays, with possible commanders; --format standard, --limit 0
 python3 scripts/deck.py preflight 20a         # one-call verify: legal + owned + castable + integrity
 python3 scripts/deck.py quality 20a --json    # deck-quality vector; --vs FILE diffs a before-snapshot
 python3 scripts/deck.py tier 20a              # claimed #: tier: vs the tier its metrics support
@@ -685,7 +686,8 @@ always goes to the deck's one land header. The dry run and `--package` say where
 land (`↪ section: will place under …`). When the mismatch is about what the card DOES
 (protection under `# Interaction`), or two headers fit, it only warns and names them,
 because a person may have filed it there on purpose. `--keep-section` leaves the line in
-the cut card's slot. Only a header's leading label counts (`# Lands (24) — duals…` claims
+the cut card's slot, for one swap or a whole `--package`. A spell you can also play as a land
+may sit under either header. Only a header's leading label counts (`# Lands (24) — duals…` claims
 lands; `# Interaction / tricks` claims nothing), and a header that wraps onto several `#`
 lines is one section.
 
@@ -1149,7 +1151,8 @@ integrity — unowned craft targets on a WIP deck are a WARN, not a block).
 interaction / card-advantage role counts · curve · central themes); `--json`
 snapshots it before a change and `--vs FILE` diffs after, flagging **regressions**
 (interaction dropped, castability broke, a central theme lost its last copy, the
-curve got heavier) so a cut/swap that *worsens* the deck self-catches. It's a soft
+curve got heavier) so a cut/swap that *worsens* the deck self-catches. A card you have not
+crafted is printed as information, not as a regression. It's a soft
 guard — intentional trades are fine — so it warns rather than blocking unless
 `--strict`; `--add NAME` warns if a proposed add is only a tangential fit.
 

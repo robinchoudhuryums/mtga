@@ -82,6 +82,9 @@ _EXCLUDED = {
     ("deck", "LINE_RE"): "deck-file card-line syntax, not card text",
     ("deck", "_LP_KEPT_NOTE_RE"): ("a deck's `#: notes:` prose (kept / keeps), not card text; "
                                    "pinned by test_land_planner"),
+    ("deck", "_LP_SEARCH_N_RE"): ("the count at the END of a fragment `_LP_BASIC_SEARCH_RE` "
+                                 "captured, never a whole card text; pinned by "
+                                 "test_land_planner's basic-search counts"),
     ("deck", "_LIVE_LISTING_RE"): ("tier/archetype RATIONALE prose (the 'Measured:' / "
                                    "'Live vector:' label), not card text; pinned by "
                                    "test_deck.py's live-listing test"),
@@ -325,6 +328,8 @@ def _pattern_groups():
     # print as an ordinary answer (G-90).
     for name in ("_SIM_GRANT_RE", "_LP_MANA_LINE_RE", "_LP_ENTRY_LINE_RE", "_LP_FETCH_LINE_RE",
                  "_LP_UNPRICED_RE", "_LP_LANDFALL_RE", "_LP_BASIC_SEARCH_RE",
+                 "_LP_REPEATS_RE", "_LP_BASIC_IN_PLAY_RE", "_LP_BASIC_COUNT_RE",
+                 "_LP_LAND_YARD_RE",
                  "_LP_UNREAD_UNTAP_RE", "_LP_LAND_DOUBLER_RE", "_LP_LIFE_RE"):
         out.append((f"deck.{name}", getattr(deck, name), "raw"))
     out += [(f"deck._LP_RIDERS[{label}]", rx, "raw") for label, rx in deck._LP_RIDERS]
@@ -340,6 +345,9 @@ def _pattern_groups():
     # calls the restriction half "load-bearing, not a nicety" (unrestricted support
     # over-counted Delney 6x and would have minted a false KEY), so a dead pattern
     # here mis-scores suggest-homes silently.
+    # `coverage`'s shapes: a dead one reports a play style as having no cards at all.
+    out += [(f"deck._COVERAGE_SHAPES[{style}]", rx, "norm")
+            for style, rx in deck._COVERAGE_SHAPES.items()]
     for axis, pats in deck._DOUBLER_AXES.items():
         out += [(f"deck._DOUBLER_AXES[{axis}]", p, "norm") for p in pats]
     # `screen`'s strict-upgrade test normalises a card's SELF-REFERENCE before comparing

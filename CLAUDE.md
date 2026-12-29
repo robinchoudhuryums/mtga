@@ -319,10 +319,11 @@ is protecting.
   another `#~` line names — the `+In` rot, never written). A Builder bench lands there. [G-04]
 - **A swap inherits the cut card's `# section` comment**, so the file then lies to the
   next reader. **Since 2026-10-20 placement is AUTOMATIC on an objective TYPE misfit**
-  (owner's call): a land under `# Nonland` / `# Interaction`, a spell under `# Lands`,
+  (owner's call): a land under `# Nonland` / `# Interaction`, a spell under `# Lands`
+  (one you can also play as a land is at home there),
   moves verbatim to the ONE header that fits, and a land always goes to the deck's one land
   header; dry run and `--package` preview it. A ROLE misfit (K-12 heuristic) or an
-  ambiguous target only WARNS, naming candidates. `--keep-section` opts out; `--section
+  ambiguous target only WARNS, naming candidates. `--keep-section` opts out (with `--package` too); `--section
   "<header>"` overrides. Header claims are read from the HEAD only (before a dash or
   paren, every piece a known label), and a wrapped multi-line header is ONE section —
   read line by line, the first replay would have moved 73 lands out of their own section.
@@ -337,16 +338,16 @@ is protecting.
   stale. **It also reports an UNMET GATE on the add** (G-66/G-76) — `⚠ gate: <label> — 0 in
   this deck` — and the probe is built from the POST-CUT list, because the card being cut may
   be the only thing satisfying the add's gate; asking the pre-swap deck answers the wrong
-  question. Measured DEFENSIVE at the time it landed: replaying all 805 `recommendations.csv`
-  rows since 2026-08, **0 of 805** adds brought a gate their deck could not satisfy. **Two
-  more since 2026-10-20:** in a Brawl/Commander deck an add outside the commander's colour
+  question. Measured DEFENSIVE when it landed (0 of 805 past adds). **A land swap prints the
+  planner's checks** (`land_change_notes`, G-90): a basic search left short, a
+  self-sacrificing land the deck rewards, an ability lost. **Two more since 2026-10-20:** in a Brawl/Commander deck an add outside the commander's colour
   identity is WARNED in the preview and REFUSED on `--apply` (the same lock and test as
   `legal`, before any write or ledger row); and **`swap <id> --undo`** reverses the deck's
   LAST swap — restores that swap's own backup, drops its ledger row — and refuses if
   anything else changed since. **`swap <id> --package "A=B" "C=D"`** previews a whole
   set as one change (combined vector, floor, legality, per-pair identity) and writes nothing;
-  with `--apply` it then applies the pairs IN ORDER through the same single-swap code in one
-  process — identical file and ledger rows, a third of the time (2026-11-07). [G-06]
+  with `--apply` it then applies the pairs IN ORDER through the same single-swap code
+  (2026-11-07). [G-06]
 - **Triage the roster with `deck.py audit` before full-tuning it** — the cheap, offline
   funnel for "which decks actually need a tune", labelled ★ TUNE / craft / review / ok
   and sortable by `Tier`. It is a SHORTLIST SIGNAL: a flag says "look here", and a
@@ -734,7 +735,7 @@ is protecting.
   into one READY/BLOCKED verdict; the gate runs `--cached`, so after `make postedit` it
   replays that green run instead of paying ~40 s again (a failure is never cached). `quality --json` before, `--vs FILE` after, flags
   regressions so a swap that worsens the deck self-catches — a SOFT guard, since an
-  intentional trade is fine. **`quality`, `tier`, `stats` and `consistency` print the card
+  intentional trade is fine; an uncrafted add prints as `ⓘ to craft`, never a regression. **`quality`, `tier`, `stats` and `consistency` print the card
   count against `legal`'s own size rule** (`deck_size_problem`, 2026-11-29) — a 99-card
   scratch copy was once reported as exactly 100. [G-34]
 - **`deck.py mana` also lints color SOURCES, not just pip demand** — `△ Pip-intensive` flags
@@ -805,21 +806,34 @@ is protecting.
 - **`deck.py lands <id>` PLANS A PACKAGE OF LAND SWAPS (2026-12-28)** — `suggest --lands`
   ranks adds alone; this names each CUT and measures the set. It plays `consistency --tempo`'s
   own simulation (`_sim_play`, ONE play rule), adds the best swap until the next is worth
-  under 0.3 points of average on-curve chance, then retests the package on fresh shuffles and
-  drops what does not hold. It PRINTS, never writes: apply with the `swap --package` line it
-  prints. `--owned` / `--unowned` filter; the default considers both and labels each.
-  **It prices MANA and nothing else, so what it refuses to cut is half the tool**
+  under 0.3 points of average on-curve chance, then retests on fresh shuffles and
+  drops what does not hold. It PRINTS, never writes: apply its `swap --package` line.
+  `--owned` / `--unowned` filter.
+  **It prices MANA only, so what it refuses to cut is half the tool**
   (`land_keep_reason`): a land with any ability its whitelist does not know, an artifact land,
   a `#: protect:` land or one a `#: notes:` sentence says was KEPT, a type another card counts,
-  an enters trigger the deck doubles or is built on (G-42), an untap condition the simulation
-  cannot see, the last basic a fetch or gate needs. Each prints as `kept: <reason>`;
-  `--allow-cut "<land>"` lifts one, `--keep "<land>"` adds one. It never adds a true fetch
-  past the lands it can find. **`--decks 84-124` / `--all` plan many decks, `--craft N` ranks
+  an enters trigger the deck doubles or is built on (G-42), an unseen untap condition, a basic
+  that fetches, gates or basic SEARCHES need. Each prints as `kept: <reason>`;
+  `--allow-cut "<land>"` lifts one, `--keep "<land>"` adds one. **Two rules judge the PAIR
+  (`land_swap_refused`):** in a landfall or lands-from-graveyard deck only another
+  self-sacrificing land replaces one, and no swap leaves a search with less to find (a card
+  replaying lands makes a fetch search again).
+  **`--decks 84-124` / `--all` plan many decks, `--craft N` ranks
   the unowned lands on top of each owned plan** (minutes; saved per deck, so rerun to resume).
-  **`suggest-homes <land>` measures the land in every deck** and names a LAND as the cut. **Read both texts before applying, and the `Life:` line**: life
-  paid for mana costs nothing here, so it likes fetches and painlands more than you may.
+  **`suggest-homes <land>` measures the land in every deck** and names a LAND as the cut. **A spell you can play as a land** (`lib.spell_land_text`) is priced
+  apart, never cut. **Read both texts, `Basics:` and `Life:`**: life paid
+  costs nothing here. **A swap measured by a script skips all this.**
   **Residuals:** a choose-a-colour land and a Pathway are priced as true duals; nonland mana
   is not counted; it plays five turns, so a late-game cost is invisible. [G-90]
+- **`deck.py coverage` lists what NO deck plays** (2026-12-29; `--format standard` for 60
+  cards): colour combinations by commander identity, play styles, and tribes ranked by PAYOFFS
+  (G-59), each with pool depth, owned count, the most copies in any ONE deck and possible
+  commanders. "Plays" means 7+ cards per 60 (12 at 100 cards), the 25th percentile of a deck's
+  largest specific theme in both formats; half of that is a side theme. **A shortlist, never a
+  verdict:** a style that wins with three cards (extra turns) reads uncovered, and a style in
+  neither `_COVERAGE_SHAPES` nor `_COVERAGE_TAGS` shows only in the "other mechanics" line,
+  which prints so the list's misses stay visible (G-67). Styles this file already measures
+  (hand attack, board wipes) call the same primitive. REPORT-ONLY. [G-91]
 - **`suggest --ramp / --interaction / --needs` are the NEEDS model** — the structural
   axes theme-`suggest` is blind to (fixing, acceleration, interaction). **If the scorecard
   says the deficit is interaction or mana, the fix comes from here, not from plain
@@ -1486,7 +1500,7 @@ is protecting.
   oracle text, owned counts, roles, each deck's floor / interaction / sources and `cuts` ranks
   are DERIVED at render. **A reason or VERDICT star is graded against a deck VERSION** (`graded_at`, a
   list hash); `builder.py check` and a soft `check_all` line call it stale only when a card
-  that entered or left the deck is its own card or is NAMED in its reason. Re-read it, never re-stamp. **The theme-fit grade is
+  that entered or left the deck is its own card or is NAMED in its reason. Re-read it, never re-stamp. **A card has ONE name on a build** (the full `Front // Back`). **The theme-fit grade is
   NOT shown**: it misreads graveyard polarity (G-42). **The page edits nothing**: a pick is a
   request; `builder.py apply <slug> --db <dump>` turns the board's picks into a checked plan
   (dry run; `--hold <card>` skips picks), writes it with `--apply` (swaps via `deck.py swap`;

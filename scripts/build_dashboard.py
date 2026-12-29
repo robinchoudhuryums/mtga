@@ -263,15 +263,19 @@ def deck_viz(meta, cards, carddata, mana, keywords, by_key, by_name):
     uncastable, off_ident, _off_ability, _intended = deckmod._castability(
         cards, declared, mana, carddata, deckmod._uncastable_ok(meta))
 
+    tally = deckmod.role_tally(cards, carddata)
     return {
         "types": [{"t": t, "n": types[t]} for t in sorted(types, key=lambda x: -types[x])],
+        # a spell you can also play as a land is filed under its spell type above
+        "land_note": deckmod.also_land_line(cards, carddata) or "",
         "colors": {c: colors[c] for c in "WUBRGC" if colors.get(c)},
         "curve": {str(b): curve.get(b, 0) for b in range(8)},
         "curve_unknown": curve_unknown,
         "roles": [{"label": l, "n": roles[l]} for l in deckmod.ROLE_ORDER if roles.get(l)],
         # Canonical once-per-card interaction (matches deck.py stats / the triage Int
         # column); the old bucket-sum double-counted a card in >1 interaction role (F7).
-        "interaction": deckmod.role_tally(cards, carddata)["interaction"],
+        "interaction": tally["interaction"],
+        "interaction_also_land": tally["interaction_also_land"],
         "cheaper": cheaper, "gated": gated,
         "mana": {
             "declared": "".join(sorted(declared)),
@@ -1822,10 +1826,10 @@ function renderStats(v){
   for (let b = 0; b < 8; b++){ const n = cur[String(b)] || 0; cols += '<div class="curvecol"><span class="cn">' + (n||'') + '</span><div class="curvebar" style="height:' + (n?Math.max(Math.round(100*n/cmax),3):0) + '%" title="MV ' + (b===7?'7+':b) + ': ' + n + '"></div><span class="cx">' + (b===7?'7+':b) + '</span></div>'; }
   html += vizSection('Mana curve' + (v.curve_unknown ? ' · ' + v.curve_unknown + ' unknown' : ''), '<div class="curve">' + cols + '</div>');
   const tmax = Math.max(1, ...v.types.map(x => x.n));
-  html += vizSection('Types', v.types.map(x => bar(x.t, x.n, tmax)).join(''));
+  html += vizSection('Types', v.types.map(x => bar(x.t, x.n, tmax)).join('') + (v.land_note ? '<div class="metaline2">' + esc(v.land_note) + '</div>' : ''));
   const ck = Object.keys(v.colors), clmax = Math.max(1, ...ck.map(c => v.colors[c]));
   if (ck.length) html += vizSection('Color identity', ck.map(c => bar(c, v.colors[c], clmax, c)).join(''));
-  if (v.roles.length){ const rmax = Math.max(1, ...v.roles.map(r => r.n)); html += vizSection('Functional roles', v.roles.map(r => bar(r.label, r.n, rmax)).join('') + '<div class="metaline2">interaction total: <b>' + v.interaction + '</b> (removal + sweeper + counter)</div>'); }
+  if (v.roles.length){ const rmax = Math.max(1, ...v.roles.map(r => r.n)); html += vizSection('Functional roles', v.roles.map(r => bar(r.label, r.n, rmax)).join('') + '<div class="metaline2">interaction total: <b>' + v.interaction + '</b> (removal + sweeper + counter' + (v.interaction_also_land ? '; ' + v.interaction_also_land + ' also playable as a land' : '') + ')</div>'); }
   if (v.cheaper.length || v.gated.length){ const chips = v.cheaper.map(x => '<span class="flag" title="' + esc(x.why) + '">◊ ' + esc(x.name) + '</span>').join('') + v.gated.map(x => '<span class="flag" title="' + esc(x.why) + '">△ ' + esc(x.name) + '</span>').join(''); html += vizSection('Cost flags — ◊ cheaper than MV · △ added cost', '<div class="flags">' + chips + '</div>'); }
   const wrap = el('div','viz'); wrap.innerHTML = html; return wrap;
 }

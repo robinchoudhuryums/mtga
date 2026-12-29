@@ -232,7 +232,7 @@ def _pick_deck():
 _DECK, _CUT_CARD, _SECTION, _ADD_CARD, _VARIANT = _pick_deck()
 _ARGS = {
     # roster-wide, no argument
-    "list": [], "wildcards": [], "audit": [], "brawl": [], "rotation": [], "feedback": [],
+    "list": [], "wildcards": [], "audit": [], "brawl": [], "coverage": ["--limit", "3"], "rotation": [], "feedback": [],
     # one deck id
     "check": [_DECK], "arena": [_DECK], "stats": [_DECK], "mana": [_DECK],
     "consistency": [_DECK], "tribes": [_DECK], "engines": [_DECK], "targets": [_DECK],

@@ -111,6 +111,7 @@
 #: notes: 2026-12-27 lands (owner; all owned): −Gleaming Bastion +Misty Rainforest, −Plains +Windswept Heath, −Island +Mana Confluence, −Mountain +Wooded Foothills, −Mountain +Needleverge Pathway. `consistency --tempo`, one land a turn: mean on curve 46.4% -> 49.2%, commander 44.1% -> 50.4%, tapped-land cost 1.2 -> 1.2. Earlier land entries in these notes are history.
 #: notes: 2026-12-28 printings matched to the owner's Arena export. Seven keep the printing the card pool holds and need Arena's in an import block: Lam (Y25) 1, Xho Cai (Y25) 28, Network Marauder (Y25) 8, Support Skyforge (Y25) 26, Hangarback Assembler (Y25) 1, Clifftop Retreat (DAR) 239, Ancient Den (MRD) 278.
 #: notes: 2026-12-28 (owner; all owned): −Worf, Honor-Bound Warrior +Storm the Vault (the owner already ran it in Arena: a noncreature spell, so a Vraska token, and with five artifacts a land that taps for {U} per artifact), −Plains +Raugrin Triome, −Plains +Hengegate Pathway. `consistency --tempo`: 49.2% → 50.1% on curve; Vraska's colours on turn three 69.6% → 72.7%.
+#: notes: 2026-12-29 spells you can also play as lands (owner): −Island +Shatterskull Smashing, −Plains +Sink into Stupor. Basics 5 -> 3 (one Plains, one Island, one Mountain): only Prismatic Vista searches, so do not cut another.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -216,11 +217,13 @@
 1 Federation Outpost (TRK) 282
 1 Misty Rainforest (MH2) 250
 1 Rocky Roads (DFT) 261
-2 Plains (ANB) 115
+1 Plains (ANB) 115
+1 Sink into Stupor // Soporific Springs (MH3) 241
 1 Hengegate Pathway // Mistgate Pathway (KHM) 260
 1 Raugrin Triome (IKO) 251
 1 Windswept Heath (MH3) 235
-2 Island (ANB) 113
+1 Island (ANB) 113
+1 Shatterskull Smashing // Shatterskull, the Hammer Pass (ZNR) 161
 1 Mana Confluence (EOS) 25
 1 Mountain (AKH) 264
 1 Needleverge Pathway // Pillarverge Pathway (ZNR) 263

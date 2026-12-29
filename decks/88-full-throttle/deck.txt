@@ -3,7 +3,7 @@
 #: colors: RGW
 #: commander: Samut, the Driving Force
 #: plan: midrange
-#: tier: A — set by the owner 2026-10-22. Metrics floor A (interaction 15, card advantage 9, sum
+#: tier: A — set by the owner 2026-10-22. Metrics floor A (interaction 17, card advantage 9, sum
 #: tier: 23 against the 12/19 a 100-card deck needs). The counters under-read it: Inspiring Call, Black
 #: tier: Panther, Wakandan King and Ravenous Tyrannosaurus's attack trigger all score no role (Emperor
 #: tier: Apatzec's seek has counted since 2026-10-25). One clear weakness: green-hungry costs (Hexhaven and Unnatural Growth need
@@ -81,6 +81,7 @@
 #: notes: instant; the Hydra is not). Interaction 15, avg MV 3.60.
 #: notes: 2026-12-23 lands (cards owned since the deck 124 crafts): −Forest +Boseiju, Who Endures, −Mountain +Karplusan Forest, −Mountain +Copperline Gorge. Green sources 25 -> 27, red stays 20; mean as-built on-curve +1.3 points a card. The five tapped fetch lands stay: each is two landfall triggers.
 #: notes: 2026-12-27 lands (owner; all owned): −Gathering Place +Temple Garden, −Training Compound +Stomping Ground, −Abraded Bluffs +Mana Confluence, −Temple of Abandon +Cragcrown Pathway, −Temple of Plenty +Branchloft Pathway, −Bristling Backwoods +Needleverge Pathway, −Evolving Wilds +Wooded Foothills, −Terramorphic Expanse +Windswept Heath, −Hobbit Hole +Prismatic Vista, −Elven Passage +Verdant Catacombs, −Plains +Jetmir's Garden. `consistency --tempo`, one land a turn: mean on curve 47.9% -> 53.9%, commander 28.5% -> 32.4%, tapped-land cost 4.5 -> 1.3. Earlier land entries in these notes are history.
+#: notes: 2026-12-29 spells you can also play as lands (owner): −Plains +Stump Stomp (always enters tapped), −Mountain +Shatterskull Smashing. Basics 13 -> 11 with a single Plains left; Point the Way and three lands search for basics. The fetch lands stay for landfall.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Samut, the Driving Force (DFT) 222
@@ -176,8 +177,10 @@
 8 Forest (FRA) 289
 1 Boseiju, Who Endures (NEO) 266
 1 Reflecting Pool (FRC) 23
-3 Mountain (FRA) 287
+2 Mountain (FRA) 287
 1 Copperline Gorge (ONE) 249
 1 Karplusan Forest (DMU) 250
-2 Plains (FRA) 281
+1 Plains (FRA) 281
 1 Jetmir's Garden (SNC) 250
+1 Stump Stomp // Burnwillow Clearing (MH3) 259
+1 Shatterskull Smashing // Shatterskull, the Hammer Pass (ZNR) 161

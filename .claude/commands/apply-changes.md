@@ -92,6 +92,9 @@ For each `−cut / +add`:
    against this deck's engine (a "sacrifice"/"attacks alone"/kicker clause is
    often an upside here — CLAUDE.md). If the preview changes your mind, stop and
    say so rather than applying a bad swap.
+   A land swap also prints the land planner's own checks (`⚠ basics`, `⚠ fetch lands`,
+   a self-sacrificing land the deck rewards, an ability the cut land takes with it). They
+   warn and never refuse: put each one in front of the owner before applying.
 3. **Apply it:** add `--apply` — writes with a `.bak`, re-checks INV-04, bumps an
    existing line instead of duplicating if the add is already present, and
    **auto-retires `#~` flex lines** the swap made stale (a line proposing the
@@ -100,7 +103,7 @@ For each `−cut / +add`:
    Section placement is AUTOMATIC when the card's TYPE settles it (a land
    swapped in under `# Nonland`/`# Interaction` moves to the deck's land
    header; the preview prints `↪ section: will place under …`), and
-   `--keep-section` opts out. When the preview instead prints `⚠ section
+   `--keep-section` opts out, with `--package` too. When the preview instead prints `⚠ section
    comment` (a role misfit or several candidate headers), decide the home and
    pass **`--section "<header substring>"`** in the SAME command. Never move the
    line by hand afterwards: relocating four lines that way in one session
