@@ -10,32 +10,37 @@
 #: archetype: bonus. The Aura's printed mana value sets what it can take, so discounts and convoke are the best mana.
 #: archetype: DISTINCT from deck 98 (Esper Brawl, G'raha Tia), which runs her as one payoff among Hero tokens, and from
 #: archetype: deck 117 (Calix, green-white), which copies its own enchantments.
-#: protect: Lofty Dreams; Astral Wingspan; Amphibian Downpour; Thassa, Deep-Dwelling; Restoration Angel; Starfield of Nyx; Brilliant Restoration; Estrid's Invocation; Sun Titan
+#: protect: Lofty Dreams; Astral Wingspan; Amphibian Downpour; Thassa, Deep-Dwelling; Restoration Angel; Starfield of Nyx; Estrid's Invocation; Sun Titan; Mothlight Processionist; Katilda, Dawnhart Martyr; Chains of Custody; Sevinne's Reclamation; Empress Galina; Light-Paws, Emperor's Voice
 #: tier: B — PROVISIONAL, unplayed. The measured floor is A, on interaction and card advantage. Held at B because the
 #: tier: bonus Auras steal nothing while the commander is off the battlefield, most of the answers work only at sorcery
-#: tier: speed, there is no board wipe, and every steal ends if the Aura is destroyed. Re-grade after real games.
+#: tier: speed, Cyclonic Rift is the only sweeper, and every Aura steal ends if the Aura is destroyed. Re-grade after real games.
 #: notes: DRAFTED 2026-12-30 at the owner's request, third of four (Hylda, Goatnapper, Eriette, Jackal).
-#: notes: THE STEALS: 24 Auras can go on an opponent's permanent. By mana value: one at 2, nine at 3, seven at 4, five at
-#: notes: 5, one at 6, one at 7. Any of them takes a token (mana value 0). Curator's Ward, Bound in Gold, Faith's Fetters,
-#: notes: In Bolas's Clutches and Lay Claim take any nonland permanent; Born to Drive and Zoetic Glyph take artifacts.
+#: notes: THE STEALS: 22 Auras can go on an opponent's permanent. By mana value: one at 2, eight at 3, seven at 4, five
+#: notes: at 5, one at 6; Katilda adds one more at 3 from the graveyard. Any of them takes a token (mana value 0). Curator's
+#: notes: Ward, Bound in Gold, Faith's Fetters and In Bolas's Clutches take any nonland permanent; Born to Drive takes artifacts.
 #: notes: THE STEAL DOES NOT NEED ERIETTE TO STAY: it lasts while the Aura is attached, even after she dies. A stolen
 #: notes: commander has not changed zones, so its owner cannot put it back in the command zone.
-#: notes: WITHOUT ERIETTE: Control Magic, Kitnap, Enthralling Hold, In Bolas's Clutches and Lay Claim still steal.
+#: notes: WITHOUT ERIETTE: Control Magic, Kitnap, Enthralling Hold and In Bolas's Clutches still steal, Chains of Custody still exiles.
 #: notes: Amphibian Downpour, Bound in Gold and Faith's Fetters still shut a creature down.
 #: notes: STEALS THAT TARGET NOTHING: an Aura that enters without being cast is attached to anything it can legally
 #: notes: enchant, so it gets past hexproof and ward (not protection). Estrid's Invocation, Copy Enchantment and Mirrormade as a copy of
-#: notes: an Aura, and Starfield of Nyx, Sun Titan, Tameshi and Brilliant Restoration returning one, all do this.
+#: notes: an Aura, Extravagant Replication's token of one, and Starfield of Nyx, Sun Titan and Sevinne's Reclamation
+#: notes: returning one all do this. A Replication copy of Control Magic or Kitnap steals without Eriette.
 #: notes: Estrid's Invocation can leave and return each upkeep to take something better.
 #: notes: KEEPING IT FOR GOOD: Thassa and Restoration Angel exile a stolen creature and return it under YOUR control with
 #: notes: no Aura needed, and the Aura goes to the graveyard for Starfield or Sun Titan. The creature also comes back
 #: notes: with its abilities, so a Frog from Amphibian Downpour or a creature under Bound in Gold is whole again.
-#: notes: Minion's Return and Unholy Indenture bring the creature back to you when it dies.
+#: notes: Minion's Return brings the creature back to you when it dies.
 #: notes: AMPHIBIAN DOWNPOUR: each spell cast earlier in the turn adds a copy, each copy has mana value 3, and each one
 #: notes: can take a different creature. Hold it for a turn with one or two cheap spells first.
-#: notes: LIGHT-PAWS puts the fetched Aura on herself, so she is a growing body and not a second steal.
-#: notes: GREATER AURAMANCY gives your enchanted creatures shroud: Thassa, Restoration Angel and Mother of Runes cannot
-#: notes: target a stolen creature while it is out.
-#: notes: LANDS ARE SAFE FROM ERIETTE: only In Bolas's Clutches and Lay Claim can take one, by their own text. Imprisoned
+#: notes: LIGHT-PAWS puts the fetched Aura on herself, so she never makes a second steal, but Chains of Custody (from an
+#: notes: Aura of mana value 3 or more) or Sheltered by Ghosts (2 or more) exiles something when she fetches it.
+#: notes: TUNED 2026-12-30, eight swaps. MOTHLIGHT PROCESSIONIST lets a creature stolen this turn tap for the next Aura.
+#: notes: KATILDA dies into an Aura (disturb, mana value 3) that steals and gives the same bonus. EMPRESS GALINA takes a
+#: notes: legendary permanent for good, so play her behind Mother of Runes. PARIAH on a creature the opponent still
+#: notes: controls makes it absorb their own attack. GREATER AURAMANCY was cut because its shroud stops Thassa,
+#: notes: Restoration Angel and Mother of Runes from targeting your stolen creatures.
+#: notes: LANDS ARE SAFE FROM ERIETTE: only In Bolas's Clutches can take one, by its own text. Imprisoned
 #: notes: in the Moon is left out because its target is a land by the time Eriette looks. Contract tokens from Scriv have mana value 0.
 #: notes: LANDS: 34 plus Glasswing Grace, Sink into Stupor and Witch Enchanter, which can be played as lands. The three
 #: notes: came in, or replaced an ordinary land, at no measured loss. Phyrexian Tower stays for its ability.
@@ -48,10 +53,10 @@
 1 Rousing Read (M21) 67
 1 Curator's Ward (DOM) 49
 1 Minion's Return (THB) 104
-1 Unholy Indenture (M20) 119
+1 Pariah (OTP) 5
 1 Demonic Embrace (M21) 95
 1 Born to Drive (NEO) 6
-1 Zoetic Glyph (LCI) 86
+1 Katilda, Dawnhart Martyr // Katilda's Rising Dawn (VOW) 21
 1 Amphibian Downpour (MH3) 51
 1 Bound in Gold (KHM) 5
 1 On Serra's Wings (DOM) 28
@@ -69,15 +74,15 @@
 1 Kitnap (BLB) 53
 1 Enthralling Hold (M21) 49
 1 In Bolas's Clutches (DOM) 54
-1 Lay Claim (AKR) 68
+1 Extravagant Replication (FDN) 154
 
 # Copies and returns, each a second steal
 1 Estrid's Invocation (MH3) 269
 1 Copy Enchantment (WOT) 16
 1 Mirrormade (ELD) 55
 1 Starfield of Nyx (PIO) 36
-1 Brilliant Restoration (NEO) 7
-1 Tameshi, Reality Architect (NEO) 82
+1 Sevinne's Reclamation (MH3) 267
+1 Empress Galina (SDS) 6
 1 Sun Titan (FIC) 254
 1 Thassa, Deep-Dwelling (THB) 71
 1 Restoration Angel (J21) 117
@@ -98,20 +103,20 @@
 1 Pearl-Ear, Imperial Advisor (MH3) 39
 1 Enlightened Tutor (MIR) 14
 1 Heliod's Pilgrim (THB) 20
-1 Sigarda's Aid (SIR) 43
+1 Mothlight Processionist (YDSK) 3
 
 # Protection and answers
 1 Sheltered by Ghosts (DSK) 30
 1 Mother of Runes (AA2) 1
 1 Alseid of Life's Bounty (THB) 1
-1 Greater Auramancy (SHM) 7
+1 Chains of Custody (J25) 180
 1 Teferi, Time Raveler (WAR) 221
 1 Swords to Plowshares (FIC) 256
 1 Fractured Identity (OTP) 45
 1 Fatal Push (FCA) 9
 1 Sink into Stupor (MH3) 241
 1 Witch Enchanter // Witch-Blessed Meadow (MH3) 239
-1 Counterspell (MAR) 52
+1 Cyclonic Rift (SOA) 14
 1 Swan Song (HA3) 9
 
 # Ramp

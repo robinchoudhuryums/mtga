@@ -264,7 +264,6 @@ Goro-Goro and Satoru
 Goro-Goro, Disciple of Ryusei
 Gravelgill Scoundrel
 Great Ugly-Looking Goblin
-Greater Auramancy
 Green Goblin, Back for More
 Green Sun's Zenith
 Grievous Wound
@@ -446,6 +445,7 @@ Pantlaza, Sun-Favored
 Paradox Haze
 Paradox Surveyor
 Paranormal Analyst
+Pariah
 Pathbreaker Ibex
 Peregrin Took
 Perigee Beckoner
@@ -635,7 +635,6 @@ Ulder Ravengard, Marshal
 Ultron Drone
 Umbral Collar Zealot
 Underwater Tunnel // Slimy Aquarium
-Unholy Indenture
 United Front
 Universal Automaton
 Unnatural Growth
@@ -689,5 +688,4 @@ Y'shtola Rhul
 Yenna, Redtooth Regent
 Zagras, Thief of Heartbeats
 Zhao, the Moon Slayer
-Zoetic Glyph
 Zurgo, Thunder's Decree
