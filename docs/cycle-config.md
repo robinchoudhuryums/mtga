@@ -302,7 +302,7 @@ G-88 repo-data guard runs in the CONTROLLER only, whose window covers every work
 
 ## [C-02] Subsystem: Data
 
-Data: card-library.csv, card-pool.csv (+ Power/Toughness), card-mana.csv, card-wishlist.csv (+ Power Source provenance), matches.csv (played-match record; LIVE since 2026-08-10 — 15 matches, 14 attributed to decks 7/15/19/45/54b, the 2026-07-27 row permanently unattributable because its log had already rotated. Deliberately NOT an invariant: it was absent for the project's whole life before that and a repo with no logged games is healthy, so nothing may start requiring it. Columns are `My Avatar`/`Opponent Avatar`, never "Course ID" — see [G-57]), recommendations.csv (recommendation-outcome ledger; same treatment — accrues from `swap --apply`, absent until the first swap)
+Data: card-library.csv, card-pool.csv (+ Power/Toughness), card-printings.csv (every Arena printing of every card, for choosing a deck's artwork; optional, read by `known_printings` and nothing that scores), card-mana.csv, card-wishlist.csv (+ Power Source provenance), matches.csv (played-match record; LIVE since 2026-08-10 — 15 matches, 14 attributed to decks 7/15/19/45/54b, the 2026-07-27 row permanently unattributable because its log had already rotated. Deliberately NOT an invariant: it was absent for the project's whole life before that and a repo with no logged games is healthy, so nothing may start requiring it. Columns are `My Avatar`/`Opponent Avatar`, never "Course ID" — see [G-57]), recommendations.csv (recommendation-outcome ledger; same treatment — accrues from `swap --apply`, absent until the first swap)
 
 
 ## [C-03] Subsystem: Outcomes
@@ -312,7 +312,7 @@ Outcomes: scripts/parse_matches.py (Arena `Player.log` → matches.csv, `/log-ma
 
 ## [C-04] Subsystem: Ingest & Enrich
 
-Ingest & Enrich: scripts/import_arena.py, scripts/import_collection.py (authoritative full-collection tracker import — sets exact counts including DOWN), scripts/verify_ingest.py (reads a paste BACK against the library — present? at the expected count? covered by card-mana.csv? — because every failure mode here is a silent undercount and `check_all` structurally cannot see one: a card that never arrived breaks no invariant), scripts/enrich.py, scripts/tag_synergies.py, scripts/build_pool.py, scripts/build_mana.py, scripts/reconcile_crafts.py, scripts/sheets_sync.py, scripts/scryfall.py (shared resilient Scryfall client), scripts/lib.py
+Ingest & Enrich: scripts/import_arena.py, scripts/import_collection.py (authoritative full-collection tracker import — sets exact counts including DOWN), scripts/verify_ingest.py (reads a paste BACK against the library — present? at the expected count? covered by card-mana.csv? — because every failure mode here is a silent undercount and `check_all` structurally cannot see one: a card that never arrived breaks no invariant), scripts/enrich.py, scripts/tag_synergies.py, scripts/build_pool.py, scripts/build_printings.py (every Arena printing, reused for 30 days), scripts/build_mana.py, scripts/reconcile_crafts.py, scripts/sheets_sync.py, scripts/scryfall.py (shared resilient Scryfall client), scripts/lib.py
 
 
 ## [C-05] Subsystem: Analysis

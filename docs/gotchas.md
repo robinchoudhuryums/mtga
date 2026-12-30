@@ -6949,6 +6949,33 @@ nothing today can safely be made hard.
   the index, dropping indentation, re-spacing the comment — and accepted any filesystem path
   on `--apply`. It now replaces only the `(SET) #` span and writes a roster deck id only.
 
+### Choosing a printing (2026-12-30)
+
+The owner asked whether a deck could name the artwork they want. It could not: the repo knew
+one printing per card, so any alternate from the pool's own set warned forever, one from a set
+no other card came from failed INV-04, and `resolve --fix` rewrote either back to the default.
+G-65's rule against typing the fields had no sanctioned way to change them on purpose.
+
+- **`card-printings.csv`** is Scryfall's `game:arena unique=prints`: 21,565 printings of 16,466
+  cards, 2,752 of which have more than one. It answers "is this real?" and feeds no score, role or
+  legality. A missing `arena_id` is NOT evidence a printing is off Arena (the owner's own exports
+  include AA1/AA2 cards without one). 37 rows numbered like `184★` are dropped: a deck list
+  cannot carry the star. `make refresh` runs the builder after the pool; it reuses a list under
+  30 days old unless the pool holds a newer card. It is committed, so CI judges the same printings.
+- **`known_printings` reads it as a third source**, so INV-04, `resolve --check`, `--fix` and
+  `wishlist --add` all accept a chosen printing with no change of their own. `--fix` only ever
+  touches a line that function rejects, which is why a choice survives it.
+- **`deck.py set-printing`** copies the fields from the list, never from what was typed. A bare set
+  code works when that set holds one printing; a refusal writes none of the batch. It writes no
+  recommendations row: the art is not a deck-building decision (G-56).
+- **Ingest.** `import_arena.merge` keyed on the printing, so importing a deck that names an
+  alternate added a second library row and the owned total (summed across printings) read 2 for a
+  real 1. A line in a printing the library lacks now proves only that the card's TOTAL reaches the
+  paste's total, and only the shortfall is added.
+- **Unverified:** what Arena itself does on import. It reads the set and number and one player
+  report says it sometimes substitutes another version you own; a same-set showcase may be a
+  cosmetic style rather than a printing. Neither changes which cards the deck holds.
+
 ## [G-66] Nothing counted whether a deck holds targets for its own gated effects
 
 **The question no command answered.** A card whose text names a resource — "return target
@@ -9623,8 +9650,13 @@ was a different illustration by a different artist. Frame flags keep only what a
 call a different look (showcase, borderless, full art, extended art, etched) — `legendary` and
 `inverted` are on most modern cards and said nothing. On the artifact the arts ship as 5 sheets
 of 60 cells (366×267 each, ~7 MB), not as files, for the 511-file reason above; on Pages they
-hot-link Scryfall and open the full card. A deck line never takes an alternate printing: the
-pool keys one printing per card and an unknown set code is a hard INV-04 failure (G-65).
+hot-link Scryfall and open the full card. **Choosable since 2026-12-30**: the reason it was
+view-only (an unknown set code was a hard INV-04 failure) went away with `card-printings.csv`
+(G-65). "Use this art" stores `art: {deck key: "SET NUMBER"}` on the card's record, a request
+like any mark; the page compares it with the printing the deck line names (`dp`, derived at
+render) to tell a pending choice from one that has landed, `apply` writes it after the swaps so a
+card being added can carry its art, and the cleanup moves it to `done`. `_cards_hash` reads
+quantities and names only, so changing art never makes a reason or verdict stale.
 
 **The picks workflow (2026-11-02, Batches 0/A/B/C).** Verdict stars are hand grades per card
 per deck, stored beside the reasons and stamped with that deck's list hash; an import from an

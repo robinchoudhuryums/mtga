@@ -90,6 +90,8 @@ _EXCLUDED = {
                                    "test_deck.py's live-listing test"),
     ("deck", "_SENTENCE_END_RE"): ("a sentence break in RATIONALE prose, not card text; "
                                    "pinned by the same live-listing test"),
+    ("deck", "_SPEC_RE"): ("a printing typed on the command line, `(KLR) 84`, not card text; "
+                          "pinned by test_printings.py"),
     ("deck", "META_RE"): "deck-file `#:` header syntax, not card text",
     ("deck", "_NAME_GLOSS_RE"): ("the trailing '(...)' premise gloss on a `#: name:` "
                                  "header, not card text; unit-tested via display_name "

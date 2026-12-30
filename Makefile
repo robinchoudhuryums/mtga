@@ -122,17 +122,19 @@ log-match:
 	  | python3 scripts/parse_matches.py - --add $(if $(APPLY),--apply,)
 
 refresh:
-	@echo "==> 1/6 enrich.py            (fill blank Type/Text/Color/Collector #)"
+	@echo "==> 1/7 enrich.py            (fill blank Type/Text/Color/Collector #)"
 	python3 scripts/enrich.py
-	@echo "==> 2/6 build_pool.py --all  (full Arena pool; BEFORE build_mana, which reads it)"
+	@echo "==> 2/7 build_pool.py --all  (full Arena pool; BEFORE build_mana, which reads it)"
 	python3 scripts/build_pool.py --all $(if $(REFETCH),--refetch,)
-	@echo "==> 3/6 build_mana.py --pool (costs + keywords; reuses resolved rows)"
+	@echo "==> 3/7 build_printings.py   (every Arena printing, for choosing art; reused for 30 days)"
+	python3 scripts/build_printings.py $(if $(REFETCH),--refetch,)
+	@echo "==> 4/7 build_mana.py --pool (costs + keywords; reuses resolved rows)"
 	python3 scripts/build_mana.py --pool $(if $(REFETCH),--refetch,)
-	@echo "==> 4/6 tag_synergies.py --merge  (keyword-aware tags; --merge keeps hand edits)"
+	@echo "==> 5/7 tag_synergies.py --merge  (keyword-aware tags; --merge keeps hand edits)"
 	python3 scripts/tag_synergies.py --merge
-	@echo "==> 5/6 build_gallery.py     (gallery.html + images)"
+	@echo "==> 6/7 build_gallery.py     (gallery.html + images)"
 	python3 scripts/build_gallery.py
-	@echo "==> 6/6 check_all.py         (invariants)"
+	@echo "==> 7/7 check_all.py         (invariants)"
 	python3 scripts/check_all.py
 	@echo "NOTE: dashboard.html is NOT rebuilt by refresh (it costs ~2 min of full deck"
 	@echo "      analysis and pages.yml rebuilds it on every push to main anyway)."

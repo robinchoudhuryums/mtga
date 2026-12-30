@@ -122,7 +122,9 @@ one process; 5 pairs 23s → 9s, identical file and ledger rows) → `quality --
 (a land into the land section) itself since 2026-10-20 (G-05). A misfiled `# section` noticed
 after the write is repaired with **`deck.py move <id> "<card>" --section` — never a
 swap-out/swap-in pair**, which records both halves to recommendations.csv as decisions
-(`move` writes no ledger row; a relocation is not a decision).
+(`move` writes no ledger row; a relocation is not a decision). A card's ART is
+`deck.py printings "<card>"` → `deck.py set-printing <id> "<card>=(SET) #" --apply`, or "Use
+this art" on a Builder board (G-65).
 
 **Reconciliation points**
 

@@ -1133,10 +1133,53 @@ class TestApply:
         assert B.hold_picks(parsed, []) == []
         assert B._hold_match("Don & Raph, Hard Science", {"don & raph"})
 
+    def test_a_chosen_artwork_goes_from_the_board_into_the_deck_line_and_off_the_board(self, scratch, monkeypatch):
+        """`art: {G: "SET NUMBER"}` is a request like any mark: checked against the real
+        printings, written over the `(SET) #` span alone, then moved to the card's history."""
+        deck_path, tmp = scratch
+        b = _new(deck_path)
+        csvp = tmp / "p.csv"
+        csvp.write_text("Card Name,Set Code,Collector #,Set Name,Rarity,Released,Artist,Look\n"
+                        "Counterspell,ZZA,7,Test Set,Rare,2024-01-01,A,showcase\n")
+        monkeypatch.setattr(D, "PRINTINGS_CSV", str(csvp))
+        docs = [{"card": "Counterspell", "picks": [], "art": {"G": "ZZA 7", "T": "ZZA 7"}},
+                {"card": "Murder", "picks": [], "art": {"G": "ZZA 7"}},               # not in the deck
+                {"card": "Dictate of Kruphix", "picks": [], "art": {"G": "ZZQ 1"}}]   # no such printing
+        parsed = B.picks_from_db(b, docs)
+        plans = B.plan_apply(b, parsed, "t")
+        pl = plans[deck_path]
+        assert pl["art"] == [("Counterspell", "ZZA", "7")]
+        assert any("Murder: it is not in" in s for s in pl["skipped"])
+        assert any("(ZZQ) 1 is not an Arena printing" in s for s in pl["skipped"])
+        before = open(deck_path, encoding="utf-8").read()
+        log, consumed = B.execute_apply(b, plans, "t")
+        after = open(deck_path, encoding="utf-8").read()
+        diff = [(x, y) for x, y in zip(before.split("\n"), after.split("\n")) if x != y]
+        assert len(diff) == 1 and diff[0][1].startswith("1 Counterspell (ZZA) 7")
+        assert any("art —" in ln for ln in log)
+        ops = {o["card"]: o for o in B.cleanup_ops(docs, consumed, at="T")}
+        assert ops["Counterspell"]["art"] == {"T": "ZZA 7"}
+        assert ops["Counterspell"]["data"]["art"] == {"G": {"__delete__": True}}
+        assert ops["Counterspell"]["done"] == [{"v": "artG", "at": "T"}]
+        assert "Dictate of Kruphix" not in ops                                         # refused, so the choice stays
+        again = B.plan_apply(b, B.picks_from_db(b, docs[:1]), "t")[deck_path]
+        assert again["art"] == [] and any("already uses (ZZA) 7" in s for s in again["skipped"])
+
+    def test_the_copied_art_line_reads_back_and_a_held_card_keeps_its_choice(self, scratch):
+        deck_path, _ = scratch
+        b = _new(deck_path)
+        label = b["decks"][0].get("label") or "G"
+        text = f"{label} ({deck_path}):\n  art: Counterspell = (ZZA) 7; Jace, the Mind Sculptor = (WWK) 31\n"
+        p = B.parse_picks(text)
+        d = next(iter(p["decks"].values()))
+        assert d["art"] == [("Counterspell", "ZZA", "7"), ("Jace, the Mind Sculptor", "WWK", "31")]
+        held = B.hold_picks(p, ["counterspell"])
+        assert [w for _k, w in held] == ["art Counterspell"] and len(d["art"]) == 1
+
     def test_apply_log_entry_names_what_landed(self):
         plans = {"96": {"label": "Glarb", "swaps": [("Counterspell", "Murder")], "adds": ["Opt"], "cuts": [],
                         "protect": [], "unprotect": [], "unprotect_cut": ["Counterspell"], "bench_add": ["Duress"],
-                        "bench_retire": ["#~ +Negate | BENCH (builder t): x"]}}
+                        "bench_retire": ["#~ +Negate | BENCH (builder t): x"], "art": []}}
         e = B.apply_log_entry(plans, ["96: swap −a +b — FAILED"], at="T")
         assert e["at"] == "T" and "Glarb: −Counterspell +Murder" in e["lines"] and "Glarb: +Opt" in e["lines"]
         assert "Glarb: unprotect Counterspell" in e["lines"] and "Glarb: bench Duress" in e["lines"]

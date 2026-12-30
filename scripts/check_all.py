@@ -62,6 +62,7 @@ _REQUIRED_COLUMNS = {
     "card-mana.csv": ["Card Name", "Mana Cost", "Mana Value", "Keywords"],
     "card-pool.csv": ["Card Name", "Type", "Card Text", "Color(s)", "Synergies",
                       "Set Code", "Rarity"],
+    "card-printings.csv": ["Card Name", "Set Code", "Collector #"],
 }
 _OPTIONAL_COLUMNS = {"card-pool.csv": ["Legalities", "Released", "Power", "Toughness"]}
 
@@ -87,9 +88,14 @@ def check_derived_files():
     # a gutted dashboard.html passed every gate: the only other check on it asks whether
     # it is CURRENT (`dashboard_staleness`), never whether it is INTACT. A gate whose
     # scope excludes the file the bug lives in is absent, not narrow (G-63).
+    printings = os.path.join(os.path.dirname(POOL_CSV), "card-printings.csv")
     for path, name in [(MANA_CSV, "card-mana.csv"), (POOL_CSV, "card-pool.csv"),
-                       (GALLERY, "gallery.html"), (DASHBOARD, "dashboard.html")]:
+                       (printings, "card-printings.csv"), (GALLERY, "gallery.html"), (DASHBOARD, "dashboard.html")]:
         if not os.path.exists(path):
+            if path == printings:       # optional: its readers fall back to the pool's printings
+                warns.append("card-printings.csv missing — a chosen Arena artwork reads as an unverified "
+                             "printing until you run build_printings.py")
+                continue
             errs.append(f"{name} missing")
             continue
         required = _REQUIRED_COLUMNS.get(name)
@@ -120,7 +126,7 @@ def check_derived_files():
             errs.append(f"{name} lost column(s) {missing} — it has {header}. A derived file "
                         f"rewritten with another file's header silently breaks every lookup "
                         f"built on it (audit F-02); restore its .bak or rebuild it "
-                        f"({'build_mana.py' if 'mana' in name else 'build_pool.py --all'}).")
+                        f"({'build_mana.py' if 'mana' in name else 'build_printings.py --refetch' if 'printings' in name else 'build_pool.py --all'}).")
             continue
         absent = [c for c in _OPTIONAL_COLUMNS.get(name, []) if c not in header]
         if absent:

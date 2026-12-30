@@ -66,6 +66,7 @@ class TestInv03DerivedSchema:
         gal = tmp_path / "gallery.html"
         _write(mana, "Card Name,Mana Cost,Mana Value,Keywords\n")
         _write(pool, pool_header + "\n")
+        _write(tmp_path / "card-printings.csv", "Card Name,Set Code,Collector #\n")
         # A REALISTIC gallery stub. `_write(gal, "<html></html>")` encoded the old
         # existence-only rule, and BS4-27 made INV-03 check that the artifact has usable
         # content (non-trivial size + the data island every card is read from) — because
@@ -96,6 +97,16 @@ class TestInv03DerivedSchema:
         errs, warns = ca.check_derived_files()
         assert errs == []
         assert warns and "Legalities" in warns[0]
+
+    def test_the_printings_list_is_optional_but_never_another_file(self, tmp_path, monkeypatch):
+        self._world(tmp_path, monkeypatch, self.FULL)
+        p = tmp_path / "card-printings.csv"
+        _write(p, "Card Name,Type\n")
+        errs, _warns = ca.check_derived_files()
+        assert errs and "card-printings.csv lost column(s)" in errs[0] and "build_printings.py" in errs[0]
+        p.unlink()
+        errs, warns = ca.check_derived_files()
+        assert errs == [] and "card-printings.csv missing" in warns[0]
 
     def test_a_healthy_pool_is_quiet(self, tmp_path, monkeypatch):
         self._world(tmp_path, monkeypatch, self.FULL)

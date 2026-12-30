@@ -71,6 +71,7 @@ from lib import (BASICS as lib_BASICS, DEFAULT_CSV, MATCHES_CSV, REPO_ROOT,
 from scryfall import post_collection, ScryfallUnavailable
 
 POOL_CSV = os.path.join(REPO_ROOT, "card-pool.csv")
+PRINTINGS_CSV = os.path.join(REPO_ROOT, "card-printings.csv")   # every Arena printing (optional)
 
 DECKS_DIR = os.path.join(REPO_ROOT, "decks")
 MANA_CSV = os.path.join(REPO_ROOT, "card-mana.csv")
@@ -16288,8 +16289,11 @@ def _printing_index():
 
 
 @_file_memo("DEFAULT_CSV", "POOL_CSV")
+@_file_memo("POOL_CSV", "DEFAULT_CSV", "PRINTINGS_CSV")
 def known_printings():
-    """(by_name, set_codes) — every (set, collector) this repo knows, per card.
+    """(by_name, set_codes) — every (set, collector) this repo knows, per card: the pool's one
+    printing, the library's owned ones, and every Arena printing in card-printings.csv
+    (build_printings.py; optional). READ-ONLY for callers: the result is memoized (G-71).
 
       by_name    : name_lower -> {(set_lower, collector_lower), …}
       set_codes  : {set_lower, …} across the whole pool + library
@@ -16306,7 +16310,7 @@ def known_printings():
     real card named `Front` (G-63) — and only when the front name has no rows of its own.
     """
     by_name, set_codes, real = {}, set(), set()
-    for path in (POOL_CSV, DEFAULT_CSV):
+    for path in (POOL_CSV, DEFAULT_CSV, PRINTINGS_CSV):
         if not os.path.exists(path):
             continue
         with open(path, newline="", encoding="utf-8") as fh:
@@ -16333,9 +16337,9 @@ def printing_problems(cards):
       bad_set     : [(name, set, collector)] — the set code appears in NO card anywhere,
                     so the line is certainly wrong. HARD: zero across the whole roster.
       unverified  : [(name, set, collector, known)] — the name and set code are both
-                    real, but this exact printing is not one we hold. SOFT, because the
-                    pool keys ONE printing per card by construction, so a legitimate
-                    alternate printing lands here too.
+                    real, but this exact printing is not one we know. SOFT, because
+                    without card-printings.csv the pool's ONE printing per card is all
+                    there is to check against, so a legitimate alternate lands here too.
 
     BASIC LANDS ARE EXEMPT FROM THE COLLECTOR-NUMBER HALF ONLY. Arena prints several arts
     per set (Swamp MSH 291 and 292 are both real) while the pool carries one, so a hard
@@ -16673,6 +16677,16 @@ def _resolve_check(target, idx):
     return 1
 
 
+def _with_printing(ln, setc, coll):
+    """A deck line with ONLY its `(SET) COLLECTOR#` replaced, or None when it states none.
+    The quantity, the name, the spacing and any trailing comment stay verbatim (BS11-11)."""
+    code = ln.split("#", 1)[0]
+    pm = re.search(r"\(([^)]+)\)(\s*)(\S+)?(\s*)$", code)
+    if not pm:
+        return None
+    return code[:pm.start()] + f"({setc}) {coll}" + pm.group(4) + ln[len(code):]
+
+
 def _resolve_fix(target, idx, apply):
     """`resolve --fix <deck>`: rewrite a deck file's bad `(SET) COLLECTOR#` fields to the
     resolver's printing, in place, preserving everything else on the line VERBATIM.
@@ -16744,13 +16758,10 @@ def _resolve_fix(target, idx, apply):
         # re-cased the name from the index ("the ooze" -> "The Ooze"), dropped its
         # indentation and re-spaced the comment — more than this docstring promises
         # (broad-scan BS11-11). The name, quantity, spacing and comment stay verbatim.
-        code = ln.split("#", 1)[0]
-        tail = ln[len(code):]
-        pm = re.search(r"\(([^)]+)\)(\s*)(\S+)?(\s*)$", code)
-        if not pm:
+        new = _with_printing(ln, pref[1], pref[2])
+        if new is None:
             unresolved.append(name)
             continue
-        new = code[:pm.start()] + f"({pref[1]}) {pref[2]}" + pm.group(4) + tail
         if new != ln:
             fixed.append((ln.strip(), new.strip()))
             lines[i] = new
@@ -16855,6 +16866,177 @@ def cmd_resolve(args):
         eprint(f"✗ expected {expect}, resolved {total} — off by {total - expect:+d}.")
         return 1
     return 1 if (unresolved or ambiguous) else 0
+
+
+@_file_memo("PRINTINGS_CSV")
+def _arena_printings():
+    """{lowercased name: (row, …)} from card-printings.csv, each row filed under its full name
+    and its front face. {} when the file is absent."""
+    out = {}
+    if not os.path.exists(PRINTINGS_CSV):
+        return out
+    with open(PRINTINGS_CSV, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            nl = (r.get("Card Name") or "").strip().lower()
+            if nl:
+                for key in {nl, nl.split(" // ")[0]}:
+                    out.setdefault(key, []).append(r)
+    return {k: tuple(v) for k, v in out.items()}
+
+
+def card_printings(name):
+    """Every Arena printing of one card, oldest first. A card whose own name is another card's
+    front face gets only its own rows (G-63)."""
+    nl = lib.normalize_card_name(name).lower()
+    rows = _arena_printings().get(nl) or _arena_printings().get(nl.split(" // ")[0]) or ()
+    exact = [r for r in rows if r["Card Name"].lower() == nl]
+    return sorted(exact or rows, key=lambda r: (r.get("Released") or "", r["Set Code"], r["Collector #"]))
+
+
+_SPEC_RE = re.compile(r"^\(?\s*([A-Za-z0-9]{2,6})\s*\)?(?:[\s:#]+(\S+))?$")
+
+
+def printing_for(name, spec):
+    """(set, collector) for what a person typed — `(KLR) 84`, `KLR 84`, `KLR:84`, a bare `KLR`
+    when the set holds one printing, or `default` for the resolver's pick. Raises ValueError
+    naming the choices. The answer is always copied from a known printing, never from what was
+    typed, so this cannot write one that does not exist (G-65)."""
+    spec = (spec or "").strip()
+    if spec.lower() == "default":
+        pref = _printing_index().get(name.lower()) or _printing_index().get(name.split(" // ")[0].lower())
+        if not pref or not pref[1]:
+            raise ValueError(f"{name}: no default printing known")
+        return pref[1], pref[2]
+    m = _SPEC_RE.match(spec)
+    if not m:
+        raise ValueError(f"{name}: could not read the printing {spec!r} — write it like (KLR) 84")
+    sc, cn = m.group(1).lower(), (m.group(2) or "").lower()
+    rows = [(r["Set Code"], r["Collector #"]) for r in card_printings(name)]
+    # A printing only the pool or the library holds counts too (an outdated list, an Alchemy row).
+    have = {(a.lower(), b.lower()) for a, b in rows}
+    by_name, _sets = known_printings()
+    rows += [(a.upper(), b) for a, b in sorted(by_name.get(name.lower())
+                                               or by_name.get(name.split(" // ")[0].lower()) or ())
+             if (a, b) not in have]
+    hits = [r for r in rows if r[0].lower() == sc and (not cn or r[1].lower() == cn)]
+    if len(hits) == 1:
+        return hits[0]
+    shown = ", ".join(f"({a}) {b}" for a, b in (hits or rows)[:12]) + (" …" if len(hits or rows) > 12 else "")
+    if hits:
+        raise ValueError(f"{name}: {len(hits)} printings in {sc.upper()} — name one: {shown}")
+    raise ValueError(f"{name}: ({sc.upper()}) {m.group(2) or ''} is not an Arena printing of it"
+                     + (f". Known: {shown}" if rows else "") + ("" if _arena_printings() else
+                        " (card-printings.csv is missing — run build_printings.py)"))
+
+
+def set_printing_lines(lines, wanted):
+    """The deck's lines with each `(card, set, collector)` in `wanted` applied to that card's one
+    line, plus [(old line, new line)] for the ones that changed. Raises ValueError for a card on
+    no line, or on several (which one was meant is the reader's to say)."""
+    out, changed = list(lines), []
+    for name, setc, coll in wanted:
+        key = _ms_key(name)
+        at = [i for i, ln in enumerate(out) if _ms_key(_card_line_name(ln) or "") == key]
+        if len(at) != 1:
+            raise ValueError(f"{name} is on {len(at)} card lines of this deck — expected exactly one")
+        ln = out[at[0]]
+        new = _with_printing(ln, setc, coll)
+        if new is None:                       # a bare `1 Name` line: the printing goes before any comment
+            code = ln.split("#", 1)[0]
+            new = f"{code.rstrip()} ({setc}) {coll}" + (("   " + ln[len(code):]) if len(code) < len(ln) else "")
+        if new != ln:
+            changed.append((ln.strip(), new.strip()))
+            out[at[0]] = new
+    return out, changed
+
+
+def _known_card(query):
+    """The canonical display name for a typed card name, or a ValueError with suggestions."""
+    idx = _printing_index()
+    key, cands = _resolve_card_name(query, idx, lambda k: idx[k][0], _squash_index(idx, lambda k: idx[k][0]))
+    if not key:
+        raise ValueError(f"no card named {query!r}" + (f" — did you mean {'; '.join(cands[:6])}?" if cands else ""))
+    return idx[key][0]
+
+
+def cmd_printings(args):
+    """List every Arena printing of a card: what `set-printing` can choose from."""
+    try:
+        name = _known_card(args.card)
+    except ValueError as e:
+        eprint(str(e))
+        return 1
+    if not _arena_printings():
+        eprint("card-printings.csv is missing — run: python3 scripts/build_printings.py")
+        return 1
+    every = card_printings(name)
+    rows = [r for r in every if not args.set or r["Set Code"].lower() == args.set.lower()]
+    mine, used = {}, {}
+    for _d, s, c, q in _library_printings().get(name.lower()) or _library_printings().get(name.split(" // ")[0].lower()) or ():
+        mine[(s.lower(), c.lower())] = mine.get((s.lower(), c.lower()), 0) + q
+    for d in discover_decks():
+        for _q, n, s, c in parse_deck_file(d["path"])[1]:
+            if _ms_key(n) == _ms_key(name):
+                used.setdefault((s.lower(), c.lower()), []).append(d["id"])
+    pref = _printing_index().get(name.lower()) or ("", "", "")
+    print(f"{name} — {len(every)} Arena printing(s)" + (f", {len(rows)} in {args.set.upper()}" if args.set else ""))
+    cap = args.limit or len(rows)
+    for r in rows[-cap:]:
+        k = (r["Set Code"].lower(), r["Collector #"].lower())
+        tags = [r["Look"]] if r["Look"] else []
+        if k == (pref[1].lower(), pref[2].lower()):
+            tags.append("default")
+        if mine.get(k) and name.lower() not in BASICS:
+            tags.append(f"owned {mine[k]}")
+        if used.get(k):
+            tags.append(f"in {len(used[k])} decks" if len(used[k]) > 6 else "in deck " + ", ".join(used[k]))
+        print(f"  {'(' + r['Set Code'] + ') ' + r['Collector #']:<14} {r['Released'][:4]}  {r['Rarity']:<9} "
+              f"{r['Set Name']} · {r['Artist']}" + (f"  [{' · '.join(tags)}]" if tags else ""))
+    if cap < len(rows):
+        print(f"  … the newest {cap} of {len(rows)}; --limit 0 lists all, --set CODE narrows.")
+    print(f'\nChoose one: python3 scripts/deck.py set-printing <deck> "{name}=(SET) NUMBER"')
+    return 0
+
+
+def cmd_set_printing(args):
+    """Choose which Arena printing a deck line names. Only `(SET) COLLECTOR#` changes, and only to
+    a printing that exists, so this is the sanctioned form of the edit G-65 forbids by hand. It
+    writes no recommendations row: the art is not a deck-building decision (G-56)."""
+    d = find_deck(args.id)
+    if not d:
+        eprint(f"No deck with id {args.id!r}. Try: deck.py list")
+        return 1
+    _meta, cards = parse_deck_file(d["path"])
+    try:
+        wanted = []
+        for pair in args.choices:
+            card, eq, spec = pair.rpartition("=")
+            if not eq or not card.strip():
+                raise ValueError(f'{pair!r}: write each choice as "Card Name=(SET) NUMBER"')
+            name = _known_card(card.strip())
+            wanted.append((name, *printing_for(name, spec)))
+        with open(d["path"], encoding="utf-8") as fh:
+            lines = fh.read().split("\n")
+        new_lines, changed = set_printing_lines(lines, wanted)
+    except ValueError as e:
+        eprint(f"Not changed: {e}")
+        return 1
+    if not changed:
+        print(f"Deck {d['id']} already uses {'that printing' if len(wanted) == 1 else 'those printings'}.")
+        return 0
+    print(f"Deck {d['id']}: {d['name'] or d['id']}")
+    for old, new in changed:
+        print(f"  {old}\n    -> {new}")
+    if not args.apply:
+        print("(dry run — pass --apply to write the change with a .bak)")
+        return 0
+    try:
+        bak = _safe_write_lines(d["path"], new_lines, sum(q for q, *_ in cards))
+    except ValueError as e:
+        eprint(f"Not saved: {e}")
+        return 1
+    print(f"Applied. Wrote {os.path.relpath(d['path'], REPO_ROOT)} (backup: {os.path.basename(bak)}).")
+    return 0
 
 
 def _print_land_homes(card, cd, any_format, card_legals):
@@ -22328,6 +22510,19 @@ def main():
     p.add_argument("--apply", action="store_true",
                    help="write the change (with a .bak and the total-preserving "
                         "guard); default is a dry-run preview")
+    p = sub.add_parser("printings", help="every Arena printing of a card (set, number, look)")
+    p.add_argument("card", help="card name (either face spelling of a DFC)")
+    p.add_argument("--set", metavar="CODE", help="only this set")
+    p.add_argument("--limit", type=int, default=30, metavar="N",
+                   help="show the newest N (default 30; 0 lists all)")
+    p = sub.add_parser("set-printing",
+                       help="choose which Arena printing a deck uses for a card")
+    p.add_argument("id")
+    p.add_argument("choices", nargs="+", metavar="CARD=(SET) NUMBER",
+                   help='e.g. "Fatal Push=(KLR) 84"; a bare set code works when it holds one '
+                        'printing, and "Fatal Push=default" goes back')
+    p.add_argument("--apply", action="store_true",
+                   help="write the change (with a .bak); default is a dry-run preview")
     p = sub.add_parser("feedback",
                        help="how the recommenders scored against the swaps you applied")
     p.add_argument("id", nargs="?", help="limit to one deck (default: the whole roster)")
@@ -22419,6 +22614,8 @@ def main():
         "suggest-homes": cmd_suggest_homes,
         "similar": cmd_similar, "resolve": cmd_resolve, "screen": cmd_screen,
         "move": cmd_move,
+        "printings": cmd_printings,
+        "set-printing": cmd_set_printing,
         "preflight": cmd_preflight, "quality": cmd_quality, "tier": cmd_tier,
         "redundancy": cmd_redundancy, "history": cmd_history,
         "feedback": cmd_feedback,

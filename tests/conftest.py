@@ -95,6 +95,7 @@ def pytest_make_collect_report(collector):
 # Do not edit data or deck files while the suite runs (the 2026-09-20 process rule already
 # says so for source); a deliberate edit mid-run will trip this, and that is correct.
 _GUARDED_DATA = ("card-library.csv", "card-mana.csv", "card-pool.csv", "card-wishlist.csv",
+                 "card-printings.csv",
                  "matches.csv", "recommendations.csv", "arena-cards.csv",
                  "collection-stamp.json")
 

@@ -251,6 +251,7 @@ _ARGS = {
     # dry run against a card + header that exist in _DECK; `move` is the standalone
     # G-77 relocation and must never write a recommendations row
     "move": [_DECK, _CUT_CARD, "--section", _SECTION],
+    "printings": [_ADD_CARD], "set-printing": [_DECK, f"{_CUT_CARD}=default"],
     "lands": [_DECK, "--owned", "--max", "1"],      # prints only; one swap keeps it short
 }
 
