@@ -1,5 +1,32 @@
 {
+ "All-Seeing Arbiter": [
+  {
+   "a": "Robin Olausson",
+   "art": "https://cards.scryfall.io/art_crop/front/c/8/c832c0b8-aefa-459c-8de8-aa32400612cd.jpg?1783923151",
+   "cn": "34",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/8/c832c0b8-aefa-459c-8de8-aa32400612cd.jpg?1783923151",
+   "r": "M",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  },
+  {
+   "a": "Anato Finnstark",
+   "art": "https://cards.scryfall.io/art_crop/front/0/a/0ac7e199-c32e-4479-a92f-df52f1182c9a.jpg?1783923040",
+   "cn": "286",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/a/0ac7e199-c32e-4479-a92f-df52f1182c9a.jpg?1783923040",
+   "r": "M",
+   "set": "SNC",
+   "sn": "Streets of New Capenna",
+   "y": "2022"
+  }
+ ],
  "Allosaurus Shepherd": [],
+ "Aurora Awakener": [],
  "Badgermole Cub": [],
  "Barrin, Tolarian Archmage": [],
  "Beast Whisperer": [],
@@ -60,6 +87,8 @@
  "Brawn, Amadeus Cho": [],
  "Bridgeworks Battle": [],
  "Cavalier of Gales": [],
+ "Champions of the Perfect": [],
+ "Combine Guildmage": [],
  "Craterhoof Behemoth": [
   {
    "a": "Chris Rahn",
@@ -138,8 +167,11 @@
   }
  ],
  "Disciple of Freyalise // Garden of Freyalise": [],
+ "Diviner of Victory // Unwind History": [],
+ "Double Down": [],
  "Double Major": [],
  "Dreamdew Entrancer": [],
+ "Eladamri, Korvecdal": [],
  "Elvish Mystic": [
   {
    "a": "Wesley Burt",
@@ -164,6 +196,8 @@
    "y": "2026"
   }
  ],
+ "Emeritus of Abundance // Regrowth": [],
+ "Emeritus of Ideation // Ancestral Recall": [],
  "Errant, Street Artist": [
   {
    "a": "Justine Cruz",
@@ -219,9 +253,34 @@
  "Fear of Impostors": [],
  "Fierce Empath": [],
  "Floodpits Drowner": [],
+ "Forgotten Ancient": [
+  {
+   "a": "Andrew Mar",
+   "art": "https://cards.scryfall.io/art_crop/front/0/f/0f24b1fe-781b-47e5-b5b7-85a2dc7af774.jpg?1783908823",
+   "cn": "147",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/f/0f24b1fe-781b-47e5-b5b7-85a2dc7af774.jpg?1783908823",
+   "r": "R",
+   "set": "J25",
+   "sn": "Foundations Jumpstart",
+   "y": "2024"
+  },
+  {
+   "a": "Esuthio",
+   "art": "https://cards.scryfall.io/art_crop/front/d/e/de0f3be6-4e5b-4186-af49-fe3dadadcd01.jpg?1783906259",
+   "cn": "304",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/e/de0f3be6-4e5b-4186-af49-fe3dadadcd01.jpg?1783906259",
+   "r": "R",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  }
+ ],
  "Formidable Speaker": [],
  "Frilled Mystic": [],
  "Gadwick, the Wizened": [],
+ "Galloping Lizrog": [],
  "Garruk's Uprising": [
   {
    "a": "Wisnu Tan",
@@ -286,6 +345,9 @@
    "y": "2024"
   }
  ],
+ "Goldberry, River-Daughter": [],
+ "Goldvein Hydra": [],
+ "Gwenna, Eyes of Gaea": [],
  "Haywire Mite": [],
  "Heroic Intervention": [
   {
@@ -411,6 +473,33 @@
  "Innkeeper's Talent": [],
  "Insidious Fungus": [],
  "Jadelight Spelunker": [],
+ "Keruga, the Macrosage": [
+  {
+   "a": "Dan Murayama Scott",
+   "art": "https://cards.scryfall.io/art_crop/front/a/9/a90ee952-de7a-420f-993c-a38db89bc8ac.jpg?1783931011",
+   "cn": "225",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/9/a90ee952-de7a-420f-993c-a38db89bc8ac.jpg?1783931011",
+   "r": "R",
+   "set": "IKO",
+   "sn": "Ikoria: Lair of Behemoths",
+   "y": "2020"
+  },
+  {
+   "a": "Denis Medri",
+   "art": "https://cards.scryfall.io/art_crop/front/8/1/814cd870-a4da-4987-a69b-5ba6cee136c1.jpg?1783916860",
+   "cn": "48",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/1/814cd870-a4da-4987-a69b-5ba6cee136c1.jpg?1783916860",
+   "r": "R",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
  "Kid Loki": [],
  "Kinnan, Bonder Prodigy": [
   {
@@ -481,6 +570,7 @@
    "y": "2025"
   }
  ],
+ "Lithoform Engine": [],
  "Llanowar Elves": [
   {
    "a": "Chris Rahn",
@@ -528,6 +618,7 @@
   }
  ],
  "Llanowar Visionary": [],
+ "Loki, Lord of Misrule": [],
  "Marang River Regent": [],
  "Merfolk Trickster": [],
  "Mind Flayer": [
@@ -560,7 +651,36 @@
  "Mulldrifter": [],
  "Mystic Snake": [],
  "Nightclub Bouncer": [],
+ "Nyxbloom Ancient": [
+  {
+   "a": "Filip Burburan",
+   "art": "https://cards.scryfall.io/art_crop/front/a/3/a391da36-0b40-46ea-b771-50d2b920207e.jpg?1783931531",
+   "cn": "190",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/3/a391da36-0b40-46ea-b771-50d2b920207e.jpg?1783931531",
+   "r": "M",
+   "set": "THB",
+   "sn": "Theros Beyond Death",
+   "y": "2020"
+  },
+  {
+   "a": "Yoshitaka Amano",
+   "art": "https://cards.scryfall.io/art_crop/front/5/f/5f2b2373-9052-4246-a644-1f5b723ea9f1.jpg?1783906389",
+   "cn": "16",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/f/5f2b2373-9052-4246-a644-1f5b723ea9f1.jpg?1783906389",
+   "r": "M",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  }
+ ],
  "Omega, Heartless Evolution": [],
+ "Overlord of the Floodpits": [],
+ "Overlord of the Hauntwoods": [],
  "Panharmonicon": [],
  "Paradise Druid": [
   {
@@ -588,12 +708,68 @@
    "y": "2024"
   }
  ],
+ "Pond Prophet": [],
+ "Prime Speaker Zegana": [],
+ "Primeval Titan": [
+  {
+   "a": "Aleksi Briclot",
+   "art": "https://cards.scryfall.io/art_crop/front/e/1/e122ca54-f8ac-4c26-806f-219f417df103.jpg?1783915770",
+   "cn": "12",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/1/e122ca54-f8ac-4c26-806f-219f417df103.jpg?1783915770",
+   "r": "M",
+   "set": "HA7",
+   "sn": "Historic Anthology 7",
+   "y": "2023"
+  },
+  {
+   "a": "Tomohiro Hasegawa",
+   "art": "https://cards.scryfall.io/art_crop/front/9/7/972dfe0d-1f8a-4e18-bcd8-c1ff6266c01a.jpg?1783906380",
+   "cn": "48",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/7/972dfe0d-1f8a-4e18-bcd8-c1ff6266c01a.jpg?1783906380",
+   "r": "R",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  }
+ ],
  "Primo, the Unbounded": [],
  "Progenitor Mimic": [],
  "Quantum Riddler": [],
+ "Quarry Hauler": [],
  "Radagast of Rhosgobel": [],
  "Rapid Hybridization": [],
  "Reclamation Sage": [],
+ "Regal Force": [
+  {
+   "a": "Brandon Kitkouski",
+   "art": "https://cards.scryfall.io/art_crop/front/6/7/674a694a-22b8-4fb8-b901-91d64564c0db.jpg?1783942679",
+   "cn": "74",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/7/674a694a-22b8-4fb8-b901-91d64564c0db.jpg?1783942679",
+   "r": "R",
+   "set": "EVE",
+   "sn": "Eventide",
+   "y": "2008"
+  },
+  {
+   "a": "Nathanna Erica",
+   "art": "https://cards.scryfall.io/art_crop/front/3/d/3dc95149-971f-4f36-b572-0463b49bf617.jpg?1783904335",
+   "cn": "141",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/3/d/3dc95149-971f-4f36-b572-0463b49bf617.jpg?1783904335",
+   "r": "M",
+   "set": "SPG",
+   "sn": "Special Guests",
+   "y": "2026"
+  }
+ ],
  "Repulsive Mutation": [],
  "Restless Vinestalk": [],
  "Risen Reef": [
@@ -649,6 +825,7 @@
    "y": "2026"
   }
  ],
+ "Sakashima of a Thousand Faces": [],
  "Saryth, the Viper's Fang": [
   {
    "a": "Igor Kieryluk",
@@ -675,6 +852,7 @@
    "y": "2021"
   }
  ],
+ "Second Harvest": [],
  "Selvala, Heart of the Wilds": [],
  "Silverback Elder": [],
  "Sink into Stupor": [],
@@ -802,6 +980,7 @@
  "Sylvan Library": [],
  "Sylvan Safekeeper": [],
  "Tangled Florahedron // Tangled Vale": [],
+ "The Clone Saga": [],
  "The Great Henge": [
   {
    "a": "Adam Paquette",
@@ -888,6 +1067,7 @@
    "y": "2025"
   }
  ],
+ "Vizier of the Menagerie": [],
  "Volatile Stormdrake": [],
  "Volo, Guide to Monsters": [
   {
@@ -919,5 +1099,6 @@
  "Voracious Hydra": [],
  "Wan Shi Tong, All-Knowing": [],
  "Wan Shi Tong, Librarian": [],
+ "Woodfall Primus": [],
  "Yuriko, Hope from the Shadows": []
 }

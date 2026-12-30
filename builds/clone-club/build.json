@@ -188,6 +188,156 @@
    "name": "Restless Vinestalk",
    "pile": "N",
    "src": "added"
+  },
+  {
+   "name": "Prime Speaker Zegana",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Emeritus of Ideation // Ancestral Recall",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Overlord of the Floodpits",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Champions of the Perfect",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Eladamri, Korvecdal",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Vizier of the Menagerie",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Emeritus of Abundance // Regrowth",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Keruga, the Macrosage",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Regal Force",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "All-Seeing Arbiter",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Pond Prophet",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Goldberry, River-Daughter",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Forgotten Ancient",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Combine Guildmage",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Quarry Hauler",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Galloping Lizrog",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Sakashima of a Thousand Faces",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Double Down",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "The Clone Saga",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Lithoform Engine",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Second Harvest",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Loki, Lord of Misrule",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Overlord of the Hauntwoods",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Primeval Titan",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Gwenna, Eyes of Gaea",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Nyxbloom Ancient",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Diviner of Victory // Unwind History",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Woodfall Primus",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Goldvein Hydra",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Aurora Awakener",
+   "pile": "J",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -421,6 +571,216 @@
    "graded_at": {
     "129": "0599f47f3c50"
    }
+  },
+  "Prime Speaker Zegana": {
+   "group": "Cards that refill the hand",
+   "text": "At Jackal's power 6 the copy lands first and draws about eight, then the original is bigger still and draws about nine. Off the ladder she still draws two or more. Fierce Empath can find her.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Emeritus of Ideation // Ancestral Recall": {
+   "group": "Cards that refill the hand",
+   "text": "Two 5/5 fliers with ward 2, and each one arrives ready to draw three cards for a single blue mana. The best creature at mana value 5.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Overlord of the Floodpits": {
+   "group": "Cards that refill the hand",
+   "text": "Mana value 5 even when cast for three mana with impending, so Jackal still copies it at power 5. The copy is impending too: draw four, discard two, and two 5/3 fliers later.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Champions of the Perfect": {
+   "group": "Cards that refill the hand",
+   "text": "A 6/6 that draws a card for every creature spell; two of them draw two. Needs an Elf in hand or in play to exile, and the deck runs about eleven.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Eladamri, Korvecdal": {
+   "group": "Cards that refill the hand",
+   "text": "Creatures can be cast from the top of the library, and casting is what Jackal needs. Shows whether the next rung is coming. Also puts a Craterhoof straight into play, though that way makes no copy.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Vizier of the Menagerie": {
+   "group": "Cards that refill the hand",
+   "text": "The same top-of-library casting at mana value 4, and any mana pays for creatures, which fixes the double and triple colour costs. The alternative to Eladamri.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Emeritus of Abundance // Regrowth": {
+   "group": "Cards that refill the hand",
+   "text": "A 3/4 that returns any card from the graveyard for two mana, and the copy does it again. A second Eternal Witness that costs a little more in total.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Keruga, the Macrosage": {
+   "group": "Cards that refill the hand",
+   "text": "Draws a card for each other permanent of mana value 3 or more. The copies keep their mana value, so a working ladder makes both halves draw several.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Regal Force": {
+   "group": "Cards that refill the hand",
+   "text": "Draws a card for each green creature, twice. Seven mana with three green, so it only helps a deck that is already ahead.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "All-Seeing Arbiter": {
+   "group": "Cards that refill the hand",
+   "text": "Two 5/4 fliers that draw and shrink an attacker each combat. Overlord of the Floodpits does the drawing for three mana.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Pond Prophet": {
+   "group": "Cards that refill the hand",
+   "text": "Two mana, a body and a card; the copy draws another. Nothing exciting, but the most reliable second rung there is.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Goldberry, River-Daughter": {
+   "group": "Moving Jackal's number",
+   "text": "Tap to take a counter off Jackal, so she repeats a rung. Next turn, one blue puts it back and draws a card. A small engine that also is a mana value 2 creature herself.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Forgotten Ancient": {
+   "group": "Moving Jackal's number",
+   "text": "Grows on every spell from either player, then moves as many counters as you like at your upkeep. Jackal can jump to whatever number the hand holds. Worth less once she is ahead of the hand.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Combine Guildmage": {
+   "group": "Moving Jackal's number",
+   "text": "Moves one counter between your creatures for three mana, or makes a turn's creatures enter one larger. The same job as Goldberry for more mana and no card.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Quarry Hauler": {
+   "group": "Moving Jackal's number",
+   "text": "Adds or removes a counter, and the copy does it again. A 4/3 body for four. Fine, never exciting.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Galloping Lizrog": {
+   "group": "Moving Jackal's number",
+   "text": "Takes every counter off Jackal and doubles them onto a trampler, and her ladder starts over from one. Spice: fun late, and it needs one-drops left to climb again.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Sakashima of a Thousand Faces": {
+   "group": "More copies",
+   "text": "Enters as a second Jackal, and the legend rule stops applying to you. Cast it at power 4 and both it and its copy can be Jackals, each starting a new ladder from one.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Double Down": {
+   "group": "More copies",
+   "text": "Copies your outlaw spells: Pirates, Rogues, Warlocks, Assassins and Mercenaries. Too few here (Siren, Stormtamer, Larcenist), but a Pirate version of this deck would love it.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "The Clone Saga": {
+   "group": "More copies",
+   "text": "Chapter II copies the next creature spell at any mana value. One extra copy for four mana and a turn's wait.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Lithoform Engine": {
+   "group": "More copies",
+   "text": "Two mana copies Jackal's trigger every turn, or four mana copies any permanent spell. Slow, and a card that is not a creature costs the ladder.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Second Harvest": {
+   "group": "More copies",
+   "text": "Copies every token you have, so a ladder of five copies becomes ten. Blank in the games that are going badly.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Loki, Lord of Misrule": {
+   "group": "More copies",
+   "text": "For one blue your whole board becomes copies of one creature for the turn. Craterhoof does not trigger that way, so it mostly makes everything large.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Overlord of the Hauntwoods": {
+   "group": "Mana and lands",
+   "text": "Mana value 5 for three mana with impending. Two copies make two lands of every basic type now and two 6/5 bodies later. Floodpits comes first because the deck is shorter on cards than on mana.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Primeval Titan": {
+   "group": "Mana and lands",
+   "text": "Two 6/6 tramplers and four lands, Nesting Grounds and Karn's Bastion among them. The lands arrive when the deck has few big things left to cast.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Gwenna, Eyes of Gaea": {
+   "group": "Mana and lands",
+   "text": "Two mana for creature spells and she untaps when you cast one with power 5 or more. The strongest mana creature at mana value 3.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Nyxbloom Ancient": {
+   "group": "Mana and lands",
+   "text": "Triples your mana, and two of them multiply by nine. A huge turn if it lives, and nothing by itself for seven mana.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Diviner of Victory // Unwind History": {
+   "group": "Answers and finishers",
+   "text": "A one-drop with a bounce spell attached: two mana returns a creature of mana value 3 or less. The copy brings a second one, which makes it a better first rung than a plain 1/1.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Woodfall Primus": {
+   "group": "Answers and finishers",
+   "text": "Destroys a noncreature permanent, twice with the copy, and once more each time it persists. Eight mana, next to Craterhoof.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Goldvein Hydra": {
+   "group": "Answers and finishers",
+   "text": "Fits any rung from 1 up, with haste and trample, and leaves Treasures. The other X creatures do more when copied.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
+  },
+  "Aurora Awakener": {
+   "group": "Answers and finishers",
+   "text": "Puts two permanents into play from the library, and the copy two more. Those are not cast, so Jackal ignores them.",
+   "graded_at": {
+    "129": "521b5ada0a38"
+   }
   }
  },
  "snapshots": {
@@ -437,6 +797,100 @@
     "Botanical Sanctum",
     "Brawn, Amadeus Cho",
     "Breeding Pool",
+    "Command Tower",
+    "Craterhoof Behemoth",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Disciple of Freyalise // Garden of Freyalise",
+    "Dreamroot Cascade",
+    "Elvish Mystic",
+    "Errant, Street Artist",
+    "Eternal Witness",
+    "Fanatic of Rhonas",
+    "Fauna Shaman",
+    "Fear of Impostors",
+    "Fierce Empath",
+    "Flooded Strand",
+    "Floodpits Drowner",
+    "Forest",
+    "Formidable Speaker",
+    "Gadwick, the Wizened",
+    "Gilded Goose",
+    "Haywire Mite",
+    "Hinterland Harbor",
+    "Hornet Queen",
+    "Innkeeper's Talent",
+    "Island",
+    "Jackal, Genius Geneticist",
+    "Jadelight Spelunker",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Kitesail Larcenist",
+    "Kogla, the Titan Ape",
+    "Koma, Cosmos Serpent",
+    "Llanowar Elves",
+    "Llanowar Visionary",
+    "Mana Confluence",
+    "Marang River Regent",
+    "Mind Flayer",
+    "Misty Rainforest",
+    "Mulldrifter",
+    "Mystic Snake",
+    "Nesting Grounds",
+    "Otawara, Soaring City",
+    "Paradise Druid",
+    "Primo, the Unbounded",
+    "Quantum Riddler",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Roaming Throne",
+    "Saryth, the Viper's Fang",
+    "Selvala, Heart of the Wilds",
+    "Silverback Elder",
+    "Sink into Stupor",
+    "Siren Stormtamer",
+    "Slip Out the Back",
+    "Slumbering Trudge",
+    "Snakeskin Veil",
+    "Spark Double",
+    "Spyglass Siren",
+    "Starfield Vocalist",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Studious First-Year",
+    "Sunshower Druid",
+    "Swiftfoot Boots",
+    "Sylvan Safekeeper",
+    "Tangled Florahedron // Tangled Vale",
+    "The Ozolith",
+    "Uro, Titan of Nature's Wrath",
+    "Vastwood Fortification // Vastwood Thicket",
+    "Venser, Shaper Savant",
+    "Verdant Catacombs",
+    "Volatile Stormdrake",
+    "Volo, Guide to Monsters",
+    "Voracious Hydra",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Windswept Heath",
+    "Wooded Foothills",
+    "Yavimaya Coast"
+   ],
+   "521b5ada0a38": [
+    "Allosaurus Shepherd",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Barrin, Tolarian Archmage",
+    "Beast Whisperer",
+    "Birds of Paradise",
+    "Bloom Tender",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Brawn, Amadeus Cho",
+    "Breeding Pool",
+    "Bridgeworks Battle",
     "Command Tower",
     "Craterhoof Behemoth",
     "Cyclonic Rift",
@@ -717,6 +1171,186 @@
    "J": {
     "m": "△",
     "graded_at": "0599f47f3c50"
+   }
+  },
+  "Prime Speaker Zegana": {
+   "J": {
+    "m": "★★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Emeritus of Ideation // Ancestral Recall": {
+   "J": {
+    "m": "★★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Overlord of the Floodpits": {
+   "J": {
+    "m": "★★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Champions of the Perfect": {
+   "J": {
+    "m": "★★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Eladamri, Korvecdal": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Vizier of the Menagerie": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Emeritus of Abundance // Regrowth": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Keruga, the Macrosage": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Regal Force": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "All-Seeing Arbiter": {
+   "J": {
+    "m": "★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Pond Prophet": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Goldberry, River-Daughter": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Forgotten Ancient": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Combine Guildmage": {
+   "J": {
+    "m": "★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Quarry Hauler": {
+   "J": {
+    "m": "★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Galloping Lizrog": {
+   "J": {
+    "m": "◇",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Sakashima of a Thousand Faces": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Double Down": {
+   "J": {
+    "m": "◇",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "The Clone Saga": {
+   "J": {
+    "m": "★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Lithoform Engine": {
+   "J": {
+    "m": "★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Second Harvest": {
+   "J": {
+    "m": "◇",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Loki, Lord of Misrule": {
+   "J": {
+    "m": "◇",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Overlord of the Hauntwoods": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Primeval Titan": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Gwenna, Eyes of Gaea": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Nyxbloom Ancient": {
+   "J": {
+    "m": "★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Diviner of Victory // Unwind History": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Woodfall Primus": {
+   "J": {
+    "m": "★★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Goldvein Hydra": {
+   "J": {
+    "m": "★",
+    "graded_at": "521b5ada0a38"
+   }
+  },
+  "Aurora Awakener": {
+   "J": {
+    "m": "★",
+    "graded_at": "521b5ada0a38"
    }
   }
  }
