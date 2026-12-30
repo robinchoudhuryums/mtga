@@ -1,0 +1,827 @@
+{
+ "schema": 1,
+ "title": "Cold Shoulder (Hylda)",
+ "decks": [
+  {
+   "key": "H",
+   "id": "126",
+   "label": "Hylda"
+  }
+ ],
+ "piles": [
+  {
+   "key": "H",
+   "label": "Hylda's pile",
+   "deck": "H",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Cyclonic Rift",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The One Ring",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Cavalier of Dawn",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Fractured Identity",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Path to Exile",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Harsh Annotation",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ravenform",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Crib Swap",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Unwanted Remake",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Icy Manipulator",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sterling Keykeeper",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Gavony Trapper",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Fan Bearer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Burden of Guilt",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Nebelgast Beguiler",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Coeurl",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "North Pole Patrol",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Elven Raft-Steerer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Grappling Kraken",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ojutai Exemplars",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Aetherstorm Roc",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sleep",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Tempest Caller",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Subjugator Angel",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Icy Blast",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Frost Titan",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Summon: Shiva",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Cavalier of Gales",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Divine Visitation",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Cathars' Crusade",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Kira, Great Glass-Spinner",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Lightning Greaves",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Coldsteel Heart",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Fabled Passage",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bident of Thassa",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Phasing of Zhalfir",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Oath of Teferi",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Staff of Domination",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Graviton, Fundamental Force",
+   "pile": "H",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Cyclonic Rift": {
+   "group": "Staples",
+   "text": "One-sided reset for seven mana, and a cheap answer before that. The first card in if you want more raw power. It costs the opponent their creatures, which leaves Hylda nothing to tap that turn.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "The One Ring": {
+   "group": "Staples",
+   "text": "The strongest card-draw engine available, and Unstoppable Plan untaps it for a second activation. Left out as a generic pick rather than a tap card; the by-the-numbers choice over Halo Fountain.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Cavalier of Dawn": {
+   "group": "Removal that leaves a body",
+   "text": "Destroys any nonland permanent and hands back a 3/3 for Hylda to tap every turn. A 4/6 Elemental, so Master of Waves grows it. Triple white is the only cost.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Fractured Identity": {
+   "group": "Removal that leaves a body",
+   "text": "Exiles their best permanent and gives you a copy. They keep nothing to tap, so it is power more than theme.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Path to Exile": {
+   "group": "Removal that leaves a body",
+   "text": "One-mana exile. It gives them a land instead of a creature, so Pongify and Rapid Hybridization fit Hylda better.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Harsh Annotation": {
+   "group": "Removal that leaves a body",
+   "text": "Two-mana removal that leaves a 1/1 flier. Cut for Ornithopter of Paradise to raise the count of mana creatures for the Intruder Alarm loop.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Ravenform": {
+   "group": "Removal that leaves a body",
+   "text": "Exile that leaves a 1/1 flier, and can be foretold. Sorcery speed; cut for Mondrak.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Crib Swap": {
+   "group": "Removal that leaves a body",
+   "text": "Instant exile that leaves a 1/1. One mana more than the copies already in the deck.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Unwanted Remake": {
+   "group": "Removal that leaves a body",
+   "text": "One white mana, leaves a 2/2 face down that they may turn up later. A fair swap if blue mana is short on turn one.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Icy Manipulator": {
+   "group": "Repeatable tappers",
+   "text": "Taps an artifact, creature or land every turn for {1}. Four mana for a card that does nothing the turn it lands without mana left over.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Sterling Keykeeper": {
+   "group": "Repeatable tappers",
+   "text": "Needs {2} to tap and {1} for Hylda, so three mana a trigger. The deck runs cheaper ones.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Gavony Trapper": {
+   "group": "Repeatable tappers",
+   "text": "One mana, but {2} to tap. A backup copy of the effect if you want more early tappers.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Fan Bearer": {
+   "group": "Repeatable tappers",
+   "text": "The same as Gavony Trapper with one more power.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Burden of Guilt": {
+   "group": "Repeatable tappers",
+   "text": "One mana, then {1} taps the enchanted creature at any time. Not a creature, so it works at once. It only holds one creature and falls off if that creature leaves.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Nebelgast Beguiler": {
+   "group": "Repeatable tappers",
+   "text": "Cheap to use but five mana to cast.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Coeurl": {
+   "group": "Repeatable tappers",
+   "text": "{1}{W} to tap, plus {1} for Hylda. Slower than the tappers in the list.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "North Pole Patrol": {
+   "group": "Repeatable tappers",
+   "text": "Untaps a tapper for free or taps a creature for {3}. Good with Law-Rune Enforcer, slow alone.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Elven Raft-Steerer": {
+   "group": "Repeatable tappers",
+   "text": "One free tap for each land you play, two with a fetch land. It stops working once you run out of lands.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Grappling Kraken": {
+   "group": "Repeatable tappers",
+   "text": "A bigger Raft-Steerer that also stuns, but it costs six.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Ojutai Exemplars": {
+   "group": "Repeatable tappers",
+   "text": "A 4/4 that taps a creature for every noncreature spell and can dodge removal the same way. Close to making the list over Quiet Contemplation.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Aetherstorm Roc": {
+   "group": "Repeatable tappers",
+   "text": "Each Elemental gives energy, and two energy taps a defender on attack. It has to attack to work.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Sleep": {
+   "group": "Tap everything",
+   "text": "Four mana taps the whole team and keeps it down. Hylda triggers once per creature, but only if you have mana left to pay.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Tempest Caller": {
+   "group": "Tap everything",
+   "text": "Sleep on a body, without holding them down. Ultimecia does this and draws cards.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Subjugator Angel": {
+   "group": "Tap everything",
+   "text": "A six-mana flier that taps the team. Same slot as Ultimecia.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Icy Blast": {
+   "group": "Tap everything",
+   "text": "X taps at instant speed, but each Hylda trigger costs another {1}. Best late with a 4/4 Elemental in play.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Frost Titan": {
+   "group": "Finishers",
+   "text": "A 6/6 that taps a permanent every time it attacks and is hard to target. Kapsho Kitefins has the same cost and goes infinite, so it got the slot.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Summon: Shiva": {
+   "group": "Finishers",
+   "text": "Two taps with stuns, then draws a card for each tapped creature. An Elemental, so Master of Waves grows it.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Cavalier of Gales": {
+   "group": "Finishers",
+   "text": "A 5/5 flying Elemental that draws. Triple blue, and it does not tap anything.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Divine Visitation": {
+   "group": "Finishers",
+   "text": "Turns 4/4 Elementals into 4/4 flying Angels. Flying and vigilance for five mana is not enough on its own.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Cathars' Crusade": {
+   "group": "Finishers",
+   "text": "Grows the team for each Elemental. Strong when you are already winning.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Kira, Great Glass-Spinner": {
+   "group": "Off plan",
+   "text": "She counters the first spell or ability that targets each of your creatures each turn, including Solitary Sanctuary's counter and Slip Out the Back.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Lightning Greaves": {
+   "group": "Protecting Hylda",
+   "text": "Free haste for every tapper in turn, and Hylda does not need to be targeted. A second Swiftfoot Boots if she keeps dying.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Coldsteel Heart": {
+   "group": "Mana",
+   "text": "A two-mana rock. Cut for Palladium Myr, because a mana creature also runs the Intruder Alarm loop.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Fabled Passage": {
+   "group": "Mana",
+   "text": "Replaced by a fetch land that finds Hallowed Fountain untapped.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Bident of Thassa": {
+   "group": "Off plan",
+   "text": "Forces their creatures to attack, which taps them, but that does not count for Hylda. The draw needs your team to connect.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "The Phasing of Zhalfir": {
+   "group": "Off plan",
+   "text": "Its last chapter replaces each creature with a 2/2, which Hylda likes, but it destroys your own tappers too.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Oath of Teferi": {
+   "group": "Off plan",
+   "text": "Doubles planeswalker activations. With five planeswalkers it is often a five-mana blank.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Staff of Domination": {
+   "group": "Repeatable tappers",
+   "text": "Five mana for each tap once you count its untap. A mana sink that also draws, but slow.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Graviton, Fundamental Force": {
+   "group": "Repeatable tappers",
+   "text": "Taps on your second draw each turn. This deck draws one extra card at a time, so it fires on some turns only.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  }
+ },
+ "snapshots": {
+  "126": {
+   "846818b15128": [
+    "Abandoned Air Temple",
+    "Adarkar Wastes",
+    "Arashin Sunshield",
+    "Arcane Signet",
+    "Azorius Signet",
+    "Bovine Intervention",
+    "Captain America, Living Legend",
+    "Celestial Colonnade",
+    "Command Tower",
+    "Counterspell",
+    "Cryptic Command",
+    "Deserted Beach",
+    "Dreamshackle Geist",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth, Storm Slayer",
+    "Elvish Mariner",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Floodpits Drowner",
+    "Gadwick, the Wizened",
+    "Giant Killer",
+    "Glacial Fortress",
+    "Hallowed Fountain",
+    "Halo Fountain",
+    "Hengegate Pathway",
+    "Hylda of the Icy Crown",
+    "Hylda's Crown of Winter",
+    "Icewrought Sentry",
+    "Intruder Alarm",
+    "Island",
+    "Junk Winder",
+    "Kapsho Kitefins",
+    "Kiora Bests the Sea God",
+    "Law-Rune Enforcer",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Master of Waves",
+    "Minamo, School at Water's Edge",
+    "Mind Stone",
+    "Misty Rainforest",
+    "Mondrak, Glory Dominus",
+    "Mystic Sanctuary",
+    "Narcolepsy",
+    "Niblis of Frost",
+    "No More Lies",
+    "Ob Nixilis, the Ascended",
+    "Ornithopter of Paradise",
+    "Otawara, Soaring City",
+    "Palladium Myr",
+    "Plains",
+    "Polluted Delta",
+    "Pongify",
+    "Prairie Stream",
+    "Quake, Agent of S.H.I.E.L.D.",
+    "Quiet Contemplation",
+    "Raft Security Officer",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Rhystic Study",
+    "Ring of the Lucii",
+    "Scalding Tarn",
+    "Seachrome Coast",
+    "Sharae of Numbing Depths",
+    "Sigardian Priest",
+    "Slip Out the Back",
+    "Solitary Sanctuary",
+    "Split Up",
+    "Starting Town",
+    "Strix Serenade",
+    "Stroke of Midnight",
+    "Subcommander T'Pol",
+    "Suppression Ray",
+    "Swan Song",
+    "Swiftfoot Boots",
+    "Swords to Plowshares",
+    "Talisman of Progress",
+    "Teferi, Hero of Dominaria",
+    "Teferi, Time Raveler",
+    "Teferi, Who Slows the Sunset",
+    "The Wandering Emperor",
+    "The Wondrous Wasp",
+    "Three Steps Ahead",
+    "Time of Ice",
+    "Ultimecia, Temporal Threat",
+    "Unstoppable Plan",
+    "Verity Circle",
+    "Zhalfirin Decoy"
+   ]
+  }
+ },
+ "verdicts": {
+  "Cyclonic Rift": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "The One Ring": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Cavalier of Dawn": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Fractured Identity": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Path to Exile": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Harsh Annotation": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Ravenform": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Crib Swap": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Unwanted Remake": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Icy Manipulator": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Sterling Keykeeper": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Gavony Trapper": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Fan Bearer": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Burden of Guilt": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Nebelgast Beguiler": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Coeurl": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "North Pole Patrol": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Elven Raft-Steerer": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Grappling Kraken": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Ojutai Exemplars": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Aetherstorm Roc": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Sleep": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Tempest Caller": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Subjugator Angel": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Icy Blast": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Frost Titan": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Summon: Shiva": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Cavalier of Gales": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Divine Visitation": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Cathars' Crusade": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Kira, Great Glass-Spinner": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Lightning Greaves": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Coldsteel Heart": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Fabled Passage": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Bident of Thassa": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "The Phasing of Zhalfir": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Oath of Teferi": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Staff of Domination": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Graviton, Fundamental Force": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  }
+ }
+}

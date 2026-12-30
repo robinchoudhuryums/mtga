@@ -1,0 +1,119 @@
+#: name: Cold Shoulder
+#: format: Brawl
+#: colors: WU
+#: commander: Hylda of the Icy Crown
+#: tier: B — PROVISIONAL, unplayed. The measured floor is A, on interaction and card advantage. Held at B by two
+#: tier: weaknesses the floor cannot see: most tappers are small creatures that wait a turn before they work, and the
+#: tier: deck does far less while Hylda is off the battlefield. Re-grade after real games.
+#: plan: control
+#: protect: Intruder Alarm; Kapsho Kitefins; Junk Winder; Zhalfirin Decoy; Palladium Myr; Narcolepsy; Solitary Sanctuary; Icewrought Sentry; Elvish Mariner; Hylda's Crown of Winter
+#: archetype: 100-card Brawl, white-blue TAP CONTROL around Hylda of the Icy Crown: "Whenever you tap an untapped
+#: archetype: creature an opponent controls, you may pay {1}. When you do" make a 4/4 Elemental, grow the team, or scry 2
+#: archetype: and draw. Cheap repeatable tappers trigger her every turn, so the mana that holds a creature down also
+#: archetype: builds the board. Much of the removal swaps their best creature for a small token (Pongify, Bovine
+#: archetype: Intervention, Swan Song), which leaves something to tap. It wins with 4/4 Elementals.
+#: notes: Drafted 2026-12-30 from a full read of 406 white-blue cards that tap, stun or care about tapped creatures.
+#: notes: COMBO: Intruder Alarm untaps every creature whenever a creature enters. With Hylda and Alarm out, Zhalfirin
+#: notes: Decoy plus a mana creature (Palladium Myr, Ornithopter of Paradise) makes any number of 4/4s: tap their creature,
+#: notes: pay {1} from the mana creature, the new Elemental untaps everything, repeat. Kapsho Kitefins or Junk Winder does the
+#: notes: Decoy's job by itself. Law-Rune Enforcer or Sigardian Priest does it with Palladium Myr paying both costs.
+#: notes: It needs one opposing creature to tap, which is why the token-giving removal stays.
+#: notes: RULES TO REMEMBER: a stun counter alone does not trigger Hylda; the creature must go from untapped to tapped.
+#: notes: Law-Rune Enforcer cannot tap a token (mana value 0). Alarm also stops YOUR creatures untapping, so cast it
+#: notes: with a creature ready to follow. Elvish Mariner turns Hylda's scry 2 into two more taps, each a new trigger.
+#: notes: Captain America untaps each creature the first time it becomes tapped on your turn, and Unstoppable Plan untaps
+#: notes: all of them at your end step, so a tapper works on both players' turns.
+#: notes: LEFT OUT: Kira, Great Glass-Spinner counters this deck's own targeting (Solitary Sanctuary, Slip Out the Back).
+
+# Commander
+1 Hylda of the Icy Crown (WOE) 206
+
+# Nonland
+1 Arcane Signet (FRC) 20
+1 Azorius Signet (AA1) 1
+1 Talisman of Progress (AA1) 24
+1 Mind Stone (FIC) 353
+1 Palladium Myr (M21) 234
+1 Ring of the Lucii (FIN) 269
+1 Law-Rune Enforcer (WAR) 20
+1 Giant Killer (ELD) 14
+1 Sigardian Priest (SIR) 44
+1 Zhalfirin Decoy (J21) 162
+1 Raft Security Officer (MSH) 33
+1 Captain America, Living Legend (MSH) 210
+1 Arashin Sunshield (TDM) 3
+1 Hylda's Crown of Winter (WOE) 247
+1 Unstoppable Plan (DFT) 72
+1 Narcolepsy (JMP) 159
+1 Dreamshackle Geist (VOW) 58
+1 Elvish Mariner (LTR) 283
+1 Gadwick, the Wizened (ELD) 48
+1 Quiet Contemplation (KTK) 50
+1 Quake, Agent of S.H.I.E.L.D. (MSH) 32
+1 Niblis of Frost (PIO) 66
+1 Time of Ice (DOM) 70
+1 Solitary Sanctuary (WOE) 30
+1 Icewrought Sentry (WOE) 55
+1 Sharae of Numbing Depths (WOE) 213
+1 Verity Circle (RNA) 58
+1 Intruder Alarm (TLE) 15
+1 Halo Fountain (SNC) 15
+1 Kapsho Kitefins (J25) 318
+1 Junk Winder (J21) 204
+1 Master of Waves (PIO) 63
+1 Elspeth, Storm Slayer (TDM) 11
+1 Cryptic Command (IMA) 48
+1 Suppression Ray (MH3) 260
+1 Lost in the Maze (MKM) 64
+1 Ultimecia, Temporal Threat (FIN) 556
+1 Kiora Bests the Sea God (THB) 52
+1 Floodpits Drowner (DSK) 59
+1 The Wondrous Wasp (MSH) 84
+1 Subcommander T'Pol (TRK) 82
+1 Swords to Plowshares (FIC) 256
+1 Pongify (SOA) 20
+1 Rapid Hybridization (PIO) 70
+1 Bovine Intervention (OTJ) 6
+1 Ornithopter of Paradise (J25) 153
+1 Stroke of Midnight (FDN) 148
+1 Mondrak, Glory Dominus (ONE) 23
+1 Split Up (DSK) 32
+1 The Wandering Emperor (NEO) 42
+1 Ob Nixilis, the Ascended (FRC) 5
+1 Counterspell (MAR) 52
+1 Swan Song (HA3) 9
+1 Strix Serenade (MH3) 71
+1 No More Lies (MKM) 221
+1 Three Steps Ahead (OTJ) 75
+1 Rhystic Study (FCA) 31
+1 Teferi, Who Slows the Sunset (MID) 245
+1 Teferi, Time Raveler (WAR) 221
+1 Swiftfoot Boots (BRR) 58
+1 Slip Out the Back (SNC) 62
+1 Teferi, Hero of Dominaria (DOM) 207
+
+# Lands
+1 Hallowed Fountain (ECL) 265
+1 Flooded Strand (MH3) 220
+1 Adarkar Wastes (DMU) 243
+1 Floodfarm Verge (DSK) 259
+1 Deserted Beach (FRA) 176
+1 Glacial Fortress (XLN) 255
+1 Hengegate Pathway (KHM) 260
+1 Polluted Delta (MH3) 224
+1 Seachrome Coast (ONE) 258
+1 Prairie Stream (FIC) 413
+1 Command Tower (FRC) 22
+1 Mana Confluence (EOS) 25
+1 Reflecting Pool (FRC) 23
+1 Celestial Colonnade (WWK) 133
+1 Starting Town (FIN) 289
+1 Misty Rainforest (MH2) 250
+1 Scalding Tarn (MH2) 254
+1 Otawara, Soaring City (NEO) 271
+1 Eiganjo, Seat of the Empire (NEO) 268
+1 Minamo, School at Water's Edge (SDS) 27
+1 Abandoned Air Temple (TLA) 263
+1 Mystic Sanctuary (ELD) 247
+8 Island (TRK) 319
+7 Plains (TRK) 317
