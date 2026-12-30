@@ -80,7 +80,9 @@ Bolg's Company
 Bone-Cairn Butcher
 Boneclub Berserker
 Boneyard Desecrator
+Born to Drive
 Bosco, Just a Bear
+Bound in Gold
 Brass's Bounty
 Brazen Collector
 Breach the Multiverse
@@ -186,6 +188,7 @@ Encroaching Mycosynth
 Encumbered Reejerey
 End of the Hunt
 Enigma Drake
+Enlightened Tutor
 Entropic Battlecruiser
 Entrust the Spark
 Ephemerate
@@ -205,6 +208,7 @@ Fauna Shaman
 Fear of Isolation
 Fearsome Goblin Pair
 Fearsome Whelp
+Feather of Flight
 Felonious Rage
 Felothar, Dawn of the Abzan
 Festerleech
@@ -257,6 +261,7 @@ Goro-Goro and Satoru
 Goro-Goro, Disciple of Ryusei
 Gravelgill Scoundrel
 Great Ugly-Looking Goblin
+Greater Auramancy
 Green Goblin, Back for More
 Green Sun's Zenith
 Grievous Wound
@@ -276,6 +281,7 @@ Hecteyes
 Hedge Shredder
 Hei Bai, Forest Guardian
 Hei Bai, Spirit of Balance
+Heliod's Pilgrim
 Hellrider
 Herald of Eternal Dawn
 Herald of Secret Streams
@@ -375,6 +381,7 @@ Michelangelo, the Heart
 Mikaeus, the Lunarch
 Mind Transfer Protocol
 Miner's Guidewing
+Minion's Return
 Mirkwood Pathmaker
 Mistbreath Elder
 Misty Mountains Raider
@@ -485,6 +492,7 @@ Rikku, Resourceful Guardian
 Rise of the Dark Realms
 Rise of the Varmints
 Riverchurn Monument
+Robotics Mastery
 Rockalanche
 Rustler Rampage
 Ruthless Waterbender
@@ -619,6 +627,7 @@ Ulder Ravengard, Marshal
 Ultron Drone
 Umbral Collar Zealot
 Underwater Tunnel // Slimy Aquarium
+Unholy Indenture
 United Front
 Universal Automaton
 Unnatural Growth
@@ -673,4 +682,5 @@ Y'shtola Rhul
 Yenna, Redtooth Regent
 Zagras, Thief of Heartbeats
 Zhao, the Moon Slayer
+Zoetic Glyph
 Zurgo, Thunder's Decree
