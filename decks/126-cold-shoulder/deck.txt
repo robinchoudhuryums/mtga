@@ -46,7 +46,9 @@
 #: notes: it gets +2/+1 for EACH creature you tap, those taps also clear its path, and vigilance keeps it as a blocker.
 #: notes: OWNER'S SWAPS 2026-12-30: North Pole Patrol for No More Lies (it untaps a land for mana, a tapper, or The One
 #: notes: Ring) and Urza, Lord High Artificer for Azorius Signet (every artifact makes blue mana; his Construct pays for
-#: notes: Hylda at once and completes the Intruder Alarm combo). That leaves three two-mana accelerants: watch for slow starts.
+#: notes: Hylda at once and completes the Intruder Alarm combo). Then Kykar for Rapid Hybridization (a second Namor that can
+#: notes: also blink Hylda), Esper Sentinel for Rapier Wit, and Ornithopter of Paradise for Ring of the Lucii (back to four
+#: notes: two-mana accelerants). If cheap answers run short, bring back Rapid Hybridization first.
 #: notes: Kiora Bests the Sea God is KEPT by the owner: chapter II taps their whole board in one go.
 
 # Commander
@@ -58,7 +60,7 @@
 1 Talisman of Progress (AA1) 24
 1 The Mind Stone (MSH) 21
 1 Palladium Myr (M21) 234
-1 Ring of the Lucii (FIN) 269
+1 Ornithopter of Paradise (J25) 153
 1 Law-Rune Enforcer (WAR) 20
 1 Giant Killer (ELD) 14
 1 Sigardian Priest (SIR) 44
@@ -96,7 +98,7 @@
 1 Subcommander T'Pol (TRK) 82
 1 Cyclonic Rift (SOA) 14
 1 Pongify (SOA) 20
-1 Rapid Hybridization (PIO) 70
+1 Kykar, Zephyr Awakener (FDN) 122
 1 Bovine Intervention (OTJ) 6
 1 Lavinia, Azorius Renegade (RNA) 189
 1 Stroke of Midnight (FDN) 148
@@ -114,7 +116,7 @@
 1 Teferi, Time Raveler (WAR) 221
 1 Gold-Forged Thopteryx (MAT) 31
 1 The Eagles Are Coming! (HOB) 12
-1 Rapier Wit (SOS) 28
+1 Esper Sentinel (J21) 75
 
 # Lands
 1 Hallowed Fountain (ECL) 265

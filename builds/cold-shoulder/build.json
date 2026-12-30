@@ -1073,6 +1073,26 @@
    "name": "Azorius Signet",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Rapid Hybridization",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ring of the Lucii",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sink into Stupor // Soporific Springs",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Windswept Heath",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1106,9 +1126,9 @@
   },
   "Path to Exile": {
    "group": "Removal that leaves a body",
-   "text": "One-mana exile. It gives them a land instead of a creature, so Pongify and Rapid Hybridization fit Hylda better.",
+   "text": "One-mana exile. It gives them a land instead of a creature, so Pongify fits Hylda better. The best upgrade if you want a second one-mana answer again.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "842fa88f15a3"
    }
   },
   "Harsh Annotation": {
@@ -1211,9 +1231,9 @@
   },
   "Ojutai Exemplars": {
    "group": "Repeatable tappers",
-   "text": "In the deck since December 30. A 4/4 that taps a creature for each of the 35 noncreature spells here, and it can exile itself to dodge removal.",
+   "text": "In the deck since December 30. A 4/4 that taps a creature for each of the 32 noncreature spells here, and it can exile itself to dodge removal.",
    "graded_at": {
-    "126": "6d2d8d904127"
+    "126": "842fa88f15a3"
    }
   },
   "Aetherstorm Roc": {
@@ -1407,9 +1427,9 @@
   },
   "Search for Glory": {
    "group": "Card draw",
-   "text": "Three mana to find any legend, Saga or snow card. The deck has 19 legends besides Hylda, including The One Ring, Urza, Mondrak and Sharae. It cannot find Roaming Throne, Spark Double or Intruder Alarm. Good, but Kykar and Ornithopter of Paradise do more with the two easiest cuts.",
+   "text": "Three mana to find any legend, Saga or snow card. The deck has 19 legends besides Hylda, including The One Ring, Urza, Mondrak and Sharae. It cannot find Roaming Throne, Spark Double or Intruder Alarm. Good, but the easy cuts are gone now.",
    "graded_at": {
-    "126": "6d2d8d904127"
+    "126": "842fa88f15a3"
    }
   },
   "Ascendant Spirit": {
@@ -1484,9 +1504,9 @@
   },
   "Inniaz, the Gale Force": {
    "group": "Fliers and birds",
-   "text": "Needs three fliers attacking, and the deck has five.",
+   "text": "Needs three fliers attacking, and the deck has seven.",
    "graded_at": {
-    "126": "fd94c1414533"
+    "126": "842fa88f15a3"
    }
   },
   "Azorius Charm": {
@@ -1526,9 +1546,9 @@
   },
   "Harbin, Vanguard Aviator": {
    "group": "Soldiers",
-   "text": "Needs five attacking Soldiers, and the deck has only five in total.",
+   "text": "Needs five attacking Soldiers, and the deck has only seven in total.",
    "graded_at": {
-    "126": "fd94c1414533"
+    "126": "842fa88f15a3"
    }
   },
   "Lavinia, Azorius Renegade": {
@@ -1568,9 +1588,9 @@
   },
   "Skycat Sovereign": {
    "group": "Fliers and birds",
-   "text": "Four mana for a 1/1 flier. The deck has five fliers to grow it.",
+   "text": "Four mana for a 1/1 flier. The deck has seven fliers to grow it.",
    "graded_at": {
-    "126": "fd94c1414533"
+    "126": "842fa88f15a3"
    }
   },
   "Spider-Woman, Stunning Savior": {
@@ -1610,9 +1630,9 @@
   },
   "Ace Flockbringer": {
    "group": "Fliers and birds",
-   "text": "In the deck since December 30. Casting any of 23 nonflying creatures here puts a flying copy in your hand, once a turn. With Spark Double, Roaming Throne and Sharae in the deck that is a strong extra card nearly every turn. Casting Hylda even gives you a spare Hylda with no commander tax.",
+   "text": "In the deck since December 30. Casting any of 24 nonflying creatures here puts a flying copy in your hand, once a turn. With Spark Double, Roaming Throne and Sharae in the deck that is a strong extra card nearly every turn. Casting Hylda even gives you a spare Hylda with no commander tax.",
    "graded_at": {
-    "126": "6d2d8d904127"
+    "126": "842fa88f15a3"
    }
   },
   "Alquist Proft, Master Sleuth": {
@@ -1659,9 +1679,9 @@
   },
   "Namor, Atlantean King": {
    "group": "Untap and flash",
-   "text": "In the deck since December 30. Every noncreature spell, 35 here, makes a 1/1. Each one switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm.",
+   "text": "In the deck since December 30. Every noncreature spell, 32 here, makes a 1/1. Each one switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm.",
    "graded_at": {
-    "126": "6d2d8d904127"
+    "126": "842fa88f15a3"
    }
   },
   "Resplendent Griffin": {
@@ -1771,9 +1791,9 @@
   },
   "Thunderclap Wyvern": {
    "group": "Fliers and birds",
-   "text": "Pumps fliers, and the deck has five.",
+   "text": "Pumps fliers, and the deck has seven.",
    "graded_at": {
-    "126": "fd94c1414533"
+    "126": "842fa88f15a3"
    }
   },
   "War Machine, James Rhodes": {
@@ -1785,9 +1805,9 @@
   },
   "Yotian Tactician": {
    "group": "Soldiers",
-   "text": "Pumps Soldiers, and the deck has five.",
+   "text": "Pumps Soldiers, and the deck has seven.",
    "graded_at": {
-    "126": "fd94c1414533"
+    "126": "842fa88f15a3"
    }
   },
   "Constable Odo": {
@@ -1827,9 +1847,9 @@
   },
   "Tura Kennerüd, Skyknight": {
    "group": "Finishers",
-   "text": "A Soldier for each instant or sorcery, 13 here. Namor, already in the deck, costs less and counts all 35 noncreature spells.",
+   "text": "A Soldier for each instant or sorcery, 11 here. Namor, already in the deck, costs less and counts all 32 noncreature spells.",
    "graded_at": {
-    "126": "6d2d8d904127"
+    "126": "842fa88f15a3"
    }
   },
   "Bard, King of Dale": {
@@ -1960,9 +1980,9 @@
   },
   "Skystrike Officer": {
    "group": "Soldiers",
-   "text": "Draws by tapping three Soldiers. The deck has five, and two of them are tappers.",
+   "text": "Draws by tapping three Soldiers. The deck has seven, and three of them are tappers.",
    "graded_at": {
-    "126": "fd94c1414533"
+    "126": "842fa88f15a3"
    }
   },
   "Sure-Footed Infiltrator": {
@@ -1981,9 +2001,9 @@
   },
   "Set Phasers to . . .": {
    "group": "One-shot taps",
-   "text": "One mana at instant speed taps and stuns, so {W} plus {1} is a 4/4. Rapier Wit, already in the deck, costs one more and draws a card.",
+   "text": "One mana at instant speed taps and stuns, so {W} plus {1} is a 4/4. The best one-shot tap to add now that Rapier Wit is out.",
    "graded_at": {
-    "126": "14ad95840411"
+    "126": "842fa88f15a3"
    }
   },
   "Collector's Case": {
@@ -2064,17 +2084,17 @@
    }
   },
   "Rapier Wit": {
-   "group": "One-shot taps",
-   "text": "In the deck since December 30. Taps a creature and draws a card for two mana. With Hylda it is a 4/4 and a card for three. On your own turn it stuns too.",
+   "group": "Cut from the deck",
+   "text": "Cut for Esper Sentinel on December 30. Two mana to tap a creature and draw a card, at instant speed.",
    "graded_at": {
-    "126": "14ad95840411"
+    "126": "842fa88f15a3"
    }
   },
   "Rimefur Reindeer": {
    "group": "Repeatable tappers",
-   "text": "Taps when an enchantment enters, and the deck has ten. Quake does it for 35 spells.",
+   "text": "Taps when an enchantment enters, and the deck has ten. Quake does it for 32 spells.",
    "graded_at": {
-    "126": "6d2d8d904127"
+    "126": "842fa88f15a3"
    }
   },
   "Supernatural Rescue": {
@@ -2107,9 +2127,9 @@
   },
   "Jackdaw Savior": {
    "group": "Fliers and birds",
-   "text": "Needs fliers dying, and the deck has five.",
+   "text": "Needs fliers dying, and the deck has seven.",
    "graded_at": {
-    "126": "fd94c1414533"
+    "126": "842fa88f15a3"
    }
   },
   "Eagle of the Great Shelf": {
@@ -2170,16 +2190,16 @@
   },
   "Watcher of the Spheres": {
    "group": "Fliers and birds",
-   "text": "Makes fliers cheaper, and the deck has five.",
+   "text": "Makes fliers cheaper, and the deck has seven.",
    "graded_at": {
-    "126": "fd94c1414533"
+    "126": "842fa88f15a3"
    }
   },
   "Kykar, Zephyr Awakener": {
    "group": "Untap and flash",
-   "text": "A second Namor: each of 35 noncreature spells makes a 1/1 flier, which switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm. It can blink Hylda away from removal instead. Costs one more than Namor. Faramir is the best cut.",
+   "text": "In the deck since December 30. A second Namor: each of 32 noncreature spells makes a 1/1 flier, which switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm. It can blink Hylda away from removal instead.",
    "graded_at": {
-    "126": "6d2d8d904127"
+    "126": "842fa88f15a3"
    }
   },
   "Old Thrush": {
@@ -2191,9 +2211,9 @@
   },
   "Jhoira's Familiar": {
    "group": "Mana",
-   "text": "Discounts 27 cards here by {1}, for four mana.",
+   "text": "Discounts 30 cards here by {1}, for four mana.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "842fa88f15a3"
    }
   },
   "Odric, Lunarch Marshal": {
@@ -2254,9 +2274,9 @@
   },
   "Teferi, Hero of Dominaria": {
    "group": "Cut from the deck",
-   "text": "Cut for Rapier Wit on December 30. A strong card that draws and removes, but it taps nothing, and four planeswalkers remain.",
+   "text": "Cut early on December 30. A strong card that draws and removes, but it taps nothing, and four planeswalkers remain.",
    "graded_at": {
-    "126": "14ad95840411"
+    "126": "842fa88f15a3"
    }
   },
   "Three Steps Ahead": {
@@ -2352,9 +2372,9 @@
   },
   "Esper Sentinel": {
    "group": "Card draw",
-   "text": "One mana, and it draws or taxes on the opponent's first noncreature spell each turn. Hylda's counter mode makes the tax larger.",
+   "text": "In the deck since December 30. One mana, and it draws or taxes on the opponent's first noncreature spell each turn. +1/+1 counters raise the tax, Urza can tap it for mana, and Roaming Throne doubles it.",
    "graded_at": {
-    "126": "f5ca57a287bc"
+    "126": "842fa88f15a3"
    }
   },
   "Mother of Runes": {
@@ -2435,10 +2455,10 @@
    }
   },
   "Ornithopter of Paradise": {
-   "group": "Cut from the deck",
-   "text": "Cut for Lavinia on December 30, and worth bringing back. The deck is down to three two-mana accelerants, and seven effects here untap a mana creature. It is an artifact for Urza and an Intruder Alarm combo piece. Ring of the Lucii is the best cut.",
+   "group": "Mana",
+   "text": "In the deck since December 30. A two-mana creature that makes any colour. Eight effects here untap it, Urza counts it as an artifact, and it completes the Intruder Alarm combo with Zhalfirin Decoy or Kapsho Kitefins.",
    "graded_at": {
-    "126": "6d2d8d904127"
+    "126": "842fa88f15a3"
    }
   },
   "Ultimecia, Temporal Threat": {
@@ -2457,9 +2477,9 @@
   },
   "Niblis of Frost": {
    "group": "Cut from the deck",
-   "text": "Cut for Ojutai Exemplars on December 30. It holds a creature down for an extra turn, but only an instant or sorcery triggers it, and there are 13.",
+   "text": "Cut for Ojutai Exemplars on December 30. It holds a creature down for an extra turn, but only an instant or sorcery triggers it, and there are 11.",
    "graded_at": {
-    "126": "6d2d8d904127"
+    "126": "842fa88f15a3"
    }
   },
   "Halo Fountain": {
@@ -2492,23 +2512,23 @@
   },
   "Geist of Saint Thalia": {
    "group": "Mana",
-   "text": "Makes 30 of the 35 noncreature spells here cost {1} less, on a two-mana flier. It does not help cast Hylda or your other creatures, so it goes beside the rocks and does not replace one.",
+   "text": "Makes 28 of the 32 noncreature spells here cost {1} less, on a two-mana flier. It does not help cast Hylda or your other creatures, so it goes beside the rocks and does not replace one.",
    "graded_at": {
-    "126": "6d2d8d904127"
+    "126": "842fa88f15a3"
    }
   },
   "Urza, Lord High Artificer": {
    "group": "Mana",
-   "text": "In the deck since December 30. Every untapped artifact makes blue mana, and the deck has 11 plus the Construct he brings. The Construct makes mana the turn he lands, which pays for Hylda and completes the Intruder Alarm combo. He is Human, so Roaming Throne gives two Constructs.",
+   "text": "In the deck since December 30. Every untapped artifact makes blue mana, and the deck has 12 plus the Construct he brings. The Construct makes mana the turn he lands, which pays for Hylda and completes the Intruder Alarm combo. He is Human, so Roaming Throne gives two Constructs.",
    "graded_at": {
-    "126": "6d2d8d904127"
+    "126": "842fa88f15a3"
    }
   },
   "Bronze Walrus": {
    "group": "Mana",
    "text": "A three-mana creature that makes any colour. Its scry 2 becomes two taps with Elvish Mariner. The next mana creature after Ornithopter of Paradise.",
    "graded_at": {
-    "126": "451f08f665ba"
+    "126": "842fa88f15a3"
    }
   },
   "Alloy Myr": {
@@ -2520,9 +2540,9 @@
   },
   "Page, Loose Leaf": {
    "group": "Mana",
-   "text": "A two-mana creature that makes colourless mana, which is enough to pay Hylda. Ornithopter of Paradise makes any colour and flies.",
+   "text": "A two-mana creature that makes colourless mana, which is enough to pay Hylda. Ornithopter of Paradise, already in the deck, makes any colour and flies.",
    "graded_at": {
-    "126": "451f08f665ba"
+    "126": "842fa88f15a3"
    }
   },
   "Omen Hawker": {
@@ -2544,6 +2564,34 @@
    "text": "Cut for Urza on December 30. A two-mana rock that needs {1} before it makes mana. Bring it back if the deck feels slow to reach Hylda.",
    "graded_at": {
     "126": "6d2d8d904127"
+   }
+  },
+  "Rapid Hybridization": {
+   "group": "Cut from the deck",
+   "text": "Cut for Kykar on December 30. One mana destroys any creature and leaves a 3/3 for Hylda to tap. The first card to bring back if the deck runs short of cheap answers.",
+   "graded_at": {
+    "126": "842fa88f15a3"
+   }
+  },
+  "Ring of the Lucii": {
+   "group": "Cut from the deck",
+   "text": "Cut for Ornithopter of Paradise on December 30. A four-mana rock whose tap costs {2} and gives up the two mana it would have made.",
+   "graded_at": {
+    "126": "842fa88f15a3"
+   }
+  },
+  "Sink into Stupor // Soporific Springs": {
+   "group": "Mana",
+   "text": "Plays as a blue land, or returns a spell or nonland permanent to their hand for three mana. In place of one Snow-Covered Plains it leaves your mana as good as before and adds a piece of interaction.",
+   "graded_at": {
+    "126": "842fa88f15a3"
+   }
+  },
+  "Windswept Heath": {
+   "group": "Mana",
+   "text": "A fifth fetch land, which finds Hallowed Fountain, Prairie Stream or a Plains. In place of one Snow-Covered Island it makes cards castable on time 0.3 points more often. A very small gain.",
+   "graded_at": {
+    "126": "842fa88f15a3"
    }
   }
  },
@@ -3260,6 +3308,95 @@
     "Verity Circle",
     "Virtue of Loyalty // Ardenvale Fealty",
     "Zhalfirin Decoy"
+   ],
+   "842fa88f15a3": [
+    "Abandoned Air Temple",
+    "Ace Flockbringer",
+    "Adarkar Wastes",
+    "Arcane Signet",
+    "Bovine Intervention",
+    "Captain America, Living Legend",
+    "Celestial Colonnade",
+    "Command Tower",
+    "Consider the Prime Directive",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Dazzling Theater // Prop Room",
+    "Deserted Beach",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth, Storm Slayer",
+    "Elvish Mariner",
+    "Esper Sentinel",
+    "Faramir, Prince of Ithilien",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Frost Titan",
+    "Gadwick, the Wizened",
+    "Giant Killer",
+    "Glacial Fortress",
+    "Gold-Forged Thopteryx",
+    "Hallowed Fountain",
+    "Hengegate Pathway",
+    "Hylda of the Icy Crown",
+    "Hylda's Crown of Winter",
+    "Icebind Pillar",
+    "Icewrought Sentry",
+    "Intruder Alarm",
+    "Junk Winder",
+    "Kapsho Kitefins",
+    "Kiora Bests the Sea God",
+    "Kykar, Zephyr Awakener",
+    "Lavinia, Azorius Renegade",
+    "Law-Rune Enforcer",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Minamo, School at Water's Edge",
+    "Misty Rainforest",
+    "Mondrak, Glory Dominus",
+    "Mystic Sanctuary",
+    "Namor, Atlantean King",
+    "Narcolepsy",
+    "North Pole Patrol",
+    "Ojutai Exemplars",
+    "Ornithopter of Paradise",
+    "Otawara, Soaring City",
+    "Palladium Myr",
+    "Polluted Delta",
+    "Pongify",
+    "Prairie Stream",
+    "Quake, Agent of S.H.I.E.L.D.",
+    "Reflecting Pool",
+    "Rhystic Study",
+    "Roaming Throne",
+    "Scalding Tarn",
+    "Seachrome Coast",
+    "Sharae of Numbing Depths",
+    "Sigardian Priest",
+    "Snow-Covered Island",
+    "Snow-Covered Plains",
+    "Solitary Sanctuary",
+    "Spark Double",
+    "Split Up",
+    "Starting Town",
+    "Strix Serenade",
+    "Stroke of Midnight",
+    "Subcommander T'Pol",
+    "Swan Song",
+    "Talisman of Progress",
+    "Teferi, Time Raveler",
+    "Teferi, Who Slows the Sunset",
+    "The Eagles Are Coming!",
+    "The Mind Stone",
+    "The One Ring",
+    "The Wandering Emperor",
+    "The Wondrous Wasp",
+    "Thousand-Year Elixir",
+    "Unstoppable Plan",
+    "Urza, Lord High Artificer",
+    "Verity Circle",
+    "Virtue of Loyalty // Ardenvale Fealty",
+    "Zhalfirin Decoy"
    ]
   }
  },
@@ -3291,7 +3428,7 @@
   "Path to Exile": {
    "H": {
     "m": "★★",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "842fa88f15a3"
    }
   },
   "Harsh Annotation": {
@@ -3549,7 +3686,7 @@
   "Search for Glory": {
    "H": {
     "m": "★★",
-    "graded_at": "6d2d8d904127"
+    "graded_at": "842fa88f15a3"
    }
   },
   "Ascendant Spirit": {
@@ -4041,7 +4178,7 @@
   "Set Phasers to . . .": {
    "H": {
     "m": "★★",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "842fa88f15a3"
    }
   },
   "Collector's Case": {
@@ -4112,8 +4249,8 @@
   },
   "Rapier Wit": {
    "H": {
-    "m": "★★★",
-    "graded_at": "f3377f880cb1"
+    "m": "★★",
+    "graded_at": "842fa88f15a3"
    }
   },
   "Rimefur Reindeer": {
@@ -4209,7 +4346,7 @@
   "Kykar, Zephyr Awakener": {
    "H": {
     "m": "★★★",
-    "graded_at": "6d2d8d904127"
+    "graded_at": "842fa88f15a3"
    }
   },
   "Old Thrush": {
@@ -4221,7 +4358,7 @@
   "Jhoira's Familiar": {
    "H": {
     "m": "◇",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "842fa88f15a3"
    }
   },
   "Odric, Lunarch Marshal": {
@@ -4275,7 +4412,7 @@
   "Teferi, Hero of Dominaria": {
    "H": {
     "m": "★★",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "842fa88f15a3"
    }
   },
   "Three Steps Ahead": {
@@ -4359,7 +4496,7 @@
   "Esper Sentinel": {
    "H": {
     "m": "★★",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "842fa88f15a3"
    }
   },
   "Mother of Runes": {
@@ -4431,7 +4568,7 @@
   "Ornithopter of Paradise": {
    "H": {
     "m": "★★★",
-    "graded_at": "6d2d8d904127"
+    "graded_at": "842fa88f15a3"
    }
   },
   "Ultimecia, Temporal Threat": {
@@ -4485,13 +4622,13 @@
   "Urza, Lord High Artificer": {
    "H": {
     "m": "★★★",
-    "graded_at": "6d2d8d904127"
+    "graded_at": "842fa88f15a3"
    }
   },
   "Bronze Walrus": {
    "H": {
     "m": "★",
-    "graded_at": "451f08f665ba"
+    "graded_at": "842fa88f15a3"
    }
   },
   "Alloy Myr": {
@@ -4503,7 +4640,7 @@
   "Page, Loose Leaf": {
    "H": {
     "m": "★",
-    "graded_at": "451f08f665ba"
+    "graded_at": "842fa88f15a3"
    }
   },
   "Omen Hawker": {
@@ -4522,6 +4659,30 @@
    "H": {
     "m": "★★",
     "graded_at": "6d2d8d904127"
+   }
+  },
+  "Rapid Hybridization": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "842fa88f15a3"
+   }
+  },
+  "Ring of the Lucii": {
+   "H": {
+    "m": "★",
+    "graded_at": "842fa88f15a3"
+   }
+  },
+  "Sink into Stupor // Soporific Springs": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "842fa88f15a3"
+   }
+  },
+  "Windswept Heath": {
+   "H": {
+    "m": "★",
+    "graded_at": "842fa88f15a3"
    }
   }
  }

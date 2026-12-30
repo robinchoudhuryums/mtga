@@ -1061,6 +1061,7 @@
  "Shimmerdrift Vale": [],
  "Shinechaser": [],
  "Sigardian Priest": [],
+ "Sink into Stupor // Soporific Springs": [],
  "Skycat Sovereign": [],
  "Skystrike Officer": [],
  "Sleep": [],
@@ -1707,6 +1708,30 @@
  "Watcher of the Spheres": [],
  "Whirler Rogue": [],
  "Will, Scion of Peace": [],
+ "Windswept Heath": [
+  {
+   "a": "Yeong-Hao Han",
+   "art": "https://cards.scryfall.io/art_crop/front/e/7/e7b28650-cddc-4878-b1d1-b5a764f4df49.jpg?1783939042",
+   "cn": "248",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/7/e7b28650-cddc-4878-b1d1-b5a764f4df49.jpg?1783939042",
+   "r": "R",
+   "set": "KTK",
+   "sn": "Khans of Tarkir",
+   "y": "2014"
+  },
+  {
+   "a": "Alexander Forssberg",
+   "art": "https://cards.scryfall.io/art_crop/front/b/d/bd1d13f7-fd38-4f0b-a8e0-1eac78668117.jpg?1783911233",
+   "cn": "235",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/d/bd1d13f7-fd38-4f0b-a8e0-1eac78668117.jpg?1783911233",
+   "r": "R",
+   "set": "MH3",
+   "sn": "Modern Horizons 3",
+   "y": "2024"
+  }
+ ],
  "Wingblade Disciple": [],
  "Yotian Tactician": [],
  "Zhalfirin Decoy": []
