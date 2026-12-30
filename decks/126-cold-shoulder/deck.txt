@@ -40,6 +40,8 @@
 #: notes: without the legend rule. Thousand-Year Elixir lets tappers work the turn they land and untaps one a turn. The
 #: notes: One Ring untaps with Unstoppable Plan at your end step. Ojutai Exemplars taps on any noncreature spell. They
 #: notes: replaced Ultimecia, Ob Nixilis, Floodpits Drowner, Halo Fountain and Niblis of Frost.
+#: notes: Ace Flockbringer then came in for Raft Security Officer: once a turn, a creature cast without flying puts a
+#: notes: flying copy of itself in your hand.
 #: notes: Kiora Bests the Sea God is KEPT by the owner: chapter II taps their whole board in one go.
 
 # Commander
@@ -56,7 +58,7 @@
 1 Giant Killer (ELD) 14
 1 Sigardian Priest (SIR) 44
 1 Zhalfirin Decoy (J21) 162
-1 Raft Security Officer (MSH) 33
+1 Ace Flockbringer (YBLB) 20
 1 Captain America, Living Legend (MSH) 210
 1 Icebind Pillar (KHM) 62
 1 Hylda's Crown of Winter (WOE) 247

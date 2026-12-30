@@ -1023,6 +1023,11 @@
    "name": "Floodpits Drowner",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Raft Security Officer",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1203,9 +1208,9 @@
   },
   "Frost Titan": {
    "group": "Finishers",
-   "text": "A 6/6 that taps a permanent every time it attacks and is hard to target. Kapsho Kitefins has the same cost and goes infinite, so it got the slot.",
+   "text": "A 6/6 that locks down a permanent when it enters and each time it attacks, and is hard to target. A good closer now that Ob Nixilis is out. It taps once a turn, so it does less for Hylda than the cheap tappers. Suppression Ray is the best cut for it.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "fd94c1414533"
    }
   },
   "Summon: Shiva": {
@@ -1357,9 +1362,9 @@
   },
   "Search for Glory": {
    "group": "Card draw",
-   "text": "Three mana to find any legend, Saga or snow card. The deck has 18 legends, now including The One Ring, plus Hylda's Crown, Mondrak, Sharae and Captain America. It cannot find Roaming Throne, Spark Double or Intruder Alarm. Raft Security Officer makes room.",
+   "text": "Three mana to find any legend, Saga or snow card. The deck has 18 legends, now including The One Ring, plus Hylda's Crown, Mondrak, Sharae and Captain America. It cannot find Roaming Throne, Spark Double or Intruder Alarm. Icewrought Sentry is the best cut for it.",
    "graded_at": {
-    "126": "f3377f880cb1"
+    "126": "fd94c1414533"
    }
   },
   "Ascendant Spirit": {
@@ -1434,9 +1439,9 @@
   },
   "Inniaz, the Gale Force": {
    "group": "Fliers and birds",
-   "text": "Needs three fliers attacking, and the deck has four.",
+   "text": "Needs three fliers attacking, and the deck has five.",
    "graded_at": {
-    "126": "f3377f880cb1"
+    "126": "fd94c1414533"
    }
   },
   "Azorius Charm": {
@@ -1476,9 +1481,9 @@
   },
   "Harbin, Vanguard Aviator": {
    "group": "Soldiers",
-   "text": "Needs five attacking Soldiers, and the deck has six in total, most of them tappers.",
+   "text": "Needs five attacking Soldiers, and the deck has only five in total.",
    "graded_at": {
-    "126": "f5ca57a287bc"
+    "126": "fd94c1414533"
    }
   },
   "Lavinia, Azorius Renegade": {
@@ -1518,9 +1523,9 @@
   },
   "Skycat Sovereign": {
    "group": "Fliers and birds",
-   "text": "Four mana for a 1/1 flier. The deck has four fliers to grow it.",
+   "text": "Four mana for a 1/1 flier. The deck has five fliers to grow it.",
    "graded_at": {
-    "126": "f3377f880cb1"
+    "126": "fd94c1414533"
    }
   },
   "Spider-Woman, Stunning Savior": {
@@ -1560,9 +1565,9 @@
   },
   "Ace Flockbringer": {
    "group": "Fliers and birds",
-   "text": "Casting any of 21 nonflying creatures here puts a flying copy in your hand, once a turn. With Spark Double, Roaming Throne and Sharae in the deck that is a strong extra card nearly every turn. Casting Hylda even gives you a spare Hylda with no commander tax. Icewrought Sentry makes room.",
+   "text": "In the deck since December 30. Casting any of 20 nonflying creatures here puts a flying copy in your hand, once a turn. With Spark Double, Roaming Throne and Sharae in the deck that is a strong extra card nearly every turn. Casting Hylda even gives you a spare Hylda with no commander tax.",
    "graded_at": {
-    "126": "f3377f880cb1"
+    "126": "fd94c1414533"
    }
   },
   "Alquist Proft, Master Sleuth": {
@@ -1721,9 +1726,9 @@
   },
   "Thunderclap Wyvern": {
    "group": "Fliers and birds",
-   "text": "Pumps fliers, and the deck has four.",
+   "text": "Pumps fliers, and the deck has five.",
    "graded_at": {
-    "126": "f3377f880cb1"
+    "126": "fd94c1414533"
    }
   },
   "War Machine, James Rhodes": {
@@ -1735,9 +1740,9 @@
   },
   "Yotian Tactician": {
    "group": "Soldiers",
-   "text": "Pumps Soldiers, and the deck has six.",
+   "text": "Pumps Soldiers, and the deck has five.",
    "graded_at": {
-    "126": "f5ca57a287bc"
+    "126": "fd94c1414533"
    }
   },
   "Constable Odo": {
@@ -1910,9 +1915,9 @@
   },
   "Skystrike Officer": {
    "group": "Soldiers",
-   "text": "Draws by tapping three Soldiers. The deck has six, and three of them are tappers.",
+   "text": "Draws by tapping three Soldiers. The deck has five, and two of them are tappers.",
    "graded_at": {
-    "126": "f5ca57a287bc"
+    "126": "fd94c1414533"
    }
   },
   "Sure-Footed Infiltrator": {
@@ -2057,9 +2062,9 @@
   },
   "Jackdaw Savior": {
    "group": "Fliers and birds",
-   "text": "Needs fliers dying, and the deck has four.",
+   "text": "Needs fliers dying, and the deck has five.",
    "graded_at": {
-    "126": "f3377f880cb1"
+    "126": "fd94c1414533"
    }
   },
   "Eagle of the Great Shelf": {
@@ -2120,9 +2125,9 @@
   },
   "Watcher of the Spheres": {
    "group": "Fliers and birds",
-   "text": "Makes fliers cheaper, and the deck has four.",
+   "text": "Makes fliers cheaper, and the deck has five.",
    "graded_at": {
-    "126": "f3377f880cb1"
+    "126": "fd94c1414533"
    }
   },
   "Kykar, Zephyr Awakener": {
@@ -2424,6 +2429,13 @@
    "text": "Cut for Thousand-Year Elixir on December 30, a cut you had marked. A two-mana flash creature that taps and stuns once, then shuffles that creature away later.",
    "graded_at": {
     "126": "f3377f880cb1"
+   }
+  },
+  "Raft Security Officer": {
+   "group": "Cut from the deck",
+   "text": "Cut for Ace Flockbringer on December 30. A two-mana tapper that costs {1} to use on small creatures and {2} on anything with power 4 or more.",
+   "graded_at": {
+    "126": "fd94c1414533"
    }
   }
  },
@@ -2873,6 +2885,95 @@
     "Verity Circle",
     "Virtue of Loyalty // Ardenvale Fealty",
     "Zhalfirin Decoy"
+   ],
+   "fd94c1414533": [
+    "Abandoned Air Temple",
+    "Ace Flockbringer",
+    "Adarkar Wastes",
+    "Arcane Signet",
+    "Azorius Signet",
+    "Bovine Intervention",
+    "Captain America, Living Legend",
+    "Celestial Colonnade",
+    "Command Tower",
+    "Consider the Prime Directive",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Dazzling Theater // Prop Room",
+    "Deserted Beach",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth, Storm Slayer",
+    "Elvish Mariner",
+    "Faramir, Prince of Ithilien",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Gadwick, the Wizened",
+    "Giant Killer",
+    "Glacial Fortress",
+    "Gold-Forged Thopteryx",
+    "Hallowed Fountain",
+    "Hengegate Pathway",
+    "Hylda of the Icy Crown",
+    "Hylda's Crown of Winter",
+    "Icebind Pillar",
+    "Icewrought Sentry",
+    "Intruder Alarm",
+    "Junk Winder",
+    "Kapsho Kitefins",
+    "Kiora Bests the Sea God",
+    "Lavinia, Azorius Renegade",
+    "Law-Rune Enforcer",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Minamo, School at Water's Edge",
+    "Misty Rainforest",
+    "Mondrak, Glory Dominus",
+    "Mystic Sanctuary",
+    "Namor, Atlantean King",
+    "Narcolepsy",
+    "No More Lies",
+    "Ojutai Exemplars",
+    "Otawara, Soaring City",
+    "Palladium Myr",
+    "Polluted Delta",
+    "Pongify",
+    "Prairie Stream",
+    "Quake, Agent of S.H.I.E.L.D.",
+    "Rapid Hybridization",
+    "Rapier Wit",
+    "Reflecting Pool",
+    "Rhystic Study",
+    "Ring of the Lucii",
+    "Roaming Throne",
+    "Scalding Tarn",
+    "Seachrome Coast",
+    "Sharae of Numbing Depths",
+    "Sigardian Priest",
+    "Snow-Covered Island",
+    "Snow-Covered Plains",
+    "Solitary Sanctuary",
+    "Spark Double",
+    "Split Up",
+    "Starting Town",
+    "Strix Serenade",
+    "Stroke of Midnight",
+    "Subcommander T'Pol",
+    "Suppression Ray",
+    "Swan Song",
+    "Talisman of Progress",
+    "Teferi, Time Raveler",
+    "Teferi, Who Slows the Sunset",
+    "The Eagles Are Coming!",
+    "The Mind Stone",
+    "The One Ring",
+    "The Wandering Emperor",
+    "The Wondrous Wasp",
+    "Thousand-Year Elixir",
+    "Unstoppable Plan",
+    "Verity Circle",
+    "Virtue of Loyalty // Ardenvale Fealty",
+    "Zhalfirin Decoy"
    ]
   }
  },
@@ -3030,7 +3131,7 @@
   "Frost Titan": {
    "H": {
     "m": "★★",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "fd94c1414533"
    }
   },
   "Summon: Shiva": {
@@ -3162,7 +3263,7 @@
   "Search for Glory": {
    "H": {
     "m": "★★★",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "fd94c1414533"
    }
   },
   "Ascendant Spirit": {
@@ -3336,7 +3437,7 @@
   "Ace Flockbringer": {
    "H": {
     "m": "★★★",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "fd94c1414533"
    }
   },
   "Alquist Proft, Master Sleuth": {
@@ -4075,6 +4176,12 @@
    "H": {
     "m": "★★",
     "graded_at": "f3377f880cb1"
+   }
+  },
+  "Raft Security Officer": {
+   "H": {
+    "m": "★",
+    "graded_at": "fd94c1414533"
    }
   }
  }
