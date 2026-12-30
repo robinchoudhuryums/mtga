@@ -853,6 +853,36 @@
    "name": "Reidane, God of the Worthy // Valkmira, Protector's Shield",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Time of Ice",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Arashin Sunshield",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Teferi, Hero of Dominaria",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Three Steps Ahead",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Slip Out the Back",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Mind Stone",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1067,10 +1097,10 @@
    }
   },
   "Kira, Great Glass-Spinner": {
-   "group": "Off plan",
-   "text": "She counters the first spell or ability that targets each of your creatures each turn, including Solitary Sanctuary's counter and Slip Out the Back.",
+   "group": "Protecting Hylda",
+   "text": "Protects your creatures once a turn, but also counters your own Solitary Sanctuary and The Eagles Are Coming! when they target them.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Lightning Greaves": {
@@ -1131,23 +1161,23 @@
   },
   "Icebind Pillar": {
    "group": "Repeatable tappers",
-   "text": "Taps a creature for one snow mana the turn it lands, because an artifact does not wait a turn. With the basics swapped for snow basics you have a snow source by turn three about 89% of the time.",
+   "text": "In the deck since December 30. Taps a creature for one snow mana the turn it lands, because an artifact does not wait a turn. You have a snow source by turn three about 89% of the time.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Snow-Covered Island": {
    "group": "Mana",
-   "text": "The same as an Island, and it powers Icebind Pillar. Swap all eight.",
+   "text": "In the deck since December 30. The same as a normal Island, and it pays for Icebind Pillar.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Snow-Covered Plains": {
    "group": "Mana",
-   "text": "The same as a Plains, and it powers Icebind Pillar. Swap all seven.",
+   "text": "In the deck since December 30. The same as a normal Plains, and it pays for Icebind Pillar.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Glacial Floodplain": {
@@ -1187,9 +1217,9 @@
   },
   "Search for Glory": {
    "group": "Card draw",
-   "text": "Three mana to find any legend, Saga or snow card, so it gets Hylda's Crown, Sharae, Elspeth or Icebind Pillar. It cannot find Intruder Alarm, Zhalfirin Decoy or Kapsho Kitefins.",
+   "text": "Three mana to find any legend, Saga or snow card, so it gets Hylda's Crown, Sharae, Elspeth, Kiora or Icebind Pillar. It cannot find Intruder Alarm, Zhalfirin Decoy or Kapsho Kitefins.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Ascendant Spirit": {
@@ -1439,9 +1469,9 @@
   },
   "Namor, Atlantean King": {
    "group": "Untap and flash",
-   "text": "Every noncreature spell, 37 here, makes a 1/1. Each one switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm. Quiet Contemplation charges {1} for one tap.",
+   "text": "Every noncreature spell, 37 here, makes a 1/1. Each one switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm. Virtue of Loyalty has first claim on the same slot.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Resplendent Griffin": {
@@ -1579,9 +1609,9 @@
   },
   "Don & Leo, Problem Solvers": {
    "group": "Untap and flash",
-   "text": "Reuses an enters trigger every turn, such as Sharae or Floodpits Drowner. The Mind Stone does this for less.",
+   "text": "Reuses an enters trigger every turn, such as Sharae or Floodpits Drowner. The Mind Stone, already in the deck, does this too and starts as a mana rock.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Kastral, the Windcrested": {
@@ -1670,9 +1700,9 @@
   },
   "The Mind Stone": {
    "group": "Mana",
-   "text": "A two-mana rock that cannot be destroyed. Paying {5}{W} once lets it reuse an enters trigger such as Sharae every turn, or reset Hylda's Crown of Winter. An upgrade on Mind Stone. Do not blink a tapper with it: a creature that comes back has to wait a turn.",
+   "text": "In the deck since December 30. A two-mana rock that cannot be destroyed. Paying {5}{W} once lets it reuse an enters trigger such as Sharae every turn, or reset Hylda's Crown of Winter. Do not blink a tapper with it: a creature that comes back has to wait a turn.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Adept Watershaper": {
@@ -1705,9 +1735,9 @@
   },
   "Virtue of Loyalty // Ardenvale Fealty": {
    "group": "Untap and flash",
-   "text": "Untaps your creatures at your end step, so every tapper works again on the opponent's turn, and grows them too. The two-mana half makes a creature at instant speed, which switches on Zhalfirin Decoy.",
+   "text": "Untaps your creatures at your end step, so every tapper works again on the opponent's turn, and grows them too. The two-mana half makes a creature at instant speed, which switches on Zhalfirin Decoy. With Kiora staying, Quiet Contemplation is the cut I would make.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "The Wandering Rescuer": {
@@ -1719,9 +1749,9 @@
   },
   "Dazzling Theater // Prop Room": {
    "group": "Untap and flash",
-   "text": "Prop Room untaps your tappers during the opponent's untap step, so each works on both turns. It also gets around Intruder Alarm: their creatures stay tapped while yours untap.",
+   "text": "In the deck since December 30. Prop Room untaps your tappers during the opponent's untap step, so each works on both turns. It also gets around Intruder Alarm: their creatures stay tapped while yours untap.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Archangel of Tithes": {
@@ -1733,9 +1763,9 @@
   },
   "Federation Outpost": {
    "group": "Mana",
-   "text": "A Plains that sometimes scries or gains 2 life. No snow, and it can enter tapped.",
+   "text": "A Plains that sometimes scries or gains 2 life. It is not snow, so it cannot pay for Icebind Pillar, and it can enter tapped.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Skystrike Officer": {
@@ -1761,9 +1791,9 @@
   },
   "Set Phasers to . . .": {
    "group": "One-shot taps",
-   "text": "One mana at instant speed taps and stuns, so {W} plus {1} is a 4/4. Rapier Wit costs one more and draws a card.",
+   "text": "One mana at instant speed taps and stuns, so {W} plus {1} is a 4/4. Rapier Wit, already in the deck, costs one more and draws a card.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Collector's Case": {
@@ -1775,9 +1805,9 @@
   },
   "Consider the Prime Directive": {
    "group": "One-shot taps",
-   "text": "Counters a spell, or taps, stuns and draws a card. It is never a dead card, and the second mode triggers Hylda.",
+   "text": "In the deck since December 30. Counters a spell, or taps, stuns and draws a card. It is never a dead card, and the second mode triggers Hylda.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Loch Mare": {
@@ -1845,9 +1875,9 @@
   },
   "Rapier Wit": {
    "group": "One-shot taps",
-   "text": "Taps a creature and draws a card for two mana. With Hylda it is a 4/4 and a card for three. On your own turn it stuns too.",
+   "text": "In the deck since December 30. Taps a creature and draws a card for two mana. With Hylda it is a 4/4 and a card for three. On your own turn it stuns too.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Rimefur Reindeer": {
@@ -1873,9 +1903,9 @@
   },
   "The Eagles Are Coming!": {
    "group": "Protecting Hylda",
-   "text": "Returns Hylda to your hand in response to removal, so she costs no extra, and leaves a 4/4 flier. It can also save an Elemental or reuse an enters trigger.",
+   "text": "In the deck since December 30. Returns Hylda to your hand in response to removal, so she costs no extra, and leaves a 4/4 flier. It can also save an Elemental or reuse an enters trigger.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "14ad95840411"
    }
   },
   "Aven Mindcensor": {
@@ -2017,6 +2047,48 @@
    "graded_at": {
     "126": "846818b15128"
    }
+  },
+  "Time of Ice": {
+   "group": "Cut from the deck",
+   "text": "Cut for Dazzling Theater on December 30. Two taps over two turns, then it returns every tapped creature, including your used tappers and tapped Elementals.",
+   "graded_at": {
+    "126": "14ad95840411"
+   }
+  },
+  "Arashin Sunshield": {
+   "group": "Cut from the deck",
+   "text": "Cut for Icebind Pillar on December 30. A second-line tapper: four mana, and it waits a turn.",
+   "graded_at": {
+    "126": "14ad95840411"
+   }
+  },
+  "Teferi, Hero of Dominaria": {
+   "group": "Cut from the deck",
+   "text": "Cut for Rapier Wit on December 30. A strong card that draws and removes, but it taps nothing, and four planeswalkers remain.",
+   "graded_at": {
+    "126": "14ad95840411"
+   }
+  },
+  "Three Steps Ahead": {
+   "group": "Cut from the deck",
+   "text": "Cut for Consider the Prime Directive on December 30. A flexible counterspell, but no mode taps anything.",
+   "graded_at": {
+    "126": "14ad95840411"
+   }
+  },
+  "Slip Out the Back": {
+   "group": "Cut from the deck",
+   "text": "Cut for The Eagles Are Coming! on December 30. One mana to save Hylda and keep her on the battlefield next turn. The first card to bring back if she dies too often.",
+   "graded_at": {
+    "126": "14ad95840411"
+   }
+  },
+  "Mind Stone": {
+   "group": "Cut from the deck",
+   "text": "Cut for The Mind Stone on December 30. The same rock with a worse late game.",
+   "graded_at": {
+    "126": "14ad95840411"
+   }
   }
  },
  "snapshots": {
@@ -2105,6 +2177,95 @@
     "The Wondrous Wasp",
     "Three Steps Ahead",
     "Time of Ice",
+    "Ultimecia, Temporal Threat",
+    "Unstoppable Plan",
+    "Verity Circle",
+    "Zhalfirin Decoy"
+   ],
+   "14ad95840411": [
+    "Abandoned Air Temple",
+    "Adarkar Wastes",
+    "Arcane Signet",
+    "Azorius Signet",
+    "Bovine Intervention",
+    "Captain America, Living Legend",
+    "Celestial Colonnade",
+    "Command Tower",
+    "Consider the Prime Directive",
+    "Counterspell",
+    "Cryptic Command",
+    "Dazzling Theater // Prop Room",
+    "Deserted Beach",
+    "Dreamshackle Geist",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth, Storm Slayer",
+    "Elvish Mariner",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Floodpits Drowner",
+    "Gadwick, the Wizened",
+    "Giant Killer",
+    "Glacial Fortress",
+    "Hallowed Fountain",
+    "Halo Fountain",
+    "Hengegate Pathway",
+    "Hylda of the Icy Crown",
+    "Hylda's Crown of Winter",
+    "Icebind Pillar",
+    "Icewrought Sentry",
+    "Intruder Alarm",
+    "Junk Winder",
+    "Kapsho Kitefins",
+    "Kiora Bests the Sea God",
+    "Law-Rune Enforcer",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Master of Waves",
+    "Minamo, School at Water's Edge",
+    "Misty Rainforest",
+    "Mondrak, Glory Dominus",
+    "Mystic Sanctuary",
+    "Narcolepsy",
+    "Niblis of Frost",
+    "No More Lies",
+    "Ob Nixilis, the Ascended",
+    "Ornithopter of Paradise",
+    "Otawara, Soaring City",
+    "Palladium Myr",
+    "Polluted Delta",
+    "Pongify",
+    "Prairie Stream",
+    "Quake, Agent of S.H.I.E.L.D.",
+    "Quiet Contemplation",
+    "Raft Security Officer",
+    "Rapid Hybridization",
+    "Rapier Wit",
+    "Reflecting Pool",
+    "Rhystic Study",
+    "Ring of the Lucii",
+    "Scalding Tarn",
+    "Seachrome Coast",
+    "Sharae of Numbing Depths",
+    "Sigardian Priest",
+    "Snow-Covered Island",
+    "Snow-Covered Plains",
+    "Solitary Sanctuary",
+    "Split Up",
+    "Starting Town",
+    "Strix Serenade",
+    "Stroke of Midnight",
+    "Subcommander T'Pol",
+    "Suppression Ray",
+    "Swan Song",
+    "Swiftfoot Boots",
+    "Swords to Plowshares",
+    "Talisman of Progress",
+    "Teferi, Time Raveler",
+    "Teferi, Who Slows the Sunset",
+    "The Eagles Are Coming!",
+    "The Mind Stone",
+    "The Wandering Emperor",
+    "The Wondrous Wasp",
     "Ultimecia, Temporal Threat",
     "Unstoppable Plan",
     "Verity Circle",
@@ -2296,7 +2457,7 @@
   "Kira, Great Glass-Spinner": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Lightning Greaves": {
@@ -2350,19 +2511,19 @@
   "Icebind Pillar": {
    "H": {
     "m": "★★★",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Snow-Covered Island": {
    "H": {
     "m": "★★★",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Snow-Covered Plains": {
    "H": {
     "m": "★★★",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Glacial Floodplain": {
@@ -2398,7 +2559,7 @@
   "Search for Glory": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Ascendant Spirit": {
@@ -2734,7 +2895,7 @@
   "Don & Leo, Problem Solvers": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Kastral, the Windcrested": {
@@ -2812,7 +2973,7 @@
   "The Mind Stone": {
    "H": {
     "m": "★★★",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Adept Watershaper": {
@@ -2854,7 +3015,7 @@
   "Dazzling Theater // Prop Room": {
    "H": {
     "m": "★★★",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Archangel of Tithes": {
@@ -2866,7 +3027,7 @@
   "Federation Outpost": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Skystrike Officer": {
@@ -2890,7 +3051,7 @@
   "Set Phasers to . . .": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Collector's Case": {
@@ -2902,7 +3063,7 @@
   "Consider the Prime Directive": {
    "H": {
     "m": "★★★",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Loch Mare": {
@@ -2962,7 +3123,7 @@
   "Rapier Wit": {
    "H": {
     "m": "★★★",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Rimefur Reindeer": {
@@ -2986,7 +3147,7 @@
   "The Eagles Are Coming!": {
    "H": {
     "m": "★★★",
-    "graded_at": "846818b15128"
+    "graded_at": "14ad95840411"
    }
   },
   "Aven Mindcensor": {
@@ -3107,6 +3268,42 @@
    "H": {
     "m": "★",
     "graded_at": "846818b15128"
+   }
+  },
+  "Time of Ice": {
+   "H": {
+    "m": "★",
+    "graded_at": "14ad95840411"
+   }
+  },
+  "Arashin Sunshield": {
+   "H": {
+    "m": "★",
+    "graded_at": "14ad95840411"
+   }
+  },
+  "Teferi, Hero of Dominaria": {
+   "H": {
+    "m": "★★",
+    "graded_at": "14ad95840411"
+   }
+  },
+  "Three Steps Ahead": {
+   "H": {
+    "m": "★★",
+    "graded_at": "14ad95840411"
+   }
+  },
+  "Slip Out the Back": {
+   "H": {
+    "m": "★★",
+    "graded_at": "14ad95840411"
+   }
+  },
+  "Mind Stone": {
+   "H": {
+    "m": "★",
+    "graded_at": "14ad95840411"
    }
   }
  }

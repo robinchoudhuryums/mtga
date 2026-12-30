@@ -6,7 +6,7 @@
 #: tier: weaknesses the floor cannot see: most tappers are small creatures that wait a turn before they work, and the
 #: tier: deck does far less while Hylda is off the battlefield. Re-grade after real games.
 #: plan: control
-#: protect: Intruder Alarm; Kapsho Kitefins; Junk Winder; Zhalfirin Decoy; Palladium Myr; Narcolepsy; Solitary Sanctuary; Icewrought Sentry; Elvish Mariner; Hylda's Crown of Winter
+#: protect: Intruder Alarm; Kapsho Kitefins; Junk Winder; Zhalfirin Decoy; Palladium Myr; Narcolepsy; Solitary Sanctuary; Icewrought Sentry; Elvish Mariner; Hylda's Crown of Winter; Kiora Bests the Sea God
 #: archetype: 100-card Brawl, white-blue TAP CONTROL around Hylda of the Icy Crown: "Whenever you tap an untapped
 #: archetype: creature an opponent controls, you may pay {1}. When you do" make a 4/4 Elemental, grow the team, or scry 2
 #: archetype: and draw. Cheap repeatable tappers trigger her every turn, so the mana that holds a creature down also
@@ -23,7 +23,15 @@
 #: notes: with a creature ready to follow. Elvish Mariner turns Hylda's scry 2 into two more taps, each a new trigger.
 #: notes: Captain America untaps each creature the first time it becomes tapped on your turn, and Unstoppable Plan untaps
 #: notes: all of them at your end step, so a tapper works on both players' turns.
-#: notes: LEFT OUT: Kira, Great Glass-Spinner counters this deck's own targeting (Solitary Sanctuary, Slip Out the Back).
+#: notes: LEFT OUT: Kira, Great Glass-Spinner counters this deck's own targeting (Solitary Sanctuary, The Eagles Are
+#: notes: Coming!). Authority of the Consuls and Spider-Woman, Stunning Savior make creatures ENTER tapped, so there is
+#: notes: nothing untapped for Hylda to tap.
+#: notes: PILE SWAPS 2026-12-30 (147 cards graded, six applied): Prop Room untaps your tappers on the opponent's turn,
+#: notes: and with Intruder Alarm out only their creatures stay locked. All basics are snow-covered to pay for Icebind
+#: notes: Pillar: a snow source by turn three about 89% of the time, but three of them by turn five only 42%, so cards
+#: notes: asking for more snow stay out. The Eagles Are Coming! saves Hylda by returning her to hand. Never blink a
+#: notes: creature tapper with The Mind Stone: it comes back unable to tap that turn.
+#: notes: Kiora Bests the Sea God is KEPT by the owner: chapter II taps their whole board in one go.
 
 # Commander
 1 Hylda of the Icy Crown (WOE) 206
@@ -32,7 +40,7 @@
 1 Arcane Signet (FRC) 20
 1 Azorius Signet (AA1) 1
 1 Talisman of Progress (AA1) 24
-1 Mind Stone (FIC) 353
+1 The Mind Stone (MSH) 21
 1 Palladium Myr (M21) 234
 1 Ring of the Lucii (FIN) 269
 1 Law-Rune Enforcer (WAR) 20
@@ -41,7 +49,7 @@
 1 Zhalfirin Decoy (J21) 162
 1 Raft Security Officer (MSH) 33
 1 Captain America, Living Legend (MSH) 210
-1 Arashin Sunshield (TDM) 3
+1 Icebind Pillar (KHM) 62
 1 Hylda's Crown of Winter (WOE) 247
 1 Unstoppable Plan (DFT) 72
 1 Narcolepsy (JMP) 159
@@ -51,7 +59,7 @@
 1 Quiet Contemplation (KTK) 50
 1 Quake, Agent of S.H.I.E.L.D. (MSH) 32
 1 Niblis of Frost (PIO) 66
-1 Time of Ice (DOM) 70
+1 Dazzling Theater // Prop Room (DSK) 3
 1 Solitary Sanctuary (WOE) 30
 1 Icewrought Sentry (WOE) 55
 1 Sharae of Numbing Depths (WOE) 213
@@ -84,13 +92,13 @@
 1 Swan Song (HA3) 9
 1 Strix Serenade (MH3) 71
 1 No More Lies (MKM) 221
-1 Three Steps Ahead (OTJ) 75
+1 Consider the Prime Directive (TRK) 51
 1 Rhystic Study (FCA) 31
 1 Teferi, Who Slows the Sunset (MID) 245
 1 Teferi, Time Raveler (WAR) 221
 1 Swiftfoot Boots (BRR) 58
-1 Slip Out the Back (SNC) 62
-1 Teferi, Hero of Dominaria (DOM) 207
+1 The Eagles Are Coming! (HOB) 12
+1 Rapier Wit (SOS) 28
 
 # Lands
 1 Hallowed Fountain (ECL) 265
@@ -115,5 +123,5 @@
 1 Minamo, School at Water's Edge (SDS) 27
 1 Abandoned Air Temple (TLA) 263
 1 Mystic Sanctuary (ELD) 247
-8 Island (TRK) 319
-7 Plains (TRK) 317
+7 Snow-Covered Plains (KHM) 276
+8 Snow-Covered Island (KHM) 278

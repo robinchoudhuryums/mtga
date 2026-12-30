@@ -1,7 +1,8 @@
 <!-- status: AWAITING-OWNER deck=126 since=2026-12-30 -->
 # Hylda pile — analysis (TEMPORARY working doc)
 
-**Status: AWAITING-OWNER.** Every card graded; no swap applied. Delete once the swaps land and the
+**Status: AWAITING-OWNER.** Six swaps and the 15 snow basics APPLIED 2026-12-30. Kiora is KEPT by the owner, so Virtue of
+Loyalty is still open (new suggested cut: Quiet Contemplation), with two optional swaps (Faramir, Gold-Forged Thopteryx). Delete once the swaps land and the
 findings are folded into deck 126's `#: notes:`.
 
 **Source list:** `.cycle/hylda-pile.txt` (147 names: 15 already in deck 126, 5 already on its bench, 127 graded).
