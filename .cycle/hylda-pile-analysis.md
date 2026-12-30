@@ -94,4 +94,10 @@ The first three give four mana creatures: all Intruder Alarm combo pieces among 
 Next in line: Burden of Guilt (a combo tapper with Palladium Myr), Seasoned Cryomancer, Cavalier of Dawn, Esper Sentinel, Halo Fountain.
 Correction: the deck has SIX counterspells, not eight; the tool also counts Frost Titan, T'Pol and Lavinia as counter effects.
 
+## 10. Third round (2026-12-30)
+APPLIED by the owner: North Pole Patrol for No More Lies, Urza for Azorius Signet (not for Ring of the Lucii as suggested).
+Suggested next: **Kykar, Zephyr Awakener for Faramir** (a second Namor on 35 noncreature spells) and **Ornithopter of Paradise for
+Ring of the Lucii** (the Signet cut left three two-mana accelerants: one by turn two on the play 22.5%, back to 29.0% with it).
+Search for Glory drops behind both. Optional spice is still Paradox Engine for Virtue of Loyalty.
+
 Fair trades but not upgrades: Cavalier of Dawn for Stroke of Midnight. The other marked adds stay out.

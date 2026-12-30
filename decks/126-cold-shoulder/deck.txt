@@ -44,6 +44,9 @@
 #: notes: flying copy of itself in your hand.
 #: notes: Frost Titan came in for Suppression Ray as a closer after Ob Nixilis left. Icewrought Sentry stays for now:
 #: notes: it gets +2/+1 for EACH creature you tap, those taps also clear its path, and vigilance keeps it as a blocker.
+#: notes: OWNER'S SWAPS 2026-12-30: North Pole Patrol for No More Lies (it untaps a land for mana, a tapper, or The One
+#: notes: Ring) and Urza, Lord High Artificer for Azorius Signet (every artifact makes blue mana; his Construct pays for
+#: notes: Hylda at once and completes the Intruder Alarm combo). That leaves three two-mana accelerants: watch for slow starts.
 #: notes: Kiora Bests the Sea God is KEPT by the owner: chapter II taps their whole board in one go.
 
 # Commander
@@ -51,7 +54,7 @@
 
 # Nonland
 1 Arcane Signet (FRC) 20
-1 Azorius Signet (AA1) 1
+1 Urza, Lord High Artificer (MH1) 75
 1 Talisman of Progress (AA1) 24
 1 The Mind Stone (MSH) 21
 1 Palladium Myr (M21) 234
@@ -104,7 +107,7 @@
 1 Counterspell (MAR) 52
 1 Swan Song (HA3) 9
 1 Strix Serenade (MH3) 71
-1 No More Lies (MKM) 221
+1 North Pole Patrol (TLA) 65
 1 Consider the Prime Directive (TRK) 51
 1 Rhystic Study (FCA) 31
 1 Teferi, Who Slows the Sunset (MID) 245
