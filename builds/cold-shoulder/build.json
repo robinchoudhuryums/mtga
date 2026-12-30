@@ -1028,6 +1028,11 @@
    "name": "Raft Security Officer",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Suppression Ray // Orderly Plaza",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1166,9 +1171,9 @@
   },
   "Ojutai Exemplars": {
    "group": "Repeatable tappers",
-   "text": "In the deck since December 30. A 4/4 that taps a creature for each of the 38 noncreature spells here, and it can exile itself to dodge removal.",
+   "text": "In the deck since December 30. A 4/4 that taps a creature for each of the 37 noncreature spells here, and it can exile itself to dodge removal.",
    "graded_at": {
-    "126": "f3377f880cb1"
+    "126": "451f08f665ba"
    }
   },
   "Aetherstorm Roc": {
@@ -1208,9 +1213,9 @@
   },
   "Frost Titan": {
    "group": "Finishers",
-   "text": "A 6/6 that locks down a permanent when it enters and each time it attacks, and is hard to target. A good closer now that Ob Nixilis is out. It taps once a turn, so it does less for Hylda than the cheap tappers. Suppression Ray is the best cut for it.",
+   "text": "In the deck since December 30. A 6/6 that locks down a permanent when it enters and each time it attacks, and is hard to target. A closer now that Ob Nixilis is out.",
    "graded_at": {
-    "126": "fd94c1414533"
+    "126": "451f08f665ba"
    }
   },
   "Summon: Shiva": {
@@ -1362,9 +1367,9 @@
   },
   "Search for Glory": {
    "group": "Card draw",
-   "text": "Three mana to find any legend, Saga or snow card. The deck has 18 legends, now including The One Ring, plus Hylda's Crown, Mondrak, Sharae and Captain America. It cannot find Roaming Throne, Spark Double or Intruder Alarm. Icewrought Sentry is the best cut for it.",
+   "text": "Three mana to find any legend, Saga or snow card. The deck has 18 legends, now including The One Ring, plus Hylda's Crown, Mondrak, Sharae and Captain America. It cannot find Roaming Throne, Spark Double or Intruder Alarm. No More Lies is the best cut for it.",
    "graded_at": {
-    "126": "fd94c1414533"
+    "126": "451f08f665ba"
    }
   },
   "Ascendant Spirit": {
@@ -1565,9 +1570,9 @@
   },
   "Ace Flockbringer": {
    "group": "Fliers and birds",
-   "text": "In the deck since December 30. Casting any of 20 nonflying creatures here puts a flying copy in your hand, once a turn. With Spark Double, Roaming Throne and Sharae in the deck that is a strong extra card nearly every turn. Casting Hylda even gives you a spare Hylda with no commander tax.",
+   "text": "In the deck since December 30. Casting any of 21 nonflying creatures here puts a flying copy in your hand, once a turn. With Spark Double, Roaming Throne and Sharae in the deck that is a strong extra card nearly every turn. Casting Hylda even gives you a spare Hylda with no commander tax.",
    "graded_at": {
-    "126": "fd94c1414533"
+    "126": "451f08f665ba"
    }
   },
   "Alquist Proft, Master Sleuth": {
@@ -1614,9 +1619,9 @@
   },
   "Namor, Atlantean King": {
    "group": "Untap and flash",
-   "text": "In the deck since December 30. Every noncreature spell, 38 here, makes a 1/1. Each one switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm.",
+   "text": "In the deck since December 30. Every noncreature spell, 37 here, makes a 1/1. Each one switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm.",
    "graded_at": {
-    "126": "f3377f880cb1"
+    "126": "451f08f665ba"
    }
   },
   "Resplendent Griffin": {
@@ -1782,9 +1787,9 @@
   },
   "Tura Kennerüd, Skyknight": {
    "group": "Finishers",
-   "text": "A Soldier for each instant or sorcery, 15 here. Namor, already in the deck, costs less and counts all 38 noncreature spells.",
+   "text": "A Soldier for each instant or sorcery, 14 here. Namor, already in the deck, costs less and counts all 37 noncreature spells.",
    "graded_at": {
-    "126": "f3377f880cb1"
+    "126": "451f08f665ba"
    }
   },
   "Bard, King of Dale": {
@@ -2027,9 +2032,9 @@
   },
   "Rimefur Reindeer": {
    "group": "Repeatable tappers",
-   "text": "Taps when an enchantment enters, and the deck has ten. Quake does it for 38 spells.",
+   "text": "Taps when an enchantment enters, and the deck has ten. Quake does it for 37 spells.",
    "graded_at": {
-    "126": "f3377f880cb1"
+    "126": "451f08f665ba"
    }
   },
   "Supernatural Rescue": {
@@ -2412,9 +2417,9 @@
   },
   "Niblis of Frost": {
    "group": "Cut from the deck",
-   "text": "Cut for Ojutai Exemplars on December 30. It holds a creature down for an extra turn, but only an instant or sorcery triggers it, and there are 15.",
+   "text": "Cut for Ojutai Exemplars on December 30. It holds a creature down for an extra turn, but only an instant or sorcery triggers it, and there are 14.",
    "graded_at": {
-    "126": "f3377f880cb1"
+    "126": "451f08f665ba"
    }
   },
   "Halo Fountain": {
@@ -2436,6 +2441,13 @@
    "text": "Cut for Ace Flockbringer on December 30. A two-mana tapper that costs {1} to use on small creatures and {2} on anything with power 4 or more.",
    "graded_at": {
     "126": "fd94c1414533"
+   }
+  },
+  "Suppression Ray // Orderly Plaza": {
+   "group": "Cut from the deck",
+   "text": "Cut for Frost Titan on December 30. Taps their whole team at sorcery speed for five mana, or enters as a tapped dual land. Bring it back if you miss land drops.",
+   "graded_at": {
+    "126": "451f08f665ba"
    }
   }
  },
@@ -2974,6 +2986,95 @@
     "Verity Circle",
     "Virtue of Loyalty // Ardenvale Fealty",
     "Zhalfirin Decoy"
+   ],
+   "451f08f665ba": [
+    "Abandoned Air Temple",
+    "Ace Flockbringer",
+    "Adarkar Wastes",
+    "Arcane Signet",
+    "Azorius Signet",
+    "Bovine Intervention",
+    "Captain America, Living Legend",
+    "Celestial Colonnade",
+    "Command Tower",
+    "Consider the Prime Directive",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Dazzling Theater // Prop Room",
+    "Deserted Beach",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth, Storm Slayer",
+    "Elvish Mariner",
+    "Faramir, Prince of Ithilien",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Frost Titan",
+    "Gadwick, the Wizened",
+    "Giant Killer",
+    "Glacial Fortress",
+    "Gold-Forged Thopteryx",
+    "Hallowed Fountain",
+    "Hengegate Pathway",
+    "Hylda of the Icy Crown",
+    "Hylda's Crown of Winter",
+    "Icebind Pillar",
+    "Icewrought Sentry",
+    "Intruder Alarm",
+    "Junk Winder",
+    "Kapsho Kitefins",
+    "Kiora Bests the Sea God",
+    "Lavinia, Azorius Renegade",
+    "Law-Rune Enforcer",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Minamo, School at Water's Edge",
+    "Misty Rainforest",
+    "Mondrak, Glory Dominus",
+    "Mystic Sanctuary",
+    "Namor, Atlantean King",
+    "Narcolepsy",
+    "No More Lies",
+    "Ojutai Exemplars",
+    "Otawara, Soaring City",
+    "Palladium Myr",
+    "Polluted Delta",
+    "Pongify",
+    "Prairie Stream",
+    "Quake, Agent of S.H.I.E.L.D.",
+    "Rapid Hybridization",
+    "Rapier Wit",
+    "Reflecting Pool",
+    "Rhystic Study",
+    "Ring of the Lucii",
+    "Roaming Throne",
+    "Scalding Tarn",
+    "Seachrome Coast",
+    "Sharae of Numbing Depths",
+    "Sigardian Priest",
+    "Snow-Covered Island",
+    "Snow-Covered Plains",
+    "Solitary Sanctuary",
+    "Spark Double",
+    "Split Up",
+    "Starting Town",
+    "Strix Serenade",
+    "Stroke of Midnight",
+    "Subcommander T'Pol",
+    "Swan Song",
+    "Talisman of Progress",
+    "Teferi, Time Raveler",
+    "Teferi, Who Slows the Sunset",
+    "The Eagles Are Coming!",
+    "The Mind Stone",
+    "The One Ring",
+    "The Wandering Emperor",
+    "The Wondrous Wasp",
+    "Thousand-Year Elixir",
+    "Unstoppable Plan",
+    "Verity Circle",
+    "Virtue of Loyalty // Ardenvale Fealty",
+    "Zhalfirin Decoy"
    ]
   }
  },
@@ -3131,7 +3232,7 @@
   "Frost Titan": {
    "H": {
     "m": "★★",
-    "graded_at": "fd94c1414533"
+    "graded_at": "451f08f665ba"
    }
   },
   "Summon: Shiva": {
@@ -3262,8 +3363,8 @@
   },
   "Search for Glory": {
    "H": {
-    "m": "★★★",
-    "graded_at": "fd94c1414533"
+    "m": "★★",
+    "graded_at": "451f08f665ba"
    }
   },
   "Ascendant Spirit": {
@@ -4182,6 +4283,12 @@
    "H": {
     "m": "★",
     "graded_at": "fd94c1414533"
+   }
+  },
+  "Suppression Ray // Orderly Plaza": {
+   "H": {
+    "m": "★★",
+    "graded_at": "451f08f665ba"
    }
   }
  }

@@ -69,9 +69,8 @@ cover. Next in line: Kykar, then Mother of Runes if Hylda keeps dying. Keep Tali
 
 ## 7. The owner's remaining add marks, re-checked (2026-12-30)
 APPLIED: Ace Flockbringer for Raft Security Officer (the owner chose the cut).
-The owner asked for cuts for two more adds; NOT applied, waiting for a choice:
-- **Search for Glory:** Icewrought Sentry (best; drop it from `#: protect:`), No More Lies, or Faramir.
-- **Frost Titan:** Suppression Ray (best; costs the half-land, a fourth land by turn four falls 57.2% to 54.5%), Virtue of Loyalty,
-  or Icewrought Sentry.
-Both best cuts together: floor A, interaction 18 to 19, card advantage 8, board power 60 to 64, avg MV 3.02 to 3.03.
-Fair trades but not upgrades: Sleep for Suppression Ray, Cavalier of Dawn for Stroke of Midnight. The other marked adds stay out.
+APPLIED: Frost Titan for Suppression Ray (costs the half-land; a fourth land by turn four falls 57.2% to 54.5%).
+**Search for Glory** still waits for a cut. The owner argued for Icewrought Sentry (it grows +2/+1 per creature tapped, attacks into
+the board those taps cleared, and stays home as a blocker), and that holds: the first read priced only its own attack tap. So the
+best cut is now No More Lies (interaction 19 to 18), then Faramir. An optional swap, not a needed one.
+Fair trades but not upgrades: Cavalier of Dawn for Stroke of Midnight. The other marked adds stay out.

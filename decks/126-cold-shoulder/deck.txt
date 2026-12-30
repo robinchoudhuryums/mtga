@@ -42,6 +42,8 @@
 #: notes: replaced Ultimecia, Ob Nixilis, Floodpits Drowner, Halo Fountain and Niblis of Frost.
 #: notes: Ace Flockbringer then came in for Raft Security Officer: once a turn, a creature cast without flying puts a
 #: notes: flying copy of itself in your hand.
+#: notes: Frost Titan came in for Suppression Ray as a closer after Ob Nixilis left. Icewrought Sentry stays for now:
+#: notes: it gets +2/+1 for EACH creature you tap, those taps also clear its path, and vigilance keeps it as a blocker.
 #: notes: Kiora Bests the Sea God is KEPT by the owner: chapter II taps their whole board in one go.
 
 # Commander
@@ -82,7 +84,7 @@
 1 Namor, Atlantean King (MSC) 88
 1 Elspeth, Storm Slayer (TDM) 11
 1 Cryptic Command (IMA) 48
-1 Suppression Ray (MH3) 260
+1 Frost Titan (HA7) 3
 1 Lost in the Maze (MKM) 64
 1 Roaming Throne (LCI) 258
 1 Kiora Bests the Sea God (THB) 52
