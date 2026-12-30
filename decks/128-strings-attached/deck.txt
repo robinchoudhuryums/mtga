@@ -35,8 +35,8 @@
 #: notes: LIGHT-PAWS puts the fetched Aura on herself, so she is a growing body and not a second steal.
 #: notes: GREATER AURAMANCY gives your enchanted creatures shroud: Thassa, Restoration Angel and Mother of Runes cannot
 #: notes: target a stolen creature while it is out.
-#: notes: FIGHTS BACK: a stolen land is never possible, and Imprisoned in the Moon is left out because its target is a
-#: notes: land by the time Eriette looks. Contract tokens from Scriv have mana value 0.
+#: notes: LANDS ARE SAFE FROM ERIETTE: only In Bolas's Clutches and Lay Claim can take one, by their own text. Imprisoned
+#: notes: in the Moon is left out because its target is a land by the time Eriette looks. Contract tokens from Scriv have mana value 0.
 #: notes: LANDS: 34 plus Glasswing Grace, Sink into Stupor and Witch Enchanter, which can be played as lands. The three
 #: notes: came in, or replaced an ordinary land, at no measured loss. Phyrexian Tower stays for its ability.
 
