@@ -883,6 +883,11 @@
    "name": "Mind Stone",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Quiet Contemplation",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1021,9 +1026,9 @@
   },
   "Ojutai Exemplars": {
    "group": "Repeatable tappers",
-   "text": "A 4/4 that taps a creature for every noncreature spell and can dodge removal the same way. Close to making the list over Quiet Contemplation.",
+   "text": "A 4/4 that taps a creature for every noncreature spell and can dodge removal the same way. Close to making the list.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "a3f4edf997e4"
    }
   },
   "Aetherstorm Roc": {
@@ -1469,9 +1474,9 @@
   },
   "Namor, Atlantean King": {
    "group": "Untap and flash",
-   "text": "Every noncreature spell, 37 here, makes a 1/1. Each one switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm. Virtue of Loyalty has first claim on the same slot.",
+   "text": "Every noncreature spell, 36 here, makes a 1/1. Each one switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm. A strong next add if you find a slot.",
    "graded_at": {
-    "126": "14ad95840411"
+    "126": "a3f4edf997e4"
    }
   },
   "Resplendent Griffin": {
@@ -1735,9 +1740,9 @@
   },
   "Virtue of Loyalty // Ardenvale Fealty": {
    "group": "Untap and flash",
-   "text": "Untaps your creatures at your end step, so every tapper works again on the opponent's turn, and grows them too. The two-mana half makes a creature at instant speed, which switches on Zhalfirin Decoy. With Kiora staying, Quiet Contemplation is the cut I would make.",
+   "text": "In the deck since December 30. Untaps your creatures at your end step, so every tapper works again on the opponent's turn, and grows them too. The two-mana half makes a creature at instant speed, which switches on Zhalfirin Decoy.",
    "graded_at": {
-    "126": "14ad95840411"
+    "126": "a3f4edf997e4"
    }
   },
   "The Wandering Rescuer": {
@@ -2089,6 +2094,13 @@
    "graded_at": {
     "126": "14ad95840411"
    }
+  },
+  "Quiet Contemplation": {
+   "group": "Cut from the deck",
+   "text": "Cut for Virtue of Loyalty on December 30. It charges {1} for each tap before Hylda charges another {1}, and only when you cast a noncreature spell.",
+   "graded_at": {
+    "126": "a3f4edf997e4"
+   }
   }
  },
  "snapshots": {
@@ -2270,6 +2282,95 @@
     "Unstoppable Plan",
     "Verity Circle",
     "Zhalfirin Decoy"
+   ],
+   "a3f4edf997e4": [
+    "Abandoned Air Temple",
+    "Adarkar Wastes",
+    "Arcane Signet",
+    "Azorius Signet",
+    "Bovine Intervention",
+    "Captain America, Living Legend",
+    "Celestial Colonnade",
+    "Command Tower",
+    "Consider the Prime Directive",
+    "Counterspell",
+    "Cryptic Command",
+    "Dazzling Theater // Prop Room",
+    "Deserted Beach",
+    "Dreamshackle Geist",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth, Storm Slayer",
+    "Elvish Mariner",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Floodpits Drowner",
+    "Gadwick, the Wizened",
+    "Giant Killer",
+    "Glacial Fortress",
+    "Hallowed Fountain",
+    "Halo Fountain",
+    "Hengegate Pathway",
+    "Hylda of the Icy Crown",
+    "Hylda's Crown of Winter",
+    "Icebind Pillar",
+    "Icewrought Sentry",
+    "Intruder Alarm",
+    "Junk Winder",
+    "Kapsho Kitefins",
+    "Kiora Bests the Sea God",
+    "Law-Rune Enforcer",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Master of Waves",
+    "Minamo, School at Water's Edge",
+    "Misty Rainforest",
+    "Mondrak, Glory Dominus",
+    "Mystic Sanctuary",
+    "Narcolepsy",
+    "Niblis of Frost",
+    "No More Lies",
+    "Ob Nixilis, the Ascended",
+    "Ornithopter of Paradise",
+    "Otawara, Soaring City",
+    "Palladium Myr",
+    "Polluted Delta",
+    "Pongify",
+    "Prairie Stream",
+    "Quake, Agent of S.H.I.E.L.D.",
+    "Raft Security Officer",
+    "Rapid Hybridization",
+    "Rapier Wit",
+    "Reflecting Pool",
+    "Rhystic Study",
+    "Ring of the Lucii",
+    "Scalding Tarn",
+    "Seachrome Coast",
+    "Sharae of Numbing Depths",
+    "Sigardian Priest",
+    "Snow-Covered Island",
+    "Snow-Covered Plains",
+    "Solitary Sanctuary",
+    "Split Up",
+    "Starting Town",
+    "Strix Serenade",
+    "Stroke of Midnight",
+    "Subcommander T'Pol",
+    "Suppression Ray",
+    "Swan Song",
+    "Swiftfoot Boots",
+    "Swords to Plowshares",
+    "Talisman of Progress",
+    "Teferi, Time Raveler",
+    "Teferi, Who Slows the Sunset",
+    "The Eagles Are Coming!",
+    "The Mind Stone",
+    "The Wandering Emperor",
+    "The Wondrous Wasp",
+    "Ultimecia, Temporal Threat",
+    "Unstoppable Plan",
+    "Verity Circle",
+    "Virtue of Loyalty // Ardenvale Fealty",
+    "Zhalfirin Decoy"
    ]
   }
  },
@@ -2391,7 +2492,7 @@
   "Ojutai Exemplars": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "a3f4edf997e4"
    }
   },
   "Aetherstorm Roc": {
@@ -2775,7 +2876,7 @@
   "Namor, Atlantean King": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "a3f4edf997e4"
    }
   },
   "Resplendent Griffin": {
@@ -3003,7 +3104,7 @@
   "Virtue of Loyalty // Ardenvale Fealty": {
    "H": {
     "m": "★★★",
-    "graded_at": "846818b15128"
+    "graded_at": "a3f4edf997e4"
    }
   },
   "The Wandering Rescuer": {
@@ -3304,6 +3405,12 @@
    "H": {
     "m": "★",
     "graded_at": "14ad95840411"
+   }
+  },
+  "Quiet Contemplation": {
+   "H": {
+    "m": "★",
+    "graded_at": "a3f4edf997e4"
    }
   }
  }

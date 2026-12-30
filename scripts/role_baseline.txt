@@ -103,10 +103,12 @@ Captain Mar-Vell, Space-Born
 Casey Jones, Jury-Rig Justiciar
 Central Elevator // Promising Stairs
 Cephalid Inkmage
+Changeling Outcast
 Charging Strifeknight
 Chatterfang, Squirrel General
 Chimil, the Inner Sun
 Claim Jumper
+Coalition Construct
 Collector's Vault
 Colossification
 Combat Celebrant
@@ -144,7 +146,9 @@ Defiant Survivor
 Demonic Ruckus
 Desert Were-Worm
 Destined Confrontation
+Diabolic Intent
 Diligent Zookeeper
+Discordant Piper
 Dominion Supervisor
 Don & Leo, Problem Solvers
 Donatello, Mutant Mechanic
@@ -216,6 +220,7 @@ Foggy Swamp Vinebender
 Foggy Swamp Visions
 Fortune, Loyal Steed
 Frantic Confrontation
+Frantic Scapegoat
 Frantic Search
 Frantic Strength
 Fraying Sanity
@@ -241,6 +246,7 @@ Gilgamesh, Master-at-Arms
 Gishath, Sun's Avatar
 Glarb, Calamity's Augur
 Glider Kids
+Goblin Matron
 Goblin-town Flunkies
 Godo, Bandit Warlord
 Gogo, Master of Mimicry
@@ -354,6 +360,7 @@ Mai, Scornful Striker
 Malboro
 Manifold Key
 Mardu Devotee
+Marvin, Murderous Mimic
 Mascot Exhibition
 Masked Meower
 Maskwood Nexus
@@ -361,6 +368,7 @@ Master Pakku
 Master's Councillors
 Mathemagics
 Mechanical Mobster
+Metallic Mimic
 Miasmic Mummy
 Michelangelo, the Heart
 Mikaeus, the Lunarch
@@ -401,6 +409,7 @@ Nighthowl Pursuer
 Nightwhorl Hermit
 Niko, Light of Hope
 Ninja of the Hand
+Not Dead After All
 Nyxbloom Ancient
 Oath of Teferi
 Obeka, Splitter of Seconds
@@ -581,6 +590,7 @@ Think Twice
 Thor Odinson
 Thor, Asgard's Avenger
 Thor, Guardian of Midgard
+Thousand-Year Elixir
 Thrakkus the Butcher
 Three Tree Scribe
 Thunderous Velocipede
@@ -609,6 +619,7 @@ Ultron Drone
 Umbral Collar Zealot
 Underwater Tunnel // Slimy Aquarium
 United Front
+Universal Automaton
 Unnatural Growth
 Unstable Experiment
 Unstoppable Plan
@@ -618,6 +629,7 @@ Ureni of the Unwritten
 Valentina Allegra de Fontaine
 Valgavoth's Onslaught
 Venomized Cat
+Venomous Changeling
 Verdant Force
 Verdant Kraken
 Verdeloth the Ancient
@@ -634,6 +646,7 @@ Waker of the Wilds
 War Balloon
 War Machine, Legacy of Iron
 Wargling
+Warren Soultrader
 Waterbender Ascension
 Way of the Pyromancer
 Weapons Vendor

@@ -26,11 +26,12 @@
 #: notes: LEFT OUT: Kira, Great Glass-Spinner counters this deck's own targeting (Solitary Sanctuary, The Eagles Are
 #: notes: Coming!). Authority of the Consuls and Spider-Woman, Stunning Savior make creatures ENTER tapped, so there is
 #: notes: nothing untapped for Hylda to tap.
-#: notes: PILE SWAPS 2026-12-30 (147 cards graded, six applied): Prop Room untaps your tappers on the opponent's turn,
+#: notes: PILE SWAPS 2026-12-30 (147 cards graded, seven applied): Prop Room untaps your tappers on the opponent's turn,
 #: notes: and with Intruder Alarm out only their creatures stay locked. All basics are snow-covered to pay for Icebind
 #: notes: Pillar: a snow source by turn three about 89% of the time, but three of them by turn five only 42%, so cards
 #: notes: asking for more snow stay out. The Eagles Are Coming! saves Hylda by returning her to hand. Never blink a
 #: notes: creature tapper with The Mind Stone: it comes back unable to tap that turn.
+#: notes: Virtue of Loyalty is a second untap effect beside Unstoppable Plan and also grows the team each turn.
 #: notes: Kiora Bests the Sea God is KEPT by the owner: chapter II taps their whole board in one go.
 
 # Commander
@@ -56,7 +57,7 @@
 1 Dreamshackle Geist (VOW) 58
 1 Elvish Mariner (LTR) 283
 1 Gadwick, the Wizened (ELD) 48
-1 Quiet Contemplation (KTK) 50
+1 Virtue of Loyalty // Ardenvale Fealty (WOE) 38
 1 Quake, Agent of S.H.I.E.L.D. (MSH) 32
 1 Niblis of Frost (PIO) 66
 1 Dazzling Theater // Prop Room (DSK) 3

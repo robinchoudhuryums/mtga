@@ -1,9 +1,9 @@
 <!-- status: AWAITING-OWNER deck=126 since=2026-12-30 -->
 # Hylda pile — analysis (TEMPORARY working doc)
 
-**Status: AWAITING-OWNER.** Six swaps and the 15 snow basics APPLIED 2026-12-30. Kiora is KEPT by the owner, so Virtue of
-Loyalty is still open (new suggested cut: Quiet Contemplation), with two optional swaps (Faramir, Gold-Forged Thopteryx). Delete once the swaps land and the
-findings are folded into deck 126's `#: notes:`.
+**Status: AWAITING-OWNER.** All seven recommended swaps and the 15 snow basics are APPLIED (2026-12-30). The owner keeps
+Kiora, so Virtue of Loyalty replaced Quiet Contemplation instead. Two optional swaps are open: Faramir for Dreamshackle Geist and
+Gold-Forged Thopteryx for Swiftfoot Boots. Delete once those are settled and the findings are folded into deck 126's `#: notes:`.
 
 **Source list:** `.cycle/hylda-pile.txt` (147 names: 15 already in deck 126, 5 already on its bench, 127 graded).
 Per-card reasons and verdicts live in `builds/cold-shoulder` (key H), not here.
@@ -48,5 +48,5 @@ protection 6 to 5, average mana value 3.02 to 2.97; the mana does not change bey
 | The Mind Stone | Mind Stone |
 | 8 Snow-Covered Island, 7 Snow-Covered Plains | 8 Island, 7 Plains |
 
-**Optional:** Namor for Quiet Contemplation; Faramir for Dreamshackle Geist; Gold-Forged Thopteryx for Swiftfoot Boots.
+**Optional:** Faramir for Dreamshackle Geist; Gold-Forged Thopteryx for Swiftfoot Boots.
 **Protect (the ranking cannot see why):** Intruder Alarm, Zhalfirin Decoy, Palladium Myr, Unstoppable Plan, Narcolepsy.

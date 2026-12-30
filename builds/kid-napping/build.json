@@ -1,0 +1,850 @@
+{
+ "schema": 1,
+ "title": "Kid Napping",
+ "decks": [
+  {
+   "key": "G",
+   "id": "127",
+   "label": "The"
+  }
+ ],
+ "piles": [
+  {
+   "key": "G",
+   "label": "The's pile",
+   "deck": "G",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Storm-Kiln Artist",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Kindred Charge",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Torment of Hailfire",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Rooftop Percher",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Birthing Boughs",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Clackbridge Troll",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Dominion Infiltration",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Emrakul, the Promised End",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Blasphemous Act",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Torgaar, Famine Incarnate",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Razaketh, the Foulblooded",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Claim the Firstborn",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Captivating Crew",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Goblin Ringleader",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Conspicuous Snoop",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Rundvelt Hordemaster",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Shared Animosity",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Bloodline Bidding",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Chronicle of Victory",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Howlsquad Heavy",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Samut, Hazoret's Champion",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Priest of Forgotten Gods",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Ashnod's Altar",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Altar of Dementia",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Skirk Prospector",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Vampiric Tutor",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Pitiless Plunderer",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Professional Face-Breaker",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "The Fire Crystal",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Urabrask the Hidden",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "The Meathook Massacre",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Skitterbeam Battalion",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Wurmcoil Engine",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "The Endstone",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Coveted Jewel",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Goblin Grenade",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Mirage Mirror",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Peter Parker's Camera",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Aggravated Assault",
+   "pile": "G",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
+   "group": "More Goblins",
+   "text": "A Goblin on turn three, a two-card redraw, then a second Kiki-Jiki that also combines with Zealous Conscripts. The best card not in the list. Venomous Changeling is the likely cut.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Vampiric Tutor": {
+   "group": "Finding cards",
+   "text": "One mana finds Kiki-Jiki, Zealous Conscripts, Maskwood Nexus or whichever huge spell you can afford.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Shared Animosity": {
+   "group": "Attack bonuses",
+   "text": "Every changeling shares a type with every other, so four attackers each get +3/+0. It does nothing on an empty board.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Conspicuous Snoop": {
+   "group": "More Goblins",
+   "text": "About a quarter of the deck counts as a Goblin card, so it casts changelings off the top of the library, and with Kiki-Jiki on top it becomes Kiki-Jiki. The {R}{R} is hard on turn two.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Goblin Ringleader": {
+   "group": "More Goblins",
+   "text": "Hits every changeling and Goblin in the top four, about one card on average, on a body that already has haste.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Urabrask the Hidden": {
+   "group": "Haste and untaps",
+   "text": "Haste for the whole team, including the commander, and creatures you want to steal enter tapped so they cannot block first. Five mana with only {3} for Goats to discount.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Howlsquad Heavy": {
+   "group": "Haste and untaps",
+   "text": "Gives the commander haste and makes a body to sacrifice every turn. The body is a Goblin and not a Goat, so it does not add to the discount until the commander marks it.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Rundvelt Hordemaster": {
+   "group": "More Goblins",
+   "text": "An extra +1/+1 for every changeling, and each one you sacrifice may give a card back.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Kindred Charge": {
+   "group": "Big spells",
+   "text": "Copies every Goat with haste for a turn. With three Goats it costs three mana, but it needs a wide board first. Cut from the first draft for Kiki-Jiki.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Torment of Hailfire": {
+   "group": "Big spells",
+   "text": "Each Goat pays for one X. Good late, slow early. Cut from the first draft for Zealous Conscripts.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Pitiless Plunderer": {
+   "group": "Sacrifice",
+   "text": "Pays a Treasure for each of your own creatures you sacrifice, including a creature you stole.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Priest of Forgotten Gods": {
+   "group": "Sacrifice",
+   "text": "Turns two creatures into an edict, two mana and a card. It taps, so the haste cards help it, but it eats two bodies a turn from a deck that counts them.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Altar of Dementia": {
+   "group": "Sacrifice",
+   "text": "A free outlet for two mana, so every stolen creature can be sacrificed. The mill itself does little here.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Ashnod's Altar": {
+   "group": "Sacrifice",
+   "text": "A free outlet that pays two mana for each stolen creature. Three mana for something that does nothing on its own.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Aggravated Assault": {
+   "group": "Haste and untaps",
+   "text": "Untaps the commander for a second activation and gives another attack, for five more mana each time, two of it red.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "The Fire Crystal": {
+   "group": "Haste and untaps",
+   "text": "Haste for the team and a discount on red spells. Four mana, and Thousand-Year Elixir does more for the commander at three.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Samut, Hazoret's Champion": {
+   "group": "Haste and untaps",
+   "text": "Two mana for haste on everything, so the commander works the turn she lands. A small body that does nothing else.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Storm-Kiln Artist": {
+   "group": "Sacrifice",
+   "text": "A Treasure for each instant and sorcery you cast, including every Goatnap the commander conjures. Cut from the first draft for another changeling.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Professional Face-Breaker": {
+   "group": "Finding cards",
+   "text": "A Treasure and a card whenever a stolen creature connects. It needs the attack to get through.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Razaketh, the Foulblooded": {
+   "group": "Big spells",
+   "text": "Every creature you steal becomes a tutor. Three black pips make eight mana a real cost, since Goats only cut the {5}.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Emrakul, the Promised End": {
+   "group": "Big spells",
+   "text": "Costs less for Goats and for card types in the graveyard, and takes the opponent's next turn. The deck already runs one Emrakul, so this is the second thirteen-mana card.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "The Endstone": {
+   "group": "Big spells",
+   "text": "Seven generic mana, so Goats cut all of it, and every later spell or land draws a card. It sets your life to half your starting total at each of your end steps.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Coveted Jewel": {
+   "group": "Big spells",
+   "text": "Draws three and makes three mana for a price Goats can cut to two or three. An opponent whose attack connects takes it.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Skitterbeam Battalion": {
+   "group": "Big spells",
+   "text": "Three 4/4s with trample and haste for nine generic mana, or three 2/2s for five.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Wurmcoil Engine": {
+   "group": "Big spells",
+   "text": "Six generic mana for a creature that is good to sacrifice. Plain, but strong at three or four mana.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Chronicle of Victory": {
+   "group": "Attack bonuses",
+   "text": "Naming Goat gives every changeling +2/+2, first strike and trample and draws a card from each one cast. Vanquisher's Banner does most of this for one mana less.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Bloodline Bidding": {
+   "group": "Big spells",
+   "text": "Returns every changeling after a board wipe. Convoke and the Goat discount both work on it. A dead draw early.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Torgaar, Famine Incarnate": {
+   "group": "Big spells",
+   "text": "Sacrificing stolen creatures cuts it by {2} each, and it takes a healthy opponent down to half their starting life.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "The Meathook Massacre": {
+   "group": "Removal",
+   "text": "The X is discounted by Goats, but it kills your own changelings too.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Blasphemous Act": {
+   "group": "Removal",
+   "text": "Clears the board for one or two mana, including all of your Goats.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Claim the Firstborn": {
+   "group": "More steal effects",
+   "text": "One mana for a stolen creature to sacrifice, only at mana value 3 or less. The commander already conjures a better version every turn.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Captivating Crew": {
+   "group": "More steal effects",
+   "text": "A steal effect every turn for four mana. Abilities are not spells, so Goats do not discount it.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Dominion Infiltration": {
+   "group": "More steal effects",
+   "text": "Copies several opposing creatures with haste, and the copies are changelings. Three red pips on top of X.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Clackbridge Troll": {
+   "group": "More steal effects",
+   "text": "An 8/8 with haste, but it gives the opponent three real Goats, and only Goats you control cut costs. It gets better if you can steal or sweep them.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Rooftop Percher": {
+   "group": "More changelings",
+   "text": "A flying Goat with graveyard hate, for five mana. The three-mana changelings start the discount sooner.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Birthing Boughs": {
+   "group": "More changelings",
+   "text": "A new Goat each turn for {4}. The activation is not a spell, so it is never discounted.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Skirk Prospector": {
+   "group": "Sacrifice",
+   "text": "A free outlet for changelings and Goblins only, so it cannot sacrifice most stolen creatures.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Goblin Grenade": {
+   "group": "Removal",
+   "text": "Five damage for one mana and a changeling. Costs a card that was paying for your spells.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Mirage Mirror": {
+   "group": "Haste and untaps",
+   "text": "Becomes a copy of the best permanent for a turn at {2}. It can copy the commander, but then the legend rule makes you lose one.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Peter Parker's Camera": {
+   "group": "Haste and untaps",
+   "text": "Copies the commander's ability three times for {2} each: another Goat and another Goatnap. Small effect for the mana.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  }
+ },
+ "snapshots": {
+  "127": {
+   "ee9808094efc": [
+    "Adaptive Automaton",
+    "Arcane Signet",
+    "Barkform Harvester",
+    "Bedevil",
+    "Bitter Triumph",
+    "Black Market Connections",
+    "Blackcleave Cliffs",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bloodline Pretender",
+    "Bloodstained Mire",
+    "Cavern of Souls",
+    "Changeling Outcast",
+    "Changeling Wayfinder",
+    "Chaos Warp",
+    "Cityscape Leveler",
+    "Coalition Construct",
+    "Command Tower",
+    "Deadly Dispute",
+    "Diabolic Intent",
+    "Discordant Piper",
+    "Dragonskull Summit",
+    "Emrakul, the World Anew",
+    "Faceless Agent",
+    "Fell the Profane // Fell Mire",
+    "Firdoch Core",
+    "Frantic Scapegoat",
+    "Goblin Bombardment",
+    "Goblin Chieftain",
+    "Goblin Matron",
+    "Goblin Warchief",
+    "Graveshifter",
+    "Haunted Ridge",
+    "Infernal Grasp",
+    "Insurrection",
+    "Jeska's Will",
+    "Kiki-Jiki, Mirror Breaker",
+    "Lightning Bolt",
+    "Lightning Greaves",
+    "Malakir Rebirth // Malakir Mire",
+    "Mana Confluence",
+    "Marvin, Murderous Mimic",
+    "Maskwood Nexus",
+    "Mayhem Devil",
+    "Metallic Mimic",
+    "Mount Doom",
+    "Mountain",
+    "Mutavault",
+    "Muxus, Goblin Grandee",
+    "Nameless Inversion",
+    "Not Dead After All",
+    "Overwhelming Forces",
+    "Paradox Engine",
+    "Patchwork Banner",
+    "Phyrexian Tower",
+    "Polluted Delta",
+    "Portal to Phyrexia",
+    "Rakdos Signet",
+    "Rakdos, the Muscle",
+    "Raucous Theater",
+    "Reflecting Pool",
+    "Roaming Throne",
+    "Scalding Tarn",
+    "Sizzling Changeling",
+    "Smoldering Marsh",
+    "Sokenzan, Crucible of Defiance",
+    "Soulstone Sanctuary",
+    "Stalactite Dagger",
+    "Starting Town",
+    "Sulfurous Springs",
+    "Swamp",
+    "Swiftfoot Boots",
+    "Takenuma, Abandoned Mire",
+    "Talisman of Indulgence",
+    "Taurean Mauler",
+    "Terminate",
+    "The Grand Goatnapper",
+    "The One Ring",
+    "The Ten Rings",
+    "Thousand-Year Elixir",
+    "Three Tree City",
+    "Three Tree Mascot",
+    "Universal Automaton",
+    "Vanquisher's Banner",
+    "Venomous Changeling",
+    "Verdant Catacombs",
+    "Warren Soultrader",
+    "Woe Strider",
+    "Wooded Foothills",
+    "Yawgmoth, Thran Physician",
+    "Zealous Conscripts"
+   ]
+  }
+ },
+ "verdicts": {
+  "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Vampiric Tutor": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Shared Animosity": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Conspicuous Snoop": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Goblin Ringleader": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Urabrask the Hidden": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Howlsquad Heavy": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Rundvelt Hordemaster": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Kindred Charge": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Torment of Hailfire": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Pitiless Plunderer": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Priest of Forgotten Gods": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Altar of Dementia": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Ashnod's Altar": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Aggravated Assault": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "The Fire Crystal": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Samut, Hazoret's Champion": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Storm-Kiln Artist": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Professional Face-Breaker": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Razaketh, the Foulblooded": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Emrakul, the Promised End": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "The Endstone": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Coveted Jewel": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Skitterbeam Battalion": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Wurmcoil Engine": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Chronicle of Victory": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Bloodline Bidding": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Torgaar, Famine Incarnate": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "The Meathook Massacre": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Blasphemous Act": {
+   "G": {
+    "m": "◇",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Claim the Firstborn": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Captivating Crew": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Dominion Infiltration": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Clackbridge Troll": {
+   "G": {
+    "m": "◇",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Rooftop Percher": {
+   "G": {
+    "m": "◇",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Birthing Boughs": {
+   "G": {
+    "m": "◇",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Skirk Prospector": {
+   "G": {
+    "m": "◇",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Goblin Grenade": {
+   "G": {
+    "m": "◇",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Mirage Mirror": {
+   "G": {
+    "m": "◇",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Peter Parker's Camera": {
+   "G": {
+    "m": "◇",
+    "graded_at": "ee9808094efc"
+   }
+  }
+ }
+}
