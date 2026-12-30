@@ -19,7 +19,7 @@ P3 | deck.py | two commands; the fields are copied from the list, never from wha
 P4 | builder.py, builder_template.html | `art: {deck key: "SET NUMBER"}` on a board record, pending until the deck line names it; plan / apply / hold / cleanup / log / Copy as text / Tell Claude all carry it. The deck-card pane in Compare gained the artwork list, which it never had.
 P4 (ingest guard) | import_arena.py merge | touched because the feature would otherwise corrupt owned counts: importing a deck that names an alternate art added a second library row, so a card owned once read as 2. Such a line now adds only the copies the total is short of.
 
-TEST RESULTS: check_all: all invariants hold (5 soft warnings, all there before). Full suite: exit code 0. New: 22 printing tests, 4 ingest, 2 Builder round trips, 2 board-page.
+TEST RESULTS: check_all: all invariants hold (5 soft warnings, all there before). Full suite: exit code 0. New: 19 printing tests, 4 ingest, 2 Builder round trips, 2 board-page.
 Regression scenarios: 2 (deck commands) PASS for the new commands; 3 (refresh) NOT RUN end to end, only the new step; 25 (Builder pages) walked by script on deck 129's board at 1300 and 390 px, choose / copy / undo, 0 page errors; the rest NOT APPLICABLE.
 REGRESSION RISKS: the ingest guard can under-count a card genuinely opened in a second printing and imported from a deck list, which is the lower bound that route already promises (`import_collection.py` sets exact counts). A printing Scryfall stops listing stays accepted for up to 30 days.
 INVARIANTS AT RISK: INV-03 and INV-04 widened on purpose; an unknown set code is still a hard failure.
