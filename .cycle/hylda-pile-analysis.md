@@ -2,8 +2,10 @@
 # Hylda pile — analysis (TEMPORARY working doc)
 
 **Status: AWAITING-OWNER.** All seven recommended swaps and the 15 snow basics are APPLIED (2026-12-30). The owner keeps
-Kiora, so Virtue of Loyalty replaced Quiet Contemplation instead. Two optional swaps are open: Faramir for Dreamshackle Geist and
-Gold-Forged Thopteryx for Swiftfoot Boots. Delete once those are settled and the findings are folded into deck 126's `#: notes:`.
+Kiora, so Virtue of Loyalty replaced Quiet Contemplation instead. Five of the owner's board picks are APPLIED too: Cyclonic
+Rift, Faramir, Gold-Forged Thopteryx, Namor and Lavinia, for Swords to Plowshares, Dreamshackle Geist, Swiftfoot Boots, Master of
+Waves and Ornithopter of Paradise. The board was then re-graded (195 cards) and five more swaps are SUGGESTED, see §6.
+Delete once those are settled and the findings are folded into deck 126's `#: notes:`.
 
 **Source list:** `.cycle/hylda-pile.txt` (147 names: 15 already in deck 126, 5 already on its bench, 127 graded).
 Per-card reasons and verdicts live in `builds/cold-shoulder` (key H), not here.
@@ -48,5 +50,19 @@ protection 6 to 5, average mana value 3.02 to 2.97; the mana does not change bey
 | The Mind Stone | Mind Stone |
 | 8 Snow-Covered Island, 7 Snow-Covered Plains | 8 Island, 7 Plains |
 
-**Optional:** Faramir for Dreamshackle Geist; Gold-Forged Thopteryx for Swiftfoot Boots.
+**Optional:** both applied 2026-12-30 (Faramir, Gold-Forged Thopteryx).
 **Protect (the ranking cannot see why):** Intruder Alarm, Zhalfirin Decoy, Palladium Myr, Unstoppable Plan, Narcolepsy.
+
+## 6. Suggested after the re-grade (2026-12-30, NOT applied)
+| Out | In | Why |
+|---|---|---|
+| Ultimecia, Temporal Threat | Roaming Throne | names Human, so every Hylda trigger happens twice |
+| Ob Nixilis, the Ascended | Spark Double | a second Hylda without the legend rule |
+| Floodpits Drowner (owner's cut mark) | Thousand-Year Elixir | tappers work the turn they land; a second use each turn |
+| Halo Fountain | The One Ring | strongest card draw; Unstoppable Plan untaps it |
+| Niblis of Frost | Ojutai Exemplars (owner's add mark) | 37 noncreature spells against 15 instants and sorceries |
+
+Package preview: floor A, interaction 20 to 18, card advantage 9 to 8, protection 5 to 7, board power 63 to 58, avg MV 3.05 to 3.00.
+The first three came from searching the pool for trigger copies, legend-rule copies and haste for abilities, which the pile did not
+cover. Next in line: Kykar, then Mother of Runes if Hylda keeps dying. Keep Talisman of Progress (owner marked it as a cut).
+`deck.py lands 126` finds no land swap worth making.

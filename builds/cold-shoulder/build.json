@@ -888,28 +888,138 @@
    "name": "Quiet Contemplation",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Roaming Throne",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Spark Double",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Thousand-Year Elixir",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sakashima of a Thousand Faces",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Echo, Perceptive Prodigy",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Elesh Norn, Mother of Machines",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Paradox Engine",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Smothering Tithe",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Mox Amber",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Esper Sentinel",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Mother of Runes",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Giver of Runes",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dawn's Truce",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Force of Negation",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Solitude",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Tishana's Tidebinder",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Akroma's Will",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Swords to Plowshares",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dreamshackle Geist",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Master of Waves",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ornithopter of Paradise",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
   "Cyclonic Rift": {
    "group": "Staples",
-   "text": "One-sided reset for seven mana, and a cheap answer before that. The first card in if you want more raw power. It costs the opponent their creatures, which leaves Hylda nothing to tap that turn.",
+   "text": "In the deck since December 30. Two mana answers one permanent, and seven mana clears their whole board. The big mode leaves Hylda nothing to tap that turn, so use it to win or to survive.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "The One Ring": {
    "group": "Staples",
-   "text": "The strongest card-draw engine available, and Unstoppable Plan untaps it for a second activation. Left out as a generic pick rather than a tap card; the by-the-numbers choice over Halo Fountain.",
+   "text": "The strongest card draw available, and it protects you for a turn when you cast it. Unstoppable Plan untaps it for a second activation. Halo Fountain is the cut.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Cavalier of Dawn": {
    "group": "Removal that leaves a body",
-   "text": "Destroys any nonland permanent and hands back a 3/3 for Hylda to tap every turn. A 4/6 Elemental, so Master of Waves grows it. Triple white is the only cost.",
+   "text": "Destroys any nonland permanent and hands back a 3/3 for Hylda to tap every turn, on a 4/6 body. Triple white is the only cost.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Fractured Identity": {
@@ -928,9 +1038,9 @@
   },
   "Harsh Annotation": {
    "group": "Removal that leaves a body",
-   "text": "Two-mana removal that leaves a 1/1 flier. Cut for Ornithopter of Paradise to raise the count of mana creatures for the Intruder Alarm loop.",
+   "text": "Two-mana removal that leaves a 1/1 flier. Close to Bovine Intervention, which also hits artifacts.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Ravenform": {
@@ -1026,9 +1136,9 @@
   },
   "Ojutai Exemplars": {
    "group": "Repeatable tappers",
-   "text": "A 4/4 that taps a creature for every noncreature spell and can dodge removal the same way. Close to making the list.",
+   "text": "A 4/4 that taps a creature for each of the 37 noncreature spells here, and it can exile itself to dodge removal. Niblis of Frost needs an instant or sorcery, and there are 15 of those.",
    "graded_at": {
-    "126": "a3f4edf997e4"
+    "126": "f5ca57a287bc"
    }
   },
   "Aetherstorm Roc": {
@@ -1047,16 +1157,16 @@
   },
   "Tempest Caller": {
    "group": "Tap everything",
-   "text": "Sleep on a body, without holding them down. Ultimecia does this and draws cards.",
+   "text": "Taps their team on a body for four mana, without holding it down. Sleep does hold it down for the same cost.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Subjugator Angel": {
    "group": "Tap everything",
-   "text": "A six-mana flier that taps the team. Same slot as Ultimecia.",
+   "text": "A six-mana flier that taps the team. That is late for a single round of triggers.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Icy Blast": {
@@ -1075,9 +1185,9 @@
   },
   "Summon: Shiva": {
    "group": "Finishers",
-   "text": "Two taps with stuns, then draws a card for each tapped creature. An Elemental, so Master of Waves grows it.",
+   "text": "Two taps with stuns, then draws a card for each tapped creature. Five mana for three turns of work.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Cavalier of Gales": {
@@ -1089,9 +1199,9 @@
   },
   "Divine Visitation": {
    "group": "Finishers",
-   "text": "Turns 4/4 Elementals into 4/4 flying Angels. Flying and vigilance for five mana is not enough on its own.",
+   "text": "Turns Elementals into flying Angels, and now Namor's 1/1 Merfolk as well. Five mana and nothing on its own. Raised from situational because Namor joined.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Cathars' Crusade": {
@@ -1110,9 +1220,9 @@
   },
   "Lightning Greaves": {
    "group": "Protecting Hylda",
-   "text": "Free haste for every tapper in turn, and Hylda does not need to be targeted. A second Swiftfoot Boots if she keeps dying.",
+   "text": "Free haste for every tapper in turn, and protection for Hylda. The deck has no other haste now. Thousand-Year Elixir covers all the tappers at once.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Coldsteel Heart": {
@@ -1145,9 +1255,9 @@
   },
   "Oath of Teferi": {
    "group": "Off plan",
-   "text": "Doubles planeswalker activations. With five planeswalkers it is often a five-mana blank.",
+   "text": "Doubles planeswalker activations. With four planeswalkers it is often a five-mana blank.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Staff of Domination": {
@@ -1327,9 +1437,9 @@
   },
   "Gold-Forged Thopteryx": {
    "group": "Protecting Hylda",
-   "text": "Ward {2} for Hylda and the other 16 legends, on a lifelinking flier. Compared with Swiftfoot Boots you lose haste for the tappers.",
+   "text": "In the deck since December 30. Ward {2} for Hylda and the other legends, on a lifelinking flier. It replaced Swiftfoot Boots, so tappers no longer get haste.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Hindering Light": {
@@ -1341,16 +1451,16 @@
   },
   "Harbin, Vanguard Aviator": {
    "group": "Soldiers",
-   "text": "Needs five attacking Soldiers, and the deck has five in total.",
+   "text": "Needs five attacking Soldiers, and the deck has six in total, most of them tappers.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Lavinia, Azorius Renegade": {
    "group": "Counters and removal",
-   "text": "Stops a rock-fueled board wipe or planeswalker from arriving a turn early, and counters anything cast for free. She does not stop creature spells or land ramp, and she fades late. A legend, so Gold-Forged Thopteryx protects her. Raised a star on December 30 after your note.",
+   "text": "In the deck since December 30. Stops a rock-fueled board wipe or planeswalker from arriving a turn early, and counters anything cast for free. She does not stop creature spells or land ramp, and she fades late.",
    "graded_at": {
-    "126": "a3f4edf997e4"
+    "126": "f5ca57a287bc"
    }
   },
   "Marshal of Zhalfir": {
@@ -1425,9 +1535,9 @@
   },
   "Ace Flockbringer": {
    "group": "Fliers and birds",
-   "text": "Casting any of 19 nonflying creatures here puts a flying copy in your hand, once a turn. That is a card a turn, best with Sharae, Ultimecia, Subcommander T'Pol and Gadwick. Casting Hylda even gives you a spare Hylda with no commander tax. Slow but strong value.",
+   "text": "Casting any of 20 nonflying creatures here puts a flying copy in your hand, once a turn. That is a card a turn, best with Sharae, Subcommander T'Pol and Gadwick. Casting Hylda even gives you a spare Hylda with no commander tax. Slow but strong value.",
    "graded_at": {
-    "126": "a3f4edf997e4"
+    "126": "f5ca57a287bc"
    }
   },
   "Alquist Proft, Master Sleuth": {
@@ -1474,9 +1584,9 @@
   },
   "Namor, Atlantean King": {
    "group": "Untap and flash",
-   "text": "Every noncreature spell, 36 here, makes a 1/1. Each one switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm. A strong next add if you find a slot.",
+   "text": "In the deck since December 30. Every noncreature spell, 37 here, makes a 1/1. Each one switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm.",
    "graded_at": {
-    "126": "a3f4edf997e4"
+    "126": "f5ca57a287bc"
    }
   },
   "Resplendent Griffin": {
@@ -1544,9 +1654,9 @@
   },
   "Faramir, Prince of Ithilien": {
    "group": "Card draw",
-   "text": "Tapped creatures cannot attack, so he draws a card almost every turn. If they do attack you get three Soldiers.",
+   "text": "In the deck since December 30. Tapped creatures cannot attack, so he draws a card almost every turn. If they do attack you get three Soldiers.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Ishai, Ojutai Dragonspeaker": {
@@ -1600,9 +1710,9 @@
   },
   "Yotian Tactician": {
    "group": "Soldiers",
-   "text": "Pumps Soldiers, and the deck has five.",
+   "text": "Pumps Soldiers, and the deck has six.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Constable Odo": {
@@ -1628,9 +1738,9 @@
   },
   "Quintorius, Fate Splitter": {
    "group": "Finishers",
-   "text": "Four counters' worth of help for five mana. Best in a deck with more planeswalkers than five.",
+   "text": "Four counters' worth of help for five mana. Best in a deck with more than four planeswalkers.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "SP//dr, Piloted by Peni": {
@@ -1642,9 +1752,9 @@
   },
   "Tura Kennerüd, Skyknight": {
    "group": "Finishers",
-   "text": "A Soldier for each instant or sorcery, 14 here. Namor costs less and counts all 37 noncreature spells.",
+   "text": "A Soldier for each instant or sorcery, 15 here. Namor, already in the deck, costs less and counts all 37 noncreature spells.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Bard, King of Dale": {
@@ -1733,9 +1843,9 @@
   },
   "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal": {
    "group": "Card draw",
-   "text": "Draws once a turn when you cast a legend. With 16 legends in 99 cards that is about every third turn.",
+   "text": "Draws once a turn when you cast a legend, and there are 19 besides Hylda. Solid, but it does nothing the turn it lands.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Virtue of Loyalty // Ardenvale Fealty": {
@@ -1775,9 +1885,9 @@
   },
   "Skystrike Officer": {
    "group": "Soldiers",
-   "text": "Draws by tapping three Soldiers. The deck has five, and three of them are tappers.",
+   "text": "Draws by tapping three Soldiers. The deck has six, and three of them are tappers.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Sure-Footed Infiltrator": {
@@ -1992,9 +2102,9 @@
   },
   "Kykar, Zephyr Awakener": {
    "group": "Untap and flash",
-   "text": "Each noncreature spell makes a flier or saves a creature. Stronger than Namor and one mana more.",
+   "text": "Works beside Namor: each noncreature spell makes a 1/1 flier for Zhalfirin Decoy and Kapsho Kitefins, or blinks Hylda away from removal if you cast an instant in response. The next card in after the suggested five.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "f5ca57a287bc"
    }
   },
   "Old Thrush": {
@@ -2100,6 +2210,160 @@
    "text": "Cut for Virtue of Loyalty on December 30. It charges {1} for each tap before Hylda charges another {1}, and only when you cast a noncreature spell.",
    "graded_at": {
     "126": "a3f4edf997e4"
+   }
+  },
+  "Roaming Throne": {
+   "group": "Doubling Hylda",
+   "text": "Name Human and every Hylda trigger happens twice, so one tap can make two 4/4s for {2}. It does the same for Captain America, Faramir and Gadwick, and it is a 4/4 with ward. The best card not in the deck.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Spark Double": {
+   "group": "Doubling Hylda",
+   "text": "Copies Hylda without the legend rule, so each tap triggers both of them, and you still have a Hylda when one dies. It can copy a planeswalker instead.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Thousand-Year Elixir": {
+   "group": "Doubling Hylda",
+   "text": "Every tapper works the turn it lands, and {1} untaps one for a second tap each turn. It fixes the deck's slowest point, and with the boots gone nothing else gives haste. Floodpits Drowner, which you marked as a cut, makes room.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Sakashima of a Thousand Faces": {
+   "group": "Doubling Hylda",
+   "text": "A second Hylda, like Spark Double, and it turns off the legend rule for everything you own. The copies stay legendary, so removing Sakashima costs you one of the two.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Echo, Perceptive Prodigy": {
+   "group": "Doubling Hylda",
+   "text": "{1} copies one Hylda trigger each turn, and your untap effects let her do it again. Slower than Roaming Throne, and she waits a turn herself.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Elesh Norn, Mother of Machines": {
+   "group": "Doubling Hylda",
+   "text": "Doubles Kapsho Kitefins, Junk Winder and every creature that taps when it enters, and turns off the opponent's enters triggers. It does not double Hylda, and it costs five.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Paradox Engine": {
+   "group": "Untap and flash",
+   "text": "Every spell untaps all your tappers and mana rocks, so one good turn can hold a whole board. Five mana that does nothing until you cast the next spell.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Smothering Tithe": {
+   "group": "Mana",
+   "text": "A Treasure nearly every opposing turn, which pays for a Hylda trigger. Slower with one opponent than with three.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Mox Amber": {
+   "group": "Mana",
+   "text": "Free mana once a legendary creature or planeswalker is out, and Hylda counts. Dead in an opening hand without one.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Esper Sentinel": {
+   "group": "Card draw",
+   "text": "One mana, and it draws or taxes on the opponent's first noncreature spell each turn. Hylda's counter mode makes the tax larger.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Mother of Runes": {
+   "group": "Protecting Hylda",
+   "text": "One mana, and she protects Hylda from a removal spell every turn after the first. Your untap effects reset her. The first card to add if Hylda keeps dying.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Giver of Runes": {
+   "group": "Protecting Hylda",
+   "text": "The same job as Mother of Runes, and she can also protect from colourless cards.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Dawn's Truce": {
+   "group": "Protecting Hylda",
+   "text": "Two mana gives everything hexproof, and indestructible too if you let them draw a card. It beats a destroy-all board wipe, which most of the protection here does not.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Force of Negation": {
+   "group": "Counters and removal",
+   "text": "A free counterspell on their turn, so you can spend all your mana on Hylda triggers. It only stops noncreature spells.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Solitude": {
+   "group": "Counters and removal",
+   "text": "Exiles a creature at instant speed, even for no mana. It leaves nothing for Hylda to tap, so it is raw power more than plan.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Tishana's Tidebinder": {
+   "group": "Counters and removal",
+   "text": "A flash creature that counters an ability. It can shut off their commander, but it taps nothing.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Akroma's Will": {
+   "group": "Finishers",
+   "text": "With Hylda out, your 4/4s gain flying and double strike and cannot be destroyed for a turn. A way to end a game you are already winning.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Swords to Plowshares": {
+   "group": "Cut from the deck",
+   "text": "Cut for Cyclonic Rift on December 30. The strongest cheap removal there is, but it leaves nothing for Hylda to tap. The first one back if you need more cheap answers.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Dreamshackle Geist": {
+   "group": "Cut from the deck",
+   "text": "Cut for Faramir on December 30. A 3/1 flier that taps once on your own turn, and only from the turn after it lands.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Swiftfoot Boots": {
+   "group": "Cut from the deck",
+   "text": "Cut for Gold-Forged Thopteryx on December 30. Haste for tappers was its best use here, and Thousand-Year Elixir gives that to all of them.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Master of Waves": {
+   "group": "Cut from the deck",
+   "text": "Cut for Namor on December 30. Several bodies at once, but they all die with it.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
+   }
+  },
+  "Ornithopter of Paradise": {
+   "group": "Cut from the deck",
+   "text": "Cut for Lavinia on December 30. A mana creature that can run the Intruder Alarm combo with Zhalfirin Decoy. Bring it back if the mana feels short.",
+   "graded_at": {
+    "126": "f5ca57a287bc"
    }
   }
  },
@@ -2371,6 +2635,95 @@
     "Verity Circle",
     "Virtue of Loyalty // Ardenvale Fealty",
     "Zhalfirin Decoy"
+   ],
+   "f5ca57a287bc": [
+    "Abandoned Air Temple",
+    "Adarkar Wastes",
+    "Arcane Signet",
+    "Azorius Signet",
+    "Bovine Intervention",
+    "Captain America, Living Legend",
+    "Celestial Colonnade",
+    "Command Tower",
+    "Consider the Prime Directive",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Dazzling Theater // Prop Room",
+    "Deserted Beach",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth, Storm Slayer",
+    "Elvish Mariner",
+    "Faramir, Prince of Ithilien",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Floodpits Drowner",
+    "Gadwick, the Wizened",
+    "Giant Killer",
+    "Glacial Fortress",
+    "Gold-Forged Thopteryx",
+    "Hallowed Fountain",
+    "Halo Fountain",
+    "Hengegate Pathway",
+    "Hylda of the Icy Crown",
+    "Hylda's Crown of Winter",
+    "Icebind Pillar",
+    "Icewrought Sentry",
+    "Intruder Alarm",
+    "Junk Winder",
+    "Kapsho Kitefins",
+    "Kiora Bests the Sea God",
+    "Lavinia, Azorius Renegade",
+    "Law-Rune Enforcer",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Minamo, School at Water's Edge",
+    "Misty Rainforest",
+    "Mondrak, Glory Dominus",
+    "Mystic Sanctuary",
+    "Namor, Atlantean King",
+    "Narcolepsy",
+    "Niblis of Frost",
+    "No More Lies",
+    "Ob Nixilis, the Ascended",
+    "Otawara, Soaring City",
+    "Palladium Myr",
+    "Polluted Delta",
+    "Pongify",
+    "Prairie Stream",
+    "Quake, Agent of S.H.I.E.L.D.",
+    "Raft Security Officer",
+    "Rapid Hybridization",
+    "Rapier Wit",
+    "Reflecting Pool",
+    "Rhystic Study",
+    "Ring of the Lucii",
+    "Scalding Tarn",
+    "Seachrome Coast",
+    "Sharae of Numbing Depths",
+    "Sigardian Priest",
+    "Snow-Covered Island",
+    "Snow-Covered Plains",
+    "Solitary Sanctuary",
+    "Split Up",
+    "Starting Town",
+    "Strix Serenade",
+    "Stroke of Midnight",
+    "Subcommander T'Pol",
+    "Suppression Ray",
+    "Swan Song",
+    "Talisman of Progress",
+    "Teferi, Time Raveler",
+    "Teferi, Who Slows the Sunset",
+    "The Eagles Are Coming!",
+    "The Mind Stone",
+    "The Wandering Emperor",
+    "The Wondrous Wasp",
+    "Ultimecia, Temporal Threat",
+    "Unstoppable Plan",
+    "Verity Circle",
+    "Virtue of Loyalty // Ardenvale Fealty",
+    "Zhalfirin Decoy"
    ]
   }
  },
@@ -2378,1039 +2731,1171 @@
   "Cyclonic Rift": {
    "H": {
     "m": "★★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "The One Ring": {
    "H": {
     "m": "★★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Cavalier of Dawn": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Fractured Identity": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Path to Exile": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Harsh Annotation": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Ravenform": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Crib Swap": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Unwanted Remake": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Icy Manipulator": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Sterling Keykeeper": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Gavony Trapper": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Fan Bearer": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Burden of Guilt": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Nebelgast Beguiler": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Coeurl": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "North Pole Patrol": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Elven Raft-Steerer": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Grappling Kraken": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Ojutai Exemplars": {
    "H": {
-    "m": "★★",
-    "graded_at": "a3f4edf997e4"
+    "m": "★★★",
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Aetherstorm Roc": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Sleep": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Tempest Caller": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Subjugator Angel": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Icy Blast": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Frost Titan": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Summon: Shiva": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Cavalier of Gales": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Divine Visitation": {
    "H": {
-    "m": "◇",
-    "graded_at": "846818b15128"
+    "m": "★",
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Cathars' Crusade": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Kira, Great Glass-Spinner": {
    "H": {
     "m": "✗",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Lightning Greaves": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Coldsteel Heart": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Fabled Passage": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Bident of Thassa": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "The Phasing of Zhalfir": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Oath of Teferi": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Staff of Domination": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Graviton, Fundamental Force": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Icebind Pillar": {
    "H": {
     "m": "★★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Snow-Covered Island": {
    "H": {
     "m": "★★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Snow-Covered Plains": {
    "H": {
     "m": "★★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Glacial Floodplain": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Shimmerdrift Vale": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Dark Depths": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Faceless Haven": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Icebreaker Kraken": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Search for Glory": {
    "H": {
     "m": "★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Ascendant Spirit": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Marit Lage's Slumber": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Frostpeak Yeti": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Pilfering Hawk": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Snowborn Simulacra": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Replicating Ring": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Pull of the Mist Moon": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Heliod, the Radiant Dawn // Heliod, the Warped Eclipse": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Sygg, Wanderwine Wisdom // Sygg, Wanderbrine Shield": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Judge's Familiar": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Inniaz, the Gale Force": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Azorius Charm": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Argivian Welcome": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Dovin's Veto": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Gold-Forged Thopteryx": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Hindering Light": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Harbin, Vanguard Aviator": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Lavinia, Azorius Renegade": {
    "H": {
     "m": "★★",
-    "graded_at": "a3f4edf997e4"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Marshal of Zhalfir": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Niambi, Beloved Protector": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Officious Interrogation": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Senate Guildmage": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Skycat Sovereign": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Spider-Woman, Stunning Savior": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Authority of the Consuls": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Staggering Insight": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Abuelo, Ancestral Echo": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Aang, Swift Savior // Aang and La, Ocean's Fury": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Ace Flockbringer": {
    "H": {
     "m": "★★",
-    "graded_at": "a3f4edf997e4"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Alquist Proft, Master Sleuth": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Bard the Bowman": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Detention Sphere": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Errant and Giada": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "King T'Challa // Black Panther, Hope Enduring": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Jubilant Skybonder": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Namor, Atlantean King": {
    "H": {
-    "m": "★★",
-    "graded_at": "a3f4edf997e4"
+    "m": "★★★",
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Resplendent Griffin": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Shinechaser": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Sokka, Lateral Strategist": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Will, Scion of Peace": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Aven Wind Guide": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Biorganic Carapace": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Denzilore Fatehold": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Desperate Futurescribe": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Dovin Baan": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Faramir, Prince of Ithilien": {
    "H": {
-    "m": "★★",
-    "graded_at": "846818b15128"
+    "m": "★★★",
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Ishai, Ojutai Dragonspeaker": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Raff Capashen, Ship's Mage": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Spider-Woman, Secret Agent": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Supreme Verdict": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Time Wipe": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Thunderclap Wyvern": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "War Machine, James Rhodes": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Yotian Tactician": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Constable Odo": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Don & Leo, Problem Solvers": {
    "H": {
     "m": "★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Kastral, the Windcrested": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Quintorius, Fate Splitter": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "SP//dr, Piloted by Peni": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Tura Kennerüd, Skyknight": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Bard, King of Dale": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Dovin, Architect of Law": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Medomai the Ageless": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Gwaihir the Windlord": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Live Long and Prosper": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Absolute Virtue": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Brigone, Soldier of Meletis": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Tataru Taru": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "The Mind Stone": {
    "H": {
     "m": "★★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Adept Watershaper": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Basri Ket": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Collective Effort": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Virtue of Loyalty // Ardenvale Fealty": {
    "H": {
     "m": "★★★",
-    "graded_at": "a3f4edf997e4"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "The Wandering Rescuer": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Dazzling Theater // Prop Room": {
    "H": {
     "m": "★★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Archangel of Tithes": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Federation Outpost": {
    "H": {
     "m": "◇",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Skystrike Officer": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Sure-Footed Infiltrator": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Whirler Rogue": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Set Phasers to . . .": {
    "H": {
     "m": "★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Collector's Case": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Consider the Prime Directive": {
    "H": {
     "m": "★★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Loch Mare": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Chandra, Chill of Compliance": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Referee Squad": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Lulu, Stern Guardian": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Seasoned Cryomancer": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Hapatra, the Desert Frost": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Kitnap": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Involuntary Cooldown": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Distinguished Conjurer": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Rapier Wit": {
    "H": {
     "m": "★★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Rimefur Reindeer": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Supernatural Rescue": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Star-Crowned Stag": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "The Eagles Are Coming!": {
    "H": {
     "m": "★★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Aven Mindcensor": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Jackdaw Savior": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Eagle of the Great Shelf": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Eagle of Deliverance": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Wingblade Disciple": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Wan Shi Tong, All-Knowing": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "The Lord of the Eagles": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Wan Shi Tong, Librarian": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Alrund's Epiphany": {
    "H": {
     "m": "★★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Mockingbird": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Watcher of the Spheres": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Kykar, Zephyr Awakener": {
    "H": {
-    "m": "★★",
-    "graded_at": "846818b15128"
+    "m": "★★★",
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Old Thrush": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Jhoira's Familiar": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Odric, Lunarch Marshal": {
    "H": {
     "m": "✗",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Captain America, Skybound": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Serra Redeemer": {
    "H": {
     "m": "△",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Metropolis Angel": {
    "H": {
     "m": "◇",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Spire Patrol": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Reidane, God of the Worthy // Valkmira, Protector's Shield": {
    "H": {
     "m": "★",
-    "graded_at": "846818b15128"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Time of Ice": {
    "H": {
     "m": "★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Arashin Sunshield": {
    "H": {
     "m": "★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Teferi, Hero of Dominaria": {
    "H": {
     "m": "★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Three Steps Ahead": {
    "H": {
     "m": "★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Slip Out the Back": {
    "H": {
     "m": "★★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Mind Stone": {
    "H": {
     "m": "★",
-    "graded_at": "14ad95840411"
+    "graded_at": "f5ca57a287bc"
    }
   },
   "Quiet Contemplation": {
    "H": {
     "m": "★",
-    "graded_at": "a3f4edf997e4"
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Roaming Throne": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Spark Double": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Thousand-Year Elixir": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Sakashima of a Thousand Faces": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Echo, Perceptive Prodigy": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Elesh Norn, Mother of Machines": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Paradox Engine": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Smothering Tithe": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Mox Amber": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Esper Sentinel": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Mother of Runes": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Giver of Runes": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Dawn's Truce": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Force of Negation": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Solitude": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Tishana's Tidebinder": {
+   "H": {
+    "m": "★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Akroma's Will": {
+   "H": {
+    "m": "★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Swords to Plowshares": {
+   "H": {
+    "m": "★★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Dreamshackle Geist": {
+   "H": {
+    "m": "★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Swiftfoot Boots": {
+   "H": {
+    "m": "★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Master of Waves": {
+   "H": {
+    "m": "★",
+    "graded_at": "f5ca57a287bc"
+   }
+  },
+  "Ornithopter of Paradise": {
+   "H": {
+    "m": "★",
+    "graded_at": "f5ca57a287bc"
    }
   }
  }

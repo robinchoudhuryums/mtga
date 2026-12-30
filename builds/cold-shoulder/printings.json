@@ -5,6 +5,36 @@
  "Ace Flockbringer": [],
  "Adept Watershaper": [],
  "Aetherstorm Roc": [],
+ "Akroma's Will": [
+  {
+   "a": "Square Enix",
+   "art": "https://cards.scryfall.io/art_crop/front/f/c/fc9c542d-ff46-4193-9972-68287879a8a0.jpg?1783906388",
+   "cn": "21",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/c/fc9c542d-ff46-4193-9972-68287879a8a0.jpg?1783906388",
+   "r": "M",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  },
+  {
+   "a": "Zuzanna Wużyk",
+   "art": "https://cards.scryfall.io/art_crop/front/6/7/674e08ef-5291-4465-99c0-7313698f7a93.jpg?1783903936",
+   "cn": "1",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/7/674e08ef-5291-4465-99c0-7313698f7a93.jpg?1783903936",
+   "r": "M",
+   "set": "SOA",
+   "sn": "Secrets of Strixhaven Mystical Archive",
+   "y": "2026"
+  }
+ ],
  "Alquist Proft, Master Sleuth": [],
  "Alrund's Epiphany": [
   {
@@ -448,6 +478,7 @@
    "y": "2025"
   }
  ],
+ "Dawn's Truce": [],
  "Dazzling Theater // Prop Room": [],
  "Denzilore Fatehold": [],
  "Desperate Futurescribe": [],
@@ -487,10 +518,13 @@
  "Dreamshackle Geist": [],
  "Eagle of Deliverance": [],
  "Eagle of the Great Shelf": [],
+ "Echo, Perceptive Prodigy": [],
+ "Elesh Norn, Mother of Machines": [],
  "Elspeth, Storm Slayer": [],
  "Elven Raft-Steerer": [],
  "Elvish Mariner": [],
  "Errant and Giada": [],
+ "Esper Sentinel": [],
  "Fabled Passage": [
   {
    "a": "Howard Lyon",
@@ -534,12 +568,40 @@
  "Faramir, Prince of Ithilien": [],
  "Federation Outpost": [],
  "Floodpits Drowner": [],
+ "Force of Negation": [
+  {
+   "a": "Paul Scott Canavan",
+   "art": "https://cards.scryfall.io/art_crop/front/e/9/e9be371c-c688-44ad-ab71-bd4c9f242d58.jpg?1783933144",
+   "cn": "52",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/9/e9be371c-c688-44ad-ab71-bd4c9f242d58.jpg?1783933144",
+   "r": "R",
+   "set": "MH1",
+   "sn": "Modern Horizons",
+   "y": "2019"
+  },
+  {
+   "a": "Viacom",
+   "art": "https://cards.scryfall.io/art_crop/front/c/b/cb795f86-3721-4ae5-9893-49d7d9973f86.jpg?1783904858",
+   "cn": "13",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/b/cb795f86-3721-4ae5-9893-49d7d9973f86.jpg?1783904858",
+   "r": "M",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  }
+ ],
  "Fractured Identity": [],
  "Frost Titan": [],
  "Frostpeak Yeti": [],
  "Gadwick, the Wizened": [],
  "Gavony Trapper": [],
  "Giant Killer": [],
+ "Giver of Runes": [],
  "Glacial Floodplain": [],
  "Gold-Forged Thopteryx": [],
  "Grappling Kraken": [],
@@ -716,6 +778,31 @@
  ],
  "Mockingbird": [],
  "Mondrak, Glory Dominus": [],
+ "Mother of Runes": [],
+ "Mox Amber": [
+  {
+   "a": "Steven Belledin",
+   "art": "https://cards.scryfall.io/art_crop/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1797246666",
+   "cn": "224",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1797246666",
+   "r": "M",
+   "set": "DOM",
+   "sn": "Dominaria",
+   "y": "2018"
+  },
+  {
+   "a": "Steven Belledin",
+   "art": "https://cards.scryfall.io/art_crop/front/0/8/08c63a42-7969-4e07-ad98-c312156ad0d2.jpg?1783919748",
+   "cn": "98",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/8/08c63a42-7969-4e07-ad98-c312156ad0d2.jpg?1783919748",
+   "r": "M",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  }
+ ],
  "Namor, Atlantean King": [],
  "Narcolepsy": [],
  "Nebelgast Beguiler": [],
@@ -754,6 +841,7 @@
   }
  ],
  "Palladium Myr": [],
+ "Paradox Engine": [],
  "Path to Exile": [
   {
    "a": "Torgeir Fjereide",
@@ -930,7 +1018,35 @@
  ],
  "Rimefur Reindeer": [],
  "Ring of the Lucii": [],
+ "Roaming Throne": [
+  {
+   "a": "Cristi Balanescu",
+   "art": "https://cards.scryfall.io/art_crop/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg?1783913723",
+   "cn": "258",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/2/32fd8b7c-baf3-4d3d-be6f-044a917b11a0.jpg?1783913723",
+   "r": "R",
+   "set": "LCI",
+   "sn": "The Lost Caverns of Ixalan",
+   "y": "2023"
+  },
+  {
+   "a": "Alex Ross",
+   "art": "https://cards.scryfall.io/art_crop/front/6/d/6d3c06a5-a0b2-47a2-a583-d579c24a44c9.jpg?1783903305",
+   "cn": "99",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/d/6d3c06a5-a0b2-47a2-a583-d579c24a44c9.jpg?1783903305",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  }
+ ],
  "SP//dr, Piloted by Peni": [],
+ "Sakashima of a Thousand Faces": [],
  "Search for Glory": [],
  "Seasoned Cryomancer": [],
  "Senate Guildmage": [],
@@ -944,6 +1060,46 @@
  "Skystrike Officer": [],
  "Sleep": [],
  "Slip Out the Back": [],
+ "Smothering Tithe": [
+  {
+   "a": "Mark Behm",
+   "art": "https://cards.scryfall.io/art_crop/front/7/a/7af082fa-86a3-4f7b-966d-2be1f1d0c0bc.jpg?1783933717",
+   "cn": "22",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/7/a/7af082fa-86a3-4f7b-966d-2be1f1d0c0bc.jpg?1783933717",
+   "r": "R",
+   "set": "RNA",
+   "sn": "Ravnica Allegiance",
+   "y": "2019"
+  },
+  {
+   "a": "Shafer Brown",
+   "art": "https://cards.scryfall.io/art_crop/front/f/6/f6c69c2f-729b-49ed-909d-57190a728e11.jpg?1783914931",
+   "cn": "13",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/6/f6c69c2f-729b-49ed-909d-57190a728e11.jpg?1783914931",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "Daisuke Tatsuma",
+   "art": "https://cards.scryfall.io/art_crop/front/5/8/58178dd4-c61e-4017-b2e6-2d8308ded4fd.jpg?1783914914",
+   "cn": "67",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/8/58178dd4-c61e-4017-b2e6-2d8308ded4fd.jpg?1783914914",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  }
+ ],
  "Snow-Covered Island": [
   {
    "a": "Franz Vohwinkel",
@@ -1043,6 +1199,8 @@
  "Snowborn Simulacra": [],
  "Sokka, Lateral Strategist": [],
  "Solitary Sanctuary": [],
+ "Solitude": [],
+ "Spark Double": [],
  "Spider-Woman, Secret Agent": [],
  "Spider-Woman, Stunning Savior": [],
  "Spire Patrol": [],
@@ -1421,6 +1579,32 @@
  ],
  "The Wandering Rescuer": [],
  "The Wondrous Wasp": [],
+ "Thousand-Year Elixir": [
+  {
+   "a": "Richard Sardinha",
+   "art": "https://cards.scryfall.io/art_crop/front/1/8/18743fd4-2a15-40a2-ac90-e3f0fef07e37.jpg?1783942851",
+   "cn": "263",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/8/18743fd4-2a15-40a2-ac90-e3f0fef07e37.jpg?1783942851",
+   "r": "R",
+   "set": "LRW",
+   "sn": "Lorwyn",
+   "y": "2007"
+  },
+  {
+   "a": "Raphael Oda",
+   "art": "https://cards.scryfall.io/art_crop/front/5/8/58f2b68b-d07c-45f1-8db9-9afa952c51ec.jpg?1783904334",
+   "cn": "148",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/8/58f2b68b-d07c-45f1-8db9-9afa952c51ec.jpg?1783904334",
+   "r": "M",
+   "set": "SPG",
+   "sn": "Special Guests",
+   "y": "2026"
+  }
+ ],
  "Three Steps Ahead": [
   {
    "a": "Francisco Miyara",
@@ -1451,6 +1635,7 @@
  "Thunderclap Wyvern": [],
  "Time Wipe": [],
  "Time of Ice": [],
+ "Tishana's Tidebinder": [],
  "Tura Kennerüd, Skyknight": [
   {
    "a": "Donato Giancola",

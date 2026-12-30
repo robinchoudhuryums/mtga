@@ -14,7 +14,7 @@
 #: archetype: Intervention, Swan Song), which leaves something to tap. It wins with 4/4 Elementals.
 #: notes: Drafted 2026-12-30 from a full read of 406 white-blue cards that tap, stun or care about tapped creatures.
 #: notes: COMBO: Intruder Alarm untaps every creature whenever a creature enters. With Hylda and Alarm out, Zhalfirin
-#: notes: Decoy plus a mana creature (Palladium Myr, Ornithopter of Paradise) makes any number of 4/4s: tap their creature,
+#: notes: Decoy plus a mana creature (Palladium Myr) makes any number of 4/4s: tap their creature,
 #: notes: pay {1} from the mana creature, the new Elemental untaps everything, repeat. Kapsho Kitefins or Junk Winder does the
 #: notes: Decoy's job by itself. Law-Rune Enforcer or Sigardian Priest does it with Palladium Myr paying both costs.
 #: notes: It needs one opposing creature to tap, which is why the token-giving removal stays.
@@ -32,6 +32,10 @@
 #: notes: asking for more snow stay out. The Eagles Are Coming! saves Hylda by returning her to hand. Never blink a
 #: notes: creature tapper with The Mind Stone: it comes back unable to tap that turn.
 #: notes: Virtue of Loyalty is a second untap effect beside Unstoppable Plan and also grows the team each turn.
+#: notes: OWNER'S BOARD PICKS 2026-12-30 (five applied): Cyclonic Rift, Faramir, Gold-Forged Thopteryx, Namor and Lavinia
+#: notes: came in. Namor's Merfolk switch on Zhalfirin Decoy and trigger Kapsho Kitefins, Junk Winder and Intruder Alarm.
+#: notes: Thopteryx gives Hylda ward {2} in place of a boots effect, so tappers no longer get haste. Floodpits Drowner and
+#: notes: Talisman of Progress were kept: a cheap flash tapper, and the mana for Hylda's {1}.
 #: notes: Kiora Bests the Sea God is KEPT by the owner: chapter II taps their whole board in one go.
 
 # Commander
@@ -54,7 +58,7 @@
 1 Hylda's Crown of Winter (WOE) 247
 1 Unstoppable Plan (DFT) 72
 1 Narcolepsy (JMP) 159
-1 Dreamshackle Geist (VOW) 58
+1 Faramir, Prince of Ithilien (LTR) 202
 1 Elvish Mariner (LTR) 283
 1 Gadwick, the Wizened (ELD) 48
 1 Virtue of Loyalty // Ardenvale Fealty (WOE) 38
@@ -69,7 +73,7 @@
 1 Halo Fountain (SNC) 15
 1 Kapsho Kitefins (J25) 318
 1 Junk Winder (J21) 204
-1 Master of Waves (PIO) 63
+1 Namor, Atlantean King (MSC) 88
 1 Elspeth, Storm Slayer (TDM) 11
 1 Cryptic Command (IMA) 48
 1 Suppression Ray (MH3) 260
@@ -79,11 +83,11 @@
 1 Floodpits Drowner (DSK) 59
 1 The Wondrous Wasp (MSH) 84
 1 Subcommander T'Pol (TRK) 82
-1 Swords to Plowshares (FIC) 256
+1 Cyclonic Rift (SOA) 14
 1 Pongify (SOA) 20
 1 Rapid Hybridization (PIO) 70
 1 Bovine Intervention (OTJ) 6
-1 Ornithopter of Paradise (J25) 153
+1 Lavinia, Azorius Renegade (RNA) 189
 1 Stroke of Midnight (FDN) 148
 1 Mondrak, Glory Dominus (ONE) 23
 1 Split Up (DSK) 32
@@ -97,7 +101,7 @@
 1 Rhystic Study (FCA) 31
 1 Teferi, Who Slows the Sunset (MID) 245
 1 Teferi, Time Raveler (WAR) 221
-1 Swiftfoot Boots (BRR) 58
+1 Gold-Forged Thopteryx (MAT) 31
 1 The Eagles Are Coming! (HOB) 12
 1 Rapier Wit (SOS) 28
 
