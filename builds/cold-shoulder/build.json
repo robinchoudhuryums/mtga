@@ -1357,9 +1357,9 @@
   },
   "Search for Glory": {
    "group": "Card draw",
-   "text": "Three mana to find any legend, Saga or snow card, so it gets Hylda's Crown, Sharae, Elspeth, Kiora or Icebind Pillar. It cannot find Intruder Alarm, Zhalfirin Decoy or Kapsho Kitefins.",
+   "text": "Three mana to find any legend, Saga or snow card. The deck has 18 legends, now including The One Ring, plus Hylda's Crown, Mondrak, Sharae and Captain America. It cannot find Roaming Throne, Spark Double or Intruder Alarm. Raft Security Officer makes room.",
    "graded_at": {
-    "126": "14ad95840411"
+    "126": "f3377f880cb1"
    }
   },
   "Ascendant Spirit": {
@@ -1560,7 +1560,7 @@
   },
   "Ace Flockbringer": {
    "group": "Fliers and birds",
-   "text": "Casting any of 21 nonflying creatures here puts a flying copy in your hand, once a turn. That is a card a turn, best with Sharae, Subcommander T'Pol and Gadwick. Casting Hylda even gives you a spare Hylda with no commander tax. Slow but strong value.",
+   "text": "Casting any of 21 nonflying creatures here puts a flying copy in your hand, once a turn. With Spark Double, Roaming Throne and Sharae in the deck that is a strong extra card nearly every turn. Casting Hylda even gives you a spare Hylda with no commander tax. Icewrought Sentry makes room.",
    "graded_at": {
     "126": "f3377f880cb1"
    }
@@ -3161,7 +3161,7 @@
   },
   "Search for Glory": {
    "H": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "f3377f880cb1"
    }
   },
@@ -3335,7 +3335,7 @@
   },
   "Ace Flockbringer": {
    "H": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "f3377f880cb1"
    }
   },
