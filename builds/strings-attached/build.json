@@ -278,6 +278,146 @@
    "name": "Chromatic Lantern",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Sevinne's Reclamation",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Extravagant Replication",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mirrorhall Mimic // Ghastly Mimicry",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Brine Comber // Brinebound Gift",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Displacer Kitten",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Yorion, Sky Nomad",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mythos of Illuna",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Binding Geist // Spectral Binding",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Gremlin Tamer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sigil of the Empty Throne",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Protean Thaumaturge",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Victor, Valgavoth's Seneschal",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Arna Kennerüd, Skycaptain",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mothlight Processionist",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Chains of Custody",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Faith Unbroken",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Cyclonic Rift",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Empress Galina",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Pariah",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Solitude",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Entrancing Melody",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Lawmage's Binding",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dreadful Apathy",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Voice of Victory",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Slip Out the Back",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Vampiric Tutor",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Theros // Ephara, Ever-Sheltering",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -634,6 +774,202 @@
   "Chromatic Lantern": {
    "group": "Mana",
    "text": "Fixes every colour, but the lands already do that, and the discount creatures speed up Auras more.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Sevinne's Reclamation": {
+   "group": "Second steals",
+   "text": "Returns an Aura of mana value 3 or less straight onto a new target for three mana, then does it twice for five from the graveyard. No targeting, so hexproof and ward do not stop it. Also returns most of the deck's creatures.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Extravagant Replication": {
+   "group": "Second steals",
+   "text": "A token copy of one of your Auras every upkeep, attached to anything it can enchant, so it steals once a turn. A copy of Control Magic or Kitnap steals without Eriette. Six mana and it waits a turn.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Mirrorhall Mimic // Ghastly Mimicry": {
+   "group": "Second steals",
+   "text": "Copies the best creature on either side. Once it dies it comes back as an Aura that steals and copies the stolen creature every upkeep.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Brine Comber // Brinebound Gift": {
+   "group": "Second steals",
+   "text": "A body, a 1/1 flier, then a two-mana Aura from the graveyard that steals at mana value 3 and makes another flier.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Displacer Kitten": {
+   "group": "Second steals",
+   "text": "Each Aura you cast blinks an older one, so Rousing Read or Lofty Dreams draws again, or Restoration Angel keeps another stolen creature. Never point it at the stolen creature itself: that one goes back to its owner.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Yorion, Sky Nomad": {
+   "group": "Second steals",
+   "text": "A 4/5 flier that sends all your Auras out and back at end of turn, so every one draws, triggers and picks a new target. Attack first, because the stolen creatures go home for a moment.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Mythos of Illuna": {
+   "group": "Second steals",
+   "text": "Copies any permanent: an Aura for another steal, or the best creature in play. Mirrormade does most of this for one mana less.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Binding Geist // Spectral Binding": {
+   "group": "Second steals",
+   "text": "A 3/1 body, then a two-mana steal from the graveyard. Brine Comber does the same and leaves fliers.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Katilda, Dawnhart Martyr // Katilda's Rising Dawn": {
+   "group": "Aura payoffs",
+   "text": "A flying lifelinker as large as your enchantment count, for three mana. When she dies she returns as an Aura that steals and gives the stolen creature the same bonus. The best win condition the deck was missing.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Gremlin Tamer": {
+   "group": "Aura payoffs",
+   "text": "A 1/1 for every enchantment that enters. The tokens block and pay for convoke Auras.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Sigil of the Empty Throne": {
+   "group": "Aura payoffs",
+   "text": "A 4/4 flier for each enchantment you cast. Strong once it is down, but it costs five and changes nothing that turn.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Protean Thaumaturge": {
+   "group": "Aura payoffs",
+   "text": "Becomes a copy of the best creature in play whenever an enchantment enters. Fun, but fragile and it steals nothing.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Victor, Valgavoth's Seneschal": {
+   "group": "Aura payoffs",
+   "text": "Surveils on your first enchantment each turn. The third one puts any graveyard creature into play, which mostly needs Amphibian Downpour.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Arna Kennerüd, Skycaptain": {
+   "group": "Aura payoffs",
+   "text": "Doubles the Auras on every creature that attacks. A strong top end, but five mana in three colours and she must attack to matter.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Mothlight Processionist": {
+   "group": "Mana",
+   "text": "Gives every Aura and enchantment convoke, so a creature you just stole helps pay for the next steal. Each enchantment also puts another copy of the Processionist in your hand for the turn.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Chains of Custody": {
+   "group": "Answers",
+   "text": "Exiles any nonland permanent for three mana, with or without Eriette, and gives the creature wearing it ward {2}. Light-Paws can fetch it from any Aura of mana value 3 or more, so one spell steals one thing and exiles another.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Faith Unbroken": {
+   "group": "Answers",
+   "text": "The four-mana version of Chains of Custody: it exiles only creatures, but gives +2/+2. A second one for Light-Paws to fetch.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Cyclonic Rift": {
+   "group": "Answers",
+   "text": "Two mana to bounce one thing, seven to bounce the opponent's whole board and nothing you have stolen. The deck has no other sweeper.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Empress Galina": {
+   "group": "Answers",
+   "text": "{U}{U} each turn takes a legendary permanent for good, with no Aura to lose. Every Brawl opponent has a commander to take. She must survive a turn first, so lead with Mother of Runes.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Pariah": {
+   "group": "Answers",
+   "text": "A three-mana steal that makes the stolen creature take all your damage. Without Eriette it goes on their creature, which then absorbs their own attack.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Solitude": {
+   "group": "Answers",
+   "text": "Exiles a creature at instant speed, for free if needed, with a body that Thassa and Restoration Angel can reuse.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Entrancing Melody": {
+   "group": "Answers",
+   "text": "Takes a creature for good with no Aura attached. You pay its full mana value plus two.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Lawmage's Binding": {
+   "group": "Answers",
+   "text": "Flash, and it locks a creature down without Eriette. A stolen creature stays locked until Thassa or Restoration Angel resets it.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Dreadful Apathy": {
+   "group": "Answers",
+   "text": "Shuts a creature down without Eriette and can exile it later. Bound in Gold covers more for the same price.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Voice of Victory": {
+   "group": "Protection",
+   "text": "The opponent cannot cast spells on your turn, when nearly all your steals happen. Easier to cast on turn two than Grand Abolisher.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Slip Out the Back": {
+   "group": "Protection",
+   "text": "One blue mana saves Eriette, or a stolen creature together with its Auras.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Vampiric Tutor": {
+   "group": "Finding cards",
+   "text": "Any card at instant speed for one mana. Enlightened Tutor already finds most of what matters.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Invasion of Theros // Ephara, Ever-Sheltering": {
+   "group": "Finding cards",
+   "text": "Finds an Aura or Thassa. Heliod's Pilgrim costs the same and leaves a body.",
    "graded_at": {
     "128": "ece728fba401"
    }
@@ -1046,6 +1382,174 @@
   "Chromatic Lantern": {
    "E": {
     "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Sevinne's Reclamation": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Extravagant Replication": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Mirrorhall Mimic // Ghastly Mimicry": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Brine Comber // Brinebound Gift": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Displacer Kitten": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Yorion, Sky Nomad": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Mythos of Illuna": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Binding Geist // Spectral Binding": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Katilda, Dawnhart Martyr // Katilda's Rising Dawn": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Gremlin Tamer": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Sigil of the Empty Throne": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Protean Thaumaturge": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Victor, Valgavoth's Seneschal": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Arna Kennerüd, Skycaptain": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Mothlight Processionist": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Chains of Custody": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Faith Unbroken": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Cyclonic Rift": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Empress Galina": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Pariah": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Solitude": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Entrancing Melody": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Lawmage's Binding": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Dreadful Apathy": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Voice of Victory": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Slip Out the Back": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Vampiric Tutor": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Invasion of Theros // Ephara, Ever-Sheltering": {
+   "E": {
+    "m": "★",
     "graded_at": "ece728fba401"
    }
   }

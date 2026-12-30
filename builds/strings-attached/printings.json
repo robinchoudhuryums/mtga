@@ -137,7 +137,9 @@
  ],
  "Archon of Sun's Grace": [],
  "Archon of the Wild Rose": [],
+ "Arna Kennerüd, Skycaptain": [],
  "Astral Wingspan": [],
+ "Binding Geist // Spectral Binding": [],
  "Born to Drive": [],
  "Bound by Moonsilver": [],
  "Bound in Gold": [],
@@ -167,8 +169,10 @@
    "y": "2022"
   }
  ],
+ "Brine Comber // Brinebound Gift": [],
  "Cathar's Call": [],
  "Celestial Archon": [],
+ "Chains of Custody": [],
  "Chromatic Lantern": [
   {
    "a": "Jung Park",
@@ -367,6 +371,33 @@
   }
  ],
  "Curator's Ward": [],
+ "Cyclonic Rift": [
+  {
+   "a": "Chris Rahn",
+   "art": "https://cards.scryfall.io/art_crop/front/6/a/6a6c1a21-5fe1-4329-9df8-cbb854464b2a.jpg?1783915793",
+   "cn": "1",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/a/6a6c1a21-5fe1-4329-9df8-cbb854464b2a.jpg?1783915793",
+   "r": "R",
+   "set": "EA3",
+   "sn": "Explorer Anthology 3",
+   "y": "2023"
+  },
+  {
+   "a": "Matthew G. Lewis",
+   "art": "https://cards.scryfall.io/art_crop/front/7/0/7037f57a-ca89-41bd-bf7f-2f54593c0f48.jpg?1783903929",
+   "cn": "14",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/0/7037f57a-ca89-41bd-bf7f-2f54593c0f48.jpg?1783903929",
+   "r": "M",
+   "set": "SOA",
+   "sn": "Secrets of Strixhaven Mystical Archive",
+   "y": "2026"
+  }
+ ],
  "Damn": [],
  "Danitha Capashen, Paragon": [
   {
@@ -407,6 +438,7 @@
   }
  ],
  "Demonic Embrace": [],
+ "Displacer Kitten": [],
  "Dovin's Veto": [
   {
    "a": "Izzy",
@@ -435,7 +467,9 @@
   }
  ],
  "Dragonlord Silumgar": [],
+ "Dreadful Apathy": [],
  "Duskmourn's Domination": [],
+ "Empress Galina": [],
  "Enduring Curiosity": [],
  "Enlightened Tutor": [
   {
@@ -489,9 +523,12 @@
    "y": "2024"
   }
  ],
+ "Entrancing Melody": [],
  "Eriette of the Charmed Apple": [],
  "Esper Sentinel": [],
  "Estrid's Invocation": [],
+ "Extravagant Replication": [],
+ "Faith Unbroken": [],
  "Faith's Fetters": [],
  "Fatal Push": [
   {
@@ -567,6 +604,7 @@
    "y": "2023"
   }
  ],
+ "Gremlin Tamer": [],
  "Gryff's Boon": [],
  "Hallowed Haunting": [
   {
@@ -691,6 +729,33 @@
  "In Bolas's Clutches": [],
  "Inquisitive Glimmer": [],
  "Intercessor's Arrest": [],
+ "Invasion of Theros // Ephara, Ever-Sheltering": [],
+ "Katilda, Dawnhart Martyr // Katilda's Rising Dawn": [
+  {
+   "a": "Manuel Castañón",
+   "art": "https://cards.scryfall.io/art_crop/front/0/e/0ef240aa-2a88-4ec4-888a-918466372adb.jpg?1783924922",
+   "cn": "21",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/e/0ef240aa-2a88-4ec4-888a-918466372adb.jpg?1783924922",
+   "r": "R",
+   "set": "VOW",
+   "sn": "Innistrad: Crimson Vow",
+   "y": "2021"
+  },
+  {
+   "a": "Joao Ruas",
+   "art": "https://cards.scryfall.io/art_crop/front/8/6/866828f0-71f7-454b-93a7-2f2ea707f53d.jpg?1783924766",
+   "cn": "317",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/6/866828f0-71f7-454b-93a7-2f2ea707f53d.jpg?1783924766",
+   "r": "R",
+   "set": "VOW",
+   "sn": "Innistrad: Crimson Vow",
+   "y": "2021"
+  }
+ ],
  "Kaya's Ghostform": [],
  "Killian, Decisive Mentor": [],
  "Kitnap": [],
@@ -722,6 +787,7 @@
   }
  ],
  "Kor Spiritdancer": [],
+ "Lawmage's Binding": [],
  "Lay Claim": [],
  "Light-Paws, Emperor's Voice": [
   {
@@ -752,9 +818,12 @@
  "Lofty Dreams": [],
  "Minimus Containment": [],
  "Minion's Return": [],
+ "Mirrorhall Mimic // Ghastly Mimicry": [],
  "Mirrormade": [],
  "Mother of Runes": [],
+ "Mothlight Processionist": [],
  "Mystic Remora": [],
+ "Mythos of Illuna": [],
  "Necropotence": [
   {
    "a": "Abigail Larson",
@@ -786,6 +855,7 @@
  ],
  "On Serra's Wings": [],
  "Open the Armory": [],
+ "Pariah": [],
  "Path to Exile": [
   {
    "a": "Torgeir Fjereide",
@@ -878,6 +948,7 @@
   }
  ],
  "Pearl-Ear, Imperial Advisor": [],
+ "Protean Thaumaturge": [],
  "Psemilla, Meletian Poet": [],
  "Relic of Legends": [
   {
@@ -951,9 +1022,12 @@
  "Rousing Read": [],
  "Sage's Reverie": [],
  "Scriv, the Obligator": [],
+ "Sevinne's Reclamation": [],
  "Sheltered by Ghosts": [],
  "Sigarda's Aid": [],
+ "Sigil of the Empty Throne": [],
  "Sink into Stupor": [],
+ "Slip Out the Back": [],
  "Smothering Tithe": [
   {
    "a": "Mark Behm",
@@ -994,6 +1068,7 @@
    "y": "2023"
   }
  ],
+ "Solitude": [],
  "Squire's Devotion": [],
  "Sram, Senior Edificer": [
   {
@@ -1343,6 +1418,35 @@
  "Tractor Beam": [],
  "Transcendent Envoy": [],
  "Unholy Indenture": [],
+ "Vampiric Tutor": [
+  {
+   "a": "Raymond Swanland",
+   "art": "https://cards.scryfall.io/art_crop/front/1/8/18bd50f2-c3ba-4217-a2d5-bb771e199706.jpg?1783928827",
+   "cn": "156",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/8/18bd50f2-c3ba-4217-a2d5-bb771e199706.jpg?1783928827",
+   "r": "M",
+   "set": "CMR",
+   "sn": "Commander Legends",
+   "y": "2020"
+  },
+  {
+   "a": "Paul Adam",
+   "art": "https://cards.scryfall.io/art_crop/front/d/b/db68c546-aca8-45d0-bf45-15b951ce66e5.jpg?1783903924",
+   "cn": "35",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/d/b/db68c546-aca8-45d0-bf45-15b951ce66e5.jpg?1783903924",
+   "r": "M",
+   "set": "SOA",
+   "sn": "Secrets of Strixhaven Mystical Archive",
+   "y": "2026"
+  }
+ ],
+ "Victor, Valgavoth's Seneschal": [],
+ "Voice of Victory": [],
  "Void Rend": [
   {
    "a": "Rovina Cai",
@@ -1395,5 +1499,32 @@
   }
  ],
  "Witch Enchanter // Witch-Blessed Meadow": [],
+ "Yorion, Sky Nomad": [
+  {
+   "a": "Steven Belledin",
+   "art": "https://cards.scryfall.io/art_crop/front/2/7/275426c4-c14e-47d0-a9d4-24da7f6f6911.jpg?1783931007",
+   "cn": "232",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/7/275426c4-c14e-47d0-a9d4-24da7f6f6911.jpg?1783931007",
+   "r": "R",
+   "set": "IKO",
+   "sn": "Ikoria: Lair of Behemoths",
+   "y": "2020"
+  },
+  {
+   "a": "Justine Mara Andersen",
+   "art": "https://cards.scryfall.io/art_crop/front/5/7/572f03c2-cd20-4e09-90a4-13bd291c5478.jpg?1783916854",
+   "cn": "64",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/7/572f03c2-cd20-4e09-90a4-13bd291c5478.jpg?1783916854",
+   "r": "R",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
  "Zoetic Glyph": []
 }
