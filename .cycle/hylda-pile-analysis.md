@@ -103,8 +103,7 @@ Search for Glory drops behind both. Optional spice is still Paradox Engine for V
 ## 11. Fourth round and the lands (2026-12-30)
 APPLIED by the owner: Kykar for Rapid Hybridization, Esper Sentinel for Rapier Wit, Ornithopter of Paradise for Ring of the Lucii.
 Interaction 18 to 17, card advantage 9 to 10, avg MV 3.08.
-Lands: nothing needs fixing (tapped lands cost 2.0 points a card, roster median 2.7). Suggested, NOT applied:
-- **Sink into Stupor for one Snow-Covered Plains** (mana +0.1, interaction 17 to 18; W sources 26 to 25, U 28 to 29).
+Lands: nothing needs fixing (tapped lands cost 2.0 points a card, roster median 2.7). APPLIED next: **Sink into Stupor for one Snow-Covered Plains** (mana +0.1, interaction 17 to 18; W sources 26 to 25, U 28 to 29).
 - Optional: Windswept Heath for one Snow-Covered Island (+0.3).
 
 Fair trades but not upgrades: Cavalier of Dawn for Stroke of Midnight. The other marked adds stay out.

@@ -1371,9 +1371,9 @@
   },
   "Icebind Pillar": {
    "group": "Repeatable tappers",
-   "text": "In the deck since December 30. Taps a creature for one snow mana the turn it lands, because an artifact does not wait a turn. You have a snow source by turn three about 89% of the time.",
+   "text": "In the deck since December 30. Taps a creature for one snow mana the turn it lands, because an artifact does not wait a turn. You have a snow source by turn three about 88% of the time.",
    "graded_at": {
-    "126": "14ad95840411"
+    "126": "617817e3c1ce"
    }
   },
   "Snow-Covered Island": {
@@ -1413,9 +1413,9 @@
   },
   "Faceless Haven": {
    "group": "Snow",
-   "text": "Needs three snow sources to wake up. With 15 snow basics you have three by turn five only 42% of the time.",
+   "text": "Needs three snow sources to wake up. With 14 snow basics you have three by turn five only 38% of the time.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "617817e3c1ce"
    }
   },
   "Icebreaker Kraken": {
@@ -1434,9 +1434,9 @@
   },
   "Ascendant Spirit": {
    "group": "Snow",
-   "text": "Wants nine snow mana over three steps. Too slow with 15 snow basics.",
+   "text": "Wants nine snow mana over three steps. Too slow with 14 snow basics.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "617817e3c1ce"
    }
   },
   "Marit Lage's Slumber": {
@@ -1847,9 +1847,9 @@
   },
   "Tura Kennerüd, Skyknight": {
    "group": "Finishers",
-   "text": "A Soldier for each instant or sorcery, 11 here. Namor, already in the deck, costs less and counts all 32 noncreature spells.",
+   "text": "A Soldier for each instant or sorcery, 12 here. Namor, already in the deck, costs less and counts all 32 noncreature spells.",
    "graded_at": {
-    "126": "842fa88f15a3"
+    "126": "617817e3c1ce"
    }
   },
   "Bard, King of Dale": {
@@ -2477,9 +2477,9 @@
   },
   "Niblis of Frost": {
    "group": "Cut from the deck",
-   "text": "Cut for Ojutai Exemplars on December 30. It holds a creature down for an extra turn, but only an instant or sorcery triggers it, and there are 11.",
+   "text": "Cut for Ojutai Exemplars on December 30. It holds a creature down for an extra turn, but only an instant or sorcery triggers it, and there are 12.",
    "graded_at": {
-    "126": "842fa88f15a3"
+    "126": "617817e3c1ce"
    }
   },
   "Halo Fountain": {
@@ -2582,9 +2582,9 @@
   },
   "Sink into Stupor // Soporific Springs": {
    "group": "Mana",
-   "text": "Plays as a blue land, or returns a spell or nonland permanent to their hand for three mana. In place of one Snow-Covered Plains it leaves your mana as good as before and adds a piece of interaction.",
+   "text": "In the deck since December 30, for one Snow-Covered Plains. Plays as a blue land, or returns a spell or nonland permanent to their hand for three mana.",
    "graded_at": {
-    "126": "842fa88f15a3"
+    "126": "617817e3c1ce"
    }
   },
   "Windswept Heath": {
@@ -3397,6 +3397,96 @@
     "Verity Circle",
     "Virtue of Loyalty // Ardenvale Fealty",
     "Zhalfirin Decoy"
+   ],
+   "617817e3c1ce": [
+    "Abandoned Air Temple",
+    "Ace Flockbringer",
+    "Adarkar Wastes",
+    "Arcane Signet",
+    "Bovine Intervention",
+    "Captain America, Living Legend",
+    "Celestial Colonnade",
+    "Command Tower",
+    "Consider the Prime Directive",
+    "Counterspell",
+    "Cryptic Command",
+    "Cyclonic Rift",
+    "Dazzling Theater // Prop Room",
+    "Deserted Beach",
+    "Eiganjo, Seat of the Empire",
+    "Elspeth, Storm Slayer",
+    "Elvish Mariner",
+    "Esper Sentinel",
+    "Faramir, Prince of Ithilien",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Frost Titan",
+    "Gadwick, the Wizened",
+    "Giant Killer",
+    "Glacial Fortress",
+    "Gold-Forged Thopteryx",
+    "Hallowed Fountain",
+    "Hengegate Pathway",
+    "Hylda of the Icy Crown",
+    "Hylda's Crown of Winter",
+    "Icebind Pillar",
+    "Icewrought Sentry",
+    "Intruder Alarm",
+    "Junk Winder",
+    "Kapsho Kitefins",
+    "Kiora Bests the Sea God",
+    "Kykar, Zephyr Awakener",
+    "Lavinia, Azorius Renegade",
+    "Law-Rune Enforcer",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Minamo, School at Water's Edge",
+    "Misty Rainforest",
+    "Mondrak, Glory Dominus",
+    "Mystic Sanctuary",
+    "Namor, Atlantean King",
+    "Narcolepsy",
+    "North Pole Patrol",
+    "Ojutai Exemplars",
+    "Ornithopter of Paradise",
+    "Otawara, Soaring City",
+    "Palladium Myr",
+    "Polluted Delta",
+    "Pongify",
+    "Prairie Stream",
+    "Quake, Agent of S.H.I.E.L.D.",
+    "Reflecting Pool",
+    "Rhystic Study",
+    "Roaming Throne",
+    "Scalding Tarn",
+    "Seachrome Coast",
+    "Sharae of Numbing Depths",
+    "Sigardian Priest",
+    "Sink into Stupor // Soporific Springs",
+    "Snow-Covered Island",
+    "Snow-Covered Plains",
+    "Solitary Sanctuary",
+    "Spark Double",
+    "Split Up",
+    "Starting Town",
+    "Strix Serenade",
+    "Stroke of Midnight",
+    "Subcommander T'Pol",
+    "Swan Song",
+    "Talisman of Progress",
+    "Teferi, Time Raveler",
+    "Teferi, Who Slows the Sunset",
+    "The Eagles Are Coming!",
+    "The Mind Stone",
+    "The One Ring",
+    "The Wandering Emperor",
+    "The Wondrous Wasp",
+    "Thousand-Year Elixir",
+    "Unstoppable Plan",
+    "Urza, Lord High Artificer",
+    "Verity Circle",
+    "Virtue of Loyalty // Ardenvale Fealty",
+    "Zhalfirin Decoy"
    ]
   }
  },
@@ -3674,7 +3764,7 @@
   "Faceless Haven": {
    "H": {
     "m": "◇",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "617817e3c1ce"
    }
   },
   "Icebreaker Kraken": {
@@ -3692,7 +3782,7 @@
   "Ascendant Spirit": {
    "H": {
     "m": "◇",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "617817e3c1ce"
    }
   },
   "Marit Lage's Slumber": {
@@ -4046,7 +4136,7 @@
   "Tura Kennerüd, Skyknight": {
    "H": {
     "m": "★",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "617817e3c1ce"
    }
   },
   "Bard, King of Dale": {
@@ -4586,7 +4676,7 @@
   "Niblis of Frost": {
    "H": {
     "m": "★★",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "617817e3c1ce"
    }
   },
   "Halo Fountain": {
@@ -4676,7 +4766,7 @@
   "Sink into Stupor // Soporific Springs": {
    "H": {
     "m": "★★★",
-    "graded_at": "842fa88f15a3"
+    "graded_at": "617817e3c1ce"
    }
   },
   "Windswept Heath": {

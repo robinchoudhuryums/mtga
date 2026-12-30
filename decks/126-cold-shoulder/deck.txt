@@ -28,7 +28,7 @@
 #: notes: nothing untapped for Hylda to tap.
 #: notes: PILE SWAPS 2026-12-30 (147 cards graded, seven applied): Prop Room untaps your tappers on the opponent's turn,
 #: notes: and with Intruder Alarm out only their creatures stay locked. All basics are snow-covered to pay for Icebind
-#: notes: Pillar: a snow source by turn three about 89% of the time, but three of them by turn five only 42%, so cards
+#: notes: Pillar: a snow source by turn three about 88% of the time, but three of them by turn five only 38%, so cards
 #: notes: asking for more snow stay out. The Eagles Are Coming! saves Hylda by returning her to hand. Never blink a
 #: notes: creature tapper with The Mind Stone: it comes back unable to tap that turn.
 #: notes: Virtue of Loyalty is a second untap effect beside Unstoppable Plan and also grows the team each turn.
@@ -49,6 +49,7 @@
 #: notes: Hylda at once and completes the Intruder Alarm combo). Then Kykar for Rapid Hybridization (a second Namor that can
 #: notes: also blink Hylda), Esper Sentinel for Rapier Wit, and Ornithopter of Paradise for Ring of the Lucii (back to four
 #: notes: two-mana accelerants). If cheap answers run short, bring back Rapid Hybridization first.
+#: notes: Sink into Stupor replaced one Snow-Covered Plains: a blue land or a bounce spell, at no real cost to the mana.
 #: notes: Kiora Bests the Sea God is KEPT by the owner: chapter II taps their whole board in one go.
 
 # Commander
@@ -141,5 +142,6 @@
 1 Minamo, School at Water's Edge (SDS) 27
 1 Abandoned Air Temple (TLA) 263
 1 Mystic Sanctuary (ELD) 247
-7 Snow-Covered Plains (KHM) 276
+6 Snow-Covered Plains (KHM) 276
+1 Sink into Stupor // Soporific Springs (MH3) 241
 8 Snow-Covered Island (KHM) 278
