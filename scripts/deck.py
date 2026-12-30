@@ -10990,9 +10990,9 @@ def cmd_lands(args):
             f"{c} {r['sources'][c]}" + (f" → {r['sources_after'][c]}"
                                         if r["sources_after"][c] != r["sources"][c] else "")
             for c in r["colors"]))
-        if r["basics"] and r["basics"][0] != r["basics_after"][0]:
-            print(f"  Basics: {r['basics'][0]} → {r['basics_after'][0]}. "
-                  f"{r['basics_after'][1]}.")
+        change = _basics_change(r["basics"], r["basics_after"])
+        if change:
+            print(f"  Basics: {change}")
         if r["life"][1] > r["life"][0]:
             print(f"  Life: {r['life'][1]} lands would cost life to enter or use, "
                   f"{r['life'][0]} now.")
@@ -11022,6 +11022,17 @@ def cmd_lands(args):
         print(f"  python3 scripts/deck.py swap {d['id']} --package "
               + " ".join(f'"{s["cut"]}={s["add"]}"' for s in r["swaps"]))
     return 0
+
+
+def _basics_change(before, after):
+    """How a land package moves the basics, as one line, or "" when it does not. Either side is
+    None when the deck holds no card that searches for a basic, so a package that cuts the last
+    such card (Prismatic Vista in deck 129) has a `before` and no `after`."""
+    if not before:
+        return ""
+    if not after:
+        return f"{before[0]} now. No card would search for one after this."
+    return f"{before[0]} → {after[0]}. {after[1]}." if before[0] != after[0] else ""
 
 
 def _basics_line(cards, carddata, ctx):

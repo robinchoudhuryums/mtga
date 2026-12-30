@@ -203,6 +203,17 @@ class TestBasicSearches:
         assert not D.land_swap_refused([forest, wilds, wilds], 1, wilds, ctx)
 
 
+class TestBasicsChange:
+    def test_cutting_the_last_card_that_searches_for_a_basic(self):
+        """`deck.py lands 129` crashed: the plan cut Prismatic Vista, its only basic search."""
+        assert "No card would search" in D._basics_change((12, "one search"), None)
+
+    def test_the_other_cases(self):
+        assert D._basics_change(None, None) == ""
+        assert D._basics_change((12, "a"), (12, "a")) == ""
+        assert D._basics_change((12, "a"), (11, "b")) == "12 → 11. b."
+
+
 class TestReplayedFetches:
     """A fetch land played again from the graveyard searches again (2026-12-29)."""
 

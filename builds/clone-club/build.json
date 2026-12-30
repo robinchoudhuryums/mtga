@@ -1,0 +1,723 @@
+{
+ "schema": 1,
+ "title": "Clone Club",
+ "decks": [
+  {
+   "key": "J",
+   "id": "129",
+   "label": "Jackal"
+  }
+ ],
+ "piles": [
+  {
+   "key": "J",
+   "label": "Jackal's pile",
+   "deck": "J",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Kid Loki",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Big Bertha",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Insidious Fungus",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Yuriko, Hope from the Shadows",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Incubation Druid",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Merfolk Trickster",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Thieving Skydiver",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Tishana's Tidebinder",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Reclamation Sage",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Risen Reef",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Frilled Mystic",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Mr. Spock, Science Officer",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Dreamdew Entrancer",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Nightclub Bouncer",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Radagast of Rhosgobel",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Voracious Greatshark",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Cavalier of Gales",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Thragtusk",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Bonny Pall, Clearcutter",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Progenitor Mimic",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Hullbreaker Horror",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Omega, Heartless Evolution",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Titan of Industry",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Double Major",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Panharmonicon",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Garruk's Uprising",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Sylvan Library",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Heroic Intervention",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Repulsive Mutation",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Swan Song",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "The Great Henge",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Hydroid Krasis",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Restless Vinestalk",
+   "pile": "N",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Kid Loki": {
+   "group": "First rung",
+   "text": "Each creature you put a counter on this turn has hexproof, and Jackal gets one with every copy, so he is safe on your own turn.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Big Bertha": {
+   "group": "First rung",
+   "text": "An X creature for any rung, and she can then grow herself. Plainer than the X creatures in the deck.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Insidious Fungus": {
+   "group": "First rung",
+   "text": "Two copies answer two artifacts or enchantments, or draw two cards. Haywire Mite does it for one mana instead of two.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Yuriko, Hope from the Shadows": {
+   "group": "First rung",
+   "text": "Flash and surveil 2 twice. A small effect for a first rung.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Incubation Druid": {
+   "group": "Middle rungs",
+   "text": "Taps for three mana once it has a counter, which Innkeeper's Talent gives. The next mana creature in.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Merfolk Trickster": {
+   "group": "Middle rungs",
+   "text": "Flash, and the copy taps a second creature and strips its abilities for the turn.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Thieving Skydiver": {
+   "group": "Middle rungs",
+   "text": "The kicker is copied, so two artifacts are stolen. Useful only against decks with artifacts worth taking.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Tishana's Tidebinder": {
+   "group": "Middle rungs",
+   "text": "Counters two abilities at instant speed and switches off the permanents they came from. The first card to add if opponents lean on abilities.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Reclamation Sage": {
+   "group": "Middle rungs",
+   "text": "Destroys two artifacts or enchantments. Haywire Mite and Silverback Elder already cover this.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Risen Reef": {
+   "group": "Middle rungs",
+   "text": "Each of the two sees the other enter, but the deck has few other Elementals.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Frilled Mystic": {
+   "group": "Middle rungs",
+   "text": "Mystic Snake again, with two blue and two green mana to pay. Cut for the first rung.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Mr. Spock, Science Officer": {
+   "group": "Middle rungs",
+   "text": "Two Spocks turn one card drawn into four. Only the draw step uses it on an empty board.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Dreamdew Entrancer": {
+   "group": "Middle rungs",
+   "text": "Shuts two creatures down for three turns each, or draws two cards per copy off your own creature.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Nightclub Bouncer": {
+   "group": "Middle rungs",
+   "text": "Two flash bounces, and each card costs two more to cast again. Venser does more because he also takes spells and lands.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Radagast of Rhosgobel": {
+   "group": "Middle rungs",
+   "text": "The first creature each turn costs two less and has flash, and its mana value does not change, so it still matches. A strong add if games run slow.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Voracious Greatshark": {
+   "group": "Big rungs",
+   "text": "A 5/4 with flash that counters an artifact or creature spell. The copy usually has nothing left to counter.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Cavalier of Gales": {
+   "group": "Big rungs",
+   "text": "Two copies see six cards, but three blue mana is hard here.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Thragtusk": {
+   "group": "Big rungs",
+   "text": "Ten life and two bodies that each leave a 3/3 behind. The best answer to a fast deck.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Bonny Pall, Clearcutter": {
+   "group": "Big rungs",
+   "text": "Two Oxen as large as your land count. Beau is legendary, so only one of them stays.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Progenitor Mimic": {
+   "group": "Big rungs",
+   "text": "Copies your best creature every turn. The spell copy is a token, so only the card itself keeps making more.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Hullbreaker Horror": {
+   "group": "Big rungs",
+   "text": "Every spell bounces something, and two of them return two things. Few games reach the seventh rung.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Omega, Heartless Evolution": {
+   "group": "Big rungs",
+   "text": "Two 8/8 bodies that lock down two permanents. Hornet Queen and Koma defend better.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Titan of Industry": {
+   "group": "Big rungs",
+   "text": "Two 7/7 bodies and four choices among removal, life and a Rhino. The next seven-drop in.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Double Major": {
+   "group": "Copies, triggers and cards",
+   "text": "A third copy of one creature spell. Errant does the same every turn.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Panharmonicon": {
+   "group": "Copies, triggers and cards",
+   "text": "Doubles enters abilities, but it is not a creature, so it never moves Jackal. Starfield Vocalist is the creature version.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Garruk's Uprising": {
+   "group": "Copies, triggers and cards",
+   "text": "Draws from tokens with power 4 or more, so it counts both halves of a big match. Little on the low rungs.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Sylvan Library": {
+   "group": "Copies, triggers and cards",
+   "text": "Helps find the next rung each turn. The deck has little spare life to pay for extra cards.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Heroic Intervention": {
+   "group": "Protection and answers",
+   "text": "Saves the whole board from removal or a destroy-all. The first card to bring in if opponents run board wipes.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Repulsive Mutation": {
+   "group": "Protection and answers",
+   "text": "Counters a spell and jumps Jackal by X, which can skip rungs. Better late than early.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Swan Song": {
+   "group": "Protection and answers",
+   "text": "One mana against the removal spell or board wipe that would end the ladder.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "The Great Henge": {
+   "group": "Left out on purpose",
+   "text": "Its counter goes on each nontoken creature, so the copies draw nothing.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Hydroid Krasis": {
+   "group": "Left out on purpose",
+   "text": "The life and cards come when you cast it, so the copy gives only a body.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  },
+  "Restless Vinestalk": {
+   "group": "Left out on purpose",
+   "text": "Enters tapped every time. The deck needs its first two turns more than a late attacker.",
+   "graded_at": {
+    "129": "0599f47f3c50"
+   }
+  }
+ },
+ "snapshots": {
+  "129": {
+   "0599f47f3c50": [
+    "Allosaurus Shepherd",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Barrin, Tolarian Archmage",
+    "Beast Whisperer",
+    "Birds of Paradise",
+    "Bloom Tender",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Brawn, Amadeus Cho",
+    "Breeding Pool",
+    "Command Tower",
+    "Craterhoof Behemoth",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Disciple of Freyalise // Garden of Freyalise",
+    "Dreamroot Cascade",
+    "Elvish Mystic",
+    "Errant, Street Artist",
+    "Eternal Witness",
+    "Fanatic of Rhonas",
+    "Fauna Shaman",
+    "Fear of Impostors",
+    "Fierce Empath",
+    "Flooded Strand",
+    "Floodpits Drowner",
+    "Forest",
+    "Formidable Speaker",
+    "Gadwick, the Wizened",
+    "Gilded Goose",
+    "Haywire Mite",
+    "Hinterland Harbor",
+    "Hornet Queen",
+    "Innkeeper's Talent",
+    "Island",
+    "Jackal, Genius Geneticist",
+    "Jadelight Spelunker",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Kitesail Larcenist",
+    "Kogla, the Titan Ape",
+    "Koma, Cosmos Serpent",
+    "Llanowar Elves",
+    "Llanowar Visionary",
+    "Mana Confluence",
+    "Marang River Regent",
+    "Mind Flayer",
+    "Misty Rainforest",
+    "Mulldrifter",
+    "Mystic Snake",
+    "Nesting Grounds",
+    "Otawara, Soaring City",
+    "Paradise Druid",
+    "Primo, the Unbounded",
+    "Quantum Riddler",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Roaming Throne",
+    "Saryth, the Viper's Fang",
+    "Selvala, Heart of the Wilds",
+    "Silverback Elder",
+    "Sink into Stupor",
+    "Siren Stormtamer",
+    "Slip Out the Back",
+    "Slumbering Trudge",
+    "Snakeskin Veil",
+    "Spark Double",
+    "Spyglass Siren",
+    "Starfield Vocalist",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Studious First-Year",
+    "Sunshower Druid",
+    "Swiftfoot Boots",
+    "Sylvan Safekeeper",
+    "Tangled Florahedron // Tangled Vale",
+    "The Ozolith",
+    "Uro, Titan of Nature's Wrath",
+    "Vastwood Fortification // Vastwood Thicket",
+    "Venser, Shaper Savant",
+    "Verdant Catacombs",
+    "Volatile Stormdrake",
+    "Volo, Guide to Monsters",
+    "Voracious Hydra",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Windswept Heath",
+    "Wooded Foothills",
+    "Yavimaya Coast"
+   ]
+  }
+ },
+ "verdicts": {
+  "Kid Loki": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Big Bertha": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Insidious Fungus": {
+   "J": {
+    "m": "★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Yuriko, Hope from the Shadows": {
+   "J": {
+    "m": "◇",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Incubation Druid": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Merfolk Trickster": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Thieving Skydiver": {
+   "J": {
+    "m": "★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Tishana's Tidebinder": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Reclamation Sage": {
+   "J": {
+    "m": "★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Risen Reef": {
+   "J": {
+    "m": "★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Frilled Mystic": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Mr. Spock, Science Officer": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Dreamdew Entrancer": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Nightclub Bouncer": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Radagast of Rhosgobel": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Voracious Greatshark": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Cavalier of Gales": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Thragtusk": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Bonny Pall, Clearcutter": {
+   "J": {
+    "m": "★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Progenitor Mimic": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Hullbreaker Horror": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Omega, Heartless Evolution": {
+   "J": {
+    "m": "★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Titan of Industry": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Double Major": {
+   "J": {
+    "m": "★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Panharmonicon": {
+   "J": {
+    "m": "★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Garruk's Uprising": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Sylvan Library": {
+   "J": {
+    "m": "★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Heroic Intervention": {
+   "J": {
+    "m": "★★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Repulsive Mutation": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Swan Song": {
+   "J": {
+    "m": "★★",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "The Great Henge": {
+   "J": {
+    "m": "△",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Hydroid Krasis": {
+   "J": {
+    "m": "△",
+    "graded_at": "0599f47f3c50"
+   }
+  },
+  "Restless Vinestalk": {
+   "J": {
+    "m": "△",
+    "graded_at": "0599f47f3c50"
+   }
+  }
+ }
+}

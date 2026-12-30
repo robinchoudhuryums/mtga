@@ -23,6 +23,7 @@ Airbending Lesson
 Ajani, Caller of the Pride
 All That Glitters
 All Will Be One
+Allosaurus Shepherd
 Altar of Dementia
 Ambitious Augmenter
 Ancestral Mask
@@ -84,6 +85,7 @@ Born to Drive
 Bosco, Just a Bear
 Bound in Gold
 Brass's Bounty
+Brawn, Amadeus Cho
 Brazen Collector
 Breach the Multiverse
 Brightspear Zealot
@@ -193,6 +195,7 @@ Entropic Battlecruiser
 Entrust the Spark
 Ephemerate
 Epic Experiment
+Errant, Street Artist
 Essence of Orthodoxy
 Eternal Skylord
 Ethereal Armor
@@ -212,6 +215,7 @@ Feather of Flight
 Felonious Rage
 Felothar, Dawn of the Abzan
 Festerleech
+Fierce Empath
 Fire Sages
 Firebender Ascension
 Firebending Student
@@ -223,6 +227,7 @@ Flowerfoot Swordmaster
 Fog Bank
 Foggy Swamp Vinebender
 Foggy Swamp Visions
+Formidable Speaker
 Fortune, Loyal Steed
 Frantic Confrontation
 Frantic Scapegoat
@@ -292,6 +297,7 @@ Honored Knight-Captain
 Hooded Hydra
 Hop to It
 Hope Against Hope
+Hornet Queen
 Horobi, Death's Wail
 Hour of Victory
 How to Start a Riot
@@ -313,6 +319,7 @@ Iroh, Dragon of the West
 Iron Hills Stalwart
 Iron Lad, Diverging Destiny
 Ironpaw Aspirant
+Jadelight Spelunker
 Jadzia Dax, Living Legacy
 Jeong Jeong, the Deserter
 Jeskai Brushmaster
@@ -537,6 +544,7 @@ Slick Imitator
 Slime Against Humanity
 Slip Out the Back
 Slumbering Keepguard
+Slumbering Trudge
 Song of Stupefaction
 Soul Diviner
 Souls of the Lost
@@ -547,6 +555,7 @@ Spider-Islanders
 Spider-Man, Web-Slinger
 Spider-Punk
 Splash Portal
+Spyglass Siren
 Stalwart Successor
 Starfield Shepherd
 Stargaze
@@ -566,6 +575,7 @@ Super-Soldier Serum
 Swarm Saboteur
 Sweettooth Witch
 Swiftblade Vindicator
+Sylvan Safekeeper
 Tal Shiar Operative
 Tangle Tumbler
 Tannuk, Steadfast Second
