@@ -112,7 +112,6 @@ Charging Strifeknight
 Chatterfang, Squirrel General
 Chimil, the Inner Sun
 Claim Jumper
-Coalition Construct
 Collector's Vault
 Colossification
 Combat Celebrant
@@ -152,7 +151,6 @@ Desert Were-Worm
 Destined Confrontation
 Diabolic Intent
 Diligent Zookeeper
-Discordant Piper
 Dominion Supervisor
 Don & Leo, Problem Solvers
 Donatello, Mutant Mechanic
@@ -649,7 +647,6 @@ Ureni of the Unwritten
 Valentina Allegra de Fontaine
 Valgavoth's Onslaught
 Venomized Cat
-Venomous Changeling
 Verdant Force
 Verdant Kraken
 Verdeloth the Ancient
