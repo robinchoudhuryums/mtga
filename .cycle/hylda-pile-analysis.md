@@ -83,4 +83,15 @@ cards seen 7.4% of the time, with two 11.6%. Suggested:
 Do not cut a two-mana rock for a card that makes no mana: an accelerant by turn two falls from 29% to 22.5%.
 Other mana creatures read: Urza Lord High Artificer, Bronze Walrus, Alloy Myr, Page, Omen Hawker (mana for abilities only).
 
+## 9. Every add and bench card re-read in full (2026-12-30, 17 adds + 26 bench, NOT applied)
+Supersedes the cuts in §8. Suggested, best first:
+1. **Urza, Lord High Artificer for Ring of the Lucii** (same four mana; card advantage 8 to 9).
+2. **Ornithopter of Paradise for Azorius Signet** (unchanged from §8).
+3. **North Pole Patrol for No More Lies** (untaps a land, a tapper or The One Ring for free; interaction 19 to 18).
+4. **Search for Glory for Faramir** (closer).
+5. Spice: **Paradox Engine for Virtue of Loyalty** (14 nonland tap abilities; two or more seen by turn six 58%).
+The first three give four mana creatures: all Intruder Alarm combo pieces among 30 cards 17.5%, from 7.4%.
+Next in line: Burden of Guilt (a combo tapper with Palladium Myr), Seasoned Cryomancer, Cavalier of Dawn, Esper Sentinel, Halo Fountain.
+Correction: the deck has SIX counterspells, not eight; the tool also counts Frost Titan, T'Pol and Lavinia as counter effects.
+
 Fair trades but not upgrades: Cavalier of Dawn for Stroke of Midnight. The other marked adds stay out.

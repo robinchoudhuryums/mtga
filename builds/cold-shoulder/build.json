@@ -1180,9 +1180,9 @@
   },
   "North Pole Patrol": {
    "group": "Repeatable tappers",
-   "text": "Untaps a tapper for free or taps a creature for {3}. Good with Law-Rune Enforcer, slow alone.",
+   "text": "Its first ability untaps any other permanent of yours for free. Untap a land and it is a mana creature, untap a tapper for a second tap, or untap The One Ring to draw again. Raised from one star, because the first read missed lands and The One Ring. No More Lies is the best cut.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "451f08f665ba"
    }
   },
   "Elven Raft-Steerer": {
@@ -1397,7 +1397,7 @@
   },
   "Search for Glory": {
    "group": "Card draw",
-   "text": "Three mana to find any legend, Saga or snow card. The deck has 18 legends besides Hylda, including The One Ring, Hylda's Crown, Mondrak and Sharae. It cannot find Roaming Throne, Spark Double or Intruder Alarm. Ring of the Lucii is the best cut for it.",
+   "text": "Three mana to find any legend, Saga or snow card. The deck has 18 legends besides Hylda, including The One Ring, Hylda's Crown, Mondrak and Sharae. It cannot find Roaming Throne, Spark Double or Intruder Alarm. Faramir is the cut to consider if Urza takes the Ring of the Lucii slot.",
    "graded_at": {
     "126": "451f08f665ba"
    }
@@ -2321,9 +2321,9 @@
   },
   "Paradox Engine": {
    "group": "Untap and flash",
-   "text": "Every spell untaps all your tappers and mana rocks, so one good turn can hold a whole board. Five mana that does nothing until you cast the next spell.",
+   "text": "Every spell you cast untaps your tappers, rocks and The One Ring, on either player's turn. The highest ceiling on the bench, and Search for Glory finds it. It costs five and does nothing until your next spell. You have seen two or more cards it can reuse by turn six 58% of the time. Virtue of Loyalty is the cut if you want it.",
    "graded_at": {
-    "126": "f5ca57a287bc"
+    "126": "451f08f665ba"
    }
   },
   "Smothering Tithe": {
@@ -2489,7 +2489,7 @@
   },
   "Urza, Lord High Artificer": {
    "group": "Mana",
-   "text": "Every untapped artifact makes blue mana, even one whose own ability costs mana to use, and the deck has 12. He also brings a Construct token. Very strong late, but at four mana he competes with Hylda and 12 other cards.",
+   "text": "Every untapped artifact makes blue mana, and the deck has 12. His Construct makes mana the turn he lands, which pays for Hylda and completes the Intruder Alarm combo. He is Human, so Roaming Throne gives two Constructs. Ring of the Lucii costs the same four mana and is the best cut.",
    "graded_at": {
     "126": "451f08f665ba"
    }
@@ -3249,8 +3249,8 @@
   },
   "North Pole Patrol": {
    "H": {
-    "m": "★",
-    "graded_at": "f3377f880cb1"
+    "m": "★★",
+    "graded_at": "451f08f665ba"
    }
   },
   "Elven Raft-Steerer": {
@@ -4228,7 +4228,7 @@
   "Paradox Engine": {
    "H": {
     "m": "★★",
-    "graded_at": "f3377f880cb1"
+    "graded_at": "451f08f665ba"
    }
   },
   "Smothering Tithe": {
@@ -4371,7 +4371,7 @@
   },
   "Urza, Lord High Artificer": {
    "H": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "451f08f665ba"
    }
   },
