@@ -1348,9 +1348,9 @@
   },
   "Lavinia, Azorius Renegade": {
    "group": "Counters and removal",
-   "text": "Slows opponents who play rocks and big spells early. No tapping, and weak late.",
+   "text": "Stops a rock-fueled board wipe or planeswalker from arriving a turn early, and counters anything cast for free. She does not stop creature spells or land ramp, and she fades late. A legend, so Gold-Forged Thopteryx protects her. Raised a star on December 30 after your note.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "a3f4edf997e4"
    }
   },
   "Marshal of Zhalfir": {
@@ -1425,9 +1425,9 @@
   },
   "Ace Flockbringer": {
    "group": "Fliers and birds",
-   "text": "Gives you a second flying copy of one nonflying creature a turn. Slow, but it could copy Zhalfirin Decoy or Junk Winder.",
+   "text": "Casting any of 19 nonflying creatures here puts a flying copy in your hand, once a turn. That is a card a turn, best with Sharae, Ultimecia, Subcommander T'Pol and Gadwick. Casting Hylda even gives you a spare Hylda with no commander tax. Slow but strong value.",
    "graded_at": {
-    "126": "846818b15128"
+    "126": "a3f4edf997e4"
    }
   },
   "Alquist Proft, Master Sleuth": {
@@ -2767,8 +2767,8 @@
   },
   "Lavinia, Azorius Renegade": {
    "H": {
-    "m": "★",
-    "graded_at": "846818b15128"
+    "m": "★★",
+    "graded_at": "a3f4edf997e4"
    }
   },
   "Marshal of Zhalfir": {
@@ -2833,8 +2833,8 @@
   },
   "Ace Flockbringer": {
    "H": {
-    "m": "★",
-    "graded_at": "846818b15128"
+    "m": "★★",
+    "graded_at": "a3f4edf997e4"
    }
   },
   "Alquist Proft, Master Sleuth": {
