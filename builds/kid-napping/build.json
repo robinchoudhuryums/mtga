@@ -5,13 +5,13 @@
   {
    "key": "G",
    "id": "127",
-   "label": "The"
+   "label": "Goatnapper"
   }
  ],
  "piles": [
   {
    "key": "G",
-   "label": "The's pile",
+   "label": "Not in the deck",
    "deck": "G",
    "intro": ""
   },
