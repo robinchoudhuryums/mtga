@@ -218,6 +218,641 @@
    "name": "Graviton, Fundamental Force",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Icebind Pillar",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Snow-Covered Island",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Snow-Covered Plains",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Glacial Floodplain",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Shimmerdrift Vale",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dark Depths",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Faceless Haven",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Icebreaker Kraken",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Search for Glory",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ascendant Spirit",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Marit Lage's Slumber",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Frostpeak Yeti",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Pilfering Hawk",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Snowborn Simulacra",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Replicating Ring",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Pull of the Mist Moon",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Heliod, the Radiant Dawn // Heliod, the Warped Eclipse",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sygg, Wanderwine Wisdom // Sygg, Wanderbrine Shield",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Judge's Familiar",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Inniaz, the Gale Force",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Azorius Charm",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Argivian Welcome",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dovin's Veto",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Gold-Forged Thopteryx",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Hindering Light",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Harbin, Vanguard Aviator",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Lavinia, Azorius Renegade",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Marshal of Zhalfir",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Niambi, Beloved Protector",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Officious Interrogation",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Senate Guildmage",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Skycat Sovereign",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Spider-Woman, Stunning Savior",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Authority of the Consuls",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Staggering Insight",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Abuelo, Ancestral Echo",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Aang, Swift Savior // Aang and La, Ocean's Fury",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ace Flockbringer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Alquist Proft, Master Sleuth",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bard the Bowman",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Detention Sphere",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Errant and Giada",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "King T'Challa // Black Panther, Hope Enduring",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Jubilant Skybonder",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Namor, Atlantean King",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Resplendent Griffin",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Shinechaser",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sokka, Lateral Strategist",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Will, Scion of Peace",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Aven Wind Guide",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Biorganic Carapace",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Denzilore Fatehold",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Desperate Futurescribe",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dovin Baan",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Faramir, Prince of Ithilien",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Ishai, Ojutai Dragonspeaker",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Raff Capashen, Ship's Mage",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Spider-Woman, Secret Agent",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Supreme Verdict",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Time Wipe",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Thunderclap Wyvern",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "War Machine, James Rhodes",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Yotian Tactician",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Constable Odo",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Don & Leo, Problem Solvers",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Kastral, the Windcrested",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Quintorius, Fate Splitter",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "SP//dr, Piloted by Peni",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Tura Kennerüd, Skyknight",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bard, King of Dale",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dovin, Architect of Law",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Medomai the Ageless",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Gwaihir the Windlord",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Live Long and Prosper",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Absolute Virtue",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Brigone, Soldier of Meletis",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Tataru Taru",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Mind Stone",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Adept Watershaper",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Basri Ket",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Collective Effort",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Virtue of Loyalty // Ardenvale Fealty",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Wandering Rescuer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Dazzling Theater // Prop Room",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Archangel of Tithes",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Federation Outpost",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Skystrike Officer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Sure-Footed Infiltrator",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Whirler Rogue",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Set Phasers to . . .",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Collector's Case",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Consider the Prime Directive",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Loch Mare",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Chandra, Chill of Compliance",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Referee Squad",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Lulu, Stern Guardian",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Seasoned Cryomancer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Hapatra, the Desert Frost",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Kitnap",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Involuntary Cooldown",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Distinguished Conjurer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Rapier Wit",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Rimefur Reindeer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Supernatural Rescue",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Star-Crowned Stag",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Eagles Are Coming!",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Aven Mindcensor",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Jackdaw Savior",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Eagle of the Great Shelf",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Eagle of Deliverance",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Wingblade Disciple",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Wan Shi Tong, All-Knowing",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "The Lord of the Eagles",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Wan Shi Tong, Librarian",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Alrund's Epiphany",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Mockingbird",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Watcher of the Spheres",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Kykar, Zephyr Awakener",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Old Thrush",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Jhoira's Familiar",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Odric, Lunarch Marshal",
+   "pile": "N",
+   "src": "added"
+  },
+  {
+   "name": "Captain America, Skybound",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Serra Redeemer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Metropolis Angel",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Spire Patrol",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Reidane, God of the Worthy // Valkmira, Protector's Shield",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -490,6 +1125,895 @@
   "Graviton, Fundamental Force": {
    "group": "Repeatable tappers",
    "text": "Taps on your second draw each turn. This deck draws one extra card at a time, so it fires on some turns only.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Icebind Pillar": {
+   "group": "Repeatable tappers",
+   "text": "Taps a creature for one snow mana the turn it lands, because an artifact does not wait a turn. With the basics swapped for snow basics you have a snow source by turn three about 89% of the time.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Snow-Covered Island": {
+   "group": "Mana",
+   "text": "The same as an Island, and it powers Icebind Pillar. Swap all eight.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Snow-Covered Plains": {
+   "group": "Mana",
+   "text": "The same as a Plains, and it powers Icebind Pillar. Swap all seven.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Glacial Floodplain": {
+   "group": "Mana",
+   "text": "Any of the four fetch lands can find it, and it counts as snow. It measures the same as Prairie Stream.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Shimmerdrift Vale": {
+   "group": "Mana",
+   "text": "Always tapped, one colour, and no fetch land finds it. One more snow source is not worth that.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Dark Depths": {
+   "group": "Snow",
+   "text": "Thirty mana to remove the counters, and nothing here speeds that up.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Faceless Haven": {
+   "group": "Snow",
+   "text": "Needs three snow sources to wake up. With 15 snow basics you have three by turn five only 42% of the time.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Icebreaker Kraken": {
+   "group": "Snow",
+   "text": "Costs about nine with the snow lands this deck can field, and it stops creatures untapping without tapping any.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Search for Glory": {
+   "group": "Card draw",
+   "text": "Three mana to find any legend, Saga or snow card, so it gets Hylda's Crown, Sharae, Elspeth or Icebind Pillar. It cannot find Intruder Alarm, Zhalfirin Decoy or Kapsho Kitefins.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Ascendant Spirit": {
+   "group": "Snow",
+   "text": "Wants nine snow mana over three steps. Too slow with 15 snow basics.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Marit Lage's Slumber": {
+   "group": "Snow",
+   "text": "Ten snow permanents is out of reach here. The scry on each snow land would trigger Elvish Mariner, which is its best use.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Frostpeak Yeti": {
+   "group": "Snow",
+   "text": "An unblockable 3/3 for four. It does nothing with tapping.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Pilfering Hawk": {
+   "group": "Snow",
+   "text": "A two-mana flier that filters your hand. Fine, but it does not tap anything.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Snowborn Simulacra": {
+   "group": "Finishers",
+   "text": "Copies the best permanents on both sides into your hand. Powerful late, and slow at X=2.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Replicating Ring": {
+   "group": "Mana",
+   "text": "A three-mana rock whose bonus arrives eight turns later.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Pull of the Mist Moon": {
+   "group": "Counters and removal",
+   "text": "Three-mana answer to anything, and the kicker puts the same answer on a second card. It removes a creature Hylda could tap.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Heliod, the Radiant Dawn // Heliod, the Warped Eclipse": {
+   "group": "Untap and flash",
+   "text": "Transformed, everything you cast has flash. That is eight mana in two steps before it matters.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Sygg, Wanderwine Wisdom // Sygg, Wanderbrine Shield": {
+   "group": "Card draw",
+   "text": "An unblockable two-drop that draws each time it hits, for a mana a turn. Solid, but outside the tap plan.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Judge's Familiar": {
+   "group": "Counters and removal",
+   "text": "A one-mana flier that can stop one spell early. Weak after the first few turns.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Inniaz, the Gale Force": {
+   "group": "Fliers and birds",
+   "text": "Needs three fliers attacking, and the deck has six.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Azorius Charm": {
+   "group": "Counters and removal",
+   "text": "Never dead: it draws a card or puts an attacker back on top of the library. Below the cheap removal already here.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Argivian Welcome": {
+   "group": "Counters and removal",
+   "text": "Kills a big creature for two mana and gives another card flash. It misses anything with power 3 or less.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Dovin's Veto": {
+   "group": "Counters and removal",
+   "text": "A cleaner counterspell than No More Lies against noncreature spells, but it cannot stop their commander.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Gold-Forged Thopteryx": {
+   "group": "Protecting Hylda",
+   "text": "Ward {2} for Hylda and the other 16 legends, on a lifelinking flier. Compared with Swiftfoot Boots you lose haste for the tappers.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Hindering Light": {
+   "group": "Protecting Hylda",
+   "text": "Two mana to save Hylda from a targeted spell and draw a card. It does nothing against a board wipe.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Harbin, Vanguard Aviator": {
+   "group": "Soldiers",
+   "text": "Needs five attacking Soldiers, and the deck has five in total.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Lavinia, Azorius Renegade": {
+   "group": "Counters and removal",
+   "text": "Slows opponents who play rocks and big spells early. No tapping, and weak late.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Marshal of Zhalfir": {
+   "group": "Repeatable tappers",
+   "text": "A two-drop tapper, but each use costs {W}{U}. Sigardian Priest needs only {1}.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Niambi, Beloved Protector": {
+   "group": "Protecting Hylda",
+   "text": "Only brings back nonlegendary creatures, so she cannot save Hylda.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Officious Interrogation": {
+   "group": "Card draw",
+   "text": "Four mana for a Clue per creature on both boards. Good with a row of Elementals, poor when behind.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Senate Guildmage": {
+   "group": "Card draw",
+   "text": "A mana a turn to gain life or filter a card. The same mana makes a 4/4 with Hylda.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Skycat Sovereign": {
+   "group": "Fliers and birds",
+   "text": "Four mana for a 1/1 flier. The deck has six fliers to grow it.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Spider-Woman, Stunning Savior": {
+   "group": "Enter tapped",
+   "text": "Creatures that enter tapped cannot be tapped that turn, so she delays Hylda. Good defence in a flier deck.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Authority of the Consuls": {
+   "group": "Enter tapped",
+   "text": "The same clash as Spider-Woman: their new creatures arrive tapped, so there is nothing to tap until they untap.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Staggering Insight": {
+   "group": "Card draw",
+   "text": "Two mana to make one creature draw and gain life. You lose both cards to one removal spell.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Abuelo, Ancestral Echo": {
+   "group": "Untap and flash",
+   "text": "Three mana saves a creature or reuses an enters trigger. The return comes only at the end step.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Aang, Swift Savior // Aang and La, Ocean's Fury": {
+   "group": "Counters and removal",
+   "text": "A flash flier that exiles a creature or a spell for a while. A strong tempo card, though it does not tap.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Ace Flockbringer": {
+   "group": "Fliers and birds",
+   "text": "Gives you a second flying copy of one nonflying creature a turn. Slow, but it could copy Zhalfirin Decoy or Junk Winder.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Alquist Proft, Master Sleuth": {
+   "group": "Card draw",
+   "text": "A Clue now and a large card draw later. It competes with Hylda for the same mana.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Bard the Bowman": {
+   "group": "Card draw",
+   "text": "Only triggers on your second card each turn, for one counter.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Detention Sphere": {
+   "group": "Counters and removal",
+   "text": "Three mana to answer any permanent, or every copy of a token. It takes away what Hylda taps.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Errant and Giada": {
+   "group": "Fliers and birds",
+   "text": "Plays flash and flying cards off the library. Only about ten cards here qualify.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "King T'Challa // Black Panther, Hope Enduring": {
+   "group": "Card draw",
+   "text": "A flash creature that draws whenever anyone draws a second card in a turn. Hylda, Sharae and Verity Circle help you get there.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Jubilant Skybonder": {
+   "group": "Fliers and birds",
+   "text": "Protects only fliers, and Hylda is not one.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Namor, Atlantean King": {
+   "group": "Untap and flash",
+   "text": "Every noncreature spell, 37 here, makes a 1/1. Each one switches on Zhalfirin Decoy and triggers Kapsho Kitefins, Junk Winder and Intruder Alarm. Quiet Contemplation charges {1} for one tap.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Resplendent Griffin": {
+   "group": "Fliers and birds",
+   "text": "A small flier that grows late. No link to the plan.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Shinechaser": {
+   "group": "Fliers and birds",
+   "text": "A 3/3 flier for three here. Fair stats and nothing else.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Sokka, Lateral Strategist": {
+   "group": "Card draw",
+   "text": "Draws only when two creatures attack. Your tappers would rather stay home.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Will, Scion of Peace": {
+   "group": "Mana",
+   "text": "Discounts spells by life gained this turn, and the deck gains almost none.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Aven Wind Guide": {
+   "group": "Fliers and birds",
+   "text": "Your Elementals gain flying and vigilance. A good finisher for four mana, less useful without tokens.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Biorganic Carapace": {
+   "group": "Card draw",
+   "text": "Draws well only if a creature connects while several others have counters.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Denzilore Fatehold": {
+   "group": "Finishers",
+   "text": "Hylda's scry mode also puts a counter on your whole team, so you get two modes for {1}. A 3/4 flash flier on its own.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Desperate Futurescribe": {
+   "group": "Fliers and birds",
+   "text": "One counter a turn if you scry first. Denzilore does this for the whole team.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Dovin Baan": {
+   "group": "Card draw",
+   "text": "Shrinks one creature a turn or draws a card. The ultimate locks their untap step, but it takes several turns.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Faramir, Prince of Ithilien": {
+   "group": "Card draw",
+   "text": "Tapped creatures cannot attack, so he draws a card almost every turn. If they do attack you get three Soldiers.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Ishai, Ojutai Dragonspeaker": {
+   "group": "Fliers and birds",
+   "text": "Grows with each spell they cast. A plain threat with no link to tapping.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Raff Capashen, Ship's Mage": {
+   "group": "Untap and flash",
+   "text": "A 3/3 flash flier that gives flash to 27 cards here. Useful, but it does not tap.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Spider-Woman, Secret Agent": {
+   "group": "One-shot taps",
+   "text": "One tap at instant speed, then that creature stays locked. Hylda only gets the one trigger from it.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Supreme Verdict": {
+   "group": "Counters and removal",
+   "text": "Kills your tappers and Elementals along with everything Hylda could tap. Split Up spares your side.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Time Wipe": {
+   "group": "Counters and removal",
+   "text": "Saves Hylda and kills the rest of your board. Split Up does this for three mana.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Thunderclap Wyvern": {
+   "group": "Fliers and birds",
+   "text": "Pumps fliers, and the deck has six.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "War Machine, James Rhodes": {
+   "group": "Repeatable tappers",
+   "text": "A free tap each time it attacks in the air. It has to attack to work.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Yotian Tactician": {
+   "group": "Soldiers",
+   "text": "Pumps Soldiers, and the deck has five.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Constable Odo": {
+   "group": "One-shot taps",
+   "text": "One tap with two stun counters, or two Clues. Fair for five mana, but nothing reuses it.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Don & Leo, Problem Solvers": {
+   "group": "Untap and flash",
+   "text": "Reuses an enters trigger every turn, such as Sharae or Floodpits Drowner. The Mind Stone does this for less.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Kastral, the Windcrested": {
+   "group": "Fliers and birds",
+   "text": "Needs Birds, and the deck has none. The natural commander for the other half of this pile.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Quintorius, Fate Splitter": {
+   "group": "Finishers",
+   "text": "Four counters' worth of help for five mana. Best in a deck with more planeswalkers than five.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "SP//dr, Piloted by Peni": {
+   "group": "Card draw",
+   "text": "Draws only when a creature with a counter connects.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Tura Kennerüd, Skyknight": {
+   "group": "Finishers",
+   "text": "A Soldier for each instant or sorcery, 14 here. Namor costs less and counts all 37 noncreature spells.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Bard, King of Dale": {
+   "group": "Finishers",
+   "text": "Doubles your Elementals and most of your draws. Six mana, and Mondrak and Elspeth already double tokens for less.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Dovin, Architect of Law": {
+   "group": "Repeatable tappers",
+   "text": "Six mana for one tap or one card a turn.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Medomai the Ageless": {
+   "group": "Finishers",
+   "text": "With their fliers tapped it connects, and an extra turn untaps every tapper. A fun finisher if you can spare a six-mana slot.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Gwaihir the Windlord": {
+   "group": "Fliers and birds",
+   "text": "A 4/4 flier for four to six mana. Its Bird bonus has nothing to help.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Live Long and Prosper": {
+   "group": "Off plan",
+   "text": "Seven mana for life and cards, with no effect on the board.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Absolute Virtue": {
+   "group": "Finishers",
+   "text": "Eight mana and you are very hard to beat. Too slow next to the other finishers.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Brigone, Soldier of Meletis": {
+   "group": "Card draw",
+   "text": "Trades a counter for a card, and Hylda's counter mode feeds her. That mode is the one you use least.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Tataru Taru": {
+   "group": "Card draw",
+   "text": "Draws a card for two mana. The Treasure half needs opponents to draw on your turn.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "The Mind Stone": {
+   "group": "Mana",
+   "text": "A two-mana rock that cannot be destroyed. Paying {5}{W} once lets it reuse an enters trigger such as Sharae every turn, or reset Hylda's Crown of Winter. An upgrade on Mind Stone. Do not blink a tapper with it: a creature that comes back has to wait a turn.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Adept Watershaper": {
+   "group": "Protecting Hylda",
+   "text": "Your tapped creatures cannot be destroyed, which covers tappers after use. It does not cover Hylda, who stays untapped.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Basri Ket": {
+   "group": "Finishers",
+   "text": "One counter a turn. The token half needs you to attack.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Collective Effort": {
+   "group": "Counters and removal",
+   "text": "Three effects for three mana if you tap two creatures. It kills only power 4 or more.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal": {
+   "group": "Card draw",
+   "text": "Draws once a turn when you cast a legend. With 16 legends in 99 cards that is about every third turn.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Virtue of Loyalty // Ardenvale Fealty": {
+   "group": "Untap and flash",
+   "text": "Untaps your creatures at your end step, so every tapper works again on the opponent's turn, and grows them too. The two-mana half makes a creature at instant speed, which switches on Zhalfirin Decoy.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "The Wandering Rescuer": {
+   "group": "Protecting Hylda",
+   "text": "Tapped creatures gain hexproof. Lost in the Maze does that for less and taps creatures too.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Dazzling Theater // Prop Room": {
+   "group": "Untap and flash",
+   "text": "Prop Room untaps your tappers during the opponent's untap step, so each works on both turns. It also gets around Intruder Alarm: their creatures stay tapped while yours untap.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Archangel of Tithes": {
+   "group": "Counters and removal",
+   "text": "Taxes attackers and is a strong 3/5 flier. Triple white is hard here on turn four.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Federation Outpost": {
+   "group": "Mana",
+   "text": "A Plains that sometimes scries or gains 2 life. No snow, and it can enter tapped.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Skystrike Officer": {
+   "group": "Soldiers",
+   "text": "Draws by tapping three Soldiers. The deck has five, and three of them are tappers.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Sure-Footed Infiltrator": {
+   "group": "Off plan",
+   "text": "Needs other Rogues.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Whirler Rogue": {
+   "group": "Finishers",
+   "text": "Brings two extra bodies, so Kapsho Kitefins triggers three times, and makes a creature unblockable.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Set Phasers to . . .": {
+   "group": "One-shot taps",
+   "text": "One mana at instant speed taps and stuns, so {W} plus {1} is a 4/4. Rapier Wit costs one more and draws a card.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Collector's Case": {
+   "group": "One-shot taps",
+   "text": "A tap with two stun counters for two mana. Reusing it costs five.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Consider the Prime Directive": {
+   "group": "One-shot taps",
+   "text": "Counters a spell, or taps, stuns and draws a card. It is never a dead card, and the second mode triggers Hylda.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Loch Mare": {
+   "group": "Card draw",
+   "text": "Any counter works, so Hylda's counter mode turns into cards. A good place to spend mana late, and it can tap too.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Chandra, Chill of Compliance": {
+   "group": "One-shot taps",
+   "text": "Makes blue mana or stuns one creature, usually once. Her mana cannot pay for Hylda's trigger.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Referee Squad": {
+   "group": "One-shot taps",
+   "text": "A tap and stun on a body, and convoke can make it free. It works once.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Lulu, Stern Guardian": {
+   "group": "One-shot taps",
+   "text": "Stuns attackers that are already tapped, so Hylda does not trigger.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Seasoned Cryomancer": {
+   "group": "One-shot taps",
+   "text": "Replaces itself, taps up to two creatures and draws two more from the graveyard later. Needs spare spells to discard.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Hapatra, the Desert Frost": {
+   "group": "One-shot taps",
+   "text": "One tap, then {2}{U} untaps a tapper. The untap costs more than most tappers do.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Kitnap": {
+   "group": "Counters and removal",
+   "text": "Steals their best creature. It does not trigger Hylda, because the creature is already yours when it taps.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Involuntary Cooldown": {
+   "group": "One-shot taps",
+   "text": "Two taps with two stun counters each. Six mana makes two 4/4s, at sorcery speed.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Distinguished Conjurer": {
+   "group": "Untap and flash",
+   "text": "Five mana to blink a creature once a turn.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Rapier Wit": {
+   "group": "One-shot taps",
+   "text": "Taps a creature and draws a card for two mana. With Hylda it is a 4/4 and a card for three. On your own turn it stuns too.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Rimefur Reindeer": {
+   "group": "Repeatable tappers",
+   "text": "Taps when an enchantment enters, and the deck has ten. Quake does it for 37 spells.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Supernatural Rescue": {
+   "group": "One-shot taps",
+   "text": "Taps two creatures when cast, then leaves a weak Aura.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Star-Crowned Stag": {
+   "group": "Repeatable tappers",
+   "text": "Taps a creature each time it attacks. A 3/3 rarely survives that.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "The Eagles Are Coming!": {
+   "group": "Protecting Hylda",
+   "text": "Returns Hylda to your hand in response to removal, so she costs no extra, and leaves a 4/4 flier. It can also save an Elemental or reuse an enters trigger.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Aven Mindcensor": {
+   "group": "Fliers and birds",
+   "text": "A flash flier that hurts searches. Good against some decks only.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Jackdaw Savior": {
+   "group": "Fliers and birds",
+   "text": "Needs fliers dying, and the deck has six.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Eagle of the Great Shelf": {
+   "group": "Fliers and birds",
+   "text": "A large flier if you have a wide board. No tapping.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Eagle of Deliverance": {
+   "group": "Protecting Hylda",
+   "text": "Makes Hylda indestructible for good, but costs six.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Wingblade Disciple": {
+   "group": "Fliers and birds",
+   "text": "Makes a Bird on your second spell each turn. This deck usually casts one and pays for taps.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Wan Shi Tong, All-Knowing": {
+   "group": "Counters and removal",
+   "text": "Puts any nonland permanent into the library and leaves two Spirits with a 4/4 flier. Three bodies for Kapsho Kitefins.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "The Lord of the Eagles": {
+   "group": "Fliers and birds",
+   "text": "Costs nine without fliers.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Wan Shi Tong, Librarian": {
+   "group": "Card draw",
+   "text": "A flash flier that draws half of X. Good at any stage, but it spends the mana you want for Hylda.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Alrund's Epiphany": {
+   "group": "Finishers",
+   "text": "An extra turn untaps every tapper, and the two Birds trigger Kapsho Kitefins and Junk Winder. Six or seven mana.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Mockingbird": {
+   "group": "Finishers",
+   "text": "A cheap flying copy of any creature. Best on Kapsho Kitefins or their biggest threat; it cannot keep a copy of Hylda.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Watcher of the Spheres": {
+   "group": "Fliers and birds",
+   "text": "Makes fliers cheaper, and the deck has six.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Kykar, Zephyr Awakener": {
+   "group": "Untap and flash",
+   "text": "Each noncreature spell makes a flier or saves a creature. Stronger than Namor and one mana more.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Old Thrush": {
+   "group": "Fliers and birds",
+   "text": "A small flier that puts a land on top of your library, so it costs you a fresh draw.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Jhoira's Familiar": {
+   "group": "Mana",
+   "text": "Discounts 27 cards here by {1}, for four mana.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Odric, Lunarch Marshal": {
+   "group": "Off plan",
+   "text": "Shares keywords in combat, and the tappers have none.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Captain America, Skybound": {
+   "group": "Fliers and birds",
+   "text": "Rewards attacking with three creatures. The tappers stay home.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Serra Redeemer": {
+   "group": "Finishers",
+   "text": "Skips the 4/4 Elementals, which are too big for it.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Metropolis Angel": {
+   "group": "Fliers and birds",
+   "text": "Draws a card on attack if a creature has a counter. Only one of Hylda's modes adds them.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Spire Patrol": {
+   "group": "One-shot taps",
+   "text": "A 3/2 flier with one tap that holds for a turn. Fair at four mana.",
+   "graded_at": {
+    "126": "846818b15128"
+   }
+  },
+  "Reidane, God of the Worthy // Valkmira, Protector's Shield": {
+   "group": "Counters and removal",
+   "text": "A three-mana flier that makes their big noncreature spells cost {2} more. Good disruption, but it does not tap anything.",
    "graded_at": {
     "126": "846818b15128"
    }
@@ -820,6 +2344,768 @@
   "Graviton, Fundamental Force": {
    "H": {
     "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Icebind Pillar": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Snow-Covered Island": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Snow-Covered Plains": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Glacial Floodplain": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Shimmerdrift Vale": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Dark Depths": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Faceless Haven": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Icebreaker Kraken": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Search for Glory": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Ascendant Spirit": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Marit Lage's Slumber": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Frostpeak Yeti": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Pilfering Hawk": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Snowborn Simulacra": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Replicating Ring": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Pull of the Mist Moon": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Heliod, the Radiant Dawn // Heliod, the Warped Eclipse": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Sygg, Wanderwine Wisdom // Sygg, Wanderbrine Shield": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Judge's Familiar": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Inniaz, the Gale Force": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Azorius Charm": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Argivian Welcome": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Dovin's Veto": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Gold-Forged Thopteryx": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Hindering Light": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Harbin, Vanguard Aviator": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Lavinia, Azorius Renegade": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Marshal of Zhalfir": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Niambi, Beloved Protector": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Officious Interrogation": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Senate Guildmage": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Skycat Sovereign": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Spider-Woman, Stunning Savior": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Authority of the Consuls": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Staggering Insight": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Abuelo, Ancestral Echo": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Aang, Swift Savior // Aang and La, Ocean's Fury": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Ace Flockbringer": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Alquist Proft, Master Sleuth": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Bard the Bowman": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Detention Sphere": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Errant and Giada": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "King T'Challa // Black Panther, Hope Enduring": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Jubilant Skybonder": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Namor, Atlantean King": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Resplendent Griffin": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Shinechaser": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Sokka, Lateral Strategist": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Will, Scion of Peace": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Aven Wind Guide": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Biorganic Carapace": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Denzilore Fatehold": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Desperate Futurescribe": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Dovin Baan": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Faramir, Prince of Ithilien": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Ishai, Ojutai Dragonspeaker": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Raff Capashen, Ship's Mage": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Spider-Woman, Secret Agent": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Supreme Verdict": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Time Wipe": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Thunderclap Wyvern": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "War Machine, James Rhodes": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Yotian Tactician": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Constable Odo": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Don & Leo, Problem Solvers": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Kastral, the Windcrested": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Quintorius, Fate Splitter": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "SP//dr, Piloted by Peni": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Tura Kennerüd, Skyknight": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Bard, King of Dale": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Dovin, Architect of Law": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Medomai the Ageless": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Gwaihir the Windlord": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Live Long and Prosper": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Absolute Virtue": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Brigone, Soldier of Meletis": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Tataru Taru": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "The Mind Stone": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Adept Watershaper": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Basri Ket": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Collective Effort": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Virtue of Loyalty // Ardenvale Fealty": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "The Wandering Rescuer": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Dazzling Theater // Prop Room": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Archangel of Tithes": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Federation Outpost": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Skystrike Officer": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Sure-Footed Infiltrator": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Whirler Rogue": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Set Phasers to . . .": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Collector's Case": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Consider the Prime Directive": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Loch Mare": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Chandra, Chill of Compliance": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Referee Squad": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Lulu, Stern Guardian": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Seasoned Cryomancer": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Hapatra, the Desert Frost": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Kitnap": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Involuntary Cooldown": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Distinguished Conjurer": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Rapier Wit": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Rimefur Reindeer": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Supernatural Rescue": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Star-Crowned Stag": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "The Eagles Are Coming!": {
+   "H": {
+    "m": "★★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Aven Mindcensor": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Jackdaw Savior": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Eagle of the Great Shelf": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Eagle of Deliverance": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Wingblade Disciple": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Wan Shi Tong, All-Knowing": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "The Lord of the Eagles": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Wan Shi Tong, Librarian": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Alrund's Epiphany": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Mockingbird": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Watcher of the Spheres": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Kykar, Zephyr Awakener": {
+   "H": {
+    "m": "★★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Old Thrush": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Jhoira's Familiar": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Odric, Lunarch Marshal": {
+   "H": {
+    "m": "✗",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Captain America, Skybound": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Serra Redeemer": {
+   "H": {
+    "m": "△",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Metropolis Angel": {
+   "H": {
+    "m": "◇",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Spire Patrol": {
+   "H": {
+    "m": "★",
+    "graded_at": "846818b15128"
+   }
+  },
+  "Reidane, God of the Worthy // Valkmira, Protector's Shield": {
+   "H": {
+    "m": "★",
     "graded_at": "846818b15128"
    }
   }

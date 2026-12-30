@@ -1,0 +1,51 @@
+<!-- status: AWAITING-OWNER deck=126 since=2026-12-30 -->
+# Hylda pile — analysis (TEMPORARY working doc)
+
+**Status: AWAITING-OWNER.** Every card graded; no swap applied. Delete once the swaps land and the
+findings are folded into deck 126's `#: notes:`.
+
+**Source list:** `.cycle/hylda-pile.txt` (147 names: 15 already in deck 126, 5 already on its bench, 127 graded).
+Per-card reasons and verdicts live in `builds/cold-shoulder` (key H), not here.
+
+## 1. The decision framework
+1. **The number is mana per Hylda trigger**, tap cost plus {1}. Free taps, {1} taps and taps that draw a card are the
+   good ones. A stun counter without a tap is worth nothing extra.
+2. **Untap effects count double**: a tapper that works on both turns is two triggers. The deck ran one (Unstoppable Plan)
+   plus Captain America.
+3. **Artifacts and instants work at once; a creature tapper waits a turn.**
+4. **"Enters tapped" effects clash**: the creature was never untapped, so Hylda does not trigger.
+5. **Every body that enters is worth something**: Zhalfirin Decoy, Kapsho Kitefins, Junk Winder, Intruder Alarm.
+6. **Interaction is already deep** (22, the A line is 12), so removal that leaves nothing to tap is not a gain.
+7. **Counts at grading:** 37 noncreature spells, 14 instants and sorceries, 16 legends besides Hylda, 10 enchantments,
+   6 fliers, 5 Soldiers, 0 Birds, 5 planeswalkers.
+8. **Snow:** 15 snow basics plus 4 fetch lands give a snow source by turn three 89% of the time, three by turn five 42%.
+   One-snow costs work, three-snow costs do not.
+
+## 2. Standing error list
+- Blinking a tapper does not help: the returned creature has to wait a turn. Only artifacts and enters triggers gain.
+- Kitnap taps the creature after you control it, so Hylda does not trigger.
+- Rapier Wit stuns only on your own turn.
+- Tokens returned by The Eagles Are Coming! do go to hand first, so they still make a 4/4.
+
+## 3. Cross-batch observations
+- **About 35 cards are a white-blue fliers and Birds deck** (Kastral, Watcher of the Spheres, Thunderclap Wyvern, the
+  Eagles, both Wan Shi Tongs, Kykar, Inniaz). That is the Birds idea already on hold, with Kastral as commander.
+- The snow cluster (16 cards) is too thin in white-blue on its own; Icebind Pillar is the part that fits here.
+- Prop Room and Virtue of Loyalty untap your side outside your untap step, so Intruder Alarm becomes a one-sided lock.
+
+## 4. Consolidated plan
+**Recommended (7 swaps plus the basics), measured together:** legal; floor A; interaction 22 to 19, card advantage 11 to 9,
+protection 6 to 5, average mana value 3.02 to 2.97; the mana does not change beyond sampling noise.
+| add | cut |
+|---|---|
+| Dazzling Theater // Prop Room | Time of Ice |
+| Virtue of Loyalty | Kiora Bests the Sea God |
+| Icebind Pillar | Arashin Sunshield |
+| Rapier Wit | Teferi, Hero of Dominaria |
+| Consider the Prime Directive | Three Steps Ahead |
+| The Eagles Are Coming! | Slip Out the Back |
+| The Mind Stone | Mind Stone |
+| 8 Snow-Covered Island, 7 Snow-Covered Plains | 8 Island, 7 Plains |
+
+**Optional:** Namor for Quiet Contemplation; Faramir for Dreamshackle Geist; Gold-Forged Thopteryx for Swiftfoot Boots.
+**Protect (the ranking cannot see why):** Intruder Alarm, Zhalfirin Decoy, Palladium Myr, Unstoppable Plan, Narcolepsy.

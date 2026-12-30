@@ -1,5 +1,37 @@
 {
+ "Aang, Swift Savior // Aang and La, Ocean's Fury": [],
+ "Absolute Virtue": [],
+ "Abuelo, Ancestral Echo": [],
+ "Ace Flockbringer": [],
+ "Adept Watershaper": [],
  "Aetherstorm Roc": [],
+ "Alquist Proft, Master Sleuth": [],
+ "Alrund's Epiphany": [
+  {
+   "a": "Kieran Yanner",
+   "art": "https://cards.scryfall.io/art_crop/front/c/9/c94fcb53-a7bd-4a80-a536-9fb0eb24261a.jpg?1783928270",
+   "cn": "41",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/9/c94fcb53-a7bd-4a80-a536-9fb0eb24261a.jpg?1783928270",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Volkan Baǵa",
+   "art": "https://cards.scryfall.io/art_crop/front/6/d/6dd24105-4202-4690-bb62-16d0b9c291c9.jpg?1783928157",
+   "cn": "295",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/d/6dd24105-4202-4690-bb62-16d0b9c291c9.jpg?1783928157",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
  "Arashin Sunshield": [],
  "Arcane Signet": [
   {
@@ -94,11 +126,72 @@
    "y": "2026"
   }
  ],
+ "Archangel of Tithes": [],
+ "Argivian Welcome": [],
+ "Ascendant Spirit": [],
+ "Authority of the Consuls": [
+  {
+   "a": "Lake Hurwitz",
+   "art": "https://cards.scryfall.io/art_crop/front/4/2/42ce2d7f-5924-47c0-b5ed-dacf9f9617a0.jpg?1783909087",
+   "cn": "137",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/2/42ce2d7f-5924-47c0-b5ed-dacf9f9617a0.jpg?1783909087",
+   "r": "R",
+   "set": "FDN",
+   "sn": "Foundations",
+   "y": "2024"
+  },
+  {
+   "a": "Julia Vasilyeva",
+   "art": "https://cards.scryfall.io/art_crop/front/5/3/53e3fa87-8de0-4e3a-90bf-780dd0a9fb48.jpg?1783906294",
+   "cn": "232",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/3/53e3fa87-8de0-4e3a-90bf-780dd0a9fb48.jpg?1783906294",
+   "r": "R",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  }
+ ],
+ "Aven Mindcensor": [],
+ "Aven Wind Guide": [],
+ "Azorius Charm": [],
  "Azorius Signet": [],
+ "Bard the Bowman": [],
+ "Bard, King of Dale": [],
+ "Basri Ket": [
+  {
+   "a": "Kieran Yanner",
+   "art": "https://cards.scryfall.io/art_crop/front/9/8/98c85699-2daf-4e87-a3be-465d02bd64bb.jpg?1783930745",
+   "cn": "7",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/8/98c85699-2daf-4e87-a3be-465d02bd64bb.jpg?1783930745",
+   "r": "M",
+   "set": "M21",
+   "sn": "Core Set 2021",
+   "y": "2020"
+  },
+  {
+   "a": "Jehan Choo",
+   "art": "https://cards.scryfall.io/art_crop/front/e/d/ed3906ea-df06-4299-a305-32e6ef476507.jpg?1783930638",
+   "cn": "280",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/d/ed3906ea-df06-4299-a305-32e6ef476507.jpg?1783930638",
+   "r": "M",
+   "set": "M21",
+   "sn": "Core Set 2021",
+   "y": "2020"
+  }
+ ],
  "Bident of Thassa": [],
+ "Biorganic Carapace": [],
  "Bovine Intervention": [],
+ "Brigone, Soldier of Meletis": [],
  "Burden of Guilt": [],
  "Captain America, Living Legend": [],
+ "Captain America, Skybound": [],
  "Cathars' Crusade": [],
  "Cavalier of Dawn": [
   {
@@ -127,8 +220,36 @@
   }
  ],
  "Cavalier of Gales": [],
+ "Chandra, Chill of Compliance": [],
  "Coeurl": [],
  "Coldsteel Heart": [],
+ "Collective Effort": [
+  {
+   "a": "Eric Deschamps",
+   "art": "https://cards.scryfall.io/art_crop/front/c/b/cb6dc430-7393-49f3-ac34-a1a03579d9d0.jpg?1783917714",
+   "cn": "19",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/b/cb6dc430-7393-49f3-ac34-a1a03579d9d0.jpg?1783917714",
+   "r": "R",
+   "set": "SIR",
+   "sn": "Shadows over Innistrad Remastered",
+   "y": "2023"
+  },
+  {
+   "a": "YASUNARI HIRASAKA",
+   "art": "https://cards.scryfall.io/art_crop/front/a/f/af2dcc4d-f4bf-49e4-9103-9b4bc9545ae4.jpg?1783906289",
+   "cn": "237",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/f/af2dcc4d-f4bf-49e4-9103-9b4bc9545ae4.jpg?1783906289",
+   "r": "R",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  }
+ ],
+ "Collector's Case": [],
+ "Consider the Prime Directive": [],
+ "Constable Odo": [],
  "Counterspell": [
   {
    "a": "Olena Richards",
@@ -300,11 +421,76 @@
    "y": "2026"
   }
  ],
+ "Dark Depths": [
+  {
+   "a": "Mathias Kollros",
+   "art": "https://cards.scryfall.io/art_crop/front/e/0/e00d16f9-ea27-4aa3-a134-4e04f934d020.jpg?1783933756",
+   "cn": "241",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/e/0/e00d16f9-ea27-4aa3-a134-4e04f934d020.jpg?1783933756",
+   "r": "M",
+   "set": "UMA",
+   "sn": "Ultimate Masters",
+   "y": "2018"
+  },
+  {
+   "a": "Viacom",
+   "art": "https://cards.scryfall.io/art_crop/front/0/9/09c224c7-418d-4b64-9d56-a87e4ff631ab.jpg?1783904844",
+   "cn": "56",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/9/09c224c7-418d-4b64-9d56-a87e4ff631ab.jpg?1783904844",
+   "r": "M",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  }
+ ],
+ "Dazzling Theater // Prop Room": [],
+ "Denzilore Fatehold": [],
+ "Desperate Futurescribe": [],
+ "Detention Sphere": [],
+ "Distinguished Conjurer": [],
  "Divine Visitation": [],
+ "Don & Leo, Problem Solvers": [],
+ "Dovin Baan": [],
+ "Dovin's Veto": [
+  {
+   "a": "Izzy",
+   "art": "https://cards.scryfall.io/art_crop/front/5/d/5d6b5054-2224-4f68-9d82-3ed17c5dacc4.jpg?1783933400",
+   "cn": "193",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/d/5d6b5054-2224-4f68-9d82-3ed17c5dacc4.jpg?1783933400",
+   "r": "U",
+   "set": "WAR",
+   "sn": "War of the Spark",
+   "y": "2019"
+  },
+  {
+   "a": "Akihiko Yoshida",
+   "art": "https://cards.scryfall.io/art_crop/front/b/a/ba332954-ed8c-48d7-8d85-971c7b71dccf.jpg?1783906378",
+   "cn": "51",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/b/a/ba332954-ed8c-48d7-8d85-971c7b71dccf.jpg?1783906378",
+   "r": "U",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  }
+ ],
+ "Dovin, Architect of Law": [],
  "Dreamshackle Geist": [],
+ "Eagle of Deliverance": [],
+ "Eagle of the Great Shelf": [],
  "Elspeth, Storm Slayer": [],
  "Elven Raft-Steerer": [],
  "Elvish Mariner": [],
+ "Errant and Giada": [],
  "Fabled Passage": [
   {
    "a": "Howard Lyon",
@@ -343,15 +529,22 @@
    "y": "2025"
   }
  ],
+ "Faceless Haven": [],
  "Fan Bearer": [],
+ "Faramir, Prince of Ithilien": [],
+ "Federation Outpost": [],
  "Floodpits Drowner": [],
  "Fractured Identity": [],
  "Frost Titan": [],
+ "Frostpeak Yeti": [],
  "Gadwick, the Wizened": [],
  "Gavony Trapper": [],
  "Giant Killer": [],
+ "Glacial Floodplain": [],
+ "Gold-Forged Thopteryx": [],
  "Grappling Kraken": [],
  "Graviton, Fundamental Force": [],
+ "Gwaihir the Windlord": [],
  "Halo Fountain": [
   {
    "a": "Anastasia Ovchinnikova",
@@ -378,11 +571,18 @@
    "y": "2022"
   }
  ],
+ "Hapatra, the Desert Frost": [],
+ "Harbin, Vanguard Aviator": [],
  "Harsh Annotation": [],
+ "Heliod, the Radiant Dawn // Heliod, the Warped Eclipse": [],
+ "Hindering Light": [],
  "Hylda's Crown of Winter": [],
+ "Icebind Pillar": [],
+ "Icebreaker Kraken": [],
  "Icewrought Sentry": [],
  "Icy Blast": [],
  "Icy Manipulator": [],
+ "Inniaz, the Gale Force": [],
  "Intruder Alarm": [
   {
    "a": "Francoyovich",
@@ -413,10 +613,49 @@
    "y": "2025"
   }
  ],
+ "Involuntary Cooldown": [],
+ "Ishai, Ojutai Dragonspeaker": [
+  {
+   "a": "Maxime Minard",
+   "art": "https://cards.scryfall.io/art_crop/front/8/a/8acdce6e-ca27-4b4a-b4d9-a4ceed3bf0e3.jpg?1783910710",
+   "cn": "89",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/a/8acdce6e-ca27-4b4a-b4d9-a4ceed3bf0e3.jpg?1783910710",
+   "r": "M",
+   "set": "BLC",
+   "sn": "Bloomburrow Commander",
+   "y": "2024"
+  },
+  {
+   "a": "Square Enix",
+   "art": "https://cards.scryfall.io/art_crop/front/9/2/92e0c1a4-e6f3-494d-9238-913af54dbffb.jpg?1783906378",
+   "cn": "53",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/2/92e0c1a4-e6f3-494d-9238-913af54dbffb.jpg?1783906378",
+   "r": "R",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  }
+ ],
+ "Jackdaw Savior": [],
+ "Jhoira's Familiar": [],
+ "Jubilant Skybonder": [],
+ "Judge's Familiar": [],
  "Junk Winder": [],
  "Kapsho Kitefins": [],
+ "Kastral, the Windcrested": [],
+ "King T'Challa // Black Panther, Hope Enduring": [],
  "Kiora Bests the Sea God": [],
  "Kira, Great Glass-Spinner": [],
+ "Kitnap": [],
+ "Kykar, Zephyr Awakener": [],
+ "Lavinia, Azorius Renegade": [],
  "Law-Rune Enforcer": [],
  "Lightning Greaves": [
   {
@@ -442,8 +681,15 @@
    "y": "2023"
   }
  ],
+ "Live Long and Prosper": [],
+ "Loch Mare": [],
  "Lost in the Maze": [],
+ "Lulu, Stern Guardian": [],
+ "Marit Lage's Slumber": [],
+ "Marshal of Zhalfir": [],
  "Master of Waves": [],
+ "Medomai the Ageless": [],
+ "Metropolis Angel": [],
  "Mind Stone": [
   {
    "a": "Adam Rex",
@@ -468,15 +714,21 @@
    "y": "2025"
   }
  ],
+ "Mockingbird": [],
  "Mondrak, Glory Dominus": [],
+ "Namor, Atlantean King": [],
  "Narcolepsy": [],
  "Nebelgast Beguiler": [],
+ "Niambi, Beloved Protector": [],
  "Niblis of Frost": [],
  "No More Lies": [],
  "North Pole Patrol": [],
  "Oath of Teferi": [],
  "Ob Nixilis, the Ascended": [],
+ "Odric, Lunarch Marshal": [],
+ "Officious Interrogation": [],
  "Ojutai Exemplars": [],
+ "Old Thrush": [],
  "Ornithopter of Paradise": [
   {
    "a": "Raoul Vitale",
@@ -593,12 +845,46 @@
    "y": "2026"
   }
  ],
+ "Pilfering Hawk": [],
  "Pongify": [],
+ "Pull of the Mist Moon": [],
  "Quake, Agent of S.H.I.E.L.D.": [],
  "Quiet Contemplation": [],
+ "Quintorius, Fate Splitter": [],
+ "Raff Capashen, Ship's Mage": [],
  "Raft Security Officer": [],
  "Rapid Hybridization": [],
+ "Rapier Wit": [],
  "Ravenform": [],
+ "Referee Squad": [],
+ "Reidane, God of the Worthy // Valkmira, Protector's Shield": [
+  {
+   "a": "Jason Rainville",
+   "art": "https://cards.scryfall.io/art_crop/front/3/6/3606519e-5677-4c21-a34e-be195b6669fa.jpg?1783928288",
+   "cn": "21",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/6/3606519e-5677-4c21-a34e-be195b6669fa.jpg?1783928288",
+   "r": "R",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Andy Brase",
+   "art": "https://cards.scryfall.io/art_crop/front/c/7/c717b484-4b88-4073-a185-71b6085e7324.jpg?1783928160",
+   "cn": "300",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/7/c717b484-4b88-4073-a185-71b6085e7324.jpg?1783928160",
+   "r": "R",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
+ "Replicating Ring": [],
+ "Resplendent Griffin": [],
  "Rhystic Study": [
   {
    "a": "Serena Malyon",
@@ -642,12 +928,124 @@
    "y": "2025"
   }
  ],
+ "Rimefur Reindeer": [],
  "Ring of the Lucii": [],
+ "SP//dr, Piloted by Peni": [],
+ "Search for Glory": [],
+ "Seasoned Cryomancer": [],
+ "Senate Guildmage": [],
+ "Serra Redeemer": [],
+ "Set Phasers to . . .": [],
  "Sharae of Numbing Depths": [],
+ "Shimmerdrift Vale": [],
+ "Shinechaser": [],
  "Sigardian Priest": [],
+ "Skycat Sovereign": [],
+ "Skystrike Officer": [],
  "Sleep": [],
  "Slip Out the Back": [],
+ "Snow-Covered Island": [
+  {
+   "a": "Franz Vohwinkel",
+   "art": "https://cards.scryfall.io/art_crop/front/8/7/87fb8c4c-3d68-4c96-888b-11e61f616ef5.jpg?1783934377",
+   "cn": "95847",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/7/87fb8c4c-3d68-4c96-888b-11e61f616ef5.jpg?1783934377",
+   "r": "C",
+   "set": "ANA",
+   "sn": "Arena New Player Experience",
+   "y": "2018"
+  },
+  {
+   "a": "Piotr Dura",
+   "art": "https://cards.scryfall.io/art_crop/front/3/b/3bfa5ebc-5623-4eec-89ea-dc187489ee4a.jpg?1783928167",
+   "cn": "278",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/3/b/3bfa5ebc-5623-4eec-89ea-dc187489ee4a.jpg?1783928167",
+   "r": "C",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Adam Paquette",
+   "art": "https://cards.scryfall.io/art_crop/front/0/d/0dcf8c0a-cf91-42a0-a54e-da5e7c697ee3.jpg?1783928166",
+   "cn": "279",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/d/0dcf8c0a-cf91-42a0-a54e-da5e7c697ee3.jpg?1783928166",
+   "r": "C",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Titus Lunter",
+   "art": "https://cards.scryfall.io/art_crop/front/b/d/bd45e4e1-8459-412a-b021-88cdab8837c7.jpg?1783925976",
+   "cn": "258",
+   "fx": [
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/b/d/bd45e4e1-8459-412a-b021-88cdab8837c7.jpg?1783925976",
+   "r": "C",
+   "set": "PANA",
+   "sn": "MTG Arena Promos",
+   "y": "2021"
+  }
+ ],
+ "Snow-Covered Plains": [
+  {
+   "a": "Mark Romanoski",
+   "art": "https://cards.scryfall.io/art_crop/front/1/2/127377ed-fca4-4b8a-a2a7-43880b75af88.jpg?1783934377",
+   "cn": "95846",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/2/127377ed-fca4-4b8a-a2a7-43880b75af88.jpg?1783934377",
+   "r": "C",
+   "set": "ANA",
+   "sn": "Arena New Player Experience",
+   "y": "2018"
+  },
+  {
+   "a": "Sarah Finnigan",
+   "art": "https://cards.scryfall.io/art_crop/front/a/f/afd2730f-878e-47ee-ad2a-73f8fa4e0794.jpg?1783928169",
+   "cn": "276",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/a/f/afd2730f-878e-47ee-ad2a-73f8fa4e0794.jpg?1783928169",
+   "r": "C",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Adam Paquette",
+   "art": "https://cards.scryfall.io/art_crop/front/6/f/6fb78693-354a-49d0-a493-430a89c6e6f6.jpg?1783928169",
+   "cn": "277",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/f/6fb78693-354a-49d0-a493-430a89c6e6f6.jpg?1783928169",
+   "r": "C",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Titus Lunter",
+   "art": "https://cards.scryfall.io/art_crop/front/d/e/de9cabbe-96e9-410a-8440-d4439830400d.jpg?1783925972",
+   "cn": "257",
+   "fx": [
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/d/e/de9cabbe-96e9-410a-8440-d4439830400d.jpg?1783925972",
+   "r": "C",
+   "set": "PANA",
+   "sn": "MTG Arena Promos",
+   "y": "2021"
+  }
+ ],
+ "Snowborn Simulacra": [],
+ "Sokka, Lateral Strategist": [],
  "Solitary Sanctuary": [],
+ "Spider-Woman, Secret Agent": [],
+ "Spider-Woman, Stunning Savior": [],
+ "Spire Patrol": [],
  "Split Up": [],
  "Staff of Domination": [
   {
@@ -673,6 +1071,8 @@
    "y": "2022"
   }
  ],
+ "Staggering Insight": [],
+ "Star-Crowned Stag": [],
  "Sterling Keykeeper": [],
  "Strix Serenade": [],
  "Stroke of Midnight": [
@@ -705,7 +1105,35 @@
  "Subcommander T'Pol": [],
  "Subjugator Angel": [],
  "Summon: Shiva": [],
+ "Supernatural Rescue": [],
  "Suppression Ray": [],
+ "Supreme Verdict": [
+  {
+   "a": "Sam Burley",
+   "art": "https://cards.scryfall.io/art_crop/front/d/c/dc5ae068-9477-4a20-b662-85dc89a7c5f6.jpg?1783921599",
+   "cn": "18",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/c/dc5ae068-9477-4a20-b662-85dc89a7c5f6.jpg?1783921599",
+   "r": "R",
+   "set": "EA1",
+   "sn": "Explorer Anthology 1",
+   "y": "2022"
+  },
+  {
+   "a": "Raluca Marinescu",
+   "art": "https://cards.scryfall.io/art_crop/front/3/d/3deafdae-9083-4d64-b0bb-6204a1b6536a.jpg?1783904130",
+   "cn": "134",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/3/d/3deafdae-9083-4d64-b0bb-6204a1b6536a.jpg?1783904130",
+   "r": "M",
+   "set": "TMC",
+   "sn": "Teenage Mutant Ninja Turtles Eternal",
+   "y": "2026"
+  }
+ ],
+ "Sure-Footed Infiltrator": [],
  "Swan Song": [],
  "Swiftfoot Boots": [
   {
@@ -831,7 +1259,9 @@
    "y": "2025"
   }
  ],
+ "Sygg, Wanderwine Wisdom // Sygg, Wanderbrine Shield": [],
  "Talisman of Progress": [],
+ "Tataru Taru": [],
  "Teferi, Hero of Dominaria": [
   {
    "a": "Chris Rallis",
@@ -920,6 +1350,9 @@
   }
  ],
  "Tempest Caller": [],
+ "The Eagles Are Coming!": [],
+ "The Lord of the Eagles": [],
+ "The Mind Stone": [],
  "The One Ring": [
   {
    "a": "Veli Nyström",
@@ -986,6 +1419,7 @@
    "y": "2022"
   }
  ],
+ "The Wandering Rescuer": [],
  "The Wondrous Wasp": [],
  "Three Steps Ahead": [
   {
@@ -1014,10 +1448,48 @@
    "y": "2026"
   }
  ],
+ "Thunderclap Wyvern": [],
+ "Time Wipe": [],
  "Time of Ice": [],
+ "Tura Kennerüd, Skyknight": [
+  {
+   "a": "Donato Giancola",
+   "art": "https://cards.scryfall.io/art_crop/front/c/8/c839d302-bf85-4a30-a49a-dbbd48695b5c.jpg?1783921274",
+   "cn": "224",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/c/8/c839d302-bf85-4a30-a49a-dbbd48695b5c.jpg?1783921274",
+   "r": "U",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  },
+  {
+   "a": "Benjamin Ee",
+   "art": "https://cards.scryfall.io/art_crop/front/e/f/efaef59b-639c-4f97-addd-a32a523dd961.jpg?1783921206",
+   "cn": "364",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/e/f/efaef59b-639c-4f97-addd-a32a523dd961.jpg?1783921206",
+   "r": "U",
+   "set": "DMU",
+   "sn": "Dominaria United",
+   "y": "2022"
+  }
+ ],
  "Ultimecia, Temporal Threat": [],
  "Unstoppable Plan": [],
  "Unwanted Remake": [],
+ "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal": [],
  "Verity Circle": [],
+ "Virtue of Loyalty // Ardenvale Fealty": [],
+ "Wan Shi Tong, All-Knowing": [],
+ "Wan Shi Tong, Librarian": [],
+ "War Machine, James Rhodes": [],
+ "Watcher of the Spheres": [],
+ "Whirler Rogue": [],
+ "Will, Scion of Peace": [],
+ "Wingblade Disciple": [],
+ "Yotian Tactician": [],
  "Zhalfirin Decoy": []
 }
