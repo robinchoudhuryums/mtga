@@ -223,12 +223,117 @@
    "name": "Aggravated Assault",
    "pile": "G",
    "src": "added"
+  },
+  {
+   "name": "Young Pyromancer",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Frontline Heroism",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Stormsplitter",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Rite of the Dragoncaller",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Judith, Carnage Connoisseur",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Iron Man, Tony Stark",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Zuko, Avatar Hunter",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "The Vision and Scarlet Witch",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Urabrask // The Great Work",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Electro, Assaulting Battery",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Runaway Steam-Kin",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Zada, Hedron Grinder",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Guttersnipe",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Dictate of Erebos",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Grave Pact",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Morbid Opportunist",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Emrakul, the Exigent Doom",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Behold the Beyond",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Worst Fears",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Brass's Bounty",
+   "pile": "G",
+   "src": "added"
   }
  ],
  "reasons": {
   "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
-   "group": "More Goblins",
-   "text": "A Goblin on turn three, a two-card redraw, then a second Kiki-Jiki that also combines with Zealous Conscripts. The best card not in the list. Venomous Changeling is the likely cut.",
+   "group": "",
+   "text": "A Goblin on turn three, a two-card redraw, then a second Kiki-Jiki that also combines with Zealous Conscripts and copies Young Pyromancer or Stormsplitter. Deadly Dispute is the likely cut now, since it draws the same two cards and leaves nothing behind.",
    "graded_at": {
     "127": "ee9808094efc"
    }
@@ -255,8 +360,8 @@
    }
   },
   "Goblin Ringleader": {
-   "group": "More Goblins",
-   "text": "Hits every changeling and Goblin in the top four, about one card on average, on a body that already has haste.",
+   "group": "",
+   "text": "Each changeling cut for a loop card makes this hit less often, below one card on average after the suggested swaps.",
    "graded_at": {
     "127": "ee9808094efc"
    }
@@ -346,8 +451,8 @@
    }
   },
   "Storm-Kiln Artist": {
-   "group": "Sacrifice",
-   "text": "A Treasure for each instant and sorcery you cast, including every Goatnap the commander conjures. Cut from the first draft for another changeling.",
+   "group": "Mana for the Goatnap loop",
+   "text": "A Treasure for every Goatnap, which pays for the next one. With a body-maker it never ends. Upgraded from ★ now that Goatnap is known to untap the commander.",
    "graded_at": {
     "127": "ee9808094efc"
    }
@@ -505,6 +610,153 @@
    "graded_at": {
     "127": "ee9808094efc"
    }
+  },
+  "Young Pyromancer": {
+   "group": "Bodies for the Goatnap loop",
+   "text": "A new Elemental for every Goatnap, and each one is the next creature the commander turns into a Goat. In goldfish games it lifts the average from 4.3 Goats on turn nine to 7.9, more than any other single card. Two mana.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Frontline Heroism": {
+   "group": "Bodies for the Goatnap loop",
+   "text": "Point Goatnap at the commander: she untaps, and you get a hasty Soldier to make the next Goat. The copied spell also triggers Storm-Kiln Artist a second time.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Stormsplitter": {
+   "group": "Bodies for the Goatnap loop",
+   "text": "Doubles with every Goatnap, and every copy has haste, so four Goatnaps make sixteen attackers. The copies leave at end of turn, so it is a kill card, not a steady source of Goats.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Rite of the Dragoncaller": {
+   "group": "Bodies for the Goatnap loop",
+   "text": "A 5/5 flier for every instant and sorcery, including every conjured Goatnap, and each Dragon is the next Goat. Goats cut its {4}. Spice for Insurrection's slot.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Judith, Carnage Connoisseur": {
+   "group": "Bodies for the Goatnap loop",
+   "text": "A 2/2 Imp per Goatnap, and each Imp deals 2 when it dies, so with Goblin Bombardment every Goatnap is 3 damage.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Iron Man, Tony Stark": {
+   "group": "Bodies for the Goatnap loop",
+   "text": "A 2/1 flier for every red spell, and attackers get +1/+0. Five mana with two red.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Zuko, Avatar Hunter": {
+   "group": "Bodies for the Goatnap loop",
+   "text": "A 2/2 Soldier for every red spell on a 4/5 body. The same job as Iron Man without the flying.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Birgi, God of Storytelling // Harnfel, Horn of Bounty": {
+   "group": "Mana for the Goatnap loop",
+   "text": "Gives {R} for every spell, and with two Goats out Goatnap costs exactly {R}, so each one is free. With any body-maker that never ends. Useful on her own in every big-spell turn.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "The Vision and Scarlet Witch": {
+   "group": "Mana for the Goatnap loop",
+   "text": "Gives {R} for every spell and grows each time, on a flier. Birgi's job for one more mana.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Urabrask // The Great Work": {
+   "group": "Mana for the Goatnap loop",
+   "text": "Gives {R} and deals 1 damage for every instant and sorcery, so an endless loop kills by itself. Four mana, and it pays nothing for creatures or artifacts.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Electro, Assaulting Battery": {
+   "group": "Mana for the Goatnap loop",
+   "text": "Gives {R} for each instant and sorcery, keeps it between phases, and turns leftover mana into damage when he leaves. Birgi pays for every spell.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Runaway Steam-Kin": {
+   "group": "Mana for the Goatnap loop",
+   "text": "Pays back {R}{R}{R} for every three red spells. Cheap, but it does nothing for black or colorless spells.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Zada, Hedron Grinder": {
+   "group": "Payoffs for the Goatnap loop",
+   "text": "Goatnap aimed at Zada copies itself for each other creature you control: everything untaps, gains haste, and each Goat gets +3/+0. The commander untaps too and makes another. A Goblin, so Matron and Muxus find Zada.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Guttersnipe": {
+   "group": "Payoffs for the Goatnap loop",
+   "text": "A Goblin that deals 2 for each Goatnap. Good with the loop, slow without it.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Dictate of Erebos": {
+   "group": "Payoffs for the Goatnap loop",
+   "text": "Sacrifice a stolen creature and the opponent loses another one. Flash. The best add if the plan becomes steal and sacrifice.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Grave Pact": {
+   "group": "Payoffs for the Goatnap loop",
+   "text": "Dictate of Erebos for one mana less, but three black pips that Goats do not cut.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Morbid Opportunist": {
+   "group": "Payoffs for the Goatnap loop",
+   "text": "A card a turn whenever anything else dies. Only once each turn.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Emrakul, the Exigent Doom": {
+   "group": "",
+   "text": "Ten generic mana, all of it cut by Goats, and casting it untaps every land. Early, {3} puts it aside and makes one land tap for two more. The Ten Rings has no early use and leaves nothing on the board.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Behold the Beyond": {
+   "group": "Big spells",
+   "text": "Three tutors for {B}{B} once you have five Goats: any two halves of the loop and a spare. It discards your hand first.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Worst Fears": {
+   "group": "Big spells",
+   "text": "Take the opponent's next turn for as little as {B}. The spice version of Emrakul, the Promised End.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
+  },
+  "Brass's Bounty": {
+   "group": "Big spells",
+   "text": "A Treasure for each land. At three Goats it costs four and makes six or more. It needs something big in hand to spend them on.",
+   "graded_at": {
+    "127": "ee9808094efc"
+   }
   }
  },
  "snapshots": {
@@ -632,7 +884,7 @@
   },
   "Goblin Ringleader": {
    "G": {
-    "m": "★★",
+    "m": "★",
     "graded_at": "ee9808094efc"
    }
   },
@@ -710,7 +962,7 @@
   },
   "Storm-Kiln Artist": {
    "G": {
-    "m": "★",
+    "m": "★★★",
     "graded_at": "ee9808094efc"
    }
   },
@@ -843,6 +1095,132 @@
   "Peter Parker's Camera": {
    "G": {
     "m": "◇",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Young Pyromancer": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Frontline Heroism": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Stormsplitter": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Rite of the Dragoncaller": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Judith, Carnage Connoisseur": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Iron Man, Tony Stark": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Zuko, Avatar Hunter": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Birgi, God of Storytelling // Harnfel, Horn of Bounty": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "The Vision and Scarlet Witch": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Urabrask // The Great Work": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Electro, Assaulting Battery": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Runaway Steam-Kin": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Zada, Hedron Grinder": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Guttersnipe": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Dictate of Erebos": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Grave Pact": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Morbid Opportunist": {
+   "G": {
+    "m": "★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Emrakul, the Exigent Doom": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Behold the Beyond": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Worst Fears": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ee9808094efc"
+   }
+  },
+  "Brass's Bounty": {
+   "G": {
+    "m": "★",
     "graded_at": "ee9808094efc"
    }
   }

@@ -232,6 +232,33 @@
    "y": "2025"
   }
  ],
+ "Behold the Beyond": [],
+ "Birgi, God of Storytelling // Harnfel, Horn of Bounty": [
+  {
+   "a": "Eric Deschamps",
+   "art": "https://cards.scryfall.io/art_crop/front/4/4/44657ab1-0a6a-4a5f-9688-86f239083821.jpg?1783928241",
+   "cn": "123",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/4/44657ab1-0a6a-4a5f-9688-86f239083821.jpg?1783928241",
+   "r": "R",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Richard Luong",
+   "art": "https://cards.scryfall.io/art_crop/front/5/4/54dccbc0-528c-4e99-a6db-f2373978fe5f.jpg?1783928155",
+   "cn": "311",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/5/4/54dccbc0-528c-4e99-a6db-f2373978fe5f.jpg?1783928155",
+   "r": "R",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
  "Birthing Boughs": [],
  "Bitter Triumph": [
   {
@@ -290,6 +317,7 @@
  ],
  "Bloodline Bidding": [],
  "Bloodline Pretender": [],
+ "Brass's Bounty": [],
  "Captivating Crew": [],
  "Changeling Outcast": [],
  "Changeling Wayfinder": [],
@@ -509,8 +537,11 @@
    "y": "2025"
   }
  ],
+ "Dictate of Erebos": [],
  "Discordant Piper": [],
  "Dominion Infiltration": [],
+ "Electro, Assaulting Battery": [],
+ "Emrakul, the Exigent Doom": [],
  "Emrakul, the Promised End": [],
  "Emrakul, the World Anew": [],
  "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": [
@@ -543,6 +574,7 @@
  "Fell the Profane // Fell Mire": [],
  "Firdoch Core": [],
  "Frantic Scapegoat": [],
+ "Frontline Heroism": [],
  "Goblin Bombardment": [
   {
    "a": "Shafer Brown",
@@ -614,6 +646,35 @@
  "Goblin Matron": [],
  "Goblin Ringleader": [],
  "Goblin Warchief": [],
+ "Grave Pact": [
+  {
+   "a": "Zach Alexander",
+   "art": "https://cards.scryfall.io/art_crop/front/b/7/b728cdab-e4fe-478b-b7b2-5912bd6a80a3.jpg?1783914926",
+   "cn": "29",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/b/7/b728cdab-e4fe-478b-b7b2-5912bd6a80a3.jpg?1783914926",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  },
+  {
+   "a": "BODAX",
+   "art": "https://cards.scryfall.io/art_crop/front/f/2/f24021ca-f493-4de8-9e65-01bf10fe2920.jpg?1783914913",
+   "cn": "73",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/2/f24021ca-f493-4de8-9e65-01bf10fe2920.jpg?1783914913",
+   "r": "M",
+   "set": "WOT",
+   "sn": "Wilds of Eldraine: Enchanting Tales",
+   "y": "2023"
+  }
+ ],
  "Graveshifter": [
   {
    "a": "Jakub Kasper",
@@ -635,6 +696,41 @@
    "r": "U",
    "set": "ECL",
    "sn": "Lorwyn Eclipsed",
+   "y": "2026"
+  }
+ ],
+ "Guttersnipe": [
+  {
+   "a": "Mathias Kollros",
+   "art": "https://cards.scryfall.io/art_crop/front/b/b/bbc0f3e7-a287-4624-8266-ca617448fcaa.jpg?1783934550",
+   "cn": "145",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/b/b/bbc0f3e7-a287-4624-8266-ca617448fcaa.jpg?1783934550",
+   "r": "U",
+   "set": "M19",
+   "sn": "Core Set 2019",
+   "y": "2018"
+  },
+  {
+   "a": "Andrey Kuzinskiy",
+   "art": "https://cards.scryfall.io/art_crop/front/d/d/dde674d6-f4e7-410b-acf0-34021290576d.jpg?1783908892",
+   "cn": "716",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/d/dde674d6-f4e7-410b-acf0-34021290576d.jpg?1783908892",
+   "r": "U",
+   "set": "FDN",
+   "sn": "Foundations",
+   "y": "2024"
+  },
+  {
+   "a": "Simon Dominic",
+   "art": "https://cards.scryfall.io/art_crop/front/f/6/f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f.jpg?1785497556",
+   "cn": "196",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/f/6/f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f.jpg?1785497556",
+   "r": "U",
+   "set": "HOC",
+   "sn": "The Hobbit Eternal",
    "y": "2026"
   }
  ],
@@ -667,7 +763,9 @@
   }
  ],
  "Insurrection": [],
+ "Iron Man, Tony Stark": [],
  "Jeska's Will": [],
+ "Judith, Carnage Connoisseur": [],
  "Kiki-Jiki, Mirror Breaker": [],
  "Kindred Charge": [],
  "Lightning Bolt": [
@@ -816,6 +914,43 @@
   }
  ],
  "Mirage Mirror": [],
+ "Morbid Opportunist": [
+  {
+   "a": "Tyler Walpole",
+   "art": "https://cards.scryfall.io/art_crop/front/5/a/5a53982e-3d66-4808-bcb5-46ff40567872.jpg?1783925612",
+   "cn": "113",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/a/5a53982e-3d66-4808-bcb5-46ff40567872.jpg?1783925612",
+   "r": "U",
+   "set": "MID",
+   "sn": "Innistrad: Midnight Hunt",
+   "y": "2021"
+  },
+  {
+   "a": "Chris Seaman",
+   "art": "https://cards.scryfall.io/art_crop/front/7/5/75ce7a2a-95c3-4854-ab70-15d144d44714.jpg?1783911691",
+   "cn": "32",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/7/5/75ce7a2a-95c3-4854-ab70-15d144d44714.jpg?1783911691",
+   "r": "M",
+   "set": "SPG",
+   "sn": "Special Guests",
+   "y": "2024"
+  },
+  {
+   "a": "HAIKEI",
+   "art": "https://cards.scryfall.io/art_crop/front/4/4/44b14a83-ba66-4c94-8b67-ebe577024532.jpg?1783906271",
+   "cn": "278",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/4/4/44b14a83-ba66-4c94-8b67-ebe577024532.jpg?1783906271",
+   "r": "U",
+   "set": "FIC",
+   "sn": "Final Fantasy Commander",
+   "y": "2025"
+  }
+ ],
  "Muxus, Goblin Grandee": [],
  "Nameless Inversion": [
   {
@@ -899,6 +1034,7 @@
  "Rakdos Signet": [],
  "Rakdos, the Muscle": [],
  "Razaketh, the Foulblooded": [],
+ "Rite of the Dragoncaller": [],
  "Roaming Throne": [
   {
    "a": "Cristi Balanescu",
@@ -927,6 +1063,7 @@
   }
  ],
  "Rooftop Percher": [],
+ "Runaway Steam-Kin": [],
  "Rundvelt Hordemaster": [],
  "Samut, Hazoret's Champion": [],
  "Shared Animosity": [
@@ -961,6 +1098,7 @@
  "Skitterbeam Battalion": [],
  "Stalactite Dagger": [],
  "Storm-Kiln Artist": [],
+ "Stormsplitter": [],
  "Swiftfoot Boots": [
   {
    "a": "Svetlin Velinov",
@@ -1069,6 +1207,7 @@
   }
  ],
  "The Ten Rings": [],
+ "The Vision and Scarlet Witch": [],
  "Thousand-Year Elixir": [
   {
    "a": "Richard Sardinha",
@@ -1099,6 +1238,7 @@
  "Torgaar, Famine Incarnate": [],
  "Torment of Hailfire": [],
  "Universal Automaton": [],
+ "Urabrask // The Great Work": [],
  "Urabrask the Hidden": [
   {
    "a": "Flavio Girón",
@@ -1159,6 +1299,7 @@
  "Venomous Changeling": [],
  "Warren Soultrader": [],
  "Woe Strider": [],
+ "Worst Fears": [],
  "Wurmcoil Engine": [
   {
    "a": "Raymond Swanland",
@@ -1210,6 +1351,46 @@
    "y": "2025"
   }
  ],
+ "Young Pyromancer": [],
+ "Zada, Hedron Grinder": [
+  {
+   "a": "Dominik Mayer",
+   "art": "https://cards.scryfall.io/art_crop/front/8/9/8994524c-b9ff-4ca0-9ff0-2d074911bfe6.jpg?1783916869",
+   "cn": "25",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/9/8994524c-b9ff-4ca0-9ff0-2d074911bfe6.jpg?1783916869",
+   "r": "U",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  },
+  {
+   "a": "Chris Rallis",
+   "art": "https://cards.scryfall.io/art_crop/front/a/9/a9673216-eddc-4efd-81d7-d593156ed41b.jpg?1783916847",
+   "cn": "90",
+   "fx": [
+    "etched"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/9/a9673216-eddc-4efd-81d7-d593156ed41b.jpg?1783916847",
+   "r": "U",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  },
+  {
+   "a": "Takotto",
+   "art": "https://cards.scryfall.io/art_crop/front/d/5/d582b933-adbe-4706-a3c9-c19b6c52fd72.jpg?1783908847",
+   "cn": "76",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/d/5/d582b933-adbe-4706-a3c9-c19b6c52fd72.jpg?1783908847",
+   "r": "R",
+   "set": "J25",
+   "sn": "Foundations Jumpstart",
+   "y": "2024"
+  }
+ ],
  "Zealous Conscripts": [
   {
    "a": "Steve Prescott",
@@ -1233,5 +1414,6 @@
    "sn": "Foundations Jumpstart",
    "y": "2024"
   }
- ]
+ ],
+ "Zuko, Avatar Hunter": []
 }
