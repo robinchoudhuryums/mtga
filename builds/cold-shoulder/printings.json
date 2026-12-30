@@ -35,6 +35,7 @@
    "y": "2026"
   }
  ],
+ "Alloy Myr": [],
  "Alquist Proft, Master Sleuth": [],
  "Alrund's Epiphany": [
   {
@@ -219,6 +220,7 @@
  "Biorganic Carapace": [],
  "Bovine Intervention": [],
  "Brigone, Soldier of Meletis": [],
+ "Bronze Walrus": [],
  "Burden of Guilt": [],
  "Captain America, Living Legend": [],
  "Captain America, Skybound": [],
@@ -600,6 +602,7 @@
  "Frostpeak Yeti": [],
  "Gadwick, the Wizened": [],
  "Gavony Trapper": [],
+ "Geist of Saint Thalia": [],
  "Giant Killer": [],
  "Giver of Runes": [],
  "Glacial Floodplain": [],
@@ -816,6 +819,7 @@
  "Officious Interrogation": [],
  "Ojutai Exemplars": [],
  "Old Thrush": [],
+ "Omen Hawker": [],
  "Ornithopter of Paradise": [
   {
    "a": "Raoul Vitale",
@@ -840,6 +844,7 @@
    "y": "2024"
   }
  ],
+ "Page, Loose Leaf": [],
  "Palladium Myr": [],
  "Paradox Engine": [],
  "Path to Exile": [
@@ -1666,6 +1671,33 @@
  "Ultimecia, Temporal Threat": [],
  "Unstoppable Plan": [],
  "Unwanted Remake": [],
+ "Urza, Lord High Artificer": [
+  {
+   "a": "Grzegorz Rutkowski",
+   "art": "https://cards.scryfall.io/art_crop/front/9/e/9e7fb3c0-5159-4d1f-8490-ce4c9a60f567.jpg?1783933135",
+   "cn": "75",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/e/9e7fb3c0-5159-4d1f-8490-ce4c9a60f567.jpg?1783933135",
+   "r": "M",
+   "set": "MH1",
+   "sn": "Modern Horizons",
+   "y": "2019"
+  },
+  {
+   "a": "Yoshitaka Amano",
+   "art": "https://cards.scryfall.io/art_crop/front/9/8/98294441-b5a1-4b59-9325-80d0ff913ebd.jpg?1783906394",
+   "cn": "5",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/9/8/98294441-b5a1-4b59-9325-80d0ff913ebd.jpg?1783906394",
+   "r": "M",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
+   "y": "2025"
+  }
+ ],
  "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal": [],
  "Verity Circle": [],
  "Virtue of Loyalty // Ardenvale Fealty": [],

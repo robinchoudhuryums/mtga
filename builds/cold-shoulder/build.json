@@ -1033,6 +1033,36 @@
    "name": "Suppression Ray // Orderly Plaza",
    "pile": "H",
    "src": "added"
+  },
+  {
+   "name": "Geist of Saint Thalia",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Urza, Lord High Artificer",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Bronze Walrus",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Alloy Myr",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Page, Loose Leaf",
+   "pile": "H",
+   "src": "added"
+  },
+  {
+   "name": "Omen Hawker",
+   "pile": "H",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1367,7 +1397,7 @@
   },
   "Search for Glory": {
    "group": "Card draw",
-   "text": "Three mana to find any legend, Saga or snow card. The deck has 18 legends, now including The One Ring, plus Hylda's Crown, Mondrak, Sharae and Captain America. It cannot find Roaming Throne, Spark Double or Intruder Alarm. No More Lies is the best cut for it.",
+   "text": "Three mana to find any legend, Saga or snow card. The deck has 18 legends besides Hylda, including The One Ring, Hylda's Crown, Mondrak and Sharae. It cannot find Roaming Throne, Spark Double or Intruder Alarm. Ring of the Lucii is the best cut for it.",
    "graded_at": {
     "126": "451f08f665ba"
    }
@@ -2396,9 +2426,9 @@
   },
   "Ornithopter of Paradise": {
    "group": "Cut from the deck",
-   "text": "Cut for Lavinia on December 30. A mana creature that can run the Intruder Alarm combo with Zhalfirin Decoy. Bring it back if the mana feels short.",
+   "text": "Cut for Lavinia on December 30, and worth bringing back for Azorius Signet. Seven effects here untap a mana creature and only two untap a rock. Played on turn two, it gives mana on turn three just as the Signet does. It also completes the Intruder Alarm combo with Zhalfirin Decoy or Kapsho Kitefins.",
    "graded_at": {
-    "126": "f5ca57a287bc"
+    "126": "451f08f665ba"
    }
   },
   "Ultimecia, Temporal Threat": {
@@ -2446,6 +2476,48 @@
   "Suppression Ray // Orderly Plaza": {
    "group": "Cut from the deck",
    "text": "Cut for Frost Titan on December 30. Taps their whole team at sorcery speed for five mana, or enters as a tapped dual land. Bring it back if you miss land drops.",
+   "graded_at": {
+    "126": "451f08f665ba"
+   }
+  },
+  "Geist of Saint Thalia": {
+   "group": "Mana",
+   "text": "Makes 31 of the 37 noncreature spells here cost {1} less, on a two-mana flier. It does not help cast Hylda or your other creatures, so it goes beside the rocks and does not replace one.",
+   "graded_at": {
+    "126": "451f08f665ba"
+   }
+  },
+  "Urza, Lord High Artificer": {
+   "group": "Mana",
+   "text": "Every untapped artifact makes blue mana, even one whose own ability costs mana to use, and the deck has 12. He also brings a Construct token. Very strong late, but at four mana he competes with Hylda and 12 other cards.",
+   "graded_at": {
+    "126": "451f08f665ba"
+   }
+  },
+  "Bronze Walrus": {
+   "group": "Mana",
+   "text": "A three-mana creature that makes any colour. Its scry 2 becomes two taps with Elvish Mariner. The next mana creature after Ornithopter of Paradise.",
+   "graded_at": {
+    "126": "451f08f665ba"
+   }
+  },
+  "Alloy Myr": {
+   "group": "Mana",
+   "text": "A plain three-mana creature that makes any colour. Bronze Walrus does the same and scries 2.",
+   "graded_at": {
+    "126": "451f08f665ba"
+   }
+  },
+  "Page, Loose Leaf": {
+   "group": "Mana",
+   "text": "A two-mana creature that makes colourless mana, which is enough to pay Hylda. Ornithopter of Paradise makes any colour and flies.",
+   "graded_at": {
+    "126": "451f08f665ba"
+   }
+  },
+  "Omen Hawker": {
+   "group": "Mana",
+   "text": "One mana for a creature that makes two mana, but only for activated abilities. It pays for your tappers, but not for spells or for Hylda's own {1}.",
    "graded_at": {
     "126": "451f08f665ba"
    }
@@ -3363,7 +3435,7 @@
   },
   "Search for Glory": {
    "H": {
-    "m": "★★",
+    "m": "★★★",
     "graded_at": "451f08f665ba"
    }
   },
@@ -4245,8 +4317,8 @@
   },
   "Ornithopter of Paradise": {
    "H": {
-    "m": "★",
-    "graded_at": "f3377f880cb1"
+    "m": "★★★",
+    "graded_at": "451f08f665ba"
    }
   },
   "Ultimecia, Temporal Threat": {
@@ -4288,6 +4360,42 @@
   "Suppression Ray // Orderly Plaza": {
    "H": {
     "m": "★★",
+    "graded_at": "451f08f665ba"
+   }
+  },
+  "Geist of Saint Thalia": {
+   "H": {
+    "m": "★★",
+    "graded_at": "451f08f665ba"
+   }
+  },
+  "Urza, Lord High Artificer": {
+   "H": {
+    "m": "★★",
+    "graded_at": "451f08f665ba"
+   }
+  },
+  "Bronze Walrus": {
+   "H": {
+    "m": "★",
+    "graded_at": "451f08f665ba"
+   }
+  },
+  "Alloy Myr": {
+   "H": {
+    "m": "★",
+    "graded_at": "451f08f665ba"
+   }
+  },
+  "Page, Loose Leaf": {
+   "H": {
+    "m": "★",
+    "graded_at": "451f08f665ba"
+   }
+  },
+  "Omen Hawker": {
+   "H": {
+    "m": "◇",
     "graded_at": "451f08f665ba"
    }
   }

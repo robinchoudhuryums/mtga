@@ -70,7 +70,17 @@ cover. Next in line: Kykar, then Mother of Runes if Hylda keeps dying. Keep Tali
 ## 7. The owner's remaining add marks, re-checked (2026-12-30)
 APPLIED: Ace Flockbringer for Raft Security Officer (the owner chose the cut).
 APPLIED: Frost Titan for Suppression Ray (costs the half-land; a fourth land by turn four falls 57.2% to 54.5%).
-**Search for Glory** still waits for a cut. The owner argued for Icewrought Sentry (it grows +2/+1 per creature tapped, attacks into
-the board those taps cleared, and stays home as a blocker), and that holds: the first read priced only its own attack tap. So the
-best cut is now No More Lies (interaction 19 to 18), then Faramir. An optional swap, not a needed one.
+Icewrought Sentry stays (it grows +2/+1 per creature tapped, attacks into the board those taps cleared, and blocks after).
+
+## 8. Mana rocks against mana creatures (2026-12-30, NOT applied)
+Seven effects here untap a mana creature (Unstoppable Plan, Teferi, Captain America, Virtue of Loyalty, Prop Room, Intruder Alarm,
+Thousand-Year Elixir); two untap a rock. Every mana creature is also a piece of the Alarm combo: with one, all pieces are among 30
+cards seen 7.4% of the time, with two 11.6%. Suggested:
+- **Ornithopter of Paradise for Azorius Signet** (Talisman makes mana by itself and pays Hylda's {1}; the Signet needs {1} first).
+- **Search for Glory for Ring of the Lucii** (the deck has 13 four-drops, and the two-mana rocks stay).
+  The cost: the Ring is also a repeatable tapper, at {2} plus the two mana it did not make.
+- Optional: Geist of Saint Thalia for No More Lies (31 of 37 noncreature spells cost {1} less).
+Do not cut a two-mana rock for a card that makes no mana: an accelerant by turn two falls from 29% to 22.5%.
+Other mana creatures read: Urza Lord High Artificer, Bronze Walrus, Alloy Myr, Page, Omen Hawker (mana for abilities only).
+
 Fair trades but not upgrades: Cavalier of Dawn for Stroke of Midnight. The other marked adds stay out.

@@ -1,6 +1,6 @@
 {
 "img/arts-0.jpg": "1485030:76e83a69c6387dfa",
-"img/arts-1.jpg": "1344846:3b94a50b5e71b007",
+"img/arts-1.jpg": "1399251:1334ae4370c954e0",
 "img/lg/aang-swift-savior-aang-and-la-ocean-s-fury--back.jpg": "107737:f2940a41cadd05f2",
 "img/lg/aang-swift-savior-aang-and-la-ocean-s-fury.jpg": "125117:0fa9d1fb421065d6",
 "img/lg/absolute-virtue.jpg": "124516:c263086f33221ceb",
@@ -9,6 +9,7 @@
 "img/lg/adept-watershaper.jpg": "109425:a8cfa29e0468fdbb",
 "img/lg/aetherstorm-roc.jpg": "138787:1bf561c87ad42b4a",
 "img/lg/akroma-s-will.jpg": "129392:51ca6ef1fae55a86",
+"img/lg/alloy-myr.jpg": "141499:a9102f8162ede18b",
 "img/lg/alquist-proft-master-sleuth.jpg": "112736:2998e0b3897eb488",
 "img/lg/alrund-s-epiphany.jpg": "148646:478170b72d79f436",
 "img/lg/arashin-sunshield.jpg": "108880:8adab6d5d1253af1",
@@ -28,6 +29,7 @@
 "img/lg/biorganic-carapace.jpg": "135407:7e460e0e8ee5b669",
 "img/lg/bovine-intervention.jpg": "103567:98e5206bb5175286",
 "img/lg/brigone-soldier-of-meletis.jpg": "142487:922e3c171f946b2d",
+"img/lg/bronze-walrus.jpg": "135289:5ed44ffb48e02348",
 "img/lg/burden-of-guilt.jpg": "131128:1ce8cd2f32ee3b48",
 "img/lg/captain-america-living-legend.jpg": "127072:54a4e9a613629b5a",
 "img/lg/captain-america-skybound.jpg": "126896:029ebf5cfe940e60",
@@ -79,6 +81,7 @@
 "img/lg/frostpeak-yeti.jpg": "146108:1f6604b1609807c8",
 "img/lg/gadwick-the-wizened.jpg": "155486:69646e92752a8668",
 "img/lg/gavony-trapper.jpg": "139074:20f07fc01a925d43",
+"img/lg/geist-of-saint-thalia.jpg": "113496:714d4881bfb22678",
 "img/lg/giant-killer.jpg": "152539:72c0fbf8c86d432a",
 "img/lg/giver-of-runes.jpg": "145276:11b4f723d9257cc0",
 "img/lg/glacial-floodplain.jpg": "137280:49757fd8d549f852",
@@ -147,7 +150,9 @@
 "img/lg/officious-interrogation.jpg": "131592:48e0a54abecf198e",
 "img/lg/ojutai-exemplars.jpg": "131301:5ee951ed58017e14",
 "img/lg/old-thrush.jpg": "104602:ac7caec5635434d1",
+"img/lg/omen-hawker.jpg": "155463:ba23e095ca5b7d09",
 "img/lg/ornithopter-of-paradise.jpg": "116659:62478e6ec4a377ec",
+"img/lg/page-loose-leaf.jpg": "130555:d0bba0c507c5674a",
 "img/lg/palladium-myr.jpg": "103487:87951b9402a4bfff",
 "img/lg/paradox-engine.jpg": "155275:72247c28ad8ad09f",
 "img/lg/path-to-exile.jpg": "94554:42a10a7a1f0f6b6c",
@@ -241,6 +246,7 @@
 "img/lg/ultimecia-temporal-threat.jpg": "112759:2586303d612549ef",
 "img/lg/unstoppable-plan.jpg": "121928:5506f3ffc2a2b3dc",
 "img/lg/unwanted-remake.jpg": "140294:57deb8e5502a8dbc",
+"img/lg/urza-lord-high-artificer.jpg": "126214:89e0842791984c90",
 "img/lg/venat-heart-of-hydaelyn-hydaelyn-the-mothercrystal--back.jpg": "114667:d3ac95b782ded95a",
 "img/lg/venat-heart-of-hydaelyn-hydaelyn-the-mothercrystal.jpg": "112631:7bf7f44fa132dda5",
 "img/lg/verity-circle.jpg": "130098:db7fedbd44df412e",
@@ -254,6 +260,6 @@
 "img/lg/wingblade-disciple.jpg": "122684:1bdc654cef726b81",
 "img/lg/yotian-tactician.jpg": "134099:1c4d84931aa9b3f4",
 "img/lg/zhalfirin-decoy.jpg": "138972:5e98f6b44d2ff862",
-"img/thumbs.jpg": "588123:64acf4194a92a483",
-"index.html": "364382:ff958bb039ea6088"
+"img/thumbs.jpg": "602933:a2739215915bc7aa",
+"index.html": "369231:483480744b3415b6"
 }
