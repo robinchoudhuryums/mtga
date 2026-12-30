@@ -9,7 +9,7 @@
 #: archetype: creatures at every mana value, chosen for abilities that are worth having twice.
 #: archetype: DISTINCT from deck 125 (Zimone, Infinite Analyst), whose X spells are the plan; here an X creature is a
 #: archetype: wild card for a missing rung.
-#: protect: Roaming Throne; Spark Double; Volo, Guide to Monsters; Errant, Street Artist; The Ozolith; Innkeeper's Talent; Kinnan, Bonder Prodigy
+#: protect: Roaming Throne; Spark Double; Volo, Guide to Monsters; Errant, Street Artist; The Ozolith; Innkeeper's Talent; Kinnan, Bonder Prodigy; Emeritus of Ideation; Prime Speaker Zegana; Champions of the Perfect
 #: tier: B — PROVISIONAL, unplayed. The measured floor is A, on interaction and card advantage. Held at B because the
 #: tier: copying stops when Jackal leaves and starts again from mana value 1, there is no board wipe that kills, and a
 #: tier: board wipe from the opponent undoes most of a game's work. Re-grade after real games.
@@ -24,6 +24,15 @@
 #: notes: WHAT THE COPY KEEPS: X, and enters abilities. It misses "when you cast" and "if you cast it" abilities. A copied
 #: notes: spell becomes a token without being "created", so Doubling Season and Parallel Lives do nothing for it.
 #: notes: Legendary creatures work, because the copy is not legendary. Discounts and warp do not change mana value.
+#: notes: TUNED 2026-12-30, eight swaps the owner approved. A better simulation (25,000 games, colours ignored, Jackal
+#: notes: never removed) showed the ladder already works and the hand is what runs out: extra cards by turn nine went from
+#: notes: 3.4 to 8.8, copies from 4.4 to 4.8. Out: Gadwick, Kogla, Silverback Elder, Saryth, Barrin, Paradise Druid,
+#: notes: Swiftfoot Boots, Allosaurus Shepherd.
+#: notes: REFILLS AT POWER 5 AND 6: Emeritus of Ideation arrives ready to cast Ancestral Recall, and so does the copy.
+#: notes: Overlord of the Floodpits is mana value 5 even for its three-mana impending cost, and the copy is impending too.
+#: notes: Prime Speaker Zegana's copy lands first, so the original then counts the bigger copy. Fierce Empath finds her.
+#: notes: GOLDBERRY takes a counter off Jackal (repeat a rung), then for one blue puts it back and draws a card.
+#: notes: CHAMPIONS OF THE PERFECT needs an Elf in hand or in play to exile; keep the Elf count near eleven.
 #: notes: MOVING JACKAL ONE RUNG: Sunshower Druid, Snakeskin Veil, Slip Out the Back, Vastwood Fortification, Innkeeper's
 #: notes: Talent, a Map from Spyglass Siren and Karn's Bastion go up. Nesting Grounds goes up or down. Level 3 of Innkeeper's
 #: notes: Talent doubles counters, so Jackal skips rungs; stop at level 2 unless the hand fits. Hardened Scales effects
@@ -51,7 +60,7 @@
 1 Siren Stormtamer (XLN) 79
 1 Sunshower Druid (BLB) 195
 1 Sylvan Safekeeper (MH3) 287
-1 Allosaurus Shepherd (JMP) 28
+1 Diviner of Victory // Unwind History (FRA) 28
 1 Haywire Mite (BRO) 199
 
 # X creatures — any rung
@@ -61,14 +70,13 @@
 1 Voracious Hydra (M20) 200
 1 Wan Shi Tong, Librarian (TLA) 78
 1 Primo, the Unbounded (SOC) 6
-1 Gadwick, the Wizened (ELD) 48
 
 # Mana value 2
 1 Kinnan, Bonder Prodigy (IKO) 192
 1 Badgermole Cub (TLA) 167
 1 Bloom Tender (ECL) 166
 1 Fanatic of Rhonas (MH3) 152
-1 Paradise Druid (J25) 698
+1 Goldberry, River-Daughter (LTR) 52
 1 Fauna Shaman (BRO) 179
 1 Volatile Stormdrake (MH3) 79
 1 Floodpits Drowner (DSK) 59
@@ -83,7 +91,7 @@
 1 Formidable Speaker (ECL) 176
 1 Kitesail Larcenist (LCI) 61
 1 Fear of Impostors (DSK) 57
-1 Barrin, Tolarian Archmage (M21) 45
+1 Eladamri, Korvecdal (MH3) 149
 1 Llanowar Visionary (J25) 684
 
 # Mana value 4
@@ -93,7 +101,7 @@
 1 Volo, Guide to Monsters (AFR) 238
 1 Mystic Snake (SPG) 35
 1 Venser, Shaper Savant (J25) 66
-1 Saryth, the Viper's Fang (MID) 197
+1 Champions of the Perfect (ECL) 171
 1 Beast Whisperer (GRN) 123
 
 # Mana value 5
@@ -101,11 +109,12 @@
 1 Quantum Riddler (EOE) 72
 1 Mind Flayer (AFR) 63
 1 Wan Shi Tong, All-Knowing (TLE) 98
-1 Silverback Elder (DMU) 177
+1 Overlord of the Floodpits (DSK) 68
+1 Emeritus of Ideation // Ancestral Recall (SOS) 45
 
 # Mana value 6 to 8
 1 Marang River Regent (TDM) 51
-1 Kogla, the Titan Ape (IKO) 162
+1 Prime Speaker Zegana (FDN) 664
 1 Disciple of Freyalise // Garden of Freyalise (MH3) 250
 1 Koma, Cosmos Serpent (KHM) 221
 1 Hornet Queen (AKR) 196
@@ -117,7 +126,7 @@
 1 Snakeskin Veil (TDM) 159
 1 Slip Out the Back (SNC) 62
 1 Vastwood Fortification // Vastwood Thicket (ZNR) 216
-1 Swiftfoot Boots (BRR) 58
+1 Heroic Intervention (M21) 188
 1 Cyclonic Rift (SOA) 14
 1 Rapid Hybridization (PIO) 70
 1 Sink into Stupor (MH3) 241

@@ -338,6 +338,46 @@
    "name": "Aurora Awakener",
    "pile": "J",
    "src": "added"
+  },
+  {
+   "name": "Kogla, the Titan Ape",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Silverback Elder",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Barrin, Tolarian Archmage",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Gadwick, the Wizened",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Saryth, the Viper's Fang",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Paradise Druid",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Allosaurus Shepherd",
+   "pile": "J",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -399,9 +439,9 @@
   },
   "Reclamation Sage": {
    "group": "Middle rungs",
-   "text": "Destroys two artifacts or enchantments. Haywire Mite and Silverback Elder already cover this.",
+   "text": "Destroys an artifact or enchantment, twice with the copy. The first answer to add now that Silverback Elder is gone; Haywire Mite is the only one left on a creature.",
    "graded_at": {
-    "129": "0599f47f3c50"
+    "129": "bf537654e903"
    }
   },
   "Risen Reef": {
@@ -532,9 +572,9 @@
   },
   "Heroic Intervention": {
    "group": "Protection and answers",
-   "text": "Saves the whole board from removal or a destroy-all. The first card to bring in if opponents run board wipes.",
+   "text": "In the deck since the tuning. Two mana saves the whole board, tokens included, from a wipe or a removal spell.",
    "graded_at": {
-    "129": "0599f47f3c50"
+    "129": "bf537654e903"
    }
   },
   "Repulsive Mutation": {
@@ -576,42 +616,42 @@
    "group": "Cards that refill the hand",
    "text": "At Jackal's power 6 the copy lands first and draws about eight, then the original is bigger still and draws about nine. Off the ladder she still draws two or more. Fierce Empath can find her.",
    "graded_at": {
-    "129": "521b5ada0a38"
+    "129": "bf537654e903"
    }
   },
   "Emeritus of Ideation // Ancestral Recall": {
    "group": "Cards that refill the hand",
    "text": "Two 5/5 fliers with ward 2, and each one arrives ready to draw three cards for a single blue mana. The best creature at mana value 5.",
    "graded_at": {
-    "129": "521b5ada0a38"
+    "129": "bf537654e903"
    }
   },
   "Overlord of the Floodpits": {
    "group": "Cards that refill the hand",
    "text": "Mana value 5 even when cast for three mana with impending, so Jackal still copies it at power 5. The copy is impending too: draw four, discard two, and two 5/3 fliers later.",
    "graded_at": {
-    "129": "521b5ada0a38"
+    "129": "bf537654e903"
    }
   },
   "Champions of the Perfect": {
    "group": "Cards that refill the hand",
    "text": "A 6/6 that draws a card for every creature spell; two of them draw two. Needs an Elf in hand or in play to exile, and the deck runs about eleven.",
    "graded_at": {
-    "129": "521b5ada0a38"
+    "129": "bf537654e903"
    }
   },
   "Eladamri, Korvecdal": {
    "group": "Cards that refill the hand",
    "text": "Creatures can be cast from the top of the library, and casting is what Jackal needs. Shows whether the next rung is coming. Also puts a Craterhoof straight into play, though that way makes no copy.",
    "graded_at": {
-    "129": "521b5ada0a38"
+    "129": "bf537654e903"
    }
   },
   "Vizier of the Menagerie": {
    "group": "Cards that refill the hand",
-   "text": "The same top-of-library casting at mana value 4, and any mana pays for creatures, which fixes the double and triple colour costs. The alternative to Eladamri.",
+   "text": "The same top-of-library casting as Eladamri at mana value 4, and any mana pays for creatures, which fixes the double and triple colour costs. A good second copy of the effect.",
    "graded_at": {
-    "129": "521b5ada0a38"
+    "129": "bf537654e903"
    }
   },
   "Emeritus of Abundance // Regrowth": {
@@ -637,9 +677,9 @@
   },
   "All-Seeing Arbiter": {
    "group": "Cards that refill the hand",
-   "text": "Two 5/4 fliers that draw and shrink an attacker each combat. Overlord of the Floodpits does the drawing for three mana.",
+   "text": "Two 5/4 fliers that draw and shrink an attacker each combat. Overlord of the Floodpits does the drawing for three mana and is already in.",
    "graded_at": {
-    "129": "521b5ada0a38"
+    "129": "bf537654e903"
    }
   },
   "Pond Prophet": {
@@ -653,7 +693,7 @@
    "group": "Moving Jackal's number",
    "text": "Tap to take a counter off Jackal, so she repeats a rung. Next turn, one blue puts it back and draws a card. A small engine that also is a mana value 2 creature herself.",
    "graded_at": {
-    "129": "521b5ada0a38"
+    "129": "bf537654e903"
    }
   },
   "Forgotten Ancient": {
@@ -665,9 +705,9 @@
   },
   "Combine Guildmage": {
    "group": "Moving Jackal's number",
-   "text": "Moves one counter between your creatures for three mana, or makes a turn's creatures enter one larger. The same job as Goldberry for more mana and no card.",
+   "text": "Moves one counter between your creatures for three mana, or makes a turn's creatures enter one larger. Goldberry, now in the deck, does it cheaper and draws a card.",
    "graded_at": {
-    "129": "521b5ada0a38"
+    "129": "bf537654e903"
    }
   },
   "Quarry Hauler": {
@@ -758,7 +798,7 @@
    "group": "Answers and finishers",
    "text": "A one-drop with a bounce spell attached: two mana returns a creature of mana value 3 or less. The copy brings a second one, which makes it a better first rung than a plain 1/1.",
    "graded_at": {
-    "129": "521b5ada0a38"
+    "129": "bf537654e903"
    }
   },
   "Woodfall Primus": {
@@ -780,6 +820,62 @@
    "text": "Puts two permanents into play from the library, and the copy two more. Those are not cast, so Jackal ignores them.",
    "graded_at": {
     "129": "521b5ada0a38"
+   }
+  },
+  "Kogla, the Titan Ape": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Prime Speaker Zegana. Two 7/6 bodies and two fights at mana value 6. Bring it back if the deck needs removal more than cards.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Silverback Elder": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Overlord of the Floodpits. Each later creature spell destroys an artifact or enchantment, finds a land or gains 4 life. Three green mana.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Barrin, Tolarian Archmage": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Eladamri. Two bounces and sometimes a card at mana value 3.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Gadwick, the Wizened": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Emeritus of Ideation. Draws X twice, but three blue mana is hard here.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Saryth, the Viper's Fang": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Champions of the Perfect. Hexproof for untapped creatures; the copy adds little.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Paradise Druid": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Goldberry. A hexproof mana creature for any colour.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Swiftfoot Boots": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Heroic Intervention. Hexproof and haste for Jackal at three mana in all.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Allosaurus Shepherd": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Diviner of Victory. Green spells cannot be countered. Worth it only against counterspells.",
+   "graded_at": {
+    "129": "bf537654e903"
    }
   }
  },
@@ -971,6 +1067,100 @@
     "Windswept Heath",
     "Wooded Foothills",
     "Yavimaya Coast"
+   ],
+   "bf537654e903": [
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Whisperer",
+    "Birds of Paradise",
+    "Bloom Tender",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Brawn, Amadeus Cho",
+    "Breeding Pool",
+    "Bridgeworks Battle",
+    "Champions of the Perfect",
+    "Command Tower",
+    "Craterhoof Behemoth",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Disciple of Freyalise // Garden of Freyalise",
+    "Diviner of Victory // Unwind History",
+    "Dreamroot Cascade",
+    "Eladamri, Korvecdal",
+    "Elvish Mystic",
+    "Emeritus of Ideation // Ancestral Recall",
+    "Errant, Street Artist",
+    "Eternal Witness",
+    "Fanatic of Rhonas",
+    "Fauna Shaman",
+    "Fear of Impostors",
+    "Fierce Empath",
+    "Flooded Strand",
+    "Floodpits Drowner",
+    "Forest",
+    "Formidable Speaker",
+    "Gilded Goose",
+    "Goldberry, River-Daughter",
+    "Haywire Mite",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hornet Queen",
+    "Innkeeper's Talent",
+    "Island",
+    "Jackal, Genius Geneticist",
+    "Jadelight Spelunker",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Kitesail Larcenist",
+    "Koma, Cosmos Serpent",
+    "Llanowar Elves",
+    "Llanowar Visionary",
+    "Mana Confluence",
+    "Marang River Regent",
+    "Mind Flayer",
+    "Misty Rainforest",
+    "Mulldrifter",
+    "Mystic Snake",
+    "Nesting Grounds",
+    "Otawara, Soaring City",
+    "Overlord of the Floodpits",
+    "Prime Speaker Zegana",
+    "Primo, the Unbounded",
+    "Quantum Riddler",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Roaming Throne",
+    "Selvala, Heart of the Wilds",
+    "Sink into Stupor",
+    "Siren Stormtamer",
+    "Slip Out the Back",
+    "Slumbering Trudge",
+    "Snakeskin Veil",
+    "Spark Double",
+    "Spyglass Siren",
+    "Starfield Vocalist",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Studious First-Year",
+    "Sunshower Druid",
+    "Sylvan Safekeeper",
+    "Tangled Florahedron // Tangled Vale",
+    "The Ozolith",
+    "Uro, Titan of Nature's Wrath",
+    "Vastwood Fortification // Vastwood Thicket",
+    "Venser, Shaper Savant",
+    "Verdant Catacombs",
+    "Volatile Stormdrake",
+    "Volo, Guide to Monsters",
+    "Voracious Hydra",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Windswept Heath",
+    "Wooded Foothills",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -1026,7 +1216,7 @@
   "Reclamation Sage": {
    "J": {
     "m": "★",
-    "graded_at": "0599f47f3c50"
+    "graded_at": "bf537654e903"
    }
   },
   "Risen Reef": {
@@ -1140,7 +1330,7 @@
   "Heroic Intervention": {
    "J": {
     "m": "★★★",
-    "graded_at": "0599f47f3c50"
+    "graded_at": "bf537654e903"
    }
   },
   "Repulsive Mutation": {
@@ -1176,37 +1366,37 @@
   "Prime Speaker Zegana": {
    "J": {
     "m": "★★★",
-    "graded_at": "521b5ada0a38"
+    "graded_at": "bf537654e903"
    }
   },
   "Emeritus of Ideation // Ancestral Recall": {
    "J": {
     "m": "★★★",
-    "graded_at": "521b5ada0a38"
+    "graded_at": "bf537654e903"
    }
   },
   "Overlord of the Floodpits": {
    "J": {
     "m": "★★★",
-    "graded_at": "521b5ada0a38"
+    "graded_at": "bf537654e903"
    }
   },
   "Champions of the Perfect": {
    "J": {
     "m": "★★★",
-    "graded_at": "521b5ada0a38"
+    "graded_at": "bf537654e903"
    }
   },
   "Eladamri, Korvecdal": {
    "J": {
     "m": "★★",
-    "graded_at": "521b5ada0a38"
+    "graded_at": "bf537654e903"
    }
   },
   "Vizier of the Menagerie": {
    "J": {
     "m": "★★",
-    "graded_at": "521b5ada0a38"
+    "graded_at": "bf537654e903"
    }
   },
   "Emeritus of Abundance // Regrowth": {
@@ -1230,7 +1420,7 @@
   "All-Seeing Arbiter": {
    "J": {
     "m": "★",
-    "graded_at": "521b5ada0a38"
+    "graded_at": "bf537654e903"
    }
   },
   "Pond Prophet": {
@@ -1242,7 +1432,7 @@
   "Goldberry, River-Daughter": {
    "J": {
     "m": "★★",
-    "graded_at": "521b5ada0a38"
+    "graded_at": "bf537654e903"
    }
   },
   "Forgotten Ancient": {
@@ -1254,7 +1444,7 @@
   "Combine Guildmage": {
    "J": {
     "m": "★",
-    "graded_at": "521b5ada0a38"
+    "graded_at": "bf537654e903"
    }
   },
   "Quarry Hauler": {
@@ -1332,7 +1522,7 @@
   "Diviner of Victory // Unwind History": {
    "J": {
     "m": "★★",
-    "graded_at": "521b5ada0a38"
+    "graded_at": "bf537654e903"
    }
   },
   "Woodfall Primus": {
@@ -1351,6 +1541,54 @@
    "J": {
     "m": "★",
     "graded_at": "521b5ada0a38"
+   }
+  },
+  "Kogla, the Titan Ape": {
+   "J": {
+    "m": "★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Silverback Elder": {
+   "J": {
+    "m": "★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Barrin, Tolarian Archmage": {
+   "J": {
+    "m": "★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Gadwick, the Wizened": {
+   "J": {
+    "m": "★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Saryth, the Viper's Fang": {
+   "J": {
+    "m": "★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Paradise Druid": {
+   "J": {
+    "m": "★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Swiftfoot Boots": {
+   "J": {
+    "m": "★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Allosaurus Shepherd": {
+   "J": {
+    "m": "◇",
+    "graded_at": "bf537654e903"
    }
   }
  }
