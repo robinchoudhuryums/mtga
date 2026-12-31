@@ -1,8 +1,11 @@
 {
+ "A Tale for the Ages": [],
  "Alela, Artful Provocateur": [],
+ "All That Glitters": [],
  "Alseid of Life's Bounty": [],
  "Amphibian Downpour": [],
  "Angelic Destiny": [],
+ "Angelic Gift": [],
  "Angelic Reward": [],
  "Anguished Unmaking": [
   {
@@ -138,6 +141,7 @@
  "Archon of Sun's Grace": [],
  "Archon of the Wild Rose": [],
  "Arna Kennerüd, Skycaptain": [],
+ "Asinine Antics": [],
  "Astral Wingspan": [],
  "Binding Geist // Spectral Binding": [],
  "Born to Drive": [],
@@ -437,8 +441,10 @@
    "y": "2025"
   }
  ],
+ "Dawn's Truce": [],
  "Demonic Embrace": [],
  "Displacer Kitten": [],
+ "Dog Umbra": [],
  "Dovin's Veto": [
   {
    "a": "Izzy",
@@ -632,6 +638,32 @@
    "y": "2024"
   }
  ],
+ "Halvar, God of Battle // Sword of the Realms": [
+  {
+   "a": "Lie Setiawan",
+   "art": "https://cards.scryfall.io/art_crop/front/9/7/97502411-5c93-434c-b77b-ceb2c32feae7.jpg?1783928291",
+   "cn": "15",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/7/97502411-5c93-434c-b77b-ceb2c32feae7.jpg?1783928291",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "Milivoj Ćeran",
+   "art": "https://cards.scryfall.io/art_crop/front/f/e/feddb683-a8f8-4def-bd3e-6d630c42cd34.jpg?1783928162",
+   "cn": "299",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/e/feddb683-a8f8-4def-bd3e-6d630c42cd34.jpg?1783928162",
+   "r": "M",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
  "Harnessed Snubhorn": [],
  "Hateful Eidolon": [],
  "Heliod's Pilgrim": [
@@ -660,6 +692,7 @@
  ],
  "Heliod, the Radiant Dawn // Heliod, the Warped Eclipse": [],
  "Hero of Iroas": [],
+ "High Fae Trickster": [],
  "High Market": [],
  "Hostage Taker": [],
  "Idyllic Tutor": [
@@ -727,6 +760,33 @@
   }
  ],
  "In Bolas's Clutches": [],
+ "Infernal Grasp": [
+  {
+   "a": "Naomi Baker",
+   "art": "https://cards.scryfall.io/art_crop/front/1/7/17824929-f131-4b8d-addb-66c25323155e.jpg?1783925615",
+   "cn": "107",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/7/17824929-f131-4b8d-addb-66c25323155e.jpg?1783925615",
+   "r": "U",
+   "set": "MID",
+   "sn": "Innistrad: Midnight Hunt",
+   "y": "2021"
+  },
+  {
+   "a": "Erik Larsen & Randy Emberlin",
+   "art": "https://cards.scryfall.io/art_crop/front/8/2/82d69044-8d8c-4ae3-853e-de180f4706ca.jpg?1783905388",
+   "cn": "18",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/8/2/82d69044-8d8c-4ae3-853e-de180f4706ca.jpg?1783905388",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2025"
+  }
+ ],
  "Inquisitive Glimmer": [],
  "Intercessor's Arrest": [],
  "Invasion of Theros // Ephara, Ever-Sheltering": [],
@@ -787,6 +847,7 @@
   }
  ],
  "Kor Spiritdancer": [],
+ "Kykar, Zephyr Awakener": [],
  "Lawmage's Binding": [],
  "Lay Claim": [],
  "Light-Paws, Emperor's Voice": [
@@ -820,6 +881,7 @@
  "Minion's Return": [],
  "Mirrorhall Mimic // Ghastly Mimicry": [],
  "Mirrormade": [],
+ "Moment of Reckoning": [],
  "Mother of Runes": [],
  "Mothlight Processionist": [],
  "Mystic Remora": [],
@@ -948,6 +1010,7 @@
   }
  ],
  "Pearl-Ear, Imperial Advisor": [],
+ "Planar Disruption": [],
  "Protean Thaumaturge": [],
  "Psemilla, Meletian Poet": [],
  "Relic of Legends": [
@@ -1018,15 +1081,20 @@
    "y": "2025"
   }
  ],
+ "Rise to Glory": [],
  "Robotics Mastery": [],
  "Rousing Read": [],
+ "Rune of Flight": [],
+ "Rune of Sustenance": [],
  "Sage's Reverie": [],
  "Scriv, the Obligator": [],
+ "Season of the Burrow": [],
  "Sevinne's Reclamation": [],
  "Sheltered by Ghosts": [],
  "Sigarda's Aid": [],
  "Sigil of the Empty Throne": [],
  "Sink into Stupor": [],
+ "Skyclave Apparition": [],
  "Slip Out the Back": [],
  "Smothering Tithe": [
   {
@@ -1069,6 +1137,7 @@
   }
  ],
  "Solitude": [],
+ "Sphere of Safety": [],
  "Squire's Devotion": [],
  "Sram, Senior Edificer": [
   {
@@ -1138,6 +1207,7 @@
    "y": "2025"
   }
  ],
+ "Surge of Salvation": [],
  "Swan Song": [],
  "Swiftfoot Boots": [
   {
@@ -1414,6 +1484,7 @@
    "y": "2020"
   }
  ],
+ "Thirst for Meaning": [],
  "Three Dreams": [],
  "Tractor Beam": [],
  "Transcendent Envoy": [],
@@ -1498,6 +1569,7 @@
    "y": "2025"
   }
  ],
+ "Volatile Stormdrake": [],
  "Witch Enchanter // Witch-Blessed Meadow": [],
  "Yorion, Sky Nomad": [
   {
