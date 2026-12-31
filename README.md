@@ -499,7 +499,7 @@ python3 scripts/deck.py similar 40    # decks most alike by central-theme overla
 python3 scripts/deck.py resolve "Bloom Tender" "2 Island"   # names → deck lines `<qty> Name (SET) #`
 python3 scripts/deck.py resolve --check 76   # verify a WRITTEN deck's (SET) COLLECTOR# fields (strict)
 python3 scripts/deck.py resolve --fix 76 --apply   # ...and REPAIR the bad ones in place (never by hand; a deck id, not a path — only the (SET) # part of each line changes)
-python3 scripts/deck.py printings "Fatal Push"   # every Arena printing: set, number, year, artist, showcase / borderless, which decks use it
+python3 scripts/deck.py printings "Fatal Push"   # each Arena artwork once: set, number, year, artist, showcase / borderless, which decks use it (--all: every printing)
 python3 scripts/deck.py set-printing 128 "Fatal Push=(KLR) 84" --apply   # use that art in one deck (dry run without --apply; `=default` goes back)
 python3 scripts/deck.py check 20a      # owned vs needed + a castability lint (off-color cards)
 python3 scripts/deck.py diff 20 20a   # what variant 20a changes vs base deck 20

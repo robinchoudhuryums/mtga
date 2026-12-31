@@ -788,7 +788,8 @@ let ARTSOPEN="";                                   // the card whose artworks ar
 const artKey = p => `${p.set} ${p.cn}`;
 const artTxt = v => { const i=String(v).indexOf(" "); return `(${String(v).slice(0,i)}) ${String(v).slice(i+1)}`; };
 const artOf = (id,k) => { const v=((picks[id]||{}).art||{})[k]; return typeof v==="string"?v:""; };
-const artNow = (id,k) => ((BYID[id]||{}).dp||{})[k]||"";
+const artLine = (id,k) => ((BYID[id]||{}).dp||{})[k]||"";                    // the printing the deck line names
+const artNow = (id,k) => ((BYID[id]||{}).ds||{})[k]||artLine(id,k);          // the listed artwork that printing shows
 const artApplied = id => DK.filter(k=>artOf(id,k)&&artOf(id,k)===artNow(id,k));
 const artPending = id => DK.filter(k=>artOf(id,k)&&artOf(id,k)!==artNow(id,k));
 const artDecks = c => DK.filter(k=>c["i"+k]||hasPick(c.id,"add"+k));
@@ -806,7 +807,7 @@ const artLabel = p => `${p.sn||p.set} (${p.set}) #${p.cn} · ${RAR[p.r]||p.r}${p
 function artsHTML(c){ const al=c.al||[]; if(al.length<2) return "";
   return `<details class="arts" data-arts="${c.id}"${ARTSOPEN===c.id?" open":""}><summary>Arena printings · ${al.length} artworks</summary>
     <p class="status">Every artwork of this card on Arena, oldest first (a borderless frame of the same art is not listed).${artDecks(c).length?" Choose one and Claude writes it into the deck list.":""}</p>
-    ${DK.filter(k=>artNow(c.id,k)||artOf(c.id,k)).map(k=>`<p class="status">${ONE?"":esc(DECKS[k].label)+": "}${artNow(c.id,k)?`uses ${esc(artTxt(artNow(c.id,k)))} now`:""}${artPending(c.id).includes(k)?` → <b>${esc(artTxt(artOf(c.id,k)))}</b> chosen`:""}</p>`).join("")}
+    ${DK.filter(k=>artNow(c.id,k)||artOf(c.id,k)).map(k=>`<p class="status">${ONE?"":esc(DECKS[k].label)+": "}${artNow(c.id,k)?`uses ${esc(artTxt(artLine(c.id,k)))} now`:""}${artPending(c.id).includes(k)?` → <b>${esc(artTxt(artOf(c.id,k)))}</b> chosen`:""}</p>`).join("")}
     <div class="artgrid">${al.map((p,i)=>`<div class="artcell"><button type="button" class="artbtn" data-art="${c.id}" data-ai="${i}" aria-label="Enlarge: ${esc(artLabel(p))}">${artThumb(c,p)}<span><b>${esc(p.set)} #${esc(p.cn)}</b> · ${esc(p.r)}${p.y?` · ${esc(p.y)}`:""}${(p.fx||[]).length?`<br>${esc(p.fx.join(", "))}`:""}</span></button>${artDecks(c).map(k=>{ const v=artKey(p), now=artNow(c.id,k)===v, on=artOf(c.id,k)===v&&!now;
       return now&&!artPending(c.id).includes(k)?`<span class="tag done">${ONE?"In use":`In use in ${esc(DECKS[k].label)}`}</span>`
         :`<button type="button" class="pb" style="--qc:${DECKS[k].dc}" data-useart="${c.id}" data-k="${k}" data-pv="${esc(v)}" aria-pressed="${on}" aria-label="Use ${esc(artTxt(v))} for ${esc(c.n)}${ONE?"":` in ${esc(DECKS[k].label)}`}">${now?"Keep this art":ONE?"Use this art":`Use in ${esc(DECKS[k].label)}`}</button>`; }).join("")}</div>`).join("")}</div></details>`; }
@@ -926,7 +927,7 @@ function picksHTML(){ const groups={}, done=[];
   ${sugs.length?`<h3>Claude's suggestions (${sugs.length})</h3><p class="status">Not picks until you accept one; a suggested button is drawn dashed.</p><ul>${sugs.map(id=>li(id,openSugs(id).map(g=>` <span class="tag sug">${esc(PICKLAB[g.v])}</span> ${esc(g.why||"")} <button type="button" class="mini" data-id="${id}" data-v="${g.v}">Accept</button><button type="button" class="mini" data-sugno="${id}" data-sv="${g.v}">Dismiss</button>`).join(""))).join("")}</ul>`:""}
   ${PICKORDER.filter(v=>groups[v]).map(v=>`<h3>${esc(PICKLAB[v])} (${groups[v].length})</h3><ul>${groups[v].sort().map(id=>{ const k=deckOfPick(v), pr=k?((picks[id]||{}).pair||{})[k]:"";
     return li(id, v.startsWith("add")?(pr?` <span class="status">replaces ${esc(pr)}</span>`:` <span class="status">no cut chosen</span>`):""); }).join("")}</ul>`).join("")}
-  ${arts.length?`<h3>Artwork (${arts.length})</h3><ul>${arts.map(id=>li(id,artPending(id).map(k=>` <span class="status">${artNow(id,k)?`${esc(artTxt(artNow(id,k)))} → `:""}${esc(artTxt(artOf(id,k)))}${ONE?"":` in ${esc(DECKS[k].label)}`}</span>`).join(";"))).join("")}</ul>`:""}
+  ${arts.length?`<h3>Artwork (${arts.length})</h3><ul>${arts.map(id=>li(id,artPending(id).map(k=>` <span class="status">${artLine(id,k)?`${esc(artTxt(artLine(id,k)))} → `:""}${esc(artTxt(artOf(id,k)))}${ONE?"":` in ${esc(DECKS[k].label)}`}</span>`).join(";"))).join("")}</ul>`:""}
   ${owns.length?`<h3>Ownership corrections (${owns.length})</h3><ul>${owns.map(id=>li(id,` <span class="status">records ×${BYID[id].o||0} → you own ${picks[id].own}</span>`)).join("")}</ul>`:""}
   ${hids.map(([r,ids])=>`<h3>Counts as ${r} (${ids.length})</h3><ul>${ids.map(id=>li(id)).join("")}</ul>`).join("")}
   ${done.length?`<h3>Applied ✓ (${done.length})</h3><p class="status">The deck files already show these, so they are left out of Copy as text.</p><ul>${done.map(([id,v])=>li(id,` <span class="status">${esc(PICKLAB[v]||"Artwork")}</span>`)).join("")}</ul><p><button type="button" class="ghost" id="clearapplied">Clear applied marks</button></p>`:""}

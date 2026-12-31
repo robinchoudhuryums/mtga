@@ -6972,6 +6972,15 @@ G-65's rule against typing the fields had no sanctioned way to change them on pu
   alternate added a second library row and the owned total (summed across printings) read 2 for a
   real 1. A line in a printing the library lacks now proves only that the card's TOTAL reaches the
   paste's total, and only the shortfall is added.
+- **One line per artwork (2026-12-31, the owner's ask).** Reprints share Scryfall's illustration id,
+  stored as `Art` (its first 8 characters; a double-faced card's is its front face's). Of 20,500
+  nonbasic printings 1,826 repeat an artwork, and 1,067 of the 2,740 cards with several printings
+  have only one art. `deck.art_groups` groups on (Art, Look), so a showcase or borderless frame of
+  the same painting stays its own choice. The line is named by the printing decks already use, else
+  an owned one, else the default. **The repeats stay in the FILE**: an Arena export can name any of
+  them, and dropping one would make a correct deck line warn. The Builder lists one entry per
+  illustration already, so a deck line naming a REPEAT of a listed art had no entry marked in use
+  (three of four boards held one); `ds` maps it.
 - **Unverified:** what Arena itself does on import. It reads the set and number and one player
   report says it sometimes substitutes another version you own; a same-set showcase may be a
   cosmetic style rather than a printing. Neither changes which cards the deck holds.

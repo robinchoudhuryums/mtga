@@ -836,6 +836,7 @@ toggleArt("push","G","KLR 84"); out.cleared = picks.push.art;
 toggleArt("push","G","KLR 84"); out.current = picks.push.art;            // choosing what the deck uses is no request
 picks.push.picks = ["addT"]; out.decks2 = artDecks(c);
 canWrite = false; const n = saved; toggleArt("push","G","FCA 9"); out.readonly = saved === n;
+BYID.push.dp = {G:"KLR 999"}; BYID.push.ds = {G:"KLR 84"}; picks = {}; out.repeat = artsHTML(c);   // a repeat of a listed art
 out.snaps = snaps; console.log(JSON.stringify(out));
 """
 
@@ -845,7 +846,7 @@ class TestUseThisArt:
     def test_a_choice_is_a_request_until_the_deck_line_names_it(self, tmp_path):
         js = tmp_path / "fns.js"
         js.write_text("let ARTSOPEN='';\n"
-                      + _extract_consts(["artKey", "artTxt", "artOf", "artNow", "artApplied", "artPending",
+                      + _extract_consts(["artKey", "artTxt", "artOf", "artLine", "artNow", "artApplied", "artPending",
                                          "artDecks", "artLabel"]).replace("\nconst ", "\nvar ").replace("const ", "var ", 1)
                       + "\n" + _extract(["toggleArt", "artsHTML"]))
         h = tmp_path / "h.js"
@@ -856,6 +857,8 @@ class TestUseThisArt:
         assert out["chosen"] == {"G": "KLR 84"} and out["pending"] == ["G"]
         assert 'data-pv="KLR 84" aria-pressed="true"' in out["after"] and "Keep this art" in out["after"]
         assert out["landed"] == [[], ["G"]] and out["cleared"] == {} and out["current"] == {}
+        assert "uses (KLR) 999 now" in out["repeat"] and "In use in Glarb" in out["repeat"]
+        assert 'data-pv="KLR 84"' not in out["repeat"] and 'data-pv="FCA 9"' in out["repeat"]
         assert out["readonly"] and out["snaps"][0] == "artwork (KLR) 84: Fatal Push"
 
     def test_the_choice_reaches_the_copied_text_and_the_message(self):

@@ -33,7 +33,7 @@ from scryfall import NotFound, ScryfallUnavailable
 PRINTINGS_PATH = os.path.join(REPO_ROOT, "card-printings.csv")
 PRINTINGS_STAMP = os.path.join(REPO_ROOT, "card-printings.build")
 PRINTINGS_HEADER = ["Card Name", "Set Code", "Collector #", "Set Name", "Rarity",
-                    "Released", "Artist", "Look"]
+                    "Released", "Artist", "Look", "Art"]
 FRESH_DAYS = 30
 
 # Three date slices fetched side by side: about 125 pages end to end took five minutes one
@@ -58,11 +58,18 @@ def look_of(card):
     return sorted(out)
 
 
+def art_of(card):
+    """The start of Scryfall's illustration id: reprints of one painting share it, so readers can
+    offer an ARTWORK once however many sets carry it. A double-faced card keeps it per face."""
+    return (card.get("illustration_id") or (card.get("card_faces") or [{}])[0].get("illustration_id") or "")[:8]
+
+
 def row_for(card):
     return {"Card Name": card.get("name", ""), "Set Code": (card.get("set") or "").upper(),
             "Collector #": card.get("collector_number", ""), "Set Name": card.get("set_name", ""),
             "Rarity": (card.get("rarity") or "").capitalize(), "Released": card.get("released_at", ""),
-            "Artist": card.get("artist", ""), "Look": "; ".join(look_of(card))}
+            "Artist": card.get("artist", ""), "Look": "; ".join(look_of(card)),
+            "Art": art_of(card)}
 
 
 def fetch_slice(query):
@@ -82,6 +89,11 @@ def fetch_slice(query):
     return cards
 
 
+def _header(path):
+    with open(path, newline="", encoding="utf-8") as fh:
+        return next(csv.reader(fh), None)
+
+
 def _newest(path):
     try:
         with open(path, newline="", encoding="utf-8") as fh:
@@ -93,7 +105,7 @@ def _newest(path):
 def reuse_reason(path, stamp, pool, max_age=FRESH_DAYS):
     """Why the list on disk can stand, or "" when it must be fetched: younger than `max_age`
     days, built from the same queries, and no newer card in the pool (a new set landed)."""
-    if not os.path.exists(path):
+    if not os.path.exists(path) or _header(path) != PRINTINGS_HEADER:   # an older list lacks a column
         return ""
     try:
         date, query = (open(stamp, encoding="utf-8").read().split("\n") + ["", ""])[:2]

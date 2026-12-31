@@ -123,7 +123,7 @@ For each `−cut / +add`:
    because a relocation is not a decision (G-56).
 
    **If the owner wants a different ART for a card**, `python3 scripts/deck.py printings
-   "<card>"` lists every Arena printing and `python3 scripts/deck.py set-printing <id>
+   "<card>"` lists each Arena artwork once (reprints of the same art share a line) and `python3 scripts/deck.py set-printing <id>
    "<card>=(SET) NUMBER" --apply` puts one in the deck. Never retype the fields. It changes no
    card, so it needs no quality check and writes no ledger row.
 

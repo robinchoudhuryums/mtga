@@ -2217,6 +2217,14 @@ def render(slug, target, out_dir, tempo=True, images=True, data=None, page_name=
         if arts.get(c["n"]):
             c["al"] = arts[c["n"]]          # the Arena artworks to choose from
             c["dp"] = {k: v[nk] for k, v in stated.items() if (nk := D._ms_key(c["n"])) in v}
+            # A deck line may name another printing of a listed artwork (the list holds one per
+            # illustration): `ds` says which entry that is, so the page shows it as the one in use.
+            art = {f'{r["Set Code"]} {r["Collector #"]}'.lower(): r.get("Art") for r in D.card_printings(c["n"])}
+            same = {k: e for k, v in c["dp"].items() if art.get(v.lower())
+                    for e in (f'{p["set"]} {p["cn"]}' for p in c["al"])
+                    if e.lower() != v.lower() and art.get(e.lower()) == art[v.lower()]}
+            if same:
+                c["ds"] = same
     if target == "pages":
         for c in data["cards"]:
             if urls.get(c["n"]):

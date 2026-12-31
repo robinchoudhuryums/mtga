@@ -13,14 +13,17 @@ import build_printings as BP  # noqa: E402
 import deck  # noqa: E402
 
 HEAD = ",".join(BP.PRINTINGS_HEADER)
-ROWS = """Shock,M21,159,Core Set 2021,Common,2020-07-03,Ann,
-Shock,STA,44,Mystical Archive,Rare,2021-04-23,Bob,borderless; showcase
-Shock,STA,107,Mystical Archive,Rare,2021-04-23,Cat,
-Fable // Mirror,NEO,141,Neon,Rare,2022-02-18,Joe,
-Fable // Mirror,NEO,357,Neon,Rare,2022-02-18,Aki,showcase
-Bind // Liberate,MH2,1,MH2,Rare,2021-06-18,Zed,
-Bind,INV,2,Invasion,Rare,2000-10-02,Yan,
-Forest,HOB,193,The Hobbit,Common,2026-08-14,Tom,
+ROWS = """Shock,M21,159,Core Set 2021,Common,2020-07-03,Ann,,aaaa
+Shock,STA,44,Mystical Archive,Rare,2021-04-23,Bob,borderless; showcase,bbbb
+Shock,STA,107,Mystical Archive,Rare,2021-04-23,Cat,,cccc
+Shock,FDN,9,Foundations,Common,2024-11-15,Ann,,aaaa
+Shock,FDN,310,Foundations,Common,2024-11-15,Ann,,aaaa
+Shock,FDN,400,Foundations,Rare,2024-11-15,Ann,borderless,aaaa
+Fable // Mirror,NEO,141,Neon,Rare,2022-02-18,Joe,,dddd
+Fable // Mirror,NEO,357,Neon,Rare,2022-02-18,Aki,showcase,eeee
+Bind // Liberate,MH2,1,MH2,Rare,2021-06-18,Zed,,
+Bind,INV,2,Invasion,Rare,2000-10-02,Yan,,
+Forest,HOB,193,The Hobbit,Common,2026-08-14,Tom,,
 """
 
 
@@ -81,6 +84,16 @@ class TestTheList:
         assert self._main(monkeypatch, out) == 0 and len(calls) == 3    # fresh: no network
         assert self._main(monkeypatch, out, "--refetch") == 0 and len(calls) == 6
 
+    def test_art_is_the_front_faces_illustration_and_a_list_without_it_is_rebuilt(self, tmp_path, monkeypatch):
+        assert BP.art_of({"illustration_id": "0123456789ab"}) == "01234567"
+        assert BP.art_of({"card_faces": [{"illustration_id": "fedcba9876"}, {}]}) == "fedcba98" and BP.art_of({}) == ""
+        out, calls = tmp_path / "p.csv", []
+        monkeypatch.setattr(BP, "fetch_slice", lambda q: calls.append(q) or [self.CARD])
+        self._main(monkeypatch, out)
+        out.write_text("\n".join(ln.rpartition(",")[0] for ln in out.read_text(encoding="utf-8").split("\n") if ln) + "\n", encoding="utf-8")
+        assert self._main(monkeypatch, out) == 0 and len(calls) == 6
+        assert out.read_text(encoding="utf-8").startswith(HEAD + "\n")
+
     def test_an_old_stamp_or_a_newer_pool_refetches(self, tmp_path, monkeypatch):
         out, calls = tmp_path / "p.csv", []
         monkeypatch.setattr(BP, "fetch_slice", lambda q: calls.append(q) or [self.CARD])
@@ -101,7 +114,7 @@ class TestTheList:
         out.write_text(body, encoding="utf-8")
         monkeypatch.setattr(BP, "fetch_slice", lambda q: [])
         assert self._main(monkeypatch, out, "--refetch") != 0
-        monkeypatch.setattr(BP, "fetch_slice", lambda q: [self.CARD])   # 1 row against 8
+        monkeypatch.setattr(BP, "fetch_slice", lambda q: [self.CARD])   # 1 row against 11
         assert self._main(monkeypatch, out, "--refetch") != 0
         assert out.read_text(encoding="utf-8") == body
         lib = tmp_path / "card-library.csv"
@@ -145,7 +158,10 @@ class TestPrintingFor:
 
     def test_a_bare_set_works_only_when_it_is_unambiguous(self, a_deck):
         assert deck.printing_for("Shock", "M21") == ("M21", "159")
-        with pytest.raises(ValueError, match=r"2 printings in STA.*\(STA\) 107"):
+        assert deck.printing_for("Fable // Mirror", "NEO 357") == ("NEO", "357")
+        with pytest.raises(ValueError, match=r"2 artworks in FDN — name one: \(FDN\) 9, \(FDN\) 400"):
+            deck.printing_for("Shock", "FDN")                          # 9 and 310 are one painting
+        with pytest.raises(ValueError, match=r"2 artworks in STA.*\(STA\) 107"):
             deck.printing_for("Shock", "STA")
 
     def test_default_and_refusals(self, a_deck):
@@ -195,12 +211,36 @@ class TestListing:
     def test_marks_the_default_and_the_decks_using_each(self, a_deck, monkeypatch, capsys):
         monkeypatch.setattr(deck, "discover_decks", lambda: [{"id": "T", "path": str(a_deck)}])
         monkeypatch.setattr(deck, "_library_printings", lambda: {})
-        assert deck.cmd_printings(argparse.Namespace(card="Shock", set=None, limit=30)) == 0
+        assert deck.cmd_printings(argparse.Namespace(card="Shock", set=None, limit=30, all=False)) == 0
         out = capsys.readouterr().out
-        assert "3 Arena printing(s)" in out and "[borderless; showcase]" in out
+        assert "6 Arena printing(s), 4 different artwork(s)" in out and "[borderless; showcase]" in out
         assert "default · in deck T" in next(ln for ln in out.split("\n") if "(M21) 159" in ln)
+
+    def test_reprints_of_one_painting_share_a_line_named_by_the_one_you_use(self, a_deck, monkeypatch, capsys):
+        monkeypatch.setattr(deck, "discover_decks", lambda: [])
+        owned = {"shock": [("Shock", "FDN", "310", 2), ("Shock", "M21", "159", 1)]}
+        monkeypatch.setattr(deck, "_library_printings", lambda: owned)
+
+        def lines(**kw):
+            assert deck.cmd_printings(argparse.Namespace(card="Shock", set=None, limit=30, **kw)) == 0
+            return capsys.readouterr().out.split("\n")
+        out = lines(all=False)
+        i = next(i for i, ln in enumerate(out) if "(FDN) 310" in ln)          # owned beats the default
+        assert "default · owned 3" in out[i]
+        assert out[i + 1].strip() == "same art: (M21) 159, (FDN) 9"
+        assert any("(FDN) 400" in ln and "borderless" in ln for ln in out)     # another frame is another choice
+        monkeypatch.setattr(deck, "discover_decks", lambda: [{"id": "T", "path": str(a_deck)}])
+        assert any(ln.strip().startswith("(M21) 159") for ln in lines(all=False))   # a deck's own printing leads
+        assert sum(ln.startswith("  (") for ln in lines(all=True)) == 6
+
+    def test_rows_without_an_art_id_are_never_merged(self):
+        rows = [{"Set Code": "A", "Collector #": n, "Look": "", "Art": ""} for n in "12"]
+        assert len(deck.art_groups(rows)) == 2
+        for r in rows:
+            del r["Art"]
+        assert len(deck.art_groups(rows)) == 2
 
     def test_a_missing_list_names_its_builder(self, a_deck, monkeypatch, tmp_path, capsys):
         monkeypatch.setattr(deck, "PRINTINGS_CSV", str(tmp_path / "none.csv"))
-        assert deck.cmd_printings(argparse.Namespace(card="Shock", set=None, limit=30)) == 1
+        assert deck.cmd_printings(argparse.Namespace(card="Shock", set=None, limit=30, all=False)) == 1
         assert "build_printings.py" in capsys.readouterr().err

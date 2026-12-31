@@ -1205,7 +1205,8 @@ is protecting.
   a set code that exists nowhere is a HARD INV-04 failure; an unheld collector number in a
   real set is a SOFT warning. **`card-printings.csv` holds every Arena printing (2026-12-30,
   `build_printings.py`), so a real alternate verifies and only a typo warns.** To choose a
-  card's ART: `deck.py printings "<card>"` lists them, `deck.py set-printing <id>
+  card's ART: `deck.py printings "<card>"` lists each ARTWORK once (same-art
+  reprints share a line; `--all` splits them), `deck.py set-printing <id>
   "Card=(SET) #" --apply` writes one; `--fix` leaves it alone. A basic's
   NUMBER is exempt — Arena prints several arts per set — but its SET code is checked
   (BS11-04). `resolve --fix --apply` takes a deck id, never a path, and rewrites only the

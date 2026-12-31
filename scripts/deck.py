@@ -16890,7 +16890,19 @@ def card_printings(name):
     nl = lib.normalize_card_name(name).lower()
     rows = _arena_printings().get(nl) or _arena_printings().get(nl.split(" // ")[0]) or ()
     exact = [r for r in rows if r["Card Name"].lower() == nl]
-    return sorted(exact or rows, key=lambda r: (r.get("Released") or "", r["Set Code"], r["Collector #"]))
+    def number(r):                      # 9 before 310: the lower number is the set's ordinary version
+        return int("0" + "".join(ch for ch in r["Collector #"] if ch.isdigit()))
+    return sorted(exact or rows, key=lambda r: (r.get("Released") or "", r["Set Code"], number(r), r["Collector #"]))
+
+
+def art_groups(rows):
+    """Printings grouped by what you would SEE: one list per (artwork, look), in the order each
+    first appears. A reprint of the same painting joins its group; a showcase or borderless frame of
+    it does not. A row with no `Art` value (an older list) stands alone, never merged on a guess."""
+    out = {}
+    for r in rows:
+        out.setdefault((r["Art"], r["Look"]) if r.get("Art") else (r["Set Code"], r["Collector #"]), []).append(r)
+    return list(out.values())
 
 
 _SPEC_RE = re.compile(r"^\(?\s*([A-Za-z0-9]{2,6})\s*\)?(?:[\s:#]+(\S+))?$")
@@ -16921,9 +16933,15 @@ def printing_for(name, spec):
     hits = [r for r in rows if r[0].lower() == sc and (not cn or r[1].lower() == cn)]
     if len(hits) == 1:
         return hits[0]
+    listed = {(r["Set Code"], r["Collector #"]): r for r in card_printings(name)}
+    if hits and all(h in listed for h in hits):
+        groups = art_groups([listed[h] for h in hits])
+        hits = [(g[0]["Set Code"], g[0]["Collector #"]) for g in groups]
+        if len(hits) == 1:                    # one artwork numbered twice in the set: either is the answer
+            return hits[0]
     shown = ", ".join(f"({a}) {b}" for a, b in (hits or rows)[:12]) + (" …" if len(hits or rows) > 12 else "")
     if hits:
-        raise ValueError(f"{name}: {len(hits)} printings in {sc.upper()} — name one: {shown}")
+        raise ValueError(f"{name}: {len(hits)} artworks in {sc.upper()} — name one: {shown}")
     raise ValueError(f"{name}: ({sc.upper()}) {m.group(2) or ''} is not an Arena printing of it"
                      + (f". Known: {shown}" if rows else "") + ("" if _arena_printings() else
                         " (card-printings.csv is missing — run build_printings.py)"))
@@ -16960,7 +16978,8 @@ def _known_card(query):
 
 
 def cmd_printings(args):
-    """List every Arena printing of a card: what `set-printing` can choose from."""
+    """List a card's Arena artworks, one line each with the printings that repeat it: what
+    `set-printing` can choose from. `--all` gives every printing its own line."""
     try:
         name = _known_card(args.card)
     except ValueError as e:
@@ -16974,26 +16993,41 @@ def cmd_printings(args):
     mine, used = {}, {}
     for _d, s, c, q in _library_printings().get(name.lower()) or _library_printings().get(name.split(" // ")[0].lower()) or ():
         mine[(s.lower(), c.lower())] = mine.get((s.lower(), c.lower()), 0) + q
-    for d in discover_decks():
+    roster = discover_decks()
+    rank = {d["id"]: i for i, d in enumerate(roster)}
+    for d in roster:
         for _q, n, s, c in parse_deck_file(d["path"])[1]:
             if _ms_key(n) == _ms_key(name):
                 used.setdefault((s.lower(), c.lower()), []).append(d["id"])
     pref = _printing_index().get(name.lower()) or ("", "", "")
-    print(f"{name} — {len(every)} Arena printing(s)" + (f", {len(rows)} in {args.set.upper()}" if args.set else ""))
-    cap = args.limit or len(rows)
-    for r in rows[-cap:]:
-        k = (r["Set Code"].lower(), r["Collector #"].lower())
+    def key(r):
+        return r["Set Code"].lower(), r["Collector #"].lower()
+
+    default = (pref[1].lower(), pref[2].lower())
+    groups = [[r] for r in rows] if args.all else art_groups(rows)
+    print(f"{name} — {len(every)} Arena printing(s)" + (f", {len(rows)} in {args.set.upper()}" if args.set else "")
+          + (f", {len(groups)} different artwork(s)" if len(groups) < len(rows) else ""))
+    cap = args.limit or len(groups)
+    for g in groups[-cap:]:
+        # One line per artwork, named by the printing already in a deck, else one you own, else the default.
+        r = max(g, key=lambda x: (len(used.get(key(x), ())), mine.get(key(x), 0), key(x) == default))
+        ks = [key(x) for x in g]
         tags = [r["Look"]] if r["Look"] else []
-        if k == (pref[1].lower(), pref[2].lower()):
+        if default in ks:
             tags.append("default")
-        if mine.get(k) and name.lower() not in BASICS:
-            tags.append(f"owned {mine[k]}")
-        if used.get(k):
-            tags.append(f"in {len(used[k])} decks" if len(used[k]) > 6 else "in deck " + ", ".join(used[k]))
+        own = sum(mine.get(k, 0) for k in ks)
+        if own and name.lower() not in BASICS:
+            tags.append(f"owned {own}")
+        ids = sorted({i for k in ks for i in used.get(k, ())}, key=rank.get)
+        if ids:
+            tags.append(f"in {len(ids)} decks" if len(ids) > 6 else "in deck " + ", ".join(ids))
+        rest = [f"({x['Set Code']}) {x['Collector #']}" for x in g if x is not r]
         print(f"  {'(' + r['Set Code'] + ') ' + r['Collector #']:<14} {r['Released'][:4]}  {r['Rarity']:<9} "
               f"{r['Set Name']} · {r['Artist']}" + (f"  [{' · '.join(tags)}]" if tags else ""))
-    if cap < len(rows):
-        print(f"  … the newest {cap} of {len(rows)}; --limit 0 lists all, --set CODE narrows.")
+        if rest:
+            print(f"{'':17}same art: {', '.join(rest[:8])}" + (f" +{len(rest) - 8} more" if len(rest) > 8 else ""))
+    if cap < len(groups):
+        print(f"  … the newest {cap} of {len(groups)}; --limit 0 lists all, --set CODE narrows.")
     print(f'\nChoose one: python3 scripts/deck.py set-printing <deck> "{name}=(SET) NUMBER"')
     return 0
 
@@ -22510,11 +22544,13 @@ def main():
     p.add_argument("--apply", action="store_true",
                    help="write the change (with a .bak and the total-preserving "
                         "guard); default is a dry-run preview")
-    p = sub.add_parser("printings", help="every Arena printing of a card (set, number, look)")
+    p = sub.add_parser("printings", help="a card's Arena artworks (set, number, look)")
     p.add_argument("card", help="card name (either face spelling of a DFC)")
     p.add_argument("--set", metavar="CODE", help="only this set")
     p.add_argument("--limit", type=int, default=30, metavar="N",
                    help="show the newest N (default 30; 0 lists all)")
+    p.add_argument("--all", action="store_true",
+                   help="one line per printing, repeats of the same art included")
     p = sub.add_parser("set-printing",
                        help="choose which Arena printing a deck uses for a card")
     p.add_argument("id")
