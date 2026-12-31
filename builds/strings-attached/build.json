@@ -477,9 +477,9 @@
   },
   "Minimus Containment": {
    "group": "More steal Auras",
-   "text": "Up from ★★. The best Aura not in the deck. It answers any nonland permanent before Eriette arrives, a commander included, and Fatal Push leaving makes that worth more. With her the Treasure is yours, and spending it removes the card for good.",
+   "text": "In the deck. It answers any nonland permanent before Eriette arrives, a commander included. With her the Treasure is yours, and spending it removes the card for good.",
    "graded_at": {
-    "128": "1454909aae85"
+    "128": "28c5503b1a6d"
    }
   },
   "Coerced to Kill": {
@@ -540,9 +540,9 @@
   },
   "Intercessor's Arrest": {
    "group": "More steal Auras",
-   "text": "Up from ◇. The same card as Bound in Gold here. It takes any nonland permanent for three and works before Eriette, but Minimus Containment is the stronger version.",
+   "text": "The same card as Bound in Gold here. It takes any nonland permanent for three and works before Eriette. The deck already runs Bound in Gold and Minimus Containment, so this would be the third.",
    "graded_at": {
-    "128": "1454909aae85"
+    "128": "28c5503b1a6d"
    }
   },
   "Tractor Beam": {
@@ -589,9 +589,9 @@
   },
   "Imprisoned in the Moon": {
    "group": "Answers",
-   "text": "A strong answer to a commander, but Eriette does not take it, because it is a land once the Aura is on. Minimus Containment does the same job and she does take that.",
+   "text": "A strong answer to a commander, but Eriette does not take it, because it is a land once the Aura is on. Minimus Containment, in the deck, does the same job and she does take that.",
    "graded_at": {
-    "128": "1454909aae85"
+    "128": "28c5503b1a6d"
    }
   },
   "Cloudshift": {
@@ -743,9 +743,9 @@
   },
   "Path to Exile": {
    "group": "Answers",
-   "text": "Up from ★★. The best add for the current list. With Fatal Push gone, Swords to Plowshares is the only one-mana removal left, and cheap removal helped more than any other card in the test games.",
+   "text": "In the deck. The second one-mana exile beside Swords to Plowshares, for the turns before Eriette lands.",
    "graded_at": {
-    "128": "1454909aae85"
+    "128": "28c5503b1a6d"
    }
   },
   "Anguished Unmaking": {
@@ -862,9 +862,9 @@
   },
   "Mythos of Illuna": {
    "group": "Second steals",
-   "text": "Copies any permanent: an Aura for another steal, or the best creature in play. Mirrormade does most of this for one mana less.",
+   "text": "Copies any permanent: an Aura for another steal, or the best creature in play. Copy Enchantment and Estrid's Invocation do the Aura half for one mana less.",
    "graded_at": {
-    "128": "1454909aae85"
+    "128": "28c5503b1a6d"
    }
   },
   "Binding Geist // Spectral Binding": {
@@ -981,9 +981,9 @@
   },
   "Dreadful Apathy": {
    "group": "Answers",
-   "text": "Shuts a creature down without Eriette and can exile it later. Minimus Containment and Bound in Gold cover more for the same price.",
+   "text": "Shuts a creature down without Eriette and can exile it later. Minimus Containment and Bound in Gold, both in the deck, cover more for the same price.",
    "graded_at": {
-    "128": "1454909aae85"
+    "128": "28c5503b1a6d"
    }
   },
   "Voice of Victory": {
@@ -1073,204 +1073,6 @@
  },
  "snapshots": {
   "128": {
-   "ece728fba401": [
-    "Adarkar Wastes",
-    "Alela, Artful Provocateur",
-    "Alseid of Life's Bounty",
-    "Amphibian Downpour",
-    "Angelic Destiny",
-    "Arcane Signet",
-    "Archon of Sun's Grace",
-    "Astral Wingspan",
-    "Born to Drive",
-    "Bound in Gold",
-    "Brightclimb Pathway // Grimclimb Pathway",
-    "Brilliant Restoration",
-    "Caves of Koilos",
-    "Command Tower",
-    "Concealed Courtyard",
-    "Control Magic",
-    "Copy Enchantment",
-    "Counterspell",
-    "Curator's Ward",
-    "Darkslick Shores",
-    "Demonic Embrace",
-    "Deserted Beach",
-    "Enlightened Tutor",
-    "Enthralling Hold",
-    "Entity Tracker",
-    "Eriette of the Charmed Apple",
-    "Eriette, the Beguiler",
-    "Estrid's Invocation",
-    "Faith's Fetters",
-    "Fatal Push",
-    "Feather of Flight",
-    "Flooded Strand",
-    "Floodfarm Verge",
-    "Fractured Identity",
-    "Glacial Fortress",
-    "Glasswing Grace // Age-Graced Chapel",
-    "Gloomlake Verge",
-    "Godless Shrine",
-    "Greater Auramancy",
-    "Hallowed Fountain",
-    "Heliod's Pilgrim",
-    "Hengegate Pathway // Mistgate Pathway",
-    "Hero of Iroas",
-    "In Bolas's Clutches",
-    "Inquisitive Glimmer",
-    "Island",
-    "Killian, Decisive Mentor",
-    "Kitnap",
-    "Kor Spiritdancer",
-    "Lay Claim",
-    "Light-Paws, Emperor's Voice",
-    "Lofty Dreams",
-    "Mana Confluence",
-    "Marsh Flats",
-    "Minion's Return",
-    "Mirrormade",
-    "Mother of Runes",
-    "On Serra's Wings",
-    "Pearl-Ear, Imperial Advisor",
-    "Phyrexian Tower",
-    "Plains",
-    "Plaza of Heroes",
-    "Polluted Delta",
-    "Prismatic Vista",
-    "Raffine's Tower",
-    "Reflecting Pool",
-    "Restoration Angel",
-    "Robotics Mastery",
-    "Rousing Read",
-    "Sage's Reverie",
-    "Seachrome Coast",
-    "Sheltered by Ghosts",
-    "Sigarda's Aid",
-    "Sink into Stupor",
-    "Sram, Senior Edificer",
-    "Starfield Mystic",
-    "Starfield of Nyx",
-    "Starting Town",
-    "Sun Titan",
-    "Swamp",
-    "Swan Song",
-    "Swords to Plowshares",
-    "Take Flight",
-    "Talisman of Dominance",
-    "Talisman of Hierarchy",
-    "Talisman of Progress",
-    "Tameshi, Reality Architect",
-    "Teferi, Time Raveler",
-    "Thassa, Deep-Dwelling",
-    "Transcendent Envoy",
-    "Underground River",
-    "Unholy Indenture",
-    "Verdant Catacombs",
-    "Watery Grave",
-    "Windswept Heath",
-    "Witch Enchanter // Witch-Blessed Meadow",
-    "Zoetic Glyph"
-   ],
-   "acbc1124127d": [
-    "Adarkar Wastes",
-    "Alela, Artful Provocateur",
-    "Alseid of Life's Bounty",
-    "Amphibian Downpour",
-    "Angelic Destiny",
-    "Arcane Signet",
-    "Archon of Sun's Grace",
-    "Astral Wingspan",
-    "Born to Drive",
-    "Bound in Gold",
-    "Brightclimb Pathway // Grimclimb Pathway",
-    "Caves of Koilos",
-    "Chains of Custody",
-    "Command Tower",
-    "Concealed Courtyard",
-    "Control Magic",
-    "Copy Enchantment",
-    "Curator's Ward",
-    "Cyclonic Rift",
-    "Darkslick Shores",
-    "Demonic Embrace",
-    "Deserted Beach",
-    "Empress Galina",
-    "Enlightened Tutor",
-    "Enthralling Hold",
-    "Entity Tracker",
-    "Eriette of the Charmed Apple",
-    "Eriette, the Beguiler",
-    "Estrid's Invocation",
-    "Extravagant Replication",
-    "Faith's Fetters",
-    "Fatal Push",
-    "Feather of Flight",
-    "Flooded Strand",
-    "Floodfarm Verge",
-    "Fractured Identity",
-    "Glacial Fortress",
-    "Glasswing Grace // Age-Graced Chapel",
-    "Gloomlake Verge",
-    "Godless Shrine",
-    "Hallowed Fountain",
-    "Heliod's Pilgrim",
-    "Hengegate Pathway // Mistgate Pathway",
-    "Hero of Iroas",
-    "In Bolas's Clutches",
-    "Inquisitive Glimmer",
-    "Island",
-    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
-    "Killian, Decisive Mentor",
-    "Kitnap",
-    "Kor Spiritdancer",
-    "Light-Paws, Emperor's Voice",
-    "Lofty Dreams",
-    "Mana Confluence",
-    "Marsh Flats",
-    "Minion's Return",
-    "Mirrormade",
-    "Mother of Runes",
-    "Mothlight Processionist",
-    "On Serra's Wings",
-    "Pariah",
-    "Pearl-Ear, Imperial Advisor",
-    "Phyrexian Tower",
-    "Plains",
-    "Plaza of Heroes",
-    "Polluted Delta",
-    "Prismatic Vista",
-    "Raffine's Tower",
-    "Reflecting Pool",
-    "Restoration Angel",
-    "Robotics Mastery",
-    "Rousing Read",
-    "Sage's Reverie",
-    "Seachrome Coast",
-    "Sevinne's Reclamation",
-    "Sheltered by Ghosts",
-    "Sink into Stupor",
-    "Sram, Senior Edificer",
-    "Starfield Mystic",
-    "Starfield of Nyx",
-    "Starting Town",
-    "Sun Titan",
-    "Swamp",
-    "Swan Song",
-    "Swords to Plowshares",
-    "Take Flight",
-    "Talisman of Dominance",
-    "Talisman of Hierarchy",
-    "Talisman of Progress",
-    "Teferi, Time Raveler",
-    "Thassa, Deep-Dwelling",
-    "Transcendent Envoy",
-    "Underground River",
-    "Verdant Catacombs",
-    "Watery Grave",
-    "Windswept Heath",
-    "Witch Enchanter // Witch-Blessed Meadow"
-   ],
    "1454909aae85": [
     "Adarkar Wastes",
     "Alela, Artful Provocateur",
@@ -1369,6 +1171,105 @@
     "Watery Grave",
     "Windswept Heath",
     "Witch Enchanter // Witch-Blessed Meadow"
+   ],
+   "28c5503b1a6d": [
+    "Adarkar Wastes",
+    "Alela, Artful Provocateur",
+    "Alseid of Life's Bounty",
+    "Amphibian Downpour",
+    "Angelic Destiny",
+    "Arcane Signet",
+    "Archon of Sun's Grace",
+    "Arna Kennerüd, Skycaptain",
+    "Astral Wingspan",
+    "Born to Drive",
+    "Bound in Gold",
+    "Brightclimb Pathway // Grimclimb Pathway",
+    "Caves of Koilos",
+    "Chains of Custody",
+    "Command Tower",
+    "Concealed Courtyard",
+    "Control Magic",
+    "Copy Enchantment",
+    "Cyclonic Rift",
+    "Danitha Capashen, Paragon",
+    "Darkslick Shores",
+    "Demonic Embrace",
+    "Deserted Beach",
+    "Dovin's Veto",
+    "Dragonlord Silumgar",
+    "Empress Galina",
+    "Enlightened Tutor",
+    "Entity Tracker",
+    "Eriette of the Charmed Apple",
+    "Eriette, the Beguiler",
+    "Estrid's Invocation",
+    "Extravagant Replication",
+    "Faith's Fetters",
+    "Feather of Flight",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Fractured Identity",
+    "Glacial Fortress",
+    "Glasswing Grace // Age-Graced Chapel",
+    "Gloomlake Verge",
+    "Godless Shrine",
+    "Hallowed Fountain",
+    "Heliod's Pilgrim",
+    "Hengegate Pathway // Mistgate Pathway",
+    "In Bolas's Clutches",
+    "Inquisitive Glimmer",
+    "Island",
+    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+    "Killian, Decisive Mentor",
+    "Kitnap",
+    "Kor Spiritdancer",
+    "Light-Paws, Emperor's Voice",
+    "Lofty Dreams",
+    "Mana Confluence",
+    "Marsh Flats",
+    "Minimus Containment",
+    "Minion's Return",
+    "Mother of Runes",
+    "Mothlight Processionist",
+    "Pariah",
+    "Path to Exile",
+    "Pearl-Ear, Imperial Advisor",
+    "Phyrexian Tower",
+    "Plains",
+    "Plaza of Heroes",
+    "Polluted Delta",
+    "Prismatic Vista",
+    "Psemilla, Meletian Poet",
+    "Raffine's Tower",
+    "Reflecting Pool",
+    "Restoration Angel",
+    "Robotics Mastery",
+    "Rousing Read",
+    "Sage's Reverie",
+    "Seachrome Coast",
+    "Sevinne's Reclamation",
+    "Sheltered by Ghosts",
+    "Sink into Stupor",
+    "Sram, Senior Edificer",
+    "Starfield Mystic",
+    "Starfield of Nyx",
+    "Starting Town",
+    "Sun Titan",
+    "Swamp",
+    "Swan Song",
+    "Swords to Plowshares",
+    "Talisman of Dominance",
+    "Talisman of Hierarchy",
+    "Talisman of Progress",
+    "Teferi, Time Raveler",
+    "Thassa, Deep-Dwelling",
+    "Transcendent Envoy",
+    "Underground River",
+    "Verdant Catacombs",
+    "Watery Grave",
+    "Windswept Heath",
+    "Witch Enchanter // Witch-Blessed Meadow"
    ]
   }
  },
@@ -1388,7 +1289,7 @@
   "Minimus Containment": {
    "E": {
     "m": "★★★",
-    "graded_at": "1454909aae85"
+    "graded_at": "28c5503b1a6d"
    }
   },
   "Coerced to Kill": {
@@ -1442,7 +1343,7 @@
   "Intercessor's Arrest": {
    "E": {
     "m": "★",
-    "graded_at": "1454909aae85"
+    "graded_at": "28c5503b1a6d"
    }
   },
   "Tractor Beam": {
@@ -1484,7 +1385,7 @@
   "Imprisoned in the Moon": {
    "E": {
     "m": "◇",
-    "graded_at": "1454909aae85"
+    "graded_at": "28c5503b1a6d"
    }
   },
   "Cloudshift": {
@@ -1616,7 +1517,7 @@
   "Path to Exile": {
    "E": {
     "m": "★★★",
-    "graded_at": "1454909aae85"
+    "graded_at": "28c5503b1a6d"
    }
   },
   "Anguished Unmaking": {
@@ -1718,7 +1619,7 @@
   "Mythos of Illuna": {
    "E": {
     "m": "★",
-    "graded_at": "1454909aae85"
+    "graded_at": "28c5503b1a6d"
    }
   },
   "Binding Geist // Spectral Binding": {
@@ -1820,7 +1721,7 @@
   "Dreadful Apathy": {
    "E": {
     "m": "★",
-    "graded_at": "1454909aae85"
+    "graded_at": "28c5503b1a6d"
    }
   },
   "Voice of Victory": {

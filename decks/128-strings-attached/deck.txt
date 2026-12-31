@@ -16,14 +16,15 @@
 #: tier: speed, Cyclonic Rift is the only sweeper, and every Aura steal ends if the Aura is destroyed. Re-grade after real games.
 #: notes: DRAFTED 2026-12-30 at the owner's request, third of four (Hylda, Goatnapper, Eriette, Jackal).
 #: notes: THE STEALS: 19 Auras can go on an opponent's permanent. By mana value: one at 2, eight at 3, five at 4, four
-#: notes: at 5, one at 6; Katilda adds one more at 3 from the graveyard. Any of them takes a token (mana value 0). Curator's
-#: notes: Ward, Bound in Gold, Faith's Fetters and In Bolas's Clutches take any nonland permanent; Born to Drive takes artifacts.
+#: notes: at 5, one at 6; Katilda adds one more at 3 from the graveyard. Any of them takes a token (mana value 0). Minimus
+#: notes: Containment, Bound in Gold, Faith's Fetters and In Bolas's Clutches take any nonland permanent; Born to Drive takes artifacts.
 #: notes: THE STEAL DOES NOT NEED ERIETTE TO STAY: it lasts while the Aura is attached, even after she dies. A stolen
 #: notes: commander has not changed zones, so its owner cannot put it back in the command zone.
 #: notes: WITHOUT ERIETTE: Control Magic, Kitnap, Dragonlord Silumgar and In Bolas's Clutches still steal, Chains of Custody still exiles.
-#: notes: Amphibian Downpour, Bound in Gold and Faith's Fetters still shut a creature down.
+#: notes: Amphibian Downpour, Bound in Gold and Faith's Fetters still shut a creature down, and Minimus Containment turns
+#: notes: any nonland permanent into a plain Treasure.
 #: notes: STEALS THAT TARGET NOTHING: an Aura that enters without being cast is attached to anything it can legally
-#: notes: enchant, so it gets past hexproof and ward (not protection). Estrid's Invocation, Copy Enchantment and Mirrormade as a copy of
+#: notes: enchant, so it gets past hexproof and ward (not protection). Estrid's Invocation and Copy Enchantment as a copy of
 #: notes: an Aura, Extravagant Replication's token of one, and Starfield of Nyx, Sun Titan and Sevinne's Reclamation
 #: notes: returning one all do this. A Replication copy of Control Magic or Kitnap steals without Eriette.
 #: notes: Estrid's Invocation can leave and return each upkeep to take something better.
@@ -46,6 +47,9 @@
 #: notes: SILUMGAR: Thassa and Restoration Angel can keep what he stole for good, or blink him for a new target.
 #: notes: SWORDS TO PLOWSHARES AND TALISMAN OF DOMINANCE STAY, agreed with the owner: with Fatal Push gone, Swords is the
 #: notes: cheapest answer before Eriette, and each Talisman is worth about 2.4 points on casting her on turn four.
+#: notes: TWO MORE SWAPS 2026-12-31, after the whole board was regraded. PATH TO EXILE is the second one-mana exile.
+#: notes: MINIMUS CONTAINMENT answers a commander before Eriette lands; with her the Treasure is yours, and spending it
+#: notes: removes the card for good.
 #: notes: LANDS ARE SAFE FROM ERIETTE: only In Bolas's Clutches can take one, by its own text. Imprisoned
 #: notes: in the Moon is left out because its target is a land by the time Eriette looks. Contract tokens from Scriv have mana value 0.
 #: notes: LANDS: 34 plus Glasswing Grace, Sink into Stupor and Witch Enchanter, which can be played as lands. The three
@@ -57,7 +61,7 @@
 # Auras that steal with Eriette
 1 Feather of Flight (BLB) 13
 1 Rousing Read (M21) 67
-1 Curator's Ward (DOM) 49
+1 Minimus Containment (AFR) 24
 1 Minion's Return (THB) 104
 1 Pariah (OTP) 5
 1 Demonic Embrace (M21) 95
@@ -83,7 +87,6 @@
 # Copies and returns, each a second steal
 1 Estrid's Invocation (MH3) 269
 1 Copy Enchantment (WOT) 16
-1 Mirrormade (ELD) 55
 1 Starfield of Nyx (PIO) 36
 1 Sevinne's Reclamation (MH3) 267
 1 Empress Galina (SDS) 6
@@ -124,6 +127,7 @@
 1 Witch Enchanter // Witch-Blessed Meadow (MH3) 239
 1 Cyclonic Rift (SOA) 14
 1 Swan Song (HA3) 9
+1 Path to Exile (MAR) 47
 
 # Ramp
 1 Arcane Signet (FRC) 20
@@ -172,6 +176,5 @@
 #~ +Enduring Curiosity | BENCH (builder strings-attached): benched on the board
 #~ +Gift of Orzhova | BENCH (builder strings-attached): benched on the board
 #~ +Lay Claim | BENCH (builder strings-attached): benched on the board
-#~ +Minimus Containment | BENCH (builder strings-attached): benched on the board
 #~ +Protean Thaumaturge | BENCH (builder strings-attached): benched on the board
 #~ +Unholy Indenture | BENCH (builder strings-attached): benched on the board
