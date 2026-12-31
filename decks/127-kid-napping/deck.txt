@@ -15,7 +15,7 @@
 #: notes: DRAFTED 2026-12-30 at the owner's request, second of four (Hylda, Goatnapper, Eriette, Jackal). The name: a
 #: notes: kid is a young goat.
 #: notes: HOW IT WORKS: each Goat you control takes {1} off the generic part of every spell. Changelings are Goats and
-#: notes: Goblins at once, so Goblin Chieftain, Goblin Warchief, Goblin Matron and Muxus all count them.
+#: notes: Goblins at once, so Goblin Chieftain, Goblin Warchief and Goblin Matron all count them.
 #: notes: THE STEAL LOOP: tap the commander, a creature becomes a Goat forever and Goatnap ({2}{R}, itself discounted)
 #: notes: goes to hand; Goatnap a Goat for +3/+0 and haste, attack, then sacrifice it. Outlets that repeat: Woe Strider,
 #: notes: Goblin Bombardment, Yawgmoth, Warren Soultrader, Rakdos, Phyrexian Tower. Pointing the commander at your own
@@ -24,7 +24,7 @@
 #: notes: another Goat and another Goatnap. With two Goats out it costs {R}. Each round needs a new non-Goat creature to
 #: notes: target: Young Pyromancer, Stormsplitter, Frontline Heroism, Rite of the Dragoncaller and Iron Man each make one
 #: notes: per cast. Birgi, Storm-Kiln Artist, The Vision and Scarlet Witch or Urabrask pays for each cast, so one of each
-#: notes: half with two Goats out never ends. General Kreat, Urabrask or Goblin Bombardment turns it into damage, and
+#: notes: half with two Goats out never ends. General Kreat, Purphoros, Urabrask or Goblin Bombardment turns it into damage, and
 #: notes: Stormsplitter's copies attack with haste.
 #: notes: Goatnap on Zada copies itself for every other creature: all untap, and each Goat gets +3/+0.
 #: notes: In a goldfish run with no opposing removal the deck averages about 13 Goats on turn nine, and the endless loop
@@ -49,6 +49,10 @@
 #: notes: Academy Instructor and Sedgemoor Witch are two more body makers. In a goldfish run with no opposing removal
 #: notes: these took the loop with a way to win by turn nine from 29% of games to 37%. The same run gave nothing for
 #: notes: more haste or more steal spells.
+#: notes: TWO MORE THE SAME DAY: Wiccan, Young Avenger for Vanquisher's Banner (a card to play from each noncreature
+#: notes: spell, two mana cheaper; the card advantage count does not see it) and Purphoros, God of the Forge for Muxus
+#: notes: (Muxus had 14 Goblins to find, under one hit on average). The same run went from 37% to 42% of games won by
+#: notes: turn nine. Longshot, Rebel Bowman tested about level with Purphoros but dies to ordinary removal.
 
 # Commander
 1 The Grand Goatnapper (YECL) 20
@@ -78,7 +82,7 @@
 1 Goblin Chieftain (JMP) 324
 1 Goblin Warchief (DOM) 130
 1 Goblin Matron (HA1) 11
-1 Muxus, Goblin Grandee (JMP) 24
+1 Purphoros, God of the Forge (FCA) 14
 1 Warren Soultrader (MH3) 110
 1 Swiftfoot Boots (BRR) 58
 1 Thousand-Year Elixir (LRW) 263
@@ -97,7 +101,7 @@
 1 Overwhelming Forces (OTP) 17
 1 Cityscape Leveler (BRO) 233
 1 Emrakul, the World Anew (MH3) 6
-1 Vanquisher's Banner (XLN) 251
+1 Wiccan, Young Avenger (MSC) 557
 1 Emrakul, the Exigent Doom (FRA) 1
 1 Urabrask // The Great Work (MOM) 169
 1 Frontline Heroism (J25) 15

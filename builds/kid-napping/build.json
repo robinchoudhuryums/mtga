@@ -748,6 +748,16 @@
    "name": "Roaming Throne",
    "pile": "G",
    "src": "added"
+  },
+  {
+   "name": "Vanquisher's Banner",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Muxus, Goblin Grandee",
+   "pile": "G",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -928,9 +938,9 @@
   },
   "Chronicle of Victory": {
    "group": "Attack bonuses",
-   "text": "Naming Goat gives every changeling +2/+2, first strike and trample and draws a card from each one cast. Vanquisher's Banner does most of this for one mana less.",
+   "text": "Naming Goat gives every changeling +2/+2, first strike and trample and draws a card from each one cast. Six mana, and the cheaper Vanquisher's Banner was already cut for being too slow.",
    "graded_at": {
-    "127": "ee9808094efc"
+    "127": "ce7d5109a862"
    }
   },
   "Bloodline Bidding": {
@@ -1117,16 +1127,16 @@
   },
   "Zada, Hedron Grinder": {
    "group": "",
-   "text": "In the deck. Goatnap aimed at Zada copies itself for each other creature: everything untaps, gains haste, and each Goat gets +3/+0. Goblin Matron and Muxus find Zada.",
+   "text": "In the deck. Goatnap aimed at Zada copies itself for each other creature: everything untaps, gains haste, and each Goat gets +3/+0. Goblin Matron finds Zada.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "ce7d5109a862"
    }
   },
   "Guttersnipe": {
    "group": "Payoffs for the Goatnap loop",
-   "text": "Cut on 2026-12-31 for Academy Instructor. It deals 2 for each Goatnap but does little before the loop is running. Longshot and Purphoros do the same job better.",
+   "text": "Cut on 2026-12-31 for Academy Instructor. It deals 2 for each Goatnap but does little before the loop is running. Purphoros, now in the deck, does the same job better.",
    "graded_at": {
-    "127": "4e00387fffc6"
+    "127": "ce7d5109a862"
    }
   },
   "Dictate of Erebos": {
@@ -1250,9 +1260,9 @@
   },
   "Munitions Expert": {
    "group": "Removal",
-   "text": "In the deck. Removal on a body with flash. The damage counts every Goblin, and changelings and the commander are Goblins. Goblin Matron and Muxus both find it.",
+   "text": "In the deck. Removal on a body with flash. The damage counts every Goblin, and changelings and the commander are Goblins. Goblin Matron finds it.",
    "graded_at": {
-    "127": "9ecf0e9839f6"
+    "127": "ce7d5109a862"
    }
   },
   "Tempestra, Dame of Games": {
@@ -1271,9 +1281,9 @@
   },
   "Siege-Gang Commander": {
    "group": "Bodies for the Goatnap loop",
-   "text": "Four bodies for five mana, {R}{R} with three Goats, and all four are fresh creatures for the commander to mark. Muxus can put it into play. The sacrifice ability takes only Goblins.",
+   "text": "Four bodies for five mana, {R}{R} with three Goats, and all four are fresh creatures for the commander to mark. With Purphoros out they deal 8 damage as they enter. The sacrifice ability takes only Goblins.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "ce7d5109a862"
    }
   },
   "Krenko, Tin Street Kingpin": {
@@ -1635,23 +1645,23 @@
   },
   "Wiccan, Young Avenger": {
    "group": "Finding cards",
-   "text": "Each noncreature spell gives you one more card to play until your next end step, so every Goatnap finds more fuel. It costs less than Vanquisher's Banner and draws from the spells this deck casts most.",
+   "text": "In the deck. Each noncreature spell gives you one more card to play until your next end step, so every Goatnap finds more fuel.",
    "graded_at": {
-    "127": "4e00387fffc6"
+    "127": "ce7d5109a862"
    }
   },
   "Purphoros, God of the Forge": {
    "group": "Payoffs for the Goatnap loop",
-   "text": "Two damage for each creature that enters: Goats, Goblins and tokens alike, so it works without the loop and also ends it. It is indestructible, so most removal does not touch it.",
+   "text": "In the deck. Two damage for each creature that enters: Goats, Goblins and tokens alike, so it works without the loop and also ends it. It is indestructible, so most removal does not touch it.",
    "graded_at": {
-    "127": "4e00387fffc6"
+    "127": "ce7d5109a862"
    }
   },
   "Longshot, Rebel Bowman": {
    "group": "Payoffs for the Goatnap loop",
-   "text": "Two damage per noncreature spell and {1} off each one, so Goatnap costs {R} with a single Goat out. About as good as Purphoros in testing, but easier to kill.",
+   "text": "Two damage per noncreature spell and {1} off each one, so Goatnap costs {R} with a single Goat out. A second damage source beside Purphoros, about as good in testing but easier to kill.",
    "graded_at": {
-    "127": "4e00387fffc6"
+    "127": "ce7d5109a862"
    }
   },
   "Lithoform Engine": {
@@ -1719,9 +1729,9 @@
   },
   "Professor Onyx": {
    "group": "Payoffs for the Goatnap loop",
-   "text": "Drains 2 for each Goatnap and each copy. Six mana with two black for a job that Purphoros and Longshot do at four.",
+   "text": "Drains 2 for each Goatnap and each copy. Six mana with two black, for a job Purphoros already does at four.",
    "graded_at": {
-    "127": "4e00387fffc6"
+    "127": "ce7d5109a862"
    }
   },
   "Kari Zev's Expertise": {
@@ -1764,6 +1774,20 @@
    "text": "Cut for Sedgemoor Witch. Four mana, and it doubles only the triggers of creatures of the one type you name, so your body makers count only once they are Goats.",
    "graded_at": {
     "127": "4e00387fffc6"
+   }
+  },
+  "Vanquisher's Banner": {
+   "group": "Cut on 2026-12-31",
+   "text": "Cut for Wiccan. Five mana, and it draws only from creature spells of the type you name, cast after it.",
+   "graded_at": {
+    "127": "ce7d5109a862"
+   }
+  },
+  "Muxus, Goblin Grandee": {
+   "group": "Cut on 2026-12-31",
+   "text": "Cut for Purphoros. Only 14 cards in the deck were Goblins it could put into play, so it found fewer than one on average.",
+   "graded_at": {
+    "127": "ce7d5109a862"
    }
   }
  },
@@ -2146,6 +2170,101 @@
     "Yawgmoth, Thran Physician",
     "Young Pyromancer",
     "Zada, Hedron Grinder"
+   ],
+   "ce7d5109a862": [
+    "Academy Instructor",
+    "Arcane Signet",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Bitter Triumph",
+    "Black Market Connections",
+    "Blackcleave Cliffs",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bloodstained Mire",
+    "Cavern of Souls",
+    "Changeling Wayfinder",
+    "Cityscape Leveler",
+    "Command Tower",
+    "Coveted Prize",
+    "Diabolic Intent",
+    "Dragonskull Summit",
+    "Emrakul, the Exigent Doom",
+    "Emrakul, the World Anew",
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "Faceless Agent",
+    "Fell the Profane // Fell Mire",
+    "Firdoch Core",
+    "Frantic Scapegoat",
+    "Frontline Heroism",
+    "General Kreat, the Boltbringer",
+    "Goblin Bombardment",
+    "Goblin Chieftain",
+    "Goblin Matron",
+    "Goblin Warchief",
+    "Graveshifter",
+    "Grub's Command",
+    "Haunted Ridge",
+    "Howlsquad Heavy",
+    "Infernal Grasp",
+    "Iron Man, Tony Stark",
+    "Jeska's Will",
+    "Krenko, Mob Boss",
+    "Lightning Bolt",
+    "Lightning Greaves",
+    "Malakir Rebirth // Malakir Mire",
+    "Mana Confluence",
+    "Marvin, Murderous Mimic",
+    "Maskwood Nexus",
+    "Mayhem Devil",
+    "Mount Doom",
+    "Mountain",
+    "Munitions Expert",
+    "Mutavault",
+    "Overwhelming Forces",
+    "Paradox Engine",
+    "Patchwork Banner",
+    "Phyrexian Tower",
+    "Polluted Delta",
+    "Portal to Phyrexia",
+    "Purphoros, God of the Forge",
+    "Rakdos Signet",
+    "Rakdos, the Muscle",
+    "Raucous Theater",
+    "Reflecting Pool",
+    "Rite of the Dragoncaller",
+    "Scalding Tarn",
+    "Sedgemoor Witch",
+    "Smoldering Marsh",
+    "Sokenzan, Crucible of Defiance",
+    "Song-Mad Treachery // Song-Mad Ruins",
+    "Soulstone Sanctuary",
+    "Starting Town",
+    "Storm-Kiln Artist",
+    "Stormsplitter",
+    "Sulfurous Springs",
+    "Swamp",
+    "Swiftfoot Boots",
+    "Takenuma, Abandoned Mire",
+    "Talisman of Indulgence",
+    "Tempestra, Dame of Games",
+    "Terminate",
+    "The Grand Goatnapper",
+    "The One Ring",
+    "The Vision and Scarlet Witch",
+    "Thousand-Year Elixir",
+    "Three Tree City",
+    "Three Tree Mascot",
+    "Universal Automaton",
+    "Urabrask // The Great Work",
+    "Verdant Catacombs",
+    "Warren Soultrader",
+    "Wiccan, Young Avenger",
+    "Woe Strider",
+    "Wooded Foothills",
+    "Yawgmoth, Thran Physician",
+    "Young Pyromancer",
+    "Zada, Hedron Grinder"
    ]
   }
  },
@@ -2303,7 +2422,7 @@
   "Chronicle of Victory": {
    "G": {
     "m": "★",
-    "graded_at": "ee9808094efc"
+    "graded_at": "ce7d5109a862"
    }
   },
   "Bloodline Bidding": {
@@ -2465,13 +2584,13 @@
   "Zada, Hedron Grinder": {
    "G": {
     "m": "★★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "ce7d5109a862"
    }
   },
   "Guttersnipe": {
    "G": {
     "m": "★",
-    "graded_at": "4e00387fffc6"
+    "graded_at": "ce7d5109a862"
    }
   },
   "Dictate of Erebos": {
@@ -2579,7 +2698,7 @@
   "Munitions Expert": {
    "G": {
     "m": "★★★",
-    "graded_at": "9ecf0e9839f6"
+    "graded_at": "ce7d5109a862"
    }
   },
   "Tempestra, Dame of Games": {
@@ -2597,7 +2716,7 @@
   "Siege-Gang Commander": {
    "G": {
     "m": "★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "ce7d5109a862"
    }
   },
   "Krenko, Tin Street Kingpin": {
@@ -2909,19 +3028,19 @@
   "Wiccan, Young Avenger": {
    "G": {
     "m": "★★★",
-    "graded_at": "4e00387fffc6"
+    "graded_at": "ce7d5109a862"
    }
   },
   "Purphoros, God of the Forge": {
    "G": {
     "m": "★★★",
-    "graded_at": "4e00387fffc6"
+    "graded_at": "ce7d5109a862"
    }
   },
   "Longshot, Rebel Bowman": {
    "G": {
     "m": "★★",
-    "graded_at": "4e00387fffc6"
+    "graded_at": "ce7d5109a862"
    }
   },
   "Lithoform Engine": {
@@ -2981,7 +3100,7 @@
   "Professor Onyx": {
    "G": {
     "m": "★",
-    "graded_at": "4e00387fffc6"
+    "graded_at": "ce7d5109a862"
    }
   },
   "Kari Zev's Expertise": {
@@ -3018,6 +3137,18 @@
    "G": {
     "m": "★",
     "graded_at": "4e00387fffc6"
+   }
+  },
+  "Vanquisher's Banner": {
+   "G": {
+    "m": "★",
+    "graded_at": "ce7d5109a862"
+   }
+  },
+  "Muxus, Goblin Grandee": {
+   "G": {
+    "m": "★",
+    "graded_at": "ce7d5109a862"
    }
   }
  }
