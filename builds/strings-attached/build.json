@@ -638,9 +638,9 @@
   },
   "Psemilla, Meletian Poet": {
    "group": "Aura payoffs",
-   "text": "A 2/2 for the first enchantment you cast each turn. The Nymph is an enchantment itself, so it also draws with Entity Tracker, makes a Pegasus with Archon of Sun's Grace and goads with Killian. The bodies block early and pay for convoke.",
+   "text": "In the deck. A 2/2 for the first enchantment you cast each turn. The Nymph is an enchantment itself, so it also draws with Entity Tracker, makes a Pegasus with Archon of Sun's Grace and goads with Killian. The bodies block early and pay for convoke.",
    "graded_at": {
-    "128": "acbc1124127d"
+    "128": "1454909aae85"
    }
   },
   "Hallowed Haunting": {
@@ -659,9 +659,9 @@
   },
   "Danitha Capashen, Paragon": {
    "group": "Aura payoffs",
-   "text": "A discount on every Aura with first strike, vigilance and lifelink on the body. The sixth discount, and the first to add.",
+   "text": "In the deck. {1} off every Aura, with first strike, vigilance and lifelink on the body. She took the slot of a plainer discount creature.",
    "graded_at": {
-    "128": "ece728fba401"
+    "128": "1454909aae85"
    }
   },
   "Hateful Eidolon": {
@@ -736,9 +736,9 @@
   },
   "Dovin's Veto": {
    "group": "",
-   "text": "Two mana to stop a board wipe or an answer to Eriette, and it cannot be countered. The first counterspell to add now that Counterspell is out.",
+   "text": "In the deck. Two mana to stop a board wipe or an answer to Eriette, and it cannot be countered.",
    "graded_at": {
-    "128": "acbc1124127d"
+    "128": "1454909aae85"
    }
   },
   "Path to Exile": {
@@ -757,9 +757,9 @@
   },
   "Dragonlord Silumgar": {
    "group": "Answers",
-   "text": "Steals a creature or planeswalker of any size with a 3/5 flier attached. Six mana, and the steal ends if it dies.",
+   "text": "In the deck. Steals a creature or planeswalker of any size with a 3/5 flier attached. The steal ends if he dies, but Thassa or Restoration Angel can keep the creature for good, or blink him for a new target.",
    "graded_at": {
-    "128": "ece728fba401"
+    "128": "1454909aae85"
    }
   },
   "Damn": {
@@ -911,9 +911,9 @@
   },
   "Arna Kennerüd, Skycaptain": {
    "group": "Aura payoffs",
-   "text": "She does not have to attack. Whenever any creature wearing one of your Auras attacks, she copies each nontoken Aura on it, so Rousing Read, Lofty Dreams, Astral Wingspan and Sage's Reverie draw again and Robotics Mastery makes two more Robots, every attack. Flying, lifelink and a ward. Five mana in three colours.",
+   "text": "In the deck. She does not have to attack. Whenever any creature wearing one of your Auras attacks, she copies each nontoken Aura on it, so Rousing Read, Lofty Dreams, Astral Wingspan and Sage's Reverie draw again and Robotics Mastery makes two more Robots, every attack.",
    "graded_at": {
-    "128": "acbc1124127d"
+    "128": "1454909aae85"
    }
   },
   "Mothlight Processionist": {
@@ -1270,6 +1270,105 @@
     "Watery Grave",
     "Windswept Heath",
     "Witch Enchanter // Witch-Blessed Meadow"
+   ],
+   "1454909aae85": [
+    "Adarkar Wastes",
+    "Alela, Artful Provocateur",
+    "Alseid of Life's Bounty",
+    "Amphibian Downpour",
+    "Angelic Destiny",
+    "Arcane Signet",
+    "Archon of Sun's Grace",
+    "Arna Kennerüd, Skycaptain",
+    "Astral Wingspan",
+    "Born to Drive",
+    "Bound in Gold",
+    "Brightclimb Pathway // Grimclimb Pathway",
+    "Caves of Koilos",
+    "Chains of Custody",
+    "Command Tower",
+    "Concealed Courtyard",
+    "Control Magic",
+    "Copy Enchantment",
+    "Curator's Ward",
+    "Cyclonic Rift",
+    "Danitha Capashen, Paragon",
+    "Darkslick Shores",
+    "Demonic Embrace",
+    "Deserted Beach",
+    "Dovin's Veto",
+    "Dragonlord Silumgar",
+    "Empress Galina",
+    "Enlightened Tutor",
+    "Entity Tracker",
+    "Eriette of the Charmed Apple",
+    "Eriette, the Beguiler",
+    "Estrid's Invocation",
+    "Extravagant Replication",
+    "Faith's Fetters",
+    "Feather of Flight",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Fractured Identity",
+    "Glacial Fortress",
+    "Glasswing Grace // Age-Graced Chapel",
+    "Gloomlake Verge",
+    "Godless Shrine",
+    "Hallowed Fountain",
+    "Heliod's Pilgrim",
+    "Hengegate Pathway // Mistgate Pathway",
+    "In Bolas's Clutches",
+    "Inquisitive Glimmer",
+    "Island",
+    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+    "Killian, Decisive Mentor",
+    "Kitnap",
+    "Kor Spiritdancer",
+    "Light-Paws, Emperor's Voice",
+    "Lofty Dreams",
+    "Mana Confluence",
+    "Marsh Flats",
+    "Minion's Return",
+    "Mirrormade",
+    "Mother of Runes",
+    "Mothlight Processionist",
+    "Pariah",
+    "Pearl-Ear, Imperial Advisor",
+    "Phyrexian Tower",
+    "Plains",
+    "Plaza of Heroes",
+    "Polluted Delta",
+    "Prismatic Vista",
+    "Psemilla, Meletian Poet",
+    "Raffine's Tower",
+    "Reflecting Pool",
+    "Restoration Angel",
+    "Robotics Mastery",
+    "Rousing Read",
+    "Sage's Reverie",
+    "Seachrome Coast",
+    "Sevinne's Reclamation",
+    "Sheltered by Ghosts",
+    "Sink into Stupor",
+    "Sram, Senior Edificer",
+    "Starfield Mystic",
+    "Starfield of Nyx",
+    "Starting Town",
+    "Sun Titan",
+    "Swamp",
+    "Swan Song",
+    "Swords to Plowshares",
+    "Talisman of Dominance",
+    "Talisman of Hierarchy",
+    "Talisman of Progress",
+    "Teferi, Time Raveler",
+    "Thassa, Deep-Dwelling",
+    "Transcendent Envoy",
+    "Underground River",
+    "Verdant Catacombs",
+    "Watery Grave",
+    "Windswept Heath",
+    "Witch Enchanter // Witch-Blessed Meadow"
    ]
   }
  },
@@ -1427,7 +1526,7 @@
   "Psemilla, Meletian Poet": {
    "E": {
     "m": "★★",
-    "graded_at": "ece728fba401"
+    "graded_at": "1454909aae85"
    }
   },
   "Hallowed Haunting": {
@@ -1445,7 +1544,7 @@
   "Danitha Capashen, Paragon": {
    "E": {
     "m": "★★",
-    "graded_at": "ece728fba401"
+    "graded_at": "1454909aae85"
    }
   },
   "Hateful Eidolon": {
@@ -1511,7 +1610,7 @@
   "Dovin's Veto": {
    "E": {
     "m": "★★",
-    "graded_at": "acbc1124127d"
+    "graded_at": "1454909aae85"
    }
   },
   "Path to Exile": {
@@ -1529,7 +1628,7 @@
   "Dragonlord Silumgar": {
    "E": {
     "m": "★★",
-    "graded_at": "ece728fba401"
+    "graded_at": "1454909aae85"
    }
   },
   "Damn": {
@@ -1661,7 +1760,7 @@
   "Arna Kennerüd, Skycaptain": {
    "E": {
     "m": "★★",
-    "graded_at": "acbc1124127d"
+    "graded_at": "1454909aae85"
    }
   },
   "Mothlight Processionist": {

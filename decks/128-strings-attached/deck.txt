@@ -10,17 +10,17 @@
 #: archetype: bonus. The Aura's printed mana value sets what it can take, so discounts and convoke are the best mana.
 #: archetype: DISTINCT from deck 98 (Esper Brawl, G'raha Tia), which runs her as one payoff among Hero tokens, and from
 #: archetype: deck 117 (Calix, green-white), which copies its own enchantments.
-#: protect: Lofty Dreams; Astral Wingspan; Amphibian Downpour; Thassa, Deep-Dwelling; Restoration Angel; Starfield of Nyx; Estrid's Invocation; Sun Titan; Mothlight Processionist; Katilda, Dawnhart Martyr; Chains of Custody; Sevinne's Reclamation; Empress Galina; Light-Paws, Emperor's Voice
+#: protect: Lofty Dreams; Astral Wingspan; Amphibian Downpour; Thassa, Deep-Dwelling; Restoration Angel; Starfield of Nyx; Estrid's Invocation; Sun Titan; Mothlight Processionist; Katilda, Dawnhart Martyr; Chains of Custody; Sevinne's Reclamation; Empress Galina; Light-Paws, Emperor's Voice; Arna Kennerüd, Skycaptain; Dragonlord Silumgar
 #: tier: B — PROVISIONAL, unplayed. The measured floor is A, on interaction and card advantage. Held at B because the
 #: tier: bonus Auras steal nothing while the commander is off the battlefield, most of the answers work only at sorcery
 #: tier: speed, Cyclonic Rift is the only sweeper, and every Aura steal ends if the Aura is destroyed. Re-grade after real games.
 #: notes: DRAFTED 2026-12-30 at the owner's request, third of four (Hylda, Goatnapper, Eriette, Jackal).
-#: notes: THE STEALS: 22 Auras can go on an opponent's permanent. By mana value: one at 2, eight at 3, seven at 4, five
+#: notes: THE STEALS: 19 Auras can go on an opponent's permanent. By mana value: one at 2, eight at 3, five at 4, four
 #: notes: at 5, one at 6; Katilda adds one more at 3 from the graveyard. Any of them takes a token (mana value 0). Curator's
 #: notes: Ward, Bound in Gold, Faith's Fetters and In Bolas's Clutches take any nonland permanent; Born to Drive takes artifacts.
 #: notes: THE STEAL DOES NOT NEED ERIETTE TO STAY: it lasts while the Aura is attached, even after she dies. A stolen
 #: notes: commander has not changed zones, so its owner cannot put it back in the command zone.
-#: notes: WITHOUT ERIETTE: Control Magic, Kitnap, Enthralling Hold and In Bolas's Clutches still steal, Chains of Custody still exiles.
+#: notes: WITHOUT ERIETTE: Control Magic, Kitnap, Dragonlord Silumgar and In Bolas's Clutches still steal, Chains of Custody still exiles.
 #: notes: Amphibian Downpour, Bound in Gold and Faith's Fetters still shut a creature down.
 #: notes: STEALS THAT TARGET NOTHING: an Aura that enters without being cast is attached to anything it can legally
 #: notes: enchant, so it gets past hexproof and ward (not protection). Estrid's Invocation, Copy Enchantment and Mirrormade as a copy of
@@ -40,6 +40,12 @@
 #: notes: legendary permanent for good, so play her behind Mother of Runes. PARIAH on a creature the opponent still
 #: notes: controls makes it absorb their own attack. GREATER AURAMANCY was cut because its shroud stops Thassa,
 #: notes: Restoration Angel and Mother of Runes from targeting your stolen creatures.
+#: notes: FIVE SWAPS 2026-12-31, from the owner's board marks. ARNA does not have to attack: whenever a creature wearing one
+#: notes: of your Auras attacks, she copies each nontoken Aura on it, so Rousing Read, Lofty Dreams and Sage's Reverie draw
+#: notes: again. PSEMILLA'S Nymph is an enchantment, so it triggers Entity Tracker, Archon of Sun's Grace and Killian.
+#: notes: SILUMGAR: Thassa and Restoration Angel can keep what he stole for good, or blink him for a new target.
+#: notes: SWORDS TO PLOWSHARES AND TALISMAN OF DOMINANCE STAY, agreed with the owner: with Fatal Push gone, Swords is the
+#: notes: cheapest answer before Eriette, and each Talisman is worth about 2.4 points on casting her on turn four.
 #: notes: LANDS ARE SAFE FROM ERIETTE: only In Bolas's Clutches can take one, by its own text. Imprisoned
 #: notes: in the Moon is left out because its target is a land by the time Eriette looks. Contract tokens from Scriv have mana value 0.
 #: notes: LANDS: 34 plus Glasswing Grace, Sink into Stupor and Witch Enchanter, which can be played as lands. The three
@@ -59,8 +65,6 @@
 1 Katilda, Dawnhart Martyr // Katilda's Rising Dawn (VOW) 21
 1 Amphibian Downpour (MH3) 51
 1 Bound in Gold (KHM) 5
-1 On Serra's Wings (DOM) 28
-1 Take Flight (BRO) 65
 1 Angelic Destiny (FDN) 565
 1 Sage's Reverie (PIO) 324
 1 Faith's Fetters (J25) 195
@@ -69,10 +73,10 @@
 1 Robotics Mastery (SPM) 41
 1 Glasswing Grace // Age-Graced Chapel (MH3) 254
 
-# Control Auras, which steal without her
+# Control Auras and Silumgar, which steal without her
 1 Control Magic (AA2) 3
 1 Kitnap (BLB) 53
-1 Enthralling Hold (M21) 49
+1 Dragonlord Silumgar (PIO) 220
 1 In Bolas's Clutches (DOM) 54
 1 Extravagant Replication (FDN) 154
 
@@ -97,13 +101,15 @@
 1 Alela, Artful Provocateur (ELD) 324
 1 Archon of Sun's Grace (J25) 167
 1 Transcendent Envoy (THB) 40
-1 Hero of Iroas (PIO) 16
+1 Danitha Capashen, Paragon (J25) 59
 1 Inquisitive Glimmer (DSK) 217
 1 Starfield Mystic (J25) 260
 1 Pearl-Ear, Imperial Advisor (MH3) 39
 1 Enlightened Tutor (MIR) 14
 1 Heliod's Pilgrim (THB) 20
 1 Mothlight Processionist (YDSK) 3
+1 Arna Kennerüd, Skycaptain (MH3) 178
+1 Psemilla, Meletian Poet (J25) 31
 
 # Protection and answers
 1 Sheltered by Ghosts (DSK) 30
@@ -113,7 +119,7 @@
 1 Teferi, Time Raveler (WAR) 221
 1 Swords to Plowshares (FIC) 256
 1 Fractured Identity (OTP) 45
-1 Fatal Push (FCA) 9
+1 Dovin's Veto (FCA) 51
 1 Sink into Stupor (MH3) 241
 1 Witch Enchanter // Witch-Blessed Meadow (MH3) 239
 1 Cyclonic Rift (SOA) 14
@@ -157,3 +163,15 @@
 3 Plains (TRK) 317
 2 Island (TRK) 319
 1 Swamp (TRK) 321
+
+#~ +Archon of the Wild Rose | BENCH (builder strings-attached): benched on the board
+#~ +Cathar's Call | BENCH (builder strings-attached): benched on the board
+#~ +Clever Impersonator | BENCH (builder strings-attached): benched on the board
+#~ +Cloudshift | BENCH (builder strings-attached): benched on the board
+#~ +Damn | BENCH (builder strings-attached): benched on the board
+#~ +Enduring Curiosity | BENCH (builder strings-attached): benched on the board
+#~ +Gift of Orzhova | BENCH (builder strings-attached): benched on the board
+#~ +Lay Claim | BENCH (builder strings-attached): benched on the board
+#~ +Minimus Containment | BENCH (builder strings-attached): benched on the board
+#~ +Protean Thaumaturge | BENCH (builder strings-attached): benched on the board
+#~ +Unholy Indenture | BENCH (builder strings-attached): benched on the board
