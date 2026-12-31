@@ -1,0 +1,1800 @@
+{
+ "schema": 1,
+ "title": "Strings Attached",
+ "decks": [
+  {
+   "key": "E",
+   "id": "128",
+   "label": "Eriette"
+  }
+ ],
+ "piles": [
+  {
+   "key": "E",
+   "label": "Not in the deck",
+   "deck": "E",
+   "intro": ""
+  },
+  {
+   "key": "N",
+   "label": "Doesn't fit",
+   "deck": null,
+   "intro": ""
+  }
+ ],
+ "groups": {},
+ "cards": [
+  {
+   "name": "Clever Impersonator",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Confiscate",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Minimus Containment",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Coerced to Kill",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Duskmourn's Domination",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Gift of Orzhova",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Knightly Valor",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Squire's Devotion",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Cathar's Call",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Tamiyo's Compleation",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Celestial Archon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Intercessor's Arrest",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Tractor Beam",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Angelic Reward",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Grafted Identity",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Gryff's Boon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Bound by Moonsilver",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Scriv, the Obligator",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Imprisoned in the Moon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Cloudshift",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "High Market",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Heliod, the Radiant Dawn // Heliod, the Warped Eclipse",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Ghostly Dancers",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Harnessed Snubhorn",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Archon of the Wild Rose",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Psemilla, Meletian Poet",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Hallowed Haunting",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Enduring Curiosity",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Danitha Capashen, Paragon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Hateful Eidolon",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Rhystic Study",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Smothering Tithe",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Esper Sentinel",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mystic Remora",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Necropotence",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Teferi's Protection",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Grand Abolisher",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Kaya's Ghostform",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dovin's Veto",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Path to Exile",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Anguished Unmaking",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dragonlord Silumgar",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Damn",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Hostage Taker",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Void Rend",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Idyllic Tutor",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Open the Armory",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Three Dreams",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Relic of Legends",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Chromatic Lantern",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sevinne's Reclamation",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Extravagant Replication",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mirrorhall Mimic // Ghastly Mimicry",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Brine Comber // Brinebound Gift",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Displacer Kitten",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Yorion, Sky Nomad",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mythos of Illuna",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Binding Geist // Spectral Binding",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Gremlin Tamer",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sigil of the Empty Throne",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Protean Thaumaturge",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Victor, Valgavoth's Seneschal",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Arna Kennerüd, Skycaptain",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Mothlight Processionist",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Chains of Custody",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Faith Unbroken",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Cyclonic Rift",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Empress Galina",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Pariah",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Solitude",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Entrancing Melody",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Lawmage's Binding",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Dreadful Apathy",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Voice of Victory",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Slip Out the Back",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Vampiric Tutor",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Invasion of Theros // Ephara, Ever-Sheltering",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Lay Claim",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Brilliant Restoration",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Counterspell",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Unholy Indenture",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Sigarda's Aid",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Tameshi, Reality Architect",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Greater Auramancy",
+   "pile": "E",
+   "src": "added"
+  },
+  {
+   "name": "Zoetic Glyph",
+   "pile": "E",
+   "src": "added"
+  }
+ ],
+ "reasons": {
+  "Clever Impersonator": {
+   "group": "Second steals",
+   "text": "Enters as a copy of any nonland permanent. As a copy of one of your Auras it attaches to something new with no target, which is another steal; otherwise it copies the best thing on either side.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Confiscate": {
+   "group": "More steal Auras",
+   "text": "Takes any nonland permanent, with or without Eriette. A sixth control Aura, at six mana and with nothing extra on it.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Minimus Containment": {
+   "group": "More steal Auras",
+   "text": "Turns any nonland permanent into a plain Treasure, so it answers a commander or an engine even without Eriette. With her the Treasure is yours.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Coerced to Kill": {
+   "group": "More steal Auras",
+   "text": "Steals without Eriette, but the creature becomes a 1/1 with deathtouch until Thassa or Restoration Angel resets it.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Duskmourn's Domination": {
+   "group": "More steal Auras",
+   "text": "Steals without Eriette. The creature loses its abilities, so it wants Thassa or Restoration Angel to clean it up.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Gift of Orzhova": {
+   "group": "More steal Auras",
+   "text": "Three mana for +1/+1, flying and lifelink on whatever it takes. The next cheap bonus Aura if you want more of them.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Knightly Valor": {
+   "group": "More steal Auras",
+   "text": "Takes something of mana value 5 and leaves a 2/2 behind. It was in the first draft and gave its slot to Fractured Identity.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Squire's Devotion": {
+   "group": "More steal Auras",
+   "text": "A three-mana steal that also leaves a 1/1 with lifelink, which can tap for the convoke Auras.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Cathar's Call": {
+   "group": "More steal Auras",
+   "text": "The stolen creature makes you a 1/1 each turn, and those bodies pay for Lofty Dreams and Astral Wingspan.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Tamiyo's Compleation": {
+   "group": "More steal Auras",
+   "text": "Flash, mana value 4, and it can take an artifact or planeswalker. What it takes has no abilities and stays tapped until Thassa or Restoration Angel resets it.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Celestial Archon": {
+   "group": "More steal Auras",
+   "text": "Seven mana as an Aura for a mana value 5 steal with +4/+4, or a 4/4 flier for five. Flexible but expensive.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Intercessor's Arrest": {
+   "group": "More steal Auras",
+   "text": "The same card as Bound in Gold here. Add it if you want a second Aura that takes any nonland permanent for three.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Tractor Beam": {
+   "group": "More steal Auras",
+   "text": "Steals without Eriette, but the creature stays tapped, so you need Thassa or Restoration Angel to use it.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Angelic Reward": {
+   "group": "More steal Auras",
+   "text": "A large flying bonus and nothing else. Lofty Dreams and Astral Wingspan have the same mana value, cost less and draw a card.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Grafted Identity": {
+   "group": "More steal Auras",
+   "text": "Steals without Eriette, but you sacrifice a creature first, and the deck's creatures are its discounts and card draw.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Gryff's Boon": {
+   "group": "More steal Auras",
+   "text": "Comes back from the graveyard for four mana every time, but at mana value 1 it takes little besides tokens.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Bound by Moonsilver": {
+   "group": "More steal Auras",
+   "text": "It can move to a new creature each turn for a sacrifice, but the last one goes back, so you never gain ground.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Scriv, the Obligator": {
+   "group": "More steal Auras",
+   "text": "The Contract it makes has mana value 0, so with Eriette it only steals tokens. On its own it is a 2/3 flier with deathtouch.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Imprisoned in the Moon": {
+   "group": "Answers",
+   "text": "A strong answer to a commander. Eriette does not take it, because it is a land once the Aura is on.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Cloudshift": {
+   "group": "Keeping what you steal",
+   "text": "One mana at instant speed to keep a stolen creature for good, for example when they try to destroy the Aura. It also resets a creature under Bound in Gold.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "High Market": {
+   "group": "",
+   "text": "Sacrifices a stolen creature before it can go back, and works with Minion's Return. Left out because it makes no coloured mana and Phyrexian Tower already does this.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Heliod, the Radiant Dawn // Heliod, the Warped Eclipse": {
+   "group": "Second steals",
+   "text": "Returns an Aura to your hand. Flipped, it lets you cast every spell at instant speed, including the control Auras.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Ghostly Dancers": {
+   "group": "Second steals",
+   "text": "Returns an Aura to hand and makes a 3/1 flier each time an enchantment enters. Good, but it is a fourth five-drop that does not steal.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Harnessed Snubhorn": {
+   "group": "Second steals",
+   "text": "Returns an Aura straight to the battlefield, but only after it deals combat damage to a player.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Archon of the Wild Rose": {
+   "group": "Aura payoffs",
+   "text": "Your other enchanted creatures become 4/4 fliers, so small stolen creatures and Amphibian Downpour Frogs become real threats. It shrinks the big ones.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Psemilla, Meletian Poet": {
+   "group": "Aura payoffs",
+   "text": "A 2/2 enchantment creature for the first enchantment you cast each turn. The bodies block early and pay for convoke.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Hallowed Haunting": {
+   "group": "Aura payoffs",
+   "text": "A growing Spirit for every enchantment you cast, and flying for the whole team at seven enchantments.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Enduring Curiosity": {
+   "group": "Aura payoffs",
+   "text": "Flash, and every creature that connects draws a card, stolen ones included. It returns as an enchantment when it dies.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Danitha Capashen, Paragon": {
+   "group": "Aura payoffs",
+   "text": "A discount on every Aura with first strike, vigilance and lifelink on the body. The sixth discount, and the first to add.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Hateful Eidolon": {
+   "group": "Aura payoffs",
+   "text": "Draws a card for each of your Auras on a creature that dies, so losing a stolen creature costs you less.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Rhystic Study": {
+   "group": "Card draw",
+   "text": "Draws most turns of a game, and it is an enchantment, so Entity Tracker and Archon of Sun's Grace see it. Left out because turn three wants a creature or a steal.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Smothering Tithe": {
+   "group": "Card draw",
+   "text": "One Treasure a turn at least, and an enchantment. Four mana that does not affect the board the turn it lands.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Esper Sentinel": {
+   "group": "Card draw",
+   "text": "A one-mana body that draws against decks with many noncreature spells.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Mystic Remora": {
+   "group": "Card draw",
+   "text": "Very strong on turn one and weak later in the game.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Necropotence": {
+   "group": "Card draw",
+   "text": "Three black mana, in a deck where black is the smallest colour.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Teferi's Protection": {
+   "group": "Protection",
+   "text": "Everything you control disappears until your next turn with its Auras attached, so no board wipe undoes the steals.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Swiftfoot Boots": {
+   "group": "Protection",
+   "text": "Hexproof for Eriette for one mana, and you can still put your own Auras on her.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Grand Abolisher": {
+   "group": "Protection",
+   "text": "The opponent cannot respond on your turn, which is when most steals happen. Two white mana on turn two is hard here.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Kaya's Ghostform": {
+   "group": "Protection",
+   "text": "Brings Eriette back once if she dies. She can already be recast, so a card that stops the removal is better.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Dovin's Veto": {
+   "group": "",
+   "text": "Two mana to stop a board wipe or an answer to Eriette, and it cannot be countered. The first counterspell to add now that Counterspell is out.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Path to Exile": {
+   "group": "Answers",
+   "text": "A second one-mana exile for the turns before Eriette lands.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Anguished Unmaking": {
+   "group": "Answers",
+   "text": "Exiles any nonland permanent at instant speed, for the threats too large to steal.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Dragonlord Silumgar": {
+   "group": "Answers",
+   "text": "Steals a creature or planeswalker of any size with a 3/5 flier attached. Six mana, and the steal ends if it dies.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Damn": {
+   "group": "Answers",
+   "text": "A two-mana kill or a four-mana board wipe. Left out because the wipe also destroys what you have stolen.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Hostage Taker": {
+   "group": "Answers",
+   "text": "Exiles a creature or artifact and lets you cast it. If you do, it is yours for good.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Void Rend": {
+   "group": "Answers",
+   "text": "Destroys any nonland permanent and cannot be countered, but it needs all three colours on turn three.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Idyllic Tutor": {
+   "group": "",
+   "text": "Finds any enchantment, so it is Extravagant Replication, Starfield of Nyx or a control Aura as needed.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Open the Armory": {
+   "group": "Finding cards",
+   "text": "Two mana for any Aura. Slower than having the steal, but it picks the right size.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Three Dreams": {
+   "group": "Finding cards",
+   "text": "Three Auras for five mana. A strong turn when you are not behind.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Relic of Legends": {
+   "group": "Mana",
+   "text": "A mana rock that lets Eriette and the other legends tap for mana too.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Chromatic Lantern": {
+   "group": "Mana",
+   "text": "Fixes every colour, but the lands already do that, and the discount creatures speed up Auras more.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Sevinne's Reclamation": {
+   "group": "",
+   "text": "In the deck. Returns an Aura of mana value 3 or less onto a new target for three mana, then does it twice for five from the graveyard. Hexproof and ward do not stop it.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Extravagant Replication": {
+   "group": "",
+   "text": "In the deck. A token copy of one of your Auras every upkeep, attached to a new target. A copy of Control Magic or Kitnap steals without Eriette.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Mirrorhall Mimic // Ghastly Mimicry": {
+   "group": "Second steals",
+   "text": "Copies the best creature on either side. Once it dies it comes back as an Aura that steals and copies the stolen creature every upkeep.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Brine Comber // Brinebound Gift": {
+   "group": "Second steals",
+   "text": "A body, a 1/1 flier, then a two-mana Aura from the graveyard that steals at mana value 3 and makes another flier.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Displacer Kitten": {
+   "group": "Second steals",
+   "text": "Each Aura you cast blinks an older one, so Rousing Read or Lofty Dreams draws again, or Restoration Angel keeps another stolen creature. Never point it at the stolen creature itself: that one goes back to its owner.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Yorion, Sky Nomad": {
+   "group": "Second steals",
+   "text": "A 4/5 flier that sends all your Auras out and back at end of turn, so every one draws, triggers and picks a new target. Attack first, because the stolen creatures go home for a moment.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Mythos of Illuna": {
+   "group": "Second steals",
+   "text": "Copies any permanent: an Aura for another steal, or the best creature in play. Mirrormade does most of this for one mana less.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Binding Geist // Spectral Binding": {
+   "group": "Second steals",
+   "text": "A 3/1 body, then a two-mana steal from the graveyard. Brine Comber does the same and leaves fliers.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Katilda, Dawnhart Martyr // Katilda's Rising Dawn": {
+   "group": "",
+   "text": "In the deck. A flying lifelinker as large as your enchantment count. When she dies she can be cast as an Aura that steals and gives the same bonus.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Gremlin Tamer": {
+   "group": "Aura payoffs",
+   "text": "A 1/1 for every enchantment that enters. The tokens block and pay for convoke Auras.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Sigil of the Empty Throne": {
+   "group": "Aura payoffs",
+   "text": "A 4/4 flier for each enchantment you cast. Strong once it is down, but it costs five and changes nothing that turn.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Protean Thaumaturge": {
+   "group": "Aura payoffs",
+   "text": "Becomes a copy of the best creature in play whenever an enchantment enters. Fun, but fragile and it steals nothing.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Victor, Valgavoth's Seneschal": {
+   "group": "Aura payoffs",
+   "text": "Surveils on your first enchantment each turn. The third one puts any graveyard creature into play, which mostly needs Amphibian Downpour.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Arna Kennerüd, Skycaptain": {
+   "group": "Aura payoffs",
+   "text": "Doubles the Auras on every creature that attacks. A strong top end, but five mana in three colours and she must attack to matter.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Mothlight Processionist": {
+   "group": "",
+   "text": "In the deck. Gives every enchantment convoke, so a creature you just stole helps pay for the next Aura. Each enchantment also puts another copy of the Processionist in your hand for the turn.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Chains of Custody": {
+   "group": "",
+   "text": "In the deck. Exiles any nonland permanent, with or without Eriette. Light-Paws fetches it from any Aura of mana value 3 or more.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Faith Unbroken": {
+   "group": "",
+   "text": "The four-mana version of Chains of Custody: it exiles only creatures, but gives +2/+2. It would be the third exile Aura for Light-Paws to fetch.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Cyclonic Rift": {
+   "group": "",
+   "text": "In the deck. Two mana to bounce one thing, seven to bounce the opponent's whole board and nothing you have stolen. The only sweeper here.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Empress Galina": {
+   "group": "",
+   "text": "In the deck. {U}{U} each turn takes a legendary permanent for good. Lead with Mother of Runes so she survives a turn.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Pariah": {
+   "group": "",
+   "text": "In the deck. A three-mana steal that makes the stolen creature take all your damage. Without Eriette, their own creature absorbs their attack.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Solitude": {
+   "group": "Answers",
+   "text": "Exiles a creature at instant speed, for free if needed, with a body that Thassa and Restoration Angel can reuse.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Entrancing Melody": {
+   "group": "Answers",
+   "text": "Takes a creature for good with no Aura attached. You pay its full mana value plus two.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Lawmage's Binding": {
+   "group": "Answers",
+   "text": "Flash, and it locks a creature down without Eriette. A stolen creature stays locked until Thassa or Restoration Angel resets it.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Dreadful Apathy": {
+   "group": "Answers",
+   "text": "Shuts a creature down without Eriette and can exile it later. Bound in Gold covers more for the same price.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Voice of Victory": {
+   "group": "Protection",
+   "text": "The opponent cannot cast spells on your turn, when nearly all your steals happen. Easier to cast on turn two than Grand Abolisher.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Slip Out the Back": {
+   "group": "Protection",
+   "text": "One blue mana saves Eriette, or a stolen creature together with its Auras.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Vampiric Tutor": {
+   "group": "Finding cards",
+   "text": "Any card at instant speed for one mana. Enlightened Tutor already finds most of what matters.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Invasion of Theros // Ephara, Ever-Sheltering": {
+   "group": "Finding cards",
+   "text": "Finds an Aura or Thassa. Heliod's Pilgrim costs the same and leaves a body.",
+   "graded_at": {
+    "128": "ece728fba401"
+   }
+  },
+  "Lay Claim": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Extravagant Replication. Takes any permanent, lands included, without Eriette, and cycles early. Seven mana is a lot.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Brilliant Restoration": {
+   "group": "",
+   "text": "Cut for Sevinne's Reclamation. A huge late turn, but it costs seven mana with four white in a three-colour deck.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Counterspell": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Cyclonic Rift. Bring it back if board wipes keep beating you.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Unholy Indenture": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Pariah. A three-mana steal that keeps the creature when it dies. Minion's Return does this with flash.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Sigarda's Aid": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Mothlight Processionist. Steals at instant speed for one mana, but it does nothing alone.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Tameshi, Reality Architect": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Empress Galina. Returns Auras to the battlefield again and again, at the price of a land each time.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Greater Auramancy": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Chains of Custody. Protects your Auras, but its shroud stops your own Thassa, Restoration Angel and Mother of Runes.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  },
+  "Zoetic Glyph": {
+   "group": "Cut on 2026-12-30",
+   "text": "Cut for Katilda. Takes only artifacts, so it often has no target.",
+   "graded_at": {
+    "128": "acbc1124127d"
+   }
+  }
+ },
+ "snapshots": {
+  "128": {
+   "ece728fba401": [
+    "Adarkar Wastes",
+    "Alela, Artful Provocateur",
+    "Alseid of Life's Bounty",
+    "Amphibian Downpour",
+    "Angelic Destiny",
+    "Arcane Signet",
+    "Archon of Sun's Grace",
+    "Astral Wingspan",
+    "Born to Drive",
+    "Bound in Gold",
+    "Brightclimb Pathway // Grimclimb Pathway",
+    "Brilliant Restoration",
+    "Caves of Koilos",
+    "Command Tower",
+    "Concealed Courtyard",
+    "Control Magic",
+    "Copy Enchantment",
+    "Counterspell",
+    "Curator's Ward",
+    "Darkslick Shores",
+    "Demonic Embrace",
+    "Deserted Beach",
+    "Enlightened Tutor",
+    "Enthralling Hold",
+    "Entity Tracker",
+    "Eriette of the Charmed Apple",
+    "Eriette, the Beguiler",
+    "Estrid's Invocation",
+    "Faith's Fetters",
+    "Fatal Push",
+    "Feather of Flight",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Fractured Identity",
+    "Glacial Fortress",
+    "Glasswing Grace // Age-Graced Chapel",
+    "Gloomlake Verge",
+    "Godless Shrine",
+    "Greater Auramancy",
+    "Hallowed Fountain",
+    "Heliod's Pilgrim",
+    "Hengegate Pathway // Mistgate Pathway",
+    "Hero of Iroas",
+    "In Bolas's Clutches",
+    "Inquisitive Glimmer",
+    "Island",
+    "Killian, Decisive Mentor",
+    "Kitnap",
+    "Kor Spiritdancer",
+    "Lay Claim",
+    "Light-Paws, Emperor's Voice",
+    "Lofty Dreams",
+    "Mana Confluence",
+    "Marsh Flats",
+    "Minion's Return",
+    "Mirrormade",
+    "Mother of Runes",
+    "On Serra's Wings",
+    "Pearl-Ear, Imperial Advisor",
+    "Phyrexian Tower",
+    "Plains",
+    "Plaza of Heroes",
+    "Polluted Delta",
+    "Prismatic Vista",
+    "Raffine's Tower",
+    "Reflecting Pool",
+    "Restoration Angel",
+    "Robotics Mastery",
+    "Rousing Read",
+    "Sage's Reverie",
+    "Seachrome Coast",
+    "Sheltered by Ghosts",
+    "Sigarda's Aid",
+    "Sink into Stupor",
+    "Sram, Senior Edificer",
+    "Starfield Mystic",
+    "Starfield of Nyx",
+    "Starting Town",
+    "Sun Titan",
+    "Swamp",
+    "Swan Song",
+    "Swords to Plowshares",
+    "Take Flight",
+    "Talisman of Dominance",
+    "Talisman of Hierarchy",
+    "Talisman of Progress",
+    "Tameshi, Reality Architect",
+    "Teferi, Time Raveler",
+    "Thassa, Deep-Dwelling",
+    "Transcendent Envoy",
+    "Underground River",
+    "Unholy Indenture",
+    "Verdant Catacombs",
+    "Watery Grave",
+    "Windswept Heath",
+    "Witch Enchanter // Witch-Blessed Meadow",
+    "Zoetic Glyph"
+   ],
+   "acbc1124127d": [
+    "Adarkar Wastes",
+    "Alela, Artful Provocateur",
+    "Alseid of Life's Bounty",
+    "Amphibian Downpour",
+    "Angelic Destiny",
+    "Arcane Signet",
+    "Archon of Sun's Grace",
+    "Astral Wingspan",
+    "Born to Drive",
+    "Bound in Gold",
+    "Brightclimb Pathway // Grimclimb Pathway",
+    "Caves of Koilos",
+    "Chains of Custody",
+    "Command Tower",
+    "Concealed Courtyard",
+    "Control Magic",
+    "Copy Enchantment",
+    "Curator's Ward",
+    "Cyclonic Rift",
+    "Darkslick Shores",
+    "Demonic Embrace",
+    "Deserted Beach",
+    "Empress Galina",
+    "Enlightened Tutor",
+    "Enthralling Hold",
+    "Entity Tracker",
+    "Eriette of the Charmed Apple",
+    "Eriette, the Beguiler",
+    "Estrid's Invocation",
+    "Extravagant Replication",
+    "Faith's Fetters",
+    "Fatal Push",
+    "Feather of Flight",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Fractured Identity",
+    "Glacial Fortress",
+    "Glasswing Grace // Age-Graced Chapel",
+    "Gloomlake Verge",
+    "Godless Shrine",
+    "Hallowed Fountain",
+    "Heliod's Pilgrim",
+    "Hengegate Pathway // Mistgate Pathway",
+    "Hero of Iroas",
+    "In Bolas's Clutches",
+    "Inquisitive Glimmer",
+    "Island",
+    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+    "Killian, Decisive Mentor",
+    "Kitnap",
+    "Kor Spiritdancer",
+    "Light-Paws, Emperor's Voice",
+    "Lofty Dreams",
+    "Mana Confluence",
+    "Marsh Flats",
+    "Minion's Return",
+    "Mirrormade",
+    "Mother of Runes",
+    "Mothlight Processionist",
+    "On Serra's Wings",
+    "Pariah",
+    "Pearl-Ear, Imperial Advisor",
+    "Phyrexian Tower",
+    "Plains",
+    "Plaza of Heroes",
+    "Polluted Delta",
+    "Prismatic Vista",
+    "Raffine's Tower",
+    "Reflecting Pool",
+    "Restoration Angel",
+    "Robotics Mastery",
+    "Rousing Read",
+    "Sage's Reverie",
+    "Seachrome Coast",
+    "Sevinne's Reclamation",
+    "Sheltered by Ghosts",
+    "Sink into Stupor",
+    "Sram, Senior Edificer",
+    "Starfield Mystic",
+    "Starfield of Nyx",
+    "Starting Town",
+    "Sun Titan",
+    "Swamp",
+    "Swan Song",
+    "Swords to Plowshares",
+    "Take Flight",
+    "Talisman of Dominance",
+    "Talisman of Hierarchy",
+    "Talisman of Progress",
+    "Teferi, Time Raveler",
+    "Thassa, Deep-Dwelling",
+    "Transcendent Envoy",
+    "Underground River",
+    "Verdant Catacombs",
+    "Watery Grave",
+    "Windswept Heath",
+    "Witch Enchanter // Witch-Blessed Meadow"
+   ]
+  }
+ },
+ "verdicts": {
+  "Clever Impersonator": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Confiscate": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Minimus Containment": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Coerced to Kill": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Duskmourn's Domination": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Gift of Orzhova": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Knightly Valor": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Squire's Devotion": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Cathar's Call": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Tamiyo's Compleation": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Celestial Archon": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Intercessor's Arrest": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Tractor Beam": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Angelic Reward": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Grafted Identity": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Gryff's Boon": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Bound by Moonsilver": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Scriv, the Obligator": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Imprisoned in the Moon": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Cloudshift": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "High Market": {
+   "E": {
+    "m": "★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Heliod, the Radiant Dawn // Heliod, the Warped Eclipse": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Ghostly Dancers": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Harnessed Snubhorn": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Archon of the Wild Rose": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Psemilla, Meletian Poet": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Hallowed Haunting": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Enduring Curiosity": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Danitha Capashen, Paragon": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Hateful Eidolon": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Rhystic Study": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Smothering Tithe": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Esper Sentinel": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Mystic Remora": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Necropotence": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Teferi's Protection": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Swiftfoot Boots": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Grand Abolisher": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Kaya's Ghostform": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Dovin's Veto": {
+   "E": {
+    "m": "★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Path to Exile": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Anguished Unmaking": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Dragonlord Silumgar": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Damn": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Hostage Taker": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Void Rend": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Idyllic Tutor": {
+   "E": {
+    "m": "★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Open the Armory": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Three Dreams": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Relic of Legends": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Chromatic Lantern": {
+   "E": {
+    "m": "◇",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Sevinne's Reclamation": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Extravagant Replication": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Mirrorhall Mimic // Ghastly Mimicry": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Brine Comber // Brinebound Gift": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Displacer Kitten": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Yorion, Sky Nomad": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Mythos of Illuna": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Binding Geist // Spectral Binding": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Katilda, Dawnhart Martyr // Katilda's Rising Dawn": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Gremlin Tamer": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Sigil of the Empty Throne": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Protean Thaumaturge": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Victor, Valgavoth's Seneschal": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Arna Kennerüd, Skycaptain": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Mothlight Processionist": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Chains of Custody": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Faith Unbroken": {
+   "E": {
+    "m": "★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Cyclonic Rift": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Empress Galina": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Pariah": {
+   "E": {
+    "m": "★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Solitude": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Entrancing Melody": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Lawmage's Binding": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Dreadful Apathy": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Voice of Victory": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Slip Out the Back": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Vampiric Tutor": {
+   "E": {
+    "m": "★★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Invasion of Theros // Ephara, Ever-Sheltering": {
+   "E": {
+    "m": "★",
+    "graded_at": "ece728fba401"
+   }
+  },
+  "Lay Claim": {
+   "E": {
+    "m": "★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Brilliant Restoration": {
+   "E": {
+    "m": "★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Counterspell": {
+   "E": {
+    "m": "★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Unholy Indenture": {
+   "E": {
+    "m": "★★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Sigarda's Aid": {
+   "E": {
+    "m": "★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Tameshi, Reality Architect": {
+   "E": {
+    "m": "★",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Greater Auramancy": {
+   "E": {
+    "m": "◇",
+    "graded_at": "acbc1124127d"
+   }
+  },
+  "Zoetic Glyph": {
+   "E": {
+    "m": "◇",
+    "graded_at": "acbc1124127d"
+   }
+  }
+ }
+}

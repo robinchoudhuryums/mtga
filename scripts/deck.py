@@ -71,6 +71,7 @@ from lib import (BASICS as lib_BASICS, DEFAULT_CSV, MATCHES_CSV, REPO_ROOT,
 from scryfall import post_collection, ScryfallUnavailable
 
 POOL_CSV = os.path.join(REPO_ROOT, "card-pool.csv")
+PRINTINGS_CSV = os.path.join(REPO_ROOT, "card-printings.csv")   # every Arena printing (optional)
 
 DECKS_DIR = os.path.join(REPO_ROOT, "decks")
 MANA_CSV = os.path.join(REPO_ROOT, "card-mana.csv")
@@ -10990,9 +10991,9 @@ def cmd_lands(args):
             f"{c} {r['sources'][c]}" + (f" → {r['sources_after'][c]}"
                                         if r["sources_after"][c] != r["sources"][c] else "")
             for c in r["colors"]))
-        if r["basics"] and r["basics"][0] != r["basics_after"][0]:
-            print(f"  Basics: {r['basics'][0]} → {r['basics_after'][0]}. "
-                  f"{r['basics_after'][1]}.")
+        change = _basics_change(r["basics"], r["basics_after"])
+        if change:
+            print(f"  Basics: {change}")
         if r["life"][1] > r["life"][0]:
             print(f"  Life: {r['life'][1]} lands would cost life to enter or use, "
                   f"{r['life'][0]} now.")
@@ -11022,6 +11023,17 @@ def cmd_lands(args):
         print(f"  python3 scripts/deck.py swap {d['id']} --package "
               + " ".join(f'"{s["cut"]}={s["add"]}"' for s in r["swaps"]))
     return 0
+
+
+def _basics_change(before, after):
+    """How a land package moves the basics, as one line, or "" when it does not. Either side is
+    None when the deck holds no card that searches for a basic, so a package that cuts the last
+    such card (Prismatic Vista in deck 129) has a `before` and no `after`."""
+    if not before:
+        return ""
+    if not after:
+        return f"{before[0]} now. No card would search for one after this."
+    return f"{before[0]} → {after[0]}. {after[1]}." if before[0] != after[0] else ""
 
 
 def _basics_line(cards, carddata, ctx):
@@ -16277,8 +16289,11 @@ def _printing_index():
 
 
 @_file_memo("DEFAULT_CSV", "POOL_CSV")
+@_file_memo("POOL_CSV", "DEFAULT_CSV", "PRINTINGS_CSV")
 def known_printings():
-    """(by_name, set_codes) — every (set, collector) this repo knows, per card.
+    """(by_name, set_codes) — every (set, collector) this repo knows, per card: the pool's one
+    printing, the library's owned ones, and every Arena printing in card-printings.csv
+    (build_printings.py; optional). READ-ONLY for callers: the result is memoized (G-71).
 
       by_name    : name_lower -> {(set_lower, collector_lower), …}
       set_codes  : {set_lower, …} across the whole pool + library
@@ -16295,7 +16310,7 @@ def known_printings():
     real card named `Front` (G-63) — and only when the front name has no rows of its own.
     """
     by_name, set_codes, real = {}, set(), set()
-    for path in (POOL_CSV, DEFAULT_CSV):
+    for path in (POOL_CSV, DEFAULT_CSV, PRINTINGS_CSV):
         if not os.path.exists(path):
             continue
         with open(path, newline="", encoding="utf-8") as fh:
@@ -16322,9 +16337,9 @@ def printing_problems(cards):
       bad_set     : [(name, set, collector)] — the set code appears in NO card anywhere,
                     so the line is certainly wrong. HARD: zero across the whole roster.
       unverified  : [(name, set, collector, known)] — the name and set code are both
-                    real, but this exact printing is not one we hold. SOFT, because the
-                    pool keys ONE printing per card by construction, so a legitimate
-                    alternate printing lands here too.
+                    real, but this exact printing is not one we know. SOFT, because
+                    without card-printings.csv the pool's ONE printing per card is all
+                    there is to check against, so a legitimate alternate lands here too.
 
     BASIC LANDS ARE EXEMPT FROM THE COLLECTOR-NUMBER HALF ONLY. Arena prints several arts
     per set (Swamp MSH 291 and 292 are both real) while the pool carries one, so a hard
@@ -16662,6 +16677,16 @@ def _resolve_check(target, idx):
     return 1
 
 
+def _with_printing(ln, setc, coll):
+    """A deck line with ONLY its `(SET) COLLECTOR#` replaced, or None when it states none.
+    The quantity, the name, the spacing and any trailing comment stay verbatim (BS11-11)."""
+    code = ln.split("#", 1)[0]
+    pm = re.search(r"\(([^)]+)\)(\s*)(\S+)?(\s*)$", code)
+    if not pm:
+        return None
+    return code[:pm.start()] + f"({setc}) {coll}" + pm.group(4) + ln[len(code):]
+
+
 def _resolve_fix(target, idx, apply):
     """`resolve --fix <deck>`: rewrite a deck file's bad `(SET) COLLECTOR#` fields to the
     resolver's printing, in place, preserving everything else on the line VERBATIM.
@@ -16733,13 +16758,10 @@ def _resolve_fix(target, idx, apply):
         # re-cased the name from the index ("the ooze" -> "The Ooze"), dropped its
         # indentation and re-spaced the comment — more than this docstring promises
         # (broad-scan BS11-11). The name, quantity, spacing and comment stay verbatim.
-        code = ln.split("#", 1)[0]
-        tail = ln[len(code):]
-        pm = re.search(r"\(([^)]+)\)(\s*)(\S+)?(\s*)$", code)
-        if not pm:
+        new = _with_printing(ln, pref[1], pref[2])
+        if new is None:
             unresolved.append(name)
             continue
-        new = code[:pm.start()] + f"({pref[1]}) {pref[2]}" + pm.group(4) + tail
         if new != ln:
             fixed.append((ln.strip(), new.strip()))
             lines[i] = new
@@ -16844,6 +16866,211 @@ def cmd_resolve(args):
         eprint(f"✗ expected {expect}, resolved {total} — off by {total - expect:+d}.")
         return 1
     return 1 if (unresolved or ambiguous) else 0
+
+
+@_file_memo("PRINTINGS_CSV")
+def _arena_printings():
+    """{lowercased name: (row, …)} from card-printings.csv, each row filed under its full name
+    and its front face. {} when the file is absent."""
+    out = {}
+    if not os.path.exists(PRINTINGS_CSV):
+        return out
+    with open(PRINTINGS_CSV, newline="", encoding="utf-8") as fh:
+        for r in csv.DictReader(fh):
+            nl = (r.get("Card Name") or "").strip().lower()
+            if nl:
+                for key in {nl, nl.split(" // ")[0]}:
+                    out.setdefault(key, []).append(r)
+    return {k: tuple(v) for k, v in out.items()}
+
+
+def card_printings(name):
+    """Every Arena printing of one card, oldest first. A card whose own name is another card's
+    front face gets only its own rows (G-63)."""
+    nl = lib.normalize_card_name(name).lower()
+    rows = _arena_printings().get(nl) or _arena_printings().get(nl.split(" // ")[0]) or ()
+    exact = [r for r in rows if r["Card Name"].lower() == nl]
+    def number(r):                      # 9 before 310: the lower number is the set's ordinary version
+        return int("0" + "".join(ch for ch in r["Collector #"] if ch.isdigit()))
+    return sorted(exact or rows, key=lambda r: (r.get("Released") or "", r["Set Code"], number(r), r["Collector #"]))
+
+
+def art_groups(rows):
+    """Printings grouped by what you would SEE: one list per (artwork, look), in the order each
+    first appears. A reprint of the same painting joins its group; a showcase or borderless frame of
+    it does not. A row with no `Art` value (an older list) stands alone, never merged on a guess."""
+    out = {}
+    for r in rows:
+        out.setdefault((r["Art"], r["Look"]) if r.get("Art") else (r["Set Code"], r["Collector #"]), []).append(r)
+    return list(out.values())
+
+
+_SPEC_RE = re.compile(r"^\(?\s*([A-Za-z0-9]{2,6})\s*\)?(?:[\s:#]+(\S+))?$")
+
+
+def printing_for(name, spec):
+    """(set, collector) for what a person typed — `(KLR) 84`, `KLR 84`, `KLR:84`, a bare `KLR`
+    when the set holds one printing, or `default` for the resolver's pick. Raises ValueError
+    naming the choices. The answer is always copied from a known printing, never from what was
+    typed, so this cannot write one that does not exist (G-65)."""
+    spec = (spec or "").strip()
+    if spec.lower() == "default":
+        pref = _printing_index().get(name.lower()) or _printing_index().get(name.split(" // ")[0].lower())
+        if not pref or not pref[1]:
+            raise ValueError(f"{name}: no default printing known")
+        return pref[1], pref[2]
+    m = _SPEC_RE.match(spec)
+    if not m:
+        raise ValueError(f"{name}: could not read the printing {spec!r} — write it like (KLR) 84")
+    sc, cn = m.group(1).lower(), (m.group(2) or "").lower()
+    rows = [(r["Set Code"], r["Collector #"]) for r in card_printings(name)]
+    # A printing only the pool or the library holds counts too (an outdated list, an Alchemy row).
+    have = {(a.lower(), b.lower()) for a, b in rows}
+    by_name, _sets = known_printings()
+    rows += [(a.upper(), b) for a, b in sorted(by_name.get(name.lower())
+                                               or by_name.get(name.split(" // ")[0].lower()) or ())
+             if (a, b) not in have]
+    hits = [r for r in rows if r[0].lower() == sc and (not cn or r[1].lower() == cn)]
+    if len(hits) == 1:
+        return hits[0]
+    listed = {(r["Set Code"], r["Collector #"]): r for r in card_printings(name)}
+    if hits and all(h in listed for h in hits):
+        groups = art_groups([listed[h] for h in hits])
+        hits = [(g[0]["Set Code"], g[0]["Collector #"]) for g in groups]
+        if len(hits) == 1:                    # one artwork numbered twice in the set: either is the answer
+            return hits[0]
+    shown = ", ".join(f"({a}) {b}" for a, b in (hits or rows)[:12]) + (" …" if len(hits or rows) > 12 else "")
+    if hits:
+        raise ValueError(f"{name}: {len(hits)} artworks in {sc.upper()} — name one: {shown}")
+    raise ValueError(f"{name}: ({sc.upper()}) {m.group(2) or ''} is not an Arena printing of it"
+                     + (f". Known: {shown}" if rows else "") + ("" if _arena_printings() else
+                        " (card-printings.csv is missing — run build_printings.py)"))
+
+
+def set_printing_lines(lines, wanted):
+    """The deck's lines with each `(card, set, collector)` in `wanted` applied to that card's one
+    line, plus [(old line, new line)] for the ones that changed. Raises ValueError for a card on
+    no line, or on several (which one was meant is the reader's to say)."""
+    out, changed = list(lines), []
+    for name, setc, coll in wanted:
+        key = _ms_key(name)
+        at = [i for i, ln in enumerate(out) if _ms_key(_card_line_name(ln) or "") == key]
+        if len(at) != 1:
+            raise ValueError(f"{name} is on {len(at)} card lines of this deck — expected exactly one")
+        ln = out[at[0]]
+        new = _with_printing(ln, setc, coll)
+        if new is None:                       # a bare `1 Name` line: the printing goes before any comment
+            code = ln.split("#", 1)[0]
+            new = f"{code.rstrip()} ({setc}) {coll}" + (("   " + ln[len(code):]) if len(code) < len(ln) else "")
+        if new != ln:
+            changed.append((ln.strip(), new.strip()))
+            out[at[0]] = new
+    return out, changed
+
+
+def _known_card(query):
+    """The canonical display name for a typed card name, or a ValueError with suggestions."""
+    idx = _printing_index()
+    key, cands = _resolve_card_name(query, idx, lambda k: idx[k][0], _squash_index(idx, lambda k: idx[k][0]))
+    if not key:
+        raise ValueError(f"no card named {query!r}" + (f" — did you mean {'; '.join(cands[:6])}?" if cands else ""))
+    return idx[key][0]
+
+
+def cmd_printings(args):
+    """List a card's Arena artworks, one line each with the printings that repeat it: what
+    `set-printing` can choose from. `--all` gives every printing its own line."""
+    try:
+        name = _known_card(args.card)
+    except ValueError as e:
+        eprint(str(e))
+        return 1
+    if not _arena_printings():
+        eprint("card-printings.csv is missing — run: python3 scripts/build_printings.py")
+        return 1
+    every = card_printings(name)
+    rows = [r for r in every if not args.set or r["Set Code"].lower() == args.set.lower()]
+    mine, used = {}, {}
+    for _d, s, c, q in _library_printings().get(name.lower()) or _library_printings().get(name.split(" // ")[0].lower()) or ():
+        mine[(s.lower(), c.lower())] = mine.get((s.lower(), c.lower()), 0) + q
+    roster = discover_decks()
+    rank = {d["id"]: i for i, d in enumerate(roster)}
+    for d in roster:
+        for _q, n, s, c in parse_deck_file(d["path"])[1]:
+            if _ms_key(n) == _ms_key(name):
+                used.setdefault((s.lower(), c.lower()), []).append(d["id"])
+    pref = _printing_index().get(name.lower()) or ("", "", "")
+    def key(r):
+        return r["Set Code"].lower(), r["Collector #"].lower()
+
+    default = (pref[1].lower(), pref[2].lower())
+    groups = [[r] for r in rows] if args.all else art_groups(rows)
+    print(f"{name} — {len(every)} Arena printing(s)" + (f", {len(rows)} in {args.set.upper()}" if args.set else "")
+          + (f", {len(groups)} different artwork(s)" if len(groups) < len(rows) else ""))
+    cap = args.limit or len(groups)
+    for g in groups[-cap:]:
+        # One line per artwork, named by the printing already in a deck, else one you own, else the default.
+        r = max(g, key=lambda x: (len(used.get(key(x), ())), mine.get(key(x), 0), key(x) == default))
+        ks = [key(x) for x in g]
+        tags = [r["Look"]] if r["Look"] else []
+        if default in ks:
+            tags.append("default")
+        own = sum(mine.get(k, 0) for k in ks)
+        if own and name.lower() not in BASICS:
+            tags.append(f"owned {own}")
+        ids = sorted({i for k in ks for i in used.get(k, ())}, key=rank.get)
+        if ids:
+            tags.append(f"in {len(ids)} decks" if len(ids) > 6 else "in deck " + ", ".join(ids))
+        rest = [f"({x['Set Code']}) {x['Collector #']}" for x in g if x is not r]
+        print(f"  {'(' + r['Set Code'] + ') ' + r['Collector #']:<14} {r['Released'][:4]}  {r['Rarity']:<9} "
+              f"{r['Set Name']} · {r['Artist']}" + (f"  [{' · '.join(tags)}]" if tags else ""))
+        if rest:
+            print(f"{'':17}same art: {', '.join(rest[:8])}" + (f" +{len(rest) - 8} more" if len(rest) > 8 else ""))
+    if cap < len(groups):
+        print(f"  … the newest {cap} of {len(groups)}; --limit 0 lists all, --set CODE narrows.")
+    print(f'\nChoose one: python3 scripts/deck.py set-printing <deck> "{name}=(SET) NUMBER"')
+    return 0
+
+
+def cmd_set_printing(args):
+    """Choose which Arena printing a deck line names. Only `(SET) COLLECTOR#` changes, and only to
+    a printing that exists, so this is the sanctioned form of the edit G-65 forbids by hand. It
+    writes no recommendations row: the art is not a deck-building decision (G-56)."""
+    d = find_deck(args.id)
+    if not d:
+        eprint(f"No deck with id {args.id!r}. Try: deck.py list")
+        return 1
+    _meta, cards = parse_deck_file(d["path"])
+    try:
+        wanted = []
+        for pair in args.choices:
+            card, eq, spec = pair.rpartition("=")
+            if not eq or not card.strip():
+                raise ValueError(f'{pair!r}: write each choice as "Card Name=(SET) NUMBER"')
+            name = _known_card(card.strip())
+            wanted.append((name, *printing_for(name, spec)))
+        with open(d["path"], encoding="utf-8") as fh:
+            lines = fh.read().split("\n")
+        new_lines, changed = set_printing_lines(lines, wanted)
+    except ValueError as e:
+        eprint(f"Not changed: {e}")
+        return 1
+    if not changed:
+        print(f"Deck {d['id']} already uses {'that printing' if len(wanted) == 1 else 'those printings'}.")
+        return 0
+    print(f"Deck {d['id']}: {d['name'] or d['id']}")
+    for old, new in changed:
+        print(f"  {old}\n    -> {new}")
+    if not args.apply:
+        print("(dry run — pass --apply to write the change with a .bak)")
+        return 0
+    try:
+        bak = _safe_write_lines(d["path"], new_lines, sum(q for q, *_ in cards))
+    except ValueError as e:
+        eprint(f"Not saved: {e}")
+        return 1
+    print(f"Applied. Wrote {os.path.relpath(d['path'], REPO_ROOT)} (backup: {os.path.basename(bak)}).")
+    return 0
 
 
 def _print_land_homes(card, cd, any_format, card_legals):
@@ -21684,7 +21911,7 @@ _COVERAGE_SHAPES = {
 
 # style -> the synergy tags that already mean it. A style may have a shape above, tags
 # here, or both. Everything else the tagger knows is reported in the "other mechanics"
-# line rather than dropped, since a hand-kept list's misses are invisible (G-67).
+# lines rather than dropped, since a hand-kept list's misses are invisible (G-67).
 _COVERAGE_TAGS = {
     "dungeons": ("venture into the dungeon",), "poison": ("toxic", "corrupted", "infect"),
     "energy": ("energy",), "mutate": ("mutate",), "storm": ("storm",),
@@ -21708,14 +21935,39 @@ _COVERAGE_TAGS = {
     "proliferate": ("proliferate",), "adventures": ("Adventure",), "lessons": ("Lesson",),
     "changelings": ("changeling",), "toughness matters": ("toughness matters",),
     "multicolor matters": ("multicolor", "vivid", "converge"), "domain": ("domain",),
-    "ninjutsu and sneak": ("ninjutsu", "sneak"), "bending": ("bending",),
+    "ninjutsu and sneak": ("ninjutsu", "sneak"),
+    "bending": ("bending", "airbend", "waterbend", "earthbend", "firebending"),
     "daybound": ("daybound", "nightbound"), "fighting": ("fight",),
     "doubling": ("double",), "discover and cascade": ("discover", "cascade"),
     "speed": ("speed", "max speed", "start your engines!"), "go-wide": ("go-wide",),
 }
+# YOU discarding: an outlet or a loot ("discard a card"), or a payoff ("whenever you
+# discard"). The tagger's `discard` theme is the OPPONENT's half only, so it cannot answer
+# this. A clause that hands the discard to someone else ("target player discards", "any
+# number of target players each discard") is dropped first, and so is "ward—discard a
+# card", which is the opponent's cost (G-42).
+_SELF_DISCARD_RE = re.compile(
+    r"(?<!ward—)\bdiscard (?:a|an|one|two|three|x|another|your|any number of|that many|up to \w+|this"
+    r"|the)\b|\byou(?:'ve| have)? discarded\b|\bis discarded\b|\bwhenever a player discards\b")
+_OTHER_DISCARDS_RE = re.compile(
+    r"\b(?:opponents?|target players?|that player|each player|defending player|controller"
+    r"|owner)\b[^.;:]{0,60}\bdiscard\b")
+
+
+def self_discard_effects(text):
+    """True if the card has YOU discard, or pays you for it (reminder-stripped, so a bare
+    cycling or madness keyword does not count)."""
+    return any(_SELF_DISCARD_RE.search(c) and not _OTHER_DISCARDS_RE.search(c)
+               for c in re.split(r"[.\n]", _norm_role_text(text)))
+
+
+# Tags a style below already answers from the text. The tagger's `discard` is hand attack
+# plus a few reminder-text misreads (Time Stop), so it is not listed as a second mechanic.
+_COVERAGE_ANSWERED = {"discard"}
 # Styles answered by a primitive this module already owns, so the coverage view and the
 # deck view cannot disagree about the same card (G-40/G-70).
 _COVERAGE_FNS = {
+    "discarding your own cards": self_discard_effects,
     "hand attack": hand_attack_effects,
     "board wipes": lambda text: "Sweeper" in classify_roles(text),
 }
@@ -21773,12 +22025,17 @@ def _deepest_pair(colorsets):
 def roster_coverage(fmt="brawl"):
     """What the roster does and does not play in one format. Offline and report-only.
 
-    Returns {fmt, decks, bar, colors, styles, tribes, other}:
+    Returns {fmt, decks, bar, plans, plans_read, colors, styles, common, tribes, other}:
+      plans  — {plan: [deck id]} for all four game plans, by `deck_plan` (the tier floor's
+               own answer); `plans_read` holds the ids with no `#: plan:` header, whose plan
+               was read from the archetype text or the curve.
+      common — {name, pool, best, level, decks} for the GENERIC_THEMES (tokens, counters,
+               flying…): most decks carry some, so `decks` counts those at the bar.
       colors — every colour combination: {key, decks:[id], legends:[...]}, WUBRG order.
       styles — {name, pool, owned, pair:(n, key), best:(n, id), level, legends}.
       tribes — the same, plus `payoffs`, for creature types something rewards (G-59: the
                payoff count decides a tribe, so a type nothing rewards is only counted).
-      other  — [(tag, pool, best)] for uncovered tagged mechanics outside the style table.
+      other  — [(tag, pool, best, level)] for tagged mechanics outside the style table.
     `legends` is [(name, colour key, owned, copies of the style in its colours)]: those
     whose colours hold enough of it for a deck, then owned, then (for a tribe) how often it names the type, then a colour combination no
     deck has, then depth. Every sort ends in the name
@@ -21839,12 +22096,22 @@ def roster_coverage(fmt="brawl"):
 
     # --- the decks
     decks, combo = [], {}
-    b_style, b_tribe, b_tag = {}, {}, {}
+    b_style, b_tribe, b_tag, reach = {}, {}, {}, {}
+    plans, plans_read = {p: [] for p in ("aggro", "midrange", "control", "combo")}, []
+    size = 100 if normalize_format(fmt) in BIG_DECK_FORMATS else 60
+    bar = _scale_count(_COVERAGE_BAR_PER_60, _floor_scale(fmt, size))
     for dd in roster_decks():
         dm, dcards = parse_deck_file(dd["path"])
         if pool_format_key(dm.get("format")) != key:
             continue
         decks.append(dd["id"])
+        # The header decides the plan alone; only a deck without one needs the metrics.
+        if (dm.get("plan") or "").strip().lower() in plans:
+            plan = deck_plan(dm)
+        else:
+            plan = deck_quality_vector(dd)["plan"]
+            plans_read.append(dd["id"])
+        plans[plan].append(dd["id"])
         lock = commander_identity_lock(dm, data)
         cols = lock if lock is not None else _declared_colors(dm)
         combo.setdefault(_color_key(cols or ()), []).append(dd["id"])
@@ -21861,12 +22128,13 @@ def roster_coverage(fmt="brawl"):
                 n_tribe[t] = n_tribe.get(t, 0) + q
             for t in tags - ctypes:
                 n_tag[t] = n_tag.get(t, 0) + q
+        for t, w in n_tag.items():
+            if w >= bar:
+                reach[t] = reach.get(t, 0) + 1
         for tally, best in ((n_style, b_style), (n_tribe, b_tribe), (n_tag, b_tag)):
             for k, w in tally.items():
                 if w > best.get(k, (0, ""))[0]:   # roster order breaks a tie
                     best[k] = (w, dd["id"])
-    size = 100 if normalize_format(fmt) in BIG_DECK_FORMATS else 60
-    bar = _scale_count(_COVERAGE_BAR_PER_60, _floor_scale(fmt, size))
 
     def legends(idx, tribe=None):
         """Possible commanders: the style's own legends, best evidence first. For a tribe
@@ -21906,11 +22174,19 @@ def roster_coverage(fmt="brawl"):
             r["payoffs"] = len(pays[t])
             tribes.append(r)
     tribes.sort(key=lambda r: (-r["payoffs"], -r["pool"], r["name"]))
-    mapped = {t for want in _COVERAGE_TAGS.values() for t in want}
-    other = [(t, len(ix), b_tag.get(t, (0, ""))) for t, ix in in_tag.items()
-             if t not in mapped and not _theme_is_generic(t) and len(ix) >= bar
-             and coverage_level(b_tag.get(t, (0, ""))[0], bar) == "none"]
+    mapped = {t for want in _COVERAGE_TAGS.values() for t in want} | _COVERAGE_ANSWERED
+    other, common = [], []
+    for t, ix in in_tag.items():
+        best = b_tag.get(t, (0, ""))
+        level = coverage_level(best[0], bar)
+        if _theme_is_generic(t):
+            common.append({"name": t, "pool": len(ix), "best": best, "level": level,
+                           "decks": reach.get(t, 0)})
+        # A basic land TYPE tag is a triome's type line, not a mechanic anyone plays.
+        elif t not in mapped and len(ix) >= bar and t.lower() not in BASICS:
+            other.append((t, len(ix), best, level))
     other.sort(key=lambda r: (-r[1], r[0]))
+    common.sort(key=lambda r: (-r["decks"], -r["best"][0], r["name"]))
 
     from itertools import combinations
     colors = []
@@ -21922,13 +22198,15 @@ def roster_coverage(fmt="brawl"):
             colors.append({"key": ck, "decks": combo.get(ck, []),
                            "legends": [(c["name"], ck, c["owned"], 0) for c in
                                        sorted(ls, key=lambda c: (not c["owned"], c["name"]))]})
-    return {"fmt": key, "decks": decks, "bar": bar, "colors": colors, "styles": styles,
+    return {"fmt": key, "decks": decks, "bar": bar, "plans": plans,
+            "plans_read": plans_read, "colors": colors, "styles": styles, "common": common,
             "tribes": tribes, "other": other, "commander": is_commander,
             "no_payoff": sum(1 for t in in_tribe if t not in pays)}
 
 
 def cmd_coverage(args):
-    """Roster-wide gaps: colour combinations, play styles and tribes no deck plays."""
+    """Roster-wide gaps: game plans, colour combinations, play styles and tribes no deck
+    plays."""
     try:
         cov = roster_coverage(args.fmt)
     except ValueError as e:
@@ -21950,6 +22228,18 @@ def cmd_coverage(args):
     print("'pair' is the two colours that hold the most of the style."
           + (" A commander shows its colours, how\nmany of the style's cards fit them, and "
              "✓ if you own it." if cmdr else ""))
+
+    print("\n── Game plan (the `#: plan:` header, set by hand; midrange is the default) ──")
+    for p, ids in cov["plans"].items():
+        # The crowded plan is not the gap, so its ids are only counted.
+        crowd = len(ids) * 2 > len(cov["decks"])
+        print(f"  {p:9} {len(ids):>3}" + ("" if ids else "  ← none")
+              + ("" if crowd or not ids else "  decks " + ", ".join(ids)))
+    if cov["plans_read"]:
+        n = len(cov["plans_read"])
+        print(f"  ({n} deck{'s' if n > 1 else ''} with no header, read from the archetype "
+              "text or curve"
+              + (": " + ", ".join(cov["plans_read"]) if n <= 5 else "") + ")")
 
     missing = [c for c in cov["colors"] if not c["decks"]]
     print(f"\n── Colour combinations with no deck ({len(missing)} of {len(cov['colors'])}) ──")
@@ -21987,17 +22277,31 @@ def cmd_coverage(args):
     table("Tribes no deck plays, by payoff count", by(cov["tribes"], "none"), tribe=True)
     side = by(cov["styles"], "side")
     side_t = by(cov["tribes"], "side")
-    line = lambda rows: ", ".join(f"{r['name']} {r['best'][0]} (deck {r['best'][1]})"
-                                  for r in rows) or "none"
+    line = lambda rows: ", ".join(
+        f"{r['name']} {r['best'][0]}" + (f" (deck {r['best'][1]})" if r["best"][0] else "")
+        for r in rows) or "none"
     print(f"\n── Only a side theme ({(bar + 1) // 2}–{bar - 1} cards in the best deck) ──")
     print(f"  styles: {line(side)}")
+    side_o = [{"name": t, "best": b} for t, _n, b, lv in cov["other"] if lv == "side"]
+    print(f"  other mechanics: {line(side_o)}")
     print(f"  tribes: {line(side_t if not limit else side_t[:limit])}"
           + (f" … {len(side_t)} in all" if limit and len(side_t) > limit else ""))
-    if cov["other"]:
-        shown = cov["other"] if not limit else cov["other"][:limit]
+    done = by(cov["styles"], "played") + [
+        {"name": t, "best": b} for t, _n, b, lv in cov["other"] if lv == "played"]
+    print(f"\n── Play styles some deck does play ({bar}+ cards in the best deck) ──")
+    print(f"  {line(done)}")
+    print("\n── Common themes (most decks carry some, so read the deck count) ──")
+    few = [r for r in cov["common"] if r["level"] != "played"]
+    print(f"  {bar}+ cards: " + (", ".join(
+        f"{r['name']} {r['decks']} deck{'s' if r['decks'] != 1 else ''}"
+        for r in cov["common"] if r["level"] == "played") or "none"))
+    print(f"  under {bar} in every deck: {line(few)}")
+    none_o = [r for r in cov["other"] if r[3] == "none"]
+    if none_o:
+        shown = none_o if not limit else none_o[:limit]
         print(f"\n── Other mechanics no deck plays (tag: pool count; {len(shown)} of "
-              f"{len(cov['other'])}) ──")
-        print("  " + ", ".join(f"{t} {n}" for t, n, _b in shown))
+              f"{len(none_o)}) ──")
+        print("  " + ", ".join(f"{t} {n}" for t, n, _b, _lv in shown))
     print("\nRead it as a shortlist. Counts come from tags and text shapes, so a style that "
           "wins with\nthree cards (extra turns) reads uncovered when a deck runs two of them, and "
           "a tribe is only\nas good as its payoffs"
@@ -22108,7 +22412,7 @@ def main():
     p.add_argument("id")
     p = sub.add_parser("targets", help="does the deck contain TARGETS for its own gated effects (MV caps, sacrifice costs, count thresholds)")
     p.add_argument("id")
-    p = sub.add_parser("coverage", help="roster-wide gaps: colour combinations, play styles and tribes no deck plays")
+    p = sub.add_parser("coverage", help="roster-wide gaps: game plans, colour combinations, play styles and tribes no deck plays")
     p.add_argument("--format", dest="fmt", default="brawl", metavar="FMT",
                    help="which decks and card pool to read (default: brawl, the 100-card format)")
     p.add_argument("--limit", type=int, default=20,
@@ -22240,6 +22544,21 @@ def main():
     p.add_argument("--apply", action="store_true",
                    help="write the change (with a .bak and the total-preserving "
                         "guard); default is a dry-run preview")
+    p = sub.add_parser("printings", help="a card's Arena artworks (set, number, look)")
+    p.add_argument("card", help="card name (either face spelling of a DFC)")
+    p.add_argument("--set", metavar="CODE", help="only this set")
+    p.add_argument("--limit", type=int, default=30, metavar="N",
+                   help="show the newest N (default 30; 0 lists all)")
+    p.add_argument("--all", action="store_true",
+                   help="one line per printing, repeats of the same art included")
+    p = sub.add_parser("set-printing",
+                       help="choose which Arena printing a deck uses for a card")
+    p.add_argument("id")
+    p.add_argument("choices", nargs="+", metavar="CARD=(SET) NUMBER",
+                   help='e.g. "Fatal Push=(KLR) 84"; a bare set code works when it holds one '
+                        'printing, and "Fatal Push=default" goes back')
+    p.add_argument("--apply", action="store_true",
+                   help="write the change (with a .bak); default is a dry-run preview")
     p = sub.add_parser("feedback",
                        help="how the recommenders scored against the swaps you applied")
     p.add_argument("id", nargs="?", help="limit to one deck (default: the whole roster)")
@@ -22331,6 +22650,8 @@ def main():
         "suggest-homes": cmd_suggest_homes,
         "similar": cmd_similar, "resolve": cmd_resolve, "screen": cmd_screen,
         "move": cmd_move,
+        "printings": cmd_printings,
+        "set-printing": cmd_set_printing,
         "preflight": cmd_preflight, "quality": cmd_quality, "tier": cmd_tier,
         "redundancy": cmd_redundancy, "history": cmd_history,
         "feedback": cmd_feedback,

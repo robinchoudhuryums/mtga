@@ -120,7 +120,7 @@ Only worth acting on if you actually play Brawl — otherwise read and move on.
 
 `python3 scripts/deck.py coverage` (100-card Brawl; `--format standard` for 60 cards)
 
-Lists the colour combinations with no deck, then the play styles and tribes no deck plays,
+Lists how many decks play each game plan, the colour combinations with no deck, then the play styles and tribes no deck plays,
 with pool depth, owned count, the most copies any one deck holds and possible commanders.
 Report the two or three gaps with the most owned cards, and read the commander's text
 (`card.py`) before recommending one. A gap is an idea for `/draft-deck`, never a defect.

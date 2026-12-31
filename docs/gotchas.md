@@ -6949,6 +6949,42 @@ nothing today can safely be made hard.
   the index, dropping indentation, re-spacing the comment — and accepted any filesystem path
   on `--apply`. It now replaces only the `(SET) #` span and writes a roster deck id only.
 
+### Choosing a printing (2026-12-30)
+
+The owner asked whether a deck could name the artwork they want. It could not: the repo knew
+one printing per card, so any alternate from the pool's own set warned forever, one from a set
+no other card came from failed INV-04, and `resolve --fix` rewrote either back to the default.
+G-65's rule against typing the fields had no sanctioned way to change them on purpose.
+
+- **`card-printings.csv`** is Scryfall's `game:arena unique=prints`: 21,565 printings of 16,466
+  cards, 2,752 of which have more than one. It answers "is this real?" and feeds no score, role or
+  legality. A missing `arena_id` is NOT evidence a printing is off Arena (the owner's own exports
+  include AA1/AA2 cards without one). 37 rows numbered like `184★` are dropped: a deck list
+  cannot carry the star. `make refresh` runs the builder after the pool; it reuses a list under
+  30 days old unless the pool holds a newer card. It is committed, so CI judges the same printings.
+- **`known_printings` reads it as a third source**, so INV-04, `resolve --check`, `--fix` and
+  `wishlist --add` all accept a chosen printing with no change of their own. `--fix` only ever
+  touches a line that function rejects, which is why a choice survives it.
+- **`deck.py set-printing`** copies the fields from the list, never from what was typed. A bare set
+  code works when that set holds one printing; a refusal writes none of the batch. It writes no
+  recommendations row: the art is not a deck-building decision (G-56).
+- **Ingest.** `import_arena.merge` keyed on the printing, so importing a deck that names an
+  alternate added a second library row and the owned total (summed across printings) read 2 for a
+  real 1. A line in a printing the library lacks now proves only that the card's TOTAL reaches the
+  paste's total, and only the shortfall is added.
+- **One line per artwork (2026-12-31, the owner's ask).** Reprints share Scryfall's illustration id,
+  stored as `Art` (its first 8 characters; a double-faced card's is its front face's). Of 20,500
+  nonbasic printings 1,826 repeat an artwork, and 1,067 of the 2,740 cards with several printings
+  have only one art. `deck.art_groups` groups on (Art, Look), so a showcase or borderless frame of
+  the same painting stays its own choice. The line is named by the printing decks already use, else
+  an owned one, else the default. **The repeats stay in the FILE**: an Arena export can name any of
+  them, and dropping one would make a correct deck line warn. The Builder lists one entry per
+  illustration already, so a deck line naming a REPEAT of a listed art had no entry marked in use
+  (three of four boards held one); `ds` maps it.
+- **Unverified:** what Arena itself does on import. It reads the set and number and one player
+  report says it sometimes substitutes another version you own; a same-set showcase may be a
+  cosmetic style rather than a printing. Neither changes which cards the deck holds.
+
 ## [G-66] Nothing counted whether a deck holds targets for its own gated effects
 
 **The question no command answered.** A card whose text names a resource — "return target
@@ -9623,8 +9659,13 @@ was a different illustration by a different artist. Frame flags keep only what a
 call a different look (showcase, borderless, full art, extended art, etched) — `legendary` and
 `inverted` are on most modern cards and said nothing. On the artifact the arts ship as 5 sheets
 of 60 cells (366×267 each, ~7 MB), not as files, for the 511-file reason above; on Pages they
-hot-link Scryfall and open the full card. A deck line never takes an alternate printing: the
-pool keys one printing per card and an unknown set code is a hard INV-04 failure (G-65).
+hot-link Scryfall and open the full card. **Choosable since 2026-12-30**: the reason it was
+view-only (an unknown set code was a hard INV-04 failure) went away with `card-printings.csv`
+(G-65). "Use this art" stores `art: {deck key: "SET NUMBER"}` on the card's record, a request
+like any mark; the page compares it with the printing the deck line names (`dp`, derived at
+render) to tell a pending choice from one that has landed, `apply` writes it after the swaps so a
+card being added can carry its art, and the cleanup moves it to `done`. `_cards_hash` reads
+quantities and names only, so changing art never makes a reason or verdict stale.
 
 **The picks workflow (2026-11-02, Batches 0/A/B/C).** Verdict stars are hand grades per card
 per deck, stored beside the reasons and stamped with that deck's list hash; an import from an
@@ -10038,7 +10079,19 @@ themes from the pool's tags. `_COVERAGE_SHAPES` holds only the effects no tag ca
 - Emrakul, the World Anew led "stealing permanents" with three stealing cards a colourless deck
   could play. A commander whose colours hold fewer cards than the bar now sorts last.
 
-**Residuals.** A style that wins with a few cards (extra turns, alternate wins) reads uncovered in a
+**What it left out without saying so (closed the same day).** The owner asked what the report
+checks, and three things were missing. Game plan: 41 of 46 Brawl decks are midrange, 3 control, 2
+aggro and none combo, which no table showed. The generic themes (tokens, counters, lifegain) were
+filtered out in silence, and so was any tagged mechanic at the side level outside the style table
+(connive 11, cycling 10). All three print now, with the styles some deck does play.
+
+**The `discard` tag reads the opponent's half.** Answering that question, the tag was quoted as
+"your own discard: 9 cards in deck 109". Its rule matches "target player discards" and "discards
+a". Read from the text (`self_discard_effects`), deck 108 holds 19 and plays the style. The first
+draft counted "ward—discard a card", which is the opponent's cost (G-42).
+
+**Residuals.** The plan is a hand-set header with midrange as the default, so a crowded midrange row
+partly measures the label. A style that wins with a few cards (extra turns, alternate wins) reads uncovered in a
 deck that runs two of them. A chosen-type payoff (G-84) serves every tribe and is counted for none.
 A tribe's payoff count inherits K-16's skipped sentences. The commander order is evidence, not a
 grade: read the card.

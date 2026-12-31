@@ -208,6 +208,14 @@ def merge(rows, entries, sum_mode, remap=None):
     # and then the real printing (2), reading owned 5 where the reverse order read 3
     # (broad-scan BS11-23). A stable sort makes the result independent of line order.
     entries = sorted(entries, key=lambda e: not e[3])
+    # What the whole paste claims for each card. A deck line may name an artwork you chose rather
+    # than the printing you opened, and one owned copy plays under any of its printings, so a line
+    # in a printing the library lacks proves only that the card's TOTAL reaches the paste's total.
+    claim = {}
+    for qty, name, _s, collector in entries:
+        if collector:
+            f = key(name, "", "")[0]
+            claim[f] = claim.get(f, 0) + qty
     for qty, name, set_code, collector in entries:
         # A line with no COLLECTOR NUMBER (`4 Llanowar Elves`, a website list; or
         # `4 Llanowar Elves (DOM)`, a set-stamped list) is a NAME-level claim, not a
@@ -255,6 +263,16 @@ def merge(rows, entries, sum_mode, remap=None):
                            "the printing is real")
         k = key(name, set_code, collector)
         existing = index.get(k)
+        fam = by_front.get(k[0])
+        if existing is None and fam and collector and not sum_mode:
+            have = sum(int(q) for r in fam if (q := (r.get("Quantity Owned") or "").strip()).isdigit())
+            short = max(0, claim[k[0]] - have)
+            if short < qty:
+                notes.append(f"{name}: ({set_code}) {collector} is another printing of a card you own "
+                             f"{have} of — " + (f"counted {short} new" if short else "no new copy counted"))
+                qty = short
+            if not qty:
+                continue
         if existing is None:
             row = {
                 "Card Name": name,

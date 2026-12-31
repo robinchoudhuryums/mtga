@@ -30,7 +30,7 @@ Phase: implement — **Batches 1 (ingest), 2 (deck legality + parse gates) and 3
 Scope: broad
 Test Command: `python3 scripts/check_all.py`
 Subsystem cycles since last Seams audit: 3 (counter adopted 2026-09-08; no Seams audit has run)
-Updated: 2026-12-29 (roster coverage command — block 11-coverage-command-broad-implement.md)
+Updated: 2026-12-30 (choosing a deck's printings — block 11-printing-choice-broad-implement.md)
 
 ## In progress (facts to carry forward — NOT judgments)
 - **Broad scan #10 is fully implemented — nothing outstanding from the scan.** Four
@@ -46,7 +46,8 @@ Updated: 2026-12-29 (roster coverage command — block 11-coverage-command-broad
 
 ## Completed this cycle
 
-- **2026-12-29 — `deck.py coverage`** (block `11-coverage-command-broad-implement.md`, rule G-91): the colour combinations, play styles and tribes no deck plays, with pool depth, owned counts and possible commanders. Report-only.
+- **2026-12-30 — choosing a card's Arena printing** (block `11-printing-choice-broad-implement.md`, rule G-65): `card-printings.csv`, `deck.py printings` / `set-printing`, "Use this art" on Builder boards, and an ingest guard so an alternate art is not counted as a second copy. 2026-12-31: `printings` lists each artwork once.
+- **2026-12-29 — `deck.py coverage`** (block `11-coverage-command-broad-implement.md`, rule G-91): the colour combinations, play styles and tribes no deck plays, with pool depth, owned counts and possible commanders. Report-only. Same day: it also prints decks per game plan, the generic themes by deck count, side-level mechanics and the styles some deck does play; "discarding your own cards" is a text-read style.
 - **2026-12-29 — tooling gaps 1–5 and three small limits** (block `11-tooling-gaps-broad-implement.md`): counts say which cards can also be played as lands; `swap` prints the land planner's checks; spell lands stay in the land section; `quality --vs` treats craft cost as information; one name per card on a Builder board; replayed and paid basic searches modelled. 0 tier floors moved.
 - **2026-12-29 — land planner basics and sac-land rules** (block `11-land-planner-basics-sacland-broad-implement.md`): `land_swap_refused` judges the pair, repeated basic searches count, a `Basics:` line; 17 spell-land swaps applied in 12 Brawl decks.
 - **2026-12-28 — tooling plan (12-27) batch E, plan COMPLETE** (block `11-tooling-plan-1227-E-broad-implement.md`): nine write-ups folded into decks 111–119's notes with `Open:` lines and deleted; roster figures in CLAUDE.md re-measured and given a drift tolerance (counts 10%, medians and shares 5%); NEXT-SESSION, ROADMAP and systems-map brought current; the plan and the land-planner prototype deleted. Soft warnings 12 → 3.
@@ -465,7 +466,9 @@ Updated: 2026-12-29 (roster coverage command — block 11-coverage-command-broad
 - The full history of what was decided against lives in `.cycle/HISTORY.md`.
 
 ## Where I left off
-**2026-12-29 (latest) — `deck.py coverage` built** (block `11-coverage-command-broad-implement.md`); all six tooling gaps are closed. **Next:** the owner's pick of a gap to draft, the call on spell lands and the tier floor, and a pull request for `56718ab` onward, not asked for.
+**2026-12-30 (latest) — printing choice built** (block `11-printing-choice-broad-implement.md`); decks 126–129 drafted and tuned. Not in a pull request yet. **Next:** the owner tries one chosen artwork in Arena's import; four swap suggestions wait on boards 127–129.
+
+**2026-12-29 — `deck.py coverage` built** (block `11-coverage-command-broad-implement.md`); all six tooling gaps are closed; PR 241 merged. Then coverage gained game plans, common themes and side mechanics (not in a pull request yet). **Next:** the owner leans to white-blue Birds (Kastral) as the next Brawl draft, perhaps as an aggro fliers deck, and still has the call on spell lands and the tier floor.
 
 **2026-12-29 — tooling gaps 1–5 and three small limits done** (block `11-tooling-gaps-broad-implement.md`). **Next:** the owner's call on spell lands and the tier floor; a pull request for `56718ab` onward, not asked for.
 

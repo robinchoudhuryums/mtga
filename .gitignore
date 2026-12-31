@@ -52,3 +52,4 @@ tools/mods/*/tsconfig.json
 .cycle/board-knights-edge/img/
 .cycle/board-hama/img/
 .cycle/.land-plans.json*
+.cycle/board-cold-shoulder/img/

@@ -271,6 +271,7 @@ python3 scripts/build_pool.py --all      # every Arena-craftable card (~16.1k) i
                                          #   both defaults carry `date<=now`: a set that is
                                          #   SPOILED but unreleased must not supply printings
 python3 scripts/build_pool.py --allow-shrink   # permit an empty / far-smaller result to overwrite
+python3 scripts/build_printings.py             # (re)build card-printings.csv — every Arena printing, for choosing art
 ```
 
 `build_pool.py` refuses to overwrite an existing pool with an **empty** result (a
@@ -498,6 +499,8 @@ python3 scripts/deck.py similar 40    # decks most alike by central-theme overla
 python3 scripts/deck.py resolve "Bloom Tender" "2 Island"   # names → deck lines `<qty> Name (SET) #`
 python3 scripts/deck.py resolve --check 76   # verify a WRITTEN deck's (SET) COLLECTOR# fields (strict)
 python3 scripts/deck.py resolve --fix 76 --apply   # ...and REPAIR the bad ones in place (never by hand; a deck id, not a path — only the (SET) # part of each line changes)
+python3 scripts/deck.py printings "Fatal Push"   # each Arena artwork once: set, number, year, artist, showcase / borderless, which decks use it (--all: every printing)
+python3 scripts/deck.py set-printing 128 "Fatal Push=(KLR) 84" --apply   # use that art in one deck (dry run without --apply; `=default` goes back)
 python3 scripts/deck.py check 20a      # owned vs needed + a castability lint (off-color cards)
 python3 scripts/deck.py diff 20 20a   # what variant 20a changes vs base deck 20
 python3 scripts/deck.py arena 20a      # emit an Arena-importable decklist to paste back (a Brawl deck's commander goes under its own Commander heading, as Arena exports it)
@@ -535,7 +538,7 @@ python3 scripts/deck.py suggest-homes "Crib Swap"    # which decks a card fits, 
 python3 scripts/deck.py rotation             # roster-wide: which Standard decks run cards aging out (what rotates next); --within N, --years N, --format
 python3 scripts/deck.py rotation 20a          # ONE deck's rotating cards by year, OWNED included (check flags craft targets only)
 python3 scripts/deck.py brawl                 # roster-wide: which decks are closest to a legal Brawl conversion + the best commander for each
-python3 scripts/deck.py coverage              # roster-wide: colour combinations, play styles and tribes NO deck plays, with possible commanders; --format standard, --limit 0
+python3 scripts/deck.py coverage              # roster-wide: decks per game plan, then colour combinations, play styles and tribes NO deck plays, with possible commanders; --format standard, --limit 0
 python3 scripts/deck.py preflight 20a         # one-call verify: legal + owned + castable + integrity
 python3 scripts/deck.py quality 20a --json    # deck-quality vector; --vs FILE diffs a before-snapshot
 python3 scripts/deck.py tier 20a              # claimed #: tier: vs the tier its metrics support
@@ -787,7 +790,7 @@ freshly written deck file.** It re-reads an existing file's `(SET)` and
 `COLLECTOR #` fields against known printings instead of resolving names, and it is
 STRICT where `check_all` is soft: an unheld printing FAILS here, because a drafted
 file's lines were supposed to come from `resolve` in the first place, so a mismatch
-there is a typo rather than a legitimate alternate art. Eleven hand-written land
+there is a typo (a real alternate art is in `card-printings.csv` and passes). Eleven hand-written land
 numbers shipped wrong across two from-scratch drafts and only a hand-run diff caught
 them; `/draft-deck` Stage 4 now runs this first.
 
@@ -973,9 +976,10 @@ silences the flag. Across the roster it flags 8 of the 37 decks that run such an
 nothing — a line naming a set code that does not exist passed `legal`, passed `check`
 (which reported it OWNED, since ownership joins on the name), passed `preflight` READY and
 passed `check_all`. A nonexistent set code is now a hard INV-04 failure; an unheld
-collector number inside a real set is a soft warning, because the pool keys one printing
-per card so a legitimate alternate art lands there too. Basic lands are exempt — Arena
-prints several arts per set. Get printings from **`deck.py resolve`**, never by hand,
+collector number inside a real set is a soft warning. `card-printings.csv` lists every
+printing on Arena, so a real alternate art is accepted and only a wrong number warns. Basic
+lands are exempt — Arena prints several arts per set. Get printings from **`deck.py resolve`**,
+choose a different art with **`deck.py set-printing`**, never by hand,
 and verify a freshly written file with `deck.py resolve --check <id>`.
 
 **A deck id must be unambiguous, and that is now checked too.** Two files can claim
@@ -1444,7 +1448,9 @@ file's `deck.py arena` block (commander first) as of the page's build, ready for
 Import — not your pending picks; if the clipboard is blocked, the block opens selected.
 A card with more than one artwork on Arena shows **Arena printings** in its pane — every
 distinct illustration with its set, collector number, rarity and treatment (showcase,
-borderless …), oldest first. It is view-only: choose the art in Arena. A borderless frame of
+borderless …), oldest first. For a deck that runs the card (or that you marked it for),
+**Use this art** asks for that printing in the deck list; `apply` writes it and the pane then
+reads "In use". The Arena import block names it. A borderless frame of
 the same art is not listed, since Scryfall's `unique:art` keeps one printing per illustration.
 The list is cached in `builds/<slug>/printings.json`, so the offline Pages build has it.
 

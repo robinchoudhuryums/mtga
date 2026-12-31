@@ -177,13 +177,15 @@ img[src=""]{display:none}
 #toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;background:var(--ink);color:var(--panel);border-radius:999px;padding:7px 16px;font-size:.88rem;box-shadow:var(--shadow);max-width:calc(100vw - 32px)}
 .arenacopy{margin:.5rem 0 .25rem}
 .arenatxt{width:100%;box-sizing:border-box;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:.4rem}
-/* alternate Arena printings (view-only) */
+/* Arena artworks: enlarge one, or choose it for a deck */
 details.arts summary{cursor:pointer;color:var(--accent);width:max-content;font-size:.86rem}
 .artgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(122px,1fr));gap:8px;margin-top:6px}
 .artbtn{all:unset;cursor:zoom-in;display:flex;flex-direction:column;gap:3px;font-size:.72rem;color:var(--muted);line-height:1.3}
 .artbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
 .artbtn img,.artbtn .artspr{width:122px;height:89px;border-radius:4px;display:block;object-fit:cover;background-repeat:no-repeat;background-color:var(--raise)}
 .artbtn b{color:var(--ink);font-weight:600}
+.artcell{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.artcell .pb{font-size:.74rem;padding:3px 7px}
 dialog#artzoom{border:none;padding:0;background:transparent;max-width:min(94vw,560px)}
 dialog#artzoom::backdrop{background:rgba(0,0,0,.72)}
 #artbig{width:min(90vw,366px);aspect-ratio:366/267;border-radius:10px;background-repeat:no-repeat;margin:0 auto}
@@ -580,7 +582,7 @@ function isApplied(id,v){ const k=deckOfPick(v), c=BYID[id], nm=nameOf(id); if(!
   if(v==="add"+k) return !!(c&&c["i"+k]); if(v==="cut"+k) return !!c&&!c["i"+k];
   if(v==="prot"+k) return PROT[k].has(nm); if(v==="unprot"+k) return !PROT[k].has(nm); return false; }
 const pending = id => ((picks[id]||{}).picks||[]).filter(v=>!isApplied(id,v));
-const hasApplied = id => ((picks[id]||{}).picks||[]).some(v=>isApplied(id,v));
+const hasApplied = id => ((picks[id]||{}).picks||[]).some(v=>isApplied(id,v)) || artApplied(id).length>0;
 const hasPick = (id,v) => ((picks[id]||{}).picks||[]).includes(v);
 /* Hidden roles: a role the classifier does not count. Suspected (hr) are the classifier's own
    coverage flags; confirmed come from build.json (hc) or from a mark on this page (hid). */
@@ -613,7 +615,7 @@ function replyHTML(id){ const p=picks[id]||{}; if(!p.reply||!(p.note||"").trim()
   return `<div class="reply"><b>Claude:</b> ${esc(p.reply)}${old?` <span class="status">(a reply to an earlier version of your note)</span>`:""}</div>`; }
 /* Settled marks move to done: [{v, at}] (Clear applied marks, or Claude's cleanup after an apply),
    so a mark that left with no history entry is one the owner took back. */
-const histText = id => ((picks[id]||{}).done||[]).map(x=>`${PICKLAB[x.v]||x.v} — applied ${String(x.at||"").slice(0,10)}`);
+const histText = id => ((picks[id]||{}).done||[]).map(x=>`${PICKLAB[x.v]||(String(x.v).startsWith("art")?"Artwork":x.v)} — applied ${String(x.at||"").slice(0,10)}`);
 function histHTML(id){ const h=histText(id); return h.length?`<p class="status hist">History: ${esc(h.join("; "))}</p>`:""; }
 const inAny = c => DK.some(k=>c["i"+k]);
 const LABEL_RE = new RegExp("^("+DK.map(k=>DECKS[k].label.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+"):\\s*");
@@ -769,6 +771,7 @@ function inspectHTML(x){ const k=CMP.deck, d=DECKS[k], li=d.list.find(y=>y.n===x
     <p class="status">In ${esc(d.label)} · ${li.prot?"protected":`cut rank #${li.r??"–"} (1 = most cuttable)`}${DK.filter(q=>(x.vd||{})[q]).map(q=>` · ${ONE?"":esc(DECKS[q].label)+" "}${esc(x.vd[q])}`).join("")}${cutBy.length?` · chosen as the cut for ${esc(cutBy.join(", "))}`:""}</p>
     <div class="ibody"><button type="button" class="big" data-zoom="${x.id}" aria-label="Show ${esc(x.n)} full screen"><img src="${esc(imgSrc(x,"l"))}" data-fb="${esc(fallbackOf(x))}" alt="${esc(x.n)}" loading="lazy"></button>
       <div><p class="dtype">${esc(x.t)}</p><p class="cpx">${sym(esc(x.x||""))}</p>${r?`<p class="reason" style="font-size:.86rem">${fmt(r.w)}</p>`:""}</div></div>
+    ${artsHTML(x)}
     <div class="picks">${can?`<button type="button" class="pb" data-pair="${x.id}">⇄ ${esc(s.n)} replaces this</button><button type="button" class="ghost" data-cmp="${s.id}" data-cut="${x.id}">Compare side by side</button>`:`<span class="status">Select a pile card on the left to pair it with this one.</span>`}
       <button type="button" class="pb" style="--qc:${d.dc}" data-id="${x.id}" data-v="cut${k}" aria-pressed="${p.includes("cut"+k)}">− Cut${ONE?"":` from ${esc(d.label)}`}</button></div></section>`; }
 function select(id, scroll, col){ SEL=id; if(col!=null) ACTIVECOL=col;
@@ -778,7 +781,23 @@ function select(id, scroll, col){ SEL=id; if(col!=null) ACTIVECOL=col;
   if(scroll){ const m=mainEl(id,view==="compare"?ACTIVECOL:null); if(m) m.closest(".row").scrollIntoView({block:"nearest"}); }
   renderDetail(); }
 
-/* ---------- alternate Arena printings (view-only) ---------- */
+/* ---------- Arena artworks ---------- */
+/* A chosen artwork is `art: {deck key: "SET NUMBER"}` on the card's record. Like every mark it is a
+   request: `dp` holds the printing each deck line names now, and a choice that equals it has landed. */
+let ARTSOPEN="";                                   // the card whose artworks are unfolded, kept across re-renders
+const artKey = p => `${p.set} ${p.cn}`;
+const artTxt = v => { const i=String(v).indexOf(" "); return `(${String(v).slice(0,i)}) ${String(v).slice(i+1)}`; };
+const artOf = (id,k) => { const v=((picks[id]||{}).art||{})[k]; return typeof v==="string"?v:""; };
+const artLine = (id,k) => ((BYID[id]||{}).dp||{})[k]||"";                    // the printing the deck line names
+const artNow = (id,k) => ((BYID[id]||{}).ds||{})[k]||artLine(id,k);          // the listed artwork that printing shows
+const artApplied = id => DK.filter(k=>artOf(id,k)&&artOf(id,k)===artNow(id,k));
+const artPending = id => DK.filter(k=>artOf(id,k)&&artOf(id,k)!==artNow(id,k));
+const artDecks = c => DK.filter(k=>c["i"+k]||hasPick(c.id,"add"+k));
+function toggleArt(id,k,v){ if(!canWrite){ banner("You can view this board but not save picks on it."); return; }
+  const on=artOf(id,k)===v, p=picks[id]||(picks[id]={picks:[],note:""}), a=Object.assign({},p.art||{});
+  snapshot(id,`${on?"un-":""}artwork ${artTxt(v)}: ${nameOf(id)}`);
+  if(on||v===artNow(id,k)) delete a[k]; else a[k]=v;
+  p.art=a; persist(id); }
 function artStyle(c,p,scale){ const A=META.arts, at=A&&A.i?A.i[`${c.id}|${p.set}|${p.cn}`]:null; if(!at) return null;
   const [sh,j]=at, W=A.w/scale, H=A.h/scale;
   return `background-image:url(${A.sheets[sh]});background-size:${A.cols*W}px ${A.rows[sh]*H}px;background-position:-${(j%A.cols)*W}px -${Math.floor(j/A.cols)*H}px`; }
@@ -786,9 +805,12 @@ function artThumb(c,p){ if(META.img==="remote") return `<img src="${esc(p.art)}"
   const st=artStyle(c,p,3); return st?`<span class="artspr" style="${st}"></span>`:`<span class="artspr"></span>`; }
 const artLabel = p => `${p.sn||p.set} (${p.set}) #${p.cn} · ${RAR[p.r]||p.r}${p.y?` · ${p.y}`:""}${p.a?` · art by ${p.a}`:""}${(p.fx||[]).length?` · ${p.fx.join(", ")}`:""}`;
 function artsHTML(c){ const al=c.al||[]; if(al.length<2) return "";
-  return `<details class="arts"><summary>Arena printings · ${al.length} artworks</summary>
-    <p class="status">Every artwork of this card on Arena, oldest first. View only — pick the art in Arena (a borderless frame of the same art is not listed).</p>
-    <div class="artgrid">${al.map((p,i)=>`<button type="button" class="artbtn" data-art="${c.id}" data-ai="${i}" aria-label="Enlarge: ${esc(artLabel(p))}">${artThumb(c,p)}<span><b>${esc(p.set)} #${esc(p.cn)}</b> · ${esc(p.r)}${p.y?` · ${esc(p.y)}`:""}${(p.fx||[]).length?`<br>${esc(p.fx.join(", "))}`:""}</span></button>`).join("")}</div></details>`; }
+  return `<details class="arts" data-arts="${c.id}"${ARTSOPEN===c.id?" open":""}><summary>Arena printings · ${al.length} artworks</summary>
+    <p class="status">Every artwork of this card on Arena, oldest first (a borderless frame of the same art is not listed).${artDecks(c).length?" Choose one and Claude writes it into the deck list.":""}</p>
+    ${DK.filter(k=>artNow(c.id,k)||artOf(c.id,k)).map(k=>`<p class="status">${ONE?"":esc(DECKS[k].label)+": "}${artNow(c.id,k)?`uses ${esc(artTxt(artLine(c.id,k)))} now`:""}${artPending(c.id).includes(k)?` → <b>${esc(artTxt(artOf(c.id,k)))}</b> chosen`:""}</p>`).join("")}
+    <div class="artgrid">${al.map((p,i)=>`<div class="artcell"><button type="button" class="artbtn" data-art="${c.id}" data-ai="${i}" aria-label="Enlarge: ${esc(artLabel(p))}">${artThumb(c,p)}<span><b>${esc(p.set)} #${esc(p.cn)}</b> · ${esc(p.r)}${p.y?` · ${esc(p.y)}`:""}${(p.fx||[]).length?`<br>${esc(p.fx.join(", "))}`:""}</span></button>${artDecks(c).map(k=>{ const v=artKey(p), now=artNow(c.id,k)===v, on=artOf(c.id,k)===v&&!now;
+      return now&&!artPending(c.id).includes(k)?`<span class="tag done">${ONE?"In use":`In use in ${esc(DECKS[k].label)}`}</span>`
+        :`<button type="button" class="pb" style="--qc:${DECKS[k].dc}" data-useart="${c.id}" data-k="${k}" data-pv="${esc(v)}" aria-pressed="${on}" aria-label="Use ${esc(artTxt(v))} for ${esc(c.n)}${ONE?"":` in ${esc(DECKS[k].label)}`}">${now?"Keep this art":ONE?"Use this art":`Use in ${esc(DECKS[k].label)}`}</button>`; }).join("")}</div>`).join("")}</div></details>`; }
 function openArt(id,i,from){ const c=BYID[id], p=(c&&c.al||[])[i]; if(!p) return;
   if(META.img==="remote"){ const im=document.getElementById("zoomimg"); ZLIST=[id]; ZI=0; im.dataset.fb=p.im; im.src=(p.im||"").replace("/normal/","/large/"); im.alt=`${c.n} — ${artLabel(p)}`;
     document.getElementById("zoomcap").textContent=`${c.n} · ${artLabel(p)}`; document.getElementById("zoomprev").hidden=document.getElementById("zoomnext").hidden=true; document.getElementById("zoomflip").hidden=true;
@@ -896,16 +918,19 @@ function picksHTML(){ const groups={}, done=[];
   Object.keys(picks).forEach(id=>{ if(!nameOf(id)) return; (picks[id].picks||[]).forEach(v=>{ if(!PICKLAB[v]) return; if(isApplied(id,v)) done.push([id,v]); else (groups[v]=groups[v]||[]).push(id); }); });
   const noted=Object.keys(picks).filter(id=>hasNote(id)&&nameOf(id)).sort(), owns=ownIds(), hids=HROLES.map(r=>[r,hidPicks(r)]).filter(x=>x[1].length);
   const sugs=Object.keys(picks).filter(id=>nameOf(id)&&openSugs(id).length).sort(), hist=Object.keys(picks).filter(id=>nameOf(id)&&histText(id).length).sort();
+  const arts=Object.keys(picks).filter(id=>nameOf(id)&&artPending(id).length).sort();
+  Object.keys(picks).filter(nameOf).forEach(id=>artApplied(id).forEach(k=>done.push([id,"art"+k])));
   const logs=Object.values(LOGS).sort((a,b)=>b.at.localeCompare(a.at)).slice(0,8);
-  if(!Object.keys(groups).length&&!noted.length&&!done.length&&!owns.length&&!hids.length&&!sugs.length&&!hist.length&&!logs.length) return `<div class="panel"><p class="empty">No picks or notes yet. Mark cards in any pile and they gather here.</p></div>`;
+  if(!Object.keys(groups).length&&!noted.length&&!done.length&&!owns.length&&!hids.length&&!sugs.length&&!hist.length&&!logs.length&&!arts.length) return `<div class="panel"><p class="empty">No picks or notes yet. Mark cards in any pile and they gather here.</p></div>`;
   const li=(id,extra)=>`<li>${BYID[id]&&BYID[id].p?`<a href="#${pileHashOf(id)}" data-jump="${id}">${esc(nameOf(id))}</a>`:esc(nameOf(id))}${extra||""}</li>`;
   return `<div class="panel plist">${confHTML(null)}${noted.length?`<h3>Notes (${noted.length})</h3><ul>${noted.map(id=>li(id,` — ${esc(picks[id].note)}${replyHTML(id)}`)).join("")}</ul>`:""}
   ${sugs.length?`<h3>Claude's suggestions (${sugs.length})</h3><p class="status">Not picks until you accept one; a suggested button is drawn dashed.</p><ul>${sugs.map(id=>li(id,openSugs(id).map(g=>` <span class="tag sug">${esc(PICKLAB[g.v])}</span> ${esc(g.why||"")} <button type="button" class="mini" data-id="${id}" data-v="${g.v}">Accept</button><button type="button" class="mini" data-sugno="${id}" data-sv="${g.v}">Dismiss</button>`).join(""))).join("")}</ul>`:""}
   ${PICKORDER.filter(v=>groups[v]).map(v=>`<h3>${esc(PICKLAB[v])} (${groups[v].length})</h3><ul>${groups[v].sort().map(id=>{ const k=deckOfPick(v), pr=k?((picks[id]||{}).pair||{})[k]:"";
     return li(id, v.startsWith("add")?(pr?` <span class="status">replaces ${esc(pr)}</span>`:` <span class="status">no cut chosen</span>`):""); }).join("")}</ul>`).join("")}
+  ${arts.length?`<h3>Artwork (${arts.length})</h3><ul>${arts.map(id=>li(id,artPending(id).map(k=>` <span class="status">${artLine(id,k)?`${esc(artTxt(artLine(id,k)))} → `:""}${esc(artTxt(artOf(id,k)))}${ONE?"":` in ${esc(DECKS[k].label)}`}</span>`).join(";"))).join("")}</ul>`:""}
   ${owns.length?`<h3>Ownership corrections (${owns.length})</h3><ul>${owns.map(id=>li(id,` <span class="status">records ×${BYID[id].o||0} → you own ${picks[id].own}</span>`)).join("")}</ul>`:""}
   ${hids.map(([r,ids])=>`<h3>Counts as ${r} (${ids.length})</h3><ul>${ids.map(id=>li(id)).join("")}</ul>`).join("")}
-  ${done.length?`<h3>Applied ✓ (${done.length})</h3><p class="status">The deck files already show these, so they are left out of Copy as text.</p><ul>${done.map(([id,v])=>li(id,` <span class="status">${esc(PICKLAB[v])}</span>`)).join("")}</ul><p><button type="button" class="ghost" id="clearapplied">Clear applied marks</button></p>`:""}
+  ${done.length?`<h3>Applied ✓ (${done.length})</h3><p class="status">The deck files already show these, so they are left out of Copy as text.</p><ul>${done.map(([id,v])=>li(id,` <span class="status">${esc(PICKLAB[v]||"Artwork")}</span>`)).join("")}</ul><p><button type="button" class="ghost" id="clearapplied">Clear applied marks</button></p>`:""}
   ${hist.length?`<details class="histlist"><summary>History — applied and cleared (${hist.length})</summary><p class="status">A mark Claude applied or you cleared stays here; a mark you took back leaves no entry.</p><ul>${hist.map(id=>li(id,` — ${esc(histText(id).join("; "))}`)).join("")}</ul></details>`:""}
   ${logs.length?`<details class="histlist"><summary>What Claude applied (${logs.length} run${logs.length>1?"s":""})</summary>${logs.map(l=>`<p class="field-l">${esc(l.at.slice(0,16).replace("T"," "))}</p><ul>${l.lines.map(x=>`<li>${esc(x)}</li>`).join("")}${l.failed.map(x=>`<li class="bad">${esc(x)}</li>`).join("")}</ul>`).join("")}</details>`:""}
   <p><button type="button" class="btn" id="copy">Copy as text</button> <span class="status" id="copied" aria-live="polite"></span></p></div>`; }
@@ -920,11 +945,13 @@ function copyText(){ const lines=[], has=(id,v)=>pending(id).includes(v)&&nameOf
     const cutsOnly=Object.keys(picks).filter(id=>has(id,"cut"+k)&&!paired.has(nameOf(id))).map(nameOf);
     const prot=Object.keys(picks).filter(id=>has(id,"prot"+k)).map(nameOf).sort(), unprot=Object.keys(picks).filter(id=>has(id,"unprot"+k)).map(nameOf).sort();
     const bench=Object.keys(picks).filter(id=>has(id,"bench"+k)).map(nameOf).sort(), kept=Object.keys(picks).filter(id=>has(id,"out"+k)).map(nameOf).sort();
-    if(!pairs.length&&!loose.length&&!cutsOnly.length&&!prot.length&&!unprot.length&&!bench.length&&!kept.length) return; lines.push(`${d.label} (${d.id}):`);
+    const art=Object.keys(picks).filter(id=>nameOf(id)&&artPending(id).includes(k)).sort().map(id=>`${nameOf(id)} = ${artTxt(artOf(id,k))}`);
+    if(!pairs.length&&!loose.length&&!cutsOnly.length&&!prot.length&&!unprot.length&&!bench.length&&!kept.length&&!art.length) return; lines.push(`${d.label} (${d.id}):`);
     if(pairs.length) lines.push(`  python3 scripts/deck.py swap ${d.id} --package ${pairs.join(" ")}`);
     if(loose.length) lines.push(`  adds with no cut chosen: ${loose.join("; ")}`); if(cutsOnly.length) lines.push(`  cuts with no add: ${cutsOnly.join("; ")}`);
     if(prot.length) lines.push(`  protect: ${prot.join("; ")}`); if(unprot.length) lines.push(`  unprotect: ${unprot.join("; ")}`);
-    if(bench.length) lines.push(`  bench: ${bench.join("; ")}`); if(kept.length) lines.push(`  keep out: ${kept.join("; ")}`); });
+    if(bench.length) lines.push(`  bench: ${bench.join("; ")}`); if(kept.length) lines.push(`  keep out: ${kept.join("; ")}`);
+    if(art.length) lines.push(`  art: ${art.join("; ")}`); });
   const cf=conflicts(); if(cf.length){ lines.push("", "Conflicts to settle first:"); cf.forEach(x=>lines.push("  - "+x.msg)); }
   return lines.join("\n"); }
 const DESTS = Object.assign({}, ...PILEDEFS.map(p=>({[p.k]:p.label})), {auto:"Let Claude decide"}, ...DK.map(k=>({["add"+k]:`Add to ${DECKS[k].label}'s deck`})),
@@ -982,13 +1009,13 @@ function updateTabCounts(){
   PILES.forEach(p=>{ const t=document.querySelector(`.tab[data-k="${p.k}"]`), el=t&&t.querySelector(".n"); if(!el) return;
   if(p.k==="lists"||p.k==="compare"){ el.textContent=""; return; }
   if(p.k==="add"){ const n=Object.values(requests).filter(r=>r.status!=="done").length; el.textContent=n||""; return; }
-  if(p.k==="picks"){ el.textContent=Object.keys(picks).filter(id=>((picks[id].picks||[]).length||(picks[id].note||"").trim()||openSugs(id).length)&&nameOf(id)).length||""; return; }
+  if(p.k==="picks"){ el.textContent=Object.keys(picks).filter(id=>((picks[id].picks||[]).length||(picks[id].note||"").trim()||openSugs(id).length||artPending(id).length)&&nameOf(id)).length||""; return; }
   const xs=CARDS.filter(c=>c.p===p.k), dn=xs.filter(decidedInPile).length; el.textContent=`${dn}/${xs.length}`;
   t.style.setProperty("--pct",(xs.length?Math.round(100*dn/xs.length):0)+"%"); t.setAttribute("aria-label",`${p.label}: ${dn} of ${xs.length} decided`); }); }
 
 /* ---------- main render ---------- */
 /* An applied card folds away: every deck pick it carries has landed and it is not selected. */
-const hideApplied = c => document.getElementById("hideapplied").checked && hasApplied(c.id) && !pending(c.id).some(v=>deckOfPick(v)) && c.id!==SEL;
+const hideApplied = c => document.getElementById("hideapplied").checked && hasApplied(c.id) && !pending(c.id).some(v=>deckOfPick(v)) && !artPending(c.id).length && c.id!==SEL;
 const cmpPileOk = (c,k) => CMP.pile==="all" ? true : CMP.pile==="need" ? needsCut(c.id,k) : c.p===CMP.pile;
 function cmpLists(){ const k=CMP.deck, d=DECKS[k];
   if(ONE){ const q=toolbarQ(), all=toolbarFilter(CARDS.filter(c=>c.p&&cmpPileOk(c,k)&&!c["i"+k]));
@@ -1128,12 +1155,14 @@ const LST = `builder-${SLUG}-told`;
 const TELL_MAX = 3900;                               // under the 4 KiB comment limit, as UTF-8
 let comments=null, tellState="off";
 function tellSnapshot(ps){ const out={}; Object.keys(ps).forEach(id=>{ const p=ps[id]||{}, pk=(p.picks||[]).filter(v=>PICKLAB[v]);
-  if(pk.length||p.note) out[id]={picks:pk.slice().sort(),note:p.note||"",pair:Object.assign({},p.pair||{})}; }); return out; }
+  const art={}; Object.keys(p.art||{}).forEach(k=>{ if(typeof p.art[k]==="string") art[k]=p.art[k]; });
+  if(pk.length||p.note||Object.keys(art).length) out[id]={picks:pk.slice().sort(),note:p.note||"",pair:Object.assign({},p.pair||{}),art}; }); return out; }
 function tellText(ps, base, title, since){
   const now=tellSnapshot(ps), groups={}, back=[], notes=[], add=(lab,s)=>(groups[lab]=groups[lab]||[]).push(s);
   Object.keys(now).sort((a,b)=>(nameOf(a)||a).localeCompare(nameOf(b)||b)).forEach(id=>{ const c=now[id], b=base[id]||{picks:[],note:""}, nm=nameOf(id)||id;
     c.picks.filter(v=>!b.picks.includes(v)).forEach(v=>{ const k=deckOfPick(v), cut=kindOf(v)==="add"&&k?c.pair[k]:"";
       add(FULLLAB[v]||v, cut?`${nm} (for ${cut})`:nm); });
+    Object.keys(c.art||{}).filter(k=>c.art[k]!==(b.art||{})[k]).forEach(k=>add("Artwork",`${nm} (${c.art[k]})`));
     if(c.note&&c.note!==b.note) notes.push(`${nm}: "${c.note.length>200?c.note.slice(0,199)+"…":c.note}"`); });
   Object.keys(base).forEach(id=>{ const b=base[id], c=now[id]||{picks:[]}; b.picks.filter(v=>!c.picks.includes(v)).forEach(v=>back.push(`${FULLLAB[v]||v}: ${nameOf(id)||id}`)); });
   const marks=Object.values(groups).reduce((a,x)=>a+x.length,0);
@@ -1182,7 +1211,7 @@ const writing={};
    `set` from a page holding an older copy erased a reply Claude had just written. `update`
    rejects a document that does not exist yet, and only then is the record created whole. */
 const SERVER = {};
-const PFIELDS = ["card","picks","note","pair","own","hid","pile","done","sug"];
+const PFIELDS = ["card","picks","note","pair","art","own","hid","pile","done","sug"];
 /* `update` merges nested objects RECURSIVELY, so a `pair` key the owner cleared would survive a
    write of the smaller map: the page writes it as null instead, which every reader (this page,
    `builder.py apply`) reads as unpaired. Compare pairs with nulls dropped, so a null on the server
@@ -1190,7 +1219,7 @@ const PFIELDS = ["card","picks","note","pair","own","hid","pile","done","sug"];
 const livePair = pr => { const o={}; Object.keys(pr||{}).sort().forEach(k=>{ if(typeof pr[k]==="string") o[k]=pr[k]; }); return o; };
 function pairPatch(local,srv){ const o=livePair(local); Object.keys(livePair(srv)).forEach(k=>{ if(!(k in o)) o[k]=null; }); return o; }
 function changedFields(full,srv){ if(!srv) return Object.assign({},full); const ch={};
-  const norm=(k,x)=>k==="pair"?livePair(x):(x===undefined?null:x);
+  const norm=(k,x)=>k==="pair"||k==="art"?livePair(x):(x===undefined?null:x);
   PFIELDS.forEach(k=>{ if(JSON.stringify(norm(k,full[k]))!==JSON.stringify(norm(k,srv[k]))) ch[k]=full[k]; });
   return Object.keys(ch).length?ch:null; }
 function flashSaved(id,local){ document.querySelectorAll(`[data-saved="${id}"]`).forEach(el=>{ el.textContent=local?"Saved in this browser":"Saved"; clearTimeout(el._t); el._t=setTimeout(()=>{el.textContent="";},2500); }); }
@@ -1202,8 +1231,8 @@ async function persist(id){ const p=picks[id]||{picks:[],note:""};
     /* Delete a record only when nothing in it is worth keeping: a reply Claude wrote, or the
        `done` history, keeps it (dismissing the last suggestion on a card used to delete both). */
     const srv=SERVER[id]||{}, kept=(p.done||[]).length||(srv.done||[]).length||String(srv.reply||"").trim()||String(srv.replyTo||"").trim();
-    if(!(p.picks||[]).length&&!p.note&&!ownSet&&!(p.hid||[]).length&&!kept&&!(p.sug||[]).length){ await ref.delete(); delete SERVER[id]; }
-    else { const full={card:nameOf(id),picks:p.picks||[],note:p.note||"",pair:pairPatch(p.pair,srv.pair),own:ownSet?p.own:null,hid:p.hid||[],pile:(BYID[id]||{}).p||"",
+    if(!(p.picks||[]).length&&!p.note&&!ownSet&&!(p.hid||[]).length&&!kept&&!(p.sug||[]).length&&!Object.keys(p.art||{}).length){ await ref.delete(); delete SERVER[id]; }
+    else { const full={card:nameOf(id),picks:p.picks||[],note:p.note||"",pair:pairPatch(p.pair,srv.pair),art:pairPatch(p.art,srv.art),own:ownSet?p.own:null,hid:p.hid||[],pile:(BYID[id]||{}).p||"",
       done:p.done||[],sug:p.sug||[]};
       const ch=changedFields(full,SERVER[id]);
       if(ch){ ch.at=new Date().toISOString();
@@ -1268,10 +1297,12 @@ function pairWith(cutId){ const s=BYID[SEL], k=CMP.deck, cut=BYID[cutId]; if(!s|
 function clearApplied(){ const ids=Object.keys(picks).filter(hasApplied); if(!ids.length) return;
   const at=new Date().toISOString().slice(0,19)+"Z";
   ids.forEach(id=>{ snapshot(id,`clear applied marks: ${nameOf(id)}`); const p=picks[id];
-    p.done=(p.done||[]).concat((p.picks||[]).filter(v=>isApplied(id,v)).map(v=>({v,at}))); p.picks=(p.picks||[]).filter(v=>!isApplied(id,v)); persist(id); });
+    p.done=(p.done||[]).concat((p.picks||[]).filter(v=>isApplied(id,v)).map(v=>({v,at}))); p.picks=(p.picks||[]).filter(v=>!isApplied(id,v));
+    const gone=artApplied(id); if(gone.length){ p.done=p.done.concat(gone.map(k=>({v:"art"+k,at}))); p.art=Object.assign({},p.art); gone.forEach(k=>delete p.art[k]); } persist(id); });
   render(); renderDecks(); toast(`Cleared applied marks on ${ids.length} card(s).`); }
 
 /* ---------- events ---------- */
+document.addEventListener("toggle",e=>{ const d=e.target; if(d.matches&&d.matches("details.arts")) ARTSOPEN=d.open?d.dataset.arts:(ARTSOPEN===d.dataset.arts?"":ARTSOPEN); },true);
 const colOf = el => { const w=el&&el.closest&&el.closest(".rw"); return w?(w.dataset.col||""):""; };
 document.addEventListener("click",e=>{
   if(e.target.closest("#themebtn")){ toggleTheme(); return; }
@@ -1291,6 +1322,8 @@ document.addEventListener("click",e=>{
      the zoom, which steps through the whole package with ‹ ›; closing returns to the name. */
   const pk=e.target.closest("[data-pkgsel]"); if(pk){ const id=pk.dataset.pkgsel; if(ONE) revealCand(id); if(!COLIDS.L.includes(id)){ CMP.pile="all"; CMP.q=""; render(); } select(id,true,"L"); pkgZoom(id,"pkgsel"); return; }
   const pi=e.target.closest("[data-pkginsp]"); if(pi){ const id=pi.dataset.pkginsp; if(!COLIDS.R.includes(id)){ CMP.q=""; paintCompareRows(); } inspect(id,true); pkgZoom(id,"pkginsp"); return; }
+  const ua=e.target.closest("[data-useart]"); if(ua){ const {useart:id,k,pv}=ua.dataset, box=ua.closest("#sheet")?"#sheet":"#detail"; toggleArt(id,k,pv); ARTSOPEN=id; refreshView(id);
+    const det=document.querySelector(`${box} details.arts[data-arts="${id}"]`); if(det){ const b=[...det.querySelectorAll("[data-useart]")].find(x=>x.dataset.k===k&&x.dataset.pv===pv)||det.querySelector("[data-useart]"); if(b) b.focus({preventScroll:true}); } return; }
   const ab=e.target.closest("[data-art]"); if(ab){ openArt(ab.dataset.art, +ab.dataset.ai, ab); return; }
   if(e.target.id==="artclose"||e.target.id==="artzoom"){ const d=document.getElementById("artzoom"); d.close(); if(d._from&&document.contains(d._from)) d._from.focus(); return; }
   const sg=e.target.closest(".seg [data-side]"); if(sg){ CMP.side=sg.dataset.side; const cc=document.getElementById("cmpcols"); if(cc) cc.dataset.side=CMP.side;
@@ -1418,12 +1451,13 @@ paintThemeBtn(); paintUndo(); applyPane(); renderTabs(); picks=loadLocal(); requ
       if(writing[d.id]&&picks[d.id]){ next[d.id]=picks[d.id]; return; }
       if(Array.isArray(x.picks)){ const u=upgradeLegacy(d.id,x.picks); if(u!==x.picks){ x.picks=u; upg.push(d.id); } }
       const pair={}; if(x.pair&&typeof x.pair==="object") DK.forEach(k=>{ if(typeof x.pair[k]==="string") pair[k]=x.pair[k]; });
-      next[d.id]={picks:Array.isArray(x.picks)?x.picks.filter(v=>PICKLAB[v]):[],note:typeof x.note==="string"?x.note:"",pair,
+      const art={}; if(x.art&&typeof x.art==="object") DK.forEach(k=>{ if(typeof x.art[k]==="string") art[k]=x.art[k]; });
+      next[d.id]={picks:Array.isArray(x.picks)?x.picks.filter(v=>PICKLAB[v]):[],note:typeof x.note==="string"?x.note:"",pair,art,
         own:Number.isInteger(x.own)&&x.own>=0?x.own:null, hid:Array.isArray(x.hid)?x.hid.filter(r=>HROLES.includes(r)):[],
         done:Array.isArray(x.done)?x.done.filter(h=>h&&typeof h.v==="string"):[], reply:typeof x.reply==="string"?x.reply:"",
         replyTo:typeof x.replyTo==="string"?x.replyTo:"", sug:Array.isArray(x.sug)?x.sug.filter(g=>g&&PICKLAB[g.v]):[]}; });
     Object.keys(writing).forEach(id=>{ if(!next[id]&&picks[id]&&nameOf(id)) next[id]=picks[id]; });   // first write still in flight
-    const local=loadLocal(), migrate=[]; Object.keys(local).forEach(id=>{ if(!next[id]&&nameOf(id)&&((local[id].picks||[]).length||local[id].note)){ next[id]=local[id]; migrate.push(id); } });
+    const local=loadLocal(), migrate=[]; Object.keys(local).forEach(id=>{ if(!next[id]&&nameOf(id)&&((local[id].picks||[]).length||local[id].note||Object.keys(local[id].art||{}).length)){ next[id]=local[id]; migrate.push(id); } });
     const focusedNote=document.activeElement&&document.activeElement.classList.contains("note");
     picks=next; holdScroll(["window"], ()=>{ if(!focusedNote){ render(); } else { updateTabCounts(); } renderDecks(); });
     if(migrate.length){ try{ localStorage.removeItem(LS); }catch(e){} migrate.forEach(persist); }

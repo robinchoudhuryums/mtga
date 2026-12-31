@@ -80,8 +80,11 @@ Bolg's Company
 Bone-Cairn Butcher
 Boneclub Berserker
 Boneyard Desecrator
+Born to Drive
 Bosco, Just a Bear
+Bound in Gold
 Brass's Bounty
+Brawn, Amadeus Cho
 Brazen Collector
 Breach the Multiverse
 Brightspear Zealot
@@ -103,6 +106,7 @@ Captain Mar-Vell, Space-Born
 Casey Jones, Jury-Rig Justiciar
 Central Elevator // Promising Stairs
 Cephalid Inkmage
+Changeling Outcast
 Charging Strifeknight
 Chatterfang, Squirrel General
 Chimil, the Inner Sun
@@ -144,6 +148,7 @@ Defiant Survivor
 Demonic Ruckus
 Desert Were-Worm
 Destined Confrontation
+Diabolic Intent
 Diligent Zookeeper
 Dominion Supervisor
 Don & Leo, Problem Solvers
@@ -182,10 +187,12 @@ Encroaching Mycosynth
 Encumbered Reejerey
 End of the Hunt
 Enigma Drake
+Enlightened Tutor
 Entropic Battlecruiser
 Entrust the Spark
 Ephemerate
 Epic Experiment
+Errant, Street Artist
 Essence of Orthodoxy
 Eternal Skylord
 Ethereal Armor
@@ -194,15 +201,18 @@ Faithless Looting
 Fall of the Impostor
 Fallen Shinobi
 Fang, Roku's Companion
+Faramir, Prince of Ithilien
 Farseek
 Fated Firepower
 Fauna Shaman
 Fear of Isolation
 Fearsome Goblin Pair
 Fearsome Whelp
+Feather of Flight
 Felonious Rage
 Felothar, Dawn of the Abzan
 Festerleech
+Fierce Empath
 Fire Sages
 Firebender Ascension
 Firebending Student
@@ -214,8 +224,10 @@ Flowerfoot Swordmaster
 Fog Bank
 Foggy Swamp Vinebender
 Foggy Swamp Visions
+Formidable Speaker
 Fortune, Loyal Steed
 Frantic Confrontation
+Frantic Scapegoat
 Frantic Search
 Frantic Strength
 Fraying Sanity
@@ -241,6 +253,7 @@ Gilgamesh, Master-at-Arms
 Gishath, Sun's Avatar
 Glarb, Calamity's Augur
 Glider Kids
+Goblin Matron
 Goblin-town Flunkies
 Godo, Bandit Warlord
 Gogo, Master of Mimicry
@@ -269,6 +282,7 @@ Hecteyes
 Hedge Shredder
 Hei Bai, Forest Guardian
 Hei Bai, Spirit of Balance
+Heliod's Pilgrim
 Hellrider
 Herald of Eternal Dawn
 Herald of Secret Streams
@@ -279,6 +293,7 @@ Honored Knight-Captain
 Hooded Hydra
 Hop to It
 Hope Against Hope
+Hornet Queen
 Horobi, Death's Wail
 Hour of Victory
 How to Start a Riot
@@ -300,6 +315,7 @@ Iroh, Dragon of the West
 Iron Hills Stalwart
 Iron Lad, Diverging Destiny
 Ironpaw Aspirant
+Jadelight Spelunker
 Jadzia Dax, Living Legacy
 Jeong Jeong, the Deserter
 Jeskai Brushmaster
@@ -354,6 +370,7 @@ Mai, Scornful Striker
 Malboro
 Manifold Key
 Mardu Devotee
+Marvin, Murderous Mimic
 Mascot Exhibition
 Masked Meower
 Maskwood Nexus
@@ -361,11 +378,13 @@ Master Pakku
 Master's Councillors
 Mathemagics
 Mechanical Mobster
+Metallic Mimic
 Miasmic Mummy
 Michelangelo, the Heart
 Mikaeus, the Lunarch
 Mind Transfer Protocol
 Miner's Guidewing
+Minion's Return
 Mirkwood Pathmaker
 Mistbreath Elder
 Misty Mountains Raider
@@ -388,6 +407,7 @@ Mystical Tutor
 Nahiri's Binding
 Namazu Trader
 Namor, Scourge of the Seas
+Narcolepsy
 Nashi, Moon Sage's Scion
 Nashi, Searcher in the Dark
 Necrogen Rotpriest
@@ -400,6 +420,7 @@ Nighthowl Pursuer
 Nightwhorl Hermit
 Niko, Light of Hope
 Ninja of the Hand
+Not Dead After All
 Nyxbloom Ancient
 Oath of Teferi
 Obeka, Splitter of Seconds
@@ -423,6 +444,7 @@ Pantlaza, Sun-Favored
 Paradox Haze
 Paradox Surveyor
 Paranormal Analyst
+Pariah
 Pathbreaker Ibex
 Peregrin Took
 Perigee Beckoner
@@ -474,6 +496,7 @@ Rikku, Resourceful Guardian
 Rise of the Dark Realms
 Rise of the Varmints
 Riverchurn Monument
+Robotics Mastery
 Rockalanche
 Rustler Rampage
 Ruthless Waterbender
@@ -518,6 +541,7 @@ Slick Imitator
 Slime Against Humanity
 Slip Out the Back
 Slumbering Keepguard
+Slumbering Trudge
 Song of Stupefaction
 Soul Diviner
 Souls of the Lost
@@ -528,6 +552,7 @@ Spider-Islanders
 Spider-Man, Web-Slinger
 Spider-Punk
 Splash Portal
+Spyglass Siren
 Stalwart Successor
 Starfield Shepherd
 Stargaze
@@ -547,6 +572,7 @@ Super-Soldier Serum
 Swarm Saboteur
 Sweettooth Witch
 Swiftblade Vindicator
+Sylvan Safekeeper
 Tal Shiar Operative
 Tangle Tumbler
 Tannuk, Steadfast Second
@@ -580,6 +606,7 @@ Think Twice
 Thor Odinson
 Thor, Asgard's Avenger
 Thor, Guardian of Midgard
+Thousand-Year Elixir
 Thrakkus the Butcher
 Three Tree Scribe
 Thunderous Velocipede
@@ -608,6 +635,7 @@ Ultron Drone
 Umbral Collar Zealot
 Underwater Tunnel // Slimy Aquarium
 United Front
+Universal Automaton
 Unnatural Growth
 Unstable Experiment
 Unstoppable Plan
@@ -633,6 +661,7 @@ Waker of the Wilds
 War Balloon
 War Machine, Legacy of Iron
 Wargling
+Warren Soultrader
 Waterbender Ascension
 Way of the Pyromancer
 Weapons Vendor

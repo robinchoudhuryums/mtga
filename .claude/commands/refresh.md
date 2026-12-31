@@ -19,6 +19,8 @@ two):
    `--refetch` (`make refresh REFETCH=1`) to force a fetch. Run this BEFORE
    `build_mana --pool`, which reads card-pool.csv — otherwise a just-released set's new
    pool cards wouldn't be covered by card-mana.csv until the next cycle.
+   Then `python3 scripts/build_printings.py` — the list of every Arena printing, which lets a
+   deck name an alternate art (G-65). Reused for 30 days unless the pool holds a newer card.
 3. `python3 scripts/build_mana.py --pool` — refresh card-mana.csv (mana costs +
    keywords). `--pool` keeps costs for the full Arena pool (unowned cards), which
    is slow; omit it for a fast library-only build (but that drops pool coverage)

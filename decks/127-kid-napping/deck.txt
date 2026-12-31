@@ -1,0 +1,137 @@
+#: name: Kid Napping
+#: format: Brawl
+#: colors: BR
+#: commander: The Grand Goatnapper
+#: plan: midrange
+#: archetype: 100-card Brawl, black-red GOATS around The Grand Goatnapper: "Spells you cast have affinity for Goats"
+#: archetype: and "{T}: Another target non-Goat creature perpetually becomes a Goat. Then conjure a card named Goatnap
+#: archetype: into your hand." Changelings are every creature type, so each one is a Goat that makes every spell {1}
+#: archetype: cheaper. The discount pays for spells that cost nine to twelve mana. Goatnap steals a creature each turn,
+#: archetype: and the sacrifice outlets keep it from going back.
+#: protect: Maskwood Nexus; Firdoch Core; Paradox Engine; Marvin, Murderous Mimic; Thousand-Year Elixir; Stalactite Dagger; Goblin Chieftain; Goblin Warchief; Kiki-Jiki, Mirror Breaker; Zealous Conscripts; Young Pyromancer; Frontline Heroism; Stormsplitter; Birgi, God of Storytelling; Storm-Kiln Artist; Zada, Hedron Grinder
+#: tier: B — PROVISIONAL, unplayed. The measured floor is A, on interaction and card advantage. Held at B because the
+#: tier: discount and the free Goatnap both stop while the commander is dead, a goldfish run has an 8-or-more mana spell
+#: tier: out by turn eight in only about a third of games, and nothing here counters a spell. Re-grade after real games.
+#: notes: DRAFTED 2026-12-30 at the owner's request, second of four (Hylda, Goatnapper, Eriette, Jackal). The name: a
+#: notes: kid is a young goat.
+#: notes: HOW IT WORKS: each Goat you control takes {1} off the generic part of every spell. Changelings are Goats and
+#: notes: Goblins at once, so Goblin Chieftain, Goblin Warchief, Goblin Matron and Muxus all count them.
+#: notes: THE STEAL LOOP: tap the commander, a creature becomes a Goat forever and Goatnap ({2}{R}, itself discounted)
+#: notes: goes to hand; Goatnap a Goat for +3/+0 and haste, attack, then sacrifice it. Outlets that repeat: Woe Strider,
+#: notes: Goblin Bombardment, Yawgmoth, Warren Soultrader, Rakdos, Phyrexian Tower. Pointing the commander at your own
+#: notes: non-Goat instead adds a permanent {1} of discount.
+#: notes: THE GOATNAP LOOP (tuned 2026-12-30, eight swaps): Goatnap can target the COMMANDER. It untaps her, so she makes
+#: notes: another Goat and another Goatnap. With two Goats out it costs {R}. Each round needs a new non-Goat creature to
+#: notes: target: Young Pyromancer, Stormsplitter and Frontline Heroism make one per cast. Birgi or Storm-Kiln Artist pays
+#: notes: for each cast, so one of each half with two Goats out never ends. Goblin Bombardment turns the bodies into damage.
+#: notes: Goatnap on Zada copies itself for every other creature: all untap, and each Goat gets +3/+0.
+#: notes: In a goldfish run with no opposing removal the average rose from 4.3 to about 11.5 Goats on turn nine, and the
+#: notes: endless loop came together in about 9% of games by then, tutors not counted. Stormsplitter's copies leave at end
+#: notes: of turn, so the average is generous. LIGHTNING GREAVES gives shroud, so move it off her before casting Goatnap on
+#: notes: her. MASKWOOD NEXUS makes your creatures Goats already, so she then needs an opponent's creature to target.
+#: notes: HASTE AND UNTAPS are worth extra: the commander is a Goblin, so both Goblin lords let her tap the turn she
+#: notes: lands. Thousand-Year Elixir does that and untaps her. Marvin copies her ability. Paradox Engine untaps her
+#: notes: and the mana rocks on every spell.
+#: notes: COMBO: Kiki-Jiki copying Zealous Conscripts untaps Kiki-Jiki each time, for any number of hasty 3/3s. Marvin
+#: notes: works in Kiki-Jiki's place while Kiki-Jiki is on the battlefield. Goblin Matron, Diabolic Intent and Muxus
+#: notes: find Kiki-Jiki.
+#: notes: CHOOSE A TYPE: name Goat with Metallic Mimic, Roaming Throne and Three Tree City. Name Goblin with
+#: notes: Cavern of Souls, so it can cast the commander.
+
+# Commander
+1 The Grand Goatnapper (YECL) 20
+
+# Nonland
+1 Universal Automaton (J21) 759
+1 Changeling Outcast (J21) 304
+1 Frantic Scapegoat (MKM) 126
+1 Three Tree Mascot (FDN) 682
+1 Metallic Mimic (PZA) 16
+1 Stalactite Dagger (ECL) 261
+1 Storm-Kiln Artist (STX) 115
+1 Zada, Hedron Grinder (J25) 76
+1 Firdoch Core (ECL) 255
+1 Graveshifter (ECL) 104
+1 Sizzling Changeling (ECL) 155
+1 Taurean Mauler (FDN) 633
+1 Young Pyromancer (J25) 618
+1 Changeling Wayfinder (ECL) 1
+1 Faceless Agent (J21) 1
+1 Roaming Throne (LCI) 258
+1 Woe Strider (THB) 123
+1 Black Market Connections (HBG) 145
+1 Maskwood Nexus (KHM) 240
+1 Stormsplitter (BLB) 154
+1 Nameless Inversion (ECL) 113
+1 Goblin Chieftain (JMP) 324
+1 Goblin Warchief (DOM) 130
+1 Goblin Matron (HA1) 11
+1 Muxus, Goblin Grandee (JMP) 24
+1 Warren Soultrader (MH3) 110
+1 Swiftfoot Boots (BRR) 58
+1 Thousand-Year Elixir (LRW) 263
+1 Marvin, Murderous Mimic (DSK) 253
+1 Paradox Engine (KLR) 259
+1 Lightning Greaves (MRD) 199
+1 Goblin Bombardment (MAR) 23
+1 Yawgmoth, Thran Physician (FCA) 11
+1 Rakdos, the Muscle (OTJ) 226
+1 Diabolic Intent (BRO) 89
+1 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki (NEO) 141
+1 Mayhem Devil (WAR) 204
+1 Insurrection (TLE) 31
+1 Kiki-Jiki, Mirror Breaker (CHK) 175
+1 Portal to Phyrexia (BRO) 240
+1 Overwhelming Forces (OTP) 17
+1 Cityscape Leveler (BRO) 233
+1 Emrakul, the World Anew (MH3) 6
+1 Vanquisher's Banner (XLN) 251
+1 Emrakul, the Exigent Doom (FRA) 1
+1 Zealous Conscripts (J25) 143
+1 Frontline Heroism (J25) 15
+1 Birgi, God of Storytelling // Harnfel, Horn of Bounty (KHM) 123
+1 Arcane Signet (FRC) 20
+1 Rakdos Signet (AA1) 10
+1 Talisman of Indulgence (AA1) 23
+1 Patchwork Banner (BLB) 247
+1 The One Ring (LTR) 246
+1 Jeska's Will (SOA) 44
+1 Infernal Grasp (MID) 107
+1 Bitter Triumph (SOA) 26
+1 Lightning Bolt (MSC) 806
+1 Chaos Warp (MAR) 69
+1 Bedevil (RNA) 157
+1 Terminate (MAR) 40
+1 Not Dead After All (WOE) 101
+1 Malakir Rebirth // Malakir Mire (ZNR) 111
+1 Fell the Profane // Fell Mire (MH3) 244
+
+# Lands
+1 Blood Crypt (ECL) 262
+1 Dragonskull Summit (XLN) 252
+1 Blackcleave Cliffs (ONE) 248
+1 Sulfurous Springs (DMU) 256
+1 Haunted Ridge (FRA) 180
+1 Blazemire Verge (DSK) 256
+1 Blightstep Pathway (KHM) 252
+1 Bloodstained Mire (MH3) 216
+1 Command Tower (FRC) 22
+1 Smoldering Marsh (FIC) 425
+1 Mount Doom (LTR) 258
+1 Mana Confluence (EOS) 25
+1 Polluted Delta (MH3) 224
+1 Wooded Foothills (MH3) 236
+1 Verdant Catacombs (MH2) 260
+1 Raucous Theater (MKM) 266
+1 Cavern of Souls (LCI) 269
+1 Three Tree City (BLB) 260
+1 Mutavault (EOS) 28
+1 Soulstone Sanctuary (FDN) 133
+1 Phyrexian Tower (MH3) 303
+1 Takenuma, Abandoned Mire (NEO) 278
+1 Sokenzan, Crucible of Defiance (NEO) 276
+5 Mountain (TRK) 323
+1 Scalding Tarn (MH2) 254
+1 Reflecting Pool (FRC) 23
+5 Swamp (TRK) 321
+1 Starting Town (FIN) 289

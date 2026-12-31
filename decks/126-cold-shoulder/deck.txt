@@ -1,0 +1,147 @@
+#: name: Cold Shoulder
+#: format: Brawl
+#: colors: WU
+#: commander: Hylda of the Icy Crown
+#: tier: B — PROVISIONAL, unplayed. The measured floor is A, on interaction and card advantage. Held at B by two
+#: tier: weaknesses the floor cannot see: most tappers are small creatures that wait a turn before they work, and the
+#: tier: deck does far less while Hylda is off the battlefield. Re-grade after real games.
+#: plan: control
+#: protect: Intruder Alarm; Kapsho Kitefins; Junk Winder; Zhalfirin Decoy; Palladium Myr; Narcolepsy; Solitary Sanctuary; Icewrought Sentry; Elvish Mariner; Hylda's Crown of Winter; Kiora Bests the Sea God
+#: archetype: 100-card Brawl, white-blue TAP CONTROL around Hylda of the Icy Crown: "Whenever you tap an untapped
+#: archetype: creature an opponent controls, you may pay {1}. When you do" make a 4/4 Elemental, grow the team, or scry 2
+#: archetype: and draw. Cheap repeatable tappers trigger her every turn, so the mana that holds a creature down also
+#: archetype: builds the board. Much of the removal swaps their best creature for a small token (Pongify, Bovine
+#: archetype: Intervention, Swan Song), which leaves something to tap. It wins with 4/4 Elementals.
+#: notes: Drafted 2026-12-30 from a full read of 406 white-blue cards that tap, stun or care about tapped creatures.
+#: notes: COMBO: Intruder Alarm untaps every creature whenever a creature enters. With Hylda and Alarm out, Zhalfirin
+#: notes: Decoy plus a mana creature (Palladium Myr) makes any number of 4/4s: tap their creature,
+#: notes: pay {1} from the mana creature, the new Elemental untaps everything, repeat. Kapsho Kitefins or Junk Winder does the
+#: notes: Decoy's job by itself. Law-Rune Enforcer or Sigardian Priest does it with Palladium Myr paying both costs.
+#: notes: It needs one opposing creature to tap, which is why the token-giving removal stays.
+#: notes: RULES TO REMEMBER: a stun counter alone does not trigger Hylda; the creature must go from untapped to tapped.
+#: notes: Law-Rune Enforcer cannot tap a token (mana value 0). Alarm also stops YOUR creatures untapping, so cast it
+#: notes: with a creature ready to follow. Elvish Mariner turns Hylda's scry 2 into two more taps, each a new trigger.
+#: notes: Captain America untaps each creature the first time it becomes tapped on your turn, and Unstoppable Plan untaps
+#: notes: all of them at your end step, so a tapper works on both players' turns.
+#: notes: LEFT OUT: Kira, Great Glass-Spinner counters this deck's own targeting (Solitary Sanctuary, The Eagles Are
+#: notes: Coming!). Authority of the Consuls and Spider-Woman, Stunning Savior make creatures ENTER tapped, so there is
+#: notes: nothing untapped for Hylda to tap.
+#: notes: PILE SWAPS 2026-12-30 (147 cards graded, seven applied): Prop Room untaps your tappers on the opponent's turn,
+#: notes: and with Intruder Alarm out only their creatures stay locked. All basics are snow-covered to pay for Icebind
+#: notes: Pillar: a snow source by turn three about 88% of the time, but three of them by turn five only 38%, so cards
+#: notes: asking for more snow stay out. The Eagles Are Coming! saves Hylda by returning her to hand. Never blink a
+#: notes: creature tapper with The Mind Stone: it comes back unable to tap that turn.
+#: notes: Virtue of Loyalty is a second untap effect beside Unstoppable Plan and also grows the team each turn.
+#: notes: OWNER'S BOARD PICKS 2026-12-30 (five applied): Cyclonic Rift, Faramir, Gold-Forged Thopteryx, Namor and Lavinia
+#: notes: came in. Namor's Merfolk switch on Zhalfirin Decoy and trigger Kapsho Kitefins, Junk Winder and Intruder Alarm.
+#: notes: Thopteryx gives Hylda ward {2} in place of a boots effect. Talisman of Progress was kept for Hylda's {1}.
+#: notes: SECOND ROUND 2026-12-30 (five applied after the board was re-graded): Roaming Throne names HUMAN, so every
+#: notes: Hylda trigger happens twice (Captain America, Faramir and Gadwick are Human too). Spark Double copies Hylda
+#: notes: without the legend rule. Thousand-Year Elixir lets tappers work the turn they land and untaps one a turn. The
+#: notes: One Ring untaps with Unstoppable Plan at your end step. Ojutai Exemplars taps on any noncreature spell. They
+#: notes: replaced Ultimecia, Ob Nixilis, Floodpits Drowner, Halo Fountain and Niblis of Frost.
+#: notes: Ace Flockbringer then came in for Raft Security Officer: once a turn, a creature cast without flying puts a
+#: notes: flying copy of itself in your hand.
+#: notes: Frost Titan came in for Suppression Ray as a closer after Ob Nixilis left. Icewrought Sentry stays for now:
+#: notes: it gets +2/+1 for EACH creature you tap, those taps also clear its path, and vigilance keeps it as a blocker.
+#: notes: OWNER'S SWAPS 2026-12-30: North Pole Patrol for No More Lies (it untaps a land for mana, a tapper, or The One
+#: notes: Ring) and Urza, Lord High Artificer for Azorius Signet (every artifact makes blue mana; his Construct pays for
+#: notes: Hylda at once and completes the Intruder Alarm combo). Then Kykar for Rapid Hybridization (a second Namor that can
+#: notes: also blink Hylda), Esper Sentinel for Rapier Wit, and Ornithopter of Paradise for Ring of the Lucii (back to four
+#: notes: two-mana accelerants). If cheap answers run short, bring back Rapid Hybridization first.
+#: notes: Sink into Stupor replaced one Snow-Covered Plains: a blue land or a bounce spell, at no real cost to the mana.
+#: notes: Kiora Bests the Sea God is KEPT by the owner: chapter II taps their whole board in one go.
+
+# Commander
+1 Hylda of the Icy Crown (WOE) 206
+
+# Nonland
+1 Arcane Signet (FRC) 20
+1 Urza, Lord High Artificer (MH1) 75
+1 Talisman of Progress (AA1) 24
+1 The Mind Stone (MSH) 21
+1 Palladium Myr (M21) 234
+1 Ornithopter of Paradise (J25) 153
+1 Law-Rune Enforcer (WAR) 20
+1 Giant Killer (ELD) 14
+1 Sigardian Priest (SIR) 44
+1 Zhalfirin Decoy (J21) 162
+1 Ace Flockbringer (YBLB) 20
+1 Captain America, Living Legend (MSH) 210
+1 Icebind Pillar (KHM) 62
+1 Hylda's Crown of Winter (WOE) 247
+1 Unstoppable Plan (DFT) 72
+1 Narcolepsy (JMP) 159
+1 Faramir, Prince of Ithilien (LTR) 202
+1 Elvish Mariner (LTR) 283
+1 Gadwick, the Wizened (ELD) 48
+1 Virtue of Loyalty // Ardenvale Fealty (WOE) 38
+1 Quake, Agent of S.H.I.E.L.D. (MSH) 32
+1 Ojutai Exemplars (J25) 232
+1 Dazzling Theater // Prop Room (DSK) 3
+1 Solitary Sanctuary (WOE) 30
+1 Icewrought Sentry (WOE) 55
+1 Sharae of Numbing Depths (WOE) 213
+1 Verity Circle (RNA) 58
+1 Intruder Alarm (TLE) 15
+1 The One Ring (LTR) 246
+1 Kapsho Kitefins (J25) 318
+1 Junk Winder (J21) 204
+1 Namor, Atlantean King (MSC) 88
+1 Elspeth, Storm Slayer (TDM) 11
+1 Cryptic Command (IMA) 48
+1 Frost Titan (HA7) 3
+1 Lost in the Maze (MKM) 64
+1 Roaming Throne (LCI) 258
+1 Kiora Bests the Sea God (THB) 52
+1 Thousand-Year Elixir (LRW) 263
+1 The Wondrous Wasp (MSH) 84
+1 Subcommander T'Pol (TRK) 82
+1 Cyclonic Rift (SOA) 14
+1 Pongify (SOA) 20
+1 Kykar, Zephyr Awakener (FDN) 122
+1 Bovine Intervention (OTJ) 6
+1 Lavinia, Azorius Renegade (RNA) 189
+1 Stroke of Midnight (FDN) 148
+1 Mondrak, Glory Dominus (ONE) 23
+1 Split Up (DSK) 32
+1 The Wandering Emperor (NEO) 42
+1 Spark Double (WAR) 68
+1 Counterspell (MAR) 52
+1 Swan Song (HA3) 9
+1 Strix Serenade (MH3) 71
+1 North Pole Patrol (TLA) 65
+1 Consider the Prime Directive (TRK) 51
+1 Rhystic Study (FCA) 31
+1 Teferi, Who Slows the Sunset (MID) 245
+1 Teferi, Time Raveler (WAR) 221
+1 Gold-Forged Thopteryx (MAT) 31
+1 The Eagles Are Coming! (HOB) 12
+1 Esper Sentinel (J21) 75
+
+# Lands
+1 Hallowed Fountain (ECL) 265
+1 Flooded Strand (MH3) 220
+1 Adarkar Wastes (DMU) 243
+1 Floodfarm Verge (DSK) 259
+1 Deserted Beach (FRA) 176
+1 Glacial Fortress (XLN) 255
+1 Hengegate Pathway (KHM) 260
+1 Polluted Delta (MH3) 224
+1 Seachrome Coast (ONE) 258
+1 Prairie Stream (FIC) 413
+1 Command Tower (FRC) 22
+1 Mana Confluence (EOS) 25
+1 Reflecting Pool (FRC) 23
+1 Celestial Colonnade (WWK) 133
+1 Starting Town (FIN) 289
+1 Misty Rainforest (MH2) 250
+1 Scalding Tarn (MH2) 254
+1 Otawara, Soaring City (NEO) 271
+1 Eiganjo, Seat of the Empire (NEO) 268
+1 Minamo, School at Water's Edge (SDS) 27
+1 Abandoned Air Temple (TLA) 263
+1 Mystic Sanctuary (ELD) 247
+6 Snow-Covered Plains (KHM) 276
+1 Sink into Stupor // Soporific Springs (MH3) 241
+8 Snow-Covered Island (KHM) 278

@@ -1,0 +1,158 @@
+#: name: Clone Club
+#: format: Brawl
+#: colors: GU
+#: commander: Jackal, Genius Geneticist
+#: plan: midrange
+#: archetype: 100-card Brawl, green-blue creature copying around Jackal, Genius Geneticist: "Whenever you cast a creature
+#: archetype: spell with mana value equal to Jackal's power, copy that spell, except the copy isn't legendary. Then put a
+#: archetype: +1/+1 counter on Jackal." Each match raises the number the next match needs, so the list is a LADDER of
+#: archetype: creatures at every mana value, chosen for abilities that are worth having twice.
+#: archetype: DISTINCT from deck 125 (Zimone, Infinite Analyst), whose X spells are the plan; here an X creature is a
+#: archetype: wild card for a missing rung.
+#: protect: Roaming Throne; Spark Double; Volo, Guide to Monsters; Errant, Street Artist; The Ozolith; Innkeeper's Talent; Kinnan, Bonder Prodigy; Emeritus of Ideation; Prime Speaker Zegana; Champions of the Perfect
+#: tier: B — PROVISIONAL, unplayed. The measured floor is A, on interaction and card advantage. Held at B because the
+#: tier: copying stops when Jackal leaves and starts again from mana value 1, there is no board wipe that kills, and a
+#: tier: board wipe from the opponent undoes most of a game's work. Re-grade after real games.
+#: notes: DRAFTED 2026-12-30 at the owner's request, last of four (Hylda, Goatnapper, Eriette, Jackal).
+#: notes: THE FIRST RUNG DECIDES THE GAME: Jackal starts at power 1, so nothing copies until a creature with mana value 1
+#: notes: is cast. The first draft ran seven; this one runs thirteen plus the X creatures. A simple simulation (colours
+#: notes: ignored, Jackal never removed) put a copy by turn five in about nine games of ten, up from about seven.
+#: notes: HOLD ONE CHEAP CREATURE: casting the only one-drop on turn one, before Jackal, wastes the first rung. With two in
+#: notes: hand, play one and keep one.
+#: notes: X CREATURES FIT ANY RUNG: on the stack mana value counts X, and the copy keeps the same X. For power 4,
+#: notes: Voracious Hydra is cast with X=2 and Slumbering Trudge with X=3 (which is also when it enters untapped).
+#: notes: WHAT THE COPY KEEPS: X, and enters abilities. It misses "when you cast" and "if you cast it" abilities. A copied
+#: notes: spell becomes a token without being "created", so Doubling Season and Parallel Lives do nothing for it.
+#: notes: Legendary creatures work, because the copy is not legendary. Discounts and warp do not change mana value.
+#: notes: TUNED 2026-12-30, eight swaps the owner approved. A better simulation (25,000 games, colours ignored, Jackal
+#: notes: never removed) showed the ladder already works and the hand is what runs out: extra cards by turn nine went from
+#: notes: 3.4 to 8.8, copies from 4.4 to 4.8. Out: Gadwick, Kogla, Silverback Elder, Saryth, Barrin, Paradise Druid,
+#: notes: Swiftfoot Boots, Allosaurus Shepherd.
+#: notes: REFILLS AT POWER 5 AND 6: Emeritus of Ideation arrives ready to cast Ancestral Recall, and so does the copy.
+#: notes: Overlord of the Floodpits is mana value 5 even for its three-mana impending cost, and the copy is impending too.
+#: notes: Prime Speaker Zegana's copy lands first, so the original then counts the bigger copy. Fierce Empath finds her.
+#: notes: GOLDBERRY takes a counter off Jackal (repeat a rung), then for one blue puts it back and draws a card.
+#: notes: CHAMPIONS OF THE PERFECT needs an Elf in hand or in play to exile; keep the Elf count near eleven.
+#: notes: MOVING JACKAL ONE RUNG: Sunshower Druid, Snakeskin Veil, Slip Out the Back, Vastwood Fortification, Innkeeper's
+#: notes: Talent, a Map from Spyglass Siren and Karn's Bastion go up. Nesting Grounds goes up or down. Level 3 of Innkeeper's
+#: notes: Talent doubles counters, so Jackal skips rungs; stop at level 2 unless the hand fits. Hardened Scales effects
+#: notes: are left out for the same reason.
+#: notes: THREE FROM ONE CARD: Errant copies a spell that was not cast, which is exactly what Jackal's copy is. Roaming
+#: notes: Throne naming Human makes Jackal trigger twice, for two copies and two counters. Volo copies too when the types
+#: notes: are new. Spark Double as Jackal is a second ladder, one counter ahead of where Jackal began.
+#: notes: IF JACKAL DIES The Ozolith keeps the counters and hands them back at the next combat, so the ladder resumes.
+#: notes: DO NOT NAME HUMAN BY HABIT: name Human for Jackal, but Elf or another type can be right when Jackal is gone.
+#: notes: LANDS: 31 plus Tangled Florahedron, Disciple of Freyalise, Vastwood Fortification, Sink into Stupor and
+#: notes: Bridgeworks Battle, which can be played as lands, plus the mana creatures. Nesting Grounds and Karn's Bastion stay for what they do to Jackal.
+
+# Commander
+1 Jackal, Genius Geneticist (SPM) 131
+
+# Mana value 1 — the first rung
+1 Birds of Paradise (BLC) 81
+1 Delighted Halfling (LTR) 158
+1 Llanowar Elves (FDN) 227
+1 Elvish Mystic (HOC) 205
+1 Gilded Goose (ELD) 160
+1 Studious First-Year (SOS) 162
+1 Errant, Street Artist (SNC) 41
+1 Spyglass Siren (LCI) 78
+1 Siren Stormtamer (XLN) 79
+1 Sunshower Druid (BLB) 195
+1 Sylvan Safekeeper (MH3) 287
+1 Diviner of Victory // Unwind History (FRA) 28
+1 Haywire Mite (BRO) 199
+
+# X creatures — any rung
+1 Slumbering Trudge (SOS) 160
+1 Jadelight Spelunker (LCI) 196
+1 Stonecoil Serpent (ELD) 235
+1 Voracious Hydra (M20) 200
+1 Wan Shi Tong, Librarian (TLA) 78
+1 Primo, the Unbounded (SOC) 6
+
+# Mana value 2
+1 Kinnan, Bonder Prodigy (IKO) 192
+1 Badgermole Cub (TLA) 167
+1 Bloom Tender (ECL) 166
+1 Fanatic of Rhonas (MH3) 152
+1 Goldberry, River-Daughter (LTR) 52
+1 Fauna Shaman (BRO) 179
+1 Volatile Stormdrake (MH3) 79
+1 Floodpits Drowner (DSK) 59
+1 Brawn, Amadeus Cho (MSC) 567
+1 Tangled Florahedron // Tangled Vale (ZNR) 211
+
+# Mana value 3
+1 Uro, Titan of Nature's Wrath (THB) 229
+1 Selvala, Heart of the Wilds (JMP) 429
+1 Eternal Witness (AA2) 13
+1 Fierce Empath (FDN) 636
+1 Formidable Speaker (ECL) 176
+1 Kitesail Larcenist (LCI) 61
+1 Fear of Impostors (DSK) 57
+1 Eladamri, Korvecdal (MH3) 149
+1 Llanowar Visionary (J25) 684
+
+# Mana value 4
+1 Roaming Throne (LCI) 258
+1 Starfield Vocalist (EOE) 78
+1 Spark Double (WAR) 68
+1 Volo, Guide to Monsters (AFR) 238
+1 Mystic Snake (SPG) 35
+1 Venser, Shaper Savant (J25) 66
+1 Champions of the Perfect (ECL) 171
+1 Beast Whisperer (GRN) 123
+
+# Mana value 5
+1 Mulldrifter (J21) 221
+1 Quantum Riddler (EOE) 72
+1 Mind Flayer (AFR) 63
+1 Wan Shi Tong, All-Knowing (TLE) 98
+1 Overlord of the Floodpits (DSK) 68
+1 Emeritus of Ideation // Ancestral Recall (SOS) 45
+
+# Mana value 6 to 8
+1 Marang River Regent (TDM) 51
+1 Prime Speaker Zegana (FDN) 664
+1 Disciple of Freyalise // Garden of Freyalise (MH3) 250
+1 Koma, Cosmos Serpent (KHM) 221
+1 Hornet Queen (AKR) 196
+1 Craterhoof Behemoth (TDM) 138
+
+# Support
+1 The Ozolith (IKO) 237
+1 Innkeeper's Talent (BLB) 180
+1 Snakeskin Veil (TDM) 159
+1 Slip Out the Back (SNC) 62
+1 Vastwood Fortification // Vastwood Thicket (ZNR) 216
+1 Heroic Intervention (M21) 188
+1 Cyclonic Rift (SOA) 14
+1 Rapid Hybridization (PIO) 70
+1 Sink into Stupor (MH3) 241
+1 Bridgeworks Battle (MH3) 249
+
+# Lands
+1 Command Tower (FRC) 22
+1 Breeding Pool (EOE) 251
+1 Yavimaya Coast (DMU) 261
+1 Hinterland Harbor (DOM) 240
+1 Willowrush Verge (DFT) 270
+1 Dreamroot Cascade (SOS) 254
+1 Botanical Sanctum (OTJ) 267
+1 Barkchannel Pathway // Tidechannel Pathway (KHM) 251
+1 Misty Rainforest (MH2) 250
+1 Reflecting Pool (FRC) 23
+1 Mana Confluence (EOS) 25
+1 Starting Town (FIN) 289
+1 Wooded Foothills (MH3) 236
+1 Waterlogged Grove (HA7) 25
+1 Nesting Grounds (MH3) 302
+1 Karn's Bastion (WAR) 248
+1 Boseiju, Who Endures (NEO) 266
+1 Otawara, Soaring City (NEO) 271
+1 Windswept Heath (MH3) 235
+1 Verdant Catacombs (MH2) 260
+1 Flooded Strand (MH3) 220
+6 Forest (TRK) 325
+4 Island (TRK) 319

@@ -812,9 +812,57 @@ class TestPersistKeepsReplies:
         assert out["calls"][0] == ["update", "opt", ["at", "picks"]]
         assert out["opt"]["reply"] == "Claude's answer" and out["opt"]["picks"] == ["addG", "protG"]
         assert len([c for c in out["calls"] if c[1] == "opt"]) == 1      # the second save had nothing to send
-        assert out["calls"][1:] == [["update", "murder", ["at", "card", "done", "hid", "note", "own", "pair", "picks", "pile", "sug"]],
-                                    ["set", "murder", ["at", "card", "done", "hid", "note", "own", "pair", "picks", "pile", "sug"]]]
+        assert out["calls"][1:] == [["update", "murder", ["art", "at", "card", "done", "hid", "note", "own", "pair", "picks", "pile", "sug"]],
+                                    ["set", "murder", ["art", "at", "card", "done", "hid", "note", "own", "pair", "picks", "pile", "sug"]]]
         assert "reply" not in out["murder"]
+
+
+_HARNESS_ART = """
+const fs = require('fs');
+const DK = ["G", "T"], DECKS = {G:{label:"Glarb",dc:"g"}, T:{label:"Teval",dc:"t"}}, ONE = false;
+const BYID = {push: {id:"push", n:"Fatal Push", iG:true, dp:{G:"FCA 9"}, al:[
+  {set:"KLR",cn:"84",r:"uncommon"}, {set:"FCA",cn:"9",r:"uncommon"}]}};
+const nameOf = id => (BYID[id]||{}).n || "";
+let picks = {}, canWrite = true, saved = 0, snaps = [];
+const hasPick = (id,v) => ((picks[id]||{}).picks||[]).includes(v);
+const persist = () => { saved++; }, banner = () => {}, snapshot = (id,l) => snaps.push(l);
+const esc = s => String(s), artThumb = () => "", RAR = {};
+eval(fs.readFileSync(process.argv[2], 'utf8'));
+const c = BYID.push, out = {};
+out.decks = artDecks(c); out.before = artsHTML(c);
+toggleArt("push","G","KLR 84"); out.chosen = picks.push.art; out.pending = artPending("push"); out.after = artsHTML(c);
+BYID.push.dp = {G:"KLR 84"}; out.landed = [artPending("push"), artApplied("push")];
+toggleArt("push","G","KLR 84"); out.cleared = picks.push.art;
+toggleArt("push","G","KLR 84"); out.current = picks.push.art;            // choosing what the deck uses is no request
+picks.push.picks = ["addT"]; out.decks2 = artDecks(c);
+canWrite = false; const n = saved; toggleArt("push","G","FCA 9"); out.readonly = saved === n;
+BYID.push.dp = {G:"KLR 999"}; BYID.push.ds = {G:"KLR 84"}; picks = {}; out.repeat = artsHTML(c);   // a repeat of a listed art
+out.snaps = snaps; console.log(JSON.stringify(out));
+"""
+
+
+@pytest.mark.skipif(not _NODE, reason="node not installed (CI sets PYTEST_NO_SKIPS, so CI cannot skip)")
+class TestUseThisArt:
+    def test_a_choice_is_a_request_until_the_deck_line_names_it(self, tmp_path):
+        js = tmp_path / "fns.js"
+        js.write_text("let ARTSOPEN='';\n"
+                      + _extract_consts(["artKey", "artTxt", "artOf", "artLine", "artNow", "artApplied", "artPending",
+                                         "artDecks", "artLabel"]).replace("\nconst ", "\nvar ").replace("const ", "var ", 1)
+                      + "\n" + _extract(["toggleArt", "artsHTML"]))
+        h = tmp_path / "h.js"
+        h.write_text(_HARNESS_ART)
+        out = json.loads(subprocess.run([_NODE, str(h), str(js)], capture_output=True, text=True, check=True).stdout)
+        assert out["decks"] == ["G"] and out["decks2"] == ["G", "T"]      # in the deck, or marked to go in
+        assert "In use in Glarb" in out["before"] and out["before"].count("data-useart") == 1
+        assert out["chosen"] == {"G": "KLR 84"} and out["pending"] == ["G"]
+        assert 'data-pv="KLR 84" aria-pressed="true"' in out["after"] and "Keep this art" in out["after"]
+        assert out["landed"] == [[], ["G"]] and out["cleared"] == {} and out["current"] == {}
+        assert "uses (KLR) 999 now" in out["repeat"] and "In use in Glarb" in out["repeat"]
+        assert 'data-pv="KLR 84"' not in out["repeat"] and 'data-pv="FCA 9"' in out["repeat"]
+        assert out["readonly"] and out["snaps"][0] == "artwork (KLR) 84: Fatal Push"
+
+    def test_the_choice_reaches_the_copied_text_and_the_message(self):
+        assert "lines.push(`  art: ${art.join(\"; \")}`)" in SRC and 'add("Artwork"' in SRC
 
 
 @pytest.mark.skipif(not _NODE, reason="node not installed (CI sets PYTEST_NO_SKIPS, so CI cannot skip)")

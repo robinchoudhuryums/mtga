@@ -826,13 +826,15 @@ is protecting.
   **Residuals:** a choose-a-colour land and a Pathway are priced as true duals; nonland mana
   is not counted; it plays five turns, so a late-game cost is invisible. [G-90]
 - **`deck.py coverage` lists what NO deck plays** (2026-12-29; `--format standard` for 60
-  cards): colour combinations by commander identity, play styles, and tribes ranked by PAYOFFS
-  (G-59), each with pool depth, owned count, the most copies in any ONE deck and possible
+  cards): decks per GAME PLAN (`deck_plan`, the tier floor's own answer), colour combinations by
+  commander identity, play styles, and tribes ranked by PAYOFFS (G-59), each with pool depth, owned count, the most copies in any ONE deck and possible
   commanders. "Plays" means 7+ cards per 60 (12 at 100 cards), the 25th percentile of a deck's
   largest specific theme in both formats; half of that is a side theme. **A shortlist, never a
   verdict:** a style that wins with three cards (extra turns) reads uncovered, and a style in
   neither `_COVERAGE_SHAPES` nor `_COVERAGE_TAGS` shows only in the "other mechanics" line,
-  which prints so the list's misses stay visible (G-67). Styles this file already measures
+  which prints so the list's misses stay visible (G-67); its side themes and
+  the `GENERIC_THEMES` (tokens, counters, by deck count) print too. **The `discard` TAG is the
+  OPPONENT's half only**; you discarding is `self_discard_effects`. Styles this file already measures
   (hand attack, board wipes) call the same primitive. REPORT-ONLY. [G-91]
 - **`suggest --ramp / --interaction / --needs` are the NEEDS model** — the structural
   axes theme-`suggest` is blind to (fixing, acceleration, interaction). **If the scorecard
@@ -1089,9 +1091,9 @@ is protecting.
   two primitives the ◊ list and the effective figure already use so the three cannot
   disagree (G-40). **DISCLOSURE, never pricing** — report-only for G-25/G-60's reason, and do
   not "finish" it by feeding `tier_band`. **`_UNPRICED_DISCLOSE_FLOOR = 3` is p75 of its own
-  axis, not 1**: across the **78 decks that print an effective figure** the unpriced count
+  axis, not 1**: across the **79 decks that print an effective figure** the unpriced count
   runs p25 1 / p50 2 / p75 3 / p90 5 / max 12, so a floor of 1 fires on 93% (the G-07
-  saturation shape) against **38 of 78 (49%)** at 3. BOTH figures are registered in
+  saturation shape) against **38 of 79 (48%)** at 3. BOTH figures are registered in
   `figure_drift`, which is what caught the population move when impending joined.
   **Until 2026-11-02 it read keywords from a field `load_card_data` never carries**, so
   every KEYWORD discount (convoke, affinity, improvise, delve) was invisible to it while the
@@ -1201,7 +1203,11 @@ is protecting.
   `preflight` READY and passed `check_all`. A deck file could be integrity-clean and
   un-importable at once, and deck 52 was written with `(FDN) 610` against a real 172. Now:
   a set code that exists nowhere is a HARD INV-04 failure; an unheld collector number in a
-  real set is a SOFT warning, since the pool keys ONE printing per card. A basic's
+  real set is a SOFT warning. **`card-printings.csv` holds every Arena printing (2026-12-30,
+  `build_printings.py`), so a real alternate verifies and only a typo warns.** To choose a
+  card's ART: `deck.py printings "<card>"` lists each ARTWORK once (same-art
+  reprints share a line; `--all` splits them), `deck.py set-printing <id>
+  "Card=(SET) #" --apply` writes one; `--fix` leaves it alone. A basic's
   NUMBER is exempt — Arena prints several arts per set — but its SET code is checked
   (BS11-04). `resolve --fix --apply` takes a deck id, never a path, and rewrites only the
   `(SET) #` span. `deck.py legal <id>` lists both. [G-65]
@@ -1511,8 +1517,7 @@ is protecting.
   smaller `pair` clears nothing: send `{"__delete__": true}` (the page writes `null`). Suggested cuts are `sug`,
   never picks. Hidden roles sit beside the counted figures, never in the floor (G-25). Restyle
   the TEMPLATE; republish with `builder.py publish-plan <out>` (the
-  page AND its changed images, then `--mark`). **Alternate printings are VIEW-ONLY**: a deck line keeps the pool's printing
-  (G-65). A deckless pile boards on a SEED (`new --seed`, then `attach`). `/pile-analysis` Stage 6 owns publishing and the request queue. [G-89]
+  page AND its changed images, then `--mark`). **"Use this art" is a pick too** (`art`): `apply` writes that printing (G-65). A deckless pile boards on a SEED (`new --seed`, then `attach`). `/pile-analysis` Stage 6 owns publishing and the request queue. [G-89]
 
 ## Known Issues
 
@@ -1762,7 +1767,8 @@ earned it: [C-01]
 - Documentation Currency — README / CLAUDE.md / docs match the code and data
 
 **Subsystems:**
-- Data: card-library.csv, card-pool.csv, card-mana.csv, card-wishlist.csv, matches.csv
+- Data: card-library.csv, card-pool.csv, card-mana.csv, card-wishlist.csv, card-printings.csv
+  (every Arena printing; feeds no score), matches.csv
   (LIVE since 2026-08-10 — 254 matches, 251 attributed across 60 decks, pooled 130-122-1 plus
   1 voided; the best per-deck row is n=16 (deck 79) against the 20-match floor after ten
   weeks, which is why `--report` also POOLS, and why the four HAND columns exist at all —
@@ -1779,8 +1785,8 @@ earned it: [C-01]
   game or a real decision [C-03]
 - Ingest & Enrich: scripts/import_arena.py, scripts/import_collection.py,
   scripts/verify_ingest.py, scripts/enrich.py, scripts/tag_synergies.py,
-  scripts/build_pool.py, scripts/build_mana.py, scripts/reconcile_crafts.py,
-  scripts/sheets_sync.py, scripts/scryfall.py, scripts/lib.py [C-04]
+  scripts/build_pool.py, scripts/build_printings.py, scripts/build_mana.py,
+  scripts/reconcile_crafts.py, scripts/sheets_sync.py, scripts/scryfall.py, scripts/lib.py [C-04]
 - Analysis: scripts/deck.py, scripts/query.py, scripts/card.py, scripts/pool.py,
   scripts/wishlist.py, scripts/validate.py, scripts/check_all.py + the thirteen
   `check_*.py` gates, scripts/keyword_baseline.txt, scripts/role_baseline.txt,
@@ -1798,7 +1804,7 @@ earned it: [C-01]
   scripts/build_dashboard.py, dashboard.html, .github/workflows/pages.yml,
   scripts/app.py, templates/, Makefile, scripts/builder.py + scripts/builder_template.html
   + builds/ (the Builder, G-89) [C-06]
-- Testing: tests/ (39 test files + conftest: the markup-contract, CLI-entry-point and
+- Testing: tests/ (40 test files + conftest: the markup-contract, CLI-entry-point and
   command-output, analysis-model, gate-pinning, shared-primitive and ingest layers, the
   2026-08 ingest-writer / sync-guard / resilience-layer / CLI-filter coverage of the
   formerly untested scripts, plus test_check_all.py, the gate runner's own mutation layer;
@@ -1808,7 +1814,7 @@ earned it: [C-01]
   mutant writer so the property is proven load-bearing; and test_gates_fire.py, the
   watched-it-fail layer for the seven gates that had none — so all thirteen model-sanity
   gates now have one; and test_dashboard_js.py, the CROSS-LANGUAGE layer running the dashboard's JS
-  matcher under Node against `match_paste`); and test_tempo_sim.py, the `consistency --tempo` land-drop simulation (enter clauses on real text, closed-form agreement), test_land_planner.py and test_land_roster.py, the `deck.py lands` planner on it for one deck and many (G-90), and test_builder.py + test_builder_template.py, the Builder's data model, render/site and the page's own JS under Node against the deck model, requirements-dev.txt + requirements-app.txt
+  matcher under Node against `match_paste`); and test_tempo_sim.py, the `consistency --tempo` land-drop simulation (enter clauses on real text, closed-form agreement), test_land_planner.py and test_land_roster.py, the `deck.py lands` planner on it for one deck and many (G-90), test_printings.py (the Arena printing list and `set-printing`, G-65), and test_builder.py + test_builder_template.py, the Builder's data model, render/site and the page's own JS under Node against the deck model, requirements-dev.txt + requirements-app.txt
   (CI installs BOTH, and sets PYTEST_NO_SKIPS so a skip FAILS, at collection too since BS8-07 — installing only -dev
   silently skipped the editor's six write-safety pins on every run),
   pytest.ini, .github/workflows/tests.yml, + test_templates.py's TOKEN gate (a GENERATED
@@ -1822,8 +1828,8 @@ earned it: [C-01]
 - INV-01 | card-library.csv has the canonical 8-column header, every row has 8 fields, no duplicate (Card Name — front face, so `A // B`, `A /// B` and `A` collide — Set Code, Collector #) printing, and Quantity Owned is blank or a non-negative integer | Subsystem: Data | Verify: scripts/check_all.py (via validate.py)
 - INV-01b | Every card-library.csv row's Set Code is one some card-pool.csv printing carries — the library twin of INV-04's `bad_set` (BS8-34: a fabricated `(ZZZ) 999` printing became owned inventory with every gate green; the exact collector pairing is deliberately not checked, since the pool keys one printing per card) | Subsystem: Data | Verify: scripts/check_all.py (`check_library_printings`)
 - INV-02 | Every Card Name in card-library.csv has a row in card-mana.csv | Subsystem: Data | Verify: scripts/check_all.py
-- INV-03 | Derived reference files exist AND keep their own schema: card-mana.csv (Card Name/Mana Cost/Mana Value/Keywords), card-pool.csv (…/Rarity; Legalities+Released+Power+Toughness warn if absent), gallery.html AND dashboard.html (each has usable CONTENT — non-trivial size + the `#data` island — since existence alone passed a truncated build) | Subsystem: Data/Presentation | Verify: scripts/check_all.py
-- INV-04 | Every deck file under decks/ parses with no malformed card lines, AND every line's `(SET)` code exists in the pool or library (an unheld COLLECTOR # within a real set is a soft warning, since the pool keys one printing per card), AND card lines under a `Sideboard`/`Maybeboard`/`Companion` heading and quantity-0 lines are malformed (deck files are the maindeck — BS11-05/73), AND the roster's ids are unambiguous — no two files claim one deck id, and no top-level decks/ directory is variant-shaped (`73a-…`), both of which let a by-id command silently validate one file while editing another | Subsystem: Decks | Verify: scripts/check_all.py
+- INV-03 | Derived reference files exist AND keep their own schema: card-mana.csv (Card Name/Mana Cost/Mana Value/Keywords), card-pool.csv (…/Rarity; Legalities+Released+Power+Toughness warn if absent), card-printings.csv (Card Name/Set Code/Collector #; the FILE is optional, absent only warns), gallery.html AND dashboard.html (each has usable CONTENT — non-trivial size + the `#data` island — since existence alone passed a truncated build) | Subsystem: Data/Presentation | Verify: scripts/check_all.py
+- INV-04 | Every deck file under decks/ parses with no malformed card lines, AND every line's `(SET)` code exists in the pool, the library or card-printings.csv (a COLLECTOR # none of them holds, within a real set, is a soft warning), AND card lines under a `Sideboard`/`Maybeboard`/`Companion` heading and quantity-0 lines are malformed (deck files are the maindeck — BS11-05/73), AND the roster's ids are unambiguous — no two files claim one deck id, and no top-level decks/ directory is variant-shaped (`73a-…`), both of which let a by-id command silently validate one file while editing another | Subsystem: Decks | Verify: scripts/check_all.py
 - INV-05 | Color(s) stores color identity; actual mana cost lives only in card-mana.csv | Subsystem: Data | Verify: design/manual
 - INV-06 | Synergy tags are keyword-aware — regenerate after imports with `make refresh` (G-13: the Makefile is the ONE executable order, never retyped here; its tag step runs `--merge`, which preserves hand-curated tags, where `--force` replaces them) | Subsystem: Ingest | Verify: manual
 

@@ -1277,3 +1277,38 @@ class TestThreeSlashNames:
     def test_the_tracker_export_reader_normalises_it(self):
         entries, _w, _u = ic.parse_export("Name,Set,Number,Count\nCrime /// Punishment,OTP,39,2\n")
         assert entries == [(2, "Crime // Punishment", "OTP", "39")]
+
+
+class TestAnotherPrintingOfAnOwnedCard:
+    """A deck line may name an ARTWORK the owner chose, and an owned copy plays under any of its
+    printings, so such a line proves only that the card's total reaches the paste's total."""
+
+    @staticmethod
+    def _total(rows):
+        return sum(int(r["Quantity Owned"]) for r in rows)
+
+    def _rows(self, n):
+        return [{"Card Name": "Shock", "Set Code": "M19", "Collector #": "156", "Quantity Owned": str(n)}]
+
+    def test_an_owned_card_in_other_art_adds_no_copy(self):
+        rows = self._rows(1)
+        added, updated, notes = import_arena.merge(rows, [(1, "Shock", "STX", "9")], sum_mode=False)
+        assert (added, updated, len(rows), self._total(rows)) == (0, 0, 1, 1)
+        assert "another printing of a card you own 1 of" in notes[0]
+
+    def test_only_the_shortfall_is_added(self):
+        rows = self._rows(1)
+        import_arena.merge(rows, [(3, "Shock", "STX", "9")], sum_mode=False)
+        assert self._total(rows) == 3
+
+    def test_a_paste_split_across_two_arts_counts_its_total(self):
+        for order in ([(2, "Shock", "M19", "156"), (2, "Shock", "STX", "9")],
+                      [(2, "Shock", "STX", "9"), (2, "Shock", "M19", "156")]):
+            rows = self._rows(2)
+            import_arena.merge(rows, order, sum_mode=False)
+            assert self._total(rows) == 4, order
+
+    def test_sum_mode_still_adds(self):
+        rows = self._rows(1)
+        import_arena.merge(rows, [(1, "Shock", "STX", "9")], sum_mode=True)
+        assert self._total(rows) == 2

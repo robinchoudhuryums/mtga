@@ -54,7 +54,9 @@ below still apply around it: the quality snapshot before, the guard and prefligh
   run each with `--apply` in the same commit as the swaps, so the bench lands in the deck
   file's `#~` block where the next `/tune-deck` reads it (`deck.py flex <id>` lists them).
   It refuses a card the deck runs or another flex line already names — say which, never
-  hand-edit the line in. Keep out stays a note.
+  hand-edit the line in. Keep out stays a note;
+- a `deck.py set-printing <id> "Card=(SET) #" …` line for the artworks the owner chose
+  ("Use this art") — run it with `--apply` after the swaps. `builder.py apply` does this itself.
 
 Preview the package (`deck.py swap <id> --package …`), confirm with the owner, then run the
 stages below per swap. Adds with no cut chosen are a question for the owner, not a guess.
@@ -119,6 +121,11 @@ For each `−cut / +add`:
    as if cutting the card you just added were a decision (four such rows had to
    be pruned from the ledger on 2026-08-27). `move` writes no ledger row,
    because a relocation is not a decision (G-56).
+
+   **If the owner wants a different ART for a card**, `python3 scripts/deck.py printings
+   "<card>"` lists each Arena artwork once (reprints of the same art share a line) and `python3 scripts/deck.py set-printing <id>
+   "<card>=(SET) NUMBER" --apply` puts one in the deck. Never retype the fields. It changes no
+   card, so it needs no quality check and writes no ledger row.
 
    In a Brawl / Commander deck the preview flags an add outside the commander's
    colour identity (`⛔ identity`) and `--apply` REFUSES it — pick another card.

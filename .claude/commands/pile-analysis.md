@@ -296,7 +296,8 @@ the ranking cannot see it.
 5. **Read and apply the owner's picks.** On the claude.ai board, dump the `picks` collection
    with the ArtifactData tool (`action: "list"`, `collection: "picks"`, `out_dir:
    <scratchpad>/board-db`; doc id = card-name slug; `picks` ⊂ add<KEY> / cut<KEY> /
-   prot<KEY> / unprot<KEY> / bench<KEY> / out<KEY>, plus `pair`, `note`, `own`, `hid`; a legacy
+   prot<KEY> / unprot<KEY> / bench<KEY> / out<KEY>, plus `pair`, `note`, `own`, `hid`, `art` (the chosen Arena printing per
+   deck, which `apply` writes); a legacy
    deck-less `bench` / `out` reads as every deck the card is not being added to). **Save the
    `list` RESULT's file listing — the lines ending `version N` — as
    `<scratchpad>/board-db/versions.txt`**: the dumped files carry no versions, and `suggest` /

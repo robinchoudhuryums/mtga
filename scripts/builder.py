@@ -874,13 +874,17 @@ _PAIR = re.compile(r'"([^"=]+)=([^"]+)"')
 
 
 def _empty_deck_picks():
-    return {"pairs": [], "adds": [], "cuts": [], "protect": [], "unprotect": [], "bench": [], "out": []}
+    return {"pairs": [], "adds": [], "cuts": [], "protect": [], "unprotect": [], "bench": [], "out": [],
+            "art": []}
+
+
+_ART_PICK = re.compile(r"^(.+?) = \(([A-Za-z0-9]+)\) (\S+)$")      # one `art:` entry of the copied text
 
 
 def parse_picks(text):
     """Read the board's "Copy as text" block. Returns {deck_id: {"pairs": [(cut, add)],
     "adds": [...], "cuts": [...], "protect": [...], "unprotect": [...], "bench": [...],
-    "out": [...]}} plus "notes",
+    "out": [...], "art": [(name, set, collector)]}} plus "notes",
     "own" [(qty, name, set, collector)] and "hidden" [(name, role)]. Unknown lines are
     ignored."""
     out, notes, cur, section = {}, [], None, None
@@ -911,6 +915,9 @@ def parse_picks(text):
         if m and cur:
             key = "out" if m.group(1) == "keep out" else m.group(1)
             out[cur][key] += [x.strip() for x in m.group(2).split(";") if x.strip()]
+            continue
+        if line.startswith("art:") and cur:
+            out[cur]["art"] += [m.groups() for x in line[4:].split(";") if (m := _ART_PICK.match(x.strip()))]
             continue
         if line == "Notes:":
             section = "notes"
@@ -972,6 +979,15 @@ def picks_report(build, text, slug=None):
             lines.append(f"python3 scripts/deck.py swap {did} --package {' '.join(good)}")
         for w in warn:
             lines.append(f"#   skipped: {w}")
+        art = []
+        for n, st, cn in p["art"]:
+            try:
+                n = resolve_name(n, idx)
+                art.append(f'"{n}=({st}) {D.printing_for(n, f"({st}) {cn}")[1]}"')
+            except (BuildError, ValueError) as e:
+                lines.append(f"#   skipped: {e}")
+        if art:
+            lines.append(f"python3 scripts/deck.py set-printing {did} {' '.join(art)}")
         if p["adds"]:
             lines.append(f"#   adds with no cut chosen: {'; '.join(p['adds'])}")
         if p["cuts"]:
@@ -1232,6 +1248,10 @@ def picks_from_db(build, docs):
         if isinstance(doc.get("own"), int) and doc["own"] >= 0:
             own.append((doc["own"], name, None, None))
         hidden += [(name, r) for r in (doc.get("hid") or []) if r in ("interaction", "card advantage")]
+        for k, v in (doc.get("art") or {}).items():
+            st, _sp, cn = v.partition(" ") if isinstance(v, str) else ("", "", "")
+            if k in keys and st and cn:
+                out.setdefault(keys[k], _empty_deck_picks())["art"].append((name, st, cn))
     # A cut that is also some add's pair is the swap's cut, not a second "cut with no add".
     for d in out.values():
         paired = {c for c, _a in d["pairs"]}
@@ -1288,7 +1308,7 @@ def plan_apply(build, parsed, slug, retire_bench=False):
         lock = D.commander_identity_lock(meta, carddata)
         plan = {"label": b.get("label") or did, "swaps": [], "adds": [], "cuts": [], "protect": [],
                 "unprotect": [], "unprotect_cut": [], "bench_add": [], "bench_retire": [],
-                "out": [], "skipped": [], "bench_stale": [], "consume": []}
+                "out": [], "skipped": [], "bench_stale": [], "art": [], "consume": []}
 
         def res(n):
             try:
@@ -1384,6 +1404,25 @@ def plan_apply(build, parsed, slug, retire_bench=False):
             elif k not in want:
                 plan["bench_retire" if retire_bench else "bench_stale"].append(ln)
         plan["out"] = [x for x in (res(n) for n in p["out"]) if x]
+        # The artwork, checked last: a swap planned above decides whether the card is in the deck.
+        stated = {D._ms_key(n): (st.upper(), cn.lower()) for _q, n, st, cn in cards}
+        for n, st, cn in p["art"]:
+            c = res(n)
+            if not c:
+                continue
+            if D._ms_key(c) not in runs:
+                plan["skipped"].append(f"artwork for {c}: it is not in {did}")
+                continue
+            try:
+                st, cn = D.printing_for(c, f"({st}) {cn}")
+            except ValueError as e:
+                plan["skipped"].append(str(e))
+                continue
+            plan["consume"].append((c, "art" + K, False))
+            if stated.get(D._ms_key(c)) == (st.upper(), cn.lower()):
+                plan["skipped"].append(f"{c} already uses ({st}) {cn} in {did}")
+            else:
+                plan["art"].append((c, st, cn))
         plans[did] = plan
     return plans
 
@@ -1392,7 +1431,7 @@ def _plan_lines(plans, parsed, slug):
     lines = []
     for did, pl in plans.items():
         acts = sum(len(pl[k]) for k in ("swaps", "adds", "cuts", "protect", "unprotect",
-                                         "bench_add", "bench_retire"))
+                                         "bench_add", "bench_retire", "art"))
         lines.append(f"# {pl['label']} ({did}) — {acts} change(s)")
         lines += [f"  swap   −{c}  +{a}" for c, a in pl["swaps"]]
         lines += [f"  add    +{a}   (no cut chosen)" for a in pl["adds"]]
@@ -1400,6 +1439,7 @@ def _plan_lines(plans, parsed, slug):
         lines += [f"  protect     {c}" for c in pl["protect"]]
         lines += [f"  unprotect   {c}" for c in pl["unprotect"]]
         lines += [f"  unprotect   {c}   (cut, so it leaves the protect line)" for c in pl["unprotect_cut"]]
+        lines += [f"  art    {c} → ({st}) {cn}" for c, st, cn in pl["art"]]
         lines += [f"  bench  +{c}   (new #~ line)" for c in pl["bench_add"]]
         lines += [f"  bench  retire: {ln}" for ln in pl["bench_retire"]]
         lines += [f"  bench  not on the board (kept; --retire-bench removes it): {ln}" for ln in pl["bench_stale"]]
@@ -1561,6 +1601,11 @@ def execute_apply(build, plans, slug, run_swap=None):
             log.append(f"{did}: +{len(pl['adds'])} add(s), −{len(pl['cuts'])} cut(s), "
                        f"{len(pl['protect'])} protect, {len(pl['unprotect']) + len(pl['unprotect_cut'])} unprotect, "
                        f"{len(pl['bench_retire'])} bench line(s) retired")
+        if pl["art"]:
+            with open(ref["path"], encoding="utf-8") as fh:
+                lines, changed = D.set_printing_lines(fh.read().split("\n"), pl["art"])
+            D._safe_write_lines(ref["path"], lines, sum(q for q, *_ in D.parse_deck_file(ref["path"])[1]))
+            log += [f"{did}: art — {new}" for _old, new in changed]
         for c in pl["bench_add"]:
             line, _bak = D._flex_add(ref, f"+{c} | BENCH (builder {slug}): benched on the board", True)
             log.append(f"{did}: bench line written — {line}")
@@ -1570,7 +1615,7 @@ def execute_apply(build, plans, slug, run_swap=None):
 
 def cleanup_ops(docs, consumed, at=None):
     """The board-database writes that settle marks: one entry per affected document,
-    {id, card, picks, pair, done}, where `picks` and `pair` are the values AFTER the cleanup
+    {id, card, picks, pair, art, done}, where `picks`, `pair` and `art` are the values AFTER the cleanup
     and `done` is the document's history with each settled mark appended as {v, at}. A
     settled mark moves to `done` rather than vanishing, so a mark that leaves `picks` with no
     `done` entry is one the owner took back, and the two stay distinguishable. Bench and Keep
@@ -1587,7 +1632,12 @@ def cleanup_ops(docs, consumed, at=None):
         if not doc:
             continue
         e = changed.setdefault(did, {"id": did, "card": doc["card"], "picks": list(doc.get("picks") or []),
-                                     "pair": dict(doc.get("pair") or {}), "done": list(doc.get("done") or [])})
+                                     "pair": dict(doc.get("pair") or {}), "done": list(doc.get("done") or []),
+                                     "art": dict(doc.get("art") or {})})
+        if code.startswith("art"):
+            if e["art"].pop(code[3:], None):
+                e["done"].append({"v": code, "at": at})
+            continue
         if code in e["picks"]:
             e["picks"].remove(code)
             e["done"].append({"v": code, "at": at})
@@ -1596,7 +1646,8 @@ def cleanup_ops(docs, consumed, at=None):
     out = []
     for did, e in sorted(changed.items()):
         before = dict(by_id[did].get("pair") or {})
-        if e["picks"] == list(by_id[did].get("picks") or []) and e["pair"] == before:
+        art0 = dict(by_id[did].get("art") or {})
+        if e["picks"] == list(by_id[did].get("picks") or []) and e["pair"] == before and e["art"] == art0:
             continue
         # `data` is the exact `update` body. The board's `update` merges nested objects
         # RECURSIVELY, so writing the smaller `pair` map clears nothing — a cleared key must be
@@ -1606,6 +1657,9 @@ def cleanup_ops(docs, consumed, at=None):
         gone = {k: {"__delete__": True} for k in before if k not in e["pair"]}
         if gone:
             e["data"]["pair"] = gone
+        gone = {k: {"__delete__": True} for k in art0 if k not in e["art"]}
+        if gone:
+            e["data"]["art"] = gone
         out.append(e)
     return out
 
@@ -1646,6 +1700,8 @@ def hold_picks(parsed, names):
             gone = [n for n in d[kind] if hit(n)]
             held += [(did, f"{kind} {n}") for n in gone]
             d[kind] = [n for n in d[kind] if not hit(n)]
+        held += [(did, f"art {n}") for n, _s, _c in d["art"] if hit(n)]
+        d["art"] = [a for a in d["art"] if not hit(a[0])]
     return held
 
 
@@ -1666,6 +1722,7 @@ def apply_log_entry(plans, log, at=None):
         lines += [f"{pl['label']}: +{a}" for a in pl["adds"]] + [f"{pl['label']}: −{c}" for c in pl["cuts"]]
         lines += [f"{pl['label']}: protect {c}" for c in pl["protect"]]
         lines += [f"{pl['label']}: unprotect {c}" for c in pl["unprotect"] + pl["unprotect_cut"]]
+        lines += [f"{pl['label']}: {c} uses ({st}) {cn}" for c, st, cn in pl["art"]]
         lines += [f"{pl['label']}: bench {c}" for c in pl["bench_add"]]
         lines += [f"{pl['label']}: bench line retired — " + ln.split("|")[0].replace("#~", "").strip()
                   for ln in pl["bench_retire"]]
@@ -1940,17 +1997,14 @@ def back_image_urls(slug, names, fetch=True, two_faced=()):
     return {n: cache[BACK_KEY + n] for n in cand if cache.get(BACK_KEY + n)}
 
 
-_ART_FX = {"showcase": "showcase", "extendedart": "extended art", "etched": "etched",
-           "textless": "textless"}   # the treatments a reader would call a different look
 ART = (366, 267)            # an art-crop cell: 3x the pane's 122 x 89 thumbnail, 1x when enlarged
 ART_COLS, ART_PER_SHEET = 6, 60
 
 
 def printing_arts(slug, names, fetch=True):
     """{name: [printing, …]} — every Arena printing with a DIFFERENT illustration, oldest
-    first, for the cards that have more than one. View-only: the owner picks the art in
-    Arena; nothing here touches a deck line (the project keys one printing per card and an
-    unknown set code is a hard INV-04 failure).
+    first, for the cards that have more than one. The page offers them as artwork choices; `apply`
+    writes the chosen one through `deck.set_printing_lines`, which accepts only a real printing.
 
     Scryfall's `unique:art` keeps one printing per illustration, so a frame-only variant —
     Arena's borderless "see-through text box" treatment of the same art — collapses into
@@ -1967,6 +2021,7 @@ def printing_arts(slug, names, fetch=True):
         try:
             import urllib.parse
             import scryfall
+            from build_printings import look_of
             oid = {}
             for i in range(0, len(need), 70):
                 for d in scryfall.post_collection([n.split(" // ")[0] for n in need[i:i + 70]]).get("data", []):
@@ -1986,9 +2041,7 @@ def printing_arts(slug, names, fetch=True):
                             "set": d["set"].upper(), "cn": d["collector_number"], "sn": d.get("set_name", ""),
                             "r": (d.get("rarity") or "?")[:1].upper(), "y": (d.get("released_at") or "")[:4],
                             "a": d.get("artist", ""), "art": iu.get("art_crop", ""), "im": iu.get("normal", ""),
-                            "fx": sorted((set(_ART_FX.get(x, "") for x in (d.get("frame_effects") or []))
-                                          | ({"borderless"} if d.get("border_color") == "borderless" else set())
-                                          | ({"full art"} if d.get("full_art") else set())) - {""})})
+                            "fx": look_of(d)})
                     url = r.get("next_page")
             for n, o in want.items():
                 if o:
@@ -2155,9 +2208,23 @@ def render(slug, target, out_dir, tempo=True, images=True, data=None, page_name=
             if k <= room:
                 kept[n], room = arts[n], room - k
         arts = kept
+    # {deck key: {card key: "SET NUMBER"}} — the printing each deck line names now, so the page can
+    # mark the artwork in use and tell an applied choice from a pending one.
+    D = _deck()
+    stated = {d["key"]: {D._ms_key(n): f"{st.upper()} {cn}" for _q, n, st, cn
+                         in D.parse_deck_file(deck_ref(d["id"])["path"])[1] if st and cn} for d in b["decks"]}
     for c in data["cards"]:
         if arts.get(c["n"]):
-            c["al"] = arts[c["n"]]          # alternate Arena printings (view-only)
+            c["al"] = arts[c["n"]]          # the Arena artworks to choose from
+            c["dp"] = {k: v[nk] for k, v in stated.items() if (nk := D._ms_key(c["n"])) in v}
+            # A deck line may name another printing of a listed artwork (the list holds one per
+            # illustration): `ds` says which entry that is, so the page shows it as the one in use.
+            art = {f'{r["Set Code"]} {r["Collector #"]}'.lower(): r.get("Art") for r in D.card_printings(c["n"])}
+            same = {k: e for k, v in c["dp"].items() if art.get(v.lower())
+                    for e in (f'{p["set"]} {p["cn"]}' for p in c["al"])
+                    if e.lower() != v.lower() and art.get(e.lower()) == art[v.lower()]}
+            if same:
+                c["ds"] = same
     if target == "pages":
         for c in data["cards"]:
             if urls.get(c["n"]):
