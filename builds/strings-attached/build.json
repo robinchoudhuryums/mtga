@@ -638,9 +638,9 @@
   },
   "Psemilla, Meletian Poet": {
    "group": "Aura payoffs",
-   "text": "A 2/2 enchantment creature for the first enchantment you cast each turn. The bodies block early and pay for convoke.",
+   "text": "A 2/2 for the first enchantment you cast each turn. The Nymph is an enchantment itself, so it also draws with Entity Tracker, makes a Pegasus with Archon of Sun's Grace and goads with Killian. The bodies block early and pay for convoke.",
    "graded_at": {
-    "128": "ece728fba401"
+    "128": "acbc1124127d"
    }
   },
   "Hallowed Haunting": {
@@ -911,9 +911,9 @@
   },
   "Arna Kennerüd, Skycaptain": {
    "group": "Aura payoffs",
-   "text": "Doubles the Auras on every creature that attacks. A strong top end, but five mana in three colours and she must attack to matter.",
+   "text": "She does not have to attack. Whenever any creature wearing one of your Auras attacks, she copies each nontoken Aura on it, so Rousing Read, Lofty Dreams, Astral Wingspan and Sage's Reverie draw again and Robotics Mastery makes two more Robots, every attack. Flying, lifelink and a ward. Five mana in three colours.",
    "graded_at": {
-    "128": "ece728fba401"
+    "128": "acbc1124127d"
    }
   },
   "Mothlight Processionist": {
@@ -1660,8 +1660,8 @@
   },
   "Arna Kennerüd, Skycaptain": {
    "E": {
-    "m": "★",
-    "graded_at": "ece728fba401"
+    "m": "★★",
+    "graded_at": "acbc1124127d"
    }
   },
   "Mothlight Processionist": {
