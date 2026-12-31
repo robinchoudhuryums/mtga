@@ -8,7 +8,7 @@
 #: archetype: into your hand." Changelings are every creature type, so each one is a Goat that makes every spell {1}
 #: archetype: cheaper. The discount pays for spells that cost nine to twelve mana. Goatnap steals a creature each turn,
 #: archetype: and the sacrifice outlets keep it from going back.
-#: protect: Maskwood Nexus; Firdoch Core; Paradox Engine; Marvin, Murderous Mimic; Thousand-Year Elixir; Goblin Chieftain; Goblin Warchief; Young Pyromancer; Frontline Heroism; Stormsplitter; Birgi, God of Storytelling; Storm-Kiln Artist; Zada, Hedron Grinder; The Vision and Scarlet Witch; Iron Man, Tony Stark; Rite of the Dragoncaller; Urabrask // The Great Work; Krenko, Mob Boss; Tempestra, Dame of Games
+#: protect: Maskwood Nexus; Firdoch Core; Paradox Engine; Marvin, Murderous Mimic; Thousand-Year Elixir; Goblin Chieftain; Goblin Warchief; Young Pyromancer; Academy Instructor; Sedgemoor Witch; Frontline Heroism; Stormsplitter; Birgi, God of Storytelling; Storm-Kiln Artist; Zada, Hedron Grinder; The Vision and Scarlet Witch; Iron Man, Tony Stark; Rite of the Dragoncaller; Urabrask // The Great Work; Krenko, Mob Boss; Tempestra, Dame of Games
 #: tier: B — PROVISIONAL, unplayed. The measured floor is A, on interaction and card advantage. Held at B because the
 #: tier: discount and the free Goatnap both stop while the commander is dead, a goldfish run has an 8-or-more mana spell
 #: tier: out by turn eight in only about half of games, and nothing here counters a spell. Re-grade after real games.
@@ -24,7 +24,8 @@
 #: notes: another Goat and another Goatnap. With two Goats out it costs {R}. Each round needs a new non-Goat creature to
 #: notes: target: Young Pyromancer, Stormsplitter, Frontline Heroism, Rite of the Dragoncaller and Iron Man each make one
 #: notes: per cast. Birgi, Storm-Kiln Artist, The Vision and Scarlet Witch or Urabrask pays for each cast, so one of each
-#: notes: half with two Goats out never ends. Guttersnipe, General Kreat, Urabrask or Goblin Bombardment turns it into damage.
+#: notes: half with two Goats out never ends. General Kreat, Urabrask or Goblin Bombardment turns it into damage, and
+#: notes: Stormsplitter's copies attack with haste.
 #: notes: Goatnap on Zada copies itself for every other creature: all untap, and each Goat gets +3/+0.
 #: notes: In a goldfish run with no opposing removal the deck averages about 13 Goats on turn nine, and the endless loop
 #: notes: came together in about 22% of games by then, tutors not counted. Stormsplitter's copies leave at end
@@ -40,8 +41,14 @@
 #: notes: to keep it, because without it the same run averaged about 2.5 fewer Goats on turn nine. WHAT THE LOOP IS SHORT OF
 #: notes: is new non-Goat bodies: extra steal spells changed nothing in that run, body makers did. Krenko, Mob Boss counts
 #: notes: changelings as Goblins, and his tokens are not Goats, so each is a new target.
-#: notes: CHOOSE A TYPE: name Goat with Roaming Throne and Three Tree City. Name Goblin with
+#: notes: CHOOSE A TYPE: name Goat with Three Tree City. Name Goblin with
 #: notes: Cavern of Souls, so it can cast the commander.
+#: notes: THREE SWAPS 2026-12-31, after a search of the whole black-red pool. Coveted Prize came in for Not Dead After All,
+#: notes: Academy Instructor for Guttersnipe, Sedgemoor Witch for Roaming Throne. Coveted Prize costs {1} less for each
+#: notes: party member AND each Goat: the commander is a Rogue and a changeling fills any party role, so it is often {B}.
+#: notes: Academy Instructor and Sedgemoor Witch are two more body makers. In a goldfish run with no opposing removal
+#: notes: these took the loop with a way to win by turn nine from 29% of games to 37%. The same run gave nothing for
+#: notes: more haste or more steal spells.
 
 # Commander
 1 The Grand Goatnapper (YECL) 20
@@ -52,7 +59,7 @@
 1 Frantic Scapegoat (MKM) 126
 1 Three Tree Mascot (FDN) 682
 1 Tempestra, Dame of Games (TMC) 27
-1 Guttersnipe (HOC) 196
+1 Academy Instructor (TRK) 137
 1 Storm-Kiln Artist (STX) 115
 1 Zada, Hedron Grinder (J25) 76
 1 Firdoch Core (ECL) 255
@@ -62,7 +69,7 @@
 1 Young Pyromancer (J25) 618
 1 Changeling Wayfinder (ECL) 1
 1 Faceless Agent (J21) 1
-1 Roaming Throne (LCI) 258
+1 Sedgemoor Witch (STX) 86
 1 Woe Strider (THB) 123
 1 Black Market Connections (HBG) 145
 1 Maskwood Nexus (KHM) 240
@@ -107,7 +114,7 @@
 1 The Vision and Scarlet Witch (MSC) 707
 1 Grub's Command (ECL) 228
 1 Terminate (MAR) 40
-1 Not Dead After All (WOE) 101
+1 Coveted Prize (ZNR) 95
 1 Malakir Rebirth // Malakir Mire (ZNR) 111
 1 Fell the Profane // Fell Mire (MH3) 244
 

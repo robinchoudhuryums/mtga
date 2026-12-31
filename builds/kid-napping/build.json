@@ -738,6 +738,16 @@
    "name": "Past in Flames",
    "pile": "G",
    "src": "added"
+  },
+  {
+   "name": "Not Dead After All",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Roaming Throne",
+   "pile": "G",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1114,9 +1124,9 @@
   },
   "Guttersnipe": {
    "group": "Payoffs for the Goatnap loop",
-   "text": "In the deck. A Goblin that deals 2 for each Goatnap. Good with the loop, slow without it, so it is an easy cut later.",
+   "text": "Cut on 2026-12-31 for Academy Instructor. It deals 2 for each Goatnap but does little before the loop is running. Longshot and Purphoros do the same job better.",
    "graded_at": {
-    "127": "9ecf0e9839f6"
+    "127": "4e00387fffc6"
    }
   },
   "Dictate of Erebos": {
@@ -1604,44 +1614,44 @@
   },
   "Coveted Prize": {
    "group": "Finding cards",
-   "text": "It costs {1} less for each party member and again for each Goat. The commander is a Rogue and a changeling can fill any party role, so a few of them make it cost {B}. It finds the missing half of the loop, and a full party also casts a spell of cost four or less for free. The best single add in a test with no opposing removal.",
+   "text": "In the deck. It costs {1} less for each party member and again for each Goat. The commander is a Rogue and a changeling can fill any party role, so a few of them make it cost {B}. It finds the missing half of the loop.",
    "graded_at": {
-    "127": "9ecf0e9839f6"
+    "127": "4e00387fffc6"
    }
   },
   "Academy Instructor": {
    "group": "Bodies for the Goatnap loop",
-   "text": "A second Young Pyromancer that also counts mana rocks. Each noncreature spell makes an Officer, which is a new creature for the commander to mark, and that is what the loop runs short of.",
+   "text": "In the deck. A second Young Pyromancer that also counts mana rocks. Each noncreature spell makes an Officer, a new creature for the commander to mark.",
    "graded_at": {
-    "127": "9ecf0e9839f6"
+    "127": "4e00387fffc6"
    }
   },
   "Sedgemoor Witch": {
    "group": "Bodies for the Goatnap loop",
-   "text": "Each Goatnap makes a Pest, and so does each copy, so Goatnap on Zada makes one Pest per creature. Black, and removal aimed at it costs 3 life.",
+   "text": "In the deck. Each Goatnap makes a Pest, and so does each copy, so Goatnap on Zada makes one Pest per creature. Removal aimed at it costs 3 life.",
    "graded_at": {
-    "127": "9ecf0e9839f6"
+    "127": "4e00387fffc6"
    }
   },
   "Wiccan, Young Avenger": {
    "group": "Finding cards",
-   "text": "Each Goatnap shows you one more card to play until your next end step, so a long turn keeps finding fuel. It adds nothing on a turn when you cast only creatures.",
+   "text": "Each noncreature spell gives you one more card to play until your next end step, so every Goatnap finds more fuel. It costs less than Vanquisher's Banner and draws from the spells this deck casts most.",
    "graded_at": {
-    "127": "9ecf0e9839f6"
+    "127": "4e00387fffc6"
    }
   },
   "Purphoros, God of the Forge": {
    "group": "Payoffs for the Goatnap loop",
-   "text": "Two damage for each creature that enters: Goats, Goblins and tokens alike. It is indestructible and does not need you to cast spells, so it does more than Guttersnipe outside the loop.",
+   "text": "Two damage for each creature that enters: Goats, Goblins and tokens alike, so it works without the loop and also ends it. It is indestructible, so most removal does not touch it.",
    "graded_at": {
-    "127": "9ecf0e9839f6"
+    "127": "4e00387fffc6"
    }
   },
   "Longshot, Rebel Bowman": {
    "group": "Payoffs for the Goatnap loop",
-   "text": "Two damage per noncreature spell and {1} off each one, so Goatnap costs {R} with a single Goat out. One mana more than Guttersnipe.",
+   "text": "Two damage per noncreature spell and {1} off each one, so Goatnap costs {R} with a single Goat out. About as good as Purphoros in testing, but easier to kill.",
    "graded_at": {
-    "127": "9ecf0e9839f6"
+    "127": "4e00387fffc6"
    }
   },
   "Lithoform Engine": {
@@ -1709,9 +1719,9 @@
   },
   "Professor Onyx": {
    "group": "Payoffs for the Goatnap loop",
-   "text": "Drains 2 for each Goatnap and each copy. A sixth mana and two black for what Guttersnipe-style cards do at three or four.",
+   "text": "Drains 2 for each Goatnap and each copy. Six mana with two black for a job that Purphoros and Longshot do at four.",
    "graded_at": {
-    "127": "9ecf0e9839f6"
+    "127": "4e00387fffc6"
    }
   },
   "Kari Zev's Expertise": {
@@ -1740,6 +1750,20 @@
    "text": "Turns every used Goatnap back on for one long turn. Needs the graveyard full and the commander untapped, so it is only good when you are already ahead.",
    "graded_at": {
     "127": "9ecf0e9839f6"
+   }
+  },
+  "Not Dead After All": {
+   "group": "Cut on 2026-12-31",
+   "text": "Cut for Coveted Prize. It saves one creature for one mana, and Malakir Rebirth already does that and can be a land.",
+   "graded_at": {
+    "127": "4e00387fffc6"
+   }
+  },
+  "Roaming Throne": {
+   "group": "Cut on 2026-12-31",
+   "text": "Cut for Sedgemoor Witch. Four mana, and it doubles only the triggers of creatures of the one type you name, so your body makers count only once they are Goats.",
+   "graded_at": {
+    "127": "4e00387fffc6"
    }
   }
  },
@@ -1997,6 +2021,101 @@
     "Rite of the Dragoncaller",
     "Roaming Throne",
     "Scalding Tarn",
+    "Smoldering Marsh",
+    "Sokenzan, Crucible of Defiance",
+    "Song-Mad Treachery // Song-Mad Ruins",
+    "Soulstone Sanctuary",
+    "Starting Town",
+    "Storm-Kiln Artist",
+    "Stormsplitter",
+    "Sulfurous Springs",
+    "Swamp",
+    "Swiftfoot Boots",
+    "Takenuma, Abandoned Mire",
+    "Talisman of Indulgence",
+    "Tempestra, Dame of Games",
+    "Terminate",
+    "The Grand Goatnapper",
+    "The One Ring",
+    "The Vision and Scarlet Witch",
+    "Thousand-Year Elixir",
+    "Three Tree City",
+    "Three Tree Mascot",
+    "Universal Automaton",
+    "Urabrask // The Great Work",
+    "Vanquisher's Banner",
+    "Verdant Catacombs",
+    "Warren Soultrader",
+    "Woe Strider",
+    "Wooded Foothills",
+    "Yawgmoth, Thran Physician",
+    "Young Pyromancer",
+    "Zada, Hedron Grinder"
+   ],
+   "4e00387fffc6": [
+    "Academy Instructor",
+    "Arcane Signet",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Bitter Triumph",
+    "Black Market Connections",
+    "Blackcleave Cliffs",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bloodstained Mire",
+    "Cavern of Souls",
+    "Changeling Wayfinder",
+    "Cityscape Leveler",
+    "Command Tower",
+    "Coveted Prize",
+    "Diabolic Intent",
+    "Dragonskull Summit",
+    "Emrakul, the Exigent Doom",
+    "Emrakul, the World Anew",
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "Faceless Agent",
+    "Fell the Profane // Fell Mire",
+    "Firdoch Core",
+    "Frantic Scapegoat",
+    "Frontline Heroism",
+    "General Kreat, the Boltbringer",
+    "Goblin Bombardment",
+    "Goblin Chieftain",
+    "Goblin Matron",
+    "Goblin Warchief",
+    "Graveshifter",
+    "Grub's Command",
+    "Haunted Ridge",
+    "Howlsquad Heavy",
+    "Infernal Grasp",
+    "Iron Man, Tony Stark",
+    "Jeska's Will",
+    "Krenko, Mob Boss",
+    "Lightning Bolt",
+    "Lightning Greaves",
+    "Malakir Rebirth // Malakir Mire",
+    "Mana Confluence",
+    "Marvin, Murderous Mimic",
+    "Maskwood Nexus",
+    "Mayhem Devil",
+    "Mount Doom",
+    "Mountain",
+    "Munitions Expert",
+    "Mutavault",
+    "Muxus, Goblin Grandee",
+    "Overwhelming Forces",
+    "Paradox Engine",
+    "Patchwork Banner",
+    "Phyrexian Tower",
+    "Polluted Delta",
+    "Portal to Phyrexia",
+    "Rakdos Signet",
+    "Rakdos, the Muscle",
+    "Raucous Theater",
+    "Reflecting Pool",
+    "Rite of the Dragoncaller",
+    "Scalding Tarn",
+    "Sedgemoor Witch",
     "Smoldering Marsh",
     "Sokenzan, Crucible of Defiance",
     "Song-Mad Treachery // Song-Mad Ruins",
@@ -2352,7 +2471,7 @@
   "Guttersnipe": {
    "G": {
     "m": "★",
-    "graded_at": "9ecf0e9839f6"
+    "graded_at": "4e00387fffc6"
    }
   },
   "Dictate of Erebos": {
@@ -2772,37 +2891,37 @@
   "Coveted Prize": {
    "G": {
     "m": "★★★",
-    "graded_at": "9ecf0e9839f6"
+    "graded_at": "4e00387fffc6"
    }
   },
   "Academy Instructor": {
    "G": {
     "m": "★★★",
-    "graded_at": "9ecf0e9839f6"
+    "graded_at": "4e00387fffc6"
    }
   },
   "Sedgemoor Witch": {
    "G": {
     "m": "★★★",
-    "graded_at": "9ecf0e9839f6"
+    "graded_at": "4e00387fffc6"
    }
   },
   "Wiccan, Young Avenger": {
    "G": {
-    "m": "★★",
-    "graded_at": "9ecf0e9839f6"
+    "m": "★★★",
+    "graded_at": "4e00387fffc6"
    }
   },
   "Purphoros, God of the Forge": {
    "G": {
-    "m": "★★",
-    "graded_at": "9ecf0e9839f6"
+    "m": "★★★",
+    "graded_at": "4e00387fffc6"
    }
   },
   "Longshot, Rebel Bowman": {
    "G": {
     "m": "★★",
-    "graded_at": "9ecf0e9839f6"
+    "graded_at": "4e00387fffc6"
    }
   },
   "Lithoform Engine": {
@@ -2862,7 +2981,7 @@
   "Professor Onyx": {
    "G": {
     "m": "★",
-    "graded_at": "9ecf0e9839f6"
+    "graded_at": "4e00387fffc6"
    }
   },
   "Kari Zev's Expertise": {
@@ -2887,6 +3006,18 @@
    "G": {
     "m": "◇",
     "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Not Dead After All": {
+   "G": {
+    "m": "★",
+    "graded_at": "4e00387fffc6"
+   }
+  },
+  "Roaming Throne": {
+   "G": {
+    "m": "★",
+    "graded_at": "4e00387fffc6"
    }
   }
  }
