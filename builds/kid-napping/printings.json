@@ -1,4 +1,5 @@
 {
+ "Academy Instructor": [],
  "Adaptive Automaton": [
   {
    "a": "Igor Kieryluk",
@@ -260,6 +261,7 @@
   }
  ],
  "Behold the Beyond": [],
+ "Beseech the Mirror": [],
  "Birgi, God of Storytelling // Harnfel, Horn of Bounty": [
   {
    "a": "Eric Deschamps",
@@ -479,6 +481,7 @@
  "Conspicuous Snoop": [],
  "Cosmic Sovereign": [],
  "Coveted Jewel": [],
+ "Coveted Prize": [],
  "Deadly Dispute": [
   {
    "a": "Irina Nordsol",
@@ -542,6 +545,7 @@
    "y": "2026"
   }
  ],
+ "Deathbellow War Cry": [],
  "Diabolic Intent": [
   {
    "a": "Dan Murayama Scott",
@@ -634,6 +638,7 @@
  "Faceless Agent": [],
  "Fell the Profane // Fell Mire": [],
  "Firdoch Core": [],
+ "Forum Necroscribe": [],
  "Frantic Scapegoat": [],
  "Frontline Heroism": [],
  "Garna, the Bloodflame": [],
@@ -802,6 +807,30 @@
   }
  ],
  "Heartfire Hero": [],
+ "Helm of the Host": [
+  {
+   "a": "Igor Kieryluk",
+   "art": "https://cards.scryfall.io/art_crop/front/1/d/1d65d20c-09e5-4139-838b-7e0e48eb2b2b.jpg?1783934958",
+   "cn": "217",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/1/d/1d65d20c-09e5-4139-838b-7e0e48eb2b2b.jpg?1783934958",
+   "r": "R",
+   "set": "DOM",
+   "sn": "Dominaria",
+   "y": "2018"
+  },
+  {
+   "a": "Igor Kieryluk",
+   "art": "https://cards.scryfall.io/art_crop/front/2/7/27ed1222-a416-484a-a238-6186ee125c78.jpg?1783919761",
+   "cn": "82",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/7/27ed1222-a416-484a-a238-6186ee125c78.jpg?1783919761",
+   "r": "M",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  }
+ ],
  "Howlsquad Heavy": [],
  "Infernal Grasp": [
   {
@@ -864,6 +893,7 @@
  "Jeska's Will": [],
  "Jet's Brainwashing": [],
  "Judith, Carnage Connoisseur": [],
+ "Kari Zev's Expertise": [],
  "Kiki-Jiki, Mirror Breaker": [],
  "Kindred Charge": [],
  "Krenko, Baron of Tin Street": [],
@@ -1030,7 +1060,35 @@
   }
  ],
  "Limits of Solidarity": [],
+ "Lithoform Engine": [],
  "Loki, God of Lies": [],
+ "Longshot, Rebel Bowman": [],
+ "Magda, Brazen Outlaw": [
+  {
+   "a": "Slawomir Maniak",
+   "art": "https://cards.scryfall.io/art_crop/front/0/7/079e6263-e54c-4899-a336-5315909b9322.jpg?1783928229",
+   "cn": "142",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/7/079e6263-e54c-4899-a336-5315909b9322.jpg?1783928229",
+   "r": "R",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  },
+  {
+   "a": "DZO",
+   "art": "https://cards.scryfall.io/art_crop/front/a/b/ab551f0e-7a9c-4c99-b199-042ab018dd9a.jpg?1783928148",
+   "cn": "312",
+   "fx": [
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/b/ab551f0e-7a9c-4c99-b199-042ab018dd9a.jpg?1783928148",
+   "r": "R",
+   "set": "KHM",
+   "sn": "Kaldheim",
+   "y": "2021"
+  }
+ ],
  "Malakir Rebirth // Malakir Mire": [],
  "Marvin, Murderous Mimic": [],
  "Maskwood Nexus": [],
@@ -1064,6 +1122,33 @@
  ],
  "Mirage Mirror": [],
  "Mirror March": [],
+ "Mirrorwing Dragon": [
+  {
+   "a": "Min Yum",
+   "art": "https://cards.scryfall.io/art_crop/front/8/0/8014a4ae-1495-4380-904c-54d74d389a4d.jpg?1783908676",
+   "cn": "579",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/8/0/8014a4ae-1495-4380-904c-54d74d389a4d.jpg?1783908676",
+   "r": "M",
+   "set": "J25",
+   "sn": "Foundations Jumpstart",
+   "y": "2024"
+  },
+  {
+   "a": "Viacom",
+   "art": "https://cards.scryfall.io/art_crop/front/6/a/6a0460f9-9097-4276-a55d-23c491c32bd5.jpg?1783904851",
+   "cn": "33",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/a/6a0460f9-9097-4276-a55d-23c491c32bd5.jpg?1783904851",
+   "r": "M",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  }
+ ],
  "Molten-Core Maestro": [],
  "Morbid Opportunist": [
   {
@@ -1172,6 +1257,7 @@
  "Overwhelming Forces": [],
  "Pah-Wraith": [],
  "Paradox Engine": [],
+ "Past in Flames": [],
  "Patchwork Banner": [],
  "Peter Parker's Camera": [],
  "Photon, Mighty Marvel": [],
@@ -1222,6 +1308,59 @@
    "r": "R",
    "set": "FIC",
    "sn": "Final Fantasy Commander",
+   "y": "2025"
+  }
+ ],
+ "Professor Onyx": [
+  {
+   "a": "Kieran Yanner",
+   "art": "https://cards.scryfall.io/art_crop/front/0/1/013eeb99-1b66-4fba-ad96-78deee901ea4.jpg?1783927362",
+   "cn": "83",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/0/1/013eeb99-1b66-4fba-ad96-78deee901ea4.jpg?1783927362",
+   "r": "M",
+   "set": "STX",
+   "sn": "Strixhaven: School of Mages",
+   "y": "2021"
+  },
+  {
+   "a": "Kieran Yanner",
+   "art": "https://cards.scryfall.io/art_crop/front/c/2/c2ad8536-15f6-42c1-8521-dc37feee8e67.jpg?1783927268",
+   "cn": "276",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/c/2/c2ad8536-15f6-42c1-8521-dc37feee8e67.jpg?1783927268",
+   "r": "M",
+   "set": "STX",
+   "sn": "Strixhaven: School of Mages",
+   "y": "2021"
+  }
+ ],
+ "Purphoros, God of the Forge": [
+  {
+   "a": "Eric Deschamps",
+   "art": "https://cards.scryfall.io/art_crop/front/9/6/967a4bb8-53ea-4d31-ab52-f4b9c00171b4.jpg?1783908265",
+   "cn": "296",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/6/967a4bb8-53ea-4d31-ab52-f4b9c00171b4.jpg?1783908265",
+   "r": "M",
+   "set": "PIO",
+   "sn": "Pioneer Masters",
+   "y": "2024"
+  },
+  {
+   "a": "Yoshitaka Amano",
+   "art": "https://cards.scryfall.io/art_crop/front/f/b/fbd25e79-d29b-4b51-9653-3932c980b931.jpg?1783906391",
+   "cn": "14",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/b/fbd25e79-d29b-4b51-9653-3932c980b931.jpg?1783906391",
+   "r": "M",
+   "set": "FCA",
+   "sn": "Final Fantasy: Through the Ages",
    "y": "2025"
   }
  ],
@@ -1290,6 +1429,7 @@
   }
  ],
  "Searslicer Goblin": [],
+ "Sedgemoor Witch": [],
  "Sethron, Hurloon General": [],
  "Shared Animosity": [
   {
@@ -1323,7 +1463,9 @@
  "Skirk Prospector": [],
  "Skitterbeam Battalion": [],
  "Song-Mad Treachery // Song-Mad Ruins": [],
+ "Spreading Insurrection": [],
  "Stalactite Dagger": [],
+ "Sting, the Glinting Dagger": [],
  "Storm-Kiln Artist": [],
  "Stormsplitter": [],
  "Su-Chi Cave Guard": [],
@@ -1495,6 +1637,7 @@
  ],
  "Torgaar, Famine Incarnate": [],
  "Torment of Hailfire": [],
+ "Traitorous Greed": [],
  "Uglúk of the White Hand": [],
  "Unexpected Request": [],
  "Universal Automaton": [],
@@ -1559,6 +1702,7 @@
  "Venomous Changeling": [],
  "Venser, Fervent Forger": [],
  "Warren Soultrader": [],
+ "Wiccan, Young Avenger": [],
  "Woe Strider": [],
  "Worf, Intelligence Contractor": [],
  "Worst Fears": [],

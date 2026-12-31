@@ -638,6 +638,106 @@
    "name": "Broadcast Takeover",
    "pile": "G",
    "src": "pile 2026-12-31"
+  },
+  {
+   "name": "Coveted Prize",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Academy Instructor",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Sedgemoor Witch",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Wiccan, Young Avenger",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Purphoros, God of the Forge",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Longshot, Rebel Bowman",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Lithoform Engine",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Insurrection",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Spreading Insurrection",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Deathbellow War Cry",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Helm of the Host",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Sting, the Glinting Dagger",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Magda, Brazen Outlaw",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Mirrorwing Dragon",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Forum Necroscribe",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Professor Onyx",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Kari Zev's Expertise",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Traitorous Greed",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Beseech the Mirror",
+   "pile": "G",
+   "src": "added"
+  },
+  {
+   "name": "Past in Flames",
+   "pile": "G",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1500,6 +1600,146 @@
    "text": "Steals artifacts, and nearly every outlet here sacrifices creatures only. {R}{R}{R} stays after the discount.",
    "graded_at": {
     "127": "b3a6a0a23042"
+   }
+  },
+  "Coveted Prize": {
+   "group": "Finding cards",
+   "text": "It costs {1} less for each party member and again for each Goat. The commander is a Rogue and a changeling can fill any party role, so a few of them make it cost {B}. It finds the missing half of the loop, and a full party also casts a spell of cost four or less for free. The best single add in a test with no opposing removal.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Academy Instructor": {
+   "group": "Bodies for the Goatnap loop",
+   "text": "A second Young Pyromancer that also counts mana rocks. Each noncreature spell makes an Officer, which is a new creature for the commander to mark, and that is what the loop runs short of.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Sedgemoor Witch": {
+   "group": "Bodies for the Goatnap loop",
+   "text": "Each Goatnap makes a Pest, and so does each copy, so Goatnap on Zada makes one Pest per creature. Black, and removal aimed at it costs 3 life.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Wiccan, Young Avenger": {
+   "group": "Finding cards",
+   "text": "Each Goatnap shows you one more card to play until your next end step, so a long turn keeps finding fuel. It adds nothing on a turn when you cast only creatures.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Purphoros, God of the Forge": {
+   "group": "Payoffs for the Goatnap loop",
+   "text": "Two damage for each creature that enters: Goats, Goblins and tokens alike. It is indestructible and does not need you to cast spells, so it does more than Guttersnipe outside the loop.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Longshot, Rebel Bowman": {
+   "group": "Payoffs for the Goatnap loop",
+   "text": "Two damage per noncreature spell and {1} off each one, so Goatnap costs {R} with a single Goat out. One mana more than Guttersnipe.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Lithoform Engine": {
+   "group": "Haste and untaps",
+   "text": "Two mana copies the commander's ability: a second Goat and a second Goatnap. It also copies Goatnap, or a large creature as you cast it. Slow, but every mode is live here.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Insurrection": {
+   "group": "Big spells",
+   "text": "Takes every creature for a turn, and Goats pay for up to five of its eight mana. Goblin Bombardment, Yawgmoth or Warren Soultrader keeps the borrowed ones from going back.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Spreading Insurrection": {
+   "group": "More steal effects",
+   "text": "Costs {R} with four Goats and copies itself for each spell cast before it this turn. After three or four Goatnaps it takes a whole board. Weak as the first spell of a turn.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Deathbellow War Cry": {
+   "group": "Big spells",
+   "text": "SPICE. Every changeling is a Minotaur, so this puts four of them straight onto the battlefield, all Goats. With Maskwood Nexus out it fetches any four creatures, which can be the whole loop. Three red mana is the part the Goats cannot pay.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Helm of the Host": {
+   "group": "Haste and untaps",
+   "text": "SPICE. Makes a hasty copy of the commander every combat, and the copy stays because it is not legendary. Each copy adds its own discount. Four mana plus five to equip is slow, and Goats do not pay the equip cost.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Sting, the Glinting Dagger": {
+   "group": "Haste and untaps",
+   "text": "Haste for the commander, and it untaps her at each combat, so she can work again in the second main phase. It gave no gain in the loop test, because the deck already has plenty of haste.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Magda, Brazen Outlaw": {
+   "group": "Payoffs for the Goatnap loop",
+   "text": "Changelings and Storm-Kiln Artist are Dwarves, so each one that taps makes a Treasure, and five Treasures fetch Portal to Phyrexia or Paradox Engine. The commander is not a Dwarf, so it needs changelings attacking.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Mirrorwing Dragon": {
+   "group": "Payoffs for the Goatnap loop",
+   "text": "A second Zada on a flier: Goatnap on it copies itself for each of your other creatures. Five mana, and two of it red, so it is slower than Zada.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Forum Necroscribe": {
+   "group": "Payoffs for the Goatnap loop",
+   "text": "Each Goatnap returns a creature card from your graveyard to the battlefield. Good after a sweeper. Your graveyard is often thin, because the creatures you sacrifice are mostly the opponent's.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Professor Onyx": {
+   "group": "Payoffs for the Goatnap loop",
+   "text": "Drains 2 for each Goatnap and each copy. A sixth mana and two black for what Guttersnipe-style cards do at three or four.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Kari Zev's Expertise": {
+   "group": "More steal effects",
+   "text": "A steal spell that casts another spell of cost two or less for free. Extra steal spells did nothing for the loop in testing, and the commander already makes one every turn.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Traitorous Greed": {
+   "group": "More steal effects",
+   "text": "Costs {R} with three Goats and pays back two mana, so it can untap the commander at a profit. It still needs a new creature to mark, so it did not raise the loop rate in testing.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Beseech the Mirror": {
+   "group": "Finding cards",
+   "text": "Sacrifice a token or a rock and it puts Young Pyromancer or Birgi straight into play. Three black mana that Goats cannot pay is hard in a deck this red.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
+   }
+  },
+  "Past in Flames": {
+   "group": "Finding cards",
+   "text": "Turns every used Goatnap back on for one long turn. Needs the graveyard full and the commander untapped, so it is only good when you are already ahead.",
+   "graded_at": {
+    "127": "9ecf0e9839f6"
    }
   }
  },
@@ -2527,6 +2767,126 @@
    "G": {
     "m": "△",
     "graded_at": "b3a6a0a23042"
+   }
+  },
+  "Coveted Prize": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Academy Instructor": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Sedgemoor Witch": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Wiccan, Young Avenger": {
+   "G": {
+    "m": "★★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Purphoros, God of the Forge": {
+   "G": {
+    "m": "★★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Longshot, Rebel Bowman": {
+   "G": {
+    "m": "★★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Lithoform Engine": {
+   "G": {
+    "m": "★★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Insurrection": {
+   "G": {
+    "m": "★★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Spreading Insurrection": {
+   "G": {
+    "m": "★★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Deathbellow War Cry": {
+   "G": {
+    "m": "★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Helm of the Host": {
+   "G": {
+    "m": "★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Sting, the Glinting Dagger": {
+   "G": {
+    "m": "★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Magda, Brazen Outlaw": {
+   "G": {
+    "m": "★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Mirrorwing Dragon": {
+   "G": {
+    "m": "★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Forum Necroscribe": {
+   "G": {
+    "m": "★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Professor Onyx": {
+   "G": {
+    "m": "★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Kari Zev's Expertise": {
+   "G": {
+    "m": "★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Traitorous Greed": {
+   "G": {
+    "m": "★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Beseech the Mirror": {
+   "G": {
+    "m": "★",
+    "graded_at": "9ecf0e9839f6"
+   }
+  },
+  "Past in Flames": {
+   "G": {
+    "m": "◇",
+    "graded_at": "9ecf0e9839f6"
    }
   }
  }
