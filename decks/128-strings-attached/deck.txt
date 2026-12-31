@@ -10,14 +10,14 @@
 #: archetype: bonus. The Aura's printed mana value sets what it can take, so discounts and convoke are the best mana.
 #: archetype: DISTINCT from deck 98 (Esper Brawl, G'raha Tia), which runs her as one payoff among Hero tokens, and from
 #: archetype: deck 117 (Calix, green-white), which copies its own enchantments.
-#: protect: Lofty Dreams; Astral Wingspan; Amphibian Downpour; Thassa, Deep-Dwelling; Restoration Angel; Starfield of Nyx; Estrid's Invocation; Sun Titan; Mothlight Processionist; Katilda, Dawnhart Martyr; Chains of Custody; Sevinne's Reclamation; Empress Galina; Light-Paws, Emperor's Voice; Arna Kennerüd, Skycaptain; Dragonlord Silumgar
+#: protect: Lofty Dreams; Astral Wingspan; Amphibian Downpour; Thassa, Deep-Dwelling; Restoration Angel; Starfield of Nyx; Estrid's Invocation; Sun Titan; Mothlight Processionist; Katilda, Dawnhart Martyr; Chains of Custody; Sevinne's Reclamation; Empress Galina; Light-Paws, Emperor's Voice; Halvar, God of Battle; Volatile Stormdrake; Arna Kennerüd, Skycaptain; Dragonlord Silumgar
 #: tier: B — PROVISIONAL, unplayed. The measured floor is A, on interaction and card advantage. Held at B because the
 #: tier: bonus Auras steal nothing while the commander is off the battlefield, most of the answers work only at sorcery
 #: tier: speed, Cyclonic Rift is the only sweeper, and every Aura steal ends if the Aura is destroyed. Re-grade after real games.
 #: notes: DRAFTED 2026-12-30 at the owner's request, third of four (Hylda, Goatnapper, Eriette, Jackal).
-#: notes: THE STEALS: 19 Auras can go on an opponent's permanent. By mana value: one at 2, eight at 3, five at 4, four
+#: notes: THE STEALS: 17 Auras can go on an opponent's permanent. By mana value: two at 2, six at 3, four at 4, four
 #: notes: at 5, one at 6; Katilda adds one more at 3 from the graveyard. Any of them takes a token (mana value 0). Minimus
-#: notes: Containment, Bound in Gold, Faith's Fetters and In Bolas's Clutches take any nonland permanent; Born to Drive takes artifacts.
+#: notes: Containment, Bound in Gold, Faith's Fetters and In Bolas's Clutches take any nonland permanent.
 #: notes: THE STEAL DOES NOT NEED ERIETTE TO STAY: it lasts while the Aura is attached, even after she dies. A stolen
 #: notes: commander has not changed zones, so its owner cannot put it back in the command zone.
 #: notes: WITHOUT ERIETTE: Control Magic, Kitnap, Dragonlord Silumgar and In Bolas's Clutches still steal, Chains of Custody still exiles.
@@ -50,6 +50,10 @@
 #: notes: TWO MORE SWAPS 2026-12-31, after the whole board was regraded. PATH TO EXILE is the second one-mana exile.
 #: notes: MINIMUS CONTAINMENT answers a commander before Eriette lands; with her the Treasure is yours, and spending it
 #: notes: removes the card for good.
+#: notes: THREE SWAPS 2026-12-31, from a search of the whole pool. VOLATILE STORMDRAKE trades itself for their best creature
+#: notes: with no Eriette: mana value 4 or less is kept for good, anything bigger is sacrificed. DOG UMBRA stops an attacker
+#: notes: before Eriette, steals with her, or is destroyed in place of a creature you control. HALVAR gives every creature you
+#: notes: stole with an Aura double strike; do not let him move an Aura that is holding a steal.
 #: notes: LANDS ARE SAFE FROM ERIETTE: only In Bolas's Clutches can take one, by its own text. Imprisoned
 #: notes: in the Moon is left out because its target is a land by the time Eriette looks. Contract tokens from Scriv have mana value 0.
 #: notes: LANDS: 34 plus Glasswing Grace, Sink into Stupor and Witch Enchanter, which can be played as lands. The three
@@ -64,12 +68,10 @@
 1 Minimus Containment (AFR) 24
 1 Minion's Return (THB) 104
 1 Pariah (OTP) 5
-1 Demonic Embrace (M21) 95
-1 Born to Drive (NEO) 6
+1 Dog Umbra (MH3) 22
 1 Katilda, Dawnhart Martyr // Katilda's Rising Dawn (VOW) 21
 1 Amphibian Downpour (MH3) 51
 1 Bound in Gold (KHM) 5
-1 Angelic Destiny (FDN) 565
 1 Sage's Reverie (PIO) 324
 1 Faith's Fetters (J25) 195
 1 Lofty Dreams (ECL) 58
@@ -113,6 +115,7 @@
 1 Mothlight Processionist (YDSK) 3
 1 Arna Kennerüd, Skycaptain (MH3) 178
 1 Psemilla, Meletian Poet (J25) 31
+1 Halvar, God of Battle // Sword of the Realms (KHM) 15
 
 # Protection and answers
 1 Sheltered by Ghosts (DSK) 30
@@ -128,6 +131,7 @@
 1 Cyclonic Rift (SOA) 14
 1 Swan Song (HA3) 9
 1 Path to Exile (MAR) 47
+1 Volatile Stormdrake (MH3) 79
 
 # Ramp
 1 Arcane Signet (FRC) 20

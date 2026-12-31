@@ -563,6 +563,11 @@
    "name": "Asinine Antics",
    "pile": "E",
    "src": "added"
+  },
+  {
+   "name": "Angelic Destiny",
+   "pile": "E",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -736,9 +741,9 @@
   },
   "Archon of the Wild Rose": {
    "group": "Aura payoffs",
-   "text": "Down from ★★. It helps only small stolen creatures: seven of your Auras already give flying, and it shrinks the big ones. A Frog becomes 4/4 only if the Archon arrives after Amphibian Downpour, not before.",
+   "text": "It helps only small stolen creatures: six of your Auras already give flying, and it shrinks the big ones. A Frog becomes 4/4 only if the Archon arrives after Amphibian Downpour, not before.",
    "graded_at": {
-    "128": "1454909aae85"
+    "128": "4ad3a8594c42"
    }
   },
   "Psemilla, Meletian Poet": {
@@ -911,9 +916,9 @@
   },
   "Relic of Legends": {
    "group": "Mana",
-   "text": "Up from ★. The deck now has fourteen legendary creatures, and any of them can tap for mana the turn it arrives, stolen commanders included. Three mana is still slower than the four rocks you run.",
+   "text": "The deck has fifteen legendary creatures, and any of them can tap for mana the turn it arrives, stolen commanders included. Three mana is still slower than the four rocks you run.",
    "graded_at": {
-    "128": "1454909aae85"
+    "128": "4ad3a8594c42"
    }
   },
   "Chromatic Lantern": {
@@ -1177,37 +1182,37 @@
   },
   "Volatile Stormdrake": {
    "group": "Answers",
-   "text": "Two mana to trade a 3/2 for their best creature. At mana value 4 or less you keep it for good, with no Aura and no Eriette. Anything bigger is sacrificed instead. The best early play not in the deck, and an Aura can take the Drake back later.",
+   "text": "In the deck. Two mana to trade a 3/2 for their best creature. At mana value 4 or less you keep it for good, with no Aura and no Eriette. Anything bigger is sacrificed instead.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "Halvar, God of Battle // Sword of the Realms": {
    "group": "Aura payoffs",
-   "text": "Every creature you steal with an Aura is enchanted, so all of them get double strike. The other half of the deck makes the steals; this is what ends the game with them. He can also move an Aura between your creatures each combat, but moving the one that holds a steal gives that creature back.",
+   "text": "In the deck, but I graded him too high at first. In test games you have only about one stolen creature ready to attack on turn seven, so double strike usually doubles one creature. Angelic Destiny costs the same, steals a creature itself and won more games in every matchup I tested.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "Dog Umbra": {
    "group": "More steal Auras",
-   "text": "Three jobs for two mana with flash. Before Eriette it stops a creature attacking or blocking. With her it takes one of mana value 2 or less, even mid-combat. On her it destroys itself instead of letting her die.",
+   "text": "In the deck. Before Eriette it stops a creature attacking or blocking. With her it takes one of mana value 2 or less, even mid-combat. On her it is destroyed in her place.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "Rune of Sustenance": {
    "group": "More steal Auras",
-   "text": "Steals any nonland permanent of mana value 2 or less and draws a card, with lifelink on a creature. Early it can go on your own land just to draw, and it still triggers your enchantment cards.",
+   "text": "Steals any nonland permanent of mana value 2 or less and draws a card, so it never costs you one. Early it can go on your own land just to draw. It did better in test games than Faith's Fetters, which costs twice as much.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "Rune of Flight": {
    "group": "More steal Auras",
-   "text": "The blue version of Rune of Sustenance, with flying instead of lifelink. It takes mana value 2 or less, and never costs you a card.",
+   "text": "The blue version of Rune of Sustenance, with flying instead of lifelink. The two tested about the same; white is the easier colour here.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "Angelic Gift": {
@@ -1219,58 +1224,58 @@
   },
   "Planar Disruption": {
    "group": "More steal Auras",
-   "text": "Two mana to shut down an artifact, creature or planeswalker before Eriette arrives. With her it takes one of mana value 2 or less, but that permanent stays shut down until it is reset. Dog Umbra leaves you a working creature.",
+   "text": "Two mana to shut down an artifact, creature or planeswalker before Eriette arrives. What she steals with it stays shut down until it is reset, so Dog Umbra or a Rune is better.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "All That Glitters": {
    "group": "More steal Auras",
-   "text": "A two-mana Aura that makes one creature huge, because it counts every artifact and enchantment you control. One removal spell undoes it, where Halvar spreads the damage across the board.",
+   "text": "A two-mana Aura that makes one creature huge, because it counts every artifact and enchantment you control. It steals only mana value 2 or less, and one removal spell undoes it.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "A Tale for the Ages": {
    "group": "Aura payoffs",
-   "text": "Two mana for +2/+2 on every creature you have enchanted, and it is an enchantment itself. Halvar does more once you hold two or three steals; this is the cheap version.",
+   "text": "Two mana for +2/+2 on every creature you have enchanted. It tested as poorly as Halvar, for the same reason: you rarely have more than one or two of them attacking.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "Kykar, Zephyr Awakener": {
    "group": "Aura payoffs",
-   "text": "A 1/1 flier for every noncreature spell, so Auras, rocks and answers all count. His other mode sends a stolen creature back to its owner, so do not use it on one. The deck already has three creatures that make tokens.",
+   "text": "A 3/4 flier that makes a 1/1 flier for every noncreature spell. Solid in test games. His other mode sends a stolen creature back to its owner. The deck already has three creatures that make tokens.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "High Fae Trickster": {
    "group": "Aura payoffs",
-   "text": "Everything you cast gains flash, so an Aura can steal an attacker in the middle of combat. Four mana, and it competes with the turn you want Eriette.",
+   "text": "A fun one: everything you cast gains flash, so an Aura can steal an attacker mid-combat. It costs four and does nothing the turn it lands, so take it for style rather than strength.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "Dawn's Truce": {
    "group": "Protection",
-   "text": "Two mana gives all your permanents hexproof for a turn, Auras included. Let the opponent draw a card and they are indestructible too, which beats most board wipes. One mana cheaper than Teferi's Protection.",
+   "text": "Two mana gives all your permanents hexproof for a turn, or indestructible too if the opponent draws a card. The deck already has five cheap ways to protect itself, and a sixth added little in test games.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "Surge of Salvation": {
    "group": "Protection",
-   "text": "One mana gives you and all your permanents hexproof for a turn, so it protects both Eriette and the Aura holding a steal. It does not stop a board wipe.",
+   "text": "One mana gives you and all your permanents hexproof for a turn. It does not stop a board wipe, and the deck already has five cheap ways to protect itself.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "Season of the Burrow": {
    "group": "Second steals",
-   "text": "Exile a nonland permanent and return an Aura of mana value 3 or less from your graveyard, which steals again. That Aura comes back indestructible. Five mana, and the deck already has twelve cards that cost five or more.",
+   "text": "Exile a nonland permanent and return an Aura of mana value 3 or less from your graveyard, which steals again and comes back indestructible. With nothing to return, it exiles two things instead. Each exile lets that player draw a card. It beat In Bolas's Clutches in test games for one mana less.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "Rise to Glory": {
@@ -1289,16 +1294,16 @@
   },
   "Infernal Grasp": {
    "group": "Answers",
-   "text": "Kills any creature at instant speed for two mana. Path to Exile and Swords to Plowshares are cheaper, and black is the deck's smallest colour.",
+   "text": "Kills any creature at instant speed for two mana. The deck already has two one-mana exile spells, and black is its smallest colour.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "Skyclave Apparition": {
    "group": "Answers",
-   "text": "Exiles a nonland permanent of mana value 4 or less, and it is a creature that can carry your Auras. Volatile Stormdrake costs one less and gives you the creature.",
+   "text": "Exiles a nonland permanent of mana value 4 or less, and Restoration Angel or Thassa can reuse it. It tested a little better than Volatile Stormdrake as a body to keep.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "4ad3a8594c42"
    }
   },
   "Sphere of Safety": {
@@ -1320,6 +1325,13 @@
    "text": "Puts a Role Aura on every creature the opponent has and makes each one 1/1. The Roles have mana value 0, so Eriette takes only their tokens. Good against a wide board, slow against one big creature.",
    "graded_at": {
     "128": "28c5503b1a6d"
+   }
+  },
+  "Angelic Destiny": {
+   "group": "More steal Auras",
+   "text": "Cut for Halvar, and it should come back. It steals a creature of mana value 4 or less and makes it a flying first striker with +4/+4 at once, and it returns to your hand when that creature dies.",
+   "graded_at": {
+    "128": "4ad3a8594c42"
    }
   }
  },
@@ -1522,6 +1534,105 @@
     "Watery Grave",
     "Windswept Heath",
     "Witch Enchanter // Witch-Blessed Meadow"
+   ],
+   "4ad3a8594c42": [
+    "Adarkar Wastes",
+    "Alela, Artful Provocateur",
+    "Alseid of Life's Bounty",
+    "Amphibian Downpour",
+    "Arcane Signet",
+    "Archon of Sun's Grace",
+    "Arna Kennerüd, Skycaptain",
+    "Astral Wingspan",
+    "Bound in Gold",
+    "Brightclimb Pathway // Grimclimb Pathway",
+    "Caves of Koilos",
+    "Chains of Custody",
+    "Command Tower",
+    "Concealed Courtyard",
+    "Control Magic",
+    "Copy Enchantment",
+    "Cyclonic Rift",
+    "Danitha Capashen, Paragon",
+    "Darkslick Shores",
+    "Deserted Beach",
+    "Dog Umbra",
+    "Dovin's Veto",
+    "Dragonlord Silumgar",
+    "Empress Galina",
+    "Enlightened Tutor",
+    "Entity Tracker",
+    "Eriette of the Charmed Apple",
+    "Eriette, the Beguiler",
+    "Estrid's Invocation",
+    "Extravagant Replication",
+    "Faith's Fetters",
+    "Feather of Flight",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Fractured Identity",
+    "Glacial Fortress",
+    "Glasswing Grace // Age-Graced Chapel",
+    "Gloomlake Verge",
+    "Godless Shrine",
+    "Hallowed Fountain",
+    "Halvar, God of Battle // Sword of the Realms",
+    "Heliod's Pilgrim",
+    "Hengegate Pathway // Mistgate Pathway",
+    "In Bolas's Clutches",
+    "Inquisitive Glimmer",
+    "Island",
+    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+    "Killian, Decisive Mentor",
+    "Kitnap",
+    "Kor Spiritdancer",
+    "Light-Paws, Emperor's Voice",
+    "Lofty Dreams",
+    "Mana Confluence",
+    "Marsh Flats",
+    "Minimus Containment",
+    "Minion's Return",
+    "Mother of Runes",
+    "Mothlight Processionist",
+    "Pariah",
+    "Path to Exile",
+    "Pearl-Ear, Imperial Advisor",
+    "Phyrexian Tower",
+    "Plains",
+    "Plaza of Heroes",
+    "Polluted Delta",
+    "Prismatic Vista",
+    "Psemilla, Meletian Poet",
+    "Raffine's Tower",
+    "Reflecting Pool",
+    "Restoration Angel",
+    "Robotics Mastery",
+    "Rousing Read",
+    "Sage's Reverie",
+    "Seachrome Coast",
+    "Sevinne's Reclamation",
+    "Sheltered by Ghosts",
+    "Sink into Stupor",
+    "Sram, Senior Edificer",
+    "Starfield Mystic",
+    "Starfield of Nyx",
+    "Starting Town",
+    "Sun Titan",
+    "Swamp",
+    "Swan Song",
+    "Swords to Plowshares",
+    "Talisman of Dominance",
+    "Talisman of Hierarchy",
+    "Talisman of Progress",
+    "Teferi, Time Raveler",
+    "Thassa, Deep-Dwelling",
+    "Transcendent Envoy",
+    "Underground River",
+    "Verdant Catacombs",
+    "Volatile Stormdrake",
+    "Watery Grave",
+    "Windswept Heath",
+    "Witch Enchanter // Witch-Blessed Meadow"
    ]
   }
  },
@@ -1673,7 +1784,7 @@
   "Archon of the Wild Rose": {
    "E": {
     "m": "★",
-    "graded_at": "1454909aae85"
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Psemilla, Meletian Poet": {
@@ -1823,7 +1934,7 @@
   "Relic of Legends": {
    "E": {
     "m": "★★",
-    "graded_at": "1454909aae85"
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Chromatic Lantern": {
@@ -2050,32 +2161,32 @@
   },
   "Volatile Stormdrake": {
    "E": {
-    "m": "★★★",
-    "graded_at": "28c5503b1a6d"
+    "m": "★★",
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Halvar, God of Battle // Sword of the Realms": {
    "E": {
-    "m": "★★★",
-    "graded_at": "28c5503b1a6d"
+    "m": "★",
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Dog Umbra": {
    "E": {
-    "m": "★★★",
-    "graded_at": "28c5503b1a6d"
+    "m": "★★",
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Rune of Sustenance": {
    "E": {
-    "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "m": "★★★",
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Rune of Flight": {
    "E": {
-    "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "m": "★★★",
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Angelic Gift": {
@@ -2086,50 +2197,50 @@
   },
   "Planar Disruption": {
    "E": {
-    "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "m": "★",
+    "graded_at": "4ad3a8594c42"
    }
   },
   "All That Glitters": {
    "E": {
     "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "graded_at": "4ad3a8594c42"
    }
   },
   "A Tale for the Ages": {
    "E": {
-    "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "m": "★",
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Kykar, Zephyr Awakener": {
    "E": {
     "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "graded_at": "4ad3a8594c42"
    }
   },
   "High Fae Trickster": {
    "E": {
-    "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "m": "★",
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Dawn's Truce": {
    "E": {
-    "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "m": "★",
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Surge of Salvation": {
    "E": {
-    "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "m": "★",
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Season of the Burrow": {
    "E": {
-    "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "m": "★★★",
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Rise to Glory": {
@@ -2146,14 +2257,14 @@
   },
   "Infernal Grasp": {
    "E": {
-    "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "m": "★",
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Skyclave Apparition": {
    "E": {
     "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "graded_at": "4ad3a8594c42"
    }
   },
   "Sphere of Safety": {
@@ -2172,6 +2283,12 @@
    "E": {
     "m": "★",
     "graded_at": "28c5503b1a6d"
+   }
+  },
+  "Angelic Destiny": {
+   "E": {
+    "m": "★★★",
+    "graded_at": "4ad3a8594c42"
    }
   }
  }
