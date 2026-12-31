@@ -10,18 +10,18 @@
 #: archetype: bonus. The Aura's printed mana value sets what it can take, so discounts and convoke are the best mana.
 #: archetype: DISTINCT from deck 98 (Esper Brawl, G'raha Tia), which runs her as one payoff among Hero tokens, and from
 #: archetype: deck 117 (Calix, green-white), which copies its own enchantments.
-#: protect: Lofty Dreams; Astral Wingspan; Amphibian Downpour; Thassa, Deep-Dwelling; Restoration Angel; Starfield of Nyx; Estrid's Invocation; Sun Titan; Mothlight Processionist; Katilda, Dawnhart Martyr; Chains of Custody; Sevinne's Reclamation; Empress Galina; Light-Paws, Emperor's Voice; Halvar, God of Battle; Volatile Stormdrake; Arna Kennerüd, Skycaptain; Dragonlord Silumgar
+#: protect: Lofty Dreams; Astral Wingspan; Amphibian Downpour; Thassa, Deep-Dwelling; Restoration Angel; Starfield of Nyx; Estrid's Invocation; Sun Titan; Mothlight Processionist; Katilda, Dawnhart Martyr; Chains of Custody; Sevinne's Reclamation; Empress Galina; Light-Paws, Emperor's Voice; Volatile Stormdrake; Arna Kennerüd, Skycaptain; Dragonlord Silumgar
 #: tier: B — PROVISIONAL, unplayed. The measured floor is A, on interaction and card advantage. Held at B because the
 #: tier: bonus Auras steal nothing while the commander is off the battlefield, most of the answers work only at sorcery
 #: tier: speed, Cyclonic Rift is the only sweeper, and every Aura steal ends if the Aura is destroyed. Re-grade after real games.
 #: notes: DRAFTED 2026-12-30 at the owner's request, third of four (Hylda, Goatnapper, Eriette, Jackal).
-#: notes: THE STEALS: 17 Auras can go on an opponent's permanent. By mana value: two at 2, six at 3, four at 4, four
-#: notes: at 5, one at 6; Katilda adds one more at 3 from the graveyard. Any of them takes a token (mana value 0). Minimus
-#: notes: Containment, Bound in Gold, Faith's Fetters and In Bolas's Clutches take any nonland permanent.
+#: notes: THE STEALS: 17 Auras can go on an opponent's permanent. By mana value: three at 2, six at 3, four at 4, four
+#: notes: at 5; Katilda adds one more at 3 from the graveyard. Any of them takes a token (mana value 0). Minimus
+#: notes: Containment, Bound in Gold and Rune of Sustenance take any nonland permanent.
 #: notes: THE STEAL DOES NOT NEED ERIETTE TO STAY: it lasts while the Aura is attached, even after she dies. A stolen
 #: notes: commander has not changed zones, so its owner cannot put it back in the command zone.
-#: notes: WITHOUT ERIETTE: Control Magic, Kitnap, Dragonlord Silumgar and In Bolas's Clutches still steal, Chains of Custody still exiles.
-#: notes: Amphibian Downpour, Bound in Gold and Faith's Fetters still shut a creature down, and Minimus Containment turns
+#: notes: WITHOUT ERIETTE: Control Magic, Kitnap and Dragonlord Silumgar still steal, Chains of Custody still exiles.
+#: notes: Amphibian Downpour and Bound in Gold still shut a creature down, and Minimus Containment turns
 #: notes: any nonland permanent into a plain Treasure.
 #: notes: STEALS THAT TARGET NOTHING: an Aura that enters without being cast is attached to anything it can legally
 #: notes: enchant, so it gets past hexproof and ward (not protection). Estrid's Invocation and Copy Enchantment as a copy of
@@ -50,11 +50,13 @@
 #: notes: TWO MORE SWAPS 2026-12-31, after the whole board was regraded. PATH TO EXILE is the second one-mana exile.
 #: notes: MINIMUS CONTAINMENT answers a commander before Eriette lands; with her the Treasure is yours, and spending it
 #: notes: removes the card for good.
-#: notes: THREE SWAPS 2026-12-31, from a search of the whole pool. VOLATILE STORMDRAKE trades itself for their best creature
+#: notes: SIX SWAPS 2026-12-31, from a search of the whole pool. VOLATILE STORMDRAKE trades itself for their best creature
 #: notes: with no Eriette: mana value 4 or less is kept for good, anything bigger is sacrificed. DOG UMBRA stops an attacker
-#: notes: before Eriette, steals with her, or is destroyed in place of a creature you control. HALVAR gives every creature you
-#: notes: stole with an Aura double strike; do not let him move an Aura that is holding a steal.
-#: notes: LANDS ARE SAFE FROM ERIETTE: only In Bolas's Clutches can take one, by its own text. Imprisoned
+#: notes: before Eriette, steals with her, or is destroyed in place of a creature you control. RUNE OF SUSTENANCE can go on
+#: notes: your own land just to draw. SEASON OF THE BURROW exiles a permanent and returns an Aura of mana value 3 or less,
+#: notes: which steals again and is indestructible. HALVAR was tried for Angelic Destiny and taken back out: simulated games
+#: notes: had about one stolen creature ready to attack on turn seven, so double strike did too little.
+#: notes: LANDS ARE SAFE FROM ERIETTE: she takes only nonland permanents. Imprisoned
 #: notes: in the Moon is left out because its target is a land by the time Eriette looks. Contract tokens from Scriv have mana value 0.
 #: notes: LANDS: 34 plus Glasswing Grace, Sink into Stupor and Witch Enchanter, which can be played as lands. The three
 #: notes: came in, or replaced an ordinary land, at no measured loss. Phyrexian Tower stays for its ability.
@@ -73,17 +75,17 @@
 1 Amphibian Downpour (MH3) 51
 1 Bound in Gold (KHM) 5
 1 Sage's Reverie (PIO) 324
-1 Faith's Fetters (J25) 195
+1 Rune of Sustenance (KHM) 25
 1 Lofty Dreams (ECL) 58
 1 Astral Wingspan (MOM) 48
 1 Robotics Mastery (SPM) 41
 1 Glasswing Grace // Age-Graced Chapel (MH3) 254
+1 Angelic Destiny (FDN) 565
 
 # Control Auras and Silumgar, which steal without her
 1 Control Magic (AA2) 3
 1 Kitnap (BLB) 53
 1 Dragonlord Silumgar (PIO) 220
-1 In Bolas's Clutches (DOM) 54
 1 Extravagant Replication (FDN) 154
 
 # Copies and returns, each a second steal
@@ -95,6 +97,7 @@
 1 Sun Titan (FIC) 254
 1 Thassa, Deep-Dwelling (THB) 71
 1 Restoration Angel (J21) 117
+1 Season of the Burrow (BLB) 29
 
 # Aura payoffs, discounts and tutors
 1 Sram, Senior Edificer (KLR) 32
@@ -115,7 +118,6 @@
 1 Mothlight Processionist (YDSK) 3
 1 Arna Kennerüd, Skycaptain (MH3) 178
 1 Psemilla, Meletian Poet (J25) 31
-1 Halvar, God of Battle // Sword of the Realms (KHM) 15
 
 # Protection and answers
 1 Sheltered by Ghosts (DSK) 30

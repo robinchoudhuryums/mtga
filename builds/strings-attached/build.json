@@ -580,9 +580,9 @@
   },
   "Confiscate": {
    "group": "More steal Auras",
-   "text": "Takes any permanent, lands included, with or without Eriette. With Enthralling Hold gone it would be the fourth control Aura, but six mana puts it beside In Bolas's Clutches and Dragonlord Silumgar.",
+   "text": "Takes any permanent, lands included, with or without Eriette. Six mana is slow: In Bolas's Clutches did the same job for the same cost and was cut for Season of the Burrow.",
    "graded_at": {
-    "128": "1454909aae85"
+    "128": "c01186eb1dcd"
    }
   },
   "Minimus Containment": {
@@ -1189,9 +1189,9 @@
   },
   "Halvar, God of Battle // Sword of the Realms": {
    "group": "Aura payoffs",
-   "text": "In the deck, but I graded him too high at first. In test games you have only about one stolen creature ready to attack on turn seven, so double strike usually doubles one creature. Angelic Destiny costs the same, steals a creature itself and won more games in every matchup I tested.",
+   "text": "Tried in the deck and taken back out for Angelic Destiny. In test games you have only about one stolen creature ready to attack on turn seven, so his double strike usually helps just one.",
    "graded_at": {
-    "128": "4ad3a8594c42"
+    "128": "c01186eb1dcd"
    }
   },
   "Dog Umbra": {
@@ -1203,23 +1203,23 @@
   },
   "Rune of Sustenance": {
    "group": "More steal Auras",
-   "text": "Steals any nonland permanent of mana value 2 or less and draws a card, so it never costs you one. Early it can go on your own land just to draw. It did better in test games than Faith's Fetters, which costs twice as much.",
+   "text": "In the deck, for Faith's Fetters. It steals any nonland permanent of mana value 2 or less and draws a card, so it never costs you one. Early it can go on your own land just to draw.",
    "graded_at": {
-    "128": "4ad3a8594c42"
+    "128": "c01186eb1dcd"
    }
   },
   "Rune of Flight": {
    "group": "More steal Auras",
-   "text": "The blue version of Rune of Sustenance, with flying instead of lifelink. The two tested about the same; white is the easier colour here.",
+   "text": "The blue version of Rune of Sustenance, with flying instead of lifelink. It tested about as well, so it is the next cheap Aura to add if a slot opens.",
    "graded_at": {
-    "128": "4ad3a8594c42"
+    "128": "c01186eb1dcd"
    }
   },
   "Angelic Gift": {
    "group": "More steal Auras",
-   "text": "Steals a creature of mana value 2 or less, gives it flying and draws a card. Rune of Sustenance does the same on any nonland permanent.",
+   "text": "Steals a creature of mana value 2 or less, gives it flying and draws a card. Rune of Sustenance, now in the deck, does the same on any nonland permanent.",
    "graded_at": {
-    "128": "28c5503b1a6d"
+    "128": "c01186eb1dcd"
    }
   },
   "Planar Disruption": {
@@ -1238,9 +1238,9 @@
   },
   "A Tale for the Ages": {
    "group": "Aura payoffs",
-   "text": "Two mana for +2/+2 on every creature you have enchanted. It tested as poorly as Halvar, for the same reason: you rarely have more than one or two of them attacking.",
+   "text": "Two mana for +2/+2 on every creature you have enchanted. It tested poorly because you rarely have more than one or two of them attacking.",
    "graded_at": {
-    "128": "4ad3a8594c42"
+    "128": "c01186eb1dcd"
    }
   },
   "Kykar, Zephyr Awakener": {
@@ -1252,9 +1252,9 @@
   },
   "High Fae Trickster": {
    "group": "Aura payoffs",
-   "text": "A fun one: everything you cast gains flash, so an Aura can steal an attacker mid-combat. It costs four and does nothing the turn it lands, so take it for style rather than strength.",
+   "text": "A fun one: everything you cast gains flash, so an Aura can steal an attacker mid-combat and you can hold mana for Dovin's Veto. It costs four and does little the turn it lands. If you want it, the cut is Pearl-Ear, Imperial Advisor.",
    "graded_at": {
-    "128": "4ad3a8594c42"
+    "128": "c01186eb1dcd"
    }
   },
   "Dawn's Truce": {
@@ -1273,9 +1273,9 @@
   },
   "Season of the Burrow": {
    "group": "Second steals",
-   "text": "Exile a nonland permanent and return an Aura of mana value 3 or less from your graveyard, which steals again and comes back indestructible. With nothing to return, it exiles two things instead. Each exile lets that player draw a card. It beat In Bolas's Clutches in test games for one mana less.",
+   "text": "In the deck, for In Bolas's Clutches. Exile a nonland permanent and return an Aura of mana value 3 or less from your graveyard, which steals again and comes back indestructible. With nothing to return, it exiles two things instead. Each exile lets that player draw a card.",
    "graded_at": {
-    "128": "4ad3a8594c42"
+    "128": "c01186eb1dcd"
    }
   },
   "Rise to Glory": {
@@ -1329,9 +1329,9 @@
   },
   "Angelic Destiny": {
    "group": "More steal Auras",
-   "text": "Cut for Halvar, and it should come back. It steals a creature of mana value 4 or less and makes it a flying first striker with +4/+4 at once, and it returns to your hand when that creature dies.",
+   "text": "In the deck. It steals a creature of mana value 4 or less and makes it a flying first striker with +4/+4 at once, and it returns to your hand when that creature dies.",
    "graded_at": {
-    "128": "4ad3a8594c42"
+    "128": "c01186eb1dcd"
    }
   }
  },
@@ -1633,6 +1633,105 @@
     "Watery Grave",
     "Windswept Heath",
     "Witch Enchanter // Witch-Blessed Meadow"
+   ],
+   "c01186eb1dcd": [
+    "Adarkar Wastes",
+    "Alela, Artful Provocateur",
+    "Alseid of Life's Bounty",
+    "Amphibian Downpour",
+    "Angelic Destiny",
+    "Arcane Signet",
+    "Archon of Sun's Grace",
+    "Arna Kennerüd, Skycaptain",
+    "Astral Wingspan",
+    "Bound in Gold",
+    "Brightclimb Pathway // Grimclimb Pathway",
+    "Caves of Koilos",
+    "Chains of Custody",
+    "Command Tower",
+    "Concealed Courtyard",
+    "Control Magic",
+    "Copy Enchantment",
+    "Cyclonic Rift",
+    "Danitha Capashen, Paragon",
+    "Darkslick Shores",
+    "Deserted Beach",
+    "Dog Umbra",
+    "Dovin's Veto",
+    "Dragonlord Silumgar",
+    "Empress Galina",
+    "Enlightened Tutor",
+    "Entity Tracker",
+    "Eriette of the Charmed Apple",
+    "Eriette, the Beguiler",
+    "Estrid's Invocation",
+    "Extravagant Replication",
+    "Feather of Flight",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Fractured Identity",
+    "Glacial Fortress",
+    "Glasswing Grace // Age-Graced Chapel",
+    "Gloomlake Verge",
+    "Godless Shrine",
+    "Hallowed Fountain",
+    "Heliod's Pilgrim",
+    "Hengegate Pathway // Mistgate Pathway",
+    "Inquisitive Glimmer",
+    "Island",
+    "Katilda, Dawnhart Martyr // Katilda's Rising Dawn",
+    "Killian, Decisive Mentor",
+    "Kitnap",
+    "Kor Spiritdancer",
+    "Light-Paws, Emperor's Voice",
+    "Lofty Dreams",
+    "Mana Confluence",
+    "Marsh Flats",
+    "Minimus Containment",
+    "Minion's Return",
+    "Mother of Runes",
+    "Mothlight Processionist",
+    "Pariah",
+    "Path to Exile",
+    "Pearl-Ear, Imperial Advisor",
+    "Phyrexian Tower",
+    "Plains",
+    "Plaza of Heroes",
+    "Polluted Delta",
+    "Prismatic Vista",
+    "Psemilla, Meletian Poet",
+    "Raffine's Tower",
+    "Reflecting Pool",
+    "Restoration Angel",
+    "Robotics Mastery",
+    "Rousing Read",
+    "Rune of Sustenance",
+    "Sage's Reverie",
+    "Seachrome Coast",
+    "Season of the Burrow",
+    "Sevinne's Reclamation",
+    "Sheltered by Ghosts",
+    "Sink into Stupor",
+    "Sram, Senior Edificer",
+    "Starfield Mystic",
+    "Starfield of Nyx",
+    "Starting Town",
+    "Sun Titan",
+    "Swamp",
+    "Swan Song",
+    "Swords to Plowshares",
+    "Talisman of Dominance",
+    "Talisman of Hierarchy",
+    "Talisman of Progress",
+    "Teferi, Time Raveler",
+    "Thassa, Deep-Dwelling",
+    "Transcendent Envoy",
+    "Underground River",
+    "Verdant Catacombs",
+    "Volatile Stormdrake",
+    "Watery Grave",
+    "Windswept Heath",
+    "Witch Enchanter // Witch-Blessed Meadow"
    ]
   }
  },
@@ -1645,8 +1744,8 @@
   },
   "Confiscate": {
    "E": {
-    "m": "★★",
-    "graded_at": "1454909aae85"
+    "m": "★",
+    "graded_at": "c01186eb1dcd"
    }
   },
   "Minimus Containment": {
@@ -2168,7 +2267,7 @@
   "Halvar, God of Battle // Sword of the Realms": {
    "E": {
     "m": "★",
-    "graded_at": "4ad3a8594c42"
+    "graded_at": "c01186eb1dcd"
    }
   },
   "Dog Umbra": {
@@ -2180,19 +2279,19 @@
   "Rune of Sustenance": {
    "E": {
     "m": "★★★",
-    "graded_at": "4ad3a8594c42"
+    "graded_at": "c01186eb1dcd"
    }
   },
   "Rune of Flight": {
    "E": {
-    "m": "★★★",
-    "graded_at": "4ad3a8594c42"
+    "m": "★★",
+    "graded_at": "c01186eb1dcd"
    }
   },
   "Angelic Gift": {
    "E": {
     "m": "★★",
-    "graded_at": "28c5503b1a6d"
+    "graded_at": "c01186eb1dcd"
    }
   },
   "Planar Disruption": {
@@ -2210,7 +2309,7 @@
   "A Tale for the Ages": {
    "E": {
     "m": "★",
-    "graded_at": "4ad3a8594c42"
+    "graded_at": "c01186eb1dcd"
    }
   },
   "Kykar, Zephyr Awakener": {
@@ -2222,7 +2321,7 @@
   "High Fae Trickster": {
    "E": {
     "m": "★",
-    "graded_at": "4ad3a8594c42"
+    "graded_at": "c01186eb1dcd"
    }
   },
   "Dawn's Truce": {
@@ -2240,7 +2339,7 @@
   "Season of the Burrow": {
    "E": {
     "m": "★★★",
-    "graded_at": "4ad3a8594c42"
+    "graded_at": "c01186eb1dcd"
    }
   },
   "Rise to Glory": {
@@ -2288,7 +2387,7 @@
   "Angelic Destiny": {
    "E": {
     "m": "★★★",
-    "graded_at": "4ad3a8594c42"
+    "graded_at": "c01186eb1dcd"
    }
   }
  }
