@@ -643,16 +643,16 @@
  "reasons": {
   "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
    "group": "",
-   "text": "In the deck. A Goblin on turn three, a redraw of up to two cards, then a second Kiki-Jiki that costs {1} per copy.",
+   "text": "In the deck. A Goblin on turn three, a redraw of up to two cards, then a back side that copies a nonlegendary creature for {1}.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Vampiric Tutor": {
    "group": "Finding cards",
-   "text": "One mana finds Kiki-Jiki, Zealous Conscripts, Maskwood Nexus or whichever huge spell you can afford.",
+   "text": "One mana finds the missing half of the loop, Maskwood Nexus or whichever huge spell you can afford.",
    "graded_at": {
-    "127": "ee9808094efc"
+    "127": "9ecf0e9839f6"
    }
   },
   "Shared Animosity": {
@@ -664,9 +664,9 @@
   },
   "Conspicuous Snoop": {
    "group": "More Goblins",
-   "text": "About a quarter of the deck counts as a Goblin card, so it casts changelings off the top of the library, and with Kiki-Jiki on top it becomes Kiki-Jiki. The {R}{R} is hard on turn two.",
+   "text": "About a quarter of the deck counts as a Goblin card, so it casts changelings off the top of the library, and with Krenko, Mob Boss on top it can use his ability. The {R}{R} is hard on turn two.",
    "graded_at": {
-    "127": "ee9808094efc"
+    "127": "9ecf0e9839f6"
    }
   },
   "Goblin Ringleader": {
@@ -685,9 +685,9 @@
   },
   "Howlsquad Heavy": {
    "group": "Haste and untaps",
-   "text": "Gives the commander haste and makes a body to sacrifice every turn. The body is a Goblin and not a Goat, so it does not add to the discount until the commander marks it.",
+   "text": "In the deck. Gives the commander haste and makes a Goblin every turn. The token is not a Goat, so it is a new creature for her to mark. At max speed it taps for {R} per Goblin.",
    "graded_at": {
-    "127": "ee9808094efc"
+    "127": "9ecf0e9839f6"
    }
   },
   "Rundvelt Hordemaster": {
@@ -699,16 +699,16 @@
   },
   "Kindred Charge": {
    "group": "Big spells",
-   "text": "Copies every Goat with haste for a turn. With three Goats it costs three mana, but it needs a wide board first. Cut from the first draft for Kiki-Jiki.",
+   "text": "Copies every Goat with haste for a turn. With three Goats it costs three mana, but it needs a wide board first, and the endless loop already ends that game.",
    "graded_at": {
-    "127": "ee9808094efc"
+    "127": "9ecf0e9839f6"
    }
   },
   "Torment of Hailfire": {
    "group": "Big spells",
-   "text": "Each Goat pays for one X. Good late, slow early. Cut from the first draft for Zealous Conscripts.",
+   "text": "Each Goat pays for one X. Good late, slow early. The loop cards do more for the same slot.",
    "graded_at": {
-    "127": "ee9808094efc"
+    "127": "9ecf0e9839f6"
    }
   },
   "Pitiless Plunderer": {
@@ -944,9 +944,9 @@
   },
   "Rite of the Dragoncaller": {
    "group": "Bodies for the Goatnap loop",
-   "text": "A 5/5 flier for every instant and sorcery, including every conjured Goatnap, and each Dragon is the next Goat. Goats cut its {4}. Spice for Insurrection's slot.",
+   "text": "In the deck. A 5/5 flier for every instant and sorcery, including every conjured Goatnap, and each Dragon is the next Goat. Goats cut its {4}.",
    "graded_at": {
-    "127": "ee9808094efc"
+    "127": "9ecf0e9839f6"
    }
   },
   "Judith, Carnage Connoisseur": {
@@ -958,16 +958,16 @@
   },
   "Iron Man, Tony Stark": {
    "group": "Bodies for the Goatnap loop",
-   "text": "A 2/1 flier for every red spell, and attackers get +1/+0. Five mana with two red.",
+   "text": "In the deck. A 2/1 flier for every red spell, and attackers get +1/+0. Five mana with two red.",
    "graded_at": {
-    "127": "ee9808094efc"
+    "127": "9ecf0e9839f6"
    }
   },
   "Zuko, Avatar Hunter": {
    "group": "Bodies for the Goatnap loop",
-   "text": "A 2/2 Soldier for every red spell on a 4/5 body. The same job as Iron Man without the flying.",
+   "text": "A 2/2 Soldier for every red spell on a 4/5 body. The same job as Iron Man, who is in the deck, without the flying. The next body maker in if you want another.",
    "graded_at": {
-    "127": "ee9808094efc"
+    "127": "9ecf0e9839f6"
    }
   },
   "Birgi, God of Storytelling // Harnfel, Horn of Bounty": {
@@ -979,16 +979,16 @@
   },
   "The Vision and Scarlet Witch": {
    "group": "",
-   "text": "Gives {R} for every spell and grows each time, on a flier. The next mana card in if the loop needs a third beside Birgi and Storm-Kiln Artist.",
+   "text": "In the deck. Gives {R} for every spell and grows each time, on a flier. One of the four cards that pay for the loop, with Birgi, Storm-Kiln Artist and Urabrask.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Urabrask // The Great Work": {
    "group": "Mana for the Goatnap loop",
-   "text": "Gives {R} and deals 1 damage for every instant and sorcery, so an endless loop kills by itself. Four mana, and it pays nothing for creatures or artifacts.",
+   "text": "In the deck. Gives {R} and deals 1 damage for every instant and sorcery, so an endless loop kills by itself. It pays nothing for creatures or artifacts.",
    "graded_at": {
-    "127": "ee9808094efc"
+    "127": "9ecf0e9839f6"
    }
   },
   "Electro, Assaulting Battery": {
@@ -1014,9 +1014,9 @@
   },
   "Guttersnipe": {
    "group": "Payoffs for the Goatnap loop",
-   "text": "A Goblin that deals 2 for each Goatnap. Good with the loop, slow without it.",
+   "text": "In the deck. A Goblin that deals 2 for each Goatnap. Good with the loop, slow without it, so it is an easy cut later.",
    "graded_at": {
-    "127": "ee9808094efc"
+    "127": "9ecf0e9839f6"
    }
   },
   "Dictate of Erebos": {
@@ -1126,37 +1126,37 @@
   },
   "Krenko, Mob Boss": {
    "group": "More Goblins",
-   "text": "Every changeling and the commander count as Goblins, so one tap makes a crowd, and Goblin tokens are not Goats, so each is a new creature for her to mark. Goatnap untaps him too. The best body maker in this pile in the goldfish test.",
+   "text": "In the deck. Every changeling and the commander count as Goblins, so one tap makes a crowd, and Goblin tokens are not Goats, so each is a new creature for her to mark. Goatnap untaps him too.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Grub's Command": {
    "group": "Removal",
-   "text": "Costs {B}{R} with three Goats. Destroys an artifact or creature and also copies a Goblin (every changeling is one), or gives the team haste, or mills Goblins into hand. It is a Goblin card, so Goblin Matron finds it and Goblin Warchief makes it cheaper.",
+   "text": "In the deck. Costs {B}{R} with three Goats. Destroys an artifact or creature and also copies a Goblin (every changeling is one), or gives the team haste, or mills Goblins into hand. Goblin Matron finds it.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Munitions Expert": {
    "group": "Removal",
-   "text": "Removal on a body with flash. The damage counts every Goblin, and changelings and the commander are Goblins. Goblin Matron and Muxus both find it. Nothing for Goats to discount, but it is only two mana.",
+   "text": "In the deck. Removal on a body with flash. The damage counts every Goblin, and changelings and the commander are Goblins. Goblin Matron and Muxus both find it.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Tempestra, Dame of Games": {
    "group": "Payoffs for the Goatnap loop",
-   "text": "Her copy is not legendary, so she can copy the commander: a second Goatnap that turn, and a second discount for every Goat while the copy is out. The deck runs 20 artifacts plus Treasures to sacrifice. She taps, so she wants a haste card too.",
+   "text": "In the deck. Her copy is not legendary, so she can copy the commander: a second Goatnap that turn, and a second discount for every Goat while the copy is out. The deck runs 20 artifacts plus Treasures to sacrifice.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "General Kreat, the Boltbringer": {
    "group": "Payoffs for the Goatnap loop",
-   "text": "A Goblin that makes a Goblin each attack and deals 1 for every creature that enters, so the endless loop kills by itself. Goblin Matron and Muxus find him.",
+   "text": "In the deck. A Goblin that makes a Goblin each attack and deals 1 for every creature that enters, so the endless loop kills by itself.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Siege-Gang Commander": {
@@ -1168,9 +1168,9 @@
   },
   "Krenko, Tin Street Kingpin": {
    "group": "More Goblins",
-   "text": "Two or more Goblins each attack for three mana. He has to attack as a 1/2, where Krenko, Mob Boss only taps.",
+   "text": "Two or more Goblins each attack for three mana. He has to attack as a 1/2, where Krenko, Mob Boss, who is in the deck, only taps.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Sethron, Hurloon General": {
@@ -1189,9 +1189,9 @@
   },
   "Song-Mad Treachery // Song-Mad Ruins": {
    "group": "Lands",
-   "text": "A steal spell in a land slot, so it costs almost nothing to run in place of one Mountain. The land side enters tapped.",
+   "text": "In the deck. A steal spell in a land slot. The land side enters tapped.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Zagras, Thief of Heartbeats": {
@@ -1245,9 +1245,9 @@
   },
   "Jaxis, the Troublemaker": {
    "group": "Payoffs for the Goatnap loop",
-   "text": "Turns a spare Goatnap into a hasty copy that draws a card when it leaves. A fair stand-in if Kiki-Jiki goes, but the copy keeps its legendary status, so it cannot copy the commander.",
+   "text": "Turns a spare Goatnap into a hasty copy that draws a card when it leaves. The copy keeps its legendary status, so it cannot copy the commander, which is why Tempestra took the slot.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Rionya, Fire Dancer": {
@@ -1329,9 +1329,9 @@
   },
   "Su-Chi Cave Guard": {
    "group": "Big spells",
-   "text": "All eight mana is generic. Sacrifice it and get {C}{C}{C}{C}{C}{C}{C}{C} back for an Emrakul or Portal to Phyrexia. Fun with Kiki-Jiki or Tempestra making copies, but the deck is already full at the top.",
+   "text": "All eight mana is generic. Sacrifice it and get eight colorless back for an Emrakul or Portal to Phyrexia. Fun with Tempestra making copies, but the deck is already full at the top.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Cosmic Sovereign": {
@@ -1357,9 +1357,9 @@
   },
   "Face Yourself": {
    "group": "Big spells",
-   "text": "Copies a whole board with haste for {R}{R} at five Goats. The defenders are still there, which is why Insurrection ends games more often.",
+   "text": "Copies a whole board with haste for {R}{R} at five Goats. The defenders are still there, so it does not end games by itself.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Boneclub Berserker": {
@@ -1406,9 +1406,9 @@
   },
   "Limits of Solidarity": {
    "group": "More steal effects",
-   "text": "A plain steal that can cycle for {2}. Jet's Brainwashing and Song-Mad Treachery do more.",
+   "text": "A plain steal that can cycle for {2}. Song-Mad Treachery, in the deck, can be a land instead.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Caught Red-Handed": {
@@ -1455,9 +1455,9 @@
   },
   "Thundering Raiju": {
    "group": "Attack bonuses",
-   "text": "Hits for the number of modified creatures, and only Metallic Mimic and the Equipment modify anything here.",
+   "text": "Hits for the number of modified creatures, and only two Equipment, Vision's counters and its own modify anything here.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Mirror March": {
@@ -1490,9 +1490,9 @@
   },
   "Iroh, Dragon of the West": {
    "group": "Attack bonuses",
-   "text": "Pays for creatures with counters, and only Metallic Mimic gives them out here.",
+   "text": "Pays for creatures with counters, and only Vision and its own mentor give them out here.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "9ecf0e9839f6"
    }
   },
   "Broadcast Takeover": {
@@ -1692,6 +1692,101 @@
     "Young Pyromancer",
     "Zada, Hedron Grinder",
     "Zealous Conscripts"
+   ],
+   "9ecf0e9839f6": [
+    "Arcane Signet",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Bitter Triumph",
+    "Black Market Connections",
+    "Blackcleave Cliffs",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bloodstained Mire",
+    "Cavern of Souls",
+    "Changeling Wayfinder",
+    "Cityscape Leveler",
+    "Command Tower",
+    "Diabolic Intent",
+    "Dragonskull Summit",
+    "Emrakul, the Exigent Doom",
+    "Emrakul, the World Anew",
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "Faceless Agent",
+    "Fell the Profane // Fell Mire",
+    "Firdoch Core",
+    "Frantic Scapegoat",
+    "Frontline Heroism",
+    "General Kreat, the Boltbringer",
+    "Goblin Bombardment",
+    "Goblin Chieftain",
+    "Goblin Matron",
+    "Goblin Warchief",
+    "Graveshifter",
+    "Grub's Command",
+    "Guttersnipe",
+    "Haunted Ridge",
+    "Howlsquad Heavy",
+    "Infernal Grasp",
+    "Iron Man, Tony Stark",
+    "Jeska's Will",
+    "Krenko, Mob Boss",
+    "Lightning Bolt",
+    "Lightning Greaves",
+    "Malakir Rebirth // Malakir Mire",
+    "Mana Confluence",
+    "Marvin, Murderous Mimic",
+    "Maskwood Nexus",
+    "Mayhem Devil",
+    "Mount Doom",
+    "Mountain",
+    "Munitions Expert",
+    "Mutavault",
+    "Muxus, Goblin Grandee",
+    "Not Dead After All",
+    "Overwhelming Forces",
+    "Paradox Engine",
+    "Patchwork Banner",
+    "Phyrexian Tower",
+    "Polluted Delta",
+    "Portal to Phyrexia",
+    "Rakdos Signet",
+    "Rakdos, the Muscle",
+    "Raucous Theater",
+    "Reflecting Pool",
+    "Rite of the Dragoncaller",
+    "Roaming Throne",
+    "Scalding Tarn",
+    "Smoldering Marsh",
+    "Sokenzan, Crucible of Defiance",
+    "Song-Mad Treachery // Song-Mad Ruins",
+    "Soulstone Sanctuary",
+    "Starting Town",
+    "Storm-Kiln Artist",
+    "Stormsplitter",
+    "Sulfurous Springs",
+    "Swamp",
+    "Swiftfoot Boots",
+    "Takenuma, Abandoned Mire",
+    "Talisman of Indulgence",
+    "Tempestra, Dame of Games",
+    "Terminate",
+    "The Grand Goatnapper",
+    "The One Ring",
+    "The Vision and Scarlet Witch",
+    "Thousand-Year Elixir",
+    "Three Tree City",
+    "Three Tree Mascot",
+    "Universal Automaton",
+    "Urabrask // The Great Work",
+    "Vanquisher's Banner",
+    "Verdant Catacombs",
+    "Warren Soultrader",
+    "Woe Strider",
+    "Wooded Foothills",
+    "Yawgmoth, Thran Physician",
+    "Young Pyromancer",
+    "Zada, Hedron Grinder"
    ]
   }
  },
@@ -1699,13 +1794,13 @@
   "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki": {
    "G": {
     "m": "★★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Vampiric Tutor": {
    "G": {
     "m": "★★",
-    "graded_at": "ee9808094efc"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Shared Animosity": {
@@ -1717,7 +1812,7 @@
   "Conspicuous Snoop": {
    "G": {
     "m": "★★",
-    "graded_at": "ee9808094efc"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Goblin Ringleader": {
@@ -1735,7 +1830,7 @@
   "Howlsquad Heavy": {
    "G": {
     "m": "★★",
-    "graded_at": "ee9808094efc"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Rundvelt Hordemaster": {
@@ -1747,13 +1842,13 @@
   "Kindred Charge": {
    "G": {
     "m": "★",
-    "graded_at": "ee9808094efc"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Torment of Hailfire": {
    "G": {
     "m": "★",
-    "graded_at": "ee9808094efc"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Pitiless Plunderer": {
@@ -1957,7 +2052,7 @@
   "Rite of the Dragoncaller": {
    "G": {
     "m": "★★",
-    "graded_at": "ee9808094efc"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Judith, Carnage Connoisseur": {
@@ -1969,13 +2064,13 @@
   "Iron Man, Tony Stark": {
    "G": {
     "m": "★★",
-    "graded_at": "ee9808094efc"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Zuko, Avatar Hunter": {
    "G": {
     "m": "★★",
-    "graded_at": "ee9808094efc"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Birgi, God of Storytelling // Harnfel, Horn of Bounty": {
@@ -1987,13 +2082,13 @@
   "The Vision and Scarlet Witch": {
    "G": {
     "m": "★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Urabrask // The Great Work": {
    "G": {
     "m": "★★",
-    "graded_at": "ee9808094efc"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Electro, Assaulting Battery": {
@@ -2017,7 +2112,7 @@
   "Guttersnipe": {
    "G": {
     "m": "★",
-    "graded_at": "ee9808094efc"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Dictate of Erebos": {
@@ -2113,31 +2208,31 @@
   "Krenko, Mob Boss": {
    "G": {
     "m": "★★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Grub's Command": {
    "G": {
     "m": "★★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Munitions Expert": {
    "G": {
     "m": "★★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Tempestra, Dame of Games": {
    "G": {
     "m": "★★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "General Kreat, the Boltbringer": {
    "G": {
     "m": "★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Siege-Gang Commander": {
@@ -2149,7 +2244,7 @@
   "Krenko, Tin Street Kingpin": {
    "G": {
     "m": "★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Sethron, Hurloon General": {
@@ -2167,7 +2262,7 @@
   "Song-Mad Treachery // Song-Mad Ruins": {
    "G": {
     "m": "★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Zagras, Thief of Heartbeats": {
@@ -2215,7 +2310,7 @@
   "Jaxis, the Troublemaker": {
    "G": {
     "m": "★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Rionya, Fire Dancer": {
@@ -2287,7 +2382,7 @@
   "Su-Chi Cave Guard": {
    "G": {
     "m": "★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Cosmic Sovereign": {
@@ -2311,7 +2406,7 @@
   "Face Yourself": {
    "G": {
     "m": "★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Boneclub Berserker": {
@@ -2353,7 +2448,7 @@
   "Limits of Solidarity": {
    "G": {
     "m": "◇",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Caught Red-Handed": {
@@ -2394,8 +2489,8 @@
   },
   "Thundering Raiju": {
    "G": {
-    "m": "◇",
-    "graded_at": "b3a6a0a23042"
+    "m": "△",
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Mirror March": {
@@ -2425,7 +2520,7 @@
   "Iroh, Dragon of the West": {
    "G": {
     "m": "△",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "9ecf0e9839f6"
    }
   },
   "Broadcast Takeover": {

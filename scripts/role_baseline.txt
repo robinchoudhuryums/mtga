@@ -106,7 +106,6 @@ Captain Mar-Vell, Space-Born
 Casey Jones, Jury-Rig Justiciar
 Central Elevator // Promising Stairs
 Cephalid Inkmage
-Changeling Outcast
 Charging Strifeknight
 Chatterfang, Squirrel General
 Chimil, the Inner Sun
@@ -378,7 +377,6 @@ Master Pakku
 Master's Councillors
 Mathemagics
 Mechanical Mobster
-Metallic Mimic
 Miasmic Mummy
 Michelangelo, the Heart
 Mikaeus, the Lunarch
