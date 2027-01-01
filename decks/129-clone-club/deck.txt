@@ -10,7 +10,7 @@
 #: archetype: DISTINCT from deck 125 (Zimone, Infinite Analyst), whose X spells are the plan; here an X creature is a
 #: archetype: wild card for a missing rung.
 #: protect: Roaming Throne; Spark Double; Volo, Guide to Monsters; Errant, Street Artist; The Ozolith; Innkeeper's Talent; Kinnan, Bonder Prodigy; Emeritus of Ideation; Prime Speaker Zegana; Champions of the Perfect
-#: tier: B — PROVISIONAL, unplayed. The measured floor is A, on interaction and card advantage. Held at B because the
+#: tier: B — PROVISIONAL, unplayed. The measured floor is B, one interaction card short of A. Held at B because the
 #: tier: copying stops when Jackal leaves and starts again from mana value 1, there is no board wipe that kills, and a
 #: tier: board wipe from the opponent undoes most of a game's work. Re-grade after real games.
 #: notes: DRAFTED 2026-12-30 at the owner's request, last of four (Hylda, Goatnapper, Eriette, Jackal).
@@ -31,6 +31,11 @@
 #: notes: REFILLS AT POWER 5 AND 6: Emeritus of Ideation arrives ready to cast Ancestral Recall, and so does the copy.
 #: notes: Overlord of the Floodpits is mana value 5 even for its three-mana impending cost, and the copy is impending too.
 #: notes: Prime Speaker Zegana's copy lands first, so the original then counts the bigger copy. Fierce Empath finds her.
+#: notes: TUNED 2027-01-01, five swaps the owner approved: Fear of Impostors, Venser, Primo, Mystic Snake and Hornet
+#: notes: Queen made room for Swan Song, Aether Channeler, The Goose Mother, Mutagen Man and Biogenic Ooze. Simulated
+#: notes: total power by turn nine rose from 44.8 to 49.1, and extra cards from 8.7 to 9.3.
+#: notes: MUTAGEN MAN makes Mutagens free to use (sorcery speed), so Jackal moves up to exactly the number the hand
+#: notes: needs. Map tokens become free too. THE GOOSE MOTHER keeps X when copied, like the other X creatures.
 #: notes: GOLDBERRY takes a counter off Jackal (repeat a rung), then for one blue puts it back and draws a card.
 #: notes: CHAMPIONS OF THE PERFECT needs an Elf in hand or in play to exile; keep the Elf count near eleven.
 #: notes: MOVING JACKAL ONE RUNG: Sunshower Druid, Snakeskin Veil, Slip Out the Back, Vastwood Fortification, Innkeeper's
@@ -69,7 +74,8 @@
 1 Stonecoil Serpent (ELD) 235
 1 Voracious Hydra (M20) 200
 1 Wan Shi Tong, Librarian (TLA) 78
-1 Primo, the Unbounded (SOC) 6
+1 The Goose Mother (WOE) 204
+1 Mutagen Man, Living Ooze (TMT) 124
 
 # Mana value 2
 1 Kinnan, Bonder Prodigy (IKO) 192
@@ -90,17 +96,15 @@
 1 Fierce Empath (FDN) 636
 1 Formidable Speaker (ECL) 176
 1 Kitesail Larcenist (LCI) 61
-1 Fear of Impostors (DSK) 57
 1 Eladamri, Korvecdal (MH3) 149
 1 Llanowar Visionary (J25) 684
+1 Aether Channeler (J25) 283
 
 # Mana value 4
 1 Roaming Throne (LCI) 258
 1 Starfield Vocalist (EOE) 78
 1 Spark Double (WAR) 68
 1 Volo, Guide to Monsters (AFR) 238
-1 Mystic Snake (SPG) 35
-1 Venser, Shaper Savant (J25) 66
 1 Champions of the Perfect (ECL) 171
 1 Beast Whisperer (GRN) 123
 
@@ -111,13 +115,13 @@
 1 Wan Shi Tong, All-Knowing (TLE) 98
 1 Overlord of the Floodpits (DSK) 68
 1 Emeritus of Ideation // Ancestral Recall (SOS) 45
+1 Biogenic Ooze (RNA) 122
 
 # Mana value 6 to 8
 1 Marang River Regent (TDM) 51
 1 Prime Speaker Zegana (FDN) 664
 1 Disciple of Freyalise // Garden of Freyalise (MH3) 250
 1 Koma, Cosmos Serpent (KHM) 221
-1 Hornet Queen (AKR) 196
 1 Craterhoof Behemoth (TDM) 138
 
 # Support
@@ -131,6 +135,7 @@
 1 Rapid Hybridization (PIO) 70
 1 Sink into Stupor (MH3) 241
 1 Bridgeworks Battle (MH3) 249
+1 Swan Song (HA3) 9
 
 # Lands
 1 Command Tower (FRC) 22

@@ -14,6 +14,7 @@ Acclaimed Contender
 Accumulate Wisdom
 Aerial Doombot
 Aerid Konstrari
+Aether Channeler
 Agent Phil Coulson
 Agents of HYDRA
 Aggravated Assault
@@ -292,7 +293,6 @@ Honored Knight-Captain
 Hooded Hydra
 Hop to It
 Hope Against Hope
-Hornet Queen
 Horobi, Death's Wail
 Hour of Victory
 How to Start a Riot

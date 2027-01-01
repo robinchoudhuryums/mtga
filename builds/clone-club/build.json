@@ -458,6 +458,46 @@
    "name": "Tribute to the World Tree",
    "pile": "J",
    "src": "added"
+  },
+  {
+   "name": "Damage Control Crew",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "The Wondrous Wasp",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Henchbots",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Primo, the Unbounded",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Venser, Shaper Savant",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Mystic Snake",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Hornet Queen",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Fear of Impostors",
+   "pile": "J",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -519,9 +559,9 @@
   },
   "Reclamation Sage": {
    "group": "Middle rungs",
-   "text": "Destroys an artifact or enchantment, twice with the copy. Aether Channeler is the safer rung 3, because it always has something to do; add this one if opponents rely on such permanents.",
+   "text": "Destroys an artifact or enchantment, twice with the copy. Damage Control Crew is the better version at rung 4, because it always has a second use. Add this one if opponents rely on such permanents.",
    "graded_at": {
-    "129": "bf537654e903"
+    "129": "d8d8da14086b"
    }
   },
   "Risen Reef": {
@@ -533,9 +573,9 @@
   },
   "Frilled Mystic": {
    "group": "Middle rungs",
-   "text": "Mystic Snake again, with two blue and two green mana to pay. Cut for the first rung.",
+   "text": "Counters a spell on rung 4, like Mystic Snake did. It was cut for the same reason: four mana held open is a rung not cast.",
    "graded_at": {
-    "129": "0599f47f3c50"
+    "129": "d8d8da14086b"
    }
   },
   "Mr. Spock, Science Officer": {
@@ -554,9 +594,9 @@
   },
   "Nightclub Bouncer": {
    "group": "Middle rungs",
-   "text": "Two flash bounces, and each card costs two more to cast again. Venser does more because he also takes spells and lands.",
+   "text": "Two flash bounces, and each card costs two more to cast again. Aether Channeler is cheaper and can also draw, and two blue mana is hard here.",
    "graded_at": {
-    "129": "0599f47f3c50"
+    "129": "d8d8da14086b"
    }
   },
   "Radagast of Rhosgobel": {
@@ -610,9 +650,9 @@
   },
   "Omega, Heartless Evolution": {
    "group": "Big rungs",
-   "text": "Two 8/8 bodies that lock down two permanents. Hornet Queen and Koma defend better.",
+   "text": "Two 8/8 bodies that lock down two permanents. Koma defends better, and few games reach rung 7.",
    "graded_at": {
-    "129": "0599f47f3c50"
+    "129": "d8d8da14086b"
    }
   },
   "Titan of Industry": {
@@ -666,9 +706,9 @@
   },
   "Swan Song": {
    "group": "Protection and answers",
-   "text": "One mana against the removal spell or board wipe that would end the ladder. Fear of Impostors asks for three mana with two blue, and its copy has nothing left to counter.",
+   "text": "In the deck since 2027. One mana against the removal spell or board wipe that would end the ladder. It misses creature and artifact spells.",
    "graded_at": {
-    "129": "bf537654e903"
+    "129": "d8d8da14086b"
    }
   },
   "The Great Henge": {
@@ -960,37 +1000,37 @@
   },
   "The Goose Mother": {
    "group": "First rung",
-   "text": "A flier that fits any rung from 2 up, arrives as large as the rung itself, and draws a card each attack while Food lasts. The copy keeps X. Primo costs one more mana to start and only catches up in size at rung 6.",
+   "text": "In the deck since 2027. A flier that fits any rung from 2 up, arrives as large as the rung itself, and draws a card each attack while Food lasts. The copy keeps X.",
    "graded_at": {
-    "129": "bf537654e903"
+    "129": "d8d8da14086b"
    }
   },
   "Mutagen Man, Living Ooze": {
    "group": "Moving Jackal's number",
-   "text": "Fits any rung from 2 up. Each copy makes X Mutagens, and his discount makes them free to use, so Jackal can be moved to exactly the number your hand needs. Map tokens become free too.",
+   "text": "In the deck since 2027. Fits any rung from 2 up. Each copy makes X Mutagens, and his discount makes them free to use, so Jackal can be moved to exactly the number your hand needs. Map tokens become free too.",
    "graded_at": {
-    "129": "bf537654e903"
+    "129": "d8d8da14086b"
    }
   },
   "Aether Channeler": {
    "group": "Middle rungs",
-   "text": "Bounces a permanent, draws a card or makes a flying Bird, and the copy chooses again. One blue mana, where the other bounce creatures need two.",
+   "text": "In the deck since 2027. Bounces a permanent, draws a card or makes a flying Bird, and the copy chooses again, all for one blue mana.",
    "graded_at": {
-    "129": "bf537654e903"
+    "129": "d8d8da14086b"
    }
   },
   "Biogenic Ooze": {
    "group": "Big rungs",
-   "text": "Two Oozes and two tokens for five mana, and each Ooze grows all four every turn. They are 4/4s by the end of that turn and 6/6s a turn later. The fastest way for this deck to win from rung 5.",
+   "text": "In the deck since 2027. Two Oozes and two tokens for five mana, and each Ooze grows all four every turn. They are 4/4s by the end of that turn and 6/6s a turn later.",
    "graded_at": {
-    "129": "bf537654e903"
+    "129": "d8d8da14086b"
    }
   },
   "Verdurous Gearhulk": {
    "group": "Big rungs",
-   "text": "Two 4/4 tramplers and eight counters to place, some on Jackal if the next rung needs them. Biogenic Ooze ends up larger.",
+   "text": "Two 4/4 tramplers and eight counters to place, some on Jackal if the next rung needs them. Biogenic Ooze, already in, ends up larger.",
    "graded_at": {
-    "129": "bf537654e903"
+    "129": "d8d8da14086b"
    }
   },
   "Railway Brawler": {
@@ -1002,9 +1042,9 @@
   },
   "Glasspool Mimic // Glasspool Shore": {
    "group": "More copies",
-   "text": "Two copies of your best creature with an enters ability for three mana, or a land when you need one. Do not copy Jackal with it, because the legend rule would apply.",
+   "text": "Two copies of your best creature with an enters ability for three mana, or a land when you need one, so it can take a basic's place. Do not copy Jackal with it, because the legend rule would apply.",
    "graded_at": {
-    "129": "bf537654e903"
+    "129": "d8d8da14086b"
    }
   },
   "Phantasmal Image": {
@@ -1068,6 +1108,62 @@
    "text": "Draws for each entering creature with power 3 or more and grows the rest, and it sees the copies. Three green mana, and not a creature.",
    "graded_at": {
     "129": "bf537654e903"
+   }
+  },
+  "Damage Control Crew": {
+   "group": "Middle rungs",
+   "text": "Exiles an artifact or enchantment, or returns a card of mana value 4 or more from your graveyard, and the copy chooses again. Rung 4 has room, and it costs one green mana.",
+   "graded_at": {
+    "129": "d8d8da14086b"
+   }
+  },
+  "The Wondrous Wasp": {
+   "group": "Middle rungs",
+   "text": "A flash flier that taps a creature and removes its abilities for as long as she stays. Two of them switch off a commander and its best helper from rung 2.",
+   "graded_at": {
+    "129": "d8d8da14086b"
+   }
+  },
+  "Henchbots": {
+   "group": "Middle rungs",
+   "text": "Exiles a tapped creature, twice with the copy, for any four mana. It only hits creatures that have attacked or tapped.",
+   "graded_at": {
+    "129": "d8d8da14086b"
+   }
+  },
+  "Primo, the Unbounded": {
+   "group": "Cut on 2027-01-01",
+   "text": "Cut for The Goose Mother. Large trampling bodies from rung 4 up, and nothing below that.",
+   "graded_at": {
+    "129": "d8d8da14086b"
+   }
+  },
+  "Venser, Shaper Savant": {
+   "group": "Cut on 2027-01-01",
+   "text": "Cut for Aether Channeler. Returns any spell or permanent, lands included, at instant speed. Two blue mana on a full rung.",
+   "graded_at": {
+    "129": "d8d8da14086b"
+   }
+  },
+  "Mystic Snake": {
+   "group": "Cut on 2027-01-01",
+   "text": "Cut for Mutagen Man. Counters any spell, but only if you hold four mana open instead of casting a rung.",
+   "graded_at": {
+    "129": "d8d8da14086b"
+   }
+  },
+  "Hornet Queen": {
+   "group": "Cut on 2027-01-01",
+   "text": "Cut for Biogenic Ooze. Ten flying bodies with the copy, and the best defence at rung 7. Bring her back if games run long.",
+   "graded_at": {
+    "129": "d8d8da14086b"
+   }
+  },
+  "Fear of Impostors": {
+   "group": "Cut on 2027-01-01",
+   "text": "Cut for Swan Song. Counters any spell for three mana, two of it blue, and leaves the opponent a 2/2.",
+   "graded_at": {
+    "129": "d8d8da14086b"
    }
   }
  },
@@ -1353,6 +1449,100 @@
     "Windswept Heath",
     "Wooded Foothills",
     "Yavimaya Coast"
+   ],
+   "d8d8da14086b": [
+    "Aether Channeler",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Whisperer",
+    "Biogenic Ooze",
+    "Birds of Paradise",
+    "Bloom Tender",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Brawn, Amadeus Cho",
+    "Breeding Pool",
+    "Bridgeworks Battle",
+    "Champions of the Perfect",
+    "Command Tower",
+    "Craterhoof Behemoth",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Disciple of Freyalise // Garden of Freyalise",
+    "Diviner of Victory // Unwind History",
+    "Dreamroot Cascade",
+    "Eladamri, Korvecdal",
+    "Elvish Mystic",
+    "Emeritus of Ideation // Ancestral Recall",
+    "Errant, Street Artist",
+    "Eternal Witness",
+    "Fanatic of Rhonas",
+    "Fauna Shaman",
+    "Fierce Empath",
+    "Flooded Strand",
+    "Floodpits Drowner",
+    "Forest",
+    "Formidable Speaker",
+    "Gilded Goose",
+    "Goldberry, River-Daughter",
+    "Haywire Mite",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Innkeeper's Talent",
+    "Island",
+    "Jackal, Genius Geneticist",
+    "Jadelight Spelunker",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Kitesail Larcenist",
+    "Koma, Cosmos Serpent",
+    "Llanowar Elves",
+    "Llanowar Visionary",
+    "Mana Confluence",
+    "Marang River Regent",
+    "Mind Flayer",
+    "Misty Rainforest",
+    "Mulldrifter",
+    "Mutagen Man, Living Ooze",
+    "Nesting Grounds",
+    "Otawara, Soaring City",
+    "Overlord of the Floodpits",
+    "Prime Speaker Zegana",
+    "Quantum Riddler",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Roaming Throne",
+    "Selvala, Heart of the Wilds",
+    "Sink into Stupor",
+    "Siren Stormtamer",
+    "Slip Out the Back",
+    "Slumbering Trudge",
+    "Snakeskin Veil",
+    "Spark Double",
+    "Spyglass Siren",
+    "Starfield Vocalist",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Studious First-Year",
+    "Sunshower Druid",
+    "Swan Song",
+    "Sylvan Safekeeper",
+    "Tangled Florahedron // Tangled Vale",
+    "The Goose Mother",
+    "The Ozolith",
+    "Uro, Titan of Nature's Wrath",
+    "Vastwood Fortification // Vastwood Thicket",
+    "Verdant Catacombs",
+    "Volatile Stormdrake",
+    "Volo, Guide to Monsters",
+    "Voracious Hydra",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Windswept Heath",
+    "Wooded Foothills",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -1408,7 +1598,7 @@
   "Reclamation Sage": {
    "J": {
     "m": "★",
-    "graded_at": "bf537654e903"
+    "graded_at": "d8d8da14086b"
    }
   },
   "Risen Reef": {
@@ -1420,7 +1610,7 @@
   "Frilled Mystic": {
    "J": {
     "m": "★★",
-    "graded_at": "0599f47f3c50"
+    "graded_at": "d8d8da14086b"
    }
   },
   "Mr. Spock, Science Officer": {
@@ -1437,8 +1627,8 @@
   },
   "Nightclub Bouncer": {
    "J": {
-    "m": "★★",
-    "graded_at": "0599f47f3c50"
+    "m": "★",
+    "graded_at": "d8d8da14086b"
    }
   },
   "Radagast of Rhosgobel": {
@@ -1486,7 +1676,7 @@
   "Omega, Heartless Evolution": {
    "J": {
     "m": "★",
-    "graded_at": "0599f47f3c50"
+    "graded_at": "d8d8da14086b"
    }
   },
   "Titan of Industry": {
@@ -1534,7 +1724,7 @@
   "Swan Song": {
    "J": {
     "m": "★★★",
-    "graded_at": "bf537654e903"
+    "graded_at": "d8d8da14086b"
    }
   },
   "The Great Henge": {
@@ -1786,31 +1976,31 @@
   "The Goose Mother": {
    "J": {
     "m": "★★★",
-    "graded_at": "bf537654e903"
+    "graded_at": "d8d8da14086b"
    }
   },
   "Mutagen Man, Living Ooze": {
    "J": {
     "m": "★★★",
-    "graded_at": "bf537654e903"
+    "graded_at": "d8d8da14086b"
    }
   },
   "Aether Channeler": {
    "J": {
     "m": "★★★",
-    "graded_at": "bf537654e903"
+    "graded_at": "d8d8da14086b"
    }
   },
   "Biogenic Ooze": {
    "J": {
     "m": "★★★",
-    "graded_at": "bf537654e903"
+    "graded_at": "d8d8da14086b"
    }
   },
   "Verdurous Gearhulk": {
    "J": {
     "m": "★★",
-    "graded_at": "bf537654e903"
+    "graded_at": "d8d8da14086b"
    }
   },
   "Railway Brawler": {
@@ -1822,7 +2012,7 @@
   "Glasspool Mimic // Glasspool Shore": {
    "J": {
     "m": "★★",
-    "graded_at": "bf537654e903"
+    "graded_at": "d8d8da14086b"
    }
   },
   "Phantasmal Image": {
@@ -1877,6 +2067,54 @@
    "J": {
     "m": "★★",
     "graded_at": "bf537654e903"
+   }
+  },
+  "Damage Control Crew": {
+   "J": {
+    "m": "★★★",
+    "graded_at": "d8d8da14086b"
+   }
+  },
+  "The Wondrous Wasp": {
+   "J": {
+    "m": "★★★",
+    "graded_at": "d8d8da14086b"
+   }
+  },
+  "Henchbots": {
+   "J": {
+    "m": "★★",
+    "graded_at": "d8d8da14086b"
+   }
+  },
+  "Primo, the Unbounded": {
+   "J": {
+    "m": "★★",
+    "graded_at": "d8d8da14086b"
+   }
+  },
+  "Venser, Shaper Savant": {
+   "J": {
+    "m": "★★",
+    "graded_at": "d8d8da14086b"
+   }
+  },
+  "Mystic Snake": {
+   "J": {
+    "m": "★★",
+    "graded_at": "d8d8da14086b"
+   }
+  },
+  "Hornet Queen": {
+   "J": {
+    "m": "★★",
+    "graded_at": "d8d8da14086b"
+   }
+  },
+  "Fear of Impostors": {
+   "J": {
+    "m": "★",
+    "graded_at": "d8d8da14086b"
    }
   }
  }
