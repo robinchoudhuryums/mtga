@@ -973,6 +973,96 @@
    "name": "Disciple of Freyalise // Garden of Freyalise",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Solve the Equation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mystical Tutor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kitsa, Otterball Elite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Naru Meha, Master Wizard",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Double Major",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Narset's Reversal",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Repeal",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Epiphany at the Drownyard",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Entrancing Melody",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Eaten by Piranhas",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Topiary Lecturer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mona Lisa, Science Geek",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Transdimensional Bovine",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Staff of Domination",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Helix Pinnacle",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Dominion Bracelet",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Imoti, Celebrant of Bounty",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Complete the Circuit",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1468,9 +1558,9 @@
   },
   "Kamahl's Druidic Vow": {
    "group": "More X cards and support",
-   "text": "Puts every land and legendary permanent from the top X cards into play. 52 of the other 99 cards qualify, so X=8 finds about four. Leyline Immersion makes that X easy to reach, though any legend must also cost X or less.",
+   "text": "A fourth big finisher, which the deck needs: it has only three. Puts every land and legendary permanent from the top X cards into play, and 50 of the other 99 cards qualify, so X=8 finds about four. Each legend must cost X or less, and you need a legendary creature out to cast it.",
    "graded_at": {
-    "125": "b39d4a578e18"
+    "125": "2b7b3de8f5e1"
    }
   },
   "Awaken the Woods": {
@@ -2305,6 +2395,132 @@
    "graded_at": {
     "125": "2b7b3de8f5e1"
    }
+  },
+  "Solve the Equation": {
+   "group": "Upgrades",
+   "text": "Finds any of the deck's 25 instants and sorceries: a draw spell early, Doppelgang late, an answer when you need one. The deck has only three big finishers, and this is the cleanest way to reach one. The name fits too.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Mystical Tutor": {
+   "group": "Upgrades",
+   "text": "One blue mana, at instant speed, for any of 25 instants and sorceries. It costs you a card, because the spell goes on top of your library. Cast it at the end of the opponent's turn.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Kitsa, Otterball Elite": {
+   "group": "Spice",
+   "text": "Copies an X spell for two mana every turn once her power is 3. She's an Otter, so Valley Floodcaller gives her +1/+1 and untaps her whenever you cast a noncreature spell, and that plus prowess makes 3. Otherwise she needs one counter. Until then she loots. A legend who can carry Leyline Immersion.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Naru Meha, Master Wizard": {
+   "group": "Spice",
+   "text": "Flash: copy the X spell you just cast. With Doppelgang at X=2 on the stack, aim the copy at Naru Meha and a land. Each new Naru Meha copies Doppelgang again, so you get as many untapped lands, or copies of anything else, as you want. Chord of Calling can find her at instant speed.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Double Major": {
+   "group": "Spice",
+   "text": "Copies a creature spell you control, X included, and the copy isn't legendary. On Zimone that means two discounts on every first X spell, and both of them grow. It needs five mana in one turn to do that.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Narset's Reversal": {
+   "group": "Spice",
+   "text": "Copies your X spell and returns the original to your hand, so you get it twice and keep it. It can also copy an opponent's removal and bounce it. Two blue pips.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Repeal": {
+   "group": "More X cards and support",
+   "text": "An X instant that returns a permanent and draws a card, so it grows Zimone on the opponent's turn without costing you a card. X has to match the permanent's mana value exactly. It buys time and removes nothing for good.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Epiphany at the Drownyard": {
+   "group": "More X cards and support",
+   "text": "An X instant for one blue pip. You see X plus one cards, and the opponent chooses which pile you get. Easier to cast than Pull from Tomorrow, but you usually end up with about half the cards.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Entrancing Melody": {
+   "group": "More X cards and support",
+   "text": "A second Blue Sun's Twilight: take a creature, but only when X matches its mana value exactly, and with no extra copy at X=5.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Eaten by Piranhas": {
+   "group": "More X cards and support",
+   "text": "Flash, two mana: a commander becomes a 1/1 with no abilities and stays on the battlefield, so it can't be recast. Faster than Kenrith's Transformation, without the card. It has no X.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Topiary Lecturer": {
+   "group": "More X cards and support",
+   "text": "Gets a counter when you spend more mana than her size, then taps for her power. In a deck of big spells she keeps growing, but Kami and Selvala do this sooner.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Mona Lisa, Science Geek": {
+   "group": "More X cards and support",
+   "text": "Taps for her power in any colour, and she's a legend who can carry Leyline Immersion. She starts at one power, so she needs counters first.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Transdimensional Bovine": {
+   "group": "More X cards and support",
+   "text": "Two mana of any one colour each turn, on a 0/4 flying blocker. Steady, and it needs no help.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Staff of Domination": {
+   "group": "Spice",
+   "text": "With a creature that taps for five or more, such as Fanatic of Rhonas beside Kinnan, it untaps that creature and itself forever: unlimited mana and your whole library. Slow and weak without one.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Helix Pinnacle": {
+   "group": "Spice",
+   "text": "An alternate win: put 100 tower counters on it with {X}. Doubling Season and Vorinclex halve the cost. Leyline Immersion's mana can't pay for it, and it does nothing until the turn it nearly wins.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "The Dominion Bracelet": {
+   "group": "Spice",
+   "text": "Take over the opponent's next turn for {15} minus the creature's power. Zimone starts at zero power, so with ten counters and the Bracelet's own +1/+1 it costs {4}. Fun, but she's usually winning by then.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Imoti, Celebrant of Bounty": {
+   "group": "Spice",
+   "text": "Every spell of mana value 6 or more gets cascade, X included. About four in ten of the nonland cards here are X spells, and those do little when cast free at X=0.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Complete the Circuit": {
+   "group": "Spice",
+   "text": "Copies the next instant or sorcery twice and lets you cast sorceries at instant speed. Your mana creatures can pay for it through convoke, but then they can't pay for the X spell.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
   }
  },
  "verdicts": {
@@ -2730,8 +2946,8 @@
   },
   "Kamahl's Druidic Vow": {
    "S": {
-    "m": "★★",
-    "graded_at": "b39d4a578e18"
+    "m": "★★★",
+    "graded_at": "2b7b3de8f5e1"
    }
   },
   "Awaken the Woods": {
@@ -3445,6 +3661,114 @@
   "Disciple of Freyalise // Garden of Freyalise": {
    "S": {
     "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Solve the Equation": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Mystical Tutor": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Kitsa, Otterball Elite": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Naru Meha, Master Wizard": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Double Major": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Narset's Reversal": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Repeal": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Epiphany at the Drownyard": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Entrancing Melody": {
+   "S": {
+    "m": "★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Eaten by Piranhas": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Topiary Lecturer": {
+   "S": {
+    "m": "★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Mona Lisa, Science Geek": {
+   "S": {
+    "m": "★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Transdimensional Bovine": {
+   "S": {
+    "m": "★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Staff of Domination": {
+   "S": {
+    "m": "★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Helix Pinnacle": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "The Dominion Bracelet": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Imoti, Celebrant of Bounty": {
+   "S": {
+    "m": "★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Complete the Circuit": {
+   "S": {
+    "m": "★",
     "graded_at": "2b7b3de8f5e1"
    }
   }

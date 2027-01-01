@@ -516,6 +516,7 @@
   }
  ],
  "Commander's Plate": [],
+ "Complete the Circuit": [],
  "Cryptolith Rite": [],
  "Culber and Stamets, Star-Crossed": [],
  "Cyclonic Rift": [
@@ -603,6 +604,7 @@
  "Doc Samson, Super Psychiatrist": [],
  "Dominion Supervisor": [],
  "Doppelgang": [],
+ "Double Major": [],
  "Doubling Season": [
   {
    "a": "Eva Eskelinen",
@@ -696,8 +698,11 @@
    "y": "2026"
   }
  ],
+ "Eaten by Piranhas": [],
  "Enduring Vitality": [],
  "Engineered Explosives": [],
+ "Entrancing Melody": [],
+ "Epiphany at the Drownyard": [],
  "Eternal Witness": [],
  "Even the Score": [],
  "Evolution Sage": [],
@@ -808,6 +813,32 @@
    "set": "FIC",
    "sn": "Final Fantasy Commander",
    "y": "2025"
+  }
+ ],
+ "Helix Pinnacle": [
+  {
+   "a": "Dan Murayama Scott",
+   "art": "https://cards.scryfall.io/art_crop/front/9/c/9c1121df-b03e-4ad9-8c45-c3b4066e4a39.jpg?1783942680",
+   "cn": "68",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/9/c/9c1121df-b03e-4ad9-8c45-c3b4066e4a39.jpg?1783942680",
+   "r": "R",
+   "set": "EVE",
+   "sn": "Eventide",
+   "y": "2008"
+  },
+  {
+   "a": "Nathanna Erica",
+   "art": "https://cards.scryfall.io/art_crop/front/6/c/6c9d51b0-21d4-40e3-91cd-b9d7b6365dda.jpg?1783904336",
+   "cn": "139",
+   "fx": [
+    "borderless"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/6/c/6c9d51b0-21d4-40e3-91cd-b9d7b6365dda.jpg?1783904336",
+   "r": "M",
+   "set": "SPG",
+   "sn": "Special Guests",
+   "y": "2026"
   }
  ],
  "Heroic Intervention": [
@@ -945,6 +976,35 @@
  "I'm a Doctor, Not a . . .": [],
  "Ichormoon Gauntlet": [],
  "Immortus, Master of Eternity": [],
+ "Imoti, Celebrant of Bounty": [
+  {
+   "a": "Bastien L. Deharme",
+   "art": "https://cards.scryfall.io/art_crop/front/a/b/ab58b800-2caa-4b0b-9548-9c43e97bc213.jpg?1783916862",
+   "cn": "43",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/b/ab58b800-2caa-4b0b-9548-9c43e97bc213.jpg?1783916862",
+   "r": "U",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  },
+  {
+   "a": "Ekaterina Burmak",
+   "art": "https://cards.scryfall.io/art_crop/front/a/7/a7cd77f9-91dd-4ff8-9f11-7d5a499bffbd.jpg?1783916839",
+   "cn": "108",
+   "fx": [
+    "etched"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/a/7/a7cd77f9-91dd-4ff8-9f11-7d5a499bffbd.jpg?1783916839",
+   "r": "U",
+   "set": "MUL",
+   "sn": "Multiverse Legends",
+   "y": "2023"
+  }
+ ],
  "Incubation Druid": [
   {
    "a": "Daniel Ljunggren",
@@ -1071,6 +1131,7 @@
    "y": "2025"
   }
  ],
+ "Kitsa, Otterball Elite": [],
  "Kozilek's Command": [],
  "Kruphix, God of Horizons": [],
  "Leyline Immersion": [],
@@ -1293,6 +1354,7 @@
   }
  ],
  "Mockingbird": [],
+ "Mona Lisa, Science Geek": [],
  "Mox Amber": [
   {
    "a": "Steven Belledin",
@@ -1321,6 +1383,61 @@
  "Muse Seeker": [],
  "Mutagen Man, Living Ooze": [],
  "Mystic Sanctuary": [],
+ "Mystical Tutor": [
+  {
+   "a": "David O'Connor",
+   "art": "https://cards.scryfall.io/art_crop/front/5/d/5d98101f-e32a-4a4a-a649-faa920d111ee.jpg?1783947105",
+   "cn": "80",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/d/5d98101f-e32a-4a4a-a649-faa920d111ee.jpg?1783947105",
+   "r": "U",
+   "set": "MIR",
+   "sn": "Mirage",
+   "y": "1996"
+  },
+  {
+   "a": "Shane Beresford",
+   "art": "https://cards.scryfall.io/art_crop/front/f/3/f3054d9f-7080-46dc-aa2f-804f8120c094.jpg?1783904751",
+   "cn": "308",
+   "fx": [
+    "borderless",
+    "showcase"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/f/3/f3054d9f-7080-46dc-aa2f-804f8120c094.jpg?1783904751",
+   "r": "R",
+   "set": "TLE",
+   "sn": "Avatar: The Last Airbender Eternal",
+   "y": "2025"
+  }
+ ],
+ "Narset's Reversal": [
+  {
+   "a": "Viktor Titov",
+   "art": "https://cards.scryfall.io/art_crop/front/6/3/63754036-d51e-47bb-925b-564d9dc922ff.jpg?1783933459",
+   "cn": "62",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/6/3/63754036-d51e-47bb-925b-564d9dc922ff.jpg?1783933459",
+   "r": "R",
+   "set": "WAR",
+   "sn": "War of the Spark",
+   "y": "2019"
+  },
+  {
+   "a": "Mark Texeira & Dave Kemp",
+   "art": "https://cards.scryfall.io/art_crop/front/0/3/0355887d-eec7-4b1c-ada1-014ac7fce5c6.jpg?1783903318",
+   "cn": "58",
+   "fx": [
+    "borderless",
+    "full art"
+   ],
+   "im": "https://cards.scryfall.io/normal/front/0/3/0355887d-eec7-4b1c-ada1-014ac7fce5c6.jpg?1783903318",
+   "r": "M",
+   "set": "MAR",
+   "sn": "Marvel Universe",
+   "y": "2026"
+  }
+ ],
+ "Naru Meha, Master Wizard": [],
  "Nature's Rhythm": [],
  "Nissa, Steward of Elements": [],
  "Nissa, Who Shakes the World": [
@@ -1649,6 +1766,7 @@
    "y": "2026"
   }
  ],
+ "Repeal": [],
  "Repulsive Mutation": [],
  "Restless Vinestalk": [],
  "Rhystic Study": [
@@ -1783,9 +1901,34 @@
  "Sink into Stupor // Soporific Springs": [],
  "Slip Out the Back": [],
  "Snowborn Simulacra": [],
+ "Solve the Equation": [],
  "Spark Double": [],
  "Spectral Denial": [],
  "Spinning Wheel Kick": [],
+ "Staff of Domination": [
+  {
+   "a": "Ben Thompson",
+   "art": "https://cards.scryfall.io/art_crop/front/2/0/20fba37f-d374-4069-ade4-e925f59522c7.jpg?1783919778",
+   "cn": "56",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/2/0/20fba37f-d374-4069-ade4-e925f59522c7.jpg?1783919778",
+   "r": "M",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  },
+  {
+   "a": "Warren Mahy",
+   "art": "https://cards.scryfall.io/art_crop/front/5/7/57d8d473-5247-4332-964f-c29539038085.jpg?1783919731",
+   "cn": "119",
+   "fx": [],
+   "im": "https://cards.scryfall.io/normal/front/5/7/57d8d473-5247-4332-964f-c29539038085.jpg?1783919731",
+   "r": "M",
+   "set": "BRR",
+   "sn": "The Brothers' War Retro Artifacts",
+   "y": "2022"
+  }
+ ],
  "Starting Town": [],
  "Steelbane Hydra": [],
  "Stonecoil Serpent": [],
@@ -1903,6 +2046,7 @@
   }
  ],
  "Thassa's Intervention": [],
+ "The Dominion Bracelet": [],
  "The Goose Mother": [],
  "The Great Henge": [
   {
@@ -1933,6 +2077,8 @@
  ],
  "The Ozolith": [],
  "Thunderous Snapper": [],
+ "Topiary Lecturer": [],
+ "Transdimensional Bovine": [],
  "Troyan, Gutsy Explorer": [],
  "Tyvar's Stand": [],
  "Ultros, Obnoxious Octopus": [],
