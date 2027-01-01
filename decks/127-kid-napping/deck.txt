@@ -56,6 +56,11 @@
 #: notes: SPICE SWAP 2027-01-01, the owner's yes: There and Back Again for Graveshifter. Sacrifice Smaug to any outlet for
 #: notes: fourteen Treasures, enough for either Emrakul; with Mayhem Devil out, spending them also deals 14 damage. Looked at
 #: notes: the same day and passed on: Orcrist, Grilka, Arni Metalbrow, Arni Brokenbrow and Dark Fortress.
+#: notes: LAND STAND-INS 2027-01-01, the owner's yes, for lands the owner does not have: Prismatic Vista for Bloodstained
+#: notes: Mire, Ramunap Ruins for Sulfurous Springs, Arena of Glory for Smoldering Marsh, Restless Vents for Mount Doom,
+#: notes: Temple of Malice for Polluted Delta. About one point of on-curve chance together. Put the originals back if they
+#: notes: are crafted, Sulfurous Springs first, but keep ARENA OF GLORY: with three other lands it casts the commander with
+#: notes: haste, so she can tap the turn she lands. It enters tapped without a Mountain.
 
 # Commander
 1 The Grand Goatnapper (YECL) 20
@@ -129,16 +134,16 @@
 1 Blood Crypt (ECL) 262
 1 Dragonskull Summit (XLN) 252
 1 Blackcleave Cliffs (ONE) 248
-1 Sulfurous Springs (DMU) 256
+1 Ramunap Ruins (AKR) 326
 1 Haunted Ridge (FRA) 180
 1 Blazemire Verge (DSK) 256
 1 Blightstep Pathway (KHM) 252
-1 Bloodstained Mire (MH3) 216
+1 Prismatic Vista (SPG) 38
 1 Command Tower (FRC) 22
-1 Smoldering Marsh (FIC) 425
-1 Mount Doom (LTR) 258
+1 Arena of Glory (MH3) 215
+1 Restless Vents (LCI) 284
 1 Mana Confluence (EOS) 25
-1 Polluted Delta (MH3) 224
+1 Temple of Malice (FDN) 701
 1 Wooded Foothills (MH3) 236
 1 Verdant Catacombs (MH2) 260
 1 Raucous Theater (MKM) 266
