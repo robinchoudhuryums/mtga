@@ -60,6 +60,8 @@
 #: notes: in the Moon is left out because its target is a land by the time Eriette looks. Contract tokens from Scriv have mana value 0.
 #: notes: LANDS: 34 plus Glasswing Grace, Sink into Stupor and Witch Enchanter, which can be played as lands. The three
 #: notes: came in, or replaced an ordinary land, at no measured loss. Phyrexian Tower stays for its ability.
+#: notes: 2027-01-01 Silent Clearing in for Marsh Flats and Misty Rainforest in for Polluted Delta, the owner's yes: the owner does
+#: notes: not have either fetch land, and the pair costs 0.1 points of on-curve chance. Misty Rainforest finds five lands here.
 
 # Commander
 1 Eriette, the Beguiler (OTJ) 202
@@ -147,8 +149,8 @@
 1 Watery Grave (EOE) 261
 1 Hallowed Fountain (ECL) 265
 1 Flooded Strand (MH3) 220
-1 Polluted Delta (MH3) 224
-1 Marsh Flats (MH2) 248
+1 Misty Rainforest (MH2) 250
+1 Silent Clearing (HA7) 24
 1 Raffine's Tower (SNC) 254
 1 Windswept Heath (MH3) 235
 1 Verdant Catacombs (MH2) 260
