@@ -498,6 +498,16 @@
    "name": "Fear of Impostors",
    "pile": "J",
    "src": "added"
+  },
+  {
+   "name": "Brawn, Amadeus Cho",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Fauna Shaman",
+   "pile": "J",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -559,9 +569,9 @@
   },
   "Reclamation Sage": {
    "group": "Middle rungs",
-   "text": "Destroys an artifact or enchantment, twice with the copy. Damage Control Crew is the better version at rung 4, because it always has a second use. Add this one if opponents rely on such permanents.",
+   "text": "Destroys an artifact or enchantment, twice with the copy. Damage Control Crew, already in, always has a second use. Add this one if opponents rely on such permanents.",
    "graded_at": {
-    "129": "d8d8da14086b"
+    "129": "b02a2129a6a4"
    }
   },
   "Risen Reef": {
@@ -1042,9 +1052,9 @@
   },
   "Glasspool Mimic // Glasspool Shore": {
    "group": "More copies",
-   "text": "Two copies of your best creature with an enters ability for three mana, or a land when you need one, so it can take a basic's place. Do not copy Jackal with it, because the legend rule would apply.",
+   "text": "In the deck since 2027, in a Forest's place. Two copies of your best creature with an enters ability for three mana, or a tapped land. Do not copy Jackal with it, because the legend rule would apply.",
    "graded_at": {
-    "129": "d8d8da14086b"
+    "129": "b02a2129a6a4"
    }
   },
   "Phantasmal Image": {
@@ -1112,23 +1122,23 @@
   },
   "Damage Control Crew": {
    "group": "Middle rungs",
-   "text": "Exiles an artifact or enchantment, or returns a card of mana value 4 or more from your graveyard, and the copy chooses again. Rung 4 has room, and it costs one green mana.",
+   "text": "In the deck since 2027. Exiles an artifact or enchantment, or returns a card of mana value 4 or more from your graveyard, and the copy chooses again.",
    "graded_at": {
-    "129": "d8d8da14086b"
+    "129": "b02a2129a6a4"
    }
   },
   "The Wondrous Wasp": {
    "group": "Middle rungs",
-   "text": "A flash flier that taps a creature and removes its abilities for as long as she stays. Two of them switch off a commander and its best helper from rung 2.",
+   "text": "In the deck since 2027. A flash flier that taps a creature and removes its abilities for as long as she stays. Two of them switch off a commander and its best helper from rung 2.",
    "graded_at": {
-    "129": "d8d8da14086b"
+    "129": "b02a2129a6a4"
    }
   },
   "Henchbots": {
    "group": "Middle rungs",
    "text": "Exiles a tapped creature, twice with the copy, for any four mana. It only hits creatures that have attacked or tapped.",
    "graded_at": {
-    "129": "d8d8da14086b"
+    "129": "b02a2129a6a4"
    }
   },
   "Primo, the Unbounded": {
@@ -1164,6 +1174,20 @@
    "text": "Cut for Swan Song. Counters any spell for three mana, two of it blue, and leaves the opponent a 2/2.",
    "graded_at": {
     "129": "d8d8da14086b"
+   }
+  },
+  "Brawn, Amadeus Cho": {
+   "group": "Cut on 2027-01-01",
+   "text": "Cut for Damage Control Crew. A card and a body for two mana, twice with the copy. Rung 2 is full without him.",
+   "graded_at": {
+    "129": "b02a2129a6a4"
+   }
+  },
+  "Fauna Shaman": {
+   "group": "Cut on 2027-01-01",
+   "text": "Cut for The Wondrous Wasp. Turns a spare creature into the exact rung you need, but only after a turn in play. Bring her back if games stall on a missing rung.",
+   "graded_at": {
+    "129": "b02a2129a6a4"
    }
   }
  },
@@ -1543,6 +1567,101 @@
     "Windswept Heath",
     "Wooded Foothills",
     "Yavimaya Coast"
+   ],
+   "b02a2129a6a4": [
+    "Aether Channeler",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Whisperer",
+    "Biogenic Ooze",
+    "Birds of Paradise",
+    "Bloom Tender",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Breeding Pool",
+    "Bridgeworks Battle",
+    "Champions of the Perfect",
+    "Command Tower",
+    "Craterhoof Behemoth",
+    "Cyclonic Rift",
+    "Damage Control Crew",
+    "Delighted Halfling",
+    "Disciple of Freyalise // Garden of Freyalise",
+    "Diviner of Victory // Unwind History",
+    "Dreamroot Cascade",
+    "Eladamri, Korvecdal",
+    "Elvish Mystic",
+    "Emeritus of Ideation // Ancestral Recall",
+    "Errant, Street Artist",
+    "Eternal Witness",
+    "Fanatic of Rhonas",
+    "Fierce Empath",
+    "Flooded Strand",
+    "Floodpits Drowner",
+    "Forest",
+    "Formidable Speaker",
+    "Gilded Goose",
+    "Glasspool Mimic // Glasspool Shore",
+    "Goldberry, River-Daughter",
+    "Haywire Mite",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Innkeeper's Talent",
+    "Island",
+    "Jackal, Genius Geneticist",
+    "Jadelight Spelunker",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Kitesail Larcenist",
+    "Koma, Cosmos Serpent",
+    "Llanowar Elves",
+    "Llanowar Visionary",
+    "Mana Confluence",
+    "Marang River Regent",
+    "Mind Flayer",
+    "Misty Rainforest",
+    "Mulldrifter",
+    "Mutagen Man, Living Ooze",
+    "Nesting Grounds",
+    "Otawara, Soaring City",
+    "Overlord of the Floodpits",
+    "Prime Speaker Zegana",
+    "Quantum Riddler",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Roaming Throne",
+    "Selvala, Heart of the Wilds",
+    "Sink into Stupor",
+    "Siren Stormtamer",
+    "Slip Out the Back",
+    "Slumbering Trudge",
+    "Snakeskin Veil",
+    "Spark Double",
+    "Spyglass Siren",
+    "Starfield Vocalist",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Studious First-Year",
+    "Sunshower Druid",
+    "Swan Song",
+    "Sylvan Safekeeper",
+    "Tangled Florahedron // Tangled Vale",
+    "The Goose Mother",
+    "The Ozolith",
+    "The Wondrous Wasp",
+    "Uro, Titan of Nature's Wrath",
+    "Vastwood Fortification // Vastwood Thicket",
+    "Verdant Catacombs",
+    "Volatile Stormdrake",
+    "Volo, Guide to Monsters",
+    "Voracious Hydra",
+    "Wan Shi Tong, All-Knowing",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Windswept Heath",
+    "Wooded Foothills",
+    "Yavimaya Coast"
    ]
   }
  },
@@ -1598,7 +1717,7 @@
   "Reclamation Sage": {
    "J": {
     "m": "★",
-    "graded_at": "d8d8da14086b"
+    "graded_at": "b02a2129a6a4"
    }
   },
   "Risen Reef": {
@@ -2012,7 +2131,7 @@
   "Glasspool Mimic // Glasspool Shore": {
    "J": {
     "m": "★★",
-    "graded_at": "d8d8da14086b"
+    "graded_at": "b02a2129a6a4"
    }
   },
   "Phantasmal Image": {
@@ -2072,19 +2191,19 @@
   "Damage Control Crew": {
    "J": {
     "m": "★★★",
-    "graded_at": "d8d8da14086b"
+    "graded_at": "b02a2129a6a4"
    }
   },
   "The Wondrous Wasp": {
    "J": {
     "m": "★★★",
-    "graded_at": "d8d8da14086b"
+    "graded_at": "b02a2129a6a4"
    }
   },
   "Henchbots": {
    "J": {
     "m": "★★",
-    "graded_at": "d8d8da14086b"
+    "graded_at": "b02a2129a6a4"
    }
   },
   "Primo, the Unbounded": {
@@ -2115,6 +2234,18 @@
    "J": {
     "m": "★",
     "graded_at": "d8d8da14086b"
+   }
+  },
+  "Brawn, Amadeus Cho": {
+   "J": {
+    "m": "★★",
+    "graded_at": "b02a2129a6a4"
+   }
+  },
+  "Fauna Shaman": {
+   "J": {
+    "m": "★★",
+    "graded_at": "b02a2129a6a4"
    }
   }
  }
