@@ -14,6 +14,7 @@ Acclaimed Contender
 Accumulate Wisdom
 Aerial Doombot
 Aerid Konstrari
+Aether Channeler
 Agent Phil Coulson
 Agents of HYDRA
 Aggravated Assault
@@ -80,11 +81,9 @@ Bolg's Company
 Bone-Cairn Butcher
 Boneclub Berserker
 Boneyard Desecrator
-Born to Drive
 Bosco, Just a Bear
 Bound in Gold
 Brass's Bounty
-Brawn, Amadeus Cho
 Brazen Collector
 Breach the Multiverse
 Brightspear Zealot
@@ -106,7 +105,6 @@ Captain Mar-Vell, Space-Born
 Casey Jones, Jury-Rig Justiciar
 Central Elevator // Promising Stairs
 Cephalid Inkmage
-Changeling Outcast
 Charging Strifeknight
 Chatterfang, Squirrel General
 Chimil, the Inner Sun
@@ -150,6 +148,7 @@ Desert Were-Worm
 Destined Confrontation
 Diabolic Intent
 Diligent Zookeeper
+Dog Umbra
 Dominion Supervisor
 Don & Leo, Problem Solvers
 Donatello, Mutant Mechanic
@@ -293,7 +292,6 @@ Honored Knight-Captain
 Hooded Hydra
 Hop to It
 Hope Against Hope
-Hornet Queen
 Horobi, Death's Wail
 Hour of Victory
 How to Start a Riot
@@ -378,7 +376,6 @@ Master Pakku
 Master's Councillors
 Mathemagics
 Mechanical Mobster
-Metallic Mimic
 Miasmic Mummy
 Michelangelo, the Heart
 Mikaeus, the Lunarch
@@ -420,7 +417,6 @@ Nighthowl Pursuer
 Nightwhorl Hermit
 Niko, Light of Hope
 Ninja of the Hand
-Not Dead After All
 Nyxbloom Ancient
 Oath of Teferi
 Obeka, Splitter of Seconds

@@ -8,65 +8,84 @@
 #: archetype: into your hand." Changelings are every creature type, so each one is a Goat that makes every spell {1}
 #: archetype: cheaper. The discount pays for spells that cost nine to twelve mana. Goatnap steals a creature each turn,
 #: archetype: and the sacrifice outlets keep it from going back.
-#: protect: Maskwood Nexus; Firdoch Core; Paradox Engine; Marvin, Murderous Mimic; Thousand-Year Elixir; Stalactite Dagger; Goblin Chieftain; Goblin Warchief; Kiki-Jiki, Mirror Breaker; Zealous Conscripts; Young Pyromancer; Frontline Heroism; Stormsplitter; Birgi, God of Storytelling; Storm-Kiln Artist; Zada, Hedron Grinder
+#: protect: Maskwood Nexus; Firdoch Core; Paradox Engine; Marvin, Murderous Mimic; Thousand-Year Elixir; Goblin Chieftain; Goblin Warchief; Young Pyromancer; Academy Instructor; Sedgemoor Witch; Frontline Heroism; Stormsplitter; Birgi, God of Storytelling; Storm-Kiln Artist; Zada, Hedron Grinder; The Vision and Scarlet Witch; Iron Man, Tony Stark; Rite of the Dragoncaller; Urabrask // The Great Work; Krenko, Mob Boss; Tempestra, Dame of Games
 #: tier: B — PROVISIONAL, unplayed. The measured floor is A, on interaction and card advantage. Held at B because the
 #: tier: discount and the free Goatnap both stop while the commander is dead, a goldfish run has an 8-or-more mana spell
-#: tier: out by turn eight in only about a third of games, and nothing here counters a spell. Re-grade after real games.
+#: tier: out by turn eight in only about half of games, and nothing here counters a spell. Re-grade after real games.
 #: notes: DRAFTED 2026-12-30 at the owner's request, second of four (Hylda, Goatnapper, Eriette, Jackal). The name: a
 #: notes: kid is a young goat.
 #: notes: HOW IT WORKS: each Goat you control takes {1} off the generic part of every spell. Changelings are Goats and
-#: notes: Goblins at once, so Goblin Chieftain, Goblin Warchief, Goblin Matron and Muxus all count them.
+#: notes: Goblins at once, so Goblin Chieftain, Goblin Warchief and Goblin Matron all count them.
 #: notes: THE STEAL LOOP: tap the commander, a creature becomes a Goat forever and Goatnap ({2}{R}, itself discounted)
 #: notes: goes to hand; Goatnap a Goat for +3/+0 and haste, attack, then sacrifice it. Outlets that repeat: Woe Strider,
 #: notes: Goblin Bombardment, Yawgmoth, Warren Soultrader, Rakdos, Phyrexian Tower. Pointing the commander at your own
 #: notes: non-Goat instead adds a permanent {1} of discount.
 #: notes: THE GOATNAP LOOP (tuned 2026-12-30, eight swaps): Goatnap can target the COMMANDER. It untaps her, so she makes
 #: notes: another Goat and another Goatnap. With two Goats out it costs {R}. Each round needs a new non-Goat creature to
-#: notes: target: Young Pyromancer, Stormsplitter and Frontline Heroism make one per cast. Birgi or Storm-Kiln Artist pays
-#: notes: for each cast, so one of each half with two Goats out never ends. Goblin Bombardment turns the bodies into damage.
+#: notes: target: Young Pyromancer, Stormsplitter, Frontline Heroism, Rite of the Dragoncaller and Iron Man each make one
+#: notes: per cast. Birgi, Storm-Kiln Artist, The Vision and Scarlet Witch or Urabrask pays for each cast, so one of each
+#: notes: half with two Goats out never ends. General Kreat, Purphoros, Urabrask or Goblin Bombardment turns it into damage, and
+#: notes: Stormsplitter's copies attack with haste.
 #: notes: Goatnap on Zada copies itself for every other creature: all untap, and each Goat gets +3/+0.
-#: notes: In a goldfish run with no opposing removal the average rose from 4.3 to about 11.5 Goats on turn nine, and the
-#: notes: endless loop came together in about 9% of games by then, tutors not counted. Stormsplitter's copies leave at end
+#: notes: In a goldfish run with no opposing removal the deck averages about 13 Goats on turn nine, and the endless loop
+#: notes: came together in about 22% of games by then, tutors not counted. Stormsplitter's copies leave at end
 #: notes: of turn, so the average is generous. LIGHTNING GREAVES gives shroud, so move it off her before casting Goatnap on
 #: notes: her. MASKWOOD NEXUS makes your creatures Goats already, so she then needs an opponent's creature to target.
 #: notes: HASTE AND UNTAPS are worth extra: the commander is a Goblin, so both Goblin lords let her tap the turn she
 #: notes: lands. Thousand-Year Elixir does that and untaps her. Marvin copies her ability. Paradox Engine untaps her
 #: notes: and the mana rocks on every spell.
-#: notes: COMBO: Kiki-Jiki copying Zealous Conscripts untaps Kiki-Jiki each time, for any number of hasty 3/3s. Marvin
-#: notes: works in Kiki-Jiki's place while Kiki-Jiki is on the battlefield. Goblin Matron, Diabolic Intent and Muxus
-#: notes: find Kiki-Jiki.
-#: notes: CHOOSE A TYPE: name Goat with Metallic Mimic, Roaming Throne and Three Tree City. Name Goblin with
+#: notes: COPIES: Tempestra's copy is not legendary, so she can copy the commander: a second Goatnap that turn, and a
+#: notes: second {1} off for every Goat while the copy is out. Marvin and Fable's back side copy abilities and bodies.
+#: notes: TWELVE SWAPS 2026-12-31, from the owner's board marks and a 61-card pile. Kiki-Jiki with Zealous Conscripts was CUT at
+#: notes: the owner's choice, so the loop is the finish now. PARADOX ENGINE STAYS: it was marked as a cut and the owner agreed
+#: notes: to keep it, because without it the same run averaged about 2.5 fewer Goats on turn nine. WHAT THE LOOP IS SHORT OF
+#: notes: is new non-Goat bodies: extra steal spells changed nothing in that run, body makers did. Krenko, Mob Boss counts
+#: notes: changelings as Goblins, and his tokens are not Goats, so each is a new target.
+#: notes: CHOOSE A TYPE: name Goat with Three Tree City. Name Goblin with
 #: notes: Cavern of Souls, so it can cast the commander.
+#: notes: THREE SWAPS 2026-12-31, after a search of the whole black-red pool. Coveted Prize came in for Not Dead After All,
+#: notes: Academy Instructor for Guttersnipe, Sedgemoor Witch for Roaming Throne. Coveted Prize costs {1} less for each
+#: notes: party member AND each Goat: the commander is a Rogue and a changeling fills any party role, so it is often {B}.
+#: notes: Academy Instructor and Sedgemoor Witch are two more body makers. In a goldfish run with no opposing removal
+#: notes: these took the loop with a way to win by turn nine from 29% of games to 37%. The same run gave nothing for
+#: notes: more haste or more steal spells.
+#: notes: TWO MORE THE SAME DAY: Wiccan, Young Avenger for Vanquisher's Banner (a card to play from each noncreature
+#: notes: spell, two mana cheaper; the card advantage count does not see it) and Purphoros, God of the Forge for Muxus
+#: notes: (Muxus had 14 Goblins to find, under one hit on average). The same run went from 37% to 42% of games won by
+#: notes: turn nine. Longshot, Rebel Bowman tested about level with Purphoros but dies to ordinary removal.
+#: notes: SPICE SWAP 2027-01-01, the owner's yes: There and Back Again for Graveshifter. Sacrifice Smaug to any outlet for
+#: notes: fourteen Treasures, enough for either Emrakul; with Mayhem Devil out, spending them also deals 14 damage. Looked at
+#: notes: the same day and passed on: Orcrist, Grilka, Arni Metalbrow, Arni Brokenbrow and Dark Fortress.
 
 # Commander
 1 The Grand Goatnapper (YECL) 20
 
 # Nonland
 1 Universal Automaton (J21) 759
-1 Changeling Outcast (J21) 304
+1 Howlsquad Heavy (DFT) 134
 1 Frantic Scapegoat (MKM) 126
 1 Three Tree Mascot (FDN) 682
-1 Metallic Mimic (PZA) 16
-1 Stalactite Dagger (ECL) 261
+1 Tempestra, Dame of Games (TMC) 27
+1 Academy Instructor (TRK) 137
 1 Storm-Kiln Artist (STX) 115
 1 Zada, Hedron Grinder (J25) 76
 1 Firdoch Core (ECL) 255
-1 Graveshifter (ECL) 104
-1 Sizzling Changeling (ECL) 155
-1 Taurean Mauler (FDN) 633
+1 There and Back Again (LTR) 151
+1 General Kreat, the Boltbringer (J25) 48
+1 Krenko, Mob Boss (FDN) 204
 1 Young Pyromancer (J25) 618
 1 Changeling Wayfinder (ECL) 1
 1 Faceless Agent (J21) 1
-1 Roaming Throne (LCI) 258
+1 Sedgemoor Witch (STX) 86
 1 Woe Strider (THB) 123
 1 Black Market Connections (HBG) 145
 1 Maskwood Nexus (KHM) 240
 1 Stormsplitter (BLB) 154
-1 Nameless Inversion (ECL) 113
+1 Munitions Expert (J21) 705
 1 Goblin Chieftain (JMP) 324
 1 Goblin Warchief (DOM) 130
 1 Goblin Matron (HA1) 11
-1 Muxus, Goblin Grandee (JMP) 24
+1 Purphoros, God of the Forge (FCA) 14
 1 Warren Soultrader (MH3) 110
 1 Swiftfoot Boots (BRR) 58
 1 Thousand-Year Elixir (LRW) 263
@@ -79,15 +98,15 @@
 1 Diabolic Intent (BRO) 89
 1 Fable of the Mirror-Breaker // Reflection of Kiki-Jiki (NEO) 141
 1 Mayhem Devil (WAR) 204
-1 Insurrection (TLE) 31
-1 Kiki-Jiki, Mirror Breaker (CHK) 175
+1 Rite of the Dragoncaller (FDN) 92
+1 Iron Man, Tony Stark (MSC) 851
 1 Portal to Phyrexia (BRO) 240
 1 Overwhelming Forces (OTP) 17
 1 Cityscape Leveler (BRO) 233
 1 Emrakul, the World Anew (MH3) 6
-1 Vanquisher's Banner (XLN) 251
+1 Wiccan, Young Avenger (MSC) 557
 1 Emrakul, the Exigent Doom (FRA) 1
-1 Zealous Conscripts (J25) 143
+1 Urabrask // The Great Work (MOM) 169
 1 Frontline Heroism (J25) 15
 1 Birgi, God of Storytelling // Harnfel, Horn of Bounty (KHM) 123
 1 Arcane Signet (FRC) 20
@@ -99,10 +118,10 @@
 1 Infernal Grasp (MID) 107
 1 Bitter Triumph (SOA) 26
 1 Lightning Bolt (MSC) 806
-1 Chaos Warp (MAR) 69
-1 Bedevil (RNA) 157
+1 The Vision and Scarlet Witch (MSC) 707
+1 Grub's Command (ECL) 228
 1 Terminate (MAR) 40
-1 Not Dead After All (WOE) 101
+1 Coveted Prize (ZNR) 95
 1 Malakir Rebirth // Malakir Mire (ZNR) 111
 1 Fell the Profane // Fell Mire (MH3) 244
 
@@ -130,7 +149,8 @@
 1 Phyrexian Tower (MH3) 303
 1 Takenuma, Abandoned Mire (NEO) 278
 1 Sokenzan, Crucible of Defiance (NEO) 276
-5 Mountain (TRK) 323
+4 Mountain (TRK) 323
+1 Song-Mad Treachery // Song-Mad Ruins (ZNR) 165
 1 Scalding Tarn (MH2) 254
 1 Reflecting Pool (FRC) 23
 5 Swamp (TRK) 321

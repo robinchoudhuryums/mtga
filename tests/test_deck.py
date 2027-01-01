@@ -3000,8 +3000,10 @@ class TestRotation:
         assert deck.rotation_year(None, 3) is None
 
     def test_rotation_risk_relative_to_today(self):
-        old = (date.today() - timedelta(days=365 * 4)).isoformat()
-        new = (date.today() - timedelta(days=365)).isoformat()
+        # Fixed FALL dates, not a day offset from today: a January-July release belongs to
+        # the previous Standard year (BS8-13), so an offset failed every January-July.
+        y = date.today().year
+        old, new = f"{y - 4}-09-01", f"{y - 1}-09-01"
         assert deck.rotation_risk(old, 3) is True
         assert deck.rotation_risk(new, 3) is False
 
@@ -3013,8 +3015,8 @@ class TestRotation:
         # The window is "this year or NEXT" (G-30). It read `<= year` until
         # 2026-08-28 — one year stricter than every other craft surface — so a set
         # rotating next year was silently unflagged on `suggest --unowned`, the
-        # format's craft recommender. A release 2 years ago rotates in year+1.
-        two_yrs = (date.today() - timedelta(days=365 * 2 + 30)).isoformat()
+        # format's craft recommender. A fall release 2 years ago rotates in year+1.
+        two_yrs = f"{date.today().year - 2}-09-01"
         assert deck.rotation_year(two_yrs, 3) == date.today().year + 1
         assert deck.rotation_risk(two_yrs, 3) is True
 
