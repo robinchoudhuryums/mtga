@@ -378,6 +378,86 @@
    "name": "Allosaurus Shepherd",
    "pile": "J",
    "src": "added"
+  },
+  {
+   "name": "The Goose Mother",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Mutagen Man, Living Ooze",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Aether Channeler",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Biogenic Ooze",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Verdurous Gearhulk",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Railway Brawler",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Glasspool Mimic // Glasspool Shore",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Phantasmal Image",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Mockingbird",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Sylvan Primordial",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Titania, Protector of Argoth",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "The Earth King",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Rangers of Ithilien",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Wicked Wolf",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Sphinx of Enlightenment",
+   "pile": "J",
+   "src": "added"
+  },
+  {
+   "name": "Tribute to the World Tree",
+   "pile": "J",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -439,7 +519,7 @@
   },
   "Reclamation Sage": {
    "group": "Middle rungs",
-   "text": "Destroys an artifact or enchantment, twice with the copy. The first answer to add now that Silverback Elder is gone; Haywire Mite is the only one left on a creature.",
+   "text": "Destroys an artifact or enchantment, twice with the copy. Aether Channeler is the safer rung 3, because it always has something to do; add this one if opponents rely on such permanents.",
    "graded_at": {
     "129": "bf537654e903"
    }
@@ -586,9 +666,9 @@
   },
   "Swan Song": {
    "group": "Protection and answers",
-   "text": "One mana against the removal spell or board wipe that would end the ladder.",
+   "text": "One mana against the removal spell or board wipe that would end the ladder. Fear of Impostors asks for three mana with two blue, and its copy has nothing left to counter.",
    "graded_at": {
-    "129": "0599f47f3c50"
+    "129": "bf537654e903"
    }
   },
   "The Great Henge": {
@@ -874,6 +954,118 @@
   "Allosaurus Shepherd": {
    "group": "Cut on 2026-12-30",
    "text": "Cut for Diviner of Victory. Green spells cannot be countered. Worth it only against counterspells.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "The Goose Mother": {
+   "group": "First rung",
+   "text": "A flier that fits any rung from 2 up, arrives as large as the rung itself, and draws a card each attack while Food lasts. The copy keeps X. Primo costs one more mana to start and only catches up in size at rung 6.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Mutagen Man, Living Ooze": {
+   "group": "Moving Jackal's number",
+   "text": "Fits any rung from 2 up. Each copy makes X Mutagens, and his discount makes them free to use, so Jackal can be moved to exactly the number your hand needs. Map tokens become free too.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Aether Channeler": {
+   "group": "Middle rungs",
+   "text": "Bounces a permanent, draws a card or makes a flying Bird, and the copy chooses again. One blue mana, where the other bounce creatures need two.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Biogenic Ooze": {
+   "group": "Big rungs",
+   "text": "Two Oozes and two tokens for five mana, and each Ooze grows all four every turn. They are 4/4s by the end of that turn and 6/6s a turn later. The fastest way for this deck to win from rung 5.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Verdurous Gearhulk": {
+   "group": "Big rungs",
+   "text": "Two 4/4 tramplers and eight counters to place, some on Jackal if the next rung needs them. Biogenic Ooze ends up larger.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Railway Brawler": {
+   "group": "Big rungs",
+   "text": "Every creature after it enters at double power, or four times with the copy. Can be plotted for four mana and cast free later, which still matches rung 5. Does little if nothing follows it.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Glasspool Mimic // Glasspool Shore": {
+   "group": "More copies",
+   "text": "Two copies of your best creature with an enters ability for three mana, or a land when you need one. Do not copy Jackal with it, because the legend rule would apply.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Phantasmal Image": {
+   "group": "More copies",
+   "text": "Copies the best creature in play for two mana. Strong late, but on the second rung there is usually only a mana creature to copy.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Mockingbird": {
+   "group": "More copies",
+   "text": "Fits any rung. The card you cast copies well, but the copied spell had no mana spent on it, so the token stays a 1/1 flier.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Sylvan Primordial": {
+   "group": "Answers and finishers",
+   "text": "Destroys a noncreature permanent and fetches a Forest, twice with the copy. One mana cheaper than Woodfall Primus, without the persist.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Titania, Protector of Argoth": {
+   "group": "Big rungs",
+   "text": "Spice: each fetch land, or each land given to Sylvan Safekeeper, makes a 5/3, and two of them make two. Quiet in games without a fetch land.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "The Earth King": {
+   "group": "Middle rungs",
+   "text": "Two 4/4 Bears and two small bodies for four mana with one green. Attacks fetch basics. Rung 4 is already full.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Rangers of Ithilien": {
+   "group": "Middle rungs",
+   "text": "Steals a creature with less power, twice with the copy. Mind Flayer one rung earlier, limited to small targets.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Wicked Wolf": {
+   "group": "Middle rungs",
+   "text": "A 3/3 that fights, and the copy fights again. Useful only if small creatures are the problem.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Sphinx of Enlightenment": {
+   "group": "Cards that refill the hand",
+   "text": "Two 5/5 fliers that draw six between them, while the opponent draws two. Rung 6 already has better.",
+   "graded_at": {
+    "129": "bf537654e903"
+   }
+  },
+  "Tribute to the World Tree": {
+   "group": "Copies, triggers and cards",
+   "text": "Draws for each entering creature with power 3 or more and grows the rest, and it sees the copies. Three green mana, and not a creature.",
    "graded_at": {
     "129": "bf537654e903"
    }
@@ -1341,8 +1533,8 @@
   },
   "Swan Song": {
    "J": {
-    "m": "★★",
-    "graded_at": "0599f47f3c50"
+    "m": "★★★",
+    "graded_at": "bf537654e903"
    }
   },
   "The Great Henge": {
@@ -1588,6 +1780,102 @@
   "Allosaurus Shepherd": {
    "J": {
     "m": "◇",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "The Goose Mother": {
+   "J": {
+    "m": "★★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Mutagen Man, Living Ooze": {
+   "J": {
+    "m": "★★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Aether Channeler": {
+   "J": {
+    "m": "★★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Biogenic Ooze": {
+   "J": {
+    "m": "★★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Verdurous Gearhulk": {
+   "J": {
+    "m": "★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Railway Brawler": {
+   "J": {
+    "m": "★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Glasspool Mimic // Glasspool Shore": {
+   "J": {
+    "m": "★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Phantasmal Image": {
+   "J": {
+    "m": "★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Mockingbird": {
+   "J": {
+    "m": "★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Sylvan Primordial": {
+   "J": {
+    "m": "★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Titania, Protector of Argoth": {
+   "J": {
+    "m": "★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "The Earth King": {
+   "J": {
+    "m": "★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Rangers of Ithilien": {
+   "J": {
+    "m": "★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Wicked Wolf": {
+   "J": {
+    "m": "★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Sphinx of Enlightenment": {
+   "J": {
+    "m": "★★",
+    "graded_at": "bf537654e903"
+   }
+  },
+  "Tribute to the World Tree": {
+   "J": {
+    "m": "★★",
     "graded_at": "bf537654e903"
    }
   }
