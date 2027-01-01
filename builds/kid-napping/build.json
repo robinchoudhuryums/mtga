@@ -758,6 +758,11 @@
    "name": "Muxus, Goblin Grandee",
    "pile": "G",
    "src": "added"
+  },
+  {
+   "name": "Graveshifter",
+   "pile": "G",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1302,9 +1307,9 @@
   },
   "There and Back Again": {
    "group": "Big spells",
-   "text": "{R}{R} with three Goats, then Smaug two turns later. Sacrifice him to any outlet for fourteen Treasures, enough for either Emrakul. Slow, and exile effects stop it.",
+   "text": "In the deck as a spice pick. {R}{R} with three Goats, then Smaug two turns later. Sacrifice him to any outlet for fourteen Treasures, enough for either Emrakul. With Mayhem Devil out, spending them deals 14 damage. Slow, and exile effects stop it.",
    "graded_at": {
-    "127": "b3a6a0a23042"
+    "127": "ae005d9e51a8"
    }
   },
   "Song-Mad Treachery // Song-Mad Ruins": {
@@ -1789,6 +1794,13 @@
    "graded_at": {
     "127": "ce7d5109a862"
    }
+  },
+  "Graveshifter": {
+   "group": "Cut on 2027-01-01",
+   "text": "Cut for There and Back Again. A four-mana Goat that returns one creature card to your hand. Solid after a sweeper, slow otherwise.",
+   "graded_at": {
+    "127": "ae005d9e51a8"
+   }
   }
  },
  "snapshots": {
@@ -2252,6 +2264,101 @@
     "The Grand Goatnapper",
     "The One Ring",
     "The Vision and Scarlet Witch",
+    "Thousand-Year Elixir",
+    "Three Tree City",
+    "Three Tree Mascot",
+    "Universal Automaton",
+    "Urabrask // The Great Work",
+    "Verdant Catacombs",
+    "Warren Soultrader",
+    "Wiccan, Young Avenger",
+    "Woe Strider",
+    "Wooded Foothills",
+    "Yawgmoth, Thran Physician",
+    "Young Pyromancer",
+    "Zada, Hedron Grinder"
+   ],
+   "ae005d9e51a8": [
+    "Academy Instructor",
+    "Arcane Signet",
+    "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+    "Bitter Triumph",
+    "Black Market Connections",
+    "Blackcleave Cliffs",
+    "Blazemire Verge",
+    "Blightstep Pathway",
+    "Blood Crypt",
+    "Bloodstained Mire",
+    "Cavern of Souls",
+    "Changeling Wayfinder",
+    "Cityscape Leveler",
+    "Command Tower",
+    "Coveted Prize",
+    "Diabolic Intent",
+    "Dragonskull Summit",
+    "Emrakul, the Exigent Doom",
+    "Emrakul, the World Anew",
+    "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+    "Faceless Agent",
+    "Fell the Profane // Fell Mire",
+    "Firdoch Core",
+    "Frantic Scapegoat",
+    "Frontline Heroism",
+    "General Kreat, the Boltbringer",
+    "Goblin Bombardment",
+    "Goblin Chieftain",
+    "Goblin Matron",
+    "Goblin Warchief",
+    "Grub's Command",
+    "Haunted Ridge",
+    "Howlsquad Heavy",
+    "Infernal Grasp",
+    "Iron Man, Tony Stark",
+    "Jeska's Will",
+    "Krenko, Mob Boss",
+    "Lightning Bolt",
+    "Lightning Greaves",
+    "Malakir Rebirth // Malakir Mire",
+    "Mana Confluence",
+    "Marvin, Murderous Mimic",
+    "Maskwood Nexus",
+    "Mayhem Devil",
+    "Mount Doom",
+    "Mountain",
+    "Munitions Expert",
+    "Mutavault",
+    "Overwhelming Forces",
+    "Paradox Engine",
+    "Patchwork Banner",
+    "Phyrexian Tower",
+    "Polluted Delta",
+    "Portal to Phyrexia",
+    "Purphoros, God of the Forge",
+    "Rakdos Signet",
+    "Rakdos, the Muscle",
+    "Raucous Theater",
+    "Reflecting Pool",
+    "Rite of the Dragoncaller",
+    "Scalding Tarn",
+    "Sedgemoor Witch",
+    "Smoldering Marsh",
+    "Sokenzan, Crucible of Defiance",
+    "Song-Mad Treachery // Song-Mad Ruins",
+    "Soulstone Sanctuary",
+    "Starting Town",
+    "Storm-Kiln Artist",
+    "Stormsplitter",
+    "Sulfurous Springs",
+    "Swamp",
+    "Swiftfoot Boots",
+    "Takenuma, Abandoned Mire",
+    "Talisman of Indulgence",
+    "Tempestra, Dame of Games",
+    "Terminate",
+    "The Grand Goatnapper",
+    "The One Ring",
+    "The Vision and Scarlet Witch",
+    "There and Back Again",
     "Thousand-Year Elixir",
     "Three Tree City",
     "Three Tree Mascot",
@@ -2734,7 +2841,7 @@
   "There and Back Again": {
    "G": {
     "m": "★★",
-    "graded_at": "b3a6a0a23042"
+    "graded_at": "ae005d9e51a8"
    }
   },
   "Song-Mad Treachery // Song-Mad Ruins": {
@@ -3149,6 +3256,12 @@
    "G": {
     "m": "★",
     "graded_at": "ce7d5109a862"
+   }
+  },
+  "Graveshifter": {
+   "G": {
+    "m": "★",
+    "graded_at": "ae005d9e51a8"
    }
   }
  }

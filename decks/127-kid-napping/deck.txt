@@ -53,6 +53,9 @@
 #: notes: spell, two mana cheaper; the card advantage count does not see it) and Purphoros, God of the Forge for Muxus
 #: notes: (Muxus had 14 Goblins to find, under one hit on average). The same run went from 37% to 42% of games won by
 #: notes: turn nine. Longshot, Rebel Bowman tested about level with Purphoros but dies to ordinary removal.
+#: notes: SPICE SWAP 2027-01-01, the owner's yes: There and Back Again for Graveshifter. Sacrifice Smaug to any outlet for
+#: notes: fourteen Treasures, enough for either Emrakul; with Mayhem Devil out, spending them also deals 14 damage. Looked at
+#: notes: the same day and passed on: Orcrist, Grilka, Arni Metalbrow, Arni Brokenbrow and Dark Fortress.
 
 # Commander
 1 The Grand Goatnapper (YECL) 20
@@ -67,7 +70,7 @@
 1 Storm-Kiln Artist (STX) 115
 1 Zada, Hedron Grinder (J25) 76
 1 Firdoch Core (ECL) 255
-1 Graveshifter (ECL) 104
+1 There and Back Again (LTR) 151
 1 General Kreat, the Boltbringer (J25) 48
 1 Krenko, Mob Boss (FDN) 204
 1 Young Pyromancer (J25) 618
