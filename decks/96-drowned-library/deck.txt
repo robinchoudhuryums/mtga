@@ -36,7 +36,7 @@
 #: notes: Gloomlake Verge — G 15→18, B 20→21, U unchanged at 24; Glarb on curve 63.7%→69.8%, none of the four enters tapped.
 #: notes: Opulent Palace for a Swamp was measured too (Glarb 71.9%) and left out: its tapped entry cost back most of the gain.
 #: notes: Folded from the sultai pile analysis (2026-12-14): the Builder board (builds/sultai) is closed and the working doc deleted. DECISION FRAMEWORK: the deck wins by emptying THEIR library, so grade a card on whether it draws (each draw is a Tutelage mill), mills them directly, or multiplies a mill (Bruvac, The Water Crystal, Fraying Sanity).
-#: notes: Mana value 4+ is an UPSIDE here, since Glarb casts it off the top. Psychic Corrosion, Dictate of Kruphix and Kaito, Bane of Nightmares left in the owner's 2026-11-03 trim; the two Tutelages carry draw-to-mill now. Library EXILE is not a mill (why Tasha's Hideous Laughter left for Lithoform Engine):
+#: notes: Mana value 4+ is an UPSIDE here, since Glarb casts it off the top. Psychic Corrosion, Dictate of Kruphix and Kaito, Bane of Nightmares left in the owner's 2026-11-03 trim; the two Tutelages carried draw-to-mill alone until Psychic Corrosion came back on 2027-01-02. Library EXILE is not a mill (why Tasha's Hideous Laughter left for Lithoform Engine):
 #: notes: Bruvac and The Water Crystal never touch it, and the cards skip the graveyard Drown in the Loch, Consuming Aberration and Riverchurn Monument's exhaust count. GRADED DOWN as duplicates of Glarb's own top-of-library play (some sit on the bench at the owner's pick):
 #: notes: Bolas's Citadel, Fblthp, Lost on the Range, Augur of Autumn, Courser of Kruphix, Vivien, Monsters' Advocate, Nissa, Steward of Elements, Imoti, Celebrant of Bounty, Rona, Disciple of Gix. Precognition Field is the exception worth a slot: it casts the CHEAP instants Glarb cannot (Drown in the Loch, Didn't Say Please). FIGHTS THE ENGINE (G-42):
 #: notes: Ashiok, Wicked Manipulator (life payments exile YOUR library, and Erebos, God of the Dead and Lord of the Forsaken pay life here); Nemata, Primeval Warden, Pharika, God of Affliction and Deathrite Shaman (they shrink the opponent's yard that Drown and Consuming Aberration count); Leovold, Emissary of Trest (stops the opponent's extra draws);
@@ -50,6 +50,11 @@
 #: notes: a Muldrotha, the Gravetide graveyard-recursion deck (the pile's deck A before it merged into 75-brawl) and a Gonti / Kotis, the Fangkeeper combat-theft deck that casts the opponent's cards; Maralen is parked above. Wizards (13 payoffs in the pool) and Mutate (17 creatures) are not decks.
 #: notes: 2026-12-27 lands (owner; all owned): −Temple of Mystery +Misty Rainforest, −Dismal Backwater +Underground River, −Temple of Malady +Verdant Catacombs, −Opulent Palace +Zagoth Triome, −Island +Yavimaya Coast, −Island +Hinterland Harbor, −Island +Windswept Heath, −Swamp +Darkbore Pathway. `consistency --tempo`, one land a turn: mean on curve 46.2% -> 48.6%, commander 44.5% -> 51.3%, tapped-land cost 2.3 -> 1.2. Earlier land entries in these notes are history.
 #: notes: 2026-12-29 spells you can also play as lands (owner): −Forest +Fell the Profane. Removal in a land slot; basics 9 -> 8.
+#: notes: 2027-01-02 (owner): −Nissa, Voice of Zendikar +Traumatize, −Insidious Roots +The One Ring (every card it draws mills through the Tutelages),
+#: notes: −Tainted Observer +Maddening Cacophony (8 cards for two mana, half a library for six), −The Mycotyrant +Psychic Corrosion (back after the
+#: notes: 2026-11-03 trim: a third draw-to-mill engine; it tested about twice as well as Teferi's Ageless Insight), −Forest +Dreamroot Cascade (basics
+#: notes: 8 -> 7). In a goldfish of the mill plan that ignores colors, the opponent's library is empty by turn 10 in about 40% of games, up from 25%,
+#: notes: and 19% from 11% against heavier removal. Offered and not yet taken: Arcane Signet, Infernal Grasp, Counterspell, Assassin's Trophy.
 
 # Commander
 1 Glarb, Calamity's Augur (BLB) 215
@@ -69,6 +74,7 @@
 1 Lithoform Engine (ZNR) 245
 1 Deepmuck Desperado (OTJ) 42
 1 Echocasting Symposium (SOS) 44
+1 Psychic Corrosion (M19) 68
 
 # Big mill and library exile — the finishers
 1 Terisian Mindbreaker (BRO) 83
@@ -78,6 +84,8 @@
 1 Ashiok, Sculptor of Fears (THB) 274
 1 Ashiok, Nightmare Weaver (PIO) 352
 1 Consuming Aberration (FDN) 238
+1 Traumatize (MAR) 15
+1 Maddening Cacophony (ZNR) 67
 
 # Card draw — every draw is two milled
 1 Matoya, Archon Elder (FIN) 62
@@ -88,6 +96,7 @@
 1 Sheoldred, the Apocalypse (DMU) 107
 1 Ominous Seas (IKO) 61
 1 Kasmina, Enigma Sage (STX) 196
+1 The One Ring (LTR) 246
 
 # Interaction
 1 Drown in the Loch (ELD) 188
@@ -117,15 +126,11 @@
 1 Riverchurn Monument (DFT) 57
 1 Villainous Wealth (OTP) 58
 1 Vraska, Betrayal's Sting (ONE) 115
-1 Insidious Roots (MKM) 208
-1 Nissa, Voice of Zendikar (PIO) 188
-1 The Mycotyrant (LCI) 235
 1 Planetarium of Wan Shi Tong (TLA) 259
 1 Immortus, Master of Eternity (MSC) 623
 1 Defiler of Dreams (DMU) 46
 1 Tezzeret the Schemer (KLR) 209
 1 Bilbo, Thief in the Night (HOB) 33
-1 Tainted Observer (ONE) 217
 1 Tireless Provisioner (J25) 728
 1 Absorbing Man (MSH) 199
 
@@ -159,7 +164,8 @@
 3 Swamp (FRA) 285
 1 Darkbore Pathway // Slitherbore Pathway (KHM) 254
 1 Takenuma, Abandoned Mire (NEO) 278
-2 Forest (FRA) 289
+1 Forest (FRA) 289
+1 Dreamroot Cascade (SOS) 254
 1 Fell the Profane // Fell Mire (MH3) 244
 
 #~ +Arwen's Gift | BENCH (builder sultai): benched on the board

@@ -193,16 +193,6 @@
    "confirmed": true
   },
   {
-   "id": "96-tamiyo-compleated-sage",
-   "deck": "96",
-   "add": "Tamiyo, Compleated Sage",
-   "cut": "Nissa, Voice of Zendikar",
-   "verdict": "sidegrade",
-   "why": "+1 locks down a creature; −X copies a permanent card from your graveyard (thin in an opponent-mill deck). A walker to hold the board.",
-   "cut_note": "also a non-mill walker",
-   "confirmed": true
-  },
-  {
    "id": "96-garruk-cursed-huntsman",
    "deck": "96",
    "add": "Garruk, Cursed Huntsman",

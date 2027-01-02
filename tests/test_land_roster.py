@@ -114,7 +114,9 @@ class TestLandFit:
 
 class TestSuggestHomesForALand:
     def test_a_pure_mana_land_is_placed_by_measurement_alone(self, quick, monkeypatch, capsys):
-        _only(monkeypatch, "88", "96", "98", "120", "1")
+        # Several decks the land helps by half a point, not one: these are live lists, and on
+        # 2027-01-02 one land swap each in 88 and 96 left the old list with no helped deck.
+        _only(monkeypatch, "88", "90", "91", "96", "98", "122", "124", "1")
         monkeypatch.setattr(D, "LAND_FIT_GAMES", 1500)       # enough to clear its own error
         assert D.cmd_suggest_homes(NS(card="Flooded Strand", any_format=False)) == 0
         out = capsys.readouterr().out

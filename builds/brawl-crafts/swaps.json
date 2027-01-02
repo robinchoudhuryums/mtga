@@ -1330,16 +1330,6 @@
    "confirmed": true
   },
   {
-   "id": "96-nissa-voice-of-zendikar-wrenn-and-seven",
-   "deck": "96",
-   "add": "Wrenn and Seven",
-   "cut": "Nissa, Voice of Zendikar",
-   "verdict": "upgrade",
-   "why": "Lands to hand, ramp, a huge reach Treefolk.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
    "id": "96-tezzeret-the-schemer-kiora-the-crashing-wave",
    "deck": "96",
    "add": "Kiora, the Crashing Wave",
@@ -1416,16 +1406,6 @@
    "cut": "One Ring to Rule Them All",
    "verdict": "standin",
    "why": "A full wipe with a drain. The Ring spares legends; Wrath does not.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "96-the-mycotyrant-archmage-of-runes",
-   "deck": "96",
-   "add": "Archmage of Runes",
-   "cut": "The Mycotyrant",
-   "verdict": "standin",
-   "why": "A different job (card draw): the Fungus count is only what Mycotyrant makes.",
    "cut_note": "",
    "confirmed": true
   },

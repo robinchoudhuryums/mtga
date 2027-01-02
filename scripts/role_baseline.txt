@@ -360,6 +360,7 @@ Loki Laufeyson
 Long Feng, Grand Secretariat
 Lorehold, the Historian
 Loxodon Lifechanter
+Maddening Cacophony
 Magic Pot
 Magitek Armor
 Mai, Jaded Edge
@@ -617,6 +618,7 @@ Toph, the First Metalbender
 Topiary Lecturer
 Torbran, Thane of Red Fell
 Towering Titan
+Traumatize
 Treasure Dredger
 Tree of Perdition
 Treeguard Duo
