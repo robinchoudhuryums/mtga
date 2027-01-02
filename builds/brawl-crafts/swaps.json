@@ -1330,16 +1330,6 @@
    "confirmed": true
   },
   {
-   "id": "96-tezzeret-the-schemer-kiora-the-crashing-wave",
-   "deck": "96",
-   "add": "Kiora, the Crashing Wave",
-   "cut": "Tezzeret the Schemer",
-   "verdict": "upgrade",
-   "why": "Draw plus a land, a Fog on their best threat, a Kraken emblem.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
    "id": "96-jace-the-perfected-mind-jace-reality-sculptor",
    "deck": "96",
    "add": "Jace, Reality Sculptor",
