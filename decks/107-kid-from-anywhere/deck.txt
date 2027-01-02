@@ -41,6 +41,11 @@
 #: notes: Value bench: Teferi's Protection; Teferi, Who Slows the Sunset; Riptide Gearhulk; Ephara, God of the Polis; Abuelo, Ancestral Echo; Wiccan, Rising Magician; Mondrak, Glory Dominus; Forensic Gadgeteer; The Measure of a Man; Land Tax; Reclamation Sage; Delighted Halfling.
 #: notes: 2026-12-27 lands (owner; all owned): −Urban Retreat +Misty Rainforest, −Glacial Floodplain +Windswept Heath, −Gleaming Bastion +Verdant Catacombs, −Gathering Place +Wooded Foothills. `consistency --tempo`, one land a turn: mean on curve 47.1% -> 48.3%, commander 44.4% -> 49.1%, tapped-land cost 2.5 -> 1.8. Earlier land entries in these notes are history.
 #: notes: 2026-12-27 lands, second pass (owner; newly owned): −1 Forest +Hengegate Pathway, −Fabled Passage +Adarkar Wastes, −1 Plains +Flooded Strand. `consistency --tempo`, one land a turn: 48.4% → 50.4% on curve. Eight basics left for Genesis Device.
+#: notes: 2027-01-02 (owner): Starfield Vocalist in as Constable Odo was CUT: she doubles the enters triggers (airbend, exile removal, Clue makers) and warps in
+#: notes: for {1}{U}, so her recast from exile is an MV 4 Kellan trigger. Lands: −Earth, Sector 001 +Spara's Headquarters, −1 Island +Starting Town, −1 Plains
+#: notes: +Seachrome Coast (planner: 52.4% -> about 54% on curve); six basics and three Planets left for Genesis Device. Offered and not taken: Vizier of the
+#: notes: Menagerie (for Conspiracy Unraveler), Helga, Skittish Seer (Spara's Bodyguard), Quantum Riddler (Hamza), Saw It Coming (Wakka), Arcane Signet (McCoy),
+#: notes: The One Ring (Ezrim).
 
 # Commander
 1 Kellan, the Kid (OTJ) 213
@@ -63,6 +68,7 @@
 1 Exalted Sunborn (EOE) 15
 1 Kellan, Inquisitive Prodigy // Tail the Suspect (MKM) 212
 1 Bilbo, Luckwearer (HOB) 32
+1 Starfield Vocalist (EOE) 78
 
 # Cast-from-elsewhere engine — graveyard and library top
 1 Chimil, the Inner Sun (LCI) 249
@@ -86,7 +92,6 @@
 # Clues and card advantage
 1 Bard, King of Dale (HOB) 144
 1 Ezrim, Agency Chief (MKM) 202
-1 Constable Odo (TRK) 230
 1 Alquist Proft, Master Sleuth (MKM) 185
 1 Lonis, Cryptozoologist (J21) 703
 1 Tireless Tracker (J25) 729
@@ -133,7 +138,7 @@
 1 Overgrown Farmland (FRA) 185
 1 Willowrush Verge (DFT) 270
 1 Verdant Catacombs (MH2) 260
-1 Earth, Sector 001 (TRK) 281
+1 Spara's Headquarters (SNC) 257
 1 Branchloft Pathway (ZNR) 258
 1 Floodfarm Verge (DSK) 259
 1 Dreamroot Cascade (SOS) 254
@@ -146,10 +151,12 @@
 1 Risa (TRK) 293
 1 Adarkar Wastes (DMU) 243
 1 Prismatic Vista (SPG) 38
-3 Island (TRK) 319
+2 Island (TRK) 319
+1 Starting Town (FIN) 289
 1 Evendo, Waking Haven (EOE) 253
 1 Uthros, Titanic Godcore (EOE) 260
-3 Plains (TRK) 317
+2 Plains (TRK) 317
+1 Seachrome Coast (ONE) 258
 1 Flooded Strand (MH3) 220
 2 Forest (TRK) 325
 1 Hengegate Pathway // Mistgate Pathway (KHM) 260
