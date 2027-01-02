@@ -114,8 +114,10 @@
 #: notes: 2026-12-29 spells you can also play as lands (owner): −Island +Shatterskull Smashing, −Plains +Sink into Stupor. Basics 5 -> 3 (one Plains, one Island, one Mountain): only Prismatic Vista searches, so do not cut another.
 #: notes: 2027-01-02 (owner): Rent Is Due in as Jin-Gitaxias, Progress Tyrant was CUT. At the end step two untapped creatures or Treasures (each Sculpture is
 #: notes: both) pay for a card, and Vraska's vigilance lets the same Sculptures attack first; pay every turn or it is sacrificed. Jin was seven mana, cast by turn 8
-#: notes: in about a quarter of goldfish games with it in hand by turn 6. Interaction 13 -> 12, exactly the A line, so no removal is a cut candidate. Offered and
-#: notes: not yet taken: Arcane Signet, Talisman of Creativity, Third Path Iconoclast, Swords to Plowshares, Swiftfoot Boots.
+#: notes: in about a quarter of goldfish games with it in hand by turn 6. Interaction 13 -> 12, exactly the A line, so no removal is a cut candidate. Then
+#: notes: Third Path Iconoclast in as Proud Pack-Rhino was CUT: a two-drop that makes an artifact creature on every noncreature spell, a second Vraska, for
+#: notes: one shield counter or one proliferate. Offered and not yet taken: Arcane Signet (best cut Deep Space 9), Talisman of Creativity, Swords to
+#: notes: Plowshares, Swiftfoot Boots.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -130,7 +132,6 @@
 1 Contagion Engine (OTP) 61
 1 Warmaker Gunship (EOE) 167
 1 The Mightstone and Weakstone (BRO) 238
-1 Proud Pack-Rhino (MH3) 41
 
 # Card advantage
 1 Fateful Discovery (HOB) 40
@@ -152,6 +153,7 @@
 1 Wizard's Staff (HOB) 59
 1 Moonlit Meditation (EOE) 69
 1 Flux Channeler (WAR) 52
+1 Third Path Iconoclast (BRO) 223
 
 # Artifact creature payoffs
 1 Alibou, Ancient Witness (MAR) 39
