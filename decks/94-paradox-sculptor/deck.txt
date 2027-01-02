@@ -15,7 +15,7 @@
 #: archetype: +1 multiply every placement; Bristly Bill doubles what is already there; Adrix and Nev
 #: archetype: doubles every token; Applied Geometry copies a doubler as a 6-counter creature. Zimone
 #: archetype: doubles more than once a turn: Xolatoyac untaps everything with a counter at end step,
-#: archetype: and Kiora's Follower untaps her. MERFOLK (owner's lean, 2026-10-27)
+#: archetype: Unstoppable Plan does the same for every nonland permanent, and Kiora's Follower untaps her. MERFOLK (owner's lean, 2026-10-27)
 #: archetype: are the second axis — lords Attuma and Svyelun; token
 #: archetype: engines Deeproot Pilgrimage, Deeproot Waters, Daughter of the Deep and both Namors; Kumena
 #: archetype: turns the tribe into counters. Eladamri cheats the top end (Verdant
@@ -83,6 +83,10 @@
 #: notes: Hardened Scales, Katara's Reversal, Heroic Intervention, Simic Charm. Fits: Marketback Walker (an artifact Zimone doubles), Thunderous Velocipede, Biogenic Upgrade, Armorcraft Judge, Bred for the Hunt, Benthic Biomancer, Dramatic Reversal, The Ozolith, Solid Ground. Spice: Cytoplast Manipulator, Contagion Engine, Paradox Engine, Intruder Alarm.
 #: notes: 2026-12-23 (deck 124 ingest, owner's picks): −Quandrix Charm +Cyclonic Rift, −Forest +Boseiju, Who Endures, −Island +Sink into Stupor (a land or a bounce spell; it stays in the land count).
 #: notes: 2026-12-27 lands (owner; all owned): −Temple of Mystery +Misty Rainforest, −Thornwood Falls +Hinterland Harbor, −Evolving Wilds +Prismatic Vista, −Forest +Reflecting Pool, −Island +Mana Confluence. `consistency --tempo`, one land a turn: mean on curve 49.0% -> 50.6%, commander 46.7% -> 47.3%, tapped-land cost 1.4 -> 0.6. Earlier land entries in these notes are history.
+#: notes: 2027-01-02 (owner): Unstoppable Plan in as Yue, the Moon Spirit was CUT: it untaps every nonland permanent at our end step, so Zimone can double
+#: notes: again on the opponent's turn (her ability is instant speed) and the mana creatures untap to pay for it. Offered and not taken: Thousand-Year Elixir (for
+#: notes: Double Major), Ouroboroid (The Skullspore Nexus), Vorinclex, Monstrous Raider (The Watcher in the Water), The One Ring (Krang), Arcane Signet (Song of
+#: notes: Freyalise), Swiftfoot Boots (Deeproot Waters), Polluted Delta (Prismatic Vista).
 
 # Commander (leads from the command zone; also one of the 100)
 1 Zimone, Paradox Sculptor (FDN) 126
@@ -134,11 +138,11 @@
 1 Silverback Elder (DMU) 177
 1 Eladamri, Korvecdal (MH3) 149
 1 Song of Freyalise (DOM) 179
-1 Yue, the Moon Spirit (TLA) 83
 1 Zimone, Quandrix Prodigy (STX) 250
 
 # Untap and protection
 1 Smuggler's Surprise (OTJ) 180
+1 Unstoppable Plan (DFT) 72
 
 # Merfolk — lords, token engines and untap payoffs
 1 Namor, Scourge of the Seas (MSC) 631
