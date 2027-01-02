@@ -4936,6 +4936,42 @@ Hengegate Pathway,,0,
 Flooded Strand,,0,
 Contagion Engine,{6},6,Proliferate
 Proud Pack-Rhino,{2}{W},3,Proliferate
+Hylda of the Icy Crown,{2}{W}{U},4,Scry
+Talisman of Progress,{2},2,
+Palladium Myr,{3},3,
+Ornithopter of Paradise,{2},2,Flying
+Law-Rune Enforcer,{W},1,
+Sigardian Priest,{1}{W},2,
+Zhalfirin Decoy,{1}{W},2,
+Icebind Pillar,{2}{U},3,
+Unstoppable Plan,{2}{U},3,
+Narcolepsy,{1}{U},2,Enchant
+"Faramir, Prince of Ithilien",{2}{W}{U},4,
+Elvish Mariner,{2}{U},3,Scry
+Ojutai Exemplars,{2}{W}{W},4,
+Icewrought Sentry,{2}{U},3,Vigilance
+Verity Circle,{2}{U},3,
+The One Ring,{4},4,Indestructible
+Kapsho Kitefins,{4}{U}{U},6,Flying
+Junk Winder,{5}{U}{U},7,Affinity
+"Namor, Atlantean King",{1}{W}{U},3,Flying
+Frost Titan,{4}{U}{U},6,
+Thousand-Year Elixir,{3},3,
+Pongify,{U},1,
+"Lavinia, Azorius Renegade",{W}{U},2,
+Split Up,{1}{W}{W},3,
+Spark Double,{3}{U},4,
+Swan Song,{U},1,
+"Teferi, Who Slows the Sunset",{2}{W}{U},4,
+"Teferi, Time Raveler",{1}{W}{U},3,
+Glacial Fortress,,0,
+Polluted Delta,,0,
+Seachrome Coast,,0,
+Prairie Stream,,0,
+Celestial Colonnade,,0,
+Scalding Tarn,,0,
+Snow-Covered Plains,,0,
+Snow-Covered Island,,0,
 Manamorphose,{1}{R/G},2,
 Pentad Prism,{2},2,Sunburst
 Azorius Signet,{2},2,
@@ -4957,7 +4993,6 @@ Talisman of Conviction,{2},2,
 Talisman of Curiosity,{2},2,
 Talisman of Hierarchy,{2},2,
 Talisman of Impulse,{2},2,
-Talisman of Progress,{2},2,
 Talisman of Resilience,{2},2,
 Talisman of Unity,{2},2,
 Oust,{W},1,
@@ -5957,7 +5992,6 @@ Sabotage Strategist,{2}{U}{U},4,Flying;Vigilance;Exhaust
 Skystreak Engineer,{1}{U},2,Flying;Exhaust
 Spectral Interference,{1}{U},2,
 Stall Out,{1}{U},2,Cycling
-Unstoppable Plan,{2}{U},3,
 Carrion Cruiser,{2}{B},3,Crew;Mill
 Chitin Gravestalker,{5}{B},6,Cycling
 Cryptcaller Chariot,{3}{B},4,Crew;Menace
@@ -6447,7 +6481,6 @@ Savior of the Small,{3}{W},4,Survival
 Seized from Slumber,{4}{W},5,
 Shardmage's Rescue,{W},1,Enchant;Flash
 Shepherding Spirits,{4}{W}{W},6,Flying;Plainscycling;Landcycling;Typecycling;Cycling
-Split Up,{1}{W}{W},3,
 Surgical Suite // Hospital Room,{1}{W} // {3}{W},6,
 "Toby, Beastie Befriender",{2}{W},3,
 Unidentified Hovership,{1}{W}{W},3,Flying;Crew
@@ -7309,7 +7342,6 @@ Foreboding Ruins,,0,
 Fortified Village,,0,
 Game Trail,,0,
 Port Town,,0,
-Prairie Stream,,0,
 Smoldering Marsh,,0,
 Spire of Industry,,0,
 Sunken Hollow,,0,
@@ -7832,7 +7864,6 @@ Momentary Blink,{1}{W},2,Flashback
 Tempered Steel,{1}{W}{W},3,
 Timely Reinforcements,{2}{W},3,
 Body Double,{4}{U},5,
-Swan Song,{U},1,
 Chainer's Edict,{1}{B},2,Flashback
 Gempalm Polluter,{5}{B},6,Cycling
 Gempalm Incinerator,{2}{R},3,Cycling
@@ -7888,7 +7919,6 @@ Slagwoods Bridge,,0,Indestructible
 Tanglepool Bridge,,0,Indestructible
 Thornglint Bridge,,0,Indestructible
 Giver of Runes,{W},1,
-Frost Titan,{4}{U}{U},6,
 Repeal,{X}{U},1,
 Echoing Decay,{1}{B},2,
 Unearth,{B},1,Cycling
@@ -8426,7 +8456,6 @@ Vesperlark,{2}{W},3,Flying;Evoke
 Wall of One Thousand Cuts,{3}{W}{W},5,Flying;Defender
 Winged Shepherd,{5}{W},6,Flying;Vigilance;Cycling
 Yoked Plowbeast,{5}{W}{W},7,Cycling
-Zhalfirin Decoy,{1}{W},2,
 Aeromoeba,{3}{U},4,Flying
 Bazaar Trademage,{2}{U},3,Flying
 Burdened Aerialist,{2}{U},3,Treasure
@@ -8438,7 +8467,6 @@ Eyekite,{1}{U},2,Flying
 Floodhound,{U},1,Investigate
 Foul Watcher,{1}{U},2,Flying;Delirium;Surveil
 Ghost-Lit Drifter,{2}{U},3,Flying;Channel
-Junk Winder,{5}{U}{U},7,Affinity
 Just the Wind,{1}{U},2,Madness
 Man-o'-War,{2}{U},3,
 Mist-Syndicate Naga,{2}{U},3,Ninjutsu
@@ -8730,7 +8758,6 @@ Forgotten Ancient,{3}{G},4,
 Gift of the Gargantuan,{2}{G},3,
 Undercellar Myconid,{2}{G},3,
 Leonin Scimitar,{1},1,Equip
-Ornithopter of Paradise,{2},2,Flying
 Ash Barrens,,0,Landcycling;Basic landcycling;Typecycling;Cycling
 Ghitu Encampment,,0,
 "Ajani, Adversary of Tyrants",{2}{W}{W},4,
@@ -8798,7 +8825,6 @@ Mirran Bardiche,{4}{W},5,For Mirrodin!;Equip
 Moment of Heroism,{1}{W},2,
 Moment of Triumph,{W},1,
 Nykthos Paragon,{4}{W}{W},6,
-Ojutai Exemplars,{2}{W}{W},4,
 Outflank,{W},1,
 Paladin of the Bloodstained,{3}{W},4,
 Parhelion Patrol,{3}{W},4,Flying;Mentor;Vigilance
@@ -8871,7 +8897,6 @@ Frost Trickster,{2}{U},3,Flying
 Glimmerbell,{1}{U},2,Flying
 Gust of Wind,{3}{U},4,
 Haunting Figment,{1}{U},2,Vigilance
-Kapsho Kitefins,{4}{U}{U},6,Flying
 Lat-Nam Adept,{3}{U},4,
 Locked in the Cemetery,{1}{U},2,Enchant
 Majestic Metamorphosis,{2}{U},3,
@@ -9319,7 +9344,6 @@ Exclude,{2}{U},3,
 "Kira, Great Glass-Spinner",{1}{U}{U},3,Flying
 Leave in the Dust,{3}{U},4,
 Murmuring Phantasm,{1}{U},2,Defender
-Narcolepsy,{1}{U},2,Enchant
 Nebelgast Herald,{2}{U},3,Flying;Flash
 Octoprophet,{3}{U},4,Scry
 Peel from Reality,{1}{U},2,
@@ -9585,7 +9609,6 @@ Frostpeak Yeti,{3}{U},4,
 Frostpyre Arcanist,{4}{U},5,
 Glimpse the Cosmos,{1}{U},2,
 Graven Lore,{3}{U}{U},5,Scry
-Icebind Pillar,{2}{U},3,
 Icebreaker Kraken,{10}{U}{U},12,Affinity
 Inga Rune-Eyes,{3}{U},4,Scry
 Karfell Harbinger,{1}{U},2,
@@ -9733,8 +9756,6 @@ Snowfield Sinkhole,,0,
 Sulfurous Mire,,0,
 Volatile Fjord,,0,
 Woodland Chasm,,0,
-Snow-Covered Plains,,0,
-Snow-Covered Island,,0,
 Snow-Covered Swamp,,0,
 Snow-Covered Mountain,,0,
 Snow-Covered Forest,,0,
@@ -10389,7 +10410,6 @@ Heat Shimmer,{2}{R},3,
 Tarfire,{R},1,
 Primal Command,{3}{G}{G},5,
 Dolmen Gate,{2},2,
-Thousand-Year Elixir,{3},3,
 Auntie's Hovel,,0,
 Shelldock Isle,,0,Hideaway
 "Frodo, Adventurous Hobbit",{W}{B},2,Partner with;Vigilance;Partner
@@ -10537,7 +10557,6 @@ Arwen Undómiel,{G}{U},2,Scry
 "Denethor, Ruling Steward",{1}{W}{B},3,
 Doors of Durin,{3}{R}{G},5,Scry
 "Elrond, Master of Healing",{2}{G}{U},4,
-"Faramir, Prince of Ithilien",{2}{W}{U},4,
 Flame of Anor,{1}{U}{R},3,
 Friendly Rivalry,{R}{G},2,
 Frodo Baggins,{G}{W},2,
@@ -10574,7 +10593,6 @@ Horn of the Mark,{2},2,
 Inherited Envelope,{3},3,
 Lembas,{2},2,Scry
 Mirror of Galadriel,{2},2,Scry
-The One Ring,{4},4,Indestructible
 Palantír of Orthanc,{3},3,Mill;Scry
 Phial of Galadriel,{3},3,
 Shire Scarecrow,{2},2,Defender
@@ -10586,7 +10604,6 @@ Minas Tirith,,0,
 Mines of Moria,,0,Treasure
 Mount Doom,,0,
 Rivendell,,0,Scry
-Elvish Mariner,{2}{U},3,Scry
 Ringwraiths,{4}{B}{B},6,
 Assault on Osgiliath,{X}{R}{R}{R},3,Amass
 "Aragorn and Arwen, Wed",{4}{G}{W},6,Vigilance
@@ -11137,7 +11154,6 @@ Watcher of the Spheres,{W}{U},2,Flying
 Chrome Replicator,{5},5,
 Epitaph Golem,{5},5,
 Forgotten Sentinel,{4},4,
-Palladium Myr,{3},3,
 Prismite,{2},2,
 Short Sword,{1},1,Equip
 Silent Dart,{1},1,
@@ -11266,7 +11282,6 @@ Academy Manufactor,{3},3,Treasure;Food
 Scion of Draco,{12},12,Flying;Domain
 Arid Mesa,,0,
 Marsh Flats,,0,
-Scalding Tarn,,0,
 Upheaval,{4}{U}{U},6,
 Breaker of Creation,{6}{C}{C},8,Annihilator;Hexproof from;Hexproof
 Devourer of Destiny,{5}{C}{C},7,
@@ -11452,7 +11467,6 @@ Bountiful Landscape,,0,Cycling
 Foreboding Landscape,,0,Cycling
 Monumental Henge,,0,
 Perilous Landscape,,0,Cycling
-Polluted Delta,,0,
 Shattered Landscape,,0,Cycling
 Shifting Woodland,,0,Delirium
 Snow-Covered Wastes,,0,
@@ -11714,7 +11728,6 @@ Sacred Fire,{R}{W},2,Flashback
 Siphon Insight,{U}{B},2,Flashback
 Storm Skreelix,{3}{U}{R},5,Flying
 Sunrise Cavalier,{1}{R}{W},3,Haste;Trample
-"Teferi, Who Slows the Sunset",{2}{W}{U},4,
 "Tovolar, Dire Overlord // Tovolar, the Midnight Scourge",{1}{R}{G},3,Daybound;Transform;Nightbound
 Unnatural Moonrise,{R}{G},2,Flashback
 "Vadrik, Astral Archmage",{1}{U}{R},3,
@@ -12174,7 +12187,6 @@ Fight for the Throne,{1}{G},2,Fight
 "M'Baku, Jabari Chieftain",{1}{G}{G},3,
 "Nakia, Wakandan Operative",{2}{G},3,Reach
 Archnemesis,{1}{U}{B},3,Enchant
-"Namor, Atlantean King",{1}{W}{U},3,Flying
 "Okoye, Mighty and Adored",{2}{G}{W},4,
 "Shuri, the Black Panther",{G}{W},2,Lifelink
 "T'Chaka, Venerable King",{G}{W},2,Mill
@@ -12830,7 +12842,6 @@ The Hunter Maze,,0,
 Mirrex,,0,
 The Monumental Facade,,0,
 Razorverge Thicket,,0,
-Seachrome Coast,,0,
 The Seedcore,,0,Corrupted
 The Surgical Bay,,0,
 Mite Overseer,{3}{W},4,First strike
@@ -13403,7 +13414,6 @@ Skatewing Spy,{3}{U},4,Adapt
 Skitter Eel,{3}{U},4,Adapt
 Sphinx of Foresight,{2}{U}{U},4,Scry;Flying
 Swirling Torrent,{5}{U},6,
-Verity Circle,{2}{U},3,
 Bankrupt in Blood,{1}{B},2,
 Blade Juggler,{4}{B},5,Spectacle
 Bloodmist Infiltrator,{2}{B},3,
@@ -13515,7 +13525,6 @@ Imperious Oligarch,{W}{B},2,Afterlife;Vigilance
 "Kaya, Orzhov Usurper",{1}{W}{B},3,
 Kaya's Wrath,{W}{W}{B}{B},4,
 Knight of the Last Breath,{5}{W}{B},7,Afterlife
-"Lavinia, Azorius Renegade",{W}{U},2,
 Macabre Mockery,{2}{B}{R},4,
 Nikya of the Old Ways,{3}{R}{G},5,
 Pitiless Pontiff,{W}{B},2,
@@ -13631,7 +13640,6 @@ Puncturing Light,{1}{W},2,
 Reaper of Flight Moonsilver,{3}{W}{W},5,Flying;Delirium
 Selfless Spirit,{1}{W},2,Flying
 Sigarda's Aid,{W},1,
-Sigardian Priest,{1}{W},2,
 Spectral Shepherd,{2}{W},3,Flying
 Steadfast Cathar,{1}{W},2,
 Strength of Arms,{W},1,
@@ -14056,7 +14064,6 @@ Armageddon,{3}{W},4,
 Prismatic Ending,{X}{W},1,Converge
 Winds of Abandon,{1}{W},2,Overload
 Flusterstorm,{U},1,Storm
-Pongify,{U},1,
 Ad Nauseam,{3}{B}{B},5,
 Culling the Weak,{B},1,
 Dismember,{1}{B/P}{B/P},3,
@@ -15439,7 +15446,6 @@ Gideon's Sacrifice,{W},1,
 Gideon's Triumph,{1}{W},2,
 God-Eternal Oketra,{3}{W}{W},5,Double strike
 Ignite the Beacon,{4}{W},5,
-Law-Rune Enforcer,{W},1,
 Loxodon Sergeant,{3}{W},4,Vigilance
 Martyr for the Cause,{1}{W},2,Proliferate
 Parhelion II,{6}{W}{W},8,Flying;Vigilance;First strike;Crew
@@ -15480,7 +15486,6 @@ Relentless Advance,{3}{U},4,Amass
 Rescuer Sphinx,{2}{U}{U},4,Flying
 Silent Submersible,{U}{U},2,Crew
 Sky Theater Strix,{1}{U},2,Flying
-Spark Double,{3}{U},4,
 Spellkeeper Weird,{2}{U},3,
 Stealth Mission,{2}{U},3,
 Tamiyo's Epiphany,{3}{U},4,Scry
@@ -15589,7 +15594,6 @@ Solar Blaze,{2}{R}{W},4,
 Soul Diviner,{U}{B},2,
 "Storrev, Devkarin Lich",{1}{B}{B}{G},4,Trample
 "Tamiyo, Collector of Tales",{2}{G}{U},4,
-"Teferi, Time Raveler",{1}{W}{U},3,
 Tenth District Legionnaire,{R}{W},2,Haste;Scry
 Time Wipe,{2}{W}{W}{U},5,
 "Tolsimir, Friend to Wolves",{2}{G}{G}{W},5,Fight
@@ -15658,7 +15662,6 @@ Freeze in Place,{1}{U},2,Scry
 Galvanic Giant // Storm Reading,{3}{U} // {5}{U}{U},4,
 Horned Loch-Whale // Lagoon Breach,{4}{U}{U} // {1}{U},6,Ward;Flash
 Ice Out,{1}{U}{U},3,Bargain
-Icewrought Sentry,{2}{U},3,Vigilance
 Ingenious Prodigy,{X}{U},1,Skulk
 Into the Fae Court,{3}{U}{U},5,
 Johann's Stopgap,{3}{U},4,Bargain
@@ -15784,7 +15787,6 @@ The Apprentice's Folly,{2}{U}{R},4,
 Eriette of the Charmed Apple,{1}{W}{B},3,
 Faunsbane Troll,{2}{B}{G},4,Role token;Fight
 "Greta, Sweettooth Scourge",{1}{B}{G},3,Food
-Hylda of the Icy Crown,{2}{W}{U},4,Scry
 Likeness Looter,{U}{B},2,Flying
 "Neva, Stalked by Nightmares",{2}{W}{B},4,Menace;Scry
 "Rowan, Scion of War",{1}{B}{R},3,Menace
@@ -15855,7 +15857,6 @@ Repercussion,{1}{R}{R},3,
 Nature's Will,{2}{G}{G},4,
 "Jace, the Mind Sculptor",{2}{U}{U},4,
 Leatherback Baloth,{G}{G}{G},3,
-Celestial Colonnade,,0,
 Creeping Tar Pit,,0,
 Lavaclaw Reaches,,0,
 Raging Ravine,,0,
@@ -16043,7 +16044,6 @@ Sleek Schooner,{3},3,Crew
 Thaumatic Compass // Spires of Orazca,{2},2,Transform
 Vanquisher's Banner,{5},5,
 Drowned Catacomb,,0,
-Glacial Fortress,,0,
 Sunpetal Grove,,0,
 Unclaimed Territory,,0,
 "Jace, Ingenious Mind-Mage",{4}{U}{U},6,

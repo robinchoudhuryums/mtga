@@ -10814,3 +10814,73 @@ Contagion Engine,Artifact,"When this artifact enters, put a -1/-1 counter on eac
 Proud Pack-Rhino,Creature — Rhino,"When this creature enters, choose one —
 • Put a shield counter on target permanent. (If it would be dealt damage or destroyed, remove a shield counter from it instead.)
 • Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",W,Rhino; counters; etb; proliferate,MH3,41,1
+Hylda of the Icy Crown,Legendary Creature — Human Warlock,"Whenever you tap an untapped creature an opponent controls, you may pay {1}. When you do, choose one —
+• Create a 4/4 white and blue Elemental creature token.
+• Put a +1/+1 counter on each creature you control.
+• Scry 2, then draw a card.",W/U,Human; Warlock; counters; card draw; tokens; scry; selection,WOE,206,1
+Talisman of Progress,Artifact,"{T}: Add {C}.
+{T}: Add {W} or {U}. This artifact deals 1 damage to you.",W/U,mana,AA1,24,1
+Palladium Myr,Artifact Creature — Myr,{T}: Add {C}{C}.,Colorless,Myr; mana,M21,234,1
+Ornithopter of Paradise,Artifact Creature — Thopter,"Flying
+{T}: Add one mana of any color.",Colorless,Thopter; mana; flying; evasion,J25,153,1
+Law-Rune Enforcer,Creature — Human Soldier,"{1}, {T}: Tap target creature with mana value 2 or greater.",W,Human; Soldier,WAR,20,1
+Sigardian Priest,Creature — Human Cleric,"{1}, {T}: Tap target non-Human creature.",W,Human; Cleric,SIR,44,1
+Zhalfirin Decoy,Creature — Human Soldier,{T}: Tap target creature. Activate only if you had a creature enter the battlefield under your control this turn.,W,Human; Soldier,J21,162,1
+Icebind Pillar,Snow Artifact,"{S}, {T}: Tap target artifact or creature. ({S} can be paid with one mana from a snow source.)",U,,KHM,62,1
+Unstoppable Plan,Enchantment,"At the beginning of your end step, untap all nonland permanents you control.",U,,DFT,72,1
+Narcolepsy,Enchantment — Aura,"Enchant creature
+At the beginning of each upkeep, if enchanted creature is untapped, tap it.",U,aura; enchant,JMP,159,1
+"Faramir, Prince of Ithilien",Legendary Creature — Human Noble,"At the beginning of your end step, choose an opponent. At the beginning of that player's next end step, you draw a card if they didn't attack you that turn. Otherwise, create three 1/1 white Human Soldier creature tokens.",W/U,Human; Noble; card draw; tokens,LTR,202,1
+Elvish Mariner,Creature — Elf Pilot,"Whenever this creature attacks, scry 1.
+Whenever you scry, tap up to X target nonland permanents, where X is the number of cards looked at while scrying this way.",U,Elf; Pilot; scry; selection,LTR,283,1
+Ojutai Exemplars,Creature — Human Monk,"Whenever you cast a noncreature spell, choose one —
+• Tap target creature.
+• This creature gains first strike and lifelink until end of turn.
+• Exile this creature, then return it to the battlefield tapped under its owner's control.",W,Human; Monk; lifegain; blink; spellslinger; lifelink; first strike; combat,J25,232,1
+Icewrought Sentry,Creature — Elemental Soldier,"Vigilance
+Whenever this creature attacks, you may pay {1}{U}. When you do, tap target creature an opponent controls.
+Whenever you tap an untapped creature an opponent controls, this creature gets +2/+1 until end of turn.",U,Elemental; Soldier; pump; vigilance; combat,WOE,55,1
+Verity Circle,Enchantment,"Whenever a creature an opponent controls becomes tapped, if it isn't being declared as an attacker, you may draw a card.
+{4}{U}: Tap target creature without flying.",U,card draw,RNA,58,1
+The One Ring,Legendary Artifact,"Indestructible
+When The One Ring enters, if you cast it, you gain protection from everything until your next turn.
+At the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.
+{T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.",Colorless,counters; pay life; card draw; etb; indestructible; resilience,LTR,246,1
+Kapsho Kitefins,Creature — Fish,"Flying
+Whenever this creature or another creature you control enters, tap target creature an opponent controls.",U,Fish; flying; evasion,J25,318,1
+Junk Winder,Creature — Serpent,"Affinity for tokens (This spell costs {1} less to cast for each token you control.)
+Whenever a token you control enters, tap target nonland permanent an opponent controls. It doesn't untap during its controller's next untap step.",U,Serpent; cost-reduction; affinity; artifacts,J21,204,1
+"Namor, Atlantean King",Legendary Creature — Mutant Merfolk Noble,"Flying
+Whenever you cast a noncreature spell, create a 1/1 blue Merfolk creature token.
+Whenever Namor attacks a player who has more life than you, other creatures you control attacking that player get +2/+0 until end of turn.",W/U,Mutant; Merfolk; Noble; tokens; pump; spellslinger; flying; evasion,MSC,88,1
+Frost Titan,Creature — Giant,"Whenever this creature becomes the target of a spell or ability an opponent controls, counter that spell or ability unless its controller pays {2}.
+Whenever this creature enters or attacks, tap target permanent. It doesn't untap during its controller's next untap step.",U,Giant,HA7,3,1
+Thousand-Year Elixir,Artifact,"You may activate abilities of creatures you control as though those creatures had haste.
+{1}, {T}: Untap target creature.",Colorless,,LRW,263,1
+Pongify,Instant,Destroy target creature. It can't be regenerated. Its controller creates a 3/3 green Ape creature token.,U,tokens; removal,SOA,20,1
+"Lavinia, Azorius Renegade",Legendary Creature — Human Soldier,"Each opponent can't cast noncreature spells with mana value greater than the number of lands that player controls.
+Whenever an opponent casts a spell, if no mana was spent to cast it, counter that spell.",W/U,Human; Soldier,RNA,189,1
+Split Up,Sorcery,"Choose one —
+• Destroy all tapped creatures.
+• Destroy all untapped creatures.",W,,DSK,32,1
+Spark Double,Creature — Illusion,"You may have this creature enter as a copy of a creature or planeswalker you control, except it enters with an additional +1/+1 counter on it if it's a creature, it enters with an additional loyalty counter on it if it's a planeswalker, and it isn't legendary.",U,Illusion; counters,WAR,68,1
+Swan Song,Instant,"Counter target enchantment, instant, or sorcery spell. Its controller creates a 2/2 blue Bird creature token with flying.",U,counterspell; tokens,HA3,9,1
+"Teferi, Who Slows the Sunset",Legendary Planeswalker — Teferi,"+1: Choose up to one target artifact, up to one target creature, and up to one target land. Untap the chosen permanents you control. Tap the chosen permanents you don't control. You gain 2 life.
+−2: Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order.
+−7: You get an emblem with ""Untap all permanents you control during each opponent's untap step"" and ""You draw a card during each opponent's draw step.""",W/U,Teferi; planeswalker; lifegain; card draw; selection,MID,245,1
+"Teferi, Time Raveler",Legendary Planeswalker — Teferi,"Each opponent can cast spells only any time they could cast a sorcery.
++1: Until your next turn, you may cast sorcery spells as though they had flash.
+−3: Return up to one target artifact, creature, or enchantment to its owner's hand. Draw a card.",W/U,Teferi; planeswalker; card draw; bounce,WAR,221,1
+Glacial Fortress,Land,"This land enters tapped unless you control a Plains or an Island.
+{T}: Add {W} or {U}.",W/U,mana,XLN,255,1
+Polluted Delta,Land,"{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Swamp card, put it onto the battlefield, then shuffle.",Colorless,pay life; sacrifice; ramp,MH3,224,1
+Seachrome Coast,Land,"This land enters tapped unless you control two or fewer other lands.
+{T}: Add {W} or {U}.",W/U,mana,ONE,258,1
+Prairie Stream,Land — Plains Island,"({T}: Add {W} or {U}.)
+This land enters tapped unless you control two or more basic lands.",W/U,Plains; Island; mana,FIC,413,1
+Celestial Colonnade,Land,"This land enters tapped.
+{T}: Add {W} or {U}.
+{3}{W}{U}: Until end of turn, this land becomes a 4/4 white and blue Elemental creature with flying and vigilance. It's still a land.",W/U,mana,WWK,133,1
+Scalding Tarn,Land,"{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Mountain card, put it onto the battlefield, then shuffle.",Colorless,pay life; sacrifice; ramp,MH2,254,1
+Snow-Covered Plains,Basic Snow Land — Plains,({T}: Add {W}.),W,Plains; mana,KHM,276,6
+Snow-Covered Island,Basic Snow Land — Island,({T}: Add {U}.),U,Island; mana,KHM,278,8
