@@ -3,8 +3,8 @@
 #: colors: RGW
 #: commander: Samut, the Driving Force
 #: plan: midrange
-#: tier: A — set by the owner 2026-10-22. Metrics floor A (interaction 17, card advantage 9, sum
-#: tier: 23 against the 12/19 a 100-card deck needs). The counters under-read it: Inspiring Call, Black
+#: tier: A — set by the owner 2026-10-22. Metrics floor A (interaction 16, card advantage 10, sum
+#: tier: 26 against the 12/19 a 100-card deck needs). The counters under-read it: Inspiring Call, Black
 #: tier: Panther, Wakandan King and Ravenous Tyrannosaurus's attack trigger all score no role (Emperor
 #: tier: Apatzec's seek has counted since 2026-10-25). One clear weakness: green-hungry costs (Hexhaven and Unnatural Growth need
 #: tier: {G}{G}{G}{G}), softened by seven nonland mana sources.
@@ -82,6 +82,10 @@
 #: notes: 2026-12-23 lands (cards owned since the deck 124 crafts): −Forest +Boseiju, Who Endures, −Mountain +Karplusan Forest, −Mountain +Copperline Gorge. Green sources 25 -> 27, red stays 20; mean as-built on-curve +1.3 points a card. The five tapped fetch lands stay: each is two landfall triggers.
 #: notes: 2026-12-27 lands (owner; all owned): −Gathering Place +Temple Garden, −Training Compound +Stomping Ground, −Abraded Bluffs +Mana Confluence, −Temple of Abandon +Cragcrown Pathway, −Temple of Plenty +Branchloft Pathway, −Bristling Backwoods +Needleverge Pathway, −Evolving Wilds +Wooded Foothills, −Terramorphic Expanse +Windswept Heath, −Hobbit Hole +Prismatic Vista, −Elven Passage +Verdant Catacombs, −Plains +Jetmir's Garden. `consistency --tempo`, one land a turn: mean on curve 47.9% -> 53.9%, commander 28.5% -> 32.4%, tapped-land cost 4.5 -> 1.3. Earlier land entries in these notes are history.
 #: notes: 2026-12-29 spells you can also play as lands (owner): −Plains +Stump Stomp (always enters tapped), −Mountain +Shatterskull Smashing. Basics 13 -> 11 with a single Plains left; Point the Way and three lands search for basics. The fetch lands stay for landfall.
+#: notes: 2027-01-02 (owner): −Samut, the Tested +Garruk's Uprising (trample for the team; draws on every creature entering with power 4+, which is
+#: notes: 17 of 41 printed and 37 of 41 at speed 2), −Epic Fight +Archdruid's Charm (instant: any creature or land, a one-way bite, or exile an
+#: notes: artifact/enchantment). Lands: −Sheltering Landscape +Misty Rainforest (still two landfall triggers), −Mountain +Rockfall Vale; mean on-curve
+#: notes: +1.3 points, basics 11 -> 10. Interaction 17 -> 16, card advantage 9 -> 10.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Samut, the Driving Force (DFT) 222
@@ -140,11 +144,11 @@
 1 Alien Invasion (MSH) 200
 1 Punishing Punch (MSH) 180
 1 Hulk's Thunderclap (MSC) 725
-1 Epic Fight (MSH) 166
+1 Archdruid's Charm (MKM) 151
 1 Inscription of Abundance (ZNR) 186
 1 Vigorbloom Charm (FRA) 160
 1 Annie Joins Up (OTJ) 191
-1 Samut, the Tested (AKR) 257
+1 Garruk's Uprising (M21) 186
 1 Master's Guidance (TLE) 141
 1 Unnatural Growth (MID) 206
 1 Tifa's Limit Break (FIN) 207
@@ -171,13 +175,14 @@
 1 Cragcrown Pathway // Timbercrown Pathway (ZNR) 261
 1 Branchloft Pathway // Boulderloft Pathway (ZNR) 258
 1 Needleverge Pathway // Pillarverge Pathway (ZNR) 263
-1 Sheltering Landscape (MH3) 227
+1 Misty Rainforest (MH2) 250
 1 Mana Confluence (EOS) 25
 1 Ba Sing Se (TLA) 266
 8 Forest (FRA) 289
 1 Boseiju, Who Endures (NEO) 266
 1 Reflecting Pool (FRC) 23
-2 Mountain (FRA) 287
+1 Mountain (FRA) 287
+1 Rockfall Vale (FRA) 186
 1 Copperline Gorge (ONE) 249
 1 Karplusan Forest (DMU) 250
 1 Plains (FRA) 281

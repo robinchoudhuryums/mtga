@@ -840,16 +840,6 @@
    "confirmed": true
   },
   {
-   "id": "88-nylea-god-of-the-hunt-garruk-s-uprising",
-   "deck": "88",
-   "add": "Garruk's Uprising",
-   "cut": "Nylea, God of the Hunt",
-   "verdict": "upgrade",
-   "why": "Team trample plus a card. Nylea is rarely a creature here.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
    "id": "88-zacama-primal-calamity-craterhoof-behemoth",
    "deck": "88",
    "add": "Craterhoof Behemoth",
@@ -876,16 +866,6 @@
    "cut": "Voja, Jaws of the Conclave",
    "verdict": "upgrade",
    "why": "Voja reads 4 Elves and 2 Wolves. Vaultborn draws and gains 3 on every power-4 creature, which Samut makes most of them.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "88-samut-the-tested-vivien-arkbow-ranger",
-   "deck": "88",
-   "add": "Vivien, Arkbow Ranger",
-   "cut": "Samut, the Tested",
-   "verdict": "upgrade",
-   "why": "Counters and trample, a bite, a creature tutor.",
    "cut_note": "",
    "confirmed": true
   },
