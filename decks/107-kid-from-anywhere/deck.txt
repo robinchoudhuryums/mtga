@@ -9,9 +9,9 @@
 #: archetype: Swift Savior; Appa, Steadfast Guardian — exile your own permanent, recast it for
 #: archetype: {2}, and the free cast is sized by its full mana value; Monk Gyatso airbends any creature you target),
 #: archetype: plot (Kellan Joins Up, Fblthp), warp (Anticausal Vestige, Exalted Sunborn), adventures, Ephemerate's
-#: archetype: rebound, the graveyard (Valgavoth, Bilbo, Thief in the Night;
-#: archetype: Conspiracy Unraveler's collect evidence pays for any of these casts) and the top of the library
-#: archetype: (Mm'menon, Falco Spara, Elven Chorus, One with the Multiverse, Chimil's discover). Doc Aurlock
+#: archetype: rebound, the graveyard (Valgavoth, Bilbo, Thief in the Night)
+#: archetype: and the top of the library
+#: archetype: (Vizier of the Menagerie, Mm'menon, Falco Spara, Elven Chorus, One with the Multiverse, Chimil's discover). Doc Aurlock
 #: archetype: makes those casts {2} cheaper. Clues are the card-advantage spine, doubled by Bard, King of Dale and Exalted Sunborn,
 #: archetype: and drawn off by Fateful Discovery. Counters are a
 #: archetype: subtheme because Falco Spara spends them to cast from the library (Kellan Joins Up, Imperial Cosmographer, doubled by Dr. Joseph M'Benga,
@@ -43,8 +43,9 @@
 #: notes: 2026-12-27 lands, second pass (owner; newly owned): −1 Forest +Hengegate Pathway, −Fabled Passage +Adarkar Wastes, −1 Plains +Flooded Strand. `consistency --tempo`, one land a turn: 48.4% → 50.4% on curve. Eight basics left for Genesis Device.
 #: notes: 2027-01-02 (owner): Starfield Vocalist in as Constable Odo was CUT: she doubles the enters triggers (airbend, exile removal, Clue makers) and warps in
 #: notes: for {1}{U}, so her recast from exile is an MV 4 Kellan trigger. Lands: −Earth, Sector 001 +Spara's Headquarters, −1 Island +Starting Town, −1 Plains
-#: notes: +Seachrome Coast (planner: 52.4% -> about 54% on curve); six basics and three Planets left for Genesis Device. Offered and not taken: Vizier of the
-#: notes: Menagerie (for Conspiracy Unraveler), Helga, Skittish Seer (Spara's Bodyguard), Quantum Riddler (Hamza), Saw It Coming (Wakka), Arcane Signet (McCoy),
+#: notes: +Seachrome Coast (planner: 52.4% -> about 54% on curve); six basics and three Planets left for Genesis Device. Then Vizier of the
+#: notes: Menagerie in as Conspiracy Unraveler was CUT (creature casts off the top with any type of mana, each a Kellan trigger, against a seven-drop that
+#: notes: needed a full graveyard). Offered and not taken: Helga, Skittish Seer (Spara's Bodyguard), Quantum Riddler (Hamza), Saw It Coming (Wakka), Arcane Signet (McCoy),
 #: notes: The One Ring (Ezrim).
 
 # Commander
@@ -72,7 +73,7 @@
 
 # Cast-from-elsewhere engine — graveyard and library top
 1 Chimil, the Inner Sun (LCI) 249
-1 Conspiracy Unraveler (MKM) 47
+1 Vizier of the Menagerie (FDN) 649
 1 One with the Multiverse (BRO) 59
 1 Valgavoth, the Lifeline (YFRA) 3
 1 Mm'menon, the Right Hand (EOE) 68
