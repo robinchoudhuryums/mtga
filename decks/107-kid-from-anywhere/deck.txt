@@ -45,8 +45,10 @@
 #: notes: for {1}{U}, so her recast from exile is an MV 4 Kellan trigger. Lands: −Earth, Sector 001 +Spara's Headquarters, −1 Island +Starting Town, −1 Plains
 #: notes: +Seachrome Coast (planner: 52.4% -> about 54% on curve); six basics and three Planets left for Genesis Device. Then Vizier of the
 #: notes: Menagerie in as Conspiracy Unraveler was CUT (creature casts off the top with any type of mana, each a Kellan trigger, against a seven-drop that
-#: notes: needed a full graveyard). Offered and not taken: Helga, Skittish Seer (Spara's Bodyguard), Quantum Riddler (Hamza), Saw It Coming (Wakka), Arcane Signet (McCoy),
+#: notes: needed a full graveyard). Offered and not taken: Quantum Riddler (Hamza), Saw It Coming (Wakka), Arcane Signet (McCoy),
 #: notes: The One Ring (Ezrim).
+#: notes: Helga, Skittish Seer in as McCoy, Not a Bricklayer was CUT: a card, a life and a counter on every creature spell of MV 4+, and mana for
+#: notes: them; McCoy had one other Doctor to trigger him.
 
 # Commander
 1 Kellan, the Kid (OTJ) 213
@@ -101,6 +103,7 @@
 1 King T'Challa (MSH) 219
 1 The Mechanist, Aerial Artisan (TLA) 64
 1 Kappa Cannoneer (MH3) 270
+1 Helga, Skittish Seer (BLB) 217
 
 # Blink — re-uses Clue makers and exile removal
 1 Don & Leo, Problem Solvers (TMT) 143
@@ -113,7 +116,6 @@
 1 Photon, Lady of Light (MSC) 606
 1 Imperial Cosmographer (MSC) 624
 1 Spara's Bodyguard (YSNC) 28
-1 McCoy, Not a Bricklayer (TRC) 99
 1 Dr. Joseph M'Benga (TRK) 196
 
 # Interaction — exile removal, no gifts to the opponent
