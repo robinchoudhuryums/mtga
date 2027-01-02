@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "title": "G'raha Tia — Throw Wide the Gates",
+ "title": "Throw Wide the Gates (G'raha Tia)",
  "decks": [
   {
    "key": "G",
@@ -11,7 +11,7 @@
  "piles": [
   {
    "key": "G",
-   "label": "G'raha's pile",
+   "label": "Not in the deck",
    "deck": "G",
    "intro": ""
   },
@@ -1283,124 +1283,309 @@
    "name": "Mondrak, Glory Dominus",
    "pile": "G",
    "src": "owner 2026-11-09"
+  },
+  {
+   "name": "Elspeth, Storm Slayer",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Arcane Signet",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Talisman of Dominance",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Caretaker's Talent",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Avengers Assemble!",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Talisman of Hierarchy",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Talisman of Progress",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Anointed Procession",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Divine Visitation",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Exalted Sunborn",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Mister Fantastic, Reed Richards",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "The One Ring",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Smothering Tithe",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Rhystic Study",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Trouble in Pairs",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Black Market Connections",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Jin-Gitaxias // The Great Synthesis",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Agent Phil Coulson",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "The Vision",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Namor, Atlantean King",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Monastery Mentor",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Kykar, Zephyr Awakener",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Shark Typhoon",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Swords to Plowshares",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Path to Exile",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Vanishing Verse",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Dovin's Veto",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Counterspell",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Teferi, Time Raveler",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "The Wandering Emperor",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "High Fae Trickster",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Valley Floodcaller",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Exemplar of Light",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "All That Glitters",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Ethereal Armor",
+   "pile": "G",
+   "src": "review 2027-01-01"
+  },
+  {
+   "name": "Sunfall",
+   "pile": "G",
+   "src": "review 2027-01-01"
   }
  ],
  "reasons": {
   "Teferi, Hero of Dominaria": {
    "group": "Strong",
-   "text": "Planeswalker: \"+1: Draw a card… untap up to two lands\" refunds mana for a second spell; \"−3\" tucks any nonland permanent (r1, r9); MV5 trigger is optional (r4)",
+   "text": "Planeswalker: \"+1: Draw a card… untap up to two lands\" refunds mana for a second spell; \"−3\" tucks any nonland permanent; MV5 trigger is optional",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Absorb": {
-   "group": "Strong",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Flux Channeler. Instant hard counter plus 3 life, which repays the X=3 Hero it makes on the opponent's turn.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "ccc744ecd063"
    }
   },
   "Ojutai's Command": {
    "group": "Strong",
-   "text": "Instant: \"Counter target creature spell\" or \"Draw a card\" plus \"You gain 4 life\", which pays for its own 5/5 Hero; can reanimate a MV≤2 creature (r2, r5)",
+   "text": "Instant: \"Counter target creature spell\" or \"Draw a card\" plus \"You gain 4 life\", which pays for its own 5/5 Hero; can reanimate a MV≤2 creature",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Azorius Charm": {
    "group": "Strong",
-   "text": "Instant MV2: tuck an attacker/blocker on top of its library, or draw, or team lifelink; the lifelink mode turns a Hero swing into life fuel (r2, r4, r5, r9)",
+   "text": "Instant MV2: tuck an attacker/blocker on top of its library, or draw, or team lifelink; the lifelink mode turns a Hero swing into life fuel",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Detention Sphere": {
    "group": "Strong",
-   "text": "Exiles any nonland permanent, and every token sharing its name; MV3 noncreature (r1, r4, r9); sorcery speed only",
+   "text": "Exiles any nonland permanent, and every token sharing its name; MV3 noncreature; sorcery speed only",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Pull of the Mist Moon": {
    "group": "Strong",
-   "text": "O-ring enchantment, \"exile target nonland permanent\"; the kicker perpetually grants a second O-ring to a card in hand (r1, r4, r9)",
+   "text": "O-ring enchantment, \"exile target nonland permanent\"; the kicker perpetually grants a second O-ring to a card in hand",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Biorganic Carapace": {
    "group": "Engine",
-   "text": "Equipment, auto-attaches; draws \"a card for each modified creature\" and every Hero token arrives carrying counters, so they are all modified (r1, r6)",
+   "text": "Equipment, auto-attaches; draws \"a card for each modified creature\" and every Hero token arrives carrying counters, so they are all modified",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Metropolis Angel": {
    "group": "Engine",
-   "text": "\"Whenever you attack with one or more creatures with counters on them, draw a card\": every Hero token has counters, so it draws each combat (r6)",
+   "text": "\"Whenever you attack with one or more creatures with counters on them, draw a card\": every Hero token has counters, so it draws each combat",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Spider-Woman, Secret Agent": {
-   "group": "Strong",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Coerced to Kill (itself cut later for The Circle of Loyalty). Flash Hero that locks a creature for as long as you control her; instant-speed interaction and the tap enabler for Hylda/Sharae, none of which the deck runs now.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Twining Twins // Swift Spiral": {
-   "group": "Strong",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 (Aura lean) for Danitha Capashen. Adventure Swift Spiral is an MV 2 instant, a noncreature cast on either turn; it blinks a nontoken creature to save it, then a 4-MV flier.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Heliod, the Radiant Dawn // Heliod, the Warped Eclipse": {
    "group": "Engine",
-   "text": "Back face: \"You may cast spells as though they had flash\", so EVERY noncreature spell can trigger the commander on the opponent's turn (r2); {U/P} costs 2 life (r5)",
+   "text": "Back face: \"You may cast spells as though they had flash\", so EVERY noncreature spell can trigger the commander on the opponent's turn; {U/P} costs 2 life",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Sorin of House Markov // Sorin, Ravenous Neonate": {
    "group": "Engine",
-   "text": "Extort on \"Whenever you cast a spell\" drains 1 per spell, which refills the life the commander spends (r5); lifelink plus the commander flips him; −1 burns",
+   "text": "Extort on \"Whenever you cast a spell\" drains 1 per spell, which refills the life the commander spends; lifelink plus the commander flips him; −1 burns",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Shaile, Dean of Radiance // Embrose, Dean of Shadow": {
-   "group": "Engine",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Scriv, the Obligator. Shaile counters every creature that entered this turn, the Hero token included; Embrose pings and draws when a countered creature dies.",
    "graded_at": {
-    "98": "682d3adeb2cc"
+    "98": "ccc744ecd063"
    }
   },
   "Cid, Timeless Artificer": {
    "group": "Engine",
-   "text": "\"Artifact creatures and Heroes you control get +1/+1 for each Artificer\", an anthem for every Hero token (r6); any number of copies are legal; cycling",
+   "text": "\"Artifact creatures and Heroes you control get +1/+1 for each Artificer\", an anthem for every Hero token; any number of copies are legal; cycling",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Aven Wind Guide": {
    "group": "Engine",
-   "text": "\"Creature tokens you control have flying and vigilance\": every Hero token becomes an evasive attacker that can still block (r6)",
+   "text": "\"Creature tokens you control have flying and vigilance\": every Hero token becomes an evasive attacker that can still block",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Denzilore Fatehold": {
    "group": "Engine",
-   "text": "Flash flier; \"Whenever you scry or surveil, put a +1/+1 counter on each creature\" grows the Hero tokens (r6), but the scry count in this part is thin (Runic Shot kicker, Niko Shards)",
+   "text": "Flash flier; \"Whenever you scry or surveil, put a +1/+1 counter on each creature\" grows the Hero tokens, but the scry count in this part is thin (Runic Shot kicker, Niko Shards)",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Gold-Forged Thopteryx": {
    "group": "Real",
-   "text": "2-mana flying lifelink (r5); \"Each legendary permanent you control has ward {2}\" protects the commander",
+   "text": "2-mana flying lifelink; \"Each legendary permanent you control has ward {2}\" protects the commander",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -1414,37 +1599,37 @@
   },
   "Faithful Mending": {
    "group": "Real",
-   "text": "Instant: \"gain 2 life, draw two, then discard two\", and flashback is a second noncreature cast later (r1, r2, r5); card-neutral filtering",
+   "text": "Instant: \"gain 2 life, draw two, then discard two\", and flashback is a second noncreature cast later; card-neutral filtering",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Runic Shot": {
    "group": "Real",
-   "text": "\"Destroy target tapped creature\": anything that attacked you last turn is still tapped on your turn; MV1 makes only a 2/2 (r4, r9)",
+   "text": "\"Destroy target tapped creature\": anything that attacked you last turn is still tapped on your turn; MV1 makes only a 2/2",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Protect the Negotiators": {
    "group": "Real",
-   "text": "Instant soft counter that taxes \"{1} for each creature you control\", and Hero tokens raise the tax; kicker adds a Soldier (r2, r6, r9)",
+   "text": "Instant soft counter that taxes \"{1} for each creature you control\", and Hero tokens raise the tax; kicker adds a Soldier",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Hindering Light": {
    "group": "Real",
-   "text": "Instant \"Counter target spell that targets you or a permanent you control. Draw a card.\" protects the commander and the token board (r2)",
+   "text": "Instant \"Counter target spell that targets you or a permanent you control. Draw a card.\" protects the commander and the token board",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Staggering Insight": {
    "group": "Real",
-   "text": "IN THE DECK 2026-11-09 (for History of Benalia). Lifelink and a card per hit on a countered Hero token.",
+   "text": "Lifelink and a card per hit on a countered Hero token.",
    "graded_at": {
-    "98": "4a65698e2c76"
+    "98": "ccc744ecd063"
    }
   },
   "Pearl Collector": {
@@ -1456,21 +1641,21 @@
   },
   "Benalish Sleeper": {
    "group": "Real",
-   "text": "Kicked: \"each player sacrifices a creature\", and a 1/1 Hero token is the cheap sacrifice, so it is a one-sided edict (r6, r9)",
+   "text": "Kicked: \"each player sacrifices a creature\", and a 1/1 Hero token is the cheap sacrifice, so it is a one-sided edict",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Rodolf Duskbringer": {
-   "group": "Strong",
-   "text": "IN 2026-11-09 for Revival // Revenge. Indestructible whenever you gain life (most turns here, doubled by Doctor Strange); the end step returns a creature with MV up to the life gained. 6 mana.",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2027-01-01 for Elspeth, Storm Slayer. Six mana, and no Hero when cast.",
    "graded_at": {
-    "98": "682d3adeb2cc"
+    "98": "fb1cef781f4b"
    }
   },
   "Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight": {
    "group": "Real",
-   "text": "Flying lifelink body (r5); Isilu gives \"nontoken\" creatures persist, so the Hero tokens get nothing; convoke only helps creature spells",
+   "text": "Flying lifelink body; Isilu gives \"nontoken\" creatures persist, so the Hero tokens get nothing; convoke only helps creature spells",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -1479,7 +1664,7 @@
    "group": "Real",
    "text": "Flash Hero; whenever a player draws their second card each turn, you draw. Pairs with the deck's draw (Azorius Charm, Teferi, Hero of Dominaria, Entity Tracker).",
    "graded_at": {
-    "98": "1ee304e41f98"
+    "98": "ccc744ecd063"
    }
   },
   "Malcator, Purity Overseer": {
@@ -1493,7 +1678,7 @@
    "group": "Real",
    "text": "Pays off tapping an opponent's creature ({1}: a 4/4, team counters or a card), and the deck now runs no tapper (Spider-Woman, Secret Agent was cut 2026-11-09, Sharae was never in). Out unless a tap package comes back.",
    "graded_at": {
-    "98": "682d3adeb2cc"
+    "98": "ccc744ecd063"
    }
   },
   "Sharae of Numbing Depths": {
@@ -1505,56 +1690,56 @@
   },
   "Niko, Light of Hope": {
    "group": "Real",
-   "text": "Two Shard enchantment tokens (scry 1, draw); the copy ability can't target tokens' value well. Shards feed Denzilore's scry (r6)",
+   "text": "Two Shard enchantment tokens (scry 1, draw); the copy ability can't target tokens' value well. Shards feed Denzilore's scry",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Narset Transcendent": {
    "group": "Strong",
-   "text": "RE-GRADED ★★ 2026-11-09. +1 takes a noncreature nonland card, a high hit rate in this deck; with Ichormoon Gauntlet she can instead 0: Proliferate. −2 rebound recasts an instant on your upkeep (a second G'raha trigger window). A fifth walker for the Gauntlet.",
+   "text": "+1 takes a noncreature nonland card, a high hit rate in this deck. −2 gives an instant rebound, so you recast it on your upkeep (a second G'raha trigger window).",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "fb1cef781f4b"
    }
   },
   "Invasion of Xerex // Vertex Paladin": {
    "group": "Situational",
-   "text": "A Battle is a noncreature cast (r1); the ETB bounce is tempo; it flips to a flier sized by \"the number of creatures you control\", which Hero tokens grow",
+   "text": "A Battle is a noncreature cast; the ETB bounce is tempo; it flips to a flier sized by \"the number of creatures you control\", which Hero tokens grow",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Errant and Giada": {
    "group": "Situational",
-   "text": "Flash flier; cast \"spells with flash or flying\" from the top, but instants do not have flash, so it does not reach the noncreature core (r3)",
+   "text": "Flash flier; cast \"spells with flash or flying\" from the top, but instants do not have flash, so it does not reach the noncreature core",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Superior Spider-Man": {
    "group": "Situational",
-   "text": "Hero clone of \"any creature card in a graveyard\" (either yard); value depends on what has died; creature slot (r3)",
+   "text": "Hero clone of \"any creature card in a graveyard\" (either yard); value depends on what has died; creature slot",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Symbiote Spider-Man": {
    "group": "Situational",
-   "text": "Hybrid Hero; combat-damage dig; Find New Host is an activation, not a cast, but it can put its abilities on a Hero token from the graveyard (r6)",
+   "text": "Hybrid Hero; combat-damage dig; Find New Host is an activation, not a cast, but it can put its abilities on a Hero token from the graveyard",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Senate Guildmage": {
    "group": "Situational",
-   "text": "\"{W},{T}: You gain 2 life\" repays an X=2 Hero every turn (r5) but costs mana and a tap; slow",
+   "text": "\"{W},{T}: You gain 2 life\" repays an X=2 Hero every turn but costs mana and a tap; slow",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Skycat Sovereign": {
    "group": "Situational",
-   "text": "Flier lord counts \"other creature you control with flying\"; it scales only with Aven Wind Guide making Hero tokens fly (r6)",
+   "text": "Flier lord counts \"other creature you control with flying\"; it scales only with Aven Wind Guide making Hero tokens fly",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -1568,14 +1753,14 @@
   },
   "Lavinia, Azorius Renegade": {
    "group": "Situational",
-   "text": "A hoser against cheated and free spells and the opponent's big noncreature spells; it does not restrict you; meta-dependent (r9)",
+   "text": "A hoser against cheated and free spells and the opponent's big noncreature spells; it does not restrict you; meta-dependent",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Kels, Fight Fixer": {
    "group": "Situational",
-   "text": "Draws \"whenever you sacrifice a creature\", and Hero tokens are fodder, but the sac outlet is only \"{1}, Sacrifice: indestructible\" (r6)",
+   "text": "Draws \"whenever you sacrifice a creature\", and Hero tokens are fodder, but the sac outlet is only \"{1}, Sacrifice: indestructible\"",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -1610,35 +1795,35 @@
   },
   "Taigam, Ojutai Master": {
    "group": "Situational",
-   "text": "Rebound needs \"Taigam attacked this turn\"; the rebound cast lands in YOUR upkeep, which spends that turn's once-each-turn trigger (r1, r2)",
+   "text": "Rebound needs \"Taigam attacked this turn\"; the rebound cast lands in YOUR upkeep, which spends that turn's once-each-turn trigger",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Black Widow, Double Agent": {
    "group": "Marginal",
-   "text": "Deathtouch Hero; \"attacks alone\" grants first strike plus menace, which works against a go-wide Hero-token board (r6)",
+   "text": "Deathtouch Hero; \"attacks alone\" grants first strike plus menace, which works against a go-wide Hero-token board",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Captain America, Living Legend": {
    "group": "Marginal",
-   "text": "Untaps creatures first tapped \"during your turn\", a team-vigilance effect for Hero tokens; a soft effect on a creature slot (r3)",
+   "text": "Untaps creatures first tapped \"during your turn\", a team-vigilance effect for Hero tokens; a soft effect on a creature slot",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Brokers' Safeguard": {
    "group": "Marginal",
-   "text": "Instant MV2 noncreature (r2), but it blinks a creature to protect it, and a blinked Hero TOKEN is exiled and gone; nontoken creatures only",
+   "text": "Instant MV2 noncreature, but it blinks a creature to protect it, and a blinked Hero TOKEN is exiled and gone; nontoken creatures only",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Hallowed Respite": {
    "group": "Marginal",
-   "text": "A sorcery blink that kills your own Hero tokens and resets their counters; it only taps an opposing creature; flashback is a second cast (r1)",
+   "text": "A sorcery blink that kills your own Hero tokens and resets their counters; it only taps an opposing creature; flashback is a second cast",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -1659,7 +1844,7 @@
   },
   "Panicked Bystander // Cackling Culprit": {
    "group": "Marginal",
-   "text": "\"gain 1 life\" on each death; small lifegain fuel (r5) but a weak body",
+   "text": "\"gain 1 life\" on each death; small lifegain fuel but a weak body",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -1680,28 +1865,28 @@
   },
   "Ace Flockbringer": {
    "group": "Marginal",
-   "text": "Triggers on \"a creature spell without flying\", which pulls the deck toward creatures, the opposite of r3",
+   "text": "Triggers on \"a creature spell without flying\", which pulls the deck toward creatures, the opposite of this deck's plan",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Lo and Li, Royal Advisors": {
    "group": "Marginal",
-   "text": "Mill grows only Advisors (itself); blind mill is a clock, not interaction (G-62)",
+   "text": "Mill grows only Advisors (itself); blind mill is a clock, not interaction",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Teferi, Who Slows the Sunset": {
-   "group": "Strong",
-   "text": "CUT 2026-11-10 for Heliod, God of the Sun; now a #~ flex line. +1 taps/untaps and gains 2, −2 digs; a sixth walker for Ichormoon Gauntlet.",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2026-11-10 for Heliod, God of the Sun; now a flex line in the deck file. +1 taps/untaps and gains 2, −2 digs.",
    "graded_at": {
-    "98": "1ee304e41f98"
+    "98": "fb1cef781f4b"
    }
   },
   "War Machine, James Rhodes": {
    "group": "Situational",
-   "text": "Is a Hero but pays off nothing; \"Whenever War Machine attacks, tap up to one target creature\" is a fine evasive 4-drop, creature (r1 no bonus)",
+   "text": "Is a Hero but pays off nothing; \"Whenever War Machine attacks, tap up to one target creature\" is a fine evasive 4-drop, creature (no Hero when cast)",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -1715,21 +1900,21 @@
   },
   "Ezrim, Agency Chief": {
    "group": "Situational",
-   "text": "\"investigate twice\" = 2 Clues, and cracking them is not a cast; WWUU 5-drop creature, can gain lifelink by sacrificing an artifact (r5), off-engine",
+   "text": "\"investigate twice\" = 2 Clues, and cracking them is not a cast; WWUU 5-drop creature, can gain lifelink by sacrificing an artifact, off-engine",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Quintorius, Fate Splitter": {
    "group": "Engine",
-   "text": "6/6 Hero on cast (r1); \"0: Proliferate. You gain 3 life\" grows EVERY Hero token and refills life (r5/r6); −3 makes a token and puts a counter on each creature",
+   "text": "6/6 Hero on cast; \"0: Proliferate. You gain 3 life\" grows EVERY Hero token and refills life; −3 makes a token and puts a counter on each creature",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "SP//dr, Piloted by Peni": {
    "group": "Engine",
-   "text": "\"Whenever a modified creature you control deals combat damage … draw a card\": every Hero token carries counters, so they all count as modified (r6, density from the commander)",
+   "text": "\"Whenever a modified creature you control deals combat damage … draw a card\": every Hero token carries counters, so they all count as modified (density from the commander)",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -1743,21 +1928,21 @@
   },
   "Azor, the Lawbringer": {
    "group": "Situational",
-   "text": "The attack trigger pays {X}{W}{U}{U} for \"gain X life and draw X\" (r5), but it's a 6-MV creature that has to survive to attack; no help to the engine",
+   "text": "The attack trigger pays {X}{W}{U}{U} for \"gain X life and draw X\", but it's a 6-MV creature that has to survive to attack; no help to the engine",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Banish into Fable": {
    "group": "Strong",
-   "text": "RE-GRADED ★★ 2026-11-09. The deck now runs artifacts (Ichormoon Gauntlet, Staff of Compleation, Biorganic Carapace) beside 25 enchantments, so a hand cast often copies twice: three instant-speed bounces and three 2/2 Knights. 6 mana; usually decline G'raha's 6-life payment.",
+   "text": "A hand cast copies for each of artifact and enchantment you control, often twice: three instant-speed bounces and three 2/2 Knights. 6 mana; usually decline G'raha's 6-life payment.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "fb1cef781f4b"
    }
   },
   "Dovin, Architect of Law": {
    "group": "Real",
-   "text": "\"+1: You gain 2 life and draw a card\" is a life+card engine (r5); −1 taps a creature (tempo); 6 MV makes the Hero cost 6 life (r4)",
+   "text": "\"+1: You gain 2 life and draw a card\" is a life+card engine; −1 taps a creature (tempo); 6 MV makes the Hero cost 6 life",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -1778,35 +1963,35 @@
   },
   "Invasion of New Phyrexia // Teferi Akosa of Zhalfir": {
    "group": "Engine",
-   "text": "\"create X 2/2 … Knight tokens\": the stack MV is X+2, so X=3 gives 3 Knights + a 6/6 Hero (r4/r6), go-wide; flips into a PW",
+   "text": "\"create X 2/2 … Knight tokens\": the stack MV is X+2, so X=3 gives 3 Knights + a 6/6 Hero, go-wide; flips into a PW",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Sphinx's Revelation": {
    "group": "Strong",
-   "text": "Instant, so cast it at the opponent's end step for a second token (r2); \"You gain X life\" refunds most of the X+3 payment (r5); card draw too",
+   "text": "Instant, so cast it at the opponent's end step for a second token; \"You gain X life\" refunds most of the X+3 payment; card draw too",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Abigale, Eloquent First-Year": {
-   "group": "Engine",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Archon of the Wild Rose. A 2-drop lifelink body whose ETB gives a Hero token flying, first strike and lifelink counters at no loss.",
    "graded_at": {
-    "98": "682d3adeb2cc"
+    "98": "fb1cef781f4b"
    }
   },
   "Ayli, Eternal Pilgrim": {
    "group": "Engine",
-   "text": "\"Sacrifice another creature: You gain life equal to … toughness\": a spent X+1 Hero refunds the payment (r5); exile mode needs 35 life in Brawl",
+   "text": "\"Sacrifice another creature: You gain life equal to … toughness\": a spent X+1 Hero refunds the payment; exile mode needs 35 life in Brawl",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Arvad, Weatherlight Smuggler": {
    "group": "Real",
-   "text": "2-drop deathtouch+lifelink (r5); the perpetual growth needs deaths (sac outlets in this part)",
+   "text": "2-drop deathtouch+lifelink; the perpetual growth needs deaths (sac outlets in this part)",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -1819,10 +2004,10 @@
    }
   },
   "Consecrate // Consume": {
-   "group": "Strong",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Mondrak, Glory Dominus. Consecrate is an instant graveyard exile plus a card; Consume is a sorcery edict on their biggest creature.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Dark Leo & Shredder": {
@@ -1834,16 +2019,16 @@
   },
   "Cruel Celebrant": {
    "group": "Situational",
-   "text": "Drain 1 on each death (r5): only as good as the sac-outlet count",
+   "text": "Drain 1 on each death: only as good as the sac-outlet count",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Despark": {
-   "group": "Situational",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Entity Tracker: instant exile limited to MV 4+. Interaction is now 15; Void Rend comes back first.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "ccc744ecd063"
    }
   },
   "Edgar, Ancient Bloodlord": {
@@ -1855,14 +2040,14 @@
   },
   "Elas il-Kor, Sadistic Pilgrim": {
    "group": "Engine",
-   "text": "\"Whenever another creature you control enters, you gain 1 life\": every Hero token refunds 1 (r5); drain on death",
+   "text": "\"Whenever another creature you control enters, you gain 1 life\": every Hero token refunds 1; drain on death",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Feast of the Victorious Dead": {
    "group": "Situational",
-   "text": "Noncreature MV 2 → 3/3 (r1); the end-step gain + counters needs a death that turn (r6)",
+   "text": "Noncreature MV 2 → 3/3; the end-step gain + counters needs a death that turn",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -1875,10 +2060,10 @@
    }
   },
   "Fracture": {
-   "group": "Strong",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Staff of Compleation. Instant: destroy an artifact, enchantment or planeswalker (no creatures); a 3/3 Hero on the opponent's turn.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "fb1cef781f4b"
    }
   },
   "Frodo, Adventurous Hobbit": {
@@ -1897,7 +2082,7 @@
   },
   "Golden Sidekick": {
    "group": "Situational",
-   "text": "Flying lifelink 2-drop (r5); the perpetual pump only reaches creature cards in hand, and this deck is spell-heavy",
+   "text": "Flying lifelink 2-drop; the perpetual pump only reaches creature cards in hand, and this deck is spell-heavy",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -1911,44 +2096,44 @@
   },
   "Head of the Class": {
    "group": "Situational",
-   "text": "Spells that target a creature \"cost {W}{B} less\": a cost cut keeps the MV, so the token is unchanged (r4); Repartee grows it",
+   "text": "Spells that target a creature \"cost {W}{B} less\": a cost cut keeps the MV, so the token is unchanged; Repartee grows it",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Humiliate": {
    "group": "Real",
-   "text": "Sorcery hand attack + \"+1/+1 counter on a creature you control\" (on a Hero, r6); MV 2 → 3/3",
+   "text": "Sorcery hand attack + \"+1/+1 counter on a creature you control\" (on a Hero); MV 2 → 3/3",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Invasion of New Capenna // Holy Frazzle-Cannon": {
    "group": "Engine",
-   "text": "Battle removal (sacrifice a spent Hero) (r9); back-face equip puts a counter on \"each other creature … that shares a creature type\": every Hero token (r6)",
+   "text": "Battle removal (sacrifice a spent Hero); back-face equip puts a counter on \"each other creature … that shares a creature type\": every Hero token",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Killian, Ink Duelist": {
    "group": "Strong",
-   "text": "IN 2026-11-09 for Glasswing Grace. Every spell that targets a creature costs {2} less (13 Enchant-creature Auras and the creature removal), stacking with Danitha Capashen. MV is unchanged, so G'raha's Hero size and Eriette, the Beguiler's steal cap stay the same. A lifelink menace 2-drop.",
+   "text": "Every spell that targets a creature costs {2} less (13 Enchant-creature Auras and the creature removal), stacking with Danitha Capashen. MV is unchanged, so G'raha's Hero size and Eriette, the Beguiler's steal cap stay the same. A lifelink menace 2-drop.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Rite of Oblivion": {
    "group": "Strong",
-   "text": "\"sacrifice a nonland permanent\" (a spent 1/1 Hero) to exile any nonland permanent; Flashback is a second CAST → second trigger (r1/r9)",
+   "text": "\"sacrifice a nonland permanent\" (a spent 1/1 Hero) to exile any nonland permanent; Flashback is a second CAST → second trigger",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Revival // Revenge": {
-   "group": "Strong",
-   "text": "CUT 2026-11-09 for Rodolf Duskbringer. Revenge (MV 6) doubles your life total, the biggest refill; Revival (MV 2) reanimates MV 3 or less. Rodolf's end-step return covers the reanimation half.",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2026-11-09 for Rodolf Duskbringer, who has since left too. Revenge (MV 6) doubles your life total, the biggest refill; Revival (MV 2) reanimates MV 3 or less.",
    "graded_at": {
-    "98": "682d3adeb2cc"
+    "98": "fb1cef781f4b"
    }
   },
   "Sandbender Scavengers": {
@@ -1960,16 +2145,16 @@
   },
   "Syr Vondam, Sunstar Exemplar": {
    "group": "Situational",
-   "text": "Counter + gain 1 on each death/exile (r5/r6); at 4+ power its death destroys a nonland permanent",
+   "text": "Counter + gain 1 on each death/exile; at 4+ power its death destroys a nonland permanent",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Anguished Unmaking": {
    "group": "Strong",
-   "text": "Instant \"Exile target nonland permanent\", MV 3 → 4/4 Hero on either turn (r2/r4/r9); the 3 life is the only cost",
+   "text": "Instant \"Exile target nonland permanent\", MV 3 → 4/4 Hero on either turn; the 3 life is the only cost",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Athreos, God of Passage": {
@@ -1981,35 +2166,35 @@
   },
   "Gift of Orzhova": {
    "group": "Real",
-   "text": "Aura MV 3 → 4/4 Hero (r1), then \"flying and lifelink\" on that Hero turns it into a life engine (r5/r6); aura risk",
+   "text": "Aura MV 3 → 4/4 Hero, then \"flying and lifelink\" on that Hero turns it into a life engine; aura risk",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Hardened Tactician": {
    "group": "Engine",
-   "text": "\"{1}, Sacrifice a token: Draw a card\": a spent Hero token becomes a card (r6)",
+   "text": "\"{1}, Sacrifice a token: Draw a card\": a spent Hero token becomes a card",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Indulging Patrician": {
    "group": "Real",
-   "text": "Flying lifelink; \"if you gained 3 or more life this turn, each opponent loses 3\": G'raha's lifelink helps hit it (r5)",
+   "text": "Flying lifelink; \"if you gained 3 or more life this turn, each opponent loses 3\": G'raha's lifelink helps hit it",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Kambal, Consul of Allocation": {
    "group": "Situational",
-   "text": "Taxes the OPPONENT's noncreature spells (drain 2) (r5); a matchup card, not engine",
+   "text": "Taxes the OPPONENT's noncreature spells (drain 2); a matchup card, not engine",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Kambal, Profiteering Mayor": {
    "group": "Engine",
-   "text": "\"Whenever one or more tokens you control enter, each opponent loses 1 life and you gain 1\": fires off each Hero (r5/r6); copies their tokens",
+   "text": "\"Whenever one or more tokens you control enter, each opponent loses 1 life and you gain 1\": fires off each Hero; copies their tokens",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2023,23 +2208,23 @@
   },
   "Kaya, Geist Hunter": {
    "group": "Engine",
-   "text": "PW → 4/4 Hero; \"+1: … +1/+1 counter on up to one target creature token\" (r6); \"−2: … twice that many … tokens\" doubles the next Hero",
+   "text": "PW → 4/4 Hero; \"+1: … +1/+1 counter on up to one target creature token\"; \"−2: … twice that many … tokens\" doubles the next Hero",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Kunoros, Hound of Athreos": {
    "group": "Situational",
    "text": "Vigilance/menace/lifelink body, but 'can't cast spells from graveyards' turns off your own Rite of Oblivion flashback. With Revival // Revenge cut, Rite is the one graveyard cast it blocks.",
    "graded_at": {
-    "98": "682d3adeb2cc"
+    "98": "ccc744ecd063"
    }
   },
   "Mortify": {
-   "group": "Strong",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Ichormoon Gauntlet (removal was the surplus). Instant: destroy a creature or enchantment; a 4/4 Hero on either turn.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "fb1cef781f4b"
    }
   },
   "Nalia de'Arnise": {
@@ -2051,7 +2236,7 @@
   },
   "Ruthless Lawbringer": {
    "group": "Real",
-   "text": "\"sacrifice another creature. When you do, destroy target nonland permanent\": a spent Hero buys removal (r9)",
+   "text": "\"sacrifice another creature. When you do, destroy target nonland permanent\": a spent Hero buys removal",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2079,7 +2264,7 @@
   },
   "Tymna the Weaver": {
    "group": "Real",
-   "text": "Lifelink; \"pay X life … draw X cards\" at most 1 per turn in 1v1, and Hero tokens connecting enable it (r5)",
+   "text": "Lifelink; \"pay X life … draw X cards\" at most 1 per turn in 1v1, and Hero tokens connecting enable it",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2088,147 +2273,147 @@
    "group": "Real",
    "text": "Makes Knights and destroys a creature with power X or less by tapping X Knights. The Circle of Loyalty and Mondrak (both in since 2026-11-09) now supply Knights, so she is live, but a third slot for the Knight sideline is a stretch.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Baron Bertram Graywater": {
    "group": "Real",
-   "text": "A lifelink 1/1 Vampire once a turn when tokens enter, and {1}{B}, sacrifice: draw. PROPOSED CUT 2026-11-09 for Rampage of the Valkyries.",
+   "text": "A lifelink 1/1 Vampire once a turn when tokens enter, and {1}{B}, sacrifice: draw. Kept on your call.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "ccc744ecd063"
    }
   },
   "Barrensteppe Siege": {
    "group": "Engine",
-   "text": "Abzan \"+1/+1 counter on each creature you control\" every end step grows every Hero token (r6); Mardu edict if tokens trade; MV4 sweet spot (r4)",
+   "text": "Abzan \"+1/+1 counter on each creature you control\" every end step grows every Hero token; Mardu edict if tokens trade; MV4 sweet spot",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Drana and Linvala": {
    "group": "Strong",
-   "text": "IN 2026-11-10 for Sentinel's Mark (owner's pick). 3/3 flying vigilance that shuts off their creatures' activated abilities and lets you use them.",
+   "text": "A 3/4 flying vigilance that shuts off their creatures' activated abilities and lets you use them. Your pick.",
    "graded_at": {
-    "98": "b52595e76e84"
+    "98": "ccc744ecd063"
    }
   },
   "Elenda, the Dusk Rose": {
    "group": "Real",
-   "text": "Lifelink (r5) and \"whenever another creature dies, +1/+1 counter\" — chump-blocking Heroes grow her; death leaves lifelink tokens",
+   "text": "Lifelink and \"whenever another creature dies, +1/+1 counter\" — chump-blocking Heroes grow her; death leaves lifelink tokens",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Elenda, Saint of Dusk": {
    "group": "Situational",
-   "text": "Bonus needs \"life total greater than your starting life total\" — fights the X-life payments the deck makes every turn (r5); lifelink only",
+   "text": "Bonus needs \"life total greater than your starting life total\" — fights the X-life payments the deck makes every turn; lifelink only",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Ondu Knotmaster // Throw a Line": {
-   "group": "Engine",
-   "text": "CUT 2026-11-09 (Aura lean) for Light-Paws. Throw a Line is a MV2 sorcery cast = trigger (r1,r4) distributing counters; later a lifelinker that grows when a modified (countered) Hero dies (r6)",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2026-11-09 (Aura lean) for Light-Paws. Throw a Line is a MV2 sorcery cast = trigger distributing counters; later a lifelinker that grows when a modified (countered) Hero dies",
    "graded_at": {
-    "98": "4a65698e2c76"
+    "98": "ccc744ecd063"
    }
   },
   "Seething Skitter-Priest": {
    "group": "Marginal",
-   "text": "Mite-on-death grant is perpetual only to creatures present/in hand at ETB, so future Hero tokens miss it; toxic 1 off-plan; creature (r1)",
+   "text": "Mite-on-death grant is perpetual only to creatures present/in hand at ETB, so future Hero tokens miss it; toxic 1 off-plan; creature",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Splinter, Radical Rat": {
    "group": "Marginal",
-   "text": "Doubles triggers of NINJA creatures only; the deck has no Ninjas and Heroes aren't Ninjas (r6 count = 0)",
+   "text": "Doubles triggers of NINJA creatures only; the deck has no Ninjas and Heroes aren't Ninjas (0 here)",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Diviner of Fates": {
    "group": "Situational",
-   "text": "ETB connive + \"seek a card that shares a type\" once per turn on discard; filter body, no engine tie, creature (r1)",
+   "text": "ETB connive + \"seek a card that shares a type\" once per turn on discard; filter body, no engine tie, creature",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Nimble Larcenist": {
    "group": "Real",
-   "text": "3-MV flyer whose ETB exiles an artifact/instant/sorcery from their hand — proactive disruption (r9), creature so no trigger",
+   "text": "3-MV flyer whose ETB exiles an artifact/instant/sorcery from their hand — proactive disruption, creature so no trigger",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Void Rend": {
-   "group": "Strong",
-   "text": "CUT 2026-11-09 for Eriette, the Beguiler. Uncounterable instant that destroys any nonland permanent. Interaction is 15 now (A needs 12), so this is the first removal back.",
+   "group": "Removal and counters",
+   "text": "An uncounterable instant that destroys any nonland permanent, and a 4/4 Hero on either turn. The first removal to add if you want more; removal isn't the deck's shortage now.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "ccc744ecd063"
    }
   },
   "Alela, Artful Provocateur": {
    "group": "Engine",
-   "text": "Flying deathtouch lifelink (r5); \"cast an artifact or enchantment spell → 1/1 flyer\" doubles bodies with G'raha on every enchantment (r1,r6)",
+   "text": "Flying deathtouch lifelink; \"cast an artifact or enchantment spell → 1/1 flyer\" doubles bodies with G'raha on every enchantment",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Eriette, the Beguiler": {
    "group": "Engine",
-   "text": "IN 2026-11-09 for Void Rend. Any 'Enchant creature' Aura cast on an opponent's creature of equal or lower MV steals it for as long as the Aura stays: 12 of the 15 Auras (the 9 pump Auras become Control Magic plus the pump). Each is still an enchantment cast for G'raha, Sigil and Entity Tracker. Scriv's Contract (MV 0) steals a token.",
+   "text": "Any 'Enchant creature' Aura cast on an opponent's creature of equal or lower MV steals it for as long as the Aura stays: 12 of the 15 Auras (the 9 pump Auras become Control Magic plus the pump). Each is still an enchantment cast for G'raha, Sigil and Entity Tracker. Scriv's Contract (MV 0) steals a token.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "ccc744ecd063"
    }
   },
   "Queza, Augur of Agonies": {
    "group": "Real",
-   "text": "\"Whenever you draw a card… lose 1, you gain 1\" — steady life refill (r5); pairs with Ephara/Y'shtola draws; creature",
+   "text": "\"Whenever you draw a card… lose 1, you gain 1\" — steady life refill; pairs with Ephara/Y'shtola draws; creature",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Y'shtola, Night's Blessed": {
    "group": "Engine",
-   "text": "\"Noncreature spell MV 3+ → 2 damage, gain 2\" refunds the X life (r5); paying X≥4 life to G'raha self-triggers her end-step draw (r4)",
+   "text": "\"Noncreature spell MV 3+ → 2 damage, gain 2\" refunds the X life; paying X≥4 life to G'raha self-triggers her end-step draw",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Chromium, the Mutable": {
    "group": "Marginal",
-   "text": "Flash uncounterable 7-drop flyer; no engine interaction and 7 MV creature crowds the curve (r1,r4)",
+   "text": "Flash uncounterable 7-drop flyer; no engine interaction and 7 MV creature crowds the curve",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Shattered Seraph": {
    "group": "Marginal",
-   "text": "{2} exile-from-hand fixing is an activation, not a cast; the later cast is a creature spell (r1); 3 life on ETB only",
+   "text": "{2} exile-from-hand fixing is an activation, not a cast; the later cast is a creature spell; 3 life on ETB only",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "The Ur-Sphinx": {
    "group": "Marginal",
-   "text": "9-MV creature with no Sphinx density; free casts of milled cards rarely land before the game is decided (r4)",
+   "text": "9-MV creature with no Sphinx density; free casts of milled cards rarely land before the game is decided",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Stormkeld Curator // Giant Secrets": {
-   "group": "Strong",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 (Aura lean) for Eriette of the Charmed Apple. Giant Secrets is an instant {X}{U}{U} that conjures X cards (X=2 makes a 5/5 Hero on their turn); the Curator puts Auras from hand or graveyard onto itself, not onto their creatures, so Eriette, the Beguiler adds nothing.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "ccc744ecd063"
    }
   },
   "Lawmage's Binding": {
    "group": "Strong",
-   "text": "FLASH aura \"can't attack or block, abilities can't be activated\" — instant-speed removal that triggers on their turn (r2,r9)",
+   "text": "FLASH aura \"can't attack or block, abilities can't be activated\" — instant-speed removal that triggers on their turn",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Eagle's Rescue": {
@@ -2240,70 +2425,70 @@
   },
   "Dance of the Manse": {
    "group": "Real",
-   "text": "X counts on the stack: MV X+2 sizes the Hero (r4); returns non-Aura enchantments ≤X — good if the 99 is enchantment-dense",
+   "text": "X counts on the stack: MV X+2 sizes the Hero; returns non-Aura enchantments ≤X — good if the 99 is enchantment-dense",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Eriette of the Charmed Apple": {
    "group": "Strong",
-   "text": "IN THE DECK 2026-11-09 (for Stormkeld Curator). End-step drain equal to Auras you control, removal Auras on their creatures included.",
+   "text": "End-step drain equal to Auras you control, removal Auras on their creatures included.",
    "graded_at": {
-    "98": "4a65698e2c76"
+    "98": "ccc744ecd063"
    }
   },
   "Killian, Decisive Mentor": {
    "group": "Strong",
-   "text": "IN 2026-11-09 for Danitha, Sword of Hope. Every Aura cast, Sigil, Hallowed Haunting or Scriv Contract that enters taps and goads an opposing creature; draws whenever creatures enchanted by your Auras attack, stolen ones included. A creature, so no G'raha trigger.",
+   "text": "Every Aura cast, Sigil, Hallowed Haunting or Scriv Contract that enters taps and goads an opposing creature; draws whenever creatures enchanted by your Auras attack, stolen ones included. A creature, so no G'raha trigger.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Glasswing Grace // Age-Graced Chapel": {
-   "group": "Real",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Killian, Ink Duelist. The one MV-5 steal Aura, and its back face is a tapped land.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Scriv, the Obligator": {
    "group": "Strong",
-   "text": "IN 2026-11-09. Each Contract (on enter and every attack) is an Aura you control: with Eriette of the Charmed Apple that creature can't attack you and her drain grows by 1, and with Eriette, the Beguiler a Contract (MV 0) on a token steals it, and the Contract then gives your stolen token +2/+0 when it attacks. Flying, deathtouch. Created, not cast: no Sram/Kor/Sigil.",
+   "text": "Each Contract (on enter and every attack) is an Aura you control: with Eriette of the Charmed Apple that creature can't attack you and her drain grows by 1, and with Eriette, the Beguiler a Contract (MV 0) on a token steals it, and the Contract then gives your stolen token +2/+0 when it attacks. Flying, deathtouch. Created, not cast: no Sram/Kor/Sigil.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "ccc744ecd063"
    }
   },
   "Rise to Glory": {
    "group": "Situational",
-   "text": "MV5 sorcery reanimating a creature and an Aura (r1); fine value but slow and graveyard-dependent; 5 life for the Hero (r4)",
+   "text": "MV5 sorcery reanimating a creature and an Aura; fine value but slow and graveyard-dependent; 5 life for the Hero",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Archnemesis": {
    "group": "Strong",
-   "text": "MV3 aura on opponent: each attack \"loses 2… you draw a card and gain 2 life\" — Hero attackers make it card + life every turn (r4,r5)",
+   "text": "MV3 aura on opponent: each attack \"loses 2… you draw a card and gain 2 life\" — Hero attackers make it card + life every turn",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Coerced to Kill": {
-   "group": "Strong",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for The Circle of Loyalty. MV-5 Aura that steals a creature alone; Eriette, the Beguiler makes 12 other Auras steals.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Zur, Eternal Schemer": {
    "group": "Strong",
-   "text": "RE-GRADED ★★ 2026-11-09. {1}{W}: a non-Aura enchantment becomes a creature with P/T equal to its MV, permanently, and then has deathtouch, lifelink and hexproof: Sigil 5/5, Leyline, Hallowed Haunting and Barrensteppe Siege 4/4s, all life fuel. Both Heliods, Ephara and Heliod, God of the Sun's Cleric tokens get the same keywords. Don't animate Detention Sphere or Pull of the Mist Moon. A 3-drop flier; best for Baron if a slot opens.",
+   "text": "{1}{W}: a non-Aura enchantment becomes a creature with P/T equal to its MV, permanently, and then has deathtouch, lifelink and hexproof: Sigil 5/5, Leyline, Hallowed Haunting and Barrensteppe Siege 4/4s, all life fuel. Both Heliods, Ephara and Heliod, God of the Sun's Cleric tokens get the same keywords. Don't animate Detention Sphere or Pull of the Mist Moon. A 3-drop flier; best for Baron if a slot opens.",
    "graded_at": {
-    "98": "1ee304e41f98"
+    "98": "ccc744ecd063"
    }
   },
   "Tameshi, Reality Architect": {
    "group": "Situational",
-   "text": "Sorcery activation returns artifact/enchantment ≤X by bouncing a land — slow recursion, not a cast (r1)",
+   "text": "Sorcery activation returns artifact/enchantment ≤X by bouncing a land — slow recursion, not a cast",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2324,14 +2509,14 @@
   },
   "Ephara, God of the Polis": {
    "group": "Engine",
-   "text": "\"Each upkeep, if another creature entered under your control last turn, draw\" — a Hero on each turn (r2) = a card on BOTH upkeeps; indestructible",
+   "text": "\"Each upkeep, if another creature entered under your control last turn, draw\" — a Hero on each turn = a card on BOTH upkeeps; indestructible",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Knights' Charge": {
    "group": "Marginal",
-   "text": "Drain only \"whenever a Knight attacks\" — only Paladin's Arms makes Knights here (r6 count ≈ 1); MV3 trigger is its only value",
+   "text": "Drain only \"whenever a Knight attacks\" — only Paladin's Arms makes Knights here (about 1 here); MV3 trigger is its only value",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2344,17 +2529,17 @@
    }
   },
   "Dramatic Finale": {
-   "group": "Engine",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Hallowed Haunting. Creature tokens get +1/+1 (an anthem for every Hero) and a 2/1 flier on nontoken death; Haunting's flying/vigilance at seven enchantments replaces the anthem.",
    "graded_at": {
-    "98": "682d3adeb2cc"
+    "98": "ccc744ecd063"
    }
   },
   "Firja's Retribution": {
    "group": "Strong",
-   "text": "MV4 Saga: 4/4 flyer, then a creature-kill tap ability (r9), then double strike — three chapters of value plus the trigger (r1,r4)",
+   "text": "MV4 Saga: 4/4 flyer, then a creature-kill tap ability, then double strike — three chapters of value plus the trigger",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Neva, Stalked by Nightmares": {
@@ -2365,22 +2550,22 @@
    }
   },
   "Invasion of Tolvada // The Broken Sky": {
-   "group": "Engine",
-   "text": "CUT 2026-11-09 (Aura lean) for Hope Against Hope. ETB reanimates any nonbattle permanent; flipped \"creature tokens get +1/+0 and have lifelink\" turns every Hero into fuel (r5,r6)",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2026-11-09 (Aura lean) for Hope Against Hope. ETB reanimates any nonbattle permanent; flipped \"creature tokens get +1/+0 and have lifelink\" turns every Hero into fuel",
    "graded_at": {
-    "98": "4a65698e2c76"
+    "98": "ccc744ecd063"
    }
   },
   "Naomi, Pillar of Order": {
    "group": "Real",
-   "text": "RE-GRADED ★ 2026-11-09. The artifact-and-enchantment condition is now nearly always met (Ichormoon Gauntlet, Staff of Compleation, Biorganic Carapace beside 25 enchantments): a 2/2 Samurai on entering and on each attack. A 5-mana creature, so no G'raha trigger.",
+   "text": "Needs both an artifact and an enchantment: a 2/2 Samurai on entering and on each attack. Artifacts are few now (Arcane Signet, Biorganic Carapace, The Circle of Loyalty). A 5-mana creature, so no G'raha trigger.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "fb1cef781f4b"
    }
   },
   "Athreos, Shroud-Veiled": {
    "group": "Situational",
-   "text": "Creature SPELL on the stack (no trigger, r1); coin-counter recursion is slow value; devotion 7 unlikely",
+   "text": "Creature SPELL on the stack (no trigger); coin-counter recursion is slow value; devotion 7 unlikely",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2394,14 +2579,14 @@
   },
   "Ethereal Absolution": {
    "group": "Real",
-   "text": "\"+1/+1 ours, -1/-1 theirs\" anthems every Hero and wipes opposing 1/1s (r6,r9); MV6 = 6 life for the Hero (r4)",
+   "text": "\"+1/+1 ours, -1/-1 theirs\" anthems every Hero and wipes opposing 1/1s; MV6 = 6 life for the Hero",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Rogue Class": {
    "group": "Situational",
-   "text": "MV2 cast trigger; levels are activations, not casts (r1); Hero attackers exile/play their cards — slow",
+   "text": "MV2 cast trigger; levels are activations, not casts; Hero attackers exile/play their cards — slow",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2415,63 +2600,63 @@
   },
   "Obscura Ascendancy": {
    "group": "Situational",
-   "text": "Needs spells at MV 1,2,3,4,5 in sequence for Spirits; MV3 cast trigger itself (r1); Spirit anthem doesn't hit Heroes (r6)",
+   "text": "Needs spells at MV 1,2,3,4,5 in sequence for Spirits; MV3 cast trigger itself; Spirit anthem doesn't hit Heroes",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Leyline of Hope": {
    "group": "Situational",
-   "text": "\"+1 per lifegain\" pads lifelink (r5); the +2/+2 needs 7 over starting life, which X-payments make rare; free on turn 0 skips the cast",
+   "text": "\"+1 per lifegain\" pads lifelink; the +2/+2 needs 7 over starting life, which X-payments make rare; free on turn 0 skips the cast",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Leyline of Anticipation": {
    "group": "Engine",
-   "text": "\"Cast spells as though they had flash\" — every noncreature spell can trigger on their turn, doubling tokens per round (r2)",
+   "text": "\"Cast spells as though they had flash\" — every noncreature spell can trigger on their turn, doubling tokens per round",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Leyline of Transformation": {
    "group": "Situational",
-   "text": "Choose Hero: every creature is a Hero for Captain America/Hero payoffs (r6) — value scales with Hero-payoff count, does nothing alone",
+   "text": "Choose Hero: every creature is a Hero for Captain America/Hero payoffs — value scales with Hero-payoff count, does nothing alone",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Black Panther, Most Dangerous": {
    "group": "Situational",
-   "text": "Hero; damage-reflection body; power-up {5}{W}{W} team pump is an activation, not a cast (r1)",
+   "text": "Hero; damage-reflection body; power-up {5}{W}{W} team pump is an activation, not a cast",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Captain America, Wings of Freedom": {
    "group": "Engine",
-   "text": "\"Each other Hero you control gets +X/+X\" (X = toughness 3) on attack — every G'raha token is a Hero (r6); flying, first strike, ward",
+   "text": "\"Each other Hero you control gets +X/+X\" (X = toughness 3) on attack — every G'raha token is a Hero; flying, first strike, ward",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Hawkeye, Bowslinger": {
    "group": "Real",
-   "text": "Hero; \"cast a spell that targets a creature\" → counter + scry — auras and removal fire it (r6)",
+   "text": "Hero; \"cast a spell that targets a creature\" → counter + scry — auras and removal fire it",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Quake, Agent of S.H.I.E.L.D.": {
-   "group": "Engine",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 (Aura lean) for Danitha, Sword of Hope (since cut too). Hero; whenever you cast a noncreature spell, tap target creature or land, with no once-per-turn cap: tempo off every spell.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Paladin's Arms": {
    "group": "Real",
-   "text": "MV3 cast = G'raha Hero + Job-select Hero (two bodies, r1,r6); +2/+1 ward 1; equip {4} is clunky",
+   "text": "MV3 cast = G'raha Hero + Job-select Hero (two bodies); +2/+1 ward 1; equip {4} is clunky",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2485,7 +2670,7 @@
   },
   "Mockingbird, Ace Agent": {
    "group": "Situational",
-   "text": "Hero, double strike; counters only on spells targeting her — needs own-targeting auras; creature (r1)",
+   "text": "Hero, double strike; counters only on spells targeting her — needs own-targeting auras; creature",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2499,56 +2684,56 @@
   },
   "White Widow, Free Agent": {
    "group": "Real",
-   "text": "Hero; ETB +1/+1 counters on two creatures (r6) or regrow an artifact/enchantment card — flexible value",
+   "text": "Hero; ETB +1/+1 counters on two creatures or regrow an artifact/enchantment card — flexible value",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Captain America, Steve Rogers": {
    "group": "Situational",
-   "text": "Lifelink (r5) and \"+1/+1 counter on another target creature\" on attack grows a Hero token (r6); a 5-drop creature that adds no trigger (r1).",
+   "text": "Lifelink and \"+1/+1 counter on another target creature\" on attack grows a Hero token; a 5-drop creature that adds no trigger.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Doctor Strange, Surgeon": {
    "group": "Strong",
-   "text": "\"If you would gain life, you gain twice that much\": doubles G'raha's lifelink and every drain (r5). Reaching 35 life gives \"+2/+2 and vigilance\" to a go-wide Hero board (r6).",
+   "text": "Doubles your life gain, and at 35 life gives the team +2/+2. You spend life on G'raha, so that's rare. Kept on your call 2027-01-01.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "fb1cef781f4b"
    }
   },
   "Doctor Spectrum": {
    "group": "Real",
-   "text": "The ETB \"+1/+1 counter on each other Hero you control\" scales with the commander's tokens (r6); the \"destroy target enchantment\" mode is a flexible answer (r9).",
+   "text": "The ETB \"+1/+1 counter on each other Hero you control\" scales with the commander's tokens; the \"destroy target enchantment\" mode is a flexible answer.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Photon, Lady of Light": {
    "group": "Marginal",
-   "text": "Fights the engine: \"exile … then return that card\" kills a Hero TOKEN outright, and blinking a real creature wipes its counters (r6, G-42).",
+   "text": "Fights the engine: \"exile … then return that card\" kills a Hero TOKEN outright, and blinking a real creature wipes its counters.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Wondrous Revival": {
    "group": "Situational",
-   "text": "\"Up to three target Hero creature CARDS\": tokens never reach the yard as cards, so it needs real Heroes (9 in this part). MV 6 means a 7/7 for 6 life (r4).",
+   "text": "\"Up to three target Hero creature CARDS\": tokens never reach the yard as cards, so it needs real Heroes (9 in this part). MV 6 means a 7/7 for 6 life.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Secret Identity": {
    "group": "Real",
-   "text": "1-mana instant that triggers on the opponent's turn (r2). Conceal gives hexproof and saves a pumped token from removal; Reveal makes a 3/4 flyer. Only a small body (r4).",
+   "text": "1-mana instant that triggers on the opponent's turn. Conceal gives hexproof and saves a pumped token from removal; Reveal makes a 3/4 flyer. Only a small body.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Wiccan, Rising Magician": {
    "group": "Real",
-   "text": "\"Whenever you cast a noncreature spell, exile another target nonland, nontoken permanent\" until end step: a blocker or blink every spell, with no once-per-turn cap (r1, r3).",
+   "text": "\"Whenever you cast a noncreature spell, exile another target nonland, nontoken permanent\" until end step: a blocker or blink every spell, with no once-per-turn cap.",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2562,16 +2747,16 @@
   },
   "Abigale, Poet Laureate // Heroic Stanza": {
    "group": "Situational",
-   "text": "Becomes prepared only on a \"creature spell\" cast (G'raha's tokens aren't cast). The copy of the sorcery half (+1/+1 counter, MV 2) does trigger r1, but the deck is noncreature-heavy (r3).",
+   "text": "Becomes prepared only on a \"creature spell\" cast (G'raha's tokens aren't cast). The copy of the sorcery half (+1/+1 counter, MV 2) does trigger G'raha, but the deck is noncreature-heavy.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Plaza of Heroes": {
    "group": "Real",
-   "text": "Its any-colour mana is spendable \"only to cast a legendary spell\" (the commander qualifies, r7), and \"{3},{T}, exile: hexproof and indestructible\" protects G'raha.",
+   "text": "Its any-colour mana is spendable \"only to cast a legendary spell\" (the commander qualifies), and \"{3},{T}, exile: hexproof and indestructible\" protects G'raha.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Slumbering Keepguard": {
@@ -2582,50 +2767,50 @@
    }
   },
   "Dragoon's Lance": {
-   "group": "Strong",
-   "text": "CUT 2026-11-09 (Aura lean) for Spectral Steel. Job select \"create a 1/1 colorless HERO token\": with the commander, one MV-2 spell makes two Hero bodies (r1, r4, r6). Flying on your turn.",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2026-11-09 (Aura lean) for Spectral Steel. Job select \"create a 1/1 colorless HERO token\": with the commander, one MV-2 spell makes two Hero bodies. Flying on your turn.",
    "graded_at": {
-    "98": "4a65698e2c76"
+    "98": "ccc744ecd063"
    }
   },
   "Danitha, Sword of Hope": {
-   "group": "Real",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Killian, Decisive Mentor. Draws once a turn when a spell targets YOUR creature, so the steal Auras never trigger her.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Fiendslayer Paladin": {
    "group": "Marginal",
-   "text": "First strike and lifelink is modest fuel (r5). Otherwise a vanilla 3-drop creature (r1).",
+   "text": "First strike and lifelink is modest fuel. Otherwise a vanilla 3-drop creature.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "History of Benalia": {
-   "group": "Strong",
+   "group": "Cut from an earlier version",
    "text": "MV-3 Saga (a noncreature enchantment cast for G'raha, Sigil and Entity Tracker): two 2/2 vigilance Knights, then Knights +2/+1. Proliferate now adds lore counters, so Flux Channeler or the Gauntlet's walkers can re-trigger chapter II. CUT 2026-11-09 (Aura lean) for Staggering Insight.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "ccc744ecd063"
    }
   },
   "Dion, Bahamut's Dominant // Bahamut, Warden of Light": {
    "group": "Situational",
-   "text": "ETB 2/2 Knight. The back face's \"+1/+1 counter on each other creature\" stacks on Heroes (r6) and Gigaflare is removal. The {4}{W}{W} transform is slow.",
+   "text": "ETB 2/2 Knight. The back face's \"+1/+1 counter on each other creature\" stacks on Heroes and Gigaflare is removal. The {4}{W}{W} transform is slow.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "The Circle of Loyalty": {
    "group": "Strong",
-   "text": "IN 2026-11-09 for Coerced to Kill. +1/+1 to every creature on a doubled token board, and a 2/2 Knight per legendary spell (24 here, G'raha recasts too), doubled by Mondrak; {3}{W},{T} makes more. A noncreature cast for G'raha (6 MV, usually decline the payment).",
+   "text": "+1/+1 to every creature on a doubled token board, and a 2/2 Knight per legendary spell (24 here, G'raha recasts too), doubled by Mondrak; {3}{W},{T} makes more. A noncreature cast for G'raha (6 MV, usually decline the payment).",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Voracious Vampire": {
    "group": "Out",
-   "text": "Its ETB pumps only \"target Vampire you control\"; there is no Vampire spine. A 2/2 menace creature with no trigger (r1).",
+   "text": "Its ETB pumps only \"target Vampire you control\"; there is no Vampire spine. A 2/2 menace creature with no trigger.",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2646,21 +2831,21 @@
   },
   "Arvad the Cursed": {
    "group": "Situational",
-   "text": "Deathtouch and lifelink (r5). \"Other legendary creatures +2/+2\" misses Hero tokens (not legendary) unless they carry Super-Soldier Serum.",
+   "text": "Deathtouch and lifelink. \"Other legendary creatures +2/+2\" misses Hero tokens (not legendary) unless they carry Super-Soldier Serum.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Squall, SeeD Mercenary": {
    "group": "Marginal",
-   "text": "\"Attacks alone … double strike\" works against a go-wide Hero board (r6). Recursion of a permanent with MV 3 or less is the upside.",
+   "text": "\"Attacks alone … double strike\" works against a go-wide Hero board. Recursion of a permanent with MV 3 or less is the upside.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Adeline, Resplendent Cathar": {
    "group": "Real",
-   "text": "\"Power equal to the number of creatures you control\" scales with the commander's tokens (r6), and it makes a 1/1 on each attack. A strong card, but no trigger (r1).",
+   "text": "\"Power equal to the number of creatures you control\" scales with the commander's tokens, and it makes a 1/1 on each attack. A strong card, but no trigger.",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2674,21 +2859,21 @@
   },
   "Captain America, Super-Soldier": {
    "group": "Strong",
-   "text": "\"You and other Heroes you control have hexproof\" while it keeps its shield: every commander token is a Hero (r6), and the life total is protected too (r5).",
+   "text": "\"You and other Heroes you control have hexproof\" while it keeps its shield: every commander token is a Hero, and the life total is protected too.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Captain America, Unbowed": {
    "group": "Real",
-   "text": "Flash, then \"Soldiers and Heroes you control gain indestructible\": an instant-speed wrath answer for a Hero-token board (r6, r9). It is a creature, so no trigger.",
+   "text": "Flash, then \"Soldiers and Heroes you control gain indestructible\": an instant-speed wrath answer for a Hero-token board. It is a creature, so no trigger.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Captain America, Skybound": {
    "group": "Situational",
-   "text": "Battalion \"+1/+1 counter on each attacking creature\" plus indestructible fits a wide Hero board (r6). A 5-drop with no trigger (r1).",
+   "text": "Battalion \"+1/+1 counter on each attacking creature\" plus indestructible fits a wide Hero board. A 5-drop with no trigger.",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2702,86 +2887,86 @@
   },
   "Champions of Tyr": {
    "group": "Marginal",
-   "text": "The one-time boon fires only on a \"creature spell\" cast. The deck wants noncreature density (r3).",
+   "text": "The one-time boon fires only on a \"creature spell\" cast. The deck wants noncreature density.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Lulu, Forgetful Hollyphant": {
    "group": "Marginal",
-   "text": "The one-time boon gives flying to a creature SPELL. Tokens aren't cast, so it misses the engine (r1, r3).",
+   "text": "The one-time boon gives flying to a creature SPELL. Tokens aren't cast, so it misses the engine.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Serra Redeemer": {
    "group": "Strong",
-   "text": "\"Another creature with power 2 or less enters → two +1/+1 counters\": a Hero token enters as a 1/1 before G'raha's counters, so every token gets +2 (r6). Same for the Lance token and Knights.",
+   "text": "\"Another creature with power 2 or less enters → two +1/+1 counters\": a Hero token enters as a 1/1 before G'raha's counters, so every token gets +2. Same for the Lance token and Knights.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Greater Auramancy": {
    "group": "Situational",
-   "text": "Shroud for enchantments and enchanted creatures protects the Aura pile. A cheap trigger (r4), but no effect on the board.",
+   "text": "Shroud for enchantments and enchanted creatures protects the Aura pile. A cheap trigger, but no effect on the board.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Kor Spiritdancer": {
    "group": "Engine",
-   "text": "IN THE DECK 2026-11-09 (Aura lean, for The Mighty Thor). Draws on every Aura cast; with Sram, two cards per Aura.",
+   "text": "Draws on every Aura cast; with Sram, two cards per Aura.",
    "graded_at": {
-    "98": "4a65698e2c76"
+    "98": "ccc744ecd063"
    }
   },
   "Light-Paws, Emperor's Voice": {
    "group": "Strong",
-   "text": "IN THE DECK 2026-11-09 (for Ondu Knotmaster). Each Aura cast puts another Aura of equal or lower MV onto her from the library.",
+   "text": "Each Aura cast puts another Aura of equal or lower MV onto her from the library.",
    "graded_at": {
-    "98": "4a65698e2c76"
+    "98": "ccc744ecd063"
    }
   },
   "Petrify": {
    "group": "Real",
-   "text": "MV-2 Aura removal, \"can't attack or block … activated abilities can't be activated\", plus a 3/3 Hero token (r1, r4, r9). Sorcery speed.",
+   "text": "MV-2 Aura removal, \"can't attack or block … activated abilities can't be activated\", plus a 3/3 Hero token. Sorcery speed.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Sheltered by Ghosts": {
    "group": "Strong",
-   "text": "O-Ring \"exile target nonland permanent\" (r9) plus \"lifelink and ward {2}\" on a Hero token (r5, r6), all at MV 2 (r4).",
+   "text": "O-Ring \"exile target nonland permanent\" plus \"lifelink and ward {2}\" on a Hero token, all at MV 2.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Sentinel's Mark": {
-   "group": "Real",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-10 for Drana and Linvala. Flash +1/+2 vigilance Aura (steals MV 2 or less with Eriette, the Beguiler); the weakest of the pump Auras.",
    "graded_at": {
-    "98": "b52595e76e84"
+    "98": "ccc744ecd063"
    }
   },
   "Skyblade's Boon": {
    "group": "Engine",
-   "text": "\"{2}{W}: Return to hand\", from the battlefield OR the graveyard: a repeatable MV-2 noncreature cast every turn, i.e. a 3/3 Hero each turn (r1, r3, r4).",
+   "text": "\"{2}{W}: Return to hand\", from the battlefield OR the graveyard: a repeatable MV-2 noncreature cast every turn, i.e. a 3/3 Hero each turn.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Spectral Steel": {
    "group": "Real",
-   "text": "IN THE DECK 2026-11-09 (for Dragoon's Lance). +2/+2 at MV 2 (steals MV 2 or less with Eriette, the Beguiler) and later buys back another Aura. PROPOSED CUT 2026-11-09 for Hateful Eidolon.",
+   "text": "+2/+2 at two mana, and it later buys back another Aura from the graveyard. Kept on your call.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "ccc744ecd063"
    }
   },
   "Sram, Senior Edificer": {
    "group": "Strong",
    "text": "\"Whenever you cast an Aura, Equipment, or Vehicle spell, draw a card\", with no per-turn cap: the card-advantage engine for this part's Aura/Equipment package.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Super-Soldier Serum": {
@@ -2800,7 +2985,7 @@
   },
   "Acclaimed Contender": {
    "group": "Marginal",
-   "text": "Its ETB digs for \"a Knight, Aura, Equipment, or legendary artifact\" but needs another Knight. A creature (r1).",
+   "text": "Its ETB digs for \"a Knight, Aura, Equipment, or legendary artifact\" but needs another Knight. A creature.",
    "graded_at": {
     "98": "de6571e8afda"
    }
@@ -2814,9 +2999,9 @@
   },
   "Danitha Capashen, Paragon": {
    "group": "Real",
-   "text": "IN THE DECK. Auras and Equipment cost {1} less; lifelink first strike vigilance. Kept on the owner's call 2026-11-09; stacks with Killian, Ink Duelist (an Aura up to {3} less).",
+   "text": "Auras and Equipment cost {1} less; lifelink first strike vigilance. Kept on the owner's call 2026-11-09; stacks with Killian, Ink Duelist (an Aura up to {3} less).",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Due Diligence": {
@@ -2828,51 +3013,51 @@
   },
   "Hope Against Hope": {
    "group": "Real",
-   "text": "IN THE DECK 2026-11-09 (for Invasion of Tolvada). +1/+1 per creature, and G'raha adds one each turn.",
+   "text": "+1/+1 for each creature you control on a board that makes one every turn, and a 4/4 Hero when cast. One of the better Auras in the simulation, so it stays.",
    "graded_at": {
-    "98": "4a65698e2c76"
+    "98": "ccc744ecd063"
    }
   },
   "Light of Promise": {
    "group": "Real",
-   "text": "\"Whenever you gain life, put that many +1/+1 counters\": on lifelinked G'raha, or with Doctor Strange doubling, every hit grows it (r5, r6).",
+   "text": "Whenever you gain life, that many +1/+1 counters go on the creature: best on G'raha himself. Cutting it cost a little in the simulation. Next in line to go, for Talisman of Hierarchy.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "One Last Job": {
    "group": "Situational",
-   "text": "Spree reanimation (creature, or Aura/Equipment attached). MV is 3 whatever modes you pay, so a 4/4 token (r4). Sorcery.",
+   "text": "Spree reanimation (creature, or Aura/Equipment attached). MV is 3 whatever modes you pay, so a 4/4 token. Sorcery.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Pearl-Ear, Imperial Advisor": {
    "group": "Strong",
-   "text": "Draws when \"an Aura spell targets a MODIFIED permanent\". Every Hero token carries counters and so counts as modified (r6). Lifelink (r5), plus Aura affinity.",
+   "text": "Draws when \"an Aura spell targets a MODIFIED permanent\". Every Hero token carries counters and so counts as modified. Lifelink, plus Aura affinity.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Nahiri's Binding": {
    "group": "Real",
-   "text": "Pacifism for a \"creature or planeswalker\" with activated abilities locked (r9), plus a 4/4 Hero (r1, r4). Sorcery speed.",
+   "text": "Pacifism for a \"creature or planeswalker\" with activated abilities locked, plus a 4/4 Hero. Sorcery speed.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Pariah": {
    "group": "Situational",
-   "text": "\"All damage that would be dealt to you is dealt to enchanted creature\": shields the life budget (r5). Best on an indestructible or large Hero token.",
+   "text": "\"All damage that would be dealt to you is dealt to enchanted creature\": shields the life budget. Best on an indestructible or large Hero token.",
    "graded_at": {
     "98": "de6571e8afda"
    }
   },
   "Angelic Destiny": {
    "group": "Real",
-   "text": "\"+4/+4, flying, first strike\", returns to hand when the creature dies so you can recast it for another trigger (r1). Makes the creature an Angel for Lyra.",
+   "text": "+4/+4, flying and first strike, and it returns to hand when the creature dies so you can recast it. One of the best finishers in the simulation.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Commanding Presence": {
@@ -2883,38 +3068,38 @@
    }
   },
   "Friendly Neighborhood": {
-   "group": "Real",
+   "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Mesmerizing Dose. Three 1/1 Citizens plus a Hero from one MV-4 enchantment; enchants a land, so it never steals.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Halvar, God of Battle // Sword of the Realms": {
    "group": "Strong",
-   "text": "Modal DFC: Sword (MV 2, noncreature) for the trigger and recursion (r1, r4), or Halvar for \"enchanted or equipped creatures have double strike\" on the Aura board.",
+   "text": "Modal DFC: Sword (MV 2, noncreature) for the trigger and recursion, or Halvar for \"enchanted or equipped creatures have double strike\" on the Aura board.",
    "graded_at": {
-    "98": "de6571e8afda"
+    "98": "ccc744ecd063"
    }
   },
   "Sigil of the Empty Throne": {
    "group": "Engine",
-   "text": "IN THE DECK 2026-11-09 (for Aerith Rescue Mission). A 4/4 flying Angel per enchantment spell; 23 enchantments, Sigil itself one.",
+   "text": "A 4/4 flying Angel per enchantment spell; 23 enchantments, Sigil itself one.",
    "graded_at": {
-    "98": "7b7a9fb3cc1b"
+    "98": "ccc744ecd063"
    }
   },
   "Archon of Sun's Grace": {
    "group": "Engine",
-   "text": "CRAFT (R). Constellation: a 2/2 lifelink flying Pegasus per enchantment entering, so every Aura is a body plus life fuel. Offered for Revival // Revenge (now cut for Rodolf) and left out by the owner 2026-11-09.",
+   "text": "A 2/2 lifelink flying Pegasus for each enchantment entering, so every Aura is a body plus life. Tested about as well as the fifth swap. You left it out on 2026-11-09; it's the first creature to add if you change your mind.",
    "graded_at": {
-    "98": "682d3adeb2cc"
+    "98": "ccc744ecd063"
    }
   },
   "Entity Tracker": {
    "group": "Strong",
-   "text": "IN THE DECK 2026-11-09 (for Despark). Flash; a card per enchantment that enters.",
+   "text": "Flash; a card per enchantment that enters.",
    "graded_at": {
-    "98": "7b7a9fb3cc1b"
+    "98": "ccc744ecd063"
    }
   },
   "Hateful Eidolon": {
@@ -2926,58 +3111,58 @@
   },
   "Hallowed Haunting": {
    "group": "Strong",
-   "text": "IN 2026-11-09 for Dramatic Finale. A Spirit per enchantment spell, sized by Spirit count; seven enchantments out gives the team flying and vigilance.",
+   "text": "A Spirit per enchantment spell, sized by Spirit count; seven enchantments out gives the team flying and vigilance.",
    "graded_at": {
-    "98": "682d3adeb2cc"
+    "98": "ccc744ecd063"
    }
   },
   "Archon of the Wild Rose": {
-   "group": "Strong",
-   "text": "IN 2026-11-09 for Abigale. Your enchanted creatures become base 4/4 fliers, and a Hero token's counters still add on top: an Aura on a 1-counter token makes a 5/5 flier.",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2027-01-01 for Avengers Assemble!. Your enchanted creatures become base 4/4 fliers, but only those wearing your own Auras.",
    "graded_at": {
-    "98": "682d3adeb2cc"
+    "98": "fb1cef781f4b"
    }
   },
   "Starfield Mystic": {
    "group": "Situational",
-   "text": "CRAFT (R). Enchantment spells cost {1} less (Auras and Sagas); overlaps Danitha Capashen and Killian, Ink Duelist for Auras, broader for the rest.",
+   "text": "Enchantment spells cost {1} less. Overlaps Danitha Capashen and Killian, Ink Duelist for Auras, broader for the rest.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "With Great Power . . .": {
    "group": "Situational",
-   "text": "CRAFT (R). +2/+2 per Aura and Equipment on the creature, and damage to you goes to it instead: protects the life budget (r5).",
+   "text": "CRAFT (R). +2/+2 per Aura and Equipment on the creature, and damage to you goes to it instead: protects the life budget.",
    "graded_at": {
     "98": "4a65698e2c76"
    }
   },
   "Ichormoon Gauntlet": {
-   "group": "Engine",
-   "text": "IN 2026-11-09 for Mortify. Planeswalkers get 0: Proliferate (and −12: extra turn), so each walker grows itself and every Hero token each turn; every noncreature spell adds a counter to a permanent.",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2027-01-01 for Arcane Signet. One extra counter per noncreature spell, and 0: Proliferate on your planeswalkers; too slow in the simulation.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "fb1cef781f4b"
    }
   },
   "Flux Channeler": {
    "group": "Engine",
-   "text": "IN 2026-11-09 for Absorb. Proliferate on every noncreature spell, the event G'raha triggers on; stack G'raha's trigger on top and the new Hero grows too.",
+   "text": "Proliferates on each noncreature spell: counters on Heroes and loyalty on your planeswalkers. A fragile 2/2. Kept on your call 2027-01-01.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "fb1cef781f4b"
    }
   },
   "Staff of Compleation": {
-   "group": "Strong",
-   "text": "IN 2026-11-09 for Fracture. Life buys any-colour mana (2), proliferate (3) or a card (4); {5} untaps it. Paying life is a central theme and the deck is full of lifelink.",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2027-01-01 for Caretaker's Talent. Life bought mana, a card or proliferate, but it competed with G'raha for the same life.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "fb1cef781f4b"
    }
   },
   "Mesmerizing Dose": {
    "group": "Real",
-   "text": "IN 2026-11-09 for Friendly Neighborhood. Enchant creature: taps it and it stays tapped, then proliferate; with Eriette, the Beguiler it steals a creature of MV 3 or less, which stays tapped for you. An enchantment cast for G'raha, Sigil and Entity Tracker.",
+   "text": "Enchant creature: taps it and it stays tapped, then proliferate; with Eriette, the Beguiler it steals a creature of MV 3 or less, which stays tapped for you. An enchantment cast for G'raha, Sigil and Entity Tracker.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
    }
   },
   "Sword of Truth and Justice": {
@@ -3045,9 +3230,268 @@
   },
   "Mondrak, Glory Dominus": {
    "group": "Engine",
-   "text": "IN 2026-11-09 for Consecrate // Consume. Doubles every token: two Heroes per G'raha trigger with the X counters on both, two Angels per Sigil trigger, two Spirits, Faeries, Vampires, Contracts and Circle Knights; Kaya's −2 doubles again for x4. Sacrifice two spare tokens for an indestructible counter. 4-mana 4/4 flier.",
+   "text": "Doubles every token: two Heroes per G'raha trigger with the X counters on both, two Angels per Sigil trigger, two Spirits, Faeries, Vampires, Contracts and Circle Knights; Kaya's −2 doubles again for x4. Sacrifice two spare tokens for an indestructible counter. A 4-mana 4/4.",
    "graded_at": {
-    "98": "fc0f466d0e92"
+    "98": "ccc744ecd063"
+   }
+  },
+  "Elspeth, Storm Slayer": {
+   "group": "Token payoffs",
+   "text": "IN 2027-01-01 for Rodolf Duskbringer. Doubles every token like Mondrak, so each G'raha trigger makes two Heroes. Her 0 puts a +1/+1 counter on each creature and gives them flying until your next turn; her −3 destroys a creature with mana value 3 or more.",
+   "graded_at": {
+    "98": "fb1cef781f4b"
+   }
+  },
+  "Arcane Signet": {
+   "group": "Mana and lands",
+   "text": "IN 2027-01-01 for Ichormoon Gauntlet. Two mana for any of your three colors, and a noncreature artifact spell, so later it still makes a 3/3 Hero and an Alela Faerie. The deck's only mana source besides lands.",
+   "graded_at": {
+    "98": "fb1cef781f4b"
+   }
+  },
+  "Talisman of Dominance": {
+   "group": "Mana and lands",
+   "text": "The Signet's job for blue and black, your two scarcest colors. You turned it down on 2027-01-01; the next mana rock in if the deck feels slow.",
+   "graded_at": {
+    "98": "fb1cef781f4b"
+   }
+  },
+  "Caretaker's Talent": {
+   "group": "Card draw",
+   "text": "IN 2027-01-01 for Staff of Compleation. Draws a card once each turn when tokens enter, on the opponent's turn too. Level 2 copies a token; level 3 gives creature tokens +2/+2.",
+   "graded_at": {
+    "98": "fb1cef781f4b"
+   }
+  },
+  "Avengers Assemble!": {
+   "group": "Token payoffs",
+   "text": "IN 2027-01-01 for Archon of the Wild Rose. Flash. Heroes get +2/+2, and it draws a card at every end step if you attacked with a Hero or a Hero entered that turn.",
+   "graded_at": {
+    "98": "fb1cef781f4b"
+   }
+  },
+  "Talisman of Hierarchy": {
+   "group": "Mana and lands",
+   "text": "White and black mana. A third mana rock tested well: the optional sixth swap, for Light of Promise.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Talisman of Progress": {
+   "group": "Mana and lands",
+   "text": "White and blue mana. Fourth in line behind the Signet and the other two Talismans.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Anointed Procession": {
+   "group": "Token payoffs",
+   "text": "Doubles tokens and is an enchantment for Sigil, Hallowed Haunting and Entity Tracker. It would be the third doubler beside Mondrak and Elspeth.",
+   "graded_at": {
+    "98": "fb1cef781f4b"
+   }
+  },
+  "Divine Visitation": {
+   "group": "Token payoffs",
+   "text": "Every Hero, Faerie, Spirit and Vampire becomes a 4/4 flying Angel, and G'raha's counters still go on it. But the tokens stop being Heroes, and five mana was too slow in the simulation.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Exalted Sunborn": {
+   "group": "Token payoffs",
+   "text": "A flying lifelink doubler that can come down early for warp {1}{W}, but it's a creature that dies to removal. It made no difference in the simulation.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Mister Fantastic, Reed Richards": {
+   "group": "Card draw",
+   "text": "Draws whenever tokens enter, with no once-a-turn limit. Caretaker's Talent, now in the deck, does most of this as a cheaper noncreature spell.",
+   "graded_at": {
+    "98": "fb1cef781f4b"
+   }
+  },
+  "The One Ring": {
+   "group": "Card draw",
+   "text": "The most cards of anything tested, and a turn of protection. It cost the deck damage against both opponents, because you spend turns drawing instead of building the board. The pick if you want a slower, card-heavy version.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Smothering Tithe": {
+   "group": "Mana and lands",
+   "text": "A Treasure whenever the opponent draws and doesn't pay {2}. With one opponent that's about one Treasure a turn from turn 5 on; the Talismans are faster.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Rhystic Study": {
+   "group": "Card draw",
+   "text": "A card each time the one opponent doesn't pay {1}. Fine at three mana, weaker than in a four-player game.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Trouble in Pairs": {
+   "group": "Card draw",
+   "text": "Needs the opponent to attack with two creatures, draw a second card or cast a second spell. Unreliable against one opponent.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Black Market Connections": {
+   "group": "Card draw",
+   "text": "A card, a Treasure or a 3/2 body each turn for life. All three modes cost 6 life a turn, which competes with G'raha for the same life.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal": {
+   "group": "Card draw",
+   "text": "Draws on a legendary spell, once each turn; the deck has about two dozen. A creature, so no Hero when cast.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Jin-Gitaxias // The Great Synthesis": {
+   "group": "Card draw",
+   "text": "Draws on every noncreature spell with mana value 3 or more, with ward {2}. Five mana, and the Saga side returns your Heroes to hand, which destroys tokens, so stay on the front.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Agent Phil Coulson": {
+   "group": "Token payoffs",
+   "text": "Two mana; taps to put a +1/+1 counter on each other Hero, every turn. Also gives Metropolis Angel and Carapace more to read. Fragile, and a creature.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "The Vision": {
+   "group": "Card draw",
+   "text": "4-mana 2/5 flier that draws on your first noncreature spell each turn. A Hero, and an artifact for Alela. Solid, but the simulation showed no gain.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Namor, Atlantean King": {
+   "group": "Token payoffs",
+   "text": "A flier that makes a 1/1 Merfolk on every noncreature spell, doubled by Mondrak and grown by Serra Redeemer.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Monastery Mentor": {
+   "group": "Token payoffs",
+   "text": "A 1/1 prowess Monk on every noncreature spell. A 3-mana creature that dies easily; no gain in the simulation.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Kykar, Zephyr Awakener": {
+   "group": "Token payoffs",
+   "text": "A flying Spirit on every noncreature spell. Ignore the blink mode: it destroys a Hero token.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Shark Typhoon": {
+   "group": "Token payoffs",
+   "text": "A flying Shark as big as each noncreature spell, or an instant-speed Shark by cycling (cycling isn't a cast, so no Hero). Six mana is late for this deck.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Swords to Plowshares": {
+   "group": "Removal and counters",
+   "text": "One mana to exile any creature at instant speed. Its Hero is only a 2/2, and the opponent gains life. The best cheap answer if fast decks beat you.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Path to Exile": {
+   "group": "Removal and counters",
+   "text": "Same job as Swords; the opponent gets a land instead of life.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Vanishing Verse": {
+   "group": "Removal and counters",
+   "text": "Two-mana instant: exile any single-colored permanent. Misses lands, multicolored and colorless cards.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Dovin's Veto": {
+   "group": "Removal and counters",
+   "text": "Uncounterable counter for noncreature spells at two mana. Needs mana held up on the opponent's turn.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Counterspell": {
+   "group": "Removal and counters",
+   "text": "Counters anything, but {U}{U} on turn two is hard with 21 blue sources.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Teferi, Time Raveler": {
+   "group": "Removal and counters",
+   "text": "The −3 returns an artifact, creature or enchantment and draws a card; the +1 gives sorceries flash. The opponent can't cast anything on your turn. Most of your sorcery-speed spells are Auras and enchantments, which his +1 doesn't help.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "The Wandering Emperor": {
+   "group": "Removal and counters",
+   "text": "Flash: exile an attacker and make a 5/5 Hero on the opponent's turn. Also makes Samurai or adds counters. The best removal planeswalker not in the deck.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "High Fae Trickster": {
+   "group": "Flash and the opponent's turn",
+   "text": "A flash flier that gives every spell flash, so you can make a Hero on both turns. Leyline and Heliod already do this.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Valley Floodcaller": {
+   "group": "Flash and the opponent's turn",
+   "text": "Gives noncreature spells flash for three mana. Nothing else on the card matters here.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Exemplar of Light": {
+   "group": "Life and Auras",
+   "text": "A flier that grows and draws once a turn when you gain life. Needs steady lifegain, which G'raha spends.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "All That Glitters": {
+   "group": "Life and Auras",
+   "text": "Two-mana Aura that gives +1/+1 for each artifact and enchantment you control: large on a Hero, but one removal spell answers it.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Ethereal Armor": {
+   "group": "Life and Auras",
+   "text": "One-mana version that counts enchantments only and adds first strike. Cheap card for Sram and Kor Spiritdancer; the Hero it makes is a 2/2.",
+   "graded_at": {
+    "98": "ccc744ecd063"
+   }
+  },
+  "Sunfall": {
+   "group": "Removal and counters",
+   "text": "Exiles your own Heroes too. Your plan is to have the bigger board, so a board wipe usually hurts you more.",
+   "graded_at": {
+    "98": "ccc744ecd063"
    }
   }
  },
@@ -3317,94 +3761,6 @@
     "Watery Grave",
     "Y'shtola, Night's Blessed"
    ],
-   "682d3adeb2cc": [
-    "Absorb",
-    "Adarkar Wastes",
-    "Alela, Artful Provocateur",
-    "Angelic Destiny",
-    "Anguished Unmaking",
-    "Archnemesis",
-    "Archon of the Wild Rose",
-    "Azorius Charm",
-    "Baron Bertram Graywater",
-    "Barrensteppe Siege",
-    "Biorganic Carapace",
-    "Bleachbone Verge",
-    "Captain America, Super-Soldier",
-    "Captain America, Wings of Freedom",
-    "Caves of Koilos",
-    "Coerced to Kill",
-    "Command Tower",
-    "Concealed Courtyard",
-    "Consecrate // Consume",
-    "Danitha Capashen, Paragon",
-    "Danitha, Sword of Hope",
-    "Deserted Beach",
-    "Detention Sphere",
-    "Doctor Strange, Surgeon",
-    "Entity Tracker",
-    "Ephara, God of the Polis",
-    "Eriette of the Charmed Apple",
-    "Firja's Retribution",
-    "Floodfarm Verge",
-    "Fracture",
-    "Friendly Neighborhood",
-    "G'raha Tia, Scion Reborn",
-    "Gift of Orzhova",
-    "Glacial Fortress",
-    "Glasswing Grace // Age-Graced Chapel",
-    "Gloomlake Verge",
-    "Godless Shrine",
-    "Hallowed Fountain",
-    "Hallowed Haunting",
-    "Halvar, God of Battle // Sword of the Realms",
-    "Heliod, the Radiant Dawn",
-    "Hengegate Pathway // Mistgate Pathway",
-    "Hope Against Hope",
-    "Invasion of New Capenna // Holy Frazzle-Cannon",
-    "Invasion of New Phyrexia // Teferi Akosa of Zhalfir",
-    "Island",
-    "Isolated Chapel",
-    "Kaya, Geist Hunter",
-    "Kor Spiritdancer",
-    "Lawmage's Binding",
-    "Leyline of Anticipation",
-    "Light of Promise",
-    "Light-Paws, Emperor's Voice",
-    "Metropolis Angel",
-    "Mortify",
-    "Nahiri's Binding",
-    "Ojutai's Command",
-    "Pearl-Ear, Imperial Advisor",
-    "Petrify",
-    "Plains",
-    "Plaza of Heroes",
-    "Pull of the Mist Moon",
-    "Quintorius, Fate Splitter",
-    "Reflecting Pool",
-    "Rite of Oblivion",
-    "Rodolf Duskbringer",
-    "Scriv, the Obligator",
-    "Seachrome Coast",
-    "Sentinel's Mark",
-    "Serra Redeemer",
-    "Shattered Sanctum",
-    "Sheltered by Ghosts",
-    "Sigil of the Empty Throne",
-    "Skyblade's Boon",
-    "Sorin of House Markov // Sorin, Ravenous Neonate",
-    "Spectral Steel",
-    "Sphinx's Revelation",
-    "Sram, Senior Edificer",
-    "Staggering Insight",
-    "Starting Town",
-    "Swamp",
-    "Teferi, Hero of Dominaria",
-    "Teferi, Who Slows the Sunset",
-    "Void Rend",
-    "Watery Grave",
-    "Y'shtola, Night's Blessed"
-   ],
    "f5603e8adca6": [
     "Adarkar Wastes",
     "Alela, Artful Provocateur",
@@ -3581,7 +3937,7 @@
     "Watery Grave",
     "Y'shtola, Night's Blessed"
    ],
-   "b52595e76e84": [
+   "ccc744ecd063": [
     "Adarkar Wastes",
     "Alela, Artful Provocateur",
     "Angelic Destiny",
@@ -3593,11 +3949,13 @@
     "Barrensteppe Siege",
     "Biorganic Carapace",
     "Bleachbone Verge",
+    "Brightclimb Pathway // Grimclimb Pathway",
     "Captain America, Super-Soldier",
     "Captain America, Wings of Freedom",
     "Caves of Koilos",
     "Command Tower",
     "Concealed Courtyard",
+    "Dalkovan Encampment",
     "Danitha Capashen, Paragon",
     "Deserted Beach",
     "Detention Sphere",
@@ -3608,102 +3966,12 @@
     "Eriette of the Charmed Apple",
     "Eriette, the Beguiler",
     "Firja's Retribution",
+    "Flooded Strand",
     "Floodfarm Verge",
     "Flux Channeler",
     "G'raha Tia, Scion Reborn",
     "Gift of Orzhova",
-    "Glacial Fortress",
-    "Gloomlake Verge",
-    "Godless Shrine",
-    "Hallowed Fountain",
-    "Hallowed Haunting",
-    "Halvar, God of Battle // Sword of the Realms",
-    "Heliod, the Radiant Dawn",
-    "Hengegate Pathway // Mistgate Pathway",
-    "Hope Against Hope",
-    "Ichormoon Gauntlet",
-    "Invasion of New Capenna // Holy Frazzle-Cannon",
-    "Invasion of New Phyrexia // Teferi Akosa of Zhalfir",
-    "Island",
-    "Isolated Chapel",
-    "Kaya, Geist Hunter",
-    "Killian, Decisive Mentor",
-    "Killian, Ink Duelist",
-    "Kor Spiritdancer",
-    "Lawmage's Binding",
-    "Leyline of Anticipation",
-    "Light of Promise",
-    "Light-Paws, Emperor's Voice",
-    "Mesmerizing Dose",
-    "Metropolis Angel",
-    "Mondrak, Glory Dominus",
-    "Nahiri's Binding",
-    "Ojutai's Command",
-    "Pearl-Ear, Imperial Advisor",
-    "Petrify",
-    "Plains",
-    "Plaza of Heroes",
-    "Pull of the Mist Moon",
-    "Quintorius, Fate Splitter",
-    "Reflecting Pool",
-    "Rite of Oblivion",
-    "Rodolf Duskbringer",
-    "Scriv, the Obligator",
-    "Seachrome Coast",
-    "Serra Redeemer",
-    "Shattered Sanctum",
-    "Sheltered by Ghosts",
-    "Sigil of the Empty Throne",
-    "Skyblade's Boon",
-    "Sorin of House Markov // Sorin, Ravenous Neonate",
-    "Spectral Steel",
-    "Sphinx's Revelation",
-    "Sram, Senior Edificer",
-    "Staff of Compleation",
-    "Staggering Insight",
-    "Starting Town",
-    "Swamp",
-    "Teferi, Hero of Dominaria",
-    "Teferi, Who Slows the Sunset",
-    "The Circle of Loyalty",
-    "Watery Grave",
-    "Y'shtola, Night's Blessed"
-   ],
-   "1ee304e41f98": [
-    "Adarkar Wastes",
-    "Alela, Artful Provocateur",
-    "Angelic Destiny",
-    "Anguished Unmaking",
-    "Archnemesis",
-    "Archon of the Wild Rose",
-    "Azorius Charm",
-    "Baron Bertram Graywater",
-    "Barrensteppe Siege",
-    "Biorganic Carapace",
-    "Bleachbone Verge",
-    "Captain America, Super-Soldier",
-    "Captain America, Wings of Freedom",
-    "Caves of Koilos",
-    "Command Tower",
-    "Concealed Courtyard",
-    "Contaminated Landscape",
-    "Danitha Capashen, Paragon",
-    "Deserted Beach",
-    "Detention Sphere",
-    "Doctor Strange, Surgeon",
-    "Drana and Linvala",
-    "Entity Tracker",
-    "Ephara, God of the Polis",
-    "Eriette of the Charmed Apple",
-    "Eriette, the Beguiler",
-    "Firja's Retribution",
-    "Floodfarm Verge",
-    "Flux Channeler",
-    "G'raha Tia, Scion Reborn",
-    "Gift of Orzhova",
-    "Glacial Fortress",
     "Gleaming Bastion",
-    "Gloomlake Verge",
     "Godless Shrine",
     "Hallowed Fountain",
     "Hallowed Haunting",
@@ -3725,8 +3993,10 @@
     "Leyline of Anticipation",
     "Light of Promise",
     "Light-Paws, Emperor's Voice",
+    "Mana Confluence",
     "Mesmerizing Dose",
     "Metropolis Angel",
+    "Misty Rainforest",
     "Mondrak, Glory Dominus",
     "Nahiri's Binding",
     "Ojutai's Command",
@@ -3734,13 +4004,14 @@
     "Petrify",
     "Plains",
     "Plaza of Heroes",
+    "Prismatic Vista",
     "Pull of the Mist Moon",
     "Quintorius, Fate Splitter",
     "Reflecting Pool",
+    "Restless Anchorage",
     "Rite of Oblivion",
     "Rodolf Duskbringer",
     "Scriv, the Obligator",
-    "Seachrome Coast",
     "Serra Redeemer",
     "Shattered Sanctum",
     "Sheltered by Ghosts",
@@ -3756,8 +4027,106 @@
     "Swamp",
     "Teferi, Hero of Dominaria",
     "The Circle of Loyalty",
-    "Undercity Sewers",
+    "Underground River",
+    "Verdant Catacombs",
     "Watery Grave",
+    "Windswept Heath",
+    "Y'shtola, Night's Blessed"
+   ],
+   "fb1cef781f4b": [
+    "Adarkar Wastes",
+    "Alela, Artful Provocateur",
+    "Angelic Destiny",
+    "Anguished Unmaking",
+    "Arcane Signet",
+    "Archnemesis",
+    "Avengers Assemble!",
+    "Azorius Charm",
+    "Baron Bertram Graywater",
+    "Barrensteppe Siege",
+    "Biorganic Carapace",
+    "Bleachbone Verge",
+    "Brightclimb Pathway // Grimclimb Pathway",
+    "Captain America, Super-Soldier",
+    "Captain America, Wings of Freedom",
+    "Caretaker's Talent",
+    "Caves of Koilos",
+    "Command Tower",
+    "Concealed Courtyard",
+    "Dalkovan Encampment",
+    "Danitha Capashen, Paragon",
+    "Deserted Beach",
+    "Detention Sphere",
+    "Doctor Strange, Surgeon",
+    "Drana and Linvala",
+    "Elspeth, Storm Slayer",
+    "Entity Tracker",
+    "Ephara, God of the Polis",
+    "Eriette of the Charmed Apple",
+    "Eriette, the Beguiler",
+    "Firja's Retribution",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Flux Channeler",
+    "G'raha Tia, Scion Reborn",
+    "Gift of Orzhova",
+    "Gleaming Bastion",
+    "Godless Shrine",
+    "Hallowed Fountain",
+    "Hallowed Haunting",
+    "Halvar, God of Battle // Sword of the Realms",
+    "Heliod, God of the Sun",
+    "Heliod, the Radiant Dawn",
+    "Hengegate Pathway // Mistgate Pathway",
+    "Hope Against Hope",
+    "Invasion of New Capenna // Holy Frazzle-Cannon",
+    "Invasion of New Phyrexia // Teferi Akosa of Zhalfir",
+    "Island",
+    "Isolated Chapel",
+    "Kaya, Geist Hunter",
+    "Killian, Decisive Mentor",
+    "Killian, Ink Duelist",
+    "Kor Spiritdancer",
+    "Lawmage's Binding",
+    "Leyline of Anticipation",
+    "Light of Promise",
+    "Light-Paws, Emperor's Voice",
+    "Mana Confluence",
+    "Mesmerizing Dose",
+    "Metropolis Angel",
+    "Misty Rainforest",
+    "Mondrak, Glory Dominus",
+    "Nahiri's Binding",
+    "Ojutai's Command",
+    "Pearl-Ear, Imperial Advisor",
+    "Petrify",
+    "Plains",
+    "Plaza of Heroes",
+    "Prismatic Vista",
+    "Pull of the Mist Moon",
+    "Quintorius, Fate Splitter",
+    "Reflecting Pool",
+    "Restless Anchorage",
+    "Rite of Oblivion",
+    "Scriv, the Obligator",
+    "Serra Redeemer",
+    "Shattered Sanctum",
+    "Sheltered by Ghosts",
+    "Sigil of the Empty Throne",
+    "Skyblade's Boon",
+    "Sorin of House Markov // Sorin, Ravenous Neonate",
+    "Spectral Steel",
+    "Sphinx's Revelation",
+    "Sram, Senior Edificer",
+    "Staggering Insight",
+    "Starting Town",
+    "Swamp",
+    "Teferi, Hero of Dominaria",
+    "The Circle of Loyalty",
+    "Underground River",
+    "Verdant Catacombs",
+    "Watery Grave",
+    "Windswept Heath",
     "Y'shtola, Night's Blessed"
    ]
   }
@@ -3766,79 +4135,79 @@
   "Teferi, Hero of Dominaria": {
    "G": {
     "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Absorb": {
    "G": {
     "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Ojutai's Command": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Azorius Charm": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Detention Sphere": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Pull of the Mist Moon": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Biorganic Carapace": {
    "G": {
-    "m": "★★",
-    "graded_at": "de6571e8afda"
+    "m": "★★★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Metropolis Angel": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Spider-Woman, Secret Agent": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Twining Twins // Swift Spiral": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Heliod, the Radiant Dawn // Heliod, the Warped Eclipse": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Sorin of House Markov // Sorin, Ravenous Neonate": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Shaile, Dean of Radiance // Embrose, Dean of Shadow": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Cid, Timeless Artificer": {
@@ -3898,7 +4267,7 @@
   "Staggering Insight": {
    "G": {
     "m": "★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Pearl Collector": {
@@ -3915,8 +4284,8 @@
   },
   "Rodolf Duskbringer": {
    "G": {
-    "m": "★★",
-    "graded_at": "7b7a9fb3cc1b"
+    "m": "◇",
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight": {
@@ -3928,7 +4297,7 @@
   "King T'Challa // Black Panther, Hope Enduring": {
    "G": {
     "m": "★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Malcator, Purity Overseer": {
@@ -3940,7 +4309,7 @@
   "Hylda of the Icy Crown": {
    "G": {
     "m": "★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Sharae of Numbing Depths": {
@@ -3957,8 +4326,8 @@
   },
   "Narset Transcendent": {
    "G": {
-    "m": "★★",
-    "graded_at": "f5603e8adca6"
+    "m": "★",
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Invasion of Xerex // Vertex Paladin": {
@@ -4114,7 +4483,7 @@
   "Teferi, Who Slows the Sunset": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "War Machine, James Rhodes": {
@@ -4137,8 +4506,8 @@
   },
   "Quintorius, Fate Splitter": {
    "G": {
-    "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "SP//dr, Piloted by Peni": {
@@ -4161,8 +4530,8 @@
   },
   "Banish into Fable": {
    "G": {
-    "m": "★★",
-    "graded_at": "f5603e8adca6"
+    "m": "★",
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Dovin, Architect of Law": {
@@ -4186,19 +4555,19 @@
   "Invasion of New Phyrexia // Teferi Akosa of Zhalfir": {
    "G": {
     "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Sphinx's Revelation": {
    "G": {
     "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Abigale, Eloquent First-Year": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Ayli, Eternal Pilgrim": {
@@ -4222,7 +4591,7 @@
   "Consecrate // Consume": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Dark Leo & Shredder": {
@@ -4240,7 +4609,7 @@
   "Despark": {
    "G": {
     "m": "◇",
-    "graded_at": "7b7a9fb3cc1b"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Edgar, Ancient Bloodlord": {
@@ -4270,7 +4639,7 @@
   "Fracture": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Frodo, Adventurous Hobbit": {
@@ -4311,26 +4680,26 @@
   },
   "Invasion of New Capenna // Holy Frazzle-Cannon": {
    "G": {
-    "m": "★★",
-    "graded_at": "de6571e8afda"
+    "m": "★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Killian, Ink Duelist": {
    "G": {
     "m": "★★",
-    "graded_at": "f5603e8adca6"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Rite of Oblivion": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Revival // Revenge": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Sandbender Scavengers": {
@@ -4348,7 +4717,7 @@
   "Anguished Unmaking": {
    "G": {
     "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Athreos, God of Passage": {
@@ -4359,8 +4728,8 @@
   },
   "Gift of Orzhova": {
    "G": {
-    "m": "★",
-    "graded_at": "de6571e8afda"
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Hardened Tactician": {
@@ -4395,20 +4764,20 @@
   },
   "Kaya, Geist Hunter": {
    "G": {
-    "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Kunoros, Hound of Athreos": {
    "G": {
     "m": "◇",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Mortify": {
    "G": {
     "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Nalia de'Arnise": {
@@ -4450,25 +4819,25 @@
   "Aryel, Knight of Windgrace": {
    "G": {
     "m": "★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Baron Bertram Graywater": {
    "G": {
-    "m": "★★",
-    "graded_at": "de6571e8afda"
+    "m": "★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Barrensteppe Siege": {
    "G": {
-    "m": "★★",
-    "graded_at": "de6571e8afda"
+    "m": "★★★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Drana and Linvala": {
    "G": {
     "m": "★★",
-    "graded_at": "7b7a9fb3cc1b"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Elenda, the Dusk Rose": {
@@ -4486,7 +4855,7 @@
   "Ondu Knotmaster // Throw a Line": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Seething Skitter-Priest": {
@@ -4516,19 +4885,19 @@
   "Void Rend": {
    "G": {
     "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Alela, Artful Provocateur": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Eriette, the Beguiler": {
    "G": {
     "m": "★★★",
-    "graded_at": "682d3adeb2cc"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Queza, Augur of Agonies": {
@@ -4540,7 +4909,7 @@
   "Y'shtola, Night's Blessed": {
    "G": {
     "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Chromium, the Mutable": {
@@ -4564,13 +4933,13 @@
   "Stormkeld Curator // Giant Secrets": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Lawmage's Binding": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Eagle's Rescue": {
@@ -4587,26 +4956,26 @@
   },
   "Eriette of the Charmed Apple": {
    "G": {
-    "m": "◇",
-    "graded_at": "de6571e8afda"
+    "m": "★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Killian, Decisive Mentor": {
    "G": {
     "m": "★★",
-    "graded_at": "f5603e8adca6"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Glasswing Grace // Age-Graced Chapel": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Scriv, the Obligator": {
    "G": {
     "m": "★★★",
-    "graded_at": "7b7a9fb3cc1b"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Rise to Glory": {
@@ -4617,20 +4986,20 @@
   },
   "Archnemesis": {
    "G": {
-    "m": "★★",
-    "graded_at": "de6571e8afda"
+    "m": "★★★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Coerced to Kill": {
    "G": {
     "m": "★★",
-    "graded_at": "7b7a9fb3cc1b"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Zur, Eternal Schemer": {
    "G": {
     "m": "★★",
-    "graded_at": "f5603e8adca6"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Tameshi, Reality Architect": {
@@ -4654,7 +5023,7 @@
   "Ephara, God of the Polis": {
    "G": {
     "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Knights' Charge": {
@@ -4672,13 +5041,13 @@
   "Dramatic Finale": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Firja's Retribution": {
    "G": {
-    "m": "★★",
-    "graded_at": "de6571e8afda"
+    "m": "★★★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Neva, Stalked by Nightmares": {
@@ -4690,13 +5059,13 @@
   "Invasion of Tolvada // The Broken Sky": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Naomi, Pillar of Order": {
    "G": {
     "m": "★",
-    "graded_at": "f5603e8adca6"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Athreos, Shroud-Veiled": {
@@ -4744,7 +5113,7 @@
   "Leyline of Anticipation": {
    "G": {
     "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Leyline of Transformation": {
@@ -4762,7 +5131,7 @@
   "Captain America, Wings of Freedom": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Hawkeye, Bowslinger": {
@@ -4774,7 +5143,7 @@
   "Quake, Agent of S.H.I.E.L.D.": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Paladin's Arms": {
@@ -4815,8 +5184,8 @@
   },
   "Doctor Strange, Surgeon": {
    "G": {
-    "m": "★★",
-    "graded_at": "de6571e8afda"
+    "m": "★",
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Doctor Spectrum": {
@@ -4864,7 +5233,7 @@
   "Plaza of Heroes": {
    "G": {
     "m": "★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Slumbering Keepguard": {
@@ -4876,13 +5245,13 @@
   "Dragoon's Lance": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Danitha, Sword of Hope": {
    "G": {
     "m": "★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Fiendslayer Paladin": {
@@ -4894,7 +5263,7 @@
   "History of Benalia": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Dion, Bahamut's Dominant // Bahamut, Warden of Light": {
@@ -4906,7 +5275,7 @@
   "The Circle of Loyalty": {
    "G": {
     "m": "★★",
-    "graded_at": "f5603e8adca6"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Voracious Vampire": {
@@ -4954,7 +5323,7 @@
   "Captain America, Super-Soldier": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Captain America, Unbowed": {
@@ -4990,7 +5359,7 @@
   "Serra Redeemer": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Greater Auramancy": {
@@ -5001,50 +5370,50 @@
   },
   "Kor Spiritdancer": {
    "G": {
-    "m": "◇",
-    "graded_at": "de6571e8afda"
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Light-Paws, Emperor's Voice": {
    "G": {
-    "m": "◇",
-    "graded_at": "de6571e8afda"
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Petrify": {
    "G": {
     "m": "★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Sheltered by Ghosts": {
    "G": {
     "m": "★★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Sentinel's Mark": {
    "G": {
     "m": "★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Skyblade's Boon": {
    "G": {
-    "m": "★★",
-    "graded_at": "de6571e8afda"
+    "m": "★★★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Spectral Steel": {
    "G": {
-    "m": "◇",
-    "graded_at": "de6571e8afda"
+    "m": "★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Sram, Senior Edificer": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Super-Soldier Serum": {
@@ -5074,7 +5443,7 @@
   "Danitha Capashen, Paragon": {
    "G": {
     "m": "★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Due Diligence": {
@@ -5085,14 +5454,14 @@
   },
   "Hope Against Hope": {
    "G": {
-    "m": "◇",
-    "graded_at": "de6571e8afda"
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Light of Promise": {
    "G": {
     "m": "★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "One Last Job": {
@@ -5104,13 +5473,13 @@
   "Pearl-Ear, Imperial Advisor": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Nahiri's Binding": {
    "G": {
     "m": "★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Pariah": {
@@ -5121,8 +5490,8 @@
   },
   "Angelic Destiny": {
    "G": {
-    "m": "★",
-    "graded_at": "de6571e8afda"
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Commanding Presence": {
@@ -5134,31 +5503,31 @@
   "Friendly Neighborhood": {
    "G": {
     "m": "★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Halvar, God of Battle // Sword of the Realms": {
    "G": {
     "m": "★★",
-    "graded_at": "de6571e8afda"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Sigil of the Empty Throne": {
    "G": {
     "m": "★★★",
-    "graded_at": "7b7a9fb3cc1b"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Archon of Sun's Grace": {
    "G": {
     "m": "★★",
-    "graded_at": "4a65698e2c76"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Entity Tracker": {
    "G": {
     "m": "★★",
-    "graded_at": "7b7a9fb3cc1b"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Hateful Eidolon": {
@@ -5170,19 +5539,19 @@
   "Hallowed Haunting": {
    "G": {
     "m": "★★",
-    "graded_at": "7b7a9fb3cc1b"
+    "graded_at": "ccc744ecd063"
    }
   },
   "Archon of the Wild Rose": {
    "G": {
-    "m": "★★",
-    "graded_at": "7b7a9fb3cc1b"
+    "m": "★",
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Starfield Mystic": {
    "G": {
     "m": "◇",
-    "graded_at": "4a65698e2c76"
+    "graded_at": "ccc744ecd063"
    }
   },
   "With Great Power . . .": {
@@ -5193,26 +5562,26 @@
   },
   "Ichormoon Gauntlet": {
    "G": {
-    "m": "★★★",
-    "graded_at": "f5603e8adca6"
+    "m": "★",
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Flux Channeler": {
    "G": {
-    "m": "★★★",
-    "graded_at": "f5603e8adca6"
+    "m": "★",
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Staff of Compleation": {
    "G": {
-    "m": "★★",
-    "graded_at": "f5603e8adca6"
+    "m": "★",
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Mesmerizing Dose": {
    "G": {
-    "m": "★★",
-    "graded_at": "f5603e8adca6"
+    "m": "★",
+    "graded_at": "ccc744ecd063"
    }
   },
   "Sword of Truth and Justice": {
@@ -5272,10 +5641,230 @@
   "Mondrak, Glory Dominus": {
    "G": {
     "m": "★★★",
-    "graded_at": "f5603e8adca6"
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Elspeth, Storm Slayer": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "fb1cef781f4b"
+   }
+  },
+  "Arcane Signet": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "fb1cef781f4b"
+   }
+  },
+  "Talisman of Dominance": {
+   "G": {
+    "m": "★★",
+    "graded_at": "fb1cef781f4b"
+   }
+  },
+  "Caretaker's Talent": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "fb1cef781f4b"
+   }
+  },
+  "Avengers Assemble!": {
+   "G": {
+    "m": "★★★",
+    "graded_at": "fb1cef781f4b"
+   }
+  },
+  "Talisman of Hierarchy": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Talisman of Progress": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Anointed Procession": {
+   "G": {
+    "m": "★★",
+    "graded_at": "fb1cef781f4b"
+   }
+  },
+  "Divine Visitation": {
+   "G": {
+    "m": "◇",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Exalted Sunborn": {
+   "G": {
+    "m": "◇",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Mister Fantastic, Reed Richards": {
+   "G": {
+    "m": "★",
+    "graded_at": "fb1cef781f4b"
+   }
+  },
+  "The One Ring": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Smothering Tithe": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Rhystic Study": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Trouble in Pairs": {
+   "G": {
+    "m": "◇",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Black Market Connections": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Venat, Heart of Hydaelyn // Hydaelyn, the Mothercrystal": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Jin-Gitaxias // The Great Synthesis": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Agent Phil Coulson": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "The Vision": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Namor, Atlantean King": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Monastery Mentor": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Kykar, Zephyr Awakener": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Shark Typhoon": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Swords to Plowshares": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Path to Exile": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Vanishing Verse": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Dovin's Veto": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Counterspell": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Teferi, Time Raveler": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "The Wandering Emperor": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "High Fae Trickster": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Valley Floodcaller": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Exemplar of Light": {
+   "G": {
+    "m": "★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "All That Glitters": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Ethereal Armor": {
+   "G": {
+    "m": "★★",
+    "graded_at": "ccc744ecd063"
+   }
+  },
+  "Sunfall": {
+   "G": {
+    "m": "◇",
+    "graded_at": "ccc744ecd063"
    }
   }
- },
- "status": "closed",
- "closed_at": "2026-12-14"
+ }
 }

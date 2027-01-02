@@ -973,6 +973,96 @@
    "name": "Disciple of Freyalise // Garden of Freyalise",
    "pile": "S",
    "src": "added"
+  },
+  {
+   "name": "Solve the Equation",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mystical Tutor",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Kitsa, Otterball Elite",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Naru Meha, Master Wizard",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Double Major",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Narset's Reversal",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Repeal",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Epiphany at the Drownyard",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Entrancing Melody",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Eaten by Piranhas",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Topiary Lecturer",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Mona Lisa, Science Geek",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Transdimensional Bovine",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Staff of Domination",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Helix Pinnacle",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "The Dominion Bracelet",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Imoti, Celebrant of Bounty",
+   "pile": "S",
+   "src": "added"
+  },
+  {
+   "name": "Complete the Circuit",
+   "pile": "S",
+   "src": "added"
   }
  ],
  "reasons": {
@@ -1026,10 +1116,10 @@
    }
   },
   "Valley Floodcaller": {
-   "group": "Upgrades",
-   "text": "In the deck since 2026-12-28, for Finale of Revelation. Your noncreature spells gain flash, so every draw spell and Doppelgang can be a second Zimone trigger on the opponent's turn. Each noncreature spell also untaps Berta and Wan Shi Tong.",
+   "group": "Cut",
+   "text": "Cut 2027-01-01 for Naru Meha (your call). Gave every sorcery flash, for a second Zimone trigger on the opponent's turn. Worth less now that Unstoppable Plan isn't there to supply the mana. Bring it back if Kitsa goes in.",
    "graded_at": {
-    "125": "b39d4a578e18"
+    "125": "b69a0db1ed9b"
    }
   },
   "Spark Double": {
@@ -1048,23 +1138,23 @@
   },
   "High Fae Trickster": {
    "group": "Flash and the opponent's turn",
-   "text": "Gives flash to all spells. Valley Floodcaller is in the deck now and covers the noncreature ones, so what this adds is X creatures on the opponent's turn, plus a 4/2 flyer that turns on Fanatic of Rhonas.",
+   "text": "Gives flash to all spells, so sorceries and X creatures can be a second Zimone trigger on the opponent's turn. The body is a 4/2 flyer that turns on Fanatic of Rhonas. With Valley Floodcaller gone it's the only effect like this, but you have to hold mana back to use it.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b69a0db1ed9b"
    }
   },
   "Leyline of Anticipation": {
    "group": "Flash and the opponent's turn",
-   "text": "The same flash effect with no body, and Valley Floodcaller already covers most of the spells that want it. Free in an opening hand, a slow four mana otherwise.",
+   "text": "Gives flash to all spells, with no body. Free in an opening hand, a slow four mana otherwise, and you have to hold mana back to use it.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b69a0db1ed9b"
    }
   },
   "Wavebreak Hippocamp": {
    "group": "Flash and the opponent's turn",
-   "text": "Draws a card on your first spell each opponent's turn. The deck has thirteen instants, so it works without help, and well with Floodcaller.",
+   "text": "Draws a card on your first spell each opponent's turn. The deck has thirteen instants, so it works without help.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b69a0db1ed9b"
    }
   },
   "Chord of Calling": {
@@ -1328,9 +1418,9 @@
   },
   "Doc Samson, Super Psychiatrist": {
    "group": "Doctors",
-   "text": "A Doctor from the Marvel sets, not Star Trek. A second Kami of Whispered Hopes at five mana: one extra counter of every kind, and he taps for his power. Unstoppable Plan untaps him, and a doubler makes his mana jump.",
+   "text": "A Doctor from the Marvel sets, not Star Trek. A second Kami of Whispered Hopes at five mana: one extra counter of every kind, and he taps for his power. A doubler makes his mana jump.",
    "graded_at": {
-    "125": "b39d4a578e18"
+    "125": "b69a0db1ed9b"
    }
   },
   "Rishkar, Peema Renegade": {
@@ -1467,10 +1557,10 @@
    }
   },
   "Kamahl's Druidic Vow": {
-   "group": "More X cards and support",
-   "text": "Puts every land and legendary permanent from the top X cards into play. 52 of the other 99 cards qualify, so X=8 finds about four. Leyline Immersion makes that X easy to reach, though any legend must also cost X or less.",
+   "group": "In the deck",
+   "text": "In the deck since 2027-01-01, for Unstoppable Plan. The fourth big finisher: it puts every land and legendary permanent from the top X cards into play, and 51 of the other 99 cards qualify, so X=8 finds about four. Each legend must cost X or less, and you need a legendary creature out to cast it.",
    "graded_at": {
-    "125": "b39d4a578e18"
+    "125": "b69a0db1ed9b"
    }
   },
   "Awaken the Woods": {
@@ -1559,16 +1649,16 @@
   },
   "Wilderness Reclamation": {
    "group": "Flash and the opponent's turn",
-   "text": "Untaps your lands in your end step, so you can cast an instant X spell with land mana on both turns. Unstoppable Plan is in the deck now and does this for your creatures, for one mana less.",
+   "text": "Untaps your lands in your end step, so you can cast an instant X spell with land mana on both turns. Lands make up most of your early mana, so it does more than Unstoppable Plan did, for one mana more.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b69a0db1ed9b"
    }
   },
   "Unstoppable Plan": {
-   "group": "In the deck",
-   "text": "In the deck since 2026-12-28, for Gadwick. Untaps every nonland permanent in your end step: eight mana creatures, The Great Henge, Astral Cornucopia, everything Rishkar turned on, and Zimone with her five from Leyline Immersion. You spend that mana again on the opponent's turn, with seven X instants and Wan Shi Tong to use it.",
+   "group": "Cut",
+   "text": "Cut 2027-01-01 for Kamahl's Druidic Vow (your call). Lets you spend your creatures' mana again on the opponent's turn, but it needs several mana creatures in play and an X instant in hand first.",
    "graded_at": {
-    "125": "b39d4a578e18"
+    "125": "b69a0db1ed9b"
    }
   },
   "Magistrate's Scepter": {
@@ -1664,9 +1754,9 @@
   },
   "Finale of Revelation": {
    "group": "Cut",
-   "text": "Cut 2026-12-28 for Valley Floodcaller. Draws X, and at X=10 untaps five lands and shuffles your graveyard back first. X=10 is more realistic with Leyline Immersion, so it's a fair card to bring back if the deck runs out of cards.",
+   "text": "Cut 2026-12-28 for Valley Floodcaller, which has since left too. Draws X, and at X=10 untaps five lands and shuffles your graveyard back first. X=10 is more realistic with Leyline Immersion, so it's a fair card to bring back if the deck runs out of cards.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b69a0db1ed9b"
    }
   },
   "Mockingbird": {
@@ -1748,9 +1838,9 @@
   },
   "Gadwick, the Wizened": {
    "group": "Cut",
-   "text": "Cut 2026-12-28 for Unstoppable Plan (your call). Draws X once, but three blue pips gave him the lowest on-curve chance in the deck, and he stays a 3/3 whatever X was.",
+   "text": "Cut 2026-12-28 for Unstoppable Plan, which has since left too. Draws X once, but three blue pips gave him the lowest on-curve chance in the deck, and he stays a 3/3 whatever X was.",
    "graded_at": {
-    "125": "862bd8adb4b5"
+    "125": "b69a0db1ed9b"
    }
   },
   "Hydroid Krasis": {
@@ -1762,9 +1852,9 @@
   },
   "Wan Shi Tong, Librarian": {
    "group": "In the deck",
-   "text": "Flash, flying and X counters, so he triggers Zimone on the opponent's turn and draws half X. He has X in the cost, two blue pips and grows when they search. A Bird, so Valley Floodcaller untaps him.",
+   "text": "Flash, flying and X counters, so he triggers Zimone on the opponent's turn and draws half X. He has X in the cost, two blue pips and grows when they search.",
    "graded_at": {
-    "125": "4a7b7aa01ddb"
+    "125": "b69a0db1ed9b"
    }
   },
   "Doppelgang": {
@@ -2175,9 +2265,9 @@
   },
   "The Great Henge": {
    "group": "In the deck",
-   "text": "In the deck since 2026-12-28, for Rashmi. Costs less by your biggest creature's power, so with a 5-power creature it's four mana, and it taps for two green at once. Then every nontoken creature that enters draws a card and gets a counter, including what Anina and Ornate Imitations conjure. Paradox Engine and Unstoppable Plan untap it. An X creature cast at X=0 dies before the counter arrives.",
+   "text": "In the deck since 2026-12-28, for Rashmi. Costs less by your biggest creature's power, so with a 5-power creature it's four mana, and it taps for two green at once. Then every nontoken creature that enters draws a card and gets a counter, including what Anina and Ornate Imitations conjure. Paradox Engine untaps it. An X creature cast at X=0 dies before the counter arrives.",
    "graded_at": {
-    "125": "b39d4a578e18"
+    "125": "b69a0db1ed9b"
    }
   },
   "Valgavoth's Onslaught": {
@@ -2273,9 +2363,9 @@
   },
   "Mox Amber": {
    "group": "Upgrades",
-   "text": "Free mana once Zimone or another legend is out, and Kinnan, Paradox Engine and Unstoppable Plan all improve it. It does nothing before the first legend, and nothing when Zimone is dead.",
+   "text": "Free mana once Zimone or another legend is out, and Kinnan and Paradox Engine improve it. It does nothing before the first legend, and nothing when Zimone is dead.",
    "graded_at": {
-    "125": "b6251a68d38a"
+    "125": "b69a0db1ed9b"
    }
   },
   "Decisive Denial": {
@@ -2302,6 +2392,132 @@
   "Disciple of Freyalise // Garden of Freyalise": {
    "group": "Lands",
    "text": "In the deck as a land: a green source that can be a six-mana creature instead. Sacrifice one of yours to draw cards and gain life equal to its power. With The Ozolith out, a big Hydra's counters aren't lost, and the tutors can find it.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Solve the Equation": {
+   "group": "Upgrades",
+   "text": "Finds any of the deck's 25 instants and sorceries: a draw spell early, Doppelgang late, an answer when you need one. The deck has only three big finishers, and this is the cleanest way to reach one. The name fits too.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Mystical Tutor": {
+   "group": "Upgrades",
+   "text": "One blue mana, at instant speed, for any of 25 instants and sorceries. It costs you a card, because the spell goes on top of your library. Cast it at the end of the opponent's turn.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Kitsa, Otterball Elite": {
+   "group": "Spice",
+   "text": "Copies an X spell for two mana every turn once her power is 3. Prowess gives her 2 when you cast a noncreature spell, so she needs one counter, or Naru Meha out. Until then she loots. She worked best with Valley Floodcaller, which has left. A legend who can carry Leyline Immersion.",
+   "graded_at": {
+    "125": "b69a0db1ed9b"
+   }
+  },
+  "Naru Meha, Master Wizard": {
+   "group": "In the deck",
+   "text": "In the deck since 2027-01-01, for Valley Floodcaller. Flash: copy the X spell you just cast. With Doppelgang at X=2 on the stack, aim the copy at Naru Meha and a land. Each new Naru Meha copies Doppelgang again, so you get as many untapped lands, or copies of anything else, as you want. Chord of Calling can find her at instant speed.",
+   "graded_at": {
+    "125": "b69a0db1ed9b"
+   }
+  },
+  "Double Major": {
+   "group": "Spice",
+   "text": "Copies a creature spell you control, X included, and the copy isn't legendary. On Zimone that means two discounts on every first X spell, and both of them grow. It needs five mana in one turn to do that.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Narset's Reversal": {
+   "group": "Spice",
+   "text": "Copies your X spell and returns the original to your hand, so you get it twice and keep it. It can also copy an opponent's removal and bounce it. Two blue pips.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Repeal": {
+   "group": "More X cards and support",
+   "text": "An X instant that returns a permanent and draws a card, so it grows Zimone on the opponent's turn without costing you a card. X has to match the permanent's mana value exactly. It buys time and removes nothing for good.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Epiphany at the Drownyard": {
+   "group": "More X cards and support",
+   "text": "An X instant for one blue pip. You see X plus one cards, and the opponent chooses which pile you get. Easier to cast than Pull from Tomorrow, but you usually end up with about half the cards.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Entrancing Melody": {
+   "group": "More X cards and support",
+   "text": "A second Blue Sun's Twilight: take a creature, but only when X matches its mana value exactly, and with no extra copy at X=5.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Eaten by Piranhas": {
+   "group": "More X cards and support",
+   "text": "Flash, two mana: a commander becomes a 1/1 with no abilities and stays on the battlefield, so it can't be recast. Faster than Kenrith's Transformation, without the card. It has no X.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Topiary Lecturer": {
+   "group": "More X cards and support",
+   "text": "Gets a counter when you spend more mana than her size, then taps for her power. In a deck of big spells she keeps growing, but Kami and Selvala do this sooner.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Mona Lisa, Science Geek": {
+   "group": "More X cards and support",
+   "text": "Taps for her power in any colour, and she's a legend who can carry Leyline Immersion. She starts at one power, so she needs counters first.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Transdimensional Bovine": {
+   "group": "More X cards and support",
+   "text": "Two mana of any one colour each turn, on a 0/4 flying blocker. Steady, and it needs no help.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Staff of Domination": {
+   "group": "Spice",
+   "text": "With a creature that taps for five or more, such as Fanatic of Rhonas beside Kinnan, it untaps that creature and itself forever: unlimited mana and your whole library. Slow and weak without one.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Helix Pinnacle": {
+   "group": "Spice",
+   "text": "An alternate win: put 100 tower counters on it with {X}. Doubling Season and Vorinclex halve the cost. Leyline Immersion's mana can't pay for it, and it does nothing until the turn it nearly wins.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "The Dominion Bracelet": {
+   "group": "Spice",
+   "text": "Take over the opponent's next turn for {15} minus the creature's power. Zimone starts at zero power, so with ten counters and the Bracelet's own +1/+1 it costs {4}. Fun, but she's usually winning by then.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Imoti, Celebrant of Bounty": {
+   "group": "Spice",
+   "text": "Every spell of mana value 6 or more gets cascade, X included. About four in ten of the nonland cards here are X spells, and those do little when cast free at X=0.",
+   "graded_at": {
+    "125": "2b7b3de8f5e1"
+   }
+  },
+  "Complete the Circuit": {
+   "group": "Spice",
+   "text": "Copies the next instant or sorcery twice and lets you cast sorceries at instant speed. Your mana creatures can pay for it through convoke, but then they can't pay for the X spell.",
    "graded_at": {
     "125": "2b7b3de8f5e1"
    }
@@ -2352,8 +2568,8 @@
   },
   "Valley Floodcaller": {
    "S": {
-    "m": "★★★",
-    "graded_at": "b39d4a578e18"
+    "m": "★★",
+    "graded_at": "b69a0db1ed9b"
    }
   },
   "Spark Double": {
@@ -2371,7 +2587,7 @@
   "High Fae Trickster": {
    "S": {
     "m": "★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "b69a0db1ed9b"
    }
   },
   "Leyline of Anticipation": {
@@ -2730,8 +2946,8 @@
   },
   "Kamahl's Druidic Vow": {
    "S": {
-    "m": "★★",
-    "graded_at": "b39d4a578e18"
+    "m": "★★★",
+    "graded_at": "b69a0db1ed9b"
    }
   },
   "Awaken the Woods": {
@@ -2809,13 +3025,13 @@
   "Wilderness Reclamation": {
    "S": {
     "m": "★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b69a0db1ed9b"
    }
   },
   "Unstoppable Plan": {
    "S": {
-    "m": "★★★",
-    "graded_at": "b39d4a578e18"
+    "m": "★★",
+    "graded_at": "b69a0db1ed9b"
    }
   },
   "Magistrate's Scepter": {
@@ -2899,7 +3115,7 @@
   "Finale of Revelation": {
    "S": {
     "m": "★★",
-    "graded_at": "4a7b7aa01ddb"
+    "graded_at": "b69a0db1ed9b"
    }
   },
   "Mockingbird": {
@@ -2971,7 +3187,7 @@
   "Gadwick, the Wizened": {
    "S": {
     "m": "★",
-    "graded_at": "862bd8adb4b5"
+    "graded_at": "b69a0db1ed9b"
    }
   },
   "Hydroid Krasis": {
@@ -3445,6 +3661,114 @@
   "Disciple of Freyalise // Garden of Freyalise": {
    "S": {
     "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Solve the Equation": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Mystical Tutor": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Kitsa, Otterball Elite": {
+   "S": {
+    "m": "★",
+    "graded_at": "b69a0db1ed9b"
+   }
+  },
+  "Naru Meha, Master Wizard": {
+   "S": {
+    "m": "★★★",
+    "graded_at": "b69a0db1ed9b"
+   }
+  },
+  "Double Major": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Narset's Reversal": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Repeal": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Epiphany at the Drownyard": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Entrancing Melody": {
+   "S": {
+    "m": "★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Eaten by Piranhas": {
+   "S": {
+    "m": "★★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Topiary Lecturer": {
+   "S": {
+    "m": "★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Mona Lisa, Science Geek": {
+   "S": {
+    "m": "★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Transdimensional Bovine": {
+   "S": {
+    "m": "★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Staff of Domination": {
+   "S": {
+    "m": "★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Helix Pinnacle": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "The Dominion Bracelet": {
+   "S": {
+    "m": "◇",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Imoti, Celebrant of Bounty": {
+   "S": {
+    "m": "★",
+    "graded_at": "2b7b3de8f5e1"
+   }
+  },
+  "Complete the Circuit": {
+   "S": {
+    "m": "★",
     "graded_at": "2b7b3de8f5e1"
    }
   }
@@ -4134,6 +4458,95 @@
     "Unstoppable Plan",
     "Valgavoth's Onslaught",
     "Valley Floodcaller",
+    "Verdant Catacombs",
+    "Voracious Hydra",
+    "Vorinclex, Monstrous Raider",
+    "Wan Shi Tong, Librarian",
+    "Waterlogged Grove",
+    "Willowrush Verge",
+    "Yavimaya Coast",
+    "Zimone, Infinite Analyst",
+    "Zimone, Paradox Sculptor"
+   ],
+   "b69a0db1ed9b": [
+    "Anina, Natural Parallelist",
+    "Astral Cornucopia",
+    "Badgermole Cub",
+    "Barkchannel Pathway // Tidechannel Pathway",
+    "Beast Within",
+    "Berta, Wise Extrapolator",
+    "Bloom Tender",
+    "Blue Sun's Twilight",
+    "Boseiju, Who Endures",
+    "Botanical Sanctum",
+    "Branching Evolution",
+    "Breeding Pool",
+    "Bridgeworks Battle // Tanglespan Bridgeworks",
+    "Chord of Calling",
+    "Chrome Host Seedshark",
+    "Command Tower",
+    "Cyclonic Rift",
+    "Delighted Halfling",
+    "Disciple of Freyalise // Garden of Freyalise",
+    "Doppelgang",
+    "Doubling Season",
+    "Dr. Joseph M'Benga",
+    "Dreamroot Cascade",
+    "Expansive Reapplication",
+    "Fanatic of Rhonas",
+    "Finale of Devastation",
+    "Forest",
+    "Glamdring, Foe-hammer // Gleam of Death",
+    "Goldvein Hydra",
+    "Green Sun's Zenith",
+    "Heroic Intervention",
+    "Hinterland Harbor",
+    "Hydroid Krasis",
+    "Incubation Druid",
+    "Innkeeper's Talent",
+    "Island",
+    "Jadzia Dax, Living Legacy",
+    "Jin-Gitaxias // The Great Synthesis",
+    "Jin-Gitaxias, Progress Tyrant",
+    "Kamahl's Druidic Vow",
+    "Kami of Whispered Hopes",
+    "Karn's Bastion",
+    "Kinnan, Bonder Prodigy",
+    "Leyline Immersion",
+    "Lost in the Maze",
+    "Mana Confluence",
+    "Mathemagics",
+    "Minamo, School at Water's Edge",
+    "Mind into Matter",
+    "Misty Rainforest",
+    "Naru Meha, Master Wizard",
+    "Nyxbloom Ancient",
+    "Ornate Imitations",
+    "Otawara, Soaring City",
+    "Paradox Engine",
+    "Pest Infestation",
+    "Primal Might",
+    "Pull from Tomorrow",
+    "Rapid Hybridization",
+    "Reflecting Pool",
+    "Repulsive Mutation",
+    "Restless Vinestalk",
+    "Rhystic Study",
+    "Rishkar, Peema Renegade",
+    "Scalar Scholar",
+    "Selvala, Heart of the Wilds",
+    "Sink into Stupor // Soporific Springs",
+    "Slip Out the Back",
+    "Spark Double",
+    "Spectral Denial",
+    "Spinning Wheel Kick",
+    "Starting Town",
+    "Stonecoil Serpent",
+    "Thassa's Intervention",
+    "The Great Henge",
+    "The Ozolith",
+    "Tyvar's Stand",
+    "Valgavoth's Onslaught",
     "Verdant Catacombs",
     "Voracious Hydra",
     "Vorinclex, Monstrous Raider",
