@@ -3,8 +3,8 @@
 #: colors: RGW
 #: commander: Samut, the Driving Force
 #: plan: midrange
-#: tier: A — set by the owner 2026-10-22. Metrics floor A (interaction 16, card advantage 10, sum
-#: tier: 26 against the 12/19 a 100-card deck needs). The counters under-read it: Inspiring Call, Black
+#: tier: A — set by the owner 2026-10-22. Metrics floor A (interaction 16, card advantage 11, sum
+#: tier: 27 against the 12/19 a 100-card deck needs). The counters under-read it: Inspiring Call, Black
 #: tier: Panther, Wakandan King and Ravenous Tyrannosaurus's attack trigger all score no role (Emperor
 #: tier: Apatzec's seek has counted since 2026-10-25). One clear weakness: green-hungry costs (Hexhaven and Unnatural Growth need
 #: tier: {G}{G}{G}{G}), softened by seven nonland mana sources.
@@ -86,11 +86,16 @@
 #: notes: 17 of 41 printed and 37 of 41 at speed 2), −Epic Fight +Archdruid's Charm (instant: any creature or land, a one-way bite, or exile an
 #: notes: artifact/enchantment). Lands: −Sheltering Landscape +Misty Rainforest (still two landfall triggers), −Mountain +Rockfall Vale; mean on-curve
 #: notes: +1.3 points, basics 11 -> 10. Interaction 17 -> 16, card advantage 9 -> 10.
+#: notes: 2027-01-02 (owner): −Abomination, Irradiated Brute +Goreclaw, Terror of Qal Sisma (creature spells with power 4+ cost {2} less: 17 here, Samut
+#: notes: included, so the commander costs four; a Bear for Ayula and Beorn), −Sledge-Class Seedship +The Great Henge (now the deck's one nontoken
+#: notes: artifact, so Toph, the First Metalbender makes it a land), −Ghired, Mirror of the Wilds +Bloom Tender (an Elf for Voja; a simple mana
+#: notes: simulation gives it 2+ mana on turn 5 in about two games of three). Card advantage 10 -> 11. Still on the list if more early mana is wanted:
+#: notes: Llanowar Elves for Red Hulk, Delighted Halfling for Hexhaven Invigorator.
 
 # Commander (leads from the command zone; also one of the 100)
 1 Samut, the Driving Force (DFT) 222
 
-# Creatures — mana and ramp (10)
+# Creatures — mana and ramp (11)
 1 Great Divide Guide (TLA) 181
 1 Torgal, A Fine Hound (FIN) 208
 1 Icetill Explorer (EOE) 192
@@ -101,6 +106,7 @@
 1 Giant-Man, Gargantuan Genius (MSC) 722
 1 Tifa Lockhart (FIN) 206
 1 Grand Warlord Radha (DOM) 195
+1 Bloom Tender (ECL) 166
 
 # Creatures — threats, power payoffs and removal bodies (30)
 1 Samut, Hazoret's Champion (FRA) 251
@@ -128,14 +134,13 @@
 1 She-Hulk, Jennifer Walters (MSC) 554
 1 Gamma Grotesque (MSC) 562
 1 Omnath, Locus of Rage (EA3) 17
-1 Ghired, Mirror of the Wilds (OTJ) 205
 1 Hulk, Strongest There Is (MSC) 724
-1 Abomination, Irradiated Brute (MSC) 511
+1 Goreclaw, Terror of Qal Sisma (M19) 186
 1 Rhys the Redeemed (TLE) 52
 1 Ayula, Queen Among Bears (J21) 543
 1 Voracious Hydra (M20) 200
 
-# Noncreature — removal, planeswalkers, engines and finishers (22)
+# Noncreature — removal, planeswalkers, engines and finishers (21)
 1 Smuggler's Surprise (OTJ) 180
 1 Minsc & Boo, Timeless Heroes (HBG) 243
 1 Point the Way (DFT) 175
@@ -156,7 +161,7 @@
 1 Arlinn Kord // Arlinn, Embraced by the Moon (SIR) 230
 1 Beorn's Hospitality (HOB) 120
 1 Inspiring Call (TLE) 168
-1 Sledge-Class Seedship (EOE) 208
+1 The Great Henge (ELD) 161
 
 # Lands (37)
 1 Amonkhet Raceway (DFT) 248

@@ -950,16 +950,6 @@
    "confirmed": true
   },
   {
-   "id": "88-abomination-irradiated-brute-bristly-bill-spine-sower",
-   "deck": "88",
-   "add": "Bristly Bill, Spine Sower",
-   "cut": "Abomination, Irradiated Brute",
-   "verdict": "upgrade",
-   "why": "Counters on every land drop plus a counter doubler, on the axis this deck feeds.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
    "id": "88-ayula-queen-among-bears-felling-blow",
    "deck": "88",
    "add": "Felling Blow",
