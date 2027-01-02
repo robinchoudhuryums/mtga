@@ -112,6 +112,10 @@
 #: notes: 2026-12-28 printings matched to the owner's Arena export. Seven keep the printing the card pool holds and need Arena's in an import block: Lam (Y25) 1, Xho Cai (Y25) 28, Network Marauder (Y25) 8, Support Skyforge (Y25) 26, Hangarback Assembler (Y25) 1, Clifftop Retreat (DAR) 239, Ancient Den (MRD) 278.
 #: notes: 2026-12-28 (owner; all owned): −Worf, Honor-Bound Warrior +Storm the Vault (the owner already ran it in Arena: a noncreature spell, so a Vraska token, and with five artifacts a land that taps for {U} per artifact), −Plains +Raugrin Triome, −Plains +Hengegate Pathway. `consistency --tempo`: 49.2% → 50.1% on curve; Vraska's colours on turn three 69.6% → 72.7%.
 #: notes: 2026-12-29 spells you can also play as lands (owner): −Island +Shatterskull Smashing, −Plains +Sink into Stupor. Basics 5 -> 3 (one Plains, one Island, one Mountain): only Prismatic Vista searches, so do not cut another.
+#: notes: 2027-01-02 (owner): Rent Is Due in as Jin-Gitaxias, Progress Tyrant was CUT. At the end step two untapped creatures or Treasures (each Sculpture is
+#: notes: both) pay for a card, and Vraska's vigilance lets the same Sculptures attack first; pay every turn or it is sacrificed. Jin was seven mana, cast by turn 8
+#: notes: in about a quarter of goldfish games with it in hand by turn 6. Interaction 13 -> 12, exactly the A line, so no removal is a cut candidate. Offered and
+#: notes: not yet taken: Arcane Signet, Talisman of Creativity, Third Path Iconoclast, Swords to Plowshares, Swiftfoot Boots.
 
 # Commander
 1 Vraska, Soul of Stone (FRA) 277
@@ -126,7 +130,6 @@
 1 Contagion Engine (OTP) 61
 1 Warmaker Gunship (EOE) 167
 1 The Mightstone and Weakstone (BRO) 238
-1 Jin-Gitaxias, Progress Tyrant (NEO) 59
 1 Proud Pack-Rhino (MH3) 41
 
 # Card advantage
@@ -135,6 +138,7 @@
 1 Improvisation Capstone (SOS) 120
 1 Saheeli, Filigree Master (BRO) 219
 1 Haliya, Guided by Light (EOE) 19
+1 Rent Is Due (SPM) 11
 
 # Noncreature-spell engines — each fires on the same spells as Vraska
 1 Lam, Storm Crane Elder (YTDM) 1
