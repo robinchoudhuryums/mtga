@@ -204,3 +204,5 @@
 #~ +Jin-Gitaxias, Core Augur | BENCH (owner, 2026-11-03): cut in the trim to 100, kept on the bench
 #~ +Cyclonic Rift | BENCH (owner, 2026-11-03): cut in the trim to 100, kept on the bench
 #~ +The Ancient One | BENCH (owner, 2026-11-03): 8/8 Altar fodder (mills 20) and a loot that mills by mana value
+#~ +Infernal Grasp | BENCH 2027-01-02 (owner): two-mana instant removal; first-choice cut Echocasting Symposium (18 of 27 creatures are legendary), then Lord of the Forsaken
+#~ +Assassin's Trophy | BENCH 2027-01-02 (owner): answers any permanent for two mana; first-choice cut Lithoform Engine, then Vraska, Golgari Queen
