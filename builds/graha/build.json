@@ -1647,10 +1647,10 @@
    }
   },
   "Rodolf Duskbringer": {
-   "group": "Strong",
-   "text": "Six mana, and no Hero when cast. Taking him out changed nothing in the simulation. Marked as the cut for Elspeth.",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2027-01-01 for Elspeth, Storm Slayer. Six mana, and no Hero when cast.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight": {
@@ -1697,9 +1697,9 @@
   },
   "Narset Transcendent": {
    "group": "Strong",
-   "text": "RE-GRADED ★★ 2026-11-09. +1 takes a noncreature nonland card, a high hit rate in this deck; with Ichormoon Gauntlet she can instead 0: Proliferate. −2 rebound recasts an instant on your upkeep (a second G'raha trigger window). A fifth walker for the Gauntlet.",
+   "text": "+1 takes a noncreature nonland card, a high hit rate in this deck. −2 gives an instant rebound, so you recast it on your upkeep (a second G'raha trigger window).",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "fb1cef781f4b"
    }
   },
   "Invasion of Xerex // Vertex Paladin": {
@@ -1879,9 +1879,9 @@
   },
   "Teferi, Who Slows the Sunset": {
    "group": "Cut from an earlier version",
-   "text": "CUT 2026-11-10 for Heliod, God of the Sun; now a #~ flex line. +1 taps/untaps and gains 2, −2 digs; a sixth walker for Ichormoon Gauntlet.",
+   "text": "CUT 2026-11-10 for Heliod, God of the Sun; now a flex line in the deck file. +1 taps/untaps and gains 2, −2 digs.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "War Machine, James Rhodes": {
@@ -1935,9 +1935,9 @@
   },
   "Banish into Fable": {
    "group": "Strong",
-   "text": "RE-GRADED ★★ 2026-11-09. The deck now runs artifacts (Ichormoon Gauntlet, Staff of Compleation, Biorganic Carapace) beside 25 enchantments, so a hand cast often copies twice: three instant-speed bounces and three 2/2 Knights. 6 mana; usually decline G'raha's 6-life payment.",
+   "text": "A hand cast copies for each of artifact and enchantment you control, often twice: three instant-speed bounces and three 2/2 Knights. 6 mana; usually decline G'raha's 6-life payment.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "fb1cef781f4b"
    }
   },
   "Dovin, Architect of Law": {
@@ -1979,7 +1979,7 @@
    "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Archon of the Wild Rose. A 2-drop lifelink body whose ETB gives a Hero token flying, first strike and lifelink counters at no loss.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Ayli, Eternal Pilgrim": {
@@ -2063,7 +2063,7 @@
    "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Staff of Compleation. Instant: destroy an artifact, enchantment or planeswalker (no creatures); a 3/3 Hero on the opponent's turn.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Frodo, Adventurous Hobbit": {
@@ -2131,9 +2131,9 @@
   },
   "Revival // Revenge": {
    "group": "Cut from an earlier version",
-   "text": "CUT 2026-11-09 for Rodolf Duskbringer. Revenge (MV 6) doubles your life total, the biggest refill; Revival (MV 2) reanimates MV 3 or less. Rodolf's end-step return covers the reanimation half.",
+   "text": "CUT 2026-11-09 for Rodolf Duskbringer, who has since left too. Revenge (MV 6) doubles your life total, the biggest refill; Revival (MV 2) reanimates MV 3 or less.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Sandbender Scavengers": {
@@ -2224,7 +2224,7 @@
    "group": "Cut from an earlier version",
    "text": "CUT 2026-11-09 for Ichormoon Gauntlet (removal was the surplus). Instant: destroy a creature or enchantment; a 4/4 Hero on either turn.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Nalia de'Arnise": {
@@ -2558,9 +2558,9 @@
   },
   "Naomi, Pillar of Order": {
    "group": "Real",
-   "text": "RE-GRADED ★ 2026-11-09. The artifact-and-enchantment condition is now nearly always met (Ichormoon Gauntlet, Staff of Compleation, Biorganic Carapace beside 25 enchantments): a 2/2 Samurai on entering and on each attack. A 5-mana creature, so no G'raha trigger.",
+   "text": "Needs both an artifact and an enchantment: a 2/2 Samurai on entering and on each attack. Artifacts are few now (Arcane Signet, Biorganic Carapace, The Circle of Loyalty). A 5-mana creature, so no G'raha trigger.",
    "graded_at": {
-    "98": "f5603e8adca6"
+    "98": "fb1cef781f4b"
    }
   },
   "Athreos, Shroud-Veiled": {
@@ -2698,9 +2698,9 @@
   },
   "Doctor Strange, Surgeon": {
    "group": "Strong",
-   "text": "Doubles your life gain, but you spend life on G'raha, so you rarely reach the 35 his +2/+2 needs. Marked as the cut for Caretaker's Talent; Light of Promise is the alternate cut.",
+   "text": "Doubles your life gain, and at 35 life gives the team +2/+2. You spend life on G'raha, so that's rare. Kept on your call 2027-01-01.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Doctor Spectrum": {
@@ -3117,10 +3117,10 @@
    }
   },
   "Archon of the Wild Rose": {
-   "group": "Strong",
-   "text": "Your enchanted creatures become base 4/4 fliers. It only helps creatures wearing your own Auras; Avengers Assemble! helps every Hero. The closest call of the five cuts.",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2027-01-01 for Avengers Assemble!. Your enchanted creatures become base 4/4 fliers, but only those wearing your own Auras.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Starfield Mystic": {
@@ -3138,24 +3138,24 @@
    }
   },
   "Ichormoon Gauntlet": {
-   "group": "Engine",
-   "text": "One extra counter per noncreature spell, and 0: Proliferate on your planeswalkers. Too slow in the simulation: the deck did as well or better without it. Marked as the cut for Arcane Signet.",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2027-01-01 for Arcane Signet. One extra counter per noncreature spell, and 0: Proliferate on your planeswalkers; too slow in the simulation.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Flux Channeler": {
    "group": "Engine",
-   "text": "Proliferates on each noncreature spell, but it's a fragile 2/2 and there are usually only a few Heroes to grow. Its one uncounted plus is loyalty on your planeswalkers. Marked as the cut for Talisman of Dominance; keep it and cut Light of Promise if you prefer.",
+   "text": "Proliferates on each noncreature spell: counters on Heroes and loyalty on your planeswalkers. A fragile 2/2. Kept on your call 2027-01-01.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Staff of Compleation": {
-   "group": "Strong",
-   "text": "Life buys any-color mana (2), proliferate (3) or a card (4); {5} untaps it. The only mana source besides lands today, but it competes with G'raha for life and did little in the simulation. Once the Signet and a Talisman are in, this is the next artifact to question.",
+   "group": "Cut from an earlier version",
+   "text": "CUT 2027-01-01 for Caretaker's Talent. Life bought mana, a card or proliferate, but it competed with G'raha for the same life.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Mesmerizing Dose": {
@@ -3237,37 +3237,37 @@
   },
   "Elspeth, Storm Slayer": {
    "group": "Token payoffs",
-   "text": "Doubles every token like Mondrak, so each G'raha trigger makes two Heroes. Her 0 puts a +1/+1 counter on each creature and gives them flying until your next turn; her −3 destroys a creature with mana value 3 or more. By far the best add tested. Marked as a swap for Rodolf.",
+   "text": "IN 2027-01-01 for Rodolf Duskbringer. Doubles every token like Mondrak, so each G'raha trigger makes two Heroes. Her 0 puts a +1/+1 counter on each creature and gives them flying until your next turn; her −3 destroys a creature with mana value 3 or more.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Arcane Signet": {
    "group": "Mana and lands",
-   "text": "Two mana for any of your three colors. It is a noncreature artifact spell, so later it still makes a 3/3 Hero for 2 life and an Alela Faerie. The deck has only one other mana source besides lands. Marked as a swap for Ichormoon Gauntlet.",
+   "text": "IN 2027-01-01 for Ichormoon Gauntlet. Two mana for any of your three colors, and a noncreature artifact spell, so later it still makes a 3/3 Hero and an Alela Faerie. The deck's only mana source besides lands.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Talisman of Dominance": {
    "group": "Mana and lands",
-   "text": "The Signet's job for blue and black, your two scarcest colors. Marked as a swap for Flux Channeler.",
+   "text": "The Signet's job for blue and black, your two scarcest colors. You turned it down on 2027-01-01; the next mana rock in if the deck feels slow.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Caretaker's Talent": {
    "group": "Card draw",
-   "text": "Draws a card once each turn when tokens enter, on the opponent's turn too. Level 2 copies a token; level 3 gives creature tokens +2/+2. Marked as a swap for Doctor Strange.",
+   "text": "IN 2027-01-01 for Staff of Compleation. Draws a card once each turn when tokens enter, on the opponent's turn too. Level 2 copies a token; level 3 gives creature tokens +2/+2.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Avengers Assemble!": {
    "group": "Token payoffs",
-   "text": "Flash. Heroes get +2/+2, and it draws a card at every end step if you attacked with a Hero or a Hero entered that turn: each G'raha trigger is a card, on either turn. Marked as a swap for Archon of the Wild Rose.",
+   "text": "IN 2027-01-01 for Archon of the Wild Rose. Flash. Heroes get +2/+2, and it draws a card at every end step if you attacked with a Hero or a Hero entered that turn.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Talisman of Hierarchy": {
@@ -3286,9 +3286,9 @@
   },
   "Anointed Procession": {
    "group": "Token payoffs",
-   "text": "Doubles tokens and is an enchantment for Sigil, Hallowed Haunting and Entity Tracker. Elspeth does the same and more, so this is the third doubler after her and Mondrak.",
+   "text": "Doubles tokens and is an enchantment for Sigil, Hallowed Haunting and Entity Tracker. It would be the third doubler beside Mondrak and Elspeth.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "Divine Visitation": {
@@ -3307,9 +3307,9 @@
   },
   "Mister Fantastic, Reed Richards": {
    "group": "Card draw",
-   "text": "Draws whenever tokens enter, with no once-a-turn limit. Caretaker's Talent does most of this as a cheaper noncreature spell.",
+   "text": "Draws whenever tokens enter, with no once-a-turn limit. Caretaker's Talent, now in the deck, does most of this as a cheaper noncreature spell.",
    "graded_at": {
-    "98": "ccc744ecd063"
+    "98": "fb1cef781f4b"
    }
   },
   "The One Ring": {
@@ -4032,6 +4032,102 @@
     "Watery Grave",
     "Windswept Heath",
     "Y'shtola, Night's Blessed"
+   ],
+   "fb1cef781f4b": [
+    "Adarkar Wastes",
+    "Alela, Artful Provocateur",
+    "Angelic Destiny",
+    "Anguished Unmaking",
+    "Arcane Signet",
+    "Archnemesis",
+    "Avengers Assemble!",
+    "Azorius Charm",
+    "Baron Bertram Graywater",
+    "Barrensteppe Siege",
+    "Biorganic Carapace",
+    "Bleachbone Verge",
+    "Brightclimb Pathway // Grimclimb Pathway",
+    "Captain America, Super-Soldier",
+    "Captain America, Wings of Freedom",
+    "Caretaker's Talent",
+    "Caves of Koilos",
+    "Command Tower",
+    "Concealed Courtyard",
+    "Dalkovan Encampment",
+    "Danitha Capashen, Paragon",
+    "Deserted Beach",
+    "Detention Sphere",
+    "Doctor Strange, Surgeon",
+    "Drana and Linvala",
+    "Elspeth, Storm Slayer",
+    "Entity Tracker",
+    "Ephara, God of the Polis",
+    "Eriette of the Charmed Apple",
+    "Eriette, the Beguiler",
+    "Firja's Retribution",
+    "Flooded Strand",
+    "Floodfarm Verge",
+    "Flux Channeler",
+    "G'raha Tia, Scion Reborn",
+    "Gift of Orzhova",
+    "Gleaming Bastion",
+    "Godless Shrine",
+    "Hallowed Fountain",
+    "Hallowed Haunting",
+    "Halvar, God of Battle // Sword of the Realms",
+    "Heliod, God of the Sun",
+    "Heliod, the Radiant Dawn",
+    "Hengegate Pathway // Mistgate Pathway",
+    "Hope Against Hope",
+    "Invasion of New Capenna // Holy Frazzle-Cannon",
+    "Invasion of New Phyrexia // Teferi Akosa of Zhalfir",
+    "Island",
+    "Isolated Chapel",
+    "Kaya, Geist Hunter",
+    "Killian, Decisive Mentor",
+    "Killian, Ink Duelist",
+    "Kor Spiritdancer",
+    "Lawmage's Binding",
+    "Leyline of Anticipation",
+    "Light of Promise",
+    "Light-Paws, Emperor's Voice",
+    "Mana Confluence",
+    "Mesmerizing Dose",
+    "Metropolis Angel",
+    "Misty Rainforest",
+    "Mondrak, Glory Dominus",
+    "Nahiri's Binding",
+    "Ojutai's Command",
+    "Pearl-Ear, Imperial Advisor",
+    "Petrify",
+    "Plains",
+    "Plaza of Heroes",
+    "Prismatic Vista",
+    "Pull of the Mist Moon",
+    "Quintorius, Fate Splitter",
+    "Reflecting Pool",
+    "Restless Anchorage",
+    "Rite of Oblivion",
+    "Scriv, the Obligator",
+    "Serra Redeemer",
+    "Shattered Sanctum",
+    "Sheltered by Ghosts",
+    "Sigil of the Empty Throne",
+    "Skyblade's Boon",
+    "Sorin of House Markov // Sorin, Ravenous Neonate",
+    "Spectral Steel",
+    "Sphinx's Revelation",
+    "Sram, Senior Edificer",
+    "Staggering Insight",
+    "Starting Town",
+    "Swamp",
+    "Teferi, Hero of Dominaria",
+    "The Circle of Loyalty",
+    "Underground River",
+    "Verdant Catacombs",
+    "Watery Grave",
+    "Windswept Heath",
+    "Y'shtola, Night's Blessed"
    ]
   }
  },
@@ -4189,7 +4285,7 @@
   "Rodolf Duskbringer": {
    "G": {
     "m": "◇",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Eirdu, Carrier of Dawn // Isilu, Carrier of Twilight": {
@@ -4230,8 +4326,8 @@
   },
   "Narset Transcendent": {
    "G": {
-    "m": "★★",
-    "graded_at": "f5603e8adca6"
+    "m": "★",
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Invasion of Xerex // Vertex Paladin": {
@@ -4387,7 +4483,7 @@
   "Teferi, Who Slows the Sunset": {
    "G": {
     "m": "★★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "War Machine, James Rhodes": {
@@ -4434,8 +4530,8 @@
   },
   "Banish into Fable": {
    "G": {
-    "m": "★★",
-    "graded_at": "f5603e8adca6"
+    "m": "★",
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Dovin, Architect of Law": {
@@ -4471,7 +4567,7 @@
   "Abigale, Eloquent First-Year": {
    "G": {
     "m": "★★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Ayli, Eternal Pilgrim": {
@@ -4543,7 +4639,7 @@
   "Fracture": {
    "G": {
     "m": "★★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Frodo, Adventurous Hobbit": {
@@ -4603,7 +4699,7 @@
   "Revival // Revenge": {
    "G": {
     "m": "★★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Sandbender Scavengers": {
@@ -4681,7 +4777,7 @@
   "Mortify": {
    "G": {
     "m": "★★★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Nalia de'Arnise": {
@@ -4969,7 +5065,7 @@
   "Naomi, Pillar of Order": {
    "G": {
     "m": "★",
-    "graded_at": "f5603e8adca6"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Athreos, Shroud-Veiled": {
@@ -5089,7 +5185,7 @@
   "Doctor Strange, Surgeon": {
    "G": {
     "m": "★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Doctor Spectrum": {
@@ -5449,7 +5545,7 @@
   "Archon of the Wild Rose": {
    "G": {
     "m": "★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Starfield Mystic": {
@@ -5467,19 +5563,19 @@
   "Ichormoon Gauntlet": {
    "G": {
     "m": "★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Flux Channeler": {
    "G": {
     "m": "★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Staff of Compleation": {
    "G": {
     "m": "★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Mesmerizing Dose": {
@@ -5551,31 +5647,31 @@
   "Elspeth, Storm Slayer": {
    "G": {
     "m": "★★★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Arcane Signet": {
    "G": {
     "m": "★★★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Talisman of Dominance": {
    "G": {
-    "m": "★★★",
-    "graded_at": "ccc744ecd063"
+    "m": "★★",
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Caretaker's Talent": {
    "G": {
     "m": "★★★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Avengers Assemble!": {
    "G": {
     "m": "★★★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Talisman of Hierarchy": {
@@ -5593,7 +5689,7 @@
   "Anointed Procession": {
    "G": {
     "m": "★★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "Divine Visitation": {
@@ -5611,7 +5707,7 @@
   "Mister Fantastic, Reed Richards": {
    "G": {
     "m": "★",
-    "graded_at": "ccc744ecd063"
+    "graded_at": "fb1cef781f4b"
    }
   },
   "The One Ring": {

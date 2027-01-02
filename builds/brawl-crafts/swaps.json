@@ -2010,16 +2010,6 @@
    "confirmed": true
   },
   {
-   "id": "98-archon-of-the-wild-rose-heliod-sun-crowned",
-   "deck": "98",
-   "add": "Heliod, Sun-Crowned",
-   "cut": "Archon of the Wild Rose",
-   "verdict": "standin",
-   "why": "A different job: every life gained puts a counter on a Hero.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
    "id": "98-barrensteppe-siege-inexorable-tide",
    "deck": "98",
    "add": "Inexorable Tide",
@@ -2100,16 +2090,6 @@
    "confirmed": true
   },
   {
-   "id": "98-rodolf-duskbringer-exemplar-of-light",
-   "deck": "98",
-   "add": "Exemplar of Light",
-   "cut": "Rodolf Duskbringer",
-   "verdict": "sidegrade",
-   "why": "A flier that grows on lifegain and draws. Loses the reanimation.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
    "id": "98-drana-and-linvala-archangel-of-thune",
    "deck": "98",
    "add": "Archangel of Thune",
@@ -2146,16 +2126,6 @@
    "cut": "The Circle of Loyalty",
    "verdict": "standin",
    "why": "A team anthem. Loses the Knight per legendary spell.",
-   "cut_note": "",
-   "confirmed": true
-  },
-  {
-   "id": "98-staff-of-compleation-karn-s-bastion",
-   "deck": "98",
-   "add": "Karn's Bastion",
-   "cut": "Staff of Compleation",
-   "verdict": "standin",
-   "why": "Proliferate from a land slot.",
    "cut_note": "",
    "confirmed": true
   },

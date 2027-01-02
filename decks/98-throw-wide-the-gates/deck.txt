@@ -78,6 +78,13 @@
 #: notes: Tool blind spots: no model counts the Hero tokens as bodies (G-86), the life-payment economy or the second token on the opponent's turn, so count those by hand; `stats` scores no role for Petrify, Nahiri's Binding, Skyblade's Boon, Angelic Destiny and Leyline of Anticipation; card-mana.csv books split cards combined and X at 0, so size a token from the stack MV.
 #: notes: 2026-12-27 lands (owner; all owned): −Tranquil Cove +Misty Rainforest, −Temple of Silence +Caves of Koilos, −Scoured Barrens +Concealed Courtyard, −Contaminated Landscape +Brightclimb Pathway, −Swamp +Underground River, −Swamp +Verdant Catacombs, −Swamp +Isolated Chapel, −Plains +Windswept Heath. `consistency --tempo`, one land a turn: mean on curve 49.4% -> 52.5%, commander 44.1% -> 49.5%, tapped-land cost 2.0 -> 0.9. Earlier land entries in these notes are history.
 #: notes: 2026-12-27 lands, second pass (owner; newly owned): −1 Island +Hengegate Pathway, −Undercity Sewers +Adarkar Wastes, −Gloomlake Verge +Flooded Strand. `consistency --tempo`, one land a turn: 52.7% → 54.4% on curve.
+#: notes: 2027-01-01 (owner, from the Builder board): −Rodolf Duskbringer +Elspeth, Storm Slayer (doubles every token like Mondrak; 0: a counter and
+#: notes: flying for the team; −3 kills MV 3+), −Ichormoon Gauntlet +Arcane Signet, −Archon of the Wild Rose +Avengers Assemble! (flash, Heroes
+#: notes: +2/+2, a card each end step a Hero entered or attacked), −Staff of Compleation +Caretaker's Talent (a card once each turn tokens enter).
+#: notes: Interaction 15 -> 16, card advantage 15 -> 16, protection 8 -> 7. In a goldfish with combat and removal, wins by turn 7 rose about 17.8% -> 19.3%
+#: notes: against a light opponent and stayed level against a heavy one. Kept on the owner's call: Flux Channeler and Doctor Strange, Surgeon (both were
+#: notes: offered as cuts). Tested and left out: Anointed Procession, The One Ring (most cards, least damage), Divine Visitation. Next if more mana is
+#: notes: wanted: Talisman of Dominance or Talisman of Hierarchy for Light of Promise.
 
 # Commander (leads from the command zone; also one of the 100)
 1 G'raha Tia, Scion Reborn (FIC) 3
@@ -98,9 +105,9 @@
 1 Entity Tracker (DSK) 53
 1 Sigil of the Empty Throne (HA2) 3
 1 Hallowed Haunting (VOW) 17
-1 Archon of the Wild Rose (WOE) 1
+1 Avengers Assemble! (MSH) 6
 1 Flux Channeler (WAR) 52
-1 Ichormoon Gauntlet (ONE) 56
+1 Arcane Signet (FRC) 20
 1 Eriette, the Beguiler (OTJ) 202
 1 Killian, Ink Duelist (STX) 197
 1 Drana and Linvala (MOM) 222
@@ -126,6 +133,7 @@
 1 Teferi, Hero of Dominaria (DOM) 207
 1 Kaya, Geist Hunter (VOW) 240
 1 Quintorius, Fate Splitter (YFRA) 26
+1 Elspeth, Storm Slayer (TDM) 11
 
 # Hero, counter and token payoffs
 1 Metropolis Angel (SNC) 203
@@ -154,8 +162,7 @@
 1 Sphinx's Revelation (AKR) 262
 1 Sorin of House Markov // Sorin, Ravenous Neonate (MH3) 245
 1 Doctor Strange, Surgeon (MSC) 591
-1 Rodolf Duskbringer (J25) 482
-1 Staff of Compleation (ONE) 242
+1 Caretaker's Talent (BLB) 6
 
 # Lands (36)
 1 Command Tower (FRC) 22
@@ -189,4 +196,4 @@
 1 Verdant Catacombs (MH2) 260
 1 Underground River (BRO) 267
 
-#~ +Teferi, Who Slows the Sunset | FLEX 2026-11-10: cut for Heliod, God of the Sun. +1 taps/untaps and gains 2, −2 digs; a sixth walker for Ichormoon Gauntlet's 0: Proliferate. Back in if the deck wants a walker over a steal Aura (Hope Against Hope, Light of Promise).
+#~ +Teferi, Who Slows the Sunset | FLEX 2026-11-10: cut for Heliod, God of the Sun. +1 taps/untaps and gains 2, −2 digs; Back in if the deck wants a walker over a steal Aura (Hope Against Hope, Light of Promise).
