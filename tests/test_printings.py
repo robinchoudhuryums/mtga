@@ -135,6 +135,21 @@ class TestTheList:
 
 
 class TestKnownPrintings:
+    def test_a_changed_list_is_read_even_after_an_earlier_call(self, tmp_path, monkeypatch):
+        """A second memo stacked on the first was keyed without PRINTINGS_CSV, so a changed list
+        was served stale; the tests below then failed only when another test had called first."""
+        deck.known_printings()
+        p = tmp_path / "card-printings.csv"
+        p.write_text(HEAD + "\nShock,STA,9999,Mystical Archive,Rare,2021-04-23,Bob,,bbbb\n", encoding="utf-8")
+        monkeypatch.setattr(deck, "PRINTINGS_CSV", str(p))
+        assert ("sta", "9999") in deck.known_printings()[0]["shock"]
+
+    def test_no_loader_stacks_two_memos(self):
+        with open(deck.__file__, encoding="utf-8") as fh:
+            lines = fh.read().splitlines()
+        assert not [i + 1 for i, (a, b) in enumerate(zip(lines, lines[1:]))
+                    if a.startswith("@_file_memo(") and b.startswith("@_file_memo(")]
+
     def test_a_listed_alternate_is_verified_and_a_typo_is_not(self, listed):
         assert deck.printing_problems([(1, "Shock", "STA", "44")]) == ([], [])
         _bad, soft = deck.printing_problems([(1, "Shock", "STA", "45")])

@@ -16288,7 +16288,6 @@ def _printing_index():
     return idx
 
 
-@_file_memo("DEFAULT_CSV", "POOL_CSV")
 @_file_memo("POOL_CSV", "DEFAULT_CSV", "PRINTINGS_CSV")
 def known_printings():
     """(by_name, set_codes) — every (set, collector) this repo knows, per card: the pool's one
